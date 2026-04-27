@@ -1,0 +1,202 @@
+[
+  {
+    "bbox": [
+      215,
+      182,
+      1496,
+      236
+    ],
+    "category": "Text",
+    "text": "a) Hãy chỉ ra những vecto bằng vecto $\\overline{AB}$; những vecto cùng hướng với $\\overline{AB}$."
+  },
+  {
+    "bbox": [
+      215,
+      252,
+      766,
+      302
+    ],
+    "category": "Text",
+    "text": "b) Chứng minh rằng $BI = IJ = JD$."
+  },
+  {
+    "bbox": [
+      166,
+      328,
+      1510,
+      431
+    ],
+    "category": "Text",
+    "text": "4.60. Trên cạnh $BC$ của tam giác $ABC$ lấy các điểm $M, N$, không trùng với $B$ và $C$ sao cho $BM = MN = NC$."
+  },
+  {
+    "bbox": [
+      215,
+      445,
+      1305,
+      495
+    ],
+    "category": "Text",
+    "text": "a) Chứng minh rằng hai tam giác $ABC$ và $AMN$ có cùng trọng tâm."
+  },
+  {
+    "bbox": [
+      215,
+      511,
+      1507,
+      630
+    ],
+    "category": "Text",
+    "text": "b) Gọi $G$ là trọng tâm của tam giác $ABC$. Đặt $\\overline{GB} = \\vec{u}$ và $\\overline{GC} = \\vec{v}$. Hãy biểu thị các vecto sau qua hai vecto $\\vec{u}$ và $\\vec{v}$: $\\overline{GA}, \\overline{GM}, \\overline{GN}$."
+  },
+  {
+    "bbox": [
+      166,
+      673,
+      1127,
+      727
+    ],
+    "category": "Text",
+    "text": "4.61. Cho tam giác $ABC$ có $AB = 4, AC = 5$ và $\\widehat{CAB} = 60^\\circ$."
+  },
+  {
+    "bbox": [
+      215,
+      743,
+      877,
+      797
+    ],
+    "category": "Text",
+    "text": "a) Tính tích vô hướng $\\overline{AB} \\cdot \\overline{AC}, \\overline{AB} \\cdot \\overline{BC}$."
+  },
+  {
+    "bbox": [
+      215,
+      821,
+      1505,
+      925
+    ],
+    "category": "Text",
+    "text": "b) Lấy các điểm $M, N$ thoả mãn $2\\overline{AM} + 3\\overline{MC} = \\vec{0}$ và $\\overline{NB} + x\\overline{NC} = \\vec{0}$ ($x \\neq -1$). Xác định $x$ sao cho $AN$ vuông góc với $BM$."
+  },
+  {
+    "bbox": [
+      166,
+      951,
+      1507,
+      1103
+    ],
+    "category": "Text",
+    "text": "4.62. Cho hình bình hành $ABCD$. Gọi $M, N$ theo thứ tự là trung điểm các cạnh $AB, CD$. Lấy $P$ thuộc đoạn $DM$ và $Q$ thuộc đoạn $BN$ sao cho $DP = 2PM, BQ = xQN$. Đặt $\\overline{AB} = \\vec{u}$ và $\\overline{AD} = \\vec{v}$."
+  },
+  {
+    "bbox": [
+      215,
+      1121,
+      1144,
+      1177
+    ],
+    "category": "Text",
+    "text": "a) Hãy biểu thị các vecto $\\overline{AP}, \\overline{AQ}$ qua hai vecto $\\vec{u}$ và $\\vec{v}$."
+  },
+  {
+    "bbox": [
+      215,
+      1196,
+      742,
+      1246
+    ],
+    "category": "Text",
+    "text": "b) Tìm $x$ để $A, P, Q$ thẳng hàng."
+  },
+  {
+    "bbox": [
+      166,
+      1279,
+      1510,
+      1448
+    ],
+    "category": "Text",
+    "text": "4.63. Cho tam giác $ABC$ với trọng tâm $G$. Lấy điểm $A', B'$ sao cho $\\overline{AA'} = 2\\overline{BC}, \\overline{BB'} = 2\\overline{CA}$. Gọi $G'$ là trọng tâm của tam giác $A'B'C$. Chứng minh rằng $GG'$ song song với $AB$."
+  },
+  {
+    "bbox": [
+      166,
+      1470,
+      1507,
+      1610
+    ],
+    "category": "Text",
+    "text": "4.64. Cho tức giác lồi $ABCD$, không có hai cạnh nào song song. Gọi $E, F$ theo thứ tự là trung điểm $AB, CD$. Gọi $K, L, M, N$ lần lượt là trung điểm của $AF, CE, BF, DE$."
+  },
+  {
+    "bbox": [
+      215,
+      1618,
+      1162,
+      1668
+    ],
+    "category": "Text",
+    "text": "a) Chứng minh rằng tức giác $KLMN$ là một hình bình hành."
+  },
+  {
+    "bbox": [
+      215,
+      1676,
+      1376,
+      1728
+    ],
+    "category": "Text",
+    "text": "b) Gọi $I$ là giao điểm của $KM, LN$. Chứng minh rằng $E, I, F$ thẳng hàng."
+  },
+  {
+    "bbox": [
+      166,
+      1761,
+      1507,
+      1866
+    ],
+    "category": "Text",
+    "text": "4.65. Cho hình thang vuông $ABCD$ có $\\widehat{DAB} = \\widehat{ABC} = 90^\\circ, BC = 1, AB = 2$ và $AD = 3$. Gọi $M$ là trung điểm của $AB$."
+  },
+  {
+    "bbox": [
+      215,
+      1882,
+      1226,
+      1936
+    ],
+    "category": "Text",
+    "text": "a) Hãy biểu thị các vecto $\\overline{CM}, \\overline{CD}$ theo hai vecto $\\overline{AB}$ và $\\overline{AD}$."
+  },
+  {
+    "bbox": [
+      215,
+      1956,
+      1507,
+      2057
+    ],
+    "category": "Text",
+    "text": "b) Gọi $N$ là trung điểm $CD, G$ là trọng tâm tam giác $MCD$, và $I$ là điểm thuộc cạnh $CD$ sao cho $9I/C = 5I/D$. Chứng minh rằng $A, G, I$ thẳng hàng."
+  },
+  {
+    "bbox": [
+      215,
+      2067,
+      858,
+      2117
+    ],
+    "category": "Text",
+    "text": "c) Tính độ dài các đoạn thẳng $AI$ và $BI$."
+  },
+  {
+    "bbox": [
+      166,
+      2196,
+      209,
+      2231
+    ],
+    "category": "Page-footer",
+    "text": "70"
+  }
+]

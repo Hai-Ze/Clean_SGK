@@ -1,0 +1,232 @@
+[
+  {
+    "bbox": [
+      168,
+      184,
+      1495,
+      238
+    ],
+    "category": "List-item",
+    "text": "1.7. Mệnh đề có thể phát biểu dưới dạng: “Có một số thực $x$ thoả mãn $x^4 < x^2$”."
+  },
+  {
+    "bbox": [
+      216,
+      252,
+      1360,
+      344
+    ],
+    "category": "Text",
+    "text": "Mệnh đề này đúng vì tồn tại $x = \\frac{1}{2} \\in \\mathbb{R}$ thoả mãn $\\frac{1}{16} = x^4 < x^2 = \\frac{1}{4}$."
+  },
+  {
+    "bbox": [
+      216,
+      364,
+      981,
+      418
+    ],
+    "category": "Text",
+    "text": "Mệnh đề phủ định của $P$ là: “$\\forall x \\in \\mathbb{R}, x^4 \\ge x^2$”."
+  },
+  {
+    "bbox": [
+      168,
+      442,
+      852,
+      492
+    ],
+    "category": "List-item",
+    "text": "1.8. Mệnh đề phủ định của mệnh đề $P$ là:"
+  },
+  {
+    "bbox": [
+      216,
+      499,
+      1391,
+      550
+    ],
+    "category": "Text",
+    "text": "“Có một số tự nhiên có chữ số tận cùng bằng 0 không chia hết cho 10”."
+  },
+  {
+    "bbox": [
+      209,
+      648,
+      316,
+      700
+    ],
+    "category": "Section-header",
+    "text": "Bài 2"
+  },
+  {
+    "bbox": [
+      424,
+      641,
+      1506,
+      709
+    ],
+    "category": "Section-header",
+    "text": "TẬP HỢP VÀ CÁC PHÉP TOÁN TRÊN TẬP HỢP"
+  },
+  {
+    "bbox": [
+      168,
+      756,
+      1022,
+      802
+    ],
+    "category": "List-item",
+    "text": "1.9. a) Đ; b) Đ; c) S; d) S."
+  },
+  {
+    "bbox": [
+      168,
+      822,
+      869,
+      869
+    ],
+    "category": "List-item",
+    "text": "1.10. a) $A = \\{1; 4; 5; 8\\}; B = \\{2; 4; 7; 8; 9\\}$."
+  },
+  {
+    "bbox": [
+      216,
+      883,
+      1162,
+      934
+    ],
+    "category": "Text",
+    "text": "b) $A \\cup B = \\{1; 2; 4; 5; 7; 8; 9\\}$. Từ đó suy ra $n(A \\cup B) = 7$."
+  },
+  {
+    "bbox": [
+      216,
+      957,
+      489,
+      1009
+    ],
+    "category": "Text",
+    "text": "c) $A \\setminus B = \\{1; 5\\}$."
+  },
+  {
+    "bbox": [
+      216,
+      1032,
+      536,
+      1084
+    ],
+    "category": "Text",
+    "text": "d) $B \\setminus A = \\{2; 7; 9\\}$."
+  },
+  {
+    "bbox": [
+      168,
+      1116,
+      1500,
+      1174
+    ],
+    "category": "List-item",
+    "text": "1.11. $A = \\{4n | n \\in \\mathbb{N}, 0 \\le n \\le 4\\}; B = \\{(-3)^n | n \\in \\mathbb{N}, 1 \\le n \\le 4\\}; C = \\{M | MA = MB\\}$."
+  },
+  {
+    "bbox": [
+      168,
+      1206,
+      370,
+      1247
+    ],
+    "category": "List-item",
+    "text": "1.12. $B = \\emptyset$."
+  },
+  {
+    "bbox": [
+      168,
+      1273,
+      1157,
+      1319
+    ],
+    "category": "List-item",
+    "text": "1.13. a) Đúng; b) Sai; c) Đúng."
+  },
+  {
+    "bbox": [
+      168,
+      1335,
+      1338,
+      1512
+    ],
+    "category": "List-item",
+    "text": "1.14. a) $\\emptyset$ b) $(-2; 1)$ c) $(-2; 3]$ d) $(-3; 2)$"
+  },
+  {
+    "bbox": [
+      168,
+      1527,
+      1242,
+      1576
+    ],
+    "category": "List-item",
+    "text": "1.15. a) Có 36 người hoặc thích chơi thể thao, hoặc thích câu cá."
+  },
+  {
+    "bbox": [
+      216,
+      1583,
+      991,
+      1633
+    ],
+    "category": "Text",
+    "text": "b) Có 3 người thích cả câu cá và chơi thể thao."
+  },
+  {
+    "bbox": [
+      216,
+      1640,
+      1184,
+      1690
+    ],
+    "category": "Text",
+    "text": "c) Có 12 người chỉ thích câu cá, không thích chơi thể thao."
+  },
+  {
+    "bbox": [
+      513,
+      1744,
+      1162,
+      1812
+    ],
+    "category": "Section-header",
+    "text": "BÀI TẬP CUỐI CHƯƠNG I"
+  },
+  {
+    "bbox": [
+      168,
+      1848,
+      465,
+      1898
+    ],
+    "category": "Section-header",
+    "text": "A - Trắc nghiệm"
+  },
+  {
+    "bbox": [
+      168,
+      1918,
+      1506,
+      2126
+    ],
+    "category": "Table",
+    "text": "<table><tr><td>1.16. D</td><td>1.19. A</td><td>1.22. C</td><td>1.25. B</td><td>1.28. A</td><td>1.31. A</td></tr><tr><td>1.17. B</td><td>1.20. C</td><td>1.23. B</td><td>1.26. C</td><td>1.29. C</td><td>1.32. B</td></tr><tr><td>1.18. D</td><td>1.21. B</td><td>1.24. A</td><td>1.27. B</td><td>1.30. B</td><td></td></tr></table>"
+  },
+  {
+    "bbox": [
+      168,
+      2196,
+      209,
+      2229
+    ],
+    "category": "Page-footer",
+    "text": "86"
+  }
+]

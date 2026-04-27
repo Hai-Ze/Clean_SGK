@@ -1,0 +1,162 @@
+[
+  {
+    "bbox": [
+      147,
+      123,
+      850,
+      410
+    ],
+    "category": "Section-header",
+    "text": "## CHUYÊN ĐỀ 3 BA ĐƯỜNG CONIC VÀ ỨNG DỤNG"
+  },
+  {
+    "bbox": [
+      0,
+      403,
+      1652,
+      1053
+    ],
+    "category": "Picture",
+    "text": ""
+  },
+  {
+    "bbox": [
+      157,
+      780,
+      803,
+      990
+    ],
+    "category": "Text",
+    "text": "Ta đã biết định nghĩa và phương trình chính tắc của ba đường conic. Chuyên đề này sẽ đưa em tới những hiểu biết sâu hơn về các yếu tố đặc trưng, hình dạng và một số ứng dụng của ba đường đó."
+  },
+  {
+    "bbox": [
+      151,
+      1135,
+      313,
+      1217
+    ],
+    "category": "Section-header",
+    "text": "###Board 5"
+  },
+  {
+    "bbox": [
+      790,
+      1172,
+      895,
+      1223
+    ],
+    "category": "Section-header",
+    "text": "ELIP"
+  },
+  {
+    "bbox": [
+      230,
+      1372,
+      407,
+      1416
+    ],
+    "category": "Section-header",
+    "text": "Thuật ngữ"
+  },
+  {
+    "bbox": [
+      230,
+      1429,
+      498,
+      1465
+    ],
+    "category": "List-item",
+    "text": "- Đỉnh, độ dài trục"
+  },
+  {
+    "bbox": [
+      230,
+      1479,
+      472,
+      1561
+    ],
+    "category": "List-item",
+    "text": "- Đường chuẩn, tâm sai"
+  },
+  {
+    "bbox": [
+      230,
+      1582,
+      513,
+      1618
+    ],
+    "category": "List-item",
+    "text": "- Bán kính qua tiêu"
+  },
+  {
+    "bbox": [
+      230,
+      1635,
+      556,
+      1669
+    ],
+    "category": "List-item",
+    "text": "- Hình chữ nhật cơ sở"
+  },
+  {
+    "bbox": [
+      643,
+      1368,
+      948,
+      1416
+    ],
+    "category": "Section-header",
+    "text": "Kiến thức, kĩ năng"
+  },
+  {
+    "bbox": [
+      643,
+      1426,
+      1458,
+      1505
+    ],
+    "category": "List-item",
+    "text": "- Xác định các yếu tố đặc trưng của elip (ellipse) khi biết phương trình chính tắc."
+  },
+  {
+    "bbox": [
+      643,
+      1517,
+      1319,
+      1558
+    ],
+    "category": "List-item",
+    "text": "- một số vấn đề thực tiễn gắn với elip."
+  },
+  {
+    "bbox": [
+      147,
+      1746,
+      858,
+      2082
+    ],
+    "category": "Text",
+    "text": "Mối hành tinh trong hệ Mặt Trời chuyển động theo một quỹ đạo hình elip nhận tâm Mặt Trời là một tiêu điểm. Khoảng cách lớn nhất và nhỏ nhất từ Trái Đất đến tâm Mặt Trời tương ứng khoảng $152 \\cdot 10^6$ km và $147 \\cdot 10^6$ km (Theo: nssdc.gsfc.nasa.gov). Liệu có lập được phương trình chính tắc của elip là quỹ đạo của Trái Đất?"
+  },
+  {
+    "bbox": [
+      905,
+      1746,
+      1497,
+      2044
+    ],
+    "category": "Picture",
+    "text": ""
+  },
+  {
+    "bbox": [
+      1509,
+      2187,
+      1550,
+      2220
+    ],
+    "category": "Page-footer",
+    "text": "39"
+  }
+]

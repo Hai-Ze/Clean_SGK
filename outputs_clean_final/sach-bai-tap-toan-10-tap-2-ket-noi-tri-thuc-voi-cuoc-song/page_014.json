@@ -1,0 +1,139 @@
+[
+  {
+    "bbox": [
+      428,
+      183,
+      1226,
+      577
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      741,
+      595,
+      897,
+      630
+    ],
+    "category": "Caption",
+    "text": "Hình 6.13"
+  },
+  {
+    "bbox": [
+      183,
+      672,
+      1454,
+      809
+    ],
+    "category": "Text",
+    "text": "Theo giả thiết, cây cầu có trụ tháp hai cao 75 m so với mặt của cây cầu và cách nhau 400 m nên ta có các điểm $A(-200; 75)$ và $B(200; 75)$ thuộc parabol. Khi đó ta có:"
+  },
+  {
+    "bbox": [
+      183,
+      832,
+      600,
+      922
+    ],
+    "category": "Formula",
+    "text": "$$ 75 = a \\cdot 200^2 \\Rightarrow a = \\frac{3}{1600} $$"
+  },
+  {
+    "bbox": [
+      183,
+      955,
+      984,
+      1045
+    ],
+    "category": "Text",
+    "text": "Do đó, phương trình của parabol là: $y = \\frac{3}{1600}x^2$."
+  },
+  {
+    "bbox": [
+      183,
+      1079,
+      879,
+      1169
+    ],
+    "category": "Formula",
+    "text": "$$ \\text{Với } x = 100 \\text{ ta có } y = \\frac{3}{1600} \\cdot 100^2 = 18,75. $$"
+  },
+  {
+    "bbox": [
+      183,
+      1194,
+      1421,
+      1244
+    ],
+    "category": "Text",
+    "text": "Vậy cao của dây cáp tại điểm cách tâm của cây cầu 100 m là 18,75 m."
+  },
+  {
+    "bbox": [
+      137,
+      1292,
+      344,
+      1341
+    ],
+    "category": "Section-header",
+    "text": "## C –ài tập"
+  },
+  {
+    "bbox": [
+      137,
+      1363,
+      1022,
+      1412
+    ],
+    "category": "Text",
+    "text": "6.11. Cho đồ thị của hai hàm số bậc hai như dưới đây."
+  },
+  {
+    "bbox": [
+      183,
+      1436,
+      797,
+      2001
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      411,
+      2030,
+      564,
+      2065
+    ],
+    "category": "Caption",
+    "text": "Hình 6.14"
+  },
+  {
+    "bbox": [
+      838,
+      1436,
+      1448,
+      2001
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      1067,
+      2007,
+      1222,
+      2042
+    ],
+    "category": "Caption",
+    "text": "Hình 6.15"
+  },
+  {
+    "bbox": [
+      1415,
+      2159,
+      1452,
+      2192
+    ],
+    "category": "Page-footer",
+    "text": "13"
+  }
+]

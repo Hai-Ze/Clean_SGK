@@ -1,0 +1,182 @@
+[
+  {
+    "bbox": [
+      644,
+      154,
+      1004,
+      305
+    ],
+    "category": "Formula",
+    "text": "$$ \\begin{cases} x + y + z = 2 \\\\ -4y - 6z = -10 \\\\ -5x + 7y - 2z = 5. \\end{cases} $$"
+  },
+  {
+    "bbox": [
+      148,
+      333,
+      1499,
+      421
+    ],
+    "category": "Text",
+    "text": "Nhân hai vế của phương trình thứ nhất của hệ này với 5 rồi cộng với phương trình thứ ba theo từng vế tương ứng ta được hệ phương trình (đã khử ẩn $x$ ở phương trình cuối)"
+  },
+  {
+    "bbox": [
+      644,
+      429,
+      1000,
+      579
+    ],
+    "category": "Formula",
+    "text": "$$ \\begin{cases} x + y + z = 2 \\\\ -4y - 6z = -10 \\\\ 12y + 3z = 15. \\end{cases} $$"
+  },
+  {
+    "bbox": [
+      148,
+      587,
+      1499,
+      671
+    ],
+    "category": "Text",
+    "text": "Nhân hai vế của phương trình thứ hai của hệ này với 3 rồi cộng với phương trình thứ ba theo từng vế tương ứng ta được hệ phương trình tương đương dạng tam giác"
+  },
+  {
+    "bbox": [
+      655,
+      683,
+      985,
+      834
+    ],
+    "category": "Formula",
+    "text": "$$ \\begin{cases} x + y + z = 2 \\\\ -4y - 6z = -10 \\\\ -15z = -15. \\end{cases} $$"
+  },
+  {
+    "bbox": [
+      148,
+      867,
+      1032,
+      996
+    ],
+    "category": "Text",
+    "text": "Từ phương trình thứ ba ta có $z = 1$. Thế vào phương trình thứ hai ta được $y = 1$. Cuối cùng ta có $x = 2 - 1 - 1 = 0$. Vậy nghiệm của hệ phương trình là $(x; y; z) = (0; 1; 1)$."
+  },
+  {
+    "bbox": [
+      1134,
+      911,
+      1455,
+      951
+    ],
+    "category": "Text",
+    "text": "Hệ có nghiệm duy nhất."
+  },
+  {
+    "bbox": [
+      1216,
+      1000,
+      1386,
+      1176
+    ],
+    "category": "Picture",
+    "text": ""
+  },
+  {
+    "bbox": [
+      107,
+      1141,
+      146,
+      1183
+    ],
+    "category": "Picture",
+    "text": ""
+  },
+  {
+    "bbox": [
+      148,
+      1141,
+      565,
+      1183
+    ],
+    "category": "Section-header",
+    "text": "### Ví dụ 4."
+  },
+  {
+    "bbox": [
+      682,
+      1192,
+      962,
+      1341
+    ],
+    "category": "Formula",
+    "text": "$$ \\begin{cases} 2x + y - z = 5 \\\\ x + y + z = 3 \\\\ 5x + 4y + 2z = 10. \\end{cases} $$"
+  },
+  {
+    "bbox": [
+      148,
+      1354,
+      217,
+      1389
+    ],
+    "category": "Section-header",
+    "text": "####"
+  },
+  {
+    "bbox": [
+      148,
+      1409,
+      1336,
+      1454
+    ],
+    "category": "Text",
+    "text": "Đổi chỗ phương trình thứ nhất và phương trình thứ hai ta được hệ phương trình"
+  },
+  {
+    "bbox": [
+      708,
+      1467,
+      985,
+      1618
+    ],
+    "category": "Formula",
+    "text": "$$ \\begin{cases} x + y + z = 3 \\\\ 2x + y - z = 5 \\\\ 5x + 4y + 2z = 10. \\end{cases} $$"
+  },
+  {
+    "bbox": [
+      148,
+      1637,
+      1499,
+      1721
+    ],
+    "category": "Text",
+    "text": "Nhân hai vế của phương trình thứ nhất của hệ với $(-2)$ rồi cộng với phương trình thứ hai theo từng vế tương ứng ta được hệ phương trình (đã khử ẩn $x$ ở phương trình thứ hai)"
+  },
+  {
+    "bbox": [
+      687,
+      1801,
+      966,
+      1950
+    ],
+    "category": "Formula",
+    "text": "$$ \\begin{cases} x + y + z = 3 \\\\ -y - 3z = -1 \\\\ 5x + 4y + 2z = 10. \\end{cases} $$"
+  },
+  {
+    "bbox": [
+      148,
+      1971,
+      1499,
+      2055
+    ],
+    "category": "Text",
+    "text": "Nhân hai vế của phương trình thứ nhất của hệ với $(-5)$ rồi cộng với phương trình thứ ba theo từng vế tương ứng ta được hệ phương trình (đã khử ẩn $x$ ở phương trình cuối)"
+  },
+  {
+    "bbox": [
+      1519,
+      2188,
+      1540,
+      2220
+    ],
+    "category": "Page-footer",
+    "text": "9"
+  }
+]

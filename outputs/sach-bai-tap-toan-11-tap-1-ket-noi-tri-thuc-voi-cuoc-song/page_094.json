@@ -1,0 +1,172 @@
+[
+  {
+    "bbox": [
+      104,
+      135,
+      1244,
+      254
+    ],
+    "category": "List-item",
+    "text": "1.9. Một giờ, kim phút quét được một góc lượng giác $2\\pi$; kim giờ quét được một góc $\\frac{\\pi}{6}$. Hiệu vận tốc giữa kim phút và kim giờ là $2\\pi - \\frac{\\pi}{6} = \\frac{11\\pi}{6}$."
+  },
+  {
+    "bbox": [
+      141,
+      269,
+      831,
+      343
+    ],
+    "category": "Text",
+    "text": "Vào lúc 4 giờ hai kim tạo với nhau một góc là $\\frac{2\\pi}{3}$."
+  },
+  {
+    "bbox": [
+      141,
+      351,
+      935,
+      393
+    ],
+    "category": "Text",
+    "text": "Khoảng thời gian ít nhất để hai kim vuông góc với nhau là"
+  },
+  {
+    "bbox": [
+      516,
+      401,
+      864,
+      482
+    ],
+    "category": "Formula",
+    "text": "$$\n\\left(\\frac{2\\pi}{3} - \\frac{\\pi}{2}\\right) \\cdot \\frac{11\\pi}{6} = \\frac{1}{11} \\text{ (giờ).}\n$$"
+  },
+  {
+    "bbox": [
+      141,
+      499,
+      814,
+      574
+    ],
+    "category": "Text",
+    "text": "Vậy sau $\\frac{1}{11}$ (giờ) hai kim sẽ vuông góc với nhau."
+  },
+  {
+    "bbox": [
+      141,
+      581,
+      784,
+      622
+    ],
+    "category": "Text",
+    "text": "Tổng quăng đường hai đầu mút kim đi được là"
+  },
+  {
+    "bbox": [
+      402,
+      632,
+      981,
+      706
+    ],
+    "category": "Formula",
+    "text": "$$\nI = R \\cdot \\alpha = 6 \\cdot \\frac{1}{11} \\cdot \\frac{\\pi}{6} + 11 \\cdot \\frac{1}{11} \\cdot 2\\pi = \\frac{23\\pi}{11} \\text{ (cm).}\n$$"
+  },
+  {
+    "bbox": [
+      146,
+      808,
+      774,
+      869
+    ],
+    "category": "Section-header",
+    "text": "## BÀI 2. CÔNG THỨC LƯỢNG GIÁC"
+  },
+  {
+    "bbox": [
+      104,
+      931,
+      1018,
+      1068
+    ],
+    "category": "Formula",
+    "text": "$$\n\\begin{aligned} 1.10. \\cos 105^\\circ &= \\cos(60^\\circ + 45^\\circ) = \\cos 60^\\circ \\cos 45^\\circ - \\sin 60^\\circ \\sin 45^\\circ \\\\ &= \\frac{1}{2} \\cdot \\frac{\\sqrt{2}}{2} - \\frac{\\sqrt{3}}{2} \\cdot \\frac{\\sqrt{2}}{2} = \\frac{\\sqrt{2} - \\sqrt{6}}{4}. \\end{aligned}\n$$"
+  },
+  {
+    "bbox": [
+      147,
+      1084,
+      964,
+      1223
+    ],
+    "category": "Formula",
+    "text": "$$\n\\begin{aligned} \\sin 105^\\circ &= \\sin(60^\\circ + 45^\\circ) = \\sin 60^\\circ \\cos 45^\\circ + \\cos 60^\\circ \\sin 45^\\circ \\\\ &= \\frac{\\sqrt{3}}{2} \\cdot \\frac{\\sqrt{2}}{2} + \\frac{1}{2} \\cdot \\frac{\\sqrt{2}}{2} = \\frac{\\sqrt{2} + \\sqrt{6}}{4}. \\end{aligned}\n$$"
+  },
+  {
+    "bbox": [
+      147,
+      1232,
+      724,
+      1322
+    ],
+    "category": "Formula",
+    "text": "$$\n\\tan 105^\\circ = \\frac{\\sqrt{2} + \\sqrt{6}}{\\sqrt{2} - \\sqrt{6}}; \\cot 105^\\circ = \\frac{\\sqrt{2} - \\sqrt{6}}{\\sqrt{2} + \\sqrt{6}}.\n$$"
+  },
+  {
+    "bbox": [
+      104,
+      1354,
+      1174,
+      1423
+    ],
+    "category": "List-item",
+    "text": "1.11. Vì $\\frac{\\pi}{4} < x < \\frac{\\pi}{2}$ nên $\\sin x > 0$, $\\cos x > 0$. Áp dụng công thức hạ bậc, ta có"
+  },
+  {
+    "bbox": [
+      147,
+      1435,
+      702,
+      1515
+    ],
+    "category": "Formula",
+    "text": "$$\n\\sin^2 x = \\frac{1 - \\cos 2x}{2} = \\frac{9}{10} \\Rightarrow \\sin x = \\frac{3}{\\sqrt{10}}.\n$$"
+  },
+  {
+    "bbox": [
+      147,
+      1529,
+      717,
+      1609
+    ],
+    "category": "Formula",
+    "text": "$$\n\\cos^2 x = \\frac{1 + \\cos 2x}{2} = \\frac{1}{10} \\Rightarrow \\cos x = \\frac{1}{\\sqrt{10}}.\n$$"
+  },
+  {
+    "bbox": [
+      141,
+      1621,
+      523,
+      1658
+    ],
+    "category": "Text",
+    "text": "Theo công thức cộng, ta có"
+  },
+  {
+    "bbox": [
+      147,
+      1664,
+      1101,
+      1752
+    ],
+    "category": "Formula",
+    "text": "$$\n\\sin\\left(x + \\frac{\\pi}{3}\\right) = \\sin x \\cos \\frac{\\pi}{3} + \\cos x \\sin \\frac{\\pi}{3} = \\frac{3}{\\sqrt{10}} \\cdot \\frac{1}{2} + \\frac{1}{\\sqrt{10}} \\cdot \\frac{\\sqrt{3}}{2} = \\frac{3 + \\sqrt{3}}{2\\sqrt{10}}.\n$$"
+  },
+  {
+    "bbox": [
+      1206,
+      1823,
+      1241,
+      1850
+    ],
+    "category": "Page-footer",
+    "text": "93"
+  }
+]

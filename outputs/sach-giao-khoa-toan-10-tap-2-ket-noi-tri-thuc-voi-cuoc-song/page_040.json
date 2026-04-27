@@ -1,0 +1,171 @@
+[
+  {
+    "bbox": [
+      141,
+      206,
+      794,
+      249
+    ],
+    "category": "Section-header",
+    "text": "Luyên tập 2. Tính góc giữa hai đường thẳng"
+  },
+  {
+    "bbox": [
+      577,
+      259,
+      1080,
+      303
+    ],
+    "category": "Formula",
+    "text": "$$\n\\Delta_1: x + 3y + 2 = 0 \\text{ và } \\Delta_2: y = 3x + 1.\n$$"
+  },
+  {
+    "bbox": [
+      141,
+      396,
+      1124,
+      488
+    ],
+    "category": "Section-header",
+    "text": "Ví dụ 3. Tính góc giữa hai đường thẳng $\\Delta_1: x = 3$ và $\\Delta_2: \\begin{cases} x = 2 - t \\\\ y = 3 + t \\end{cases}$."
+  },
+  {
+    "bbox": [
+      183,
+      474,
+      247,
+      505
+    ],
+    "category": "Text",
+    "text": "Giải"
+  },
+  {
+    "bbox": [
+      183,
+      512,
+      1464,
+      660
+    ],
+    "category": "Text",
+    "text": "Đường thẳng $\\Delta_1$ có phương trình $x - 3 = 0$ nên có vecto pháp tuyến $\\vec{n}_1(1; 0)$. Đường thẳng $\\Delta_2$ có vecto chỉ phương $\\vec{u}_2(-1; 1)$ nên có vecto pháp tuyến $\\vec{n}_2(1; 1)$. Gọi $\\varphi$ là góc giữa hai đường thẳng $\\Delta_1$ và $\\Delta_2$. Ta có"
+  },
+  {
+    "bbox": [
+      477,
+      664,
+      1211,
+      787
+    ],
+    "category": "Formula",
+    "text": "$$\n\\cos\\varphi = \\left|\\cos(\\vec{n}_1, \\vec{n}_2)\\right| = \\frac{|\\vec{n}_1 \\cdot \\vec{n}_2|}{|\\vec{n}_1| \\cdot |\\vec{n}_2|} = \\frac{|1 \\cdot 1 + 0 \\cdot 1|}{\\sqrt{1^2 + 0^2} \\cdot \\sqrt{1^2 + 1^2}} = \\frac{1}{\\sqrt{2}}.\n$$"
+  },
+  {
+    "bbox": [
+      183,
+      840,
+      700,
+      884
+    ],
+    "category": "Text",
+    "text": "Do đó, góc giữa $\\Delta_1$ và $\\Delta_2$ là $\\varphi = 45^\\circ$."
+  },
+  {
+    "bbox": [
+      141,
+      899,
+      1285,
+      992
+    ],
+    "category": "Section-header",
+    "text": "Luyên tập 3. Tính góc giữa hai đường thẳng $\\Delta_1: \\begin{cases} x = 2 + t \\\\ y = 1 - 2t \\end{cases}$ và $\\Delta_2: \\begin{cases} x = 1 + t \\\\ y = 5 + 3t \\end{cases}$."
+  },
+  {
+    "bbox": [
+      183,
+      1033,
+      1464,
+      1171
+    ],
+    "category": "Text",
+    "text": "Xét đường thẳng $\\Delta$ bất kì cắt trục hoành $Ox$ tại một điểm $A$.úp $A$ chia đường thẳng $\\Delta$ thành hai tia, trong đó, gọi $Az$ là tia nằm phía trên trục hoành. Kí hiệu $\\alpha_{\\Delta}$ là số đo của góc $\\widehat{xAz}$ (H.7.8). Thực hành luyện tập sau đây, ta sẽ thấy ý nghĩa hình học của hệ số góc."
+  },
+  {
+    "bbox": [
+      141,
+      1237,
+      926,
+      1280
+    ],
+    "category": "Section-header",
+    "text": "Luyên tập 4. Cho đường thẳng $\\Delta: y = ax + b$, với $a \\neq 0$."
+  },
+  {
+    "bbox": [
+      183,
+      1301,
+      716,
+      1343
+    ],
+    "category": "List-item",
+    "text": "a) Chứng minh rằng $\\Delta$ cắt trục hoành."
+  },
+  {
+    "bbox": [
+      183,
+      1366,
+      1368,
+      1409
+    ],
+    "category": "List-item",
+    "text": "b) Lập phương trình đường thẳng $\\Delta_0$ đi qua $O(0; 0)$ và song song (hoặc trùng) với $\\Delta$."
+  },
+  {
+    "bbox": [
+      183,
+      1429,
+      767,
+      1481
+    ],
+    "category": "List-item",
+    "text": "c) Hãy chỉ ra mối quan hệ giữa $\\alpha_{\\Delta}$ và $\\alpha_{\\Delta_0}$."
+  },
+  {
+    "bbox": [
+      183,
+      1494,
+      1464,
+      1592
+    ],
+    "category": "List-item",
+    "text": "d) Gọi $M$ là giao điểm của $\\Delta_0$ với nửa đường tròn đơn vị và $x_0$ là hoành độ của $M$. Tính tung độ của $M$ theo $x_0$ và $a$. Từ đó, chứng minh rằng $\\tan\\alpha_{\\Delta} = a$."
+  },
+  {
+    "bbox": [
+      470,
+      1618,
+      1060,
+      2049
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      712,
+      2103,
+      826,
+      2133
+    ],
+    "category": "Caption",
+    "text": "Hình 7.8"
+  },
+  {
+    "bbox": [
+      1475,
+      2154,
+      1511,
+      2185
+    ],
+    "category": "Page-footer",
+    "text": "39"
+  }
+]

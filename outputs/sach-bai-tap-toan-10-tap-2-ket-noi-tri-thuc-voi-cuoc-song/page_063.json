@@ -1,0 +1,252 @@
+[
+  {
+    "bbox": [
+      211,
+      173,
+      1488,
+      277
+    ],
+    "category": "List-item",
+    "text": "c) Gọi $K$ là biến cố “Bi rút ra có màu xanh hoặc màu trắng”. Các biến cố $K$ và $\\bar{K}$ là các tập con nào của không gian mẫu?"
+  },
+  {
+    "bbox": [
+      166,
+      296,
+      240,
+      333
+    ],
+    "category": "Section-header",
+    "text": "Giải"
+  },
+  {
+    "bbox": [
+      211,
+      352,
+      1485,
+      463
+    ],
+    "category": "Text",
+    "text": "Kí hiệu 3 viên bi xanh là $X_1, X_2, X_3$; 4 viên bi đỏ là $D_1, D_2, D_3, D_4$; 5 viên bi đen là $B_1, B_2, B_3, B_4, B_5$, và 6 viên bi trắng là $T_1, T_2, T_3, T_4, T_5, T_6$. Ta có"
+  },
+  {
+    "bbox": [
+      211,
+      488,
+      1323,
+      537
+    ],
+    "category": "Formula",
+    "text": "$$\n\\text{a) } \\Omega = \\{X_1; X_2; X_3; D_1; D_2; D_3; D_4; B_1; B_2; B_3; B_4; B_5; T_1; T_2; T_3; T_4; T_5; T_6\\}.\n$$"
+  },
+  {
+    "bbox": [
+      211,
+      562,
+      566,
+      609
+    ],
+    "category": "Formula",
+    "text": "$$\n\\text{b) } H = \\{D_1; D_2; D_3; D_4\\}.\n$$"
+  },
+  {
+    "bbox": [
+      211,
+      634,
+      1049,
+      691
+    ],
+    "category": "Formula",
+    "text": "$$\n\\bar{H} = \\{X_1; X_2; X_3; B_1; B_2; B_3; B_4; B_5; T_1; T_2; T_3; T_4; T_5; T_6\\}.\n$$"
+  },
+  {
+    "bbox": [
+      211,
+      716,
+      818,
+      765
+    ],
+    "category": "Formula",
+    "text": "$$\n\\text{c) } K = \\{X_1; X_2; X_3; T_1; T_2; T_3; T_4; T_5; T_6\\}.\n$$"
+  },
+  {
+    "bbox": [
+      211,
+      790,
+      801,
+      847
+    ],
+    "category": "Formula",
+    "text": "$$\n\\bar{K} = \\{D_1; D_2; D_3; D_4; B_1; B_2; B_3; B_4; B_5\\}.\n$$"
+  },
+  {
+    "bbox": [
+      163,
+      878,
+      1485,
+      967
+    ],
+    "category": "Text",
+    "text": "Ví dụ 2. Xếp ngẫu nhiên 3 bạn An, Bình, Cường đứng thành một hàng dọc. Tính xác suất để"
+  },
+  {
+    "bbox": [
+      211,
+      982,
+      685,
+      1029
+    ],
+    "category": "List-item",
+    "text": "a) An không đứng cuối hàng;"
+  },
+  {
+    "bbox": [
+      211,
+      1042,
+      794,
+      1087
+    ],
+    "category": "List-item",
+    "text": "b) Bình và Cường đứng cạnh nhau;"
+  },
+  {
+    "bbox": [
+      211,
+      1100,
+      747,
+      1145
+    ],
+    "category": "List-item",
+    "text": "c) An đứng giữa Bình và Cường;"
+  },
+  {
+    "bbox": [
+      211,
+      1157,
+      589,
+      1202
+    ],
+    "category": "List-item",
+    "text": "d) Bình đứng trước An."
+  },
+  {
+    "bbox": [
+      166,
+      1221,
+      240,
+      1258
+    ],
+    "category": "Section-header",
+    "text": "Giải"
+  },
+  {
+    "bbox": [
+      211,
+      1277,
+      1074,
+      1322
+    ],
+    "category": "Text",
+    "text": "Kí hiệu A, B, C tương ứng là An, Bình, Cường. Ta có"
+  },
+  {
+    "bbox": [
+      211,
+      1335,
+      1091,
+      1382
+    ],
+    "category": "Formula",
+    "text": "$$\n\\Omega = \\{ABC; ACB; BCA; BAC; CAB; CBA\\}. \\text{Vậy } n(\\Omega) = 6.\n$$"
+  },
+  {
+    "bbox": [
+      211,
+      1393,
+      1485,
+      1440
+    ],
+    "category": "Formula",
+    "text": "$$\n\\text{a) Gọi } E \\text{ là biến cố đang xét. Ta có } E = \\{ABC; BAC; CAB; ACB\\}, n(E) = 4.\n$$"
+  },
+  {
+    "bbox": [
+      211,
+      1443,
+      525,
+      1532
+    ],
+    "category": "Formula",
+    "text": "$$\n\\text{Vậy } P(E) = \\frac{4}{6} = \\frac{2}{3}.\n$$"
+  },
+  {
+    "bbox": [
+      211,
+      1547,
+      1485,
+      1596
+    ],
+    "category": "Formula",
+    "text": "$$\n\\text{b) Gọi } F \\text{ là biến cố đang xét. Ta có } F = \\{ABC; ACB; BCA; CBA\\}, n(F) = 4.\n$$"
+  },
+  {
+    "bbox": [
+      211,
+      1598,
+      525,
+      1687
+    ],
+    "category": "Formula",
+    "text": "$$\n\\text{Vậy } P(F) = \\frac{4}{6} = \\frac{2}{3}.\n$$"
+  },
+  {
+    "bbox": [
+      211,
+      1702,
+      1193,
+      1751
+    ],
+    "category": "Formula",
+    "text": "$$\n\\text{c) Gọi } G \\text{ là biến cố đang xét. Ta có } G = \\{BAC; CAB\\}, n(G) = 2.\n$$"
+  },
+  {
+    "bbox": [
+      211,
+      1766,
+      525,
+      1857
+    ],
+    "category": "Formula",
+    "text": "$$\n\\text{Vậy } P(G) = \\frac{2}{6} = \\frac{1}{3}.\n$$"
+  },
+  {
+    "bbox": [
+      211,
+      1872,
+      1305,
+      1919
+    ],
+    "category": "Formula",
+    "text": "$$\n\\text{d) Gọi } H \\text{ là biến cố đang xét. Ta có } H = \\{BAC; BCA; CBA\\}, n(H) = 3.\n$$"
+  },
+  {
+    "bbox": [
+      211,
+      1934,
+      525,
+      2025
+    ],
+    "category": "Formula",
+    "text": "$$\n\\text{Vậy } P(H) = \\frac{3}{6} = \\frac{1}{2}.\n$$"
+  },
+  {
+    "bbox": [
+      166,
+      2159,
+      206,
+      2194
+    ],
+    "category": "Page-footer",
+    "text": "62"
+  }
+]

@@ -1,0 +1,242 @@
+[
+  {
+    "bbox": [
+      108,
+      152,
+      148,
+      195
+    ],
+    "category": "Picture",
+    "text": ""
+  },
+  {
+    "bbox": [
+      148,
+      152,
+      692,
+      381
+    ],
+    "category": "Text",
+    "text": "HĐ13. Cho hình chóp đều $S.A_1A_2...A_n$. Một mặt phẳng không đi qua $S$ và song song với mặt phẳng đáy, cắt các cạnh $SA_1, SA_2, ..., SA_n$ tương ứng tại $B_1, B_2, ..., B_n$."
+  },
+  {
+    "bbox": [
+      148,
+      398,
+      692,
+      487
+    ],
+    "category": "List-item",
+    "text": "a) Giải thích vì sao $S.B_1B_2...B_n$ là một hình chóp đều."
+  },
+  {
+    "bbox": [
+      148,
+      506,
+      692,
+      782
+    ],
+    "category": "List-item",
+    "text": "b) Gọi $H$ là tâm của đa giác $A_1A_2...A_n$. Chứng minh rằng đường thẳng $SH$ đi qua tâm $K$ của đa giác đều $B_1B_2...B_n$ và $HK$ vuông góc với các mặt phẳng $(A_1A_2...A_n), (B_1B_2...B_n)$."
+  },
+  {
+    "bbox": [
+      704,
+      157,
+      1115,
+      740
+    ],
+    "category": "Picture",
+    "text": ""
+  },
+  {
+    "bbox": [
+      843,
+      751,
+      975,
+      782
+    ],
+    "category": "Caption",
+    "text": "Hình 7.69"
+  },
+  {
+    "bbox": [
+      1152,
+      337,
+      1558,
+      738
+    ],
+    "category": "Picture",
+    "text": ""
+  },
+  {
+    "bbox": [
+      1281,
+      751,
+      1416,
+      782
+    ],
+    "category": "Caption",
+    "text": "Hình 7.70"
+  },
+  {
+    "bbox": [
+      169,
+      841,
+      1479,
+      1045
+    ],
+    "category": "List-item",
+    "text": "- Hình gồm các đa giác đều $A_1A_2...A_n, B_1B_2...B_n$ và các hình thang cân $A_1A_2B_1B_2, A_2A_3B_3B_2, ..., A_nA_1B_1B_n$ được tạo thành như trong HĐ13 được gọi là một hình chóp cụt đều (nói đơn giản là hình chóp cụt được tạo thành từ hình chóp đều $S.A_1A_2...A_n$ sau khi cắt đi chóp đều $S.B_1B_2...B_n$), kí hiệu là $A_1A_2...A_n.B_1B_2...B_n$."
+  },
+  {
+    "bbox": [
+      169,
+      1071,
+      1479,
+      1262
+    ],
+    "category": "List-item",
+    "text": "- Các đa giác $A_1A_2...A_n, B_1B_2...B_n$ được gọi là hai mặt đáy, các hình thang $A_1A_2B_1B_2, A_2A_3B_3B_2, ..., A_nA_1B_1B_n$ được gọi là các mặt bên của hình chóp cụt. Các đoạn thẳng $A_1B_1, A_2B_2, ..., A_nB_n$ được gọi là các cạnh bên; các cạnh của mặt đáy được gọi là các cạnh đáy của hình chóp cụt."
+  },
+  {
+    "bbox": [
+      169,
+      1277,
+      1479,
+      1375
+    ],
+    "category": "List-item",
+    "text": "- Đoạn thẳng $HK$ nối hai tâm của đáy được gọi là đường cao của hình chóp cụt đều. độ dài của đường cao được gọi là chiều cao của hình chóp cụt."
+  },
+  {
+    "bbox": [
+      114,
+      1445,
+      188,
+      1516
+    ],
+    "category": "Picture",
+    "text": ""
+  },
+  {
+    "bbox": [
+      193,
+      1466,
+      1032,
+      1510
+    ],
+    "category": "Text",
+    "text": "Hình chóp cụt đều có các cạnh bên bằng nhau hay không?"
+  },
+  {
+    "bbox": [
+      108,
+      1561,
+      148,
+      1604
+    ],
+    "category": "Picture",
+    "text": ""
+  },
+  {
+    "bbox": [
+      148,
+      1558,
+      1499,
+      1646
+    ],
+    "category": "Text",
+    "text": "Ví dụ 8. Cho hình chóp cụt đều $ABC.A'B'C'$ có chiều cao bằng $h$, các đáy là các tam giác đều $ABC, A'B'C'$ có cạnh tương ứng là $a, a'$ ($a > a'$). Tính độ dài các cạnh bên của hình chóp cụt."
+  },
+  {
+    "bbox": [
+      148,
+      1677,
+      354,
+      1719
+    ],
+    "category": "Text",
+    "text": "Giải. (H.7.71)"
+  },
+  {
+    "bbox": [
+      148,
+      1736,
+      1006,
+      1780
+    ],
+    "category": "Text",
+    "text": "Gọi $H, H'$ tương ứng là tâm của các tam giác $ABC, A'B'C'$."
+  },
+  {
+    "bbox": [
+      148,
+      1808,
+      931,
+      1852
+    ],
+    "category": "Text",
+    "text": "Khi đó, $HH'$ vuông góc với hai đáy của hình chóp cụt."
+  },
+  {
+    "bbox": [
+      148,
+      1874,
+      758,
+      1955
+    ],
+    "category": "Formula",
+    "text": "$$ \\text{Trong tam giác đều } ABC, \\text{ ta có } HA = \\frac{a}{\\sqrt{3}}. $$"
+  },
+  {
+    "bbox": [
+      148,
+      1967,
+      770,
+      2053
+    ],
+    "category": "Formula",
+    "text": "$$ \\text{Trong tam giác đều } A'B'C', \\text{ ta có } H'A' = \\frac{a'}{\\sqrt{3}}. $$"
+  },
+  {
+    "bbox": [
+      148,
+      2065,
+      1063,
+      2108
+    ],
+    "category": "Text",
+    "text": "Hình thang $AHH'A'$ vuông tại $H$ và $H'$. Kẻ $A'M \\perp HA$ ($M \\in HA$)."
+  },
+  {
+    "bbox": [
+      1069,
+      1688,
+      1504,
+      2076
+    ],
+    "category": "Picture",
+    "text": ""
+  },
+  {
+    "bbox": [
+      1224,
+      2092,
+      1356,
+      2123
+    ],
+    "category": "Caption",
+    "text": "Hình 7.71"
+  },
+  {
+    "bbox": [
+      93,
+      2204,
+      135,
+      2238
+    ],
+    "category": "Page-footer",
+    "text": "52"
+  }
+]

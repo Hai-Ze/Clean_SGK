@@ -1,0 +1,277 @@
+[
+  {
+    "bbox": [
+      144,
+      185,
+      306,
+      266
+    ],
+    "category": "Page-header",
+    "text": "Bài 9"
+  },
+  {
+    "bbox": [
+      588,
+      196,
+      1129,
+      333
+    ],
+    "category": "Page-header",
+    "text": "ĐƯỜNG ĐI EULER VÀ ĐƯỜNG ĐI HAMILTON"
+  },
+  {
+    "bbox": [
+      188,
+      416,
+      404,
+      466
+    ],
+    "category": "Section-header",
+    "text": "## THUẬT NGỮ"
+  },
+  {
+    "bbox": [
+      188,
+      479,
+      440,
+      514
+    ],
+    "category": "List-item",
+    "text": "- Đường đi Euler"
+  },
+  {
+    "bbox": [
+      188,
+      532,
+      487,
+      567
+    ],
+    "category": "List-item",
+    "text": "- Đường đi Hamilton"
+  },
+  {
+    "bbox": [
+      618,
+      411,
+      977,
+      463
+    ],
+    "category": "Section-header",
+    "text": "## KIẾN THỨC, KĨ NĂNG"
+  },
+  {
+    "bbox": [
+      618,
+      485,
+      1335,
+      524
+    ],
+    "category": "Text",
+    "text": "Nhận biết đường đi Euler, đường đi Hamilton từ đồ thị."
+  },
+  {
+    "bbox": [
+      148,
+      642,
+      1499,
+      765
+    ],
+    "category": "Text",
+    "text": "Trong lí thuyết đồ thị, bài toán Bây cây cầu ở Königsberg (nay là thành phố Kaliningrad, nước Nga) được phát biểu như sau: Thành phố có 7 cây cầu bắc qua như Hình 2.15a dưới đây; có thể nào đi dạo qua khắp các cây cầu nhưng mỗi cầu chỉ đi qua một lần không?"
+  },
+  {
+    "bbox": [
+      286,
+      781,
+      1370,
+      1171
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      763,
+      1176,
+      886,
+      1205
+    ],
+    "category": "Caption",
+    "text": "Hình 2.15"
+  },
+  {
+    "bbox": [
+      148,
+      1229,
+      1498,
+      1350
+    ],
+    "category": "Text",
+    "text": "Nếu ta coi mỗi khu vực A, B, C, D của thành phố là một đỉnh, mỗi cầu qua lại hai khu vực như một cạnh nối hai đỉnh, thì bản đồ thành phố Königsberg là một đa đồ thị như Hình 2.15b. Vấn đề đặt ra chính là: Có thể vẽ được Hình 2.15b bằng một nét liền hay không?"
+  },
+  {
+    "bbox": [
+      151,
+      1455,
+      498,
+      1500
+    ],
+    "category": "Section-header",
+    "text": "## 1. ĐƯỜNG ĐI EULER"
+  },
+  {
+    "bbox": [
+      151,
+      1517,
+      631,
+      1565
+    ],
+    "category": "Section-header",
+    "text": "### a) Khái niệm đường đi Euler"
+  },
+  {
+    "bbox": [
+      107,
+      1579,
+      146,
+      1622
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      151,
+      1581,
+      633,
+      1624
+    ],
+    "category": "Section-header",
+    "text": "#### HĐ1. NHận biết đường đi Euler"
+  },
+  {
+    "bbox": [
+      151,
+      1640,
+      942,
+      1683
+    ],
+    "category": "Text",
+    "text": "Hãy thử vẽ mỗi hình trên Hình 2.16 bằng một nét liền."
+  },
+  {
+    "bbox": [
+      961,
+      1404,
+      1373,
+      1637
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      1123,
+      1651,
+      1244,
+      1680
+    ],
+    "category": "Caption",
+    "text": "Hình 2.16"
+  },
+  {
+    "bbox": [
+      170,
+      1721,
+      478,
+      1761
+    ],
+    "category": "Text",
+    "text": "Cho một đa đồ thị G."
+  },
+  {
+    "bbox": [
+      170,
+      1776,
+      1011,
+      1858
+    ],
+    "category": "Text",
+    "text": "Một đường đi đơn giản từ đỉnh A đến đỉnh B và chứa mọi cạnh của G được gọi là một đường đi Euler từ A đến B."
+  },
+  {
+    "bbox": [
+      170,
+      1874,
+      1011,
+      1950
+    ],
+    "category": "Text",
+    "text": "Một chu trình đơn giản chứa mọi cạnh của G được gọi là một chu trình Euler của G."
+  },
+  {
+    "bbox": [
+      107,
+      1999,
+      146,
+      2040
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      151,
+      1997,
+      980,
+      2038
+    ],
+    "category": "Section-header",
+    "text": "#### Ví dụ 1. Tìm một chu trình Euler của đồ thị trên Hình 2.17"
+  },
+  {
+    "bbox": [
+      151,
+      2060,
+      216,
+      2093
+    ],
+    "category": "Section-header",
+    "text": "#####"
+  },
+  {
+    "bbox": [
+      151,
+      2116,
+      799,
+      2157
+    ],
+    "category": "Text",
+    "text": "Một chu trình Euler của đồ thị là ABECDEA."
+  },
+  {
+    "bbox": [
+      1182,
+      1816,
+      1403,
+      2109
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      1245,
+      2136,
+      1370,
+      2165
+    ],
+    "category": "Caption",
+    "text": "Hình 2.17"
+  },
+  {
+    "bbox": [
+      1510,
+      2206,
+      1547,
+      2239
+    ],
+    "category": "Page-footer",
+    "text": "41"
+  }
+]

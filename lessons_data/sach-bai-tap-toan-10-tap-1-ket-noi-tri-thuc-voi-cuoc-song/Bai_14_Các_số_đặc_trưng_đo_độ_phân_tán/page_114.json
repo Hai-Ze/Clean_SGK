@@ -1,0 +1,192 @@
+[
+  {
+    "bbox": [
+      138,
+      183,
+      1484,
+      294
+    ],
+    "category": "List-item",
+    "text": "4.28. Chọn hệ toạ độ Oxy sao cho $A(0; 0)$, $B(200; 0)$, $C(200; 180)$, $D(0; 180)$. Gọi vị trí các cột điện được trồng là $C_1, C_2, C_3, C_4$ (H.4.34)."
+  },
+  {
+    "bbox": [
+      186,
+      316,
+      681,
+      537
+    ],
+    "category": "Text",
+    "text": "Do $C_1$ thuộc cạnh $AB$ và $AC_1 = 20$ nên $C_1(20; 0)$, do $C_4$ thuộc cạnh $CD$ và $C_4C = 30$ nên $C_4(170; 180)$."
+  },
+  {
+    "bbox": [
+      186,
+      546,
+      676,
+      606
+    ],
+    "category": "Text",
+    "text": "Suy ra $\\overrightarrow{C_1C_4} = (150; 180)$. (1)"
+  },
+  {
+    "bbox": [
+      186,
+      622,
+      681,
+      862
+    ],
+    "category": "Text",
+    "text": "Do bốn cột điện $C_1, C_2, C_3, C_4$ được trồng liên tiếp, cách đều trên một đường thẳng, nên $\\overrightarrow{C_1C_2} = \\frac{1}{3}\\overrightarrow{C_1C_4}$ và"
+  },
+  {
+    "bbox": [
+      191,
+      873,
+      446,
+      964
+    ],
+    "category": "Formula",
+    "text": "$$ \\overrightarrow{C_1C_3} = \\frac{2}{3}\\overrightarrow{C_1C_4}. $$"
+  },
+  {
+    "bbox": [
+      186,
+      978,
+      1003,
+      1100
+    ],
+    "category": "Text",
+    "text": "Gọi toạ độ của $C_2$ đối với hệ trục đang xét là $(x; y)$. Khi đó $\\overrightarrow{C_1C_2} = (x - 20; y)$."
+  },
+  {
+    "bbox": [
+      705,
+      308,
+      1484,
+      1011
+    ],
+    "category": "Picture",
+    "text": ""
+  },
+  {
+    "bbox": [
+      1034,
+      1016,
+      1189,
+      1051
+    ],
+    "category": "Caption",
+    "text": "Hình 4.34"
+  },
+  {
+    "bbox": [
+      186,
+      1111,
+      1126,
+      1309
+    ],
+    "category": "Text",
+    "text": "Từ đó và (1), do $\\overrightarrow{C_1C_2} = \\frac{1}{3}\\overrightarrow{C_1C_4}$ nên $$ \\begin{cases} x - 20 = \\frac{150}{3} = 50 \\\\ y = \\frac{180}{3} = 60. \\end{cases} $$"
+  },
+  {
+    "bbox": [
+      186,
+      1325,
+      864,
+      1376
+    ],
+    "category": "Text",
+    "text": "Suy ra $x = 70, y = 60$, tức là $C_2(70; 60)$."
+  },
+  {
+    "bbox": [
+      186,
+      1393,
+      1453,
+      1445
+    ],
+    "category": "Text",
+    "text": "Khi đó $d(C_2; AB) = d(C_2; Ox) = 60$ (m) và $d(C_2; AD) = d(C_2; Oy) = 70$ (m)."
+  },
+  {
+    "bbox": [
+      186,
+      1458,
+      1421,
+      1508
+    ],
+    "category": "Text",
+    "text": "Hoàn toàn tương tự, cũng được $d(C_3; AB) = 120$ (m), $d(C_3; AD) = 120$ (m)."
+  },
+  {
+    "bbox": [
+      181,
+      1586,
+      1246,
+      1649
+    ],
+    "category": "Section-header",
+    "text": "##�Bài 11 TÍCH VÔ HƯỚNG CỦA HAI VECTƠ"
+  },
+  {
+    "bbox": [
+      138,
+      1691,
+      1026,
+      1741
+    ],
+    "category": "List-item",
+    "text": "4.29. a) Do tam giác $ABC$ là tam giác đều với độ dài các"
+  },
+  {
+    "bbox": [
+      186,
+      1741,
+      1016,
+      1911
+    ],
+    "category": "Text",
+    "text": "cạnh bằng 1, $M$ là trung điểm $BC$, nên $MA = \\frac{\\sqrt{3}}{2}$, $(\\overrightarrow{MA; BA}) = 30^\\circ$, $(\\overrightarrow{MA; AC}) = 120^\\circ$ (H.4.35)."
+  },
+  {
+    "bbox": [
+      186,
+      1924,
+      962,
+      2117
+    ],
+    "category": "Text",
+    "text": "Suy ra $\\overrightarrow{MA} \\cdot \\overrightarrow{BA} = |\\overrightarrow{MA}| \\cdot |\\overrightarrow{BA}| \\cdot \\cos(\\overrightarrow{MA}; \\overrightarrow{BA}) = \\frac{3}{2}$, $\\overrightarrow{MA} \\cdot \\overrightarrow{AC} = |\\overrightarrow{MA}| \\cdot |\\overrightarrow{AC}| \\cdot \\cos(\\overrightarrow{MA}; \\overrightarrow{AC}) = -\\frac{\\sqrt{3}}{4}$."
+  },
+  {
+    "bbox": [
+      1040,
+      1666,
+      1484,
+      2112
+    ],
+    "category": "Picture",
+    "text": ""
+  },
+  {
+    "bbox": [
+      1185,
+      2123,
+      1339,
+      2158
+    ],
+    "category": "Caption",
+    "text": "Hình 4.35"
+  },
+  {
+    "bbox": [
+      1424,
+      2197,
+      1484,
+      2230
+    ],
+    "category": "Page-footer",
+    "text": "113"
+  }
+]

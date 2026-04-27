@@ -1,0 +1,229 @@
+[
+  {
+    "bbox": [
+      181,
+      208,
+      816,
+      457
+    ],
+    "category": "Section-header",
+    "text": "## CHƯƠNG III # HỆ THỨC LƯỢNG TRONG TAM GIÁC"
+  },
+  {
+    "bbox": [
+      740,
+      388,
+      1482,
+      1017
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      181,
+      692,
+      876,
+      865
+    ],
+    "category": "Text",
+    "text": "Lượng giác được phát triển từ nhu cầu tính toán góc và khoảng cách trong rất nhiều lĩnh vực như thiên văn học, lập bản đồ, bản vẽ thiết kế, khảo sát và tìm tầm bắn của pháo binh."
+  },
+  {
+    "bbox": [
+      181,
+      880,
+      876,
+      1009
+    ],
+    "category": "Text",
+    "text": "Ở lớp 9, em đã biết tỉ số lượng giác của một góc nhọn. Chương này mở rộng khái niệm đó cho một góc bất kì từ 0° đến 180°."
+  },
+  {
+    "bbox": [
+      170,
+      1103,
+      313,
+      1196
+    ],
+    "category": "Section-header",
+    "text": "##ios 5"
+  },
+  {
+    "bbox": [
+      440,
+      1103,
+      1206,
+      1239
+    ],
+    "category": "Section-header",
+    "text": "## GIÁ TRỊ LƯỢNG GIÁC CỦA MỘT GÓC TỪ 0° ĐẾN 180°"
+  },
+  {
+    "bbox": [
+      218,
+      1335,
+      422,
+      1381
+    ],
+    "category": "Section-header",
+    "text": "### THUẬT NGỮ"
+  },
+  {
+    "bbox": [
+      218,
+      1392,
+      509,
+      1468
+    ],
+    "category": "List-item",
+    "text": "- Giá trị lượng giác của một góc"
+  },
+  {
+    "bbox": [
+      218,
+      1479,
+      491,
+      1517
+    ],
+    "category": "List-item",
+    "text": "- Hai góc bù nhau"
+  },
+  {
+    "bbox": [
+      552,
+      1326,
+      898,
+      1374
+    ],
+    "category": "Section-header",
+    "text": "### KIỂN THỨC, KĨ NĂNG"
+  },
+  {
+    "bbox": [
+      552,
+      1385,
+      1374,
+      1425
+    ],
+    "category": "List-item",
+    "text": "- ghi biết giá trị lượng giác của một góc từ 0° đến 180°."
+  },
+  {
+    "bbox": [
+      552,
+      1437,
+      1427,
+      1514
+    ],
+    "category": "List-item",
+    "text": "- giải thích hệ thức liên hệ giữa các giá trị lượng giác của hai góc phụ nhau, bù nhau."
+  },
+  {
+    "bbox": [
+      552,
+      1522,
+      1427,
+      1601
+    ],
+    "category": "List-item",
+    "text": "- sử dụng máy tính cầm tay để tính các giá trị lượng giác của một góc."
+  },
+  {
+    "bbox": [
+      552,
+      1610,
+      1306,
+      1650
+    ],
+    "category": "List-item",
+    "text": "- vận dụng giải một số bài toán có nội dung thực tiễn."
+  },
+  {
+    "bbox": [
+      208,
+      1808,
+      337,
+      1887
+    ],
+    "category": "Formula",
+    "text": "$$ \\sin \\alpha = \\frac{b}{a} $$"
+  },
+  {
+    "bbox": [
+      407,
+      1814,
+      542,
+      1887
+    ],
+    "category": "Formula",
+    "text": "$$ \\cos \\alpha = \\frac{c}{a} $$"
+  },
+  {
+    "bbox": [
+      200,
+      1964,
+      332,
+      2042
+    ],
+    "category": "Formula",
+    "text": "$$ \\tan \\alpha = \\frac{b}{c} $$"
+  },
+  {
+    "bbox": [
+      407,
+      1969,
+      536,
+      2042
+    ],
+    "category": "Formula",
+    "text": "$$ \\cot \\alpha = \\frac{c}{b} $$"
+  },
+  {
+    "bbox": [
+      597,
+      1786,
+      1016,
+      2054
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      736,
+      2076,
+      851,
+      2107
+    ],
+    "category": "Caption",
+    "text": "Hình 3.1"
+  },
+  {
+    "bbox": [
+      1073,
+      1747,
+      1446,
+      1867
+    ],
+    "category": "Text",
+    "text": "Bạn đã biết tỉ số lượng giác của một góc nhọn. Đối với góc tù thì sao?"
+  },
+  {
+    "bbox": [
+      1126,
+      1893,
+      1349,
+      2062
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      1475,
+      2154,
+      1511,
+      2185
+    ],
+    "category": "Page-footer",
+    "text": "33"
+  }
+]

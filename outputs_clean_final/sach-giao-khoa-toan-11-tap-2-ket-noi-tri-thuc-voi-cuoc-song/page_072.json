@@ -1,0 +1,222 @@
+[
+  {
+    "bbox": [
+      150,
+      152,
+      294,
+      202
+    ],
+    "category": "Section-header",
+    "text": "BÀI TẬP"
+  },
+  {
+    "bbox": [
+      150,
+      216,
+      1499,
+      347
+    ],
+    "category": "List-item",
+    "text": "8.1. Một15115A“7”B“”"
+  },
+  {
+    "bbox": [
+      235,
+      360,
+      613,
+      405
+    ],
+    "category": "List-item",
+    "text": "a)"
+  },
+  {
+    "bbox": [
+      235,
+      420,
+      1195,
+      465
+    ],
+    "category": "List-item",
+    "text": "b) A ∪ BAB"
+  },
+  {
+    "bbox": [
+      150,
+      480,
+      1142,
+      524
+    ],
+    "category": "List-item",
+    "text": "8.2."
+  },
+  {
+    "bbox": [
+      278,
+      539,
+      1156,
+      582
+    ],
+    "category": "List-item",
+    "text": "E: “1”"
+  },
+  {
+    "bbox": [
+      278,
+      599,
+      1190,
+      642
+    ],
+    "category": "List-item",
+    "text": "F: “2”"
+  },
+  {
+    "bbox": [
+      278,
+      658,
+      1159,
+      701
+    ],
+    "category": "List-item",
+    "text": "K: “3”"
+  },
+  {
+    "bbox": [
+      235,
+      719,
+      926,
+      763
+    ],
+    "category": "Text",
+    "text": "K"
+  },
+  {
+    "bbox": [
+      150,
+      779,
+      1248,
+      823
+    ],
+    "category": "List-item",
+    "text": "8.3."
+  },
+  {
+    "bbox": [
+      278,
+      842,
+      669,
+      881
+    ],
+    "category": "List-item",
+    "text": "P: “”"
+  },
+  {
+    "bbox": [
+      278,
+      902,
+      786,
+      942
+    ],
+    "category": "List-item",
+    "text": "Q: “”"
+  },
+  {
+    "bbox": [
+      235,
+      955,
+      926,
+      1001
+    ],
+    "category": "Text",
+    "text": "P ∪ QPQP̄Q"
+  },
+  {
+    "bbox": [
+      150,
+      1017,
+      1499,
+      1143
+    ],
+    "category": "List-item",
+    "text": "8.4. I510II37"
+  },
+  {
+    "bbox": [
+      278,
+      1164,
+      871,
+      1207
+    ],
+    "category": "List-item",
+    "text": "A: “”"
+  },
+  {
+    "bbox": [
+      278,
+      1224,
+      858,
+      1267
+    ],
+    "category": "List-item",
+    "text": "B: “”"
+  },
+  {
+    "bbox": [
+      235,
+      1282,
+      855,
+      1325
+    ],
+    "category": "Text",
+    "text": "AB"
+  },
+  {
+    "bbox": [
+      150,
+      1341,
+      1499,
+      1514
+    ],
+    "category": "List-item",
+    "text": "8.5. I93II36"
+  },
+  {
+    "bbox": [
+      278,
+      1529,
+      861,
+      1572
+    ],
+    "category": "List-item",
+    "text": "E: “”"
+  },
+  {
+    "bbox": [
+      278,
+      1589,
+      849,
+      1632
+    ],
+    "category": "List-item",
+    "text": "F: “”"
+  },
+  {
+    "bbox": [
+      235,
+      1648,
+      952,
+      1693
+    ],
+    "category": "Text",
+    "text": "EF"
+  },
+  {
+    "bbox": [
+      1510,
+      2204,
+      1547,
+      2239
+    ],
+    "category": "Page-footer",
+    "text": "71"
+  }
+]

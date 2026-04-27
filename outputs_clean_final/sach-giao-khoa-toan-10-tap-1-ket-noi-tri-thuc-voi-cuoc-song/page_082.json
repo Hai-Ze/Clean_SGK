@@ -1,0 +1,271 @@
+[
+  {
+    "bbox": [
+      182,
+      204,
+      912,
+      251
+    ],
+    "category": "List-item",
+    "text": "- Ta tìm $Q_3$ là trung vị của half số liệu bên phải $Q_2$:"
+  },
+  {
+    "bbox": [
+      467,
+      253,
+      1189,
+      289
+    ],
+    "category": "Text",
+    "text": "180 180 190 200 200 210 210 220 290 340"
+  },
+  {
+    "bbox": [
+      223,
+      302,
+      778,
+      346
+    ],
+    "category": "Text",
+    "text": "và tìm được $Q_3 = (200 + 210) : 2 = 205$."
+  },
+  {
+    "bbox": [
+      574,
+      381,
+      1095,
+      483
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      501,
+      502,
+      1146,
+      540
+    ],
+    "category": "Caption",
+    "text": "Hình 5.4. Hình ảnh về sự phân bố của mẫu số liệu"
+  },
+  {
+    "bbox": [
+      182,
+      556,
+      1465,
+      684
+    ],
+    "category": "Text",
+    "text": "Các tức phân vị cho ta hình ảnh phân bố của mẫu số liệu. Khoảng cách từ $Q_1$ đến $Q_2$ là 45 trong khi khoảng cách từ $Q_2$ đến $Q_3$ là 25. Điều này cho thấy mẫu số liệu tập trung với mật độ cao ở bên phải của $Q_2$ và mật độ thấp ở bên trái của $Q_2$ (H.5.4)."
+  },
+  {
+    "bbox": [
+      141,
+      726,
+      1465,
+      810
+    ],
+    "category": "List-item",
+    "text": "L induy tập 3. Bảng sau đây cho biết số lần học tiếng Anh trên Internet trong một tuần của một số học sinh lớp 10:"
+  },
+  {
+    "bbox": [
+      261,
+      826,
+      1381,
+      937
+    ],
+    "category": "Table",
+    "text": "<table><tr><td>Số lần</td><td>0</td><td>1</td><td>2</td><td>3</td><td>4</td><td>5</td></tr><tr><td>Số học sinh</td><td>2</td><td>4</td><td>6</td><td>12</td><td>8</td><td>3</td></tr></table>"
+  },
+  {
+    "bbox": [
+      182,
+      961,
+      799,
+      1003
+    ],
+    "category": "Text",
+    "text": "Hãy tìm các tức phân vị cho mẫu số liệu này."
+  },
+  {
+    "bbox": [
+      182,
+      1032,
+      314,
+      1084
+    ],
+    "category": "Section-header",
+    "text": "3. MỐT"
+  },
+  {
+    "bbox": [
+      141,
+      1121,
+      1465,
+      1209
+    ],
+    "category": "List-item",
+    "text": "H 0 5. Một cửa hàng giày thể thao đã thống kê cỡ giày của một số khách hàng nam được chọn ngẫu nhiên cho kết quả như sau:"
+  },
+  {
+    "bbox": [
+      223,
+      1221,
+      1408,
+      1255
+    ],
+    "category": "Text",
+    "text": "38 39 39 38 40 41 39 39 38 39 39 39 40 39 39."
+  },
+  {
+    "bbox": [
+      182,
+      1271,
+      1308,
+      1314
+    ],
+    "category": "List-item",
+    "text": "a) Tính cỡ giày trung bình. Số trung bình này có ý nghĩa gì với cửa hàng không?"
+  },
+  {
+    "bbox": [
+      182,
+      1324,
+      1039,
+      1366
+    ],
+    "category": "List-item",
+    "text": "b) Cửa hàng nên nhập cỡ giày nào với số lượng nhiều nhất?"
+  },
+  {
+    "bbox": [
+      202,
+      1396,
+      1023,
+      1437
+    ],
+    "category": "Text",
+    "text": "Mốt của mẫu số liệu là giá trị xuất hiện với tần số lớn nhất."
+  },
+  {
+    "bbox": [
+      182,
+      1467,
+      1462,
+      1548
+    ],
+    "category": "Text",
+    "text": "Ý nghĩa. Có thể dùng mốt để đo xu thế trung tâm của mẫu số liệu khi mẫu số liệu có nhiều giá trị trùng nhau."
+  },
+  {
+    "bbox": [
+      141,
+      1582,
+      1462,
+      1665
+    ],
+    "category": "List-item",
+    "text": "Ví dụ 4. Thời gian truy cập Internet (đơn vị giờ) trong một ngày của một số học sinh lớp 10 được cho như sau:"
+  },
+  {
+    "bbox": [
+      467,
+      1679,
+      1227,
+      1713
+    ],
+    "category": "Text",
+    "text": "0 0 1 1 1 3 4 4 5 6."
+  },
+  {
+    "bbox": [
+      182,
+      1728,
+      594,
+      1770
+    ],
+    "category": "Text",
+    "text": "Tìm mốt cho mẫu số liệu này."
+  },
+  {
+    "bbox": [
+      182,
+      1780,
+      246,
+      1813
+    ],
+    "category": "Section-header",
+    "text": "Giải"
+  },
+  {
+    "bbox": [
+      182,
+      1826,
+      1401,
+      1868
+    ],
+    "category": "Text",
+    "text": "Vì số học sinh truy cập Internet 1 giờ mỗi ngày là lớn nhất (có 3 học sinh) nên mốt là 1."
+  },
+  {
+    "bbox": [
+      182,
+      1880,
+      319,
+      1917
+    ],
+    "category": "Section-header",
+    "text": "Nhận xét"
+  },
+  {
+    "bbox": [
+      182,
+      1921,
+      1037,
+      1963
+    ],
+    "category": "List-item",
+    "text": "- Mốt có thể không là duy nhất. Chẳng hạn, với mẫu số liệu"
+  },
+  {
+    "bbox": [
+      467,
+      1976,
+      1068,
+      2010
+    ],
+    "category": "Text",
+    "text": "8 7 10 9 7 5 7 8 8"
+  },
+  {
+    "bbox": [
+      223,
+      2023,
+      1462,
+      2065
+    ],
+    "category": "Text",
+    "text": "các số 7; 8 đều xuất hiện với số lần lớn nhất (3 lần) nên mẫu số liệu này có hai mốt là 7 và 8."
+  },
+  {
+    "bbox": [
+      182,
+      2070,
+      1462,
+      2112
+    ],
+    "category": "List-item",
+    "text": "- Khi các giá trị trong mẫu số liệu xuất hiện với tần số như nhau thì mẫu số liệu không có mốt."
+  },
+  {
+    "bbox": [
+      1475,
+      2153,
+      1509,
+      2185
+    ],
+    "category": "Page-footer",
+    "text": "81"
+  }
+]

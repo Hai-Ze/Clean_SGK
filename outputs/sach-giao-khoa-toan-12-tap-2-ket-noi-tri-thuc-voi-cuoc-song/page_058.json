@@ -1,0 +1,252 @@
+[
+  {
+    "bbox": [
+      106,
+      155,
+      1500,
+      242
+    ],
+    "category": "Text",
+    "text": "Ví dụ 3. Trong không gian Oxyz, cho (S) là tập hợp các điểm $M(x; y; z)$ có toạ độ thoả mãn phương trình:"
+  },
+  {
+    "bbox": [
+      574,
+      240,
+      1073,
+      284
+    ],
+    "category": "Formula",
+    "text": "$$\nx^2 + y^2 + z^2 - 2x + 4y - 6z - 2 = 0.\n$$"
+  },
+  {
+    "bbox": [
+      150,
+      291,
+      1395,
+      335
+    ],
+    "category": "Text",
+    "text": "Chứng minh rằng (S) là một mặt cầu. Xác định tâm và tính bán kính của mặt cầu đó."
+  },
+  {
+    "bbox": [
+      150,
+      354,
+      218,
+      389
+    ],
+    "category": "Text",
+    "text": "Giải"
+  },
+  {
+    "bbox": [
+      150,
+      394,
+      773,
+      437
+    ],
+    "category": "Text",
+    "text": "Ta viết lại phương trình đã cho dưới dạng:"
+  },
+  {
+    "bbox": [
+      458,
+      437,
+      1189,
+      480
+    ],
+    "category": "Formula",
+    "text": "$$\n(S): (x^2 - 2x + 1) + (y^2 + 4y + 4) + (z^2 - 6z + 9) = 16\n$$"
+  },
+  {
+    "bbox": [
+      150,
+      484,
+      209,
+      522
+    ],
+    "category": "Text",
+    "text": "hay"
+  },
+  {
+    "bbox": [
+      563,
+      522,
+      1081,
+      565
+    ],
+    "category": "Formula",
+    "text": "$$\n(S): (x - 1)^2 + (y + 2)^2 + (z - 3)^2 = 4^2.\n$$"
+  },
+  {
+    "bbox": [
+      150,
+      572,
+      962,
+      615
+    ],
+    "category": "Text",
+    "text": "Vậy (S) là mặt cầu có tâm $I(1; -2; 3)$ và bán kính $R = 4$."
+  },
+  {
+    "bbox": [
+      106,
+      636,
+      1500,
+      722
+    ],
+    "category": "Text",
+    "text": "Lpolation 3. Trong không gian Oxyz, cho (S) là tập hợp các điểm $M(x; y; z)$ có toạ độ thoả mãn phương trình:"
+  },
+  {
+    "bbox": [
+      569,
+      738,
+      1076,
+      782
+    ],
+    "category": "Formula",
+    "text": "$$\n(S): x^2 + y^2 + z^2 - 4x + 6y - 12 = 0.\n$$"
+  },
+  {
+    "bbox": [
+      150,
+      797,
+      1395,
+      842
+    ],
+    "category": "Text",
+    "text": "Chứng minh rằng (S) là một mặt cầu. Xác định tâm và tính bán kính của mặt cầu đó."
+  },
+  {
+    "bbox": [
+      150,
+      865,
+      1500,
+      1108
+    ],
+    "category": "Text",
+    "text": "Nhận xét. Với $a, b, c, d$ là các hằng số, phương trình $x^2 + y^2 + z^2 - 2ax - 2by - 2cz + d = 0$ có thể viết lại thành $(x - a)^2 + (y - b)^2 + (z - c)^2 = a^2 + b^2 + c^2 - d$ và là phương trình của một mặt cầu (S) khi và chỉ khi $a^2 + b^2 + c^2 - d > 0$. Khi đó, (S) có tâm $I(a; b; c)$ và bán kính $R = \\sqrt{a^2 + b^2 + c^2 - d}$."
+  },
+  {
+    "bbox": [
+      106,
+      1133,
+      1500,
+      1218
+    ],
+    "category": "Text",
+    "text": "Ví dụ 4. Trong không gian Oxyz, phương trình nào trong các phương trình sau là phương trình của một mặt cầu? Xác định tâm và tính bán kính của mặt cầu đó."
+  },
+  {
+    "bbox": [
+      150,
+      1234,
+      728,
+      1278
+    ],
+    "category": "Formula",
+    "text": "$$\na) x^2 + y^2 + z^2 - 2x + 3y - 8z + 100 = 0.\n$$"
+  },
+  {
+    "bbox": [
+      150,
+      1287,
+      700,
+      1367
+    ],
+    "category": "Formula",
+    "text": "$$\nb) x^2 + y^2 + z^2 - 4x + 5y - 2z - \\frac{3}{4} = 0.\n$$"
+  },
+  {
+    "bbox": [
+      150,
+      1371,
+      728,
+      1415
+    ],
+    "category": "Formula",
+    "text": "$$\nc) x^2 + y^2 + z^2 - 2xy + 6y - 9z + 10 = 0.\n$$"
+  },
+  {
+    "bbox": [
+      150,
+      1443,
+      218,
+      1478
+    ],
+    "category": "Text",
+    "text": "Giải"
+  },
+  {
+    "bbox": [
+      150,
+      1485,
+      1500,
+      1658
+    ],
+    "category": "List-item",
+    "text": "a) Phương trình đã cho tương ứng với $a = 1, b = -\\frac{3}{2}, c = 4, d = 100$. Trong trường hợp này, $a^2 + b^2 + c^2 - d = 1 + \\frac{9}{4} + 16 - 100 < 0$. Do đó phương trình đã cho không phải là phương trình của một mặt cầu."
+  },
+  {
+    "bbox": [
+      150,
+      1658,
+      1500,
+      1910
+    ],
+    "category": "List-item",
+    "text": "b) Phương trình đã cho tương ứng với $a = 2, b = -\\frac{5}{2}, c = 1, d = -\\frac{3}{4}$. Trong trường hợp này, $a^2 + b^2 + c^2 - d = 4 + \\frac{25}{4} + 1 + \\frac{3}{4} = 12 > 0$. Do đó phương trình đã cho là phương trình của mặt cầu có tâm $I(2; -\\frac{5}{2}; 1)$ và bán kính $R = \\sqrt{12} = 2\\sqrt{3}$."
+  },
+  {
+    "bbox": [
+      150,
+      1913,
+      1500,
+      1999
+    ],
+    "category": "List-item",
+    "text": "c) Phương trình đã cho không phải là phương trình của một mặt cầu vì xuất hiện $-2xy$ trong phương trình."
+  },
+  {
+    "bbox": [
+      106,
+      2018,
+      1187,
+      2063
+    ],
+    "category": "Text",
+    "text": "Lpolation 4. Trong không gian Oxyz, cho mặt cầu (S) có phương trình:"
+  },
+  {
+    "bbox": [
+      563,
+      2078,
+      1081,
+      2158
+    ],
+    "category": "Formula",
+    "text": "$$\nx^2 + y^2 + z^2 + 4x - 5y + 6z + \\frac{25}{4} = 0.\n$$"
+  },
+  {
+    "bbox": [
+      150,
+      2158,
+      684,
+      2197
+    ],
+    "category": "Text",
+    "text": "Xác định tâm, tính bán kính của (S)."
+  },
+  {
+    "bbox": [
+      94,
+      2207,
+      134,
+      2242
+    ],
+    "category": "Page-footer",
+    "text": "56"
+  }
+]

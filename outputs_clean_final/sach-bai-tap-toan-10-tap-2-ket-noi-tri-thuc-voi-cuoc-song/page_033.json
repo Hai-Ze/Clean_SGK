@@ -1,0 +1,161 @@
+[
+  {
+    "bbox": [
+      164,
+      175,
+      1338,
+      225
+    ],
+    "category": "Text",
+    "text": "7.8. Trong mặt phẳng Oxy, cho hình vuông ABCD có A(-1;0) và B(1;2)."
+  },
+  {
+    "bbox": [
+      221,
+      247,
+      840,
+      295
+    ],
+    "category": "Text",
+    "text": "a) Lập phương trình đường thẳng BC."
+  },
+  {
+    "bbox": [
+      221,
+      309,
+      1359,
+      359
+    ],
+    "category": "Text",
+    "text": "b) Tìm toạ độ của điểm C biết rằng hoành độ của điểm C là số dương."
+  },
+  {
+    "bbox": [
+      164,
+      387,
+      1023,
+      889
+    ],
+    "category": "Text",
+    "text": "7.9. Nhà bạn Nam định đổi tử lạnh và dự định kê vào vị trí dưới cầu thang. Biết vị trí định kê tử lạnh có mặt cắt là một hình thang vuông với hai đáy lần lượt là 150 cm và 250 cm, chiều cao là 150 cm (như hình vẽ). Bố mẹ bạn Nam định mua một tử lạnh 2 cánh (Side by side) có chiều cao là 183 cm và bề ngang 90 cm. Bằng cách sử dụng toạ độ trong mặt phẳng, em hãy giúp Nam tính xem bố mẹ bạn Nam có thể kê vừa chiếc tử lạnh vào vị trí cần kê không ?"
+  },
+  {
+    "bbox": [
+      1050,
+      427,
+      1481,
+      811
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      757,
+      980,
+      892,
+      1030
+    ],
+    "category": "Section-header",
+    "text": "BÀI 20"
+  },
+  {
+    "bbox": [
+      230,
+      1079,
+      1416,
+      1230
+    ],
+    "category": "Section-header",
+    "text": "VỊ TRÍ TƯƠNG ĐỐI GIỮA HAI ĐƯỜNG THỂNG. GÓC VÀ KHOẢNG CÁCH"
+  },
+  {
+    "bbox": [
+      164,
+      1296,
+      587,
+      1341
+    ],
+    "category": "Section-header",
+    "text": "A – Kiến thức cần nhớ"
+  },
+  {
+    "bbox": [
+      164,
+      1380,
+      862,
+      1429
+    ],
+    "category": "Section-header",
+    "text": "1. Vị trí tương đối giữa hai đường thẳng"
+  },
+  {
+    "bbox": [
+      212,
+      1443,
+      1377,
+      1493
+    ],
+    "category": "Text",
+    "text": "Trên mặt phẳng toạ độ, xét hai đường thẳng với phương trình tổng quát"
+  },
+  {
+    "bbox": [
+      476,
+      1514,
+      1214,
+      1561
+    ],
+    "category": "Formula",
+    "text": "$$ \\Delta_1 : a_1x + b_1y + c_1 = 0 \\text{ và } \\Delta_2 : a_2x + b_2y + c_2 = 0. $$"
+  },
+  {
+    "bbox": [
+      212,
+      1583,
+      1276,
+      1635
+    ],
+    "category": "Text",
+    "text": "Toạ độ điểm chung của $\\Delta_1$ và $\\Delta_2$ là nghiệm của hệ phương trình:"
+  },
+  {
+    "bbox": [
+      640,
+      1663,
+      1487,
+      1771
+    ],
+    "category": "Formula",
+    "text": "$$ \\begin{cases} a_1x + b_1y + c_1 = 0 \\\\ a_2x + b_2y + c_2 = 0. \\end{cases} \\qquad (1) $$"
+  },
+  {
+    "bbox": [
+      212,
+      1797,
+      327,
+      1837
+    ],
+    "category": "Text",
+    "text": "Khi đó:"
+  },
+  {
+    "bbox": [
+      164,
+      1864,
+      1078,
+      1973
+    ],
+    "category": "Formula",
+    "text": "$$ \\bullet \\Delta_1 \\text{ cắt } \\Delta_2 \\Leftrightarrow \\text{hệ (1) có nghiệm duy nhất} \\Leftrightarrow \\begin{vmatrix} a_1 & b_1 \\\\ a_2 & b_2 \\end{vmatrix} \\neq 0; $$"
+  },
+  {
+    "bbox": [
+      164,
+      2159,
+      207,
+      2193
+    ],
+    "category": "Page-footer",
+    "text": "32"
+  }
+]

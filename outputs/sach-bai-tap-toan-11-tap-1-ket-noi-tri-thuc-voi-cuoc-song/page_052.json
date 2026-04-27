@@ -1,0 +1,562 @@
+[
+  {
+    "bbox": [
+      115,
+      147,
+      682,
+      186
+    ],
+    "category": "List-item",
+    "text": "3.12. Giá trị đại diện của nhóm $[a_i; a_{i+1})$ là"
+  },
+  {
+    "bbox": [
+      153,
+      211,
+      224,
+      243
+    ],
+    "category": "List-item",
+    "text": "A. $a_i$."
+  },
+  {
+    "bbox": [
+      418,
+      211,
+      508,
+      243
+    ],
+    "category": "List-item",
+    "text": "B. $a_{i+1}$."
+  },
+  {
+    "bbox": [
+      719,
+      195,
+      891,
+      265
+    ],
+    "category": "List-item",
+    "text": "C. $\\frac{a_{i+1} - a_i}{2}$."
+  },
+  {
+    "bbox": [
+      1022,
+      195,
+      1193,
+      265
+    ],
+    "category": "List-item",
+    "text": "D. $\\frac{a_{i+1} + a_i}{2}$."
+  },
+  {
+    "bbox": [
+      115,
+      285,
+      1228,
+      359
+    ],
+    "category": "List-item",
+    "text": "3.13. Số a thoả mãn có 25% giá trị trong mẫu số liệu nhỏ hơn a và 75% giá trị trong mẫu số liệu lớn hơn a là"
+  },
+  {
+    "bbox": [
+      153,
+      362,
+      381,
+      400
+    ],
+    "category": "List-item",
+    "text": "A. số trung bình."
+  },
+  {
+    "bbox": [
+      719,
+      365,
+      866,
+      400
+    ],
+    "category": "List-item",
+    "text": "B. trung vị."
+  },
+  {
+    "bbox": [
+      153,
+      403,
+      464,
+      442
+    ],
+    "category": "List-item",
+    "text": "C. tức phân vị thứ nhất."
+  },
+  {
+    "bbox": [
+      719,
+      406,
+      1002,
+      442
+    ],
+    "category": "List-item",
+    "text": "D. tức phân vị thứ ba."
+  },
+  {
+    "bbox": [
+      115,
+      457,
+      1228,
+      533
+    ],
+    "category": "List-item",
+    "text": "3.14. Số a thoả mãn có 75% giá trị trong mẫu số liệu nhỏ hơn a và 25% giá trị trong mẫu số liệu lớn hơn a là"
+  },
+  {
+    "bbox": [
+      153,
+      535,
+      381,
+      573
+    ],
+    "category": "List-item",
+    "text": "A. số trung bình."
+  },
+  {
+    "bbox": [
+      719,
+      537,
+      866,
+      573
+    ],
+    "category": "List-item",
+    "text": "B. trung vị."
+  },
+  {
+    "bbox": [
+      153,
+      577,
+      464,
+      616
+    ],
+    "category": "List-item",
+    "text": "C. tức phân vị thứ nhất."
+  },
+  {
+    "bbox": [
+      719,
+      579,
+      1002,
+      616
+    ],
+    "category": "List-item",
+    "text": "D. tức phân vị thứ ba."
+  },
+  {
+    "bbox": [
+      115,
+      631,
+      1128,
+      671
+    ],
+    "category": "List-item",
+    "text": "3.15. Mẫu số liệu ghép nhóm với tần số các nhóm bằng nhau có số mốt là"
+  },
+  {
+    "bbox": [
+      153,
+      675,
+      219,
+      707
+    ],
+    "category": "List-item",
+    "text": "A. 0."
+  },
+  {
+    "bbox": [
+      418,
+      675,
+      482,
+      707
+    ],
+    "category": "List-item",
+    "text": "B. 1."
+  },
+  {
+    "bbox": [
+      719,
+      675,
+      784,
+      707
+    ],
+    "category": "List-item",
+    "text": "C. 2."
+  },
+  {
+    "bbox": [
+      1022,
+      675,
+      1086,
+      707
+    ],
+    "category": "List-item",
+    "text": "D. 3."
+  },
+  {
+    "bbox": [
+      153,
+      725,
+      1228,
+      800
+    ],
+    "category": "Text",
+    "text": "Cho mẫu số liệu ghép nhóm về tuổi thọ (đơn vị tính là năm) của một loại bóng deck mới như sau."
+  },
+  {
+    "bbox": [
+      159,
+      814,
+      1182,
+      917
+    ],
+    "category": "Table",
+    "text": "<table><tr><td>Tuổi thọ</td><td>[2; 3,5)</td><td>[3,5; 5)</td><td>[5; 6,5)</td><td>[6,5; 8)</td></tr><tr><td>Số bóng deck</td><td>8</td><td>22</td><td>35</td><td>15</td></tr></table>"
+  },
+  {
+    "bbox": [
+      115,
+      932,
+      636,
+      972
+    ],
+    "category": "List-item",
+    "text": "3.16. Số trung bình của mẫu số liệu là"
+  },
+  {
+    "bbox": [
+      153,
+      976,
+      244,
+      1008
+    ],
+    "category": "List-item",
+    "text": "A. 5,0."
+  },
+  {
+    "bbox": [
+      418,
+      976,
+      524,
+      1008
+    ],
+    "category": "List-item",
+    "text": "B. 5,32."
+  },
+  {
+    "bbox": [
+      719,
+      976,
+      826,
+      1008
+    ],
+    "category": "List-item",
+    "text": "C. 5,75."
+  },
+  {
+    "bbox": [
+      1022,
+      976,
+      1113,
+      1008
+    ],
+    "category": "List-item",
+    "text": "D. 6,5."
+  },
+  {
+    "bbox": [
+      115,
+      1027,
+      721,
+      1066
+    ],
+    "category": "List-item",
+    "text": "3.17. Nhóm chứa trung vị của mẫu số liệu là"
+  },
+  {
+    "bbox": [
+      153,
+      1070,
+      297,
+      1108
+    ],
+    "category": "List-item",
+    "text": "A. [2; 3,5)."
+  },
+  {
+    "bbox": [
+      418,
+      1070,
+      561,
+      1108
+    ],
+    "category": "List-item",
+    "text": "B. [3,5; 5)."
+  },
+  {
+    "bbox": [
+      719,
+      1070,
+      862,
+      1108
+    ],
+    "category": "List-item",
+    "text": "C. [5; 6,5)."
+  },
+  {
+    "bbox": [
+      1022,
+      1070,
+      1163,
+      1108
+    ],
+    "category": "List-item",
+    "text": "D. [6,5; 8)."
+  },
+  {
+    "bbox": [
+      115,
+      1123,
+      882,
+      1162
+    ],
+    "category": "List-item",
+    "text": "3.18. Nhóm chứa tức phân vị thứ nhất của mẫu số liệu là"
+  },
+  {
+    "bbox": [
+      153,
+      1166,
+      297,
+      1204
+    ],
+    "category": "List-item",
+    "text": "A. [2; 3,5)."
+  },
+  {
+    "bbox": [
+      418,
+      1166,
+      561,
+      1204
+    ],
+    "category": "List-item",
+    "text": "B. [3,5; 5)."
+  },
+  {
+    "bbox": [
+      719,
+      1166,
+      862,
+      1204
+    ],
+    "category": "List-item",
+    "text": "C. [5; 6,5)."
+  },
+  {
+    "bbox": [
+      1022,
+      1166,
+      1163,
+      1204
+    ],
+    "category": "List-item",
+    "text": "D. [6,5; 8)."
+  },
+  {
+    "bbox": [
+      115,
+      1218,
+      855,
+      1257
+    ],
+    "category": "List-item",
+    "text": "3.19. Nhóm chứa tức phân vị thứ ba của mẫu số liệu là"
+  },
+  {
+    "bbox": [
+      153,
+      1261,
+      297,
+      1299
+    ],
+    "category": "List-item",
+    "text": "A. [2; 3,5)."
+  },
+  {
+    "bbox": [
+      418,
+      1261,
+      561,
+      1299
+    ],
+    "category": "List-item",
+    "text": "B. [3,5; 5)."
+  },
+  {
+    "bbox": [
+      719,
+      1261,
+      862,
+      1299
+    ],
+    "category": "List-item",
+    "text": "C. [5; 6,5)."
+  },
+  {
+    "bbox": [
+      1022,
+      1261,
+      1163,
+      1299
+    ],
+    "category": "List-item",
+    "text": "D. [6,5; 8)."
+  },
+  {
+    "bbox": [
+      115,
+      1313,
+      672,
+      1352
+    ],
+    "category": "List-item",
+    "text": "3.20. Nhóm chứa mốt của mẫu số liệu là"
+  },
+  {
+    "bbox": [
+      153,
+      1356,
+      297,
+      1394
+    ],
+    "category": "List-item",
+    "text": "A. [2; 3,5)."
+  },
+  {
+    "bbox": [
+      418,
+      1356,
+      561,
+      1394
+    ],
+    "category": "List-item",
+    "text": "B. [3,5; 5)."
+  },
+  {
+    "bbox": [
+      719,
+      1356,
+      862,
+      1394
+    ],
+    "category": "List-item",
+    "text": "C. [5; 6,5)."
+  },
+  {
+    "bbox": [
+      1022,
+      1356,
+      1163,
+      1394
+    ],
+    "category": "List-item",
+    "text": "D. [6,5; 8)."
+  },
+  {
+    "bbox": [
+      115,
+      1408,
+      768,
+      1447
+    ],
+    "category": "List-item",
+    "text": "3.21. Số mốt của mẫu số liệu ghép nhóm này là"
+  },
+  {
+    "bbox": [
+      153,
+      1451,
+      219,
+      1483
+    ],
+    "category": "List-item",
+    "text": "A. 0."
+  },
+  {
+    "bbox": [
+      418,
+      1451,
+      482,
+      1483
+    ],
+    "category": "List-item",
+    "text": "B. 1."
+  },
+  {
+    "bbox": [
+      719,
+      1451,
+      784,
+      1483
+    ],
+    "category": "List-item",
+    "text": "C. 2."
+  },
+  {
+    "bbox": [
+      1022,
+      1451,
+      1086,
+      1483
+    ],
+    "category": "List-item",
+    "text": "D. 3."
+  },
+  {
+    "bbox": [
+      115,
+      1507,
+      293,
+      1546
+    ],
+    "category": "Section-header",
+    "text": "B. TỰ LUẬN"
+  },
+  {
+    "bbox": [
+      115,
+      1564,
+      1228,
+      1638
+    ],
+    "category": "List-item",
+    "text": "3.22. Nồng độ cồn trong hơi thở (đơn vị tính là miligam/1 lít khí thở) của 20 lái xe ô tô vi phạm được cho như sau:"
+  },
+  {
+    "bbox": [
+      178,
+      1653,
+      1202,
+      1732
+    ],
+    "category": "Text",
+    "text": "0,09 0,18 0,47 1,20 0,28 0,45 0,72 0,15 0,75 0,36\n0,21 0,15 0,23 0,30 0,41 0,13 0,05 0,38 0,42 0,79."
+  },
+  {
+    "bbox": [
+      1195,
+      1802,
+      1224,
+      1831
+    ],
+    "category": "Page-footer",
+    "text": "51"
+  }
+]

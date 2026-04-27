@@ -1,0 +1,202 @@
+[
+  {
+    "bbox": [
+      165,
+      184,
+      372,
+      233
+    ],
+    "category": "Section-header",
+    "text": "## C – Bioscience"
+  },
+  {
+    "bbox": [
+      165,
+      258,
+      1486,
+      495
+    ],
+    "category": "List-item",
+    "text": "9.7. At one restaurant, there are 50 customers. There are $2x$ customers of the same gender and $y$ female customers. After one hour, $y - 6$ customers of the same gender leave and $2x - 5$ new customers come. Choose a group of one customer. Calculate the probability that a female customer is chosen. Find $x$ and $y$."
+  },
+  {
+    "bbox": [
+      165,
+      520,
+      1486,
+      698
+    ],
+    "category": "List-item",
+    "text": "9.8. One class has 40 students. There are 16 boys. In the class, there are 3 boys and 16 girls. Choose a group of one student. Calculate the probability that a boy is chosen."
+  },
+  {
+    "bbox": [
+      165,
+      722,
+      1486,
+      902
+    ],
+    "category": "List-item",
+    "text": "9.9. There are three groups of customers. Group I has one boy and one girl. Group II has one boy and one girl. Group III has one boy and one girl. All customers in each group have the same gender. From each group, one customer is chosen. Choose a group of one customer."
+  },
+  {
+    "bbox": [
+      212,
+      912,
+      1199,
+      961
+    ],
+    "category": "List-item",
+    "text": "a) Draw a diagram of the tree of the boy and girl of the same group. Draw all possible combinations."
+  },
+  {
+    "bbox": [
+      212,
+      969,
+      1486,
+      1063
+    ],
+    "category": "List-item",
+    "text": "b) Calculate the probability that a boy is chosen from a group of one boy and one girl."
+  },
+  {
+    "bbox": [
+      165,
+      1084,
+      1486,
+      1265
+    ],
+    "category": "List-item",
+    "text": "9.10. There are three groups of customers. Group I has 1 ticket. Group II has 2 tickets. Group III has 3 tickets. From each group, one ticket is drawn. Draw all possible combinations."
+  },
+  {
+    "bbox": [
+      165,
+      1289,
+      1486,
+      1381
+    ],
+    "category": "List-item",
+    "text": "9.11. On one floor, there are 3 restaurants A, B, C. Two of you, Text and Sea, choose a restaurant."
+  },
+  {
+    "bbox": [
+      212,
+      1391,
+      1199,
+      1440
+    ],
+    "category": "List-item",
+    "text": "a) Draw a diagram of the tree of the two of you on the floor. Draw all possible combinations."
+  },
+  {
+    "bbox": [
+      212,
+      1449,
+      819,
+      1497
+    ],
+    "category": "List-item",
+    "text": "b) Calculate the probability that you choose restaurant C."
+  },
+  {
+    "bbox": [
+      283,
+      1509,
+      849,
+      1555
+    ],
+    "category": "List-item",
+    "text": "E: \"Two of you are on the same restaurant\"."
+  },
+  {
+    "bbox": [
+      283,
+      1555,
+      797,
+      1600
+    ],
+    "category": "List-item",
+    "text": "F: \"Two of you are on different restaurants\"."
+  },
+  {
+    "bbox": [
+      165,
+      1622,
+      1486,
+      1714
+    ],
+    "category": "List-item",
+    "text": "9.12. On one floor, there are two restaurants A, B. Two of you, Sun and Sea, choose a restaurant."
+  },
+  {
+    "bbox": [
+      212,
+      1724,
+      1199,
+      1773
+    ],
+    "category": "List-item",
+    "text": "a) Draw a diagram of the tree of the two of you on the floor. Draw all possible combinations."
+  },
+  {
+    "bbox": [
+      212,
+      1782,
+      536,
+      1830
+    ],
+    "category": "List-item",
+    "text": "b) Calculate the probability that you choose restaurant C."
+  },
+  {
+    "bbox": [
+      212,
+      1842,
+      652,
+      1890
+    ],
+    "category": "List-item",
+    "text": "- All combinations are equal."
+  },
+  {
+    "bbox": [
+      212,
+      1902,
+      709,
+      1951
+    ],
+    "category": "List-item",
+    "text": "- Each combination has 2 people."
+  },
+  {
+    "bbox": [
+      212,
+      1966,
+      947,
+      2012
+    ],
+    "category": "List-item",
+    "text": "- Restaurant A has 3 people, restaurant B has 1 person."
+  },
+  {
+    "bbox": [
+      212,
+      2027,
+      996,
+      2073
+    ],
+    "category": "List-item",
+    "text": "- One restaurant has 3 people, the other has 1 person."
+  },
+  {
+    "bbox": [
+      165,
+      2159,
+      206,
+      2192
+    ],
+    "category": "Page-footer",
+    "text": "66"
+  }
+]

@@ -1,0 +1,357 @@
+[
+  {
+    "bbox": [
+      136,
+      136,
+      282,
+      233
+    ],
+    "category": "Page-header",
+    "text": "Bài 7"
+  },
+  {
+    "bbox": [
+      635,
+      164,
+      1016,
+      233
+    ],
+    "category": "Page-header",
+    "text": "CẤP SỐ NHÂN"
+  },
+  {
+    "bbox": [
+      188,
+      357,
+      406,
+      403
+    ],
+    "category": "Section-header",
+    "text": "THUẬT NGỮ"
+  },
+  {
+    "bbox": [
+      190,
+      408,
+      388,
+      447
+    ],
+    "category": "List-item",
+    "text": "- Cấp số nhân"
+  },
+  {
+    "bbox": [
+      190,
+      455,
+      340,
+      490
+    ],
+    "category": "List-item",
+    "text": "- Công bội"
+  },
+  {
+    "bbox": [
+      190,
+      494,
+      465,
+      533
+    ],
+    "category": "List-item",
+    "text": "- Số hạng tổng quát"
+  },
+  {
+    "bbox": [
+      190,
+      538,
+      533,
+      577
+    ],
+    "category": "List-item",
+    "text": "- Tổng của $n$ số hạng đầu"
+  },
+  {
+    "bbox": [
+      574,
+      351,
+      935,
+      401
+    ],
+    "category": "Section-header",
+    "text": "KIẾN THỨC, KĨ NĂNG"
+  },
+  {
+    "bbox": [
+      574,
+      408,
+      1097,
+      447
+    ],
+    "category": "List-item",
+    "text": "- nhận biết một dãy số là cấp số nhân."
+  },
+  {
+    "bbox": [
+      574,
+      451,
+      1456,
+      490
+    ],
+    "category": "List-item",
+    "text": "- giải thích công thức xác định số hạng tổng quát của cấp số nhân."
+  },
+  {
+    "bbox": [
+      574,
+      494,
+      1224,
+      533
+    ],
+    "category": "List-item",
+    "text": "- tính tổng của $n$ số hạng đâu của cấp số nhân."
+  },
+  {
+    "bbox": [
+      574,
+      538,
+      1458,
+      611
+    ],
+    "category": "List-item",
+    "text": "- giải quyết một số vấn đề thực tiễn gắn với cấp số nhân để giải một số bài toán liên quan đến thực tiễn."
+  },
+  {
+    "bbox": [
+      150,
+      667,
+      1499,
+      841
+    ],
+    "category": "Text",
+    "text": "Một công ty tuyển một chuyên gia về công nghệ thông tin với mức lương năm đâu là 240 triệu đồng và cam kết sẽ tăng thêm 5% lương mỗi năm so với năm liền trước đó. Tính tổng số lương mà chuyên gia đó nhận được sau khi làm việc cho công ty 10 năm (làm tròn đến triệu đồng)."
+  },
+  {
+    "bbox": [
+      150,
+      913,
+      434,
+      965
+    ],
+    "category": "Section-header",
+    "text": "1. ĐỊNH NGHĨA"
+  },
+  {
+    "bbox": [
+      110,
+      1001,
+      146,
+      1043
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      150,
+      1001,
+      584,
+      1043
+    ],
+    "category": "Section-header",
+    "text": "H01. nhận biết cấp số nhân"
+  },
+  {
+    "bbox": [
+      150,
+      1079,
+      619,
+      1126
+    ],
+    "category": "Text",
+    "text": "Cho dãy số $(u_n)$ với $u_n = 3 \\cdot 2^n$."
+  },
+  {
+    "bbox": [
+      150,
+      1135,
+      755,
+      1181
+    ],
+    "category": "List-item",
+    "text": "a) Viết năm số hạng đâu của dãy số này."
+  },
+  {
+    "bbox": [
+      150,
+      1192,
+      924,
+      1238
+    ],
+    "category": "List-item",
+    "text": "b) Dự đoán hệ thức truy hồi liên hệ giữa $u_n$ và $u_{n-1}$."
+  },
+  {
+    "bbox": [
+      1142,
+      952,
+      1383,
+      1029
+    ],
+    "category": "Text",
+    "text": "Hãy xét tỉ số $\\frac{u_n}{u_{n-1}}$."
+  },
+  {
+    "bbox": [
+      1129,
+      1054,
+      1359,
+      1246
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      170,
+      1300,
+      1478,
+      1424
+    ],
+    "category": "List-item",
+    "text": "- Cấp số nhân là một dãy số (hữu hạn hay vô hạn), trong đó kể từ số hạng thứ hai, mỗi số hạng đều là tích của số hạng đứng ngay trước nó với một số không đổi $q$. Số $q$ được gọi là công bội của cấp số nhân."
+  },
+  {
+    "bbox": [
+      170,
+      1431,
+      1138,
+      1478
+    ],
+    "category": "List-item",
+    "text": "- Cấp số nhân $(u_n)$ với công bội $q$ được cho bởi hệ thức truy hồi"
+  },
+  {
+    "bbox": [
+      664,
+      1489,
+      976,
+      1526
+    ],
+    "category": "Formula",
+    "text": "$$ u_n = u_{n-1} \\cdot q \\text{ với } n \\ge 2. $$"
+  },
+  {
+    "bbox": [
+      112,
+      1575,
+      185,
+      1648
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      194,
+      1602,
+      1130,
+      1645
+    ],
+    "category": "Text",
+    "text": "Dãy số không đổi $a, a, a, \\dots$ có phải là một cấp số nhân không?"
+  },
+  {
+    "bbox": [
+      107,
+      1681,
+      146,
+      1723
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      150,
+      1679,
+      1498,
+      1764
+    ],
+    "category": "Text",
+    "text": "Ví dụ 1. Cho cấp số nhân có số hạng đâu $u_1 = 5$ và công bội $q = -2$. Viết năm số hạng đâu của cấp số nhân này."
+  },
+  {
+    "bbox": [
+      150,
+      1781,
+      216,
+      1814
+    ],
+    "category": "Text",
+    "text": "Giải"
+  },
+  {
+    "bbox": [
+      150,
+      1834,
+      772,
+      1878
+    ],
+    "category": "Text",
+    "text": "Năm số hạng đâu của cấp số nhân này là:"
+  },
+  {
+    "bbox": [
+      198,
+      1897,
+      1092,
+      1942
+    ],
+    "category": "Formula",
+    "text": "$$ u_1 = 5, u_2 = u_1 \\cdot q = 5 \\cdot (-2) = -10, u_3 = u_2 \\cdot q = (-10) \\cdot (-2) = 20, $$"
+  },
+  {
+    "bbox": [
+      198,
+      1957,
+      1023,
+      2003
+    ],
+    "category": "Formula",
+    "text": "$$ u_4 = u_3 \\cdot q = 20 \\cdot (-2) = -40, u_5 = u_4 \\cdot q = (-40) \\cdot (-2) = 80. $$"
+  },
+  {
+    "bbox": [
+      107,
+      2037,
+      146,
+      2079
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      150,
+      2020,
+      1458,
+      2103
+    ],
+    "category": "Text",
+    "text": "Ví dụ 2. Cho dãy số $(u_n)$ với $u_n = \\frac{1}{3^{n-1}}$. Chứng minh rằng dãy số này là một cấp số nhân."
+  },
+  {
+    "bbox": [
+      150,
+      2110,
+      768,
+      2154
+    ],
+    "category": "Text",
+    "text": "Xác định số hạng đâu và công bội của nó."
+  },
+  {
+    "bbox": [
+      93,
+      2205,
+      134,
+      2238
+    ],
+    "category": "Page-footer",
+    "text": "52"
+  }
+]

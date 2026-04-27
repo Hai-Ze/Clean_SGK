@@ -1,0 +1,242 @@
+[
+  {
+    "bbox": [
+      148,
+      171,
+      1500,
+      272
+    ],
+    "category": "Text",
+    "text": "Chú ý. Vì $C_6^k = C_6^{6-k}$ ($0 \\le k \\le 6$) nên ta chỉ cần tính $C_6^0, C_6^1, C_6^2, C_6^3$ và dùng tính chất này để suy ra $C_6^4, C_6^5, C_6^6$."
+  },
+  {
+    "bbox": [
+      107,
+      301,
+      688,
+      346
+    ],
+    "category": "Section-header",
+    "text": "### Ví dụ 4. Khai triển biểu thức $(3x - 2)^4$."
+  },
+  {
+    "bbox": [
+      150,
+      364,
+      217,
+      398
+    ],
+    "category": "Text",
+    "text": "Giải"
+  },
+  {
+    "bbox": [
+      150,
+      422,
+      729,
+      462
+    ],
+    "category": "Text",
+    "text": "Theo công thức nhị thức Newton, ta có"
+  },
+  {
+    "bbox": [
+      295,
+      467,
+      1349,
+      563
+    ],
+    "category": "Formula",
+    "text": "$$ \\begin{aligned} (3x - 2)^4 &= C_4^0(3x)^4 + C_4^1(3x)^3(-2) + C_4^2(3x)^2(-2)^2 + C_4^3(3x)(-2)^3 + C_4^4(-2)^4 \\\\ &= 81x^4 - 216x^3 + 216x^2 - 96x + 16. \\end{aligned} $$"
+  },
+  {
+    "bbox": [
+      107,
+      586,
+      619,
+      631
+    ],
+    "category": "Section-header",
+    "text": "### L induy tập 2. Khai triển $(x - 2y)^6$."
+  },
+  {
+    "bbox": [
+      213,
+      698,
+      1478,
+      797
+    ],
+    "category": "Text",
+    "text": "Số hạng chứa $x^k$ trong khai triển của $(ax + b)^n$ là $C_n^{n-k}(ax)^k b^{n-k}$ hay $C_n^{n-k}a^k b^{n-k}x^k$. Do đó, hệ số của $x^k$ trong khai triển của $(ax + b)^n$ là $C_n^{n-k}a^k b^{n-k}$."
+  },
+  {
+    "bbox": [
+      107,
+      855,
+      933,
+      900
+    ],
+    "category": "Section-header",
+    "text": "### Ví dụ 5. Tìm hệ số của $x^4$ trong khai triển của $(x + 2)^{10}$."
+  },
+  {
+    "bbox": [
+      150,
+      929,
+      1122,
+      978
+    ],
+    "category": "Text",
+    "text": "Giải. Số hạng chứa $x^k$ trong khai triển của $(x + 2)^{10}$ là $C_{10}^{10-k}x^k 2^{10-k}$."
+  },
+  {
+    "bbox": [
+      150,
+      1007,
+      1166,
+      1055
+    ],
+    "category": "Text",
+    "text": "Số hạng chứa $x^4$ ứng với $k = 4$, tức là số hạng $C_{10}^6 x^4 2^6$ hay $13\\,440x^4$."
+  },
+  {
+    "bbox": [
+      150,
+      1073,
+      962,
+      1117
+    ],
+    "category": "Text",
+    "text": "Vậy hệ số của $x^4$ trong khai triển của $(x + 2)^{10}$ là $13\\,440$."
+  },
+  {
+    "bbox": [
+      107,
+      1137,
+      1233,
+      1182
+    ],
+    "category": "Section-header",
+    "text": "### L induy tập 3. Tìm hệ số của $x^7$ trong khai triển thành đa thức của $(2 - 3x)^{10}$."
+  },
+  {
+    "bbox": [
+      107,
+      1204,
+      770,
+      1249
+    ],
+    "category": "Section-header",
+    "text": "### Ví dụ 6. Tìm số nguyên dương $n$ thoả mãn"
+  },
+  {
+    "bbox": [
+      564,
+      1262,
+      1080,
+      1308
+    ],
+    "category": "Formula",
+    "text": "$$ C_n^0 3^n + C_n^1 3^{n-1} + \\dots + C_n^{n-1} 3 + C_n^n = 64. $$"
+  },
+  {
+    "bbox": [
+      150,
+      1321,
+      1498,
+      1406
+    ],
+    "category": "Text",
+    "text": "Giải. nhận thấy về trái của đăng thức trên có chứa các luỹ thua của 3 nên áp dụng khai triển nhị thức Newton cho $(x + 3)^n$ ta được"
+  },
+  {
+    "bbox": [
+      475,
+      1422,
+      1168,
+      1470
+    ],
+    "category": "Formula",
+    "text": "$$ (x + 3)^n = C_n^0 3^n + C_n^1 3^{n-1}x + \\dots + C_n^{n-1} 3x^{n-1} + C_n^n x^n. $$"
+  },
+  {
+    "bbox": [
+      150,
+      1485,
+      420,
+      1522
+    ],
+    "category": "Text",
+    "text": "Cho $x = 1$ ta được"
+  },
+  {
+    "bbox": [
+      430,
+      1539,
+      1217,
+      1587
+    ],
+    "category": "Formula",
+    "text": "$$ 4^n = (1 + 3)^n = C_n^0 3^n + C_n^1 3^{n-1} + \\dots + C_n^{n-1} 3 + C_n^n = 64 = 4^3. $$"
+  },
+  {
+    "bbox": [
+      150,
+      1598,
+      724,
+      1643
+    ],
+    "category": "Text",
+    "text": "Vậy số nguyên dương cần tìm là $n = 3$."
+  },
+  {
+    "bbox": [
+      107,
+      1683,
+      926,
+      1728
+    ],
+    "category": "Section-header",
+    "text": "### Vận dụng (Số các tập con của tập hợp có $n$ phần tử)"
+  },
+  {
+    "bbox": [
+      193,
+      1742,
+      875,
+      1787
+    ],
+    "category": "List-item",
+    "text": "a) Viết khai triển nhị thức Newton của $(1 + x)^n$."
+  },
+  {
+    "bbox": [
+      193,
+      1801,
+      1498,
+      1954
+    ],
+    "category": "List-item",
+    "text": "b) Cho $x = 1$ trong khai triển ở câu a), viết đăng thức nhận được. giải thích ý nghĩa của đăng thức này với lưu ý rằng $C_n^k$ ($0 \\le k \\le n$) chính là số tập con gồm $k$ phần tử của một tập hợp có $n$ phần tử."
+  },
+  {
+    "bbox": [
+      193,
+      1969,
+      1498,
+      2056
+    ],
+    "category": "List-item",
+    "text": "c) Tương tự, cho $x = -1$ trong khai triển ở câu a), viết đăng thức nhận được. giải thích ý nghĩa của đăng thức này."
+  },
+  {
+    "bbox": [
+      94,
+      2187,
+      134,
+      2220
+    ],
+    "category": "Page-footer",
+    "text": "36"
+  }
+]

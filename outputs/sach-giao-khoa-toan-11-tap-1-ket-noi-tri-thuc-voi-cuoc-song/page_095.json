@@ -1,0 +1,180 @@
+[
+  {
+    "bbox": [
+      192,
+      154,
+      1346,
+      199
+    ],
+    "category": "List-item",
+    "text": "b) Nếu (P) chứa hai đường thẳng song song với (Q) thì (P) song song với (Q)."
+  },
+  {
+    "bbox": [
+      192,
+      211,
+      1102,
+      256
+    ],
+    "category": "List-item",
+    "text": "c) Nếu (P) và (Q) song song với (R) thì (P) song song với (Q)."
+  },
+  {
+    "bbox": [
+      192,
+      269,
+      1048,
+      314
+    ],
+    "category": "List-item",
+    "text": "d) Nếu (P) và (Q) cắt (R) thì (P) và (Q) song song với nhau."
+  },
+  {
+    "bbox": [
+      148,
+      339,
+      1499,
+      429
+    ],
+    "category": "List-item",
+    "text": "4.22. Cho hình lăng trụ tam giác $ABC.A'B'C'$. Gọi $M, N, P$ lần lượt là trung điểm của các cạnh $AA', BB', CC'$. Chứng minh rằng mặt phẳng $(MNP)$ song song với mặt phẳng $(ABC)$."
+  },
+  {
+    "bbox": [
+      148,
+      447,
+      1499,
+      582
+    ],
+    "category": "List-item",
+    "text": "4.23. Cho hình thang $ABCD$ có hai đáy $AB$ và $CD$. Qua các điểm $A, D$ lần lượt về các đường thẳng $m, n$ song song với nhau và không nằm trong mặt phẳng $(ABCD)$. Chứng minh rằng $mp(B, m)$ và $mp(C, n)$ song song với nhau."
+  },
+  {
+    "bbox": [
+      148,
+      600,
+      1499,
+      786
+    ],
+    "category": "List-item",
+    "text": "4.24. Cho hình夫 diện $SABC$. Trên cạnh $SA$ lấy các điểm $A_1, A_2$ sao cho $AA_1 = A_1A_2 = A_2S$. Gọi $(P)$ và $(Q)$ là hai mặt phẳng song song với mặt phẳng $(ABC)$ và lần lượt đi qua $A_1, A_2$. Мặt phẳng $(P)$ cắt các cạnh $SB, SC$ lần lượt tại $B_1, C_1$. Мặt phẳng $(Q)$ cắt các cạnh $SB, SC$ lần lượt tại $B_2, C_2$. Chứng minh $BB_1 = B_1B_2 = B_2S$ và $CC_1 = C_1C_2 = C_2S$."
+  },
+  {
+    "bbox": [
+      148,
+      800,
+      1499,
+      936
+    ],
+    "category": "List-item",
+    "text": "4.25. Cho hình lăng trụ夫 giác $ABCD.A'B'C'D'$. Một mặt phẳng song song với mặt phẳng $(A'B'C'D')$ cắt các cạnh bên của hình lăng trụ lần lượt tại $A'', B'', C'', D''$. Hỏi hình tạo bởi các điểm $A, B, C, D, A'', B'', C'', D''$ là hình gì?"
+  },
+  {
+    "bbox": [
+      148,
+      954,
+      1499,
+      1044
+    ],
+    "category": "List-item",
+    "text": "4.26. Cho hình lăng trụ tam giác $ABC.A'B'C'$. Gọi $G$ và $G'$ lần lượt là trọng tâm của hai tam giác $ABC$ và $A'B'C'$."
+  },
+  {
+    "bbox": [
+      192,
+      1062,
+      1001,
+      1107
+    ],
+    "category": "List-item",
+    "text": "a) Chứng minh rằng夫 giác $AGG'A'$ là hình bình hành."
+  },
+  {
+    "bbox": [
+      192,
+      1125,
+      919,
+      1170
+    ],
+    "category": "List-item",
+    "text": "b) Chứng minh rằng $AGC.A'G'C'$ là hình lăng trụ."
+  },
+  {
+    "bbox": [
+      148,
+      1215,
+      1033,
+      1343
+    ],
+    "category": "List-item",
+    "text": "4.27. Cho hình hộp $ABCD.A'B'C'D'$. Một mặt phẳng song song với mặt bên $(ABB'A')$ của hình hộp và cắt các cạnh $AD, BC, A'D', B'C'$ lần lượt tại $M, N, M', N'$ (H.4.54)."
+  },
+  {
+    "bbox": [
+      192,
+      1359,
+      872,
+      1404
+    ],
+    "category": "Text",
+    "text": "Chứng minh rằng $ABNM.A'B'N'M'$ là hình hộp."
+  },
+  {
+    "bbox": [
+      1071,
+      1068,
+      1499,
+      1446
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      1202,
+      1476,
+      1340,
+      1509
+    ],
+    "category": "Caption",
+    "text": "Hình 4.54"
+  },
+  {
+    "bbox": [
+      148,
+      1539,
+      1499,
+      1711
+    ],
+    "category": "List-item",
+    "text": "4.28. Cầu thang xương cá là dạng cầu thang có hình đáng tương tự như những đốt xương cá, thường có những bậc cầu thang với khoảng mở lớn, tạo được sự nhẹ nhàng và thoáng đăng cho không gian sống. Trong Hình 4.55, phần mép của mỗi bậc thang nằm trên tường song song với nhau. Hãy giải thích tại sao."
+  },
+  {
+    "bbox": [
+      507,
+      1730,
+      1114,
+      2139
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      744,
+      2152,
+      881,
+      2185
+    ],
+    "category": "Caption",
+    "text": "Hình 4.55"
+  },
+  {
+    "bbox": [
+      94,
+      2205,
+      134,
+      2238
+    ],
+    "category": "Page-footer",
+    "text": "94"
+  }
+]

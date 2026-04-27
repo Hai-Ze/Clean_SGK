@@ -1,0 +1,201 @@
+[
+  {
+    "bbox": [
+      217,
+      176,
+      1244,
+      226
+    ],
+    "category": "Text",
+    "text": "Do tàu chạy từ $A$ tới $B$ với vận tốc 20 km/h trong 30 phút, nên"
+  },
+  {
+    "bbox": [
+      639,
+      244,
+      1037,
+      335
+    ],
+    "category": "Formula",
+    "text": "$$ AB = 20 \\cdot \\frac{30}{60} = 10 \\text{ (km)}. $$"
+  },
+  {
+    "bbox": [
+      217,
+      349,
+      1250,
+      399
+    ],
+    "category": "Text",
+    "text": "Do tàu chạy từ $B$ đến $C$ với vận tốc 20 km/h trong 36 phút, nên"
+  },
+  {
+    "bbox": [
+      639,
+      409,
+      1037,
+      499
+    ],
+    "category": "Formula",
+    "text": "$$ BC = 20 \\cdot \\frac{36}{60} = 12 \\text{ (km)}. $$"
+  },
+  {
+    "bbox": [
+      217,
+      513,
+      1014,
+      563
+    ],
+    "category": "Text",
+    "text": "Áp dụng định lí côsin cho tam giác $ABC$ ta được"
+  },
+  {
+    "bbox": [
+      178,
+      575,
+      1501,
+      679
+    ],
+    "category": "Formula",
+    "text": "$$ AC^2 = AB^2 + BC^2 - 2 \\cdot AB \\cdot BC \\cdot \\cos \\widehat{ABC} = 10^2 + 12^2 - 2 \\cdot 10 \\cdot 12 \\cdot \\left(-\\frac{\\sqrt{3}}{2}\\right) \\approx 452. $$"
+  },
+  {
+    "bbox": [
+      217,
+      697,
+      710,
+      753
+    ],
+    "category": "Formula",
+    "text": "$$ \\text{Suy ra } AC \\approx \\sqrt{452} \\approx 21 \\text{ (km).} $$"
+  },
+  {
+    "bbox": [
+      168,
+      778,
+      1010,
+      828
+    ],
+    "category": "Text",
+    "text": "3.12. Áp dụng định lí sin cho tam giác $ABC$ (H.3.9)."
+  },
+  {
+    "bbox": [
+      217,
+      836,
+      954,
+      885
+    ],
+    "category": "Text",
+    "text": "Đáp số: Chiều cao của cây là $h \\approx 20,23$ (m)."
+  },
+  {
+    "bbox": [
+      1014,
+      685,
+      1505,
+      1138
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      1210,
+      1132,
+      1341,
+      1166
+    ],
+    "category": "Caption",
+    "text": "Hình 3.9"
+  },
+  {
+    "bbox": [
+      168,
+      1093,
+      933,
+      1184
+    ],
+    "category": "Text",
+    "text": "3.13. a) Từ định lí côsin và công thức tính diện tích của tam giác, suy ra"
+  },
+  {
+    "bbox": [
+      464,
+      1196,
+      1210,
+      1297
+    ],
+    "category": "Formula",
+    "text": "$$ \\cot A = \\frac{\\cos A}{\\sin A} = \\frac{b^2 + c^2 - a^2}{2bc \\sin A} = \\frac{b^2 + c^2 - a^2}{4S}. $$"
+  },
+  {
+    "bbox": [
+      217,
+      1315,
+      1241,
+      1415
+    ],
+    "category": "Formula",
+    "text": "$$ \\text{Tương tự cũng có } \\cot B = \\frac{c^2 + a^2 - b^2}{4S}, \\cot C = \\frac{a^2 + b^2 - c^2}{4S}. $$"
+  },
+  {
+    "bbox": [
+      217,
+      1433,
+      928,
+      1533
+    ],
+    "category": "Formula",
+    "text": "$$ \\text{Từ đó } \\cot A + \\cot B + \\cot C = \\frac{a^2 + b^2 + c^2}{4S}. $$"
+  },
+  {
+    "bbox": [
+      217,
+      1545,
+      1157,
+      1595
+    ],
+    "category": "Text",
+    "text": "b) HD. Áp dụng công thức tính độ dài đường trung tuyến."
+  },
+  {
+    "bbox": [
+      168,
+      1611,
+      1505,
+      1807
+    ],
+    "category": "Text",
+    "text": "3.14. a) Gọi $M, N$ theo thứ tự là trung điểm của các cạnh $BC, CA$; gọi $G$ là trọng tâm của tam giác $ABC$ (H.3.10). Khi đó $AG = \\frac{2}{3}AM, BG = \\frac{2}{3}BN$. Từ đó, theo định lí Pythagore ta có"
+  },
+  {
+    "bbox": [
+      312,
+      1821,
+      1368,
+      2040
+    ],
+    "category": "Formula",
+    "text": "$$ \\begin{aligned} c^2 &= AB^2 = AG^2 + BG^2 = \\frac{4}{9}\\left(\\frac{b^2 + c^2}{2} - \\frac{a^2}{4}\\right) + \\frac{4}{9}\\left(\\frac{c^2 + a^2}{2} - \\frac{b^2}{4}\\right) \\\\ &= \\frac{4}{9}\\left(c^2 + \\frac{a^2 + b^2}{4}\\right). \\end{aligned} $$"
+  },
+  {
+    "bbox": [
+      217,
+      2064,
+      576,
+      2116
+    ],
+    "category": "Formula",
+    "text": "$$ \\text{Suy ra } 5c^2 = a^2 + b^2. $$"
+  },
+  {
+    "bbox": [
+      168,
+      2197,
+      209,
+      2231
+    ],
+    "category": "Page-footer",
+    "text": "98"
+  }
+]

@@ -1,0 +1,211 @@
+[
+  {
+    "bbox": [
+      138,
+      181,
+      860,
+      440
+    ],
+    "category": "Text",
+    "text": "$\\overline{BF}, \\overline{DE}, \\overline{FA}$ cùng hướng và cùng độ dài; các vecto $\\overline{AF}, \\overline{FB}, \\overline{ED}$ cùng hướng và cùng độ dài. Byi vậy $\\overline{BF} = \\overline{FA} = \\overline{DE}$ và $\\overline{AF} = \\overline{FB} = \\overline{ED}$."
+  },
+  {
+    "bbox": [
+      138,
+      456,
+      727,
+      509
+    ],
+    "category": "Text",
+    "text": "Bằng lập luận tương tự, cũng được"
+  },
+  {
+    "bbox": [
+      143,
+      526,
+      723,
+      582
+    ],
+    "category": "Formula",
+    "text": "$$ \\overline{BD} = \\overline{DC} = \\overline{FE} \\text{ và } \\overline{CD} = \\overline{DB} = \\overline{EF}; $$"
+  },
+  {
+    "bbox": [
+      143,
+      608,
+      723,
+      661
+    ],
+    "category": "Formula",
+    "text": "$$ \\overline{CE} = \\overline{EA} = \\overline{DF} \\text{ và } \\overline{AE} = \\overline{EC} = \\overline{FD}. $$"
+  },
+  {
+    "bbox": [
+      908,
+      195,
+      1484,
+      661
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      1115,
+      697,
+      1249,
+      733
+    ],
+    "category": "Caption",
+    "text": "Hình 4.2"
+  },
+  {
+    "bbox": [
+      138,
+      777,
+      351,
+      829
+    ],
+    "category": "Section-header",
+    "text": "## C -Board"
+  },
+  {
+    "bbox": [
+      138,
+      854,
+      1487,
+      953
+    ],
+    "category": "List-item",
+    "text": "4.1. Cho tam giác $ABC$. Gọi $M$ là trung điểm của cạnh $BC$ và $G$ là trọng tâm của tam giác. Trong các khẳng định sau, khẳng định nào là một khẳng định đúng?"
+  },
+  {
+    "bbox": [
+      186,
+      970,
+      842,
+      1027
+    ],
+    "category": "List-item",
+    "text": "a) Hai vecto $\\overline{GA}$ và $\\overline{GM}$ cùng phương;"
+  },
+  {
+    "bbox": [
+      186,
+      1044,
+      823,
+      1103
+    ],
+    "category": "List-item",
+    "text": "b) Hai vecto $\\overline{GA}$ và $\\overline{GM}$ cùng hướng;"
+  },
+  {
+    "bbox": [
+      186,
+      1120,
+      851,
+      1179
+    ],
+    "category": "List-item",
+    "text": "c) Hai vecto $\\overline{GA}$ và $\\overline{GM}$ward;"
+  },
+  {
+    "bbox": [
+      186,
+      1196,
+      1166,
+      1255
+    ],
+    "category": "List-item",
+    "text": "d) độ dài của vecto $\\overline{AM}$ bằng ba lần độ dài của vecto $\\overline{MG}$."
+  },
+  {
+    "bbox": [
+      138,
+      1287,
+      1487,
+      1407
+    ],
+    "category": "List-item",
+    "text": "4.2. Cho trước hai vecto không cùng phương $\\vec{a}$ và $\\vec{b}$. Hỏi có hay không một vecto cùng phương với cả $\\vec{a}$ và $\\vec{b}$?"
+  },
+  {
+    "bbox": [
+      138,
+      1438,
+      1487,
+      1554
+    ],
+    "category": "List-item",
+    "text": "4.3. Cho ba vecto $\\vec{a}, \\vec{b}, \\vec{c}$ cùng phương và cùng khác vecto $\\vec{0}$. Chứng minh rằng có ít nhất hai vecto trong chúng có cùng hướng."
+  },
+  {
+    "bbox": [
+      138,
+      1575,
+      1487,
+      1673
+    ],
+    "category": "List-item",
+    "text": "4.4. Cho lục giác đều $ABCDEF$ có tâm $O$. Xét các vecto có hai điểm mút lấy từ các điểm $O, A, B, C, D, E, F$."
+  },
+  {
+    "bbox": [
+      186,
+      1690,
+      1419,
+      1747
+    ],
+    "category": "List-item",
+    "text": "a) Hãy chỉ ra các vecto khác vecto - không và cùng phương với vecto $\\overline{OA}$."
+  },
+  {
+    "bbox": [
+      186,
+      1764,
+      740,
+      1817
+    ],
+    "category": "List-item",
+    "text": "b) Tìm các vecto bằng vecto $\\overline{AB}$."
+  },
+  {
+    "bbox": [
+      138,
+      1842,
+      1487,
+      1941
+    ],
+    "category": "List-item",
+    "text": "4.5. Cho tam giác $ABC$ không vuông, với trực tâm $H$, nội tiếp đường tròn ($O$). Kẻ đường kính $AA'$ của đường tròn ($O$)."
+  },
+  {
+    "bbox": [
+      186,
+      1958,
+      708,
+      2011
+    ],
+    "category": "List-item",
+    "text": "a) Chứng minh rằng $\\overline{BH} = \\overline{A'C}$."
+  },
+  {
+    "bbox": [
+      186,
+      2020,
+      1487,
+      2124
+    ],
+    "category": "List-item",
+    "text": "b) Gọi $M$ là trung điểm cạnh $BC$. Tìm mối quan hệ về phương, hướng và độ dài của hai vecto $\\overline{AH}$ và $\\overline{OM}$."
+  },
+  {
+    "bbox": [
+      1440,
+      2196,
+      1487,
+      2231
+    ],
+    "category": "Page-footer",
+    "text": "47"
+  }
+]

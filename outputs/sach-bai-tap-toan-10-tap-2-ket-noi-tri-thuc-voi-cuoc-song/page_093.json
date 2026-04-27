@@ -1,0 +1,122 @@
+[
+  {
+    "bbox": [
+      328,
+      190,
+      1488,
+      362
+    ],
+    "category": "Page-header",
+    "text": "CHƯƠNG VII – PHƯƠNG PHÁP TOẠ ĐỘ TRONG MẠT PHỂNG"
+  },
+  {
+    "bbox": [
+      207,
+      424,
+      1444,
+      501
+    ],
+    "category": "Section-header",
+    "text": "BÀI 19. PHƯƠNG TRÌNH ĐƯỜNG THỂNG"
+  },
+  {
+    "bbox": [
+      164,
+      569,
+      986,
+      619
+    ],
+    "category": "List-item",
+    "text": "7.1. a) Phương trình tổng quát của đường thẳng $d$:"
+  },
+  {
+    "bbox": [
+      234,
+      643,
+      869,
+      688
+    ],
+    "category": "Formula",
+    "text": "$$\n1(x - 0) - 3(y - 2) = 0 \\Leftrightarrow x - 3y + 6 = 0.\n$$"
+  },
+  {
+    "bbox": [
+      230,
+      708,
+      1196,
+      815
+    ],
+    "category": "List-item",
+    "text": "b) Phương trình tham số của đường thẳng $\\Delta$ là $\\begin{cases} x = t \\\\ y = 2 + 3t. \\end{cases}$"
+  },
+  {
+    "bbox": [
+      164,
+      854,
+      1488,
+      1011
+    ],
+    "category": "List-item",
+    "text": "7.2. Đường thẳng cần tìm là đường thẳng đi qua $A$ và nhận vecto $\\overline{BC}$ là một vecto pháp tuyến. Ta có $\\overline{BC} = (-2; 4)$ và $A(1; 2)$. Vì vậy phương trình tổng quát của đường thẳng cần tìm là $-2(x - 1) + 4(y - 2) = 0$ hay $x - 2y + 3 = 0$."
+  },
+  {
+    "bbox": [
+      164,
+      1052,
+      1488,
+      1271
+    ],
+    "category": "List-item",
+    "text": "7.3. Đường thẳng $AB$ nhận vecto $\\overline{AB} = (1; 1)$ là một vecto chỉ phương. Phương trình tham số của đường thẳng $AB$ đi qua điểm $A(1; 2)$ và có vecto chỉ phương $\\overline{AB} = (1; 1)$ là $\\begin{cases} x = 1 + t \\\\ y = 2 + t. \\end{cases}$"
+  },
+  {
+    "bbox": [
+      164,
+      1312,
+      1488,
+      1569
+    ],
+    "category": "List-item",
+    "text": "7.4. Đường thẳng $\\Delta$ có một vecto pháp tuyến là $\\vec{n} = (2; -1)$ nên các vecto pháp tuyến của $\\Delta$ có dạng là $\\vec{n}' = (2t; -t)$. Theo giả thiết, ta có $|\\vec{n}'| = \\sqrt{(2t)^2 + (-t)^2} = 2\\sqrt{5}$, suy ra $t_1 = 2, t_2 = -2$. Vì vậy các vecto thoả mãn yêu cầu đề bài là $\\vec{n}'_1(4; -2), \\vec{n}'_2(-4; 2)$."
+  },
+  {
+    "bbox": [
+      230,
+      1593,
+      1488,
+      1780
+    ],
+    "category": "Text",
+    "text": "Lưu ý. Một đường thẳng có vô số vecto pháp tuyến và các vecto đó cùng phương. Cụ thể, nếu $\\vec{n}$ là một vecto pháp tuyến của đường thẳng $d$ thì $t \\cdot \\vec{n}$ cũng là vecto pháp tuyến của $d$ với mọi số thực $t$ khác 0. Sai lầm của nhiều em là nghĩ rằng đường thẳng chỉ có một vecto pháp tuyến."
+  },
+  {
+    "bbox": [
+      164,
+      1804,
+      1488,
+      1906
+    ],
+    "category": "List-item",
+    "text": "7.5. Biến đổi tương đương phương trình ta có: $y = -2x + 3 \\Leftrightarrow 2x + y - 3 = 0$ nên phương trình tổng quát của đường thẳng $d$ là $2x + y - 3 = 0$."
+  },
+  {
+    "bbox": [
+      230,
+      1941,
+      1488,
+      2043
+    ],
+    "category": "Text",
+    "text": "Đường thẳng $d$ có một vecto pháp tuyến là $\\vec{n}(2; 1)$ nên $d$ nhận $\\vec{u}(1; -2)$ là một vecto chỉ phương. Thay $x = 0$ vào phương trình tổng quát của đường thẳng $d$"
+  },
+  {
+    "bbox": [
+      164,
+      2158,
+      203,
+      2190
+    ],
+    "category": "Page-footer",
+    "text": "92"
+  }
+]

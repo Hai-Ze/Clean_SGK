@@ -1,0 +1,192 @@
+[
+  {
+    "bbox": [
+      138,
+      176,
+      1490,
+      555
+    ],
+    "category": "List-item",
+    "text": "2.24. Một hợp tác xã chăn nuôi dự định trộn hai loại thức ăn gia súc $X$ và $Y$ để tạo thành thức ăn hỗn hợp cho gia súc. Giá một bao loại $X$ là 250 nghìn đồng, giá một bao loại $Y$ là 200 nghìn đồng. Mỗi bao loại $X$ chứa 2 đơn vị chất dinh dưỡng A, 2 đơn vị chất dinh dưỡng B và 2 đơn vị chất dinh dưỡng C. Mỗi bao loại $Y$ chứa 1 đơn vị chất dinh dưỡng A, 9 đơn vị chất dinh dưỡng B và 3 đơn vị chất dinh dưỡng C. Tìm chi phí nhỏ nhất để mua hai loại thức ăn gia súc $X$ và $Y$ sao cho hỗn hợp thu được chứa tối少 12 đơn vị chất dinh dưỡng A, 36 đơn vị chất dinh dưỡng B và 24 đơn vị chất dinh dưỡng C."
+  },
+  {
+    "bbox": [
+      185,
+      565,
+      492,
+      615
+    ],
+    "category": "List-item",
+    "text": "A. 1,95 triệu đồng."
+  },
+  {
+    "bbox": [
+      868,
+      565,
+      1151,
+      615
+    ],
+    "category": "List-item",
+    "text": "B. 4,5 triệu đồng."
+  },
+  {
+    "bbox": [
+      185,
+      624,
+      495,
+      674
+    ],
+    "category": "List-item",
+    "text": "C. 1,85 triệu đồng."
+  },
+  {
+    "bbox": [
+      868,
+      624,
+      1151,
+      674
+    ],
+    "category": "List-item",
+    "text": "D. 1,7 triệu đồng."
+  },
+  {
+    "bbox": [
+      138,
+      722,
+      359,
+      773
+    ],
+    "category": "Section-header",
+    "text": "B – Tự luận"
+  },
+  {
+    "bbox": [
+      138,
+      798,
+      1486,
+      896
+    ],
+    "category": "List-item",
+    "text": "2.25. Biểu diễn miền nghiệm của các bất phương trình bậc nhất hai ẩn sau trên mặt phẳng toạ độ:"
+  },
+  {
+    "bbox": [
+      185,
+      913,
+      421,
+      958
+    ],
+    "category": "Formula",
+    "text": "a) $x + y \\geq -4$;"
+  },
+  {
+    "bbox": [
+      868,
+      913,
+      1096,
+      958
+    ],
+    "category": "Formula",
+    "text": "b) $2x - y \\leq 5$;"
+  },
+  {
+    "bbox": [
+      185,
+      982,
+      418,
+      1027
+    ],
+    "category": "Formula",
+    "text": "c) $x + 2y < 0$;"
+  },
+  {
+    "bbox": [
+      868,
+      982,
+      1124,
+      1027
+    ],
+    "category": "Formula",
+    "text": "d) $-x + 2y > 0$."
+  },
+  {
+    "bbox": [
+      138,
+      1059,
+      1486,
+      1157
+    ],
+    "category": "List-item",
+    "text": "2.26. Biểu diễn miền nghiệm của các hệ bất phương trình bậc nhất hai ẩn sau trên mặt phẳng toạ độ:"
+  },
+  {
+    "bbox": [
+      185,
+      1173,
+      432,
+      1337
+    ],
+    "category": "Formula",
+    "text": "a) $$ \\begin{cases} 0 \\leq x \\leq 10 \\\\ y > 0 \\\\ x - y > 4; \\end{cases} $$"
+  },
+  {
+    "bbox": [
+      624,
+      1173,
+      857,
+      1337
+    ],
+    "category": "Formula",
+    "text": "b) $$ \\begin{cases} 0 \\leq y \\leq 1 \\\\ x + y \\leq 2 \\\\ y - x \\leq 2; \\end{cases} $$"
+  },
+  {
+    "bbox": [
+      1110,
+      1173,
+      1378,
+      1337
+    ],
+    "category": "Formula",
+    "text": "c) $$ \\begin{cases} x \\geq 0 \\\\ 4x - 6y < 0 \\\\ 2x - 3y \\geq 1. \\end{cases} $$"
+  },
+  {
+    "bbox": [
+      138,
+      1371,
+      1486,
+      1422
+    ],
+    "category": "List-item",
+    "text": "2.27. Tìm giá trị lớn nhất và giá trị nhỏ nhất của biểu thức $F(x; y) = 2x + 3y$ với $(x; y)$"
+  },
+  {
+    "bbox": [
+      185,
+      1422,
+      1124,
+      1643
+    ],
+    "category": "Formula",
+    "text": "thuộc miền nghiệm của hệ bất phương trình $$ \\begin{cases} y \\geq -1 \\\\ y \\leq 1 \\\\ x + y \\leq 4 \\\\ y - x \\leq 4. \\end{cases} $$"
+  },
+  {
+    "bbox": [
+      138,
+      1677,
+      1486,
+      2103
+    ],
+    "category": "List-item",
+    "text": "2.28. Một phân xưởng có hai máy chuyên dụng $M_1$ và $M_2$ để sản xuất hai loại sản phẩm $A$ và $B$ theo đơn đặt hàng. Nếu sản xuất được một tấn sản phẩm loại $A$ thì phân xưởng nhận được số tiền lãi là 2 triệu đồng. Nếu sản xuất được một tấn sản phẩm loại $B$ thì phân xưởng nhận được số tiền lãi là 1,6 triệu đồng. Muốn sản xuất một tấn sản phẩm loại $A$, người ta phải dùng máy $M_1$ trong 3 giờ và máy $M_2$ trong 1 giờ. Muốn sản xuất một tấn sản phẩm loại $B$, người ta phải dùng máy $M_1$ trong 1 giờ và máy $M_2$ trong 1 giờ. Một máy không thể dùng để sản xuất đồng thời hai loại sản phẩm. Мáy $M_1$ làm việc không quá 6 giờ một ngày"
+  },
+  {
+    "bbox": [
+      1439,
+      2195,
+      1486,
+      2231
+    ],
+    "category": "Page-footer",
+    "text": "27"
+  }
+]

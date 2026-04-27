@@ -1,0 +1,201 @@
+[
+  {
+    "bbox": [
+      195,
+      197,
+      339,
+      289
+    ],
+    "category": "Page-header",
+    "text": "Bài 2"
+  },
+  {
+    "bbox": [
+      477,
+      197,
+      1216,
+      341
+    ],
+    "category": "Page-header",
+    "text": "TẬP HỢP VÀ CÁC PHÉP TOÁN\nTRÊN TẬP HỢP"
+  },
+  {
+    "bbox": [
+      219,
+      416,
+      426,
+      462
+    ],
+    "category": "Section-header",
+    "text": "THUẬT NGỮ"
+  },
+  {
+    "bbox": [
+      219,
+      467,
+      767,
+      548
+    ],
+    "category": "List-item",
+    "text": "- Tập hợp, tập con, tập hợp bằng nhau, tập rỗng"
+  },
+  {
+    "bbox": [
+      219,
+      553,
+      700,
+      631
+    ],
+    "category": "List-item",
+    "text": "- Hợp, giao, hiệu của hai tập hợp, phần bù của một tập con"
+  },
+  {
+    "bbox": [
+      219,
+      634,
+      418,
+      672
+    ],
+    "category": "List-item",
+    "text": "- Biểu đồ Ven"
+  },
+  {
+    "bbox": [
+      800,
+      411,
+      1143,
+      460
+    ],
+    "category": "Section-header",
+    "text": "KIẾN THỨC, KĨ NĂNG"
+  },
+  {
+    "bbox": [
+      800,
+      467,
+      1434,
+      509
+    ],
+    "category": "List-item",
+    "text": "- NHận biết các khái niệm cơ bản về tập hợp."
+  },
+  {
+    "bbox": [
+      800,
+      515,
+      1436,
+      628
+    ],
+    "category": "List-item",
+    "text": "- Thực hiện các phép toán trên tập hợp và vận dụng giải một số bài toán có nội dung thực tiễn."
+  },
+  {
+    "bbox": [
+      800,
+      634,
+      1434,
+      715
+    ],
+    "category": "List-item",
+    "text": "- Sử dụng biểu đồ Ven để biểu diễn tập hợp và các phép toán trên tập hợp."
+  },
+  {
+    "bbox": [
+      181,
+      784,
+      1466,
+      909
+    ],
+    "category": "Text",
+    "text": "Câu lạc bộ Lịch sử có 12 thành viên (không có hai bạn nào trùng tên), tổ chức hai chuyên đề trên một phần mềm họp trực tuyến. Tên các thành viên tham gia mỗi chuyên đề được heights trên màn hình (H.1.1)."
+  },
+  {
+    "bbox": [
+      181,
+      907,
+      1459,
+      1514
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      789,
+      1514,
+      900,
+      1545
+    ],
+    "category": "Caption",
+    "text": "Hình 1.1"
+  },
+  {
+    "bbox": [
+      181,
+      1577,
+      1462,
+      1663
+    ],
+    "category": "Text",
+    "text": "Bài học này sẽ giúp em trả lời câu hỏi trên bằng kiến thức cơ bản về tập hợp và các phép toán trên tập hợp."
+  },
+  {
+    "bbox": [
+      181,
+      1719,
+      898,
+      1778
+    ],
+    "category": "Section-header",
+    "text": "1. CÁC KHÁI NIỆM CƠ BẢN VỀ TẬP HỢP"
+  },
+  {
+    "bbox": [
+      181,
+      1812,
+      357,
+      1857
+    ],
+    "category": "Section-header",
+    "text": "a. Tập hợp"
+  },
+  {
+    "bbox": [
+      181,
+      1872,
+      1464,
+      1958
+    ],
+    "category": "Text",
+    "text": "H01. Trong tình huống trên, gọi A là tập hợp những thành viên tham gia Chuyên đề 1, B là tập hợp những thành viên tham gia Chuyên đề 2."
+  },
+  {
+    "bbox": [
+      181,
+      1967,
+      1462,
+      2051
+    ],
+    "category": "List-item",
+    "text": "a) Nam có là một phần tử của tập hợp A không? Ngân có là một phần tử của tập hợp B không?"
+  },
+  {
+    "bbox": [
+      181,
+      2060,
+      1074,
+      2104
+    ],
+    "category": "List-item",
+    "text": "b) Hãy mô tả các tập hợp A và B bằng cách liệt kê các phần tử."
+  },
+  {
+    "bbox": [
+      132,
+      2153,
+      171,
+      2186
+    ],
+    "category": "Page-footer",
+    "text": "12"
+  }
+]

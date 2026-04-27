@@ -1,0 +1,171 @@
+[
+  {
+    "bbox": [
+      138,
+      138,
+      652,
+      196
+    ],
+    "category": "Text",
+    "text": "Bảng biến thên của hàm số:"
+  },
+  {
+    "bbox": [
+      262,
+      205,
+      1359,
+      617
+    ],
+    "category": "Table",
+    "text": "<table><tr><td>x</td><td>0</td><td>350</td><td>+∞</td></tr><tr><td>P'</td><td>+</td><td>0</td><td>=</td></tr><tr><td>P</td><td>0</td><td>30 025 000</td><td>-∞</td></tr></table>"
+  },
+  {
+    "bbox": [
+      140,
+      615,
+      886,
+      701
+    ],
+    "category": "Text",
+    "text": "Do đó, $\\max_{[0;+\\infty)} P(x) = P(350) = 30\\,025\\,000$."
+  },
+  {
+    "bbox": [
+      140,
+      718,
+      1518,
+      824
+    ],
+    "category": "Text",
+    "text": "Vậy để đạt lợi nhuận lớn nhất thì công ty đó cần sản xuất và bán ra 350 đơn vị sản phẩm."
+  },
+  {
+    "bbox": [
+      90,
+      865,
+      312,
+      924
+    ],
+    "category": "Section-header",
+    "text": "## C.�ài tập"
+  },
+  {
+    "bbox": [
+      90,
+      953,
+      1508,
+      1092
+    ],
+    "category": "List-item",
+    "text": "1.11. Sử dụng đồ thị dưới đây, xác định xem hàm số $y = f(x)$ có giá trị lớn nhất, giá trị nhỏ nhất hay cực trị tại mỗi điểm $x_1, x_2, x_3, x_4, x_5, x_6, x_7, x_8$ hay không."
+  },
+  {
+    "bbox": [
+      421,
+      1104,
+      1164,
+      1491
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      78,
+      1513,
+      1361,
+      1575
+    ],
+    "category": "List-item",
+    "text": "1.12. Tìm giá trị lớn nhất và giá trị nhỏ nhất (nếu có) của các hàm số sau:"
+  },
+  {
+    "bbox": [
+      127,
+      1607,
+      448,
+      1664
+    ],
+    "category": "Formula",
+    "text": "a) $y = 3x^4 - 4x^3$;"
+  },
+  {
+    "bbox": [
+      853,
+      1591,
+      1190,
+      1697
+    ],
+    "category": "Formula",
+    "text": "b) $y = \\frac{x^2}{x-1}, x > 1$."
+  },
+  {
+    "bbox": [
+      73,
+      1722,
+      1361,
+      1784
+    ],
+    "category": "List-item",
+    "text": "1.13. Tìm giá trị lớn nhất và giá trị nhỏ nhất (nếu có) của các hàm số sau:"
+  },
+  {
+    "bbox": [
+      121,
+      1806,
+      509,
+      1864
+    ],
+    "category": "Formula",
+    "text": "a) $y = -x^3 + 3x^2 + 2$;"
+  },
+  {
+    "bbox": [
+      851,
+      1806,
+      1109,
+      1903
+    ],
+    "category": "Formula",
+    "text": "b) $y = \\frac{x}{x^2 + 2}$."
+  },
+  {
+    "bbox": [
+      68,
+      1927,
+      1359,
+      1987
+    ],
+    "category": "List-item",
+    "text": "1.14. Tìm giá trị lớn nhất và giá trị nhỏ nhất (nếu có) của các hàm số sau:"
+  },
+  {
+    "bbox": [
+      116,
+      1995,
+      692,
+      2066
+    ],
+    "category": "Formula",
+    "text": "a) $f(x) = x\\sqrt{4 - x^2}, -2 \\le x \\le 2$;"
+  },
+  {
+    "bbox": [
+      114,
+      2104,
+      701,
+      2195
+    ],
+    "category": "Formula",
+    "text": "b) $f(x) = x - \\cos x, -\\frac{\\pi}{2} \\le x \\le \\frac{\\pi}{2}$."
+  },
+  {
+    "bbox": [
+      63,
+      2265,
+      104,
+      2301
+    ],
+    "category": "Page-footer",
+    "text": "14"
+  }
+]

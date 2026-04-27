@@ -1,0 +1,162 @@
+[
+  {
+    "bbox": [
+      145,
+      113,
+      1565,
+      230
+    ],
+    "category": "List-item",
+    "text": "4.44. Diện tích $S$ của hình phẳng được giới hạn bởi đồ thị hàm số $y = 3x^2 + 1$, trục hoành và hai đường thẳng $x = 0, x = 2$ là"
+  },
+  {
+    "bbox": [
+      562,
+      258,
+      1151,
+      396
+    ],
+    "category": "Formula",
+    "text": "$$\nS = \\int_{0}^{2} (3x^2 + 1) dx = (x^3 + x) \\Big|_{0}^{2} = 10,\n$$"
+  },
+  {
+    "bbox": [
+      196,
+      405,
+      962,
+      458
+    ],
+    "category": "Text",
+    "text": "Vậy diện tích hình phẳng cần tính là $S = 10$."
+  },
+  {
+    "bbox": [
+      145,
+      473,
+      1565,
+      655
+    ],
+    "category": "List-item",
+    "text": "4.45. Thể tích khối tròn xoay tạo thành khi quay hình phẳng $D$, giới hạn bởi đồ thị hàm số $y = \\sqrt{x^2 + 1}$, trục hoành và hai đường thẳng $x = 0, x = 1$ quanh trục hoành là"
+  },
+  {
+    "bbox": [
+      520,
+      687,
+      1184,
+      819
+    ],
+    "category": "Formula",
+    "text": "$$\nV = \\pi \\int_{0}^{1} (x^2 + 1) dx = \\pi \\left( \\frac{1}{3}x^3 + x \\right) \\Big|_{0}^{1} = \\frac{4}{3} \\pi.\n$$"
+  },
+  {
+    "bbox": [
+      196,
+      838,
+      851,
+      930
+    ],
+    "category": "Text",
+    "text": "Vậy thể tích khối tròn xoay là $V = \\frac{4}{3} \\pi$."
+  },
+  {
+    "bbox": [
+      145,
+      956,
+      1130,
+      1087
+    ],
+    "category": "List-item",
+    "text": "4.46. Ta có $\\int_{0}^{3} (10x - 2m) dx = (5x^2 - 2mx) \\Big|_{0}^{3} = 45 - 6m > 0$."
+  },
+  {
+    "bbox": [
+      192,
+      1117,
+      1556,
+      1268
+    ],
+    "category": "Text",
+    "text": "Từ đó suy ra $m < \\frac{45}{6} = 7,5$. Vậy $m \\in \\{1; 2; 3; 4; 5; 6; 7\\}$. Có 7 giá trị nguyên dương $m$ thoả mãn yêu cầu đề bài."
+  },
+  {
+    "bbox": [
+      137,
+      1283,
+      538,
+      1334
+    ],
+    "category": "List-item",
+    "text": "4.47. Từ giả thiết ta có"
+  },
+  {
+    "bbox": [
+      196,
+      1357,
+      1082,
+      1453
+    ],
+    "category": "Formula",
+    "text": "$$\nF(m) = \\int F'(m) dm = \\int \\frac{150}{2m+1} dm = 75\\ln|2m+1| + C,\n$$"
+  },
+  {
+    "bbox": [
+      196,
+      1480,
+      446,
+      1535
+    ],
+    "category": "Formula",
+    "text": "$$\nF(0) = C = 50.\n$$"
+  },
+  {
+    "bbox": [
+      182,
+      1565,
+      698,
+      1622
+    ],
+    "category": "Formula",
+    "text": "$$\n\\text{Vậy } F(m) = 75\\ln|2m+1| + 50.\n$$"
+  },
+  {
+    "bbox": [
+      182,
+      1637,
+      1086,
+      1694
+    ],
+    "category": "Text",
+    "text": "Số người mắc bệnh ở ngày thứ 10 là: $F(10) \\approx 278$."
+  },
+  {
+    "bbox": [
+      126,
+      1717,
+      1071,
+      1771
+    ],
+    "category": "List-item",
+    "text": "4.48. Quăng đường ô tô đồ chơi đi đến khi background là"
+  },
+  {
+    "bbox": [
+      182,
+      1794,
+      957,
+      2078
+    ],
+    "category": "Formula",
+    "text": "$$\n\\begin{aligned} S(t) &= \\int_{0}^{5} v(t) dt = \\int_{0}^{5} \\left( \\frac{1}{2}t^2 - 0,1t^3 \\right) dt \\\\ &= \\left( \\frac{t^3}{6} - \\frac{0,1t^4}{4} \\right) \\Big|_{0}^{5} = \\frac{5^3}{6} - \\frac{0,1 \\cdot 5^4}{4} \\approx 5,21 (\\text{m}). \\end{aligned}\n$$"
+  },
+  {
+    "bbox": [
+      117,
+      2214,
+      161,
+      2250
+    ],
+    "category": "Page-footer",
+    "text": "78"
+  }
+]

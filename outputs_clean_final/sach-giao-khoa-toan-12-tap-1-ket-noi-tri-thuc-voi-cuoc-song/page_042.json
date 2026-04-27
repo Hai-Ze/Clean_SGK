@@ -1,0 +1,181 @@
+[
+  {
+    "bbox": [
+      148,
+      169,
+      762,
+      319
+    ],
+    "category": "Text",
+    "text": "Đồ thị hàm số như Hình 1.36 (ở đây ta lấy một đơn vị trên trục hoành bằng 1 000 đơn vị trên trục tung)."
+  },
+  {
+    "bbox": [
+      148,
+      342,
+      487,
+      388
+    ],
+    "category": "Text",
+    "text": "Từ đồ thị đã vẽ suy ra:"
+  },
+  {
+    "bbox": [
+      148,
+      409,
+      762,
+      762
+    ],
+    "category": "List-item",
+    "text": "a) Đồ thị xuất phát từ điểm $(0; -48\\ 000)$, ở phía dưới trục hoành (tức là công ty đang bị lỗ), và giao với trục hoành tại điểm đâu tiên có hoành độ $x = 20$. Do đó, hằng tháng công ty cần sản xuất ít nhất 20 chiếc máy xay sinh tố để hoà vốn."
+  },
+  {
+    "bbox": [
+      148,
+      788,
+      762,
+      1094
+    ],
+    "category": "List-item",
+    "text": "b) Từ đồ thị ta thấy khi sản xuất hơn 100 chiếc máy xay sinh tố mỗi tháng thì càng sản xuất nhiều lợi nhuận càng giảm. Do đó, công ty không nên sản xuất 200 chiếc máy xay sinh tố hằng tháng."
+  },
+  {
+    "bbox": [
+      808,
+      199,
+      1524,
+      990
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      1105,
+      1006,
+      1243,
+      1040
+    ],
+    "category": "Caption",
+    "text": "Hình 1.36"
+  },
+  {
+    "bbox": [
+      148,
+      1125,
+      1499,
+      1225
+    ],
+    "category": "Text",
+    "text": "Lợi nhuận lớn nhất mà công ty có thể thu được là $y_{CD} = y(100) = 192\\ 000$ (nghìn đồng), tức là 192 triệu đồng, đạt được khi sản xuất đúng 100 chiếc máy xay sinh tố mỗi tháng."
+  },
+  {
+    "bbox": [
+      107,
+      1273,
+      1499,
+      1421
+    ],
+    "category": "Text",
+    "text": ">> **Vận dụng.** Một nhà sản xuất trung bình bán được 1 000 ti vi màn hình phẳng mỗi tuần với giá 14 triệu đồng một chiếc. Một cuộc khảo sát thị trường chỉ ra rằng nếu cứ giảm giá bán 500 nghìn đồng, số lượng ti vi bán ra sẽ tăng thêm khoảng 100 ti vi mỗi tuần."
+  },
+  {
+    "bbox": [
+      148,
+      1436,
+      400,
+      1480
+    ],
+    "category": "List-item",
+    "text": "a) Tìm hàm cầu."
+  },
+  {
+    "bbox": [
+      148,
+      1495,
+      1288,
+      1541
+    ],
+    "category": "List-item",
+    "text": "b) Công ty nên giảm giá bao nhiêu cho người mua để doanh thu là lớn nhất?"
+  },
+  {
+    "bbox": [
+      148,
+      1556,
+      1499,
+      1654
+    ],
+    "category": "List-item",
+    "text": "c) Nếu hàm chi phí hằng tuần là $C(x) = 12\\ 000 - 3x$ (triệu đồng), trong đó $x$ là số ti vi bán ra trong tuần, nhà sản xuất nên đặt giá bán như thế nào để lợi nhuận là lớn nhất?"
+  },
+  {
+    "bbox": [
+      148,
+      1712,
+      311,
+      1767
+    ],
+    "category": "Section-header",
+    "text": "## BÀI TẬP"
+  },
+  {
+    "bbox": [
+      148,
+      1795,
+      1499,
+      1901
+    ],
+    "category": "List-item",
+    "text": "1.26. Giả sử một hạt chuyển động trên một trục thẳng đứng chiều dương hướng lên trên sao cho toạ độ của hạt (đơn vị: mét) tại thời điểm $t$ (giây) là $y = t^3 - 12t + 3$, $t \\ge 0$."
+  },
+  {
+    "bbox": [
+      193,
+      1912,
+      702,
+      1956
+    ],
+    "category": "List-item",
+    "text": "a) Tìm các hàm vận tốc và gia tốc."
+  },
+  {
+    "bbox": [
+      193,
+      1969,
+      1429,
+      2015
+    ],
+    "category": "List-item",
+    "text": "b) Khi nào thì hạt chuyển động lên trên và khi nào thì hạt chuyển động xuống dưới?"
+  },
+  {
+    "bbox": [
+      193,
+      2030,
+      1155,
+      2074
+    ],
+    "category": "List-item",
+    "text": "c) Tìm quăng đường hạt đi được trong khoảng thời gian $0 \\le t \\le 3$."
+  },
+  {
+    "bbox": [
+      193,
+      2085,
+      881,
+      2128
+    ],
+    "category": "List-item",
+    "text": "d) Khi nào hạt tăng tốc? Khi nào hạt giảm tốc?"
+  },
+  {
+    "bbox": [
+      93,
+      2210,
+      135,
+      2244
+    ],
+    "category": "Page-footer",
+    "text": "40"
+  }
+]

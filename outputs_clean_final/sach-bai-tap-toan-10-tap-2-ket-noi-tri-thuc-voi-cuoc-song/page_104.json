@@ -1,0 +1,202 @@
+[
+  {
+    "bbox": [
+      178,
+      186,
+      347,
+      246
+    ],
+    "category": "Page-header",
+    "text": "BÀI 22."
+  },
+  {
+    "bbox": [
+      458,
+      186,
+      996,
+      246
+    ],
+    "category": "Page-header",
+    "text": "BA ĐƯỜNG CONIC"
+  },
+  {
+    "bbox": [
+      137,
+      312,
+      926,
+      360
+    ],
+    "category": "Text",
+    "text": "7.28. Trong phương trình chính tắc của (E) ta có"
+  },
+  {
+    "bbox": [
+      578,
+      385,
+      1077,
+      499
+    ],
+    "category": "Formula",
+    "text": "$$ \\begin{cases} a^2 = 36 \\\\ b^2 = 16 \\end{cases} \\Rightarrow c = \\sqrt{a^2 - b^2} = 2\\sqrt{5}. $$"
+  },
+  {
+    "bbox": [
+      201,
+      528,
+      1454,
+      652
+    ],
+    "category": "Text",
+    "text": "Vậy (E) có hai tiêu điểm là $F_1(-2\\sqrt{5};0)$, $F_2(2\\sqrt{5};0)$ và có tiêu cự là $2c = 4\\sqrt{5}$."
+  },
+  {
+    "bbox": [
+      137,
+      688,
+      926,
+      736
+    ],
+    "category": "Text",
+    "text": "7.29. Trong phương trình chính tắc của (H) ta có"
+  },
+  {
+    "bbox": [
+      600,
+      763,
+      1056,
+      875
+    ],
+    "category": "Formula",
+    "text": "$$ \\begin{cases} a^2 = 16 \\\\ b^2 = 20 \\end{cases} \\Rightarrow c = \\sqrt{a^2 + b^2} = 6. $$"
+  },
+  {
+    "bbox": [
+      201,
+      903,
+      1328,
+      955
+    ],
+    "category": "Text",
+    "text": "Vậy (H) có hai tiêu điểm là $F_1(-6;0)$, $F_2(6;0)$ và có tiêu cự là $2c = 12$."
+  },
+  {
+    "bbox": [
+      137,
+      992,
+      926,
+      1040
+    ],
+    "category": "Text",
+    "text": "7.30. Trong phương trình chính tắc của (P) ta có"
+  },
+  {
+    "bbox": [
+      702,
+      1065,
+      951,
+      1108
+    ],
+    "category": "Formula",
+    "text": "$$ 2p = 4 \\Rightarrow p = 2. $$"
+  },
+  {
+    "bbox": [
+      201,
+      1136,
+      1232,
+      1186
+    ],
+    "category": "Text",
+    "text": "Vậy (P) có tiêu điểm là $F(1;0)$ và có đường chuẩn là $\\Delta: x = -1$."
+  },
+  {
+    "bbox": [
+      137,
+      1229,
+      1385,
+      1324
+    ],
+    "category": "Text",
+    "text": "7.31. Phương trình chính tắc của (E) có dạng $\\frac{x^2}{a^2} + \\frac{y^2}{b^2} = 1$, trong đó $a > b > 0$."
+  },
+  {
+    "bbox": [
+      201,
+      1354,
+      1116,
+      1449
+    ],
+    "category": "Text",
+    "text": "Vì (E) đi qua điểm $A(6;0)$ nên ta có $\\frac{6^2}{a^2} + \\frac{0^2}{b^2} = 1 \\Rightarrow a = 6$."
+  },
+  {
+    "bbox": [
+      201,
+      1475,
+      1367,
+      1522
+    ],
+    "category": "Text",
+    "text": "Do (E) có tiêu cự là $2c = 8$ nên ta có $c = 4 \\Rightarrow b^2 = a^2 - c^2 = 6^2 - 4^2 = 20$."
+  },
+  {
+    "bbox": [
+      201,
+      1544,
+      1028,
+      1639
+    ],
+    "category": "Text",
+    "text": "Vậy phương trình chính tắc của (E) là $\\frac{x^2}{36} + \\frac{y^2}{20} = 1$."
+  },
+  {
+    "bbox": [
+      137,
+      1677,
+      1360,
+      1772
+    ],
+    "category": "Text",
+    "text": "7.32. Phương trình chính tắc của (H) có dạng $\\frac{x^2}{a^2} - \\frac{y^2}{b^2} = 1$, trong đó $a, b > 0$."
+  },
+  {
+    "bbox": [
+      201,
+      1800,
+      926,
+      1854
+    ],
+    "category": "Text",
+    "text": "Do (H) có một tiêu điểm là $F_2(5;0)$ nên ta có"
+  },
+  {
+    "bbox": [
+      503,
+      1882,
+      1152,
+      1926
+    ],
+    "category": "Formula",
+    "text": "$$ c = 5 \\Rightarrow a^2 + b^2 = c^2 = 25 \\Leftrightarrow a^2 = 25 - b^2. $$"
+  },
+  {
+    "bbox": [
+      201,
+      1954,
+      847,
+      2018
+    ],
+    "category": "Text",
+    "text": "Vì (H) đi qua điểm $M(3\\sqrt{2};4)$ nên ta có"
+  },
+  {
+    "bbox": [
+      1398,
+      2158,
+      1452,
+      2189
+    ],
+    "category": "Page-footer",
+    "text": "103"
+  }
+]

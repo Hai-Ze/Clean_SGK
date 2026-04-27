@@ -1,0 +1,212 @@
+[
+  {
+    "bbox": [
+      154,
+      145,
+      1228,
+      223
+    ],
+    "category": "Text",
+    "text": "d) Bác Hưng đạt được mục tiêu bơi ít nhất 60 phút mỗi ngày vào ngày thứ bao nhiêu của chương trình?"
+  },
+  {
+    "bbox": [
+      154,
+      226,
+      1136,
+      268
+    ],
+    "category": "Text",
+    "text": "e) Tính tổng thời gian bác Hưng bơi sau 30 ngày đầu của chương trình."
+  },
+  {
+    "bbox": [
+      116,
+      279,
+      1032,
+      321
+    ],
+    "category": "Text",
+    "text": "2.47. Dãy các số chính phương sau đây không phải là cấp số cộng"
+  },
+  {
+    "bbox": [
+      467,
+      325,
+      921,
+      358
+    ],
+    "category": "Text",
+    "text": "1, 4, 9, 16, 25, 36, 49, 64, 81, ..."
+  },
+  {
+    "bbox": [
+      154,
+      365,
+      1228,
+      443
+    ],
+    "category": "Text",
+    "text": "Tuy nhiên, chúng ta có thể lập một cấp số cộng liên quan bằng cách tìm hiệu của các số hạng liên tiếp của dãy số này."
+  },
+  {
+    "bbox": [
+      154,
+      446,
+      1228,
+      524
+    ],
+    "category": "Text",
+    "text": "a) Viết tám số hạng đầu của cấp số cộng liên quan được mô tả ở trên. Tìm công thức của số hạng thứ $n$ của cấp số cộng này."
+  },
+  {
+    "bbox": [
+      154,
+      527,
+      1228,
+      605
+    ],
+    "category": "Text",
+    "text": "b) Mô tả bằng cách nào để chúng ta có thể lập được một cấp số cộng từ dãy các số lập phương sau đây:"
+  },
+  {
+    "bbox": [
+      421,
+      611,
+      962,
+      646
+    ],
+    "category": "Text",
+    "text": "1, 8, 27, 64, 125, 216, 343, 512, 729, ..."
+  },
+  {
+    "bbox": [
+      154,
+      651,
+      1228,
+      724
+    ],
+    "category": "Text",
+    "text": "c) Viết bảy số hạng đầu của cấp số cộng ở trong phần b) và tìm số hạng thứ $n$ của nó."
+  },
+  {
+    "bbox": [
+      116,
+      743,
+      1228,
+      819
+    ],
+    "category": "Text",
+    "text": "2.48. Chứng minh rằng nếu ba số theo thứ tự vừa lập thành một cấp số cộng vừa lập thành một cấp số nhân thì ba số ấy bằng nhau."
+  },
+  {
+    "bbox": [
+      116,
+      830,
+      1228,
+      941
+    ],
+    "category": "Text",
+    "text": "2.49. Anh Nam là một cầu thủ bóng đá chuyên nghiệp. Anh vừa kí hợp đồng 5 năm với một câu lạc bộ với mức lương năm khởi điểm là 300 triệu đồng. Chủ tịch câu lạc bộ đưa ra cho anh Nam ba phương án về lương như sau:"
+  },
+  {
+    "bbox": [
+      154,
+      941,
+      1228,
+      1019
+    ],
+    "category": "Text",
+    "text": "- Phương án 1: Mối năm ngoài mức lương cố định như trên, sẽ được thưởng thêm 50 triệu đồng."
+  },
+  {
+    "bbox": [
+      154,
+      1022,
+      1228,
+      1098
+    ],
+    "category": "Text",
+    "text": "- Phương án 2: Mối năm lương sẽ tăng thêm 10% so với lương năm trước đó, bắt đầu kể từ năm thứ hai."
+  },
+  {
+    "bbox": [
+      154,
+      1103,
+      1228,
+      1179
+    ],
+    "category": "Text",
+    "text": "- Phương án 3: Mối năm lương sẽ tăng thêm 30 triệu so với lương năm trước đó, bắt đầu kể từ năm thứ hai."
+  },
+  {
+    "bbox": [
+      154,
+      1184,
+      1228,
+      1258
+    ],
+    "category": "Text",
+    "text": "Em hãy tính giúp anh Nam xem với phương án lương nào thì tổng lương sau 5 năm của anh Nam là lớn nhất?"
+  },
+  {
+    "bbox": [
+      116,
+      1282,
+      1228,
+      1367
+    ],
+    "category": "Text",
+    "text": "2.50. Một dãy số $(u_n)$ được gọi là một cấp số nhân cộng nếu nó cho bởi hệ thức truy hồi"
+  },
+  {
+    "bbox": [
+      535,
+      1374,
+      846,
+      1411
+    ],
+    "category": "Formula",
+    "text": "$$\nu_1 = a, u_{n+1} = qu_n + d.\n$$"
+  },
+  {
+    "bbox": [
+      154,
+      1418,
+      1228,
+      1498
+    ],
+    "category": "Text",
+    "text": "Nếu $q = 1$ ta có cấp số cộng với công sai $d$, còn nếu $d = 0$ ta có cấp số nhân với công bội $q$."
+  },
+  {
+    "bbox": [
+      154,
+      1503,
+      964,
+      1545
+    ],
+    "category": "Text",
+    "text": "a) Giả sử $q \\neq 1$. Dự đoán công thức số hạng tổng quát $u_n$."
+  },
+  {
+    "bbox": [
+      154,
+      1556,
+      1228,
+      1648
+    ],
+    "category": "Text",
+    "text": "b) Thiết lập công thức tính tổng $S_n$ của $n$ số hạng đầu của cấp số nhân cộng $(u_n)$."
+  },
+  {
+    "bbox": [
+      1196,
+      1803,
+      1228,
+      1831
+    ],
+    "category": "Page-footer",
+    "text": "43"
+  }
+]

@@ -1,0 +1,162 @@
+[
+  {
+    "bbox": [
+      211,
+      175,
+      1185,
+      224
+    ],
+    "category": "List-item",
+    "text": "- Phương án 1: bầu 1 trong số 16 bạn nam làm lớp trưởng;"
+  },
+  {
+    "bbox": [
+      211,
+      235,
+      1155,
+      284
+    ],
+    "category": "List-item",
+    "text": "- Phương án 2: bầu 1 trong số 14 bạn nữ làm lớp trưởng."
+  },
+  {
+    "bbox": [
+      211,
+      295,
+      1484,
+      437
+    ],
+    "category": "Text",
+    "text": "Với phương án 1, ta có 16 cách bầu và với phương án 2, ta có 14 cách. Như vậy, theo quy tắc cộng, có tất cả $16 + 14 = 30$ cách bầu ra một bạn làm lớp trưởng."
+  },
+  {
+    "bbox": [
+      163,
+      463,
+      1484,
+      557
+    ],
+    "category": "Text",
+    "text": "**Ví dụ 2.** Một câu lạc bộ cầu lông có 10 tay vợt nam và 8 tay vợt nữ. Hỏi có bao nhiêu cách lập một đối nam nữ để tham gia một giải đấu đối nam nữ?"
+  },
+  {
+    "bbox": [
+      163,
+      581,
+      239,
+      618
+    ],
+    "category": "Section-header",
+    "text": "Giải"
+  },
+  {
+    "bbox": [
+      211,
+      637,
+      1291,
+      684
+    ],
+    "category": "Text",
+    "text": "Để lập một đối nam nữ, câu lạc bộ có thể thực hiện hai công đoạn:"
+  },
+  {
+    "bbox": [
+      211,
+      697,
+      993,
+      745
+    ],
+    "category": "List-item",
+    "text": "- Công đoạn 1: chọn 1 trong số 10 tay vợt nam;"
+  },
+  {
+    "bbox": [
+      211,
+      758,
+      946,
+      806
+    ],
+    "category": "List-item",
+    "text": "- Công đoạn 2: chọn 1 trong số 8 tay vợt nữ."
+  },
+  {
+    "bbox": [
+      211,
+      822,
+      1487,
+      960
+    ],
+    "category": "Text",
+    "text": "Với công đoạn 1, câu lạc bộ có 10 cách chọn tay vợt nam và với công đoạn 2, có 8 cách chọn cây vợt nữ. Vì thế, theo quy tắc nhân, số các cách lập ra một đối nam nữ tham gia giải đấu là"
+  },
+  {
+    "bbox": [
+      702,
+      986,
+      990,
+      1028
+    ],
+    "category": "Formula",
+    "text": "$$\n10 \\cdot 8 = 80 \\text{ (cách).}\n$$"
+  },
+  {
+    "bbox": [
+      163,
+      1092,
+      370,
+      1140
+    ],
+    "category": "Section-header",
+    "text": "C – Bioscience"
+  },
+  {
+    "bbox": [
+      163,
+      1171,
+      1484,
+      1357
+    ],
+    "category": "List-item",
+    "text": "8.1. Cửa hàng ăn nhanh có bán combo bánh mì và nước uống. Có các loại bánh mì thịt bò, bánh mì thịt gà, bánh mì cá chien, bánh mì pa tê, bánh mì trứng và nước cam, nước táo, nước chanh và trà xanh. Hỏi có bao nhiêu loại combo bánh mì và nước uống khác nhau?"
+  },
+  {
+    "bbox": [
+      163,
+      1384,
+      1484,
+      1479
+    ],
+    "category": "List-item",
+    "text": "8.2. Một phòng chiếu phim có 4 cửa đi vào và 2 cửa đi ra. Có tất cả bao nhiêu cách để một khán giả vào phòng chiếu phim rồi sau đó ra về?"
+  },
+  {
+    "bbox": [
+      163,
+      1504,
+      1484,
+      1646
+    ],
+    "category": "List-item",
+    "text": "8.3. Để chuẩn bị cho夏季 giải mới, câu lạc bộ bóng đá của trường cần một mẫu áo thi đấu mới. Nhà sản xuất gửi đến câu lạc bộ các tuỳ chọn mẫu áo theo bảng sau:"
+  },
+  {
+    "bbox": [
+      433,
+      1646,
+      1211,
+      2036
+    ],
+    "category": "Table",
+    "text": "<table><tr><td>Kiểu áo</td><td>- Có cổ<br/>- Không có cổ</td></tr><tr><td>Chất liệu</td><td>- 100% polyester<br/>- 70% polyester và 30% cotton<br/>- 30% polyester và 70% cotton<br/>- 100% cotton</td></tr></table>"
+  },
+  {
+    "bbox": [
+      163,
+      2159,
+      206,
+      2192
+    ],
+    "category": "Page-footer",
+    "text": "52"
+  }
+]

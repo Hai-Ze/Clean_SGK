@@ -1,0 +1,169 @@
+[
+  {
+    "bbox": [
+      447,
+      218,
+      1299,
+      313
+    ],
+    "category": "Page-header",
+    "text": "BÀI TẬP CUỐI CHUYÊN ĐỀ 2"
+  },
+  {
+    "bbox": [
+      148,
+      412,
+      1148,
+      457
+    ],
+    "category": "List-item",
+    "text": "2.19. Viết tập hợp các đỉnh và tập hợp các cạnh của mỗi đồ thị sau:"
+  },
+  {
+    "bbox": [
+      484,
+      462,
+      1159,
+      756
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      763,
+      763,
+      887,
+      793
+    ],
+    "category": "Caption",
+    "text": "Hình 2.37"
+  },
+  {
+    "bbox": [
+      148,
+      829,
+      1042,
+      873
+    ],
+    "category": "List-item",
+    "text": "2.20. Vẽ đồ thị $G = (V, E)$ với các đỉnh và các cạnh như sau:"
+  },
+  {
+    "bbox": [
+      365,
+      893,
+      1292,
+      935
+    ],
+    "category": "Formula",
+    "text": "$$ V = \\{1; 2; 3; 4; 5; 6; 7; 8\\} \\text{ và } E = \\{12; 13; 23; 34; 35; 67; 68; 78\\}. $$"
+  },
+  {
+    "bbox": [
+      234,
+      949,
+      1294,
+      994
+    ],
+    "category": "Text",
+    "text": "Đồ thị này có phải là đơn đồ thị không? Có phải là đồ thị đầy đủ không?"
+  },
+  {
+    "bbox": [
+      148,
+      1009,
+      1499,
+      1094
+    ],
+    "category": "List-item",
+    "text": "2.21. Chứng minh rằng không có đơn đồ thị với 12 đỉnh và 28 cạnh mà các đỉnh đều có bậc 3 hoặc 6."
+  },
+  {
+    "bbox": [
+      148,
+      1111,
+      1499,
+      1200
+    ],
+    "category": "List-item",
+    "text": "2.22. Chứng minh rằng nếu $G$ là một đơn đồ thị có ít nhất hai đỉnh thì $G$ có ít nhất hai đỉnh có cùng bậc."
+  },
+  {
+    "bbox": [
+      148,
+      1214,
+      1497,
+      1259
+    ],
+    "category": "List-item",
+    "text": "2.23. Tìm số đỉnh nhỏ nhất cần thiết để có thể xây dựng một đồ thị đầy đủ với ít nhất 1 000 cạnh."
+  },
+  {
+    "bbox": [
+      148,
+      1274,
+      1232,
+      1319
+    ],
+    "category": "List-item",
+    "text": "2.24. Hãy chỉ ra ít nhất 5 đường đi từ $S$ đến $Y$ trong đồ thị trên Hình 2.38."
+  },
+  {
+    "bbox": [
+      578,
+      1326,
+      1069,
+      1629
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      763,
+      1667,
+      887,
+      1697
+    ],
+    "category": "Caption",
+    "text": "Hình 2.38"
+  },
+  {
+    "bbox": [
+      148,
+      1717,
+      1497,
+      1762
+    ],
+    "category": "List-item",
+    "text": "2.25. Kiểm tra xem các điều kiện của định lí Ore có thoả mãn với các đồ thị trên Hình 2.39 không."
+  },
+  {
+    "bbox": [
+      575,
+      1773,
+      1072,
+      2014
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      763,
+      2028,
+      887,
+      2058
+    ],
+    "category": "Caption",
+    "text": "Hình 2.39"
+  },
+  {
+    "bbox": [
+      93,
+      2205,
+      135,
+      2239
+    ],
+    "category": "Page-footer",
+    "text": "50"
+  }
+]

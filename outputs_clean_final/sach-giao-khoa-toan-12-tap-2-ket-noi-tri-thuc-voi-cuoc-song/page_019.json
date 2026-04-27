@@ -1,0 +1,232 @@
+[
+  {
+    "bbox": [
+      107,
+      153,
+      343,
+      195
+    ],
+    "category": "Section-header",
+    "text": "Ví dụ 5. Tính:"
+  },
+  {
+    "bbox": [
+      150,
+      195,
+      427,
+      309
+    ],
+    "category": "Formula",
+    "text": "a) $\\int_{1}^{4} (x^3 + 3\\sqrt{x}) dx$;"
+  },
+  {
+    "bbox": [
+      619,
+      174,
+      930,
+      309
+    ],
+    "category": "Formula",
+    "text": "b) $\\int_{0}^{\\frac{\\pi}{2}} (e^x - 2 \\cos x) dx$;"
+  },
+  {
+    "bbox": [
+      1127,
+      195,
+      1378,
+      309
+    ],
+    "category": "Formula",
+    "text": "c) $\\int_{1}^{4} \\left(2^x - \\frac{3}{x^2}\\right) dx$."
+  },
+  {
+    "bbox": [
+      150,
+      333,
+      218,
+      369
+    ],
+    "category": "Text",
+    "text": "Giải"
+  },
+  {
+    "bbox": [
+      150,
+      363,
+      1031,
+      601
+    ],
+    "category": "Formula",
+    "text": "$$ \\begin{aligned} \\text{a) } \\int_{1}^{4} (x^3 + 3\\sqrt{x}) dx &= \\int_{1}^{4} x^3 dx + 3 \\int_{1}^{4} \\sqrt{x} dx = \\frac{x^4}{4} \\Big|_{1}^{4} + 3 \\cdot \\frac{x^{\\frac{3}{2}}}{\\frac{3}{2}} \\Big|_{1}^{4} \\\\ &= \\frac{1}{4}(4^4 - 1) + 2\\left(4^{\\frac{3}{2}} - 1\\right) = \\frac{255}{4} + 14 = \\frac{311}{4}. \\end{aligned} $$"
+  },
+  {
+    "bbox": [
+      150,
+      610,
+      1128,
+      862
+    ],
+    "category": "Formula",
+    "text": "$$ \\begin{aligned} \\text{b) } \\int_{0}^{\\frac{\\pi}{2}} (e^x - 2 \\cos x) dx &= \\int_{0}^{\\frac{\\pi}{2}} e^x dx - 2 \\int_{0}^{\\frac{\\pi}{2}} \\cos x dx \\\\ &= e^x \\Big|_{0}^{\\frac{\\pi}{2}} - 2 \\sin x \\Big|_{0}^{\\frac{\\pi}{2}} = \\left(e^{\\frac{\\pi}{2}} - 1\\right) - 2(1 - 0) = e^{\\frac{\\pi}{2}} - 3. \\end{aligned} $$"
+  },
+  {
+    "bbox": [
+      150,
+      864,
+      910,
+      1066
+    ],
+    "category": "Formula",
+    "text": "$$ \\begin{aligned} \\text{c) } \\int_{1}^{4} \\left(2^x - \\frac{3}{x^2}\\right) dx &= \\int_{1}^{4} 2^x dx - 3 \\int_{1}^{4} x^{-2} dx = \\frac{2^x}{\\ln 2} \\Big|_{1}^{4} + 3 \\cdot \\frac{1}{x} \\Big|_{1}^{4} \\\\ &= \\frac{1}{\\ln 2}(2^4 - 2^1) + 3\\left(\\frac{1}{4} - 1\\right) = \\frac{15}{\\ln 2} - \\frac{9}{4}. \\end{aligned} $$"
+  },
+  {
+    "bbox": [
+      107,
+      1078,
+      676,
+      1120
+    ],
+    "category": "Section-header",
+    "text": "Lpolation tập 3. Tính các tích phân sau:"
+  },
+  {
+    "bbox": [
+      150,
+      1130,
+      443,
+      1243
+    ],
+    "category": "Formula",
+    "text": "a) $\\int_{0}^{2\\pi} (2x + \\cos x) dx$;"
+  },
+  {
+    "bbox": [
+      619,
+      1130,
+      858,
+      1243
+    ],
+    "category": "Formula",
+    "text": "b) $\\int_{1}^{2} \\left(3^x - \\frac{3}{x}\\right) dx$;"
+  },
+  {
+    "bbox": [
+      1127,
+      1111,
+      1491,
+      1271
+    ],
+    "category": "Formula",
+    "text": "c) $\\int_{\\frac{\\pi}{6}}^{\\frac{\\pi}{3}} \\left(\\frac{1}{\\cos^2 x} - \\frac{1}{\\sin^2 x}\\right) dx$."
+  },
+  {
+    "bbox": [
+      107,
+      1236,
+      505,
+      1349
+    ],
+    "category": "Section-header",
+    "text": "Ví dụ 6. Tính $\\int_{0}^{3} |x - 2| dx$."
+  },
+  {
+    "bbox": [
+      150,
+      1330,
+      218,
+      1366
+    ],
+    "category": "Text",
+    "text": "Giải"
+  },
+  {
+    "bbox": [
+      150,
+      1405,
+      241,
+      1441
+    ],
+    "category": "Text",
+    "text": "Ta có:"
+  },
+  {
+    "bbox": [
+      150,
+      1446,
+      1276,
+      1683
+    ],
+    "category": "Formula",
+    "text": "$$ \\begin{aligned} \\int_{0}^{3} |x - 2| dx &= \\int_{0}^{2} |x - 2| dx + \\int_{2}^{3} |x - 2| dx = \\int_{0}^{2} (2 - x) dx + \\int_{2}^{3} (x - 2) dx \\\\ &= \\left(2x - \\frac{x^2}{2}\\right) \\Big|_{0}^{2} + \\left(\\frac{x^2}{2} - 2x\\right) \\Big|_{2}^{3} = [(4 - 2) - 0] + \\left[\\left(\\frac{9}{2} - 6\\right) - (2 - 4)\\right] = \\frac{5}{2}. \\end{aligned} $$"
+  },
+  {
+    "bbox": [
+      107,
+      1707,
+      582,
+      1821
+    ],
+    "category": "Section-header",
+    "text": "Lpolation tập 4. Tính $\\int_{0}^{3} |2x - 3| dx$."
+  },
+  {
+    "bbox": [
+      107,
+      1827,
+      1448,
+      1871
+    ],
+    "category": "Section-header",
+    "text": "Vận dụng 2. Giá trị trung bình của hàm số liên tục $f(x)$ trên đoạn $[a; b]$ được định nghĩa là"
+  },
+  {
+    "bbox": [
+      714,
+      1876,
+      930,
+      1988
+    ],
+    "category": "Formula",
+    "text": "$$ \\frac{1}{b-a} \\int_{a}^{b} f(x) dx. $$"
+  },
+  {
+    "bbox": [
+      150,
+      1995,
+      1498,
+      2078
+    ],
+    "category": "Text",
+    "text": "Giả sử nhiệt độ (tính bằng °C) tại thời điểm $t$ giờ trong khoảng thời gian từ 6 giờ sáng đến 12 giờ trưa ở một địa phương vào một ngày nào đó được mô hình hoá bởi hàm số"
+  },
+  {
+    "bbox": [
+      589,
+      2094,
+      1054,
+      2140
+    ],
+    "category": "Formula",
+    "text": "$$ T(t) = 20 + 1,5(t - 6), \\quad 6 \\le t \\le 12. $$"
+  },
+  {
+    "bbox": [
+      150,
+      2150,
+      1482,
+      2193
+    ],
+    "category": "Text",
+    "text": "Tìm nhiệt độ trung bình vào ngày đó trong khoảng thời gian từ 6 giờ sáng đến 12 giờ trưa."
+  },
+  {
+    "bbox": [
+      1512,
+      2207,
+      1548,
+      2241
+    ],
+    "category": "Page-footer",
+    "text": "17"
+  }
+]

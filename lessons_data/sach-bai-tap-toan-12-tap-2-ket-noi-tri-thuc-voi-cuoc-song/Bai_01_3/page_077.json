@@ -1,0 +1,172 @@
+[
+  {
+    "bbox": [
+      95,
+      120,
+      1532,
+      194
+    ],
+    "category": "Text",
+    "text": "5.5. a) Ta có: $\\overline{OH} = (3;2;4)$ và một vecto chỉ phương của trục Oy là $\\vec{j} = (0;1;0)$."
+  },
+  {
+    "bbox": [
+      167,
+      198,
+      1537,
+      358
+    ],
+    "category": "Text",
+    "text": "Vì mặt phẳng (P) chứa điểm H và trục Oy nên $\\vec{n_p} = [\\overline{OH}, \\vec{j}] = (-4;0;3)$ là một vecto pháp tuyến của (P). Phương trình mặt phẳng (P) là:"
+  },
+  {
+    "bbox": [
+      179,
+      375,
+      1036,
+      439
+    ],
+    "category": "Formula",
+    "text": "$$ -4(x - 0) + 0(y - 0) + 3(z - 0) = 0 \\Leftrightarrow 4x - 3z = 0. $$"
+  },
+  {
+    "bbox": [
+      175,
+      455,
+      1535,
+      650
+    ],
+    "category": "Text",
+    "text": "b) Vì H là trực tâm của tam giác ABC nên $OH \\perp (ABC) \\Rightarrow \\overline{OH} = (3;2;4)$ là một vecto pháp tuyến của mặt phẳng (ABC). Phương trình mặt phẳng (ABC) là:"
+  },
+  {
+    "bbox": [
+      186,
+      663,
+      1182,
+      729
+    ],
+    "category": "Formula",
+    "text": "$$ 3(x - 3) + 2(y - 2) + 4(z - 4) = 0 \\Leftrightarrow 3x + 2y + 4z - 29 = 0. $$"
+  },
+  {
+    "bbox": [
+      110,
+      741,
+      1488,
+      814
+    ],
+    "category": "Text",
+    "text": "5.6. Ta có khoảng cách từ điểm A đến mặt phẳng (Oxy) là $h = d(A,(Oxy)) = 1$."
+  },
+  {
+    "bbox": [
+      183,
+      824,
+      1528,
+      957
+    ],
+    "category": "Text",
+    "text": "Bán kính đường tròn là giao tuyến của mặt cầu tâm A, bán kính bằng $R = 2$ với mặt phẳng (Oxy) là: $r = \\sqrt{R^2 - 1^2} = \\sqrt{3}$."
+  },
+  {
+    "bbox": [
+      183,
+      957,
+      1242,
+      1031
+    ],
+    "category": "Text",
+    "text": "Vậy bán kính vùng phủ sóng trên mặt phẳng (Oxy) bằng $\\sqrt{3}$."
+  },
+  {
+    "bbox": [
+      113,
+      1026,
+      1459,
+      1095
+    ],
+    "category": "Text",
+    "text": "5.7. Phương trình mặt phẳng chứa mặt sàn căn phòng là: $x + 2y + 2z - 1 = 0$."
+  },
+  {
+    "bbox": [
+      186,
+      1095,
+      1381,
+      1161
+    ],
+    "category": "Text",
+    "text": "Phương trình mặt phẳng chứa trần căn phòng là: $x + 2y + 2z - 3 = 0$."
+  },
+  {
+    "bbox": [
+      186,
+      1170,
+      1128,
+      1237
+    ],
+    "category": "Text",
+    "text": "Lấy điểm $M(3; 0; 0)$ thuộc mặt phẳng trần căn phòng."
+  },
+  {
+    "bbox": [
+      183,
+      1237,
+      1532,
+      1433
+    ],
+    "category": "Text",
+    "text": "Khoảng cách giữa mặt sàn và trần căn phòng là: $d = \\frac{|3 - 1|}{\\sqrt{1^2 + 2^2 + 2^2}} = \\frac{2}{3} < 1$ nên không thể kê được chi� tử có chiều cao bằng 1."
+  },
+  {
+    "bbox": [
+      155,
+      1534,
+      1231,
+      1676
+    ],
+    "category": "Section-header",
+    "text": "##�Bài 15 PHƯƠNG TRÌNH ĐƯỜNG THẢNG TRONG KHÔNG GIAN"
+  },
+  {
+    "bbox": [
+      110,
+      1714,
+      1544,
+      1859
+    ],
+    "category": "Text",
+    "text": "5.8. a) Ta có: $\\overline{AB} = (1;2;-1)$ là một vecto chỉ phương của đường thẳng AB và đường thẳng AB đi qua $A(0;0;2)$ nên phương trình tham số của đường"
+  },
+  {
+    "bbox": [
+      183,
+      1863,
+      1544,
+      2038
+    ],
+    "category": "Text",
+    "text": "thẳng AB là $\\begin{cases} x = t \\\\ y = 2t \\\\ z = 2 - t \\end{cases}$; phương trình chính tắc của đường thẳng AB là"
+  },
+  {
+    "bbox": [
+      192,
+      2048,
+      440,
+      2148
+    ],
+    "category": "Formula",
+    "text": "$$ \\frac{x}{1} = \\frac{y}{2} = \\frac{z - 2}{-1}. $$"
+  },
+  {
+    "bbox": [
+      113,
+      2241,
+      158,
+      2276
+    ],
+    "category": "Page-footer",
+    "text": "80"
+  }
+]

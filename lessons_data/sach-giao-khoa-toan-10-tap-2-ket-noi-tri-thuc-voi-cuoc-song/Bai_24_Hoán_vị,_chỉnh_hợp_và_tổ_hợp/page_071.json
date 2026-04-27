@@ -1,0 +1,302 @@
+[
+  {
+    "bbox": [
+      142,
+      207,
+      181,
+      247
+    ],
+    "category": "Picture",
+    "text": ""
+  },
+  {
+    "bbox": [
+      183,
+      207,
+      753,
+      247
+    ],
+    "category": "Text",
+    "text": "Vận dụng. Một câu lạc bộ có 20 học sinh."
+  },
+  {
+    "bbox": [
+      183,
+      259,
+      993,
+      299
+    ],
+    "category": "List-item",
+    "text": "a) Có bao nhiêu cách chọn 6 thành viên vào Ban quản lí?"
+  },
+  {
+    "bbox": [
+      183,
+      311,
+      1415,
+      352
+    ],
+    "category": "List-item",
+    "text": "b) Có bao nhiêu cách chọn Trưởng ban, 1 Phó ban, 4 thành viên khác vào Ban quản lí?"
+  },
+  {
+    "bbox": [
+      183,
+      438,
+      714,
+      489
+    ],
+    "category": "Section-header",
+    "text": "## 5. SỬ DỤNG MÁY TÍNH CẦM TAY"
+  },
+  {
+    "bbox": [
+      183,
+      498,
+      1265,
+      541
+    ],
+    "category": "Text",
+    "text": "Ta có thể dùng máy tính cầm tay để tính số các hoán vị, chỉnh hợp và tổ hợp."
+  },
+  {
+    "bbox": [
+      183,
+      557,
+      290,
+      592
+    ],
+    "category": "Section-header",
+    "text": "### Hoán vị"
+  },
+  {
+    "bbox": [
+      183,
+      602,
+      739,
+      643
+    ],
+    "category": "Text",
+    "text": "Để tính $n!$, ta ấn phím theo trình tự sau:"
+  },
+  {
+    "bbox": [
+      183,
+      652,
+      1440,
+      695
+    ],
+    "category": "Text",
+    "text": "Ẩn số $n$, ấn phím [SHIFT] [X], sau đó ấn phím [=} . Khi đó, kết quả sẽ hiện thị ở dòng kết quả."
+  },
+  {
+    "bbox": [
+      183,
+      707,
+      383,
+      744
+    ],
+    "category": "Text",
+    "text": "Ví dụ. Tính $9!$."
+  },
+  {
+    "bbox": [
+      183,
+      756,
+      856,
+      797
+    ],
+    "category": "Text",
+    "text": "Ta ấn liên tiếp các phím như sau: [9] [SHIFT] [X] [=}"
+  },
+  {
+    "bbox": [
+      183,
+      807,
+      608,
+      848
+    ],
+    "category": "Text",
+    "text": "Dòng kết quả hiện ra 362 880."
+  },
+  {
+    "bbox": [
+      183,
+      866,
+      332,
+      901
+    ],
+    "category": "Section-header",
+    "text": "### Chỉnh hợp"
+  },
+  {
+    "bbox": [
+      183,
+      908,
+      748,
+      951
+    ],
+    "category": "Text",
+    "text": "Để tính $A_n^k$ ta ấn phím theo trình tự sau:"
+  },
+  {
+    "bbox": [
+      183,
+      958,
+      1463,
+      1044
+    ],
+    "category": "Text",
+    "text": "Ẩn số $n$, ấn phím [SHIFT] [X], ấn số $k$, sau đó ấn phím [=} . Khi đó, kết quả sẽ hiện thị ở dòng kết quả."
+  },
+  {
+    "bbox": [
+      183,
+      1054,
+      404,
+      1097
+    ],
+    "category": "Text",
+    "text": "Ví dụ. Tính $A_{15}^2$."
+  },
+  {
+    "bbox": [
+      183,
+      1105,
+      948,
+      1146
+    ],
+    "category": "Text",
+    "text": "Ta ấn các phím theo trình tự sau: [1] [5] [SHIFT] [X] [2] [=}"
+  },
+  {
+    "bbox": [
+      183,
+      1157,
+      548,
+      1199
+    ],
+    "category": "Text",
+    "text": "Dòng kết quả hiện ra 210."
+  },
+  {
+    "bbox": [
+      183,
+      1211,
+      284,
+      1249
+    ],
+    "category": "Section-header",
+    "text": "### Tổ hợp"
+  },
+  {
+    "bbox": [
+      183,
+      1257,
+      748,
+      1302
+    ],
+    "category": "Text",
+    "text": "Để tính $C_n^k$ ta ấn phím theo trình tự sau:"
+  },
+  {
+    "bbox": [
+      183,
+      1308,
+      1463,
+      1393
+    ],
+    "category": "Text",
+    "text": "Ẩn số $n$, ấn phím [SHIFT] [÷], ấn số $k$, sau đó ấn phím [=} . Khi đó, kết quả sẽ hiện thị ở dòng kết quả."
+  },
+  {
+    "bbox": [
+      183,
+      1403,
+      404,
+      1451
+    ],
+    "category": "Text",
+    "text": "Ví dụ. Tính $C_{20}^5$."
+  },
+  {
+    "bbox": [
+      183,
+      1455,
+      935,
+      1496
+    ],
+    "category": "Text",
+    "text": "Ta ấn các phím theo trình tự sau: [2] [0] [SHIFT] [÷] [5] [=}"
+  },
+  {
+    "bbox": [
+      183,
+      1506,
+      589,
+      1548
+    ],
+    "category": "Text",
+    "text": "Dòng kết quả hiện ra 15 504."
+  },
+  {
+    "bbox": [
+      183,
+      1614,
+      322,
+      1661
+    ],
+    "category": "Section-header",
+    "text": "## BÀI TẬP"
+  },
+  {
+    "bbox": [
+      183,
+      1678,
+      1463,
+      1761
+    ],
+    "category": "List-item",
+    "text": "8.6. Một hoạ sĩ cần trưng bày 10 bước tranh nghệ thuật khác nhau thành một hàng ngang. Hỏi có bao nhiêu cách để hoạ sĩ sắp xếp các bước tranh?"
+  },
+  {
+    "bbox": [
+      183,
+      1775,
+      1463,
+      1854
+    ],
+    "category": "List-item",
+    "text": "8.7. Từ các chữ số 0, 1, 2, 3, 4 có thể lập được bao nhiêu số tự nhiên có ba chữ số khác nhau?"
+  },
+  {
+    "bbox": [
+      183,
+      1873,
+      1463,
+      1956
+    ],
+    "category": "List-item",
+    "text": "8.8. Có bao nhiêu cách chọn một tập hợp gồm hai số nguyên dương nhỏ hơn 100? Có bao nhiêu cách chọn một tập hợp gồm ba số nguyên dương nhỏ hơn 100?"
+  },
+  {
+    "bbox": [
+      183,
+      1971,
+      1463,
+      2048
+    ],
+    "category": "List-item",
+    "text": "8.9. Bạn Hà có 5 viên bi xanh và 7 viên bi đỏ. Có bao nhiêu cách để Hà chọn ra đúng 2 viên bi khác màu?"
+  },
+  {
+    "bbox": [
+      130,
+      2153,
+      168,
+      2185
+    ],
+    "category": "Page-footer",
+    "text": "70"
+  }
+]

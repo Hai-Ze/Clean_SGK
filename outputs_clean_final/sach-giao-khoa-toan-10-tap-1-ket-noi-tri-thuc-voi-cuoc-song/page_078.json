@@ -1,0 +1,348 @@
+[
+  {
+    "bbox": [
+      184,
+      191,
+      321,
+      227
+    ],
+    "category": "Section-header",
+    "text": "## Nhận xét"
+  },
+  {
+    "bbox": [
+      184,
+      230,
+      1462,
+      309
+    ],
+    "category": "List-item",
+    "text": "- Khi thay số đúng bởi số quy tròn đến một hàng nào đó thì sai số tuyệt đối của số quy tròn không vượt quá nữa đơn vị của hàng làm tròn."
+  },
+  {
+    "bbox": [
+      184,
+      311,
+      1465,
+      427
+    ],
+    "category": "List-item",
+    "text": "- Cho số gần đúng $a$ với độ chính xác $d$. Khi được yêu cầu làm tròn số $a$ mà không nói rõ làm tròn đến hàng nào thì ta làm tròn số $a$ đến hàng thấp nhất mà $d$ nhỏ hơn 1 đơn vị của hàng đó."
+  },
+  {
+    "bbox": [
+      143,
+      446,
+      181,
+      485
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      184,
+      444,
+      1462,
+      487
+    ],
+    "category": "Text",
+    "text": "**Ví dụ 5.** Cho số gần đúng $a = 581\\,268$ với độ chính xác $d = 200$. Hãy viết số quy tròn của số $a$."
+  },
+  {
+    "bbox": [
+      184,
+      508,
+      247,
+      540
+    ],
+    "category": "Section-header",
+    "text": "###"
+  },
+  {
+    "bbox": [
+      184,
+      561,
+      1462,
+      643
+    ],
+    "category": "Text",
+    "text": "Vì độ chính xác đến hàng trăm ($d = 200$) nên ta làm tròn $a$ đến hàng nghìn theo quy tắc làm tròn ở trên. Số quy tròn của $a$ là $581\\,000$."
+  },
+  {
+    "bbox": [
+      143,
+      663,
+      181,
+      702
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      184,
+      661,
+      1294,
+      704
+    ],
+    "category": "Text",
+    "text": "**L induy tập 4.** Hãy viết số quy tròn của số gần đúng trong những trường hợp sau:"
+  },
+  {
+    "bbox": [
+      184,
+      725,
+      464,
+      762
+    ],
+    "category": "Formula",
+    "text": "a) $11\\,251\\,900 \\pm 300$;"
+  },
+  {
+    "bbox": [
+      590,
+      725,
+      849,
+      762
+    ],
+    "category": "Formula",
+    "text": "b) $18,2857 \\pm 0,01$."
+  },
+  {
+    "bbox": [
+      143,
+      784,
+      181,
+      823
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      184,
+      784,
+      968,
+      908
+    ],
+    "category": "Text",
+    "text": "**Vận dụng.** Các nhà vật lí sử dụng hai phương pháp khác nhau để đo tuổi của vũ trụ (đơn vị tỉ năm) lần lượt cho hai kết quả là: $13,807 \\pm 0,026$ và $13,799 \\pm 0,021$."
+  },
+  {
+    "bbox": [
+      184,
+      926,
+      968,
+      1051
+    ],
+    "category": "Text",
+    "text": "Hãy đánh giá sai số tương đối của mỗi phương pháp. Căn cứ trên tiêu chí này, phương pháp nào cho kết quả chính xác hơn?"
+  },
+  {
+    "bbox": [
+      1015,
+      810,
+      1472,
+      1175
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      184,
+      1193,
+      337,
+      1244
+    ],
+    "category": "Section-header",
+    "text": "## BÀI TẬP"
+  },
+  {
+    "bbox": [
+      184,
+      1267,
+      931,
+      1309
+    ],
+    "category": "Text",
+    "text": "5.1. Trong các số sau, những số nào là số gần đúng?"
+  },
+  {
+    "bbox": [
+      224,
+      1316,
+      812,
+      1357
+    ],
+    "category": "List-item",
+    "text": "a) Cân một túio cho kết quả là 10,2 kg."
+  },
+  {
+    "bbox": [
+      224,
+      1364,
+      687,
+      1404
+    ],
+    "category": "List-item",
+    "text": "b) Bán kính Trái Đất là 6 371 km."
+  },
+  {
+    "bbox": [
+      224,
+      1411,
+      1016,
+      1454
+    ],
+    "category": "List-item",
+    "text": "c) Trái Đất quay một vòng quanh Mặt Trời mất 365 ngày."
+  },
+  {
+    "bbox": [
+      184,
+      1463,
+      1462,
+      1546
+    ],
+    "category": "Text",
+    "text": "5.2. Giải thích kết quả “Đo độ cao của một ngọn núi cho kết quả là $1\\,235 \\pm 5$ m” và thực hiện làm tròn số gần đúng."
+  },
+  {
+    "bbox": [
+      184,
+      1546,
+      1315,
+      1594
+    ],
+    "category": "Text",
+    "text": "5.3. Sử dụng máy tính cầm tay tìm số gần đúng cho $\\sqrt[3]{7}$ với độ chính xác 0,0005."
+  },
+  {
+    "bbox": [
+      184,
+      1601,
+      1462,
+      1643
+    ],
+    "category": "Text",
+    "text": "5.4. Các nhà vật lí sử dụng ba phương pháp đo hằng số Hubble lần lượt cho kết quả như sau:"
+  },
+  {
+    "bbox": [
+      224,
+      1652,
+      411,
+      1689
+    ],
+    "category": "Formula",
+    "text": "$67,31 \\pm 0,96$;"
+  },
+  {
+    "bbox": [
+      596,
+      1652,
+      781,
+      1689
+    ],
+    "category": "Formula",
+    "text": "$67,90 \\pm 0,55$;"
+  },
+  {
+    "bbox": [
+      906,
+      1652,
+      1088,
+      1689
+    ],
+    "category": "Formula",
+    "text": "$67,74 \\pm 0,46$."
+  },
+  {
+    "bbox": [
+      224,
+      1696,
+      1080,
+      1740
+    ],
+    "category": "Text",
+    "text": "Phương pháp nào chính xác nhất tính theo sai số tương đối?"
+  },
+  {
+    "bbox": [
+      184,
+      1747,
+      1376,
+      1788
+    ],
+    "category": "Text",
+    "text": "5.5. An và Bình cùng tính chu vi của hình tròn bán kính 2 cm với hai kết quả như sau:"
+  },
+  {
+    "bbox": [
+      224,
+      1795,
+      933,
+      1839
+    ],
+    "category": "Formula",
+    "text": "Kết quả của An: $S_1 = 2\\pi R \\approx 2 \\cdot 3,14 \\cdot 2 = 12,56$ cm;"
+  },
+  {
+    "bbox": [
+      224,
+      1844,
+      927,
+      1888
+    ],
+    "category": "Formula",
+    "text": "Kết quả của Bình: $S_2 = 2\\pi R \\approx 2 \\cdot 3,1 \\cdot 2 = 12,4$ cm."
+  },
+  {
+    "bbox": [
+      224,
+      1895,
+      282,
+      1929
+    ],
+    "category": "Text",
+    "text": "Hỏi:"
+  },
+  {
+    "bbox": [
+      224,
+      1942,
+      1038,
+      1983
+    ],
+    "category": "List-item",
+    "text": "a) Hai giá trị tính được có phải là các số gần đúng không?"
+  },
+  {
+    "bbox": [
+      224,
+      1992,
+      636,
+      2031
+    ],
+    "category": "List-item",
+    "text": "b) Giá trị nào chính xác hơn?"
+  },
+  {
+    "bbox": [
+      184,
+      2038,
+      1465,
+      2120
+    ],
+    "category": "Text",
+    "text": "5.6. Làm tròn số $8\\,316,4$ đến hàng chục và $9,754$ đến hàng phần trăm rồi tính sai số tuyệt đối của số quy tròn."
+  },
+  {
+    "bbox": [
+      1475,
+      2154,
+      1511,
+      2185
+    ],
+    "category": "Page-footer",
+    "text": "77"
+  }
+]

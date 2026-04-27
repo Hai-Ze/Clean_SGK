@@ -1,0 +1,192 @@
+[
+  {
+    "bbox": [
+      210,
+      174,
+      1487,
+      278
+    ],
+    "category": "Text",
+    "text": "pháp tuyến và đi qua trung điểm $M(0;1)$ của đoạn thẳng $AB$. Do đó phương trình đường thẳng $\\Delta$ là"
+  },
+  {
+    "bbox": [
+      543,
+      292,
+      1154,
+      342
+    ],
+    "category": "Formula",
+    "text": "$$\n2(x - 0) + 2(y - 1) = 0 \\Leftrightarrow x + y - 1 = 0.\n$$"
+  },
+  {
+    "bbox": [
+      210,
+      364,
+      1477,
+      463
+    ],
+    "category": "Text",
+    "text": "c) Do điểm $D$ thuộc đường thẳng $AB$ nên toạ độ của $D$ có dạng $D(-1+t;t)$. Khi đó ta có"
+  },
+  {
+    "bbox": [
+      297,
+      483,
+      1397,
+      553
+    ],
+    "category": "Formula",
+    "text": "$$\nCD = \\sqrt{(t-4)^2 + (t-3)^2} = 5 \\Leftrightarrow (t-4)^2 + (t-3)^2 = 25 \\Leftrightarrow 2t^2 - 14t = 0.\n$$"
+  },
+  {
+    "bbox": [
+      210,
+      571,
+      1487,
+      681
+    ],
+    "category": "Text",
+    "text": "Giải phương trình ta có $t_1 = 0, t_2 = 7$. vậy có hai điểm $D$ thoả mãn là $D_1(-1;0), D_2(6;7)$."
+  },
+  {
+    "bbox": [
+      165,
+      709,
+      273,
+      752
+    ],
+    "category": "Section-header",
+    "text": "### Lưu ý"
+  },
+  {
+    "bbox": [
+      210,
+      759,
+      1487,
+      931
+    ],
+    "category": "Text",
+    "text": "Để tìm toạ độ của một điểm trên một đường thẳng, ta lập phương trình đường thẳng đó dưới dạng tham số và gọi toạ độ của điểm cần tìm theo một tham số. Khi đó, ta chỉ cần một điều kiện để tìm ra tham số, và từ đó suy ra điểm cần tìm."
+  },
+  {
+    "bbox": [
+      165,
+      959,
+      1451,
+      1007
+    ],
+    "category": "Text",
+    "text": "**Ví dụ 3.** Trong mặt phẳng $Oxy$, cho tam giác $MNP$ có $M(2;1)$, $N(-3;0)$ và $P(1;4)$."
+  },
+  {
+    "bbox": [
+      210,
+      1021,
+      1410,
+      1071
+    ],
+    "category": "Text",
+    "text": "a) Lập phương trình tổng quát của đường cao kẻ từ $M$ của tam giác $MNP$."
+  },
+  {
+    "bbox": [
+      210,
+      1079,
+      1069,
+      1128
+    ],
+    "category": "Text",
+    "text": "b) Lập phương trình tổng quát của đường thẳng $MN$."
+  },
+  {
+    "bbox": [
+      210,
+      1134,
+      1487,
+      1184
+    ],
+    "category": "Text",
+    "text": "c) Lập phương trình tổng quát của đường trung tuyến kẻ từ $M$ của tam giác $MNP$."
+  },
+  {
+    "bbox": [
+      165,
+      1202,
+      239,
+      1239
+    ],
+    "category": "Section-header",
+    "text": "### Giải"
+  },
+  {
+    "bbox": [
+      210,
+      1255,
+      1487,
+      1407
+    ],
+    "category": "Text",
+    "text": "a) Đường cao kẻ từ $M$ của tam giác $MNP$ là đường thẳng đi qua $M$ và vuông góc với $NP$ nên nhận vecto $\\overline{NP}$ là một vecto pháp tuyến. Ta có $\\overline{NP} = (4;4)$ và $M(2;1)$, vậy phương trình tổng quát của đường cao kẻ từ $M$ là"
+  },
+  {
+    "bbox": [
+      543,
+      1425,
+      1154,
+      1478
+    ],
+    "category": "Formula",
+    "text": "$$\n4(x - 2) + 4(y - 1) = 0 \\Leftrightarrow x + y - 3 = 0.\n$$"
+  },
+  {
+    "bbox": [
+      210,
+      1504,
+      1487,
+      1675
+    ],
+    "category": "Text",
+    "text": "b) Đường thẳng $MN$ nhận vecto $\\overline{MN}(-5;-1)$ là một vecto chỉ phương nên nhận vecto $\\vec{n}(1;-5)$ là một vecto pháp tuyến. Phương trình tổng quát của đường thẳng $MN$ đi qua điểm $M(2;1)$ và có một vecto pháp tuyến $\\vec{n}(1;-5)$ là"
+  },
+  {
+    "bbox": [
+      536,
+      1697,
+      1157,
+      1748
+    ],
+    "category": "Formula",
+    "text": "$$\n1(x - 2) - 5(y - 1) = 0 \\Leftrightarrow x - 5y + 3 = 0.\n$$"
+  },
+  {
+    "bbox": [
+      210,
+      1766,
+      1487,
+      1989
+    ],
+    "category": "Text",
+    "text": "c) Đường trung tuyến $\\Delta$ kẻ từ $M$ của tam giác $MNP$ đi qua $M(2;1)$ và trung điểm của $NP$ là $I(-1;2)$, do đó $\\Delta$ nhận $\\overline{MI}(-3;1)$ là một vecto chỉ phương. Khi đó $\\Delta$ nhận vecto $\\vec{n}(1;3)$ là một vecto pháp tuyến. Phương trình tổng quát của đường trung tuyến đó là"
+  },
+  {
+    "bbox": [
+      536,
+      2003,
+      1157,
+      2054
+    ],
+    "category": "Formula",
+    "text": "$$\n1(x - 2) + 3(y - 1) = 0 \\Leftrightarrow x + 3y - 5 = 0.\n$$"
+  },
+  {
+    "bbox": [
+      165,
+      2159,
+      206,
+      2194
+    ],
+    "category": "Page-footer",
+    "text": "30"
+  }
+]

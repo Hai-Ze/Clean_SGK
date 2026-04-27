@@ -1,0 +1,112 @@
+[
+  {
+    "bbox": [
+      142,
+      122,
+      1517,
+      251
+    ],
+    "category": "Text",
+    "text": "của một hình nón. Gọi $x$ là góc ở tâm của quạt tròn dùng làm phễu ($0 < x < 2\\pi$)."
+  },
+  {
+    "bbox": [
+      350,
+      256,
+      694,
+      594
+    ],
+    "category": "Picture",
+    "text": ""
+  },
+  {
+    "bbox": [
+      906,
+      284,
+      1259,
+      630
+    ],
+    "category": "Picture",
+    "text": ""
+  },
+  {
+    "bbox": [
+      148,
+      652,
+      1442,
+      721
+    ],
+    "category": "List-item",
+    "text": "a) Hãy biểu diễn bán kính đáy $r$ và đường cao $h$ của hình nón theo $R$ và $x$."
+  },
+  {
+    "bbox": [
+      148,
+      726,
+      872,
+      782
+    ],
+    "category": "List-item",
+    "text": "b) Tính thể tích của hình nón theo $R$ và $x$."
+  },
+  {
+    "bbox": [
+      148,
+      774,
+      1307,
+      844
+    ],
+    "category": "List-item",
+    "text": "c) Tìm $x$ để hình nón có thể tích lớn nhất và tính giá trị lớn nhất đó."
+  },
+  {
+    "bbox": [
+      101,
+      866,
+      898,
+      1124
+    ],
+    "category": "List-item",
+    "text": "1.68. Một hành lang giữa hai nhà có hình dạng của một lăng trụ đứng (xem hình bên). Hai mặt bên $ABB'A'$ và $ACC'A'$ là hai tấm kính hình chữ nhật dài 20 m, rộng 5 m. Gọi $x$ (m) là độ dài của cạnh $BC$."
+  },
+  {
+    "bbox": [
+      148,
+      1132,
+      882,
+      1188
+    ],
+    "category": "List-item",
+    "text": "a) Tính thể tích $V$ của hình lăng trụ theo $x$."
+  },
+  {
+    "bbox": [
+      148,
+      1188,
+      896,
+      1300
+    ],
+    "category": "List-item",
+    "text": "b) Tìm $x$ sao cho hình lăng trụ có thể tích lớn nhất và tính giá trị lớn nhất đó."
+  },
+  {
+    "bbox": [
+      922,
+      871,
+      1517,
+      1256
+    ],
+    "category": "Picture",
+    "text": ""
+  },
+  {
+    "bbox": [
+      1481,
+      2248,
+      1523,
+      2285
+    ],
+    "category": "Page-footer",
+    "text": "37"
+  }
+]

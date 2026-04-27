@@ -1,0 +1,238 @@
+[
+  {
+    "bbox": [
+      151,
+      156,
+      936,
+      203
+    ],
+    "category": "Text",
+    "text": "Lập bảng biến thiên của hàm số trên khoảng $(0; +\\infty)$:"
+  },
+  {
+    "bbox": [
+      371,
+      215,
+      1206,
+      427
+    ],
+    "category": "Table",
+    "text": "<table><tr><td>$x$</td><td>0</td><td>1</td><td>$+\\infty$</td></tr><tr><td>$y'$</td><td>-</td><td>0</td><td>+</td></tr><tr><td>$y$</td><td>$+\\infty$</td><td>0</td><td>$+\\infty$</td></tr></table>"
+  },
+  {
+    "bbox": [
+      151,
+      452,
+      1499,
+      560
+    ],
+    "category": "Text",
+    "text": "Từ bảng biến thiên, ta được: $\\min_{(0; +\\infty)} y = y(1) = 0$; hàm số không có giá trị lớn nhất trên khoảng $(0; +\\infty)$."
+  },
+  {
+    "bbox": [
+      108,
+      581,
+      146,
+      624
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      151,
+      581,
+      835,
+      624
+    ],
+    "category": "Text",
+    "text": "### Ví dụ 3."
+  },
+  {
+    "bbox": [
+      151,
+      652,
+      217,
+      686
+    ],
+    "category": "Text",
+    "text": "####"
+  },
+  {
+    "bbox": [
+      151,
+      697,
+      1499,
+      890
+    ],
+    "category": "Text",
+    "text": "Gọi $x$ (cm) là độ dài cạnh của các hình vuông nhỏ được cắt ở bốn góc của tấm bìa. Điều kiện: $0 < x < 30$. Khi cắt bỏ bốn hình vuông nhỏ có cạnh $x$ (cm) ở bốn góc và gập lên thì ta được một chiếc $\\{x \\mid 60 - 2x \\le 30\\}$ và chiều cao bằng $x$ (cm). thể tích của này là"
+  },
+  {
+    "bbox": [
+      454,
+      902,
+      1195,
+      953
+    ],
+    "category": "Formula",
+    "text": "$$ V(x) = (60 - 2x)^2 \\cdot x = 4x^3 - 240x^2 + 3600x \\ (\\text{cm}^3). $$"
+  },
+  {
+    "bbox": [
+      151,
+      964,
+      1499,
+      1056
+    ],
+    "category": "Text",
+    "text": "Ta có: $V'(x) = 12x^2 - 480x + 3600$; $V'(x) = 0 \\Leftrightarrow x^2 - 40x + 300 = 0 \\Leftrightarrow x = 10$ (thoả mãn điều kiện) hoặc $x = 30$ (loại)."
+  },
+  {
+    "bbox": [
+      151,
+      1073,
+      454,
+      1115
+    ],
+    "category": "Text",
+    "text": "Lập bảng biến thiên:"
+  },
+  {
+    "bbox": [
+      301,
+      1139,
+      1321,
+      1347
+    ],
+    "category": "Table",
+    "text": "<table><tr><td>$x$</td><td>0</td><td>10</td><td>30</td></tr><tr><td>$V'(x)$</td><td>+</td><td>0</td><td>-</td></tr><tr><td>$V(x)$</td><td>0</td><td>16 000</td><td>0</td></tr></table>"
+  },
+  {
+    "bbox": [
+      151,
+      1373,
+      1499,
+      1465
+    ],
+    "category": "Text",
+    "text": "Vậy để thể tích của $\\{x \\mid 60 - 2x \\le 30\\}$ là lớn nhất thì độ dài cạnh của các hình vuông nhỏ phải cắt là 10 cm."
+  },
+  {
+    "bbox": [
+      108,
+      1494,
+      146,
+      1537
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      151,
+      1494,
+      1327,
+      1537
+    ],
+    "category": "Text",
+    "text": "### Lyên tập 1."
+  },
+  {
+    "bbox": [
+      151,
+      1552,
+      392,
+      1608
+    ],
+    "category": "Formula",
+    "text": "$$ \\text{a) } y = \\sqrt{2x - x^2}; $$"
+  },
+  {
+    "bbox": [
+      742,
+      1549,
+      1301,
+      1627
+    ],
+    "category": "Formula",
+    "text": "$$ \\text{b) } y = -x + \\frac{1}{x-1} \\text{ trên khoảng } (1; +\\infty). $$"
+  },
+  {
+    "bbox": [
+      151,
+      1676,
+      1033,
+      1793
+    ],
+    "category": "Section-header",
+    "text": "## 2. CÁCH TÌM GIÁ TRỊ LỚN NHẤT VÀ GIÁ TRỊ NHÓ NHẤT CỦA HÀM SỐ TRÊN MỘT ĐOẠN"
+  },
+  {
+    "bbox": [
+      108,
+      1827,
+      146,
+      1870
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      151,
+      1827,
+      1033,
+      1921
+    ],
+    "category": "Text",
+    "text": "### H02."
+  },
+  {
+    "bbox": [
+      151,
+      1945,
+      1033,
+      2040
+    ],
+    "category": "Text",
+    "text": "Xét hàm số $y = f(x) = x^3 - 2x^2 + 1$ trên đoạn $[-1; 2]$, với đồ thị như Hình 1.16."
+  },
+  {
+    "bbox": [
+      151,
+      2067,
+      1033,
+      2161
+    ],
+    "category": "Text",
+    "text": "a)"
+  },
+  {
+    "bbox": [
+      1103,
+      1689,
+      1490,
+      2118
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      1183,
+      2133,
+      1317,
+      2166
+    ],
+    "category": "Caption",
+    "text": "Hình 1.16"
+  },
+  {
+    "bbox": [
+      1513,
+      2211,
+      1549,
+      2245
+    ],
+    "category": "Page-footer",
+    "text": "17"
+  }
+]

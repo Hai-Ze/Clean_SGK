@@ -1,0 +1,285 @@
+[
+  {
+    "bbox": [
+      182,
+      196,
+      826,
+      251
+    ],
+    "category": "Section-header",
+    "text": "# 1. QUY TẮC CỘNG VÀ SƠ ĐỒ HÌNH CÂY"
+  },
+  {
+    "bbox": [
+      142,
+      259,
+      182,
+      300
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      182,
+      259,
+      588,
+      300
+    ],
+    "category": "Section-header",
+    "text": "## HĐ1. Chọn chuyển đi (H.8.1)"
+  },
+  {
+    "bbox": [
+      182,
+      309,
+      835,
+      482
+    ],
+    "category": "Text",
+    "text": "Từ Hà Nội vào Vinh mỗi ngày có 7 chuyển tài hoả và 2 chuyển máy bay. Bạn An muốn ngày Chủ nhật này đi từ Hà Nội vào Vinh bằng tài hoả hoặc máy bay."
+  },
+  {
+    "bbox": [
+      182,
+      491,
+      830,
+      533
+    ],
+    "category": "Text",
+    "text": "Hỏi bạn An có bao nhiêu cách chọn chuyển đi?"
+  },
+  {
+    "bbox": [
+      915,
+      242,
+      1447,
+      570
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      1112,
+      594,
+      1222,
+      623
+    ],
+    "category": "Caption",
+    "text": "Hình 8.1"
+  },
+  {
+    "bbox": [
+      142,
+      596,
+      182,
+      635
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      182,
+      596,
+      539,
+      637
+    ],
+    "category": "Section-header",
+    "text": "## HĐ2. Chọn vé tài (H.8.2)"
+  },
+  {
+    "bbox": [
+      182,
+      646,
+      835,
+      992
+    ],
+    "category": "Text",
+    "text": "Bạn An đã quyết định mua vé tài đi từ Hà Nội vào Vinh trên chuyển tài SE7. Trên tài có các toa ghế ngồi và các toa giường nằm. Toa ngồi có hai loại vé: ngồi correct và ngồi mềm. Toa nằm có loại khoang 4 giường và khoang 6 giường. Khoang 4 giường có hai loại vé: tầng 1 và tầng 2, khoang 6 giường có ba loại vé: tầng 1, tầng 2 và tầng 3. Hỏi:"
+  },
+  {
+    "bbox": [
+      182,
+      1009,
+      835,
+      1092
+    ],
+    "category": "List-item",
+    "text": "a) Có bao nhiêu loại vé ghế ngồi và bao nhiêu loại vé giường nằm?"
+  },
+  {
+    "bbox": [
+      182,
+      1106,
+      805,
+      1148
+    ],
+    "category": "List-item",
+    "text": "b) Có bao nhiêu loại vé để bạn An lựa chọn?"
+  },
+  {
+    "bbox": [
+      850,
+      644,
+      1464,
+      1111
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      1112,
+      1084,
+      1224,
+      1113
+    ],
+    "category": "Caption",
+    "text": "Hình 8.2"
+  },
+  {
+    "bbox": [
+      283,
+      1187,
+      473,
+      1228
+    ],
+    "category": "Section-header",
+    "text": "## Quy tắc cộng"
+  },
+  {
+    "bbox": [
+      226,
+      1239,
+      914,
+      1324
+    ],
+    "category": "Text",
+    "text": "Giả sử một công việc nào đó có thể thực hiện theo một trong hai phương án khác nhau:"
+  },
+  {
+    "bbox": [
+      226,
+      1335,
+      776,
+      1378
+    ],
+    "category": "List-item",
+    "text": "- Phương án một có $n_1$ cách thực hiện,"
+  },
+  {
+    "bbox": [
+      226,
+      1387,
+      769,
+      1430
+    ],
+    "category": "List-item",
+    "text": "- Phương án hai có $n_2$ cách thực hiện."
+  },
+  {
+    "bbox": [
+      226,
+      1437,
+      933,
+      1482
+    ],
+    "category": "Text",
+    "text": "Khi đó số cách thực hiện công việc sẽ là: $n_1 + n_2$ cách."
+  },
+  {
+    "bbox": [
+      879,
+      1320,
+      1384,
+      1430
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      182,
+      1544,
+      1464,
+      1675
+    ],
+    "category": "Text",
+    "text": "Chú ý. Sơ đồ minh hoạ cách phân chia trường hợp như trong Hình 8.2 được gọi là **sơ đồ hình cây**. Trong các bài toán đếm, người ta thường dùng sơ đồ hình cây để minh hoạ, giúp cho việc đếm thuận tiện và không bỏ sót trường hợp."
+  },
+  {
+    "bbox": [
+      142,
+      1729,
+      182,
+      1768
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      182,
+      1729,
+      1036,
+      1941
+    ],
+    "category": "Text",
+    "text": "Ví dụ 1. Một quán phục vụ ăn sáng có bán phở và bún. Phở có 2 loại là phở bò và phở gà. Bún có 3 loại là bún bò, bún riêu cua và bún cá. Một khách hàng muốn chọn một món để ăn sáng. Vẽ sơ đồ hình cây minh hoạ và cho biết khách hàng đó có bao nhiêu cách lựa chọn một món ăn sáng."
+  },
+  {
+    "bbox": [
+      182,
+      1950,
+      756,
+      1992
+    ],
+    "category": "Text",
+    "text": "Giải. Ta có sơ đồ hình cây như Hình 8.3."
+  },
+  {
+    "bbox": [
+      182,
+      2001,
+      942,
+      2044
+    ],
+    "category": "Text",
+    "text": "Theo quy tắc cộng, số cách chọn một món ăn sáng là:"
+  },
+  {
+    "bbox": [
+      426,
+      2056,
+      655,
+      2094
+    ],
+    "category": "Formula",
+    "text": "$$ 2 + 3 = 5 \\text{ (cách).} $$"
+  },
+  {
+    "bbox": [
+      1064,
+      1692,
+      1456,
+      2056
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      1224,
+      2083,
+      1338,
+      2112
+    ],
+    "category": "Caption",
+    "text": "Hình 8.3"
+  },
+  {
+    "bbox": [
+      1475,
+      2153,
+      1509,
+      2185
+    ],
+    "category": "Page-footer",
+    "text": "61"
+  }
+]

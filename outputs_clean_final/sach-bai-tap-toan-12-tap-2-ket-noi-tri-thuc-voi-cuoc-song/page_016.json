@@ -1,0 +1,210 @@
+[
+  {
+    "bbox": [
+      134,
+      113,
+      396,
+      169
+    ],
+    "category": "Section-header",
+    "text": "## C – Bios"
+  },
+  {
+    "bbox": [
+      134,
+      196,
+      1235,
+      246
+    ],
+    "category": "Text",
+    "text": "4.21. Tính diện tích của các hình phẳng được tô màu dưới đây:"
+  },
+  {
+    "bbox": [
+      184,
+      258,
+      224,
+      303
+    ],
+    "category": "Text",
+    "text": "a)"
+  },
+  {
+    "bbox": [
+      224,
+      322,
+      779,
+      873
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      442,
+      887,
+      565,
+      919
+    ],
+    "category": "Caption",
+    "text": "Hình 4.4"
+  },
+  {
+    "bbox": [
+      906,
+      258,
+      946,
+      303
+    ],
+    "category": "Text",
+    "text": "b)"
+  },
+  {
+    "bbox": [
+      924,
+      390,
+      1489,
+      871
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      1141,
+      883,
+      1267,
+      915
+    ],
+    "category": "Caption",
+    "text": "Hình 4.5"
+  },
+  {
+    "bbox": [
+      134,
+      953,
+      1162,
+      1002
+    ],
+    "category": "Text",
+    "text": "4.22. Tính diện tích hình phẳng giới hạn bởi các đường sau:"
+  },
+  {
+    "bbox": [
+      184,
+      1030,
+      831,
+      1094
+    ],
+    "category": "Formula",
+    "text": "$$ \\text{a) } y = (x - 1)^3, y = x - 1, x = 0, x = 1; $$"
+  },
+  {
+    "bbox": [
+      184,
+      1129,
+      1032,
+      1183
+    ],
+    "category": "Formula",
+    "text": "$$ \\text{b) } y = x^3 + 2x^2 - 3x, y = x^2 + 3x, x = -3, x = 0. $$"
+  },
+  {
+    "bbox": [
+      134,
+      1209,
+      1162,
+      1259
+    ],
+    "category": "Text",
+    "text": "4.23. Tính diện tích hình phẳng giới hạn bởi các đường sau:"
+  },
+  {
+    "bbox": [
+      179,
+      1285,
+      690,
+      1344
+    ],
+    "category": "Formula",
+    "text": "$$ \\text{a) } y = e^x, y = \\sqrt{x}, x = 0, x = 1; $$"
+  },
+  {
+    "bbox": [
+      176,
+      1379,
+      774,
+      1472
+    ],
+    "category": "Formula",
+    "text": "$$ \\text{b) } y = \\cos x, y = \\frac{1}{2}, x = 0, x = \\frac{\\pi}{3}. $$"
+  },
+  {
+    "bbox": [
+      122,
+      1496,
+      1531,
+      1605
+    ],
+    "category": "Text",
+    "text": "4.24. Tính thể tích của khối tròn xoay sinh ra khi quay hình phẳng giới hạn bởi các đường sau xung quanh trục Ox:"
+  },
+  {
+    "bbox": [
+      170,
+      1627,
+      692,
+      1688
+    ],
+    "category": "Formula",
+    "text": "$$ \\text{a) } y = 2\\sqrt{x}, y = 0, x = 1, x = 4; $$"
+  },
+  {
+    "bbox": [
+      167,
+      1724,
+      715,
+      1782
+    ],
+    "category": "Formula",
+    "text": "$$ \\text{b) } y = 4x, y = x^3, x = 0, x = 2. $$"
+  },
+  {
+    "bbox": [
+      113,
+      1813,
+      1379,
+      1911
+    ],
+    "category": "Text",
+    "text": "4.25. Xét hình phẳng giới hạn bởi các đường $y = \\sqrt{x}, y = \\frac{x^2}{8}, x = 0, x = 4$."
+  },
+  {
+    "bbox": [
+      162,
+      1937,
+      665,
+      1991
+    ],
+    "category": "Text",
+    "text": "a) Tính diện tích hình phẳng."
+  },
+  {
+    "bbox": [
+      162,
+      2008,
+      1507,
+      2062
+    ],
+    "category": "Text",
+    "text": "b) Tính thể tích khối tròn xoay sinh ra khi quay hình phẳng xung quanh trục Ox."
+  },
+  {
+    "bbox": [
+      1484,
+      2211,
+      1525,
+      2246
+    ],
+    "category": "Page-footer",
+    "text": "17"
+  }
+]

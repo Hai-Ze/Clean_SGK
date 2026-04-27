@@ -1,0 +1,220 @@
+[
+  {
+    "bbox": [
+      144,
+      185,
+      305,
+      266
+    ],
+    "category": "Page-header",
+    "text": "Bài 5"
+  },
+  {
+    "bbox": [
+      668,
+      228,
+      1047,
+      292
+    ],
+    "category": "Page-header",
+    "text": "PHÉP DỜI HÌNH"
+  },
+  {
+    "bbox": [
+      188,
+      416,
+      404,
+      466
+    ],
+    "category": "Section-header",
+    "text": "THUẬT NGỮ"
+  },
+  {
+    "bbox": [
+      190,
+      488,
+      381,
+      523
+    ],
+    "category": "Text",
+    "text": "Phép dời hình"
+  },
+  {
+    "bbox": [
+      618,
+      411,
+      978,
+      463
+    ],
+    "category": "Section-header",
+    "text": "KIẾN THỨC, KĨ NĂNG"
+  },
+  {
+    "bbox": [
+      618,
+      477,
+      1122,
+      516
+    ],
+    "category": "List-item",
+    "text": "- NHận biết khái niệm phép dời hình."
+  },
+  {
+    "bbox": [
+      618,
+      528,
+      1244,
+      568
+    ],
+    "category": "List-item",
+    "text": "- Vận dụng phép dời hình vào thiết kế đồ hoạ."
+  },
+  {
+    "bbox": [
+      148,
+      646,
+      564,
+      1114
+    ],
+    "category": "Text",
+    "text": "Bằng quan sát, ta có cảm nhận rằng ba hình a), b), c) bằng nhau. Nếu cắt giấy, lấy riêng ra từng hình, thì ta có thể xếp chồng khít hai hình b) và c) với nhau, hay úp khít hai hình a) và b) (cũng như hai hình a) và c) ) vào nhau. Đối tượng toán học nào cho phép ta diễn đạt hai hình bằng nhau? Ta hãy cùng tìm hiểu trong bài học này."
+  },
+  {
+    "bbox": [
+      613,
+      642,
+      1497,
+      1385
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      642,
+      1172,
+      1025,
+      1207
+    ],
+    "category": "Caption",
+    "text": "Hình 1.33. Cầu Vàng, Đà Nẵng"
+  },
+  {
+    "bbox": [
+      107,
+      1285,
+      146,
+      1327
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      150,
+      1285,
+      1032,
+      1371
+    ],
+    "category": "Text",
+    "text": "HĐ. Các phép tịnh tiến, phép đối xứng trục, phép quay cùng có tính chất nào trong các tính chất sau?"
+  },
+  {
+    "bbox": [
+      150,
+      1387,
+      742,
+      1431
+    ],
+    "category": "List-item",
+    "text": "a. Biến một vecto thành vecto bằng nó."
+  },
+  {
+    "bbox": [
+      150,
+      1446,
+      985,
+      1491
+    ],
+    "category": "List-item",
+    "text": "b. Biến một đường tròn thành một đường tròn cùng tâm."
+  },
+  {
+    "bbox": [
+      150,
+      1506,
+      906,
+      1551
+    ],
+    "category": "List-item",
+    "text": "c. Biến một đoạn thẳng thành đoạn thẳng bằng nó."
+  },
+  {
+    "bbox": [
+      150,
+      1565,
+      1084,
+      1610
+    ],
+    "category": "List-item",
+    "text": "d. Biến một đường thẳng thành đường thẳng song song với nó."
+  },
+  {
+    "bbox": [
+      170,
+      1674,
+      1477,
+      1755
+    ],
+    "category": "Text",
+    "text": "Phép biến hình $f$ được gọi là **phép dời hình** nếu nó bảo toàn khoảng cách giữa hai điểm bất kì."
+  },
+  {
+    "bbox": [
+      150,
+      1805,
+      245,
+      1846
+    ],
+    "category": "Section-header",
+    "text": "Chú ý"
+  },
+  {
+    "bbox": [
+      150,
+      1857,
+      1497,
+      2019
+    ],
+    "category": "List-item",
+    "text": "- Ta có thể chứng minh được rằng, phép dời hình biến đoạn thẳng thành đoạn thẳng bằng nó; biến tam giác thành tam giác bằng nó; biến đường tròn thành đường tròn có cùng bán kính, có tâm là ảnh của tâm; biến ba điểm thẳng hàng thành ba điểm thẳng hàng và bảo toàn thứ tự của chúng; biến đường thẳng thành đường thẳng."
+  },
+  {
+    "bbox": [
+      150,
+      2028,
+      1497,
+      2073
+    ],
+    "category": "List-item",
+    "text": "- Hai hình $H$ và $H'$ được gọi là bằng nhau, nếu có phép dời hình biến hình $H$ thành $H'$."
+  },
+  {
+    "bbox": [
+      150,
+      2083,
+      1497,
+      2167
+    ],
+    "category": "List-item",
+    "text": "- Phép tịnh tiến, phép đối xứng trục, phép quay, phép đối xứng tâm đều bảo toàn khoảng cách nên chúng là các phép dời hình."
+  },
+  {
+    "bbox": [
+      1508,
+      2206,
+      1547,
+      2241
+    ],
+    "category": "Page-footer",
+    "text": "21"
+  }
+]

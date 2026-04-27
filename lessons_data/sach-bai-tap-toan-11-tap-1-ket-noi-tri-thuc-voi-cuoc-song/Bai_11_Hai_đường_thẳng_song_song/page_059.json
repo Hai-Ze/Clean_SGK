@@ -1,0 +1,202 @@
+[
+  {
+    "bbox": [
+      128,
+      137,
+      254,
+      176
+    ],
+    "category": "Section-header",
+    "text": "## B. VÍ DỤ"
+  },
+  {
+    "bbox": [
+      128,
+      195,
+      873,
+      340
+    ],
+    "category": "List-item",
+    "text": "**Ví dụ 1.** Cho tức diện $ABCD$. Gọi $M, N$ lần lượt là trung điểm của các cạnh $BC, CD$ và $P$ là một điểm bất kí thuộc cạnh $AB$ (H.4.10). Xác định các giao tuyến của mặt phẳng ($MNP$) và các mặt của tức diện."
+  },
+  {
+    "bbox": [
+      128,
+      355,
+      190,
+      386
+    ],
+    "category": "Section-header",
+    "text": "###"
+  },
+  {
+    "bbox": [
+      165,
+      395,
+      875,
+      473
+    ],
+    "category": "Text",
+    "text": "Hiển nhiên $MP, MN$ lần lượt là giao tuyến của mặt phẳng ($MNP$) và các mặt ($ABC), (BCD)$ của tức diện."
+  },
+  {
+    "bbox": [
+      165,
+      478,
+      875,
+      667
+    ],
+    "category": "Text",
+    "text": "Vì $MN$ là đường trung bình của tam giác $BCD$ nên $MN \\parallel BD$. Hai mặt phẳng ($MNP$) và ($ABD$) có điểm chung $P$ và chứa hai đường thẳng song song là $MN$ và $BD$, suy ra giao tuyến của hai mặt phẳng đó là đường thẳng đi qua $P$ và song song với $BD$."
+  },
+  {
+    "bbox": [
+      165,
+      671,
+      1264,
+      786
+    ],
+    "category": "Text",
+    "text": "Trong mặt phẳng ($ABD$) vẽ $PQ \\parallel BD$ với $Q$ thuộc $AD$ thì $PQ$ là giao tuyến của hai mặt phẳng ($MNP$) và ($ABD$). Khi đó $QN$ là giao tuyến của hai mặt phẳng ($MNP$) và ($ACD$)."
+  },
+  {
+    "bbox": [
+      165,
+      790,
+      1264,
+      867
+    ],
+    "category": "Text",
+    "text": "Vậy các giao tuyến của mặt phẳng ($MNP$) với các mặt của tức diện là các đường thẳng $MN, MP, PQ, QN$."
+  },
+  {
+    "bbox": [
+      128,
+      881,
+      1264,
+      992
+    ],
+    "category": "List-item",
+    "text": "**Chú ý.** Để tìm giao tuyến của hai mặt phẳng chứa hai đường thẳng song song $a$ và $b$, ta tìm một điểm chung $P$ của hai mặt phẳng đó và qua $P$ vẽ đường thẳng song song với một trong hai đường thẳng $a$ hoặc $b$."
+  },
+  {
+    "bbox": [
+      128,
+      1005,
+      1264,
+      1113
+    ],
+    "category": "List-item",
+    "text": "**Ví dụ 2.** Cho tức diện $ABCD$. Gọi $E, F$ lần lượt là trung điểm của các cạnh $AB, AC$ và $M$ là một điểm bất kí thuộc cạnh $AD$. Giả sử $ME$ cắt $BD$ tại $N$ và $MF$ cắt $CD$ tại $P$ (H.4.11). Chứng minh rằng $NP \\parallel EF$."
+  },
+  {
+    "bbox": [
+      128,
+      1128,
+      190,
+      1159
+    ],
+    "category": "Section-header",
+    "text": "###"
+  },
+  {
+    "bbox": [
+      165,
+      1167,
+      791,
+      1242
+    ],
+    "category": "Text",
+    "text": "Vì $N$ là giao điểm của $ME$ và $BD$ nên $N$ thuộc cả hai mặt phẳng ($MEF$) và ($BCD$)."
+  },
+  {
+    "bbox": [
+      165,
+      1245,
+      791,
+      1355
+    ],
+    "category": "Text",
+    "text": "Tương tự, $P$ cũng thuộc cả hai mặt phẳng đó nên suy ra $NP$ là giao tuyến của hai mặt phẳng ($MEF$) và ($BCD$)."
+  },
+  {
+    "bbox": [
+      165,
+      1358,
+      791,
+      1540
+    ],
+    "category": "Text",
+    "text": "Vì $EF$ là đường trung bình của tam giác $ABC$ nên $EF \\parallel BC$. Hai mặt phẳng ($MEF$) và ($BCD$) chứa hai đường thẳng song song là $EF$ và $BC$ nên giao tuyến $NP$ của hai mặt phẳng đó song song với $EF$ và $BC$."
+  },
+  {
+    "bbox": [
+      165,
+      1543,
+      791,
+      1616
+    ],
+    "category": "Text",
+    "text": "**Chú ý.** Trong Ví dụ 2 ta cũng có thể lập luận như sau: Xét ba mặt phẳng ($MEF), (BCD)$ và"
+  },
+  {
+    "bbox": [
+      165,
+      1614,
+      1264,
+      1724
+    ],
+    "category": "Text",
+    "text": "($ABC$) thì giao tuyến của ba mặt phẳng đó là $NP, BC$ và $EF$. Theo định lí về ba đường giao tuyến thì $NP, BC$ và $EF$ đồng quy hoặc đối một song song. Tuy nhiên, vì $EF$ là đường trung bình của tam giác $ABC$ nên $EF \\parallel BC$, suy ra ba"
+  },
+  {
+    "bbox": [
+      895,
+      158,
+      1260,
+      565
+    ],
+    "category": "Picture",
+    "text": ""
+  },
+  {
+    "bbox": [
+      1009,
+      584,
+      1147,
+      615
+    ],
+    "category": "Caption",
+    "text": "Hình 4.10"
+  },
+  {
+    "bbox": [
+      811,
+      1147,
+      1260,
+      1536
+    ],
+    "category": "Picture",
+    "text": ""
+  },
+  {
+    "bbox": [
+      952,
+      1543,
+      1087,
+      1574
+    ],
+    "category": "Caption",
+    "text": "Hình 4.11"
+  },
+  {
+    "bbox": [
+      128,
+      1823,
+      161,
+      1850
+    ],
+    "category": "Page-footer",
+    "text": "58"
+  }
+]

@@ -1,0 +1,122 @@
+[
+  {
+    "bbox": [
+      197,
+      152,
+      432,
+      201
+    ],
+    "category": "Text",
+    "text": "Các giới hạn:"
+  },
+  {
+    "bbox": [
+      204,
+      223,
+      625,
+      294
+    ],
+    "category": "Formula",
+    "text": "$$ \\lim_{x \\to -\\infty} y = +\\infty; \\lim_{x \\to +\\infty} y = -\\infty. $$"
+  },
+  {
+    "bbox": [
+      197,
+      314,
+      1554,
+      492
+    ],
+    "category": "Text",
+    "text": "$\\lim_{x \\to \\pm\\infty} [y - (-x - 1)] = \\lim_{x \\to \\pm\\infty} \\left(-\\frac{1}{x}\\right) = 0$. vậy đường thẳng $y = -x - 1$ là tiệm cận xiên của đồ thị."
+  },
+  {
+    "bbox": [
+      204,
+      492,
+      1354,
+      588
+    ],
+    "category": "Text",
+    "text": "$\\lim_{x \\to 0^-} y = +\\infty; \\lim_{x \\to 0^+} y = -\\infty$. vậy trục tung là tiệm cận đứng của đồ thị."
+  },
+  {
+    "bbox": [
+      204,
+      610,
+      485,
+      662
+    ],
+    "category": "Text",
+    "text": "Bảng biến thiên:"
+  },
+  {
+    "bbox": [
+      230,
+      660,
+      1443,
+      997
+    ],
+    "category": "Table",
+    "text": "<table><tr><td>x</td><td>-∞</td><td>-1</td><td>0</td><td>1</td><td>+∞</td></tr><tr><td>y'</td><td>-</td><td>0</td><td>+</td><td>+</td><td>0</td><td>-</td></tr><tr><td>y</td><td>+∞</td><td>1</td><td>+∞</td><td>-3</td><td>-∞</td></tr></table>"
+  },
+  {
+    "bbox": [
+      204,
+      1014,
+      802,
+      1065
+    ],
+    "category": "Text",
+    "text": "Đồ thị hàm số trong hình dưới đây:"
+  },
+  {
+    "bbox": [
+      547,
+      1084,
+      1097,
+      1751
+    ],
+    "category": "Picture",
+    "text": ""
+  },
+  {
+    "bbox": [
+      197,
+      1768,
+      1449,
+      1822
+    ],
+    "category": "Text",
+    "text": "Đồ thị hàm số nhận giao điểm $I(0; -1)$ của hai tiệm cận làm tâm đối xứng."
+  },
+  {
+    "bbox": [
+      197,
+      1850,
+      1514,
+      2012
+    ],
+    "category": "Text",
+    "text": "b) Hoành độ giao điểm của đồ thị hàm số $y = -\\frac{x^2 + x + 1}{x}$ và đường thẳng $d: y = -2x + m$ (nếu có) là nghiệm của phương trình"
+  },
+  {
+    "bbox": [
+      197,
+      2043,
+      1138,
+      2141
+    ],
+    "category": "Formula",
+    "text": "$$ -\\frac{x^2 + x + 1}{x} = -2x + m \\Leftrightarrow x^2 - (1+m)x - 1 = 0 (x \\neq 0). (*) $$"
+  },
+  {
+    "bbox": [
+      122,
+      2241,
+      182,
+      2276
+    ],
+    "category": "Page-footer",
+    "text": "106"
+  }
+]

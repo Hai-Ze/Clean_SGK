@@ -1,0 +1,152 @@
+[
+  {
+    "bbox": [
+      447,
+      217,
+      1298,
+      313
+    ],
+    "category": "Page-header",
+    "text": "BÀI TẬP CUỐI CHUYÊN ĐỀ 3"
+  },
+  {
+    "bbox": [
+      151,
+      428,
+      1500,
+      559
+    ],
+    "category": "List-item",
+    "text": "3.19. Anh Nam cần vay 50 triệu đồng ngay bây giờ và có thể trả khoản vay sau 6 tháng. Để số tiền lãi phải trả ít hơn, anh Nam nên chọn khoản vay lãi kép kì hạn 3 tháng với lãi suất 9% một năm hay khoản vay lãi suất đơn 10% một năm?"
+  },
+  {
+    "bbox": [
+      151,
+      574,
+      1500,
+      747
+    ],
+    "category": "List-item",
+    "text": "3.20. Giả sử bạn muốn mở một tài khoản thị trường tiền tệ. Bạn đến tham hai ngân hàng để xác định tỉ giá thị trường tiền tệ của họ. Ngân hàng A cung cấp cho bạn lãi suất 6% một năm và tính lãi kép hằng ngày. Ngân hàng B cung cấp cho bạn lãi suất 6,02% một năm và tính lãi kép hằng quý. Ngân hàng nào đang cung cấp giao dịch tốt hơn?"
+  },
+  {
+    "bbox": [
+      151,
+      761,
+      1500,
+      848
+    ],
+    "category": "List-item",
+    "text": "3.21. Mất bao lâu để một khoản đầu tư tăng gấp double giá trị nếu nó được đầu tư với lãi suất 8% một năm theo hình thức:"
+  },
+  {
+    "bbox": [
+      236,
+      864,
+      643,
+      908
+    ],
+    "category": "List-item",
+    "text": "a) Tính lãi kép hằng tháng?"
+  },
+  {
+    "bbox": [
+      236,
+      925,
+      614,
+      968
+    ],
+    "category": "List-item",
+    "text": "b) Tính lãi kép hằng quý?"
+  },
+  {
+    "bbox": [
+      151,
+      986,
+      1500,
+      1071
+    ],
+    "category": "List-item",
+    "text": "3.22. Giả sử học phí trung bình của một trường đại học trong năm học 2021 – 2022 là 18 triệu đồng/năm."
+  },
+  {
+    "bbox": [
+      236,
+      1086,
+      1500,
+      1171
+    ],
+    "category": "List-item",
+    "text": "a) Nếu học phí tăng đều đặn 8% mỗi năm, thì học phí trung bình tại trường này trong năm học 2029 – 2030 sẽ là bao nhiêu?"
+  },
+  {
+    "bbox": [
+      236,
+      1187,
+      1500,
+      1317
+    ],
+    "category": "List-item",
+    "text": "b) Nếu ngân hàng cam kết lãi suất kép kì hạn 12 tháng là 6% một năm, thì cần gửi bao nhiêu tiền vào đầu tháng 9 năm 2021 để đủ chi trả học phí cho năm học đầu tiên của một sinh viên năm thứ nhất sẽ nhập học vào tháng 9 năm 2029?"
+  },
+  {
+    "bbox": [
+      151,
+      1333,
+      1500,
+      1419
+    ],
+    "category": "List-item",
+    "text": "3.23. Bạn nên đầu tư bao nhiêu tiền mỗi quý ở mức lãi suất 10% mỗi năm, tính lãi kép hằng quý, để có 200 triệu đồng sau hai năm?"
+  },
+  {
+    "bbox": [
+      151,
+      1435,
+      1500,
+      1522
+    ],
+    "category": "List-item",
+    "text": "3.24. Để mua nhà, một cặp vợ chồng vay một khoản tiền 2 tỉ đồng trong vòng 20 năm với lãi suất 9% mỗi năm, được tính lãi kép hằng tháng."
+  },
+  {
+    "bbox": [
+      236,
+      1529,
+      934,
+      1573
+    ],
+    "category": "List-item",
+    "text": "a) Số tiền họ phải trả hằng tháng là bao nhiêu?"
+  },
+  {
+    "bbox": [
+      236,
+      1579,
+      1273,
+      1624
+    ],
+    "category": "List-item",
+    "text": "b) Tổng số tiền họ sẽ trả trong khoảng thời gian 20 năm là bao nhiêu?"
+  },
+  {
+    "bbox": [
+      236,
+      1640,
+      1500,
+      1768
+    ],
+    "category": "List-item",
+    "text": "c) Nếu thay vì đi vay, cặp vợ chồng này gửi các khoản thanh toán hằng tháng vào một tài khoản tích luỹ được trả lãi suất 9% mỗi năm, được tính lãi kép hằng tháng, thì tài khoản này sẽ có bao nhiêu tiền vào cuối kì sau 20 năm?"
+  },
+  {
+    "bbox": [
+      94,
+      2207,
+      135,
+      2241
+    ],
+    "category": "Page-footer",
+    "text": "70"
+  }
+]

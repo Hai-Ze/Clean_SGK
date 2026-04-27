@@ -1,0 +1,191 @@
+[
+  {
+    "bbox": [
+      151,
+      156,
+      295,
+      196
+    ],
+    "category": "Section-header",
+    "text": "## NHẬN XÉT"
+  },
+  {
+    "bbox": [
+      151,
+      212,
+      1368,
+      256
+    ],
+    "category": "Text",
+    "text": "Chi phí biên là tốc độ thay đổi của hàm chi phí $C(x)$ đối với $x$, tức là đạo hàm $C'(x)$."
+  },
+  {
+    "bbox": [
+      151,
+      272,
+      1498,
+      358
+    ],
+    "category": "Text",
+    "text": "Đạo hàm $R'(x)$ của hàm doanh thu $R(x)$ được gọi là hàm doanh thu biên và là tốc độ thay đổi của doanh thu đối với số lượng đơn vị sản phẩm bán ra."
+  },
+  {
+    "bbox": [
+      151,
+      376,
+      980,
+      418
+    ],
+    "category": "Text",
+    "text": "Hàm lợi nhuận biên là đạo hàm $P'(x)$ của hàm lợi nhuận."
+  },
+  {
+    "bbox": [
+      107,
+      463,
+      1498,
+      594
+    ],
+    "category": "Text",
+    "text": ">> **Ví dụ 5.** Nếu $C(x)$ là chi phí sản xuất $x$ đơn vị hàng hoá, thì chi phí trung bình cho mỗi đơn vị hàng hoá là $c(x) = \\frac{C(x)}{x}$."
+  },
+  {
+    "bbox": [
+      151,
+      598,
+      746,
+      642
+    ],
+    "category": "Text",
+    "text": "Biết rằng hàm chi phí cho bởi công thức"
+  },
+  {
+    "bbox": [
+      528,
+      657,
+      1129,
+      704
+    ],
+    "category": "Formula",
+    "text": "$$\nC(x) = 3\\,400 + 6x + 0,02x^2 \\text{ (nghìn đồng).}\n$$"
+  },
+  {
+    "bbox": [
+      151,
+      718,
+      1498,
+      803
+    ],
+    "category": "List-item",
+    "text": "a) Hãy tìm chi phí, chi phí trung bình và chi phí biên ở mức sản xuất 500, 1 000, 2 000 đơn vị hàng hoá."
+  },
+  {
+    "bbox": [
+      151,
+      818,
+      1031,
+      863
+    ],
+    "category": "List-item",
+    "text": "b) Xác định mức sản xuất để chi phí trung bình là nhỏ nhất."
+  },
+  {
+    "bbox": [
+      411,
+      892,
+      1232,
+      1397
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      708,
+      1440,
+      829,
+      1472
+    ],
+    "category": "Caption",
+    "text": "Hình 2.16"
+  },
+  {
+    "bbox": [
+      151,
+      1497,
+      217,
+      1530
+    ],
+    "category": "Section-header",
+    "text": "## GIẢI"
+  },
+  {
+    "bbox": [
+      151,
+      1556,
+      409,
+      1595
+    ],
+    "category": "List-item",
+    "text": "a) Chi phí biên là"
+  },
+  {
+    "bbox": [
+      692,
+      1606,
+      957,
+      1651
+    ],
+    "category": "Formula",
+    "text": "$$\nC'(x) = 6 + 0,04x.\n$$"
+  },
+  {
+    "bbox": [
+      194,
+      1657,
+      496,
+      1697
+    ],
+    "category": "Text",
+    "text": "Chi phí trung bình là"
+  },
+  {
+    "bbox": [
+      586,
+      1707,
+      1061,
+      1793
+    ],
+    "category": "Formula",
+    "text": "$$\nc(x) = \\frac{C(x)}{x} = \\frac{3\\,400}{x} + 6 + 0,02x.\n$$"
+  },
+  {
+    "bbox": [
+      194,
+      1801,
+      372,
+      1838
+    ],
+    "category": "Text",
+    "text": "Khi đó ta có"
+  },
+  {
+    "bbox": [
+      237,
+      1859,
+      1409,
+      2173
+    ],
+    "category": "Table",
+    "text": "<table><thead><tr><td>x</td><td>Chi phí C(x)</td><td>Chi phí biên C'(x)</td><td>Chi phí trung bình c(x) = C(x)/x</td></tr></thead><tbody><tr><td>500</td><td>11 400</td><td>26</td><td>22,8</td></tr><tr><td>1 000</td><td>29 400</td><td>46</td><td>29,4</td></tr><tr><td>2 000</td><td>95 400</td><td>86</td><td>47,7</td></tr></tbody></table>"
+  },
+  {
+    "bbox": [
+      1509,
+      2208,
+      1546,
+      2241
+    ],
+    "category": "Page-footer",
+    "text": "41"
+  }
+]

@@ -1,0 +1,241 @@
+[
+  {
+    "bbox": [
+      149,
+      152,
+      296,
+      202
+    ],
+    "category": "Section-header",
+    "text": "BÀI TẬP"
+  },
+  {
+    "bbox": [
+      149,
+      215,
+      1499,
+      299
+    ],
+    "category": "List-item",
+    "text": "7.22. Cho hình chóp $S.ABCD$ có đáy là một hình vuông cạnh $a$, mặt bên $SAD$ là một tam giác đều và $(SAD) \\perp (ABCD)$."
+  },
+  {
+    "bbox": [
+      234,
+      310,
+      722,
+      354
+    ],
+    "category": "List-item",
+    "text": "a) Tính chiều cao của hình chóp."
+  },
+  {
+    "bbox": [
+      234,
+      367,
+      828,
+      410
+    ],
+    "category": "List-item",
+    "text": "b) Tính khoảng cách giữa $BC$ và $(SAD)$."
+  },
+  {
+    "bbox": [
+      234,
+      423,
+      1325,
+      465
+    ],
+    "category": "List-item",
+    "text": "c) Xác định đường vuông góc chung và tính khoảng cách giữa $AB$ và $SD$."
+  },
+  {
+    "bbox": [
+      149,
+      478,
+      1209,
+      520
+    ],
+    "category": "List-item",
+    "text": "7.23. Cho hình集合 chữ nhật $ABCD.A'B'C'D'$ có $AA' = a$, $AB = b$, $BC = c$."
+  },
+  {
+    "bbox": [
+      234,
+      533,
+      874,
+      576
+    ],
+    "category": "List-item",
+    "text": "a) Tính khoảng cách giữa $CC'$ và $(BB'D'D)$."
+  },
+  {
+    "bbox": [
+      234,
+      589,
+      1340,
+      632
+    ],
+    "category": "List-item",
+    "text": "b) Xác định đường vuông góc chung và tính khoảng cách giữa $AC$ và $B'D'$."
+  },
+  {
+    "bbox": [
+      149,
+      645,
+      1499,
+      730
+    ],
+    "category": "List-item",
+    "text": "7.24. Cho tức diện $ABCD$ có các cạnh đều bằng $a$. Gọi $M, N$ tương ứng là trung điểm của các cạnh $AB, CD$. Chứng minh rằng:"
+  },
+  {
+    "bbox": [
+      234,
+      743,
+      965,
+      786
+    ],
+    "category": "List-item",
+    "text": "a) $MN$ là đường vuông góc chung của $AB$ và $CD$."
+  },
+  {
+    "bbox": [
+      234,
+      797,
+      1281,
+      841
+    ],
+    "category": "List-item",
+    "text": "b) CácMeet cạnh đối diện trong tức diện $ABCD$ đều vuông góc với nhau."
+  },
+  {
+    "bbox": [
+      149,
+      854,
+      943,
+      897
+    ],
+    "category": "List-item",
+    "text": "7.25. Cho hình lập phương $ABCD.A'B'C'D'$ có cạnh $a$."
+  },
+  {
+    "bbox": [
+      234,
+      908,
+      1499,
+      994
+    ],
+    "category": "List-item",
+    "text": "a) Chứng minh rằng hai mặt phẳng $(D'AC)$ và $(BC'A')$ song song với nhau và $DB'$ vuông góc với hai mặt phẳng đó."
+  },
+  {
+    "bbox": [
+      234,
+      1005,
+      1466,
+      1049
+    ],
+    "category": "List-item",
+    "text": "b) Xác định các giao điểm $E, F$ của $DB'$ với $(D'AC), (BC'A')$. Tính $d((D'AC), (BC'A'))$."
+  },
+  {
+    "bbox": [
+      149,
+      1062,
+      1030,
+      1226
+    ],
+    "category": "List-item",
+    "text": "7.26. Giá đỡ ba chân ở Hình 7.90 đang được mở sao cho ba gốc chân cách đều nhau một khoảng cách bằng 110 cm. Tính chiều cao của giá đỡ, biết các chân của giá đỡ dài 129 cm."
+  },
+  {
+    "bbox": [
+      149,
+      1241,
+      1030,
+      1457
+    ],
+    "category": "List-item",
+    "text": "7.27. Một bể nước có đáy thuộc mặt phẳng nằm ngang. Trong trường hợp này, độ sâu của bể là khoảng cách giữa mặt nước và đáy bể.解 thích vì sao để đo độ sâu của bể, ta có thể thỏa quả dội chạm đáy bể và đo chiều dài của đoạn dây dội nằm trong bể nước."
+  },
+  {
+    "bbox": [
+      1148,
+      1077,
+      1410,
+      1479
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      1220,
+      1504,
+      1354,
+      1536
+    ],
+    "category": "Caption",
+    "text": "Hình 7.90"
+  },
+  {
+    "bbox": [
+      223,
+      1565,
+      413,
+      1604
+    ],
+    "category": "Section-header",
+    "text": "Em có biết?"
+  },
+  {
+    "bbox": [
+      184,
+      1621,
+      1461,
+      1750
+    ],
+    "category": "Text",
+    "text": "Vì sao vùng phía bắc chí tuyến Bắc và vùng phía nam chí tuyến Nam tia sáng mặt trời không bao giờ vuông góc với mặt đất (tức là, không xảy ra hiện tượng đứng bóng thực sự tại đó)? (Theo nationalgeographic.com)"
+  },
+  {
+    "bbox": [
+      184,
+      1757,
+      1461,
+      1886
+    ],
+    "category": "Text",
+    "text": "Tia sáng mặt trời chỉ vuông góc với mặt đất (tức là có hướng đi qua tâm Trái Đất) tại vị trí $P_0$ trên mặt đất thuộc đoạn thẳng nối tâm $O$ của Trái Đất và tâm $I$ của Miặt Trời (H.7.91b)."
+  },
+  {
+    "bbox": [
+      184,
+      1891,
+      1461,
+      2015
+    ],
+    "category": "Text",
+    "text": "Đường thẳng $OI$ thuộc mặt phẳng chứa quỹ đạo của Trái Đất và trục quay $SN$ (Bắc – Nam) của Trái Đất luôn tạo với mặt phẳng đó một góc khoảng $66,5^\\circ$. Từ đó ta có thể rút ra $\\widehat{NOI} \\ge 66,5^\\circ$."
+  },
+  {
+    "bbox": [
+      184,
+      2030,
+      1461,
+      2161
+    ],
+    "category": "Text",
+    "text": "Mối vị trí $P$ thuộc vùng phía bắc chí tuyến Bắc đều có vĩ độ bắc $\\varphi > 23,5^\\circ$, tức là $\\widehat{NOP} = 90^\\circ - \\varphi < 66,5^\\circ$. Để ý rằng $ON$ vuông góc với mặt phẳng xích đạo, nên $OP$ tạo với mặt phẳng xích đạo và đường thẳng $ON$ hai góc phụ nhau."
+  },
+  {
+    "bbox": [
+      1509,
+      2204,
+      1550,
+      2238
+    ],
+    "category": "Page-footer",
+    "text": "59"
+  }
+]

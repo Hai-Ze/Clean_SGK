@@ -1,0 +1,282 @@
+[
+  {
+    "bbox": [
+      147,
+      153,
+      1500,
+      200
+    ],
+    "category": "Text",
+    "text": "Vậy trong khi được trạm mặt đất theo dõi, trạm ISS đã di chuyển một quăng đường có độ dài là"
+  },
+  {
+    "bbox": [
+      153,
+      205,
+      772,
+      278
+    ],
+    "category": "Formula",
+    "text": "$$ l = R\\alpha = 6800 \\cdot \\frac{\\pi}{4} \\approx 5340,708 \\approx 5341 (\\text{km}). $$"
+  },
+  {
+    "bbox": [
+      106,
+      285,
+      147,
+      326
+    ],
+    "category": "Picture",
+    "text": ""
+  },
+  {
+    "bbox": [
+      147,
+      285,
+      1084,
+      498
+    ],
+    "category": "Text",
+    "text": "Vận dụng 1. Một máy kéo nông nghiệp với bánh xe sau có đường kính là 184 cm, bánh xe trước có đường kính là 92 cm, xe chuyển động với vận tốc không đổi trên một đoạn đường thẳng. Biết rằng vận tốc của bánh xe sau trong chuyển động này là 80 vòng/phút."
+  },
+  {
+    "bbox": [
+      147,
+      505,
+      1003,
+      549
+    ],
+    "category": "List-item",
+    "text": "a) Tính quăng đường đi được của máy kéo trong 10 phút."
+  },
+  {
+    "bbox": [
+      147,
+      555,
+      888,
+      600
+    ],
+    "category": "List-item",
+    "text": "b) Tính vận tốc của máy kéo (theo đơn vị km/giờ)."
+  },
+  {
+    "bbox": [
+      147,
+      606,
+      1020,
+      651
+    ],
+    "category": "List-item",
+    "text": "c) Tính vận tốc của bánh xe trước (theo đơn vị vòng/phút)."
+  },
+  {
+    "bbox": [
+      1140,
+      296,
+      1552,
+      614
+    ],
+    "category": "Picture",
+    "text": ""
+  },
+  {
+    "bbox": [
+      150,
+      709,
+      1049,
+      767
+    ],
+    "category": "Section-header",
+    "text": "## 3. GIÁ TRỊ LƯỢNG GIÁC CỦA GÓC LƯỢNG GIÁC"
+  },
+  {
+    "bbox": [
+      150,
+      808,
+      589,
+      859
+    ],
+    "category": "Section-header",
+    "text": "### a) Đường tròn lượng giác"
+  },
+  {
+    "bbox": [
+      106,
+      869,
+      147,
+      910
+    ],
+    "category": "Picture",
+    "text": ""
+  },
+  {
+    "bbox": [
+      147,
+      869,
+      926,
+      913
+    ],
+    "category": "Text",
+    "text": "HĐ4. NHận biết khái niệm đường tròn lượng giác"
+  },
+  {
+    "bbox": [
+      147,
+      922,
+      1500,
+      1083
+    ],
+    "category": "Text",
+    "text": "Trong mặt phẳng toạ độ Oxy, vẽ đường tròn tâm O bán kính $R = 1$. Chọn điểm gốc của đường tròn là giao điểm $A(1; 0)$ của đường tròn với trục Ox. Ta quy ước chiều dương của đường tròn là chiềulediều quay của kim đồng hồ và chiều âm là chiều quay của kim đồng hồ."
+  },
+  {
+    "bbox": [
+      147,
+      1083,
+      1095,
+      1163
+    ],
+    "category": "List-item",
+    "text": "a) Xác định điểm $M$ trên đường tròn sao cho $sđ(OA, OM) = \\frac{5\\pi}{4}$."
+  },
+  {
+    "bbox": [
+      147,
+      1175,
+      1113,
+      1256
+    ],
+    "category": "List-item",
+    "text": "b) Xác định điểm $N$ trên đường tròn sao cho $sđ(OA, ON) = -\\frac{7\\pi}{4}$."
+  },
+  {
+    "bbox": [
+      169,
+      1315,
+      1012,
+      1437
+    ],
+    "category": "List-item",
+    "text": "- **Đường tròn lượng giác** là đường tròn có tâm tại gốc toạ độ, bán kính bằng 1, được định hướng và lấy điểm $A(1; 0)$ làm điểm gốc của đường tròn."
+  },
+  {
+    "bbox": [
+      169,
+      1448,
+      1012,
+      1573
+    ],
+    "category": "List-item",
+    "text": "- **Điểm trên đường tròn lượng giác biểu diễn góc lượng giác có số đo $\\alpha$ (độ hoặc radian) là điểm $M$ trên đường tròn lượng giác sao cho $sđ(OA, OM) = \\alpha$**."
+  },
+  {
+    "bbox": [
+      1113,
+      1216,
+      1533,
+      1612
+    ],
+    "category": "Picture",
+    "text": ""
+  },
+  {
+    "bbox": [
+      1238,
+      1638,
+      1358,
+      1671
+    ],
+    "category": "Caption",
+    "text": "Hình 1.7"
+  },
+  {
+    "bbox": [
+      106,
+      1648,
+      147,
+      1689
+    ],
+    "category": "Picture",
+    "text": ""
+  },
+  {
+    "bbox": [
+      147,
+      1645,
+      1087,
+      1690
+    ],
+    "category": "Text",
+    "text": "Ví dụ 5. Xác định các điểm $M$ và $N$ trên đường tròn lượng giác"
+  },
+  {
+    "bbox": [
+      147,
+      1721,
+      1082,
+      1831
+    ],
+    "category": "Text",
+    "text": "lần lượt biểu diễn các góc lượng giác có số đo bằng $\\frac{13\\pi}{4}$ và $-150^\\circ$."
+  },
+  {
+    "bbox": [
+      150,
+      1850,
+      217,
+      1885
+    ],
+    "category": "Text",
+    "text": "Giải"
+  },
+  {
+    "bbox": [
+      147,
+      1900,
+      1087,
+      2032
+    ],
+    "category": "Text",
+    "text": "Điểm $M$ trên đường đường tròn lượng giác biểu diễn góc lượng giác có số đo bằng $\\frac{13\\pi}{4}$ được xác định trong Hình 1.8."
+  },
+  {
+    "bbox": [
+      147,
+      2034,
+      1087,
+      2132
+    ],
+    "category": "Text",
+    "text": "Điểm $N$ trên đường đường tròn lượng giác biểu diễn góc lượng giác có số đo bằng $-150^\\circ$ được xác định trong Hình 1.8."
+  },
+  {
+    "bbox": [
+      1110,
+      1721,
+      1531,
+      2116
+    ],
+    "category": "Picture",
+    "text": ""
+  },
+  {
+    "bbox": [
+      1245,
+      2132,
+      1365,
+      2165
+    ],
+    "category": "Caption",
+    "text": "Hình 1.8"
+  },
+  {
+    "bbox": [
+      96,
+      2204,
+      135,
+      2239
+    ],
+    "category": "Page-footer",
+    "text": "10"
+  }
+]

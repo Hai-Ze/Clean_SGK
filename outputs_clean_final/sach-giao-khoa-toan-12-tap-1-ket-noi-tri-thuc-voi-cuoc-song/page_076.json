@@ -1,0 +1,301 @@
+[
+  {
+    "bbox": [
+      151,
+      148,
+      1501,
+      253
+    ],
+    "category": "List-item",
+    "text": "2.34. Trong không gian Oxyz, cho $\\vec{a} = (-2; 2; 2)$, $\\vec{b} = (1; -1; -2)$. Côsin của góc giữa hai vecto $\\vec{a}$, $\\vec{b}$ bằng"
+  },
+  {
+    "bbox": [
+      192,
+      268,
+      341,
+      360
+    ],
+    "category": "List-item",
+    "text": "A. $\\frac{-2\\sqrt{2}}{3}$."
+  },
+  {
+    "bbox": [
+      535,
+      268,
+      664,
+      360
+    ],
+    "category": "List-item",
+    "text": "B. $\\frac{2\\sqrt{2}}{3}$."
+  },
+  {
+    "bbox": [
+      835,
+      268,
+      944,
+      360
+    ],
+    "category": "List-item",
+    "text": "C. $\\frac{\\sqrt{2}}{3}$."
+  },
+  {
+    "bbox": [
+      1134,
+      268,
+      1263,
+      360
+    ],
+    "category": "List-item",
+    "text": "D. $\\frac{-\\sqrt{2}}{3}$."
+  },
+  {
+    "bbox": [
+      151,
+      388,
+      399,
+      442
+    ],
+    "category": "Section-header",
+    "text": "B - TỰ LUẬN"
+  },
+  {
+    "bbox": [
+      151,
+      472,
+      1329,
+      516
+    ],
+    "category": "List-item",
+    "text": "2.35. Cho hình chóp S.ABCD có đáy ABCD là hình chữ nhật. Chứng minh rằng:"
+  },
+  {
+    "bbox": [
+      679,
+      535,
+      965,
+      577
+    ],
+    "category": "Formula",
+    "text": "$$ \\vec{SA} + \\vec{SC} = \\vec{SB} + \\vec{SD}. $$"
+  },
+  {
+    "bbox": [
+      151,
+      591,
+      1370,
+      701
+    ],
+    "category": "List-item",
+    "text": "2.36. Cho tức diện ABCD, lấy hai điểm M, N thoả mãn $\\overline{MB} + 2\\overline{MA} = \\vec{0}$ và $\\overline{NC} = 2\\overline{DN}$. Hãy biểu diễn $\\overline{MN}$ theo $\\overline{AD}$ và $\\overline{BC}$."
+  },
+  {
+    "bbox": [
+      151,
+      718,
+      1237,
+      760
+    ],
+    "category": "List-item",
+    "text": "2.37. Cho hình hộp ABCD.A'B'C'D', gọi G là trọng tâm của tam giác BDA'."
+  },
+  {
+    "bbox": [
+      192,
+      773,
+      743,
+      819
+    ],
+    "category": "List-item",
+    "text": "a) Biểu diễn $\\vec{AG}$ theo $\\vec{AB}$, $\\vec{AD}$ và $\\vec{AA'}$."
+  },
+  {
+    "bbox": [
+      192,
+      834,
+      1048,
+      878
+    ],
+    "category": "List-item",
+    "text": "b) Từ câu a, hãy chứng tỏ ba điểm A, G và C' thẳng hàng."
+  },
+  {
+    "bbox": [
+      151,
+      901,
+      1346,
+      945
+    ],
+    "category": "List-item",
+    "text": "2.38. Trong không gian Oxyz, cho các điểm A(2; -1; 3), B(1; 1; -1) và C(-1; 0; 2)."
+  },
+  {
+    "bbox": [
+      192,
+      960,
+      859,
+      1002
+    ],
+    "category": "List-item",
+    "text": "a) Tìm toạ độ trọng tâm G của tam giác ABC."
+  },
+  {
+    "bbox": [
+      192,
+      1022,
+      1498,
+      1115
+    ],
+    "category": "List-item",
+    "text": "b) Tìm toạ độ điểm M thuộc trục Oz sao cho đường thẳng BM vuông góc với đường thẳng AC."
+  },
+  {
+    "bbox": [
+      151,
+      1141,
+      1498,
+      1236
+    ],
+    "category": "List-item",
+    "text": "2.39. Trong không gian Oxyz, cho hình hộp OABC.O'A'B'C' và các điểm A(2; 3; 1), C(-1; 2; 3) và O'(1; -2; 2). Tìm toạ độ các đỉnh còn lại của hình hộp."
+  },
+  {
+    "bbox": [
+      151,
+      1255,
+      1190,
+      1303
+    ],
+    "category": "List-item",
+    "text": "2.40. Trong không gian Oxyz, cho hai vecto $\\vec{a} = (-2; 1; 2)$, $\\vec{b} = (1; 1; -1)$."
+  },
+  {
+    "bbox": [
+      192,
+      1309,
+      785,
+      1355
+    ],
+    "category": "List-item",
+    "text": "a) Xác định toạ độ của vecto $\\vec{u} = \\vec{a} - 2\\vec{b}$."
+  },
+  {
+    "bbox": [
+      192,
+      1370,
+      528,
+      1412
+    ],
+    "category": "List-item",
+    "text": "b) Tính độ dài vecto $\\vec{u}$."
+  },
+  {
+    "bbox": [
+      192,
+      1427,
+      457,
+      1478
+    ],
+    "category": "List-item",
+    "text": "c) Tính $\\cos(\\vec{a}, \\vec{b})$."
+  },
+  {
+    "bbox": [
+      151,
+      1491,
+      1346,
+      1535
+    ],
+    "category": "List-item",
+    "text": "2.41. Trong không gian Oxyz, cho các điểm A(4; 2; -1), B(1; -1; 2) và C(0; -2; 3)."
+  },
+  {
+    "bbox": [
+      192,
+      1550,
+      1048,
+      1594
+    ],
+    "category": "List-item",
+    "text": "a) Tìm toạ độ của vecto $\\overline{AB}$ và tính độ dài đoạn thẳng AB."
+  },
+  {
+    "bbox": [
+      192,
+      1613,
+      841,
+      1659
+    ],
+    "category": "List-item",
+    "text": "b) Tìm toạ độ điểm M sao cho $\\overline{AB} + \\overline{CM} = \\vec{0}$."
+  },
+  {
+    "bbox": [
+      192,
+      1672,
+      1284,
+      1716
+    ],
+    "category": "List-item",
+    "text": "c) Tìm toạ độ điểm N thuộc mặt phẳng (Oxy), sao cho A, B, N thẳng hàng."
+  },
+  {
+    "bbox": [
+      151,
+      1737,
+      1048,
+      1962
+    ],
+    "category": "List-item",
+    "text": "2.42. Hình 2.53 minh hoạ một chiếc được treo cách trần nhà là 0,5 m, cách hai tường lần lượt là 1,2 m và 1,6 m. Hai bước tường vuông góc với nhau và cùng vuông góc với trần nhà. Người ta di chuyển chiếc đó đến vị trí mới cách trần nhà là 0,4 m, cách hai tường đều là 1,5 m."
+  },
+  {
+    "bbox": [
+      192,
+      1983,
+      1048,
+      2070
+    ],
+    "category": "List-item",
+    "text": "a) Lập một hệ trục toạ độ Oxyz phù hợp và xác định toạ độ của bóng lúc đâu và sau khi di chuyển."
+  },
+  {
+    "bbox": [
+      192,
+      2091,
+      1048,
+      2179
+    ],
+    "category": "List-item",
+    "text": "b) Vị trí mới của bóng cách vị trí ban đâu là bao nhiêu mét? (Làm tròn kết quả đến chữ số thập phân thứ nhất)."
+  },
+  {
+    "bbox": [
+      1088,
+      1754,
+      1498,
+      2116
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      1219,
+      2132,
+      1352,
+      2163
+    ],
+    "category": "Caption",
+    "text": "Hình 2.53"
+  },
+  {
+    "bbox": [
+      93,
+      2211,
+      134,
+      2243
+    ],
+    "category": "Page-footer",
+    "text": "74"
+  }
+]

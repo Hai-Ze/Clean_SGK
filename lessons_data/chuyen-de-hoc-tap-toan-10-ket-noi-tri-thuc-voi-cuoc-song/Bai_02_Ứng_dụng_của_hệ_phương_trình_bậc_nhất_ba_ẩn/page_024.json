@@ -1,0 +1,172 @@
+[
+  {
+    "bbox": [
+      511,
+      213,
+      1227,
+      294
+    ],
+    "category": "Page-header",
+    "text": "BÀI TẬP CUỐI CHUYÊN ĐỀ 1"
+  },
+  {
+    "bbox": [
+      195,
+      400,
+      719,
+      442
+    ],
+    "category": "Text",
+    "text": "1.15. Giải các hệ phương trình sau:"
+  },
+  {
+    "bbox": [
+      193,
+      457,
+      497,
+      604
+    ],
+    "category": "Formula",
+    "text": "$$ \\text{a)} \\begin{cases} x + y + z = 6 \\\\ x + 2y + 3z = 14 \\\\ 3x - 2y - z = -4; \\end{cases} $$"
+  },
+  {
+    "bbox": [
+      834,
+      457,
+      1132,
+      604
+    ],
+    "category": "Formula",
+    "text": "$$ \\text{b)} \\begin{cases} 2x - 2y + z = 6 \\\\ 3x + 2y + 5z = 7 \\\\ 7x + 3y - 6z = 1; \\end{cases} $$"
+  },
+  {
+    "bbox": [
+      193,
+      633,
+      513,
+      779
+    ],
+    "category": "Formula",
+    "text": "$$ \\text{c)} \\begin{cases} 2x + y - 6z = 1 \\\\ 3x + 2y - 5z = 5 \\\\ 7x + 4y - 17z = 7; \\end{cases} $$"
+  },
+  {
+    "bbox": [
+      834,
+      633,
+      1136,
+      779
+    ],
+    "category": "Formula",
+    "text": "$$ \\text{d)} \\begin{cases} 5x + 2y - 7z = 6 \\\\ 2x + 3y + 2z = 7 \\\\ 9x + 8y - 3z = 1. \\end{cases} $$"
+  },
+  {
+    "bbox": [
+      195,
+      827,
+      816,
+      869
+    ],
+    "category": "Text",
+    "text": "1.16. Tìm các số thực A, B và C thoả mãn"
+  },
+  {
+    "bbox": [
+      638,
+      877,
+      1014,
+      959
+    ],
+    "category": "Formula",
+    "text": "$$ \\frac{1}{x^3 + 1} = \\frac{A}{x + 1} + \\frac{Bx + C}{x^2 - x + 1}. $$"
+  },
+  {
+    "bbox": [
+      195,
+      984,
+      1083,
+      1027
+    ],
+    "category": "Text",
+    "text": "1.17. Tìm parabol $y = ax^2 + bx + c$ trong mỗi trường hợp sau:"
+  },
+  {
+    "bbox": [
+      195,
+      1040,
+      992,
+      1084
+    ],
+    "category": "Text",
+    "text": "a) Parabol đi qua ba điểm $A(2; -1)$, $B(4; 3)$ và $C(-1; 8)$;"
+  },
+  {
+    "bbox": [
+      195,
+      1094,
+      1484,
+      1175
+    ],
+    "category": "Text",
+    "text": "b) Parabol nhận đường thẳng $x = \\frac{5}{2}$ làm trục đối xứng và đi qua hai điểm $M(1; 0)$, $N(5; -4)$."
+  },
+  {
+    "bbox": [
+      195,
+      1182,
+      1498,
+      1280
+    ],
+    "category": "Text",
+    "text": "1.18. Trong mặt phẳng toạ độ, viết phương trình đường tròn đi qua ba điểm $A(0; 1)$, $B(2; 3)$ và $C(4; 1)$."
+  },
+  {
+    "bbox": [
+      195,
+      1296,
+      1498,
+      1424
+    ],
+    "category": "Text",
+    "text": "1.19. Một đoàn xe chở 255 tấnsigmao cho đồng bảo vùng bị lũ lụt. Đoàn xe có 36 chiếc gồm ba loại: xe chở 5 tấn, xe chở 7 tấn và xe chở 10 tấn. Biết rằng tổng số hai loại xe chở 5 tấn và chở 7 tấn nhiều gấp ba lần số xe chở 10 tấn. Hỏi mỗi loại xe có bao nhiêu chiếc?"
+  },
+  {
+    "bbox": [
+      195,
+      1442,
+      1498,
+      1696
+    ],
+    "category": "Text",
+    "text": "1.20. Bác An là chủ cửa hàng kinh doanh cà phê cho những người sành cà phê. Bác có ba loại cà phê nổi tiếng của Việt Nam: Arabica, Robusta và Moka với giá bán lần lượt là 320 nghìn đồng/kg, 280 nghìn đồng/kg và 260 nghìn đồng/kg. Bác muốn trộn ba loại cà phê này để được một hỗn hợp cà phê, sau đó đóng thành các group 1 kg, bán với giá 300 nghìn đồng/kg và lượng cà phê Moka gấp đối lượng cà phê Robusta trong mỗi group. Hỏi bác cần trộn ba loại cà phê này theo tỉ lệ nào?"
+  },
+  {
+    "bbox": [
+      195,
+      1707,
+      770,
+      2134
+    ],
+    "category": "Text",
+    "text": "1.21. Bác Việt có 12 ha đất canh tác để trồng ba loại cây: ngô, khoai Tây và Đậu tương. Chi phí trồng 1 ha ngô là 4 triệu đồng, 1 ha khoai Tây là 3 triệu đồng và 1 ha Đậu tương là 4,5 triệu đồng. Do nhu cầu thị trường, bác đã trồng khoai Tây trên phần diện tích gấp đối diện tích trồng ngô. Tổng chi phí trồng ba loại cây trên là 45,25 triệu đồng. Hỏi diện tích trồng mỗi loại cây là bao nhiêu?"
+  },
+  {
+    "bbox": [
+      852,
+      1746,
+      1498,
+      2143
+    ],
+    "category": "Picture",
+    "text": ""
+  },
+  {
+    "bbox": [
+      1510,
+      2188,
+      1549,
+      2221
+    ],
+    "category": "Page-footer",
+    "text": "23"
+  }
+]

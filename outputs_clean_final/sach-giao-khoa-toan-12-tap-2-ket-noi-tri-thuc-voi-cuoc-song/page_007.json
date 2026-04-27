@@ -1,0 +1,222 @@
+[
+  {
+    "bbox": [
+      172,
+      181,
+      1486,
+      309
+    ],
+    "category": "Text",
+    "text": "Cho hàm số $f(x)$ xác định trên một khoảng $K$ (hoặc một đoạn, hoặc một half khoảng). Hàm số $F(x)$ được gọi là một nguyên hàm của hàm số $f(x)$ trên $K$ nếu $F'(x) = f(x)$ với mọi $x$ thuộc $K$."
+  },
+  {
+    "bbox": [
+      150,
+      370,
+      1500,
+      458
+    ],
+    "category": "Text",
+    "text": "**Chú ý.** Trường hợp $K = [a; b]$ thì các thức $F'(a) = f(a)$ và $F'(b) = f(b)$ được hiểu là đạo hàm bên phải tại điểm $x = a$ và đạo hàm bên trái tại điểm $x = b$ của hàm số $F(x)$, tức là"
+  },
+  {
+    "bbox": [
+      475,
+      467,
+      1219,
+      556
+    ],
+    "category": "Formula",
+    "text": "$$ \\lim_{x \\to a^+} \\frac{F(x) - F(a)}{x - a} = f(a) \\text{ và } \\lim_{x \\to b^-} \\frac{F(x) - F(b)}{x - b} = f(b). $$"
+  },
+  {
+    "bbox": [
+      108,
+      610,
+      1500,
+      698
+    ],
+    "category": "Text",
+    "text": "» **Ví dụ 1.** Cho hàm số $f(x) = x^2 - 2x$. Trong các hàm số cho dưới đây, hàm số nào là một nguyên hàm của hàm số $f(x)$ trên $\\mathbb{R}$?"
+  },
+  {
+    "bbox": [
+      150,
+      692,
+      418,
+      776
+    ],
+    "category": "Formula",
+    "text": "a) $F(x) = \\frac{x^3}{3} - x^2$;"
+  },
+  {
+    "bbox": [
+      622,
+      692,
+      883,
+      776
+    ],
+    "category": "Formula",
+    "text": "b) $G(x) = \\frac{x^3}{3} + x^2$."
+  },
+  {
+    "bbox": [
+      150,
+      776,
+      219,
+      811
+    ],
+    "category": "Text",
+    "text": "**Giải**"
+  },
+  {
+    "bbox": [
+      150,
+      830,
+      728,
+      878
+    ],
+    "category": "Formula",
+    "text": "Ta có: $F'(x) = x^2 - 2x$, $G'(x) = x^2 + 2x$."
+  },
+  {
+    "bbox": [
+      150,
+      890,
+      1421,
+      939
+    ],
+    "category": "Text",
+    "text": "Vì $F'(x) = f(x)$ với mọi $x \\in \\mathbb{R}$ nên hàm số $F(x)$ là một nguyên hàm của $f(x)$ trên $\\mathbb{R}$."
+  },
+  {
+    "bbox": [
+      150,
+      950,
+      1195,
+      998
+    ],
+    "category": "Text",
+    "text": "Hàm số $G(x)$ không là nguyên hàm của $f(x)$ trên $\\mathbb{R}$ vì với $x = 1$, ta có"
+  },
+  {
+    "bbox": [
+      675,
+      1011,
+      969,
+      1058
+    ],
+    "category": "Formula",
+    "text": "$$ G'(1) = 3 \\neq -1 = f(1). $$"
+  },
+  {
+    "bbox": [
+      108,
+      1093,
+      1500,
+      1200
+    ],
+    "category": "Text",
+    "text": "» **L induy tập 1.** Hàm số nào dưới đây là một nguyên hàm của hàm số $f(x) = x + \\frac{1}{x}$ trên khoảng $(0; +\\infty)$?"
+  },
+  {
+    "bbox": [
+      150,
+      1200,
+      456,
+      1282
+    ],
+    "category": "Formula",
+    "text": "a) $F(x) = \\frac{1}{2}x^2 + \\ln x$;"
+  },
+  {
+    "bbox": [
+      622,
+      1197,
+      902,
+      1282
+    ],
+    "category": "Formula",
+    "text": "b) $G(x) = \\frac{x^2}{2} - \\ln x$."
+  },
+  {
+    "bbox": [
+      108,
+      1334,
+      902,
+      1379
+    ],
+    "category": "Text",
+    "text": "» **HĐ2.** Nhận biết họ nguyên hàm của một hàm số"
+  },
+  {
+    "bbox": [
+      150,
+      1383,
+      1459,
+      1467
+    ],
+    "category": "List-item",
+    "text": "a) Chứng minh rằng hàm số $F(x) = \\frac{x^4}{4}$ là một nguyên hàm của hàm số $f(x) = x^3$ trên $\\mathbb{R}$."
+  },
+  {
+    "bbox": [
+      150,
+      1460,
+      1492,
+      1590
+    ],
+    "category": "List-item",
+    "text": "b) Hàm số $G(x) = \\frac{x^4}{4} + C$ (với $C$ là hằng số) có là một nguyên hàm của hàm số $f(x)$ trên $\\mathbb{R}$ không? Vì sao?"
+  },
+  {
+    "bbox": [
+      172,
+      1653,
+      1143,
+      1702
+    ],
+    "category": "Text",
+    "text": "Giả sử hàm số $F(x)$ là một nguyên hàm của $f(x)$ trên $K$. Khi đó:"
+  },
+  {
+    "bbox": [
+      172,
+      1729,
+      1389,
+      1777
+    ],
+    "category": "List-item",
+    "text": "a) Với mỗi hằng số $C$, hàm số $F(x) + C$ cũng là một nguyên hàm của $f(x)$ trên $K$;"
+  },
+  {
+    "bbox": [
+      172,
+      1804,
+      1484,
+      1913
+    ],
+    "category": "List-item",
+    "text": "b) Nếu hàm số $G(x)$ là một nguyên hàm của $f(x)$ trên $K$ thì tồn tại một hằng số $C$ sao cho $G(x) = F(x) + C$ với mọi $x \\in K$."
+  },
+  {
+    "bbox": [
+      172,
+      1949,
+      1484,
+      2146
+    ],
+    "category": "Text",
+    "text": "Như vậy, nếu $F(x)$ là một nguyên hàm của $f(x)$ trên $K$ thì mọi nguyên hàm của $f(x)$ trên $K$ đều có dạng $F(x) + C$ ($C$ là hằng số). Ta gọi $F(x) + C$ ($C \\in \\mathbb{R}$) là họ các nguyên hàm của $f(x)$ trên $K$, kí hiệu bởi $\\int f(x)dx$."
+  },
+  {
+    "bbox": [
+      1519,
+      2208,
+      1540,
+      2241
+    ],
+    "category": "Page-footer",
+    "text": "5"
+  }
+]

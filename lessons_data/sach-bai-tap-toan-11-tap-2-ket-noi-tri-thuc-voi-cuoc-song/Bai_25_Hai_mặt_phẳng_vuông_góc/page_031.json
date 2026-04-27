@@ -1,0 +1,252 @@
+[
+  {
+    "bbox": [
+      141,
+      147,
+      313,
+      184
+    ],
+    "category": "Text",
+    "text": "Giải. (H.7.8)"
+  },
+  {
+    "bbox": [
+      178,
+      195,
+      888,
+      355
+    ],
+    "category": "Text",
+    "text": "Ta có: $AH$ là hình chiếu của $AA'$ trên mặt phẳng ($ABC$) và tam giác $AA'H$ vuông tại $H$. Do đó, góc giữa đường thẳng $AA'$ và mặt phẳng ($ABC$) bằng góc giữa hai đường thẳng $AA'$ và $AH$."
+  },
+  {
+    "bbox": [
+      178,
+      366,
+      646,
+      404
+    ],
+    "category": "Text",
+    "text": "Xét tam giác $ABH$ vuông tại $H$, có:"
+  },
+  {
+    "bbox": [
+      345,
+      415,
+      839,
+      488
+    ],
+    "category": "Formula",
+    "text": "$$ \\overline{HAB} = \\frac{1}{2} \\overline{BAC} = 60^{\\circ}, \\text{ suy ra } AH = a. $$"
+  },
+  {
+    "bbox": [
+      178,
+      503,
+      671,
+      541
+    ],
+    "category": "Text",
+    "text": "Xét tam giác $AA'H$ vuông tại $H$, có:"
+  },
+  {
+    "bbox": [
+      345,
+      553,
+      927,
+      631
+    ],
+    "category": "Formula",
+    "text": "$$ \\cos \\overline{HAA'} = \\frac{AH}{AA'} = \\frac{1}{\\sqrt{2}}, \\text{ suy ra } \\overline{HAA'} = 45^{\\circ}. $$"
+  },
+  {
+    "bbox": [
+      178,
+      648,
+      1254,
+      734
+    ],
+    "category": "Text",
+    "text": "Do đó $(AA', AH) = 45^{\\circ}$, hay góc giữa đường thẳng $AA'$ và mặt phẳng ($ABC$) bằng $45^{\\circ}$."
+  },
+  {
+    "bbox": [
+      907,
+      141,
+      1251,
+      456
+    ],
+    "category": "Picture",
+    "text": ""
+  },
+  {
+    "bbox": [
+      977,
+      472,
+      1082,
+      499
+    ],
+    "category": "Caption",
+    "text": "Hình 7.8"
+  },
+  {
+    "bbox": [
+      137,
+      753,
+      1254,
+      907
+    ],
+    "category": "Text",
+    "text": "Ví dụ 3. Một chiếc cột cao 3 m được dụng vuông góc với mặt đất phẳng. Dưới ánh nắng mặt trời, bóng của cột trên mặt đất dài 5 m. Tính góc giữa đường thẳng chứa tia nắng mặt trời và mặt đất (tính gần đúng theo đơn vị độ, làm tròn kết quả đến chữ số thập phân thứ hai)."
+  },
+  {
+    "bbox": [
+      141,
+      924,
+      313,
+      961
+    ],
+    "category": "Text",
+    "text": "Giải. (H.7.9)"
+  },
+  {
+    "bbox": [
+      178,
+      970,
+      827,
+      1010
+    ],
+    "category": "Text",
+    "text": "Góc giữa tia nắng mặt trời $AB$ và mặt đất là"
+  },
+  {
+    "bbox": [
+      178,
+      1018,
+      792,
+      1092
+    ],
+    "category": "Text",
+    "text": "góc $ABH$. Ta có: $\\tan \\overline{ABH} = \\frac{AH}{BH} = \\frac{3}{5}$, suy ra"
+  },
+  {
+    "bbox": [
+      345,
+      1106,
+      554,
+      1147
+    ],
+    "category": "Formula",
+    "text": "$$ \\overline{ABH} \\approx 30,96^{\\circ}. $$"
+  },
+  {
+    "bbox": [
+      873,
+      884,
+      1251,
+      1142
+    ],
+    "category": "Picture",
+    "text": ""
+  },
+  {
+    "bbox": [
+      991,
+      1155,
+      1095,
+      1184
+    ],
+    "category": "Caption",
+    "text": "Hình 7.9"
+  },
+  {
+    "bbox": [
+      137,
+      1196,
+      315,
+      1235
+    ],
+    "category": "Section-header",
+    "text": "C -Board"
+  },
+  {
+    "bbox": [
+      137,
+      1257,
+      1254,
+      1337
+    ],
+    "category": "List-item",
+    "text": "7.13. Cho diện $ABCD$ có tất cả các cạnh bằng nhau và bằng $a$. Tính côsin của góc giữa đường thẳng $AB$ và mặt phẳng ($BCD$)."
+  },
+  {
+    "bbox": [
+      137,
+      1357,
+      1254,
+      1441
+    ],
+    "category": "List-item",
+    "text": "7.14. Cho hình chóp $S.ABCD$ có đáy $ABCD$ là hình vuông cạnh bằng $a$, $SA \\perp (ABCD)$, $SA = a\\sqrt{2}$."
+  },
+  {
+    "bbox": [
+      178,
+      1454,
+      963,
+      1495
+    ],
+    "category": "List-item",
+    "text": "a) Tính góc giữa đường thẳng $SC$ và mặt phẳng ($ABCD$)."
+  },
+  {
+    "bbox": [
+      178,
+      1502,
+      1065,
+      1543
+    ],
+    "category": "List-item",
+    "text": "b) Tính tang của góc giữa đường thẳng $SC$ và mặt phẳng ($SAB$)."
+  },
+  {
+    "bbox": [
+      137,
+      1565,
+      1254,
+      1645
+    ],
+    "category": "List-item",
+    "text": "7.15. Cho hình chóp $S.ABC$ có $SA \\perp (ABC)$, đáy là tam giác $ABC$ vuông cân tại $B$, biết $AB = a$, $SA = a\\sqrt{6}$."
+  },
+  {
+    "bbox": [
+      178,
+      1663,
+      1065,
+      1704
+    ],
+    "category": "List-item",
+    "text": "a) Tính tang của góc giữa đường thẳng $SB$ và mặt phẳng ($SAC$)."
+  },
+  {
+    "bbox": [
+      178,
+      1711,
+      1045,
+      1752
+    ],
+    "category": "List-item",
+    "text": "b) Tính sin của góc giữa đường thẳng $AC$ và mặt phẳng ($SBC$)."
+  },
+  {
+    "bbox": [
+      137,
+      1803,
+      175,
+      1831
+    ],
+    "category": "Page-footer",
+    "text": "30"
+  }
+]

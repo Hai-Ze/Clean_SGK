@@ -1,0 +1,562 @@
+[
+  {
+    "bbox": [
+      177,
+      136,
+      513,
+      488
+    ],
+    "category": "Page-header",
+    "text": "HUÂN CHƯƠNG HỔ CHỈ MINH"
+  },
+  {
+    "bbox": [
+      262,
+      563,
+      1415,
+      615
+    ],
+    "category": "Section-header",
+    "text": "## BỘ SÁCH GIÁO KHOA LỚP 11 – KẾT NỐI TRI THỨC VỚI CUỘC SỐNG"
+  },
+  {
+    "bbox": [
+      221,
+      644,
+      417,
+      671
+    ],
+    "category": "List-item",
+    "text": "1. Ngữ văn 11, tập một"
+  },
+  {
+    "bbox": [
+      221,
+      675,
+      410,
+      702
+    ],
+    "category": "List-item",
+    "text": "2. Ngữ văn 11, tập hai"
+  },
+  {
+    "bbox": [
+      221,
+      705,
+      497,
+      733
+    ],
+    "category": "List-item",
+    "text": "3. Chuyên đề học tập Ngữ văn 11"
+  },
+  {
+    "bbox": [
+      221,
+      736,
+      388,
+      763
+    ],
+    "category": "List-item",
+    "text": "4. Toán 11, tập một"
+  },
+  {
+    "bbox": [
+      221,
+      767,
+      380,
+      794
+    ],
+    "category": "List-item",
+    "text": "5. Toán 11, tập hai"
+  },
+  {
+    "bbox": [
+      221,
+      797,
+      468,
+      824
+    ],
+    "category": "List-item",
+    "text": "6. Chuyên đề học tập Toán 11"
+  },
+  {
+    "bbox": [
+      221,
+      827,
+      324,
+      854
+    ],
+    "category": "List-item",
+    "text": "7. Lịch sử 11"
+  },
+  {
+    "bbox": [
+      221,
+      857,
+      483,
+      884
+    ],
+    "category": "List-item",
+    "text": "8. Chuyên đề học tập Lịch sử 11"
+  },
+  {
+    "bbox": [
+      221,
+      887,
+      311,
+      914
+    ],
+    "category": "List-item",
+    "text": "9. Diịa lí 11"
+  },
+  {
+    "bbox": [
+      221,
+      917,
+      481,
+      944
+    ],
+    "category": "List-item",
+    "text": "10. Chuyên đề học tập Diịa lí 11"
+  },
+  {
+    "bbox": [
+      221,
+      947,
+      526,
+      974
+    ],
+    "category": "List-item",
+    "text": "11. Giáo dục Kinh tế và Pháp luật 11"
+  },
+  {
+    "bbox": [
+      221,
+      977,
+      686,
+      1004
+    ],
+    "category": "List-item",
+    "text": "12. Chuyên đề học tập Giáo dục Kinh tế và Pháp luật 11"
+  },
+  {
+    "bbox": [
+      221,
+      1007,
+      321,
+      1034
+    ],
+    "category": "List-item",
+    "text": "13. Vật lí 11"
+  },
+  {
+    "bbox": [
+      221,
+      1037,
+      481,
+      1064
+    ],
+    "category": "List-item",
+    "text": "14. Chuyên đề học tập Vật lí 11"
+  },
+  {
+    "bbox": [
+      221,
+      1067,
+      346,
+      1094
+    ],
+    "category": "List-item",
+    "text": "15. Hoá học 11"
+  },
+  {
+    "bbox": [
+      221,
+      1097,
+      506,
+      1124
+    ],
+    "category": "List-item",
+    "text": "16. Chuyên đề học tập Hoá học 11"
+  },
+  {
+    "bbox": [
+      221,
+      1127,
+      350,
+      1154
+    ],
+    "category": "List-item",
+    "text": "17. Sinh học 11"
+  },
+  {
+    "bbox": [
+      221,
+      1157,
+      511,
+      1184
+    ],
+    "category": "List-item",
+    "text": "18. Chuyên đề học tập Sinh học 11"
+  },
+  {
+    "bbox": [
+      221,
+      1187,
+      534,
+      1214
+    ],
+    "category": "List-item",
+    "text": "19. Công nghệ 11 – Công nghệ cơ khí"
+  },
+  {
+    "bbox": [
+      221,
+      1217,
+      694,
+      1244
+    ],
+    "category": "List-item",
+    "text": "20. Chuyên đề học tập Công nghệ 11 – Công nghệ cơ khí"
+  },
+  {
+    "bbox": [
+      221,
+      1247,
+      568,
+      1274
+    ],
+    "category": "List-item",
+    "text": "21. Công nghệ 11 – Công nghệ chăn nuôi"
+  },
+  {
+    "bbox": [
+      221,
+      1277,
+      727,
+      1304
+    ],
+    "category": "List-item",
+    "text": "22. Chuyên đề học tập Công nghệ 11 – Công nghệ chăn nuôi"
+  },
+  {
+    "bbox": [
+      221,
+      1307,
+      615,
+      1334
+    ],
+    "category": "List-item",
+    "text": "23. Tin học 11 – Định hướng Khoa học máy tính"
+  },
+  {
+    "bbox": [
+      872,
+      644,
+      1258,
+      671
+    ],
+    "category": "List-item",
+    "text": "24. Tin học 11 – Định hướng Tin học ứng dụng"
+  },
+  {
+    "bbox": [
+      872,
+      675,
+      1410,
+      702
+    ],
+    "category": "List-item",
+    "text": "25. Chuyên đề học tập Tin học 11 – Định hướng Tin học ứng dụng"
+  },
+  {
+    "bbox": [
+      872,
+      705,
+      1421,
+      733
+    ],
+    "category": "List-item",
+    "text": "26. Chuyên đề học tập Tin học 11 – Định hướng Khoa học máy tính"
+  },
+  {
+    "bbox": [
+      872,
+      736,
+      1298,
+      763
+    ],
+    "category": "List-item",
+    "text": "27. Mĩ thuật 11 – thiết kế mĩ thuật đa phương tiện"
+  },
+  {
+    "bbox": [
+      872,
+      767,
+      1148,
+      794
+    ],
+    "category": "List-item",
+    "text": "28. Mĩ thuật 11 – thiết kế đồ hoạ"
+  },
+  {
+    "bbox": [
+      872,
+      797,
+      1176,
+      824
+    ],
+    "category": "List-item",
+    "text": "29. Mĩ thuật 11 – thiết kế thời trang"
+  },
+  {
+    "bbox": [
+      872,
+      827,
+      1328,
+      854
+    ],
+    "category": "List-item",
+    "text": "30. Mĩ thuật 11 – thiết kế mĩ thuật sân khấu, điện ảnh"
+  },
+  {
+    "bbox": [
+      872,
+      857,
+      1235,
+      884
+    ],
+    "category": "List-item",
+    "text": "31. Mĩ thuật 11 – Lí luận và lịch sử mĩ thuật"
+  },
+  {
+    "bbox": [
+      872,
+      887,
+      1101,
+      914
+    ],
+    "category": "List-item",
+    "text": "32. Mĩ thuật 11 – Diêu khắc"
+  },
+  {
+    "bbox": [
+      872,
+      917,
+      1095,
+      944
+    ],
+    "category": "List-item",
+    "text": "33. Mĩ thuật 11 – Kiến trúc"
+  },
+  {
+    "bbox": [
+      872,
+      947,
+      1082,
+      974
+    ],
+    "category": "List-item",
+    "text": "34. Mĩ thuật 11 – Hội hoạ"
+  },
+  {
+    "bbox": [
+      872,
+      977,
+      1161,
+      1004
+    ],
+    "category": "List-item",
+    "text": "35. Mĩ thuật 11 – Đổ hoạ (tranh in)"
+  },
+  {
+    "bbox": [
+      872,
+      1007,
+      1193,
+      1034
+    ],
+    "category": "List-item",
+    "text": "36. Mĩ thuật 11 – thiết kế công nghiệp"
+  },
+  {
+    "bbox": [
+      872,
+      1037,
+      1155,
+      1064
+    ],
+    "category": "List-item",
+    "text": "37. Chuyên đề học tập Mĩ thuật 11"
+  },
+  {
+    "bbox": [
+      872,
+      1067,
+      1001,
+      1094
+    ],
+    "category": "List-item",
+    "text": "38. Âm乐 11"
+  },
+  {
+    "bbox": [
+      872,
+      1097,
+      1155,
+      1124
+    ],
+    "category": "List-item",
+    "text": "39. Chuyên đề học tập Âm乐 11"
+  },
+  {
+    "bbox": [
+      872,
+      1127,
+      1245,
+      1154
+    ],
+    "category": "List-item",
+    "text": "40. Hoạt động trải nghiệm, hướng nghiệp 11"
+  },
+  {
+    "bbox": [
+      872,
+      1157,
+      1198,
+      1184
+    ],
+    "category": "List-item",
+    "text": "41. Giáo dục thể chất 11 – Bóng chuyển"
+  },
+  {
+    "bbox": [
+      872,
+      1187,
+      1161,
+      1214
+    ],
+    "category": "List-item",
+    "text": "42. Giáo dục thể chất 11 – Bóng đá"
+  },
+  {
+    "bbox": [
+      872,
+      1217,
+      1161,
+      1244
+    ],
+    "category": "List-item",
+    "text": "43. Giáo dục thể chất 11 – Cầu lông"
+  },
+  {
+    "bbox": [
+      872,
+      1247,
+      1158,
+      1274
+    ],
+    "category": "List-item",
+    "text": "44. Giáo dục thể chất 11 – Bóng rổ"
+  },
+  {
+    "bbox": [
+      872,
+      1277,
+      1191,
+      1304
+    ],
+    "category": "List-item",
+    "text": "45. Giáo dục quốc phòng và an ninh 11"
+  },
+  {
+    "bbox": [
+      872,
+      1307,
+      1285,
+      1334
+    ],
+    "category": "List-item",
+    "text": "46. Tiếng Anh 11 – Global Success – Sách học sinh"
+  },
+  {
+    "bbox": [
+      387,
+      1468,
+      872,
+      1511
+    ],
+    "category": "Section-header",
+    "text": "## Các đơn vị đầu mối phát hành"
+  },
+  {
+    "bbox": [
+      387,
+      1528,
+      1146,
+      1601
+    ],
+    "category": "List-item",
+    "text": "- **Miền Bắc:** CTCP Đầu tư và Phát triển Giáo dục Hà Nội\nCTCP Sách và thiết bị Giáo dục代南"
+  },
+  {
+    "bbox": [
+      387,
+      1610,
+      1168,
+      1683
+    ],
+    "category": "List-item",
+    "text": "- **Miền Trung:** CTCP Đầu tư và Phát triển Giáo dục Đà Nẵng\nCTCP Sách và thiết bị Giáo dục代南"
+  },
+  {
+    "bbox": [
+      387,
+      1692,
+      1229,
+      1800
+    ],
+    "category": "List-item",
+    "text": "- **Miền Nam:** CTCP Đầu tư và Phát triển Giáo dục Phương Nam\nCTCP Sách và thiết bị Giáo dục代南\nCTCP Sách và thiết bị Giáo dục Cửu Long"
+  },
+  {
+    "bbox": [
+      387,
+      1810,
+      981,
+      1847
+    ],
+    "category": "List-item",
+    "text": "- **Sách điện tử:** http://hanhtrangso.nxbgd.vn"
+  },
+  {
+    "bbox": [
+      205,
+      2054,
+      635,
+      2122
+    ],
+    "category": "Page-footer",
+    "text": "Kích hoạt để mở học liệu điện tử: Cào lớp nhú trên tem để nhận mã số. Truy cập http://hanhtrangso.nxbgd.vn và nhập mã số tại biểu tượng chìa khoá."
+  },
+  {
+    "bbox": [
+      799,
+      2061,
+      859,
+      2122
+    ],
+    "category": "Page-footer",
+    "text": "+"
+  },
+  {
+    "bbox": [
+      1291,
+      2145,
+      1406,
+      2176
+    ],
+    "category": "Page-footer",
+    "text": "Giá: ... đ"
+  }
+]

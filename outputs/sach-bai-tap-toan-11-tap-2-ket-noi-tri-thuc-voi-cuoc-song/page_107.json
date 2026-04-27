@@ -1,0 +1,192 @@
+[
+  {
+    "bbox": [
+      168,
+      162,
+      278,
+      203
+    ],
+    "category": "Page-header",
+    "text": "Bài 30"
+  },
+  {
+    "bbox": [
+      347,
+      152,
+      1006,
+      260
+    ],
+    "category": "Page-header",
+    "text": "CÔNG THỨC NHÂN XÁC SUẤT\nCHO HAI BIẾN CỐ ĐỘC LẬP"
+  },
+  {
+    "bbox": [
+      138,
+      282,
+      1055,
+      378
+    ],
+    "category": "List-item",
+    "text": "8.9. $P(AB) = P(A) + P(B) - P(A \\cup B) = 0,3 \\neq P(A) \\cdot P(B) = 0,2$.\nVậy A và B không độc lập."
+  },
+  {
+    "bbox": [
+      138,
+      396,
+      1138,
+      524
+    ],
+    "category": "List-item",
+    "text": "8.10. $P(AB) = P(A) + P(B) - P(A \\cup B) = \\frac{7}{30} \\neq P(A) \\cdot P(B) = \\frac{2}{15} = \\frac{4}{30}$.\nVậy A và B không độc lập."
+  },
+  {
+    "bbox": [
+      138,
+      542,
+      1216,
+      678
+    ],
+    "category": "List-item",
+    "text": "8.11. Tính $P(A)$: Ta có $\\Omega = \\{SS; SN; NS; NN\\}$, $n(\\Omega) = 4$, $A = \\{SS\\}$, $n(A) = 1$.\nVậy $P(A) = \\frac{1}{4}$."
+  },
+  {
+    "bbox": [
+      179,
+      697,
+      1055,
+      770
+    ],
+    "category": "Text",
+    "text": "Tính $P(B)$: Ta có $B = \\{SS; SN; NS\\}$, $n(B) = 3$. Vậy $P(B) = \\frac{3}{4}$."
+  },
+  {
+    "bbox": [
+      179,
+      787,
+      954,
+      830
+    ],
+    "category": "Text",
+    "text": "Tính $P(AB)$: Ta có $AB = A \\cap B = \\{SS\\}$, $n(A \\cap B) = 1$."
+  },
+  {
+    "bbox": [
+      179,
+      849,
+      416,
+      922
+    ],
+    "category": "Text",
+    "text": "Vậy $P(AB) = \\frac{1}{4}$."
+  },
+  {
+    "bbox": [
+      179,
+      939,
+      1250,
+      1014
+    ],
+    "category": "Text",
+    "text": "Ta có $P(AB) = \\frac{1}{4} = \\frac{4}{16} \\neq P(A) \\cdot P(B) = \\frac{1}{4} \\cdot \\frac{3}{4} = \\frac{3}{16}$. Vậy A và B không độc lập."
+  },
+  {
+    "bbox": [
+      138,
+      1039,
+      1254,
+      1144
+    ],
+    "category": "List-item",
+    "text": "8.12. Tính $P(A)$: Xét biến cố đối $\\bar{A}$: “Cả hai con xúc xắc không xuất hiện mặt 5 chấm”, $\\bar{A} = \\{(a,b) : a,b \\in \\{1,2;3;4;6\\}\\}$. Ta có $n(\\bar{A}) = 25$; $n(\\Omega) = 36$."
+  },
+  {
+    "bbox": [
+      179,
+      1164,
+      796,
+      1239
+    ],
+    "category": "Text",
+    "text": "Vậy $P(\\bar{A}) = \\frac{25}{36}$, do đó $P(A) = 1 - \\frac{25}{36} = \\frac{11}{36}$."
+  },
+  {
+    "bbox": [
+      179,
+      1258,
+      1132,
+      1303
+    ],
+    "category": "Text",
+    "text": "Tính $P(B)$: Ta có $B = \\{(1,6); (2,5); (3,4); (4,3); (5,2); (6,1)\\}$, $n(B) = 6$."
+  },
+  {
+    "bbox": [
+      179,
+      1322,
+      410,
+      1395
+    ],
+    "category": "Text",
+    "text": "Vậy $P(B) = \\frac{6}{36}$."
+  },
+  {
+    "bbox": [
+      179,
+      1413,
+      1061,
+      1458
+    ],
+    "category": "Text",
+    "text": "Tính $P(AB)$: Ta có $AB = A \\cap B = \\{(2,5); (5,2)\\}$, $n(A \\cap B) = 2$."
+  },
+  {
+    "bbox": [
+      179,
+      1476,
+      431,
+      1549
+    ],
+    "category": "Text",
+    "text": "Vậy $P(AB) = \\frac{2}{36}$."
+  },
+  {
+    "bbox": [
+      179,
+      1564,
+      973,
+      1642
+    ],
+    "category": "Text",
+    "text": "Ta có: $P(AB) = \\frac{2}{36} = \\frac{72}{36^2}$; $P(A) \\cdot P(B) = \\frac{11}{36} \\cdot \\frac{6}{36} = \\frac{66}{36^2}$."
+  },
+  {
+    "bbox": [
+      179,
+      1656,
+      571,
+      1694
+    ],
+    "category": "Text",
+    "text": "Suy ra $P(AB) \\neq P(A) \\cdot P(B)$."
+  },
+  {
+    "bbox": [
+      179,
+      1709,
+      542,
+      1747
+    ],
+    "category": "Text",
+    "text": "Vậy A và B không độc lập."
+  },
+  {
+    "bbox": [
+      141,
+      1803,
+      191,
+      1831
+    ],
+    "category": "Page-footer",
+    "text": "106"
+  }
+]

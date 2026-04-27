@@ -1,0 +1,282 @@
+[
+  {
+    "bbox": [
+      151,
+      158,
+      218,
+      193
+    ],
+    "category": "Section-header",
+    "text": "Giải"
+  },
+  {
+    "bbox": [
+      151,
+      197,
+      1089,
+      279
+    ],
+    "category": "Text",
+    "text": "Ở đây ta có: $P = 50$ (triệu đồng); $r = 10\\% = 0,1$; $t = \\frac{6}{12} = \\frac{1}{2}$ (năm)."
+  },
+  {
+    "bbox": [
+      151,
+      276,
+      573,
+      317
+    ],
+    "category": "Text",
+    "text": "Số tiền lãi bác An phải trả là:"
+  },
+  {
+    "bbox": [
+      555,
+      317,
+      1093,
+      398
+    ],
+    "category": "Formula",
+    "text": "$$ I = Prt = 50 \\cdot 0,1 \\cdot \\frac{1}{2} = 2,5 \\text{ (triệu đồng).} $$"
+  },
+  {
+    "bbox": [
+      151,
+      393,
+      609,
+      437
+    ],
+    "category": "Text",
+    "text": "Tổng số tiền bác An phải trả là:"
+  },
+  {
+    "bbox": [
+      541,
+      454,
+      1111,
+      497
+    ],
+    "category": "Formula",
+    "text": "$$ A = P + I = 50 + 2,5 = 52,5 \\text{ (triệu đồng).} $$"
+  },
+  {
+    "bbox": [
+      107,
+      552,
+      1499,
+      675
+    ],
+    "category": "List-item",
+    "text": "L induy tập 2. Một công ty vay ngân hàng 1 tỉ đồng trong thời hạn 4 tháng với lãi suất đơn là 9% một năm. Hỏi sau 4 tháng, công ty phải trả cho ngân hàng tổng số tiền cả vốn lẫn lãi là bao nhiêu?"
+  },
+  {
+    "bbox": [
+      151,
+      735,
+      642,
+      785
+    ],
+    "category": "Section-header",
+    "text": "b) Vay theo hình thức lãi kép"
+  },
+  {
+    "bbox": [
+      151,
+      802,
+      1133,
+      843
+    ],
+    "category": "Text",
+    "text": "Lãi kép thường được áp dụng cho các khoản vay trung và dài hạn."
+  },
+  {
+    "bbox": [
+      107,
+      881,
+      1499,
+      966
+    ],
+    "category": "List-item",
+    "text": "Ví dụ 3. Một người vay ngân hàng 100 triệu đồng theo thể thức lãi kép với lãi suất năm là 12% thì tổng số tiền phải trả sau 2 năm là bao nhiêu nếu việc tính lãi diễn ra:"
+  },
+  {
+    "bbox": [
+      151,
+      983,
+      365,
+      1025
+    ],
+    "category": "List-item",
+    "text": "a) Hằng năm?"
+  },
+  {
+    "bbox": [
+      151,
+      1042,
+      431,
+      1084
+    ],
+    "category": "List-item",
+    "text": "b) Hằng half năm?"
+  },
+  {
+    "bbox": [
+      151,
+      1101,
+      822,
+      1145
+    ],
+    "category": "Text",
+    "text": "Tính số tiền lãi phải trả trong mỗi trường hợp."
+  },
+  {
+    "bbox": [
+      151,
+      1165,
+      218,
+      1200
+    ],
+    "category": "Section-header",
+    "text": "Giải"
+  },
+  {
+    "bbox": [
+      151,
+      1187,
+      826,
+      1281
+    ],
+    "category": "Text",
+    "text": "Ta sử dụng công thức lãi kép: $A = P(1+\\frac{r}{n})^{nt}$."
+  },
+  {
+    "bbox": [
+      151,
+      1290,
+      942,
+      1333
+    ],
+    "category": "Text",
+    "text": "Ta có: $P = 100$ (triệu đồng); $r = 12\\% = 0,12$; $t = 2$ năm."
+  },
+  {
+    "bbox": [
+      151,
+      1349,
+      1496,
+      1393
+    ],
+    "category": "List-item",
+    "text": "a) Khi tính lãi hằng năm thì số ki tính lãi trong một năm là $n = 1$. Do đó tổng số tiền phải trả là"
+  },
+  {
+    "bbox": [
+      440,
+      1403,
+      1208,
+      1456
+    ],
+    "category": "Formula",
+    "text": "$$ A = P(1+r)^t = 100 \\cdot (1+0,12)^2 \\approx 125,44 \\text{ (triệu đồng).} $$"
+  },
+  {
+    "bbox": [
+      194,
+      1468,
+      1015,
+      1513
+    ],
+    "category": "Text",
+    "text": "Số tiền lãi phải trả là: $125,44 - 100 = 25,44$ (triệu đồng)."
+  },
+  {
+    "bbox": [
+      151,
+      1528,
+      1496,
+      1611
+    ],
+    "category": "List-item",
+    "text": "b) Khi tính lãi hằng half năm thì số ki tính lãi trong một năm là $n = 2$. Do đó tổng số tiền phải trả là:"
+  },
+  {
+    "bbox": [
+      384,
+      1605,
+      1266,
+      1699
+    ],
+    "category": "Formula",
+    "text": "$$ A = P(1+\\frac{r}{2})^{2t} = 100 \\cdot (1+\\frac{0,12}{2})^4 \\approx 126,247696 \\text{ (triệu đồng).} $$"
+  },
+  {
+    "bbox": [
+      194,
+      1707,
+      1161,
+      1752
+    ],
+    "category": "Text",
+    "text": "Số tiền lãi phải trả là: $126,247696 - 100 = 26,247696$ (triệu đồng)."
+  },
+  {
+    "bbox": [
+      107,
+      1804,
+      1499,
+      1888
+    ],
+    "category": "List-item",
+    "text": "L induy tập 4. Trở lại Ví dụ 3, hãy tính tổng số tiền phải trả và số tiền lãi tương ứng phải trả sau 2 năm nếu việc tính lãi diễn ra:"
+  },
+  {
+    "bbox": [
+      151,
+      1905,
+      343,
+      1949
+    ],
+    "category": "List-item",
+    "text": "a) Hằng quý;"
+  },
+  {
+    "bbox": [
+      621,
+      1905,
+      842,
+      1949
+    ],
+    "category": "List-item",
+    "text": "b) Hằng tháng."
+  },
+  {
+    "bbox": [
+      151,
+      2007,
+      387,
+      2057
+    ],
+    "category": "Section-header",
+    "text": "c) Vay trả góp"
+  },
+  {
+    "bbox": [
+      151,
+      2072,
+      1499,
+      2158
+    ],
+    "category": "Text",
+    "text": "Một khoản vay với lãi suất cố định được gọi là trả góp nếu cả gốc và lãi được trả theo một chuỗi các khoản thanh toán bằng nhau được thực hiện trong các khoảng thời gian bằng nhau."
+  },
+  {
+    "bbox": [
+      1511,
+      2208,
+      1548,
+      2241
+    ],
+    "category": "Page-footer",
+    "text": "57"
+  }
+]

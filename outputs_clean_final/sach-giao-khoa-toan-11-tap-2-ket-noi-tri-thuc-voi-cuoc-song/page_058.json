@@ -1,0 +1,149 @@
+[
+  {
+    "bbox": [
+      105,
+      153,
+      1501,
+      411
+    ],
+    "category": "List-item",
+    "text": "Vận dụng. Ở một con dốc lên cầu, người ta đặt một khung khống chế chiều cao, hai cột của khung có phương thẳng đứng và có chiều dài bằng 2,28 m. Đường thẳng nối hai chân cột vuông góc với hai đường mép dốc. Thanh ngang được đặt trên đinh hai cột. Biết dốc nghiêng 15° so phương nằm ngang. Tính khoảng cách giữa thanh ngang của khung và mặt đường (theo đơn vị mét và làm tròn kết quả đến chữ số thập phân thứ hai). Hỏi cầu này có cho phép xe cao 2,21 m đi qua hay không?"
+  },
+  {
+    "bbox": [
+      336,
+      441,
+      1310,
+      1064
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      468,
+      1097,
+      1180,
+      1175
+    ],
+    "category": "Caption",
+    "text": "Hình 7.82. At đâu một số cầu vuột ta có thể bắt gặp khung khống chế chiều cao."
+  },
+  {
+    "bbox": [
+      149,
+      1223,
+      1122,
+      1273
+    ],
+    "category": "Section-header",
+    "text": "3. KHOẢNG CÁCH GIỮA HAI ĐƯỜNG THẢNG CHÉO NHAU"
+  },
+  {
+    "bbox": [
+      105,
+      1303,
+      1035,
+      1476
+    ],
+    "category": "List-item",
+    "text": "H04. Cho hai đường thẳng chéo nhau $a$ và $b$. Gọi $(Q)$ là mặt phẳng chứa đường thẳng $b$ và song song với $a$. Hình chiếu $a'$ của $a$ trên $(Q)$ cắt $b$ tại $N$. Gọi $M$ là hình chiếu của $N$ trên $a$ (H.7.83)."
+  },
+  {
+    "bbox": [
+      149,
+      1492,
+      1033,
+      1537
+    ],
+    "category": "List-item",
+    "text": "a) ặt phẳng chứa $a$ và $a'$ có vuông góc với $(Q)$ hay không?"
+  },
+  {
+    "bbox": [
+      149,
+      1551,
+      1033,
+      1639
+    ],
+    "category": "List-item",
+    "text": "b) Đường thẳng $MN$ có vuông góc với cả hai đường thẳng $a$ và $b$ hay không?"
+  },
+  {
+    "bbox": [
+      149,
+      1653,
+      1033,
+      1741
+    ],
+    "category": "List-item",
+    "text": "c) Nêu mối quan hệ của khoảng cách giữa $a$, $(Q)$ và độ dài đoạn thẳng $MN$."
+  },
+  {
+    "bbox": [
+      1088,
+      1327,
+      1503,
+      1603
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      1232,
+      1633,
+      1371,
+      1664
+    ],
+    "category": "Caption",
+    "text": "Hình 7.83"
+  },
+  {
+    "bbox": [
+      166,
+      1804,
+      1015,
+      1935
+    ],
+    "category": "Text",
+    "text": "Đường thẳng $\\Delta$ cắt hai đường thẳng chéo nhau $a$, $b$ và vuông góc với cả hai đường thẳng đó được gọi là đường vuông góc chung của $a$ và $b$."
+  },
+  {
+    "bbox": [
+      166,
+      1949,
+      1015,
+      2080
+    ],
+    "category": "Text",
+    "text": "Nếu đường vuông góc chung $\\Delta$ cắt $a$, $b$ tương ứng tại $M$, $N$ thì độ dài đoạn thẳng $MN$ được gọi là khoảng cách giữa hai đường thẳng chéo nhau $a$, $b$."
+  },
+  {
+    "bbox": [
+      1130,
+      1730,
+      1488,
+      2121
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      1232,
+      2133,
+      1371,
+      2164
+    ],
+    "category": "Caption",
+    "text": "Hình 7.84"
+  },
+  {
+    "bbox": [
+      1509,
+      2204,
+      1550,
+      2238
+    ],
+    "category": "Page-footer",
+    "text": "57"
+  }
+]

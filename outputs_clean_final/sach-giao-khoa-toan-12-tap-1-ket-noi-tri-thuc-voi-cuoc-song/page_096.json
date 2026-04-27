@@ -1,0 +1,339 @@
+[
+  {
+    "bbox": [
+      342,
+      146,
+      1322,
+      294
+    ],
+    "category": "Section-header",
+    "text": "# ĐỘ DÀI GANG TAY (GANG TAY CỦA BẠN DÀI BAO NHIÊU?)"
+  },
+  {
+    "bbox": [
+      178,
+      351,
+      352,
+      398
+    ],
+    "category": "Section-header",
+    "text": "## MỤC TIÊU"
+  },
+  {
+    "bbox": [
+      178,
+      407,
+      1476,
+      487
+    ],
+    "category": "Text",
+    "text": "Thực hiện thu thập và phân tích dữ liệu để so sánh độ dài gang tay của hai nhóm học sinh nam và học sinh nữ trong lớp học."
+  },
+  {
+    "bbox": [
+      149,
+      528,
+      1035,
+      734
+    ],
+    "category": "Text",
+    "text": "Độ dài gang tay là một số đo của cơ thể. Các nhà sản xuất găng tay căn cứ vào đó để sản xuất các sản phẩm với kích thước khác nhau dùng trong y tế, thể thao, lao động,... Liệu chiều dài gang tay của nam giới có khác biệt so với nữ giới? Phân bố của chiều dài gang tay như thế nào?"
+  },
+  {
+    "bbox": [
+      149,
+      750,
+      1035,
+      950
+    ],
+    "category": "Text",
+    "text": "Trong bài này, chúng ta sẽ thực hiện một phân tích nhỏ trong phạm vi lớp học để so sánh chiều dài gang tay của các bạn nam và các bạn nữ. Ta sẽ thu thập dữ liệu trên hai nhóm và so sánh thông qua tính toán những số đo thống kê mô tả đã học."
+  },
+  {
+    "bbox": [
+      1085,
+      574,
+      1502,
+      911
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      149,
+      996,
+      566,
+      1052
+    ],
+    "category": "Section-header",
+    "text": "## 1. THU THẬP DỮ LIỆU"
+  },
+  {
+    "bbox": [
+      149,
+      1071,
+      295,
+      1115
+    ],
+    "category": "Text",
+    "text": "Chuẩn bị:"
+  },
+  {
+    "bbox": [
+      160,
+      1133,
+      663,
+      1172
+    ],
+    "category": "List-item",
+    "text": "- Thước kẻ có vạch chia centimét;"
+  },
+  {
+    "bbox": [
+      160,
+      1179,
+      318,
+      1223
+    ],
+    "category": "List-item",
+    "text": "- Bút, giấy."
+  },
+  {
+    "bbox": [
+      149,
+      1239,
+      312,
+      1278
+    ],
+    "category": "Text",
+    "text": "Thực hiện:"
+  },
+  {
+    "bbox": [
+      149,
+      1296,
+      692,
+      1337
+    ],
+    "category": "List-item",
+    "text": "a) Cách đo độ dài gang tay như sau:"
+  },
+  {
+    "bbox": [
+      149,
+      1346,
+      470,
+      1385
+    ],
+    "category": "List-item",
+    "text": "- Đặt thước trên bàn;"
+  },
+  {
+    "bbox": [
+      149,
+      1394,
+      1202,
+      1434
+    ],
+    "category": "List-item",
+    "text": "- Đưa ngón tay cái và ngón tay út của bàn tay phải lên phía trên thước;"
+  },
+  {
+    "bbox": [
+      149,
+      1440,
+      731,
+      1482
+    ],
+    "category": "List-item",
+    "text": "- Đặt ngón cái tại điểm đánh dấu 0 cm;"
+  },
+  {
+    "bbox": [
+      149,
+      1489,
+      1121,
+      1531
+    ],
+    "category": "List-item",
+    "text": "- Dăn ngón út tối đa và xác định vị trí của đâu ngón út trên thước."
+  },
+  {
+    "bbox": [
+      149,
+      1547,
+      744,
+      1589
+    ],
+    "category": "List-item",
+    "text": "b) Thu thập dữ liệu theo mẫu phiếu sau:"
+  },
+  {
+    "bbox": [
+      1026,
+      1091,
+      1498,
+      1328
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      270,
+      1613,
+      720,
+      1655
+    ],
+    "category": "Section-header",
+    "text": "### Khảo sát về độ dài gang tay"
+  },
+  {
+    "bbox": [
+      270,
+      1675,
+      452,
+      1703
+    ],
+    "category": "Text",
+    "text": "Giới tính của bạn"
+  },
+  {
+    "bbox": [
+      270,
+      1722,
+      333,
+      1751
+    ],
+    "category": "List-item",
+    "text": "○ Nu"
+  },
+  {
+    "bbox": [
+      270,
+      1761,
+      351,
+      1789
+    ],
+    "category": "List-item",
+    "text": "○ Nam"
+  },
+  {
+    "bbox": [
+      270,
+      1810,
+      959,
+      1840
+    ],
+    "category": "Text",
+    "text": "Độ dài gang tay (đơn vị: cm) của bạn thuộc phạm vi nào sau đây?"
+  },
+  {
+    "bbox": [
+      270,
+      1857,
+      377,
+      1886
+    ],
+    "category": "List-item",
+    "text": "○ [16; 17)"
+  },
+  {
+    "bbox": [
+      270,
+      1896,
+      377,
+      1925
+    ],
+    "category": "List-item",
+    "text": "○ [17; 18)"
+  },
+  {
+    "bbox": [
+      270,
+      1934,
+      377,
+      1963
+    ],
+    "category": "List-item",
+    "text": "○ [18; 19)"
+  },
+  {
+    "bbox": [
+      270,
+      1973,
+      377,
+      2002
+    ],
+    "category": "List-item",
+    "text": "○ [19; 20)"
+  },
+  {
+    "bbox": [
+      270,
+      2011,
+      377,
+      2040
+    ],
+    "category": "List-item",
+    "text": "○ [20; 21)"
+  },
+  {
+    "bbox": [
+      270,
+      2049,
+      371,
+      2078
+    ],
+    "category": "List-item",
+    "text": "○ [21; 22)"
+  },
+  {
+    "bbox": [
+      270,
+      2087,
+      377,
+      2116
+    ],
+    "category": "List-item",
+    "text": "○ [22; 23)"
+  },
+  {
+    "bbox": [
+      270,
+      2125,
+      377,
+      2154
+    ],
+    "category": "List-item",
+    "text": "○ [23; 24)"
+  },
+  {
+    "bbox": [
+      1062,
+      1695,
+      1489,
+      1772
+    ],
+    "category": "Text",
+    "text": "Phiếu khảo sát có thể tạo trên Google biểu mẫu (Google form)."
+  },
+  {
+    "bbox": [
+      1147,
+      1833,
+      1426,
+      2092
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      94,
+      2212,
+      134,
+      2243
+    ],
+    "category": "Page-footer",
+    "text": "94"
+  }
+]

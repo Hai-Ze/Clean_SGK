@@ -1,0 +1,152 @@
+[
+  {
+    "bbox": [
+      207,
+      183,
+      861,
+      371
+    ],
+    "category": "Formula",
+    "text": "$$ \\begin{aligned} S &= \\sqrt{p(p-a)(p-b)(p-c)} \\\\ &= \\sqrt{\\frac{9}{2}\\left(\\frac{9}{2}-4\\right)\\cdot\\left(\\frac{9}{2}-3\\right)\\cdot\\left(\\frac{9}{2}-2\\right)} = \\frac{3\\sqrt{15}}{4}. \\end{aligned} $$"
+  },
+  {
+    "bbox": [
+      201,
+      391,
+      1305,
+      442
+    ],
+    "category": "Text",
+    "text": "b) Gọi $R$ là bán kính đường tròn ngoại tiếp của tam giác $ABC$. Ta có"
+  },
+  {
+    "bbox": [
+      207,
+      452,
+      849,
+      607
+    ],
+    "category": "Formula",
+    "text": "$$ S = \\frac{abc}{4R} \\Rightarrow R = \\frac{abc}{4S} = \\frac{4 \\cdot 3 \\cdot 2}{4 \\cdot \\frac{3\\sqrt{15}}{4}} = \\frac{8\\sqrt{15}}{15}. $$"
+  },
+  {
+    "bbox": [
+      138,
+      646,
+      973,
+      706
+    ],
+    "category": "Formula",
+    "text": "$$ 12. \\text{ a) Ta có } OA = \\sqrt{3^2 + 4^2} = 5; OB = \\sqrt{8^2 + 6^2} = 10. $$"
+  },
+  {
+    "bbox": [
+      201,
+      727,
+      1252,
+      821
+    ],
+    "category": "Formula",
+    "text": "$$ \\text{b) Theo tính chất của đường phân giác ta có } \\frac{AD}{BD} = \\frac{OA}{OB} = \\frac{5}{10} = \\frac{1}{2}. $$"
+  },
+  {
+    "bbox": [
+      201,
+      837,
+      1448,
+      946
+    ],
+    "category": "Text",
+    "text": "Suy ra $2AD = BD$. Mặt khác do $D$ thuộc đoạn $AB$ nên hai vecto $\\overline{AD}$, $\\overline{BD}$ hướng. Do vậy $\\overline{BD} = -2\\overline{AD}$. Từ đó ta được"
+  },
+  {
+    "bbox": [
+      207,
+      957,
+      1282,
+      1049
+    ],
+    "category": "Formula",
+    "text": "$$ \\overline{OD} - \\overline{OB} = -2(\\overline{OD} - \\overline{OA}) \\Leftrightarrow 3\\overline{OD} = 2\\overline{OA} + \\overline{OB} \\Leftrightarrow \\overline{OD} = \\frac{2}{3}\\overline{OA} + \\frac{1}{3}\\overline{OB}. $$"
+  },
+  {
+    "bbox": [
+      201,
+      1075,
+      725,
+      1126
+    ],
+    "category": "Text",
+    "text": "c) Gọi $D(x_0; y_0)$. Từ b) ta suy ra"
+  },
+  {
+    "bbox": [
+      646,
+      1152,
+      1014,
+      1348
+    ],
+    "category": "Formula",
+    "text": "$$ \\begin{cases} x_0 = \\frac{2}{3}x_A + \\frac{1}{3}x_B = \\frac{14}{3} \\\\ y_0 = \\frac{2}{3}y_A + \\frac{1}{3}y_B = \\frac{14}{3}. \\end{cases} $$"
+  },
+  {
+    "bbox": [
+      201,
+      1375,
+      465,
+      1477
+    ],
+    "category": "Formula",
+    "text": "$$ \\text{Vậy } D\\left(\\frac{14}{3}; \\frac{14}{3}\\right). $$"
+  },
+  {
+    "bbox": [
+      138,
+      1511,
+      1453,
+      1653
+    ],
+    "category": "Formula",
+    "text": "$$ 13. \\text{ a) Vì } P, N \\text{ lần lượt là trung điểm của } AB, AC \\text{ nên } PN \\text{ song song với } BC. \\text{ Do đó } \\overrightarrow{u_{BC}} = \\frac{1}{2}\\overrightarrow{PN} = (1; -2) \\text{ là vecto chỉ phương của } BC. \\text{ Mặt khác, đường thẳng} $$"
+  },
+  {
+    "bbox": [
+      201,
+      1657,
+      1353,
+      1764
+    ],
+    "category": "Formula",
+    "text": "$$ BC \\text{ đi qua điểm } M(1; 2) \\text{ nên } BC \\text{ có phương trình tham số là } \\begin{cases} x = 1 + t \\\\ y = 2 - 2t. \\end{cases} $$"
+  },
+  {
+    "bbox": [
+      201,
+      1791,
+      1453,
+      1951
+    ],
+    "category": "Text",
+    "text": "b) Gọi $\\Delta$ là đường trung trực của đoạn thẳng $BC$. Ta có $\\Delta$ đi qua trung điểm $M$ của $BC$ và vuông góc với $BC$. Do đó $\\overline{n_\\Delta} = \\overline{u_{BC}} = (1; -2)$ là vecto pháp tuyến của $\\Delta$. vậy phương trình tổng quát của $\\Delta$ là"
+  },
+  {
+    "bbox": [
+      483,
+      1970,
+      1114,
+      2021
+    ],
+    "category": "Formula",
+    "text": "$$ 1(x - 1) - 2(y - 2) = 0 \\Leftrightarrow x - 2y + 3 = 0. $$"
+  },
+  {
+    "bbox": [
+      1397,
+      2157,
+      1451,
+      2189
+    ],
+    "category": "Page-footer",
+    "text": "137"
+  }
+]

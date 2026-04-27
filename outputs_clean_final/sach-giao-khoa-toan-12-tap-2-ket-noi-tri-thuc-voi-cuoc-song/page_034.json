@@ -1,0 +1,308 @@
+[
+  {
+    "bbox": [
+      151,
+      147,
+      991,
+      204
+    ],
+    "category": "Section-header",
+    "text": "## 2. PHƯƠNG TRÌNH TỔNG QUÁT CỦA MẠT PHẢNG"
+  },
+  {
+    "bbox": [
+      107,
+      236,
+      149,
+      278
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      151,
+      236,
+      1194,
+      281
+    ],
+    "category": "Section-header",
+    "text": "### H04. Hình thành khái niệm phương trình tổng quát của mặt phẳng"
+  },
+  {
+    "bbox": [
+      151,
+      294,
+      1499,
+      385
+    ],
+    "category": "Text",
+    "text": "Trong không gian $Oxyz$, cho mặt phẳng $(\\alpha)$. Gọi $\\vec{n} = (A; B; C)$ là một vecto pháp tuyến của $(\\alpha)$ và $M_0(x_0; y_0; z_0)$ là một điểm thuộc $(\\alpha)$."
+  },
+  {
+    "bbox": [
+      151,
+      394,
+      1429,
+      443
+    ],
+    "category": "List-item",
+    "text": "a) Một điểm $M(x; y; z)$ thuộc $(\\alpha)$ khi và chỉ khi hai vecto $\\vec{n}$ và $\\overrightarrow{M_0M}$ có mối quan hệ gì?"
+  },
+  {
+    "bbox": [
+      151,
+      456,
+      1321,
+      502
+    ],
+    "category": "List-item",
+    "text": "b)úp M(x; y; z) thuộc () khi và chỉ khi toạ độ của nó thoả mãn hệ thức nào?"
+  },
+  {
+    "bbox": [
+      171,
+      546,
+      1486,
+      677
+    ],
+    "category": "Text",
+    "text": "Trong không gian $Oxyz$, mỗi mặt phẳng đều có phương trình dạng $Ax + By + Cz + D = 0$, trong đó $A, B, C$ không đồng thời bằng 0, được gọi là phương trình tổng quát của mặt phẳng đó."
+  },
+  {
+    "bbox": [
+      151,
+      744,
+      1498,
+      834
+    ],
+    "category": "Text",
+    "text": "Chú ý. Trong không gian $Oxyz$, mỗi phương trình $Ax + By + Cz + D = 0$ (các hệ số $A, B, C$ không đồng thời bằng 0) xác định một mặt phẳng nhận $\\vec{n} = (A; B; C)$ làm một vecto pháp tuyến."
+  },
+  {
+    "bbox": [
+      107,
+      878,
+      149,
+      920
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      151,
+      878,
+      1498,
+      963
+    ],
+    "category": "Section-header",
+    "text": "### Ví dụ 4. Trong không gian $Oxyz$, phương trình nào trong các phương trình sau là phương trình tổng quát của một mặt phẳng?"
+  },
+  {
+    "bbox": [
+      151,
+      988,
+      476,
+      1031
+    ],
+    "category": "Formula",
+    "text": "a) $x + 2y - 3z^2 + 1 = 0$;"
+  },
+  {
+    "bbox": [
+      694,
+      971,
+      985,
+      1057
+    ],
+    "category": "Formula",
+    "text": "b) $\\frac{1}{x} + \\frac{2}{y} + \\frac{3}{z} + 2 = 0$;"
+  },
+  {
+    "bbox": [
+      1237,
+      992,
+      1405,
+      1031
+    ],
+    "category": "Formula",
+    "text": "c) $y + 1 = 0$."
+  },
+  {
+    "bbox": [
+      151,
+      1068,
+      217,
+      1103
+    ],
+    "category": "Text",
+    "text": "Giải"
+  },
+  {
+    "bbox": [
+      151,
+      1127,
+      1498,
+      1253
+    ],
+    "category": "Text",
+    "text": "Trong các phương trình trên, chỉ có phương trình $y + 1 = 0$ có dạng $Ax + By + Cz + D = 0$ và thoả mãn $A, B, C$ không đồng thời bằng 0 ($A = 0, B = 1, C = 0$). Vì vậy, trong các phương trình trên, chỉ có phương trình $y + 1 = 0$ là phương trình mặt phẳng."
+  },
+  {
+    "bbox": [
+      107,
+      1302,
+      149,
+      1344
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      151,
+      1302,
+      1498,
+      1385
+    ],
+    "category": "Section-header",
+    "text": "### Lpolation tập 4. Trong không gian $Oxyz$, phương trình nào trong các phương trình sau là phương trình tổng quát của một mặt phẳng?"
+  },
+  {
+    "bbox": [
+      151,
+      1408,
+      502,
+      1452
+    ],
+    "category": "Formula",
+    "text": "a) $x^2 + 2y^2 + 3z^2 - 1 = 0$;"
+  },
+  {
+    "bbox": [
+      802,
+      1398,
+      1094,
+      1474
+    ],
+    "category": "Formula",
+    "text": "b) $\\frac{x}{2} - y + \\frac{z}{3} + 5 = 0$;"
+  },
+  {
+    "bbox": [
+      1237,
+      1413,
+      1431,
+      1452
+    ],
+    "category": "Formula",
+    "text": "c) $xy + 5 = 0$."
+  },
+  {
+    "bbox": [
+      107,
+      1508,
+      149,
+      1550
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      151,
+      1508,
+      1177,
+      1550
+    ],
+    "category": "Section-header",
+    "text": "### Ví dụ 5. Trong không gian $Oxyz$, cho mặt phẳng $(\\alpha)$: $x + 2y - z + 1 = 0$."
+  },
+  {
+    "bbox": [
+      151,
+      1567,
+      797,
+      1610
+    ],
+    "category": "List-item",
+    "text": "a) Hãy chỉ ra một vecto pháp tuyến của $(\\alpha)$."
+  },
+  {
+    "bbox": [
+      151,
+      1623,
+      1141,
+      1671
+    ],
+    "category": "List-item",
+    "text": "b) Vecto $\\vec{m} = (2; 4; -2)$ có là vecto pháp tuyến của $(\\alpha)$ hay không?"
+  },
+  {
+    "bbox": [
+      151,
+      1684,
+      1192,
+      1730
+    ],
+    "category": "List-item",
+    "text": "c) Trong hai điểm $A(1; 3; 2)$, $B(1; 1; 4)$, điểm nào thuộc mặt phẳng $(\\alpha)$?"
+  },
+  {
+    "bbox": [
+      151,
+      1748,
+      213,
+      1783
+    ],
+    "category": "Text",
+    "text": "Giải"
+  },
+  {
+    "bbox": [
+      151,
+      1804,
+      1081,
+      1851
+    ],
+    "category": "List-item",
+    "text": "a)� phẳng () nhận $\\vec{n} = (1; 2; -1)$ làm một vecto pháp tuyến."
+  },
+  {
+    "bbox": [
+      151,
+      1862,
+      1486,
+      1909
+    ],
+    "category": "List-item",
+    "text": "b) Do $\\vec{m} = 2\\vec{n}$ mà $\\vec{n}$ là vecto pháp tuyến của $(\\alpha)$ nên $\\vec{m}$ cũng là vecto pháp tuyến của $(\\alpha)$."
+  },
+  {
+    "bbox": [
+      151,
+      1922,
+      1498,
+      2011
+    ],
+    "category": "List-item",
+    "text": "c) Ta cần kiểm tra xem trong hai điểm $A(1; 3; 2)$, $B(1; 1; 4)$, điểm nào có toạ độ thoả mãn phương trình mặt phẳng $(\\alpha)$."
+  },
+  {
+    "bbox": [
+      193,
+      2026,
+      1498,
+      2156
+    ],
+    "category": "Text",
+    "text": "Do $1+2 \\cdot 3 - 2 + 1 \\neq 0$ và $1+2 \\cdot 1 - 4 + 1 = 0$ nên trong hai điểm $A, B$ chỉ có toạ độ điểm $B$ thoả mãn phương trình mặt phẳng $(\\alpha)$. Vì vậy điểm $B$ thuộc mặt phẳng $(\\alpha)$, điểm $A$ không thuộc mặt phẳng $(\\alpha)$."
+  },
+  {
+    "bbox": [
+      94,
+      2208,
+      133,
+      2241
+    ],
+    "category": "Page-footer",
+    "text": "32"
+  }
+]

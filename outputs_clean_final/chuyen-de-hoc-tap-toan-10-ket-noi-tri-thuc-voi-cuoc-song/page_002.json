@@ -1,0 +1,110 @@
+[
+  {
+    "bbox": [
+      587,
+      188,
+      1037,
+      230
+    ],
+    "category": "Text",
+    "text": "HÀ HUY KHOÁI (Tổng Chủ biên)"
+  },
+  {
+    "bbox": [
+      462,
+      227,
+      1159,
+      269
+    ],
+    "category": "Text",
+    "text": "CUNG THẾ ANH – TRẦN VĂN TẤN (đồng Chủ biên)"
+  },
+  {
+    "bbox": [
+      374,
+      267,
+      1247,
+      309
+    ],
+    "category": "Text",
+    "text": "NGUYỂN ĐẠT ĐĂNG – PHẠM HOÀNG HÀ – Đ Axes HÀ NH"
+  },
+  {
+    "bbox": [
+      472,
+      306,
+      1149,
+      347
+    ],
+    "category": "Text",
+    "text": "DƯƠNG ANH TUẤN – NGUYỂN CHU GIA VƯỢNG"
+  },
+  {
+    "bbox": [
+      458,
+      445,
+      1190,
+      542
+    ],
+    "category": "Text",
+    "text": "Chuyên đề học tập"
+  },
+  {
+    "bbox": [
+      311,
+      550,
+      1297,
+      901
+    ],
+    "category": "Title",
+    "text": "TOÁN"
+  },
+  {
+    "bbox": [
+      1108,
+      1081,
+      1396,
+      1337
+    ],
+    "category": "Text",
+    "text": "10"
+  },
+  {
+    "bbox": [
+      458,
+      885,
+      1186,
+      1252
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      538,
+      1286,
+      1102,
+      1464
+    ],
+    "category": "Text",
+    "text": "KẾT NỐI TRI THỨC VỚI CUỘC SỐNG"
+  },
+  {
+    "bbox": [
+      687,
+      1752,
+      933,
+      2003
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      480,
+      2082,
+      1141,
+      2135
+    ],
+    "category": "Text",
+    "text": "NHÀ XUẤT BẢN GIÁO DỤC VIỆT NAM"
+  }
+]

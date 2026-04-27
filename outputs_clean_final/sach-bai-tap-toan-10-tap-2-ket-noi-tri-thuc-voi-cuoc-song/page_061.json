@@ -1,0 +1,110 @@
+[
+  {
+    "bbox": [
+      164,
+      175,
+      1488,
+      315
+    ],
+    "category": "List-item",
+    "text": "8.33. Trong hình sau đây, mỗi cạnh của tam giác đều được chia thành 6 đoạn thẳng bằng nhau bởi 5 điểm nằm bên trong cùng với hai đâu mút. Hỏi có bao nhiêu tam giác có định là các chấm điểm ở trong hình:"
+  },
+  {
+    "bbox": [
+      677,
+      323,
+      1016,
+      620
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      164,
+      645,
+      1488,
+      739
+    ],
+    "category": "List-item",
+    "text": "8.34. Hình sau đây được tạo thành từ hai họ đường thẳng vuông góc, mỗi họ gồm 6 đường thẳng song song."
+  },
+  {
+    "bbox": [
+      677,
+      746,
+      1016,
+      1084
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      212,
+      1098,
+      1181,
+      1141
+    ],
+    "category": "Text",
+    "text": "Hỏi có bao nhiêu hình chữ nhật khác nhau được tạo thành?"
+  },
+  {
+    "bbox": [
+      164,
+      1167,
+      1488,
+      1260
+    ],
+    "category": "List-item",
+    "text": "8.35. a) Có bao nhiêu dãy kí tự gồm 4 chữ cái (có thể là vô nghĩa) được tạo thành bằng cách sắp xếp các chữ cái của từ \"NGHI\"?"
+  },
+  {
+    "bbox": [
+      212,
+      1270,
+      1488,
+      1364
+    ],
+    "category": "List-item",
+    "text": "b) Có bao nhiêu dãy kí tự gồm 6 chữ cái (có thể là vô nghĩa) được tạo thành bằng cách sắp xếp các chữ cái của từ \"NGHIÊN\"?"
+  },
+  {
+    "bbox": [
+      212,
+      1374,
+      1488,
+      1469
+    ],
+    "category": "List-item",
+    "text": "c) Có bao nhiêu dãy kí tự gồm 7 chữ cái (có thể là vô nghĩa) được tạo thành bằng cách sắp xếp các chữ cái của từ \"NGHIÊNG\"?"
+  },
+  {
+    "bbox": [
+      164,
+      1494,
+      736,
+      1549
+    ],
+    "category": "List-item",
+    "text": "8.36. Tính $(\\sqrt{3} + \\sqrt{2})^5 - (\\sqrt{3} - \\sqrt{2})^5$."
+  },
+  {
+    "bbox": [
+      164,
+      1586,
+      1488,
+      1749
+    ],
+    "category": "List-item",
+    "text": "8.37. Giả sử hệ số của $x$ trong khai triển của $\\left(x^2 + \\frac{r}{x}\\right)^5$ bằng 640. Xác định giá trị của $r$."
+  },
+  {
+    "bbox": [
+      164,
+      2159,
+      207,
+      2193
+    ],
+    "category": "Page-footer",
+    "text": "60"
+  }
+]

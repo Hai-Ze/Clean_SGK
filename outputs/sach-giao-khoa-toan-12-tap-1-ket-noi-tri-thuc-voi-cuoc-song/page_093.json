@@ -1,0 +1,252 @@
+[
+  {
+    "bbox": [
+      148,
+      152,
+      1501,
+      290
+    ],
+    "category": "Text",
+    "text": "Chú ý. Nếu muốn sử dụng giao diện tiếng Việt, sau khi khởi động GeoGebra, chọn Options → Language → Vietnamese/Tiếng Việt. Khi đó, thay vì cú pháp lệnh tiếng Anh như trình bày ở trên, ta dùng cú pháp lệnh tiếng Việt tương ứng như trong bảng sau:"
+  },
+  {
+    "bbox": [
+      150,
+      313,
+      1503,
+      1046
+    ],
+    "category": "Table",
+    "text": "<table><thead><tr><td>Lệnh</td><td>Cú pháp lệnh tiếng Anh</td><td>Cú pháp lệnh tiếng Việt</td></tr></thead><tbody><tr><td>Tính đạo hàm cấp 1 của hàm số</td><td>Derivative (&lt;hàm số&gt;)</td><td>DaoHam (&lt;hàm số&gt;)</td></tr><tr><td>Tính đạo hàm cấp cao của hàm số</td><td>Derivative (&lt;hàm số&gt;, &lt;số cấp&gt;)</td><td>DaoHam (&lt;hàm số&gt;, &lt;số cấp&gt;)</td></tr><tr><td>Tìm cực trị của hàm số</td><td>Extremum (&lt;hàm số&gt;)</td><td>CucTri (&lt;hàm số&gt;)</td></tr><tr><td>Tìm cực trị của hàm số trên đoạn [a; b]</td><td>Extremum (&lt;hàm số&gt;, &lt;giá trị của a&gt;, &lt;giá trị của b&gt;)</td><td>CucTri (&lt;hàm số&gt;, &lt;giá trị của a&gt;, &lt;giá trị của b&gt;)</td></tr><tr><td>Tìm giá trị lớn nhất của hàm số trên đoạn [a; b]</td><td>Max (&lt;hàm số&gt;, &lt;a&gt;, &lt;b&gt;)</td><td>GTLN (&lt;hàm số&gt;, &lt;a&gt;, &lt;b&gt;)</td></tr><tr><td>Tìm giá trị nhỏ nhất của hàm số trên đoạn [a; b]</td><td>Min (&lt;hàm số&gt;, &lt;a&gt;, &lt;b&gt;)</td><td>GTNN (&lt;hàm số&gt;, &lt;a&gt;, &lt;b&gt;)</td></tr><tr><td>Tìm đường tiệm cận của đồ thị hàm số</td><td>Asymptote (&lt;hàm số&gt;)</td><td>TiemCan (&lt;hàm số&gt;)</td></tr></tbody></table>"
+  },
+  {
+    "bbox": [
+      148,
+      1092,
+      395,
+      1149
+    ],
+    "category": "Section-header",
+    "text": "## THỰC HÀNH"
+  },
+  {
+    "bbox": [
+      150,
+      1176,
+      1018,
+      1223
+    ],
+    "category": "Text",
+    "text": "Sử dụng phần mềm GeoGebra thực hiện các yêu cầu sau:"
+  },
+  {
+    "bbox": [
+      150,
+      1235,
+      625,
+      1276
+    ],
+    "category": "List-item",
+    "text": "1. Cho các hàm số đa thức sau:"
+  },
+  {
+    "bbox": [
+      194,
+      1291,
+      503,
+      1341
+    ],
+    "category": "Formula",
+    "text": "(1) $y = 3x^2 + \\sqrt{3}x + 1$;"
+  },
+  {
+    "bbox": [
+      577,
+      1296,
+      862,
+      1341
+    ],
+    "category": "Formula",
+    "text": "(2) $y = x^3 - 6x^2 + 9$;"
+  },
+  {
+    "bbox": [
+      939,
+      1296,
+      1226,
+      1341
+    ],
+    "category": "Formula",
+    "text": "(3) $y = x^4 - 4x^2 + 3$."
+  },
+  {
+    "bbox": [
+      194,
+      1371,
+      1168,
+      1415
+    ],
+    "category": "List-item",
+    "text": "a) Tìm đạo hàm cấp một và đạo hàm cấp hai của các hàm số trên."
+  },
+  {
+    "bbox": [
+      194,
+      1428,
+      939,
+      1472
+    ],
+    "category": "List-item",
+    "text": "b) Tìm tất cả các điểm cực trị của các hàm số trên."
+  },
+  {
+    "bbox": [
+      194,
+      1486,
+      681,
+      1529
+    ],
+    "category": "List-item",
+    "text": "c) Vẽ đồ thị của các hàm số trên."
+  },
+  {
+    "bbox": [
+      150,
+      1544,
+      754,
+      1586
+    ],
+    "category": "List-item",
+    "text": "2. Cho các hàm số phân thức hữu tỉ sau:"
+  },
+  {
+    "bbox": [
+      194,
+      1614,
+      416,
+      1699
+    ],
+    "category": "Formula",
+    "text": "(1) $y = \\frac{x}{x + \\sqrt{2}}$;"
+  },
+  {
+    "bbox": [
+      491,
+      1614,
+      700,
+      1696
+    ],
+    "category": "Formula",
+    "text": "(2) $y = \\frac{2x - 1}{x + 1}$;"
+  },
+  {
+    "bbox": [
+      776,
+      1614,
+      1063,
+      1696
+    ],
+    "category": "Formula",
+    "text": "(3) $y = \\frac{x^2 - 2x - 8}{x - 1}$;"
+  },
+  {
+    "bbox": [
+      1133,
+      1614,
+      1462,
+      1696
+    ],
+    "category": "Formula",
+    "text": "(4) $y = 5x + 1 + \\frac{3}{2x - 3}$."
+  },
+  {
+    "bbox": [
+      194,
+      1723,
+      872,
+      1766
+    ],
+    "category": "List-item",
+    "text": "a) Tìm đạo hàm cấp một của các hàm số trên."
+  },
+  {
+    "bbox": [
+      194,
+      1780,
+      1003,
+      1824
+    ],
+    "category": "List-item",
+    "text": "b) Tìm các đường tiệm cận của đồ thị các hàm số trên."
+  },
+  {
+    "bbox": [
+      194,
+      1837,
+      681,
+      1881
+    ],
+    "category": "List-item",
+    "text": "c) Vẽ đồ thị của các hàm số trên."
+  },
+  {
+    "bbox": [
+      150,
+      1894,
+      1055,
+      1938
+    ],
+    "category": "List-item",
+    "text": "3. Tìm giá trị lớn nhất và giá trị nhỏ nhất của các hàm số sau:"
+  },
+  {
+    "bbox": [
+      194,
+      1968,
+      818,
+      2021
+    ],
+    "category": "Formula",
+    "text": "a) $y = x^3 - 3x^2 - 9x + 35$ trên đoạn $[-4; 4]$;"
+  },
+  {
+    "bbox": [
+      877,
+      1968,
+      1460,
+      2021
+    ],
+    "category": "Formula",
+    "text": "b) $y = -3x^4 + 4x^2 + \\sqrt{2}$ trên đoạn $[-1; 1]$;"
+  },
+  {
+    "bbox": [
+      194,
+      2051,
+      655,
+      2143
+    ],
+    "category": "Formula",
+    "text": "c) $y = x + \\frac{\\sqrt{5}}{x}$ trên đoạn $[1; 10]$;"
+  },
+  {
+    "bbox": [
+      877,
+      2051,
+      1408,
+      2143
+    ],
+    "category": "Formula",
+    "text": "d) $y = \\sin 2x - x$ trên đoạn $[-\\frac{\\pi}{2}; \\frac{\\pi}{2}]$."
+  },
+  {
+    "bbox": [
+      1510,
+      2210,
+      1546,
+      2244
+    ],
+    "category": "Page-footer",
+    "text": "91"
+  }
+]

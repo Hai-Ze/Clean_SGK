@@ -1,0 +1,181 @@
+[
+  {
+    "bbox": [
+      138,
+      144,
+      611,
+      185
+    ],
+    "category": "List-item",
+    "text": "3. Cho $a$ là số thực dương khác 1."
+  },
+  {
+    "bbox": [
+      179,
+      194,
+      927,
+      236
+    ],
+    "category": "Text",
+    "text": "Hàm số $y = \\log_a x$ được gọi là hàm số lôgarit cơ số $a$."
+  },
+  {
+    "bbox": [
+      138,
+      271,
+      513,
+      312
+    ],
+    "category": "List-item",
+    "text": "4. Hàm số lôgarit $y = \\log_a x$:"
+  },
+  {
+    "bbox": [
+      179,
+      327,
+      813,
+      368
+    ],
+    "category": "List-item",
+    "text": "- Có tập xác định là $(0; +\\infty)$ và tập giá trị là $\\mathbb{R}$;"
+  },
+  {
+    "bbox": [
+      179,
+      388,
+      1212,
+      432
+    ],
+    "category": "List-item",
+    "text": "- Đồng biến trên $(0; +\\infty)$ khi $a > 1$ và nghịch biến trên $(0; +\\infty)$ khi $0 < a < 1$;"
+  },
+  {
+    "bbox": [
+      179,
+      455,
+      489,
+      496
+    ],
+    "category": "List-item",
+    "text": "- Liên tục trên $(0; +\\infty)$;"
+  },
+  {
+    "bbox": [
+      179,
+      516,
+      1160,
+      559
+    ],
+    "category": "List-item",
+    "text": "- Có đồ thị đi qua các điểm $(1; 0)$, $(a; 1)$ và luôn nằm bên phải trục tung."
+  },
+  {
+    "bbox": [
+      138,
+      606,
+      284,
+      647
+    ],
+    "category": "Section-header",
+    "text": "## B - Ví dụ"
+  },
+  {
+    "bbox": [
+      138,
+      682,
+      1073,
+      732
+    ],
+    "category": "Text",
+    "text": "Ví dụ 1. (Vẽ đồ thị hàm số mũ) Vẽ đồ thị của hàm số mũ $y = (\\sqrt{2})^x$."
+  },
+  {
+    "bbox": [
+      138,
+      755,
+      202,
+      786
+    ],
+    "category": "Text",
+    "text": "Giải"
+  },
+  {
+    "bbox": [
+      179,
+      801,
+      907,
+      841
+    ],
+    "category": "Text",
+    "text": "Lập bảng giá trị của hàm số tại một số điểm như sau:"
+  },
+  {
+    "bbox": [
+      296,
+      856,
+      1093,
+      1011
+    ],
+    "category": "Table",
+    "text": "<table><tr><td>$x$</td><td>$-4$</td><td>$-2$</td><td>$0$</td><td>$2$</td><td>$4$</td></tr><tr><td>$y = (\\sqrt{2})^x$</td><td>$\\frac{1}{4}$</td><td>$\\frac{1}{2}$</td><td>$1$</td><td>$2$</td><td>$4$</td></tr></table>"
+  },
+  {
+    "bbox": [
+      179,
+      1031,
+      1033,
+      1081
+    ],
+    "category": "Text",
+    "text": "Từ đó, ta vẽ được đồ thị của hàm số $y = (\\sqrt{2})^x$ như hình sau:"
+  },
+  {
+    "bbox": [
+      427,
+      1095,
+      1004,
+      1550
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      138,
+      1570,
+      1163,
+      1620
+    ],
+    "category": "Text",
+    "text": "Ví dụ 2. (Vẽ đồ thị hàm số lôgarit) Vẽ đồ thị của hàm số lôgarit $y = \\log_{\\sqrt{2}} x$."
+  },
+  {
+    "bbox": [
+      138,
+      1643,
+      202,
+      1674
+    ],
+    "category": "Text",
+    "text": "Giải"
+  },
+  {
+    "bbox": [
+      188,
+      1689,
+      918,
+      1730
+    ],
+    "category": "Text",
+    "text": "Lập bảng giá trị của hàm số tại một số điểm như sau:"
+  },
+  {
+    "bbox": [
+      138,
+      1803,
+      175,
+      1832
+    ],
+    "category": "Page-footer",
+    "text": "12"
+  }
+]

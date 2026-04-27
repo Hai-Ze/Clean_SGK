@@ -1,0 +1,192 @@
+[
+  {
+    "bbox": [
+      108,
+      143,
+      190,
+      184
+    ],
+    "category": "Section-header",
+    "text": "Giải"
+  },
+  {
+    "bbox": [
+      108,
+      195,
+      1182,
+      256
+    ],
+    "category": "Text",
+    "text": "a) Chọn giá trị đại diện cho các nhóm số liệu ta có bảng sau:"
+  },
+  {
+    "bbox": [
+      160,
+      262,
+      1539,
+      495
+    ],
+    "category": "Table",
+    "text": "<table><tr><td>Giá trị đại diện</td><td>19</td><td>21</td><td>23</td><td>25</td><td>27</td></tr><tr><td>Xí nghiệp A</td><td>5</td><td>8</td><td>13</td><td>7</td><td>7</td></tr><tr><td>Xí nghiệp B</td><td>3</td><td>6</td><td>24</td><td>5</td><td>2</td></tr></table>"
+  },
+  {
+    "bbox": [
+      166,
+      499,
+      1539,
+      615
+    ],
+    "category": "Text",
+    "text": "- Đối với mẫu số liệu về thời gian hoàn thành sản phẩm của công nhân xí nghiệp A:"
+  },
+  {
+    "bbox": [
+      166,
+      615,
+      1539,
+      729
+    ],
+    "category": "Text",
+    "text": "Cỡ mẫu là $n = 5 + 8 + 13 + 7 + 7 = 40$. Thời gian trung bình hoàn thành một sản phẩm là:"
+  },
+  {
+    "bbox": [
+      284,
+      750,
+      1375,
+      845
+    ],
+    "category": "Formula",
+    "text": "$$ \\bar{x} = \\frac{1}{40}(5 \\cdot 19 + 8 \\cdot 21 + 13 \\cdot 23 + 7 \\cdot 25 + 7 \\cdot 27) = 23,15 \\text{ (phút).} $$"
+  },
+  {
+    "bbox": [
+      171,
+      863,
+      479,
+      914
+    ],
+    "category": "Text",
+    "text": "Độ lệch chuẩn là:"
+  },
+  {
+    "bbox": [
+      317,
+      923,
+      1342,
+      1038
+    ],
+    "category": "Formula",
+    "text": "$$ s_A = \\sqrt{\\frac{1}{40}(5 \\cdot 19^2 + 8 \\cdot 21^2 + \\dots + 7 \\cdot 27^2) - (23,15)^2} \\approx 2,51. $$"
+  },
+  {
+    "bbox": [
+      171,
+      1048,
+      1534,
+      1159
+    ],
+    "category": "Text",
+    "text": "Đối với mẫu số liệu về thời gian hoàn thành sản phẩm của công nhân xí nghiệp B:"
+  },
+  {
+    "bbox": [
+      171,
+      1162,
+      1534,
+      1271
+    ],
+    "category": "Text",
+    "text": "Cỡ mẫu $m = 3 + 6 + 24 + 5 + 2 = 40$. Thời gian trung bình hoàn thành một sản phẩm là:"
+  },
+  {
+    "bbox": [
+      284,
+      1290,
+      1375,
+      1383
+    ],
+    "category": "Formula",
+    "text": "$$ \\bar{y} = \\frac{1}{40}(3 \\cdot 19 + 6 \\cdot 21 + 24 \\cdot 23 + 5 \\cdot 25 + 2 \\cdot 27) = 22,85 \\text{ (phút).} $$"
+  },
+  {
+    "bbox": [
+      171,
+      1401,
+      479,
+      1452
+    ],
+    "category": "Text",
+    "text": "Độ lệch chuẩn là:"
+  },
+  {
+    "bbox": [
+      313,
+      1461,
+      1342,
+      1574
+    ],
+    "category": "Formula",
+    "text": "$$ s_B = \\sqrt{\\frac{1}{40}(3 \\cdot 19^2 + 6 \\cdot 21^2 + \\dots + 2 \\cdot 27^2) - (22,85)^2} \\approx 1,75. $$"
+  },
+  {
+    "bbox": [
+      119,
+      1592,
+      1534,
+      1705
+    ],
+    "category": "Text",
+    "text": "b) Do $s_B \\approx 1,75 < s_A \\approx 2,51$ nên các công nhân của xí nghiệp B làm việc “đều tay” hơn các công nhân của xí nghiệp A."
+  },
+  {
+    "bbox": [
+      119,
+      1754,
+      336,
+      1805
+    ],
+    "category": "Section-header",
+    "text": "C. Biosap"
+  },
+  {
+    "bbox": [
+      119,
+      1826,
+      1534,
+      1934
+    ],
+    "category": "Text",
+    "text": "3.5. Cho mẫu số liệu ghép nhóm sau về thời gian ngủ trong ngày của các học sinh lớp 12A."
+  },
+  {
+    "bbox": [
+      166,
+      1948,
+      1532,
+      2097
+    ],
+    "category": "Table",
+    "text": "<table><tr><td>Thời gian ngủ (giờ)</td><td>[6,5; 7)</td><td>[7; 7,5)</td><td>[7,5; 8)</td><td>[8; 8,5)</td></tr><tr><td>Số học sinh</td><td>5</td><td>12</td><td>15</td><td>3</td></tr></table>"
+  },
+  {
+    "bbox": [
+      166,
+      2111,
+      1375,
+      2167
+    ],
+    "category": "Text",
+    "text": "Tính số trung bình và độ lệch chuẩn cho mẫu số liệu ghép nhóm trên."
+  },
+  {
+    "bbox": [
+      1488,
+      2241,
+      1532,
+      2276
+    ],
+    "category": "Page-footer",
+    "text": "65"
+  }
+]

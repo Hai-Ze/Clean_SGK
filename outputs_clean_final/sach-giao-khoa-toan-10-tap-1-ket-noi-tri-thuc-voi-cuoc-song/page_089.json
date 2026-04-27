@@ -1,0 +1,290 @@
+[
+  {
+    "bbox": [
+      183,
+      202,
+      339,
+      254
+    ],
+    "category": "Section-header",
+    "text": "BÀI TẬP"
+  },
+  {
+    "bbox": [
+      183,
+      285,
+      744,
+      327
+    ],
+    "category": "Text",
+    "text": "5.11. Mỗi khẳng định sau đúng hay sai?"
+  },
+  {
+    "bbox": [
+      224,
+      333,
+      1462,
+      416
+    ],
+    "category": "List-item",
+    "text": "(1) Nếu các giá trị của mẫu số liệu càng tập trung quanh giá trị trung bình thì độ lệch chuẩn càng lớn."
+  },
+  {
+    "bbox": [
+      224,
+      422,
+      1462,
+      504
+    ],
+    "category": "List-item",
+    "text": "(2) Khoảng biến thiên chỉ sử dụng thông tin của giá trị lớn nhất và bé nhất, bỏ qua thông tin của các giá trị còn lại."
+  },
+  {
+    "bbox": [
+      224,
+      510,
+      1322,
+      553
+    ],
+    "category": "List-item",
+    "text": "(3) Khoảng tức phân vị có sử dụng thông tin của giá trị lớn nhất, giá trị bé nhất."
+  },
+  {
+    "bbox": [
+      224,
+      559,
+      1455,
+      603
+    ],
+    "category": "List-item",
+    "text": "(4) Khoảng tức phân vị chính là khoảng biến thiên của nữa dưới mẫu số liệu đã sắp xếp."
+  },
+  {
+    "bbox": [
+      224,
+      609,
+      815,
+      652
+    ],
+    "category": "List-item",
+    "text": "(5) Các số đo độ phân tán đều không âm."
+  },
+  {
+    "bbox": [
+      183,
+      665,
+      1204,
+      706
+    ],
+    "category": "Text",
+    "text": "5.12. Cho hai biểu đồ chấm điểm biểu diễn hai mẫu số liệu A, B như sau:"
+  },
+  {
+    "bbox": [
+      222,
+      738,
+      1045,
+      877
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      1117,
+      752,
+      1454,
+      861
+    ],
+    "category": "Text",
+    "text": "Số chấm trên mỗi giá trị biểu diễn cho tần số của giá trị đó."
+  },
+  {
+    "bbox": [
+      1098,
+      890,
+      1337,
+      1071
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      224,
+      927,
+      645,
+      968
+    ],
+    "category": "Text",
+    "text": "Không tính toán, hãy cho biết:"
+  },
+  {
+    "bbox": [
+      224,
+      983,
+      1009,
+      1065
+    ],
+    "category": "List-item",
+    "text": "a) Hai mẫu số liệu này có cùng khoảng biến thiên và số trung bình không?"
+  },
+  {
+    "bbox": [
+      224,
+      1080,
+      833,
+      1122
+    ],
+    "category": "List-item",
+    "text": "b) Mẫu số liệu nào có phương sai lớn hơn?"
+  },
+  {
+    "bbox": [
+      183,
+      1136,
+      1462,
+      1219
+    ],
+    "category": "Text",
+    "text": "5.13. Cho mẫu số liệu gồm 10 số dương không hoàn toàn giống nhau. Các số đo độ phân tán (khoảng biến thiên, khoảng tức phân vị, độ lệch chuẩn) sẽ thay đổi như thế nào nếu:"
+  },
+  {
+    "bbox": [
+      224,
+      1234,
+      803,
+      1276
+    ],
+    "category": "List-item",
+    "text": "a) Nhân mỗi giá trị của mẫu số liệu với 2."
+  },
+  {
+    "bbox": [
+      224,
+      1291,
+      803,
+      1333
+    ],
+    "category": "List-item",
+    "text": "b) mỗi giá trị của mẫu số liệu với 2."
+  },
+  {
+    "bbox": [
+      183,
+      1347,
+      1462,
+      1389
+    ],
+    "category": "Text",
+    "text": "5.14. Từ mẫu số liệu về thuế thuốc lá của 51 thành phố tại một quốc gia, người ta tính được:"
+  },
+  {
+    "bbox": [
+      224,
+      1404,
+      1326,
+      1446
+    ],
+    "category": "Text",
+    "text": "Giá trị nhỏ nhất bằng 2,5; $Q_1 = 36$; $Q_2 = 60$; $Q_3 = 100$; giá trị lớn nhất bằng 205."
+  },
+  {
+    "bbox": [
+      224,
+      1452,
+      1066,
+      1495
+    ],
+    "category": "List-item",
+    "text": "a) Tỉ lệ thành phố có thuế thuốc lá lớn hơn 36 là bao nhiêu?"
+  },
+  {
+    "bbox": [
+      224,
+      1504,
+      1376,
+      1546
+    ],
+    "category": "List-item",
+    "text": "b) Chỉ ra hai giá trị sao cho có 50% giá trị của mẫu số liệu nằm giữa hai giá trị này."
+  },
+  {
+    "bbox": [
+      224,
+      1554,
+      815,
+      1596
+    ],
+    "category": "List-item",
+    "text": "c) Tìm khoảng tức phân vị của mẫu số liệu."
+  },
+  {
+    "bbox": [
+      183,
+      1610,
+      1232,
+      1652
+    ],
+    "category": "Text",
+    "text": "5.15. Mẫu số liệu sau đây cho biết cân nặng của 10 trẻ sơ sinh (đơn vị kg):"
+  },
+  {
+    "bbox": [
+      285,
+      1661,
+      1040,
+      1746
+    ],
+    "category": "Text",
+    "text": "2,977 3,155 3,920 3,412 4,236 2,593 3,270 3,813 4,042 3,387."
+  },
+  {
+    "bbox": [
+      224,
+      1763,
+      1415,
+      1805
+    ],
+    "category": "Text",
+    "text": "Hãy tính khoảng biến thiên, khoảng tức phân vị và độ lệch chuẩn cho mẫu số liệu này."
+  },
+  {
+    "bbox": [
+      183,
+      1820,
+      1387,
+      1862
+    ],
+    "category": "Text",
+    "text": "5.16. Tỉ lệ thất nghiệp ở một số quốc gia vào năm 2007 (đơn vị %) được cho như sau:"
+  },
+  {
+    "bbox": [
+      389,
+      1871,
+      1158,
+      1957
+    ],
+    "category": "Text",
+    "text": "7,8 3,2 7,7 8,7 8,6 8,4 7,2 3,6 5,0 4,4 6,7 7,0 4,5 6,0 5,4."
+  },
+  {
+    "bbox": [
+      224,
+      1974,
+      1070,
+      2016
+    ],
+    "category": "Text",
+    "text": "Hãy tìm các giá trị bất thường (nếu có) của mẫu số liệu trên."
+  },
+  {
+    "bbox": [
+      130,
+      2154,
+      168,
+      2185
+    ],
+    "category": "Page-footer",
+    "text": "88"
+  }
+]

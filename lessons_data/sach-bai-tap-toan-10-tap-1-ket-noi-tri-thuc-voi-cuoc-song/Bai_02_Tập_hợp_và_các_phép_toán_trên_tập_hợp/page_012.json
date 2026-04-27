@@ -1,0 +1,312 @@
+[
+  {
+    "bbox": [
+      140,
+      188,
+      351,
+      237
+    ],
+    "category": "Section-header",
+    "text": "## C – Bios"
+  },
+  {
+    "bbox": [
+      140,
+      261,
+      1457,
+      312
+    ],
+    "category": "Text",
+    "text": "1.9. Điền Đ vào ô trống nếu mệnh đề đúng, điền S vào ô trống nếu mệnh đề sai."
+  },
+  {
+    "bbox": [
+      186,
+      324,
+      459,
+      386
+    ],
+    "category": "List-item",
+    "text": "a) $\\emptyset \\subset \\mathbb{N}$"
+  },
+  {
+    "bbox": [
+      506,
+      324,
+      778,
+      386
+    ],
+    "category": "List-item",
+    "text": "b) $\\mathbb{N} \\subset \\mathbb{Q}$"
+  },
+  {
+    "bbox": [
+      832,
+      324,
+      1114,
+      386
+    ],
+    "category": "List-item",
+    "text": "c) $\\emptyset = \\{0\\}$"
+  },
+  {
+    "bbox": [
+      1167,
+      324,
+      1462,
+      386
+    ],
+    "category": "List-item",
+    "text": "d) $\\{\\emptyset\\} \\subset \\mathbb{R}$"
+  },
+  {
+    "bbox": [
+      140,
+      410,
+      1210,
+      458
+    ],
+    "category": "Text",
+    "text": "1.10. Cho hai tập hợp $A, B$ được mô tả bởi biểu đồ Ven như sau:"
+  },
+  {
+    "bbox": [
+      405,
+      476,
+      1258,
+      703
+    ],
+    "category": "Picture",
+    "text": ""
+  },
+  {
+    "bbox": [
+      186,
+      726,
+      1041,
+      775
+    ],
+    "category": "List-item",
+    "text": "a) Hãy chỉ ra các phần tử của tập hợp $A, B$."
+  },
+  {
+    "bbox": [
+      186,
+      786,
+      484,
+      831
+    ],
+    "category": "List-item",
+    "text": "b) Tính $n(A \\cup B)$."
+  },
+  {
+    "bbox": [
+      186,
+      846,
+      1335,
+      895
+    ],
+    "category": "List-item",
+    "text": "c) Hãy chỉ ra các phần tử thuộc tập hợp $A$ mà không thuộc tập hợp $B$."
+  },
+  {
+    "bbox": [
+      186,
+      902,
+      1335,
+      951
+    ],
+    "category": "List-item",
+    "text": "d) Hãy chỉ ra các phần tử thuộc tập hợp $B$ mà không thuộc tập hợp $A$."
+  },
+  {
+    "bbox": [
+      140,
+      972,
+      1485,
+      1068
+    ],
+    "category": "Text",
+    "text": "1.11. Xác định các tập hợp sau bằng cách nêu tính chất đặc trưng cho các phần tử của tập hợp."
+  },
+  {
+    "bbox": [
+      462,
+      1084,
+      1153,
+      1129
+    ],
+    "category": "Formula",
+    "text": "$$ A = \\{0; 4; 8; 12; 16\\}; \\quad B = \\{-3; 9; -27; 81\\}; $$"
+  },
+  {
+    "bbox": [
+      410,
+      1140,
+      1206,
+      1189
+    ],
+    "category": "Text",
+    "text": "C là đường thẳng trung trực của đoạn thẳng $AB$."
+  },
+  {
+    "bbox": [
+      140,
+      1211,
+      959,
+      1259
+    ],
+    "category": "Text",
+    "text": "1.12. Trong các tập hợp sau, tập nào là tập rỗng?"
+  },
+  {
+    "bbox": [
+      389,
+      1264,
+      1227,
+      1318
+    ],
+    "category": "Formula",
+    "text": "$$ A = \\{x \\in \\mathbb{N} | x \\le 0\\}; \\quad B = \\{x \\in \\mathbb{N} | 2x^2 - 3x - 5 = 0\\}. $$"
+  },
+  {
+    "bbox": [
+      140,
+      1339,
+      1485,
+      1431
+    ],
+    "category": "Text",
+    "text": "1.13. Trong các mệnh đề sau, mệnh đề nào đúng? Mệnh đề nào sai? thích kết luận đưa ra."
+  },
+  {
+    "bbox": [
+      186,
+      1443,
+      840,
+      1492
+    ],
+    "category": "List-item",
+    "text": "a) Tập rỗng là tập con của mọi tập hợp;"
+  },
+  {
+    "bbox": [
+      186,
+      1501,
+      629,
+      1549
+    ],
+    "category": "List-item",
+    "text": "b) Nếu $X = \\{a; b\\}$ thì $a \\subset X$;"
+  },
+  {
+    "bbox": [
+      186,
+      1558,
+      693,
+      1606
+    ],
+    "category": "List-item",
+    "text": "c) Nếu $X = \\{a; b\\}$ thì $\\{a; b\\} \\subset X$."
+  },
+  {
+    "bbox": [
+      140,
+      1627,
+      1183,
+      1675
+    ],
+    "category": "Text",
+    "text": "1.14. Xác định các tập hợp sau và biểu diễn chúng trên trục số."
+  },
+  {
+    "bbox": [
+      186,
+      1684,
+      486,
+      1730
+    ],
+    "category": "List-item",
+    "text": "a) $(4; 7) \\cap (-1; 3)$;"
+  },
+  {
+    "bbox": [
+      794,
+      1684,
+      1118,
+      1730
+    ],
+    "category": "List-item",
+    "text": "b) $(-2; 1] \\cap (-\\infty; 1)$;"
+  },
+  {
+    "bbox": [
+      186,
+      1754,
+      486,
+      1800
+    ],
+    "category": "List-item",
+    "text": "c) $(-2; 6) \\setminus (3; 10)$;"
+  },
+  {
+    "bbox": [
+      794,
+      1754,
+      1071,
+      1800
+    ],
+    "category": "List-item",
+    "text": "d) $(-3; 5] \\setminus [2; 8)$."
+  },
+  {
+    "bbox": [
+      140,
+      1821,
+      1485,
+      1962
+    ],
+    "category": "Text",
+    "text": "1.15. Trong một cuộc phỏng vấn 56 người về những việc họ thường làm vào ngày nghỉ cuối tuần, có 24 người thích tập thể thao, 15 người thích đi câu cá và 20 người không thích cả hai hoạt động trên."
+  },
+  {
+    "bbox": [
+      186,
+      1969,
+      1200,
+      2017
+    ],
+    "category": "List-item",
+    "text": "a) Có bao nhiêu người thích chơi thể thao hoặc thích câu cá?"
+  },
+  {
+    "bbox": [
+      186,
+      2024,
+      1119,
+      2072
+    ],
+    "category": "List-item",
+    "text": "b) Có bao nhiêu người thích cả câu cá và chơi thể thao?"
+  },
+  {
+    "bbox": [
+      186,
+      2079,
+      1288,
+      2127
+    ],
+    "category": "List-item",
+    "text": "c) Có bao nhiêu người chỉ thích câu cá, không thích chơi thể thao?"
+  },
+  {
+    "bbox": [
+      1442,
+      2197,
+      1482,
+      2230
+    ],
+    "category": "Page-footer",
+    "text": "11"
+  }
+]

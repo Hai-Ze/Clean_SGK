@@ -1,0 +1,162 @@
+[
+  {
+    "bbox": [
+      231,
+      179,
+      557,
+      228
+    ],
+    "category": "Text",
+    "text": "Ta có bảng xét dấu:"
+  },
+  {
+    "bbox": [
+      235,
+      245,
+      1500,
+      645
+    ],
+    "category": "Table",
+    "text": "<table><tr><td>x</td><td>-∞</td><td>-1</td><td>2</td><td>3</td><td>+∞</td></tr><tr><td>f(x)</td><td>-</td><td>0</td><td>+</td><td>|</td><td>0</td><td>-</td></tr><tr><td>x - 2</td><td>-</td><td>|</td><td>-</td><td>0</td><td>+</td><td>|</td><td>+</td></tr><tr><td>f(x) / (x - 2)</td><td>+</td><td>0</td><td>-</td><td>||</td><td>+</td><td>0</td><td>-</td></tr></table>"
+  },
+  {
+    "bbox": [
+      231,
+      661,
+      1364,
+      710
+    ],
+    "category": "Text",
+    "text": "Vậy tập nghiệm của bất phương trình đã cho là $S = (-\\infty; -1] \\cup (2; 3]$."
+  },
+  {
+    "bbox": [
+      163,
+      746,
+      1076,
+      796
+    ],
+    "category": "List-item",
+    "text": "4. a) Phương trình chuyển động của quả bóng chày là:"
+  },
+  {
+    "bbox": [
+      441,
+      821,
+      1272,
+      912
+    ],
+    "category": "Formula",
+    "text": "$$ y = \\frac{-9,8}{2.35^2 \\cdot \\cos^2 45^\\circ} x^2 + x \\tan 45^\\circ + 1 = \\frac{-1}{125} x^2 + x + 1. $$"
+  },
+  {
+    "bbox": [
+      231,
+      938,
+      1488,
+      1173
+    ],
+    "category": "Text",
+    "text": "b) Quả bóng chày đạt độ cao lớn nhất tức là hàm số $y = \\frac{-1}{125}x^2 + x + 1$ đạt giá trị lớn nhất. Hàm số đạt giá trị lớn nhất tại $x = -\\frac{b}{2a} = 62,5$, khi đó $y(62,5) = 32,25$."
+  },
+  {
+    "bbox": [
+      231,
+      1188,
+      1049,
+      1235
+    ],
+    "category": "Text",
+    "text": "Vậy độ cao cực đại của quả bóng chày là 32,25 m."
+  },
+  {
+    "bbox": [
+      231,
+      1255,
+      1485,
+      1393
+    ],
+    "category": "Text",
+    "text": "c) Xét $y = \\frac{-1}{125}x^2 + x + 1 = 0 \\Leftrightarrow x \\approx 126$ hoặc $x \\approx -1$ (loại). vậy tầm xa của quả bóng chày là khoảng 126 m."
+  },
+  {
+    "bbox": [
+      231,
+      1408,
+      1485,
+      1496
+    ],
+    "category": "Text",
+    "text": "d) Quả bóng chày không bị bay qua hàng rào khi độ cao của quả bóng chày nhỏ hơn độ cao của hàng rào là 4."
+  },
+  {
+    "bbox": [
+      231,
+      1516,
+      1457,
+      1606
+    ],
+    "category": "Formula",
+    "text": "$$ \\text{Xét } y < 4 \\Leftrightarrow \\frac{-1}{125}x^2 + x + 1 < 4 \\Leftrightarrow x^2 - 125x + 375 > 0 \\Leftrightarrow x < 3 \\text{ hoặc } x > 122. $$"
+  },
+  {
+    "bbox": [
+      231,
+      1627,
+      1485,
+      1715
+    ],
+    "category": "Text",
+    "text": "Vậy quả bóng chày không bị bay qua hàng rào khi được đánh đi ở vị trí cách hàng rào 125 m."
+  },
+  {
+    "bbox": [
+      163,
+      1742,
+      860,
+      1790
+    ],
+    "category": "List-item",
+    "text": "5. a) Công thức biểu diễn doanh thu $R$ là:"
+  },
+  {
+    "bbox": [
+      386,
+      1814,
+      1322,
+      1862
+    ],
+    "category": "Formula",
+    "text": "$$ R(x) = (21\\,000 - 150x)x = -150x^2 + 21\\,000x \\text{ (nghìn đồng).} $$"
+  },
+  {
+    "bbox": [
+      231,
+      1877,
+      978,
+      1926
+    ],
+    "category": "Text",
+    "text": "Miền xác định của hàm số $R(x)$ là $D = [0; 140]$."
+  },
+  {
+    "bbox": [
+      231,
+      1949,
+      1217,
+      2038
+    ],
+    "category": "Text",
+    "text": "b) $R(x)$ đạt cực đại tại $x = -\\frac{b}{2a} = 70$, khi đó $R(70) = 735\\,000$."
+  },
+  {
+    "bbox": [
+      163,
+      2157,
+      222,
+      2190
+    ],
+    "category": "Page-footer",
+    "text": "134"
+  }
+]

@@ -1,0 +1,282 @@
+[
+  {
+    "bbox": [
+      151,
+      159,
+      248,
+      198
+    ],
+    "category": "Section-header",
+    "text": "## Chú ý"
+  },
+  {
+    "bbox": [
+      151,
+      214,
+      811,
+      258
+    ],
+    "category": "Text",
+    "text": "-úp điểm $M(x; y; z)$ nằm trong mặt cầu (S) nếu"
+  },
+  {
+    "bbox": [
+      582,
+      261,
+      1065,
+      313
+    ],
+    "category": "Formula",
+    "text": "$$\n(x-a)^2 + (y-b)^2 + (z-c)^2 < R^2.\n$$"
+  },
+  {
+    "bbox": [
+      151,
+      333,
+      816,
+      378
+    ],
+    "category": "Text",
+    "text": "-úp điểm $M(x; y; z)$ nằm ngoài mặt cầu (S) nếu"
+  },
+  {
+    "bbox": [
+      586,
+      389,
+      1069,
+      441
+    ],
+    "category": "Formula",
+    "text": "$$\n(x-a)^2 + (y-b)^2 + (z-c)^2 > R^2.\n$$"
+  },
+  {
+    "bbox": [
+      108,
+      478,
+      1491,
+      532
+    ],
+    "category": "Text",
+    "text": "Ví dụ 1. Trong không gian Oxyz, cho mặt cầu (S) có phương trình $(x-1)^2 + (y+3)^2 + z^2 = 5$."
+  },
+  {
+    "bbox": [
+      151,
+      547,
+      696,
+      587
+    ],
+    "category": "Text",
+    "text": "a) Xác định tâm và bán kính của (S)."
+  },
+  {
+    "bbox": [
+      151,
+      603,
+      1242,
+      647
+    ],
+    "category": "Text",
+    "text": "b) Hỏi gốc toạ độ O(0; 0; 0) nằm trong, nằm ngoài hay thuộc mặt cầu (S)?"
+  },
+  {
+    "bbox": [
+      151,
+      667,
+      217,
+      701
+    ],
+    "category": "Section-header",
+    "text": "Giải"
+  },
+  {
+    "bbox": [
+      151,
+      712,
+      1493,
+      826
+    ],
+    "category": "List-item",
+    "text": "a) Ta viết lại phương trình của mặt cầu (S) dưới dạng: $(x-1)^2 + [y-(-3)]^2 + (z-0)^2 = (\\sqrt{5})^2$.\nVậy mặt cầu (S) có tâm $I(1; -3; 0)$ và bán kính $R = \\sqrt{5}$."
+  },
+  {
+    "bbox": [
+      151,
+      838,
+      1497,
+      929
+    ],
+    "category": "List-item",
+    "text": "b) Ta có $OI^2 = (0-1)^2 + (0+3)^2 + (0-0)^2 = 10 > 5 = R^2$. Do đó, gốc toạ độ O(0; 0; 0) nằm ngoài mặt cầu (S)."
+  },
+  {
+    "bbox": [
+      108,
+      954,
+      1167,
+      998
+    ],
+    "category": "Text",
+    "text": "Luyên tập 1. Trong không gian Oxyz, cho mặt cầu (S) có phương trình"
+  },
+  {
+    "bbox": [
+      625,
+      998,
+      1033,
+      1091
+    ],
+    "category": "Formula",
+    "text": "$$\n(x+2)^2 + y^2 + \\left(z+\\frac{1}{2}\\right)^2 = \\frac{9}{4}.\n$$"
+  },
+  {
+    "bbox": [
+      151,
+      1088,
+      696,
+      1127
+    ],
+    "category": "Text",
+    "text": "a) Xác định tâm và bán kính của (S)."
+  },
+  {
+    "bbox": [
+      151,
+      1131,
+      1159,
+      1176
+    ],
+    "category": "Text",
+    "text": "b) Hỏi điểm $M(2; 0; 1)$ nằm trong, nằm ngoài hay thuộc mặt cầu (S)?"
+  },
+  {
+    "bbox": [
+      108,
+      1204,
+      1456,
+      1248
+    ],
+    "category": "Text",
+    "text": "Ví dụ 2. Trong không gian Oxyz, viết phương trình mặt cầu (S) trong các trường hợp sau:"
+  },
+  {
+    "bbox": [
+      151,
+      1265,
+      705,
+      1351
+    ],
+    "category": "Text",
+    "text": "a) Tâm $I(\\frac{3}{2}; 0; -3)$, bán kính $R = \\frac{9}{4}$."
+  },
+  {
+    "bbox": [
+      151,
+      1355,
+      833,
+      1396
+    ],
+    "category": "Text",
+    "text": "b) Đường kính AB, với $A(1; 2; 1)$ và $B(3; 1; 5)$."
+  },
+  {
+    "bbox": [
+      151,
+      1412,
+      217,
+      1446
+    ],
+    "category": "Section-header",
+    "text": "Giải"
+  },
+  {
+    "bbox": [
+      151,
+      1457,
+      1316,
+      1544
+    ],
+    "category": "Text",
+    "text": "a) Mặt cầu (S) có tâm $I(\\frac{3}{2}; 0; -3)$ và có bán kính $R = \\frac{9}{4}$ nên có phương trình:"
+  },
+  {
+    "bbox": [
+      277,
+      1551,
+      1368,
+      1647
+    ],
+    "category": "Formula",
+    "text": "$$\n\\left(x-\\frac{3}{2}\\right)^2 + (y-0)^2 + (z+3)^2 = \\left(\\frac{9}{4}\\right)^2 \\text{ hay } (S): \\left(x-\\frac{3}{2}\\right)^2 + y^2 + (z+3)^2 = \\frac{81}{16}.\n$$"
+  },
+  {
+    "bbox": [
+      151,
+      1662,
+      848,
+      1748
+    ],
+    "category": "Text",
+    "text": "b) Đoạn thẳng AB có trung điểm là $J(2; \\frac{3}{2}; 3)$."
+  },
+  {
+    "bbox": [
+      194,
+      1745,
+      1395,
+      1837
+    ],
+    "category": "Formula",
+    "text": "$$\n\\text{Mặt cầu (S) có tâm } J \\text{ và bán kính } R = \\frac{1}{2}AB = \\frac{1}{2}\\sqrt{(3-1)^2 + (1-2)^2 + (5-1)^2} = \\frac{\\sqrt{21}}{2}.\n$$"
+  },
+  {
+    "bbox": [
+      194,
+      1846,
+      860,
+      1939
+    ],
+    "category": "Formula",
+    "text": "$$\n\\text{Do đó } (S): (x-2)^2 + \\left(y-\\frac{3}{2}\\right)^2 + (z-3)^2 = \\frac{21}{4}.\n$$"
+  },
+  {
+    "bbox": [
+      108,
+      1969,
+      1497,
+      2013
+    ],
+    "category": "Text",
+    "text": "Luyên tập 2. Trong không gian Oxyz, viết phương trình mặt cầu (S) trong các trường hợp sau:"
+  },
+  {
+    "bbox": [
+      151,
+      2026,
+      699,
+      2069
+    ],
+    "category": "Text",
+    "text": "a) Tâm là gốc toạ độ, bán kính $R = 1$."
+  },
+  {
+    "bbox": [
+      151,
+      2085,
+      852,
+      2126
+    ],
+    "category": "Text",
+    "text": "b) Đường kính AB, với $A(1; -1; 2)$, $B(2; -3; -1)$."
+  },
+  {
+    "bbox": [
+      1510,
+      2208,
+      1549,
+      2240
+    ],
+    "category": "Page-footer",
+    "text": "55"
+  }
+]

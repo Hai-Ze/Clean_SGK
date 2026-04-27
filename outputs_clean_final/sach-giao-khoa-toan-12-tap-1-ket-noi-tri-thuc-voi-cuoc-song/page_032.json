@@ -1,0 +1,201 @@
+[
+  {
+    "bbox": [
+      150,
+      150,
+      1500,
+      246
+    ],
+    "category": "List-item",
+    "text": "b) Coi nồng độ chất khử trùng là hàm số $f(t)$ với $t \\ge 0$. Khảo sát sự biến thiên và vẽ đồ thị của hàm số này."
+  },
+  {
+    "bbox": [
+      150,
+      266,
+      1500,
+      360
+    ],
+    "category": "List-item",
+    "text": "c) Hãy giải thích tại sao nồng độ chất khử trùng tăng theo $t$ nhưng không vượt ngưỡng 0,5 gam/lít."
+  },
+  {
+    "bbox": [
+      150,
+      380,
+      1500,
+      522
+    ],
+    "category": "Text",
+    "text": "b) Hàm số phân thức $y = \\frac{ax^2 + bx + c}{px + q}$ ($a \\neq 0, p \\neq 0$, đa thức tử không chia hết cho đa thức mẫu)"
+  },
+  {
+    "bbox": [
+      107,
+      538,
+      973,
+      627
+    ],
+    "category": "Text",
+    "text": "» Ví dụ 4. Khảo sát và vẽ đồ thị của hàm số $y = \\frac{x^2 - x - 1}{x - 2}$."
+  },
+  {
+    "bbox": [
+      150,
+      621,
+      218,
+      656
+    ],
+    "category": "Text",
+    "text": "Giải"
+  },
+  {
+    "bbox": [
+      150,
+      680,
+      685,
+      730
+    ],
+    "category": "List-item",
+    "text": "1. Tập xác định của hàm số: $\\mathbb{R} \\setminus \\{2\\}$."
+  },
+  {
+    "bbox": [
+      150,
+      744,
+      714,
+      826
+    ],
+    "category": "List-item",
+    "text": "2. sự biến thiên: Viết $y = x + 1 + \\frac{1}{x-2}$."
+  },
+  {
+    "bbox": [
+      150,
+      842,
+      1446,
+      947
+    ],
+    "category": "List-item",
+    "text": "- Ta có: $y' = 1 - \\frac{1}{(x-2)^2} = \\frac{x^2 - 4x + 3}{(x-2)^2}$. Vì $y' = 0 \\Leftrightarrow \\frac{x^2 - 4x + 3}{(x-2)^2} = 0 \\Leftrightarrow x = 1$ hoặc $x = 3$."
+  },
+  {
+    "bbox": [
+      150,
+      960,
+      1489,
+      1082
+    ],
+    "category": "List-item",
+    "text": "- Trên các khoảng $(-\\infty; 1)$ và $(3; +\\infty)$, $y' > 0$ nên hàm số đồng biến trên từng khoảng này. Trên các khoảng $(1; 2)$ và $(2; 3)$, $y' < 0$ nên hàm số nghịch biến trên từng khoảng này."
+  },
+  {
+    "bbox": [
+      150,
+      1104,
+      1385,
+      1153
+    ],
+    "category": "List-item",
+    "text": "- Hàm số đạt cực đại tại $x = 1$ với $y_{CD} = 1$; hàm số đạt cực tiểu tại $x = 3$ với $y_{CT} = 5$."
+  },
+  {
+    "bbox": [
+      150,
+      1168,
+      1446,
+      1327
+    ],
+    "category": "List-item",
+    "text": "- $\\lim_{x \\to -\\infty} y = \\lim_{x \\to -\\infty} \\frac{x^2 - x - 1}{x - 2} = \\lim_{x \\to -\\infty} \\frac{x - 1 - \\frac{1}{x}}{1 - \\frac{2}{x}} = -\\infty$; $\\lim_{x \\to +\\infty} y = \\lim_{x \\to +\\infty} \\frac{x^2 - x - 1}{x - 2} = \\lim_{x \\to +\\infty} \\frac{x - 1 - \\frac{1}{x}}{1 - \\frac{2}{x}} = +\\infty$."
+  },
+  {
+    "bbox": [
+      150,
+      1345,
+      1323,
+      1536
+    ],
+    "category": "List-item",
+    "text": "- Tiệm cận: $\\lim_{x \\to 2^-} y = \\lim_{x \\to 2^-} \\left(x + 1 + \\frac{1}{x-2}\\right) = -\\infty$; $\\lim_{x \\to 2^+} y = \\lim_{x \\to 2^+} \\left(x + 1 + \\frac{1}{x-2}\\right) = +\\infty$; $\\lim_{x \\to +\\infty} [y - (x + 1)] = \\lim_{x \\to +\\infty} \\frac{1}{x-2} = 0$; $\\lim_{x \\to -\\infty} [y - (x + 1)] = \\lim_{x \\to -\\infty} \\frac{1}{x-2} = 0$."
+  },
+  {
+    "bbox": [
+      193,
+      1559,
+      1500,
+      1658
+    ],
+    "category": "Text",
+    "text": "Do đó, đồ thị hàm số có tiệm cận đứng là đường thẳng $x = 2$, tiệm cận xiên là đường thẳng $y = x + 1$."
+  },
+  {
+    "bbox": [
+      150,
+      1687,
+      434,
+      1732
+    ],
+    "category": "List-item",
+    "text": "- Bảng biến thiên:"
+  },
+  {
+    "bbox": [
+      193,
+      1769,
+      1024,
+      1985
+    ],
+    "category": "Table",
+    "text": "<table><tr><td>$x$</td><td>$-\\infty$</td><td>1</td><td>2</td><td>3</td><td>$+\\infty$</td></tr><tr><td>$y'$</td><td>$+$</td><td>0</td><td>$-$</td><td>$-$</td><td>0</td><td>$+$</td></tr><tr><td>$y$</td><td>$-\\infty$</td><td>1</td><td>$-\\infty$</td><td>$+\\infty$</td><td>5</td><td>$+\\infty$</td></tr></table>"
+  },
+  {
+    "bbox": [
+      150,
+      2025,
+      421,
+      2069
+    ],
+    "category": "List-item",
+    "text": "3. Đồ thị (H.1.31):"
+  },
+  {
+    "bbox": [
+      150,
+      2074,
+      1036,
+      2165
+    ],
+    "category": "List-item",
+    "text": "- Giao điểm của đồ thị hàm số với trục tung là điểm $(0; \\frac{1}{2})$."
+  },
+  {
+    "bbox": [
+      1066,
+      1644,
+      1512,
+      2105
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      1201,
+      2132,
+      1336,
+      2165
+    ],
+    "category": "Caption",
+    "text": "Hình 1.31"
+  },
+  {
+    "bbox": [
+      94,
+      2211,
+      135,
+      2244
+    ],
+    "category": "Page-footer",
+    "text": "30"
+  }
+]

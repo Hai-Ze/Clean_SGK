@@ -1,0 +1,288 @@
+[
+  {
+    "bbox": [
+      106,
+      155,
+      1089,
+      239
+    ],
+    "category": "List-item",
+    "text": "Ví dụ 4. Cho hình chóp $S.ABCD$ có đáy $ABCD$ là hình bình hành (H.4.25). Xác định giao tuyến của hai mặt phẳng ($SAB$) và ($SCD$)."
+  },
+  {
+    "bbox": [
+      149,
+      252,
+      217,
+      287
+    ],
+    "category": "Text",
+    "text": "Giải"
+  },
+  {
+    "bbox": [
+      149,
+      307,
+      1089,
+      470
+    ],
+    "category": "Text",
+    "text": "Hai mặt phẳng ($SAB$) và ($SCD$) có điểm chung $S$ và chứa hai đường thẳng song song là $AB$ và $CD$. Do đó, giao tuyến của hai mặt phẳng ($SAB$) và ($SCD$) là đường thẳng $m$ đi qua $S$ và song song với $AB$, $CD$."
+  },
+  {
+    "bbox": [
+      106,
+      483,
+      1089,
+      566
+    ],
+    "category": "List-item",
+    "text": "Lpolation 4. Trong Ví dụ 4, hãy xác định giao tuyến của hai mặt phẳng ($SAD$) và ($SBC$)."
+  },
+  {
+    "bbox": [
+      106,
+      597,
+      1089,
+      717
+    ],
+    "category": "List-item",
+    "text": "Vận dụng 2. Một bể kính chứa nước có đáy là hình chữ nhật được đặt nghiêng như Hình 4.26.sao đường mép nước $AB$ song song với cạnh $CD$ của bể nước."
+  },
+  {
+    "bbox": [
+      1117,
+      166,
+      1508,
+      437
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      1247,
+      462,
+      1381,
+      494
+    ],
+    "category": "Caption",
+    "text": "Hình 4.25"
+  },
+  {
+    "bbox": [
+      1162,
+      564,
+      1536,
+      870
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      1247,
+      876,
+      1381,
+      908
+    ],
+    "category": "Caption",
+    "text": "Hình 4.26"
+  },
+  {
+    "bbox": [
+      149,
+      844,
+      304,
+      899
+    ],
+    "category": "Section-header",
+    "text": "BÀI TẬP"
+  },
+  {
+    "bbox": [
+      149,
+      930,
+      1482,
+      974
+    ],
+    "category": "List-item",
+    "text": "4.9. Trong không gian, cho ba đường thẳng $a, b, c$. Nhữngoorhthu mien de nho sau day la dung?"
+  },
+  {
+    "bbox": [
+      192,
+      986,
+      952,
+      1030
+    ],
+    "category": "List-item",
+    "text": "a) Nếu $a$ và $b$ không cắt nhau thì $a$ và $b$ song song."
+  },
+  {
+    "bbox": [
+      192,
+      1034,
+      1214,
+      1078
+    ],
+    "category": "List-item",
+    "text": "b) Nếu $b$ và $c$ chéo nhau thì $b$ và $c$ không cùng thuộc một mặt phẳng."
+  },
+  {
+    "bbox": [
+      192,
+      1084,
+      1050,
+      1128
+    ],
+    "category": "List-item",
+    "text": "c) Nếu $a$ và $b$ cùng song song với $c$ thì $a$ song song với $b$."
+  },
+  {
+    "bbox": [
+      192,
+      1132,
+      1069,
+      1176
+    ],
+    "category": "List-item",
+    "text": "d) Nếu $a$ và $b$ cắt nhau, $b$ và $c$ cắt nhau thì $a$ và $c$ cắt nhau."
+  },
+  {
+    "bbox": [
+      149,
+      1191,
+      1497,
+      1309
+    ],
+    "category": "List-item",
+    "text": "4.10. Cho hình chóp $S.ABCD$ có đáy là hình bình hành. Trong các catch đường thẳng sau, catch đường thẳng nào cắt nhau, catch đường thẳng nào song song, catch đường thẳng nào chéo nhau?"
+  },
+  {
+    "bbox": [
+      192,
+      1330,
+      388,
+      1370
+    ],
+    "category": "List-item",
+    "text": "a) $AB$ và $CD$;"
+  },
+  {
+    "bbox": [
+      476,
+      1330,
+      671,
+      1370
+    ],
+    "category": "List-item",
+    "text": "b) $AC$ và $BD$;"
+  },
+  {
+    "bbox": [
+      758,
+      1330,
+      952,
+      1370
+    ],
+    "category": "List-item",
+    "text": "c) $SB$ và $CD$."
+  },
+  {
+    "bbox": [
+      149,
+      1460,
+      1102,
+      1615
+    ],
+    "category": "List-item",
+    "text": "4.11. Cho hình chóp $S.ABCD$ có đáy $ABCD$ là hình bình hành. Gọi $M, N, P, Q$ lần lượt là trung điểm của các cạnh bên $SA, SB, SC, SD$ (H.4.27). Chứng minh rằng tứ giác $MNPQ$ là hình bình hành."
+  },
+  {
+    "bbox": [
+      1137,
+      1307,
+      1503,
+      1688
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      1255,
+      1700,
+      1389,
+      1732
+    ],
+    "category": "Caption",
+    "text": "Hình 4.27"
+  },
+  {
+    "bbox": [
+      149,
+      1713,
+      1102,
+      1835
+    ],
+    "category": "List-item",
+    "text": "4.12. Cho hình chóp $S.ABCD$ có đáy $ABCD$ là hình thang ($AB // CD$). Gọi $M, N$ lần lượt là trung điểm của các cạnh $SA, SB$. Chứng minh rằng tứ giác $MNCD$ là hình thang."
+  },
+  {
+    "bbox": [
+      149,
+      1850,
+      1102,
+      1932
+    ],
+    "category": "List-item",
+    "text": "4.13. Cho hình chóp $S.ABCD$ có đáy $ABCD$ là hình thang ($AB // CD$). Gọi $M$ là trung điểm của đoạn thẳng $SD$ (H.4.28)."
+  },
+  {
+    "bbox": [
+      192,
+      1945,
+      1016,
+      1989
+    ],
+    "category": "List-item",
+    "text": "a) Xác định giao tuyến của mặt phẳng ($MAB$) và ($SCD$)."
+  },
+  {
+    "bbox": [
+      192,
+      1993,
+      1102,
+      2118
+    ],
+    "category": "List-item",
+    "text": "b) Gọi $N$ là giao điểm của đường thẳng $SC$ và mặt phẳng ($MAB$). Chứng minh rằng $MN$ là đường trung bình của tam giác $SCD$."
+  },
+  {
+    "bbox": [
+      1149,
+      1758,
+      1492,
+      2121
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      1255,
+      2133,
+      1389,
+      2165
+    ],
+    "category": "Caption",
+    "text": "Hình 4.28"
+  },
+  {
+    "bbox": [
+      94,
+      2205,
+      135,
+      2238
+    ],
+    "category": "Page-footer",
+    "text": "82"
+  }
+]

@@ -1,0 +1,212 @@
+[
+  {
+    "bbox": [
+      92,
+      143,
+      1536,
+      252
+    ],
+    "category": "Text",
+    "text": "2.2. Cho hình hợp $ABCD.A'B'C'D'$. Trong các vecto có điểm đầu và điểm cuối là hai định phân biệt của hình hợp:"
+  },
+  {
+    "bbox": [
+      148,
+      270,
+      916,
+      332
+    ],
+    "category": "Text",
+    "text": "a) Vecto nào cùng phương với vecto $\\overrightarrow{AC}$?"
+  },
+  {
+    "bbox": [
+      150,
+      352,
+      705,
+      411
+    ],
+    "category": "Text",
+    "text": "b) Vecto nào bằng vecto $\\overrightarrow{AD}$?"
+  },
+  {
+    "bbox": [
+      153,
+      431,
+      1019,
+      488
+    ],
+    "category": "Text",
+    "text": "c) Những vecto nào là vecto đối của vecto $\\overrightarrow{AA'}$?"
+  },
+  {
+    "bbox": [
+      105,
+      514,
+      1539,
+      613
+    ],
+    "category": "Text",
+    "text": "2.3. Cho hình hợp chủ nhật $ABCD.A'B'C'D'$ có $AB = AD = 1$ và $AA' = 2$. Tính độ dài của các vecto sau:"
+  },
+  {
+    "bbox": [
+      160,
+      633,
+      291,
+      692
+    ],
+    "category": "Text",
+    "text": "a) $\\overrightarrow{BD}$;"
+  },
+  {
+    "bbox": [
+      497,
+      638,
+      638,
+      696
+    ],
+    "category": "Text",
+    "text": "b) $\\overrightarrow{CD}$;"
+  },
+  {
+    "bbox": [
+      883,
+      638,
+      1024,
+      698
+    ],
+    "category": "Text",
+    "text": "c) $\\overrightarrow{AC}$."
+  },
+  {
+    "bbox": [
+      110,
+      721,
+      1515,
+      779
+    ],
+    "category": "Text",
+    "text": "2.4. Trong không gian, cho năm điểm phân biệt $A, B, C, D, E$. Chứng minh rằng:"
+  },
+  {
+    "bbox": [
+      165,
+      791,
+      701,
+      851
+    ],
+    "category": "Formula",
+    "text": "$$\n\\text{a) } \\overrightarrow{AB} + \\overrightarrow{BC} + \\overrightarrow{CD} = \\overrightarrow{AE} - \\overrightarrow{DE};\n$$"
+  },
+  {
+    "bbox": [
+      165,
+      868,
+      602,
+      928
+    ],
+    "category": "Formula",
+    "text": "$$\n\\text{b) } \\overrightarrow{AB} + \\overrightarrow{DE} = \\overrightarrow{AE} - \\overrightarrow{BD};\n$$"
+  },
+  {
+    "bbox": [
+      165,
+      945,
+      597,
+      1003
+    ],
+    "category": "Formula",
+    "text": "$$\n\\text{c) } \\overrightarrow{BC} + \\overrightarrow{DE} = \\overrightarrow{BE} - \\overrightarrow{CD}.\n$$"
+  },
+  {
+    "bbox": [
+      117,
+      1032,
+      1539,
+      1184
+    ],
+    "category": "Text",
+    "text": "2.5. Cho tử diện $ABCD$. Gọi $E, F$ là các điểm lần lượt thuộc các cạnh $AB, CD$ sao cho $AE = \\frac{1}{3}AB$ và $CF = \\frac{1}{3}CD$. Chứng minh rằng:"
+  },
+  {
+    "bbox": [
+      170,
+      1204,
+      667,
+      1299
+    ],
+    "category": "Formula",
+    "text": "$$\n\\text{a) } \\overrightarrow{EF} = \\overrightarrow{AD} - \\frac{1}{3}\\overrightarrow{AB} - \\frac{2}{3}\\overrightarrow{CD};\n$$"
+  },
+  {
+    "bbox": [
+      170,
+      1319,
+      667,
+      1415
+    ],
+    "category": "Formula",
+    "text": "$$\n\\text{b) } \\overrightarrow{EF} = \\overrightarrow{BC} + \\frac{2}{3}\\overrightarrow{AB} + \\frac{1}{3}\\overrightarrow{CD};\n$$"
+  },
+  {
+    "bbox": [
+      170,
+      1435,
+      693,
+      1532
+    ],
+    "category": "Formula",
+    "text": "$$\n\\text{c) } \\overrightarrow{EF} = \\frac{1}{3}\\overrightarrow{AD} + \\frac{2}{3}\\overrightarrow{BC} + \\frac{1}{3}\\overrightarrow{AB}.\n$$"
+  },
+  {
+    "bbox": [
+      117,
+      1563,
+      1549,
+      1674
+    ],
+    "category": "Text",
+    "text": "2.6. Cho tử diện $ABCD$. Gọi $M, N$ lần lượt là trung điểm của các cạnh $BC, BD$. Gọi $E, F$ lần lượt là trọng tâm của các tam giác $ABC, ABD$. Chứng minh rằng:"
+  },
+  {
+    "bbox": [
+      170,
+      1682,
+      445,
+      1779
+    ],
+    "category": "Formula",
+    "text": "$$\n\\text{a) } \\overrightarrow{EF} = \\frac{2}{3}\\overrightarrow{MN};\n$$"
+  },
+  {
+    "bbox": [
+      170,
+      1801,
+      427,
+      1899
+    ],
+    "category": "Formula",
+    "text": "$$\n\\text{b) } \\overrightarrow{EF} = \\frac{1}{3}\\overrightarrow{CD}.\n$$"
+  },
+  {
+    "bbox": [
+      117,
+      1930,
+      1557,
+      2187
+    ],
+    "category": "Text",
+    "text": "2.7. Một toà chung cư có chiều cao của các tầng như nhau. Một thang máy di chuyển từ tầng 10 lên tầng 26 của toà nhà, sau đó di chuyển từ tầng 26 xuống tầng 18. Hãy cho biết mối liên hệ về phương, hướng và độ dài của các vecto biểu diễn độ dịch chuyển của thang máy trong hai lần di chuyển đó, từ đó phát biểu một�voang thức liên hệ giữa hai vecto đó."
+  },
+  {
+    "bbox": [
+      120,
+      2248,
+      165,
+      2285
+    ],
+    "category": "Page-footer",
+    "text": "44"
+  }
+]

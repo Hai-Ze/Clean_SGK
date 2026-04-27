@@ -1,0 +1,91 @@
+[
+  {
+    "bbox": [
+      598,
+      247,
+      1026,
+      287
+    ],
+    "category": "Text",
+    "text": "HÀ HUY KHOÁI (Tổng Chủ biên)"
+  },
+  {
+    "bbox": [
+      324,
+      285,
+      1298,
+      325
+    ],
+    "category": "Text",
+    "text": "CUNG THẾ ANH – TRẦN VĂN TẤN – ĐĂNG HÙNG THẮNG (đồng Chủ biên)"
+  },
+  {
+    "bbox": [
+      263,
+      322,
+      1358,
+      362
+    ],
+    "category": "Text",
+    "text": "HẠ VỮ ANH – TRẦN MẠNH CƯỜNG – PHAN THỊ HÀ DƯƠNG – NGUYỂN ĐẠT ĐĂNG"
+  },
+  {
+    "bbox": [
+      229,
+      360,
+      1392,
+      400
+    ],
+    "category": "Text",
+    "text": "PHẠM HOÀNG HÀ – ĐĂNG ĐÌNH HANH – PHAN THANH HỔNG – NGUYỂN THỊ KIM SƠN"
+  },
+  {
+    "bbox": [
+      488,
+      397,
+      1134,
+      436
+    ],
+    "category": "Text",
+    "text": "DƯƠNG ANH TUẤN – NGUYỂN CHU GIA VƯỢNG"
+  },
+  {
+    "bbox": [
+      335,
+      497,
+      1275,
+      835
+    ],
+    "category": "Title",
+    "text": "TOÁN"
+  },
+  {
+    "bbox": [
+      1092,
+      958,
+      1371,
+      1302
+    ],
+    "category": "Text",
+    "text": "10 TẬP HAI"
+  },
+  {
+    "bbox": [
+      694,
+      1371,
+      929,
+      1609
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      497,
+      2053,
+      1127,
+      2104
+    ],
+    "category": "Text",
+    "text": "NHÀ XUẤT BẢN GIÁO DỤC VIỆT NAM"
+  }
+]

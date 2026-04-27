@@ -1,0 +1,182 @@
+[
+  {
+    "bbox": [
+      155,
+      150,
+      1584,
+      264
+    ],
+    "category": "List-item",
+    "text": "1.67. a) Vì độ dài của đường tròn đẩy hình nón bằng độ dài $\\overline{AB}$ của quạt trỏ dùng làm phễu nên ta có"
+  },
+  {
+    "bbox": [
+      685,
+      273,
+      1060,
+      373
+    ],
+    "category": "Formula",
+    "text": "$$ 2\\pi r = Rx \\Leftrightarrow r = \\frac{Rx}{2\\pi}. $$"
+  },
+  {
+    "bbox": [
+      211,
+      396,
+      376,
+      443
+    ],
+    "category": "Text",
+    "text": "Mặt khác"
+  },
+  {
+    "bbox": [
+      472,
+      454,
+      1279,
+      580
+    ],
+    "category": "Formula",
+    "text": "$$ h = \\sqrt{R^2 - r^2} = \\sqrt{R^2 - \\frac{R^2 x^2}{4\\pi^2}} = \\frac{R}{2\\pi} \\sqrt{4\\pi^2 - x^2}. $$"
+  },
+  {
+    "bbox": [
+      216,
+      598,
+      688,
+      652
+    ],
+    "category": "List-item",
+    "text": "b) Thế tích của hình nón là"
+  },
+  {
+    "bbox": [
+      485,
+      675,
+      1265,
+      785
+    ],
+    "category": "Formula",
+    "text": "$$ V = \\frac{1}{3} \\pi r^2 h = \\frac{R^3}{24\\pi^2} x^2 \\sqrt{4\\pi^2 - x^2}, \\quad 0 < x < 2\\pi. $$"
+  },
+  {
+    "bbox": [
+      220,
+      808,
+      1308,
+      868
+    ],
+    "category": "List-item",
+    "text": "c) Ta cần tìm $x \\in (0; 2\\pi)$ sao cho thể tích $V$ đạt giá trị lớn nhất."
+  },
+  {
+    "bbox": [
+      220,
+      887,
+      433,
+      933
+    ],
+    "category": "Text",
+    "text": "Xét hàm số:"
+  },
+  {
+    "bbox": [
+      551,
+      954,
+      1196,
+      1062
+    ],
+    "category": "Formula",
+    "text": "$$ f(x) = \\frac{R^3}{24\\pi^2} x^2 \\sqrt{4\\pi^2 - x^2}, \\quad x \\in (0; 2\\pi). $$"
+  },
+  {
+    "bbox": [
+      223,
+      1084,
+      335,
+      1125
+    ],
+    "category": "Text",
+    "text": "Ta có:"
+  },
+  {
+    "bbox": [
+      349,
+      1145,
+      1404,
+      1265
+    ],
+    "category": "Formula",
+    "text": "$$ f'(x) = \\frac{R^3}{24\\pi^2} \\cdot \\frac{x(8\\pi^2 - 3x^2)}{\\sqrt{4\\pi^2 - x^2}}; \\quad f'(x) = 0 \\Leftrightarrow x = \\frac{2\\sqrt{6}}{3}\\pi \\approx 1,63\\pi. $$"
+  },
+  {
+    "bbox": [
+      223,
+      1285,
+      699,
+      1337
+    ],
+    "category": "Text",
+    "text": "Hàm số có bảng biến thiên:"
+  },
+  {
+    "bbox": [
+      338,
+      1353,
+      1416,
+      1813
+    ],
+    "category": "Table",
+    "text": "<table><tr><td>x</td><td>0</td><td>$\\frac{2\\sqrt{6}}{3}\\pi$</td><td>$2\\pi$</td></tr><tr><td>f'(x)</td><td>+</td><td>0</td><td>-</td></tr><tr><td>f(x)</td><td colspan=\"3\">$\\frac{2\\sqrt{3}}{27}\\pi R^3$</td></tr></table>"
+  },
+  {
+    "bbox": [
+      216,
+      1818,
+      787,
+      1866
+    ],
+    "category": "Text",
+    "text": "Hình nón có thể tích lớn nhất khi"
+  },
+  {
+    "bbox": [
+      710,
+      1881,
+      1039,
+      1988
+    ],
+    "category": "Formula",
+    "text": "$$ x = \\frac{2\\sqrt{6}}{3}\\pi \\approx 1,63\\pi. $$"
+  },
+  {
+    "bbox": [
+      216,
+      2005,
+      340,
+      2045
+    ],
+    "category": "Text",
+    "text": "Khi đó:"
+  },
+  {
+    "bbox": [
+      585,
+      2065,
+      1162,
+      2180
+    ],
+    "category": "Formula",
+    "text": "$$ \\max_{x \\in (0; 2\\pi)} V = f\\left(\\frac{2\\sqrt{6}}{3}\\pi\\right) = \\frac{2\\sqrt{3}}{27}\\pi R^3. $$"
+  },
+  {
+    "bbox": [
+      166,
+      2254,
+      224,
+      2289
+    ],
+    "category": "Page-footer",
+    "text": "104"
+  }
+]

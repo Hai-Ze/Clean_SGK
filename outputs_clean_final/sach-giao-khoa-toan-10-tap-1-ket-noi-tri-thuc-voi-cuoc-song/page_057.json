@@ -1,0 +1,295 @@
+[
+  {
+    "bbox": [
+      141,
+      218,
+      1020,
+      392
+    ],
+    "category": "List-item",
+    "text": "»**HĐ2.** Trên một trục số, gọi $O, A, M, N$ tương ứng biểu thị các số $0; 1; \\sqrt{2}; -\\sqrt{2}$. Hãy nêu mối quan hệ về hướng và độ dài của mỗi vecto $\\overrightarrow{OM}, \\overrightarrow{ON}$ với vecto $\\vec{a} = \\overrightarrow{OA}$. Viết đằng thức thể hiện mối quan hệ giữa hai vecto $\\overrightarrow{OM}$ và $\\overrightarrow{OA}$."
+  },
+  {
+    "bbox": [
+      262,
+      413,
+      934,
+      515
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      498,
+      520,
+      631,
+      551
+    ],
+    "category": "Caption",
+    "text": "Hình 4.22"
+  },
+  {
+    "bbox": [
+      201,
+      622,
+      1000,
+      780
+    ],
+    "category": "Text",
+    "text": "Tích của một vecto $\\vec{a} \\neq \\vec{0}$ với một số thực $k < 0$ là một vecto, kí hiệu là $k\\vec{a}$, ngược hướng với vecto $\\vec{a}$ và có độ dài bằng $(-k)|\\vec{a}|$."
+  },
+  {
+    "bbox": [
+      183,
+      822,
+      849,
+      872
+    ],
+    "category": "Text",
+    "text": "**Chú ý.** Ta quy ước $k\\vec{a} = \\vec{0}$ nếu $\\vec{a} = \\vec{0}$ hoặc $k = 0$."
+  },
+  {
+    "bbox": [
+      183,
+      914,
+      988,
+      996
+    ],
+    "category": "Text",
+    "text": "Trong Hình 4.24, hai trung tuyến $AM$ và $BN$ của tam giác $ABC$ cắt nhau tại $G$."
+  },
+  {
+    "bbox": [
+      183,
+      1002,
+      636,
+      1078
+    ],
+    "category": "Formula",
+    "text": "$$ \\text{Ta có } \\overrightarrow{GA} = -2\\overrightarrow{GM}, \\overrightarrow{MN} = -\\frac{1}{2}\\overrightarrow{AB}. $$"
+  },
+  {
+    "bbox": [
+      183,
+      1112,
+      973,
+      1224
+    ],
+    "category": "Text",
+    "text": "**Nhận xét.** Vecto $k\\vec{a}$ có độ dài bằng $|k||\\vec{a}|$ và cùng hướng với $\\vec{a}$ nếu $k \\ge 0$, ngược hướng với $\\vec{a}$ nếu $\\vec{a} \\neq \\vec{0}$ và $k < 0$."
+  },
+  {
+    "bbox": [
+      143,
+      1230,
+      214,
+      1302
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      228,
+      1252,
+      682,
+      1300
+    ],
+    "category": "Text",
+    "text": "$-\\vec{a}$ và $(-1)\\vec{a}$ có mối quan hệ gì?"
+  },
+  {
+    "bbox": [
+      141,
+      1324,
+      903,
+      1420
+    ],
+    "category": "List-item",
+    "text": "»**Ví dụ 1.** Chứng minh rằng hai vecto $\\vec{a}$ và $\\vec{b}$ ($\\vec{b} \\neq \\vec{0}$) cùng phương khi và chỉ khi tồn tại số $k$ để $\\vec{a} = k\\vec{b}$."
+  },
+  {
+    "bbox": [
+      183,
+      1441,
+      249,
+      1473
+    ],
+    "category": "Text",
+    "text": "**Giải**"
+  },
+  {
+    "bbox": [
+      183,
+      1491,
+      1421,
+      1540
+    ],
+    "category": "Text",
+    "text": "Thật vậy, nếu $\\vec{a} = k\\vec{b}$ thì $\\vec{a}$ và $\\vec{b}$ cùng phương. Ngược lại, giả sử $\\vec{a}$ và $\\vec{b}$ cùng phương."
+  },
+  {
+    "bbox": [
+      183,
+      1549,
+      1329,
+      1681
+    ],
+    "category": "Text",
+    "text": "Ta lấy $k = \\frac{|\\vec{a}|}{|\\vec{b}|}$ nếu $\\vec{a}$ và $\\vec{b}$ cùng hướng và lấy $k = -\\frac{|\\vec{a}|}{|\\vec{b}|}$ nếu $\\vec{a}$ và $\\vec{b}$ ngược hướng."
+  },
+  {
+    "bbox": [
+      183,
+      1687,
+      390,
+      1733
+    ],
+    "category": "Text",
+    "text": "Khi đó $\\vec{a} = k\\vec{b}$."
+  },
+  {
+    "bbox": [
+      141,
+      1758,
+      975,
+      1844
+    ],
+    "category": "List-item",
+    "text": "»**Lpolation tập 1.** Cho đường thẳng $d$ đi qua hai điểm phân biệt $A$ và $B$ (H.4.25). Những thẳng định nào sau đây là đúng?"
+  },
+  {
+    "bbox": [
+      183,
+      1852,
+      975,
+      1941
+    ],
+    "category": "List-item",
+    "text": "a)úp $M$ thuộc đường thẳng $d$ khi và chỉ khi tồn tại số $t$ để $\\overrightarrow{AM} = t\\overrightarrow{AB}$."
+  },
+  {
+    "bbox": [
+      183,
+      1941,
+      846,
+      2019
+    ],
+    "category": "List-item",
+    "text": "b) Với điểm $M$ bất kì, ta luôn có $\\overrightarrow{AM} = \\frac{AM}{AB}\\overrightarrow{AB}$."
+  },
+  {
+    "bbox": [
+      183,
+      2025,
+      1276,
+      2072
+    ],
+    "category": "List-item",
+    "text": "c)úp $M$ thuộc tia đối của tia $AB$ khi và chỉ khi tồn tại số $t \\le 0$ để $\\overrightarrow{AM} = t\\overrightarrow{AB}$."
+  },
+  {
+    "bbox": [
+      1086,
+      233,
+      1447,
+      353
+    ],
+    "category": "Text",
+    "text": "Mối quan hệ giữa $\\overrightarrow{ON}$ và $\\overrightarrow{OA}$ được thể hiện bởi đằng thức nào?"
+  },
+  {
+    "bbox": [
+      1190,
+      379,
+      1334,
+      526
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      1053,
+      532,
+      1417,
+      745
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      1169,
+      764,
+      1299,
+      794
+    ],
+    "category": "Caption",
+    "text": "Hình 4.23"
+  },
+  {
+    "bbox": [
+      1065,
+      818,
+      1472,
+      1060
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      1172,
+      1067,
+      1303,
+      1097
+    ],
+    "category": "Caption",
+    "text": "Hình 4.24"
+  },
+  {
+    "bbox": [
+      1032,
+      1164,
+      1474,
+      1272
+    ],
+    "category": "Text",
+    "text": "Phép lấy tích của vecto với một số gọi là phép nhân vecto với một số (hay phép nhân một số với vecto)."
+  },
+  {
+    "bbox": [
+      1151,
+      1289,
+      1309,
+      1426
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      1021,
+      1767,
+      1457,
+      1847
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      1162,
+      1859,
+      1293,
+      1889
+    ],
+    "category": "Caption",
+    "text": "Hình 4.25"
+  },
+  {
+    "bbox": [
+      130,
+      2153,
+      169,
+      2185
+    ],
+    "category": "Page-footer",
+    "text": "56"
+  }
+]

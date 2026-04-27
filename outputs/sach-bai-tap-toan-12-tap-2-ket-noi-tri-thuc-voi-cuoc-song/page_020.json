@@ -1,0 +1,222 @@
+[
+  {
+    "bbox": [
+      148,
+      118,
+      1589,
+      401
+    ],
+    "category": "List-item",
+    "text": "4.40. Khi nghiên cứu một whần thể vi�uẩn, người ta nhận thấy whần thể vi�uẩn đó ở ngày thứ $t$ có số lượng $N(t)$ con. Biết rằng tốc độ phát triển của whần thể đó là $N'(t) = \\frac{8\\,000}{t}$ và sau ngày thứ nhất ($t = 1$) có 250 000 con. Sau 6 ngày ($t = 6$), số lượng của whần thể vi�uẩn là"
+  },
+  {
+    "bbox": [
+      202,
+      418,
+      484,
+      459
+    ],
+    "category": "List-item",
+    "text": "A. 353 584 con."
+  },
+  {
+    "bbox": [
+      814,
+      418,
+      1090,
+      459
+    ],
+    "category": "List-item",
+    "text": "B. 234 167 con."
+  },
+  {
+    "bbox": [
+      202,
+      475,
+      484,
+      516
+    ],
+    "category": "List-item",
+    "text": "C. 288 959 con."
+  },
+  {
+    "bbox": [
+      814,
+      475,
+      1090,
+      516
+    ],
+    "category": "List-item",
+    "text": "D. 264 334 con."
+  },
+  {
+    "bbox": [
+      154,
+      548,
+      406,
+      604
+    ],
+    "category": "Section-header",
+    "text": "B. Tự luận"
+  },
+  {
+    "bbox": [
+      154,
+      615,
+      1152,
+      668
+    ],
+    "category": "List-item",
+    "text": "4.41. Tìm họ tất cả các nguyên hàm của các hàm số sau:"
+  },
+  {
+    "bbox": [
+      202,
+      677,
+      441,
+      765
+    ],
+    "category": "Formula",
+    "text": "a) $y = \\sin^2 \\frac{x}{2}$;"
+  },
+  {
+    "bbox": [
+      814,
+      691,
+      1156,
+      742
+    ],
+    "category": "Formula",
+    "text": "b) $y = e^{2x} - 2x^5 + 5$."
+  },
+  {
+    "bbox": [
+      154,
+      774,
+      1571,
+      927
+    ],
+    "category": "List-item",
+    "text": "4.42. Tìm một nguyên hàm $F(x)$ của hàm số $f(x) = 2x - \\frac{1}{x}$ thoả mãn điều kiện $F(1) = 3$."
+  },
+  {
+    "bbox": [
+      154,
+      935,
+      345,
+      976
+    ],
+    "category": "List-item",
+    "text": "4.43. Tính:"
+  },
+  {
+    "bbox": [
+      202,
+      1013,
+      464,
+      1144
+    ],
+    "category": "Formula",
+    "text": "a) $\\int_{0}^{3} |3 - x| dx$;"
+  },
+  {
+    "bbox": [
+      639,
+      1013,
+      946,
+      1144
+    ],
+    "category": "Formula",
+    "text": "b) $\\int_{0}^{2} (e^x - 4x^3) dx$;"
+  },
+  {
+    "bbox": [
+      1088,
+      987,
+      1459,
+      1144
+    ],
+    "category": "Formula",
+    "text": "c) $\\int_{0}^{\\frac{\\pi}{2}} (\\sin x + \\cos x) dx$."
+  },
+  {
+    "bbox": [
+      148,
+      1144,
+      1566,
+      1246
+    ],
+    "category": "List-item",
+    "text": "4.44. Tính diện tích $S$ của hình phẳng được giới hạn bởi đồ thị hàm số $y = 3x^2 + 1$, trục hoành và hai đường thẳng $x = 0, x = 2$."
+  },
+  {
+    "bbox": [
+      148,
+      1255,
+      1566,
+      1424
+    ],
+    "category": "List-item",
+    "text": "4.45. Cho hình phẳng $D$ giới hạn bởi đồ thị hàm số $y = \\sqrt{x^2 + 1}$, trục hoành và hai đường thẳng $x = 0, x = 1$. Tính thể tích khối tròn xoay tạo thành khi quay $D$ quanh trục hoành."
+  },
+  {
+    "bbox": [
+      148,
+      1427,
+      1541,
+      1561
+    ],
+    "category": "List-item",
+    "text": "4.46. Có bao nhiêu giá trị nguyên dương của tham số $m$ để $\\int_{0}^{3} (10x - 2m) dx > 0$?"
+  },
+  {
+    "bbox": [
+      148,
+      1561,
+      1566,
+      1871
+    ],
+    "category": "List-item",
+    "text": "4.47. Khi nghiên cứu dịch sốt xuất huyết ở một địa phương, các chuyên gia y tế ước tính rằng tại ngày thứ $m$ có $F(m)$ người mắc bệnh (sau khi đã làm tròn đến chữ số hàng đơn vị). Biết rằng tốc độ lan truyền bệnh là $F'(m) = \\frac{150}{2m + 1}$ và ngày đầu tiên ($m = 0$) người ta phát hiện ra 50 bệnh nhân. Hãy xác định biểu thức của $F(m)$ và số người mắc bệnh ở ngày thứ 10."
+  },
+  {
+    "bbox": [
+      134,
+      1871,
+      1566,
+      1974
+    ],
+    "category": "List-item",
+    "text": "4.48. Một ô tô đồ chơi trượt xuống dốc và background sau 5 giây, vận tốc của ô tô đồ chơi từ thời điểm $t = 0$ giây đến $t = 5$ giây được cho bởi công thức"
+  },
+  {
+    "bbox": [
+      641,
+      1978,
+      1057,
+      2073
+    ],
+    "category": "Formula",
+    "text": "$$\nv(t) = \\frac{1}{2}t^2 - 0,1t^3 \\ (\\text{m/s}).\n$$"
+  },
+  {
+    "bbox": [
+      182,
+      2075,
+      1559,
+      2173
+    ],
+    "category": "Text",
+    "text": "Tính quăng đường ô tô đồ chơi đi đến khi background lại (làm tròn kết quả theo đơn vị mét đến chữ số thập phân thứ hai)."
+  },
+  {
+    "bbox": [
+      1514,
+      2234,
+      1555,
+      2271
+    ],
+    "category": "Page-footer",
+    "text": "21"
+  }
+]

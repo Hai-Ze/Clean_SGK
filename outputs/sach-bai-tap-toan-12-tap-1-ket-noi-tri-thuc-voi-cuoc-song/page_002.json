@@ -1,0 +1,202 @@
+[
+  {
+    "bbox": [
+      782,
+      343,
+      901,
+      397
+    ],
+    "category": "Page-header",
+    "text": "BÀI 1"
+  },
+  {
+    "bbox": [
+      320,
+      438,
+      1364,
+      514
+    ],
+    "category": "Section-header",
+    "text": "# TÍNH ĐƠN ĐIỆU VÀ CỰC TRỊ CỦA HÀM SỐ"
+  },
+  {
+    "bbox": [
+      129,
+      574,
+      608,
+      629
+    ],
+    "category": "Section-header",
+    "text": "## A. Kiến thức cần nhớ"
+  },
+  {
+    "bbox": [
+      129,
+      663,
+      1550,
+      757
+    ],
+    "category": "List-item",
+    "text": "1. Giả sử $K$ là một khoảng, một đoạn hoặc một half khoảng và $y = f(x)$ là hàm số xác định trên $K$."
+  },
+  {
+    "bbox": [
+      181,
+      773,
+      1006,
+      826
+    ],
+    "category": "List-item",
+    "text": "* Hàm số $f(x)$ được gọi là đồng biến trên $K$ nếu"
+  },
+  {
+    "bbox": [
+      561,
+      844,
+      1106,
+      894
+    ],
+    "category": "Formula",
+    "text": "$$\n\\forall x_1, x_2 \\in K, x_1 < x_2 \\Rightarrow f(x_1) < f(x_2).\n$$"
+  },
+  {
+    "bbox": [
+      178,
+      909,
+      1032,
+      961
+    ],
+    "category": "List-item",
+    "text": "* Hàm số $f(x)$ được gọi là nghịch biến trên $K$ nếu"
+  },
+  {
+    "bbox": [
+      523,
+      979,
+      1138,
+      1029
+    ],
+    "category": "Formula",
+    "text": "$$\n\\forall x_1, x_2 \\in K, x_1 < x_2 \\Rightarrow f(x_1) > f(x_2).\n$$"
+  },
+  {
+    "bbox": [
+      122,
+      1058,
+      1030,
+      1112
+    ],
+    "category": "List-item",
+    "text": "2. Cho hàm số $y = f(x)$ có đạo hàm trên khoảng $K$."
+  },
+  {
+    "bbox": [
+      172,
+      1131,
+      1340,
+      1185
+    ],
+    "category": "List-item",
+    "text": "a) Nếu $f'(x) > 0$ với mọi $x$ thuộc $K$ thì hàm số $f(x)$ đồng biến trên $K$."
+  },
+  {
+    "bbox": [
+      172,
+      1205,
+      1364,
+      1258
+    ],
+    "category": "List-item",
+    "text": "b) Nếu $f'(x) < 0$ với mọi $x$ thuộc $K$ thì hàm số $f(x)$ nghịch biến trên $K$."
+  },
+  {
+    "bbox": [
+      170,
+      1277,
+      1335,
+      1331
+    ],
+    "category": "List-item",
+    "text": "c) Nếu $f'(x) = 0$ với mọi $x$ thuộc $K$ thì hàm số $f(x)$ không đổi trên $K$."
+  },
+  {
+    "bbox": [
+      115,
+      1361,
+      1056,
+      1415
+    ],
+    "category": "List-item",
+    "text": "3. Các bước để xét tính đơn điệu của hàm số $y = f(x)$:"
+  },
+  {
+    "bbox": [
+      166,
+      1424,
+      722,
+      1474
+    ],
+    "category": "List-item",
+    "text": "+ Tìm tập xác định của hàm số."
+  },
+  {
+    "bbox": [
+      163,
+      1494,
+      1531,
+      1594
+    ],
+    "category": "List-item",
+    "text": "+ Tính đạo hàm $f'(x)$ và tìm các điểm $x_i$ mà tại đó đạo hàm bằng 0 hoặc không tồn tại."
+  },
+  {
+    "bbox": [
+      159,
+      1614,
+      1328,
+      1672
+    ],
+    "category": "List-item",
+    "text": "+ Sắp xếp các điểm $x_i$ theo thứ tự tăng dẫn và lập bảng biến thiên."
+  },
+  {
+    "bbox": [
+      157,
+      1681,
+      1384,
+      1737
+    ],
+    "category": "List-item",
+    "text": "+ Nêu kết luận về khoảng đồng biến, khoảng nghịch biến của hàm số."
+  },
+  {
+    "bbox": [
+      101,
+      1762,
+      1519,
+      1827
+    ],
+    "category": "List-item",
+    "text": "4. Cho hàm số $y = f(x)$ xác định và liên tục trên khoảng $(a; b)$ và điểm $x_0 \\in (a; b)$."
+  },
+  {
+    "bbox": [
+      152,
+      1844,
+      1523,
+      1967
+    ],
+    "category": "List-item",
+    "text": "* Nếu tồn tại số $h > 0$ sao cho $f(x) < f(x_0)$ với mọi $x \\in (x_0 - h; x_0 + h) \\subset (a; b)$ và $x \\neq x_0$ thì ta nói hàm số $f$ đạt cực đại tại $x_0$."
+  },
+  {
+    "bbox": [
+      96,
+      2048,
+      120,
+      2080
+    ],
+    "category": "Page-footer",
+    "text": "4"
+  }
+]

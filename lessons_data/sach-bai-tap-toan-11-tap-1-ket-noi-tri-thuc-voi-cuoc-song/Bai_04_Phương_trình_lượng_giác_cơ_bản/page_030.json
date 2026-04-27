@@ -1,0 +1,312 @@
+[
+  {
+    "bbox": [
+      154,
+      149,
+      1164,
+      233
+    ],
+    "category": "Formula",
+    "text": "$$ c) C = \\sin^2 x + \\cos\\left(\\frac{\\pi}{3} - x\\right) \\cos\\left(\\frac{\\pi}{3} + x\\right); \\quad c) D = \\frac{1 - \\cos 2x + \\sin 2x}{1 + \\cos 2x + \\sin 2x} \\cdot \\cot x. $$"
+  },
+  {
+    "bbox": [
+      117,
+      253,
+      745,
+      294
+    ],
+    "category": "Text",
+    "text": "1.57. Hai sóng âm có phương trình lần lượt là"
+  },
+  {
+    "bbox": [
+      423,
+      300,
+      957,
+      342
+    ],
+    "category": "Formula",
+    "text": "$$ f_1(t) = C \\sin \\omega t \\text{ và } f_2(t) = C \\sin(\\omega t + \\alpha). $$"
+  },
+  {
+    "bbox": [
+      156,
+      352,
+      1141,
+      393
+    ],
+    "category": "Text",
+    "text": "Hai sóng này giao thoa với nhau tạo ra một âm kết hợp có phương trình"
+  },
+  {
+    "bbox": [
+      395,
+      402,
+      988,
+      443
+    ],
+    "category": "Formula",
+    "text": "$$ f(t) = f_1(t) + f_2(t) = C \\sin \\omega t + C \\sin(\\omega t + \\alpha). $$"
+  },
+  {
+    "bbox": [
+      154,
+      452,
+      1228,
+      533
+    ],
+    "category": "Text",
+    "text": "a) Sử dụng công thức cộng chỉ ra rằng hàm $f(t)$ có thể viết được dưới dạng $f(t) = A \\sin \\omega t + B \\cos \\omega t$, ở đó $A, B$ là hai hằng số phụ thuộc vào $\\alpha$."
+  },
+  {
+    "bbox": [
+      154,
+      557,
+      1231,
+      673
+    ],
+    "category": "Text",
+    "text": "b) Khi $C = 10$ và $\\alpha = \\frac{\\pi}{3}$, hãy tìm biên độ và pha ban đâu của sóng âm kết hợp, tức là tìm hai hằng số $k$ và $\\varphi$ sao cho $f(t) = k \\sin(\\omega t + \\varphi)$."
+  },
+  {
+    "bbox": [
+      117,
+      696,
+      712,
+      735
+    ],
+    "category": "Text",
+    "text": "1.58. Tim tập xác định của các hàm số sau:"
+  },
+  {
+    "bbox": [
+      154,
+      743,
+      385,
+      816
+    ],
+    "category": "Formula",
+    "text": "$$ a) y = \\cos \\frac{2x}{x-1}; $$"
+  },
+  {
+    "bbox": [
+      720,
+      743,
+      1027,
+      816
+    ],
+    "category": "Formula",
+    "text": "$$ b) y = \\frac{1}{\\cos x - \\cos 3x}; $$"
+  },
+  {
+    "bbox": [
+      154,
+      832,
+      453,
+      905
+    ],
+    "category": "Formula",
+    "text": "$$ c) y = \\frac{1}{\\cos x + \\sin 2x}; $$"
+  },
+  {
+    "bbox": [
+      720,
+      850,
+      996,
+      887
+    ],
+    "category": "Formula",
+    "text": "$$ d) y = \\tan x + \\cot x. $$"
+  },
+  {
+    "bbox": [
+      117,
+      924,
+      996,
+      965
+    ],
+    "category": "Text",
+    "text": "1.59. Tim giá trị lớn nhất và giá trị nhỏ nhất của các hàm số sau:"
+  },
+  {
+    "bbox": [
+      154,
+      973,
+      428,
+      1030
+    ],
+    "category": "Formula",
+    "text": "$$ a) y = \\sin x - \\cos x; $$"
+  },
+  {
+    "bbox": [
+      720,
+      973,
+      1073,
+      1053
+    ],
+    "category": "Formula",
+    "text": "$$ b) y = \\sin x + \\sin\\left(\\frac{\\pi}{3} - x\\right); $$"
+  },
+  {
+    "bbox": [
+      154,
+      1071,
+      462,
+      1113
+    ],
+    "category": "Formula",
+    "text": "$$ c) y = \\sin^4 x + \\cos^4 x; $$"
+  },
+  {
+    "bbox": [
+      720,
+      1075,
+      1087,
+      1113
+    ],
+    "category": "Formula",
+    "text": "$$ d) y = \\cos 2x + 2 \\cos x - 1. $$"
+  },
+  {
+    "bbox": [
+      117,
+      1135,
+      699,
+      1171
+    ],
+    "category": "Text",
+    "text": "1.60. Xét tính chắn lẻ của các hàm số sau:"
+  },
+  {
+    "bbox": [
+      154,
+      1185,
+      437,
+      1245
+    ],
+    "category": "Formula",
+    "text": "$$ a) y = \\sin^3 x - \\cot x; $$"
+  },
+  {
+    "bbox": [
+      720,
+      1185,
+      1021,
+      1264
+    ],
+    "category": "Formula",
+    "text": "$$ b) y = \\frac{\\cos x + \\tan^2 x}{\\cos x}; $$"
+  },
+  {
+    "bbox": [
+      154,
+      1299,
+      443,
+      1336
+    ],
+    "category": "Formula",
+    "text": "$$ c) y = \\sin 2x + \\cos x; $$"
+  },
+  {
+    "bbox": [
+      720,
+      1278,
+      1178,
+      1358
+    ],
+    "category": "Formula",
+    "text": "$$ d) y = 2 \\cos\\left(\\frac{3\\pi}{4} + x\\right) \\sin\\left(\\frac{\\pi}{4} - x\\right). $$"
+  },
+  {
+    "bbox": [
+      117,
+      1379,
+      737,
+      1415
+    ],
+    "category": "Text",
+    "text": "1.61. Xét tính tuần hoàn của các hàm số sau:"
+  },
+  {
+    "bbox": [
+      154,
+      1431,
+      451,
+      1501
+    ],
+    "category": "Formula",
+    "text": "$$ a) y = \\sin \\frac{x}{2} + \\cos 3x; $$"
+  },
+  {
+    "bbox": [
+      720,
+      1431,
+      1027,
+      1501
+    ],
+    "category": "Formula",
+    "text": "$$ b) y = \\cos 5x + \\tan \\frac{x}{3}. $$"
+  },
+  {
+    "bbox": [
+      117,
+      1523,
+      559,
+      1561
+    ],
+    "category": "Text",
+    "text": "1.62. các phương trình sau:"
+  },
+  {
+    "bbox": [
+      154,
+      1565,
+      395,
+      1646
+    ],
+    "category": "Formula",
+    "text": "$$ a) \\sin 3x = -\\frac{\\sqrt{3}}{2}; $$"
+  },
+  {
+    "bbox": [
+      720,
+      1565,
+      1065,
+      1652
+    ],
+    "category": "Formula",
+    "text": "$$ b) \\tan\\left(\\frac{x}{3} + 10^{\\circ}\\right) = -\\frac{1}{\\sqrt{3}}; $$"
+  },
+  {
+    "bbox": [
+      154,
+      1664,
+      466,
+      1700
+    ],
+    "category": "Formula",
+    "text": "$$ c) \\sin 3x - \\cos 5x = 0; $$"
+  },
+  {
+    "bbox": [
+      720,
+      1664,
+      975,
+      1700
+    ],
+    "category": "Formula",
+    "text": "$$ d) \\tan 3x \\tan x = 1. $$"
+  },
+  {
+    "bbox": [
+      1195,
+      1803,
+      1228,
+      1831
+    ],
+    "category": "Page-footer",
+    "text": "29"
+  }
+]

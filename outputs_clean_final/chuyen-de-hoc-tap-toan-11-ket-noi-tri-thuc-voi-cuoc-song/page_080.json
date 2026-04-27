@@ -1,0 +1,90 @@
+[
+  {
+    "bbox": [
+      148,
+      153,
+      761,
+      198
+    ],
+    "category": "Text",
+    "text": "3.13. Đọc bản vẽ kĩ thuật trong Hình 3.46."
+  },
+  {
+    "bbox": [
+      153,
+      228,
+      1493,
+      1121
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      761,
+      1147,
+      886,
+      1178
+    ],
+    "category": "Caption",
+    "text": "Hình 3.48"
+  },
+  {
+    "bbox": [
+      148,
+      1273,
+      1034,
+      1405
+    ],
+    "category": "Text",
+    "text": "3.14. Lập bản vẽ kĩ thuật của vật thể giá chữ U được biểu diễn trên giấy kẻ ô tam giác đều trong Hình 3.49. Quy ước mỗi cạnh của tam giác đều có chiều dài là 1 cm."
+  },
+  {
+    "bbox": [
+      148,
+      1416,
+      1034,
+      1550
+    ],
+    "category": "Text",
+    "text": "3.15. Tính thể tích của vật thể được biểu diễn trên giấy kẻ ô tam giác đều trong Hình 3.46. Quy ước mỗi cạnh của tam giác đều có chiều dài là 1 cm."
+  },
+  {
+    "bbox": [
+      148,
+      1563,
+      1034,
+      1652
+    ],
+    "category": "Text",
+    "text": "3.16. Hãy chọn một vật thể đơn giản theo ý thích của mình và lập bản vẽ kĩ thuật cho vật thể đó."
+  },
+  {
+    "bbox": [
+      1082,
+      1254,
+      1493,
+      1652
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      1230,
+      1671,
+      1353,
+      1702
+    ],
+    "category": "Caption",
+    "text": "Hình 3.49"
+  },
+  {
+    "bbox": [
+      1508,
+      2205,
+      1550,
+      2240
+    ],
+    "category": "Page-footer",
+    "text": "79"
+  }
+]

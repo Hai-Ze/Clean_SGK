@@ -1,0 +1,192 @@
+[
+  {
+    "bbox": [
+      76,
+      145,
+      1382,
+      335
+    ],
+    "category": "List-item",
+    "text": "2.11. a) Ta có $(\\overrightarrow{AB}, \\overrightarrow{A'D'}) = (\\overrightarrow{AB}, \\overrightarrow{AD}) = \\widehat{BAD} = 180^\\circ - 60^\\circ = 120^\\circ$, suy ra $\\overrightarrow{AB} \\cdot \\overrightarrow{A'D'} = 1 \\cdot 1 \\cdot \\cos 120^\\circ = -\\frac{1}{2}$."
+  },
+  {
+    "bbox": [
+      133,
+      359,
+      1530,
+      492
+    ],
+    "category": "List-item",
+    "text": "b) Vì $AA'$ vuông góc với mặt phẳng $(ABCD)$ nên $(\\overrightarrow{AA'}, \\overrightarrow{BD}) = 90^\\circ$, suy ra $\\overrightarrow{AA'} \\cdot \\overrightarrow{BD} = 0$."
+  },
+  {
+    "bbox": [
+      137,
+      521,
+      1530,
+      644
+    ],
+    "category": "List-item",
+    "text": "c) Tam giác $ABC$ có $AB = BC = 1$ và $\\widehat{ABC} = 60^\\circ$ nên tam giác $ABC$ là tam giác đều, suy ra $\\widehat{BAC} = 60^\\circ$ và $AC = 1$."
+  },
+  {
+    "bbox": [
+      142,
+      655,
+      1497,
+      752
+    ],
+    "category": "Text",
+    "text": "Do đó $(\\overrightarrow{AB}, \\overrightarrow{A'C'}) = (\\overrightarrow{AB}, \\overrightarrow{AC}) = \\widehat{BAC} = 60^\\circ$ và $\\overrightarrow{AB} \\cdot \\overrightarrow{A'C'} = 1 \\cdot 1 \\cdot \\cos 60^\\circ = \\frac{1}{2}$."
+  },
+  {
+    "bbox": [
+      92,
+      776,
+      1408,
+      846
+    ],
+    "category": "List-item",
+    "text": "2.12. a) $(\\vec{a} + \\vec{b})^2 = \\vec{a}^2 + \\vec{b}^2 + 2\\vec{a} \\cdot \\vec{b} = 1^2 + 2^2 + 2 \\cdot 1 \\cdot 2 \\cdot \\cos 45^\\circ = 5 + 2\\sqrt{2}$."
+  },
+  {
+    "bbox": [
+      146,
+      866,
+      934,
+      927
+    ],
+    "category": "Formula",
+    "text": "b) $(\\vec{a} + \\vec{b}) \\cdot (\\vec{a} - \\vec{b}) = \\vec{a}^2 - \\vec{b}^2 = 1^2 - 2^2 = -3$."
+  },
+  {
+    "bbox": [
+      146,
+      948,
+      1463,
+      1071
+    ],
+    "category": "Formula",
+    "text": "c) $(2\\vec{a} - \\vec{b}) \\cdot (\\vec{a} + 3\\vec{b}) = 2\\vec{a}^2 - 3\\vec{b}^2 + 5\\vec{a} \\cdot \\vec{b} = 2 \\cdot 1^2 - 3 \\cdot 2^2 + 5 \\cdot 1 \\cdot 2 \\cdot \\cos 45^\\circ = -10 + 5\\sqrt{2}$."
+  },
+  {
+    "bbox": [
+      92,
+      1097,
+      1520,
+      1191
+    ],
+    "category": "List-item",
+    "text": "2.13. Vì $MN$ là đường trung bình của tam giác $ABC$ nên $MN \\parallel AC$ và $MN = \\frac{1}{2}AC$."
+  },
+  {
+    "bbox": [
+      144,
+      1202,
+      1518,
+      1296
+    ],
+    "category": "Text",
+    "text": "Vì $PQ$ là đường trung bình của tam giác $ACD$ nên $PQ \\parallel AC$ và $PQ = \\frac{1}{2}AC$."
+  },
+  {
+    "bbox": [
+      144,
+      1304,
+      1526,
+      1400
+    ],
+    "category": "Text",
+    "text": "Do đó $MN \\parallel PQ$ và $MN = PQ$, suy ra $MNPQ$ là hình bình hành. Vì $G$ là giao điểm của $MP$ và $NQ$ nên $G$ là trung điểm của mỗi đoạn thẳng đó."
+  },
+  {
+    "bbox": [
+      144,
+      1410,
+      1420,
+      1471
+    ],
+    "category": "Formula",
+    "text": "Ta có $(\\overrightarrow{GA} + \\overrightarrow{GB}) + (\\overrightarrow{GC} + \\overrightarrow{GD}) = 2\\overrightarrow{GM} + 2\\overrightarrow{GP} = 2(\\overrightarrow{GM} + \\overrightarrow{GP}) = 2 \\cdot \\vec{0} = \\vec{0}$."
+  },
+  {
+    "bbox": [
+      92,
+      1496,
+      1332,
+      1557
+    ],
+    "category": "List-item",
+    "text": "2.14. a) Hai vecto $\\overrightarrow{AC}$ và $\\overrightarrow{B'D'}$ vuông góc với nhau nên $\\overrightarrow{AC} \\cdot \\overrightarrow{B'D'} = 0$."
+  },
+  {
+    "bbox": [
+      142,
+      1572,
+      1284,
+      1637
+    ],
+    "category": "Formula",
+    "text": "b) $\\overrightarrow{BD} \\cdot \\overrightarrow{B'C'} = \\overrightarrow{BD} \\cdot \\overrightarrow{BC} = \\sqrt{2}a \\cdot a \\cdot \\cos \\widehat{CBD} = \\sqrt{2}a^2 \\cdot \\cos 45^\\circ = a^2$."
+  },
+  {
+    "bbox": [
+      142,
+      1652,
+      1242,
+      1719
+    ],
+    "category": "Formula",
+    "text": "c) Ta có $\\overrightarrow{A'B'} \\cdot \\overrightarrow{AC'} = \\overrightarrow{A'B'} \\cdot (\\overrightarrow{AB} + \\overrightarrow{BC'}) = \\overrightarrow{A'B'} \\cdot \\overrightarrow{AB} + \\overrightarrow{A'B'} \\cdot \\overrightarrow{BC'}$."
+  },
+  {
+    "bbox": [
+      139,
+      1734,
+      1530,
+      1869
+    ],
+    "category": "Text",
+    "text": "Ta có $\\overrightarrow{A'B'} \\cdot \\overrightarrow{AB} = \\overrightarrow{A'B'}^2 = a^2$. Mặt khác, vì $A'B'$ vuông góc với mặt phẳng $(BCC'B')$ nên $A'B'$ vuông góc với $BC'$, suy ra $\\overrightarrow{A'B'} \\cdot \\overrightarrow{BC'} = 0$. Vậy $\\overrightarrow{A'B'} \\cdot \\overrightarrow{AC'} = a^2$."
+  },
+  {
+    "bbox": [
+      86,
+      1895,
+      1114,
+      1957
+    ],
+    "category": "List-item",
+    "text": "2.15. Ta có $\\overrightarrow{SA} \\cdot \\overrightarrow{BC} = \\overrightarrow{SA} \\cdot (\\overrightarrow{SC} - \\overrightarrow{SB}) = \\overrightarrow{SA} \\cdot \\overrightarrow{SC} - \\overrightarrow{SA} \\cdot \\overrightarrow{SB}$."
+  },
+  {
+    "bbox": [
+      137,
+      1972,
+      1518,
+      2106
+    ],
+    "category": "Text",
+    "text": "Mặt khác $\\overrightarrow{SA} \\cdot \\overrightarrow{SC} = SA \\cdot SC \\cdot \\cos \\widehat{ASC}$ và $\\overrightarrow{SA} \\cdot \\overrightarrow{SB} = SA \\cdot SB \\cdot \\cos \\widehat{ASB}$, suy ra $\\overrightarrow{SA} \\cdot \\overrightarrow{SC} = \\overrightarrow{SA} \\cdot \\overrightarrow{SB}$. Do đó $\\overrightarrow{SA} \\cdot \\overrightarrow{BC} = 0$."
+  },
+  {
+    "bbox": [
+      137,
+      2123,
+      1002,
+      2185
+    ],
+    "category": "Text",
+    "text": "Chứng minh tương tự có $\\overrightarrow{SB} \\cdot \\overrightarrow{AC} = \\overrightarrow{SC} \\cdot \\overrightarrow{AB} = 0$."
+  },
+  {
+    "bbox": [
+      89,
+      2258,
+      152,
+      2295
+    ],
+    "category": "Page-footer",
+    "text": "108"
+  }
+]

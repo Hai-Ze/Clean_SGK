@@ -1,0 +1,249 @@
+[
+  {
+    "bbox": [
+      143,
+      185,
+      332,
+      268
+    ],
+    "category": "Page-header",
+    "text": "Bài 30"
+  },
+  {
+    "bbox": [
+      482,
+      181,
+      1238,
+      332
+    ],
+    "category": "Page-header",
+    "text": "CÔNG THỨC NHÂN XÁC SUẤT CHO HAI BIẾN CỐ ĐỘC LẬP"
+  },
+  {
+    "bbox": [
+      188,
+      420,
+      405,
+      470
+    ],
+    "category": "Section-header",
+    "text": "THUẬT NGỮ"
+  },
+  {
+    "bbox": [
+      188,
+      480,
+      489,
+      520
+    ],
+    "category": "List-item",
+    "text": "- Hai biến cố độc lập"
+  },
+  {
+    "bbox": [
+      188,
+      533,
+      567,
+      606
+    ],
+    "category": "List-item",
+    "text": "- Công thức nhân xác suất cho hai biến cố độc lập"
+  },
+  {
+    "bbox": [
+      617,
+      416,
+      978,
+      466
+    ],
+    "category": "Section-header",
+    "text": "KIẾN THỨC, KĨ NĂNG"
+  },
+  {
+    "bbox": [
+      599,
+      487,
+      1456,
+      570
+    ],
+    "category": "Text",
+    "text": "Tính xác suất của biến cố giao của hai biến cố độc lập bằng cách sử dụng công thức nhân xác suất và sơ đồ hình cây."
+  },
+  {
+    "bbox": [
+      313,
+      673,
+      789,
+      946
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      857,
+      673,
+      1334,
+      946
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      148,
+      964,
+      1496,
+      1050
+    ],
+    "category": "Text",
+    "text": "Tại vòng chung kết của một đại hội thể thao, vận động viên An thi đấu môn Bắn súng, vận động viên Bình thi đấu môn Bơi lội."
+  },
+  {
+    "bbox": [
+      148,
+      1066,
+      1496,
+      1153
+    ],
+    "category": "Text",
+    "text": "Biết rằng xác suất graceh huy chương của vận động viên An và vận động viên Bình tương ứng là 0,8 và 0,9. Hỏi xác suất để cả hai vận động viên đạt huy chương là bao nhiêu?"
+  },
+  {
+    "bbox": [
+      148,
+      1168,
+      1498,
+      1255
+    ],
+    "category": "Text",
+    "text": "Bài học này sẽ giúp em trả lời câu hỏi trên thông qua việc tìm hiểu công thức nhân xác suất cho hai biến cố độc lập."
+  },
+  {
+    "bbox": [
+      148,
+      1307,
+      1186,
+      1362
+    ],
+    "category": "Section-header",
+    "text": "1. CÔNG THỨC NHÂN XÁC SUẤT CHO HAI BIẾN CỐ ĐỘC LẬP"
+  },
+  {
+    "bbox": [
+      148,
+      1380,
+      1499,
+      1545
+    ],
+    "category": "Text",
+    "text": "HĐ1. Có hai các quả bóng có cùng kích thước và khối lượng. Hộp I có 6 quả màu trắng và 4 quả màu đen. Hộp II có 1 quả màu trắng và 7 quả màu đen. Bạn Long lấy ngẫu nhiên một quả bóng từI, bạn Hải lấy ngẫu nhiên một quả bóng từII. Xét các biến cố sau:"
+  },
+  {
+    "bbox": [
+      213,
+      1566,
+      876,
+      1611
+    ],
+    "category": "Text",
+    "text": "A: “Bạn Long lấy được quả bóng màu trắng”;"
+  },
+  {
+    "bbox": [
+      213,
+      1626,
+      832,
+      1670
+    ],
+    "category": "Text",
+    "text": "B: “Bạn Hải lấy được quả bóng màu đen”."
+  },
+  {
+    "bbox": [
+      148,
+      1688,
+      571,
+      1729
+    ],
+    "category": "List-item",
+    "text": "a) Tính $P(A)$, $P(B)$ và $P(AB)$."
+  },
+  {
+    "bbox": [
+      148,
+      1748,
+      635,
+      1789
+    ],
+    "category": "List-item",
+    "text": "b) So sánh $P(AB)$ và $P(A) \\cdot P(B)$."
+  },
+  {
+    "bbox": [
+      170,
+      1821,
+      812,
+      1864
+    ],
+    "category": "Text",
+    "text": "Nếu hai biến cố A và B độc lập với nhau thì"
+  },
+  {
+    "bbox": [
+      662,
+      1880,
+      978,
+      1920
+    ],
+    "category": "Formula",
+    "text": "$$ P(AB) = P(A) \\cdot P(B). $$"
+  },
+  {
+    "bbox": [
+      170,
+      1939,
+      1208,
+      1983
+    ],
+    "category": "Text",
+    "text": "Công thức này gọi là công thức nhân xác suất cho hai biến cố độc lập."
+  },
+  {
+    "bbox": [
+      115,
+      2015,
+      188,
+      2085
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      194,
+      2037,
+      1180,
+      2080
+    ],
+    "category": "Text",
+    "text": "Hai biến cố A và B trong HĐ1 độc lập hay không độc lập? At sao?"
+  },
+  {
+    "bbox": [
+      148,
+      2118,
+      1359,
+      2164
+    ],
+    "category": "Text",
+    "text": "Chú ý. Với hai biến cố A và B, nếu $P(AB) \\neq P(A)P(B)$ thì A và B không độc lập."
+  },
+  {
+    "bbox": [
+      94,
+      2205,
+      134,
+      2238
+    ],
+    "category": "Page-footer",
+    "text": "76"
+  }
+]

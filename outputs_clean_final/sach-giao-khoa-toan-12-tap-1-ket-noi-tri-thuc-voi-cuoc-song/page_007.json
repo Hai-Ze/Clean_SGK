@@ -1,0 +1,240 @@
+[
+  {
+    "bbox": [
+      151,
+      157,
+      448,
+      219
+    ],
+    "category": "Section-header",
+    "text": "# CHƯƠNG I"
+  },
+  {
+    "bbox": [
+      151,
+      226,
+      1378,
+      433
+    ],
+    "category": "Section-header",
+    "text": "## ỨNG DỤNG ĐẠO HÀM ĐỂ KHẢO SÁT VÀ VỀ ĐỒ THỊ HÀM SỐ"
+  },
+  {
+    "bbox": [
+      151,
+      605,
+      593,
+      807
+    ],
+    "category": "Text",
+    "text": "Trong chương này chúng ta ứng dụng đạo hàm để khảo sát sự biến thiên, vẽ đồ thị của hàm số và giải quyết những vấn đề thực tiễn liên quan."
+  },
+  {
+    "bbox": [
+      659,
+      525,
+      1495,
+      1041
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      151,
+      1130,
+      285,
+      1225
+    ],
+    "category": "Section-header",
+    "text": "##�Bài 1"
+  },
+  {
+    "bbox": [
+      444,
+      1130,
+      1162,
+      1270
+    ],
+    "category": "Section-header",
+    "text": "### TÍNH ĐƠN ĐIỆU VÀ CỰC TRỊ CỦA HÀM SỐ"
+  },
+  {
+    "bbox": [
+      189,
+      1341,
+      406,
+      1390
+    ],
+    "category": "Section-header",
+    "text": "#### THUẬT NGỮ"
+  },
+  {
+    "bbox": [
+      189,
+      1394,
+      426,
+      1431
+    ],
+    "category": "List-item",
+    "text": "- Bảng biến thiên"
+  },
+  {
+    "bbox": [
+      189,
+      1437,
+      355,
+      1475
+    ],
+    "category": "List-item",
+    "text": "- Đồng biến"
+  },
+  {
+    "bbox": [
+      189,
+      1481,
+      377,
+      1519
+    ],
+    "category": "List-item",
+    "text": "- Nghịch biến"
+  },
+  {
+    "bbox": [
+      189,
+      1527,
+      325,
+      1561
+    ],
+    "category": "List-item",
+    "text": "- Cực đại"
+  },
+  {
+    "bbox": [
+      189,
+      1569,
+      331,
+      1605
+    ],
+    "category": "List-item",
+    "text": "- Cực tiểu"
+  },
+  {
+    "bbox": [
+      189,
+      1615,
+      310,
+      1649
+    ],
+    "category": "List-item",
+    "text": "- Cực trị"
+  },
+  {
+    "bbox": [
+      504,
+      1337,
+      863,
+      1388
+    ],
+    "category": "Section-header",
+    "text": "#### KIẾN THỨC, KĨ NĂNG"
+  },
+  {
+    "bbox": [
+      504,
+      1394,
+      1462,
+      1467
+    ],
+    "category": "List-item",
+    "text": "- NHận biết tính đồng biến, nghịch biến của một hàm số trên một khoảng dựa vào dấu đạo hàm cấp một của nó."
+  },
+  {
+    "bbox": [
+      504,
+      1471,
+      1462,
+      1512
+    ],
+    "category": "List-item",
+    "text": "- Thể hiện tính đồng biến, nghịch biến của hàm số trong bảng biến thiên."
+  },
+  {
+    "bbox": [
+      504,
+      1516,
+      1462,
+      1589
+    ],
+    "category": "List-item",
+    "text": "- NHận biết tính đơn điệu của hàm số thông qua bảng biến thiên hoặc thông qua hình ảnh hình học của đồ thị hàm số."
+  },
+  {
+    "bbox": [
+      504,
+      1597,
+      1462,
+      1676
+    ],
+    "category": "List-item",
+    "text": "- NHận biết điểm cực trị, giá trị cực trị của hàm số thông qua bảng biến thiên hoặc thông qua hình ảnh hình học của đồ thị hàm số."
+  },
+  {
+    "bbox": [
+      151,
+      1737,
+      1499,
+      1873
+    ],
+    "category": "Text",
+    "text": "Xét một chất điểm chuyển động trên một trục số nằm ngang, chiều dương từ trái sang phải (H.1.1). Giả sử vị trí $s(t)$ (mét) của chất điểm trên trục số đã chọn tại thời điểm $t$ (giây) được cho bởi công thức"
+  },
+  {
+    "bbox": [
+      642,
+      1887,
+      1005,
+      1932
+    ],
+    "category": "Formula",
+    "text": "$$ s(t) = t^3 - 9t^2 + 15t, t \\ge 0. $$"
+  },
+  {
+    "bbox": [
+      151,
+      1954,
+      1499,
+      2044
+    ],
+    "category": "Text",
+    "text": "Hỏi trong khoảng thời gian nào thì chất điểm chuyển động sang phải, trong khoảng thời gian nào thì chất điểm chuyển động sang trái?"
+  },
+  {
+    "bbox": [
+      426,
+      2094,
+      1165,
+      2163
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      713,
+      2173,
+      830,
+      2205
+    ],
+    "category": "Caption",
+    "text": "Hình 1.1"
+  },
+  {
+    "bbox": [
+      1520,
+      2211,
+      1541,
+      2243
+    ],
+    "category": "Page-footer",
+    "text": "5"
+  }
+]

@@ -1,0 +1,182 @@
+[
+  {
+    "bbox": [
+      138,
+      181,
+      1454,
+      276
+    ],
+    "category": "Text",
+    "text": "b) Do $a = 8, b = 9, c = 6$ nên tam giác $ABC$ có nữa chu vi $p = \\frac{8+9+6}{2} = \\frac{23}{2}$."
+  },
+  {
+    "bbox": [
+      186,
+      293,
+      1486,
+      495
+    ],
+    "category": "Text",
+    "text": "Suy ra $p - a = \\frac{7}{2}, p - b = \\frac{5}{2}$ và $p - c = \\frac{11}{2}$. Từ đó, theo công thức Heron ta được diện tích của tam giác là $S = \\sqrt{\\frac{23}{2} \\cdot \\frac{7}{2} \\cdot \\frac{5}{2} \\cdot \\frac{11}{2}} = \\frac{\\sqrt{8855}}{4}$."
+  },
+  {
+    "bbox": [
+      186,
+      513,
+      1486,
+      729
+    ],
+    "category": "Text",
+    "text": "Suy ra bán kính đường tròn nội tiếp $r = \\frac{S}{p} = \\frac{\\sqrt{8855}}{46}$ và bán kính đường tròn ngoại tiếp $R = \\frac{abc}{4S} = \\frac{432}{\\sqrt{8855}}$."
+  },
+  {
+    "bbox": [
+      141,
+      751,
+      301,
+      793
+    ],
+    "category": "Section-header",
+    "text": "## NHận xét"
+  },
+  {
+    "bbox": [
+      138,
+      805,
+      1486,
+      902
+    ],
+    "category": "List-item",
+    "text": "- Định lí côsin giúp ta giải tam giác trong trường hợp biết ba cạnh của tam giác hoặc biết hai cạnh và góc xen giữa hai cạnh đó (bài tập 3.8 và 3.9)."
+  },
+  {
+    "bbox": [
+      138,
+      914,
+      1486,
+      1221
+    ],
+    "category": "List-item",
+    "text": "- Từ $\\cos A = \\frac{53}{108}$, sử dụng hệ thức cơ bản (bài tập 3.3, SGK Toán 10, tập một), tính được $\\sin A = \\frac{\\sqrt{8855}}{108}$. Từ đó, sử dụng công thức $S = \\frac{1}{2}bc \\sin A$ ta cũng thu được $S = \\frac{\\sqrt{8855}}{4}$."
+  },
+  {
+    "bbox": [
+      138,
+      1260,
+      1124,
+      1315
+    ],
+    "category": "Text",
+    "text": "**Ví dụ 2.** Cho tam giác $ABC$ có $\\hat{A} = 15^\\circ, c = 6$ và $\\hat{B} = 120^\\circ$."
+  },
+  {
+    "bbox": [
+      138,
+      1336,
+      611,
+      1381
+    ],
+    "category": "Text",
+    "text": "a) Tính độ dài các cạnh $a, b$."
+  },
+  {
+    "bbox": [
+      138,
+      1393,
+      1472,
+      1443
+    ],
+    "category": "Text",
+    "text": "b) Tính độ dài bán kính đường tròn ngoại tiếp tam giác và diện tích của tam giác."
+  },
+  {
+    "bbox": [
+      138,
+      1457,
+      623,
+      1506
+    ],
+    "category": "Text",
+    "text": "c) Tính độ dài đường cao $h_a$."
+  },
+  {
+    "bbox": [
+      141,
+      1538,
+      216,
+      1577
+    ],
+    "category": "Section-header",
+    "text": "##解"
+  },
+  {
+    "bbox": [
+      138,
+      1599,
+      1036,
+      1653
+    ],
+    "category": "Text",
+    "text": "a) Do $\\hat{A} = 15^\\circ, \\hat{B} = 120^\\circ$ nên $\\hat{C} = 180^\\circ - \\hat{A} - \\hat{B} = 45^\\circ$."
+  },
+  {
+    "bbox": [
+      186,
+      1672,
+      628,
+      1722
+    ],
+    "category": "Text",
+    "text": "Áp dụng định lí sin ta được:"
+  },
+  {
+    "bbox": [
+      421,
+      1739,
+      1194,
+      1834
+    ],
+    "category": "Formula",
+    "text": "$$\na = \\frac{c}{\\sin C} \\cdot \\sin A = \\frac{6}{\\sin 45^\\circ} \\cdot \\sin 15^\\circ = 3(\\sqrt{3} - 1),\n$$"
+  },
+  {
+    "bbox": [
+      421,
+      1845,
+      1124,
+      1939
+    ],
+    "category": "Formula",
+    "text": "$$\nb = \\frac{c}{\\sin C} \\cdot \\sin B = \\frac{6}{\\sin 45^\\circ} \\cdot \\sin 120^\\circ = 3\\sqrt{6}.\n$$"
+  },
+  {
+    "bbox": [
+      138,
+      1956,
+      1227,
+      2006
+    ],
+    "category": "Text",
+    "text": "b) Theo định lí sin, bán kính đường tròn ngoại tiếp của tam giác là"
+  },
+  {
+    "bbox": [
+      560,
+      2020,
+      1060,
+      2115
+    ],
+    "category": "Formula",
+    "text": "$$\nR = \\frac{c}{2\\sin C} = \\frac{6}{2\\sin 45^\\circ} = 3\\sqrt{2}.\n$$"
+  },
+  {
+    "bbox": [
+      1440,
+      2196,
+      1486,
+      2231
+    ],
+    "category": "Page-footer",
+    "text": "35"
+  }
+]

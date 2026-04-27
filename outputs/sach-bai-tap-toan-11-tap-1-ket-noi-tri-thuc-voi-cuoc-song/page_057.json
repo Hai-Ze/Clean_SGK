@@ -1,0 +1,190 @@
+[
+  {
+    "bbox": [
+      126,
+      133,
+      1264,
+      208
+    ],
+    "category": "List-item",
+    "text": "4.7. Cho字紛 diện ABCD và các điểm M, N, P lần lượt thuộc các cạnh AB, AC, AD. Gọi O là một điểm nằm trong tam giác BCD."
+  },
+  {
+    "bbox": [
+      166,
+      208,
+      973,
+      249
+    ],
+    "category": "List-item",
+    "text": "a) Xác định giao tuyến của hai mặt phẳng (ABO) và (ACD)."
+  },
+  {
+    "bbox": [
+      166,
+      252,
+      975,
+      293
+    ],
+    "category": "List-item",
+    "text": "b) Xác định giao tuyến của hai mặt phẳng (ABO) và (MNP)."
+  },
+  {
+    "bbox": [
+      166,
+      295,
+      1063,
+      336
+    ],
+    "category": "List-item",
+    "text": "c) Xác định giao điểm của đường thẳng AO và mặt phẳng (MNP)."
+  },
+  {
+    "bbox": [
+      126,
+      349,
+      1264,
+      496
+    ],
+    "category": "List-item",
+    "text": "4.8. Cho hình字紛 diện SABC và các điểm A', B', C' lần lượt thuộc các cạnh SA, SB, SC. Giả sử hai đường thẳng B'C' và BC cắt nhau tại D, hai đường thẳng C'A' và CA cắt nhau tại E và hai đường thẳng A'B' và AB cắt nhau tại F. Chứng minh rằng ba điểm D, E, F thẳng hàng."
+  },
+  {
+    "bbox": [
+      126,
+      506,
+      1264,
+      653
+    ],
+    "category": "List-item",
+    "text": "4.9. Cho hai mặt phẳng (P) và (Q) cắt nhau theo giao tuyến d và một điểm O nằm ngoài cả hai mặt phẳng đó. Gọi A, B là hai điểm phân biệt thuộc mặt phẳng (P) sao cho AB cắt d tại C. Gọi D, E lần lượt là giao điểm của hai đường thẳng OA, OB và mặt phẳng (Q). Chứng minh rằng ba điểm C, D, E thẳng hàng."
+  },
+  {
+    "bbox": [
+      126,
+      663,
+      1264,
+      773
+    ],
+    "category": "List-item",
+    "text": "4.10. Đánh dấu một điểm trên mép của tờ giấy A4 và dùng kéo cắt một đường bất kì đi qua điểm đó (trong khi cắt không xoay kéo). Hãy giải thích vì sao đường cắt nhận được trên tờ giấy luôn là đường thẳng."
+  },
+  {
+    "bbox": [
+      126,
+      784,
+      832,
+      1071
+    ],
+    "category": "List-item",
+    "text": "4.11. Bạn Huy đổ nước màu vào một chiếc bể cá có các mặt đều làm bằng kính phẳng. Sau một vài hôm nước bay hot một phần và để lại trên thành bể các vệt màu như trong Hình 4.5. Huy quan sát thấy rằng, dù bể cá có hình dạng như thế nào, miễn là các mặt đều phẳng, thì vệt màu trên mỗi thành bể đều là các đường thẳng. Hãy giải thích vì sao."
+  },
+  {
+    "bbox": [
+      891,
+      768,
+      1226,
+      1030
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      1013,
+      1046,
+      1134,
+      1077
+    ],
+    "category": "Caption",
+    "text": "Hình 4.5"
+  },
+  {
+    "bbox": [
+      126,
+      1079,
+      832,
+      1329
+    ],
+    "category": "List-item",
+    "text": "4.12. Một số chiếc bàn có thiết kế khung sát là hai hình chữ nhật có thể xoay quanh một trục, mặt bàn là một tấm gỗ phẳng được đặt lên phần khung như trong Hình 4.6. Tính chất hình học nào giải thích việc mặt bàn có thể được giữ cố định bởi khung sát? (Giả sử khung sát chắc chắn và được đặt cân đối)."
+  },
+  {
+    "bbox": [
+      857,
+      1085,
+      1247,
+      1298
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      1021,
+      1304,
+      1141,
+      1335
+    ],
+    "category": "Caption",
+    "text": "Hình 4.6"
+  },
+  {
+    "bbox": [
+      641,
+      1391,
+      747,
+      1431
+    ],
+    "category": "Section-header",
+    "text": "BÀI 11"
+  },
+  {
+    "bbox": [
+      333,
+      1469,
+      1058,
+      1524
+    ],
+    "category": "Section-header",
+    "text": "HAI ĐƯỜNG THẢNG SONG SONG"
+  },
+  {
+    "bbox": [
+      126,
+      1566,
+      492,
+      1606
+    ],
+    "category": "Section-header",
+    "text": "A. KIẾN THỨC CẦN NHỚ"
+  },
+  {
+    "bbox": [
+      126,
+      1627,
+      965,
+      1668
+    ],
+    "category": "List-item",
+    "text": "1. Vị trí tương đối của hai đường thẳng trong không gian"
+  },
+  {
+    "bbox": [
+      166,
+      1670,
+      1264,
+      1749
+    ],
+    "category": "List-item",
+    "text": "- Nếu hai đường thẳng cùng nằm trong một mặt phẳng thì ta nói chúng đồng phẳng. Khi đó chúng có thể song song, cắt nhau hoặc trùng nhau (H.4.7)."
+  },
+  {
+    "bbox": [
+      126,
+      1823,
+      162,
+      1849
+    ],
+    "category": "Page-footer",
+    "text": "56"
+  }
+]

@@ -1,0 +1,72 @@
+[
+  {
+    "bbox": [
+      192,
+      208,
+      1449,
+      305
+    ],
+    "category": "Text",
+    "text": "Toạ độ cầu $(r; \\theta; \\phi)$ và toạ độ Descartes $(x; y; z)$ của $M$ liên hệ với nhau qua các công thức:"
+  },
+  {
+    "bbox": [
+      507,
+      336,
+      1132,
+      592
+    ],
+    "category": "Formula",
+    "text": "$$ \\begin{cases} r = \\sqrt{x^2 + y^2 + z^2} \\\\ \\tan\\theta = \\frac{y}{x} \\\\ \\cos\\phi = \\frac{z}{\\sqrt{x^2 + y^2 + z^2}} \\end{cases} \\quad \\text{và} \\quad \\begin{cases} x = r \\cos\\theta \\sin\\phi \\\\ y = r \\sin\\theta \\sin\\phi \\\\ z = r \\cos\\phi. \\end{cases} $$"
+  },
+  {
+    "bbox": [
+      498,
+      648,
+      1152,
+      1238
+    ],
+    "category": "Picture",
+    "text": ""
+  },
+  {
+    "bbox": [
+      727,
+      1273,
+      862,
+      1306
+    ],
+    "category": "Caption",
+    "text": "Hình 2.46"
+  },
+  {
+    "bbox": [
+      192,
+      1329,
+      1469,
+      1513
+    ],
+    "category": "Text",
+    "text": "Trong một số trường hợp, người ta thay góc cực $\\phi$ bởi góc nâng (hay góc vĩ độ) $\\varphi = \\frac{\\pi}{2} - \\phi$ ($-\\frac{\\pi}{2} \\le \\varphi \\le \\frac{\\pi}{2}$). Khi đó toạ độ cầu $(r; \\theta; \\phi)$ và toạ độ Descartes $(x; y; z)$ cũng được liên hệ với nhau bởi các công thức tương tự như trên."
+  },
+  {
+    "bbox": [
+      192,
+      1536,
+      1469,
+      1788
+    ],
+    "category": "Text",
+    "text": "Toạ độ cầu thuận tiện cho việc tính toán trên mặt cầu và trên một số đối tượng có tính đối xứng, do đó, được sử dụng phổ biến trong toán học, vật lí, địa lí và thiên văn. Cơ quan Hàng không và Vũ trụ Hoa Kỳ NASA (National Aeronautics and Space Administration) sử dụng toạ độ địa hình (Topodetic coordinates), một dạng tương tự của toạ độ cầu, trong việc xác định vị trí của vật thể trong không gian."
+  },
+  {
+    "bbox": [
+      93,
+      2211,
+      134,
+      2243
+    ],
+    "category": "Page-footer",
+    "text": "66"
+  }
+]

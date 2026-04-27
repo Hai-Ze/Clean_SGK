@@ -1,0 +1,208 @@
+[
+  {
+    "bbox": [
+      167,
+      178,
+      1479,
+      266
+    ],
+    "category": "Text",
+    "text": "Hình chiếu song song của một hình $H$ lên mặt phẳng ($P$) theo phương $l$ không song song với bề mặt nào của hình $H$ được gọi là hình chiếu trục đo của $H$."
+  },
+  {
+    "bbox": [
+      114,
+      314,
+      188,
+      387
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      192,
+      344,
+      1497,
+      432
+    ],
+    "category": "Text",
+    "text": "Tại sao hình chiếu trục đo thường thể hiện nhiều mặt của vật thể hơn so với hình chiếu vuông góc?"
+  },
+  {
+    "bbox": [
+      148,
+      465,
+      1497,
+      639
+    ],
+    "category": "Text",
+    "text": "**Nhận xét.** Vì hình chiếu trục đo thường thể hiện được nhiều mặt của vật thể hơn so với hình chiếu vuông góc nên nó giúp người xem hình dung vật thể rõ ràng hơn. Trên thực tế, hầu hết các hình biểu diễn có tính lập thể (hay hình 3D) mà em đã từng gặp đều là hình chiếu trục đo (H.3.18)."
+  },
+  {
+    "bbox": [
+      460,
+      675,
+      1266,
+      888
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      763,
+      913,
+      885,
+      941
+    ],
+    "category": "Caption",
+    "text": "Hình 3.18"
+  },
+  {
+    "bbox": [
+      106,
+      975,
+      1499,
+      1059
+    ],
+    "category": "Text",
+    "text": ">> **Ví dụ 6.** Trong các hình chiếu song song sau (H.3.19), hình nào là hình chiếu trục đo của một hình lập phương?"
+  },
+  {
+    "bbox": [
+      434,
+      1061,
+      1141,
+      1271
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      528,
+      1291,
+      555,
+      1320
+    ],
+    "category": "Text",
+    "text": "a)"
+  },
+  {
+    "bbox": [
+      795,
+      1291,
+      823,
+      1320
+    ],
+    "category": "Text",
+    "text": "b)"
+  },
+  {
+    "bbox": [
+      1038,
+      1291,
+      1065,
+      1320
+    ],
+    "category": "Text",
+    "text": "c)"
+  },
+  {
+    "bbox": [
+      763,
+      1356,
+      885,
+      1384
+    ],
+    "category": "Caption",
+    "text": "Hình 3.19"
+  },
+  {
+    "bbox": [
+      150,
+      1440,
+      217,
+      1473
+    ],
+    "category": "Section-header",
+    "text": "Giải"
+  },
+  {
+    "bbox": [
+      148,
+      1495,
+      1499,
+      1709
+    ],
+    "category": "Text",
+    "text": "Trong Hình 3.19a và 3.19b chỉ thấy được hai mặt của hình lập phương, tức là phép chiếu song song tương ứng có phương chiếu song song với ít nhất một mặt của hình lập phương. Vì vậy Hình 3.19a và 3.19b không là hình chiếu trục đo của hình lập phương. Trong Hình 3.19c có thể thấy được cả ba mặt của hình lập phương nên hình này là hình chiếu trục đo của hình lập phương."
+  },
+  {
+    "bbox": [
+      106,
+      1742,
+      1497,
+      1824
+    ],
+    "category": "Text",
+    "text": ">> **Lernien tập 6.** Trong các hình chiếu song song sau (H.3.20), hình nào thể hiện đúng hình chiếu trục đo của một hình集合 chữ nhật?"
+  },
+  {
+    "bbox": [
+      295,
+      1848,
+      1291,
+      2054
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      379,
+      2078,
+      406,
+      2107
+    ],
+    "category": "Text",
+    "text": "a)"
+  },
+  {
+    "bbox": [
+      741,
+      2078,
+      768,
+      2107
+    ],
+    "category": "Text",
+    "text": "b)"
+  },
+  {
+    "bbox": [
+      1181,
+      2078,
+      1208,
+      2107
+    ],
+    "category": "Text",
+    "text": "c)"
+  },
+  {
+    "bbox": [
+      749,
+      2133,
+      870,
+      2161
+    ],
+    "category": "Caption",
+    "text": "Hình 3.20"
+  },
+  {
+    "bbox": [
+      94,
+      2206,
+      134,
+      2238
+    ],
+    "category": "Page-footer",
+    "text": "60"
+  }
+]

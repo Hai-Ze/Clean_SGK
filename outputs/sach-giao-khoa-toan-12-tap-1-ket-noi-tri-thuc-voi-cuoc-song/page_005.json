@@ -1,0 +1,72 @@
+[
+  {
+    "bbox": [
+      648,
+      138,
+      999,
+      217
+    ],
+    "category": "Section-header",
+    "text": "LỜI NÓI ĐẦU"
+  },
+  {
+    "bbox": [
+      249,
+      463,
+      638,
+      504
+    ],
+    "category": "Text",
+    "text": "Các em học sinh yêu quý!"
+  },
+  {
+    "bbox": [
+      247,
+      538,
+      1402,
+      802
+    ],
+    "category": "Text",
+    "text": "Trên tay các em là cuốn *TOÁN 12* của bộ sách “Kết nối tri thức với cuộc sống”. Đúng như tên gọi của bộ sách, các kiến thức trình bày ở đây chủ yếu xuất phát từ những tình huống của cuộc sống quanh ta và trở lại giúp ta giải quyết những vấn đề của cuộc sống. Vì thế, khi học Toán theo cuốn sách này, các em sẽ cảm nhận được rằng, Toán học thật là gần gũi."
+  },
+  {
+    "bbox": [
+      247,
+      837,
+      1402,
+      1209
+    ],
+    "category": "Text",
+    "text": "Đoạn mở đầu của các chương, các bài học thường đưa ra những tình huống, những ví dụ thực tế cho thấy sự cần thiết phải đưa đến những khái niệm toán học mới. Qua đó, các em sẽ được trau dồi những kĩ năng cần thiết cho một công dân trong thời hiện đại, đó là khả năng “mô hình hoá”. Khi đã đưa vấn đề thực tiễn về bài toán (mô hình toán học), chúng ta sẽ phát hiện thêm những kiến thức toán học mới, để cùng với những kiến thức đã biết giải quyết bài toán thực tiễn đặt ra."
+  },
+  {
+    "bbox": [
+      247,
+      1243,
+      1402,
+      1448
+    ],
+    "category": "Text",
+    "text": "Hi vọng rằng, qua mỗi bài học, mỗi chương sách, qua mỗi vòng lặp từ thực tiễn đến tri thức toán học, rồi từ tri thức toán học quay về thực tiễn, *TOÁN 12* sẽ giúp các em trưởng thành nhanh chóng và trở thành người bạn thân thiết của các em."
+  },
+  {
+    "bbox": [
+      249,
+      1486,
+      859,
+      1531
+    ],
+    "category": "Text",
+    "text": "Chúc các em thành công cùng *TOÁN 12*!"
+  },
+  {
+    "bbox": [
+      1519,
+      2212,
+      1541,
+      2243
+    ],
+    "category": "Page-footer",
+    "text": "3"
+  }
+]

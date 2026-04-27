@@ -1,0 +1,142 @@
+[
+  {
+    "bbox": [
+      136,
+      175,
+      1454,
+      262
+    ],
+    "category": "List-item",
+    "text": "6.61. Cho hình chữ nhật $ABCD$ có $AB = 6$ cm, $AD = 13$ cm. Tìm vị trí điểm $M$ trên cạnh $AD$ sao cho $BM = 2MD$."
+  },
+  {
+    "bbox": [
+      136,
+      285,
+      1454,
+      572
+    ],
+    "category": "List-item",
+    "text": "6.62. Trong Vật lí ta biết rằng, khi một vật được ném xiên với vận tốc ban đâu $v_0$, góc ném hợp với phương ngang $Ox$ một góc $\\alpha$, nếu ta bỏ qua sức cản của không khí và gió, vật chỉ chịu tác động của trọng lực với gia tốc trọng trường $g \\approx 9,8$ m/s$^2$, thì độ cao $y$ (so với mặt đất) của vật phụ thuộc vào khoảng cách theo phương ngang $x$ (tính đến mặt đất tại điểm ném) theo một hàm số bậc hai cho bởi công thức"
+  },
+  {
+    "bbox": [
+      605,
+      591,
+      1036,
+      683
+    ],
+    "category": "Formula",
+    "text": "$$ y = \\frac{-g}{2v_0^2 \\cos^2 \\alpha} x^2 + x \\tan \\alpha. $$"
+  },
+  {
+    "bbox": [
+      417,
+      683,
+      1205,
+      1103
+    ],
+    "category": "Picture",
+    "text": ""
+  },
+  {
+    "bbox": [
+      182,
+      1139,
+      1454,
+      1227
+    ],
+    "category": "Text",
+    "text": "Như vậy quỹ đạo chuyển động của vật là một phần của đường parabol. Hãy xác định"
+  },
+  {
+    "bbox": [
+      182,
+      1237,
+      946,
+      1285
+    ],
+    "category": "Text",
+    "text": "a) Các hệ số $a$, $b$ và $c$ của hàm số bậc hai này;"
+  },
+  {
+    "bbox": [
+      182,
+      1293,
+      884,
+      1340
+    ],
+    "category": "Text",
+    "text": "b) độ cao lớn nhất mà vật có thể đạt được;"
+  },
+  {
+    "bbox": [
+      182,
+      1350,
+      1454,
+      1451
+    ],
+    "category": "Text",
+    "text": "c) Giả sử vận tốc ban đâu $v_0$ không đổi. Từ kết quả câu b) hãy xác định góc ném $\\alpha$ để độ cao lớn nhất của vật đạt giá trị lớn nhất."
+  },
+  {
+    "bbox": [
+      182,
+      1461,
+      1454,
+      1638
+    ],
+    "category": "Text",
+    "text": "d) Một quả bóng được đá từ mặt đất lên cao với vận tốc ban đâu $v_0 = 20$ m/s và góc đá so với phương ngang là $\\alpha = 45^\\circ$. Khi quả bóng ở độ cao trên 5 m thì khoảng cách theo phương ngang từ vị trí của quả bóng đến vị trí đá bóng nằm trong khoảng nào (làm tròn kết quả đến hàng phần trăm)?"
+  },
+  {
+    "bbox": [
+      136,
+      1658,
+      1454,
+      1783
+    ],
+    "category": "List-item",
+    "text": "6.63. Một công ty kinh doanh máy tính cầm tay thấy rằng khi bán máy ở mức giá $x$ (nghìn đồng) một chiếc thì số lượng máy bán được $n$ cho bởi phương trình $n = 1\\,200\\,000 - 1\\,200x$."
+  },
+  {
+    "bbox": [
+      182,
+      1791,
+      1454,
+      1881
+    ],
+    "category": "Text",
+    "text": "a) Tìm công thức biểu diễn doanh thu $R$ như là hàm số của đơn giá $x$. Tìm miền xác định của hàm số $R = R(x)$."
+  },
+  {
+    "bbox": [
+      182,
+      1878,
+      1454,
+      1965
+    ],
+    "category": "Text",
+    "text": "b) máy tính được bán ở đơn giá nào sẽ cho doanh thu lớn nhất? Tính doanh thu lớn nhất và số máy tính bán được trong trường hợp đó."
+  },
+  {
+    "bbox": [
+      182,
+      1962,
+      1454,
+      2050
+    ],
+    "category": "Text",
+    "text": "c) Với đơn giá nào thì công ty sẽ đạt được doanh thu trên 200 tỉ đồng (làm tròn đến nghìn đồng)?"
+  },
+  {
+    "bbox": [
+      1412,
+      2158,
+      1454,
+      2193
+    ],
+    "category": "Page-footer",
+    "text": "27"
+  }
+]

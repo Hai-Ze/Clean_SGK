@@ -1,0 +1,248 @@
+[
+  {
+    "bbox": [
+      142,
+      206,
+      894,
+      248
+    ],
+    "category": "Section-header",
+    "text": "Ví dụ 4. Hãy giải bài toán trong tình huống mở đầu."
+  },
+  {
+    "bbox": [
+      183,
+      252,
+      247,
+      284
+    ],
+    "category": "Text",
+    "text": "Giải"
+  },
+  {
+    "bbox": [
+      183,
+      294,
+      1061,
+      522
+    ],
+    "category": "Text",
+    "text": "Ta biểu thị hai bờ sông là hai đường thẳng song song $d_1, d_2$ (H.4.17). Giả sử tàu xuất phát từ $A \\in d_1$ và bánh lái luôn được giữ để tàu tạo với bờ góc $\\alpha$. Gọi $\\vec{v}_r$ và $\\vec{v}_n$ lần lượt là vecto vận tốc riêng của tàu và vận tốc dòng nước. Gọi $M, N$ là các điểm sao cho $\\vec{v}_r = \\overline{AM}, \\vec{v}_n = \\overline{MN}$."
+  },
+  {
+    "bbox": [
+      1086,
+      232,
+      1465,
+      479
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      1205,
+      478,
+      1336,
+      507
+    ],
+    "category": "Caption",
+    "text": "Hình 4.17"
+  },
+  {
+    "bbox": [
+      183,
+      527,
+      1314,
+      573
+    ],
+    "category": "Text",
+    "text": "Khi đó tàu chuyển động với vecto vận tốc thực tế là $\\vec{v} = \\vec{v}_r + \\vec{v}_n = \\overline{AM} + \\overline{MN} = \\overline{AN}$."
+  },
+  {
+    "bbox": [
+      183,
+      573,
+      1462,
+      691
+    ],
+    "category": "Text",
+    "text": "Gọi $B, C$ tương ứng là giao điểm của $AN, AM$ với $d_2$. Tàu chuyển động thẳng từ $A$ đến $B$ với vecto vận tốc thực tế $\\overline{AN}$, do đó thời gian cần thiết để tàu sang được bờ $d_2$ là $\\frac{AB}{AN} = \\frac{AC}{AM}$."
+  },
+  {
+    "bbox": [
+      183,
+      678,
+      1451,
+      753
+    ],
+    "category": "Text",
+    "text": "Mặt khác, $AM = |\\vec{v}_r|$ không đổi nên $\\frac{AC}{AM}$ nhỏ nhất $\\Leftrightarrow AC$ nhỏ nhất $\\Leftrightarrow AC \\perp d_2 \\Leftrightarrow AM \\perp d_2$."
+  },
+  {
+    "bbox": [
+      183,
+      753,
+      1461,
+      796
+    ],
+    "category": "Text",
+    "text": "Vậy để tàu sang được bờ bên kia nhanh nhất, ta cần giữ bánh lái để tàu luôn vuông góc với bờ."
+  },
+  {
+    "bbox": [
+      142,
+      854,
+      1018,
+      1068
+    ],
+    "category": "Section-header",
+    "text": "Vận dụng. Tính lực kéo cần thiết để kéo một khẩu pháo có trọng lượng 22 148 N (ứng với khối lượng xấp xỉ 2 260 kg) lên một con dốc nghiêng 30° so với phương nằm ngang (H.4.18). Nếu lực kéo của mỗi người bằng 100 N, thì cần tối少ي bao nhiêu người để kéo pháo?"
+  },
+  {
+    "bbox": [
+      1112,
+      819,
+      1414,
+      1035
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      1198,
+      1049,
+      1328,
+      1079
+    ],
+    "category": "Caption",
+    "text": "Hình 4.18"
+  },
+  {
+    "bbox": [
+      183,
+      1105,
+      1465,
+      1296
+    ],
+    "category": "Text",
+    "text": "Chú ý. Ta coi khẩu pháo chịu tác động của ba lực: trọng lực $\\vec{P}$ (có độ lớn $|\\vec{P}| = 22 148$ N, có phương vuông góc với phương nằm ngang và hướng xuống dưới), phản lực $\\vec{w}$ (có độ lớn $|\\vec{w}| = |\\vec{P}|\\cos 30^\\circ$, có phương vuông góc với mặt dốc và hướng lên trên) và lực kéo $\\vec{F}$ (theo phương dốc, hướng từ chân dốc lên đỉnh dốc)."
+  },
+  {
+    "bbox": [
+      183,
+      1344,
+      338,
+      1395
+    ],
+    "category": "Section-header",
+    "text": "BÀI TẬP"
+  },
+  {
+    "bbox": [
+      183,
+      1411,
+      865,
+      1454
+    ],
+    "category": "Text",
+    "text": "4.6. Cho bốn điểm $A, B, C, D$. Chứng minh rằng:"
+  },
+  {
+    "bbox": [
+      224,
+      1461,
+      587,
+      1504
+    ],
+    "category": "Formula",
+    "text": "a) $\\overline{AB} + \\overline{BC} + \\overline{CD} + \\overline{DA} = \\vec{0}$;"
+  },
+  {
+    "bbox": [
+      727,
+      1461,
+      1044,
+      1504
+    ],
+    "category": "Formula",
+    "text": "b) $\\overline{AC} - \\overline{AD} = \\overline{BC} - \\overline{BD}$."
+  },
+  {
+    "bbox": [
+      183,
+      1513,
+      1449,
+      1596
+    ],
+    "category": "Text",
+    "text": "4.7. Cho hình bình hành $ABCD$. Hãy tìm điểm $M$ để $\\overline{BM} = \\overline{AB} + \\overline{AD}$. Tìm mối quan hệ giữa hai vecto $\\overline{CD}$ và $\\overline{CM}$."
+  },
+  {
+    "bbox": [
+      183,
+      1610,
+      1084,
+      1692
+    ],
+    "category": "Text",
+    "text": "4.8. Cho tam giác đều $ABC$ có cạnh bằng a. Tính độ dài của các vecto $\\overline{AB} - \\overline{AC}, \\overline{AB} + \\overline{AC}$."
+  },
+  {
+    "bbox": [
+      183,
+      1702,
+      1084,
+      1798
+    ],
+    "category": "Text",
+    "text": "4.9. Hình 4.19 biểu diễn hai lực $\\vec{F}_1, \\vec{F}_2$ cùng tác động lên một vật, cho $|\\vec{F}_1| = 3$ N, $|\\vec{F}_2| = 2$ N. Tính độ lớn của hợp lực $\\vec{F}_1 + \\vec{F}_2$."
+  },
+  {
+    "bbox": [
+      1144,
+      1584,
+      1440,
+      1755
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      1205,
+      1767,
+      1336,
+      1796
+    ],
+    "category": "Caption",
+    "text": "Hình 4.19"
+  },
+  {
+    "bbox": [
+      183,
+      1801,
+      1048,
+      2101
+    ],
+    "category": "Text",
+    "text": "4.10. Hai con tàu xuất phát cùng lúc từ bờ bên này để sang bờ bên kia của dòng sông với vận tốc riêng không đổi và có độ lớn bằng nhau. Hai tàu luôn được giữ lái sao cho chúng tạo với bờ cùng một góc nhọn nhưng một tàu hướng xuống hạ lưu, một tàu hướng lên thưởng nguồn (hình bên). Vận tốc dòng nước là đáng kể, các yếu tố bên ngoài khác không ảnh hưởng tới vận tốc của các tàu. Hỏi tàu nào sang bờ bên kia trước?"
+  },
+  {
+    "bbox": [
+      1072,
+      1815,
+      1463,
+      2054
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      130,
+      2154,
+      169,
+      2184
+    ],
+    "category": "Page-footer",
+    "text": "54"
+  }
+]

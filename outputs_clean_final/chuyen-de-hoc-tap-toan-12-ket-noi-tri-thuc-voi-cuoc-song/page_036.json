@@ -1,0 +1,160 @@
+[
+  {
+    "bbox": [
+      144,
+      178,
+      1333,
+      335
+    ],
+    "category": "Section-header",
+    "text": "Bài 4 VẬN DỤNG ĐẠO HÀM ĐỂ GIẢI QUYẾT MỘT SỐ BÀI TOÁN TỐI ƯU"
+  },
+  {
+    "bbox": [
+      188,
+      416,
+      412,
+      466
+    ],
+    "category": "Section-header",
+    "text": "THUẬT NGỮ"
+  },
+  {
+    "bbox": [
+      188,
+      477,
+      429,
+      513
+    ],
+    "category": "List-item",
+    "text": "- Bass toán tối ưu"
+  },
+  {
+    "bbox": [
+      188,
+      529,
+      443,
+      565
+    ],
+    "category": "List-item",
+    "text": "- Bass toán kinh tế"
+  },
+  {
+    "bbox": [
+      188,
+      582,
+      566,
+      655
+    ],
+    "category": "List-item",
+    "text": "- Hàm cầu, chi phí, doanh thu, lợi nhuận"
+  },
+  {
+    "bbox": [
+      617,
+      410,
+      996,
+      462
+    ],
+    "category": "Section-header",
+    "text": "KIỂN THỨC, KĨ NĂNG"
+  },
+  {
+    "bbox": [
+      617,
+      475,
+      1458,
+      551
+    ],
+    "category": "List-item",
+    "text": "- Vận dụng các kiến thức về đạo hàm để giải quyết một số bài toán tối ưu xuất hiện trong thực tiễn."
+  },
+  {
+    "bbox": [
+      617,
+      562,
+      1458,
+      638
+    ],
+    "category": "List-item",
+    "text": "- Vận dụng các kiến thức về đạo hàm để giải quyết một số bài toán tối ưu trong kinh tế."
+  },
+  {
+    "bbox": [
+      151,
+      756,
+      760,
+      1166
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      838,
+      744,
+      1458,
+      1076
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      151,
+      1209,
+      1498,
+      1378
+    ],
+    "category": "Text",
+    "text": "Vào năm 1658, nhà toán học người Pháp Pierre de Fermat đã đưa ra một nguyên lí cơ bản của quang hình học mà hiện nay gọi là nguyên lí Fermat (theo britannica.com). Từ nguyên lí này có thể rút ra được các định luật cơ bản khác của quang hình học như định luật phản xạ, định luật khúc xạ ánh sáng,..."
+  },
+  {
+    "bbox": [
+      151,
+      1394,
+      1498,
+      1649
+    ],
+    "category": "Text",
+    "text": "Nguyên lí Fermat và ứng dụng của nó trong Vật lí là một ví dụ điển hình mô tả rõ tầm quan trọng của bài toán tối ưu trong khoa học, kĩ thuật. Trong thực tiễn cuộc sống, cũng có rất nhiều tình huống xuất hiện các bài toán tối ưu. Ví dụ như: một doanh nhân muốn giảm thiếu chi phí và tối đa hoá lợi nhuận kinh doanh; một du khách muốn giảm thiếu thời gian di chuyển,... Trong bài này, chúng ta sẽ vận dụng các kiến thức về đạo hàm của hàm số để giải một số bài toán tối ưu trong thực tiễn, đặc biệt là các bài toán tối ưu trong kinh tế."
+  },
+  {
+    "bbox": [
+      151,
+      1715,
+      1498,
+      1821
+    ],
+    "category": "Section-header",
+    "text": "1. VẬN DỤNG ĐẠO HÀM ĐỂ GIẢI QUYẾT MỘT SỐ BÀI TOÁN TỐI ƯU TRONG THỰC TIỂN"
+  },
+  {
+    "bbox": [
+      151,
+      1834,
+      1498,
+      1964
+    ],
+    "category": "Text",
+    "text": "Khi tiến hành kế hoạch sản xuất, điềukiển các hệ thống, thiết kế kĩ thuật,... nếu biết dựa trên các nguyên tắc cực trị sẽ tiếtniêm được vật tư, tiền vốn, tài nguyên, sức lao động, thời gian và tăng được hiệu quả giải quyết các vấn đề đặt ra."
+  },
+  {
+    "bbox": [
+      151,
+      1980,
+      1498,
+      2109
+    ],
+    "category": "Text",
+    "text": "Cơ sở lí thuyết và các phương pháp thực hành để giải quyết những vấn đề nêu trên nằm trong lí thuyết các bài toán tối ưu. Một trong những phương pháp đơn giản thường dùng để giải các bài toán tối ưu là vận dụng kiến thức về đạo hàm để tìm cực trị của các hàm mục tiêu."
+  },
+  {
+    "bbox": [
+      94,
+      2208,
+      134,
+      2240
+    ],
+    "category": "Page-footer",
+    "text": "34"
+  }
+]

@@ -1,0 +1,82 @@
+[
+  {
+    "bbox": [
+      148,
+      234,
+      1500,
+      322
+    ],
+    "category": "List-item",
+    "text": "3.9. Cho hình diện OABC có $OA = 2 \\text{ cm}$, $OB = 3 \\text{ cm}$ và $OC = 6 \\text{ cm}$. Hình chiếu đo của hình diện được cho như trong Hình 3.30. Tính hệ số biến dạng theo mỗi chiếu đo."
+  },
+  {
+    "bbox": [
+      646,
+      372,
+      1112,
+      868
+    ],
+    "category": "Picture",
+    "text": ""
+  },
+  {
+    "bbox": [
+      810,
+      893,
+      932,
+      922
+    ],
+    "category": "Caption",
+    "text": "Hình 3.30"
+  },
+  {
+    "bbox": [
+      148,
+      995,
+      1500,
+      1142
+    ],
+    "category": "List-item",
+    "text": "3.10. Trong HĐ3, bằng cách xét tam giác vuông OIA và tính tỉ số $\\frac{IA}{OA}$, chứng minh rằng trong phép chiếu trục đo vuông góc đều thì $p = q = r = \\frac{\\sqrt{6}}{3}$."
+  },
+  {
+    "bbox": [
+      148,
+      1152,
+      1500,
+      1278
+    ],
+    "category": "List-item",
+    "text": "3.11. Hình chiếu đo của một vật thể được vẽ trên giấy kẻ ô tam giác đều như trong Hình 3.31. Quy ước độ dài mỗi cạnh của tam giác đều là 10 cm, tính thể tích của vật thể đó."
+  },
+  {
+    "bbox": [
+      540,
+      1302,
+      1138,
+      1906
+    ],
+    "category": "Picture",
+    "text": ""
+  },
+  {
+    "bbox": [
+      779,
+      1945,
+      899,
+      1974
+    ],
+    "category": "Caption",
+    "text": "Hình 3.31"
+  },
+  {
+    "bbox": [
+      94,
+      2206,
+      135,
+      2239
+    ],
+    "category": "Page-footer",
+    "text": "66"
+  }
+]

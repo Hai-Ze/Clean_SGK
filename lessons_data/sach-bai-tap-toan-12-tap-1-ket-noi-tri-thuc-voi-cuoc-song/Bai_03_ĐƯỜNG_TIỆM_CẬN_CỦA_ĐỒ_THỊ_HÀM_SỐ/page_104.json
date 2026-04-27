@@ -1,0 +1,182 @@
+[
+  {
+    "bbox": [
+      368,
+      155,
+      1391,
+      306
+    ],
+    "category": "Page-header",
+    "text": "CHƯƠNG II - VECTO' VÀ HỆ TRỤC TOẠ ĐỘ TRONG KHÔNG GIAN"
+  },
+  {
+    "bbox": [
+      224,
+      441,
+      1119,
+      501
+    ],
+    "category": "Section-header",
+    "text": "BÀI 6 VECTO' TRONG KHÔNG GIAN"
+  },
+  {
+    "bbox": [
+      184,
+      559,
+      595,
+      620
+    ],
+    "category": "Text",
+    "text": "2.1. a) SÁ, SẾ, SÇ, SD'."
+  },
+  {
+    "bbox": [
+      234,
+      648,
+      700,
+      708
+    ],
+    "category": "Text",
+    "text": "b) SÁ, AS, SẾ, BS, AE, BA'."
+  },
+  {
+    "bbox": [
+      234,
+      737,
+      362,
+      795
+    ],
+    "category": "Text",
+    "text": "c) CÊ."
+  },
+  {
+    "bbox": [
+      184,
+      826,
+      1586,
+      1017
+    ],
+    "category": "Text",
+    "text": "2.2. a) Từ giác ACC'A' là hình bình hành nên $AC // A'C'$, suy ra vecto $A'C'$ cùng phương với vecto $AC$. Do đó các vecto $C'A'$, $A'C'$ và $C'A'$ cũng cùng phương với $AC$."
+  },
+  {
+    "bbox": [
+      234,
+      1041,
+      1134,
+      1097
+    ],
+    "category": "Text",
+    "text": "b) Từ giác ABCD' là hình bình hành nên $AD' = BC'$."
+  },
+  {
+    "bbox": [
+      234,
+      1116,
+      628,
+      1174
+    ],
+    "category": "Text",
+    "text": "c) A'A, B'E, C'C, D'D'."
+  },
+  {
+    "bbox": [
+      184,
+      1214,
+      1547,
+      1276
+    ],
+    "category": "Text",
+    "text": "2.3. a) Tam giác ABD vuông cân tại A có $AB = AD = 1$, suy ra $|BD| = BD = \\sqrt{2}$."
+  },
+  {
+    "bbox": [
+      234,
+      1297,
+      1537,
+      1360
+    ],
+    "category": "Text",
+    "text": "b) Tam giác CDD' vuông tại D có $CD = 1, DD' = 2$, suy ra $|CD'| = CD' = \\sqrt{5}$."
+  },
+  {
+    "bbox": [
+      234,
+      1385,
+      1347,
+      1444
+    ],
+    "category": "Text",
+    "text": "c) Từ giác ABCD là hình vuông có cạnh $AB = 1$, suy ra $AC = \\sqrt{2}$."
+  },
+  {
+    "bbox": [
+      234,
+      1465,
+      1566,
+      1530
+    ],
+    "category": "Text",
+    "text": "Tam giác ACC' vuông tại C có $AC = \\sqrt{2}$ và $CC' = 2$, suy ra $|AC'| = AC' = \\sqrt{6}$."
+  },
+  {
+    "bbox": [
+      178,
+      1555,
+      1281,
+      1617
+    ],
+    "category": "Text",
+    "text": "2.4. a) $\\overrightarrow{AB} + \\overrightarrow{BC} + \\overrightarrow{CD} = \\overrightarrow{AC} + \\overrightarrow{CD} = \\overrightarrow{AD} = \\overrightarrow{AE} + \\overrightarrow{ED} = \\overrightarrow{AE} - \\overrightarrow{DE}$."
+  },
+  {
+    "bbox": [
+      226,
+      1636,
+      1574,
+      1705
+    ],
+    "category": "Text",
+    "text": "b) Ta có $\\overrightarrow{AB} + \\overrightarrow{BD} = \\overrightarrow{AD} = \\overrightarrow{AE} + \\overrightarrow{ED} = \\overrightarrow{AE} - \\overrightarrow{DE}$, suy ra $\\overrightarrow{AB} + \\overrightarrow{DE} = \\overrightarrow{AE} - \\overrightarrow{BD}$."
+  },
+  {
+    "bbox": [
+      226,
+      1720,
+      1283,
+      1866
+    ],
+    "category": "Text",
+    "text": "c) Ta có $\\overrightarrow{BC} + \\overrightarrow{DE} + \\overrightarrow{CD} = (\\overrightarrow{BC} + \\overrightarrow{CD}) + \\overrightarrow{DE} = \\overrightarrow{BD} + \\overrightarrow{DE} = \\overrightarrow{BE}$, suy ra $\\overrightarrow{BC} + \\overrightarrow{DE} = \\overrightarrow{BE} - \\overrightarrow{CD}$."
+  },
+  {
+    "bbox": [
+      170,
+      1895,
+      1281,
+      2084
+    ],
+    "category": "Formula",
+    "text": "$$ 2.5. a) \\overrightarrow{EF} = \\overrightarrow{EA} + \\overrightarrow{AD} + \\overrightarrow{DF} = -\\overrightarrow{AE} + \\overrightarrow{AD} - \\overrightarrow{FD} = \\overrightarrow{AD} - \\overrightarrow{AE} - \\overrightarrow{FD} \\\\ = \\overrightarrow{AD} - \\frac{1}{3}\\overrightarrow{AB} - \\frac{2}{3}\\overrightarrow{CD}. $$"
+  },
+  {
+    "bbox": [
+      217,
+      2099,
+      551,
+      2151
+    ],
+    "category": "Text",
+    "text": "b) Tương tự câu a."
+  },
+  {
+    "bbox": [
+      170,
+      2227,
+      229,
+      2264
+    ],
+    "category": "Page-footer",
+    "text": "106"
+  }
+]

@@ -1,0 +1,172 @@
+[
+  {
+    "bbox": [
+      171,
+      121,
+      1552,
+      287
+    ],
+    "category": "Text",
+    "text": "Tìm số trung bình, khoảng từ phân vị cho các mẫu số liệu ghep nhóm và thín gian sử dụng mạng xã hội của Hiếu và Minh. Em có nhận xét gì từ các xét quả thu được?"
+  },
+  {
+    "bbox": [
+      126,
+      314,
+      204,
+      356
+    ],
+    "category": "Section-header",
+    "text": "Giải"
+  },
+  {
+    "bbox": [
+      176,
+      372,
+      1549,
+      481
+    ],
+    "category": "Text",
+    "text": "Tổng số ngày trong tháng là $n = 30$. Chọn giá trị đại diện cho các nhóm đó liệu ta có bảng số liệu sau:"
+  },
+  {
+    "bbox": [
+      178,
+      489,
+      1547,
+      740
+    ],
+    "category": "Table",
+    "text": "<table><tr><td>Giá trị đại diện</td><td>0,5</td><td>1,5</td><td>2,5</td><td>3,5</td><td>4,5</td></tr><tr><td>Hiếu</td><td>2</td><td>8</td><td>10</td><td>8</td><td>2</td></tr><tr><td>Minh</td><td>1</td><td>9</td><td>10</td><td>9</td><td>1</td></tr></table>"
+  },
+  {
+    "bbox": [
+      183,
+      755,
+      1476,
+      809
+    ],
+    "category": "Text",
+    "text": "Thời gian trung bình sử dụng mạng xã hội của Hiếu và Minh tương ứng là:"
+  },
+  {
+    "bbox": [
+      530,
+      829,
+      1148,
+      926
+    ],
+    "category": "Formula",
+    "text": "$$\n\\bar{x} = \\frac{2 \\cdot 0,5 + \\dots + 2 \\cdot 4,5}{30} = 2,5 \\text{ (giờ)};\n$$"
+  },
+  {
+    "bbox": [
+      536,
+      951,
+      1138,
+      1046
+    ],
+    "category": "Formula",
+    "text": "$$\n\\bar{y} = \\frac{1 \\cdot 0,5 + \\dots + 1 \\cdot 4,5}{30} = 2,5 \\text{ (giờ)}.\n$$"
+  },
+  {
+    "bbox": [
+      183,
+      1063,
+      1281,
+      1116
+    ],
+    "category": "Text",
+    "text": "Đối với mẫu số liệu về thời gian sử dụng mạng xã hội của Hiếu:"
+  },
+  {
+    "bbox": [
+      549,
+      1137,
+      1067,
+      1274
+    ],
+    "category": "Formula",
+    "text": "$$\nQ_1 = 1 + \\frac{\\frac{1 \\cdot 30}{8} - 2}{1} = 1,6875;\n$$"
+  },
+  {
+    "bbox": [
+      549,
+      1283,
+      1119,
+      1420
+    ],
+    "category": "Formula",
+    "text": "$$\nQ_3 = 3 + \\frac{\\frac{3 \\cdot 30}{8} - 20}{1} = 3,3125.\n$$"
+  },
+  {
+    "bbox": [
+      183,
+      1449,
+      1268,
+      1502
+    ],
+    "category": "Formula",
+    "text": "$$\n\\text{Do đó, khoảng từ phân vị là } \\Delta_Q(H) = 3,3125 - 1,6875 = 1,625.\n$$"
+  },
+  {
+    "bbox": [
+      183,
+      1526,
+      1285,
+      1577
+    ],
+    "category": "Text",
+    "text": "Đối với mẫu số liệu về thời gian sử dụng mạng xã hội của Minh:"
+  },
+  {
+    "bbox": [
+      575,
+      1599,
+      1097,
+      1739
+    ],
+    "category": "Formula",
+    "text": "$$\nQ_1 = 1 + \\frac{\\frac{1 \\cdot 30}{9} - 1}{1} = 1,7222;\n$$"
+  },
+  {
+    "bbox": [
+      548,
+      1769,
+      1124,
+      1909
+    ],
+    "category": "Formula",
+    "text": "$$\nQ_3 = 3 + \\frac{\\frac{3 \\cdot 30}{9} - 20}{1} = 3,2778.\n$$"
+  },
+  {
+    "bbox": [
+      174,
+      1943,
+      1276,
+      1992
+    ],
+    "category": "Formula",
+    "text": "$$\n\\text{Do đó, khoảng từ phân vị là } \\Delta_Q(M) = 3,2778 - 1,7222 = 1,5556.\n$$"
+  },
+  {
+    "bbox": [
+      174,
+      2011,
+      1547,
+      2161
+    ],
+    "category": "Text",
+    "text": "Như vậy, thời gian sử dụng mạng xã hội của Hiếu và Minh về trung bình là như nhau nhưng thời gian sử dụng mạng xã hội của Hiếu có mức độ phân tán cao hơn của Minh."
+  },
+  {
+    "bbox": [
+      1501,
+      2236,
+      1540,
+      2269
+    ],
+    "category": "Page-footer",
+    "text": "61"
+  }
+]

@@ -1,0 +1,152 @@
+[
+  {
+    "bbox": [
+      136,
+      176,
+      1455,
+      405
+    ],
+    "category": "List-item",
+    "text": "* **Định nghĩa hyperbol:** Cho hai điểm phân biệt cố định $F_1$ và $F_2$. Đặt $F_1F_2 = 2c$. Cho số thực dương $a < c$. Tập hợp các điểm $M$ sao cho $|MF_1 - MF_2| = 2a$ được gọi là đường hyperbol (H). Hai điểm $F_1, F_2$ được gọi là hai tiêu điểm và $F_1F_2 = 2c$ được gọi là tiêu cự của (H)."
+  },
+  {
+    "bbox": [
+      182,
+      425,
+      1455,
+      648
+    ],
+    "category": "Text",
+    "text": "Phương trình chính tắc của hyperbol (H) có dạng $\\frac{x^2}{a^2} - \\frac{y^2}{b^2} = 1$ với $a, b > 0$. Hypebol (H) có hai tiêu điểm là $F_1(-c; 0), F_2(c; 0)$ và có tiêu cự là $2c$, với $c = \\sqrt{a^2 + b^2}$."
+  },
+  {
+    "bbox": [
+      136,
+      666,
+      1455,
+      1015
+    ],
+    "category": "List-item",
+    "text": "* **Định nghĩa parabol:** Cho một điểm $F$ cố định và một đường thẳng $\\Delta$ cố định không đi qua $F$. Tập hợp các điểm $M$ cách đều $F$ và $\\Delta$ được gọi là đường parabol (P).úp điểm $F$ được gọi là tiêu điểm, $\\Delta$ được gọi là đường chuẩn của (P). Khoảng cách từ $F$ đến $\\Delta$ được gọi là tham số tiêu của (P). Phương trình chính tắc của parabol (P) có dạng $y^2 = 2px$ với $p > 0$. Parabol (P) có tiêu điểm là $F(\\frac{p}{2}; 0)$, phương trình đường chuẩn $\\Delta$ là $x = -\\frac{p}{2}$."
+  },
+  {
+    "bbox": [
+      136,
+      1072,
+      309,
+      1122
+    ],
+    "category": "Section-header",
+    "text": "B - Ví dụ"
+  },
+  {
+    "bbox": [
+      136,
+      1151,
+      697,
+      1248
+    ],
+    "category": "Text",
+    "text": "Ví dụ 1. Cho elip (E): $\\frac{x^2}{25} + \\frac{y^2}{9} = 1$."
+  },
+  {
+    "bbox": [
+      182,
+      1262,
+      888,
+      1311
+    ],
+    "category": "List-item",
+    "text": "a) Tìm toạ độ hai tiêu điểm, tiêu cự của (E)."
+  },
+  {
+    "bbox": [
+      182,
+      1324,
+      959,
+      1375
+    ],
+    "category": "List-item",
+    "text": "b) Cho điểm $M$ bất kì thuộc (E). Tính $MF_1 + MF_2$."
+  },
+  {
+    "bbox": [
+      182,
+      1390,
+      1451,
+      1485
+    ],
+    "category": "List-item",
+    "text": "c) Cho điểm $M$ thuộc (E) sao cho $M$ nhìn hai tiêu điểm dưới một góc vuông. Tính đoạn $OM$, trong đó $O$ là gốc toạ độ, từ đó hãy tìm toạ độ điểm $M$."
+  },
+  {
+    "bbox": [
+      136,
+      1502,
+      965,
+      1551
+    ],
+    "category": "Text",
+    "text": "Giải. a) Trong phương trình chính tắc của (E) ta có"
+  },
+  {
+    "bbox": [
+      362,
+      1566,
+      1273,
+      1623
+    ],
+    "category": "Formula",
+    "text": "$$\na^2 = 25, b^2 = 9 \\Rightarrow a = 5, b = 3, c = \\sqrt{a^2 - b^2} = \\sqrt{5^2 - 3^2} = 4.\n$$"
+  },
+  {
+    "bbox": [
+      182,
+      1648,
+      1455,
+      1748
+    ],
+    "category": "Text",
+    "text": "Vậy (E) có hai tiêu điểm là $F_1(-c; 0) = (-4; 0), F_2(c; 0) = (4; 0)$, có tiêu cự là $2c = 8$."
+  },
+  {
+    "bbox": [
+      182,
+      1765,
+      1228,
+      1815
+    ],
+    "category": "List-item",
+    "text": "b) Vì điểm $M$ thuộc (E) nên theo định nghĩa của đường elip ta có"
+  },
+  {
+    "bbox": [
+      604,
+      1830,
+      1033,
+      1879
+    ],
+    "category": "Formula",
+    "text": "$$\nMF_1 + MF_2 = 2a = 2 \\cdot 5 = 10.\n$$"
+  },
+  {
+    "bbox": [
+      182,
+      1902,
+      1455,
+      1998
+    ],
+    "category": "List-item",
+    "text": "c) Gọi $M(x_0; y_0)$. Do $M$ thuộc (E) nên ta có $\\frac{x_0^2}{25} + \\frac{y_0^2}{9} = 1$. (1)"
+  },
+  {
+    "bbox": [
+      1413,
+      2158,
+      1455,
+      2193
+    ],
+    "category": "Page-footer",
+    "text": "43"
+  }
+]

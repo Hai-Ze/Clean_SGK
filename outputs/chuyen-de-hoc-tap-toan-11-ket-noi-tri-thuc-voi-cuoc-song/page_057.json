@@ -1,0 +1,196 @@
+[
+  {
+    "bbox": [
+      197,
+      125,
+      596,
+      559
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      711,
+      177,
+      1005,
+      558
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      1055,
+      204,
+      1381,
+      558
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      734,
+      568,
+      839,
+      596
+    ],
+    "category": "Caption",
+    "text": "Hình 3.9"
+  },
+  {
+    "bbox": [
+      106,
+      623,
+      1499,
+      709
+    ],
+    "category": "List-item",
+    "text": "L induy tập 3. Thực hiện Ví dụ 2 khi mặt phẳng hình chiếu đứng ($P_1$) song song với mặt phẳng (SBD), mặt phẳng hình chiếu bằng ($P_2$) song song với mặt phẳng (ABCD)."
+  },
+  {
+    "bbox": [
+      149,
+      726,
+      1499,
+      812
+    ],
+    "category": "Text",
+    "text": "Nhận xét. Trong Ví dụ 2 đường thẳng BD vuông góc với mặt phẳng (SAC) nên cũng vuông góc với mặt phẳng hình chiếu đứng ($P_1$). Do đó hình chiếu đứng của ba điểm này trùng nhau."
+  },
+  {
+    "bbox": [
+      149,
+      820,
+      1499,
+      944
+    ],
+    "category": "Text",
+    "text": "Một cách tổng quát, các hình chiếu đứng, hình chiếu bằng và hình chiếu cạnh có các tính chất của hình chiếu vuông góc, ví dụ như hình chiếu của trung điểm là trung điểm, hình chiếu của các đường thẳng song song là các đường thẳng song song hoặc trùng nhau."
+  },
+  {
+    "bbox": [
+      115,
+      946,
+      188,
+      1016
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      193,
+      974,
+      857,
+      1095
+    ],
+    "category": "Text",
+    "text": "Hãy giải thích tại sao trong Hình 3.6b, điểm B' (hình chiếu đứng của B) là trung điểm của đoạn thẳng A'C' (hình chiếu đứng của AC)."
+  },
+  {
+    "bbox": [
+      106,
+      1121,
+      1457,
+      1547
+    ],
+    "category": "List-item",
+    "text": "Vận dụng 1. Trong vẽ kĩ thuật có hai phương pháp chiếu là phương pháp chiếu góc thứ nhất và phương pháp chiếu góc thứ ba. Với phương pháp chiếu góc thứ nhất, vật thể luôn nằm giữa người quan sát và các mặt phẳng hình chiếu (H.3.5), còn với phương pháp chiếu góc thứ ba thì các mặt phẳng hình chiếu luôn nằm giữa người quan sát và vật thể (H.3.10). Mối hình chiếu đứng, hình chiếu cạnh và hình chiếu bằng nhận được từ hai phương pháp chiếu đều bằng nhau. Hãy giải thích tại sao."
+  },
+  {
+    "bbox": [
+      906,
+      953,
+      1468,
+      1508
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      1166,
+      1537,
+      1288,
+      1566
+    ],
+    "category": "Caption",
+    "text": "Hình 3.10"
+  },
+  {
+    "bbox": [
+      149,
+      1567,
+      857,
+      1766
+    ],
+    "category": "Text",
+    "text": "Chú ý. Vì hình chiếu nhận được qua hai phương pháp chiếu góc thứ nhất và thứ ba là như nhau nên từ nay về sau, nếu không giải thích gì thêm, các hình chiếu được nhắc tới đều lấy theo phương pháp chiếu góc thứ nhất."
+  },
+  {
+    "bbox": [
+      893,
+      1615,
+      1189,
+      1772
+    ],
+    "category": "Text",
+    "text": "Hình chiếu song song của một hình lên hai mặt phẳng song song có bằng nhau không?"
+  },
+  {
+    "bbox": [
+      1252,
+      1582,
+      1448,
+      1766
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      149,
+      1796,
+      1085,
+      1852
+    ],
+    "category": "Section-header",
+    "text": "3. MỐI LIÊN HỆ GIỮA BA HÌNH CHIẾU VUÔNG GÓC"
+  },
+  {
+    "bbox": [
+      106,
+      1872,
+      1499,
+      2054
+    ],
+    "category": "List-item",
+    "text": "HĐ3. Trong không gian cho điểm A và hai mặt phẳng hình chiếu đứng, hình chiếu bằng ($P_1$), ($P_2$) cắt nhau theo giao tuyến Ox. Gọi $A_1$ và $A_2$ lần lượt là hình chiếu đứng và hình chiếu bằng của điểm A (H.3.11a). Quay mặt phẳng ($P_2$) quanh Ox sao cho ($P_2$) trùng với ($P_1$), khi đó hai điểm $A_1$ và $A_2$ cùng thuộc mặt phẳng ($P_1$) (H.3.11b)."
+  },
+  {
+    "bbox": [
+      149,
+      2054,
+      1499,
+      2137
+    ],
+    "category": "Text",
+    "text": "a) NHận xét về vị trí của các điểm $A_1, A_2$ đối với đường thẳng Ox. Đường thẳng $A_1A_2$ có vuông góc với Ox hay không?"
+  },
+  {
+    "bbox": [
+      149,
+      2148,
+      1392,
+      2196
+    ],
+    "category": "Text",
+    "text": "b) Hãy trình bày cách xác định điểm A khi biết các điểm $A_1, A_2$ trong mặt phẳng ($P_1$)."
+  },
+  {
+    "bbox": [
+      94,
+      2205,
+      135,
+      2238
+    ],
+    "category": "Page-footer",
+    "text": "56"
+  }
+]

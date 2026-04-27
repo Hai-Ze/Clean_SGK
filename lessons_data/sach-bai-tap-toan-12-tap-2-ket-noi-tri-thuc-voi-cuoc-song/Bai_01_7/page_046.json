@@ -1,0 +1,222 @@
+[
+  {
+    "bbox": [
+      72,
+      118,
+      1474,
+      302
+    ],
+    "category": "List-item",
+    "text": "2. Cho hàm số $y = x^3 + 3x^2 + 1$ có đồ thị (C). Xét đường thẳng đi qua điểm $A(-3;1)$ và có hệ số góc $k$. Điều kiện của $k$ để đường thẳng đó cắt đồ thị (C) tại ba điểm phân biệt là"
+  },
+  {
+    "bbox": [
+      145,
+      330,
+      354,
+      372
+    ],
+    "category": "List-item",
+    "text": "A. $0 < k < 1$."
+  },
+  {
+    "bbox": [
+      740,
+      330,
+      897,
+      372
+    ],
+    "category": "List-item",
+    "text": "B. $k > 0$."
+  },
+  {
+    "bbox": [
+      145,
+      399,
+      356,
+      441
+    ],
+    "category": "List-item",
+    "text": "C. $1 < k < 9$."
+  },
+  {
+    "bbox": [
+      740,
+      399,
+      960,
+      441
+    ],
+    "category": "List-item",
+    "text": "D. $0 < k \\neq 9$."
+  },
+  {
+    "bbox": [
+      78,
+      463,
+      993,
+      517
+    ],
+    "category": "List-item",
+    "text": "3. Đồ thị trong hình vẽ dưới đây là của hàm số nào?"
+  },
+  {
+    "bbox": [
+      443,
+      544,
+      1104,
+      1139
+    ],
+    "category": "Picture",
+    "text": ""
+  },
+  {
+    "bbox": [
+      153,
+      1156,
+      420,
+      1255
+    ],
+    "category": "List-item",
+    "text": "A. $y = \\frac{x^2 - 2x}{x + 1}$."
+  },
+  {
+    "bbox": [
+      745,
+      1163,
+      1008,
+      1262
+    ],
+    "category": "List-item",
+    "text": "B. $y = \\frac{x^2 + 2x}{x + 1}$."
+  },
+  {
+    "bbox": [
+      153,
+      1281,
+      481,
+      1380
+    ],
+    "category": "List-item",
+    "text": "C. $y = \\frac{x^2 + 2x + 2}{x + 1}$."
+  },
+  {
+    "bbox": [
+      745,
+      1293,
+      962,
+      1385
+    ],
+    "category": "List-item",
+    "text": "D. $y = \\frac{2x}{x + 1}$."
+  },
+  {
+    "bbox": [
+      84,
+      1399,
+      1478,
+      1564
+    ],
+    "category": "List-item",
+    "text": "4. tất cả các giá trị thực của tham số $m$ để đường thẳng $y = x + m - 1$ cắt đồ thị hàm số $y = \\frac{2x + 1}{x + 1}$ tại hai điểm $A, B$ thoả mãn $AB = 2\\sqrt{3}$ là"
+  },
+  {
+    "bbox": [
+      153,
+      1583,
+      426,
+      1639
+    ],
+    "category": "List-item",
+    "text": "A. $m = 2 \\pm \\sqrt{10}$."
+  },
+  {
+    "bbox": [
+      745,
+      1589,
+      1002,
+      1643
+    ],
+    "category": "List-item",
+    "text": "B. $m = 4 \\pm \\sqrt{3}$."
+  },
+  {
+    "bbox": [
+      153,
+      1662,
+      415,
+      1718
+    ],
+    "category": "List-item",
+    "text": "C. $m = 2 \\pm \\sqrt{3}$."
+  },
+  {
+    "bbox": [
+      745,
+      1669,
+      1026,
+      1723
+    ],
+    "category": "List-item",
+    "text": "D. $m = 4 \\pm \\sqrt{10}$."
+  },
+  {
+    "bbox": [
+      84,
+      1748,
+      1415,
+      1851
+    ],
+    "category": "List-item",
+    "text": "5. Cho hàm số $y = \\frac{x^2 - 2x + 1}{x + 1}$ có đồ thị (C). Khẳng định nào sau đây là sai?"
+  },
+  {
+    "bbox": [
+      153,
+      1868,
+      1107,
+      1930
+    ],
+    "category": "List-item",
+    "text": "A. Đường thẳng $x = -1$ là tiệm cận đứng của đồ thị (C)."
+  },
+  {
+    "bbox": [
+      153,
+      1936,
+      1099,
+      1998
+    ],
+    "category": "List-item",
+    "text": "B. Đường thẳng $y = 1$ là tiệm cận ngang của đồ thị (C)."
+  },
+  {
+    "bbox": [
+      153,
+      2011,
+      1134,
+      2077
+    ],
+    "category": "List-item",
+    "text": "C. Đường thẳng $y = x - 3$ là tiệm cận xiên của đồ thị (C)."
+  },
+  {
+    "bbox": [
+      153,
+      2085,
+      580,
+      2139
+    ],
+    "category": "List-item",
+    "text": "D. Hàm số có hai cực trị."
+  },
+  {
+    "bbox": [
+      84,
+      2205,
+      127,
+      2242
+    ],
+    "category": "Page-footer",
+    "text": "48"
+  }
+]

@@ -1,0 +1,252 @@
+[
+  {
+    "bbox": [
+      168,
+      196,
+      1479,
+      281
+    ],
+    "category": "Text",
+    "text": "Với các cơ số lôgarit $a$ và $b$ bất kì $(0 < a \\neq 1, 0 < b \\neq 1)$ và $M$ là số thực dương tuỳ ý, ta luôn có:"
+  },
+  {
+    "bbox": [
+      702,
+      299,
+      936,
+      387
+    ],
+    "category": "Formula",
+    "text": "$$\n\\log_a M = \\frac{\\log_b M}{\\log_b a}\n$$"
+  },
+  {
+    "bbox": [
+      106,
+      473,
+      936,
+      517
+    ],
+    "category": "Section-header",
+    "text": "### Ví dụ 3. Không dùng máy tính cầm tay, hãy tính $\\log_4 8$."
+  },
+  {
+    "bbox": [
+      150,
+      526,
+      217,
+      561
+    ],
+    "category": "Text",
+    "text": "**Giải**"
+  },
+  {
+    "bbox": [
+      150,
+      554,
+      655,
+      648
+    ],
+    "category": "Formula",
+    "text": "$$\n\\text{Ta có: } \\log_4 8 = \\frac{\\log_2 8}{\\log_2 4} = \\frac{\\log_2 2^3}{\\log_2 2^2} = \\frac{3}{2}.\n$$"
+  },
+  {
+    "bbox": [
+      106,
+      682,
+      535,
+      727
+    ],
+    "category": "Section-header",
+    "text": "### Ví dụ 4. Chứng minh rằng:"
+  },
+  {
+    "bbox": [
+      150,
+      725,
+      976,
+      813
+    ],
+    "category": "Text",
+    "text": "a) Nếu $a$ và $b$ là hai số dương khác 1 thì $\\log_a b = \\frac{1}{\\log_b a}$;"
+  },
+  {
+    "bbox": [
+      150,
+      813,
+      1291,
+      892
+    ],
+    "category": "Text",
+    "text": "b) Nếu $a$ là số dương khác 1, $M$ là số dương và $\\alpha \\neq 0$, thì $\\log_{a^\\alpha} M = \\frac{1}{\\alpha} \\log_a M$."
+  },
+  {
+    "bbox": [
+      150,
+      882,
+      217,
+      917
+    ],
+    "category": "Text",
+    "text": "**Giải**"
+  },
+  {
+    "bbox": [
+      150,
+      920,
+      1018,
+      1011
+    ],
+    "category": "Text",
+    "text": "a) Theo công thức đổi cơ số, ta có: $\\log_a b = \\frac{\\log_b b}{\\log_b a} = \\frac{1}{\\log_b a}$."
+  },
+  {
+    "bbox": [
+      150,
+      1022,
+      1089,
+      1113
+    ],
+    "category": "Text",
+    "text": "b) Theo công thức đổi cơ số, ta có: $\\log_{a^\\alpha} M = \\frac{\\log_a M}{\\log_a a^\\alpha} = \\frac{1}{\\alpha} \\log_a M$."
+  },
+  {
+    "bbox": [
+      106,
+      1154,
+      1035,
+      1219
+    ],
+    "category": "Section-header",
+    "text": "### Lpolation tập 3. Không dùng máy tính cầm tay, hãy tính $\\log_9 \\frac{1}{27}$."
+  },
+  {
+    "bbox": [
+      150,
+      1294,
+      966,
+      1345
+    ],
+    "category": "Section-header",
+    "text": "## 3. LÔGARIT THẬP PHÂN VÀ LÔGARIT TỰ NHIÊN"
+  },
+  {
+    "bbox": [
+      150,
+      1354,
+      501,
+      1405
+    ],
+    "category": "Section-header",
+    "text": "### a) Lôgarit thập phân"
+  },
+  {
+    "bbox": [
+      150,
+      1418,
+      1498,
+      1506
+    ],
+    "category": "Text",
+    "text": "Trong thực hành, ta hay dùng hệ đum thập phân (hệ đum cơ số 10); lôgarit cơ số 10 đóng vai trò quan trọng trong tính toán."
+  },
+  {
+    "bbox": [
+      150,
+      1520,
+      1498,
+      1608
+    ],
+    "category": "Text",
+    "text": "Lôgarit cơ số 10 của một số dương $M$ gọi là lôgarit thập phân của $M$, kí hiệu là $\\log M$ hoặc $\\lg M$ (đọc là lốc của $M$)."
+  },
+  {
+    "bbox": [
+      106,
+      1667,
+      1158,
+      1711
+    ],
+    "category": "Section-header",
+    "text": "### Ví dụ 5. Độ pH của một dung dịch hoá học được tính theo công thức:"
+  },
+  {
+    "bbox": [
+      611,
+      1720,
+      830,
+      1761
+    ],
+    "category": "Formula",
+    "text": "$$\n\\text{pH} = -\\log [\\text{H}^+],\n$$"
+  },
+  {
+    "bbox": [
+      150,
+      1767,
+      1498,
+      1897
+    ],
+    "category": "Text",
+    "text": "trong đó $[\\text{H}^+]$ là nồng độ (tính theo mol/lít) của các ion hydrogen. Giá trị pH nằm trong khoảng từ 0 đến 14. Nếu pH < 7 thì dung dịch có tính acid, nếu pH > 7 thì dung dịch có tính base, còn nếu pH = 7 thì dung dịch là trung tính."
+  },
+  {
+    "bbox": [
+      150,
+      1903,
+      1206,
+      1949
+    ],
+    "category": "Text",
+    "text": "a) Tính độ pH của dung dịch có nồng độ ion hydrogen bằng 0,01 mol/lít."
+  },
+  {
+    "bbox": [
+      150,
+      1955,
+      1162,
+      2000
+    ],
+    "category": "Text",
+    "text": "b) Xác định nồng độ ion hydrogen của một dung dịch có độ pH = 7,4."
+  },
+  {
+    "bbox": [
+      150,
+      2010,
+      217,
+      2045
+    ],
+    "category": "Text",
+    "text": "**Giải**"
+  },
+  {
+    "bbox": [
+      150,
+      2058,
+      961,
+      2102
+    ],
+    "category": "Text",
+    "text": "a) Khi $[\\text{H}^+] = 0,01$, ta có: $\\text{pH} = -\\log 0,01 = -\\log 10^{-2} = 2$."
+  },
+  {
+    "bbox": [
+      150,
+      2106,
+      1018,
+      2153
+    ],
+    "category": "Text",
+    "text": "b) Nồng độ ion hydrogen trong dung dịch đó là $[\\text{H}^+] = 10^{-7,4}$."
+  },
+  {
+    "bbox": [
+      96,
+      2204,
+      136,
+      2239
+    ],
+    "category": "Page-footer",
+    "text": "12"
+  }
+]

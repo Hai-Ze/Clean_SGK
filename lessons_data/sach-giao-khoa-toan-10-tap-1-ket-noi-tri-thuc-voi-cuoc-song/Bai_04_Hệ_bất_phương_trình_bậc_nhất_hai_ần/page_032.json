@@ -1,0 +1,232 @@
+[
+  {
+    "bbox": [
+      528,
+      227,
+      1166,
+      303
+    ],
+    "category": "Page-header",
+    "text": "BÀI TẬP CUỐI CHƯƠNG II"
+  },
+  {
+    "bbox": [
+      181,
+      436,
+      514,
+      495
+    ],
+    "category": "Section-header",
+    "text": "A – TRẮC NGHIỆM"
+  },
+  {
+    "bbox": [
+      181,
+      524,
+      1190,
+      569
+    ],
+    "category": "List-item",
+    "text": "2.7. Bất phương trình nào sau đây là bất phương trình bậc nhất hai ẩn?"
+  },
+  {
+    "bbox": [
+      222,
+      583,
+      395,
+      625
+    ],
+    "category": "List-item",
+    "text": "A. $x + y > 3$."
+  },
+  {
+    "bbox": [
+      455,
+      583,
+      653,
+      625
+    ],
+    "category": "List-item",
+    "text": "B. $x^2 + y^2 \\le 4$."
+  },
+  {
+    "bbox": [
+      713,
+      583,
+      1021,
+      625
+    ],
+    "category": "List-item",
+    "text": "C. $(x - y)(3x + y) \\ge 1$."
+  },
+  {
+    "bbox": [
+      1079,
+      583,
+      1265,
+      625
+    ],
+    "category": "List-item",
+    "text": "D. $y^3 - 2 \\le 0$."
+  },
+  {
+    "bbox": [
+      181,
+      639,
+      1166,
+      682
+    ],
+    "category": "List-item",
+    "text": "2.8. Cho bất phương trình $2x + y > 3$. Khẳng định nào sau đây là đúng?"
+  },
+  {
+    "bbox": [
+      222,
+      696,
+      900,
+      738
+    ],
+    "category": "List-item",
+    "text": "A. Bất phương trình đã cho có nghiệm duy nhất."
+  },
+  {
+    "bbox": [
+      222,
+      752,
+      770,
+      794
+    ],
+    "category": "List-item",
+    "text": "B. Bất phương trình đã cho vô nghiệm."
+  },
+  {
+    "bbox": [
+      222,
+      809,
+      856,
+      851
+    ],
+    "category": "List-item",
+    "text": "C. Bất phương trình đã cho có vô số nghiệm."
+  },
+  {
+    "bbox": [
+      222,
+      865,
+      956,
+      911
+    ],
+    "category": "List-item",
+    "text": "D. Bất phương trình đã cho có tập nghiệm là $[3; +\\infty)$."
+  },
+  {
+    "bbox": [
+      181,
+      923,
+      1272,
+      966
+    ],
+    "category": "List-item",
+    "text": "2.9. Hình nào sau đây biểu diễn miền nghiệm của bất phương trình $x - y < 3$?"
+  },
+  {
+    "bbox": [
+      222,
+      980,
+      698,
+      1405
+    ],
+    "category": "Picture",
+    "text": ""
+  },
+  {
+    "bbox": [
+      935,
+      980,
+      1373,
+      1405
+    ],
+    "category": "Picture",
+    "text": ""
+  },
+  {
+    "bbox": [
+      222,
+      1426,
+      672,
+      1851
+    ],
+    "category": "Picture",
+    "text": ""
+  },
+  {
+    "bbox": [
+      914,
+      1426,
+      1354,
+      1851
+    ],
+    "category": "Picture",
+    "text": ""
+  },
+  {
+    "bbox": [
+      181,
+      1902,
+      1297,
+      1945
+    ],
+    "category": "List-item",
+    "text": "2.10. Hệ bất phương trình nào sau đây là hệ bất phương trình bậc nhất hai ẩn?"
+  },
+  {
+    "bbox": [
+      222,
+      1967,
+      407,
+      2058
+    ],
+    "category": "List-item",
+    "text": "A. $\\begin{cases} x - y < 0 \\\\ 2y \\ge 0. \\end{cases}$"
+  },
+  {
+    "bbox": [
+      493,
+      1967,
+      705,
+      2058
+    ],
+    "category": "List-item",
+    "text": "B. $\\begin{cases} 3x + y^3 < 0 \\\\ x + y > 3. \\end{cases}$"
+  },
+  {
+    "bbox": [
+      802,
+      1967,
+      1002,
+      2058
+    ],
+    "category": "List-item",
+    "text": "C. $\\begin{cases} x + 2y < 0 \\\\ y^2 + 3 < 0. \\end{cases}$"
+  },
+  {
+    "bbox": [
+      1112,
+      1967,
+      1331,
+      2058
+    ],
+    "category": "List-item",
+    "text": "D. $\\begin{cases} -x^3 + y < 4 \\\\ x + 2y < 1. \\end{cases}$"
+  },
+  {
+    "bbox": [
+      1474,
+      2153,
+      1509,
+      2185
+    ],
+    "category": "Page-footer",
+    "text": "31"
+  }
+]

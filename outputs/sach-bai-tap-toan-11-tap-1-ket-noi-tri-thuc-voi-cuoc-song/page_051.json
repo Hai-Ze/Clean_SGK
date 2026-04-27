@@ -1,0 +1,242 @@
+[
+  {
+    "bbox": [
+      140,
+      149,
+      202,
+      179
+    ],
+    "category": "Section-header",
+    "text": "Giải"
+  },
+  {
+    "bbox": [
+      178,
+      187,
+      1252,
+      267
+    ],
+    "category": "Text",
+    "text": "Cỡ mẫu: $n = 13 + 35 + 47 + 25 = 120$. Số công nhân có mức thưởng tết từ 15 đến dưới 20 triệu đồng là nhiều nhất nên nhóm chứa mốt là nhóm [15; 20)."
+  },
+  {
+    "bbox": [
+      178,
+      269,
+      1252,
+      346
+    ],
+    "category": "Text",
+    "text": "Ta có, $a_j = 15$; $m_j = 47$; $m_{j-1} = 35$; $m_{j+1} = 25$; $h = 5$. Do đó, mốt của mẫu số liệu là"
+  },
+  {
+    "bbox": [
+      435,
+      356,
+      994,
+      444
+    ],
+    "category": "Formula",
+    "text": "$$\nM_0 = 15 + \\frac{(47 - 35)}{(47 - 35) + (47 - 25)} \\cdot 5 \\approx 16,76.\n$$"
+  },
+  {
+    "bbox": [
+      137,
+      466,
+      1252,
+      537
+    ],
+    "category": "Text",
+    "text": "Ý nghĩa. Số công nhân nhận được mức thưởng tết khoảng 16,76 triệu đồng là cao nhất."
+  },
+  {
+    "bbox": [
+      140,
+      575,
+      302,
+      613
+    ],
+    "category": "Section-header",
+    "text": "C. BÀI TẬP"
+  },
+  {
+    "bbox": [
+      178,
+      624,
+      1252,
+      702
+    ],
+    "category": "Text",
+    "text": "Quăng đường (km) các cầu thủ (không tính thủ môn) chạy trong một trận bóng đá tại giải ngoại hạng Anh được cho trong bảng thống kê sau:"
+  },
+  {
+    "bbox": [
+      171,
+      712,
+      1218,
+      816
+    ],
+    "category": "Table",
+    "text": "<table><tr><td>Quăng đường</td><td>[2; 4)</td><td>[4; 6)</td><td>[6; 8)</td><td>[8; 10)</td><td>[10; 12)</td></tr><tr><td>Số cầu thủ</td><td>2</td><td>5</td><td>6</td><td>9</td><td>3</td></tr></table>"
+  },
+  {
+    "bbox": [
+      140,
+      829,
+      1113,
+      870
+    ],
+    "category": "List-item",
+    "text": "3.5. Tính quăng đường trung bình một cầu thủ chạy trong trận đấu này."
+  },
+  {
+    "bbox": [
+      140,
+      881,
+      1152,
+      921
+    ],
+    "category": "List-item",
+    "text": "3.6. Tìm trung vị của mẫu số liệu và giải thích ý nghĩa của giá trị thu được."
+  },
+  {
+    "bbox": [
+      140,
+      932,
+      1175,
+      973
+    ],
+    "category": "List-item",
+    "text": "3.7. Tìm a sao cho có 25% số cầu thủ tham gia trận đấu chạy ít nhất $a$ (km)."
+  },
+  {
+    "bbox": [
+      140,
+      984,
+      1113,
+      1025
+    ],
+    "category": "List-item",
+    "text": "3.8. Tính mốt của mẫu số liệu và giải thích ý nghĩa của giá trị thu được."
+  },
+  {
+    "bbox": [
+      178,
+      1029,
+      1252,
+      1107
+    ],
+    "category": "Text",
+    "text": "Thống kê số lần đi học muộn trong học kì của các bạn trong lớp, Nam thu được kết quả sau:"
+  },
+  {
+    "bbox": [
+      175,
+      1117,
+      1213,
+      1221
+    ],
+    "category": "Table",
+    "text": "<table><tr><td>Số lần đi muộn</td><td>0 - 2</td><td>3 - 5</td><td>6 - 8</td><td>9 - 11</td><td>12 - 14</td></tr><tr><td>Số học sinh</td><td>23</td><td>8</td><td>5</td><td>3</td><td>1</td></tr></table>"
+  },
+  {
+    "bbox": [
+      140,
+      1235,
+      1178,
+      1275
+    ],
+    "category": "List-item",
+    "text": "3.9. Trung bình mỗi học sinh trong lớp đi muộn bao nhiêu buổi trong học kì?"
+  },
+  {
+    "bbox": [
+      140,
+      1286,
+      1252,
+      1361
+    ],
+    "category": "List-item",
+    "text": "3.10. Tính các tử phân vị của mẫu số liệu ghép nhóm và cho biết ý nghĩa của các kết quả thu được."
+  },
+  {
+    "bbox": [
+      409,
+      1427,
+      981,
+      1484
+    ],
+    "category": "Section-header",
+    "text": "BÀI TẬP CUỐI CHƯƠNG III"
+  },
+  {
+    "bbox": [
+      140,
+      1537,
+      398,
+      1579
+    ],
+    "category": "Section-header",
+    "text": "A. TRẮC NGHIỆM"
+  },
+  {
+    "bbox": [
+      140,
+      1600,
+      1224,
+      1642
+    ],
+    "category": "List-item",
+    "text": "3.11. Nhóm số liệu rời rạc $k_1 - k_2$ với $k_1, k_2 \\in \\mathbb{N}$, $k_1 < k_2$ là nhóm gồm các giá trị"
+  },
+  {
+    "bbox": [
+      178,
+      1651,
+      328,
+      1684
+    ],
+    "category": "List-item",
+    "text": "A. $k_1$ và $k_2$."
+  },
+  {
+    "bbox": [
+      745,
+      1651,
+      957,
+      1684
+    ],
+    "category": "List-item",
+    "text": "B. $k_1 + 1, \\dots, k_2$."
+  },
+  {
+    "bbox": [
+      178,
+      1694,
+      394,
+      1728
+    ],
+    "category": "List-item",
+    "text": "C. $k_1, \\dots, k_2 + 1$."
+  },
+  {
+    "bbox": [
+      745,
+      1694,
+      1002,
+      1728
+    ],
+    "category": "List-item",
+    "text": "D. $k_1, k_1 + 1, \\dots, k_2$."
+  },
+  {
+    "bbox": [
+      140,
+      1803,
+      173,
+      1831
+    ],
+    "category": "Page-footer",
+    "text": "50"
+  }
+]

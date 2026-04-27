@@ -1,0 +1,212 @@
+[
+  {
+    "bbox": [
+      151,
+      166,
+      294,
+      204
+    ],
+    "category": "Section-header",
+    "text": "## Nhận xét"
+  },
+  {
+    "bbox": [
+      151,
+      222,
+      1033,
+      309
+    ],
+    "category": "List-item",
+    "text": "* Phép đối xứng tâm $O$ chính là phép quay tâm $O$, góc quay $\\pi$, do đó, nó có đầy đủ các tính chất của phép quay."
+  },
+  {
+    "bbox": [
+      151,
+      393,
+      1033,
+      565
+    ],
+    "category": "List-item",
+    "text": "* Nếu $M'$ là ảnh của $M$ qua $\\mathcal{D}_O$ thì $M$ cũng là ảnh của $M'$ qua $\\mathcal{D}_O$. Do đó, nếu hình $\\mathcal{H}'$ là ảnh của hình $\\mathcal{H}$ qua $\\mathcal{D}_O$ thì $\\mathcal{H}$ cũng là ảnh của $\\mathcal{H}'$ qua $\\mathcal{D}_O$, và ta nói $\\mathcal{H}$ và $\\mathcal{H}'$ đối xứng với nhau qua $O$ (H.1.29a)."
+  },
+  {
+    "bbox": [
+      151,
+      580,
+      1033,
+      664
+    ],
+    "category": "List-item",
+    "text": "* $\\mathcal{D}_O$ biến đường thẳng thành đường thẳng song song hoặc trùng với nó."
+  },
+  {
+    "bbox": [
+      151,
+      749,
+      1033,
+      836
+    ],
+    "category": "List-item",
+    "text": "* Hình $\\mathcal{H}$ nhận điểm $O$ là tâm đối xứng khi và chỉ khi $\\mathcal{D}_O$ biến $\\mathcal{H}$ thành chính nó (H.1.29b)."
+  },
+  {
+    "bbox": [
+      1091,
+      118,
+      1471,
+      575
+    ],
+    "category": "Picture",
+    "text": ""
+  },
+  {
+    "bbox": [
+      1212,
+      588,
+      1348,
+      618
+    ],
+    "category": "Caption",
+    "text": "Hình 1.29a"
+  },
+  {
+    "bbox": [
+      1140,
+      660,
+      1442,
+      963
+    ],
+    "category": "Picture",
+    "text": ""
+  },
+  {
+    "bbox": [
+      1224,
+      972,
+      1360,
+      1001
+    ],
+    "category": "Caption",
+    "text": "Hình 1.29b"
+  },
+  {
+    "bbox": [
+      107,
+      1070,
+      1498,
+      1158
+    ],
+    "category": "Text",
+    "text": ">> **Ví dụ 3.** Trong mặt phẳng toạ độ $Oxy$, cho đường thẳng $\\Delta: x + 3y - 2 = 0$. Viết phương trình đường thẳng $\\Delta'$ đối xứng với đường thẳng $\\Delta$ qua điểm $I(1; 2)$."
+  },
+  {
+    "bbox": [
+      151,
+      1177,
+      216,
+      1210
+    ],
+    "category": "Section-header",
+    "text": "###"
+  },
+  {
+    "bbox": [
+      151,
+      1227,
+      1498,
+      1315
+    ],
+    "category": "Text",
+    "text": "Lấy hai điểm $A(2; 0)$ và $B(-1; 1)$ thuộc đường thẳng $\\Delta$. Gọi $A'$, $B'$ tương ứng là các điểm đối xứng với $A$, $B$ qua $I(1; 2)$. Vì $\\Delta'$ đối xứng với $\\Delta$ qua $I(1; 2)$ nên $\\Delta'$ đi qua $A'$, $B'$."
+  },
+  {
+    "bbox": [
+      151,
+      1340,
+      1264,
+      1387
+    ],
+    "category": "Text",
+    "text": "Do $I$ là trung điểm của đoạn thẳng $AA'$ nên toạ độ $(x_{A'}, y_{A'})$ của $A'$ thoả mãn"
+  },
+  {
+    "bbox": [
+      673,
+      1396,
+      1016,
+      1576
+    ],
+    "category": "Formula",
+    "text": "$$ \\begin{cases} 1 = \\frac{2 + x_{A'}}{2} \\\\ 2 = \\frac{0 + y_{A'}}{2} \\end{cases} \\Rightarrow A'(0; 4). $$"
+  },
+  {
+    "bbox": [
+      151,
+      1593,
+      1267,
+      1638
+    ],
+    "category": "Text",
+    "text": "Do $I$ là trung điểm của đoạn thẳng $BB'$ nên toạ độ $(x_{B'}, y_{B'})$ của $B'$ thoả mãn"
+  },
+  {
+    "bbox": [
+      665,
+      1648,
+      1024,
+      1827
+    ],
+    "category": "Formula",
+    "text": "$$ \\begin{cases} 1 = \\frac{-1 + x_{B'}}{2} \\\\ 2 = \\frac{1 + y_{B'}}{2} \\end{cases} \\Rightarrow B'(3; 3). $$"
+  },
+  {
+    "bbox": [
+      151,
+      1832,
+      1498,
+      1877
+    ],
+    "category": "Text",
+    "text": "Đường thẳng $\\Delta'$ đi qua $A'(0; 4)$ và $B'(3; 3)$ nên nhận $\\overline{A'B'} = (3; -1)$ là một vecto chỉ phương."
+  },
+  {
+    "bbox": [
+      151,
+      1889,
+      1215,
+      1936
+    ],
+    "category": "Text",
+    "text": "Do đó, $\\vec{n} = (1; 3)$ là một vecto pháp tuyến của $\\Delta'$. Vậy $\\Delta'$ có phương trình"
+  },
+  {
+    "bbox": [
+      557,
+      1964,
+      1132,
+      2005
+    ],
+    "category": "Formula",
+    "text": "$$ 1(x - 0) + 3(y - 4) = 0 \\Leftrightarrow x + 3y - 12 = 0. $$"
+  },
+  {
+    "bbox": [
+      107,
+      2056,
+      1498,
+      2144
+    ],
+    "category": "Text",
+    "text": ">> **Lpolation tập 3.** Cho hình bình hành $ABCD$ có hai đường chéo cắt nhau tại $O$. Tìm ảnh của đường thẳng $AB$ qua $\\mathcal{D}_O$."
+  },
+  {
+    "bbox": [
+      1512,
+      2206,
+      1550,
+      2239
+    ],
+    "category": "Page-footer",
+    "text": "19"
+  }
+]

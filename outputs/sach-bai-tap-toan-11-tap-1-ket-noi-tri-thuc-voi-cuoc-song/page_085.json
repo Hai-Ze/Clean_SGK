@@ -1,0 +1,192 @@
+[
+  {
+    "bbox": [
+      639,
+      190,
+      752,
+      233
+    ],
+    "category": "Page-header",
+    "text": "BÀI 17"
+  },
+  {
+    "bbox": [
+      497,
+      275,
+      895,
+      331
+    ],
+    "category": "Section-header",
+    "text": "# HÀM SỐ LIÊN TỤC"
+  },
+  {
+    "bbox": [
+      138,
+      384,
+      505,
+      423
+    ],
+    "category": "Section-header",
+    "text": "## A. KIẾN THỨC CẦN NHỚ"
+  },
+  {
+    "bbox": [
+      138,
+      444,
+      591,
+      484
+    ],
+    "category": "Section-header",
+    "text": "### 1. Hàm số liên tục tại một điểm"
+  },
+  {
+    "bbox": [
+      178,
+      492,
+      1253,
+      656
+    ],
+    "category": "Text",
+    "text": "a) Cho hàm số $y = f(x)$ xác định trên khoảng $(a; b)$ chứa điểm $x_0$. Hàm số $f(x)$ được gọi là liên tục tại điểm $x_0$ nếu $\\lim_{x \\to x_0} f(x) = f(x_0)$. Hàm số $f(x)$ không liên tục tại $x_0$ được gọi là gián đoạn tại điểm đó."
+  },
+  {
+    "bbox": [
+      178,
+      673,
+      1209,
+      739
+    ],
+    "category": "Text",
+    "text": "b) Hàm số $f(x)$ liên tục tại $x_0$ khi và chỉ khi $\\lim_{x \\to x_0^+} f(x) = \\lim_{x \\to x_0^-} f(x) = f(x_0)$."
+  },
+  {
+    "bbox": [
+      138,
+      760,
+      652,
+      800
+    ],
+    "category": "Section-header",
+    "text": "### 2. Hàm số liên tục trên một khoảng"
+  },
+  {
+    "bbox": [
+      178,
+      807,
+      1251,
+      896
+    ],
+    "category": "Text",
+    "text": "a) Hàm số $y = f(x)$ được gọi là liên tục trên khoảng $(a; b)$ nếu nó liên tục tại mọi điểm thuộc khoảng này."
+  },
+  {
+    "bbox": [
+      178,
+      903,
+      1251,
+      1020
+    ],
+    "category": "Text",
+    "text": "Hàm số $y = f(x)$ được gọi là liên tục trên $[a; b]$ nếu nó liên tục trên khoảng $(a; b)$ và $\\lim_{x \\to a^+} f(x) = f(a)$, $\\lim_{x \\to b^-} f(x) = f(b)$."
+  },
+  {
+    "bbox": [
+      178,
+      1033,
+      1253,
+      1125
+    ],
+    "category": "Text",
+    "text": "Các khái niệm hàm số liên tục trên half-open interval như $(a; b]$, $[a; +\\infty)$, ... được định nghĩa theo cách tương tự."
+  },
+  {
+    "bbox": [
+      178,
+      1128,
+      1251,
+      1206
+    ],
+    "category": "Text",
+    "text": "b) Đồ thị của hàm số liên tục trên một khoảng là một đường liền trên khoảng đó."
+  },
+  {
+    "bbox": [
+      178,
+      1209,
+      821,
+      1249
+    ],
+    "category": "Text",
+    "text": "c) Tính liên tục của các hàm số sơ cấp cơ bản:"
+  },
+  {
+    "bbox": [
+      193,
+      1253,
+      1138,
+      1294
+    ],
+    "category": "Text",
+    "text": "- Hàm số đa thức và các hàm số $y = \\sin x$, $y = \\cos x$ liên tục trên $\\mathbb{R}$."
+  },
+  {
+    "bbox": [
+      178,
+      1305,
+      1251,
+      1396
+    ],
+    "category": "Text",
+    "text": "- Các hàm số $y = \\tan x$, $y = \\cot x$, $y = \\sqrt{x}$ và hàm phân thức hữu tỉ (thương của hai đa thức) liên tục trên tập xác định của chúng."
+  },
+  {
+    "bbox": [
+      138,
+      1410,
+      524,
+      1449
+    ],
+    "category": "Section-header",
+    "text": "### 3. Một số tính chất cơ bản"
+  },
+  {
+    "bbox": [
+      178,
+      1457,
+      1170,
+      1501
+    ],
+    "category": "Text",
+    "text": "a) Giả sử hai hàm số $y = f(x)$ và $y = g(x)$ liên tục tại điểm $x_0$. Khi đó:"
+  },
+  {
+    "bbox": [
+      178,
+      1516,
+      1253,
+      1608
+    ],
+    "category": "Text",
+    "text": "- Các hàm số $y = f(x) + g(x)$, $y = f(x) - g(x)$ và $y = f(x)g(x)$ liên tục tại điểm $x_0$;"
+  },
+  {
+    "bbox": [
+      201,
+      1621,
+      966,
+      1709
+    ],
+    "category": "Text",
+    "text": "- Hàm số $y = \\frac{f(x)}{g(x)}$ liên tục tại điểm $x_0$ nếu $g(x_0) \\neq 0$."
+  },
+  {
+    "bbox": [
+      138,
+      1803,
+      174,
+      1831
+    ],
+    "category": "Page-footer",
+    "text": "84"
+  }
+]

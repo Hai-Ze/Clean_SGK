@@ -1,0 +1,202 @@
+[
+  {
+    "bbox": [
+      151,
+      151,
+      767,
+      205
+    ],
+    "category": "Section-header",
+    "text": "### c) Tính đạo hàm cấp cao của hàm số"
+  },
+  {
+    "bbox": [
+      151,
+      221,
+      1499,
+      312
+    ],
+    "category": "Text",
+    "text": "Để tính đạo hàm cấp $n$ của hàm số trên một khoảng xác định, ta dùng lệnh Derivative (<hàm số>, <số cấp>), kết quả sẽ được hiện thị ngay bên dưới."
+  },
+  {
+    "bbox": [
+      151,
+      363,
+      700,
+      497
+    ],
+    "category": "Formula",
+    "text": "$$ \\begin{array}{l} 1 \\quad \\text{Derivative}(x^5 - 4x^3 + 2x - 3, 3) \\\\ \\quad \\rightarrow \\quad 60x^2 - 24 \\end{array} $$"
+  },
+  {
+    "bbox": [
+      794,
+      348,
+      1486,
+      523
+    ],
+    "category": "Text",
+    "text": "Cho hàm số $y = f(x)$ có đạo hàm cấp $n-1$, kí hiệu là $f^{(n-1)}(x)$ ($n \\in \\mathbb{N}$, $n > 1$). Nếu $f^{(n-1)}(x)$ có đạo hàm thì đạo hàm của nó được gọi là đạo hàm cấp $n$ của $f(x)$, kí hiệu là $f^{(n)}(x)$."
+  },
+  {
+    "bbox": [
+      1006,
+      520,
+      1269,
+      570
+    ],
+    "category": "Formula",
+    "text": "$$ f^{(n)}(x) = (f^{(n-1)}(x))' $$"
+  },
+  {
+    "bbox": [
+      151,
+      616,
+      1373,
+      733
+    ],
+    "category": "Section-header",
+    "text": "## 2. TÌM CỰC TRỊ, GIÁ TRỊ LỚN NHẤT, GIÁ TRỊ NHỎ NHẤT (NẾU CÓ) CỦA HÀM SỐ"
+  },
+  {
+    "bbox": [
+      151,
+      753,
+      588,
+      806
+    ],
+    "category": "Section-header",
+    "text": "### a) Tìm cực trị của hàm số"
+  },
+  {
+    "bbox": [
+      151,
+      823,
+      1499,
+      914
+    ],
+    "category": "Text",
+    "text": "Để tìm cực trị của hàm số, ta dùng lệnh Extremum (<hàm số>), kết quả sẽ được hiện thị ngay bên dưới, dưới dạng toạ độ các điểm cực trị của đồ thị hàm số."
+  },
+  {
+    "bbox": [
+      151,
+      925,
+      692,
+      1055
+    ],
+    "category": "Formula",
+    "text": "$$ \\begin{array}{l} 1 \\quad \\text{Extremum}(2x^3 + 3x^2 - 36x - 10) \\\\ \\quad \\rightarrow \\quad \\{(-3, 71), (2, -54)\\} \\end{array} $$"
+  },
+  {
+    "bbox": [
+      151,
+      1076,
+      1499,
+      1173
+    ],
+    "category": "Text",
+    "text": "Ngoài ra ta có thể dùng lệnh Extremum (<hàm số>, <giá trị của a>, <giá trị của b>) để tìm cực trị của hàm số đã cho trên đoạn $[a; b]$."
+  },
+  {
+    "bbox": [
+      151,
+      1182,
+      816,
+      1317
+    ],
+    "category": "Formula",
+    "text": "$$ \\begin{array}{l} 1 \\quad \\text{Extremum}(x^4 + 2x^2 - 3, -5, 7) \\\\ \\quad \\rightarrow \\quad (0, -3) \\end{array} $$"
+  },
+  {
+    "bbox": [
+      151,
+      1338,
+      706,
+      1467
+    ],
+    "category": "Formula",
+    "text": "$$ \\begin{array}{l} 1 \\quad \\text{Extremum}(x^4 + 2x^2 - 3, -5, 0) \\\\ \\quad \\rightarrow \\quad (?, ?) \\end{array} $$"
+  },
+  {
+    "bbox": [
+      1043,
+      1345,
+      1484,
+      1458
+    ],
+    "category": "Text",
+    "text": "Kết quả bên có nghĩa: hàm số đã cho không có cực trị nào trên khoảng $(-5; 0)$."
+  },
+  {
+    "bbox": [
+      151,
+      1489,
+      1499,
+      1574
+    ],
+    "category": "Text",
+    "text": "**Chú ý.** Ta có thể quan sát hình để có hình ảnh trực quan bằng cách chọn View $\\rightarrow$ Graphics 2."
+  },
+  {
+    "bbox": [
+      151,
+      1591,
+      1499,
+      1682
+    ],
+    "category": "Text",
+    "text": "Để xác định cực trị là cực đại hay cực tiểu, ta có thể dùng đồ thị hàm số để kết luận điểm cực trị là điểm cực đại hay điểm cực tiểu."
+  },
+  {
+    "bbox": [
+      151,
+      1716,
+      1499,
+      1822
+    ],
+    "category": "Section-header",
+    "text": "### b) Tìm giá trị lớn nhất, giá trị nhỏ nhất (nếu có) của hàm số (trên khoảng, đoạn, tập xác định)"
+  },
+  {
+    "bbox": [
+      151,
+      1839,
+      1499,
+      1975
+    ],
+    "category": "Text",
+    "text": "Để tìm giá trị lớn nhất của hàm số trên một đoạn $[a; b]$ cho trước, ta dùng lệnh Max (<hàm số>, <a>, <b>); kết quả trả về sẽ là toạ độ của một điểm, tung độ của điểm đó chính là giá trị lớn nhất cần tìm."
+  },
+  {
+    "bbox": [
+      151,
+      2004,
+      633,
+      2133
+    ],
+    "category": "Formula",
+    "text": "$$ \\begin{array}{l} 1 \\quad \\text{Max}(x^4 - 3x^2 + 2, 0, 3) \\\\ \\quad \\rightarrow \\quad (3, 56) \\end{array} $$"
+  },
+  {
+    "bbox": [
+      1043,
+      2018,
+      1484,
+      2131
+    ],
+    "category": "Text",
+    "text": "Kết quả bên có nghĩa: Hàm số đã cho có giá trị lớn nhất trên đoạn $[0; 3]$ là 56, đạt tại $x = 3$."
+  },
+  {
+    "bbox": [
+      95,
+      2211,
+      134,
+      2243
+    ],
+    "category": "Page-footer",
+    "text": "88"
+  }
+]

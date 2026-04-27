@@ -1,0 +1,362 @@
+[
+  {
+    "bbox": [
+      163,
+      181,
+      1488,
+      292
+    ],
+    "category": "List-item",
+    "text": "7.42. Cho đường tròn (C) có phương trình $(x-2)^2 + (y+3)^2 = 9$. Tâm $I$ và bán kính $R$ của đường tròn (C) là"
+  },
+  {
+    "bbox": [
+      211,
+      308,
+      488,
+      356
+    ],
+    "category": "List-item",
+    "text": "A. $I(2;-3), R = 9$."
+  },
+  {
+    "bbox": [
+      880,
+      308,
+      1154,
+      356
+    ],
+    "category": "List-item",
+    "text": "B. $I(-2;3), R = 3$."
+  },
+  {
+    "bbox": [
+      211,
+      383,
+      489,
+      431
+    ],
+    "category": "List-item",
+    "text": "C. $I(-2;3), R = 9$."
+  },
+  {
+    "bbox": [
+      880,
+      383,
+      1161,
+      431
+    ],
+    "category": "List-item",
+    "text": "D. $I(2;-3), R = 3$."
+  },
+  {
+    "bbox": [
+      163,
+      468,
+      1486,
+      613
+    ],
+    "category": "List-item",
+    "text": "7.43. Cho elip (E) có phương trình $\\frac{x^2}{16} + \\frac{y^2}{7} = 1$. Điều nào sau đây là một tiêu điểm của (E)?"
+  },
+  {
+    "bbox": [
+      211,
+      626,
+      348,
+      670
+    ],
+    "category": "List-item",
+    "text": "A. (0;3)."
+  },
+  {
+    "bbox": [
+      523,
+      626,
+      658,
+      670
+    ],
+    "category": "List-item",
+    "text": "B. (4;0)."
+  },
+  {
+    "bbox": [
+      880,
+      626,
+      1017,
+      670
+    ],
+    "category": "List-item",
+    "text": "C. (3;0)."
+  },
+  {
+    "bbox": [
+      1237,
+      626,
+      1374,
+      670
+    ],
+    "category": "List-item",
+    "text": "D. (0;4)."
+  },
+  {
+    "bbox": [
+      163,
+      706,
+      1212,
+      757
+    ],
+    "category": "List-item",
+    "text": "7.44. Đường thẳng qua $A(1;-1)$ và $B(-2;-4)$ có phương trình là"
+  },
+  {
+    "bbox": [
+      211,
+      784,
+      457,
+      888
+    ],
+    "category": "List-item",
+    "text": "A. $\\begin{cases} x = 1 + 3t \\\\ y = -1 - 3t. \\end{cases}$"
+  },
+  {
+    "bbox": [
+      880,
+      784,
+      1111,
+      888
+    ],
+    "category": "List-item",
+    "text": "B. $\\begin{cases} x = -2 + t \\\\ y = -4 - t. \\end{cases}$"
+  },
+  {
+    "bbox": [
+      211,
+      913,
+      459,
+      1017
+    ],
+    "category": "List-item",
+    "text": "C. $\\begin{cases} x = 1 - 2t \\\\ y = -1 - 4t. \\end{cases}$"
+  },
+  {
+    "bbox": [
+      880,
+      913,
+      1113,
+      1017
+    ],
+    "category": "List-item",
+    "text": "D. $\\begin{cases} x = -2 + t \\\\ y = -4 + t. \\end{cases}$"
+  },
+  {
+    "bbox": [
+      163,
+      1052,
+      1486,
+      1197
+    ],
+    "category": "List-item",
+    "text": "7.45. Cho hypebol (H) có phương trình chính tắc $\\frac{x^2}{36} - \\frac{y^2}{13} = 1$. Tiêu cự của hypebol là"
+  },
+  {
+    "bbox": [
+      211,
+      1217,
+      293,
+      1257
+    ],
+    "category": "List-item",
+    "text": "A. 7."
+  },
+  {
+    "bbox": [
+      523,
+      1217,
+      623,
+      1257
+    ],
+    "category": "List-item",
+    "text": "B. 14."
+  },
+  {
+    "bbox": [
+      880,
+      1211,
+      1030,
+      1257
+    ],
+    "category": "List-item",
+    "text": "C. $2\\sqrt{23}$."
+  },
+  {
+    "bbox": [
+      1237,
+      1211,
+      1374,
+      1257
+    ],
+    "category": "List-item",
+    "text": "D. $\\sqrt{23}$."
+  },
+  {
+    "bbox": [
+      163,
+      1295,
+      1486,
+      1395
+    ],
+    "category": "List-item",
+    "text": "7.46. Cho hai điểm $A(0;-2), B(2;4)$. Phương trình đường tròn tâm $A$ đi qua điểm $B$ là"
+  },
+  {
+    "bbox": [
+      211,
+      1416,
+      546,
+      1464
+    ],
+    "category": "List-item",
+    "text": "A. $x^2 + (y+2)^2 = 40$."
+  },
+  {
+    "bbox": [
+      880,
+      1416,
+      1208,
+      1464
+    ],
+    "category": "List-item",
+    "text": "B. $x^2 + (y+2)^2 = 10$."
+  },
+  {
+    "bbox": [
+      211,
+      1487,
+      546,
+      1535
+    ],
+    "category": "List-item",
+    "text": "C. $x^2 + (y-2)^2 = 40$."
+  },
+  {
+    "bbox": [
+      880,
+      1487,
+      1208,
+      1535
+    ],
+    "category": "List-item",
+    "text": "D. $x^2 + (y-2)^2 = 10$."
+  },
+  {
+    "bbox": [
+      163,
+      1566,
+      1248,
+      1617
+    ],
+    "category": "List-item",
+    "text": "7.47. Phương trình chính tắc của parabol (P) đi qua điểm $E(2; 2)$ là"
+  },
+  {
+    "bbox": [
+      211,
+      1630,
+      392,
+      1678
+    ],
+    "category": "List-item",
+    "text": "A. $x^2 = 2y$."
+  },
+  {
+    "bbox": [
+      880,
+      1630,
+      1061,
+      1678
+    ],
+    "category": "List-item",
+    "text": "B. $x^2 = 4y$."
+  },
+  {
+    "bbox": [
+      211,
+      1701,
+      372,
+      1749
+    ],
+    "category": "List-item",
+    "text": "C. $x^2 = y$."
+  },
+  {
+    "bbox": [
+      880,
+      1701,
+      1061,
+      1749
+    ],
+    "category": "List-item",
+    "text": "D. $y = 2x^2$."
+  },
+  {
+    "bbox": [
+      163,
+      1788,
+      1478,
+      1898
+    ],
+    "category": "List-item",
+    "text": "7.48. Cho đường tròn (C) có phương trình $(x+1)^2 + (y+1)^2 = 4$ và điểm $M(1;-1)$ thuộc đường tròn. Phương trình tiếp tuyến của đường tròn tại điểm $M$ là"
+  },
+  {
+    "bbox": [
+      211,
+      1911,
+      414,
+      1957
+    ],
+    "category": "List-item",
+    "text": "A. $y + 1 = 0$."
+  },
+  {
+    "bbox": [
+      880,
+      1911,
+      1023,
+      1957
+    ],
+    "category": "List-item",
+    "text": "B. $y = 0$."
+  },
+  {
+    "bbox": [
+      211,
+      1976,
+      405,
+      2016
+    ],
+    "category": "List-item",
+    "text": "C. $x + 1 = 0$."
+  },
+  {
+    "bbox": [
+      880,
+      1976,
+      1072,
+      2016
+    ],
+    "category": "List-item",
+    "text": "D. $x - 1 = 0$."
+  },
+  {
+    "bbox": [
+      163,
+      2159,
+      206,
+      2193
+    ],
+    "category": "Page-footer",
+    "text": "48"
+  }
+]

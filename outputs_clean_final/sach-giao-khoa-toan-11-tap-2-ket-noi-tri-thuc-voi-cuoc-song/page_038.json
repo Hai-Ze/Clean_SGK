@@ -1,0 +1,168 @@
+[
+  {
+    "bbox": [
+      221,
+      154,
+      413,
+      194
+    ],
+    "category": "Section-header",
+    "text": "Em có biết?"
+  },
+  {
+    "bbox": [
+      183,
+      203,
+      1464,
+      376
+    ],
+    "category": "Text",
+    "text": "Phương thẳng đứng là phương đi qua tâm Trái Đất. Để xác định phương thẳng đứng đi qua một điểm, người ta thường dùng cách� dây dội từ điểm đó (H.7.28). Do quả dội chịu lực hút hướng về tâm Trái Đất nên đường thẳng chứa dây dội khi đó chính là phương thẳng đứng cần xác định."
+  },
+  {
+    "bbox": [
+      183,
+      373,
+      1039,
+      628
+    ],
+    "category": "Text",
+    "text": "Trong xây dựng, để có thể vững chãi, các công trình kiến trúc thường được thiết kế với chiều cao có phương thẳng đứng. Trong khi xây, người thợ thường dùng dây dội để đảm bảo cácttức tường chứa phương thẳng đứng. Deac biệt, đường giao nhau của haittức tường có phương thẳng đứng (H.7.28)."
+  },
+  {
+    "bbox": [
+      183,
+      643,
+      1039,
+      773
+    ],
+    "category": "Text",
+    "text": "Nếu công trình kiến trúc không thẳng đứng thì ta nói nó nghiêng, chẳng hạn tháp Pisa ở Italy là nghiêng và thường được gọi là Tháp nghiêng Pisa."
+  },
+  {
+    "bbox": [
+      183,
+      788,
+      1039,
+      959
+    ],
+    "category": "Text",
+    "text": "Mặt phẳng nằm ngang tại một điểm là mặt phẳng vuông góc với phương thẳng đứng tại điểm đó. Phương nằm ngang tại một điểm là phương đi qua điểm đó và thuộc mặt phẳng nằm ngang tại đó."
+  },
+  {
+    "bbox": [
+      183,
+      975,
+      1039,
+      1274
+    ],
+    "category": "Text",
+    "text": "Mặt nước (trong chậu, trong hồ,...) lúc yên lặng là một mặt phẳng nằm ngang. Dựa vào nguyên tắc bình thông nhau, trong thực tế người ta thường dùng ống nhua mềm chứa nước bên trong để xác định phương nằm ngang: Đường thẳng nối hai điểm A, B có phương nằm ngang khi có thể điều chỉnh hai đâu dây để mực nước trong hai đâu của dây tương ứng ở hai vị trí A và B (H.7.29)."
+  },
+  {
+    "bbox": [
+      1124,
+      393,
+      1468,
+      667
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      1230,
+      673,
+      1366,
+      703
+    ],
+    "category": "Caption",
+    "text": "Hình 7.28"
+  },
+  {
+    "bbox": [
+      1167,
+      994,
+      1416,
+      1197
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      1226,
+      1202,
+      1359,
+      1232
+    ],
+    "category": "Caption",
+    "text": "Hình 7.29"
+  },
+  {
+    "bbox": [
+      183,
+      1295,
+      1464,
+      1466
+    ],
+    "category": "Text",
+    "text": "Khi công trình kiến trúc được xây dựng trên một mặt phẳng nằm ngang thì bằng mắt thường ta có thể cảm nhận được tương đối chính xác công trình đó là đứng hay nghiêng. Tuy vậy, nếu công trình được xây dựng trên một nền không có phương nằm ngang thì việc nhận biết bằng mắt thường sẽ khó khăn hơn."
+  },
+  {
+    "bbox": [
+      183,
+      1481,
+      1464,
+      1568
+    ],
+    "category": "Text",
+    "text": "Sàn nhà thường được thiết kế có phương nằm ngang. Tuy vậy, cũng có một số ngoại lệ, chẳng hạn, để dễ dàng thoát nước, sàn nhà tắm, sân,... thường được làm nghiêng."
+  },
+  {
+    "bbox": [
+      379,
+      1597,
+      735,
+      1858
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      264,
+      1877,
+      854,
+      1985
+    ],
+    "category": "Caption",
+    "text": "Hình 7.30. Macro dù nằm trên dốc núi, các ruộng bậc thang đều được thiết kế theo các mặt phẳng nằm ngang nhằm giữ nước."
+  },
+  {
+    "bbox": [
+      952,
+      1597,
+      1362,
+      1858
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      901,
+      1880,
+      1418,
+      2019
+    ],
+    "category": "Caption",
+    "text": "Hình 7.31. Các cây cột den có phương thẳng đứng nên không vuông góc với mặt dốc. (Ảnh: Công an Thành phố Hồ Chí Minh)"
+  },
+  {
+    "bbox": [
+      1509,
+      2204,
+      1549,
+      2238
+    ],
+    "category": "Page-footer",
+    "text": "37"
+  }
+]

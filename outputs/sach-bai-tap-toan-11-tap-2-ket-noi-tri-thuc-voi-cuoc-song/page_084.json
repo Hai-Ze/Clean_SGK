@@ -1,0 +1,322 @@
+[
+  {
+    "bbox": [
+      386,
+      150,
+      961,
+      206
+    ],
+    "category": "Section-header",
+    "text": "# BÀI TẬP CUỐI CHƯƠNG VI"
+  },
+  {
+    "bbox": [
+      115,
+      236,
+      362,
+      275
+    ],
+    "category": "Section-header",
+    "text": "## A - Trắc nghiệm"
+  },
+  {
+    "bbox": [
+      115,
+      295,
+      223,
+      327
+    ],
+    "category": "List-item",
+    "text": "6.41. A."
+  },
+  {
+    "bbox": [
+      298,
+      295,
+      407,
+      327
+    ],
+    "category": "List-item",
+    "text": "6.42. A."
+  },
+  {
+    "bbox": [
+      473,
+      295,
+      582,
+      327
+    ],
+    "category": "List-item",
+    "text": "6.43. C."
+  },
+  {
+    "bbox": [
+      657,
+      295,
+      766,
+      327
+    ],
+    "category": "List-item",
+    "text": "6.44. C."
+  },
+  {
+    "bbox": [
+      861,
+      295,
+      969,
+      327
+    ],
+    "category": "List-item",
+    "text": "6.45. D."
+  },
+  {
+    "bbox": [
+      1097,
+      295,
+      1203,
+      327
+    ],
+    "category": "List-item",
+    "text": "6.46. B."
+  },
+  {
+    "bbox": [
+      115,
+      350,
+      225,
+      382
+    ],
+    "category": "List-item",
+    "text": "6.47. D."
+  },
+  {
+    "bbox": [
+      298,
+      350,
+      407,
+      382
+    ],
+    "category": "List-item",
+    "text": "6.48. A."
+  },
+  {
+    "bbox": [
+      473,
+      350,
+      582,
+      382
+    ],
+    "category": "List-item",
+    "text": "6.49. C."
+  },
+  {
+    "bbox": [
+      657,
+      350,
+      766,
+      382
+    ],
+    "category": "List-item",
+    "text": "6.50. D."
+  },
+  {
+    "bbox": [
+      861,
+      350,
+      969,
+      382
+    ],
+    "category": "List-item",
+    "text": "6.51. A."
+  },
+  {
+    "bbox": [
+      1097,
+      350,
+      1203,
+      382
+    ],
+    "category": "List-item",
+    "text": "6.52. D."
+  },
+  {
+    "bbox": [
+      115,
+      415,
+      284,
+      451
+    ],
+    "category": "Section-header",
+    "text": "## B - Tự luận"
+  },
+  {
+    "bbox": [
+      115,
+      468,
+      535,
+      506
+    ],
+    "category": "List-item",
+    "text": "6.53. Ta tính lần lượt như sau:"
+  },
+  {
+    "bbox": [
+      158,
+      518,
+      911,
+      632
+    ],
+    "category": "Formula",
+    "text": "$$\n\\log_4 8 = \\frac{\\log_2 8}{\\log_2 4} = \\frac{3}{2}; \\log_{\\frac{1}{8}} 16 = \\frac{\\log_2 16}{\\log_2 \\frac{1}{8}} = \\frac{4}{\\log_2 2^{-3}} = -\\frac{4}{3},\n$$"
+  },
+  {
+    "bbox": [
+      158,
+      639,
+      524,
+      684
+    ],
+    "category": "Formula",
+    "text": "$$\n4^{\\log_2 3} = (2^{\\log_2 3})^2 = 3^2 = 9.\n$$"
+  },
+  {
+    "bbox": [
+      155,
+      704,
+      1203,
+      783
+    ],
+    "category": "Text",
+    "text": "Thay các kết quả vào A, ta được: $A = 2 \\cdot \\frac{3}{2} - 3 \\cdot \\left(-\\frac{4}{3}\\right) + 9 = 16$.因此 $A = 16$."
+  },
+  {
+    "bbox": [
+      115,
+      805,
+      738,
+      844
+    ],
+    "category": "List-item",
+    "text": "6.54. a) Điều kiện: $x \\neq 3, x \\neq 7$. Khi đó, ta có:"
+  },
+  {
+    "bbox": [
+      158,
+      861,
+      1148,
+      1027
+    ],
+    "category": "Formula",
+    "text": "$$\n\\begin{aligned} \\frac{x+5}{32^{x-7}} &= 0,25 \\cdot 128^{\\frac{x+17}{x-3}} \\Leftrightarrow 2^{5 \\cdot \\frac{x+5}{x-7}} = 2^{-2} \\cdot 2^{7 \\cdot \\frac{x+17}{x-3}} \\Leftrightarrow 2^{\\frac{5(x+5)}{x-7}} = 2^{-2+\\frac{7(x+17)}{x-3}} \\\\ \\Leftrightarrow \\frac{5(x+5)}{x-7} &= -2 + \\frac{7(x+17)}{x-3} \\end{aligned}\n$$"
+  },
+  {
+    "bbox": [
+      155,
+      1043,
+      1020,
+      1080
+    ],
+    "category": "Formula",
+    "text": "$$\n\\Leftrightarrow 5(x+5)(x-3) = -2(x-7)(x-3) + 7(x+17)(x-7) \\Leftrightarrow x = 10.\n$$"
+  },
+  {
+    "bbox": [
+      155,
+      1087,
+      1163,
+      1126
+    ],
+    "category": "Text",
+    "text": "Kết hợp với điều kiện, ta được nghiệm của phương trình đã cho là $x = 10$."
+  },
+  {
+    "bbox": [
+      155,
+      1133,
+      616,
+      1172
+    ],
+    "category": "List-item",
+    "text": "b) Điều kiện: $x > 1$. Khi đó, ta có:"
+  },
+  {
+    "bbox": [
+      158,
+      1189,
+      1200,
+      1232
+    ],
+    "category": "Formula",
+    "text": "$$\n\\log_2 x + \\log_2(x-1) = 1 \\Leftrightarrow \\log_2 x(x-1) = 1 \\Leftrightarrow x(x-1) = 2 \\Leftrightarrow x^2 - x - 2 = 0.\n$$"
+  },
+  {
+    "bbox": [
+      155,
+      1247,
+      1231,
+      1330
+    ],
+    "category": "Text",
+    "text": "Giải phương trình trên ta được hai nghiệm $x_1 = -1, x_2 = 2$. Chỉ có nghiệm $x = 2$ thoả mãn điều kiện. Vì vậy nghiệm của phương trình đã cho là $x = 2$."
+  },
+  {
+    "bbox": [
+      115,
+      1351,
+      1091,
+      1438
+    ],
+    "category": "Formula",
+    "text": "$$\n6.55. a) \\left(\\frac{1}{2}\\right)^{3x-1} \\geq 4 \\cdot 2^x \\Leftrightarrow 2^{1-3x} \\geq 2^{2+x} \\Leftrightarrow 1-3x \\geq 2+x \\Leftrightarrow x \\leq -\\frac{1}{4}.\n$$"
+  },
+  {
+    "bbox": [
+      155,
+      1450,
+      657,
+      1489
+    ],
+    "category": "List-item",
+    "text": "b) Điều kiện: $1 < x < 3$. Khi đó, ta có:"
+  },
+  {
+    "bbox": [
+      158,
+      1506,
+      980,
+      1613
+    ],
+    "category": "Formula",
+    "text": "$$\n\\begin{aligned} 2\\log(x-1) &> \\log(3-x) + 1 \\Leftrightarrow \\log(x-1)^2 > \\log 10(3-x) \\\\ \\Leftrightarrow (x-1)^2 &> 10(3-x) \\Leftrightarrow x^2 + 8x - 29 > 0. \\end{aligned}\n$$"
+  },
+  {
+    "bbox": [
+      155,
+      1629,
+      1112,
+      1674
+    ],
+    "category": "Text",
+    "text": "Giải bất phương trình này ta được $x > -4 + 3\\sqrt{5}$ hoặc $x < -4 - 3\\sqrt{5}$."
+  },
+  {
+    "bbox": [
+      155,
+      1685,
+      832,
+      1728
+    ],
+    "category": "Text",
+    "text": "Kết hợp với điều kiện, ta được $-4 + 3\\sqrt{5} < x < 3$."
+  },
+  {
+    "bbox": [
+      1195,
+      1803,
+      1231,
+      1831
+    ],
+    "category": "Page-footer",
+    "text": "83"
+  }
+]

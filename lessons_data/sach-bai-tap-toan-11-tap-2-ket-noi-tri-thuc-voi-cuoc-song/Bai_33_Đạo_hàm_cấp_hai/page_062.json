@@ -1,0 +1,182 @@
+[
+  {
+    "bbox": [
+      508,
+      151,
+      835,
+      214
+    ],
+    "category": "Picture",
+    "text": ""
+  },
+  {
+    "bbox": [
+      462,
+      238,
+      883,
+      295
+    ],
+    "category": "Section-header",
+    "text": "# ĐẠO HÀM CẤP HAI"
+  },
+  {
+    "bbox": [
+      116,
+      353,
+      473,
+      391
+    ],
+    "category": "Section-header",
+    "text": "## A - Kiến thức cần nhớ"
+  },
+  {
+    "bbox": [
+      155,
+      421,
+      578,
+      473
+    ],
+    "category": "List-item",
+    "text": "* Định nghĩa: $f''(x) = (f'(x))'$."
+  },
+  {
+    "bbox": [
+      155,
+      490,
+      1231,
+      579
+    ],
+    "category": "List-item",
+    "text": "* Ý nghĩa cơ học của đạo hàm cấp hai: Gia tốc tức thời của chuyển động có phương trình $s = s(t)$ là $a(t) = s''(t)$."
+  },
+  {
+    "bbox": [
+      116,
+      626,
+      261,
+      667
+    ],
+    "category": "Section-header",
+    "text": "## B - Ví dụ"
+  },
+  {
+    "bbox": [
+      116,
+      690,
+      823,
+      731
+    ],
+    "category": "Text",
+    "text": "Ví dụ 1. Tính đạo hàm cấp hai của các hàm số sau:"
+  },
+  {
+    "bbox": [
+      116,
+      747,
+      459,
+      828
+    ],
+    "category": "Formula",
+    "text": "a) $y = \\sqrt{2} \\cos\\left(4\\pi t + \\frac{\\pi}{3}\\right)$;"
+  },
+  {
+    "bbox": [
+      721,
+      764,
+      912,
+      806
+    ],
+    "category": "Formula",
+    "text": "b) $y = x^2 e^{-x}$."
+  },
+  {
+    "bbox": [
+      116,
+      854,
+      179,
+      885
+    ],
+    "category": "Text",
+    "text": "Giải"
+  },
+  {
+    "bbox": [
+      116,
+      904,
+      243,
+      940
+    ],
+    "category": "Text",
+    "text": "a) Ta có:"
+  },
+  {
+    "bbox": [
+      221,
+      963,
+      991,
+      1051
+    ],
+    "category": "Formula",
+    "text": "$$ y' = -\\sqrt{2} \\sin\\left(4\\pi t + \\frac{\\pi}{3}\\right) \\left(4\\pi t + \\frac{\\pi}{3}\\right)' = -4\\pi\\sqrt{2} \\sin\\left(4\\pi t + \\frac{\\pi}{3}\\right); $$"
+  },
+  {
+    "bbox": [
+      221,
+      1077,
+      1081,
+      1166
+    ],
+    "category": "Formula",
+    "text": "$$ y'' = -4\\pi\\sqrt{2} \\cos\\left(4\\pi t + \\frac{\\pi}{3}\\right) \\left(4\\pi t + \\frac{\\pi}{3}\\right)' = -16\\pi^2\\sqrt{2} \\cos\\left(4\\pi t + \\frac{\\pi}{3}\\right). $$"
+  },
+  {
+    "bbox": [
+      116,
+      1185,
+      243,
+      1221
+    ],
+    "category": "Text",
+    "text": "b) Ta có:"
+  },
+  {
+    "bbox": [
+      221,
+      1243,
+      805,
+      1297
+    ],
+    "category": "Formula",
+    "text": "$$ y' = (x^2)' e^{-x} + x^2 (e^{-x})' = 2xe^{-x} - x^2 e^{-x}; $$"
+  },
+  {
+    "bbox": [
+      221,
+      1325,
+      727,
+      1486
+    ],
+    "category": "Formula",
+    "text": "$$ \\begin{aligned} y'' &= (2x - x^2)' e^{-x} + (2x - x^2)(e^{-x})' \\\\ &= (2 - 2x)e^{-x} - (2x - x^2)e^{-x} \\\\ &= (x^2 - 4x + 2)e^{-x}. \\end{aligned} $$"
+  },
+  {
+    "bbox": [
+      155,
+      1505,
+      1231,
+      1731
+    ],
+    "category": "Text",
+    "text": "Chú ý. Hàm số dạng $y = A \\cos(\\omega t + \\varphi)$ ($A, \\omega, \\varphi$ là các hằng số, $A > 0, \\omega > 0$) biểu diễn phương trình chuyển động của một dao động điều hoà. Hàm số đó thoả mãn phương trình $y'' = -\\omega^2 y$. Phương trình này vì vậy được gọi là phương trình dao động điều hoà (một lớp phương trình quan trọng trong Vật lí)."
+  },
+  {
+    "bbox": [
+      1195,
+      1803,
+      1226,
+      1831
+    ],
+    "category": "Page-footer",
+    "text": "61"
+  }
+]

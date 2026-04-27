@@ -1,0 +1,200 @@
+[
+  {
+    "bbox": [
+      148,
+      152,
+      1496,
+      241
+    ],
+    "category": "List-item",
+    "text": "- Dấu của các giá trị lượng giác của một góc lượng giác phụ thuộc vào vị trí điểm biểu diễn $M$ trên đường tròn lượng giác (H.1.10)."
+  },
+  {
+    "bbox": [
+      149,
+      264,
+      979,
+      625
+    ],
+    "category": "Table",
+    "text": "<table><thead><tr><th>Giá trị<br>lượng giác</th><th>I</th><th>II</th><th>III</th><th>IV</th></tr></thead><tbody><tr><td>cos </td><td>+</td><td>-</td><td>-</td><td>+</td></tr><tr><td>sin </td><td>+</td><td>+</td><td>-</td><td>-</td></tr><tr><td>tan </td><td>+</td><td>-</td><td>+</td><td>-</td></tr><tr><td>cot </td><td>+</td><td>-</td><td>+</td><td>-</td></tr></tbody></table>"
+  },
+  {
+    "bbox": [
+      1057,
+      216,
+      1466,
+      618
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      1190,
+      643,
+      1325,
+      675
+    ],
+    "category": "Caption",
+    "text": "Hình 1.10"
+  },
+  {
+    "bbox": [
+      105,
+      651,
+      854,
+      725
+    ],
+    "category": "Section-header",
+    "text": "### Ví dụ 5. Cho góc lượng giác có số đo bằng $-\\frac{\\pi}{3}$."
+  },
+  {
+    "bbox": [
+      148,
+      737,
+      1343,
+      783
+    ],
+    "category": "List-item",
+    "text": "a) Xác định điểm $M$ trên đường tròn lượng giác biểu diễn góc lượng giác đã cho."
+  },
+  {
+    "bbox": [
+      148,
+      799,
+      987,
+      842
+    ],
+    "category": "List-item",
+    "text": "b) Tính các giá trị lượng giác của góc lượng giác đã cho."
+  },
+  {
+    "bbox": [
+      148,
+      856,
+      216,
+      891
+    ],
+    "category": "Section-header",
+    "text": "####"
+  },
+  {
+    "bbox": [
+      148,
+      905,
+      1494,
+      1000
+    ],
+    "category": "List-item",
+    "text": "a)chiểm $M$ trên đường tròn lượng giác biểu diễn góc lượng giác có số đo là $-\\frac{\\pi}{3}$ được xác định trong Hình 1.11."
+  },
+  {
+    "bbox": [
+      148,
+      1018,
+      283,
+      1059
+    ],
+    "category": "List-item",
+    "text": "b) Ta có:"
+  },
+  {
+    "bbox": [
+      196,
+      1057,
+      665,
+      1151
+    ],
+    "category": "Formula",
+    "text": "$$ \\cos\\left(-\\frac{\\pi}{3}\\right) = \\frac{1}{2}; \\sin\\left(-\\frac{\\pi}{3}\\right) = -\\frac{\\sqrt{3}}{2}; $$"
+  },
+  {
+    "bbox": [
+      196,
+      1161,
+      1041,
+      1341
+    ],
+    "category": "Formula",
+    "text": "$$ \\tan\\left(-\\frac{\\pi}{3}\\right) = \\frac{\\sin\\left(-\\frac{\\pi}{3}\\right)}{\\cos\\left(-\\frac{\\pi}{3}\\right)} = -\\sqrt{3}; \\cot\\left(-\\frac{\\pi}{3}\\right) = \\frac{\\cos\\left(-\\frac{\\pi}{3}\\right)}{\\sin\\left(-\\frac{\\pi}{3}\\right)} = -\\frac{1}{\\sqrt{3}}. $$"
+  },
+  {
+    "bbox": [
+      1090,
+      996,
+      1499,
+      1383
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      1225,
+      1391,
+      1355,
+      1422
+    ],
+    "category": "Caption",
+    "text": "Hình 1.11"
+  },
+  {
+    "bbox": [
+      105,
+      1353,
+      907,
+      1433
+    ],
+    "category": "Section-header",
+    "text": "### Lpolation tập 4. Cho góc lượng giác có số đo bằng $\\frac{5\\pi}{6}$."
+  },
+  {
+    "bbox": [
+      148,
+      1435,
+      1339,
+      1479
+    ],
+    "category": "List-item",
+    "text": "a) Xác định điểm $M$ trên đường tròn lượng giác biểu diễn góc lượng giác đã cho."
+  },
+  {
+    "bbox": [
+      148,
+      1495,
+      983,
+      1537
+    ],
+    "category": "List-item",
+    "text": "b) Tính các giá trị lượng giác của góc lượng giác đã cho."
+  },
+  {
+    "bbox": [
+      148,
+      1556,
+      855,
+      1608
+    ],
+    "category": "Section-header",
+    "text": "### c) Giá trị lượng giác của các góc đặc biệt"
+  },
+  {
+    "bbox": [
+      194,
+      1639,
+      1450,
+      2158
+    ],
+    "category": "Table",
+    "text": "<table><tr><td rowspan=\"2\">Góc </td><td>0</td><td>$\\frac{\\pi}{6}$</td><td>$\\frac{\\pi}{4}$</td><td>$\\frac{\\pi}{3}$</td><td>$\\frac{\\pi}{2}$</td></tr><tr><td>0°</td><td>30°</td><td>45°</td><td>60°</td><td>90°</td></tr><tr><td>sin </td><td>0</td><td>$\\frac{1}{2}$</td><td>$\\frac{\\sqrt{2}}{2}$</td><td>$\\frac{\\sqrt{3}}{2}$</td><td>1</td></tr><tr><td>cos </td><td>1</td><td>$\\frac{\\sqrt{3}}{2}$</td><td>$\\frac{\\sqrt{2}}{2}$</td><td>$\\frac{1}{2}$</td><td>0</td></tr><tr><td>tan </td><td>0</td><td>$\\frac{1}{\\sqrt{3}}$</td><td>1</td><td>$\\sqrt{3}$</td><td>Không xác định</td></tr><tr><td>cot </td><td>Không xác định</td><td>$\\sqrt{3}$</td><td>1</td><td>$\\frac{1}{\\sqrt{3}}$</td><td>0</td></tr></table>"
+  },
+  {
+    "bbox": [
+      95,
+      2204,
+      135,
+      2238
+    ],
+    "category": "Page-footer",
+    "text": "12"
+  }
+]

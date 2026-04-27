@@ -1,0 +1,182 @@
+[
+  {
+    "bbox": [
+      182,
+      205,
+      1221,
+      247
+    ],
+    "category": "List-item",
+    "text": "4.34. Cho hình bình hành $ABCD$. Chứng minh rằng với mọi điểm $M$, ta có:"
+  },
+  {
+    "bbox": [
+      693,
+      261,
+      992,
+      302
+    ],
+    "category": "Formula",
+    "text": "$$ \\overline{MA} + \\overline{MC} = \\overline{MB} + \\overline{MD}. $$"
+  },
+  {
+    "bbox": [
+      182,
+      323,
+      1142,
+      370
+    ],
+    "category": "List-item",
+    "text": "4.35. Trong mặt phẳng toạ độ $Oxy$, cho $A(2;1), B(-2;5)$ và $C(-5;2)$."
+  },
+  {
+    "bbox": [
+      224,
+      380,
+      772,
+      425
+    ],
+    "category": "List-item",
+    "text": "a) Tìm toạ độ của các vecto $\\overline{BA}$ và $\\overline{BC}$."
+  },
+  {
+    "bbox": [
+      224,
+      443,
+      1463,
+      528
+    ],
+    "category": "List-item",
+    "text": "b) Chứng minh rằng $A, B, C$ là ba đỉnh của một tam giác vuông. Tính diện tích và chu vi của tam giác đó."
+  },
+  {
+    "bbox": [
+      224,
+      547,
+      857,
+      588
+    ],
+    "category": "List-item",
+    "text": "c) Tìm toạ độ trọng tâm $G$ của tam giác $ABC$."
+  },
+  {
+    "bbox": [
+      224,
+      605,
+      1224,
+      647
+    ],
+    "category": "List-item",
+    "text": "d) Tìm toạ độ của điểm $D$ sao cho tứ giác $BCAD$ là một hình bình hành."
+  },
+  {
+    "bbox": [
+      182,
+      665,
+      1233,
+      712
+    ],
+    "category": "List-item",
+    "text": "4.36. Trong mặt phẳng toạ độ $Oxy$, cho $A(1;2), B(3;4), C(-1;-2)$ và $D(6;5)$."
+  },
+  {
+    "bbox": [
+      224,
+      722,
+      775,
+      765
+    ],
+    "category": "List-item",
+    "text": "a) Tìm toạ độ của các vecto $\\overline{AB}$ và $\\overline{CD}$."
+  },
+  {
+    "bbox": [
+      224,
+      782,
+      1056,
+      826
+    ],
+    "category": "List-item",
+    "text": "b) Hãy giải thích tại sao các vecto $\\overline{AB}$ và $\\overline{CD}$ cùng phương."
+  },
+  {
+    "bbox": [
+      224,
+      841,
+      1373,
+      889
+    ],
+    "category": "List-item",
+    "text": "c) Giả sử $E$ là điểm có toạ độ $(a;1)$. Tìm $a$ để các vecto $\\overline{AC}$ và $\\overline{BE}$ cùng phương."
+  },
+  {
+    "bbox": [
+      224,
+      900,
+      1188,
+      946
+    ],
+    "category": "List-item",
+    "text": "d) Với $a$ tìm được, hãy biểu thị vecto $\\overline{AE}$ theo các vecto $\\overline{AB}$ và $\\overline{AC}$."
+  },
+  {
+    "bbox": [
+      182,
+      942,
+      1463,
+      1092
+    ],
+    "category": "List-item",
+    "text": "4.37. Cho vecto $\\vec{a} \\neq \\vec{0}$. Chứng minh rằng $\\frac{1}{|\\vec{a}|} \\vec{a}$ (hay còn được viết là $\\frac{\\vec{a}}{|\\vec{a}|}$) là một vecto đơn vị, cùng hướng với vecto $\\vec{a}$."
+  },
+  {
+    "bbox": [
+      182,
+      1111,
+      1463,
+      1212
+    ],
+    "category": "List-item",
+    "text": "4.38. Cho ba vecto $\\vec{a}, \\vec{b}, \\vec{u}$ với $|\\vec{a}| = |\\vec{b}| = 1$ và $\\vec{a} \\perp \\vec{b}$. Xét một hệ trục $Oxy$ với các vecto đơn vị $\\vec{i} = \\vec{a}, \\vec{j} = \\vec{b}$. Chứng minh rằng:"
+  },
+  {
+    "bbox": [
+      224,
+      1223,
+      714,
+      1272
+    ],
+    "category": "List-item",
+    "text": "a) Vecto $\\vec{u}$ có toạ độ là $(\\vec{u} \\cdot \\vec{a}, \\vec{u} \\cdot \\vec{b})$."
+  },
+  {
+    "bbox": [
+      224,
+      1283,
+      544,
+      1332
+    ],
+    "category": "List-item",
+    "text": "b) $\\vec{u} = (\\vec{u} \\cdot \\vec{a})\\vec{a} + (\\vec{u} \\cdot \\vec{b})\\vec{b}$."
+  },
+  {
+    "bbox": [
+      182,
+      1348,
+      1463,
+      1478
+    ],
+    "category": "List-item",
+    "text": "4.39. Trên sport, một ca nô chuyển động thẳng đều theo hướng S15°E với vận tốc có độ lớn bằng 20 km/h. Tính vận tốc riêng của ca nô, biết rằng, nước trên sport ch về hướng đông với vận tốc có độ lớn bằng 3 km/h."
+  },
+  {
+    "bbox": [
+      130,
+      2154,
+      169,
+      2186
+    ],
+    "category": "Page-footer",
+    "text": "72"
+  }
+]

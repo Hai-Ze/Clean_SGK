@@ -1,0 +1,432 @@
+[
+  {
+    "bbox": [
+      236,
+      154,
+      720,
+      199
+    ],
+    "category": "Text",
+    "text": "Khẳng định nào dưới đây là đúng?"
+  },
+  {
+    "bbox": [
+      236,
+      201,
+      643,
+      314
+    ],
+    "category": "Formula",
+    "text": "$$\nA. S = \\int_{-1}^{1} f(x) dx + \\int_{1}^{4} f(x) dx.\n$$"
+  },
+  {
+    "bbox": [
+      802,
+      201,
+      1206,
+      314
+    ],
+    "category": "Formula",
+    "text": "$$\nB. S = \\int_{-1}^{1} f(x) dx - \\int_{1}^{4} f(x) dx.\n$$"
+  },
+  {
+    "bbox": [
+      236,
+      322,
+      657,
+      435
+    ],
+    "category": "Formula",
+    "text": "$$\nC. S = -\\int_{-1}^{1} f(x) dx + \\int_{1}^{4} f(x) dx.\n$$"
+  },
+  {
+    "bbox": [
+      802,
+      322,
+      1228,
+      435
+    ],
+    "category": "Formula",
+    "text": "$$\nD. S = -\\int_{-1}^{1} f(x) dx - \\int_{1}^{4} f(x) dx.\n$$"
+  },
+  {
+    "bbox": [
+      150,
+      444,
+      1501,
+      548
+    ],
+    "category": "List-item",
+    "text": "8. Gọi (H) là hình phẳng giới hạn bởi các đường $y = 2\\sqrt{x}$, $y = 0$, $x = 0$ và $x = 4$. Thể tích V của khối tròn xoay sinh ra khi quay hình phẳng (H) quanh trục Ox là"
+  },
+  {
+    "bbox": [
+      236,
+      564,
+      389,
+      621
+    ],
+    "category": "List-item",
+    "text": "A. $V = 32$."
+  },
+  {
+    "bbox": [
+      450,
+      564,
+      620,
+      621
+    ],
+    "category": "List-item",
+    "text": "B. $V = 32\\pi$."
+  },
+  {
+    "bbox": [
+      802,
+      564,
+      962,
+      645
+    ],
+    "category": "List-item",
+    "text": "C. $V = \\frac{32}{3}$."
+  },
+  {
+    "bbox": [
+      1127,
+      564,
+      1305,
+      645
+    ],
+    "category": "List-item",
+    "text": "D. $V = \\frac{32\\pi}{3}$."
+  },
+  {
+    "bbox": [
+      150,
+      657,
+      1498,
+      753
+    ],
+    "category": "List-item",
+    "text": "9. Cho tức diện ABCD, gọi G là trọng tâm của tam giác BCD và M là trung điểm của đoạn thẳng AG. Khi đó $\\overline{MA} + \\overline{MB} + \\overline{MC} + \\overline{MD}$ bằng"
+  },
+  {
+    "bbox": [
+      236,
+      761,
+      348,
+      809
+    ],
+    "category": "List-item",
+    "text": "A. $\\overline{MG}$."
+  },
+  {
+    "bbox": [
+      535,
+      761,
+      667,
+      809
+    ],
+    "category": "List-item",
+    "text": "B. $2\\overline{MG}$."
+  },
+  {
+    "bbox": [
+      802,
+      761,
+      932,
+      809
+    ],
+    "category": "List-item",
+    "text": "C. $3\\overline{MG}$."
+  },
+  {
+    "bbox": [
+      1127,
+      761,
+      1261,
+      809
+    ],
+    "category": "List-item",
+    "text": "D. $4\\overline{MG}$."
+  },
+  {
+    "bbox": [
+      150,
+      829,
+      1498,
+      962
+    ],
+    "category": "List-item",
+    "text": "10. Cho hình hợp ABCD. A'B'C'D' có tâm O và gọi G là trọng tâm của tam giác BDA'. Tỉ số $\\frac{AG}{AO}$ bằng"
+  },
+  {
+    "bbox": [
+      236,
+      979,
+      320,
+      1064
+    ],
+    "category": "List-item",
+    "text": "A. $\\frac{1}{3}$."
+  },
+  {
+    "bbox": [
+      535,
+      979,
+      617,
+      1064
+    ],
+    "category": "List-item",
+    "text": "B. $\\frac{1}{2}$."
+  },
+  {
+    "bbox": [
+      802,
+      979,
+      886,
+      1064
+    ],
+    "category": "List-item",
+    "text": "C. $\\frac{2}{3}$."
+  },
+  {
+    "bbox": [
+      1127,
+      979,
+      1211,
+      1064
+    ],
+    "category": "List-item",
+    "text": "D. $\\frac{3}{4}$."
+  },
+  {
+    "bbox": [
+      150,
+      1125,
+      1279,
+      1272
+    ],
+    "category": "List-item",
+    "text": "11. Trong không gian Oxyz, cho đường thẳng $d$: $\\begin{cases} x = 2 - t \\\\ y = 3 \\\\ z = -1 + 2t \\end{cases}$ và mặt phẳng (P): $2x - y - 2z + 1 = 0$. Côsin của góc giữa đường thẳng $d$ và mặt phẳng (P) là"
+  },
+  {
+    "bbox": [
+      236,
+      1340,
+      364,
+      1429
+    ],
+    "category": "List-item",
+    "text": "A. $\\frac{2\\sqrt{5}}{5}$."
+  },
+  {
+    "bbox": [
+      535,
+      1340,
+      643,
+      1429
+    ],
+    "category": "List-item",
+    "text": "B. $\\frac{\\sqrt{5}}{5}$."
+  },
+  {
+    "bbox": [
+      802,
+      1340,
+      927,
+      1429
+    ],
+    "category": "List-item",
+    "text": "C. $\\frac{2\\sqrt{3}}{5}$."
+  },
+  {
+    "bbox": [
+      1127,
+      1340,
+      1235,
+      1429
+    ],
+    "category": "List-item",
+    "text": "D. $\\frac{\\sqrt{3}}{5}$."
+  },
+  {
+    "bbox": [
+      150,
+      1451,
+      1498,
+      1538
+    ],
+    "category": "List-item",
+    "text": "12. Trong không gian Oxyz, cho điểm M(2; -1; 3). Gọi A, B, C lần lượt là hình chiếu vuông góc của M trên trục Ox, Oy, Oz. Phương trình mặt phẳng (ABC) là"
+  },
+  {
+    "bbox": [
+      236,
+      1556,
+      574,
+      1597
+    ],
+    "category": "List-item",
+    "text": "A. $3x - 6y + 2z + 6 = 0$."
+  },
+  {
+    "bbox": [
+      802,
+      1556,
+      1139,
+      1597
+    ],
+    "category": "List-item",
+    "text": "B. $3x - 6y + 2z + 6 = 0$."
+  },
+  {
+    "bbox": [
+      236,
+      1615,
+      565,
+      1656
+    ],
+    "category": "List-item",
+    "text": "C. $3x - 2y + 2z - 1 = 0$."
+  },
+  {
+    "bbox": [
+      802,
+      1615,
+      1134,
+      1656
+    ],
+    "category": "List-item",
+    "text": "D. $3x - 6y + 2z - 1 = 0$."
+  },
+  {
+    "bbox": [
+      150,
+      1672,
+      1498,
+      1759
+    ],
+    "category": "List-item",
+    "text": "13. Thống kê thời gian trong tuần dành cho đọc sách của một số nhân viên trong một công ty được cho trong bảng sau:"
+  },
+  {
+    "bbox": [
+      236,
+      1777,
+      1399,
+      1926
+    ],
+    "category": "Table",
+    "text": "<table><tr><td>Thời gian (giờ)</td><td>[0; 2)</td><td>[2; 4)</td><td>[4; 6)</td><td>[6; 8)</td><td>[8; 10)</td></tr><tr><td>Số nhân viên</td><td>3</td><td>8</td><td>15</td><td>7</td><td>2</td></tr></table>"
+  },
+  {
+    "bbox": [
+      236,
+      1941,
+      1066,
+      1984
+    ],
+    "category": "List-item",
+    "text": "a) Khoảng biến thiên của mẫu số liệu ghép nhóm này là"
+  },
+  {
+    "bbox": [
+      236,
+      2002,
+      326,
+      2041
+    ],
+    "category": "List-item",
+    "text": "A. 13."
+  },
+  {
+    "bbox": [
+      535,
+      2002,
+      627,
+      2041
+    ],
+    "category": "List-item",
+    "text": "B. 10."
+  },
+  {
+    "bbox": [
+      802,
+      2002,
+      874,
+      2041
+    ],
+    "category": "List-item",
+    "text": "C. 8."
+  },
+  {
+    "bbox": [
+      1127,
+      2002,
+      1197,
+      2041
+    ],
+    "category": "List-item",
+    "text": "D. 6."
+  },
+  {
+    "bbox": [
+      236,
+      2059,
+      1498,
+      2104
+    ],
+    "category": "List-item",
+    "text": "b) Độ lệch chuẩn của mẫu số liệu ghép nhóm này là (làm tròn kết quả đến hàng phần trăm)"
+  },
+  {
+    "bbox": [
+      236,
+      2122,
+      354,
+      2161
+    ],
+    "category": "List-item",
+    "text": "A. 1,99."
+  },
+  {
+    "bbox": [
+      535,
+      2122,
+      653,
+      2161
+    ],
+    "category": "List-item",
+    "text": "B. 2,02."
+  },
+  {
+    "bbox": [
+      802,
+      2122,
+      923,
+      2161
+    ],
+    "category": "List-item",
+    "text": "C. 3,97."
+  },
+  {
+    "bbox": [
+      1127,
+      2122,
+      1245,
+      2161
+    ],
+    "category": "List-item",
+    "text": "D. 4,09."
+  },
+  {
+    "bbox": [
+      1509,
+      2207,
+      1546,
+      2242
+    ],
+    "category": "Page-footer",
+    "text": "91"
+  }
+]

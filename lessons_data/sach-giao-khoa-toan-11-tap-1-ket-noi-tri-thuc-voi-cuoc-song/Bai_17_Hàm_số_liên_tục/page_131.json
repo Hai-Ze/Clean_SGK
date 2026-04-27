@@ -1,0 +1,132 @@
+[
+  {
+    "bbox": [
+      428,
+      143,
+      1217,
+      225
+    ],
+    "category": "Section-header",
+    "text": "BẢNG TRA CỨU THUẬT NGỮ"
+  },
+  {
+    "bbox": [
+      146,
+      326,
+      757,
+      688
+    ],
+    "category": "List-item",
+    "text": "C Cấp số cộng 48 Cấp số nhân 52 Chiều quay (âm, dương) 6 Công bội 52 Công sai 48 Công thức biến đổi tích thành tổng 19 Công thức biến đổi tổng thành tích 20 Công thức cộng 17"
+  },
+  {
+    "bbox": [
+      146,
+      690,
+      677,
+      1138
+    ],
+    "category": "List-item",
+    "text": "D Dãy số 42 Dãy số bị chặn 45 Dãy số có giới hạn hữu hạn 105 Dãy số có giới hạn 0 105 Dãy số có giới hạn vô cực 108 Dãy số giảm 45 Dãy số hữu hạn 43 Dãy số không đổi 48 Dãy số tăng 45 Dãy số vô hạn 42"
+  },
+  {
+    "bbox": [
+      146,
+      1142,
+      747,
+      1530
+    ],
+    "category": "List-item",
+    "text": "Đ Định lí Thalès trong không gian 91 Định lí về giao tuyến của ba mặt phẳng 81 Đồng phẳng của các điểm 72 Đồng phẳng của hai đường thẳng 78 Đường thẳng cắt mặt phẳng 84 Đường thẳng song song với mặt phẳng 84 Đường tròn lượng giác 10"
+  },
+  {
+    "bbox": [
+      146,
+      1534,
+      755,
+      1842
+    ],
+    "category": "List-item",
+    "text": "G Giao tuyến của hai mặt phẳng 73 Giới hạn vô cực của hàm số tại một điểm 115 Giới hạn của hàm số tại một điểm 111 Giới hạn của hàm số tại vô cực 114 Giới hạn một bên 113 Góc lượng giác 6"
+  },
+  {
+    "bbox": [
+      146,
+      1844,
+      663,
+      1978
+    ],
+    "category": "List-item",
+    "text": "H Hai đường thẳng chéo nhau 78 Hai đường thẳng song song 78 Hai đường thẳng cắt nhau 78"
+  },
+  {
+    "bbox": [
+      888,
+      326,
+      1438,
+      954
+    ],
+    "category": "List-item",
+    "text": "Hai mặt phẳng song song 88 Hàm số chẫn 24 Hàm số lẻ 24 Hàm số liên tục tại một điểm 119 Hàm số liên tục trên một khoảng 120 Hàm số lượng giác 23 Hàm số tuần hoàn 24 Hệ thức Chasles 7 Hình biểu diễn 98 Hình chiếu song song 96 Hình chóp 75 Hình 93 Hình lăng trụ 92 Hình tử diện 76"
+  },
+  {
+    "bbox": [
+      837,
+      958,
+      1285,
+      1086
+    ],
+    "category": "List-item",
+    "text": "M ặt phẳng 71 Mẫu số liệu ghép nhóm 59 Mốt 66"
+  },
+  {
+    "bbox": [
+      837,
+      1096,
+      1490,
+      1138
+    ],
+    "category": "List-item",
+    "text": "N Nghiệm của phương trình lượng giác 32"
+  },
+  {
+    "bbox": [
+      837,
+      1140,
+      1415,
+      1229
+    ],
+    "category": "List-item",
+    "text": "P Phép chiếu song song 96 Phương trình lượng giác cơ bản 31"
+  },
+  {
+    "bbox": [
+      837,
+      1231,
+      1464,
+      1499
+    ],
+    "category": "List-item",
+    "text": "S Số đo của góc lượng giác 6 Số hạng của dãy số 43 Số hạng tổng quát của dãy số 42 Số hạng tổng quát của cấp số cộng 49 Số hạng tổng quát của cấp số nhân 53 Số trung bình 62"
+  },
+  {
+    "bbox": [
+      837,
+      1503,
+      1490,
+      1906
+    ],
+    "category": "List-item",
+    "text": "T Tia cuối của góc lượng giác 6 Tia đâu của góc lượng giác 6 Tổng $n$ số hạng đâu của cấp số cộng 50 Tổng $n$ số hạng đâu của cấp số nhân 54 Tổng cấp số nhân lùi vô hạn 107 Trung vị 64 Trục côsin 11 Trục sin 11 Tứ phân vị 65"
+  },
+  {
+    "bbox": [
+      86,
+      2203,
+      143,
+      2239
+    ],
+    "category": "Page-footer",
+    "text": "130"
+  }
+]

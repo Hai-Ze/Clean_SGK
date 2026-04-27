@@ -1,0 +1,271 @@
+[
+  {
+    "bbox": [
+      147,
+      150,
+      940,
+      197
+    ],
+    "category": "Text",
+    "text": "Hệ quả. Số đỉnh bậc lẻ của mọi đồ thị là một số chẫn."
+  },
+  {
+    "bbox": [
+      104,
+      237,
+      1499,
+      323
+    ],
+    "category": "Text",
+    "text": "Ví dụ 5. Cho đồ thị G với 14 đỉnh và 25 cạnh. Biết rằng mỗi đỉnh của đồ thị G đều có bậc 3 hoặc bậc 5. Hỏi G có bao nhiêu đỉnh bậc 3?"
+  },
+  {
+    "bbox": [
+      147,
+      343,
+      216,
+      378
+    ],
+    "category": "Text",
+    "text": "Giải"
+  },
+  {
+    "bbox": [
+      147,
+      398,
+      1499,
+      486
+    ],
+    "category": "Text",
+    "text": "Gọi x là số đỉnh bậc 3 của G. Khi đó số đỉnh bậc 5 của G là $14 - x$. Tổng tất cả các bậc của đỉnh là $3x + 5(14 - x)$."
+  },
+  {
+    "bbox": [
+      147,
+      501,
+      1320,
+      546
+    ],
+    "category": "Text",
+    "text": "Vì đồ thị có 25 cạnh nên ta có: $3x + 5(14 - x) = 2 \\cdot 25 = 50 \\Leftrightarrow 2x = 20 \\Leftrightarrow x = 10$."
+  },
+  {
+    "bbox": [
+      147,
+      561,
+      595,
+      606
+    ],
+    "category": "Text",
+    "text": "Vậy đồ thị G có 10 đỉnh bậc 3."
+  },
+  {
+    "bbox": [
+      104,
+      648,
+      895,
+      695
+    ],
+    "category": "Text",
+    "text": "Ví dụ 6. Hãy giải bài toán trong tình huống mở đầu."
+  },
+  {
+    "bbox": [
+      147,
+      713,
+      216,
+      748
+    ],
+    "category": "Text",
+    "text": "Giải"
+  },
+  {
+    "bbox": [
+      147,
+      766,
+      1499,
+      855
+    ],
+    "category": "Text",
+    "text": "Ta về một đồ thị với 16 đỉnh tương ứng với 16 đại biểu tham dự hội nghị. Nếu hai đại biểu nào bắt tay nhau thì ta nối hai đỉnh tương ứng bằng một cạnh."
+  },
+  {
+    "bbox": [
+      147,
+      870,
+      1499,
+      956
+    ],
+    "category": "Text",
+    "text": "Theo số liệu mà đại biểu đếm số bắt tay cung cấp, ta có một đồ thị với 16 đỉnh, trong đó có 1 đỉnh bậc 0, 4 đỉnh bậc 4, 5 đỉnh bậc 5 và 6 đỉnh bậc 6."
+  },
+  {
+    "bbox": [
+      147,
+      971,
+      1461,
+      1018
+    ],
+    "category": "Text",
+    "text": "Ở đây số đỉnh bậc 5 là 5, là một số lẻ. Điều này mâu thuẫn với hệ quả của Định lí bắt tay."
+  },
+  {
+    "bbox": [
+      147,
+      1033,
+      561,
+      1077
+    ],
+    "category": "Text",
+    "text": "Vậy đại biểu đó đã đếm sai."
+  },
+  {
+    "bbox": [
+      104,
+      1106,
+      1499,
+      1186
+    ],
+    "category": "Text",
+    "text": "Lyên tập 4. Chứng minh rằng không có đơn đồ thị với 12 đỉnh và 28 cạnh mà các đỉnh đều có bậc 3 hoặc 4."
+  },
+  {
+    "bbox": [
+      147,
+      1256,
+      637,
+      1302
+    ],
+    "category": "Section-header",
+    "text": "3. ĐƯỜNG ĐI VÀ CHU TRÌNH"
+  },
+  {
+    "bbox": [
+      147,
+      1316,
+      742,
+      1367
+    ],
+    "category": "Section-header",
+    "text": "a) Khái niệm đường đi và chu trình"
+  },
+  {
+    "bbox": [
+      104,
+      1381,
+      895,
+      1427
+    ],
+    "category": "Text",
+    "text": "HĐ5. ghi biết khái niệm đường đi và chu trình"
+  },
+  {
+    "bbox": [
+      147,
+      1441,
+      1028,
+      1571
+    ],
+    "category": "Text",
+    "text": "Cho đồ thị như Hình 2.7. Bằng cách đi dọc theo các cạnh, với điều kiện không đi qua cạnh nào quá một lần (có thể có cạnh không cần đi qua), hãy chỉ ra các cách để:"
+  },
+  {
+    "bbox": [
+      147,
+      1586,
+      541,
+      1630
+    ],
+    "category": "List-item",
+    "text": "a) Đi từ đỉnh A đến đỉnh E."
+  },
+  {
+    "bbox": [
+      147,
+      1645,
+      688,
+      1691
+    ],
+    "category": "List-item",
+    "text": "b) Đi từ đỉnh A và lại quay về đỉnh A."
+  },
+  {
+    "bbox": [
+      1090,
+      1358,
+      1497,
+      1632
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      1231,
+      1648,
+      1350,
+      1682
+    ],
+    "category": "Caption",
+    "text": "Hình 2.7"
+  },
+  {
+    "bbox": [
+      167,
+      1749,
+      1473,
+      1882
+    ],
+    "category": "Text",
+    "text": "Trong một đồ thị G, một dãy cạnh nối tiếp (hai cạnh nối tiếp là hai cạnh có chung một đâu mút) AB, BC, CD, ..., MN, NP gọi là một đường đi nối A với P, kí hiệu là ABCD...MNP.úm A gọi là đâu đường, điểm P gọi là cuối đường."
+  },
+  {
+    "bbox": [
+      167,
+      1896,
+      1317,
+      1941
+    ],
+    "category": "Text",
+    "text": "Một đường đi khép kín (đâu đường trùng với cuối đường) gọi là một chu trình."
+  },
+  {
+    "bbox": [
+      167,
+      1957,
+      1343,
+      2002
+    ],
+    "category": "Text",
+    "text": "Một đường đi (chu trình) qua $n$ cạnh gọi là một đường đi (chu trình) có độ dài $n$."
+  },
+  {
+    "bbox": [
+      167,
+      2017,
+      1473,
+      2062
+    ],
+    "category": "Text",
+    "text": "Một đường đi (hay chu trình) là sơ cấp nếu nó không đi qua đỉnh nào hai lần trở lên."
+  },
+  {
+    "bbox": [
+      167,
+      2059,
+      1382,
+      2104
+    ],
+    "category": "Text",
+    "text": "Một đường đi (chu trình) là đơn giản nếu nó không đi qua cạnh nào hai lần trở lên."
+  },
+  {
+    "bbox": [
+      91,
+      2203,
+      133,
+      2239
+    ],
+    "category": "Page-footer",
+    "text": "38"
+  }
+]

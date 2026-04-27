@@ -1,0 +1,316 @@
+[
+  {
+    "bbox": [
+      147,
+      156,
+      1352,
+      308
+    ],
+    "category": "Text",
+    "text": "Theo công thức đạo hàm của hàm số hợp, ta có: $y'_{x} = y'_{u} \\cdot u'_{x} = \\frac{2x}{2\\sqrt{x^2+1}} = \\frac{x}{\\sqrt{x^2+1}}$. Vậy đạo hàm của hàm số đã cho là $y' = \\frac{x}{\\sqrt{x^2+1}}$."
+  },
+  {
+    "bbox": [
+      147,
+      318,
+      986,
+      364
+    ],
+    "category": "Text",
+    "text": "Trong thực hành, ta thường trình bày ngắn gone như sau:"
+  },
+  {
+    "bbox": [
+      482,
+      367,
+      1159,
+      478
+    ],
+    "category": "Formula",
+    "text": "$$ y' = \\left(\\sqrt{x^2+1}\\right)' = \\frac{\\left(x^2+1\\right)'}{2\\sqrt{x^2+1}} = \\frac{2x}{2\\sqrt{x^2+1}} = \\frac{x}{\\sqrt{x^2+1}}. $$"
+  },
+  {
+    "bbox": [
+      105,
+      507,
+      147,
+      552
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      147,
+      507,
+      849,
+      552
+    ],
+    "category": "Text",
+    "text": "Lpolation tập 2. Tính đạo hàm của các hàm số sau:"
+  },
+  {
+    "bbox": [
+      147,
+      560,
+      399,
+      613
+    ],
+    "category": "Formula",
+    "text": "a) $y = (2x - 3)^{10}$;"
+  },
+  {
+    "bbox": [
+      662,
+      557,
+      882,
+      613
+    ],
+    "category": "Formula",
+    "text": "b) $y = \\sqrt{1-x^2}$."
+  },
+  {
+    "bbox": [
+      147,
+      641,
+      834,
+      699
+    ],
+    "category": "Section-header",
+    "text": "4. ĐẠO HÀM CỦA HÀM SỐ LƯỢNG GIÁC"
+  },
+  {
+    "bbox": [
+      147,
+      713,
+      699,
+      767
+    ],
+    "category": "Text",
+    "text": "a) Đạo hàm của hàm số $y = \\sin x$"
+  },
+  {
+    "bbox": [
+      105,
+      790,
+      147,
+      833
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      147,
+      790,
+      1105,
+      835
+    ],
+    "category": "Text",
+    "text": "H05. Xây dựng công thức tính đạo hàm của hàm số $y = \\sin x$"
+  },
+  {
+    "bbox": [
+      147,
+      846,
+      952,
+      896
+    ],
+    "category": "List-item",
+    "text": "a) Với $h \\neq 0$, biến đổi hiệu $\\sin(x+h) - \\sin x$ thành tích."
+  },
+  {
+    "bbox": [
+      147,
+      902,
+      1499,
+      1024
+    ],
+    "category": "List-item",
+    "text": "b) Sử dụng đẳng thức giới hạn $\\lim_{h \\to 0} \\frac{\\sin h}{h} = 1$ và kết quả của câu a, tính đạo hàm của hàm số $y = \\sin x$ tại điểm $x$ bằng định nghĩa."
+  },
+  {
+    "bbox": [
+      301,
+      1073,
+      1146,
+      1126
+    ],
+    "category": "List-item",
+    "text": "- Hàm số $y = \\sin x$ có đạo hàm trên $\\mathbb{R}$ và $(\\sin x)' = \\cos x$."
+  },
+  {
+    "bbox": [
+      301,
+      1132,
+      1328,
+      1186
+    ],
+    "category": "List-item",
+    "text": "- Đối với hàm số hợp $y = \\sin u$, với $u = u(x)$, ta có: $(\\sin u)' = u' \\cdot \\cos u$."
+  },
+  {
+    "bbox": [
+      105,
+      1258,
+      147,
+      1303
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      147,
+      1239,
+      903,
+      1326
+    ],
+    "category": "Text",
+    "text": "Ví dụ 6. Tính đạo hàm của hàm số $y = \\sin\\left(2x + \\frac{\\pi}{8}\\right)$."
+  },
+  {
+    "bbox": [
+      147,
+      1320,
+      217,
+      1356
+    ],
+    "category": "Text",
+    "text": "Giải"
+  },
+  {
+    "bbox": [
+      147,
+      1350,
+      916,
+      1446
+    ],
+    "category": "Formula",
+    "text": "Ta có: $y' = \\left(2x + \\frac{\\pi}{8}\\right)' \\cdot \\cos\\left(2x + \\frac{\\pi}{8}\\right) = 2\\cos\\left(2x + \\frac{\\pi}{8}\\right)$."
+  },
+  {
+    "bbox": [
+      105,
+      1496,
+      147,
+      1539
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      147,
+      1475,
+      969,
+      1564
+    ],
+    "category": "Text",
+    "text": "Lpolation tập 3. Tính đạo hàm của hàm số $y = \\sin\\left(\\frac{\\pi}{3} - 3x\\right)$."
+  },
+  {
+    "bbox": [
+      147,
+      1572,
+      708,
+      1626
+    ],
+    "category": "Text",
+    "text": "b) Đạo hàm của hàm số $y = \\cos x$"
+  },
+  {
+    "bbox": [
+      105,
+      1641,
+      147,
+      1684
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      147,
+      1638,
+      1120,
+      1684
+    ],
+    "category": "Text",
+    "text": "H06. Xây dựng công thức tính đạo hàm của hàm số $y = \\cos x$"
+  },
+  {
+    "bbox": [
+      147,
+      1696,
+      1252,
+      1787
+    ],
+    "category": "Text",
+    "text": "Bằng cách viết $y = \\cos x = \\sin\\left(\\frac{\\pi}{2} - x\\right)$, tính đạo hàm của hàm số $y = \\cos x$."
+  },
+  {
+    "bbox": [
+      291,
+      1819,
+      1174,
+      1874
+    ],
+    "category": "List-item",
+    "text": "- Hàm số $y = \\cos x$ có đạo hàm trên $\\mathbb{R}$ và $(\\cos x)' = -\\sin x$."
+  },
+  {
+    "bbox": [
+      291,
+      1879,
+      1345,
+      1933
+    ],
+    "category": "List-item",
+    "text": "- Đối với hàm số hợp $y = \\cos u$, với $u = u(x)$, ta có: $(\\cos u)' = -u' \\cdot \\sin u$."
+  },
+  {
+    "bbox": [
+      105,
+      2010,
+      147,
+      2053
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      147,
+      1988,
+      920,
+      2075
+    ],
+    "category": "Text",
+    "text": "Ví dụ 7. Tính đạo hàm của hàm số $y = \\cos\\left(4x - \\frac{\\pi}{3}\\right)$."
+  },
+  {
+    "bbox": [
+      147,
+      2071,
+      217,
+      2107
+    ],
+    "category": "Text",
+    "text": "Giải"
+  },
+  {
+    "bbox": [
+      147,
+      2099,
+      944,
+      2195
+    ],
+    "category": "Formula",
+    "text": "Ta có: $y' = -\\left(4x - \\frac{\\pi}{3}\\right)' \\cdot \\sin\\left(4x - \\frac{\\pi}{3}\\right) = -4\\sin\\left(4x - \\frac{\\pi}{3}\\right)$."
+  },
+  {
+    "bbox": [
+      1508,
+      2204,
+      1548,
+      2240
+    ],
+    "category": "Page-footer",
+    "text": "91"
+  }
+]

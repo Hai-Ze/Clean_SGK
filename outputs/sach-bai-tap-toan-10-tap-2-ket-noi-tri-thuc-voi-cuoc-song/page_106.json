@@ -1,0 +1,162 @@
+[
+  {
+    "bbox": [
+      202,
+      183,
+      1304,
+      236
+    ],
+    "category": "Text",
+    "text": "Lưu ý. Ta có thể tìm được toạ độ điểm $M(x_0; y_0)$ bằng cách giải hệ"
+  },
+  {
+    "bbox": [
+      561,
+      271,
+      1089,
+      408
+    ],
+    "category": "Formula",
+    "text": "$$\n\\begin{cases} M \\in (P) \\\\ MF = 5 \\end{cases} \\Leftrightarrow \\begin{cases} y_0^2 = 16x_0 \\\\ \\sqrt{(x_0 - 4)^2 + y_0^2} = 5. \\end{cases}\n$$"
+  },
+  {
+    "bbox": [
+      136,
+      451,
+      1447,
+      563
+    ],
+    "category": "List-item",
+    "text": "7.34. Gọi vecto chỉ phương của $\\Delta$ là $\\vec{u}_{\\Delta} = (a; b)$. Vì $\\Delta$ đi qua điểm $F(4;0)$ và $\\Delta$ không trùng với trục $Ox$ nên ta có $b \\neq 0$. Phương trình tham số của $\\Delta$ là"
+  },
+  {
+    "bbox": [
+      701,
+      596,
+      954,
+      700
+    ],
+    "category": "Formula",
+    "text": "$$\n\\begin{cases} x = 4 + at \\\\ y = 0 + bt = bt. \\end{cases}\n$$"
+  },
+  {
+    "bbox": [
+      202,
+      725,
+      1248,
+      775
+    ],
+    "category": "Text",
+    "text": "Toạ độ giao điểm của $\\Delta$ và $(P)$ ứng với $t$ thoả mãn phương trình"
+  },
+  {
+    "bbox": [
+      492,
+      800,
+      1453,
+      856
+    ],
+    "category": "Formula",
+    "text": "$$\n(bt)^2 = 16 \\cdot (4 + at) \\Leftrightarrow b^2t^2 - 16at - 64 = 0. \\quad (1)\n$$"
+  },
+  {
+    "bbox": [
+      202,
+      887,
+      1453,
+      985
+    ],
+    "category": "Text",
+    "text": "Phương trình (1) có $\\Delta' = 64a^2 + 64b^2 > 0$ (do $b \\neq 0$), suy ra phương trình (1) luôn có 2 nghiệm phân biệt. Vì vậy $\\Delta$ luôn cắt $(P)$ tại hai điểm phân biệt $A, B$."
+  },
+  {
+    "bbox": [
+      202,
+      1010,
+      1453,
+      1113
+    ],
+    "category": "Text",
+    "text": "Gọi $A(4 + at_1; bt_1)$, $B(4 + at_2; bt_2)$, trong đó $t_1, t_2$ là hai nghiệm của phương trình (1). Ta có"
+  },
+  {
+    "bbox": [
+      431,
+      1136,
+      1224,
+      1245
+    ],
+    "category": "Formula",
+    "text": "$$\nd(A,Ox) \\cdot d(B,Ox) = \\frac{|bt_1|}{\\sqrt{0^2 + 1^2}} \\cdot \\frac{|bt_2|}{\\sqrt{0^2 + 1^2}} = |b^2 \\cdot t_1 t_2|.\n$$"
+  },
+  {
+    "bbox": [
+      202,
+      1278,
+      969,
+      1369
+    ],
+    "category": "Text",
+    "text": "Theo định lí Vi-ét ta có $t_1 t_2 = \\frac{-64}{b^2}$. Từ đó suy ra"
+  },
+  {
+    "bbox": [
+      545,
+      1398,
+      1112,
+      1501
+    ],
+    "category": "Formula",
+    "text": "$$\nd(A,Ox) \\cdot d(B,Ox) = \\left| b^2 \\cdot \\frac{-64}{b^2} \\right| = 64.\n$$"
+  },
+  {
+    "bbox": [
+      202,
+      1524,
+      1210,
+      1574
+    ],
+    "category": "Text",
+    "text": "Vậy tích các khoảng cách từ $A$ và $B$ đến trục hoành không đổi."
+  },
+  {
+    "bbox": [
+      202,
+      1591,
+      1453,
+      1687
+    ],
+    "category": "Text",
+    "text": "Lưu ý. Để tìm giao điểm của đường thẳng với các đường conic một cách thuận lợi, ta nên viết phương trình đường thẳng ở dạng tham số."
+  },
+  {
+    "bbox": [
+      136,
+      1723,
+      1453,
+      1917
+    ],
+    "category": "List-item",
+    "text": "7.35. Phương trình chính tắc của $(E)$ là $\\frac{x^2}{a^2} + \\frac{y^2}{b^2} = 1$, trong đó $a > b > 0$. Do các điểm $B(0; 3)$ và $A(6;0)$ thuộc $(E)$ nên thay vào phương trình của $(E)$ ta có $b = 3$ và $a = 6$. Suy ra phương trình của $(E)$ là"
+  },
+  {
+    "bbox": [
+      730,
+      1946,
+      927,
+      2040
+    ],
+    "category": "Formula",
+    "text": "$$\n\\frac{x^2}{36} + \\frac{y^2}{9} = 1.\n$$"
+  },
+  {
+    "bbox": [
+      1398,
+      2157,
+      1453,
+      2190
+    ],
+    "category": "Page-footer",
+    "text": "105"
+  }
+]

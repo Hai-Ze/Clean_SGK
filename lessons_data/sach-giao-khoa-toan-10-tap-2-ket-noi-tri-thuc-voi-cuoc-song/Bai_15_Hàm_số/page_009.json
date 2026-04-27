@@ -1,0 +1,252 @@
+[
+  {
+    "bbox": [
+      184,
+      197,
+      935,
+      252
+    ],
+    "category": "Section-header",
+    "text": "### 3. SỰ ĐỒNG BIẾN, NGHỊCH BIẾN CỦA HÀM SỐ"
+  },
+  {
+    "bbox": [
+      142,
+      302,
+      1422,
+      345
+    ],
+    "category": "Text",
+    "text": "HĐ5. Cho hàm số $y = -x + 1$ và $y = x$. Tính giá trị $y$ theo giá trị $x$ để hoàn thành bảng sau:"
+  },
+  {
+    "bbox": [
+      449,
+      356,
+      1195,
+      505
+    ],
+    "category": "Table",
+    "text": "<table><tr><td>$x$</td><td>$-2$</td><td>$-1$</td><td>$0$</td><td>$1$</td><td>$2$</td></tr><tr><td>$y = -x + 1$</td><td>?</td><td>?</td><td>?</td><td>?</td><td>?</td></tr><tr><td>$y = x$</td><td>?</td><td>?</td><td>?</td><td>?</td><td>?</td></tr></table>"
+  },
+  {
+    "bbox": [
+      225,
+      513,
+      1451,
+      557
+    ],
+    "category": "Text",
+    "text": "Khi giá trị $x$ tăng, giá trị $y$ tương ứng của mỗi hàm số $y = -x + 1$ và $y = x$ tăng hay giảm?"
+  },
+  {
+    "bbox": [
+      142,
+      608,
+      1018,
+      652
+    ],
+    "category": "Text",
+    "text": "HĐ6. Quan sát đồ thị của hàm số $y = f(x) = -x^2$ trên $\\mathbb{R}$ (H.6.5)."
+  },
+  {
+    "bbox": [
+      184,
+      669,
+      241,
+      704
+    ],
+    "category": "Text",
+    "text": "Hỏi:"
+  },
+  {
+    "bbox": [
+      184,
+      734,
+      1019,
+      817
+    ],
+    "category": "List-item",
+    "text": "a) Giá trị của $f(x)$ tăng hay giảm khi $x$ tăng trên khoảng $(-\\infty; 0)$?"
+  },
+  {
+    "bbox": [
+      184,
+      824,
+      1019,
+      905
+    ],
+    "category": "List-item",
+    "text": "b) Giá trị của $f(x)$ tăng hay giảm khi $x$ tăng trên khoảng $(0; +\\infty)$?"
+  },
+  {
+    "bbox": [
+      1109,
+      606,
+      1425,
+      939
+    ],
+    "category": "Picture",
+    "text": ""
+  },
+  {
+    "bbox": [
+      1212,
+      949,
+      1326,
+      979
+    ],
+    "category": "Caption",
+    "text": "Hình 6.5"
+  },
+  {
+    "bbox": [
+      227,
+      1037,
+      1179,
+      1081
+    ],
+    "category": "Text",
+    "text": "Hàm số $y = f(x)$ được gọi là **đồng biến** (tăng) trên khoảng $(a; b)$, nếu"
+  },
+  {
+    "bbox": [
+      585,
+      1110,
+      1090,
+      1150
+    ],
+    "category": "Formula",
+    "text": "$$ \\forall x_1, x_2 \\in (a; b), x_1 < x_2 \\Rightarrow f(x_1) < f(x_2). $$"
+  },
+  {
+    "bbox": [
+      227,
+      1162,
+      1207,
+      1206
+    ],
+    "category": "Text",
+    "text": "Hàm số $y = f(x)$ được gọi là **nghịch biến** (giảm) trên khoảng $(a; b)$, nếu"
+  },
+  {
+    "bbox": [
+      582,
+      1235,
+      1083,
+      1275
+    ],
+    "category": "Formula",
+    "text": "$$ \\forall x_1, x_2 \\in (a; b), x_1 < x_2 \\Rightarrow f(x_1) > f(x_2). $$"
+  },
+  {
+    "bbox": [
+      142,
+      1366,
+      1380,
+      1410
+    ],
+    "category": "Text",
+    "text": "Ví dụ 5. Hàm số $y = x^2$ đồng biến hay nghịch biến trên mỗi khoảng: $(-\\infty; 0)$ và $(0; +\\infty)$?"
+  },
+  {
+    "bbox": [
+      184,
+      1417,
+      247,
+      1450
+    ],
+    "category": "Text",
+    "text": "Giải"
+  },
+  {
+    "bbox": [
+      184,
+      1469,
+      793,
+      1512
+    ],
+    "category": "Text",
+    "text": "Vẽ đồ thị hàm số $y = f(x) = x^2$ như Hình 6.6."
+  },
+  {
+    "bbox": [
+      184,
+      1535,
+      1019,
+      1676
+    ],
+    "category": "List-item",
+    "text": "- Trên khoảng $(-\\infty; 0)$, đồ thị “đi xuống” từ trái sang phải và với $x_1, x_2 \\in (-\\infty; 0)$, $x_1 < x_2$ thì $f(x_1) > f(x_2)$. Như vậy, hàm số $y = x^2$ nghịch biến trên khoảng $(-\\infty; 0)$."
+  },
+  {
+    "bbox": [
+      184,
+      1698,
+      1019,
+      1840
+    ],
+    "category": "List-item",
+    "text": "- Trên khoảng $(0; +\\infty)$, đồ thị “đi lên” từ trái sang phải và với $x_3, x_4 \\in (0; +\\infty)$, $x_3 < x_4$ thì $f(x_3) < f(x_4)$. Như vậy, hàm số $y = x^2$ đồng biến trên khoảng $(0; +\\infty)$."
+  },
+  {
+    "bbox": [
+      1094,
+      1446,
+      1485,
+      1884
+    ],
+    "category": "Picture",
+    "text": ""
+  },
+  {
+    "bbox": [
+      1212,
+      1904,
+      1326,
+      1934
+    ],
+    "category": "Caption",
+    "text": "Hình 6.6"
+  },
+  {
+    "bbox": [
+      184,
+      1918,
+      274,
+      1955
+    ],
+    "category": "Text",
+    "text": "Chú ý"
+  },
+  {
+    "bbox": [
+      184,
+      1967,
+      1436,
+      2010
+    ],
+    "category": "List-item",
+    "text": "- Đồ thị của một hàm số đồng biến trên khoảng $(a; b)$ là đường “đi lên” từ trái sang phải;"
+  },
+  {
+    "bbox": [
+      184,
+      2019,
+      1457,
+      2063
+    ],
+    "category": "List-item",
+    "text": "- Đồ thị của một hàm số nghịch biến trên khoảng $(a; b)$ là đường “đi xuống” từ trái sang phải."
+  },
+  {
+    "bbox": [
+      138,
+      2154,
+      159,
+      2185
+    ],
+    "category": "Page-footer",
+    "text": "8"
+  }
+]

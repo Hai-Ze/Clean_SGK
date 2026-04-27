@@ -1,0 +1,202 @@
+[
+  {
+    "bbox": [
+      150,
+      154,
+      1497,
+      199
+    ],
+    "category": "Text",
+    "text": "c) Khi tính lãi hằng tháng thì số kì tính lãi trong một năm là $n = 12$. Do đó số tiền nhận được là:"
+  },
+  {
+    "bbox": [
+      392,
+      211,
+      1257,
+      308
+    ],
+    "category": "Formula",
+    "text": "$$\nA = P \\left(1 + \\frac{r}{12}\\right)^{12t} = 100 \\cdot \\left(1 + \\frac{0,09}{12}\\right)^{36} \\approx 130,865 \\text{ (triệu đồng).}\n$$"
+  },
+  {
+    "bbox": [
+      194,
+      308,
+      385,
+      347
+    ],
+    "category": "Text",
+    "text": "Số tiền lãi là:"
+  },
+  {
+    "bbox": [
+      554,
+      359,
+      1090,
+      403
+    ],
+    "category": "Formula",
+    "text": "$$\n130,865 - 100 = 30,865 \\text{ (triệu đồng).}\n$$"
+  },
+  {
+    "bbox": [
+      107,
+      457,
+      1497,
+      543
+    ],
+    "category": "Text",
+    "text": "L induy tập 2. Trở lại Ví dụ 2, hãy tính số tiền nhận được và số tiền lãi tương ứng sau 3 năm gửi tiếtniêm nếu việc tính lãi diễn ra hằng ngày (giả sử một năm có 365 ngày)."
+  },
+  {
+    "bbox": [
+      107,
+      594,
+      969,
+      638
+    ],
+    "category": "Text",
+    "text": "Vận dụng. Giải quyết bài toán trong Tình huống mở đầu."
+  },
+  {
+    "bbox": [
+      150,
+      719,
+      399,
+      767
+    ],
+    "category": "Section-header",
+    "text": "3. LẠM PHÁT"
+  },
+  {
+    "bbox": [
+      150,
+      785,
+      763,
+      836
+    ],
+    "category": "Section-header",
+    "text": "a) Khái niệm lạm phát, tỉ lệ lạm phát"
+  },
+  {
+    "bbox": [
+      150,
+      859,
+      1383,
+      903
+    ],
+    "category": "Text",
+    "text": "(Nguồn: N. Gregory Mankiw, Macroeconomics, 8th edition, Worth Publishers, 2012)."
+  },
+  {
+    "bbox": [
+      150,
+      930,
+      1497,
+      1099
+    ],
+    "category": "Text",
+    "text": "Lạm phát là sự tăng mức giá chung một cách liên tục của hàng hoá, dịch vụ theo thời gian và là sự mất giá trị của một loại tiền tệ nào đó. Khi mức giá chung tăng cao, một đơn vị tiền tệ sẽ mua được ít hàng hoá và dịch vụ hơn so với trước đây, do đó lạm phát phản ánh sự suy giảm sức mua trên một đơn vị tiền tệ."
+  },
+  {
+    "bbox": [
+      150,
+      1122,
+      1497,
+      1210
+    ],
+    "category": "Text",
+    "text": "Sức mua là số lượng hàng hóa hay dịch vụ có thể mua được bằng 1 đơn vị tiền tệ. Ví dụ, với 100 nghìn đồng vào thời điểm tháng 1/2024 có thể mua được hơn 4 lít xăng RON 95."
+  },
+  {
+    "bbox": [
+      150,
+      1233,
+      1497,
+      1405
+    ],
+    "category": "Text",
+    "text": "Tỉ lệ lạm phát là tốc độ tăng mặt bằng giá của nền kinh tế. Nó cho thấy mức độ lạm phát của nền kinh tế. Chẳng hạn, tỉ lệ lạm phát hằng năm là 3% nghĩa là sức mua trị giá 1 triệu đồng bây giờ sẽ chỉ còn sức mua 970 nghìn đồng trong một năm tới vì 3% của 1 triệu đồng ban đầu đã bị xói mòn do lạm phát."
+  },
+  {
+    "bbox": [
+      150,
+      1429,
+      1497,
+      1517
+    ],
+    "category": "Text",
+    "text": "Thông thường, tỉ lệ lạm phát được tính dựa vào chỉ số giá tiêu dùng CPI hoặc chỉ số giảm phát GDP. Tỉ lệ lạm phát có thể được tính cho một tháng, một quý, nữa năm hay một năm."
+  },
+  {
+    "bbox": [
+      150,
+      1540,
+      1497,
+      1627
+    ],
+    "category": "Text",
+    "text": "Tỉ lệ lạm phát là thước đo tỉ lệ giảm xuống sức mua của đồng tiền. Nó là một biến số được sử dụng để tính toán lãi suất thực cũng như điều chỉnh mức lương."
+  },
+  {
+    "bbox": [
+      107,
+      1671,
+      1497,
+      1757
+    ],
+    "category": "Text",
+    "text": "Ví dụ 4. Giả sử tỉ lệ lạm phát trung bình hằng năm là $g$ (biểu thị dưới dạng số thập phân), $g < 1$. Khi đó sức mua $A$ mà số tiền $P$ (tại thời điểm hiện tại) sẽ mua được sau $n$ năm nữa là"
+  },
+  {
+    "bbox": [
+      746,
+      1778,
+      947,
+      1828
+    ],
+    "category": "Formula",
+    "text": "$$\nA = P(1-g)^n.\n$$"
+  },
+  {
+    "bbox": [
+      551,
+      1853,
+      1497,
+      1893
+    ],
+    "category": "Text",
+    "text": "(Theo M. Sullivan, Finite Mathematics, 11th edition, Wiley, 2010)"
+  },
+  {
+    "bbox": [
+      150,
+      1918,
+      1497,
+      1962
+    ],
+    "category": "List-item",
+    "text": "a) Nếu tỉ lệ lạm phát hằng năm là 4%, thì sức mua của 1 triệu đồng là bao nhiêu sau 3 năm nữa?"
+  },
+  {
+    "bbox": [
+      150,
+      1985,
+      1497,
+      2073
+    ],
+    "category": "List-item",
+    "text": "b) Nếu số tiền 1 triệu đồng chỉ còn sức mua 900 nghìn đồng sau 2 năm, thì tỉ lệ lạm phát trung bình mỗi năm là bao nhiêu phần trăm (làm tròn đến chữ số thập phân thứ nhất)?"
+  },
+  {
+    "bbox": [
+      1510,
+      2207,
+      1546,
+      2241
+    ],
+    "category": "Page-footer",
+    "text": "51"
+  }
+]

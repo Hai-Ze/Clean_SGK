@@ -1,0 +1,152 @@
+[
+  {
+    "bbox": [
+      363,
+      185,
+      1292,
+      431
+    ],
+    "category": "Formula",
+    "text": "$$\n\\begin{aligned}\n\\cos \\alpha &= |\\cos(\\overline{AB}, \\overline{AC})| = \\frac{|\\overline{AB} \\cdot \\overline{AC}|}{|\\overline{AB}| \\cdot |\\overline{AC}|} = \\frac{|2 \\cdot (-3) + 6 \\cdot 5|}{\\sqrt{40} \\cdot \\sqrt{34}} = \\frac{6}{\\sqrt{85}} \\\\\n\\Rightarrow \\sin \\alpha &= \\sqrt{1 - \\cos^2 \\alpha} = \\frac{7}{\\sqrt{85}}.\n\\end{aligned}\n$$"
+  },
+  {
+    "bbox": [
+      136,
+      473,
+      1454,
+      586
+    ],
+    "category": "List-item",
+    "text": "7.56. a) Đường tròn tâm $A$ đi qua $B$ có bán kính $R = AB = \\sqrt{17}$. Vì phương trình đường tròn tâm $A$ đi qua $B$ là $(x + 1)^2 + y^2 = 17$."
+  },
+  {
+    "bbox": [
+      201,
+      625,
+      1454,
+      744
+    ],
+    "category": "List-item",
+    "text": "b) Ta có $\\overline{AB} = (4;1)$ là một vecto chỉ phương của đường thẳng $AB$. Do đó $\\vec{n}(1;-4)$ là một vecto pháp tuyến của $AB$."
+  },
+  {
+    "bbox": [
+      201,
+      771,
+      971,
+      820
+    ],
+    "category": "Text",
+    "text": "Phương trình đường thẳng $AB$ là $x - 4y + 1 = 0$."
+  },
+  {
+    "bbox": [
+      201,
+      847,
+      1454,
+      999
+    ],
+    "category": "List-item",
+    "text": "c) Đường tròn tâm $O$ và tiếp xúc với đường thẳng $AB$ có bán kính là $R = d(O, AB) = \\frac{1}{\\sqrt{17}}$."
+  },
+  {
+    "bbox": [
+      201,
+      1031,
+      1311,
+      1122
+    ],
+    "category": "Text",
+    "text": "Vậy phương trình đường tròn tâm $O$ tiếp xúc với $AB$ là $x^2 + y^2 = \\frac{1}{17}$."
+  },
+  {
+    "bbox": [
+      136,
+      1167,
+      932,
+      1227
+    ],
+    "category": "List-item",
+    "text": "7.57. a) Ta có $I(2;-3)$, $R = \\sqrt{2^2 + (-3)^2 - (-12)} = 5$."
+  },
+  {
+    "bbox": [
+      201,
+      1256,
+      1454,
+      1354
+    ],
+    "category": "List-item",
+    "text": "b) Thay toạ độ điểm $M$ vào phương trình của đường tròn (C) ta có $5^2 + 1^2 - 4 \\cdot 5 + 6 \\cdot 1 - 12 = 0$ nên điểm $M$ thuộc đường tròn (C)."
+  },
+  {
+    "bbox": [
+      201,
+      1368,
+      1454,
+      1520
+    ],
+    "category": "Text",
+    "text": "Tiếp tuyến của (C) tại điểm $M$ là đường thẳng đi qua $M$ và vuông góc với $IM$ nên có một vecto pháp tuyến là $\\overline{IM} = (3;4)$. Vì phương trình của tiếp tuyến đó là $3x + 4y - 19 = 0$."
+  },
+  {
+    "bbox": [
+      136,
+      1560,
+      1049,
+      1611
+    ],
+    "category": "List-item",
+    "text": "7.58. a) $y^2 = 10x$ là phương trình chính tắc của parabol."
+  },
+  {
+    "bbox": [
+      201,
+      1644,
+      706,
+      1693
+    ],
+    "category": "Text",
+    "text": "Ta có $y^2 = 10x = 2px \\Rightarrow p = 5$."
+  },
+  {
+    "bbox": [
+      201,
+      1720,
+      1442,
+      1819
+    ],
+    "category": "Text",
+    "text": "Parabol trên có tiêu điểm là $F(\\frac{5}{2};0)$, phương trình đường chuẩn là $x + \\frac{5}{2} = 0$."
+  },
+  {
+    "bbox": [
+      201,
+      1848,
+      1454,
+      1962
+    ],
+    "category": "List-item",
+    "text": "b) $x^2 - y^2 = 1$ là phương trình chính tắc của hyperbol với $a = b = 1$ nên $c = \\sqrt{a^2 + b^2} = \\sqrt{2}$."
+  },
+  {
+    "bbox": [
+      201,
+      1985,
+      1096,
+      2044
+    ],
+    "category": "Text",
+    "text": "Tiêu điểm là $F_1(-\\sqrt{2};0)$, $F_2(\\sqrt{2};0)$, tiêu cự là $F_1F_2 = 2\\sqrt{2}$."
+  },
+  {
+    "bbox": [
+      1398,
+      2157,
+      1454,
+      2190
+    ],
+    "category": "Page-footer",
+    "text": "109"
+  }
+]

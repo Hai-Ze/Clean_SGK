@@ -1,0 +1,152 @@
+[
+  {
+    "bbox": [
+      86,
+      141,
+      1514,
+      258
+    ],
+    "category": "Text",
+    "text": "5.26. Đường hầm thuộc đường thẳng $\\Delta$ đi qua $A\\left(\\frac{1}{2};\\frac{1}{2};\\frac{1}{\\sqrt{2}}\\right)$ nhận $\\vec{v} = (2;2;-3)$"
+  },
+  {
+    "bbox": [
+      161,
+      268,
+      1374,
+      597
+    ],
+    "category": "Text",
+    "text": "làm vecto chỉ phương. Phương trình đường thẳng $\\Delta$ là: $$ \\begin{cases} x = \\frac{1}{2} + 2t \\\\ y = \\frac{1}{2} + 2t \\\\ z = \\frac{1}{\\sqrt{2}} - 3t. \\end{cases} $$"
+  },
+  {
+    "bbox": [
+      165,
+      604,
+      1514,
+      836
+    ],
+    "category": "Text",
+    "text": "Gọi $B$ là điểm cuối của đường hầm cần đào. Khi đó $B$ là giao điểm của đường thẳng $\\Delta$ và mặt cầu $(S)$. Toạ độ của $B$ có dạng $B\\left(\\frac{1}{2} + 2t;\\frac{1}{2} + 2t;\\frac{1}{\\sqrt{2}} - 3t\\right)$ (với $t \\neq 0$ để $B$ khác $A$) và thoả mãn phương trình mặt cầu $(S)$, tức là:"
+  },
+  {
+    "bbox": [
+      172,
+      845,
+      1488,
+      964
+    ],
+    "category": "Formula",
+    "text": "$$ \\left(\\frac{1}{2} + 2t\\right)^2 + \\left(\\frac{1}{2} + 2t\\right)^2 + \\left(\\frac{1}{\\sqrt{2}} - 3t\\right)^2 = 1 \\Leftrightarrow 17t^2 + (2 - 3\\sqrt{2})t = 0 \\Rightarrow t = \\frac{3\\sqrt{2} - 2}{17}. $$"
+  },
+  {
+    "bbox": [
+      172,
+      981,
+      1106,
+      1092
+    ],
+    "category": "Formula",
+    "text": "$$ \\text{Suy ra } AB = \\sqrt{(2t)^2 + (2t)^2 + (-3t)^2} = |t|\\sqrt{17} = \\frac{3\\sqrt{2} - 2}{\\sqrt{17}}. $$"
+  },
+  {
+    "bbox": [
+      101,
+      1106,
+      1506,
+      1238
+    ],
+    "category": "Text",
+    "text": "5.27. Mệnh của mặt cầu là $I(0;0;10)$. Phương trình của mặt cầu bề mặt quả bóng là: $(S): x^2 + y^2 + (z - 10)^2 = 4$."
+  },
+  {
+    "bbox": [
+      473,
+      1291,
+      1138,
+      1359
+    ],
+    "category": "Section-header",
+    "text": "BÀI TẬP CUỐI CHƯƠNG V"
+  },
+  {
+    "bbox": [
+      101,
+      1386,
+      437,
+      1439
+    ],
+    "category": "Section-header",
+    "text": "A – Trắc nghiệm"
+  },
+  {
+    "bbox": [
+      101,
+      1454,
+      347,
+      1499
+    ],
+    "category": "Text",
+    "text": "5.28. Chọn B."
+  },
+  {
+    "bbox": [
+      169,
+      1516,
+      1506,
+      1631
+    ],
+    "category": "Text",
+    "text": "HD. Một vecto pháp tuyến của mặt phẳng có phương trình $Ax + By + Cz + D = 0$ là $\\vec{n} = (A;B;C)$."
+  },
+  {
+    "bbox": [
+      97,
+      1662,
+      347,
+      1707
+    ],
+    "category": "Text",
+    "text": "5.29. Chọn D."
+  },
+  {
+    "bbox": [
+      167,
+      1728,
+      1506,
+      1976
+    ],
+    "category": "Text",
+    "text": "HD. Một vecto chỉ phương của đường thẳng có phương trình $\\begin{cases} x = x_0 + at \\\\ y = y_0 + bt \\\\ z = z_0 + ct \\end{cases}$ là $\\vec{u} = (a;b;c)$."
+  },
+  {
+    "bbox": [
+      97,
+      2005,
+      343,
+      2049
+    ],
+    "category": "Text",
+    "text": "5.30. Chọn B."
+  },
+  {
+    "bbox": [
+      167,
+      2072,
+      1356,
+      2129
+    ],
+    "category": "Text",
+    "text": "HD. Mặt phẳng $(P)$ nhận vecto $\\vec{n} = (2;3;-1)$ làm vecto chỉ phương."
+  },
+  {
+    "bbox": [
+      1465,
+      2241,
+      1504,
+      2274
+    ],
+    "category": "Page-footer",
+    "text": "85"
+  }
+]

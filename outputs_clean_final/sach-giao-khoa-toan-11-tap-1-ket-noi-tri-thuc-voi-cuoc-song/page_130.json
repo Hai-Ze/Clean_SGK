@@ -1,0 +1,122 @@
+[
+  {
+    "bbox": [
+      151,
+      159,
+      1499,
+      519
+    ],
+    "category": "Table",
+    "text": "<table><thead><tr><th colspan=\"11\">Nhóm 1</th></tr></thead><tbody><tr><td>Đường kính bong bóng (cm)</td><td>[2; 4)</td><td>[4; 6)</td><td>[6; 8)</td><td>[8; 10)</td><td>[10; 12)</td><td>[12; 14)</td><td>[14; 16)</td><td>[16; 18)</td><td>[18; 20)</td><td>[20; 22]</td></tr><tr><td>Kết quả (đánh dấu /)</td><td></td><td>I</td><td>III</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr></tbody></table>"
+  },
+  {
+    "bbox": [
+      385,
+      551,
+      1262,
+      591
+    ],
+    "category": "Caption",
+    "text": "Bảng 1. Kết quả thí nghiệm trên nước xà phòng ở nhiệt độ phòng"
+  },
+  {
+    "bbox": [
+      153,
+      616,
+      1075,
+      657
+    ],
+    "category": "List-item",
+    "text": "- Nhóm 2: Thực hiện tương tự với nước nóng (70° C – 80° C)."
+  },
+  {
+    "bbox": [
+      109,
+      678,
+      1497,
+      722
+    ],
+    "category": "List-item",
+    "text": "» HĐ2. Lập bảng tần số ghép nhóm cho kết quả thí nghiệm thu được ở hai nhóm theo mẫu sau:"
+  },
+  {
+    "bbox": [
+      151,
+      757,
+      1499,
+      1159
+    ],
+    "category": "Table",
+    "text": "<table><thead><tr><th>Đường kính bong bóng (cm)</th><th></th><th>[2; 4)</th><th>[4; 6)</th><th>[6; 8)</th><th>[8; 10)</th><th>[10; 12)</th><th>[12; 14)</th><th>[14; 16)</th><th>[16; 18)</th><th>[18; 20)</th><th>[20; 22]</th></tr></thead><tbody><tr><td rowspan=\"2\">Tần số</td><td>Nhóm 1</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td>Nhóm 2</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr></tbody></table>"
+  },
+  {
+    "bbox": [
+      372,
+      1180,
+      1279,
+      1220
+    ],
+    "category": "Caption",
+    "text": "Bảng 2. Bảng tần số ghép nhóm cho dữ liệu đường kính bong bóng"
+  },
+  {
+    "bbox": [
+      109,
+      1242,
+      1497,
+      1326
+    ],
+    "category": "List-item",
+    "text": "» HĐ3. Dựa vào Bảng 2, hãy tính và so sánh số trung bình, trung vị, mốt của mẫu dữ liệu thu được về đường kính bong bóng của mỗi nhóm."
+  },
+  {
+    "bbox": [
+      109,
+      1340,
+      1433,
+      1384
+    ],
+    "category": "List-item",
+    "text": "» HĐ4. Các bạn học sinh lớp 11B đã thực hiện thí nghiệm và thu được bảng kết quả sau:"
+  },
+  {
+    "bbox": [
+      151,
+      1419,
+      1495,
+      1810
+    ],
+    "category": "Table",
+    "text": "<table><thead><tr><th></th><th colspan=\"8\">Đường kính bong bóng (cm)</th></tr><tr><th></th><th>[4; 6)</th><th>[6; 8)</th><th>[8; 10)</th><th>[10; 12)</th><th>[12; 14)</th><th>[14; 16)</th><th>[16; 18)</th><th>[18; 20]</th></tr></thead><tbody><tr><th>Nhóm 2</th><td></td><td></td><td>I</td><td>II</td><td>I</td><td>IIII<br>III</td><td>IIII<br>III</td><td>II</td></tr><tr><th>Nhóm 1</th><td>I</td><td>I</td><td>IIII<br>III</td><td>IIII<br>III</td><td>IIII</td><td>IIII</td><td>I</td><td></td></tr></tbody></table>"
+  },
+  {
+    "bbox": [
+      151,
+      1840,
+      1497,
+      1923
+    ],
+    "category": "List-item",
+    "text": "a) Hãy thực hiện HĐ2 và HĐ3 dựa vào bảng kết quả thí nghiệm trên. Từ đó rút ra kết luận về ảnh hưởng của nhiệt độ lên sức căng bề mặt của nước xà phòng."
+  },
+  {
+    "bbox": [
+      151,
+      1937,
+      1497,
+      2021
+    ],
+    "category": "List-item",
+    "text": "b) Ati sao giặt quần áo bằng nước ấm (với nhiệt độ thích hợp với chất liệu vải) sẽ làm sạch dễ dàng và nhanh chóng hơn?"
+  },
+  {
+    "bbox": [
+      1503,
+      2204,
+      1556,
+      2238
+    ],
+    "category": "Page-footer",
+    "text": "129"
+  }
+]

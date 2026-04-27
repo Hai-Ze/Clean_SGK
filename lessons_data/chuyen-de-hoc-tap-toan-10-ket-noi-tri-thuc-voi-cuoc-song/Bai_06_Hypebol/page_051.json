@@ -1,0 +1,182 @@
+[
+  {
+    "bbox": [
+      106,
+      165,
+      1500,
+      257
+    ],
+    "category": "List-item",
+    "text": "L induy tập 2. Cho hypebol có độ dài trục thực bằng 6, độ dài trục ảo bằng $6\\sqrt{3}$. Tính độ dài hai bán kính qua tiêu của một điểm $M$ thuộc hypebol và có hoành độ bằng 9."
+  },
+  {
+    "bbox": [
+      106,
+      289,
+      1500,
+      436
+    ],
+    "category": "List-item",
+    "text": "Ví dụ 3. Cho hypebol có phương trình chính tắc $\\frac{x^2}{a^2} - \\frac{y^2}{b^2} = 1$. Tìm điểm $M$ trên hypebol để khoảng cách từ $M$ đến tiêu điểm $F_2(c; 0)$ nhỏ nhất (H.3.13)."
+  },
+  {
+    "bbox": [
+      150,
+      468,
+      225,
+      503
+    ],
+    "category": "Text",
+    "text": "Giải."
+  },
+  {
+    "bbox": [
+      150,
+      523,
+      1032,
+      660
+    ],
+    "category": "Text",
+    "text": "Với mỗi điểm $M(x_0; y_0)$ thuộc hypebol, ta có bán kính qua tiêu của $M$ ứng với tiêu điểm $F_2$ là $MF_2 = \\left|a - \\frac{c}{a}x_0\\right|$."
+  },
+  {
+    "bbox": [
+      192,
+      673,
+      1032,
+      832
+    ],
+    "category": "List-item",
+    "text": "- Nếu $M(x_0; y_0)$ thuộc nhánh chứa đỉnh $A_2(a; 0)$ thì $x_0 \\ge a$ nên $a - \\frac{c}{a}x_0 < 0$ (để ý rằng $c > a$). Do đó,"
+  },
+  {
+    "bbox": [
+      284,
+      850,
+      892,
+      940
+    ],
+    "category": "Formula",
+    "text": "$$ MF_2 = \\left|a - \\frac{c}{a}x_0\\right| = \\frac{c}{a}x_0 - a \\ge \\frac{c}{a}a - a = c - a. $$"
+  },
+  {
+    "bbox": [
+      150,
+      962,
+      1201,
+      1013
+    ],
+    "category": "Text",
+    "text": "Dấu đằng thức xảy ra khi $x_0 = a$, tức là, khi $M(x_0; y_0)$ trùng đỉnh $A_2(a; 0)$."
+  },
+  {
+    "bbox": [
+      192,
+      1044,
+      1136,
+      1176
+    ],
+    "category": "List-item",
+    "text": "- Nếu $M(x_0; y_0)$ thuộc nhánh chứa đỉnh $A_1(-a; 0)$ thì $x_0 \\le -a$ nên $a - \\frac{c}{a}x_0 \\ge a - \\frac{c}{a} \\cdot (-a) = a + c$. Suy ra"
+  },
+  {
+    "bbox": [
+      657,
+      1165,
+      983,
+      1254
+    ],
+    "category": "Formula",
+    "text": "$$ MF_2 = \\left|a - \\frac{c}{a}x_0\\right| \\ge a + c. $$"
+  },
+  {
+    "bbox": [
+      150,
+      1273,
+      1498,
+      1367
+    ],
+    "category": "Text",
+    "text": "Vậy điểm $M(x_0; y_0)$ thuộc hypebol có khoảng cách tới tiêu điểm $F_2(c; 0)$ nhỏ nhất khi $M$ trùng đỉnh $A_2(a; 0)$, và khi đó, khoảng cách bằng $c - a$."
+  },
+  {
+    "bbox": [
+      150,
+      1373,
+      1498,
+      1465
+    ],
+    "category": "Text",
+    "text": "Chú ý. Tương tự Ví dụ 3, khoảng cách từ điểm $M$ thuộc hypebol đến tiêu điểm $F_1(-c; 0)$ nhỏ nhất khi $M$ trùng đỉnh $A_1(-a; 0)$ và khi đó, khoảng cách bằng $c - a$."
+  },
+  {
+    "bbox": [
+      1100,
+      456,
+      1458,
+      795
+    ],
+    "category": "Picture",
+    "text": ""
+  },
+  {
+    "bbox": [
+      1223,
+      820,
+      1357,
+      851
+    ],
+    "category": "Caption",
+    "text": "Hình 3.13"
+  },
+  {
+    "bbox": [
+      106,
+      1505,
+      1032,
+      1717
+    ],
+    "category": "List-item",
+    "text": "L induy tập 3. Cho hypebol $\\frac{x^2}{1} - \\frac{y^2}{3} = 1$ với hai tiêu điểm $F_1(-2; 0)$, $F_2(2; 0)$.úm M nào thuộc hypebol mà có độ dài bán kính tiêu $MF_2$ nhỏ nhất? Tính khoảng cách từ điểm đó tới các tiêu điểm."
+  },
+  {
+    "bbox": [
+      150,
+      1754,
+      1032,
+      2140
+    ],
+    "category": "Text",
+    "text": "H03. Cho hypebol có phương trình chính tắc $\\frac{x^2}{a^2} - \\frac{y^2}{b^2} = 1$ với các tiêu điểm $F_1(-c; 0)$, $F_2(c; 0)$. Xét các đường thẳng $\\Delta_1: x = -\\frac{a^2}{c}$ và $\\Delta_2: x = \\frac{a^2}{c}$ (H.3.14). Với điểm $M(x; y)$ thuộc hypebol, tính các tỉ số $\\frac{MF_1}{d(M, \\Delta_1)}$ và $\\frac{MF_2}{d(M, \\Delta_2)}$ theo $a$ và $c$."
+  },
+  {
+    "bbox": [
+      1120,
+      1536,
+      1483,
+      1785
+    ],
+    "category": "Text",
+    "text": "Bán kính qua tiêu có độ dài lớn nhất bằng half tổng của độ dài trục thực và tiêu cự, và có độ dài nhỏ nhất bằng half hiệu của độ dài trục thực và tiêu cự."
+  },
+  {
+    "bbox": [
+      1144,
+      1848,
+      1418,
+      2058
+    ],
+    "category": "Picture",
+    "text": ""
+  },
+  {
+    "bbox": [
+      94,
+      2187,
+      134,
+      2220
+    ],
+    "category": "Page-footer",
+    "text": "50"
+  }
+]

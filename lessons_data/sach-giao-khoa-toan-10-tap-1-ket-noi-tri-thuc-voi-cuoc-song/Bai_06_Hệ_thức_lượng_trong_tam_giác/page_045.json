@@ -1,0 +1,402 @@
+[
+  {
+    "bbox": [
+      523,
+      228,
+      1171,
+      304
+    ],
+    "category": "Page-header",
+    "text": "BÀI TẬP CUỐI CHƯƠNG III"
+  },
+  {
+    "bbox": [
+      182,
+      398,
+      523,
+      459
+    ],
+    "category": "Section-header",
+    "text": "## A - TRẮC NGHIỆM"
+  },
+  {
+    "bbox": [
+      182,
+      485,
+      1193,
+      533
+    ],
+    "category": "Text",
+    "text": "3.12. Cho tam giác $ABC$ có $\\hat{B} = 135^\\circ$. Khẳng định nào sau đây là đúng?"
+  },
+  {
+    "bbox": [
+      224,
+      535,
+      428,
+      617
+    ],
+    "category": "Formula",
+    "text": "a) A. $S = \\frac{1}{2}ca$."
+  },
+  {
+    "bbox": [
+      493,
+      535,
+      703,
+      611
+    ],
+    "category": "Formula",
+    "text": "B. $S = \\frac{-\\sqrt{2}}{4}ac$."
+  },
+  {
+    "bbox": [
+      803,
+      535,
+      993,
+      611
+    ],
+    "category": "Formula",
+    "text": "C. $S = \\frac{\\sqrt{2}}{4}bc$."
+  },
+  {
+    "bbox": [
+      1113,
+      535,
+      1304,
+      611
+    ],
+    "category": "Formula",
+    "text": "D. $S = \\frac{\\sqrt{2}}{4}ca$."
+  },
+  {
+    "bbox": [
+      224,
+      628,
+      445,
+      709
+    ],
+    "category": "Formula",
+    "text": "b) A. $R = \\frac{a}{\\sin A}$."
+  },
+  {
+    "bbox": [
+      493,
+      628,
+      667,
+      709
+    ],
+    "category": "Formula",
+    "text": "B. $R = \\frac{\\sqrt{2}}{2}b$."
+  },
+  {
+    "bbox": [
+      803,
+      628,
+      973,
+      709
+    ],
+    "category": "Formula",
+    "text": "C. $R = \\frac{\\sqrt{2}}{2}c$."
+  },
+  {
+    "bbox": [
+      1113,
+      628,
+      1286,
+      709
+    ],
+    "category": "Formula",
+    "text": "D. $R = \\frac{\\sqrt{2}}{2}a$."
+  },
+  {
+    "bbox": [
+      224,
+      731,
+      577,
+      780
+    ],
+    "category": "Formula",
+    "text": "c) A. $a^2 = b^2 + c^2 + \\sqrt{2}ab$."
+  },
+  {
+    "bbox": [
+      259,
+      810,
+      477,
+      889
+    ],
+    "category": "Formula",
+    "text": "C. $\\sin B = \\frac{-\\sqrt{2}}{2}$."
+  },
+  {
+    "bbox": [
+      803,
+      722,
+      1036,
+      801
+    ],
+    "category": "Formula",
+    "text": "B. $\\frac{b}{\\sin A} = \\frac{a}{\\sin B}$."
+  },
+  {
+    "bbox": [
+      803,
+      829,
+      1219,
+      868
+    ],
+    "category": "Formula",
+    "text": "D. $b^2 = c^2 + a^2 - 2ca \\cos 135^\\circ$."
+  },
+  {
+    "bbox": [
+      182,
+      912,
+      1014,
+      955
+    ],
+    "category": "Text",
+    "text": "3.13. Cho tam giác $ABC$. Khẳng định nào sau đây là đúng?"
+  },
+  {
+    "bbox": [
+      224,
+      965,
+      435,
+      1044
+    ],
+    "category": "Formula",
+    "text": "a) A. $S = \\frac{abc}{4r}$."
+  },
+  {
+    "bbox": [
+      259,
+      1057,
+      636,
+      1096
+    ],
+    "category": "Formula",
+    "text": "C. $a^2 = b^2 + c^2 + 2bc \\cos A$."
+  },
+  {
+    "bbox": [
+      803,
+      965,
+      1036,
+      1044
+    ],
+    "category": "Formula",
+    "text": "B. $r = \\frac{2S}{a+b+c}$."
+  },
+  {
+    "bbox": [
+      803,
+      1057,
+      1064,
+      1096
+    ],
+    "category": "Formula",
+    "text": "D. $S = r(a+b+c)$."
+  },
+  {
+    "bbox": [
+      224,
+      1136,
+      551,
+      1175
+    ],
+    "category": "Formula",
+    "text": "b) A. $\\sin A = \\sin(B + C)$."
+  },
+  {
+    "bbox": [
+      259,
+      1197,
+      435,
+      1232
+    ],
+    "category": "Formula",
+    "text": "C. $\\cos A > 0$."
+  },
+  {
+    "bbox": [
+      803,
+      1136,
+      1120,
+      1175
+    ],
+    "category": "Formula",
+    "text": "B. $\\cos A = \\cos(B + C)$."
+  },
+  {
+    "bbox": [
+      803,
+      1197,
+      968,
+      1232
+    ],
+    "category": "Formula",
+    "text": "D. $\\sin A \\le 0$."
+  },
+  {
+    "bbox": [
+      182,
+      1272,
+      425,
+      1325
+    ],
+    "category": "Section-header",
+    "text": "## B - TỰ LUẬN"
+  },
+  {
+    "bbox": [
+      182,
+      1357,
+      741,
+      1398
+    ],
+    "category": "Text",
+    "text": "3.14. Tính giá trị của các biểu thức sau:"
+  },
+  {
+    "bbox": [
+      224,
+      1400,
+      671,
+      1457
+    ],
+    "category": "Formula",
+    "text": "a) $M = \\sin 45^\\circ \\cdot \\cos 45^\\circ + \\sin 30^\\circ$;"
+  },
+  {
+    "bbox": [
+      803,
+      1400,
+      1398,
+      1478
+    ],
+    "category": "Formula",
+    "text": "b) $N = \\sin 60^\\circ \\cdot \\cos 30^\\circ + \\frac{1}{2} \\sin 45^\\circ \\cdot \\cos 45^\\circ$;"
+  },
+  {
+    "bbox": [
+      224,
+      1494,
+      480,
+      1535
+    ],
+    "category": "Formula",
+    "text": "c) $P = 1 + \\tan^2 60^\\circ$;"
+  },
+  {
+    "bbox": [
+      803,
+      1480,
+      1198,
+      1558
+    ],
+    "category": "Formula",
+    "text": "d) $Q = \\frac{1}{\\sin^2 120^\\circ} - \\cot^2 120^\\circ$."
+  },
+  {
+    "bbox": [
+      182,
+      1570,
+      1154,
+      1617
+    ],
+    "category": "Text",
+    "text": "3.15. Cho tam giác $ABC$ có $\\hat{B} = 60^\\circ$, $\\hat{C} = 45^\\circ$, $AC = 10$. Tính $a, R, S, r$."
+  },
+  {
+    "bbox": [
+      182,
+      1633,
+      1061,
+      1676
+    ],
+    "category": "Text",
+    "text": "3.16. Cho tam giác $ABC$ có trung tuyến $AM$. Chứng minh rằng:"
+  },
+  {
+    "bbox": [
+      224,
+      1688,
+      598,
+      1735
+    ],
+    "category": "Formula",
+    "text": "a) $\\cos \\widehat{AMB} + \\cos \\widehat{AMC} = 0$;"
+  },
+  {
+    "bbox": [
+      224,
+      1747,
+      1433,
+      1794
+    ],
+    "category": "Formula",
+    "text": "b) $MA^2 + MB^2 - AB^2 = 2MA \\cdot MB \\cdot \\cos \\widehat{AMB}$ và $MA^2 + MC^2 - AC^2 = 2MA \\cdot MC \\cdot \\cos \\widehat{AMC}$;"
+  },
+  {
+    "bbox": [
+      224,
+      1806,
+      1097,
+      1889
+    ],
+    "category": "Formula",
+    "text": "c) $MA^2 = \\frac{2(AB^2 + AC^2) - BC^2}{4}$ (công thức đường trung tuyến)."
+  },
+  {
+    "bbox": [
+      182,
+      1903,
+      798,
+      1946
+    ],
+    "category": "Text",
+    "text": "3.17. Cho tam giác $ABC$. Chứng minh rằng:"
+  },
+  {
+    "bbox": [
+      224,
+      1960,
+      710,
+      2007
+    ],
+    "category": "Formula",
+    "text": "a) Nếu góc $A$ nhọn thì $b^2 + c^2 > a^2$;"
+  },
+  {
+    "bbox": [
+      224,
+      2021,
+      667,
+      2066
+    ],
+    "category": "Formula",
+    "text": "b) Nếu góc $A$ tù thì $b^2 + c^2 < a^2$;"
+  },
+  {
+    "bbox": [
+      224,
+      2080,
+      724,
+      2125
+    ],
+    "category": "Formula",
+    "text": "c) Nếu góc $A$ vuông thì $b^2 + c^2 = a^2$."
+  },
+  {
+    "bbox": [
+      130,
+      2154,
+      169,
+      2185
+    ],
+    "category": "Page-footer",
+    "text": "44"
+  }
+]

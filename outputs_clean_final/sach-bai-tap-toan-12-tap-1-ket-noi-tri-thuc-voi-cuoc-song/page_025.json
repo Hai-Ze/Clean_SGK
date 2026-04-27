@@ -1,0 +1,191 @@
+[
+  {
+    "bbox": [
+      146,
+      150,
+      1009,
+      214
+    ],
+    "category": "List-item",
+    "text": "a) Khảo sát sự biến thiên của hàm số $y = N(t)$."
+  },
+  {
+    "bbox": [
+      146,
+      227,
+      1197,
+      291
+    ],
+    "category": "List-item",
+    "text": "b) Số lượng tối đa có thể có của whan thể cá là bao nhiêu?"
+  },
+  {
+    "bbox": [
+      98,
+      307,
+      1544,
+      424
+    ],
+    "category": "List-item",
+    "text": "1.40. Một khối bưu kiện hình chur nhát được quy định về kích cỡ như sau: tổng chiều dài và chu vi thiết diện ngang (hình vuông) là 240 cm."
+  },
+  {
+    "bbox": [
+      151,
+      432,
+      889,
+      489
+    ],
+    "category": "Text",
+    "text": "Gọi $x$ là độ dài cạnh của thiết diện ngang."
+  },
+  {
+    "bbox": [
+      151,
+      498,
+      881,
+      556
+    ],
+    "category": "List-item",
+    "text": "a) Tính thể tích của khối bưu kiện theo $x$."
+  },
+  {
+    "bbox": [
+      151,
+      570,
+      979,
+      633
+    ],
+    "category": "List-item",
+    "text": "b) Kí hiệu $V(x)$ là thể tích của khối bưu kiện."
+  },
+  {
+    "bbox": [
+      151,
+      640,
+      964,
+      700
+    ],
+    "category": "Text",
+    "text": "Khảo sát sự biến thiên của hàm số $y = V(x)$."
+  },
+  {
+    "bbox": [
+      1134,
+      427,
+      1452,
+      697
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      761,
+      845,
+      883,
+      899
+    ],
+    "category": "Section-header",
+    "text": "BÀI 5"
+  },
+  {
+    "bbox": [
+      262,
+      932,
+      1378,
+      1096
+    ],
+    "category": "Section-header",
+    "text": "ỨNG DỤNG ĐẠO HÀM ĐỂ GIẢI QUYẾT MỘT SỐ VẤN ĐỀ LIÊN QUAN ĐẾN THỰC TIỂN"
+  },
+  {
+    "bbox": [
+      107,
+      1148,
+      589,
+      1206
+    ],
+    "category": "Section-header",
+    "text": "A. Kiến thức cần nhớ"
+  },
+  {
+    "bbox": [
+      107,
+      1220,
+      1532,
+      1386
+    ],
+    "category": "List-item",
+    "text": "1. Giả sử $y$ là một đại lượng phụ thuộc vào một đại lượng thay đổi $x$ khác và ta có hàm số $y = f(x)$. Khi đó, đạo hàm $f'(a)$ là tốc độ thay đổi tức thời của đại lượng $y = f(x)$ đối với đại lượng $x$ tại $x = a$."
+  },
+  {
+    "bbox": [
+      157,
+      1380,
+      1532,
+      1546
+    ],
+    "category": "List-item",
+    "text": "- Nếu $s = s(t)$ là hàm vị trí của một vật chuyển động thẳng, thì $v = s'(t)$ biểu thị vận tốc tức thời của vật. Tốc độ thay đổi tức thời của vận tốc theo thời gian là gia tốc tức thời của vật: $a(t) = v'(t) = s''(t)$."
+  },
+  {
+    "bbox": [
+      157,
+      1544,
+      1532,
+      1656
+    ],
+    "category": "List-item",
+    "text": "- Nếu $C = C(t)$ là nồng độ của một chất tham gia phản ứng hoá học tại thời điểm $t$, thì $C'(t)$ là tốc độ phản ứng tức thời của chất đó tại thời điểm $t$."
+  },
+  {
+    "bbox": [
+      157,
+      1654,
+      1532,
+      1815
+    ],
+    "category": "List-item",
+    "text": "- Nếu $P = P(t)$ là số lượng cá thể trong một whan thể động vật hoặc thực vật tại thời điểm $t$, thì $P'(t)$ biểu thị tốc độ tăng trưởng tức thời của whan thể tại thời điểm $t$."
+  },
+  {
+    "bbox": [
+      157,
+      1815,
+      1532,
+      1983
+    ],
+    "category": "List-item",
+    "text": "- Nếu $C = C(x)$ là hàm chi phí, tức là tổng chi phí khi sản xuất $x$ đơn vị hàng hoá, thì tốc độ thay đổi tức thời $C'(x)$ của chi phí đối với số lượng đơn vị hàng được sản xuất được gọi là chi phí biên."
+  },
+  {
+    "bbox": [
+      107,
+      2000,
+      816,
+      2062
+    ],
+    "category": "List-item",
+    "text": "2. Quy trình giải một bài toán tối ưu hoá:"
+  },
+  {
+    "bbox": [
+      157,
+      2054,
+      1532,
+      2176
+    ],
+    "category": "Text",
+    "text": "Bước 1. Xác định đại lượng $Q$ cần cực đại hoá hay cực tiểu hoá và biểu thị nó qua các đại lượng khác trong bài toán."
+  },
+  {
+    "bbox": [
+      1484,
+      2258,
+      1527,
+      2296
+    ],
+    "category": "Page-footer",
+    "text": "27"
+  }
+]

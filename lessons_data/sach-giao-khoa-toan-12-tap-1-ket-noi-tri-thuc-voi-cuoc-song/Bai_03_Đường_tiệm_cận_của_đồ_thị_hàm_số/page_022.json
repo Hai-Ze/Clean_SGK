@@ -1,0 +1,292 @@
+[
+  {
+    "bbox": [
+      136,
+      138,
+      286,
+      235
+    ],
+    "category": "Page-header",
+    "text": "Bài 3"
+  },
+  {
+    "bbox": [
+      551,
+      144,
+      1100,
+      290
+    ],
+    "category": "Page-header",
+    "text": "ĐƯỜNG TIỆM CẬN CỦA ĐỒ THỊ HÀM SỐ"
+  },
+  {
+    "bbox": [
+      188,
+      376,
+      407,
+      424
+    ],
+    "category": "Section-header",
+    "text": "THUẬT NGỮ"
+  },
+  {
+    "bbox": [
+      188,
+      430,
+      432,
+      467
+    ],
+    "category": "List-item",
+    "text": "- Tiệm cận ngang"
+  },
+  {
+    "bbox": [
+      188,
+      474,
+      421,
+      511
+    ],
+    "category": "List-item",
+    "text": "- Tiệm cận đứng"
+  },
+  {
+    "bbox": [
+      188,
+      518,
+      407,
+      555
+    ],
+    "category": "List-item",
+    "text": "- Tiệm cận xiên"
+  },
+  {
+    "bbox": [
+      478,
+      371,
+      840,
+      422
+    ],
+    "category": "Section-header",
+    "text": "KIẾN THỨC, KĨ NĂNG"
+  },
+  {
+    "bbox": [
+      478,
+      430,
+      1459,
+      515
+    ],
+    "category": "Text",
+    "text": "Nhận biết hình ảnh hình học của đường tiệm cận ngang, đường tiệm cận đứng, đường tiệm cận xiên của đồ thị hàm số."
+  },
+  {
+    "bbox": [
+      150,
+      614,
+      920,
+      711
+    ],
+    "category": "Text",
+    "text": "Giả sử khối lượng còn lại của một chất phóng xạ (gam) sau $t$ ngày phân rã được cho bởi hàm số"
+  },
+  {
+    "bbox": [
+      418,
+      725,
+      646,
+      770
+    ],
+    "category": "Formula",
+    "text": "$$ m(t) = 15e^{-0,012t} $$"
+  },
+  {
+    "bbox": [
+      150,
+      785,
+      920,
+      882
+    ],
+    "category": "Text",
+    "text": "Khối lượng $m(t)$ thay đổi ra sao khi $t \\to +\\infty$? Điều này thể hiện trên Hình 1.18 như thế nào?"
+  },
+  {
+    "bbox": [
+      965,
+      620,
+      1504,
+      872
+    ],
+    "category": "Picture",
+    "text": ""
+  },
+  {
+    "bbox": [
+      1165,
+      869,
+      1303,
+      902
+    ],
+    "category": "Caption",
+    "text": "Hình 1.18"
+  },
+  {
+    "bbox": [
+      150,
+      943,
+      702,
+      997
+    ],
+    "category": "Section-header",
+    "text": "1. ĐƯỜNG TIỆM CẬN NGANG"
+  },
+  {
+    "bbox": [
+      107,
+      1027,
+      146,
+      1069
+    ],
+    "category": "Picture",
+    "text": ""
+  },
+  {
+    "bbox": [
+      150,
+      1027,
+      753,
+      1073
+    ],
+    "category": "Section-header",
+    "text": "HĐ1. Nhận biết đường tiệm cận ngang"
+  },
+  {
+    "bbox": [
+      150,
+      1088,
+      1035,
+      1272
+    ],
+    "category": "Text",
+    "text": "Cho hàm số $y = f(x) = \\frac{2x+1}{x}$ có đồ thị (C). Với $x > 0$, xét điểm $M(x; f(x))$ thuộc (C). Gọi H là hình chiếu vuông góc của M trên đường thẳng $y = 2$ (H.1.19)."
+  },
+  {
+    "bbox": [
+      150,
+      1299,
+      526,
+      1340
+    ],
+    "category": "List-item",
+    "text": "a) Tính khoảng cách $MH$."
+  },
+  {
+    "bbox": [
+      150,
+      1365,
+      901,
+      1409
+    ],
+    "category": "List-item",
+    "text": "b) Có nhận xét gì về khoảng cách $MH$ khi $x \\to +\\infty$?"
+  },
+  {
+    "bbox": [
+      1061,
+      1008,
+      1506,
+      1365
+    ],
+    "category": "Picture",
+    "text": ""
+  },
+  {
+    "bbox": [
+      1225,
+      1393,
+      1361,
+      1426
+    ],
+    "category": "Caption",
+    "text": "Hình 1.19"
+  },
+  {
+    "bbox": [
+      168,
+      1470,
+      1483,
+      1571
+    ],
+    "category": "Text",
+    "text": "Đường thẳng $y = y_0$ gọi là đường tiệm cận ngang (gọi tắt là tiệm cận ngang) của đồ thị hàm số $y = f(x)$ nếu"
+  },
+  {
+    "bbox": [
+      583,
+      1580,
+      1065,
+      1637
+    ],
+    "category": "Formula",
+    "text": "$$ \\lim_{x \\to +\\infty} f(x) = y_0 \\text{ hoặc } \\lim_{x \\to -\\infty} f(x) = y_0. $$"
+  },
+  {
+    "bbox": [
+      244,
+      1692,
+      706,
+      2024
+    ],
+    "category": "Picture",
+    "text": ""
+  },
+  {
+    "bbox": [
+      184,
+      2044,
+      696,
+      2122
+    ],
+    "category": "Text",
+    "text": "Đường thẳng $y = y_0$ là tiệm cận ngang của đồ thị (khi $x \\to +\\infty$)."
+  },
+  {
+    "bbox": [
+      906,
+      1692,
+      1374,
+      2024
+    ],
+    "category": "Picture",
+    "text": ""
+  },
+  {
+    "bbox": [
+      911,
+      2044,
+      1422,
+      2122
+    ],
+    "category": "Text",
+    "text": "Đường thẳng $y = y_0$ là tiệm cận ngang của đồ thị (khi $x \\to -\\infty$)."
+  },
+  {
+    "bbox": [
+      730,
+      2135,
+      864,
+      2168
+    ],
+    "category": "Caption",
+    "text": "Hình 1.20"
+  },
+  {
+    "bbox": [
+      93,
+      2211,
+      134,
+      2244
+    ],
+    "category": "Page-footer",
+    "text": "20"
+  }
+]

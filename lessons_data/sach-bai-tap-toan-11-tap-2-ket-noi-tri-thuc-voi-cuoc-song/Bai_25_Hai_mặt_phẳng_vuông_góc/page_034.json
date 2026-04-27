@@ -1,0 +1,182 @@
+[
+  {
+    "bbox": [
+      114,
+      145,
+      1231,
+      231
+    ],
+    "category": "Text",
+    "text": "**Ví dụ 2.** Cho hình lập phương $ABCD.A'B'C'D'$ có cạnh bằng $a$. Tính tang của góc giữa mặt phẳng ($ABCD$) và mặt phẳng ($A'BD$)."
+  },
+  {
+    "bbox": [
+      114,
+      247,
+      307,
+      285
+    ],
+    "category": "Text",
+    "text": "**Giải.** (H.7.11)"
+  },
+  {
+    "bbox": [
+      152,
+      293,
+      774,
+      456
+    ],
+    "category": "Text",
+    "text": "Gọi $O$ là giao điểm của $AC$ và $BD$, khi đó $AO \\perp BD$, $A'O \\perp BD$. Do đó, góc giữa hai mặt phẳng ($ABCD$) và ($A'BD$) bằng góc giữa hai đường thẳng $AO$ và $A'O$."
+  },
+  {
+    "bbox": [
+      152,
+      466,
+      774,
+      593
+    ],
+    "category": "Text",
+    "text": "Ta có: $AO = \\frac{a\\sqrt{2}}{2}$; $AA' = a$ và tam giác $AA'O$ vuông tại $A$ nên"
+  },
+  {
+    "bbox": [
+      158,
+      606,
+      681,
+      682
+    ],
+    "category": "Formula",
+    "text": "$$ \\tan(AO, A'O) = \\tan \\widehat{AOA'} = \\frac{AA'}{AO} = \\sqrt{2}. $$"
+  },
+  {
+    "bbox": [
+      152,
+      698,
+      1062,
+      746
+    ],
+    "category": "Text",
+    "text": "Vậy tang của góc giữa hai mặt phẳng ($ABCD$) và ($A'BD$) bằng $\\sqrt{2}$."
+  },
+  {
+    "bbox": [
+      815,
+      291,
+      1223,
+      636
+    ],
+    "category": "Picture",
+    "text": ""
+  },
+  {
+    "bbox": [
+      930,
+      641,
+      1049,
+      670
+    ],
+    "category": "Caption",
+    "text": "Hình 7.11"
+  },
+  {
+    "bbox": [
+      114,
+      765,
+      1228,
+      889
+    ],
+    "category": "Text",
+    "text": "**Ví dụ 3.** Cho hình chóp $S.ABCD$ có đáy $ABCD$ là hình vuông cạnh bằng $a$, $SA \\perp (ABCD)$ và $SA = \\frac{a\\sqrt{2}}{2}$. Tính số đo của góc nhị diện $[S, BD, C]$."
+  },
+  {
+    "bbox": [
+      114,
+      911,
+      307,
+      949
+    ],
+    "category": "Text",
+    "text": "**Giải.** (H.7.12)"
+  },
+  {
+    "bbox": [
+      152,
+      957,
+      771,
+      1084
+    ],
+    "category": "Text",
+    "text": "Gọi $O$ là giao điểm của $AC$ và $BD$, khi đó $CO \\perp BD$, $SO \\perp BD$. Do đó, góc phẳng nhị diện $[S, BD, C]$ bằng góc $SOC$."
+  },
+  {
+    "bbox": [
+      152,
+      1098,
+      771,
+      1329
+    ],
+    "category": "Text",
+    "text": "Xét tam giác $SAO$, có $AO = \\frac{a\\sqrt{2}}{2} = SA$ và góc $SAO$ là góc vuông nên tam giác $SAO$ là tam giác vuông cân tại $A$, suy ra $\\widehat{SOA} = 45^\\circ$; $\\widehat{SOC} = 135^\\circ$."
+  },
+  {
+    "bbox": [
+      152,
+      1346,
+      821,
+      1389
+    ],
+    "category": "Text",
+    "text": "Vậy số đo của góc nhị diện $[S, BD, C]$ bằng $135^\\circ$."
+  },
+  {
+    "bbox": [
+      861,
+      954,
+      1218,
+      1287
+    ],
+    "category": "Picture",
+    "text": ""
+  },
+  {
+    "bbox": [
+      973,
+      1289,
+      1093,
+      1317
+    ],
+    "category": "Caption",
+    "text": "Hình 7.12"
+  },
+  {
+    "bbox": [
+      114,
+      1415,
+      771,
+      1655
+    ],
+    "category": "Text",
+    "text": "**Ví dụ 4.** Một ngồi nhà có hai mái trước, sau có dạng là các hình chữ nhật $ABCD$, $ABMN$, $AD = 4$ m, $AN = 3$ m, $DN = 5$ m. Tính góc giữa hai mặt phẳng chứa hai mái nhà đó (tính gần đúng theo đơn vị độ, làm tròn kết quả đến chữ số thập phân thứ hai)."
+  },
+  {
+    "bbox": [
+      801,
+      1427,
+      1228,
+      1745
+    ],
+    "category": "Picture",
+    "text": ""
+  },
+  {
+    "bbox": [
+      1195,
+      1803,
+      1228,
+      1831
+    ],
+    "category": "Page-footer",
+    "text": "33"
+  }
+]

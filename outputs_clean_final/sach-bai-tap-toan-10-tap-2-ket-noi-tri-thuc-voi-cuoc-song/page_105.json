@@ -1,0 +1,172 @@
+[
+  {
+    "bbox": [
+      567,
+      186,
+      1488,
+      308
+    ],
+    "category": "Formula",
+    "text": "$$ \\frac{(3\\sqrt{2})^2}{a^2} - \\frac{4^2}{b^2} = 1 \\Leftrightarrow \\frac{18}{a^2} - \\frac{16}{b^2} = 1. \\quad (1) $$"
+  },
+  {
+    "bbox": [
+      229,
+      331,
+      1040,
+      380
+    ],
+    "category": "Text",
+    "text": "Đặt $t = b^2 > 0 \\Rightarrow a^2 = 25 - t$. Thay vào (1) ta được"
+  },
+  {
+    "bbox": [
+      485,
+      401,
+      1224,
+      607
+    ],
+    "category": "Formula",
+    "text": "$$ \\begin{aligned} \\frac{18}{25-t} - \\frac{16}{t} &= 1 \\Leftrightarrow 18t - 16(25-t) = (25-t)t \\\\ \\Leftrightarrow t^2 + 9t - 400 &= 0 \\Leftrightarrow \\begin{cases} t = 16 \\\\ t = -25. \\end{cases} \\end{aligned} $$"
+  },
+  {
+    "bbox": [
+      229,
+      626,
+      945,
+      674
+    ],
+    "category": "Text",
+    "text": "Đối chiếu với điều kiện $t > 0$ ta được $t = 16$."
+  },
+  {
+    "bbox": [
+      229,
+      697,
+      767,
+      745
+    ],
+    "category": "Text",
+    "text": "Suy ra $b^2 = t = 16, a^2 = 25 - t = 9$."
+  },
+  {
+    "bbox": [
+      229,
+      764,
+      1051,
+      857
+    ],
+    "category": "Text",
+    "text": "Vậy phương trình chính tắc của (H) là $\\frac{x^2}{9} - \\frac{y^2}{16} = 1$."
+  },
+  {
+    "bbox": [
+      229,
+      878,
+      1486,
+      977
+    ],
+    "category": "Text",
+    "text": "Lưu ý. Trong phương trình chính tắc của hyperbol, ta có $0 < a, b < c$. Ngoài ra không có sự so sánh giữa $a$ và $b$."
+  },
+  {
+    "bbox": [
+      164,
+      1007,
+      1322,
+      1057
+    ],
+    "category": "Text",
+    "text": "7.33. Phương trình chính tắc của (P) có dạng $y^2 = 2px$, trong đó $p > 0$."
+  },
+  {
+    "bbox": [
+      229,
+      1098,
+      1337,
+      1183
+    ],
+    "category": "Text",
+    "text": "Vì (P) có đường chuẩn là $\\Delta: x + 4 = 0 \\Leftrightarrow x = -4 \\Rightarrow -\\frac{p}{2} = -4 \\Leftrightarrow p = 8$."
+  },
+  {
+    "bbox": [
+      229,
+      1206,
+      1012,
+      1256
+    ],
+    "category": "Text",
+    "text": "Vậy phương trình chính tắc của (P) là $y^2 = 16x$."
+  },
+  {
+    "bbox": [
+      229,
+      1285,
+      874,
+      1335
+    ],
+    "category": "Text",
+    "text": "Gọi $M(x_0; y_0)$. Vì $M$ thuộc (P) nên ta có"
+  },
+  {
+    "bbox": [
+      526,
+      1360,
+      1188,
+      1609
+    ],
+    "category": "Formula",
+    "text": "$$ \\begin{aligned} d(M, \\Delta) = MF = 5 \\Leftrightarrow \\frac{|x_0 + 4|}{\\sqrt{1^2 + 0^2}} = 5 \\\\ \\Leftrightarrow |x_0 + 4| = 5 \\Leftrightarrow \\begin{cases} x_0 + 4 = 5 \\\\ x_0 + 4 = -5 \\end{cases} \\Leftrightarrow \\begin{cases} x_0 = 1 \\\\ x_0 = -9. \\end{cases} \\end{aligned} $$"
+  },
+  {
+    "bbox": [
+      229,
+      1636,
+      1486,
+      1739
+    ],
+    "category": "Text",
+    "text": "Với $x_0 = -9$, thay vào phương trình của (P) ta được $y_0^2 = 16 \\cdot (-9) = -144$, phương trình này vô nghiệm."
+  },
+  {
+    "bbox": [
+      229,
+      1756,
+      1046,
+      1804
+    ],
+    "category": "Text",
+    "text": "Với $x_0 = 1$, thay vào phương trình của (P) ta được"
+  },
+  {
+    "bbox": [
+      641,
+      1833,
+      1072,
+      1942
+    ],
+    "category": "Formula",
+    "text": "$$ y_0^2 = 16 \\cdot 1 = 16 \\Leftrightarrow \\begin{cases} y_0 = 4 \\\\ y_0 = -4. \\end{cases} $$"
+  },
+  {
+    "bbox": [
+      229,
+      1973,
+      674,
+      2022
+    ],
+    "category": "Text",
+    "text": "Vậy $M(1; 4)$ hoặc $M(1; -4)$."
+  },
+  {
+    "bbox": [
+      164,
+      2157,
+      223,
+      2190
+    ],
+    "category": "Page-footer",
+    "text": "104"
+  }
+]

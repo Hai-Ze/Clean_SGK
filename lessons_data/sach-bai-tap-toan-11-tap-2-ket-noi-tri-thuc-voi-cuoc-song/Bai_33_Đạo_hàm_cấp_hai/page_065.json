@@ -1,0 +1,102 @@
+[
+  {
+    "bbox": [
+      138,
+      147,
+      1243,
+      247
+    ],
+    "category": "List-item",
+    "text": "9.28. Cho hàm số $f(x) = \\sqrt{1 + 5g(x)}$ với $g(0) = 3$, $g'(0) = -8$. Đạo hàm $f'(0)$ bằng A. 10. B. -8. C. -5. D. 5."
+  },
+  {
+    "bbox": [
+      138,
+      269,
+      1167,
+      402
+    ],
+    "category": "List-item",
+    "text": "9.29. Cho $f(x) = x \\sin x$ và $g(x) = \\frac{\\cos x}{x}$. Giá trị $\\frac{f'(1)}{g'(1)}$ là A. -1. B. $\\sin 1 + \\cos 1$. C. 1. D. $-\\sin 1 - \\cos 1$."
+  },
+  {
+    "bbox": [
+      138,
+      425,
+      1185,
+      561
+    ],
+    "category": "List-item",
+    "text": "9.30. Cho $f(x) = x e^{\\frac{x^2}{2}}$. Tập nghiệm của phương trình $f'(x) = 0$ là A. $\\{1\\}$. B. $\\{-1\\}$. C. $\\{0; 1\\}$. D. $\\{-1; 1\\}$."
+  },
+  {
+    "bbox": [
+      138,
+      587,
+      1167,
+      742
+    ],
+    "category": "List-item",
+    "text": "9.31. Cho hai hàm số $f(x) = 2x^3 + 3x - 1$ và $g(x) = 3(x^2 + x) + 2$. Tập nghiệm của bất phương trình $f'(x) < g'(x)$ là A. $(-\\infty; 0)$. B. $(1; +\\infty)$. C. $(-\\infty; 0) \\cup (1; +\\infty)$. D. $(0; 1)$."
+  },
+  {
+    "bbox": [
+      138,
+      761,
+      1212,
+      1008
+    ],
+    "category": "List-item",
+    "text": "9.32. Cho $S(r)$ là diện tích hình tròn bán kính $r$. Khẳng định nào sau đây đúng? A. $S'(r)$ là diện tích half hình tròn đó. B. $S'(r)$ là chu vi đường tròn đó. C. $S'(r)$ là chu vi half đường tròn đó. D. $S'(r)$ là hai lần chu vi đường tròn đó."
+  },
+  {
+    "bbox": [
+      138,
+      1029,
+      1254,
+      1166
+    ],
+    "category": "List-item",
+    "text": "9.33.Tiếp tuyến của đồ thị hàm số $y = x(x-1)^2 + x^2 + 1$ tại điểm $A(-1,-2)$ có phương trình là A. $y = 6x + 4$. B. $y = 6x - 4$. C. $y = -2x - 4$. D. $y = -2x + 4$."
+  },
+  {
+    "bbox": [
+      138,
+      1187,
+      1254,
+      1394
+    ],
+    "category": "List-item",
+    "text": "9.34.Tiếp tuyến của đồ thị hàm số $y = \\frac{2}{3}x^3 - 4x^2 + 5x + 3$ với hệ số góc nhỏ nhất có phương trình là A. $y = 3x - 25$. B. $y = -3x + 25$. C. $y = -3x + \\frac{25}{3}$. D. $y = 3x - \\frac{25}{3}$."
+  },
+  {
+    "bbox": [
+      138,
+      1417,
+      1254,
+      1581
+    ],
+    "category": "List-item",
+    "text": "9.35. Hệ số góc của tiếp tuyến của đồ thị hàm số $y = \\frac{1-2x}{x+2}$ tại điểm có hoành độ $x = -1$ là A. $k = 5$. B. $k = 2$. C. $k = -2$. D. $k = -5$."
+  },
+  {
+    "bbox": [
+      138,
+      1612,
+      1254,
+      1752
+    ],
+    "category": "List-item",
+    "text": "9.36.Tiếp tuyến của đồ thị hàm số $y = -x^3 + 6x^2 - 9x + 1$ với hệ số góc lớn nhất có phương trình là A. $y = 3x - 5$. B. $y = 3x - 7$. C. $y = 3x + 5$. D. $y = 3x + 7$."
+  },
+  {
+    "bbox": [
+      138,
+      1803,
+      174,
+      1831
+    ],
+    "category": "Page-footer",
+    "text": "64"
+  }
+]

@@ -1,0 +1,142 @@
+[
+  {
+    "bbox": [
+      202,
+      186,
+      1455,
+      383
+    ],
+    "category": "Text",
+    "text": "c) Độ cao lớn nhất $y_{\\max} = \\frac{v_0^2 \\sin^2 \\alpha}{2g} \\le \\frac{v_0^2}{2g}$, dấu “=” xảy ra khi $\\sin^2 \\alpha = 1$ hay $\\alpha = 90^\\circ$. Như vậy góc ném $\\alpha = 90^\\circ$ thì độ cao lớn nhất của vật sẽ đạt giá trị lớn nhất."
+  },
+  {
+    "bbox": [
+      202,
+      401,
+      874,
+      449
+    ],
+    "category": "Text",
+    "text": "d) Phương trình quỹ đạo của quả bóng là"
+  },
+  {
+    "bbox": [
+      207,
+      468,
+      1042,
+      565
+    ],
+    "category": "Formula",
+    "text": "$$ y = \\left( \\frac{-9,8}{2 \\cdot 20^2 \\cdot \\cos^2 45^\\circ} \\right) x^2 + (\\tan 45^\\circ)x = -\\frac{9,8}{400}x^2 + x. $$"
+  },
+  {
+    "bbox": [
+      202,
+      587,
+      806,
+      635
+    ],
+    "category": "Text",
+    "text": "Quả bóng ở độ cao trên 5 m nghĩa là"
+  },
+  {
+    "bbox": [
+      207,
+      655,
+      1293,
+      747
+    ],
+    "category": "Formula",
+    "text": "$$ y = -\\frac{9,8}{400}x^2 + x > 5 \\Leftrightarrow 9,8x^2 - 400x + 2000 < 0 \\Rightarrow 5,83 < x < 34,98. $$"
+  },
+  {
+    "bbox": [
+      202,
+      767,
+      1455,
+      856
+    ],
+    "category": "Text",
+    "text": "Vậy khi quả bóng ở độ cao trên 5 m thì khoảng cách theo phương ngang từ vị trí của quả bóng đến vị trí đá bóng nằm trong khoảng (5,83; 34,98) mét."
+  },
+  {
+    "bbox": [
+      137,
+      882,
+      833,
+      931
+    ],
+    "category": "Text",
+    "text": "6.63. a) Công thức biểu thị doanh thu $R$ là"
+  },
+  {
+    "bbox": [
+      354,
+      966,
+      1298,
+      1013
+    ],
+    "category": "Formula",
+    "text": "$$ R(x) = nx = (1200\\,000 - 1200x)x = -1200x^2 + 1200\\,000x. $$"
+  },
+  {
+    "bbox": [
+      202,
+      1043,
+      1448,
+      1160
+    ],
+    "category": "Text",
+    "text": "Điều kiện để hàm số $R = R(x)$ xác định là $x \\ge 0$ và $n = 1200\\,000 - 1200x \\ge 0$, tức là $0 \\le x \\le 1000$. Tập xác định của hàm số $R = R(x)$ là đoạn $[0; 1000]$."
+  },
+  {
+    "bbox": [
+      202,
+      1203,
+      1455,
+      1457
+    ],
+    "category": "Text",
+    "text": "b) Hàm số $R = R(x)$ đạt giá trị lớn nhất tại $x = -\\frac{b}{2a} = 500$ và giá trị lớn nhất của doanh thu bằng $R(500) = 300\\,000\\,000$. Như vậy với đơn giá 500 nghìn đồng một chiếc thì công ty đạt doanh thu cao nhất là 300 tỉ đồng và khi đó số máy tính bán được là $n = 600\\,000$ chiếc."
+  },
+  {
+    "bbox": [
+      202,
+      1489,
+      879,
+      1538
+    ],
+    "category": "Text",
+    "text": "c) Doanh thu đạt trên 200 tỉ đồng nghĩa là"
+  },
+  {
+    "bbox": [
+      237,
+      1565,
+      1046,
+      1675
+    ],
+    "category": "Formula",
+    "text": "$$ \\begin{aligned} R(x) &= -1200x^2 + 1200\\,000x > 200\\,000\\,000 \\\\ &\\Leftrightarrow 1200x^2 - 1200\\,000x + 200\\,000\\,000 < 0. \\end{aligned} $$"
+  },
+  {
+    "bbox": [
+      202,
+      1698,
+      1455,
+      1855
+    ],
+    "category": "Text",
+    "text": "Giải bất phương trình ta được nghiệm gần đúng $211,32 < x < 788,68$. Như vậy với đơn giá từ 212 nghìn đồng đến 788 nghìn đồng thì doanh thu của công ty đạt trên 200 tỉ đồng."
+  },
+  {
+    "bbox": [
+      1413,
+      2157,
+      1448,
+      2190
+    ],
+    "category": "Page-footer",
+    "text": "91"
+  }
+]

@@ -1,0 +1,172 @@
+[
+  {
+    "bbox": [
+      148,
+      143,
+      1044,
+      208
+    ],
+    "category": "Section-header",
+    "text": "## 5. ĐỒ THỊ VÀ TÍNH CHẤT CỦA HÀM SỐ $y = \\tan x$"
+  },
+  {
+    "bbox": [
+      107,
+      235,
+      148,
+      279
+    ],
+    "category": "Picture",
+    "text": ""
+  },
+  {
+    "bbox": [
+      148,
+      235,
+      556,
+      279
+    ],
+    "category": "Text",
+    "text": "HĐ6. Cho hàm số $y = \\tan x$."
+  },
+  {
+    "bbox": [
+      148,
+      292,
+      626,
+      337
+    ],
+    "category": "Text",
+    "text": "a) Xét tính chẫn, lẻ của hàm số."
+  },
+  {
+    "bbox": [
+      148,
+      353,
+      1255,
+      442
+    ],
+    "category": "Text",
+    "text": "b) Hoàn thành bảng giá trị sau của hàm số $y = \\tan x$ trên khoảng $(-\\frac{\\pi}{2}; \\frac{\\pi}{2})$."
+  },
+  {
+    "bbox": [
+      230,
+      457,
+      1415,
+      658
+    ],
+    "category": "Table",
+    "text": "<table><tr><td>$x$</td><td>$-\\frac{\\pi}{3}$</td><td>$-\\frac{\\pi}{4}$</td><td>$-\\frac{\\pi}{6}$</td><td>0</td><td>$\\frac{\\pi}{6}$</td><td>$\\frac{\\pi}{4}$</td><td>$\\frac{\\pi}{3}$</td></tr><tr><td>$y = \\tan x$</td><td>?</td><td>?</td><td>?</td><td>?</td><td>?</td><td>?</td><td>?</td></tr></table>"
+  },
+  {
+    "bbox": [
+      192,
+      671,
+      1497,
+      825
+    ],
+    "category": "Text",
+    "text": "Bằng cách lấy nhiều điểm $M(x; \\tan x)$ với $x \\in (-\\frac{\\pi}{2}; \\frac{\\pi}{2})$ và nối lại, ta được đồ thị của hàm số $y = \\tan x$ trên khoảng $(-\\frac{\\pi}{2}; \\frac{\\pi}{2})$."
+  },
+  {
+    "bbox": [
+      148,
+      827,
+      1497,
+      924
+    ],
+    "category": "Text",
+    "text": "c) Bằng cách làm tương tự câu b cho các khoảng khác có độ dài bằng chu kì $T = \\pi$, ta được đồ thị của hàm số $y = \\tan x$ như hình dưới đây."
+  },
+  {
+    "bbox": [
+      349,
+      943,
+      1290,
+      1474
+    ],
+    "category": "Picture",
+    "text": ""
+  },
+  {
+    "bbox": [
+      745,
+      1482,
+      883,
+      1515
+    ],
+    "category": "Caption",
+    "text": "Hình 1.16"
+  },
+  {
+    "bbox": [
+      148,
+      1535,
+      1448,
+      1581
+    ],
+    "category": "Text",
+    "text": "Từ đồ thị ở Hình 1.16, hãy tìm tập giá trị và các khoảng đồng biến của hàm số $y = \\tan x$."
+  },
+  {
+    "bbox": [
+      372,
+      1630,
+      636,
+      1674
+    ],
+    "category": "Text",
+    "text": "Hàm số $y = \\tan x$:"
+  },
+  {
+    "bbox": [
+      372,
+      1676,
+      1247,
+      1766
+    ],
+    "category": "List-item",
+    "text": "- Có tập xác định là $\\mathbb{R} \\setminus \\{\\frac{\\pi}{2} + k\\pi | k \\in \\mathbb{Z}\\}$ và tập giá trị là $\\mathbb{R}$;"
+  },
+  {
+    "bbox": [
+      372,
+      1768,
+      1000,
+      1810
+    ],
+    "category": "List-item",
+    "text": "- Là hàm số lẻ và tuần hoàn với chu kì $\\pi$;"
+  },
+  {
+    "bbox": [
+      372,
+      1823,
+      1187,
+      1911
+    ],
+    "category": "List-item",
+    "text": "- Đồng biến trên mỗi khoảng $(-\\frac{\\pi}{2} + k\\pi; \\frac{\\pi}{2} + k\\pi), k \\in \\mathbb{Z}$;"
+  },
+  {
+    "bbox": [
+      372,
+      1915,
+      926,
+      1961
+    ],
+    "category": "List-item",
+    "text": "- Có đồ thị đối xứng qua gốc toạ độ."
+  },
+  {
+    "bbox": [
+      93,
+      2204,
+      134,
+      2238
+    ],
+    "category": "Page-footer",
+    "text": "28"
+  }
+]

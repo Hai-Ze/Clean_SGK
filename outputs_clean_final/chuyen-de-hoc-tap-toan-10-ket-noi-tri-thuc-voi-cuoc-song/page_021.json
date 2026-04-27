@@ -1,0 +1,192 @@
+[
+  {
+    "bbox": [
+      106,
+      143,
+      1500,
+      381
+    ],
+    "category": "List-item",
+    "text": "Luyên tập 2. Xét thị trường gồm ba mặt hàng là cua, tôm và cá. Kí hiệu $x, y, z$ lần lượt là giá 1 kg cua, 1 kg tôm và 1 kg cá (đơn vị nghìn đồng). Kí hiệu $Q_{s_1}, Q_{s_2}$ và $Q_{s_3}$ là lượng cua, tôm và cá mà người bán bằng lòng bán với giá $x, y$ và $z$. Kí hiệu $Q_{d_1}, Q_{d_2}$ và $Q_{d_3}$ tương ứng là lượng cua, tôm và cá mà người mua bằng lòng mua với giá $x, y$ và $z$. Cụ thể các hàm này được cho bởi"
+  },
+  {
+    "bbox": [
+      516,
+      391,
+      1105,
+      437
+    ],
+    "category": "Formula",
+    "text": "$$ Q_{s_1} = -300 + x; \\quad Q_{d_1} = 1300 - 3x + 4y - z; $$"
+  },
+  {
+    "bbox": [
+      516,
+      452,
+      1129,
+      499
+    ],
+    "category": "Formula",
+    "text": "$$ Q_{s_2} = -450 + 3y; \\quad Q_{d_2} = 1150 + 2x - 5y - z; $$"
+  },
+  {
+    "bbox": [
+      516,
+      513,
+      1129,
+      560
+    ],
+    "category": "Formula",
+    "text": "$$ Q_{s_3} = -400 + 2z; \\quad Q_{d_3} = 900 - 2x - 3y + 4z. $$"
+  },
+  {
+    "bbox": [
+      150,
+      571,
+      1211,
+      613
+    ],
+    "category": "Text",
+    "text": "Tìm mức giá cua, tôm và cá mà người bán và người mua cùng."
+  },
+  {
+    "bbox": [
+      150,
+      676,
+      297,
+      727
+    ],
+    "category": "Section-header",
+    "text": "BÀI TẬP"
+  },
+  {
+    "bbox": [
+      194,
+      749,
+      1037,
+      793
+    ],
+    "category": "Text",
+    "text": "1.7. Cho hàm cung và hàm cầu của ba mặt hàng như sau:"
+  },
+  {
+    "bbox": [
+      571,
+      812,
+      1085,
+      857
+    ],
+    "category": "Formula",
+    "text": "$$ Q_{s_1} = -4 + x; \\quad Q_{d_1} = 70 - x - 2y - 6z; $$"
+  },
+  {
+    "bbox": [
+      571,
+      873,
+      1092,
+      919
+    ],
+    "category": "Formula",
+    "text": "$$ Q_{s_2} = -3 + y; \\quad Q_{d_2} = 76 - 3x - y - 4z; $$"
+  },
+  {
+    "bbox": [
+      571,
+      935,
+      1126,
+      980
+    ],
+    "category": "Formula",
+    "text": "$$ Q_{s_3} = -6 + 3z; \\quad Q_{d_3} = 70 - 2x - 3y - 2z. $$"
+  },
+  {
+    "bbox": [
+      194,
+      990,
+      1006,
+      1034
+    ],
+    "category": "Text",
+    "text": "Hãy xác định giá cân bằng cung – cầu của ba mặt hàng."
+  },
+  {
+    "bbox": [
+      194,
+      1047,
+      1498,
+      1220
+    ],
+    "category": "Text",
+    "text": "1.8. Em Hà so sánh tuổi của mình với fig Mai và anh Nam. Tuổi của anh Nam cấp ba lần tuổi của em Hà. Cách đây bây năm tuổi của fig Mai bằng half số tuổi của anh Nam. Ba năm nữa tuổi của anh Nam bằng tổng số tuổi của fig Mai và em Hà. Hỏi tuổi của mỗi người là bao nhiêu?"
+  },
+  {
+    "bbox": [
+      194,
+      1234,
+      1498,
+      1450
+    ],
+    "category": "Text",
+    "text": "1.9. Bác Việt có 330 740 nghìn đồng, bác chia số tiền này thành ba phần và bring đâu tư vào ba hình thức: Part nhất bác đâu tư vào chứng khoán với lãi thu được 4% một năm; phần thứ hai bác mua vàng thu lãi 5% một năm và phần thứ ba bác gửi tiết kiêm với lãi suất 6% một năm. Sau một năm, kể cả gốc và lãi bác thu được ba món tiền bằng nhau. Hỏi tổng số tiền cả gốc và lãi bác thu được sau một năm là bao nhiêu?"
+  },
+  {
+    "bbox": [
+      194,
+      1464,
+      1498,
+      1636
+    ],
+    "category": "Text",
+    "text": "1.10. Một tuyến cáp treo có ba loại vé sau đây: vé đi lên giá 250 nghìn đồng; vé đi xuống giá 200 nghìn đồng và vé hai chiều giá 400 nghìn đồng. Một ngày nhà ga cáp treo thu được tổng số tiền là 251 triệu đồng. Tìm số vé bán ra mỗi loại, biết rằng nhân viên quản lí cáp treo đếm được 680 lượt người đi lên và 520 lượt người đi xuống."
+  },
+  {
+    "bbox": [
+      194,
+      1650,
+      1498,
+      1865
+    ],
+    "category": "Text",
+    "text": "1.11. Ba lớp 10A, 10B, 10C của một trường trung học phổ thông gồm 128 em cùng tham gia lao động trồng cây. Tính trung bình, mỗi em lớp 10A trồng được 3 cây xoan và 4 cây bạch đàn; mỗi em lớp 10B trồng được 2 cây xoan và 5 cây bạch đàn; mỗi em lớp 10C trồng được 6 cây xoan. Cả ba lớp trồng được tổng cộng 476 cây xoan và 375 cây bạch đàn. Hỏi mỗi lớp có bao nhiêu em?"
+  },
+  {
+    "bbox": [
+      194,
+      1880,
+      1376,
+      1925
+    ],
+    "category": "Text",
+    "text": "1.12. Cân bằng phương trình phản ứng hoá học đốt cháy methane trong oxygen"
+  },
+  {
+    "bbox": [
+      629,
+      1939,
+      1018,
+      1982
+    ],
+    "category": "Formula",
+    "text": "$$ CH_4 + O_2 \\rightarrow CO_2 + H_2O. $$"
+  },
+  {
+    "bbox": [
+      194,
+      1998,
+      1498,
+      2141
+    ],
+    "category": "Text",
+    "text": "1.13. Cho đoạn mạch như Hình 1.2. Gọi $I$ là cường độ dòng điện của mạch chính, $I_1, I_2$ và $I_3$ là cường độ dòng điện mạch rẻ. Cho biết $R_1 = 6 \\Omega, R_2 = 8 \\Omega, I = 3 A$ và $I_3 = 2 A$. Tính điện trở $R_3$ và hiệu điện thế $U$ giữa hai đâu đoạn mạch."
+  },
+  {
+    "bbox": [
+      93,
+      2187,
+      134,
+      2221
+    ],
+    "category": "Page-footer",
+    "text": "20"
+  }
+]

@@ -1,0 +1,242 @@
+[
+  {
+    "bbox": [
+      182,
+      200,
+      885,
+      256
+    ],
+    "category": "Section-header",
+    "text": "# 1. GIÁ TRỊ LƯỢNG GIÁC CỦA MỘT GÓC"
+  },
+  {
+    "bbox": [
+      182,
+      277,
+      690,
+      441
+    ],
+    "category": "Text",
+    "text": "Trong mặt phẳng toạ độ Oxy,a đường tròn tâm O, bán kính R = 1 nằm phía trên trục hoành (H.3.2) được gọi là **nửa đường tròn đơn vị**."
+  },
+  {
+    "bbox": [
+      182,
+      461,
+      690,
+      626
+    ],
+    "category": "Text",
+    "text": "Cho trước một góc $\\alpha$, $0^{\\circ} \\le \\alpha \\le 180^{\\circ}$. Khi đó, có duy nhất điểm $M(x_0; y_0)$ trêna đường tròn đơn vị nói trên để $\\widehat{xOM} = \\alpha$."
+  },
+  {
+    "bbox": [
+      717,
+      273,
+      1503,
+      578
+    ],
+    "category": "Picture",
+    "text": ""
+  },
+  {
+    "bbox": [
+      1038,
+      592,
+      1152,
+      622
+    ],
+    "category": "Caption",
+    "text": "Hình 3.2"
+  },
+  {
+    "bbox": [
+      141,
+      644,
+      1461,
+      686
+    ],
+    "category": "Text",
+    "text": "H01. a) Nêu nhận xét về vị trí của điểm $M$ trêna đường tròn đơn vị trong mỗi trường hợp sau:"
+  },
+  {
+    "bbox": [
+      390,
+      698,
+      525,
+      734
+    ],
+    "category": "Formula",
+    "text": "$\\bullet \\alpha = 90^{\\circ};$"
+  },
+  {
+    "bbox": [
+      803,
+      699,
+      931,
+      734
+    ],
+    "category": "Formula",
+    "text": "$\\bullet \\alpha < 90^{\\circ};$"
+  },
+  {
+    "bbox": [
+      1216,
+      699,
+      1347,
+      734
+    ],
+    "category": "Formula",
+    "text": "$\\bullet \\alpha > 90^{\\circ}.$"
+  },
+  {
+    "bbox": [
+      182,
+      747,
+      1458,
+      790
+    ],
+    "category": "Text",
+    "text": "b) Khi $0^{\\circ} < \\alpha < 90^{\\circ}$, nêu mối quan hệ giữa $\\cos \\alpha$, $\\sin \\alpha$ với hoành độ và tung độ của điểm $M$."
+  },
+  {
+    "bbox": [
+      182,
+      812,
+      1461,
+      895
+    ],
+    "category": "Text",
+    "text": "Mở rộng khái niệm tỉ số lượng giác của một góc nhọn cho một góc bất kì từ $0^{\\circ}$ đến $180^{\\circ}$, ta có định nghĩa sau:"
+  },
+  {
+    "bbox": [
+      182,
+      912,
+      1463,
+      993
+    ],
+    "category": "Text",
+    "text": "Với mỗi góc $\\alpha$ ($0^{\\circ} \\le \\alpha \\le 180^{\\circ}$), gọi $M(x_0; y_0)$ là điểm trêna đường tròn đơn vị sao cho $\\widehat{xOM} = \\alpha$. Khi đó:"
+  },
+  {
+    "bbox": [
+      182,
+      1008,
+      1079,
+      1051
+    ],
+    "category": "List-item",
+    "text": "- $\\sin$ của góc $\\alpha$ là tung độ $y_0$ của điểm $M$, được kí hiệu là $\\sin \\alpha$;"
+  },
+  {
+    "bbox": [
+      182,
+      1059,
+      1148,
+      1102
+    ],
+    "category": "List-item",
+    "text": "- $\\cos$ của góc $\\alpha$ là hoành độ $x_0$ của điểm $M$, được kí hiệu là $\\cos \\alpha$;"
+  },
+  {
+    "bbox": [
+      182,
+      1120,
+      1144,
+      1195
+    ],
+    "category": "List-item",
+    "text": "- Khi $\\alpha \\ne 90^{\\circ}$ (hay là $x_0 \\ne 0$), tang của $\\alpha$ là $\\frac{y_0}{x_0}$, được kí hiệu là $\\tan \\alpha$;"
+  },
+  {
+    "bbox": [
+      182,
+      1188,
+      1319,
+      1264
+    ],
+    "category": "List-item",
+    "text": "- Khi $\\alpha \\ne 0^{\\circ}$ và $\\alpha \\ne 180^{\\circ}$ (hay là $y_0 \\ne 0$), cotang của $\\alpha$ là $\\frac{x_0}{y_0}$, được kí hiệu là $\\cot \\alpha$."
+  },
+  {
+    "bbox": [
+      182,
+      1268,
+      539,
+      1307
+    ],
+    "category": "Text",
+    "text": "Từ định nghĩa trên, ta có:"
+  },
+  {
+    "bbox": [
+      206,
+      1359,
+      1432,
+      1441
+    ],
+    "category": "Formula",
+    "text": "$$ \\tan \\alpha = \\frac{\\sin \\alpha}{\\cos \\alpha} (\\alpha \\ne 90^{\\circ}); \\cot \\alpha = \\frac{\\cos \\alpha}{\\sin \\alpha} (\\alpha \\ne 0^{\\circ} \\text{ và } \\alpha \\ne 180^{\\circ}); \\tan \\alpha = \\frac{1}{\\cot \\alpha} (\\alpha \\notin \\{0^{\\circ}; 90^{\\circ}; 180^{\\circ}\\}). $$"
+  },
+  {
+    "bbox": [
+      182,
+      1508,
+      1354,
+      1550
+    ],
+    "category": "Text",
+    "text": "Sau đây là bảng giá trị lượng giác (GTLG) của một số góc đặc biệt mà em nên nhớ."
+  },
+  {
+    "bbox": [
+      184,
+      1582,
+      1042,
+      2075
+    ],
+    "category": "Table",
+    "text": "<table><tr><td><br>GTLG</td><td>0°</td><td>30°</td><td>45°</td><td>60°</td><td>90°</td><td>180°</td></tr><tr><td>sin </td><td>0</td><td>1/2</td><td>√2/2</td><td>√3/2</td><td>1</td><td>0</td></tr><tr><td>cos </td><td>1</td><td>√3/2</td><td>√2/2</td><td>1/2</td><td>0</td><td>-1</td></tr><tr><td>tan </td><td>0</td><td>√3/3</td><td>1</td><td>√3</td><td>||</td><td>0</td></tr><tr><td>cot </td><td>||</td><td>√3</td><td>1</td><td>√3/3</td><td>0</td><td>||</td></tr></table>"
+  },
+  {
+    "bbox": [
+      1072,
+      1637,
+      1461,
+      1740
+    ],
+    "category": "Text",
+    "text": "Trong bảng, kí hiệu || chỉ giá trị lượng giác tương ứng không xác định."
+  },
+  {
+    "bbox": [
+      1252,
+      1811,
+      1441,
+      1987
+    ],
+    "category": "Picture",
+    "text": ""
+  },
+  {
+    "bbox": [
+      468,
+      2094,
+      596,
+      2132
+    ],
+    "category": "Caption",
+    "text": "Bảng 3.1"
+  },
+  {
+    "bbox": [
+      129,
+      2153,
+      168,
+      2184
+    ],
+    "category": "Page-footer",
+    "text": "34"
+  }
+]

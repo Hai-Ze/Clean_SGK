@@ -1,0 +1,119 @@
+[
+  {
+    "bbox": [
+      150,
+      152,
+      1500,
+      247
+    ],
+    "category": "Text",
+    "text": "Bước 5. Lần lượt lấy tần số nhân với các bình phương vừa tạo ra ở Bước 4, rồi lấy tổng các kết quả thu được (H.T.16)."
+  },
+  {
+    "bbox": [
+      150,
+      266,
+      1497,
+      803
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      757,
+      827,
+      892,
+      860
+    ],
+    "category": "Caption",
+    "text": "Hình T.16"
+  },
+  {
+    "bbox": [
+      150,
+      878,
+      885,
+      922
+    ],
+    "category": "Text",
+    "text": "Bước 6. Tính phương sai, độ lệch chuẩn (H.T.17)."
+  },
+  {
+    "bbox": [
+      157,
+      941,
+      1492,
+      1551
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      757,
+      1574,
+      892,
+      1607
+    ],
+    "category": "Caption",
+    "text": "Hình T.17"
+  },
+  {
+    "bbox": [
+      150,
+      1624,
+      1329,
+      1669
+    ],
+    "category": "Text",
+    "text": "Kết quả thu được, phương sai của mẫu số liệu là 1,10 và độ lệch chuẩn là 1,05."
+  },
+  {
+    "bbox": [
+      231,
+      1698,
+      423,
+      1738
+    ],
+    "category": "Section-header",
+    "text": "Em có biết?"
+  },
+  {
+    "bbox": [
+      187,
+      1749,
+      1089,
+      2112
+    ],
+    "category": "Text",
+    "text": "Vào những năm 1990, Christopher Donison và David Steinbuhler đã lần đâu tiên giới thiệu loại bàn phím piano 7/8 và 15/16 giúp những người có độ dài gang tay nhỏ có trải nghiệm chơi đàn piano tốt hơn. Hai loại bàn phím này có độ dài mỗi quăng tám là 5,5 và 6,0 (inches) tương ứng (nhỏ hơn so với 6,5 inches của những chiếc đàn phổ biến lúc đó) và chúng được kí hiệu là DS5.5 và DS6.0. Ngoài ra họ còn giới thiệu bàn phím DS5.1 dành cho trẻ em. Việc này đã tạo ra tiêu chuẩn mới cho việc sản xuất bàn phím piano hiện đại."
+  },
+  {
+    "bbox": [
+      603,
+      2121,
+      1085,
+      2159
+    ],
+    "category": "Text",
+    "text": "(Theo dsstandardfoundation.org)"
+  },
+  {
+    "bbox": [
+      1117,
+      1757,
+      1466,
+      2102
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      94,
+      2211,
+      134,
+      2243
+    ],
+    "category": "Page-footer",
+    "text": "98"
+  }
+]

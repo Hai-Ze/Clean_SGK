@@ -1,0 +1,122 @@
+[
+  {
+    "bbox": [
+      150,
+      153,
+      733,
+      199
+    ],
+    "category": "Text",
+    "text": "b) Ta cần tìm $x$ để $c(x)$ nhỏ nhất. Ta có:"
+  },
+  {
+    "bbox": [
+      321,
+      221,
+      1372,
+      307
+    ],
+    "category": "Formula",
+    "text": "$$ c'(x) = \\frac{-3400}{x^2} + 0,02; c'(x) = 0 \\Leftrightarrow x^2 = \\frac{3400}{0,02} = 170000 \\Leftrightarrow x = 100\\sqrt{17}. $$"
+  },
+  {
+    "bbox": [
+      194,
+      323,
+      1339,
+      377
+    ],
+    "category": "Text",
+    "text": "Khi đó $c(x)$ đạt giá trị nhỏ nhất tại $x = 100\\sqrt{17} \\approx 412,3$. Ta có $c(412) < c(413)$."
+  },
+  {
+    "bbox": [
+      194,
+      399,
+      1500,
+      500
+    ],
+    "category": "Text",
+    "text": "Do số đơn vị hàng hoá $x$ phải là số nguyên dương nên chi phí trung bình $c(x)$ là nhỏ nhất khi mức sản xuất là $x = 412$ đơn vị hàng hoá."
+  },
+  {
+    "bbox": [
+      107,
+      581,
+      149,
+      626
+    ],
+    "category": "Picture",
+    "text": ""
+  },
+  {
+    "bbox": [
+      150,
+      579,
+      1500,
+      706
+    ],
+    "category": "Text",
+    "text": "Luyện tập 4. Biết rằng $C(x) = 16\\,000 + 500x - 1,64x^2 + 0,004x^3$ là hàm chi phí và $p(x) = 1\\,700 - 7x$ là hàm cầu của $x$ đơn vị hàng hoá. Hãy tìm mức sản xuất để lợi nhuận là lớn nhất."
+  },
+  {
+    "bbox": [
+      150,
+      802,
+      295,
+      853
+    ],
+    "category": "Section-header",
+    "text": "BÀI TẬP"
+  },
+  {
+    "bbox": [
+      150,
+      871,
+      1500,
+      1086
+    ],
+    "category": "List-item",
+    "text": "2.6. Một cửa sổ có dạng phía dưới là hình chữ nhật, phía trên là half hình tròn có đường kính bằng chiều rộng của hình chữ nhật (H.2.17). Biết độ dài mép ngoài của cửa sổ, phần sát tường (kể cả phần half đường tròn phía trên) là 10 m. Hãy tính các kích thước của hình chữ nhật để cửa sổ có diện tích lớn nhất (kết quả làm tròn đến chữ số thập phân thứ hai)."
+  },
+  {
+    "bbox": [
+      638,
+      1122,
+      1008,
+      1924
+    ],
+    "category": "Picture",
+    "text": ""
+  },
+  {
+    "bbox": [
+      763,
+      1936,
+      886,
+      1967
+    ],
+    "category": "Caption",
+    "text": "Hình 2.17"
+  },
+  {
+    "bbox": [
+      150,
+      1986,
+      1500,
+      2160
+    ],
+    "category": "List-item",
+    "text": "2.7. Người ta muốn kéo một đường dây điện từ nhà máy điện đặt tại điểm $A$ đến một hòn đảo nhỏ $C$. Biết rằng nhà máy điện nằm sát bờ biển, bờ biển được coi là thẳng, khoảng cách $CB$ từ hòn đảo $C$ đến bờ biển là 1 km, khoảng cách giữa hai điểm $A$ và $B$ là 4 km. Mỗi kilômét dây điện nếu đặt ngầm dưới nước sẽ mất 5 000 USD, còn nếu đặt ngầm"
+  },
+  {
+    "bbox": [
+      93,
+      2208,
+      134,
+      2241
+    ],
+    "category": "Page-footer",
+    "text": "42"
+  }
+]

@@ -1,0 +1,172 @@
+[
+  {
+    "bbox": [
+      135,
+      175,
+      1454,
+      313
+    ],
+    "category": "List-item",
+    "text": "4. Một quả bóng chày được đánh đi với vận tốc 35 m/s hợp với phương ngang một góc bằng $45^\\circ$ ở độ cao 1 m so với mặt sân phẳng ở chỗ vụt bóng. Bỏ qua sức cản của không khí và lấy $g = 9,8 \\text{ m/s}^2$."
+  },
+  {
+    "bbox": [
+      183,
+      320,
+      1447,
+      371
+    ],
+    "category": "List-item",
+    "text": "a) Biết rằng quỹ đạo chuyển động của quả bóng chày được cho bởi phương trình:"
+  },
+  {
+    "bbox": [
+      578,
+      390,
+      1060,
+      483
+    ],
+    "category": "Formula",
+    "text": "$$ y = \\frac{-g}{2v_0^2 \\cos^2 \\alpha} x^2 + x \\tan \\alpha + h, $$"
+  },
+  {
+    "bbox": [
+      183,
+      500,
+      1454,
+      638
+    ],
+    "category": "Text",
+    "text": "trong đó $x$ là quăng đường (tính bằng mét) quả bóng bay được theo phương ngang, $h$ là độ cao của quả bóng lúc được đánh đi so với mặt đất, vận tốc ban đâu $v_0$ hợp với phương ngang một góc $\\alpha$."
+  },
+  {
+    "bbox": [
+      183,
+      648,
+      1018,
+      699
+    ],
+    "category": "Text",
+    "text": "Viết phương trình chuyển động của quả bóng chày."
+  },
+  {
+    "bbox": [
+      183,
+      707,
+      891,
+      756
+    ],
+    "category": "List-item",
+    "text": "b) Tính độ cao lớn nhất của quả bóng chày."
+  },
+  {
+    "bbox": [
+      183,
+      763,
+      1451,
+      857
+    ],
+    "category": "List-item",
+    "text": "c) Tính tầm xa của quả bóng chày, tức là khoảng cách từ mặt đất ở chỗ đánh bóng và nơi quả bóng chạm đất (kết quả làm tròn đến hàng đơn vị)."
+  },
+  {
+    "bbox": [
+      183,
+      866,
+      1454,
+      1004
+    ],
+    "category": "List-item",
+    "text": "d) Có một hàng rào cao 4 m cách chỗ đánh bóng 125 m theo hướng đánh bóng. Hỏi quả bóng chày được đánh đi như trên có bị bay qua hàng rào đó hay không?"
+  },
+  {
+    "bbox": [
+      135,
+      1026,
+      1454,
+      1157
+    ],
+    "category": "List-item",
+    "text": "5. Một công ty thời trang thấy rằng khi một loại áo phông được bán ở mức giá $x$ (nghìn đồng) một chiếc thì số lượng áo phông bán được $n$ cho bởi phương trình nhu cầu"
+  },
+  {
+    "bbox": [
+      673,
+      1176,
+      964,
+      1214
+    ],
+    "category": "Formula",
+    "text": "$$ n = 21000 - 150x. $$"
+  },
+  {
+    "bbox": [
+      183,
+      1238,
+      1454,
+      1331
+    ],
+    "category": "List-item",
+    "text": "a) Tìm công thức biểu diễn doanh thu $R$ như là hàm của giá bán $x$. Tìm miền xác định của hàm số $R = R(x)$."
+  },
+  {
+    "bbox": [
+      183,
+      1343,
+      1454,
+      1434
+    ],
+    "category": "List-item",
+    "text": "b) Giá bán nào sẽ làm cho doanh thu đạt cực đại? Tính doanh thu cực đại đó và số áo phông bán được trong trường hợp đó."
+  },
+  {
+    "bbox": [
+      183,
+      1442,
+      1454,
+      1529
+    ],
+    "category": "List-item",
+    "text": "c) Với giá bán như thế nào thì công ty sẽ đạt được ít nhất 675 triệu đồng doanh thu?"
+  },
+  {
+    "bbox": [
+      135,
+      1557,
+      1454,
+      1918
+    ],
+    "category": "List-item",
+    "text": "6. Người ta ước tính rằng trong khoảng từ năm 2010 đến năm 2030, số lượng điện thoại di động bán được của một công ty có thể được xấp xỉ bởi một hàm số bậc hai. Năm 2010 công ty đó bán được khoảng 19 nghìn chiếc điện thoại di động và năm 2019 bán được khoảng 100 nghìn chiếc điện thoại di động. Giả sử $t$ là số năm tính từ năm 2010. Số điện thoại di động bán được năm 2010 được biểu diễn bởi điểm (0; 19) và số điện thoại di động bán được năm 2019 được biểu diễn bởi điểm (9; 100). Giả sử điểm (0;19) là định đồ thị của hàm số bậc hai này."
+  },
+  {
+    "bbox": [
+      183,
+      1927,
+      1454,
+      2020
+    ],
+    "category": "List-item",
+    "text": "a) Tìm hàm số bậc hai biểu diễn số điện thoại di động công ty đó bán được qua từng năm."
+  },
+  {
+    "bbox": [
+      183,
+      2029,
+      1428,
+      2078
+    ],
+    "category": "List-item",
+    "text": "b) Dựa trên mô hình này, hãy tính số điện thoại di động bán được năm 2024."
+  },
+  {
+    "bbox": [
+      1413,
+      2158,
+      1451,
+      2193
+    ],
+    "category": "Page-footer",
+    "text": "71"
+  }
+]

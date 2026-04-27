@@ -1,0 +1,222 @@
+[
+  {
+    "bbox": [
+      151,
+      153,
+      1036,
+      405
+    ],
+    "category": "List-item",
+    "text": "2.9. Ba sợi dây không gian với khối lượng không đáng kể được buộc chung một đâu và được kéo căng về ba hướng khác nhau (H.2.31). Nếu các lực kéo làm cho ba sợi dây ở trạng thái đứng yên thì khi đó ba sợi dây nằm trên cùng một mặt phẳng. Hãy giải thích vì sao."
+  },
+  {
+    "bbox": [
+      1083,
+      160,
+      1500,
+      395
+    ],
+    "category": "Picture",
+    "text": ""
+  },
+  {
+    "bbox": [
+      1234,
+      409,
+      1369,
+      441
+    ],
+    "category": "Caption",
+    "text": "Hình 2.31"
+  },
+  {
+    "bbox": [
+      151,
+      453,
+      1500,
+      595
+    ],
+    "category": "List-item",
+    "text": "2.10. Cho hình lăng trụ tứ giác đều ABCD. $A'B'C'D'$ có độ dài mỗi cạnh đáy bằng 1 và độ dài mỗi cạnh bên bằng 2. Hãy tính góc giữa các cặp vecto sau đây và tính tích vô hướng của mỗi cặp vecto đó:"
+  },
+  {
+    "bbox": [
+      194,
+      605,
+      410,
+      651
+    ],
+    "category": "List-item",
+    "text": "a) $\\overline{AA'}$ và $\\overline{C'C}$;"
+  },
+  {
+    "bbox": [
+      578,
+      605,
+      790,
+      651
+    ],
+    "category": "List-item",
+    "text": "b) $\\overline{AA'}$ và $\\overline{BC}$;"
+  },
+  {
+    "bbox": [
+      1006,
+      605,
+      1216,
+      651
+    ],
+    "category": "List-item",
+    "text": "c) $\\overline{AC}$ và $\\overline{B'A'}$."
+  },
+  {
+    "bbox": [
+      151,
+      672,
+      1500,
+      766
+    ],
+    "category": "List-item",
+    "text": "2.11. Trong không gian, cho hai vecto $\\vec{a}$ và $\\vec{b}$ cùng có độ dài bằng 1. Biết rằng góc giữa hai vecto đó là $45^\\circ$, hãy tính:"
+  },
+  {
+    "bbox": [
+      194,
+      785,
+      301,
+      831
+    ],
+    "category": "List-item",
+    "text": "a) $\\vec{a} \\cdot \\vec{b}$;"
+  },
+  {
+    "bbox": [
+      578,
+      781,
+      874,
+      831
+    ],
+    "category": "List-item",
+    "text": "b) $(\\vec{a} + 3\\vec{b}) \\cdot (\\vec{a} - 2\\vec{b})$;"
+  },
+  {
+    "bbox": [
+      1006,
+      777,
+      1161,
+      831
+    ],
+    "category": "List-item",
+    "text": "c) $(\\vec{a} + \\vec{b})^2$."
+  },
+  {
+    "bbox": [
+      151,
+      855,
+      800,
+      898
+    ],
+    "category": "List-item",
+    "text": "2.12. Cho tức diện ABCD. Chứng minh rằng:"
+  },
+  {
+    "bbox": [
+      194,
+      908,
+      652,
+      954
+    ],
+    "category": "Formula",
+    "text": "a) $\\overline{AB} \\cdot \\overline{CD} = \\overline{AC} \\cdot \\overline{CD} + \\overline{BC} \\cdot \\overline{DC}$;"
+  },
+  {
+    "bbox": [
+      194,
+      965,
+      700,
+      1011
+    ],
+    "category": "Formula",
+    "text": "b) $\\overline{AB} \\cdot \\overline{CD} + \\overline{AC} \\cdot \\overline{DB} + \\overline{AD} \\cdot \\overline{BC} = 0$."
+  },
+  {
+    "bbox": [
+      236,
+      1043,
+      426,
+      1082
+    ],
+    "category": "Section-header",
+    "text": "Em có biết?"
+  },
+  {
+    "bbox": [
+      191,
+      1097,
+      1468,
+      1507
+    ],
+    "category": "Text",
+    "text": "Việc phân tích (hay biểu diễn) một vecto trong không gian qua các vecto cho trước có thể giúp giải thích một số hiện tượng trong cuộc sống. Ví dụ, khi đi bộ, chân tạo một lực tác động $\\vec{F}$ lên mặt đất. Theo Định luật III Newton, từ mặt đất có một phản lực tác độngước trở lại bàn chân là $\\vec{F}' = -\\vec{F}$. Lực $\\vec{F}'$ có thể được phân tích thành $\\vec{F}' = \\vec{F}'_1 + \\vec{F}'_2$, ở đó $\\vec{F}'_1$ có giá song song với mặt đất và $\\vec{F}'_2$ có giá vuông góc với mặt đất (H.2.32). Vì vậy, chỉ có lực $\\vec{F}'_1$ tạo nên chuyển động tiến về phía trước của người đi bộ. Có thể nhận thấy rằng nếu độ lớn của lực $\\vec{F}$ là không đổi (và khi đó độ lớn của lực $\\vec{F}'$ là không đổi) thì độ lớn của lực $\\vec{F}'_1$ càng lớn nếu giá của lực $\\vec{F}$ càng “gần” vị trí song song với mặt đất, tức là góc giữa giá của lực $\\vec{F}$ và mặt đất càng nhỏ."
+  },
+  {
+    "bbox": [
+      191,
+      1524,
+      1468,
+      1661
+    ],
+    "category": "Text",
+    "text": "Nhận xét trên lí giải vì sao trong các cuộc thi điền kinh, khi chuẩn bị xuất phát, các vận động viên thường dùng bàn đạp (nếu được cho phép) để căng chân phát lực tạo với mặt đất góc nhỏ nhất, từ đó tạo được tốc độ xuất phát lớn nhất (H.2.33)."
+  },
+  {
+    "bbox": [
+      194,
+      1690,
+      842,
+      2068
+    ],
+    "category": "Picture",
+    "text": ""
+  },
+  {
+    "bbox": [
+      452,
+      2089,
+      587,
+      2121
+    ],
+    "category": "Caption",
+    "text": "Hình 2.32"
+  },
+  {
+    "bbox": [
+      862,
+      1690,
+      1462,
+      2068
+    ],
+    "category": "Picture",
+    "text": ""
+  },
+  {
+    "bbox": [
+      1094,
+      2089,
+      1229,
+      2121
+    ],
+    "category": "Caption",
+    "text": "Hình 2.33"
+  },
+  {
+    "bbox": [
+      1511,
+      2211,
+      1550,
+      2243
+    ],
+    "category": "Page-footer",
+    "text": "59"
+  }
+]

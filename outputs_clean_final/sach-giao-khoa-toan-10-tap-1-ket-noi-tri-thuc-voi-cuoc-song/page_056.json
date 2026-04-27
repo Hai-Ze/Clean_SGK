@@ -1,0 +1,228 @@
+[
+  {
+    "bbox": [
+      182,
+      235,
+      324,
+      326
+    ],
+    "category": "Page-header",
+    "text": "Bài 9"
+  },
+  {
+    "bbox": [
+      545,
+      235,
+      1101,
+      375
+    ],
+    "category": "Page-header",
+    "text": "TÍCH CỦA MỘT VECTƠ VỚI MỘT SỐ"
+  },
+  {
+    "bbox": [
+      220,
+      472,
+      424,
+      518
+    ],
+    "category": "Section-header",
+    "text": "THUẬT NGỮ"
+  },
+  {
+    "bbox": [
+      220,
+      522,
+      613,
+      561
+    ],
+    "category": "List-item",
+    "text": "- Tích của vecto với một số"
+  },
+  {
+    "bbox": [
+      220,
+      570,
+      650,
+      648
+    ],
+    "category": "List-item",
+    "text": "- Phân tích một vecto theo hai vecto không cùng phương"
+  },
+  {
+    "bbox": [
+      687,
+      466,
+      1036,
+      515
+    ],
+    "category": "Section-header",
+    "text": "KIỂN THỨC, KĨ NĂNG"
+  },
+  {
+    "bbox": [
+      687,
+      522,
+      1252,
+      564
+    ],
+    "category": "List-item",
+    "text": "- Thực hiện phép nhân vecto với một số."
+  },
+  {
+    "bbox": [
+      687,
+      570,
+      1439,
+      648
+    ],
+    "category": "List-item",
+    "text": "- Mô tả các mối quan hệ cùng phương, cùng hướng bằng vecto."
+  },
+  {
+    "bbox": [
+      182,
+      725,
+      1468,
+      999
+    ],
+    "category": "Text",
+    "text": "Với mỗi cập vật đặt trên hai đâu của mộteanh tay đòn $AB$, luôn có duy nhất một điểm $M$ thuộc $AB$ để nếu đặt trụ đỡ tại $M$ thìeanh tay đòn ở trạng thái cân bằng (H.4.20). Điều trên còn đúng trong những trường hợp tổng quát hơn, chẳng hạn, canh tay đòn được thay bởi một tấm ván hình đa giác $n$ định $A_1, A_2, \\dots, A_n$, tại mỗi định $A_i$ có đặt một vật nặng $m_i$ (kg). Ở đây, ta coi canh tay đòn, tấm ván là không có trọng lượng. Trong Vật lí, điểm $M$ như trên được gọi là điểm khối tâm của hệ chất điểm $A_1, A_2, \\dots, A_n$ ứng với các khối lượng $m_1, m_2, \\dots, m_n$ (kg)."
+  },
+  {
+    "bbox": [
+      182,
+      1002,
+      1463,
+      1045
+    ],
+    "category": "Text",
+    "text": "Qua bài học này, ta sẽ thấy Hình học cho phép xác định vị trí khối tâm của một hệ chất điểm."
+  },
+  {
+    "bbox": [
+      335,
+      1099,
+      1309,
+      1392
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      713,
+      1384,
+      841,
+      1415
+    ],
+    "category": "Caption",
+    "text": "Hình 4.20"
+  },
+  {
+    "bbox": [
+      182,
+      1476,
+      873,
+      1536
+    ],
+    "category": "Section-header",
+    "text": "1. TÍCH CỦA MỘT VECTƠ VỚI MỘT SỐ"
+  },
+  {
+    "bbox": [
+      142,
+      1565,
+      182,
+      1607
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      182,
+      1563,
+      1050,
+      1607
+    ],
+    "category": "Text",
+    "text": "H01. Cho vecto $\\overrightarrow{AB} = \\vec{a}$. Hãy xác định điểm $C$ sao cho $\\overrightarrow{BC} = \\vec{a}$."
+  },
+  {
+    "bbox": [
+      182,
+      1612,
+      709,
+      1658
+    ],
+    "category": "List-item",
+    "text": "a) Tìm mối quan hệ giữa $\\overrightarrow{AB}$ và $\\vec{a} + \\vec{a}$."
+  },
+  {
+    "bbox": [
+      182,
+      1661,
+      1307,
+      1707
+    ],
+    "category": "List-item",
+    "text": "b) Vecto $\\vec{a} + \\vec{a}$ có mối quan hệ như thế nào về hướng và độ dài đối với vecto $\\vec{a}$?"
+  },
+  {
+    "bbox": [
+      204,
+      1773,
+      975,
+      1932
+    ],
+    "category": "Text",
+    "text": "Tích của một vecto $\\vec{a} \\neq \\vec{0}$ với một số thực $k > 0$ là một vecto, kí hiệu là $k\\vec{a}$, cùng hướng với vecto $\\vec{a}$ và có độ dài bằng $k|\\vec{a}|$."
+  },
+  {
+    "bbox": [
+      1072,
+      1747,
+      1445,
+      1964
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      1186,
+      1992,
+      1310,
+      2023
+    ],
+    "category": "Caption",
+    "text": "Hình 4.21"
+  },
+  {
+    "bbox": [
+      140,
+      1981,
+      209,
+      2053
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      224,
+      2002,
+      718,
+      2046
+    ],
+    "category": "Text",
+    "text": "1 $\\vec{a}$ và $\\vec{a}$ có bằng nhau hay không?"
+  },
+  {
+    "bbox": [
+      1475,
+      2153,
+      1511,
+      2185
+    ],
+    "category": "Page-footer",
+    "text": "55"
+  }
+]

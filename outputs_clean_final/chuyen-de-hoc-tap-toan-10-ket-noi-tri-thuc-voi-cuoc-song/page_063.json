@@ -1,0 +1,102 @@
+[
+  {
+    "bbox": [
+      413,
+      134,
+      1240,
+      215
+    ],
+    "category": "Section-header",
+    "text": "BẢNG TRA CỨU THUẬT NGỮ"
+  },
+  {
+    "bbox": [
+      179,
+      278,
+      783,
+      500
+    ],
+    "category": "List-item",
+    "text": "B Bán kính qua tiêu (đối với elip) 42 Bán kính qua tiêu (đối với hypebol) 49 Bán kính qua tiêu (đối với parabol) 55"
+  },
+  {
+    "bbox": [
+      179,
+      514,
+      382,
+      551
+    ],
+    "category": "List-item",
+    "text": "C Conic 57"
+  },
+  {
+    "bbox": [
+      179,
+      564,
+      745,
+      1045
+    ],
+    "category": "List-item",
+    "text": "Đ Đỉnh (của elip) 40 Đỉnh (của hypebol) 48 Đỉnh (của parabol) 54 Đường chuẩn của elip 43 Đường chuẩn của hypebol 51 Đường chuẩn của parabol 55 Độ dài trục ảo (của hypebol) 48 Độ dài trục lớn (của elip) 40 Độ dài trục nhỏ (của elip) 40 Độ dài trục thực (của hypebol) 48"
+  },
+  {
+    "bbox": [
+      179,
+      1054,
+      783,
+      1424
+    ],
+    "category": "List-item",
+    "text": "H Hình chữ nhật cơ sở (của elip) 41 Hình chữ nhật cơ sở (của hypebol) 48 Hệ phương trình bậc nhất ba ẩn 6 Hệ phương trình dạng hình thang 10 Hệ phương trình dạng tam giác 7 Hệ số (trong khai triển nhi thức Newton) 32"
+  },
+  {
+    "bbox": [
+      878,
+      278,
+      1488,
+      320
+    ],
+    "category": "List-item",
+    "text": "M M đề phụ thuộc số tự nhiên $n$ 25"
+  },
+  {
+    "bbox": [
+      878,
+      331,
+      1488,
+      551
+    ],
+    "category": "List-item",
+    "text": "N Nghiệm của hệ phương trình bậc nhất ba ẩn 6 Nghiệm của phương trình bậc nhất ba ẩn 6 Nhị thức Newton 35"
+  },
+  {
+    "bbox": [
+      878,
+      562,
+      1467,
+      702
+    ],
+    "category": "List-item",
+    "text": "P Phương pháp Gauss 8 Phương pháp quy nạp toán học 27 Phương trình bậc nhất ba ẩn 6"
+  },
+  {
+    "bbox": [
+      878,
+      711,
+      1414,
+      1385
+    ],
+    "category": "List-item",
+    "text": "T Tam giác Pascal 33 Tâm đối xứng của elip 40 Tâm đối xứng của hypebol 48 Tâm sai (của đường conic) 59 Tâm sai (của elip) 43 Tâm sai (của hypebol) 51 Tiệm cận (của hypebol) 48 Trục đối xứng (của elip) 40 Trục đối xứng (của hypebol) 48 Trục đối xứng (của parabol) 54 Trục lớn (của elip) 40 Trục nhỏ (của elip) 40 Trục ảo (của hypebol) 48 Trục thực (của hypebol) 48"
+  },
+  {
+    "bbox": [
+      93,
+      2186,
+      135,
+      2220
+    ],
+    "category": "Page-footer",
+    "text": "62"
+  }
+]

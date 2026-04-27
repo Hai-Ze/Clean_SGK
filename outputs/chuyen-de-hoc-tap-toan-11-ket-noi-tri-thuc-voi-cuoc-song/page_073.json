@@ -1,0 +1,181 @@
+[
+  {
+    "bbox": [
+      106,
+      152,
+      1496,
+      241
+    ],
+    "category": "List-item",
+    "text": "Ví dụ 3. Hình 3.37b thể hiện một phần bản vẽ kĩ thuật. Trong hai kí hiệu A, B, kí hiệu nào ứng với đường đóng kích thước và kí hiệu nào ứng với chữ số kích thước?"
+  },
+  {
+    "bbox": [
+      150,
+      250,
+      218,
+      285
+    ],
+    "category": "Text",
+    "text": "Giải"
+  },
+  {
+    "bbox": [
+      150,
+      298,
+      1358,
+      342
+    ],
+    "category": "Text",
+    "text": "Kí hiệu A ứng với đường đóng kích thước và kí hiệu B ứng với chữ số kích thước."
+  },
+  {
+    "bbox": [
+      106,
+      371,
+      1499,
+      457
+    ],
+    "category": "List-item",
+    "text": "Luyên tập 3. Trong Hình 3.37b, kí hiệu nào trong hai kí hiệu C, D ứng với đường kích thước và kí hiệu nào ứng với chữ số kích thước?"
+  },
+  {
+    "bbox": [
+      150,
+      507,
+      941,
+      563
+    ],
+    "category": "Section-header",
+    "text": "## 2. NGUYÊN TẮC CƠ BẢN TRONG VỀ KĨ THUẬT"
+  },
+  {
+    "bbox": [
+      106,
+      577,
+      1221,
+      622
+    ],
+    "category": "List-item",
+    "text": "H04. Quan sát bản vẽ kĩ thuật trong Hình 3.32 và trả lời các câu hỏi sau:"
+  },
+  {
+    "bbox": [
+      150,
+      636,
+      1496,
+      725
+    ],
+    "category": "List-item",
+    "text": "a) Các hình biểu diễn trong bản vẽ có giúp hình dung được hình dạng và cấu tạo của vật thể hay không?"
+  },
+  {
+    "bbox": [
+      150,
+      739,
+      1456,
+      785
+    ],
+    "category": "List-item",
+    "text": "b) Có kích thước nào của vật thể mà em không thể xác định được từ bản vẽ hay không?"
+  },
+  {
+    "bbox": [
+      170,
+      819,
+      1013,
+      864
+    ],
+    "category": "Text",
+    "text": "Bản vẽ kĩ thuật cần đảm bảo các nguyên tắc cơ bản sau:"
+  },
+  {
+    "bbox": [
+      170,
+      874,
+      1479,
+      959
+    ],
+    "category": "List-item",
+    "text": "- Nguyên tắc phản chuyển: các hình biểu diễn trên bản vẽ kĩ thuật xác định duy nhất hình dạng và cấu tạo của vật thể được biểu diễn."
+  },
+  {
+    "bbox": [
+      170,
+      969,
+      1474,
+      1015
+    ],
+    "category": "List-item",
+    "text": "- Nguyên tắc đầy đủ: các kích thước của vật thể được biểu diễn đầy đủ trên bản vẽ kĩ thuật."
+  },
+  {
+    "bbox": [
+      106,
+      1066,
+      1496,
+      1153
+    ],
+    "category": "List-item",
+    "text": "Ví dụ 4. Hình 3.38a thể hiện một phần của bản vẽ. Bản vẽ đó có đáp ứng được các nguyên tắc cơ bản của vẽ kĩ thuật hay không?解题因"
+  },
+  {
+    "bbox": [
+      197,
+      1149,
+      1399,
+      1807
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      762,
+      1825,
+      885,
+      1855
+    ],
+    "category": "Caption",
+    "text": "Hình 3.38"
+  },
+  {
+    "bbox": [
+      150,
+      1857,
+      218,
+      1892
+    ],
+    "category": "Text",
+    "text": "Giải"
+  },
+  {
+    "bbox": [
+      150,
+      1911,
+      1499,
+      2044
+    ],
+    "category": "Text",
+    "text": "Bản vẽ trong Hình 3.38a thể hiện duy nhất vật thể cần được biểu diễn, đồng thời các kích thước của vật thể có thể được xác định đầy đủ từ bản vẽ. Do đó bản vẽ trong Hình 3.38a đáp ứng được các nguyên tắc cơ bản của vẽ kĩ thuật."
+  },
+  {
+    "bbox": [
+      106,
+      2083,
+      1499,
+      2170
+    ],
+    "category": "List-item",
+    "text": "Luyên tập 4. Hình 3.38b thể hiện một phần của bản vẽ. Bản vẽ đó có đáp ứng được các nguyên tắc cơ bản của vẽ kĩ thuật hay không? 解题因"
+  },
+  {
+    "bbox": [
+      93,
+      2205,
+      135,
+      2240
+    ],
+    "category": "Page-footer",
+    "text": "72"
+  }
+]

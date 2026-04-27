@@ -1,0 +1,269 @@
+[
+  {
+    "bbox": [
+      150,
+      150,
+      674,
+      204
+    ],
+    "category": "Section-header",
+    "text": "### c) Nguyên hàm của hàm số mũ"
+  },
+  {
+    "bbox": [
+      107,
+      209,
+      146,
+      251
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      150,
+      208,
+      851,
+      253
+    ],
+    "category": "Section-header",
+    "text": "#### HĐ7. Khám phá nguyên hàm của hàm số mũ"
+  },
+  {
+    "bbox": [
+      150,
+      260,
+      1387,
+      304
+    ],
+    "category": "Text",
+    "text": "a) Tính đạo hàm của các hàm số sau và nêu kết quả tương ứng vào bảng dưới đây."
+  },
+  {
+    "bbox": [
+      421,
+      313,
+      1224,
+      489
+    ],
+    "category": "Table",
+    "text": "<table><tr><td>$F(x)$</td><td>$e^x$</td><td>$\\frac{a^x}{\\ln a} (0 < a \\neq 1)$</td></tr><tr><td>$F'(x)$</td><td>?</td><td>?</td></tr></table>"
+  },
+  {
+    "bbox": [
+      150,
+      502,
+      1436,
+      546
+    ],
+    "category": "Text",
+    "text": "b) Sử dụng kết quả ở câu a, tìm nguyên hàm của các hàm số cho trong bảng dưới đây."
+  },
+  {
+    "bbox": [
+      401,
+      555,
+      1244,
+      722
+    ],
+    "category": "Table",
+    "text": "<table><tr><td>$f(x)$</td><td>$e^x$</td><td>$a^x (0 < a \\neq 1)$</td></tr><tr><td>$\\int f(x) dx$</td><td>?</td><td>?</td></tr></table>"
+  },
+  {
+    "bbox": [
+      150,
+      737,
+      543,
+      778
+    ],
+    "category": "Text",
+    "text": "Từ kết quả của HĐ7, ta có"
+  },
+  {
+    "bbox": [
+      610,
+      796,
+      859,
+      870
+    ],
+    "category": "Formula",
+    "text": "$$\n\\bullet \\int e^x dx = e^x + C.\n$$"
+  },
+  {
+    "bbox": [
+      610,
+      875,
+      1032,
+      957
+    ],
+    "category": "Formula",
+    "text": "$$\n\\bullet \\int a^x dx = \\frac{a^x}{\\ln a} + C (0 < a \\neq 1).\n$$"
+  },
+  {
+    "bbox": [
+      107,
+      992,
+      146,
+      1034
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      150,
+      992,
+      333,
+      1031
+    ],
+    "category": "Section-header",
+    "text": "#### Ví dụ 8. Tìm:"
+  },
+  {
+    "bbox": [
+      150,
+      1037,
+      294,
+      1111
+    ],
+    "category": "Formula",
+    "text": "a) $\\int 2^x dx$;"
+  },
+  {
+    "bbox": [
+      477,
+      1034,
+      635,
+      1113
+    ],
+    "category": "Formula",
+    "text": "b) $\\int \\frac{1}{3^x} dx$;"
+  },
+  {
+    "bbox": [
+      802,
+      1037,
+      1065,
+      1111
+    ],
+    "category": "Formula",
+    "text": "c) $\\int (2e^x - 5^x) dx$."
+  },
+  {
+    "bbox": [
+      150,
+      1113,
+      216,
+      1147
+    ],
+    "category": "Text",
+    "text": "Giải"
+  },
+  {
+    "bbox": [
+      150,
+      1159,
+      438,
+      1242
+    ],
+    "category": "Formula",
+    "text": "a) $\\int 2^x dx = \\frac{2^x}{\\ln 2} + C$."
+  },
+  {
+    "bbox": [
+      150,
+      1223,
+      855,
+      1395
+    ],
+    "category": "Formula",
+    "text": "b) $\\int \\frac{1}{3^x} dx = \\int \\left(\\frac{1}{3}\\right)^x dx = \\frac{\\left(\\frac{1}{3}\\right)^x}{\\ln \\frac{1}{3}} + C = -\\frac{1}{3^x \\ln 3} + C$."
+  },
+  {
+    "bbox": [
+      150,
+      1400,
+      899,
+      1482
+    ],
+    "category": "Formula",
+    "text": "c) $\\int (2e^x - 5^x) dx = 2\\int e^x dx - \\int 5^x dx = 2e^x - \\frac{5^x}{\\ln 5} + C$."
+  },
+  {
+    "bbox": [
+      107,
+      1509,
+      146,
+      1551
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      150,
+      1509,
+      393,
+      1548
+    ],
+    "category": "Section-header",
+    "text": "#### Lpolation tập 7. Tìm:"
+  },
+  {
+    "bbox": [
+      150,
+      1553,
+      294,
+      1627
+    ],
+    "category": "Formula",
+    "text": "a) $\\int 4^x dx$;"
+  },
+  {
+    "bbox": [
+      492,
+      1550,
+      650,
+      1630
+    ],
+    "category": "Formula",
+    "text": "b) $\\int \\frac{1}{e^x} dx$;"
+  },
+  {
+    "bbox": [
+      802,
+      1547,
+      1130,
+      1634
+    ],
+    "category": "Formula",
+    "text": "c) $\\int \\left(2 \\cdot 3^x - \\frac{1}{3} \\cdot 7^x\\right) dx$."
+  },
+  {
+    "bbox": [
+      150,
+      1647,
+      1244,
+      1692
+    ],
+    "category": "Text",
+    "text": "Ta tổng kết lại bảng nguyên hàm của một số hàm số thường gặp như sau."
+  },
+  {
+    "bbox": [
+      364,
+      1710,
+      1281,
+      2221
+    ],
+    "category": "Table",
+    "text": "<table><tr><td>$\\int 0 dx = C$</td><td>$\\int 1 dx = x + C$</td></tr><tr><td>$\\int x^\\alpha dx = \\frac{x^{\\alpha+1}}{\\alpha+1} + C (\\alpha \\neq -1)$</td><td>$\\int \\frac{1}{x} dx = \\ln|x| + C$</td></tr><tr><td>$\\int e^x dx = e^x + C$</td><td>$\\int a^x dx = \\frac{a^x}{\\ln a} + C (0 < a \\neq 1)$</td></tr><tr><td>$\\int \\cos x dx = \\sin x + C$</td><td>$\\int \\sin x dx = -\\cos x + C$</td></tr><tr><td>$\\int \\frac{1}{\\sin^2 x} dx = -\\cot x + C$</td><td>$\\int \\frac{1}{\\cos^2 x} dx = \\tan x + C$</td></tr></table>"
+  },
+  {
+    "bbox": [
+      96,
+      2207,
+      134,
+      2240
+    ],
+    "category": "Page-footer",
+    "text": "10"
+  }
+]

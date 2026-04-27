@@ -1,0 +1,141 @@
+[
+  {
+    "bbox": [
+      138,
+      145,
+      1253,
+      256
+    ],
+    "category": "List-item",
+    "text": "2.27. Nếu một kĩ sư được một công ty thuê với mức lương hằng năm là 180 triệu đồng và nhận được mức tăng lương hằng năm là 5%, thì mức lương của người kĩ sư đó là bao nhiêu khi bắt đầu năm thứ sáu làm việc cho công ty?"
+  },
+  {
+    "bbox": [
+      138,
+      266,
+      1253,
+      447
+    ],
+    "category": "List-item",
+    "text": "2.28. Để tích luỹ tiền cho việc học đại học của con女, cô Hoa quyết định hằng tháng bỏ ra 500 nghìn đồng vào tài khoản tiết kiệm, được trả lãi 0,5% cộng dồn hằng tháng. Cô bắt đầu chương trình tích luỹ này khi con女 cô tròn 3 tuổi. Cô ấy sẽ tích luỹ được bao nhiêu tiền vào thời điểm gửi khoản tiền thứ 180? Lúc này con女 cô Hoa bao nhiêu tuổi?"
+  },
+  {
+    "bbox": [
+      138,
+      457,
+      1253,
+      640
+    ],
+    "category": "List-item",
+    "text": "2.29. Các cạnh của hình vuông ban đầu có chiều dài 16 cm. Một hình vuông mới được hình thành bằng cách nối các điểm giữa của các cạnh của hình vuông ban đầu và hai trong số các hình tam giác kết quả được tô màu (hình vẽ dưới). Nếu quá trình này được lặp lại năm lần nữa, hãy xác định tổng diện tích của vùng được tô màu."
+  },
+  {
+    "bbox": [
+      225,
+      657,
+      1206,
+      877
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      138,
+      930,
+      1253,
+      1181
+    ],
+    "category": "List-item",
+    "text": "2.30. Nếu $p, m$ và $q$ lập thành một cấp số nhân thì dễ thấy $m^2 = p \\cdot q$. Số $m$ được gọi là trung bình nhân của $p$ và $q$. Cho hai số $p$ và $q$, nếu ta tìm được $k$ số khác $m_1, m_2, \\dots, m_k$ sao cho $p, m_1, m_2, \\dots, m_k, q$ lập thành một cấp số nhân, thì chúng ta nói rằng đã \"chèn $k$ trung bình nhân vào giữa $p$ và $q$\". Hãy:\n\na) Chèn hai trung bình nhân vào giữa 3 và 24;\n\nb) Chèn ba trung bình nhân vào giữa 2,25 và 576."
+  },
+  {
+    "bbox": [
+      417,
+      1255,
+      974,
+      1312
+    ],
+    "category": "Section-header",
+    "text": "BÀI TẬP CUỐI CHƯƠNG II"
+  },
+  {
+    "bbox": [
+      138,
+      1363,
+      399,
+      1407
+    ],
+    "category": "Section-header",
+    "text": "A. TRẮC NGHIỆM"
+  },
+  {
+    "bbox": [
+      138,
+      1428,
+      1136,
+      1515
+    ],
+    "category": "List-item",
+    "text": "2.31. Cho dãy số $(u_n)$ xác định bởi: $u_1 = 1, u_{n+1} = u_n + n$. Số hạng $u_4$ là\nA. 5. B. 6. C. 7. D. 10."
+  },
+  {
+    "bbox": [
+      138,
+      1538,
+      924,
+      1581
+    ],
+    "category": "List-item",
+    "text": "2.32. Hãy chọn dãy số bị chặn trong các dãy số $(u_n)$ sau:"
+  },
+  {
+    "bbox": [
+      178,
+      1598,
+      380,
+      1640
+    ],
+    "category": "List-item",
+    "text": "A. $u_n = 1 - n^2$."
+  },
+  {
+    "bbox": [
+      745,
+      1601,
+      895,
+      1640
+    ],
+    "category": "List-item",
+    "text": "B. $u_n = 2^n$."
+  },
+  {
+    "bbox": [
+      178,
+      1675,
+      385,
+      1712
+    ],
+    "category": "List-item",
+    "text": "C. $u_n = n \\sin n$."
+  },
+  {
+    "bbox": [
+      745,
+      1657,
+      944,
+      1730
+    ],
+    "category": "List-item",
+    "text": "D. $u_n = \\frac{2-n}{n+1}$."
+  },
+  {
+    "bbox": [
+      138,
+      1803,
+      174,
+      1831
+    ],
+    "category": "Page-footer",
+    "text": "40"
+  }
+]

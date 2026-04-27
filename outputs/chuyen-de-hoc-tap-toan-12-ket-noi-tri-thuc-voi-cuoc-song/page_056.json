@@ -1,0 +1,271 @@
+[
+  {
+    "bbox": [
+      144,
+      188,
+      306,
+      268
+    ],
+    "category": "Page-header",
+    "text": "Bài 6"
+  },
+  {
+    "bbox": [
+      633,
+      225,
+      1102,
+      298
+    ],
+    "category": "Page-header",
+    "text": "TÍN DỤNG. VAY NỢ"
+  },
+  {
+    "bbox": [
+      188,
+      422,
+      412,
+      470
+    ],
+    "category": "Section-header",
+    "text": "## THUẬT NGỮ"
+  },
+  {
+    "bbox": [
+      188,
+      484,
+      406,
+      521
+    ],
+    "category": "List-item",
+    "text": "- Thẻ tín dụng"
+  },
+  {
+    "bbox": [
+      188,
+      536,
+      451,
+      572
+    ],
+    "category": "List-item",
+    "text": "- Phí sử dụng thẻ"
+  },
+  {
+    "bbox": [
+      188,
+      589,
+      388,
+      626
+    ],
+    "category": "List-item",
+    "text": "- Vay trả góp"
+  },
+  {
+    "bbox": [
+      618,
+      414,
+      996,
+      466
+    ],
+    "category": "Section-header",
+    "text": "## KIẾN THỨC, KĨ NĂNG"
+  },
+  {
+    "bbox": [
+      618,
+      480,
+      1457,
+      556
+    ],
+    "category": "List-item",
+    "text": "- Tính lãi suất được hưởng hoặc lãi suất cần trả cho thẻ tín dụng, phí sử dụng thẻ (bao gồm các giao dịch)."
+  },
+  {
+    "bbox": [
+      618,
+      568,
+      1457,
+      644
+    ],
+    "category": "List-item",
+    "text": "- NHận biết kết quả của việc trả các khoản nợ đúng thời hạn, bao gồm hồ sơ tín dụng và giá trị tín dụng."
+  },
+  {
+    "bbox": [
+      618,
+      654,
+      1457,
+      730
+    ],
+    "category": "List-item",
+    "text": "- Vận dụng kiến thức toán học trong việc giải quyết một số vấn đề về vay nợ của các tổ chức tín dụng."
+  },
+  {
+    "bbox": [
+      150,
+      814,
+      1033,
+      985
+    ],
+    "category": "Text",
+    "text": "Anh Hùng muốn mua mộtchi既 xe ô tô với giá 500 triệu đồng theo hình thức trả góp hằng tháng, để chạy xe dịch vụ. Ngân hàng cho anh Hùng vay 500 triệu đồng trả góp hằng tháng với lãi suất năm 7,4% trong vòng 60 tháng. Hãy tính:"
+  },
+  {
+    "bbox": [
+      150,
+      1002,
+      855,
+      1045
+    ],
+    "category": "List-item",
+    "text": "a) Khoản thanh toán hằng tháng của anh Hùng;"
+  },
+  {
+    "bbox": [
+      150,
+      1060,
+      655,
+      1104
+    ],
+    "category": "List-item",
+    "text": "b) Tổng số tiền anh Hùng phải trả;"
+  },
+  {
+    "bbox": [
+      150,
+      1120,
+      672,
+      1164
+    ],
+    "category": "List-item",
+    "text": "c) Số tiền lãi mà anh Hùng phải trả."
+  },
+  {
+    "bbox": [
+      1071,
+      831,
+      1496,
+      1073
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      150,
+      1235,
+      894,
+      1289
+    ],
+    "category": "Section-header",
+    "text": "## 1. THỂ TÍN DỤNG VÀ PHÍ SỬ DỤNG THỂ"
+  },
+  {
+    "bbox": [
+      150,
+      1313,
+      929,
+      1365
+    ],
+    "category": "Section-header",
+    "text": "### a) Thẻ tín dụng và chức năng của thẻ tín dụng"
+  },
+  {
+    "bbox": [
+      150,
+      1382,
+      1498,
+      1465
+    ],
+    "category": "Text",
+    "text": "Thẻ tín dụng (credit card) là thẻ cho phép chủ thẻ thực hiện giao dịch thẻ trong phạm vi hạn mức tín dụng đã được cấp theo thoả thuận với tổ chức phát hành thẻ."
+  },
+  {
+    "bbox": [
+      150,
+      1482,
+      977,
+      1525
+    ],
+    "category": "Text",
+    "text": "Có thể phân loại thẻ tín dụng, dựa theo các tiêu chí sau:"
+  },
+  {
+    "bbox": [
+      150,
+      1538,
+      1018,
+      1581
+    ],
+    "category": "List-item",
+    "text": "- Theo hạng thẻ: hạng chuẩn, hạng vàng, hạng bạch kim."
+  },
+  {
+    "bbox": [
+      150,
+      1594,
+      1264,
+      1639
+    ],
+    "category": "List-item",
+    "text": "- Theo chủ thẻ sử dụng: Thẻ tín dụng doanh nghiệp, thẻ tín dụng cá nhân."
+  },
+  {
+    "bbox": [
+      150,
+      1652,
+      900,
+      1695
+    ],
+    "category": "List-item",
+    "text": "- Theo phạm vi sử dụng: Thẻ nội địa, thẻ quốc tế."
+  },
+  {
+    "bbox": [
+      150,
+      1714,
+      634,
+      1755
+    ],
+    "category": "Text",
+    "text": "Các chức năng của thẻ tín dụng:"
+  },
+  {
+    "bbox": [
+      150,
+      1768,
+      1499,
+      1930
+    ],
+    "category": "List-item",
+    "text": "- *Thanh toán chậm*: Có thể sử dụng thẻ tín dụng để chi tiêu, mua sắm,... mà không cần thanh toán ngay. Khách hàng sẽ được thanh toán chậm trong một khoảng thời gian nhất định mà không phải chịu lãi suất. Sau thời gian miễn lãi, ngân hàng sẽ tính lãi suất trên phần dư nợ dương với lãi suất cho vay."
+  },
+  {
+    "bbox": [
+      150,
+      1943,
+      1480,
+      1986
+    ],
+    "category": "List-item",
+    "text": "- *Rút tiền mặt*: Chủ thẻ có thể sử dụng thẻ tín dụng để rút tiền mặt ngay tại các cây ATM."
+  },
+  {
+    "bbox": [
+      150,
+      2000,
+      1498,
+      2084
+    ],
+    "category": "List-item",
+    "text": "- *Mua sắm trả góp*: Trả góp qua thẻ tín dụng là hình thức mua trả góp phổ biến hiện nay. Số tiền giao dịch sẽ được chia đều thành các khoản trả góp trong nhiều tháng."
+  },
+  {
+    "bbox": [
+      94,
+      2208,
+      134,
+      2240
+    ],
+    "category": "Page-footer",
+    "text": "54"
+  }
+]

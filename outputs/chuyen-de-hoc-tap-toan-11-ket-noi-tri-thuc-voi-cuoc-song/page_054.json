@@ -1,0 +1,159 @@
+[
+  {
+    "bbox": [
+      148,
+      144,
+      914,
+      201
+    ],
+    "category": "Section-header",
+    "text": "# 1. HÌNH BIỂU DIỂN CỦA MỘT HÌNH, KHỐI"
+  },
+  {
+    "bbox": [
+      107,
+      221,
+      1499,
+      309
+    ],
+    "category": "Text",
+    "text": "HĐ1. Hình 3.2 mô tả ba phép chiếu biến hình $\\mathcal{H}$ thành hình $\\mathcal{H}'$. Em đã biết những phép chiếu nào trong ba phép chiếu đó? Hãy nhớ lại khái niệm về các phép chiếu mà em đã học."
+  },
+  {
+    "bbox": [
+      213,
+      328,
+      1436,
+      724
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      770,
+      757,
+      880,
+      787
+    ],
+    "category": "Caption",
+    "text": "Hình 3.2"
+  },
+  {
+    "bbox": [
+      168,
+      841,
+      1039,
+      930
+    ],
+    "category": "Text",
+    "text": "Hình biểu diễn $\\mathcal{H}'$ của một hình, khối $\\mathcal{H}$ trong không gian là hình chiếu của $\\mathcal{H}$ lên một mặt phẳng qua một phép chiếu."
+  },
+  {
+    "bbox": [
+      168,
+      940,
+      1039,
+      1025
+    ],
+    "category": "List-item",
+    "text": "- Nếu phép chiếu là phép chiếu vuông góc thì $\\mathcal{H}'$ được gọi là hình chiếu vuông góc của $\\mathcal{H}$."
+  },
+  {
+    "bbox": [
+      168,
+      1032,
+      1039,
+      1152
+    ],
+    "category": "List-item",
+    "text": "- Nếu phép chiếu là phép chiếu song song (nhưng không là phép chiếu vuông góc) thì $\\mathcal{H}'$ được gọi là hình chiếu trục đo của $\\mathcal{H}$."
+  },
+  {
+    "bbox": [
+      1102,
+      841,
+      1483,
+      1036
+    ],
+    "category": "Text",
+    "text": "Phép chiếu còn lại trong Hình 3.2 được gọi là phép chiếu xuyên tâm và hình $\\mathcal{H}'$ khi đó được gọi là hình chiếu phối cảnh của hình $\\mathcal{H}$."
+  },
+  {
+    "bbox": [
+      1232,
+      1065,
+      1469,
+      1243
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      107,
+      1270,
+      1499,
+      1356
+    ],
+    "category": "Text",
+    "text": "Ví dụ 1. Quan sát Hình 3.3 và cho biết hình nào thể hiện hình chiếu vuông góc, hình nào thể hiện hình chiếu trục đo của tam giác $ABC$."
+  },
+  {
+    "bbox": [
+      196,
+      1374,
+      1449,
+      1778
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      770,
+      1804,
+      880,
+      1834
+    ],
+    "category": "Caption",
+    "text": "Hình 3.3"
+  },
+  {
+    "bbox": [
+      150,
+      1872,
+      215,
+      1905
+    ],
+    "category": "Section-header",
+    "text": "##解"
+  },
+  {
+    "bbox": [
+      148,
+      1927,
+      1499,
+      2015
+    ],
+    "category": "Text",
+    "text": "Trong Hình 3.3a các đường thẳng $AA'$, $BB'$, $CC'$ đối một song song và vuông góc với mặt phẳng chiếu. Do đó Hình 3.3a thể hiện hình chiếu vuông góc của tam giác $ABC$."
+  },
+  {
+    "bbox": [
+      148,
+      2029,
+      1499,
+      2158
+    ],
+    "category": "Text",
+    "text": "Trong Hình 3.3b và Hình 3.3c các đường thẳng $AA'$, $BB'$, $CC'$ đối một song song nhưng không vuông góc với mặt phẳng chiếu. Do đó Hình 3.3b và Hình 3.3c thể hiện hình chiếu trục đo của tam giác $ABC$."
+  },
+  {
+    "bbox": [
+      1509,
+      2205,
+      1550,
+      2239
+    ],
+    "category": "Page-footer",
+    "text": "53"
+  }
+]

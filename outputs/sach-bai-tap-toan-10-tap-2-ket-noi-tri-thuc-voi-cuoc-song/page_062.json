@@ -1,0 +1,182 @@
+[
+  {
+    "bbox": [
+      638,
+      188,
+      953,
+      239
+    ],
+    "category": "Page-header",
+    "text": "CHƯƠNG IX"
+  },
+  {
+    "bbox": [
+      518,
+      248,
+      1075,
+      332
+    ],
+    "category": "Page-header",
+    "text": "TÍNH XÁC SUẤT"
+  },
+  {
+    "bbox": [
+      303,
+      332,
+      1285,
+      429
+    ],
+    "category": "Page-header",
+    "text": "THEO ĐỊNH NGHĨA CỔ ĐIỂN"
+  },
+  {
+    "bbox": [
+      727,
+      493,
+      862,
+      544
+    ],
+    "category": "Section-header",
+    "text": "BÀI 26"
+  },
+  {
+    "bbox": [
+      151,
+      588,
+      1443,
+      662
+    ],
+    "category": "Section-header",
+    "text": "BIẾN CỐ VÀ ĐỊNH NGHĨA CỔ ĐIỂN CỦA XÁC SUẤT"
+  },
+  {
+    "bbox": [
+      137,
+      726,
+      560,
+      772
+    ],
+    "category": "Section-header",
+    "text": "A – Kiến thức cần nhớ"
+  },
+  {
+    "bbox": [
+      137,
+      789,
+      1455,
+      967
+    ],
+    "category": "List-item",
+    "text": "* Phép thử ngẫu nhiên (gọi tắt là phép thử) là một thí nghiệm hay một hành động mà kết quả của nó không thể biết trước được. Tập hợp tất cả các kết quả có thể xảy ra khi thực hiện phép thử được gọi là không gian mẫu của phép thử và kí hiệu là $\\Omega$."
+  },
+  {
+    "bbox": [
+      137,
+      976,
+      1455,
+      1112
+    ],
+    "category": "List-item",
+    "text": "* Kết quả của phép thử làm cho biến cố $E$ xảy ra gọi là kết quả thuận lợi cho $E$. Biến cố $E$ là một tập con của không gian mẫu $\\Omega$, bao gồm tất cả các kết quả thuận lợi cho $E$."
+  },
+  {
+    "bbox": [
+      137,
+      1123,
+      1455,
+      1224
+    ],
+    "category": "List-item",
+    "text": "* Biến cố đối của biến cố $E$ là biến cố: “$E$ không xảy ra” và được kí hiệu là $\\bar{E}$. đó là phần bù của $E$ trong $\\Omega$."
+  },
+  {
+    "bbox": [
+      137,
+      1233,
+      1455,
+      1367
+    ],
+    "category": "List-item",
+    "text": "* Cho phép thử $T$ có không gian mẫu là $\\Omega$ với các kết quả có thể của $T$ là đồng khả năng. Nếu $E$ là một biến cố liên quan đến phép thử $T$ thì xác suất của $E$ được cho bởi công thức"
+  },
+  {
+    "bbox": [
+      708,
+      1380,
+      929,
+      1476
+    ],
+    "category": "Formula",
+    "text": "$$\nP(E) = \\frac{n(E)}{n(\\Omega)}\n$$"
+  },
+  {
+    "bbox": [
+      182,
+      1488,
+      1455,
+      1576
+    ],
+    "category": "Text",
+    "text": "tức là xác suất của $E$ bằng tỉ số giữa số kết quả thuận lợi của $E$ và số kết quả có thể."
+  },
+  {
+    "bbox": [
+      137,
+      1588,
+      1455,
+      1724
+    ],
+    "category": "List-item",
+    "text": "* Nếu biến cố $E$ có xác suất là $P(E)$ thì khi thực hiện phép thử $n$ lần ($n \\ge 30$), thì số lần xuất hiện biến cố $E$ sẽ xấp xỉ bằng $nP(E)$ ($n$ càng lớn thì sai số tương đối càng bé)."
+  },
+  {
+    "bbox": [
+      137,
+      1769,
+      312,
+      1818
+    ],
+    "category": "Section-header",
+    "text": "B – Ví dụ"
+  },
+  {
+    "bbox": [
+      137,
+      1842,
+      1455,
+      1929
+    ],
+    "category": "Text",
+    "text": "Ví dụ 1. Một túi có chứa 3 viên bi xanh, 4 viên bi đỏ, 5 viên bi đen và 6 viên bi trắng. Lấy ngẫu nhiên một viên bi từ trong túi."
+  },
+  {
+    "bbox": [
+      182,
+      1936,
+      597,
+      1985
+    ],
+    "category": "Text",
+    "text": "a) Mô tả không gian mẫu."
+  },
+  {
+    "bbox": [
+      182,
+      1996,
+      1455,
+      2093
+    ],
+    "category": "Text",
+    "text": "b) Gọi $H$ là biến cố “Bi rút ra có màu đỏ”. Các biến cố $H$ và $\\bar{H}$ là các tập con nào của không gian mẫu?"
+  },
+  {
+    "bbox": [
+      1413,
+      2158,
+      1451,
+      2193
+    ],
+    "category": "Page-footer",
+    "text": "61"
+  }
+]

@@ -1,0 +1,166 @@
+[
+  {
+    "bbox": [
+      148,
+      151,
+      1500,
+      241
+    ],
+    "category": "List-item",
+    "text": "3.22. Sử dụng thức đo góc nếu cần thiết, hãy cho biết hình nào trong Hình 3.52 là hình chiếu trục đo vuông góc đều."
+  },
+  {
+    "bbox": [
+      454,
+      261,
+      1192,
+      530
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      763,
+      546,
+      886,
+      575
+    ],
+    "category": "Caption",
+    "text": "Hình 3.52"
+  },
+  {
+    "bbox": [
+      148,
+      634,
+      873,
+      805
+    ],
+    "category": "List-item",
+    "text": "3.23. Bản vẽ ở Hình 3.53 mô tả vật thể nào trong thực tế? Cho biết hình nào là hình chiếu vuông góc, hình nào là hình chiếu trục đo của vật thể đó."
+  },
+  {
+    "bbox": [
+      931,
+      643,
+      1478,
+      751
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      1216,
+      746,
+      1243,
+      773
+    ],
+    "category": "Caption",
+    "text": "a)"
+  },
+  {
+    "bbox": [
+      931,
+      767,
+      1478,
+      860
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      1216,
+      858,
+      1243,
+      888
+    ],
+    "category": "Caption",
+    "text": "b)"
+  },
+  {
+    "bbox": [
+      990,
+      906,
+      1086,
+      1022
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      1022,
+      1024,
+      1047,
+      1053
+    ],
+    "category": "Caption",
+    "text": "c)"
+  },
+  {
+    "bbox": [
+      1022,
+      873,
+      1466,
+      1192
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      1226,
+      1110,
+      1251,
+      1139
+    ],
+    "category": "Caption",
+    "text": "d)"
+  },
+  {
+    "bbox": [
+      1112,
+      1204,
+      1235,
+      1233
+    ],
+    "category": "Caption",
+    "text": "Hình 3.53"
+  },
+  {
+    "bbox": [
+      148,
+      1273,
+      873,
+      1485
+    ],
+    "category": "List-item",
+    "text": "3.24. Một vật thể được biểu diễn trên giấy kẻ ô tam giác đều như trong Hình 3.54. Quy ước chiếu dài mỗi cạnh của tam giác đều là 10 mm, hãy lập bản vẽ kĩ thuật của vật thể đó và tính thể tích của nó."
+  },
+  {
+    "bbox": [
+      956,
+      1273,
+      1448,
+      1745
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      1143,
+      1765,
+      1266,
+      1794
+    ],
+    "category": "Caption",
+    "text": "Hình 3.54"
+  },
+  {
+    "bbox": [
+      1510,
+      2206,
+      1547,
+      2239
+    ],
+    "category": "Page-footer",
+    "text": "81"
+  }
+]

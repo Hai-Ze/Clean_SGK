@@ -1,0 +1,240 @@
+[
+  {
+    "bbox": [
+      170,
+      174,
+      818,
+      220
+    ],
+    "category": "Text",
+    "text": "Trong không gian Oxyz, cho hai mặt phẳng:"
+  },
+  {
+    "bbox": [
+      170,
+      233,
+      1037,
+      376
+    ],
+    "category": "Text",
+    "text": "$(\\alpha) : Ax + By + Cz + D = 0, (\\beta) : A'x + B'y + C'z + D' = 0$, với hai vecto pháp tuyến $\\vec{n} = (A; B; C)$, $\\vec{n}' = (A'; B'; C')$ tương ứng."
+  },
+  {
+    "bbox": [
+      170,
+      392,
+      277,
+      428
+    ],
+    "category": "Text",
+    "text": "Khi đó:"
+  },
+  {
+    "bbox": [
+      300,
+      437,
+      906,
+      484
+    ],
+    "category": "Formula",
+    "text": "$$\n(\\alpha) \\perp (\\beta) \\Leftrightarrow \\vec{n} \\perp \\vec{n}' \\Leftrightarrow AA' + BB' + CC' = 0.\n$$"
+  },
+  {
+    "bbox": [
+      1103,
+      163,
+      1482,
+      444
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      1206,
+      463,
+      1326,
+      496
+    ],
+    "category": "Caption",
+    "text": "Hình 5.9"
+  },
+  {
+    "bbox": [
+      150,
+      558,
+      1499,
+      646
+    ],
+    "category": "Text",
+    "text": "**Chú ý.** Nếu hai mặt phẳng vuông góc với nhau thì vecto pháp tuyến của mặt phẳng này có giá song song hoặc nằm trong mặt phẳng kia."
+  },
+  {
+    "bbox": [
+      107,
+      707,
+      1472,
+      752
+    ],
+    "category": "Text",
+    "text": "» **Ví dụ 9.** Trong không gian Oxyz, chứng minh rằng hai mặt phẳng sau vuông góc với nhau:"
+  },
+  {
+    "bbox": [
+      489,
+      762,
+      1154,
+      804
+    ],
+    "category": "Formula",
+    "text": "$$\n(\\alpha) : x - 3y + 2z + 1 = 0, (\\beta) : 5x + y - z + 2 = 0.\n$$"
+  },
+  {
+    "bbox": [
+      150,
+      858,
+      218,
+      894
+    ],
+    "category": "Text",
+    "text": "**Giải**"
+  },
+  {
+    "bbox": [
+      150,
+      913,
+      1422,
+      960
+    ],
+    "category": "Text",
+    "text": "Hai mặt phẳng $(\\alpha)$, $(\\beta)$ có vecto pháp tuyến tương ứng là $\\vec{n} = (1; -3; 2)$, $\\vec{n}' = (5; 1; -1)$."
+  },
+  {
+    "bbox": [
+      150,
+      972,
+      1329,
+      1019
+    ],
+    "category": "Text",
+    "text": "Ta có $\\vec{n} \\cdot \\vec{n}' = 1 \\cdot 5 + (-3) \\cdot 1 + 2 \\cdot (-1) = 0$ nên $\\vec{n} \\perp \\vec{n}'$. Do đó $(\\alpha)$ vuông góc với $(\\beta)$."
+  },
+  {
+    "bbox": [
+      107,
+      1053,
+      1498,
+      1098
+    ],
+    "category": "Text",
+    "text": "» **Lpolation 9.** Trong không gian Oxyz, hai mặt phẳng sau đây có vuông góc với nhau hay không?"
+  },
+  {
+    "bbox": [
+      475,
+      1108,
+      1157,
+      1149
+    ],
+    "category": "Formula",
+    "text": "$$\n(\\alpha) : 3x + y - z + 1 = 0, (\\beta) : 9x + 3y - 3z + 3 = 0.\n$$"
+  },
+  {
+    "bbox": [
+      107,
+      1193,
+      1498,
+      1286
+    ],
+    "category": "Text",
+    "text": "» **Ví dụ 10.** Trong không gian Oxyz, viết phương trình mặt phẳng $(P)$ đi qua hai điểm $A(1; 2; -2)$, $B(2; 4; 1)$ và vuông góc với mặt phẳng $(Q) : x + 3y + z - 1 = 0$."
+  },
+  {
+    "bbox": [
+      150,
+      1305,
+      218,
+      1341
+    ],
+    "category": "Text",
+    "text": "**Giải**"
+  },
+  {
+    "bbox": [
+      150,
+      1358,
+      1499,
+      1518
+    ],
+    "category": "Text",
+    "text": "Mặt phẳng $(Q)$ có vecto pháp tuyến $\\vec{n}_Q = (1; 3; 1)$. Мặt phẳng $(P)$ đi qua $A, B$ và vuông góc với $(Q)$ nên có catch vecto chỉ phương là $\\overrightarrow{AB} = (1; 2; 3)$ và $\\vec{n}_Q = (1; 3; 1)$. Do đó $(P)$ có vecto pháp tuyến là: $\\vec{n}_P = [\\overrightarrow{AB}, \\vec{n}_Q] = (-7; 2; 1)$."
+  },
+  {
+    "bbox": [
+      150,
+      1526,
+      1498,
+      1636
+    ],
+    "category": "Text",
+    "text": "Mặt phẳng $(P)$ đi qua $A(1; 2; -2)$ và có vecto pháp tuyến $\\vec{n}_P = (-7; 2; 1)$ nên có phương trình:\n$-7x + 2y + z - ((-7) \\cdot 1 + 2 \\cdot 2 + 1 \\cdot (-2)) = 0 \\Leftrightarrow 7x - 2y - z - 5 = 0$."
+  },
+  {
+    "bbox": [
+      107,
+      1700,
+      957,
+      1871
+    ],
+    "category": "Text",
+    "text": "» **Vận dụng 3.** (H.5.10) Trong không gian Oxyz, sàn của một căn phòng có dạng hình tư giác với bốn định O(0; 0; 0), A(2; 0; 0), B(2; 3; 0); C(0; $2\\sqrt{2}$; 0). Bốnttường của căn phòng đều vuông góc với sàn."
+  },
+  {
+    "bbox": [
+      150,
+      1885,
+      957,
+      1972
+    ],
+    "category": "List-item",
+    "text": "a) Viết phương trình bốn mặt phẳng tương ứng chứa bốnttường đó."
+  },
+  {
+    "bbox": [
+      150,
+      1987,
+      957,
+      2117
+    ],
+    "category": "List-item",
+    "text": "b) Trong bốn mặt phẳng tương ứng chứa bốnttường đó, hãy chỉ ra những catch mặt phẳng vuông góc với nhau."
+  },
+  {
+    "bbox": [
+      996,
+      1703,
+      1496,
+      2041
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      1193,
+      2058,
+      1330,
+      2091
+    ],
+    "category": "Caption",
+    "text": "Hình 5.10"
+  },
+  {
+    "bbox": [
+      94,
+      2207,
+      135,
+      2241
+    ],
+    "category": "Page-footer",
+    "text": "36"
+  }
+]

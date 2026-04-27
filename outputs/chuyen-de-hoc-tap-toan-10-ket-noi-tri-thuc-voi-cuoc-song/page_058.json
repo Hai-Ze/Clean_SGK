@@ -1,0 +1,246 @@
+[
+  {
+    "bbox": [
+      144,
+      175,
+      304,
+      256
+    ],
+    "category": "Page-header",
+    "text": "Bài 8"
+  },
+  {
+    "bbox": [
+      492,
+      167,
+      1250,
+      319
+    ],
+    "category": "Page-header",
+    "text": "SỰ THỐNG NHẤT\nGIỮA BA ĐƯỜNG CONIC"
+  },
+  {
+    "bbox": [
+      230,
+      427,
+      407,
+      472
+    ],
+    "category": "Section-header",
+    "text": "## Thuật ngữ"
+  },
+  {
+    "bbox": [
+      230,
+      486,
+      446,
+      521
+    ],
+    "category": "List-item",
+    "text": "- Đường conic"
+  },
+  {
+    "bbox": [
+      230,
+      536,
+      471,
+      608
+    ],
+    "category": "List-item",
+    "text": "- Đường chuẩn, tâm sai"
+  },
+  {
+    "bbox": [
+      643,
+      422,
+      948,
+      472
+    ],
+    "category": "Section-header",
+    "text": "## Kiến thức, kĩ năng"
+  },
+  {
+    "bbox": [
+      643,
+      482,
+      1457,
+      554
+    ],
+    "category": "List-item",
+    "text": "- NHận biết đường conic như là giao của mặt phẳng với mặt nón."
+  },
+  {
+    "bbox": [
+      643,
+      569,
+      1457,
+      609
+    ],
+    "category": "List-item",
+    "text": "-解题步骤：1. 分析题目；2. 确定图形；3. 寻找解题思路；4. 推导答案。"
+  },
+  {
+    "bbox": [
+      148,
+      712,
+      811,
+      1095
+    ],
+    "category": "Text",
+    "text": "Khi bay với vận tốc lớn hơn vận tốc âm thanh, máy bay sẽ tạo ra một làn sóng âm thanh hình nón (nón Mach) và gây tiếng ồn mạnh, gọi là tiếng nổ super thanh. Khi máy bay bay qua, những người trên mặt đất chịu tiếng ồn mạnh cùng lúc, có vị trí cùng nằm trên một nhánh hypebol. Để giải thích điều này ta cần tìm hiểu về giao của một mặt phẳng và một mặt nón."
+  },
+  {
+    "bbox": [
+      878,
+      720,
+      1455,
+      1101
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      842,
+      1113,
+      1498,
+      1186
+    ],
+    "category": "Text",
+    "text": "Nón mây trắng (do ngưng tự hoi nước) đi kèm theo nón âm thanh Mach mà ta có thể quan sát được."
+  },
+  {
+    "bbox": [
+      148,
+      1234,
+      1086,
+      1289
+    ],
+    "category": "Section-header",
+    "text": "## 1. GIAO CỦA MẠT PHẢNG VỚI MẠT NÔN TRÒN XOAY"
+  },
+  {
+    "bbox": [
+      148,
+      1322,
+      1034,
+      1746
+    ],
+    "category": "Text",
+    "text": "Các đường conic được phát hiện và nghiên cứu từ hơn 2 000 năm trước. Menaechmus (khoảng 380 – 320, TCN) được cho là người đầu tiên nghiên cứu các conic khi xét giao của mặt phẳng với mặt nón tròn xoay (để ý rằng trong tiếng Anh, từ cone có nghĩa là mặt nón). Nghiên cứu công phu nhất trong thời kì Hy Lạp cổ đại về ba đường conic được thực hiện bởi Apollonius khoảng (262 – 190, TCN) qua bộ sách gồm tám cuốn. Ông là người đưa ra các từ elip, parabol, hypebol và thay vì cắt mặt nón đơn (H.3.22) như Menaechmus, Apollonius đã cắt nón đối (H.3.23)."
+  },
+  {
+    "bbox": [
+      216,
+      1797,
+      376,
+      1999
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      220,
+      2021,
+      378,
+      2056
+    ],
+    "category": "Caption",
+    "text": "Đường tròn"
+  },
+  {
+    "bbox": [
+      406,
+      1797,
+      565,
+      1999
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      461,
+      2021,
+      516,
+      2056
+    ],
+    "category": "Caption",
+    "text": "Elip"
+  },
+  {
+    "bbox": [
+      600,
+      1797,
+      758,
+      2007
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      636,
+      2021,
+      745,
+      2056
+    ],
+    "category": "Caption",
+    "text": "Parabol"
+  },
+  {
+    "bbox": [
+      781,
+      1797,
+      937,
+      2007
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      815,
+      2021,
+      929,
+      2056
+    ],
+    "category": "Caption",
+    "text": "Hypebol"
+  },
+  {
+    "bbox": [
+      523,
+      2091,
+      656,
+      2122
+    ],
+    "category": "Caption",
+    "text": "Hình 3.23"
+  },
+  {
+    "bbox": [
+      1058,
+      1340,
+      1587,
+      1870
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      1189,
+      1897,
+      1325,
+      1929
+    ],
+    "category": "Caption",
+    "text": "Hình 3.22"
+  },
+  {
+    "bbox": [
+      1509,
+      2187,
+      1548,
+      2220
+    ],
+    "category": "Page-footer",
+    "text": "57"
+  }
+]

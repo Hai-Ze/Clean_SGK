@@ -1,0 +1,222 @@
+[
+  {
+    "bbox": [
+      106,
+      151,
+      1500,
+      409
+    ],
+    "category": "List-item",
+    "text": "Ví dụ 2. Trong một kì thi tốt nghiệp trung học phổ thông, một tỉnh X có 80% học sinh lựa chọn tổ hợp A00 (gồm các môn Toán, Vật lí, Hoá học). Biết rằng, nếu một học sinh chọn tổ hợp A00 thì xác suất để học sinh đó đỗ đại học là 0,6; còn nếu một học sinh không chọn tổ hợp A00 thì xác suất để học sinh đó đỗ đại học là 0,7. Chọn ngẫu nhiên một học sinh của tỉnh X đã tốt nghiệp trung học phổ thông trong kì thi trên. Biết rằng học sinh này đã đỗ đại học. Tính xác suất để học sinh đó chọn tổ hợp A00."
+  },
+  {
+    "bbox": [
+      151,
+      428,
+      218,
+      463
+    ],
+    "category": "Section-header",
+    "text": "Giải"
+  },
+  {
+    "bbox": [
+      151,
+      483,
+      1436,
+      527
+    ],
+    "category": "Text",
+    "text": "Gọi A là biến cố: “Học sinh đó chọn tổ hợp A00”; B là biến cố: “Học sinh đó đỗ đại học”."
+  },
+  {
+    "bbox": [
+      151,
+      527,
+      1491,
+      589
+    ],
+    "category": "Text",
+    "text": "Ta cần tính $P(A | B)$. Theo công thức Bayes, ta cần biết: $P(A)$, $P(\\bar{A})$, $P(B|A)$ và $P(B|\\bar{A})$."
+  },
+  {
+    "bbox": [
+      151,
+      581,
+      864,
+      641
+    ],
+    "category": "Formula",
+    "text": "$$\n\\text{Ta có: } P(A) = 0,8; \\quad P(\\bar{A}) = 1 - P(A) = 1 - 0,8 = 0,2.\n$$"
+  },
+  {
+    "bbox": [
+      151,
+      637,
+      1497,
+      727
+    ],
+    "category": "Text",
+    "text": "$P(B | A)$ là xác suất để một học sinh đỗ đại học với điều kiện học sinh đó chọn tổ hợp A00 $\\Rightarrow P(B | A) = 0,6$."
+  },
+  {
+    "bbox": [
+      151,
+      727,
+      1497,
+      843
+    ],
+    "category": "Text",
+    "text": "$P(B | \\bar{A})$ là xác suất để một học sinh đỗ đại học với điều kiện học sinh đó không chọn tổ hợp A00 $\\Rightarrow P(B | \\bar{A}) = 0,7$."
+  },
+  {
+    "bbox": [
+      151,
+      843,
+      684,
+      883
+    ],
+    "category": "Text",
+    "text": "Thay vào công thức Bayes ta được:"
+  },
+  {
+    "bbox": [
+      287,
+      902,
+      1356,
+      1013
+    ],
+    "category": "Formula",
+    "text": "$$\nP(A|B) = \\frac{P(A) \\cdot P(B|A)}{P(A) \\cdot P(B|A) + P(\\bar{A}) \\cdot P(B|\\bar{A})} = \\frac{0,8 \\cdot 0,6}{0,8 \\cdot 0,6 + 0,2 \\cdot 0,7} \\approx 0,7742.\n$$"
+  },
+  {
+    "bbox": [
+      106,
+      1047,
+      1500,
+      1260
+    ],
+    "category": "List-item",
+    "text": "Luyên tập 4. Trong một kho rược có 30% là rược loại I. Chọn ngẫu nhiên một chai rược đưa cho ông Tùng, một người sành rược, để nấm thử. Biết rằng, một chi rược loại I có xác suất 0,9 để ông Tùng xác nhận là loại I; một chi rược không phải loại I có xác suất 0,95 để ông Tùng xác nhận đây không phải là loại I. Sau khi nấm, ông Tùng xác nhận đây là rược loại I. Tính xác suất để chi rược đúng là rược loại I."
+  },
+  {
+    "bbox": [
+      106,
+      1298,
+      1500,
+      1385
+    ],
+    "category": "List-item",
+    "text": "Ví dụ 3. Trở lại tình huống mở đầu Mục 2. Tính xác suất để ông M mắc bệnh hiểm波X nếu kết quả xét nghiệm cho kết quả dương tính."
+  },
+  {
+    "bbox": [
+      151,
+      1404,
+      218,
+      1439
+    ],
+    "category": "Section-header",
+    "text": "Giải"
+  },
+  {
+    "bbox": [
+      151,
+      1451,
+      1497,
+      1538
+    ],
+    "category": "Text",
+    "text": "Gọi A là biến cố: “Ông M mắc bệnh hiểm波X”; B là biến cố: “Xét nghiệm cho kết quả dương tính”."
+  },
+  {
+    "bbox": [
+      151,
+      1546,
+      449,
+      1589
+    ],
+    "category": "Text",
+    "text": "Ta cần tính $P(A | B)$."
+  },
+  {
+    "bbox": [
+      151,
+      1589,
+      1428,
+      1651
+    ],
+    "category": "Text",
+    "text": "Theo công thức Bayes để tính $P(A | B)$, ta cần biết: $P(A)$, $P(\\bar{A})$, $P(B|A)$ và $P(B|\\bar{A})$."
+  },
+  {
+    "bbox": [
+      151,
+      1647,
+      816,
+      1692
+    ],
+    "category": "Text",
+    "text": "Gọi $p$ là tỉ lệ dân số mắc bệnh hiểm波X."
+  },
+  {
+    "bbox": [
+      151,
+      1692,
+      688,
+      1752
+    ],
+    "category": "Formula",
+    "text": "$$\n\\text{Khi đó } P(A) = p. \\text{ Suy ra } P(\\bar{A}) = 1 - p.\n$$"
+  },
+  {
+    "bbox": [
+      151,
+      1750,
+      1497,
+      1850
+    ],
+    "category": "Text",
+    "text": "$P(B | A)$ là xác suất để ông M có xét nghiệm là dương tính nếu ông M mắc bệnh hiểm波X $\\Rightarrow P(B | A) = 0,95$."
+  },
+  {
+    "bbox": [
+      151,
+      1858,
+      1497,
+      1974
+    ],
+    "category": "Text",
+    "text": "$P(B | \\bar{A})$ là xác suất để ông M có xét nghiệm là dương tính nếu ông M không mắc bệnh hiểm波X $\\Rightarrow P(B | \\bar{A}) = 0,01$."
+  },
+  {
+    "bbox": [
+      151,
+      1982,
+      638,
+      2023
+    ],
+    "category": "Text",
+    "text": "Thay vào công thức Bayes ta có:"
+  },
+  {
+    "bbox": [
+      330,
+      2042,
+      1313,
+      2153
+    ],
+    "category": "Formula",
+    "text": "$$\nP(A|B) = \\frac{P(A) \\cdot P(B|A)}{P(A) \\cdot P(B|A) + P(\\bar{A}) \\cdot P(B|\\bar{A})} = \\frac{p \\cdot 0,95}{p \\cdot 0,95 + (1-p) \\cdot 0,01}.\n$$"
+  },
+  {
+    "bbox": [
+      94,
+      2207,
+      134,
+      2240
+    ],
+    "category": "Page-footer",
+    "text": "76"
+  }
+]

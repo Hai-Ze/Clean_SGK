@@ -1,0 +1,102 @@
+[
+  {
+    "bbox": [
+      108,
+      204,
+      1533,
+      394
+    ],
+    "category": "List-item",
+    "text": "1.22. a) Đồ thị hàm số có tiệm cận đứng là đường thẳng $x = \\frac{3}{2}$, tiệm cận ngang là đường thẳng $y = \\frac{1}{2}$."
+  },
+  {
+    "bbox": [
+      158,
+      406,
+      1533,
+      513
+    ],
+    "category": "List-item",
+    "text": "b) Đồ thị hàm số có tiệm cận đứng là đường thẳng $x = -2$, tiệm cận ngang là đường thẳng $y = 3$."
+  },
+  {
+    "bbox": [
+      110,
+      546,
+      1533,
+      702
+    ],
+    "category": "List-item",
+    "text": "1.23. a) Ta có $y = x + 1 - \\frac{3}{x-2}$. Đồ thị hàm số có tiệm cận đứng là đường thẳng $x = 2$, tiệm cận xiên là đường thẳng $y = x + 1$."
+  },
+  {
+    "bbox": [
+      162,
+      718,
+      1533,
+      873
+    ],
+    "category": "List-item",
+    "text": "b) Ta có $y = 3x - 1 + \\frac{1}{x+3}$. Đồ thị hàm số có tiệm cận đứng là đường thẳng $x = -3$, tiệm cận xiên là đường thẳng $y = 3x - 1$."
+  },
+  {
+    "bbox": [
+      114,
+      887,
+      1533,
+      1117
+    ],
+    "category": "List-item",
+    "text": "1.24. Từ bảng biến thiên, ta thấy $\\lim_{x \\to 2^-} f(x) = +\\infty$. Do đó, đồ thị hàm số có tiệm cận đứng là đường thẳng $x = 2$. mặt khác, ta có $\\lim_{x \\to +\\infty} f(x) = 3$ nên đồ thị hàm số có tiệm cận ngang là đường thẳng $y = 3$."
+  },
+  {
+    "bbox": [
+      114,
+      1127,
+      1533,
+      1418
+    ],
+    "category": "List-item",
+    "text": "1.25. Từ bảng biến thiên, ta thấy $\\lim_{x \\to -\\infty} f(x) = -1$, $\\lim_{x \\to +\\infty} f(x) = 1$. Do đó $\\lim_{x \\to -\\infty} g(x) = 1$ và $\\lim_{x \\to +\\infty} g(x) = \\frac{1}{3}$. vậy đồ thị hàm số $g(x)$ có hai tiệm cận ngang là các đường thẳng $y = 1$ và $y = \\frac{1}{3}$."
+  },
+  {
+    "bbox": [
+      108,
+      1438,
+      1533,
+      1754
+    ],
+    "category": "List-item",
+    "text": "1.26. Đồ thị hàm số đã cho có tiệm cận đứng là đường thẳng $x = 1$, tiệm cận ngang là đường thẳng $y = 1$. Khoảng cách từ điểm $M = (x, y) \\in (C)$ đến tiệm cận đứng là $d_1 = |x - 1|$, khoảng cách từ $M$ đến tiệm cận ngang là $d_2 = \\left|\\frac{x+1}{x-1} - 1\\right| = \\frac{2}{|x-1|}$. vậy tích các khoảng cách này là $d_1d_2 = 2$."
+  },
+  {
+    "bbox": [
+      100,
+      1778,
+      1533,
+      1989
+    ],
+    "category": "List-item",
+    "text": "1.27. Đồ thị hàm số có tiệm cận đứng là đường thẳng $x = 2$, tiệm cận ngang là đường thẳng $y = 2$. vậy ta có $I(2; 2)$. đường thẳng đi qua $I(2; 2)$ và $K(3; 5)$ có hệ số góc là $a = \\frac{5-2}{3-2} = 3$."
+  },
+  {
+    "bbox": [
+      95,
+      2012,
+      1533,
+      2123
+    ],
+    "category": "List-item",
+    "text": "1.28. Đồ thị hàm số có tiệm cận đứng là đường thẳng $x = 1$, có hai tiệm cận ngang là các đường thẳng $y = -1$ và $y = 1$."
+  },
+  {
+    "bbox": [
+      90,
+      2218,
+      135,
+      2255
+    ],
+    "category": "Page-footer",
+    "text": "82"
+  }
+]

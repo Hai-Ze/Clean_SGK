@@ -1,0 +1,238 @@
+[
+  {
+    "bbox": [
+      528,
+      201,
+      1119,
+      266
+    ],
+    "category": "Page-header",
+    "text": "BÀI TẬP CUỐI CHƯƠNG VI"
+  },
+  {
+    "bbox": [
+      164,
+      344,
+      480,
+      397
+    ],
+    "category": "Section-header",
+    "text": "A – Trắc nghiệm"
+  },
+  {
+    "bbox": [
+      164,
+      423,
+      1488,
+      561
+    ],
+    "category": "List-item",
+    "text": "6.33. Thu nhập bình quân theo đầu người (GDP) của Việt Nam (tính theo USD) trong vòng 10 năm, từ năm 2009 đến năm 2018 được cho bởi bảng sau (dựa theo số liệu của Tổng cực Thống kê):"
+  },
+  {
+    "bbox": [
+      160,
+      578,
+      1489,
+      703
+    ],
+    "category": "Table",
+    "text": "<table><tr><td>Năm</td><td>2009</td><td>2010</td><td>2011</td><td>2012</td><td>2013</td><td>2014</td><td>2015</td><td>2016</td><td>2017</td><td>2018</td></tr><tr><td>GDP</td><td>1 055</td><td>1 273</td><td>1 517</td><td>1 749</td><td>1 908</td><td>2 052</td><td>2 109</td><td>2 215</td><td>2 385</td><td>2 587</td></tr></table>"
+  },
+  {
+    "bbox": [
+      211,
+      721,
+      1486,
+      824
+    ],
+    "category": "Text",
+    "text": "Bảng này xác định một hàm số chỉ sự phụ thuộc của GDP (kí hiệu là $y$) vào thời gian $x$ (tính bằng năm). Khẳng định nào dưới đây là sai?"
+  },
+  {
+    "bbox": [
+      211,
+      832,
+      915,
+      878
+    ],
+    "category": "List-item",
+    "text": "A. Giá trị của hàm số tại $x = 2\\ 018$ là $2\\ 587$."
+  },
+  {
+    "bbox": [
+      211,
+      891,
+      910,
+      939
+    ],
+    "category": "List-item",
+    "text": "B. Tập xác định của hàm số có 10 phần tử."
+  },
+  {
+    "bbox": [
+      211,
+      950,
+      863,
+      998
+    ],
+    "category": "List-item",
+    "text": "C. Tập giá trị của hàm số có 10 phần tử."
+  },
+  {
+    "bbox": [
+      211,
+      1009,
+      915,
+      1055
+    ],
+    "category": "List-item",
+    "text": "D. Giá trị của hàm số tại $x = 2\\ 587$ là $2\\ 018$."
+  },
+  {
+    "bbox": [
+      164,
+      1081,
+      1275,
+      1129
+    ],
+    "category": "List-item",
+    "text": "6.34. Các đường dưới đây, đường nào không là đồ thị của hàm số?"
+  },
+  {
+    "bbox": [
+      211,
+      1144,
+      247,
+      1181
+    ],
+    "category": "List-item",
+    "text": "A."
+  },
+  {
+    "bbox": [
+      299,
+      1139,
+      700,
+      1508
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      863,
+      1144,
+      898,
+      1181
+    ],
+    "category": "List-item",
+    "text": "B."
+  },
+  {
+    "bbox": [
+      935,
+      1144,
+      1322,
+      1510
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      211,
+      1528,
+      249,
+      1565
+    ],
+    "category": "List-item",
+    "text": "C."
+  },
+  {
+    "bbox": [
+      301,
+      1518,
+      695,
+      1884
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      863,
+      1528,
+      898,
+      1565
+    ],
+    "category": "List-item",
+    "text": "D."
+  },
+  {
+    "bbox": [
+      935,
+      1531,
+      1322,
+      1896
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      164,
+      1924,
+      837,
+      1980
+    ],
+    "category": "List-item",
+    "text": "6.35. Tập xác định của hàm số $y = \\sqrt{x}$ là"
+  },
+  {
+    "bbox": [
+      211,
+      2007,
+      380,
+      2057
+    ],
+    "category": "List-item",
+    "text": "A. $\\mathbb{R} \\setminus \\{0\\}$."
+  },
+  {
+    "bbox": [
+      522,
+      2007,
+      610,
+      2047
+    ],
+    "category": "List-item",
+    "text": "B. $\\mathbb{R}$."
+  },
+  {
+    "bbox": [
+      879,
+      2007,
+      1058,
+      2057
+    ],
+    "category": "List-item",
+    "text": "C. $[0; +\\infty)$."
+  },
+  {
+    "bbox": [
+      1237,
+      2007,
+      1416,
+      2057
+    ],
+    "category": "List-item",
+    "text": "D. $(0; +\\infty)$."
+  },
+  {
+    "bbox": [
+      164,
+      2159,
+      206,
+      2192
+    ],
+    "category": "Page-footer",
+    "text": "22"
+  }
+]

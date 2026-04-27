@@ -1,0 +1,132 @@
+[
+  {
+    "bbox": [
+      535,
+      182,
+      1056,
+      237
+    ],
+    "category": "Section-header",
+    "text": "# BÀI TẬP CUỐI CHƯƠNG VIII"
+  },
+  {
+    "bbox": [
+      138,
+      284,
+      452,
+      336
+    ],
+    "category": "Section-header",
+    "text": "## A – Trắc nghiệm"
+  },
+  {
+    "bbox": [
+      138,
+      374,
+      1453,
+      514
+    ],
+    "category": "List-item",
+    "text": "8.18. Phân tích: Từ Hà Nội tới Hải Phòng, một hành khác có 5 cách chọn nhà xe. Để quay lại Hà Nội bằng một nhà xe khác thì hành khách có $5-1=4$ cách chọn. Như vậy, theo quy tắc nhân thì số cách đi là $5 \\cdot 4 = 20$ (cách)."
+  },
+  {
+    "bbox": [
+      203,
+      545,
+      338,
+      585
+    ],
+    "category": "Text",
+    "text": "Chọn D."
+  },
+  {
+    "bbox": [
+      138,
+      623,
+      1453,
+      935
+    ],
+    "category": "List-item",
+    "text": "8.19. Phân tích: Một số có ba chữ số như vậy có dạng $\\overline{abc}$, với $a, b, c$ khác nhau, được chọn từ các chữ số 1; 2; 3; 4; 5; 6; 7; 8; 9 và $c$ chỉ nhận một trong các giá trị 2; 4; 6; 8. Ta có thể xây dựng một số như vậy bằng cách trước hết chọn $c$, sau đó chọn ra hai chữ số có sắp thứ tự $a, b$ từ các chữ số còn lại. Có 4 cách chọn $c$. Sau đó, có $A_8^2 = 8 \\cdot 7 = 56$ cách chọn $a, b$. Vì thế, theo quy tắc nhân, số các số có tính chất của bài toán là:"
+  },
+  {
+    "bbox": [
+      696,
+      960,
+      965,
+      1007
+    ],
+    "category": "Formula",
+    "text": "$$\n4 \\cdot 56 = 224 \\text{ (số).}\n$$"
+  },
+  {
+    "bbox": [
+      203,
+      1032,
+      335,
+      1072
+    ],
+    "category": "Text",
+    "text": "Chọn A."
+  },
+  {
+    "bbox": [
+      138,
+      1106,
+      1453,
+      1408
+    ],
+    "category": "List-item",
+    "text": "8.20. Phân tích: Một số tự nhiên nằm trong khoảng từ 3 000 đến 4 000 và chia hết cho 5 và có các chữ số được tạo thành từ các chữ số 1; 2; 3; 4; 5; 6 phải có chữ số hàng đơn vị là 5 và chữ số hàng nghìn là 3. Như vậy các số thoả mãn yêu cầu của bài toán có dạng $\\overline{3ab5}$, trong đó $a, b$ là 2 chữ số khác nhau chọn trong các chữ số 1; 2; 4; 6. Số các bộ hai số khác nhau, có sắp thứ tự, lấy ra từ 4 số đó là $A_4^2$."
+  },
+  {
+    "bbox": [
+      203,
+      1445,
+      335,
+      1485
+    ],
+    "category": "Text",
+    "text": "Chọn B."
+  },
+  {
+    "bbox": [
+      138,
+      1518,
+      1453,
+      1668
+    ],
+    "category": "List-item",
+    "text": "8.21. Phân tích: Mỗi tam giác cần đum có 3 định là các điểm được đánh dấu. Đảo lại, mỗi bộ ba điểm được đánh dấu xác định một tam giác. Như vậy, số các tam giác với các điểm được đánh dấu bằng $C_n^3$."
+  },
+  {
+    "bbox": [
+      203,
+      1703,
+      1453,
+      1907
+    ],
+    "category": "Text",
+    "text": "Tương tự, số các underwater với các điểm được đánh dấu bằng $C_n^4$. Suy ra $C_n^3 = C_n^4$, nghĩa là $\\frac{n(n-1)(n-2)}{3 \\cdot 2 \\cdot 1} = \\frac{n(n-1)(n-2)(n-3)}{4 \\cdot 3 \\cdot 2 \\cdot 1}$. Điều này dẫn đến $n-3=4$, hay $n=7$."
+  },
+  {
+    "bbox": [
+      203,
+      1934,
+      338,
+      1974
+    ],
+    "category": "Text",
+    "text": "Chọn C."
+  },
+  {
+    "bbox": [
+      1398,
+      2158,
+      1451,
+      2189
+    ],
+    "category": "Page-footer",
+    "text": "117"
+  }
+]

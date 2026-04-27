@@ -1,0 +1,332 @@
+[
+  {
+    "bbox": [
+      388,
+      150,
+      958,
+      207
+    ],
+    "category": "Section-header",
+    "text": "# BÀI TẬP CUỐI CHƯƠNG IX"
+  },
+  {
+    "bbox": [
+      116,
+      248,
+      381,
+      291
+    ],
+    "category": "Section-header",
+    "text": "## A - Trắc nghiệm"
+  },
+  {
+    "bbox": [
+      116,
+      318,
+      878,
+      400
+    ],
+    "category": "List-item",
+    "text": "9.22. Cho $f(x) = \\cos^2\\left(2x + \\frac{\\pi}{12}\\right)$. Đạo hàm $f'(0)$ bằng"
+  },
+  {
+    "bbox": [
+      153,
+      442,
+      223,
+      472
+    ],
+    "category": "List-item",
+    "text": "A. 1."
+  },
+  {
+    "bbox": [
+      419,
+      442,
+      505,
+      472
+    ],
+    "category": "List-item",
+    "text": "B. -1."
+  },
+  {
+    "bbox": [
+      721,
+      427,
+      888,
+      494
+    ],
+    "category": "List-item",
+    "text": "C. $2\\cos\\frac{\\pi}{12}$."
+  },
+  {
+    "bbox": [
+      1024,
+      427,
+      1206,
+      494
+    ],
+    "category": "List-item",
+    "text": "D. $-2\\cos\\frac{\\pi}{12}$."
+  },
+  {
+    "bbox": [
+      116,
+      527,
+      965,
+      601
+    ],
+    "category": "List-item",
+    "text": "9.23. Cho $f(x) = -\\frac{1}{3}x^3 + x^2 + 3x - 1$. Đạo hàm $f'(x) > 0$ khi"
+  },
+  {
+    "bbox": [
+      153,
+      619,
+      300,
+      650
+    ],
+    "category": "List-item",
+    "text": "A. $x < -1$."
+  },
+  {
+    "bbox": [
+      419,
+      619,
+      548,
+      650
+    ],
+    "category": "List-item",
+    "text": "B. $x > 3$."
+  },
+  {
+    "bbox": [
+      721,
+      619,
+      922,
+      650
+    ],
+    "category": "List-item",
+    "text": "C. $-1 < x < 3$."
+  },
+  {
+    "bbox": [
+      1024,
+      619,
+      1167,
+      650
+    ],
+    "category": "List-item",
+    "text": "D. $x > -1$."
+  },
+  {
+    "bbox": [
+      116,
+      681,
+      713,
+      722
+    ],
+    "category": "List-item",
+    "text": "9.24. Đạo hàm của hàm số $y = \\ln|1 - 2x|$ là"
+  },
+  {
+    "bbox": [
+      153,
+      738,
+      373,
+      815
+    ],
+    "category": "List-item",
+    "text": "A. $y' = \\frac{1}{|1 - 2x|}$."
+  },
+  {
+    "bbox": [
+      721,
+      738,
+      926,
+      815
+    ],
+    "category": "List-item",
+    "text": "B. $y' = \\frac{1}{1 - 2x}$."
+  },
+  {
+    "bbox": [
+      153,
+      830,
+      363,
+      905
+    ],
+    "category": "List-item",
+    "text": "C. $y' = \\frac{2}{2x - 1}$."
+  },
+  {
+    "bbox": [
+      721,
+      830,
+      926,
+      905
+    ],
+    "category": "List-item",
+    "text": "D. $y' = \\frac{-2}{2x - 1}$."
+  },
+  {
+    "bbox": [
+      116,
+      936,
+      725,
+      1025
+    ],
+    "category": "List-item",
+    "text": "9.25. Đạo hàm của hàm số $y = \\left(\\frac{2x + 1}{x - 1}\\right)^3$ là"
+  },
+  {
+    "bbox": [
+      153,
+      1042,
+      363,
+      1129
+    ],
+    "category": "List-item",
+    "text": "A. $3\\left(\\frac{2x + 1}{x - 1}\\right)^2$."
+  },
+  {
+    "bbox": [
+      721,
+      1042,
+      937,
+      1129
+    ],
+    "category": "List-item",
+    "text": "B. $-9\\frac{(2x + 1)^2}{(x - 1)^5}$."
+  },
+  {
+    "bbox": [
+      153,
+      1154,
+      373,
+      1242
+    ],
+    "category": "List-item",
+    "text": "C. $-9\\frac{(2x + 1)^2}{(x - 1)^4}$."
+  },
+  {
+    "bbox": [
+      721,
+      1154,
+      922,
+      1242
+    ],
+    "category": "List-item",
+    "text": "D. $9\\frac{(2x + 1)^2}{(x - 1)^4}$."
+  },
+  {
+    "bbox": [
+      116,
+      1274,
+      765,
+      1326
+    ],
+    "category": "List-item",
+    "text": "9.26. Đạo hàm của hàm số $y = \\sqrt{1 + 2\\sin^2 x}$ là"
+  },
+  {
+    "bbox": [
+      153,
+      1343,
+      450,
+      1429
+    ],
+    "category": "List-item",
+    "text": "A. $y' = \\frac{\\sin 2x}{\\sqrt{1 + 2\\sin^2 x}}$."
+  },
+  {
+    "bbox": [
+      721,
+      1343,
+      1032,
+      1429
+    ],
+    "category": "List-item",
+    "text": "B. $y' = \\frac{\\sin 2x}{2\\sqrt{1 + 2\\sin^2 x}}$."
+  },
+  {
+    "bbox": [
+      153,
+      1445,
+      450,
+      1532
+    ],
+    "category": "List-item",
+    "text": "C. $y' = \\frac{2\\sin 2x}{\\sqrt{1 + 2\\sin^2 x}}$."
+  },
+  {
+    "bbox": [
+      721,
+      1445,
+      1032,
+      1532
+    ],
+    "category": "List-item",
+    "text": "D. $y' = \\frac{\\sin x \\cos x}{2\\sqrt{1 + 2\\sin^2 x}}$."
+  },
+  {
+    "bbox": [
+      116,
+      1567,
+      697,
+      1608
+    ],
+    "category": "List-item",
+    "text": "9.27. Đạo hàm của hàm số $y = x \\sin^2 x$ là"
+  },
+  {
+    "bbox": [
+      153,
+      1626,
+      491,
+      1668
+    ],
+    "category": "List-item",
+    "text": "A. $y' = \\sin^2 x + 2x \\sin x$."
+  },
+  {
+    "bbox": [
+      721,
+      1626,
+      1055,
+      1668
+    ],
+    "category": "List-item",
+    "text": "B. $y' = \\sin^2 x + x \\sin 2x$."
+  },
+  {
+    "bbox": [
+      153,
+      1693,
+      501,
+      1735
+    ],
+    "category": "List-item",
+    "text": "C. $y' = \\sin^2 x + 2x \\cos x$."
+  },
+  {
+    "bbox": [
+      721,
+      1693,
+      1066,
+      1735
+    ],
+    "category": "List-item",
+    "text": "D. $y' = \\sin^2 x + x \\cos 2x$."
+  },
+  {
+    "bbox": [
+      1195,
+      1804,
+      1229,
+      1831
+    ],
+    "category": "Page-footer",
+    "text": "63"
+  }
+]

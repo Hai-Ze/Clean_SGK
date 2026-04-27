@@ -1,0 +1,212 @@
+[
+  {
+    "bbox": [
+      138,
+      175,
+      1271,
+      226
+    ],
+    "category": "List-item",
+    "text": "5.16. Trong các dãy số liệu sau, dãy nào có độ lệch chuẩn lớn nhất?"
+  },
+  {
+    "bbox": [
+      260,
+      240,
+      941,
+      285
+    ],
+    "category": "List-item",
+    "text": "(a) 98 99 100 101 102."
+  },
+  {
+    "bbox": [
+      260,
+      300,
+      924,
+      345
+    ],
+    "category": "List-item",
+    "text": "(b) 2 4 6 8 10."
+  },
+  {
+    "bbox": [
+      260,
+      360,
+      558,
+      405
+    ],
+    "category": "List-item",
+    "text": "(c) 2 10."
+  },
+  {
+    "bbox": [
+      138,
+      429,
+      1409,
+      480
+    ],
+    "category": "List-item",
+    "text": "5.17. Mẫu số liệu sau là chiều cao (đơn vị: cm) của các bạn trong tổ của Lan:"
+  },
+  {
+    "bbox": [
+      264,
+      495,
+      1427,
+      536
+    ],
+    "category": "Text",
+    "text": "165 168 157 162 165 165 179 148 170 167."
+  },
+  {
+    "bbox": [
+      186,
+      552,
+      967,
+      602
+    ],
+    "category": "List-item",
+    "text": "a) Tính khoảng tức phân vị của mẫu số liệu trên."
+  },
+  {
+    "bbox": [
+      186,
+      612,
+      1485,
+      708
+    ],
+    "category": "List-item",
+    "text": "b) Khoảng tức phân vị có bị ảnh hưởng bởi chiều cao của bạn cao nhất, bạn thấp nhất không?"
+  },
+  {
+    "bbox": [
+      138,
+      733,
+      1485,
+      830
+    ],
+    "category": "List-item",
+    "text": "5.18. Bình dùng đồng hồ đo thời gian để một vật rơi tự do (đơn vị: giây) từ vị trí A đến vị trí B trong 10 lần cho kết quả như sau:"
+  },
+  {
+    "bbox": [
+      186,
+      849,
+      1476,
+      893
+    ],
+    "category": "Text",
+    "text": "0,398 0,399 0,408 0,410 0,406 0,405 0,402 0,401 0,290 0,402."
+  },
+  {
+    "bbox": [
+      186,
+      913,
+      1485,
+      1009
+    ],
+    "category": "Text",
+    "text": "Bình nghĩ là giá trị 0,290 ở lần đo thứ 9 không chính xác. Hãy kiểm tra nghi ngờ của Bình."
+  },
+  {
+    "bbox": [
+      475,
+      1107,
+      1145,
+      1176
+    ],
+    "category": "Section-header",
+    "text": "BÀI TẬP CUỐI CHƯƠNG V"
+  },
+  {
+    "bbox": [
+      138,
+      1246,
+      461,
+      1300
+    ],
+    "category": "Section-header",
+    "text": "A – Trắc nghiệm"
+  },
+  {
+    "bbox": [
+      138,
+      1325,
+      1355,
+      1439
+    ],
+    "category": "List-item",
+    "text": "5.19. Số quy tròn của số gần đúng $167,23 \\pm 0,07$ là A. 167,23. B. 167,2. C. 167,3. D. 167."
+  },
+  {
+    "bbox": [
+      138,
+      1471,
+      1307,
+      1652
+    ],
+    "category": "List-item",
+    "text": "5.20. Biết độ ẩm không khí tại Hà Nội là $51\\% \\pm 2\\%$. Khi đó A. Sai số tuyệt đối $\\delta = 2\\%$. B. Sai số tuyệt đối $\\delta = 1\\%$. C. độ chính xác $d = 2\\%$. D. độ chính xác $d = 1\\%$."
+  },
+  {
+    "bbox": [
+      138,
+      1678,
+      1485,
+      1838
+    ],
+    "category": "List-item",
+    "text": "5.21. Một học sinh thực hành đo chiều cao của một toà tháp cho kết quả là 200 m. Biết chiều cao thực của toà tháp là 201 m, sai số tương đối là A. 0,5%. B. 1%. C. 2%. D. 4%."
+  },
+  {
+    "bbox": [
+      138,
+      1867,
+      1132,
+      1914
+    ],
+    "category": "List-item",
+    "text": "5.22. Điều thi học kì môn Toán của một nhóm bạn như sau:"
+  },
+  {
+    "bbox": [
+      382,
+      1934,
+      1275,
+      1974
+    ],
+    "category": "Text",
+    "text": "8 9 7 10 7 5 7 8."
+  },
+  {
+    "bbox": [
+      186,
+      1993,
+      638,
+      2040
+    ],
+    "category": "Text",
+    "text": "Mốt của mẫu số liệu trên là"
+  },
+  {
+    "bbox": [
+      186,
+      2059,
+      1310,
+      2099
+    ],
+    "category": "List-item",
+    "text": "A. 5. B. 7. C. 8. D. 9."
+  },
+  {
+    "bbox": [
+      1440,
+      2196,
+      1482,
+      2230
+    ],
+    "category": "Page-footer",
+    "text": "81"
+  }
+]

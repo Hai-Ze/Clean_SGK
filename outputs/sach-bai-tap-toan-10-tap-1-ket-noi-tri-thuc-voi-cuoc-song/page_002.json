@@ -1,0 +1,52 @@
+[
+  {
+    "bbox": [
+      224,
+      131,
+      1374,
+      247
+    ],
+    "category": "Page-header",
+    "text": "CUNG THẾ ANH – TRẦN VĂN TẤN – ĐẠNG HÙNG THẮNG (đồng Chủ biên)\nHẠ VŨ ANH – TRẦN MẠNH CƯỜNG – NGUYỄN THỊ KIM SƠN – DƯƠNG ANH TUẤN"
+  },
+  {
+    "bbox": [
+      295,
+      656,
+      1298,
+      1102
+    ],
+    "category": "Title",
+    "text": "Bài tập\nTOÁN 10"
+  },
+  {
+    "bbox": [
+      678,
+      1238,
+      896,
+      1304
+    ],
+    "category": "Text",
+    "text": "TẬP MỘT"
+  },
+  {
+    "bbox": [
+      508,
+      1316,
+      1134,
+      1510
+    ],
+    "category": "Text",
+    "text": "KẾT NỐI TRI THỨC\nVỚI CUỘC SỐNG"
+  },
+  {
+    "bbox": [
+      436,
+      2157,
+      1150,
+      2215
+    ],
+    "category": "Page-footer",
+    "text": "NHÀ XUẤT BẢN GIÁO DỤC VIỆT NAM"
+  }
+]

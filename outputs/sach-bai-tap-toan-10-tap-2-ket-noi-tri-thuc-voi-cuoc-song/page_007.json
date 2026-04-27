@@ -1,0 +1,291 @@
+[
+  {
+    "bbox": [
+      211,
+      174,
+      733,
+      224
+    ],
+    "category": "Text",
+    "text": "Đồ thị của hàm số $T(x)$ (H.6.5):"
+  },
+  {
+    "bbox": [
+      211,
+      239,
+      820,
+      379
+    ],
+    "category": "Text",
+    "text": "Với $x$ thuộc đoạn $[0; 3]$, đồ thị của hàm số $T(x)$ trùng với đồ thị của hàm số $y = 110x$."
+  },
+  {
+    "bbox": [
+      211,
+      394,
+      820,
+      545
+    ],
+    "category": "Text",
+    "text": "Với $x$ thuộc khoảng $(3; +\\infty)$, đồ thị của hàm số $T(x)$ trùng với đồ thị của hàm số $y = 330 + 80(x - 3)$."
+  },
+  {
+    "bbox": [
+      211,
+      562,
+      820,
+      660
+    ],
+    "category": "Text",
+    "text": "b) $T(2) = 220$: khách sẽ phải trả 220 nghìn đồng nếu thuê xe trong 2 ngày;"
+  },
+  {
+    "bbox": [
+      211,
+      669,
+      820,
+      767
+    ],
+    "category": "Text",
+    "text": "$T(4) = 410$: khách sẽ phải trả 410 nghìn đồng nếu thuê xe trong 4 ngày;"
+  },
+  {
+    "bbox": [
+      211,
+      776,
+      820,
+      915
+    ],
+    "category": "Text",
+    "text": "$T(10) = 890$: khách sẽ phải trả 890 nghìn đồng nếu thuê xe trong 10 ngày."
+  },
+  {
+    "bbox": [
+      211,
+      922,
+      857,
+      971
+    ],
+    "category": "Text",
+    "text": "c) Đổi: $2$ triệu đồng $= 2\\,000$ nghìn đồng."
+  },
+  {
+    "bbox": [
+      211,
+      978,
+      1486,
+      1075
+    ],
+    "category": "Text",
+    "text": "Nếu $0 \\le x \\le 3$ thì $T(x) = 110x$. Ta có $110x \\le 110 \\cdot 3$, hay $110x \\le 330$. Vì vậy với số tiền là $2$ triệu đồng thì khách có thể thuê xe nhiều hơn $3$ ngày liên tiếp."
+  },
+  {
+    "bbox": [
+      211,
+      1082,
+      1449,
+      1132
+    ],
+    "category": "Text",
+    "text": "Số tiền khách phải trả khi thuê xe ba ngày đầu là $3 \\cdot 110 = 330$ (nghìn đồng)."
+  },
+  {
+    "bbox": [
+      211,
+      1139,
+      1307,
+      1188
+    ],
+    "category": "Text",
+    "text": "Với $2$ triệu đồng, số tiền khách còn lại sau khi thuê xe $3$ ngày đầu là"
+  },
+  {
+    "bbox": [
+      570,
+      1197,
+      1123,
+      1244
+    ],
+    "category": "Formula",
+    "text": "$$\n2\\,000 - 330 = 1\\,670 \\text{ (nghìn đồng).}\n$$"
+  },
+  {
+    "bbox": [
+      211,
+      1251,
+      688,
+      1298
+    ],
+    "category": "Text",
+    "text": "Nếu $x > 3$ thì $T(x) = 80x + 90$."
+  },
+  {
+    "bbox": [
+      211,
+      1307,
+      1486,
+      1354
+    ],
+    "category": "Text",
+    "text": "Xét bất phương trình $T(x) \\le 1\\,670$ hay $80x + 90 \\le 1\\,670$, ta suy ra $x \\le 19,75$."
+  },
+  {
+    "bbox": [
+      211,
+      1351,
+      1307,
+      1396
+    ],
+    "category": "Text",
+    "text": "Nghiêm nguyên dương lớn nhất của bất phương trình này là $x = 19$."
+  },
+  {
+    "bbox": [
+      211,
+      1403,
+      1486,
+      1493
+    ],
+    "category": "Text",
+    "text": "Vậy với số tiền là $2$ triệu đồng thì khách có thể thuê xe trong tối đa là $3 + 19 = 21$ (ngày) liên tiếp."
+  },
+  {
+    "bbox": [
+      846,
+      207,
+      1473,
+      772
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      1082,
+      785,
+      1219,
+      820
+    ],
+    "category": "Caption",
+    "text": "Hình 6.5"
+  },
+  {
+    "bbox": [
+      165,
+      1538,
+      370,
+      1586
+    ],
+    "category": "Section-header",
+    "text": "## C – Biosap"
+  },
+  {
+    "bbox": [
+      165,
+      1604,
+      1486,
+      1702
+    ],
+    "category": "List-item",
+    "text": "6.1. Xét hai đại lượng $x, y$ phụ thuộc vào nhau theo các hệ thức dưới đây. Những trường hợp nào thì $y$ là một hàm số của $x$?"
+  },
+  {
+    "bbox": [
+      211,
+      1725,
+      427,
+      1771
+    ],
+    "category": "Formula",
+    "text": "a) $x^2 + y = 4$;"
+  },
+  {
+    "bbox": [
+      521,
+      1725,
+      760,
+      1771
+    ],
+    "category": "Formula",
+    "text": "b) $4x + 2y = 6$;"
+  },
+  {
+    "bbox": [
+      879,
+      1725,
+      1089,
+      1771
+    ],
+    "category": "Formula",
+    "text": "c) $x + y^2 = 4$;"
+  },
+  {
+    "bbox": [
+      1236,
+      1725,
+      1449,
+      1771
+    ],
+    "category": "Formula",
+    "text": "d) $x - y^3 = 0$."
+  },
+  {
+    "bbox": [
+      165,
+      1800,
+      852,
+      1848
+    ],
+    "category": "List-item",
+    "text": "6.2. Tìm tập xác định của các hàm số sau:"
+  },
+  {
+    "bbox": [
+      211,
+      1867,
+      485,
+      1956
+    ],
+    "category": "Formula",
+    "text": "a) $f(x) = \\frac{1}{2x - 4}$;"
+  },
+  {
+    "bbox": [
+      211,
+      1987,
+      490,
+      2044
+    ],
+    "category": "Formula",
+    "text": "c) $f(x) = \\sqrt{2x - 3}$;"
+  },
+  {
+    "bbox": [
+      879,
+      1863,
+      1215,
+      1956
+    ],
+    "category": "Formula",
+    "text": "b) $f(x) = \\frac{x^2}{x^2 - 3x + 2}$;"
+  },
+  {
+    "bbox": [
+      879,
+      1977,
+      1159,
+      2070
+    ],
+    "category": "Formula",
+    "text": "d) $f(x) = \\frac{3}{\\sqrt{4 - x}}$."
+  },
+  {
+    "bbox": [
+      165,
+      2160,
+      187,
+      2191
+    ],
+    "category": "Page-footer",
+    "text": "6"
+  }
+]

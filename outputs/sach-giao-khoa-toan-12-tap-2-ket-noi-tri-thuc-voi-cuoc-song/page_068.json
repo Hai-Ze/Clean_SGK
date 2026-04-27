@@ -1,0 +1,231 @@
+[
+  {
+    "bbox": [
+      107,
+      155,
+      1296,
+      214
+    ],
+    "category": "Section-header",
+    "text": "L induy tập 1. Trở lại Ví dụ 1. Tính $P(A|\\bar{B})$ bằng định nghĩa và bằng công thức."
+  },
+  {
+    "bbox": [
+      107,
+      233,
+      252,
+      277
+    ],
+    "category": "Section-header",
+    "text": "Ví dụ 2"
+  },
+  {
+    "bbox": [
+      150,
+      291,
+      1499,
+      379
+    ],
+    "category": "List-item",
+    "text": "a) Từ công thức tính $P(A|B)$ ở trên, chứng minh rằng nếu $A$ và $B$ là hai biến cố độc lập với $P(A) > 0, P(B) > 0$ thì $P(A|B) = P(A)$ và $P(B|A) = P(B)$."
+  },
+  {
+    "bbox": [
+      150,
+      393,
+      1499,
+      481
+    ],
+    "category": "List-item",
+    "text": "b) Từ định nghĩa xác suất có điều kiện và định nghĩa về tính độc lập của hai biến cố, hãy chứng tỏ rằng nếu $A$ và $B$ là hai biến cố độc lập thì $P(A|B) = P(A)$ và $P(B|A) = P(B)$."
+  },
+  {
+    "bbox": [
+      150,
+      500,
+      218,
+      535
+    ],
+    "category": "Section-header",
+    "text": "Giải"
+  },
+  {
+    "bbox": [
+      150,
+      556,
+      1038,
+      601
+    ],
+    "category": "List-item",
+    "text": "a) Nếu $A$ và $B$ là hai biến cố độc lập thì $P(AB) = P(A) \\cdot P(B)$."
+  },
+  {
+    "bbox": [
+      193,
+      618,
+      669,
+      659
+    ],
+    "category": "Text",
+    "text": "Vậy với $P(A) > 0, P(B) > 0$ ta có:"
+  },
+  {
+    "bbox": [
+      544,
+      660,
+      1144,
+      758
+    ],
+    "category": "Formula",
+    "text": "$$\nP(A|B) = \\frac{P(AB)}{P(B)} = \\frac{P(A) \\cdot P(B)}{P(B)} = P(A);\n$$"
+  },
+  {
+    "bbox": [
+      544,
+      771,
+      1140,
+      869
+    ],
+    "category": "Formula",
+    "text": "$$\nP(B|A) = \\frac{P(BA)}{P(A)} = \\frac{P(B) \\cdot P(A)}{P(A)} = P(B).\n$$"
+  },
+  {
+    "bbox": [
+      150,
+      872,
+      1496,
+      959
+    ],
+    "category": "List-item",
+    "text": "b) Theo định nghĩa, $P(A|B)$ là xác suất của $A$, tính trong điều kiện biết rằng biến cố $B$ đã xảy ra. Vì $A, B$ độc lập nên việc xảy ra $B$ không ảnh hưởng tới xác suất xuất hiện của $A$. Do đó:"
+  },
+  {
+    "bbox": [
+      729,
+      977,
+      957,
+      1018
+    ],
+    "category": "Formula",
+    "text": "$$\nP(A|B) = P(A).\n$$"
+  },
+  {
+    "bbox": [
+      193,
+      1034,
+      1496,
+      1121
+    ],
+    "category": "Text",
+    "text": "Tương tự $P(B|A)$ là xác suất của $B$, tính trong điều kiện biết rằng biến cố $A$ đã xảy ra. Vì $A, B$ độc lập nên việc xảy ra $A$ không ảnh hưởng tới xác suất xuất hiện của $B$. Do đó:"
+  },
+  {
+    "bbox": [
+      729,
+      1140,
+      957,
+      1181
+    ],
+    "category": "Formula",
+    "text": "$$\nP(B|A) = P(B).\n$$"
+  },
+  {
+    "bbox": [
+      107,
+      1217,
+      754,
+      1303
+    ],
+    "category": "Section-header",
+    "text": "L induy tập 2. Chứng tỏ rằng nếu $A$ và $B$ là hai biến cố độc lập thì:"
+  },
+  {
+    "bbox": [
+      179,
+      1312,
+      722,
+      1373
+    ],
+    "category": "Formula",
+    "text": "$$\nP(\\bar{A}|B) = P(\\bar{A}) \\text{ và } P(A|\\bar{B}) = P(A).\n$$"
+  },
+  {
+    "bbox": [
+      789,
+      1239,
+      1220,
+      1407
+    ],
+    "category": "Text",
+    "text": "Sử dụng tính chất đã học ở lớp 11: Nếu cặp biến cố $A$ và $B$ độc lập thì các cặp biến cố $\\bar{A}$ và $B$; $A$ và $\\bar{B}$ cũng độc lập."
+  },
+  {
+    "bbox": [
+      1243,
+      1227,
+      1499,
+      1437
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      107,
+      1456,
+      1499,
+      1629
+    ],
+    "category": "Section-header",
+    "text": "Ví dụ 3. (Bảng dữ liệu thống kê $2 \\times 2$) Một viện nghiên cứu về an toàn giao thông muốn tìm hiểu về mối quan hệ giữa việc thắt dây an toàn khi lái xe và nguy cơ tử vong của người lái xe khi xảy ra tai nạn giao thông. Giả sử viện đã xem xét 577 006 vụ tai nạn giao thông ô tô và việc thắt dây an toàn của người lái xe khi xảy ra tai nạn giao thông. Kết quả cho thấy:"
+  },
+  {
+    "bbox": [
+      150,
+      1640,
+      1496,
+      1722
+    ],
+    "category": "List-item",
+    "text": "- Trong số những người lái xe có thắt dây an toàn, có 510 người tử vong và 412 368 người sống sót;"
+  },
+  {
+    "bbox": [
+      150,
+      1734,
+      1496,
+      1817
+    ],
+    "category": "List-item",
+    "text": "- Trong số những người lái xe không thắt dây an toàn, có 1 601 người tử vong và 162 527 người sống sót."
+  },
+  {
+    "bbox": [
+      150,
+      1833,
+      1496,
+      1919
+    ],
+    "category": "Text",
+    "text": "Kết quả trên được trình bày dưới dạng bảng gồm 2 dòng và 2 cột như dưới đây, được gọi là bảng dữ liệu thống kê $2 \\times 2$:"
+  },
+  {
+    "bbox": [
+      288,
+      1932,
+      1355,
+      2172
+    ],
+    "category": "Table",
+    "text": "<table><thead><tr><th>Kết quả<br>Thắt dây an toàn</th><th>Tử vong</th><th>Sống sót</th></tr></thead><tbody><tr><td>Không</td><td>1 601</td><td>162 527</td></tr><tr><td>Có</td><td>510</td><td>412 368</td></tr></tbody></table>"
+  },
+  {
+    "bbox": [
+      93,
+      2207,
+      134,
+      2240
+    ],
+    "category": "Page-footer",
+    "text": "66"
+  }
+]

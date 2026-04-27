@@ -1,0 +1,8 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(python clean_json.py)",
+      "Bash(python -c \"print\\('ư:', hex\\(ord\\('ư'\\)\\), 'ơ:', hex\\(ord\\('ơ'\\)\\)\\)\")"
+    ]
+  }
+}

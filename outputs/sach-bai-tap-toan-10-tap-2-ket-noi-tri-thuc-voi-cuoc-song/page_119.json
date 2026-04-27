@@ -1,0 +1,222 @@
+[
+  {
+    "bbox": [
+      164,
+      178,
+      1488,
+      325
+    ],
+    "category": "List-item",
+    "text": "8.22. Phân tích: Mối thành viên của hội đồng có 3 cách bầu khác nhau. Số thành viên của hội đồng là 5. Như vậy, theo quy tắc nhân thì số cách bầu là $3 \\cdot 3 \\cdot 3 \\cdot 3 \\cdot 3 = 3^5$."
+  },
+  {
+    "bbox": [
+      231,
+      362,
+      366,
+      404
+    ],
+    "category": "Text",
+    "text": "Chọn C."
+  },
+  {
+    "bbox": [
+      164,
+      442,
+      1486,
+      538
+    ],
+    "category": "List-item",
+    "text": "8.23. Phân tích: Kí hiệu thứ tự các bài báo cáo là 1, 2, 3, 4, 5. Có 4 phương án xếp báo cáo của đại diện của lớp 10B ngay sau báo cáo đại diện của 10A là:"
+  },
+  {
+    "bbox": [
+      231,
+      567,
+      999,
+      611
+    ],
+    "category": "List-item",
+    "text": "- Phương án 1: 10A báo cáo 1, 10B báo cáo 2;"
+  },
+  {
+    "bbox": [
+      231,
+      634,
+      999,
+      678
+    ],
+    "category": "List-item",
+    "text": "- Phương án 2: 10A báo cáo 2, 10B báo cáo 3;"
+  },
+  {
+    "bbox": [
+      231,
+      703,
+      999,
+      747
+    ],
+    "category": "List-item",
+    "text": "- Phương án 3: 10A báo cáo 3, 10B báo cáo 4;"
+  },
+  {
+    "bbox": [
+      231,
+      772,
+      999,
+      816
+    ],
+    "category": "List-item",
+    "text": "- Phương án 4: 10A báo cáo 4, 10B báo cáo 5."
+  },
+  {
+    "bbox": [
+      231,
+      835,
+      1486,
+      981
+    ],
+    "category": "Text",
+    "text": "Đối với mỗi phương án, ban tổ chức có thể xếp đại diện của các lớp 10C, 10D và 10E theo thứ tự bất kí vào vị trí các báo cáo còn lại. Do đó, với mỗi phương án thì số cách xếp là:"
+  },
+  {
+    "bbox": [
+      646,
+      1006,
+      1072,
+      1053
+    ],
+    "category": "Formula",
+    "text": "$$\nP_3 = 3! = 3 \\cdot 2 \\cdot 1 = 6 \\text{ (cách).}\n$$"
+  },
+  {
+    "bbox": [
+      231,
+      1082,
+      1199,
+      1131
+    ],
+    "category": "Text",
+    "text": "Như vậy, theo quy tắc cộng thì số cách xếp chương trình là:"
+  },
+  {
+    "bbox": [
+      659,
+      1155,
+      1059,
+      1199
+    ],
+    "category": "Formula",
+    "text": "$$\n6 + 6 + 6 + 6 = 24 \\text{ (cách).}\n$$"
+  },
+  {
+    "bbox": [
+      231,
+      1226,
+      366,
+      1268
+    ],
+    "category": "Text",
+    "text": "Chọn A."
+  },
+  {
+    "bbox": [
+      164,
+      1303,
+      1156,
+      1351
+    ],
+    "category": "List-item",
+    "text": "8.24. Phân tích: Do chỉ có 4 đại biểu nữ nên có 2 phương án:"
+  },
+  {
+    "bbox": [
+      231,
+      1378,
+      942,
+      1426
+    ],
+    "category": "List-item",
+    "text": "- Phương án 1: uỷ ban gồm 3 nữ và 3 nam;"
+  },
+  {
+    "bbox": [
+      231,
+      1446,
+      942,
+      1494
+    ],
+    "category": "List-item",
+    "text": "- Phương án 2: uỷ ban gồm 4 nữ và 2 nam."
+  },
+  {
+    "bbox": [
+      231,
+      1514,
+      1299,
+      1562
+    ],
+    "category": "Text",
+    "text": "Đối với phương án 1: số cách chọn ra 3 người từ 4 đại biểu nữ là:"
+  },
+  {
+    "bbox": [
+      668,
+      1588,
+      1047,
+      1679
+    ],
+    "category": "Formula",
+    "text": "$$\nC_4^3 = \\frac{4 \\cdot 3 \\cdot 2}{3 \\cdot 2 \\cdot 1} = 4 \\text{ (cách).}\n$$"
+  },
+  {
+    "bbox": [
+      231,
+      1704,
+      973,
+      1752
+    ],
+    "category": "Text",
+    "text": "Số cách chọn ra 3 người từ 6 đại biểu nam là:"
+  },
+  {
+    "bbox": [
+      659,
+      1778,
+      1059,
+      1869
+    ],
+    "category": "Formula",
+    "text": "$$\nC_6^3 = \\frac{6 \\cdot 5 \\cdot 4}{3 \\cdot 2 \\cdot 1} = 20 \\text{ (cách).}\n$$"
+  },
+  {
+    "bbox": [
+      231,
+      1894,
+      1305,
+      1942
+    ],
+    "category": "Text",
+    "text": "Như vậy, theo quy tắc nhân thì số cách chọn theo phương án 1 là:"
+  },
+  {
+    "bbox": [
+      713,
+      1968,
+      1004,
+      2012
+    ],
+    "category": "Formula",
+    "text": "$$\n4 \\cdot 20 = 80 \\text{ (cách).}\n$$"
+  },
+  {
+    "bbox": [
+      164,
+      2157,
+      224,
+      2190
+    ],
+    "category": "Page-footer",
+    "text": "118"
+  }
+]

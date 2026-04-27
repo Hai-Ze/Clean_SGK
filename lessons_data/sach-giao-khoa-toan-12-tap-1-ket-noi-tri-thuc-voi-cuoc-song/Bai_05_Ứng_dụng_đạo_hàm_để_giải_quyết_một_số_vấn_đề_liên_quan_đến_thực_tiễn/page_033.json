@@ -1,0 +1,212 @@
+[
+  {
+    "bbox": [
+      151,
+      153,
+      1501,
+      377
+    ],
+    "category": "List-item",
+    "text": "- Ta có $y = 0 \\Leftrightarrow \\frac{x^2 - x - 1}{x - 2} = 0 \\Leftrightarrow x = \\frac{1 - \\sqrt{5}}{2}$ hoặc $x = \\frac{1 + \\sqrt{5}}{2}$. Do đó giao điểm của đồ thị hàm số với trục hoành là các điểm $\\left(\\frac{1 - \\sqrt{5}}{2}; 0\\right)$ và $\\left(\\frac{1 + \\sqrt{5}}{2}; 0\\right)$."
+  },
+  {
+    "bbox": [
+      151,
+      388,
+      1501,
+      485
+    ],
+    "category": "List-item",
+    "text": "- Đồ thị hàm số nhận giao điểm $(1/2; 3)$ của hai đường tiệm cận làm tâm đối xứng và nhận hai đường phân giác của các góc tạo bởi hai đường tiệm cận này làm các trục đối xứng."
+  },
+  {
+    "bbox": [
+      107,
+      501,
+      1182,
+      590
+    ],
+    "category": "Text",
+    "text": "Ví dụ 5. Khảo sát sự biến thiên và vẽ đồ thị của hàm số $y = \\frac{x^2 + x - 2}{x + 1}$."
+  },
+  {
+    "bbox": [
+      151,
+      584,
+      218,
+      619
+    ],
+    "category": "Text",
+    "text": "Giải"
+  },
+  {
+    "bbox": [
+      151,
+      644,
+      697,
+      695
+    ],
+    "category": "Text",
+    "text": "1. Tập xác định của hàm số: $\\mathbb{R} \\setminus \\{-1\\}$."
+  },
+  {
+    "bbox": [
+      151,
+      702,
+      397,
+      745
+    ],
+    "category": "Text",
+    "text": "2. sự biến thiên:"
+  },
+  {
+    "bbox": [
+      151,
+      755,
+      1041,
+      855
+    ],
+    "category": "List-item",
+    "text": "- Viết $y = x - \\frac{2}{x+1}$, ta có $y' = 1 + \\frac{2}{(x+1)^2} > 0$ với mọi $x \\neq -1$."
+  },
+  {
+    "bbox": [
+      151,
+      866,
+      1045,
+      913
+    ],
+    "category": "List-item",
+    "text": "- Hàm số đồng biến trên từng khoảng $(-\\infty; -1)$ và $(-1; +\\infty)$."
+  },
+  {
+    "bbox": [
+      151,
+      923,
+      565,
+      967
+    ],
+    "category": "List-item",
+    "text": "- Hàm số không có cực trị."
+  },
+  {
+    "bbox": [
+      151,
+      977,
+      1452,
+      1136
+    ],
+    "category": "Formula",
+    "text": "$$ \\lim_{x \\to -\\infty} y = \\lim_{x \\to -\\infty} \\frac{x^2 + x - 2}{x + 1} = \\lim_{x \\to -\\infty} \\frac{x + 1 - \\frac{2}{x}}{1 + \\frac{1}{x}} = -\\infty; \\quad \\lim_{x \\to +\\infty} y = \\lim_{x \\to +\\infty} \\frac{x^2 + x - 2}{x + 1} = \\lim_{x \\to +\\infty} \\frac{x + 1 - \\frac{2}{x}}{1 + \\frac{1}{x}} = +\\infty. $$"
+  },
+  {
+    "bbox": [
+      151,
+      1156,
+      1269,
+      1354
+    ],
+    "category": "Formula",
+    "text": "$$ \\begin{aligned} \\text{Tiệm cận: } \\lim_{x \\to -1^-} y &= \\lim_{x \\to -1^-} \\left(x - \\frac{2}{x+1}\\right) = +\\infty; \\quad \\lim_{x \\to -1^+} y = \\lim_{x \\to -1^+} \\left(x - \\frac{2}{x+1}\\right) = -\\infty; \\\\ \\lim_{x \\to +\\infty} [y - x] &= \\lim_{x \\to +\\infty} \\left(-\\frac{2}{x+1}\\right) = 0; \\quad \\lim_{x \\to -\\infty} [y - x] = \\lim_{x \\to -\\infty} \\left(-\\frac{2}{x+1}\\right) = 0. \\end{aligned} $$"
+  },
+  {
+    "bbox": [
+      193,
+      1377,
+      1499,
+      1475
+    ],
+    "category": "Text",
+    "text": "Do đó, đồ thị hàm số có tiệm cận đứng là đường thẳng $x = -1$, tiệm cận xiên là đường thẳng $y = x$."
+  },
+  {
+    "bbox": [
+      151,
+      1499,
+      435,
+      1542
+    ],
+    "category": "Text",
+    "text": "- Bảng biến thiên:"
+  },
+  {
+    "bbox": [
+      186,
+      1562,
+      962,
+      1794
+    ],
+    "category": "Table",
+    "text": "<table><tr><td>$x$</td><td>$-\\infty$</td><td>$-1$</td><td>$+\\infty$</td></tr><tr><td>$y'$</td><td>$+$</td><td>$+$</td><td>$+$</td></tr><tr><td>$y$</td><td>$-\\infty$</td><td>$+\\infty$</td><td>$+\\infty$</td></tr></table>"
+  },
+  {
+    "bbox": [
+      151,
+      1830,
+      421,
+      1873
+    ],
+    "category": "Text",
+    "text": "3. Đồ thị (H.1.32):"
+  },
+  {
+    "bbox": [
+      151,
+      1894,
+      914,
+      1988
+    ],
+    "category": "List-item",
+    "text": "- Giao điểm của đồ thị hàm số với trục tung là điểm $(0; -2)$."
+  },
+  {
+    "bbox": [
+      151,
+      1997,
+      911,
+      2082
+    ],
+    "category": "List-item",
+    "text": "- Ta có $y = 0 \\Leftrightarrow \\frac{x^2 + x - 2}{x + 1} = 0 \\Leftrightarrow x = -2$ hoặc $x = 1$."
+  },
+  {
+    "bbox": [
+      193,
+      2092,
+      914,
+      2189
+    ],
+    "category": "Text",
+    "text": "Do đó giao điểm của đồ thị hàm số với trục hoành là các điểm $(-2; 0)$ và $(1; 0)$."
+  },
+  {
+    "bbox": [
+      954,
+      1646,
+      1513,
+      2128
+    ],
+    "category": "Picture",
+    "text": ""
+  },
+  {
+    "bbox": [
+      1152,
+      2151,
+      1287,
+      2184
+    ],
+    "category": "Caption",
+    "text": "Hình 1.32"
+  },
+  {
+    "bbox": [
+      1511,
+      2211,
+      1548,
+      2244
+    ],
+    "category": "Page-footer",
+    "text": "31"
+  }
+]

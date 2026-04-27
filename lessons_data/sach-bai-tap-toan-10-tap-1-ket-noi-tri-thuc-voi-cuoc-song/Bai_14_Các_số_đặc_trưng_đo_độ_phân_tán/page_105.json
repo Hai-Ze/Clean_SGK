@@ -1,0 +1,202 @@
+[
+  {
+    "bbox": [
+      216,
+      178,
+      871,
+      226
+    ],
+    "category": "Text",
+    "text": "Do $H$ là trực tâm của tam giác $ABC$ nên"
+  },
+  {
+    "bbox": [
+      270,
+      240,
+      946,
+      283
+    ],
+    "category": "Formula",
+    "text": "$$ BH \\perp AC \\quad (3) $$"
+  },
+  {
+    "bbox": [
+      216,
+      302,
+      946,
+      345
+    ],
+    "category": "Formula",
+    "text": "$$ \\text{và } CH \\perp AB. \\quad (4) $$"
+  },
+  {
+    "bbox": [
+      216,
+      362,
+      956,
+      450
+    ],
+    "category": "Text",
+    "text": "Từ (1), (2), (3) và (4) suy ra tứ giác $BHCA'$ là hình bình hành."
+  },
+  {
+    "bbox": [
+      216,
+      471,
+      506,
+      521
+    ],
+    "category": "Formula",
+    "text": "$$ \\text{Do đó } \\overrightarrow{BH} = \\overrightarrow{A'C}. $$"
+  },
+  {
+    "bbox": [
+      216,
+      540,
+      956,
+      634
+    ],
+    "category": "Text",
+    "text": "b) Do $AA'$ là đường kính của $(O)$, nên $O$ là trung điểm của $AA'$ (H.4.20). (5)"
+  },
+  {
+    "bbox": [
+      216,
+      643,
+      956,
+      741
+    ],
+    "category": "Text",
+    "text": "Do $BHCA'$ là hình bình hành, nên trung điểm $M$ của $BC$ cũng là trung điểm của $HA'$. (6)"
+  },
+  {
+    "bbox": [
+      216,
+      750,
+      956,
+      846
+    ],
+    "category": "Text",
+    "text": "Từ (5) và (6) suy ra $OM$ là đường trung bình của tam giác $AHA'$."
+  },
+  {
+    "bbox": [
+      216,
+      863,
+      755,
+      953
+    ],
+    "category": "Formula",
+    "text": "$$ \\text{Do đó } OM \\parallel AH \\text{ và } OM = \\frac{1}{2} AH. $$"
+  },
+  {
+    "bbox": [
+      216,
+      974,
+      956,
+      1094
+    ],
+    "category": "Text",
+    "text": "Suy ra hai vecto $\\overrightarrow{AH}$ và $\\overrightarrow{OM}$ cùng hướng và $|\\overrightarrow{AH}| = 2|\\overrightarrow{OM}|$."
+  },
+  {
+    "bbox": [
+      1052,
+      187,
+      1473,
+      629
+    ],
+    "category": "Picture",
+    "text": ""
+  },
+  {
+    "bbox": [
+      1187,
+      657,
+      1338,
+      692
+    ],
+    "category": "Caption",
+    "text": "Hình 4.19"
+  },
+  {
+    "bbox": [
+      1052,
+      717,
+      1473,
+      1157
+    ],
+    "category": "Picture",
+    "text": ""
+  },
+  {
+    "bbox": [
+      1187,
+      1195,
+      1338,
+      1230
+    ],
+    "category": "Caption",
+    "text": "Hình 4.20"
+  },
+  {
+    "bbox": [
+      166,
+      1294,
+      1508,
+      1522
+    ],
+    "category": "List-item",
+    "text": "4.6. Ta sử dụng vecto $\\vec{v}$: $|\\vec{v}| = 20$ để biểu thị cho vận tốc của tàu, vecto $\\overrightarrow{AB}$ để biểu thị cho quăng đường và hướng chuyển động của tàu từ $A$ tới $B$ (H.4.21). Do tàu chuyển động đều từ $A$, với vận tốc 20 km/h, trong 2 giờ tới $B$, nên $AB = |\\overrightarrow{AB}| = 2|\\vec{v}| = 40$ (km)."
+  },
+  {
+    "bbox": [
+      216,
+      1541,
+      562,
+      1587
+    ],
+    "category": "Text",
+    "text": "Vậy $A$ cách $B$ 40 km."
+  },
+  {
+    "bbox": [
+      546,
+      1601,
+      1181,
+      1975
+    ],
+    "category": "Picture",
+    "text": ""
+  },
+  {
+    "bbox": [
+      765,
+      2005,
+      914,
+      2040
+    ],
+    "category": "Caption",
+    "text": "Hình 4.21"
+  },
+  {
+    "bbox": [
+      216,
+      2074,
+      1417,
+      2124
+    ],
+    "category": "Text",
+    "text": "Do $B$ ở về hướng $N20^\\circ E$ so với $A$, nên $A$ ở về hướng $S20^\\circ W$ so với $B$."
+  },
+  {
+    "bbox": [
+      170,
+      2197,
+      228,
+      2230
+    ],
+    "category": "Page-footer",
+    "text": "104"
+  }
+]

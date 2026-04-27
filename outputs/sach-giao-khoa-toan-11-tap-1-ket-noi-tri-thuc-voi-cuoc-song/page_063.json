@@ -1,0 +1,340 @@
+[
+  {
+    "bbox": [
+      148,
+      135,
+      305,
+      232
+    ],
+    "category": "Page-header",
+    "text": "Bài 9"
+  },
+  {
+    "bbox": [
+      521,
+      138,
+      1129,
+      282
+    ],
+    "category": "Page-header",
+    "text": "CÁC SỐ ĐẠC TRƯNG\nĐO XU THẾ TRUNG TÂM"
+  },
+  {
+    "bbox": [
+      188,
+      394,
+      406,
+      441
+    ],
+    "category": "Section-header",
+    "text": "THUẬT NGỮ"
+  },
+  {
+    "bbox": [
+      188,
+      445,
+      399,
+      482
+    ],
+    "category": "List-item",
+    "text": "- Số trung bình"
+  },
+  {
+    "bbox": [
+      188,
+      490,
+      326,
+      526
+    ],
+    "category": "List-item",
+    "text": "- Trung vị"
+  },
+  {
+    "bbox": [
+      188,
+      535,
+      363,
+      571
+    ],
+    "category": "List-item",
+    "text": "- Tứ phân vị"
+  },
+  {
+    "bbox": [
+      188,
+      576,
+      269,
+      610
+    ],
+    "category": "List-item",
+    "text": "- Mốt"
+  },
+  {
+    "bbox": [
+      449,
+      390,
+      812,
+      439
+    ],
+    "category": "Section-header",
+    "text": "KIẾN THỨC, KĨ NĂNG"
+  },
+  {
+    "bbox": [
+      449,
+      443,
+      1427,
+      482
+    ],
+    "category": "List-item",
+    "text": "- Tính các số đặc trưng đo xu thế trung tâm của mẫu số liệu ghép nhóm."
+  },
+  {
+    "bbox": [
+      449,
+      487,
+      1369,
+      526
+    ],
+    "category": "List-item",
+    "text": "- Hiểu ý nghĩa, vai trò của các số đặc trưng của mẫu số liệu thực tế."
+  },
+  {
+    "bbox": [
+      148,
+      671,
+      1497,
+      806
+    ],
+    "category": "Text",
+    "text": "Một cửa hàng đã ghi lại số tiền bán xăng cho 35 khách hàng đi xe máy. Mẫu số liệu gốc có dạng: $x_1, x_2, \\dots, x_{35}$ trong đó $x_i$ là số tiền bán xăng cho khách hàng thứ $i$. Vì một lí do nào đó, cửa hàng chỉ có mẫu số liệu ghép nhóm dạng sau:"
+  },
+  {
+    "bbox": [
+      150,
+      830,
+      1495,
+      952
+    ],
+    "category": "Table",
+    "text": "<table><tr><td>Số tiền (nghìn đồng)</td><td>[0; 30)</td><td>[30; 60)</td><td>[60; 90)</td><td>[90; 120)</td></tr><tr><td>Số khách hàng</td><td>3</td><td>15</td><td>10</td><td>7</td></tr></table>"
+  },
+  {
+    "bbox": [
+      553,
+      969,
+      1094,
+      1010
+    ],
+    "category": "Caption",
+    "text": "Bảng 3.1. Số tiền khách hàng mua xăng"
+  },
+  {
+    "bbox": [
+      148,
+      1025,
+      1497,
+      1113
+    ],
+    "category": "Text",
+    "text": "Dựa trên mẫu số liệu ghép nhóm này, làm thế nào để ước lượng các số đặc trưng đo xu thế trung tâm (số trung bình, trung vị, tứ phân vị, mốt) cho mẫu số liệu gốc?"
+  },
+  {
+    "bbox": [
+      148,
+      1125,
+      679,
+      1170
+    ],
+    "category": "Text",
+    "text": "Chúng ta cùng tìm hiểu vấn đề này!"
+  },
+  {
+    "bbox": [
+      148,
+      1209,
+      1086,
+      1271
+    ],
+    "category": "Section-header",
+    "text": "1. SỐ TRUNG BÌNH CỦA MẪU SỐ LIỆU GHÉP NHÓM"
+  },
+  {
+    "bbox": [
+      108,
+      1294,
+      148,
+      1334
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      148,
+      1296,
+      1086,
+      1372
+    ],
+    "category": "Text",
+    "text": "H01. Khảo sát thời gian tự học của các học sinh trong lớp theo mẫu bên."
+  },
+  {
+    "bbox": [
+      148,
+      1389,
+      1086,
+      1434
+    ],
+    "category": "List-item",
+    "text": "a) Hãy lập bảng thống kê cho mẫu số liệu ghép nhóm thủ được."
+  },
+  {
+    "bbox": [
+      148,
+      1446,
+      1086,
+      1531
+    ],
+    "category": "List-item",
+    "text": "b) Có thể tính chính xác thời gian tự học trung bình của các học sinh trong lớp không?"
+  },
+  {
+    "bbox": [
+      148,
+      1545,
+      1086,
+      1629
+    ],
+    "category": "List-item",
+    "text": "c) Có cách nào tính gần đúng thời gian tự học trung bình của các học sinh trong lớp dựa trên mẫu số liệu ghép nhóm này không?"
+  },
+  {
+    "bbox": [
+      148,
+      1645,
+      567,
+      1690
+    ],
+    "category": "Text",
+    "text": "Cho mẫu số liệu ghép nhóm"
+  },
+  {
+    "bbox": [
+      150,
+      1707,
+      1083,
+      1812
+    ],
+    "category": "Table",
+    "text": "<table><tr><td>Nhóm</td><td>[a<sub>1</sub>; a<sub>2</sub>)</td><td>...</td><td>[a<sub>i</sub>; a<sub>i+1</sub>)</td><td>...</td><td>[a<sub>k</sub>; a<sub>k+1</sub>)</td></tr><tr><td>Tần số</td><td>m<sub>1</sub></td><td>...</td><td>m<sub>i</sub></td><td>...</td><td>m<sub>k</sub></td></tr></table>"
+  },
+  {
+    "bbox": [
+      562,
+      1828,
+      689,
+      1863
+    ],
+    "category": "Caption",
+    "text": "Bảng 3.2"
+  },
+  {
+    "bbox": [
+      1130,
+      1296,
+      1514,
+      1370
+    ],
+    "category": "Text",
+    "text": "Mối ngày em tự học trong bao nhiêu giờ?"
+  },
+  {
+    "bbox": [
+      1130,
+      1372,
+      1345,
+      1406
+    ],
+    "category": "List-item",
+    "text": "A. Dưới 1,5 giờ."
+  },
+  {
+    "bbox": [
+      1130,
+      1408,
+      1514,
+      1442
+    ],
+    "category": "List-item",
+    "text": "B. Từ 1,5 giờ đến dưới 3 giờ."
+  },
+  {
+    "bbox": [
+      1130,
+      1444,
+      1514,
+      1479
+    ],
+    "category": "List-item",
+    "text": "C. Từ 3 giờ đến dưới 4,5 giờ."
+  },
+  {
+    "bbox": [
+      1130,
+      1481,
+      1410,
+      1515
+    ],
+    "category": "List-item",
+    "text": "D. Từ 4,5 giờ trở lên."
+  },
+  {
+    "bbox": [
+      1140,
+      1558,
+      1471,
+      1806
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      405,
+      1902,
+      1203,
+      1948
+    ],
+    "category": "Text",
+    "text": "Số trung bình của mẫu số liệu ghép nhóm kí hiệu là $\\bar{x}$."
+  },
+  {
+    "bbox": [
+      658,
+      1958,
+      960,
+      2037
+    ],
+    "category": "Formula",
+    "text": "$$\n\\bar{x} = \\frac{m_1 x_1 + \\dots + m_k x_k}{n}\n$$"
+  },
+  {
+    "bbox": [
+      405,
+      2034,
+      1162,
+      2148
+    ],
+    "category": "Text",
+    "text": "trong đó, $n = m_1 + \\dots + m_k$ là cỡ mẫu và $x_i = \\frac{a_i + a_{i+1}}{2}$ (với $i = 1, \\dots, k$) là giá trị đại diện của nhóm $[a_i; a_{i+1})$."
+  },
+  {
+    "bbox": [
+      93,
+      2204,
+      135,
+      2238
+    ],
+    "category": "Page-footer",
+    "text": "62"
+  }
+]

@@ -1,0 +1,222 @@
+[
+  {
+    "bbox": [
+      126,
+      183,
+      1319,
+      329
+    ],
+    "category": "Section-header",
+    "text": "Bài 19 CÔNG THỨC XÁC SUẤT TOÀN PHẦN VÀ CÔNG THỨC BAYES"
+  },
+  {
+    "bbox": [
+      188,
+      414,
+      404,
+      462
+    ],
+    "category": "Section-header",
+    "text": "THUẬT NGỮ"
+  },
+  {
+    "bbox": [
+      188,
+      475,
+      497,
+      548
+    ],
+    "category": "List-item",
+    "text": "- Công thức xác suất toàn phần"
+  },
+  {
+    "bbox": [
+      188,
+      561,
+      438,
+      600
+    ],
+    "category": "List-item",
+    "text": "- Sơ đồ hình cây"
+  },
+  {
+    "bbox": [
+      188,
+      617,
+      468,
+      653
+    ],
+    "category": "List-item",
+    "text": "- Công thức Bayes"
+  },
+  {
+    "bbox": [
+      598,
+      408,
+      961,
+      458
+    ],
+    "category": "Section-header",
+    "text": "KIỂN THỨC, KĨ NĂNG"
+  },
+  {
+    "bbox": [
+      598,
+      473,
+      1453,
+      548
+    ],
+    "category": "List-item",
+    "text": "- Mô tả và biết vận dụng công thức xác suất toàn phần vào các tình huống có nội dung thực tiễn."
+  },
+  {
+    "bbox": [
+      598,
+      561,
+      1453,
+      635
+    ],
+    "category": "List-item",
+    "text": "- Nắm được và biết vận dụng công thức Bayes vào các tình huống có nội dung thực tiễn."
+  },
+  {
+    "bbox": [
+      150,
+      738,
+      810,
+      788
+    ],
+    "category": "Section-header",
+    "text": "1. CÔNG THỨC XÁC SUẤT TOÀN PHẦN"
+  },
+  {
+    "bbox": [
+      150,
+      825,
+      564,
+      1378
+    ],
+    "category": "Text",
+    "text": "Số khán giả đến xem buổi biểu diễn ca nhạc ngoài trời phụ thuộc vào thời tiết. Giả sử, nếu trời khônga thì xác suất để bán hết vé là 0,9; còn nếu trờia thì xác suất để bán hết vé chỉ là 0,4. Dự báo thời tiết cho thấy xác suất để trờia vào buổi biểu diễn là 0,75. Nhà tổ chức sự kiện quan tâm đến xác suất để bán được hết vé là bao nhiêu."
+  },
+  {
+    "bbox": [
+      150,
+      1397,
+      564,
+      1521
+    ],
+    "category": "Text",
+    "text": "Công thức xác suất trong Mục 1 sẽ trả lời cho ta câu hỏi đó."
+  },
+  {
+    "bbox": [
+      664,
+      825,
+      1495,
+      1478
+    ],
+    "category": "Table",
+    "text": "<table><thead><tr><th>Hiện tại</th><th>Theo giờ</th><th>Ngày mai</th><th>3 ngày tới</th><th>5 ngày tới</th><th>7 ngày tới</th></tr></thead><tbody><tr><td colspan=\"6\">Thời tiết Hà Nội ngày mai</td></tr><tr><td>01:00</td><td>25°/ 25°</td><td>Mua nhẹ</td><td></td><td>34 %</td><td>18.47 km/h</td></tr><tr><td>04:00</td><td>24°/ 24°</td><td>Mây cụm</td><td></td><td>6 %</td><td>11.45 km/h</td></tr><tr><td>07:00</td><td>24°/ 25°</td><td>Mây cụm</td><td></td><td>22 %</td><td>10.51 km/h</td></tr><tr><td>10:00</td><td>26°/ 26°</td><td>Mua nhẹ</td><td></td><td>64 %</td><td>11.16 km/h</td></tr><tr><td>13:00</td><td>26°/ 26°</td><td>Mua nhẹ</td><td></td><td>78 %</td><td>9.4 km/h</td></tr><tr><td>16:00</td><td>27°/ 28°</td><td>Mua nhẹ</td><td></td><td>31 %</td><td>10.19 km/h</td></tr><tr><td>19:00</td><td>25°/ 26°</td><td>Mây cụm</td><td></td><td>1 %</td><td>5.83 km/h</td></tr><tr><td>22:00</td><td>23°/ 23°</td><td>Mua nhẹ</td><td></td><td>33 %</td><td>8.6 km/h</td></tr></tbody></table>"
+  },
+  {
+    "bbox": [
+      803,
+      1490,
+      1311,
+      1574
+    ],
+    "category": "Caption",
+    "text": "Hình 6.1. Minh hoạ về dự báo thời tiết (Ảnh: https://thoitiet.edu.vn/)"
+  },
+  {
+    "bbox": [
+      150,
+      1601,
+      886,
+      1644
+    ],
+    "category": "Section-header",
+    "text": "H01. Hình thành công thức xác suất toàn phần"
+  },
+  {
+    "bbox": [
+      150,
+      1660,
+      1352,
+      1704
+    ],
+    "category": "Text",
+    "text": "Gọi A là biến cố “Trờia” và B là biến cố “Bán hết vé” trong tình huống mở đầu."
+  },
+  {
+    "bbox": [
+      150,
+      1714,
+      737,
+      1775
+    ],
+    "category": "Text",
+    "text": "a) Tính $P(A)$, $P(\\bar{A})$, $P(B|A)$, $P(B|\\bar{A})$."
+  },
+  {
+    "bbox": [
+      150,
+      1780,
+      1482,
+      1825
+    ],
+    "category": "Text",
+    "text": "b) Trong hai xác suất $P(A)$ và $P(B)$, nhà tổ chức sự kiện quan tâm đến xác suất nào nhất?"
+  },
+  {
+    "bbox": [
+      150,
+      1840,
+      1497,
+      1926
+    ],
+    "category": "Text",
+    "text": "Dựa trên các dữ kiện đã biết, có thể tính được $P(B)$ hay không? Công thức sau đây giúp ta trả lời cho câu hỏi này."
+  },
+  {
+    "bbox": [
+      404,
+      1970,
+      1172,
+      2012
+    ],
+    "category": "Text",
+    "text": "Cho hai biến cố A và B. Khi đó, ta có công thức sau:"
+  },
+  {
+    "bbox": [
+      548,
+      2024,
+      1095,
+      2073
+    ],
+    "category": "Formula",
+    "text": "$$ P(B) = P(A) \\cdot P(B|A) + P(\\bar{A}) \\cdot P(B|\\bar{A}). $$"
+  },
+  {
+    "bbox": [
+      404,
+      2089,
+      1241,
+      2132
+    ],
+    "category": "Text",
+    "text": "Công thức trên được gọi là công thức xác suất toàn phần."
+  },
+  {
+    "bbox": [
+      94,
+      2207,
+      133,
+      2241
+    ],
+    "category": "Page-footer",
+    "text": "72"
+  }
+]

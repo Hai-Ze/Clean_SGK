@@ -1,0 +1,336 @@
+[
+  {
+    "bbox": [
+      198,
+      219,
+      1448,
+      299
+    ],
+    "category": "List-item",
+    "text": "- Trong mặt phẳng toạ độ Oxy, tập hợp các điểm có toạ độ là nghiệm của bất phương trình $ax + by \\le c$ được gọi là **miền nghiệm** của bất phương trình đó."
+  },
+  {
+    "bbox": [
+      198,
+      303,
+      1449,
+      382
+    ],
+    "category": "List-item",
+    "text": "- Người ta chứng minh được rằng đường thẳng $d$ có phương trình $ax + by = c$ chia mặt phẳng toạ độ Oxy thành hai half mặt phẳng bờ $d$:"
+  },
+  {
+    "bbox": [
+      237,
+      384,
+      1397,
+      466
+    ],
+    "category": "List-item",
+    "text": "- Một half mặt phẳng (không kể bờ $d$) gồm các điểm có toạ độ $(x; y)$ thoả mãn $ax + by > c$;"
+  },
+  {
+    "bbox": [
+      237,
+      467,
+      1397,
+      549
+    ],
+    "category": "List-item",
+    "text": "- Nửa mặt phẳng còn lại (không kể bờ $d$) gồm các điểm có toạ độ $(x; y)$ thoả mãn $ax + by < c$."
+  },
+  {
+    "bbox": [
+      237,
+      551,
+      1041,
+      594
+    ],
+    "category": "Text",
+    "text": "Bờ $d$ gồm các điểm có toạ độ $(x; y)$ thoả mãn $ax + by = c$."
+  },
+  {
+    "bbox": [
+      142,
+      633,
+      182,
+      675
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      182,
+      632,
+      1381,
+      676
+    ],
+    "category": "Text",
+    "text": "Ví dụ 3. Biểu diễn miền nghiệm của bất phương trình $x + y \\ge 100$ trên mặt phẳng toạ độ."
+  },
+  {
+    "bbox": [
+      182,
+      695,
+      352,
+      734
+    ],
+    "category": "Text",
+    "text": "Giải (H.2.2)"
+  },
+  {
+    "bbox": [
+      182,
+      740,
+      1013,
+      823
+    ],
+    "category": "Text",
+    "text": "Ta biểu diễn miền nghiệm của bất phương trình bậc nhất hai ẩn $x + y \\ge 100$ như sau:"
+  },
+  {
+    "bbox": [
+      182,
+      829,
+      1013,
+      912
+    ],
+    "category": "Text",
+    "text": "Bước 1. Vẽ đường thẳng $d: x + y = 100$ trên mặt phẳng toạ độ Oxy."
+  },
+  {
+    "bbox": [
+      182,
+      917,
+      1013,
+      1037
+    ],
+    "category": "Text",
+    "text": "Bước 2. Lấy một điểm bất kì không thuộc $d$ trên mặt phẳng rồi thay vào biểu thức $x + y$. Chẳng hạn, lấy $O(0;0)$, ta có: $0 + 0 < 100$."
+  },
+  {
+    "bbox": [
+      182,
+      1055,
+      1013,
+      1139
+    ],
+    "category": "Text",
+    "text": "Do đó miền nghiệm của bất phương trình đã cho là half mặt phẳng bờ $d$ không chứa gốc toạ độ (miền không bị gạch)."
+  },
+  {
+    "bbox": [
+      1038,
+      711,
+      1461,
+      1092
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      1188,
+      1104,
+      1303,
+      1135
+    ],
+    "category": "Caption",
+    "text": "Hình 2.2"
+  },
+  {
+    "bbox": [
+      202,
+      1181,
+      1129,
+      1263
+    ],
+    "category": "Text",
+    "text": "Cách biểu diễn miền nghiệm của bất phương trình bậc nhất hai ẩn $ax + by \\le c$."
+  },
+  {
+    "bbox": [
+      202,
+      1263,
+      1066,
+      1305
+    ],
+    "category": "List-item",
+    "text": "- Vẽ đường thẳng $d: ax + by = c$ trên mặt phẳng toạ độ Oxy."
+  },
+  {
+    "bbox": [
+      202,
+      1305,
+      806,
+      1349
+    ],
+    "category": "List-item",
+    "text": "- Lấy một điểm $M_0(x_0; y_0)$ không thuộc $d$."
+  },
+  {
+    "bbox": [
+      202,
+      1349,
+      689,
+      1391
+    ],
+    "category": "List-item",
+    "text": "- Tính $ax_0 + by_0$ và so sánh với $c$."
+  },
+  {
+    "bbox": [
+      202,
+      1391,
+      1132,
+      1513
+    ],
+    "category": "List-item",
+    "text": "- Nếu $ax_0 + by_0 < c$ thì half mặt phẳng bờ $d$ chứa $M_0$ là miền nghiệm của bất phương trình. Nếu $ax_0 + by_0 > c$ thì half mặt phẳng bờ $d$ không chứa $M_0$ là miền nghiệm của bất phương trình."
+  },
+  {
+    "bbox": [
+      1178,
+      1175,
+      1461,
+      1281
+    ],
+    "category": "List-item",
+    "text": "- Nếu $c \\ne 0$, ta thường chọn $M_0$ chính là gốc toạ độ."
+  },
+  {
+    "bbox": [
+      1178,
+      1287,
+      1461,
+      1394
+    ],
+    "category": "List-item",
+    "text": "- Nếu $c = 0$, ta thường chọn $M_0$ có toạ độ (1; 0) hoặc (0; 1)."
+  },
+  {
+    "bbox": [
+      1287,
+      1404,
+      1446,
+      1547
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      142,
+      1555,
+      182,
+      1597
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      182,
+      1553,
+      1384,
+      1597
+    ],
+    "category": "Text",
+    "text": "Ví dụ 4. Biểu diễn miền nghiệm của bất phương trình $5x - 7y \\le 0$ trên mặt phẳng toạ độ."
+  },
+  {
+    "bbox": [
+      182,
+      1615,
+      352,
+      1654
+    ],
+    "category": "Text",
+    "text": "Giải (H.2.3)"
+  },
+  {
+    "bbox": [
+      182,
+      1660,
+      992,
+      1742
+    ],
+    "category": "Text",
+    "text": "Bước 1. Vẽ đường thẳng $d: 5x - 7y = 0$ trên mặt phẳng toạ độ Oxy."
+  },
+  {
+    "bbox": [
+      182,
+      1748,
+      992,
+      1832
+    ],
+    "category": "Text",
+    "text": "Bước 2. Lấy điểm $M_0(0; 1)$ không thuộc $d$ và thay $x = 0$, $y = 1$ vào biểu thức $5x - 7y$ ta được: $5 \\cdot 0 - 7 \\cdot 1 = -7 < 0$."
+  },
+  {
+    "bbox": [
+      182,
+      1838,
+      992,
+      1922
+    ],
+    "category": "Text",
+    "text": "Do đó miền nghiệm của bất phương trình là half mặt phẳng bờ $d$ chứa điểm $M_0$ (miền không bị gạch)."
+  },
+  {
+    "bbox": [
+      182,
+      1928,
+      992,
+      2050
+    ],
+    "category": "Text",
+    "text": "Chú ý. Miền nghiệm của bất phương trình $ax + by < c$ là miền nghiệm của bất phương trình $ax + by \\le c$ bỏ đi đường thẳng $ax + by = c$ và biểu diễn đường thẳng bằng nét đứt."
+  },
+  {
+    "bbox": [
+      1032,
+      1624,
+      1488,
+      2000
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      1206,
+      2011,
+      1318,
+      2042
+    ],
+    "category": "Caption",
+    "text": "Hình 2.3"
+  },
+  {
+    "bbox": [
+      142,
+      2065,
+      182,
+      2107
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      182,
+      2063,
+      1459,
+      2107
+    ],
+    "category": "Text",
+    "text": "Lerney tập 2. Biểu diễn miền nghiệm của bất phương trình $2x + y < 200$ trên mặt phẳng toạ độ."
+  },
+  {
+    "bbox": [
+      129,
+      2153,
+      169,
+      2186
+    ],
+    "category": "Page-footer",
+    "text": "24"
+  }
+]

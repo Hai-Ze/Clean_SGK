@@ -1,0 +1,208 @@
+[
+  {
+    "bbox": [
+      165,
+      134,
+      1265,
+      252
+    ],
+    "category": "Text",
+    "text": "- Hình biểu diễn của hình thang $ABCD$ với $AB // CD$ là một hình thang $A'B'C'D'$ với $A'B' // C'D'$ thoả mãn $\\frac{AB}{CD} = \\frac{A'B'}{C'D'}$."
+  },
+  {
+    "bbox": [
+      165,
+      259,
+      746,
+      298
+    ],
+    "category": "Text",
+    "text": "- Hình biểu diễn của hình tròn là hình elip."
+  },
+  {
+    "bbox": [
+      128,
+      318,
+      255,
+      357
+    ],
+    "category": "Section-header",
+    "text": "## B. VÍ DỤ"
+  },
+  {
+    "bbox": [
+      128,
+      376,
+      1267,
+      515
+    ],
+    "category": "List-item",
+    "text": "**Ví dụ 1.** Cho hình bình hành $ABCD$. Qua $A, B, C, D$ vẽ các đường thẳng $a, b, c, d$interfering. Một mặt phẳng cắt bốn đường thẳng $a, b, c, d$ lần lượt tại $A', B', C', D'$ (H.4.29). Chứng minh rằng $A'B'C'D'$ là hình bình hành."
+  },
+  {
+    "bbox": [
+      128,
+      536,
+      189,
+      566
+    ],
+    "category": "Text",
+    "text": "**Giải**"
+  },
+  {
+    "bbox": [
+      165,
+      575,
+      755,
+      840
+    ],
+    "category": "Text",
+    "text": "Ta thấy $A', B', C', D'$ lần lượt là hình chiếu của $A, B, C, D$ lên mặt phẳng ($A'B'C'D'$) theo phương $a$. Do đó $A'B'C'D'$ là hình chiếu song song của hình bình hành $ABCD$. Vì phép chiếu song song biến hình bình hành thành hình bình hành (xem SGK, Bass 14, Ví dụ 2) nên $A'B'C'D'$ là hình bình hành."
+  },
+  {
+    "bbox": [
+      128,
+      840,
+      755,
+      1055
+    ],
+    "category": "List-item",
+    "text": "**Nhận xét.** Trong Ví dụ 1, để chứng minh tứ giác $A'B'C'D'$ là hình bình hành ta có thể sử dụng các tính chất của hai mặt phẳng song song (xem Bass 13, Bass tập 4.29). Tuy nhiên việc sử dụng phép chiếu song song cho ta một lời giải ngắn hạn hơn."
+  },
+  {
+    "bbox": [
+      780,
+      524,
+      1265,
+      916
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      974,
+      932,
+      1112,
+      962
+    ],
+    "category": "Caption",
+    "text": "Hình 4.29"
+  },
+  {
+    "bbox": [
+      128,
+      1067,
+      1265,
+      1135
+    ],
+    "category": "List-item",
+    "text": "**Ví dụ 2.** Trong các hình sau, hình nào là hình biểu diễn của một hình hộp? thích vì sao."
+  },
+  {
+    "bbox": [
+      165,
+      1166,
+      537,
+      1352
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      337,
+      1362,
+      367,
+      1396
+    ],
+    "category": "Text",
+    "text": "a)"
+  },
+  {
+    "bbox": [
+      612,
+      1169,
+      920,
+      1352
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      751,
+      1362,
+      779,
+      1396
+    ],
+    "category": "Text",
+    "text": "b)"
+  },
+  {
+    "bbox": [
+      1024,
+      1144,
+      1234,
+      1352
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      1116,
+      1362,
+      1143,
+      1396
+    ],
+    "category": "Text",
+    "text": "c)"
+  },
+  {
+    "bbox": [
+      647,
+      1404,
+      785,
+      1434
+    ],
+    "category": "Caption",
+    "text": "Hình 4.30"
+  },
+  {
+    "bbox": [
+      128,
+      1443,
+      189,
+      1473
+    ],
+    "category": "Text",
+    "text": "**Giải**"
+  },
+  {
+    "bbox": [
+      165,
+      1482,
+      1265,
+      1598
+    ],
+    "category": "Text",
+    "text": "Vì các mặt của hình hộp đều là hình bình hành nên các hình biểu diễn của chúng cũng là hình bình hành. Suy ra chỉ có $Hình 4.30b$ là hình biểu diễn của một hình hộp."
+  },
+  {
+    "bbox": [
+      128,
+      1613,
+      1265,
+      1758
+    ],
+    "category": "List-item",
+    "text": "**Chú ý.** Để xác định/vẽ đúng hình biểu diễn của một hình ta phải tuân thủ các tính chất của phép chiếu song song, ví dụ như phép chiếu song song bảo toàn tính song song của hai đường thẳng, phép chiếu song song bảo toàn tỉ số độ dài của các đoạn thẳng..."
+  },
+  {
+    "bbox": [
+      128,
+      1823,
+      161,
+      1850
+    ],
+    "category": "Page-footer",
+    "text": "70"
+  }
+]

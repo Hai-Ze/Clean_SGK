@@ -1,0 +1,215 @@
+[
+  {
+    "bbox": [
+      166,
+      171,
+      1014,
+      508
+    ],
+    "category": "Text",
+    "text": "Cho hai mặt phẳng song song ($\\alpha$) và ($\\alpha'$). Trên ($\\alpha$) cho đa giác lồi $A_1A_2\\dots A_n$. Qua các định $A_1, A_2, \\dots, A_n$ vẽ các đường thẳng đối một song song và cắt mặt phẳng ($\\alpha'$) tại $A'_1, A'_2, \\dots, A'_n$. Hình gồm hai đa giác $A_1A_2\\dots A_n, A'_1A'_2\\dots A'_n$ và các tức giác $A_1A'_1A'_2A_2, A_2A'_2A'_3A_3, \\dots, A_nA'_nA'_1A_1$ được gọi là hình lăng trụ và kí hiệu là $A_1A_2\\dots A_nA'_1A'_2\\dots A'_n$ (H.4.50)."
+  },
+  {
+    "bbox": [
+      166,
+      524,
+      1014,
+      765
+    ],
+    "category": "List-item",
+    "text": "- Các điểm $A_1, A_2, \\dots, A_n$ và $A'_1, A'_2, \\dots, A'_n$ được gọi là các định, các đoạn thẳng $A_1A'_1, A_2A'_2, \\dots, A_nA'_n$ được gọi là các cạnh bên, các đoạn thẳng $A_1A_2, A_2A_3, \\dots, A_nA_1$ và $A'_1A'_2, A'_2A'_3, \\dots, A'_nA'_1$ được gọi là các cạnh đáy của hình lăng trụ."
+  },
+  {
+    "bbox": [
+      166,
+      782,
+      1014,
+      874
+    ],
+    "category": "List-item",
+    "text": "- Hai đa giác $A_1A_2\\dots A_n$ và $A'_1A'_2\\dots A'_n$ được gọi là hai mặt đáy của hình lăng trụ."
+  },
+  {
+    "bbox": [
+      166,
+      893,
+      1014,
+      984
+    ],
+    "category": "List-item",
+    "text": "- Các tức giác $A_1A'_1A'_2A_2, A_2A'_2A'_3A_3, \\dots, A_nA'_nA'_1A_1$ được gọi là các mặt bên của hình lăng trụ."
+  },
+  {
+    "bbox": [
+      1054,
+      158,
+      1528,
+      584
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      1207,
+      598,
+      1345,
+      630
+    ],
+    "category": "Caption",
+    "text": "Hình 4.50"
+  },
+  {
+    "bbox": [
+      1100,
+      727,
+      1485,
+      911
+    ],
+    "category": "Text",
+    "text": "Hình lăng trụ có đáy là tam giác được gọi là hình lăng trụ tam giác, hình lăng trụ có đáy là tức giác được gọi là hình lăng trụ tức giác."
+  },
+  {
+    "bbox": [
+      1146,
+      948,
+      1389,
+      1188
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      111,
+      1034,
+      184,
+      1109
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      192,
+      1061,
+      1034,
+      1189
+    ],
+    "category": "Text",
+    "text": "Hãy giải thích tại sao các mặt bên của hình lăng trụ là hình bình hành, từ đó suy ra các cạnh bên đối một song song và có độ dài bằng nhau."
+  },
+  {
+    "bbox": [
+      150,
+      1228,
+      1032,
+      1316
+    ],
+    "category": "Text",
+    "text": "**Chú ý.** Tên của hình lăng trụ được gọi dựa theo tên của đa giác đáy."
+  },
+  {
+    "bbox": [
+      105,
+      1393,
+      146,
+      1437
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      148,
+      1393,
+      1034,
+      1565
+    ],
+    "category": "Text",
+    "text": "**Ví dụ 5.** Cho hình lăng trụ tam giác $ABC.A'B'C'$. Một mặt phẳng song song với mặt đáy của hình lăng trụ cắt các cạnh bên của hình lăng trụ lần lượt tại $A'', B'', C''$ (H.4.51). Chứng minh rằng $ABC.A''B''C''$ là hình lăng trụ."
+  },
+  {
+    "bbox": [
+      150,
+      1582,
+      217,
+      1618
+    ],
+    "category": "Text",
+    "text": "**Giải**"
+  },
+  {
+    "bbox": [
+      148,
+      1641,
+      1034,
+      1812
+    ],
+    "category": "Text",
+    "text": "Vì các cạnh bên của hình lăng trụ $ABC.A'B'C'$ đối một song song nên $AA'', BB'', CC''$ đối một song song. Мặt phẳng ($ABC$) song song với mặt phẳng ($A''B''C''$) nên $ABC.A''B''C''$ là hình lăng trụ."
+  },
+  {
+    "bbox": [
+      1085,
+      1272,
+      1502,
+      1786
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      1218,
+      1790,
+      1350,
+      1822
+    ],
+    "category": "Caption",
+    "text": "Hình 4.51"
+  },
+  {
+    "bbox": [
+      115,
+      1862,
+      155,
+      1904
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      157,
+      1859,
+      1505,
+      1948
+    ],
+    "category": "Text",
+    "text": "**Lpolation 5.** Cho hình lăng trụ tam giác $ABC.A'B'C'$. Gọi $M$ và $M'$ lần lượt là trung điểm của $BC$ và $B'C'$. Chứng minh rằng $AMC.A'M'C'$ là hình lăng trụ."
+  },
+  {
+    "bbox": [
+      115,
+      1996,
+      155,
+      2038
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      157,
+      1996,
+      1492,
+      2040
+    ],
+    "category": "Text",
+    "text": "**H07.** Hình ảnh nào trong HĐ6 gọi nên hình ảnh về hình lăng trụ có đáy là hình bình hành?"
+  },
+  {
+    "bbox": [
+      93,
+      2204,
+      135,
+      2239
+    ],
+    "category": "Page-footer",
+    "text": "92"
+  }
+]

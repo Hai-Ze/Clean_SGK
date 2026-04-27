@@ -1,0 +1,91 @@
+[
+  {
+    "bbox": [
+      103,
+      141,
+      363,
+      360
+    ],
+    "category": "Page-header",
+    "text": "KẾT NỐI TRI THỨC\nVỚI CUỘC SỐNG"
+  },
+  {
+    "bbox": [
+      497,
+      153,
+      1519,
+      319
+    ],
+    "category": "Page-header",
+    "text": "HÀ HUY KHOÁI (Tổng Chủ biên)\nCUNG THẾ ANH - TRẦN VĂN TẤN - ĐĂNG HÙNG THẤNG (đồng Chủ biên)\nTRẦN MẠNH CƯỜNG - LÊ VĂN CƯỜNG - NGUYỂN ĐẠT ĐĂNG - LÊ VĂN HIỆN\nPHAN THANH HỔNG - TRẦN ĐÌNH KẾ - PHẠM ANH MINH - NGUYỂN THỊ KIM SƠN"
+  },
+  {
+    "bbox": [
+      228,
+      460,
+      1024,
+      749
+    ],
+    "category": "Section-header",
+    "text": "TOÁN"
+  },
+  {
+    "bbox": [
+      1165,
+      548,
+      1388,
+      804
+    ],
+    "category": "Text",
+    "text": "12\nTẬP HAI"
+  },
+  {
+    "bbox": [
+      0,
+      830,
+      1646,
+      2051
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      1147,
+      1160,
+      1502,
+      1283
+    ],
+    "category": "Formula",
+    "text": "$$\nP(A|B) = \\frac{P(AB)}{P(B)}\n$$"
+  },
+  {
+    "bbox": [
+      103,
+      2072,
+      196,
+      2197
+    ],
+    "category": "Page-footer",
+    "text": "GD"
+  },
+  {
+    "bbox": [
+      209,
+      2147,
+      871,
+      2197
+    ],
+    "category": "Page-footer",
+    "text": "NHÀ XUẤT BẢN GIÁO DỤC VIỆT NAM"
+  },
+  {
+    "bbox": [
+      1283,
+      1953,
+      1527,
+      2204
+    ],
+    "category": "Page-footer",
+    "text": "NHÀ XUẤT BẢN GIÁO DỤC VIỆT NAM\nBẢN MẪU\nTháng 1 - 2024"
+  }
+]

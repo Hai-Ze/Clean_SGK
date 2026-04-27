@@ -1,0 +1,192 @@
+[
+  {
+    "bbox": [
+      116,
+      153,
+      291,
+      194
+    ],
+    "category": "Section-header",
+    "text": "## C - Bios"
+  },
+  {
+    "bbox": [
+      116,
+      216,
+      1223,
+      309
+    ],
+    "category": "List-item",
+    "text": "7.33. Cho hình chóp $S.ABC$ có $SA \\perp (ABC)$; $AB = a$; $AC = a\\sqrt{2}$ và $\\widehat{SBA} = 60^\\circ$, $\\widehat{BAC} = 45^\\circ$. Tính theo $a$ thể tích khối chóp $S.ABC$."
+  },
+  {
+    "bbox": [
+      116,
+      323,
+      1231,
+      438
+    ],
+    "category": "List-item",
+    "text": "7.34. Cho khối chóp đều $S.ABCD$ có đáy $ABCD$ là hình vuông cạnh bằng $a$, góc giữa mặt phẳng ($SCD$) và mặt phẳng ($ABCD$) bằng $60^\\circ$. Tính theo $a$ thể tích khối chóp $S.ABCD$."
+  },
+  {
+    "bbox": [
+      116,
+      454,
+      1227,
+      535
+    ],
+    "category": "List-item",
+    "text": "7.35. Cho hình lăng trụ $ABC.A'B'C'$ có $A'B'C'$ và $AA'C'$ là hai tam giác đều cạnh $a$. Biết $(ACC'A') \\perp (A'B'C')$. Tính theo $a$ thể tích khối lăng trụ $ABC.A'B'C'$."
+  },
+  {
+    "bbox": [
+      116,
+      553,
+      1225,
+      648
+    ],
+    "category": "List-item",
+    "text": "7.36. Cho tức diện $OABC$ có $OA = OB = OC = a$ và $\\widehat{AOB} = 90^\\circ$; $\\widehat{BOC} = 60^\\circ$; $\\widehat{COA} = 120^\\circ$. Tính theo $a$ thể tích khối tức diện $OABC$."
+  },
+  {
+    "bbox": [
+      116,
+      666,
+      1227,
+      838
+    ],
+    "category": "List-item",
+    "text": "7.37. Cho hình chóp $S.ABCD$ có đáy $ABCD$ là hình thoi tâm $O$, biết $SO \\perp (ABCD)$, $AC = 2a\\sqrt{3}$, $BD = 2a$ và khoảng cách từ điểm $A$ đến mặt phẳng ($SBC$) bằng $\\frac{a\\sqrt{3}}{2}$. Tính theo $a$ thể tích khối chóp $S.ABCD$."
+  },
+  {
+    "bbox": [
+      116,
+      861,
+      1231,
+      985
+    ],
+    "category": "List-item",
+    "text": "7.38. Cho hình chóp $S.ABC$ có $SA \\perp (ABC)$, $SA = a$ và đáy $ABC$ là tam giác vuông tại $A$, $AB = a$, $AC = a\\sqrt{3}$. Kẻ $AM$ vuông góc với $SB$ tại $M$, $AN$ vuông góc với $SC$ tại $N$. Tính theo $a$ thể tích khối chóp $S.AMN$."
+  },
+  {
+    "bbox": [
+      116,
+      1004,
+      1227,
+      1096
+    ],
+    "category": "List-item",
+    "text": "7.39. Cho hình chóp $S.ABC$ có $SA \\perp (ABC)$ và $\\widehat{BAC} = 60^\\circ$, biết diện tích các tam giác $ABC$, $SAB$ và $SAC$ lần lượt là $3\\sqrt{3}$; $9$; $12$. Tính thể tích khối chóp $S.ABC$."
+  },
+  {
+    "bbox": [
+      116,
+      1111,
+      1231,
+      1262
+    ],
+    "category": "List-item",
+    "text": "7.40. Người ta cắt bỏ bốn hình vuông cùng kích thước ở bốn góc của một tấm tôn hình vuông có cạnh $1 \\text{ m}$ để gò lại thành mộtchiếclùng có dạng hình hộphữ nhật không nắp. Hỏi cạnh của các hình vuông cần bỏ đi có độ dài bằng bao nhiêu để thùng hình hộphận nhận được có thể tích lớn nhất?"
+  },
+  {
+    "bbox": [
+      378,
+      1329,
+      967,
+      1386
+    ],
+    "category": "Section-header",
+    "text": "## BÀI TẬP CUỐI CHƯƠNG VII"
+  },
+  {
+    "bbox": [
+      116,
+      1420,
+      381,
+      1462
+    ],
+    "category": "Section-header",
+    "text": "### A - Trắc nghiệm"
+  },
+  {
+    "bbox": [
+      116,
+      1484,
+      1231,
+      1563
+    ],
+    "category": "List-item",
+    "text": "7.41. Cho đường thẳng $a$ vuông góc với mặt phẳng ($P$), đường thẳng $b$ song song với mặt phẳng ($P$). Góc giữa hai đường thẳng $a$ và $b$ bằng"
+  },
+  {
+    "bbox": [
+      154,
+      1572,
+      254,
+      1604
+    ],
+    "category": "List-item",
+    "text": "A. $30^\\circ$."
+  },
+  {
+    "bbox": [
+      419,
+      1572,
+      517,
+      1604
+    ],
+    "category": "List-item",
+    "text": "B. $90^\\circ$."
+  },
+  {
+    "bbox": [
+      721,
+      1572,
+      819,
+      1604
+    ],
+    "category": "List-item",
+    "text": "C. $60^\\circ$."
+  },
+  {
+    "bbox": [
+      1024,
+      1572,
+      1104,
+      1604
+    ],
+    "category": "List-item",
+    "text": "D. $0^\\circ$."
+  },
+  {
+    "bbox": [
+      116,
+      1625,
+      1231,
+      1704
+    ],
+    "category": "List-item",
+    "text": "7.42. Cho đường thẳng $a$ vuông góc với mặt phẳng ($P$), đường thẳng $b$ vuông góc với đường thẳng $a$. Phát biểu nào sau đây là đúng?"
+  },
+  {
+    "bbox": [
+      154,
+      1711,
+      664,
+      1751
+    ],
+    "category": "List-item",
+    "text": "A. Đường thẳng $b$ cắt mặt phẳng ($P$)."
+  },
+  {
+    "bbox": [
+      1196,
+      1804,
+      1227,
+      1831
+    ],
+    "category": "Page-footer",
+    "text": "41"
+  }
+]

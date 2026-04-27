@@ -1,0 +1,222 @@
+[
+  {
+    "bbox": [
+      756,
+      183,
+      891,
+      234
+    ],
+    "category": "Page-header",
+    "text": "BÀI 17"
+  },
+  {
+    "bbox": [
+      436,
+      278,
+      1209,
+      347
+    ],
+    "category": "Section-header",
+    "text": "# DẤU CỦA TAM THỨC BẬC HAI"
+  },
+  {
+    "bbox": [
+      164,
+      402,
+      587,
+      447
+    ],
+    "category": "Section-header",
+    "text": "## A – Kiến thức cần nhớ"
+  },
+  {
+    "bbox": [
+      164,
+      467,
+      1488,
+      609
+    ],
+    "category": "List-item",
+    "text": "1. Tam thức bậc hai (đối với $x$) là biểu thức có dạng $ax^2 + bx + c$, trong đó $a, b, c$ là những số thực cho trước (với $a \\neq 0$) và được gọi là các hệ số của tam thức bậc hai."
+  },
+  {
+    "bbox": [
+      164,
+      641,
+      1007,
+      688
+    ],
+    "category": "List-item",
+    "text": "2. Cho tam thức bậc hai $f(x) = ax^2 + bx + c$ ($a \\neq 0$)."
+  },
+  {
+    "bbox": [
+      211,
+      708,
+      1149,
+      756
+    ],
+    "category": "Text",
+    "text": "- Nếu $\\Delta < 0$ thì $f(x)$ cùng dấu với hệ số $a$ với mọi $x \\in \\mathbb{R}$."
+  },
+  {
+    "bbox": [
+      211,
+      781,
+      1456,
+      878
+    ],
+    "category": "Text",
+    "text": "- Nếu $\\Delta = 0$ thì $f(x)$ cùng dấu với hệ số $a$ với mọi $x \\neq -\\frac{b}{2a}$ và $f\\left(-\\frac{b}{2a}\\right) = 0$."
+  },
+  {
+    "bbox": [
+      211,
+      897,
+      1485,
+      949
+    ],
+    "category": "Text",
+    "text": "- Nếu $\\Delta > 0$ thì tam thức $f(x)$ có hai nghiệm phân biệt $x_1$ và $x_2$ ($x_1 < x_2$). Khi đó:"
+  },
+  {
+    "bbox": [
+      211,
+      975,
+      1163,
+      1028
+    ],
+    "category": "Text",
+    "text": "$f(x)$ cùng dấu với hệ số $a$ với mọi $x \\in (-\\infty; x_1) \\cup (x_2; +\\infty)$,"
+  },
+  {
+    "bbox": [
+      211,
+      1057,
+      940,
+      1109
+    ],
+    "category": "Text",
+    "text": "$f(x)$ trái dấu với hệ số $a$ với mọi $x \\in (x_1; x_2)$."
+  },
+  {
+    "bbox": [
+      211,
+      1135,
+      1019,
+      1185
+    ],
+    "category": "Text",
+    "text": "Dấu của $f(x)$ được thể hiện trong bảng dưới đây:"
+  },
+  {
+    "bbox": [
+      222,
+      1210,
+      1423,
+      1355
+    ],
+    "category": "Table",
+    "text": "<table><tr><td>$x$</td><td>$-\\infty$</td><td>$x_1$</td><td>$x_2$</td><td>$+\\infty$</td></tr><tr><td>$f(x)$</td><td colspan=\"4\">cùng dấu với $a$ 0 trái dấu với $a$ 0 cùng dấu với $a$</td></tr></table>"
+  },
+  {
+    "bbox": [
+      164,
+      1384,
+      1382,
+      1432
+    ],
+    "category": "List-item",
+    "text": "3. Cho tam thức bậc hai $f(x) = ax^2 + bx + c$ ($a \\neq 0$). Ta có các kết quả sau:"
+  },
+  {
+    "bbox": [
+      211,
+      1456,
+      1199,
+      1504
+    ],
+    "category": "Text",
+    "text": "Phương trình $ax^2 + bx + c = 0$ có nghiệm khi và chỉ khi $\\Delta \\ge 0$."
+  },
+  {
+    "bbox": [
+      211,
+      1520,
+      1408,
+      1568
+    ],
+    "category": "Text",
+    "text": "Phương trình $ax^2 + bx + c = 0$ có hai nghiệm trái dấu khi và chỉ khi $ac < 0$."
+  },
+  {
+    "bbox": [
+      164,
+      1618,
+      338,
+      1665
+    ],
+    "category": "Section-header",
+    "text": "## B – Ví dụ"
+  },
+  {
+    "bbox": [
+      164,
+      1674,
+      801,
+      1721
+    ],
+    "category": "Text",
+    "text": "Ví dụ 1.解a các bất phương trình sau:"
+  },
+  {
+    "bbox": [
+      211,
+      1758,
+      539,
+      1802
+    ],
+    "category": "Formula",
+    "text": "$$\n\\text{a) } -2x^2 + 5x - 2 \\ge 0;\n$$"
+  },
+  {
+    "bbox": [
+      878,
+      1737,
+      1142,
+      1827
+    ],
+    "category": "Formula",
+    "text": "$$\n\\text{b) } \\frac{1}{x^2 - x + 1} < 1.\n$$"
+  },
+  {
+    "bbox": [
+      164,
+      1853,
+      239,
+      1890
+    ],
+    "category": "Text",
+    "text": "Giải"
+  },
+  {
+    "bbox": [
+      211,
+      1912,
+      1485,
+      2061
+    ],
+    "category": "Text",
+    "text": "a) Tam thức bậc hai $f(x) = -2x^2 + 5x - 2$ có hệ số $a = -2 < 0$ và có hai nghiệm $x_1 = \\frac{1}{2}$ và $x_2 = 2$ nên ta có bảng xét dấu"
+  },
+  {
+    "bbox": [
+      164,
+      2159,
+      206,
+      2192
+    ],
+    "category": "Page-footer",
+    "text": "16"
+  }
+]

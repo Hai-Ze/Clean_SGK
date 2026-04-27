@@ -1,0 +1,272 @@
+[
+  {
+    "bbox": [
+      148,
+      143,
+      979,
+      206
+    ],
+    "category": "Section-header",
+    "text": "# 1. GIỚI THIỆU VỀ MẪU SỐ LIỆU GHÉP NHÓM"
+  },
+  {
+    "bbox": [
+      107,
+      228,
+      146,
+      269
+    ],
+    "category": "Picture",
+    "text": ""
+  },
+  {
+    "bbox": [
+      148,
+      228,
+      835,
+      271
+    ],
+    "category": "Text",
+    "text": "## HĐ1. Xét dữ liệu cho trong tình huống mở đầu."
+  },
+  {
+    "bbox": [
+      148,
+      277,
+      1080,
+      322
+    ],
+    "category": "List-item",
+    "text": "a) Mẫu số liệu về tổng điểm, kí hiệu là (T), có bao nhiêu giá trị?"
+  },
+  {
+    "bbox": [
+      148,
+      328,
+      1497,
+      416
+    ],
+    "category": "List-item",
+    "text": "b) Nếu lập bảng tần số cho mẫu số liệu (T) thì có dễ hình dung đượcttức tranh tổng thể về kết quả thi không? Vì sao?"
+  },
+  {
+    "bbox": [
+      148,
+      422,
+      1050,
+      468
+    ],
+    "category": "List-item",
+    "text": "c) Mẫu số liệu (T) được mô tả dưới dạng bảng thống kê sau:"
+  },
+  {
+    "bbox": [
+      153,
+      486,
+      1492,
+      603
+    ],
+    "category": "Table",
+    "text": "<table><tr><td>Tổng điểm</td><td>&lt; 6</td><td>[6; 7)</td><td>[7; 8)</td><td>...</td><td>[28; 29)</td><td>[29; 30]</td></tr><tr><td>Số thí sinh</td><td>23</td><td>69</td><td>192</td><td>...</td><td>216</td><td>12</td></tr></table>"
+  },
+  {
+    "bbox": [
+      148,
+      632,
+      1111,
+      678
+    ],
+    "category": "Text",
+    "text": "Hãy đọc và giải thích số liệu được biểu diễn trong bảng thống kê."
+  },
+  {
+    "bbox": [
+      168,
+      719,
+      1478,
+      884
+    ],
+    "category": "Text",
+    "text": "Mẫu số liệu ghép nhóm là mẫu số liệu cho dưới dạng bảng tần số của các nhóm số liệu. Eoí nhóm số liệu là tập hợp gồm các giá trị của số liệu được ghép nhóm theo một tiêu chí xác định. Nhóm số liệu thường được cho dưới dạng [a; b), trong đó a là đâu mút trái, b là đâu mút phải."
+  },
+  {
+    "bbox": [
+      148,
+      941,
+      292,
+      980
+    ],
+    "category": "Section-header",
+    "text": "### NHận xét"
+  },
+  {
+    "bbox": [
+      148,
+      988,
+      1497,
+      1112
+    ],
+    "category": "List-item",
+    "text": "- Mẫu số liệu ghép nhóm được dùng khi ta không thể thu thập được số liệu chính xác hoặc do yêu cầu của bài toán mà ta phải biểu diễn mẫu số liệu dưới dạng ghép nhóm để thuận lợi cho việc tổ chức, đọc và phân tích số liệu."
+  },
+  {
+    "bbox": [
+      148,
+      1120,
+      1350,
+      1166
+    ],
+    "category": "List-item",
+    "text": "- Trong một số trường hợp, nhóm số liệu cuối cùng có thể lấy đâu mút bên phải."
+  },
+  {
+    "bbox": [
+      107,
+      1188,
+      146,
+      1229
+    ],
+    "category": "Picture",
+    "text": ""
+  },
+  {
+    "bbox": [
+      148,
+      1186,
+      1416,
+      1229
+    ],
+    "category": "Text",
+    "text": "## Ví dụ 1. Mẫu số liệu sau cho biết phân bố theo độ tuổi của dân số Việt Nam năm 2019."
+  },
+  {
+    "bbox": [
+      153,
+      1249,
+      1492,
+      1365
+    ],
+    "category": "Table",
+    "text": "<table><tr><td>Độ tuổi</td><td>Dưới 15</td><td>Từ 15 đến dưới 65 tuổi</td><td>Từ 65 tuổi trở lên</td></tr><tr><td>Số người</td><td>23 371 882</td><td>65 420 451</td><td>7 416 651</td></tr></table>"
+  },
+  {
+    "bbox": [
+      763,
+      1386,
+      1497,
+      1426
+    ],
+    "category": "Text",
+    "text": "(Theo: Báo cáo số liệu tổng điều tra dân số năm 2019)"
+  },
+  {
+    "bbox": [
+      148,
+      1440,
+      1085,
+      1485
+    ],
+    "category": "List-item",
+    "text": "a) Mẫu số liệu đã cho là mẫu số liệu ghép nhóm hay không?"
+  },
+  {
+    "bbox": [
+      148,
+      1498,
+      1355,
+      1543
+    ],
+    "category": "List-item",
+    "text": "b) Nêu các nhóm và tần số tương ứng. Dân số Việt Nam năm 2019 là bao nhiêu?"
+  },
+  {
+    "bbox": [
+      148,
+      1558,
+      216,
+      1592
+    ],
+    "category": "Section-header",
+    "text": "###"
+  },
+  {
+    "bbox": [
+      148,
+      1614,
+      871,
+      1658
+    ],
+    "category": "List-item",
+    "text": "a) Mẫu số liệu đã cho là mẫu số liệu ghép nhóm."
+  },
+  {
+    "bbox": [
+      148,
+      1664,
+      1497,
+      1788
+    ],
+    "category": "List-item",
+    "text": "b) Có ba nhóm là: Dưới 15 tuổi, Từ 15 đến dưới 65 tuổi, Từ 65 tuổi trở lên. Có 23 371 882 người dưới 15 tuổi; 65 420 451 người từ 15 đến dưới 65 tuổi và 7 416 651 người từ 65 tuổi trở lên."
+  },
+  {
+    "bbox": [
+      193,
+      1804,
+      1497,
+      1848
+    ],
+    "category": "Text",
+    "text": "Dân số Việt Nam năm 2019 là 23 371 882 + 65 420 451 + 7 416 651 = 96 208 984 người."
+  },
+  {
+    "bbox": [
+      107,
+      1865,
+      146,
+      1906
+    ],
+    "category": "Picture",
+    "text": ""
+  },
+  {
+    "bbox": [
+      148,
+      1863,
+      1497,
+      1946
+    ],
+    "category": "Text",
+    "text": "## L induy tập 1. Cho mẫu số liệu ghép nhóm về thời gian (phút) đi từ nhà đến nơi làm việc của các nhân viên một công ty như sau:"
+  },
+  {
+    "bbox": [
+      153,
+      1976,
+      1492,
+      2092
+    ],
+    "category": "Table",
+    "text": "<table><tr><td>Thời gian</td><td>[15; 20)</td><td>[20; 25)</td><td>[25; 30)</td><td>[30; 35)</td><td>[35; 40)</td><td>[40; 45)</td><td>[45; 50)</td></tr><tr><td>Số nhân viên</td><td>6</td><td>14</td><td>25</td><td>37</td><td>21</td><td>13</td><td>9</td></tr></table>"
+  },
+  {
+    "bbox": [
+      148,
+      2115,
+      645,
+      2160
+    ],
+    "category": "Text",
+    "text": "Đọc và giải thích mẫu số liệu này."
+  },
+  {
+    "bbox": [
+      1508,
+      2203,
+      1549,
+      2237
+    ],
+    "category": "Page-footer",
+    "text": "59"
+  }
+]

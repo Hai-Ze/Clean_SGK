@@ -1,0 +1,222 @@
+[
+  {
+    "bbox": [
+      141,
+      204,
+      1466,
+      377
+    ],
+    "category": "List-item",
+    "text": "Ví dụ 3. Trên biển có hai đảo hình tròn với bán kính khác nhau. Tại vùng biển giữa hai đảo đó, người ta xác định một đường ranh giới cách đều hai đảo, tức là, đường mà khoảng cách từ mỗi vị trí trên đó đến hai đảo là bằng nhau. Hỏi đường ranh giới đó có thuộc một nhánh của một hypebol hay không?"
+  },
+  {
+    "bbox": [
+      181,
+      385,
+      1464,
+      470
+    ],
+    "category": "Text",
+    "text": "Chú ý. Khoảng cách từ một vị trí trên biển đến đảo hình tròn bằng hiệu của khoảng cách từ vị trí đó đến tâm đảo và bán kính của đảo."
+  },
+  {
+    "bbox": [
+      181,
+      478,
+      1022,
+      661
+    ],
+    "category": "Text",
+    "text": "Giải. Giả sử đảo thứ nhất có tâm $O_1$ và bán kính $R_1$, đảo thứ hai có tâm $O_2$ và bán kính $R_2$ (H.7.24). Do hai đường tròn $(O_1, R_1)$, $(O_2, R_2)$ nằm ngoài nhau nên $O_1O_2 > R_1 + R_2$. Gọi $M$ là một điểm bất kì thuộc đường ranh giới."
+  },
+  {
+    "bbox": [
+      181,
+      669,
+      564,
+      708
+    ],
+    "category": "Text",
+    "text": "Vì $M$ cách đều hai đảo nên"
+  },
+  {
+    "bbox": [
+      290,
+      725,
+      922,
+      768
+    ],
+    "category": "Formula",
+    "text": "$$ MO_1 - R_1 = MO_2 - R_2 \\Leftrightarrow MO_1 - MO_2 = R_1 - R_2. $$"
+  },
+  {
+    "bbox": [
+      181,
+      778,
+      1022,
+      870
+    ],
+    "category": "Text",
+    "text": "Vậy đường ranh giới thuộc một nhánh của hypebol với tiêu điểm $F_1$ trùng $O_1$, $F_2$ trùng $O_2$, $2c = O_1O_2$, $2a = |R_1 - R_2|$."
+  },
+  {
+    "bbox": [
+      1081,
+      472,
+      1452,
+      773
+    ],
+    "category": "Picture",
+    "text": ""
+  },
+  {
+    "bbox": [
+      1205,
+      787,
+      1336,
+      818
+    ],
+    "category": "Caption",
+    "text": "Hình 7.24"
+  },
+  {
+    "bbox": [
+      141,
+      903,
+      1022,
+      1070
+    ],
+    "category": "List-item",
+    "text": "L induy tập 3. Cho hình chữ nhật $ABCD$ và $M, N$ tương ứng là trung điểm của các cạnh $AB, CD$ (H.7.25). Chứng minh rằng bốn điểm $A, B, C, D$ cùng thuộc một hypebol có hai tiêu điểm là $M$ và $N$."
+  },
+  {
+    "bbox": [
+      1057,
+      875,
+      1482,
+      1123
+    ],
+    "category": "Picture",
+    "text": ""
+  },
+  {
+    "bbox": [
+      1205,
+      1132,
+      1336,
+      1163
+    ],
+    "category": "Caption",
+    "text": "Hình 7.25"
+  },
+  {
+    "bbox": [
+      141,
+      1134,
+      1022,
+      1391
+    ],
+    "category": "List-item",
+    "text": "H03. Xét một hypebol ($H$) với các kí hiệu như trong định nghĩa. Chọn hệ trục toạ độ $Oxy$ có gốc $O$ là trung điểm của $F_1F_2$, tia $Ox$ trùng tia $OF_2$ (H.7.26). Nêu toạ độ của các tiêu điểm $F_1, F_2$. Giải thích vì sao điểm $M(x; y)$ thuộc ($H$) khi và chỉ khi"
+  },
+  {
+    "bbox": [
+      344,
+      1401,
+      1022,
+      1482
+    ],
+    "category": "Formula",
+    "text": "$$ \\left| \\sqrt{(x+c)^2 + y^2} - \\sqrt{(x-c)^2 + y^2} \\right| = 2a. \\quad (3) $$"
+  },
+  {
+    "bbox": [
+      1105,
+      1214,
+      1471,
+      1496
+    ],
+    "category": "Picture",
+    "text": ""
+  },
+  {
+    "bbox": [
+      1205,
+      1519,
+      1336,
+      1550
+    ],
+    "category": "Caption",
+    "text": "Hình 7.26"
+  },
+  {
+    "bbox": [
+      181,
+      1492,
+      802,
+      1536
+    ],
+    "category": "Text",
+    "text": "Chú ý. Người ta có thể biến đổi (3) về dạng"
+  },
+  {
+    "bbox": [
+      423,
+      1553,
+      825,
+      1634
+    ],
+    "category": "Formula",
+    "text": "$$ \\frac{x^2}{a^2} - \\frac{y^2}{b^2} = 1, \\text{ với } b = \\sqrt{c^2 - a^2}. $$"
+  },
+  {
+    "bbox": [
+      226,
+      1658,
+      1445,
+      1743
+    ],
+    "category": "Text",
+    "text": "Trong mặt phẳng toạ độ $Oxy$, hypebol có hai tiêu điểm thuộc trục hoành sao cho $O$ là trung điểm của đoạn nối hai tiêu điểm đó, thì có phương trình"
+  },
+  {
+    "bbox": [
+      664,
+      1754,
+      1445,
+      1838
+    ],
+    "category": "Formula",
+    "text": "$$ \\frac{x^2}{a^2} - \\frac{y^2}{b^2} = 1, \\text{ với } a, b > 0. \\quad (4) $$"
+  },
+  {
+    "bbox": [
+      226,
+      1839,
+      1445,
+      1985
+    ],
+    "category": "Text",
+    "text": "Ngược lại, mỗi phương trình có dạng (4), với $a, b > 0$, đều là phương trình của hypebol có hai tiêu điểm $F_1(-\\sqrt{a^2 + b^2}; 0)$, $F_2(\\sqrt{a^2 + b^2}; 0)$, tiêu cự $2c = 2\\sqrt{a^2 + b^2}$ và giá trị tuyệt đối của hiệu các khoảng cách từ mỗi điểm thuộc hypebol đến hai tiêu điểm bằng $2a$."
+  },
+  {
+    "bbox": [
+      226,
+      2003,
+      1307,
+      2046
+    ],
+    "category": "Text",
+    "text": "Phương trình (4) được gọi là phương trình chính tắc của hypebol tương ứng."
+  },
+  {
+    "bbox": [
+      1475,
+      2153,
+      1510,
+      2186
+    ],
+    "category": "Page-footer",
+    "text": "51"
+  }
+]

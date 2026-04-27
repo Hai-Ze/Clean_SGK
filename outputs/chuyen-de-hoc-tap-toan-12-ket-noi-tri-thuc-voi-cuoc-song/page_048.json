@@ -1,0 +1,211 @@
+[
+  {
+    "bbox": [
+      148,
+      162,
+      1127,
+      526
+    ],
+    "category": "Section-header",
+    "text": "## CHUYÊN ĐỀ 3\n### ỨNG DỤNG TOÁN HỌC TRONG MỘT SỐ VẤN ĐỀ LIÊN QUAN ĐẾN TÀI CHÍNH"
+  },
+  {
+    "bbox": [
+      184,
+      772,
+      910,
+      1070
+    ],
+    "category": "Text",
+    "text": "Chuyên đề này giới thiệu những kiến thức cơ bản về tiền tệ, lãi suất, lạm phát, thẻ tín dụng, vay nợ, cũng như cách thức tính lãi suất, các hình thức gửi tiếtniệm, trả các khoản nợ đúng hạn. Qua đó, có thể vận dụng các kiến thức đã học để thiết lập kế hoạch tài chính cá nhân cho các nhu cầu dài hạn cũng như giải quyết một số vấn đề về đầu tư."
+  },
+  {
+    "bbox": [
+      1014,
+      687,
+      1507,
+      1080
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      177,
+      1211,
+      339,
+      1292
+    ],
+    "category": "Section-header",
+    "text": "##�Bài 5"
+  },
+  {
+    "bbox": [
+      672,
+      1238,
+      1113,
+      1319
+    ],
+    "category": "Section-header",
+    "text": "## TIỀN TỆ. LÃI SUẤT"
+  },
+  {
+    "bbox": [
+      227,
+      1442,
+      442,
+      1492
+    ],
+    "category": "Section-header",
+    "text": "### THUẬT NGỮ"
+  },
+  {
+    "bbox": [
+      184,
+      1502,
+      322,
+      1540
+    ],
+    "category": "List-item",
+    "text": "- Tiền tệ"
+  },
+  {
+    "bbox": [
+      184,
+      1556,
+      332,
+      1589
+    ],
+    "category": "List-item",
+    "text": "- Lãi đơn"
+  },
+  {
+    "bbox": [
+      184,
+      1609,
+      328,
+      1646
+    ],
+    "category": "List-item",
+    "text": "- Lãi kép"
+  },
+  {
+    "bbox": [
+      184,
+      1662,
+      357,
+      1697
+    ],
+    "category": "List-item",
+    "text": "- Lạm phát"
+  },
+  {
+    "bbox": [
+      184,
+      1712,
+      407,
+      1748
+    ],
+    "category": "List-item",
+    "text": "- Lãi suất thực"
+  },
+  {
+    "bbox": [
+      642,
+      1436,
+      1005,
+      1487
+    ],
+    "category": "Section-header",
+    "text": "### KIỂN THỨC, KĨ NĂNG"
+  },
+  {
+    "bbox": [
+      599,
+      1502,
+      1111,
+      1540
+    ],
+    "category": "List-item",
+    "text": "- NHận biết một số vấn đề về tiền tệ."
+  },
+  {
+    "bbox": [
+      599,
+      1554,
+      1454,
+      1593
+    ],
+    "category": "List-item",
+    "text": "- NHận biết một số vấn đề về lãi suất của các tổ chức tín dụng."
+  },
+  {
+    "bbox": [
+      599,
+      1606,
+      1456,
+      1681
+    ],
+    "category": "List-item",
+    "text": "- Tính lãi suất được hưởng qua tiền tiếtniệm và các giá trị thực chất có tính đến lạm phát."
+  },
+  {
+    "bbox": [
+      599,
+      1692,
+      1454,
+      1768
+    ],
+    "category": "List-item",
+    "text": "- Vận dụng kiến thức toán học trong việc giải quyết một số vấn đề về lãi suất của các tổ chức tín dụng."
+  },
+  {
+    "bbox": [
+      150,
+      1829,
+      1498,
+      1917
+    ],
+    "category": "Text",
+    "text": "Bác An có 500 triệu đồng muốn gửi vào ngân hàng trong thời hạn 9 tháng để lấy lãi. Bác đang phân vân giữa hai phương án như sau:"
+  },
+  {
+    "bbox": [
+      150,
+      1929,
+      1159,
+      1973
+    ],
+    "category": "List-item",
+    "text": "- Phương án 1: Tiền gửi tính theo lãi đơn, với lãi suất năm là 6,1%;"
+  },
+  {
+    "bbox": [
+      150,
+      1985,
+      1345,
+      2029
+    ],
+    "category": "List-item",
+    "text": "- Phương án 2: Tiền gửi tính theo lãi kép kì hạn 1 tháng, với lãi suất năm là 6%."
+  },
+  {
+    "bbox": [
+      150,
+      2047,
+      834,
+      2088
+    ],
+    "category": "Text",
+    "text": "Hình thức gửi tiền nào có lợi hơn cho bác An?"
+  },
+  {
+    "bbox": [
+      93,
+      2208,
+      134,
+      2240
+    ],
+    "category": "Page-footer",
+    "text": "46"
+  }
+]

@@ -1,0 +1,122 @@
+[
+  {
+    "bbox": [
+      164,
+      178,
+      1487,
+      381
+    ],
+    "category": "List-item",
+    "text": "- Với một điểm $N$ bất kì thuộc ($P$), dựa vào điều kiện $NF = d(N, \\Delta)$ và công thức tính khoảng cách từ một điểm đến một đường thẳng, ta có thể tìm ra được công thức tính khoảng cách $NF$ một cách dễ dàng $NF = x_N + \\frac{p}{2}$."
+  },
+  {
+    "bbox": [
+      164,
+      432,
+      372,
+      482
+    ],
+    "category": "Section-header",
+    "text": "## C – Bios tập"
+  },
+  {
+    "bbox": [
+      164,
+      510,
+      1475,
+      605
+    ],
+    "category": "List-item",
+    "text": "7.28. Cho elip ($E$) có phương trình $\\frac{x^2}{36} + \\frac{y^2}{16} = 1$. Tìm tiêu điểm và tiêu cự của elip."
+  },
+  {
+    "bbox": [
+      164,
+      638,
+      1487,
+      781
+    ],
+    "category": "List-item",
+    "text": "7.29. Cho hypebol ($H$) có phương trình $\\frac{x^2}{16} - \\frac{y^2}{20} = 1$. Tìm tiêu điểm và tiêu cự của hypebol."
+  },
+  {
+    "bbox": [
+      164,
+      808,
+      1487,
+      909
+    ],
+    "category": "List-item",
+    "text": "7.30. Cho parabol ($P$) có phương trình $y^2 = 4x$. Tìm tiêu điểm và đường chuẩn của parabol."
+  },
+  {
+    "bbox": [
+      164,
+      934,
+      1487,
+      1039
+    ],
+    "category": "List-item",
+    "text": "7.31. Viết phương trình chính tắc của elip ($E$), biết ($E$) đi qua điểm $A(6;0)$ và có tiêu cự bằng 8."
+  },
+  {
+    "bbox": [
+      164,
+      1058,
+      1487,
+      1173
+    ],
+    "category": "List-item",
+    "text": "7.32. Viết phương trình chính tắc của hypebol ($H$), biết ($H$) đi qua điểm $M(3\\sqrt{2};-4)$ và có một tiêu điểm là $F_2(5;0)$."
+  },
+  {
+    "bbox": [
+      164,
+      1206,
+      1487,
+      1345
+    ],
+    "category": "List-item",
+    "text": "7.33. Viết phương trình chính tắc của parabol ($P$), biết rằng ($P$) có đường chuẩn là đường thẳng $\\Delta: x + 4 = 0$. Tìm toạ độ điểm $M$ thuộc ($P$) sao cho khoảng cách từ $M$ đến tiêu điểm của ($P$) bằng 5."
+  },
+  {
+    "bbox": [
+      164,
+      1370,
+      1487,
+      1558
+    ],
+    "category": "List-item",
+    "text": "7.34. Cho parabol ($P$) có phương trình là $y^2 = 16x$. Gọi $\\Delta$ là đường thẳng bất kì đi qua tiêu điểm $F$ của ($P$) và không trùng với trục hoành. Chứng minh rằng $\\Delta$ luôn cắt ($P$) tại hai điểm phân biệt $A, B$, đồng thời tích các khoảng cách từ $A$ và $B$ đến trục hoành không đổi."
+  },
+  {
+    "bbox": [
+      164,
+      1579,
+      880,
+      2060
+    ],
+    "category": "List-item",
+    "text": "7.35. Một người kĩ sư thiết kế một đường hầm một chiều có mặt cắt là một half hình elip, chiều rộng của hầm là 12 m, khoảng cách từ điểm cao nhất của elip so với mặt đường là 3 m. Người kĩ sư này muốn đưa ra cảnh báo cho các loại xe có thể đi qua hầm. Biết rằng những loại xe tải có chiều cao 2,8 m thì có chiều rộng không quá 3 m. Hỏi chiếc xe tải có chiều cao 2,8 m có thể đi qua hầm được không?"
+  },
+  {
+    "bbox": [
+      970,
+      1659,
+      1418,
+      1952
+    ],
+    "category": "Picture",
+    "text": ""
+  },
+  {
+    "bbox": [
+      164,
+      2159,
+      207,
+      2193
+    ],
+    "category": "Page-footer",
+    "text": "46"
+  }
+]

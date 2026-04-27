@@ -1,0 +1,122 @@
+[
+  {
+    "bbox": [
+      206,
+      137,
+      1145,
+      461
+    ],
+    "category": "Formula",
+    "text": "$$ \\begin{aligned} &= \\frac{(\\sin 45^\\circ \\cos \\alpha + \\cos 45^\\circ \\sin \\alpha) - (\\cos 45^\\circ \\cos \\alpha - \\sin 45^\\circ \\sin \\alpha)}{(\\sin 45^\\circ \\cos \\alpha + \\cos 45^\\circ \\sin \\alpha) + (\\cos 45^\\circ \\cos \\alpha - \\sin 45^\\circ \\sin \\alpha)} \\\\ &= \\frac{\\left(\\frac{\\sqrt{2}}{2}\\cos \\alpha + \\frac{\\sqrt{2}}{2}\\sin \\alpha\\right) - \\left(\\frac{\\sqrt{2}}{2}\\cos \\alpha - \\frac{\\sqrt{2}}{2}\\sin \\alpha\\right)}{\\left(\\frac{\\sqrt{2}}{2}\\cos \\alpha + \\frac{\\sqrt{2}}{2}\\sin \\alpha\\right) + \\left(\\frac{\\sqrt{2}}{2}\\cos \\alpha - \\frac{\\sqrt{2}}{2}\\sin \\alpha\\right)} = \\frac{\\sqrt{2} \\sin \\alpha}{\\sqrt{2} \\cos \\alpha} = \\tan \\alpha. \\end{aligned} $$"
+  },
+  {
+    "bbox": [
+      142,
+      474,
+      261,
+      510
+    ],
+    "category": "Text",
+    "text": "b) Ta có"
+  },
+  {
+    "bbox": [
+      148,
+      521,
+      1091,
+      608
+    ],
+    "category": "Formula",
+    "text": "$$ \\frac{\\sin 2\\alpha + \\sin \\alpha}{1 + \\cos 2\\alpha + \\cos \\alpha} = \\frac{2 \\sin \\alpha \\cos \\alpha + \\sin \\alpha}{2 \\cos^2 \\alpha + \\cos \\alpha} = \\frac{\\sin \\alpha (2 \\cos \\alpha + 1)}{\\cos \\alpha (2 \\cos \\alpha + 1)} = \\tan \\alpha. $$"
+  },
+  {
+    "bbox": [
+      142,
+      623,
+      261,
+      658
+    ],
+    "category": "Text",
+    "text": "c) Ta có"
+  },
+  {
+    "bbox": [
+      206,
+      668,
+      1053,
+      920
+    ],
+    "category": "Formula",
+    "text": "$$ \\begin{aligned} & \\frac{1 + \\cos \\alpha - \\sin \\alpha}{1 - \\cos \\alpha - \\sin \\alpha} \\\\ &= \\frac{2 \\cos^2 \\frac{\\alpha}{2} - 2 \\sin \\frac{\\alpha}{2} \\cos \\frac{\\alpha}{2}}{2 \\sin^2 \\frac{\\alpha}{2} - 2 \\sin \\frac{\\alpha}{2} \\cos \\frac{\\alpha}{2}} = \\frac{2 \\cos \\frac{\\alpha}{2} \\left( \\cos \\frac{\\alpha}{2} - \\sin \\frac{\\alpha}{2} \\right)}{2 \\sin \\frac{\\alpha}{2} \\left( \\sin \\frac{\\alpha}{2} - \\cos \\frac{\\alpha}{2} \\right)} = -\\cot \\frac{\\alpha}{2}. \\end{aligned} $$"
+  },
+  {
+    "bbox": [
+      142,
+      934,
+      261,
+      970
+    ],
+    "category": "Text",
+    "text": "d) Ta có"
+  },
+  {
+    "bbox": [
+      206,
+      981,
+      1011,
+      1157
+    ],
+    "category": "Formula",
+    "text": "$$ \\begin{aligned} & \\frac{\\sin \\alpha + \\sin 3\\alpha + \\sin 5\\alpha}{\\cos \\alpha + \\cos 3\\alpha + \\cos 5\\alpha} \\\\ &= \\frac{2 \\sin 3\\alpha \\cos 2\\alpha + \\sin 3\\alpha}{2 \\cos 3\\alpha \\cos 2\\alpha + \\cos 3\\alpha} = \\frac{\\sin 3\\alpha (2 \\cos 2\\alpha + 1)}{\\cos 3\\alpha (2 \\cos 2\\alpha + 1)} = \\tan 3\\alpha. \\end{aligned} $$"
+  },
+  {
+    "bbox": [
+      105,
+      1181,
+      413,
+      1217
+    ],
+    "category": "Text",
+    "text": "1.56. a) *Cách 1. Ta có*"
+  },
+  {
+    "bbox": [
+      148,
+      1226,
+      958,
+      1514
+    ],
+    "category": "Formula",
+    "text": "$$ \\begin{aligned} A &= \\sin\\left(\\frac{\\pi}{4} + x\\right) - \\cos\\left(\\frac{\\pi}{4} - x\\right) \\\\ &= \\left(\\sin\\frac{\\pi}{4}\\cos x + \\cos\\frac{\\pi}{4}\\sin x\\right) - \\left(\\cos\\frac{\\pi}{4}\\cos x + \\sin\\frac{\\pi}{4}\\sin x\\right) \\\\ &= \\left(\\frac{\\sqrt{2}}{2}\\cos x + \\frac{\\sqrt{2}}{2}\\sin x\\right) - \\left(\\frac{\\sqrt{2}}{2}\\cos x + \\frac{\\sqrt{2}}{2}\\sin x\\right) = 0, \\forall x. \\end{aligned} $$"
+  },
+  {
+    "bbox": [
+      142,
+      1527,
+      338,
+      1561
+    ],
+    "category": "Text",
+    "text": "*Cách 2. Ta có*"
+  },
+  {
+    "bbox": [
+      148,
+      1572,
+      1113,
+      1758
+    ],
+    "category": "Formula",
+    "text": "$$ \\begin{aligned} A &= \\sin\\left(\\frac{\\pi}{4} + x\\right) - \\cos\\left(\\frac{\\pi}{4} - x\\right) \\\\ &= \\sin\\left(\\frac{\\pi}{4} + x\\right) - \\sin\\left[\\frac{\\pi}{2} - \\left(\\frac{\\pi}{4} - x\\right)\\right] = \\sin\\left(\\frac{\\pi}{4} + x\\right) - \\sin\\left(\\frac{\\pi}{4} + x\\right) = 0, \\forall x. \\end{aligned} $$"
+  },
+  {
+    "bbox": [
+      1193,
+      1823,
+      1241,
+      1850
+    ],
+    "category": "Page-footer",
+    "text": "109"
+  }
+]

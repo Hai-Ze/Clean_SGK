@@ -1,0 +1,229 @@
+[
+  {
+    "bbox": [
+      105,
+      179,
+      846,
+      352
+    ],
+    "category": "List-item",
+    "text": "HĐ4. Cho mặt phẳng (P) và điểm O. Trong mặt phẳng (P), lấy hai đường thẳng cắt nhau a, b tuỳ ý. Gọi ($\\alpha$), ($\\beta$) là các mặt phẳng qua O và tương ứng vuông góc với a, b (H.7.19)."
+  },
+  {
+    "bbox": [
+      147,
+      365,
+      846,
+      454
+    ],
+    "category": "List-item",
+    "text": "a)解题因因 sao hai mặt phẳng ($\\alpha$), ($\\beta$) cắt nhau theo một đường thẳng đi qua O."
+  },
+  {
+    "bbox": [
+      147,
+      467,
+      835,
+      514
+    ],
+    "category": "List-item",
+    "text": "b) Nêu nhận xét về mối quan hệ giữa $\\Delta$ và (P)."
+  },
+  {
+    "bbox": [
+      956,
+      127,
+      1462,
+      500
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      1137,
+      514,
+      1272,
+      545
+    ],
+    "category": "Caption",
+    "text": "Hình 7.19"
+  },
+  {
+    "bbox": [
+      168,
+      573,
+      1479,
+      652
+    ],
+    "category": "Text",
+    "text": "Có duy nhất một đường thẳng đi qua một điểm cho trước và vuông góc với một mặt phẳng cho trước."
+  },
+  {
+    "bbox": [
+      105,
+      684,
+      1499,
+      772
+    ],
+    "category": "List-item",
+    "text": "Lعyên tập 2. Cho ba điểm phân biệt A, B, C sao cho các đường thẳng AB và AC cùng vuông góc với một mặt phẳng (P). Chứng minh rằng ba điểm A, B, C thẳng hàng."
+  },
+  {
+    "bbox": [
+      105,
+      781,
+      1499,
+      869
+    ],
+    "category": "List-item",
+    "text": "Ví dụ 3. Cho điểm A nằm ngoài mặt phẳng (P). Giải thích vì sao có duy nhất điểm H thuộc (P) sao cho đường thẳng AH vuông góc với (P)."
+  },
+  {
+    "bbox": [
+      150,
+      888,
+      217,
+      922
+    ],
+    "category": "Section-header",
+    "text": "Giải"
+  },
+  {
+    "bbox": [
+      150,
+      943,
+      1499,
+      1115
+    ],
+    "category": "Text",
+    "text": "Gọi a là đường thẳng đi qua A và vuông góc với mặt phẳng (P). Lấy điểm H thuộc (P). Khi đó, đường thẳng AH vuông góc với (P) khi và chỉ khi AH trùng với a, tức là H là giao điểm của a và (P). vậy có duy nhất điểm H thuộc (P) để AH vuông góc với (P), đó là giao điểm của a với (P)."
+  },
+  {
+    "bbox": [
+      150,
+      1160,
+      1274,
+      1257
+    ],
+    "category": "Section-header",
+    "text": "3. LIÊN HỆ GIỮA QUAN HỆ SONG SONG VÀ QUAN HỆ VUÔNG GÓC CỦA ĐƯỜNG THỂNG VÀ MẠT PHẢNG"
+  },
+  {
+    "bbox": [
+      150,
+      1263,
+      1041,
+      1435
+    ],
+    "category": "Text",
+    "text": "Nội dung của mục này nhằm cùng cố kiến thức và kĩ năng đã học ở hai mục trên. Ngoài ra, từ đó có thể rút ra các tính chất về mối liên hệ giữa quan hệ song song và quan hệ vuông góc của đường thẳng và mặt phẳng."
+  },
+  {
+    "bbox": [
+      105,
+      1449,
+      1041,
+      1623
+    ],
+    "category": "List-item",
+    "text": "HĐ5. Cho đường thẳng a vuông góc với mặt phẳng (P) và song song với đường thẳng b. Lấy một đường thẳng m bất kì thuộc mặt phẳng (P). Tính (b, m) và từ đó rút ra mối quan hệ giữa b và (P)."
+  },
+  {
+    "bbox": [
+      105,
+      1646,
+      1041,
+      1819
+    ],
+    "category": "List-item",
+    "text": "HĐ6. Cho hai đường thẳng phân biệt a và b cùng vuông góc với mặt phẳng (P). Xét O là một điểm thuộc a nhưng không thuộc b. Gọi c là đường thẳng qua O và song song với b."
+  },
+  {
+    "bbox": [
+      150,
+      1827,
+      1041,
+      1912
+    ],
+    "category": "List-item",
+    "text": "a) Hỏi c có vuông góc với (P) hay không? Nêu nhận xét về vị trí tương đối giữa a và c."
+  },
+  {
+    "bbox": [
+      150,
+      1919,
+      1041,
+      2000
+    ],
+    "category": "List-item",
+    "text": "b) Nêu nhận xét về vị trí tương đối giữa hai đường thẳng a và b."
+  },
+  {
+    "bbox": [
+      1070,
+      1252,
+      1494,
+      1569
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      1205,
+      1584,
+      1342,
+      1617
+    ],
+    "category": "Caption",
+    "text": "Hình 7.20"
+  },
+  {
+    "bbox": [
+      1070,
+      1637,
+      1494,
+      1943
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      1213,
+      1952,
+      1346,
+      1983
+    ],
+    "category": "Caption",
+    "text": "Hình 7.21"
+  },
+  {
+    "bbox": [
+      168,
+      2032,
+      1479,
+      2121
+    ],
+    "category": "List-item",
+    "text": "- Nếu đường thẳng a vuông góc với mặt phẳng (P) thì các đường thẳng song song với a cũng vuông góc với (P)."
+  },
+  {
+    "bbox": [
+      168,
+      2131,
+      1476,
+      2177
+    ],
+    "category": "List-item",
+    "text": "- Hai đường thẳng phân biệt cùng vuông góc với một mặt phẳng thì song song với nhau."
+  },
+  {
+    "bbox": [
+      94,
+      2205,
+      135,
+      2238
+    ],
+    "category": "Page-footer",
+    "text": "34"
+  }
+]

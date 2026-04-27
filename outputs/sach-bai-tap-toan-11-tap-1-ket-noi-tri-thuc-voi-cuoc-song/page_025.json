@@ -1,0 +1,281 @@
+[
+  {
+    "bbox": [
+      177,
+      157,
+      1247,
+      277
+    ],
+    "category": "Text",
+    "text": "Vậy phương trình đã cho có 15 nghiệm trên đoạn $[-5\\pi; 10\\pi]$ là $x = \\frac{\\pi}{4} + k\\pi$ với $k \\in \\{-5; -4; \\dots; 9\\}$."
+  },
+  {
+    "bbox": [
+      139,
+      302,
+      302,
+      341
+    ],
+    "category": "Section-header",
+    "text": "## C. BÀI TẬP"
+  },
+  {
+    "bbox": [
+      139,
+      361,
+      583,
+      398
+    ],
+    "category": "Text",
+    "text": "1.25.解出下列方程："
+  },
+  {
+    "bbox": [
+      179,
+      406,
+      544,
+      487
+    ],
+    "category": "Formula",
+    "text": "$$\n\\text{a) } 2\\sin\\left(\\frac{x}{3} + 15^{\\circ}\\right) + \\sqrt{2} = 0;\n$$"
+  },
+  {
+    "bbox": [
+      744,
+      406,
+      1025,
+      487
+    ],
+    "category": "Formula",
+    "text": "$$\n\\text{b) } \\cos\\left(2x + \\frac{\\pi}{5}\\right) = -1;\n$$"
+  },
+  {
+    "bbox": [
+      179,
+      501,
+      450,
+      545
+    ],
+    "category": "Formula",
+    "text": "$$\n\\text{c) } 3\\tan 2x + \\sqrt{3} = 0;\n$$"
+  },
+  {
+    "bbox": [
+      744,
+      507,
+      1061,
+      545
+    ],
+    "category": "Formula",
+    "text": "$$\n\\text{d) } \\cot(2x - 3) = \\cot 15^{\\circ}.\n$$"
+  },
+  {
+    "bbox": [
+      139,
+      570,
+      583,
+      607
+    ],
+    "category": "Text",
+    "text": "1.26. 解出下列方程："
+  },
+  {
+    "bbox": [
+      179,
+      627,
+      674,
+      681
+    ],
+    "category": "Formula",
+    "text": "$$\n\\text{a) } \\sin(2x + 15^{\\circ}) + \\cos(2x - 15^{\\circ}) = 0;\n$$"
+  },
+  {
+    "bbox": [
+      744,
+      615,
+      1208,
+      695
+    ],
+    "category": "Formula",
+    "text": "$$\n\\text{b) } \\cos\\left(2x + \\frac{\\pi}{5}\\right) + \\cos\\left(3x - \\frac{\\pi}{6}\\right) = 0;\n$$"
+  },
+  {
+    "bbox": [
+      179,
+      710,
+      434,
+      744
+    ],
+    "category": "Formula",
+    "text": "$$\n\\text{c) } \\tan x + \\cot x = 0;\n$$"
+  },
+  {
+    "bbox": [
+      744,
+      710,
+      1000,
+      744
+    ],
+    "category": "Formula",
+    "text": "$$\n\\text{d) } \\sin x + \\tan x = 0.\n$$"
+  },
+  {
+    "bbox": [
+      139,
+      766,
+      583,
+      803
+    ],
+    "category": "Text",
+    "text": "1.27. 解出下列方程："
+  },
+  {
+    "bbox": [
+      179,
+      811,
+      592,
+      852
+    ],
+    "category": "Formula",
+    "text": "$$\n\\text{a) } (2 + \\cos x)(3\\cos 2x - 1) = 0;\n$$"
+  },
+  {
+    "bbox": [
+      744,
+      815,
+      1048,
+      850
+    ],
+    "category": "Formula",
+    "text": "$$\n\\text{b) } 2\\sin 2x - \\sin 4x = 0;\n$$"
+  },
+  {
+    "bbox": [
+      179,
+      868,
+      468,
+      909
+    ],
+    "category": "Formula",
+    "text": "$$\n\\text{c) } \\cos^6 x - \\sin^6 x = 0;\n$$"
+  },
+  {
+    "bbox": [
+      744,
+      873,
+      989,
+      909
+    ],
+    "category": "Formula",
+    "text": "$$\n\\text{d) } \\tan 2x \\cot x = 1.\n$$"
+  },
+  {
+    "bbox": [
+      139,
+      928,
+      1175,
+      969
+    ],
+    "category": "Text",
+    "text": "1.28. 找到 $x$ 的值，使得 $x$ 的值与下列方程的解相同："
+  },
+  {
+    "bbox": [
+      179,
+      977,
+      736,
+      1057
+    ],
+    "category": "Formula",
+    "text": "$$\n\\text{a) } y = \\cos\\left(2x - \\frac{\\pi}{3}\\right) \\text{ và } y = \\cos\\left(x - \\frac{\\pi}{4}\\right);\n$$"
+  },
+  {
+    "bbox": [
+      179,
+      1073,
+      721,
+      1154
+    ],
+    "category": "Formula",
+    "text": "$$\n\\text{b) } y = \\sin\\left(3x - \\frac{\\pi}{4}\\right) \\text{ và } y = \\sin\\left(x - \\frac{\\pi}{6}\\right).\n$$"
+  },
+  {
+    "bbox": [
+      139,
+      1174,
+      871,
+      1363
+    ],
+    "category": "Text",
+    "text": "1.29. 一个球形水池的直径为 2.5 m；水池的半径为 2 m（在池的另一侧）。当球在池中旋转时，球的半径 $h$（米）与球在池中旋转的半径 $r$（米）之间的关系为 $r = h\\sin\\theta$，其中 $\\theta$ 是球在池中旋转的角度。"
+  },
+  {
+    "bbox": [
+      358,
+      1377,
+      691,
+      1458
+    ],
+    "category": "Formula",
+    "text": "$$\ny = 2 + 2.5 \\sin 2\\pi \\left( x - \\frac{1}{4} \\right)\n$$"
+  },
+  {
+    "bbox": [
+      177,
+      1471,
+      871,
+      1595
+    ],
+    "category": "Text",
+    "text": "其中 $x$ 是旋转的角度（度），$r$ 是水池的半径（米），$h$ 是球的半径（米）。"
+  },
+  {
+    "bbox": [
+      179,
+      1603,
+      865,
+      1643
+    ],
+    "category": "Text",
+    "text": "a) 当球在池中旋转时，球的半径 $h$ 与球在池中旋转的半径 $r$ 的关系为 $r = h\\sin\\theta$，其中 $\\theta$ 是球在池中旋转的角度。"
+  },
+  {
+    "bbox": [
+      179,
+      1649,
+      949,
+      1689
+    ],
+    "category": "Text",
+    "text": "b) 当球在池中旋转时，球的半径 $h$ 与球在池中旋转的半径 $r$ 的关系为 $r = h\\sin\\theta$，其中 $\\theta$ 是球在池中旋转的角度。"
+  },
+  {
+    "bbox": [
+      912,
+      1174,
+      1236,
+      1499
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      932,
+      1512,
+      1217,
+      1547
+    ],
+    "category": "Caption",
+    "text": "Mô phỏng guồng nước"
+  },
+  {
+    "bbox": [
+      139,
+      1804,
+      174,
+      1831
+    ],
+    "category": "Page-footer",
+    "text": "24"
+  }
+]

@@ -1,0 +1,336 @@
+[
+  {
+    "bbox": [
+      106,
+      155,
+      148,
+      199
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      150,
+      158,
+      251,
+      197
+    ],
+    "category": "Section-header",
+    "text": "### Ví dụ 3"
+  },
+  {
+    "bbox": [
+      150,
+      213,
+      891,
+      258
+    ],
+    "category": "Text",
+    "text": "a) Đổi từ độ sang radian các số đo sau: $45^\\circ$; $150^\\circ$."
+  },
+  {
+    "bbox": [
+      150,
+      265,
+      843,
+      344
+    ],
+    "category": "Text",
+    "text": "b) Đổi từ radian sang độ các số đo sau: $\\frac{\\pi}{3}$; $\\frac{5\\pi}{4}$."
+  },
+  {
+    "bbox": [
+      150,
+      356,
+      217,
+      390
+    ],
+    "category": "Text",
+    "text": "**Giải**"
+  },
+  {
+    "bbox": [
+      150,
+      411,
+      279,
+      451
+    ],
+    "category": "Text",
+    "text": "a) Ta có:"
+  },
+  {
+    "bbox": [
+      198,
+      459,
+      473,
+      532
+    ],
+    "category": "Formula",
+    "text": "$$\n45^\\circ = 45 \\cdot \\frac{\\pi}{180} = \\frac{\\pi}{4};\n$$"
+  },
+  {
+    "bbox": [
+      198,
+      549,
+      524,
+      630
+    ],
+    "category": "Formula",
+    "text": "$$\n150^\\circ = 150 \\cdot \\frac{\\pi}{180} = \\frac{5\\pi}{6}.\n$$"
+  },
+  {
+    "bbox": [
+      150,
+      646,
+      279,
+      685
+    ],
+    "category": "Text",
+    "text": "b) Ta có:"
+  },
+  {
+    "bbox": [
+      198,
+      691,
+      507,
+      782
+    ],
+    "category": "Formula",
+    "text": "$$\n\\frac{\\pi}{3} = \\frac{\\pi}{3} \\cdot \\left( \\frac{180}{\\pi} \\right)^\\circ = 60^\\circ;\n$$"
+  },
+  {
+    "bbox": [
+      198,
+      797,
+      561,
+      888
+    ],
+    "category": "Formula",
+    "text": "$$\n\\frac{5\\pi}{4} = \\frac{5\\pi}{4} \\cdot \\left( \\frac{180}{\\pi} \\right)^\\circ = 225^\\circ.\n$$"
+  },
+  {
+    "bbox": [
+      896,
+      385,
+      1108,
+      452
+    ],
+    "category": "Formula",
+    "text": "$$\n\\alpha^\\circ = \\alpha \\cdot \\frac{\\pi}{180} \\text{ rad.}\n$$"
+  },
+  {
+    "bbox": [
+      1118,
+      354,
+      1446,
+      603
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      896,
+      702,
+      1139,
+      785
+    ],
+    "category": "Formula",
+    "text": "$$\n\\alpha \\text{ rad} = \\alpha \\cdot \\left( \\frac{180}{\\pi} \\right)^\\circ.\n$$"
+  },
+  {
+    "bbox": [
+      1155,
+      661,
+      1444,
+      929
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      106,
+      940,
+      148,
+      982
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      150,
+      941,
+      313,
+      980
+    ],
+    "category": "Section-header",
+    "text": "### Lpolation tập 3"
+  },
+  {
+    "bbox": [
+      150,
+      997,
+      939,
+      1042
+    ],
+    "category": "Text",
+    "text": "a) Đổi từ độ sang radian các số đo sau: $360^\\circ$; $-450^\\circ$;"
+  },
+  {
+    "bbox": [
+      150,
+      1055,
+      889,
+      1135
+    ],
+    "category": "Text",
+    "text": "b) Đổi từ radian sang độ các số đo sau: $3\\pi$; $-\\frac{11\\pi}{5}$."
+  },
+  {
+    "bbox": [
+      150,
+      1154,
+      1498,
+      1250
+    ],
+    "category": "Text",
+    "text": "**Chú ý.** Dưới đây là bảng tương ứng giữa số đo bằng độ và số đo bằng radian của các góc đặc biệt trong phạm vi từ $0^\\circ$ đến $180^\\circ$."
+  },
+  {
+    "bbox": [
+      150,
+      1265,
+      1496,
+      1400
+    ],
+    "category": "Table",
+    "text": "<table><tr><td>Độ</td><td>0°</td><td>30°</td><td>45°</td><td>60°</td><td>90°</td><td>120°</td><td>135°</td><td>150°</td><td>180°</td></tr><tr><td>Radian</td><td>0</td><td>$\\frac{\\pi}{6}$</td><td>$\\frac{\\pi}{4}$</td><td>$\\frac{\\pi}{3}$</td><td>$\\frac{\\pi}{2}$</td><td>$\\frac{2\\pi}{3}$</td><td>$\\frac{3\\pi}{4}$</td><td>$\\frac{5\\pi}{6}$</td><td>$\\pi$</td></tr></table>"
+  },
+  {
+    "bbox": [
+      150,
+      1458,
+      477,
+      1508
+    ],
+    "category": "Section-header",
+    "text": "### b) độ dài cung tròn"
+  },
+  {
+    "bbox": [
+      110,
+      1519,
+      148,
+      1561
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      150,
+      1521,
+      966,
+      1562
+    ],
+    "category": "Section-header",
+    "text": "### H03. Xây dựng công thức tính độ dài của cung tròn"
+  },
+  {
+    "bbox": [
+      150,
+      1575,
+      569,
+      1617
+    ],
+    "category": "Text",
+    "text": "Cho đường tròn bán kính $R$."
+  },
+  {
+    "bbox": [
+      150,
+      1627,
+      1013,
+      1673
+    ],
+    "category": "Text",
+    "text": "a) độ dài của cung tròn có số đo bằng 1 rad là bao nhiêu?"
+  },
+  {
+    "bbox": [
+      150,
+      1684,
+      818,
+      1728
+    ],
+    "category": "Text",
+    "text": "b) Tính độ dài $l$ của cung tròn có số đo $\\alpha$ rad."
+  },
+  {
+    "bbox": [
+      268,
+      1774,
+      1376,
+      1818
+    ],
+    "category": "Text",
+    "text": "Một cung của đường tròn bán kính $R$ và có số đo $\\alpha$ rad thì có độ dài $l = R\\alpha$."
+  },
+  {
+    "bbox": [
+      110,
+      1872,
+      148,
+      1914
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      150,
+      1869,
+      784,
+      1914
+    ],
+    "category": "Section-header",
+    "text": "### Ví dụ 4. 解答 bài toán ở tình huống mở đầu."
+  },
+  {
+    "bbox": [
+      150,
+      1929,
+      219,
+      1963
+    ],
+    "category": "Text",
+    "text": "**Giải**"
+  },
+  {
+    "bbox": [
+      150,
+      1979,
+      1245,
+      2025
+    ],
+    "category": "Text",
+    "text": "Bán kính quỹ đạo của trạm vũ trụ quốc tế là $R = 6\\,400 + 400 = 6\\,800$ (km)."
+  },
+  {
+    "bbox": [
+      150,
+      2032,
+      545,
+      2106
+    ],
+    "category": "Formula",
+    "text": "$$\n\\text{Đổi } 45^\\circ = 45 \\cdot \\frac{\\pi}{180} = \\frac{\\pi}{4} \\text{ rad.}\n$$"
+  },
+  {
+    "bbox": [
+      1519,
+      2205,
+      1540,
+      2237
+    ],
+    "category": "Page-footer",
+    "text": "9"
+  }
+]

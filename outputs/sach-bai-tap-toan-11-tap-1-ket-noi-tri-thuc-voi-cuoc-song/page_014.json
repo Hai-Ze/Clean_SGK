@@ -1,0 +1,210 @@
+[
+  {
+    "bbox": [
+      205,
+      157,
+      705,
+      225
+    ],
+    "category": "Formula",
+    "text": "$$\n\\bullet \\cos x = 0 \\Leftrightarrow x = \\frac{\\pi}{2} + k\\pi (k \\in \\mathbb{Z}).\n$$"
+  },
+  {
+    "bbox": [
+      205,
+      237,
+      661,
+      274
+    ],
+    "category": "Formula",
+    "text": "$$\n\\bullet \\cos x = 1 \\Leftrightarrow x = k2\\pi (k \\in \\mathbb{Z}).\n$$"
+  },
+  {
+    "bbox": [
+      153,
+      283,
+      465,
+      324
+    ],
+    "category": "Text",
+    "text": "- Đồ thị hàm $y = \\cos x$"
+  },
+  {
+    "bbox": [
+      146,
+      328,
+      1217,
+      552
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      116,
+      555,
+      337,
+      595
+    ],
+    "category": "Section-header",
+    "text": "## 5. Hàm số tang"
+  },
+  {
+    "bbox": [
+      153,
+      599,
+      889,
+      640
+    ],
+    "category": "Text",
+    "text": "- Hàm số tang là hàm số cho bởi công thức $y = \\tan x$."
+  },
+  {
+    "bbox": [
+      153,
+      648,
+      869,
+      731
+    ],
+    "category": "Text",
+    "text": "- Tập xác định của hàm tang là $\\mathbb{R} \\setminus \\left\\{\\frac{\\pi}{2} + k\\pi | k \\in \\mathbb{Z}\\right\\}$."
+  },
+  {
+    "bbox": [
+      153,
+      735,
+      565,
+      774
+    ],
+    "category": "Text",
+    "text": "Tập giá trị của hàm tang là $\\mathbb{R}$."
+  },
+  {
+    "bbox": [
+      153,
+      777,
+      923,
+      817
+    ],
+    "category": "Text",
+    "text": "- Hàm số $y = \\tan x$ là hàm số lẻ, tuần hoàn với chu kì $\\pi$."
+  },
+  {
+    "bbox": [
+      153,
+      822,
+      755,
+      862
+    ],
+    "category": "Text",
+    "text": "- Hàm số $y = \\tan x$ nhận các giá trị đặc biệt:"
+  },
+  {
+    "bbox": [
+      205,
+      876,
+      737,
+      941
+    ],
+    "category": "Formula",
+    "text": "$$\n\\bullet \\tan x = -1 \\Leftrightarrow x = -\\frac{\\pi}{4} + k\\pi (k \\in \\mathbb{Z}).\n$$"
+  },
+  {
+    "bbox": [
+      205,
+      952,
+      638,
+      988
+    ],
+    "category": "Formula",
+    "text": "$$\n\\bullet \\tan x = 0 \\Leftrightarrow x = k\\pi (k \\in \\mathbb{Z})\n$$"
+  },
+  {
+    "bbox": [
+      205,
+      1007,
+      688,
+      1074
+    ],
+    "category": "Formula",
+    "text": "$$\n\\bullet \\tan x = 1 \\Leftrightarrow x = \\frac{\\pi}{4} + k\\pi (k \\in \\mathbb{Z})\n$$"
+  },
+  {
+    "bbox": [
+      153,
+      1081,
+      500,
+      1122
+    ],
+    "category": "Text",
+    "text": "- Đồ thị hàm số $y = \\tan x$"
+  },
+  {
+    "bbox": [
+      306,
+      1122,
+      1076,
+      1477
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      116,
+      1480,
+      372,
+      1519
+    ],
+    "category": "Section-header",
+    "text": "## 6. Hàm số côtang"
+  },
+  {
+    "bbox": [
+      153,
+      1523,
+      923,
+      1563
+    ],
+    "category": "Text",
+    "text": "- Hàm số côtang là hàm số cho bởi công thức $y = \\cot x$."
+  },
+  {
+    "bbox": [
+      153,
+      1571,
+      1228,
+      1655
+    ],
+    "category": "Text",
+    "text": "- Tập xác định của hàm côtang là $\\mathbb{R} \\setminus \\{k\\pi | k \\in \\mathbb{Z}\\}$. Tập giá trị của hàm côtang là $\\mathbb{R}$."
+  },
+  {
+    "bbox": [
+      153,
+      1662,
+      923,
+      1702
+    ],
+    "category": "Text",
+    "text": "- Hàm số $y = \\cot x$ là hàm số lẻ, tuần hoàn với chu kì $\\pi$."
+  },
+  {
+    "bbox": [
+      153,
+      1707,
+      755,
+      1747
+    ],
+    "category": "Text",
+    "text": "- Hàm số $y = \\cot x$ nhận các giá trị đặc biệt:"
+  },
+  {
+    "bbox": [
+      1197,
+      1803,
+      1228,
+      1831
+    ],
+    "category": "Page-footer",
+    "text": "13"
+  }
+]

@@ -1,0 +1,200 @@
+[
+  {
+    "bbox": [
+      150,
+      154,
+      1500,
+      301
+    ],
+    "category": "List-item",
+    "text": "a) Giả sử $S_1$ là diện tích hình phẳng giới hạn bởi parabol $y = -x^2 + 4x$, trục hoành và hai đường thẳng $x = 1, x = 3$; $S_2$ là diện tích hình phẳng giới hạn bởi đường thẳng $y = x$, trục hoành và hai đường thẳng $x = 1, x = 3$. Tính $S_1, S_2$ và từ đó suy ra $S$."
+  },
+  {
+    "bbox": [
+      150,
+      298,
+      785,
+      413
+    ],
+    "category": "List-item",
+    "text": "b) Tính $\\int_{1}^{3} |f(x) - g(x)| dx$ và so sánh với $S$."
+  },
+  {
+    "bbox": [
+      225,
+      439,
+      1408,
+      528
+    ],
+    "category": "Text",
+    "text": "Diện tích $S$ của hình phẳng giới hạn bởi đồ thị của hai hàm số $f(x), g(x)$ liên tục trên đoạn $[a; b]$ và hai đường thẳng $x = a, x = b$, được tính bằng công thức"
+  },
+  {
+    "bbox": [
+      662,
+      535,
+      969,
+      649
+    ],
+    "category": "Formula",
+    "text": "$$ S = \\int_{a}^{b} |f(x) - g(x)| dx. $$"
+  },
+  {
+    "bbox": [
+      150,
+      727,
+      1080,
+      777
+    ],
+    "category": "Text",
+    "text": "Chú ý. Nếu hiệu $f(x) - g(x)$ không đổi dấu trên đoạn $[a; b]$ thì"
+  },
+  {
+    "bbox": [
+      555,
+      788,
+      1092,
+      908
+    ],
+    "category": "Formula",
+    "text": "$$ \\int_{a}^{b} |f(x) - g(x)| dx = \\left| \\int_{a}^{b} [f(x) - g(x)] dx \\right|. $$"
+  },
+  {
+    "bbox": [
+      107,
+      948,
+      1033,
+      1036
+    ],
+    "category": "List-item",
+    "text": "Ví dụ 3. Tính diện tích hình phẳng giới hạn bởi hai parabol $y = 4 - x^2, y = x^2$ và hai đường thẳng $x = -1, x = 1$ (H.4.17)."
+  },
+  {
+    "bbox": [
+      150,
+      1054,
+      218,
+      1089
+    ],
+    "category": "Text",
+    "text": "Giải"
+  },
+  {
+    "bbox": [
+      150,
+      1109,
+      625,
+      1154
+    ],
+    "category": "Text",
+    "text": "Diện tích hình phẳng cần tính là"
+  },
+  {
+    "bbox": [
+      198,
+      1160,
+      773,
+      1402
+    ],
+    "category": "Formula",
+    "text": "$$ \\begin{aligned} S &= \\int_{-1}^{1} |(4 - x^2) - x^2| dx = \\int_{-1}^{1} |4 - 2x^2| dx \\\\ &= \\int_{-1}^{1} (4 - 2x^2) dx = \\left( 4x - \\frac{2}{3}x^3 \\right) \\Big|_{-1}^{1} = \\frac{20}{3}. \\end{aligned} $$"
+  },
+  {
+    "bbox": [
+      1066,
+      953,
+      1488,
+      1417
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      1213,
+      1440,
+      1345,
+      1473
+    ],
+    "category": "Caption",
+    "text": "Hình 4.17"
+  },
+  {
+    "bbox": [
+      107,
+      1523,
+      1033,
+      1677
+    ],
+    "category": "List-item",
+    "text": "Ví dụ 4. Tính diện tích hình phẳng giới hạn bởi đồ thị hai hàm số $y = \\sin x, y = \\cos x$ và hai đường thẳng $x = 0, x = \\frac{\\pi}{4}$ (H.4.18)."
+  },
+  {
+    "bbox": [
+      150,
+      1696,
+      218,
+      1731
+    ],
+    "category": "Text",
+    "text": "Giải"
+  },
+  {
+    "bbox": [
+      150,
+      1744,
+      625,
+      1788
+    ],
+    "category": "Text",
+    "text": "Diện tích hình phẳng cần tính là"
+  },
+  {
+    "bbox": [
+      199,
+      1791,
+      810,
+      2007
+    ],
+    "category": "Formula",
+    "text": "$$ \\begin{aligned} S &= \\int_{0}^{\\frac{\\pi}{4}} |\\sin x - \\cos x| dx = \\int_{0}^{\\frac{\\pi}{4}} (\\cos x - \\sin x) dx \\\\ &= (\\sin x + \\cos x) \\Big|_{0}^{\\frac{\\pi}{4}} = \\sqrt{2} - 1. \\end{aligned} $$"
+  },
+  {
+    "bbox": [
+      940,
+      1677,
+      1481,
+      1954
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      1148,
+      1976,
+      1279,
+      2007
+    ],
+    "category": "Caption",
+    "text": "Hình 4.18"
+  },
+  {
+    "bbox": [
+      107,
+      2063,
+      1495,
+      2162
+    ],
+    "category": "List-item",
+    "text": "Lpolation tập 2. Tính diện tích hình phẳng giới hạn bởi đồ thị của các hàm số $y = \\sqrt{x}, y = x - 2$ và hai đường thẳng $x = 1, x = 4$."
+  },
+  {
+    "bbox": [
+      1509,
+      2208,
+      1546,
+      2241
+    ],
+    "category": "Page-footer",
+    "text": "21"
+  }
+]

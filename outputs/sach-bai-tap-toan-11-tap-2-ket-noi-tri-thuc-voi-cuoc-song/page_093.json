@@ -1,0 +1,240 @@
+[
+  {
+    "bbox": [
+      138,
+      146,
+      332,
+      184
+    ],
+    "category": "Section-header",
+    "text": "### 7.21. (H.7.40)"
+  },
+  {
+    "bbox": [
+      178,
+      195,
+      861,
+      273
+    ],
+    "category": "Text",
+    "text": "a) Ta có $SA \\perp (ABCD)$ nên $SA \\perp BD$ mà $BD \\perp AC$, do đó $BD \\perp (SAC)$."
+  },
+  {
+    "bbox": [
+      178,
+      281,
+      856,
+      322
+    ],
+    "category": "Text",
+    "text": "Vì mặt phẳng $(SBD)$ chứa $BD$ nên $(SBD) \\perp (SAC)$."
+  },
+  {
+    "bbox": [
+      178,
+      333,
+      861,
+      410
+    ],
+    "category": "Text",
+    "text": "b) Ta có $BD \\perp (SAC)$ nên $BD \\perp SC$ mà $SC \\perp OH$, do đó $SC \\perp (BDH)$."
+  },
+  {
+    "bbox": [
+      178,
+      419,
+      861,
+      460
+    ],
+    "category": "Text",
+    "text": "Vì mặt phẳng $(SBC)$ chứa $SC$ nên $(SBC) \\perp (BDH)$."
+  },
+  {
+    "bbox": [
+      178,
+      469,
+      703,
+      552
+    ],
+    "category": "Text",
+    "text": "c) Ta có: $SC = \\sqrt{SA^2 + AC^2} = \\frac{3a\\sqrt{2}}{2}$."
+  },
+  {
+    "bbox": [
+      178,
+      567,
+      1142,
+      644
+    ],
+    "category": "Text",
+    "text": "Vì $\\triangle CHO \\sim \\triangle CAS$ nên $\\frac{HO}{AS} = \\frac{CO}{CS}$, suy ra $HO = \\frac{CO \\cdot AS}{CS} = \\frac{a}{2} = \\frac{BD}{2}$."
+  },
+  {
+    "bbox": [
+      178,
+      655,
+      906,
+      699
+    ],
+    "category": "Text",
+    "text": "Do đó, tam giác $BDH$ vuông tại $H$, suy ra $\\widehat{BHD} = 90^\\circ$."
+  },
+  {
+    "bbox": [
+      178,
+      711,
+      856,
+      750
+    ],
+    "category": "Text",
+    "text": "Ta lại có $BH \\perp SC$, $DH \\perp SC$ nên $(SBC) \\perp (SCD)$."
+  },
+  {
+    "bbox": [
+      883,
+      143,
+      1249,
+      451
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      972,
+      454,
+      1091,
+      482
+    ],
+    "category": "Caption",
+    "text": "Hình 7.40"
+  },
+  {
+    "bbox": [
+      138,
+      766,
+      332,
+      803
+    ],
+    "category": "Section-header",
+    "text": "### 7.22. (H.7.41)"
+  },
+  {
+    "bbox": [
+      178,
+      809,
+      816,
+      1110
+    ],
+    "category": "Text",
+    "text": "a) Gọi $O$ là giao điểm của $AC$ và $BD$. Khi đó $SO \\perp (ABCD)$ nên $SO \\perp AB$, kẻ $OH \\perp AB$ tại $H$ thì $AB \\perp (SOH)$, suy ra $AB \\perp SH$. Do đó, góc giữa hai mặt phẳng $(SAB)$ và $(ABCD)$ bằng góc giữa hai đường thẳng $SH$ và $HO$, mà $(SH, HO) = \\widehat{SHO}$ nên góc giữa hai mặt phẳng $(SAB)$ và $(ABCD)$ bằng $\\widehat{SHO}$."
+  },
+  {
+    "bbox": [
+      178,
+      1115,
+      1069,
+      1198
+    ],
+    "category": "Text",
+    "text": "Ta tính được $OH = \\frac{a}{2}$, $SH = \\frac{a\\sqrt{3}}{2}$, suy ra $\\cos \\widehat{SHO} = \\frac{OH}{SH} = \\frac{\\sqrt{3}}{3}$."
+  },
+  {
+    "bbox": [
+      178,
+      1210,
+      1252,
+      1290
+    ],
+    "category": "Text",
+    "text": "b) Gọi $K$ là trung điểm của $SB$. Khi đó $AK \\perp SB$, $CK \\perp SB$, suy ra góc giữa hai mặt phẳng $(SAB)$ và $(SBC)$ bằng góc giữa hai đường thẳng $AK$ và $CK$."
+  },
+  {
+    "bbox": [
+      178,
+      1293,
+      681,
+      1376
+    ],
+    "category": "Text",
+    "text": "Ta có: $AK = CK = \\frac{a\\sqrt{3}}{2}$, $AC = a\\sqrt{2}$."
+  },
+  {
+    "bbox": [
+      178,
+      1387,
+      833,
+      1428
+    ],
+    "category": "Text",
+    "text": "Áp dụng định lí côsin trong tam giác $ACK$, ta có:"
+  },
+  {
+    "bbox": [
+      183,
+      1435,
+      1229,
+      1516
+    ],
+    "category": "Formula",
+    "text": "$$\n\\cos \\widehat{AKC} = \\frac{AK^2 + CK^2 - AC^2}{2 \\cdot AK \\cdot CK} = \\frac{-1}{3}, \\text{ suy ra } \\cos(AK, CK) = -\\cos \\widehat{AKC} = \\frac{1}{3}.\n$$"
+  },
+  {
+    "bbox": [
+      178,
+      1528,
+      991,
+      1602
+    ],
+    "category": "Text",
+    "text": "Vậy côsin góc giữa hai mặt phẳng $(SAB)$ và $(SBC)$ bằng $\\frac{1}{3}$."
+  },
+  {
+    "bbox": [
+      835,
+      772,
+      1252,
+      1032
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      939,
+      1034,
+      1058,
+      1062
+    ],
+    "category": "Caption",
+    "text": "Hình 7.41"
+  },
+  {
+    "bbox": [
+      138,
+      1624,
+      332,
+      1661
+    ],
+    "category": "Section-header",
+    "text": "### 7.23. (H.7.42)"
+  },
+  {
+    "bbox": [
+      178,
+      1669,
+      1252,
+      1752
+    ],
+    "category": "Text",
+    "text": "a) Gọi $O$ là giao điểm của $AC$ và $BD$, ta có: $AO \\perp BD$, $A'O \\perp BD$ nên góc giữa hai mặt phẳng $(A'BD)$ và $(ABCD)$ bằng góc giữa hai đường thẳng $AO$, $A'O$ mà"
+  },
+  {
+    "bbox": [
+      138,
+      1803,
+      174,
+      1831
+    ],
+    "category": "Page-footer",
+    "text": "92"
+  }
+]

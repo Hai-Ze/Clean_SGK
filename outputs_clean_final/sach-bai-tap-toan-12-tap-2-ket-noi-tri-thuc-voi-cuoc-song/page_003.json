@@ -1,0 +1,152 @@
+[
+  {
+    "bbox": [
+      241,
+      96,
+      1426,
+      839
+    ],
+    "category": "Table",
+    "text": "<table><tr><td>∫ 0dx = C</td><td>∫ 1dx = x + C</td></tr><tr><td>∫ x<sup></sup>dx = <sup>x<sup>+1</sup></sup>&frasl;<sub>+1</sub> + C ( ≠ -1)</td><td>∫ <sup>1</sup>&frasl;<sub>x</sub>dx = ln|x| + C</td></tr><tr><td>∫ <sup>1</sup>&frasl;<sub>√x</sub>dx = 2√x + C</td><td>∫ <sup>1</sup>&frasl;<sub>x<sup>2</sup></sub>dx = -<sup>1</sup>&frasl;<sub>x</sub> + C</td></tr><tr><td>∫ e<sup>x</sup>dx = e<sup>x</sup> + C</td><td>∫ a<sup>x</sup>dx = <sup>a<sup>x</sup></sup>&frasl;<sub>ln a</sub> + C (0 < a ≠ 1)</td></tr><tr><td>∫ cos xdx = sin x + C</td><td>∫ sin xdx = -cos x + C</td></tr><tr><td>∫ <sup>1</sup>&frasl;<sub>cos<sup>2</sup> x</sub>dx = tan x + C</td><td>∫ <sup>1</sup>&frasl;<sub>sin<sup>2</sup> x</sub>dx = -cot x + C</td></tr></table>"
+  },
+  {
+    "bbox": [
+      138,
+      897,
+      352,
+      952
+    ],
+    "category": "Section-header",
+    "text": "## B – Ví dụ"
+  },
+  {
+    "bbox": [
+      138,
+      988,
+      1235,
+      1080
+    ],
+    "category": "Text",
+    "text": "Ví dụ 1. Tìm hàm số $y = f(x)$, biết $f'(x) = 2x - \\frac{3}{x^2}$ và $f(1) = 2$."
+  },
+  {
+    "bbox": [
+      141,
+      1113,
+      220,
+      1152
+    ],
+    "category": "Text",
+    "text": "Giải"
+  },
+  {
+    "bbox": [
+      189,
+      1186,
+      1438,
+      1281
+    ],
+    "category": "Text",
+    "text": "Từ $f'(x) = 2x - \\frac{3}{x^2}$ suy ra $f(x)$ là một nguyên hàm của hàm số $2x - \\frac{3}{x^2}$."
+  },
+  {
+    "bbox": [
+      189,
+      1306,
+      298,
+      1345
+    ],
+    "category": "Text",
+    "text": "Ta có:"
+  },
+  {
+    "bbox": [
+      292,
+      1377,
+      1424,
+      1478
+    ],
+    "category": "Formula",
+    "text": "$$ \\int \\left(2x - \\frac{3}{x^2}\\right) dx = \\int 2x dx - \\int \\frac{3}{x^2} dx = 2 \\cdot \\frac{x^2}{2} - 3 \\left(-\\frac{1}{x}\\right) + C = x^2 + \\frac{3}{x} + C. $$"
+  },
+  {
+    "bbox": [
+      187,
+      1504,
+      724,
+      1555
+    ],
+    "category": "Text",
+    "text": "Do đó, hàm số cần tìm có dạng"
+  },
+  {
+    "bbox": [
+      705,
+      1583,
+      1006,
+      1675
+    ],
+    "category": "Formula",
+    "text": "$$ f(x) = x^2 + \\frac{3}{x} + C. $$"
+  },
+  {
+    "bbox": [
+      184,
+      1709,
+      1185,
+      1760
+    ],
+    "category": "Text",
+    "text": "Thay $x = 1$ ta được $f(1) = 1 + 3 + C = 4 + C = 2$ nên $C = -2$."
+  },
+  {
+    "bbox": [
+      181,
+      1798,
+      625,
+      1892
+    ],
+    "category": "Formula",
+    "text": "$$ \\text{Vậy } y = f(x) = x^2 + \\frac{3}{x} - 2. $$"
+  },
+  {
+    "bbox": [
+      129,
+      1936,
+      356,
+      1982
+    ],
+    "category": "Text",
+    "text": "Ví dụ 2. Tìm:"
+  },
+  {
+    "bbox": [
+      177,
+      2024,
+      490,
+      2113
+    ],
+    "category": "Formula",
+    "text": "a) $\\int 4x(x-1)^2 dx$;"
+  },
+  {
+    "bbox": [
+      763,
+      2010,
+      1055,
+      2118
+    ],
+    "category": "Formula",
+    "text": "b) $\\int \\frac{(2x+1)^2}{x^3} dx$."
+  },
+  {
+    "bbox": [
+      126,
+      2198,
+      150,
+      2231
+    ],
+    "category": "Page-footer",
+    "text": "4"
+  }
+]

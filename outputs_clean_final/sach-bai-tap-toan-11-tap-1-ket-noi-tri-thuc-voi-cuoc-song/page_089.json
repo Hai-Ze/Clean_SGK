@@ -1,0 +1,392 @@
+[
+  {
+    "bbox": [
+      137,
+      148,
+      1093,
+      211
+    ],
+    "category": "List-item",
+    "text": "5.32. Cho hàm số $f(x)$ thoả mãn $\\lim_{x \\to 1^+} f(x) = 2$ và $\\lim_{x \\to 1^-} f(x) = m + 1$."
+  },
+  {
+    "bbox": [
+      179,
+      221,
+      954,
+      265
+    ],
+    "category": "Text",
+    "text": "Biết giới hạn của $f(x)$ khi $x \\to 1$ tồn tại. Giá trị của $m$ là"
+  },
+  {
+    "bbox": [
+      179,
+      279,
+      311,
+      309
+    ],
+    "category": "List-item",
+    "text": "A. $m = 1$."
+  },
+  {
+    "bbox": [
+      745,
+      279,
+      894,
+      309
+    ],
+    "category": "List-item",
+    "text": "B. $m = -1$."
+  },
+  {
+    "bbox": [
+      179,
+      322,
+      313,
+      353
+    ],
+    "category": "List-item",
+    "text": "C. $m = 3$."
+  },
+  {
+    "bbox": [
+      745,
+      318,
+      1008,
+      358
+    ],
+    "category": "List-item",
+    "text": "D. Không tồn tại $m$."
+  },
+  {
+    "bbox": [
+      137,
+      380,
+      1060,
+      474
+    ],
+    "category": "List-item",
+    "text": "5.33. Biết hàm số $f(x) = \\begin{cases} x^2 + a & \\text{nếu } x \\le 1 \\\\ 2x + b & \\text{nếu } x > 1 \\end{cases}$ có giới hạn khi $x \\to 1$."
+  },
+  {
+    "bbox": [
+      179,
+      483,
+      486,
+      524
+    ],
+    "category": "Text",
+    "text": "Giá trị của $a - b$ bằng"
+  },
+  {
+    "bbox": [
+      179,
+      533,
+      261,
+      563
+    ],
+    "category": "List-item",
+    "text": "A. $-1$."
+  },
+  {
+    "bbox": [
+      443,
+      533,
+      505,
+      563
+    ],
+    "category": "List-item",
+    "text": "B. 0."
+  },
+  {
+    "bbox": [
+      745,
+      533,
+      810,
+      563
+    ],
+    "category": "List-item",
+    "text": "C. 1."
+  },
+  {
+    "bbox": [
+      1047,
+      533,
+      1112,
+      563
+    ],
+    "category": "List-item",
+    "text": "D. 3."
+  },
+  {
+    "bbox": [
+      137,
+      589,
+      543,
+      667
+    ],
+    "category": "List-item",
+    "text": "5.34. giới hạn $\\lim_{x \\to 1^+} \\frac{x-1}{\\sqrt{x-1}}$ là"
+  },
+  {
+    "bbox": [
+      179,
+      678,
+      269,
+      708
+    ],
+    "category": "List-item",
+    "text": "A. $+\\infty$."
+  },
+  {
+    "bbox": [
+      745,
+      674,
+      971,
+      713
+    ],
+    "category": "List-item",
+    "text": "B. Không tồn tại."
+  },
+  {
+    "bbox": [
+      179,
+      722,
+      245,
+      752
+    ],
+    "category": "List-item",
+    "text": "C. 2."
+  },
+  {
+    "bbox": [
+      745,
+      722,
+      810,
+      752
+    ],
+    "category": "List-item",
+    "text": "D. 0."
+  },
+  {
+    "bbox": [
+      137,
+      781,
+      885,
+      871
+    ],
+    "category": "List-item",
+    "text": "5.35. Cho $f(x) = \\frac{x^2 - x}{|x|}$. Khi đó, giới hạn $\\lim_{x \\to 0} f(x)$ là"
+  },
+  {
+    "bbox": [
+      179,
+      881,
+      245,
+      911
+    ],
+    "category": "List-item",
+    "text": "A. 0."
+  },
+  {
+    "bbox": [
+      745,
+      881,
+      824,
+      911
+    ],
+    "category": "List-item",
+    "text": "B. $-1$."
+  },
+  {
+    "bbox": [
+      179,
+      924,
+      245,
+      954
+    ],
+    "category": "List-item",
+    "text": "C. 1."
+  },
+  {
+    "bbox": [
+      745,
+      922,
+      971,
+      961
+    ],
+    "category": "List-item",
+    "text": "D. Không tồn tại."
+  },
+  {
+    "bbox": [
+      137,
+      980,
+      628,
+      1068
+    ],
+    "category": "List-item",
+    "text": "5.36. giới hạn $\\lim_{x \\to \\infty} \\frac{\\sqrt{x^2 + 2} - x}{x}$ là"
+  },
+  {
+    "bbox": [
+      179,
+      1079,
+      269,
+      1109
+    ],
+    "category": "List-item",
+    "text": "A. $+\\infty$."
+  },
+  {
+    "bbox": [
+      745,
+      1079,
+      810,
+      1109
+    ],
+    "category": "List-item",
+    "text": "B. 0."
+  },
+  {
+    "bbox": [
+      179,
+      1122,
+      269,
+      1152
+    ],
+    "category": "List-item",
+    "text": "C. $-2$."
+  },
+  {
+    "bbox": [
+      745,
+      1118,
+      971,
+      1157
+    ],
+    "category": "List-item",
+    "text": "D. Không tồn tại."
+  },
+  {
+    "bbox": [
+      137,
+      1177,
+      1168,
+      1268
+    ],
+    "category": "List-item",
+    "text": "5.37. Cho hàm số $f(x) = \\begin{cases} 2 & \\text{nếu } -1 < x \\le 1 \\\\ 1-x & \\text{nếu } x \\le -1 \\text{ hoặc } x > 1 \\end{cases}$. Mệnh đề đúng là"
+  },
+  {
+    "bbox": [
+      179,
+      1279,
+      669,
+      1324
+    ],
+    "category": "List-item",
+    "text": "A. Hàm số $f(x)$ liên tục trên $[-1; 1]$."
+  },
+  {
+    "bbox": [
+      745,
+      1279,
+      1235,
+      1324
+    ],
+    "category": "List-item",
+    "text": "B. Hàm số $f(x)$ liên tục trên $(-1; 1]$."
+  },
+  {
+    "bbox": [
+      179,
+      1340,
+      673,
+      1385
+    ],
+    "category": "List-item",
+    "text": "C. Hàm số $f(x)$ liên tục trên $[-1; 1)$."
+  },
+  {
+    "bbox": [
+      745,
+      1340,
+      1178,
+      1385
+    ],
+    "category": "List-item",
+    "text": "D. Hàm số $f(x)$ liên tục trên $\\mathbb{R}$."
+  },
+  {
+    "bbox": [
+      137,
+      1414,
+      1253,
+      1545
+    ],
+    "category": "List-item",
+    "text": "5.38. Xét hàm số $f(x) = \\begin{cases} \\frac{x^2 + 3x + 2}{x + 1} & \\text{nếu } x \\neq -1 \\\\ m & \\text{nếu } x = -1 \\end{cases}$ với $m$ là tham số. Hàm số"
+  },
+  {
+    "bbox": [
+      179,
+      1554,
+      510,
+      1594
+    ],
+    "category": "Text",
+    "text": "$f(x)$ liên tục trên $\\mathbb{R}$ khi"
+  },
+  {
+    "bbox": [
+      179,
+      1606,
+      311,
+      1636
+    ],
+    "category": "List-item",
+    "text": "A. $m = 0$."
+  },
+  {
+    "bbox": [
+      443,
+      1606,
+      574,
+      1636
+    ],
+    "category": "List-item",
+    "text": "B. $m = 3$."
+  },
+  {
+    "bbox": [
+      745,
+      1606,
+      894,
+      1636
+    ],
+    "category": "List-item",
+    "text": "C. $m = -1$."
+  },
+  {
+    "bbox": [
+      1047,
+      1606,
+      1178,
+      1636
+    ],
+    "category": "List-item",
+    "text": "D. $m = 1$."
+  },
+  {
+    "bbox": [
+      137,
+      1803,
+      174,
+      1832
+    ],
+    "category": "Page-footer",
+    "text": "88"
+  }
+]

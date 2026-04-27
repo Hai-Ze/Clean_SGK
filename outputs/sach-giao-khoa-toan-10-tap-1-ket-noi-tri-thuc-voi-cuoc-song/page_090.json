@@ -1,0 +1,362 @@
+[
+  {
+    "bbox": [
+      505,
+      264,
+      1144,
+      337
+    ],
+    "category": "Page-header",
+    "text": "BÀI TẬP CUỐI CHƯƠNG V"
+  },
+  {
+    "bbox": [
+      183,
+      513,
+      515,
+      572
+    ],
+    "category": "Section-header",
+    "text": "## A - TRẮC NGHIỆM"
+  },
+  {
+    "bbox": [
+      183,
+      601,
+      1412,
+      643
+    ],
+    "category": "List-item",
+    "text": "5.17. Khi cân một baosigma bằng một cân treo với thang chia 0,2 kg thì độ chính xác d là"
+  },
+  {
+    "bbox": [
+      224,
+      661,
+      361,
+      698
+    ],
+    "category": "List-item",
+    "text": "A. 0,1 kg."
+  },
+  {
+    "bbox": [
+      494,
+      661,
+      631,
+      698
+    ],
+    "category": "List-item",
+    "text": "B. 0,2 kg."
+  },
+  {
+    "bbox": [
+      803,
+      661,
+      938,
+      698
+    ],
+    "category": "List-item",
+    "text": "C. 0,3 kg."
+  },
+  {
+    "bbox": [
+      1113,
+      661,
+      1248,
+      698
+    ],
+    "category": "List-item",
+    "text": "D. 0,4 kg."
+  },
+  {
+    "bbox": [
+      183,
+      714,
+      1461,
+      798
+    ],
+    "category": "List-item",
+    "text": "5.18. Trong hai mẫu số liệu, mẫu nào có phương sai lớn hơn thì có độ lệch chuẩn lớn hơn, đúng hay sai?"
+  },
+  {
+    "bbox": [
+      224,
+      816,
+      349,
+      853
+    ],
+    "category": "List-item",
+    "text": "A. Đúng."
+  },
+  {
+    "bbox": [
+      494,
+      816,
+      588,
+      853
+    ],
+    "category": "List-item",
+    "text": "B. Sai."
+  },
+  {
+    "bbox": [
+      183,
+      869,
+      1170,
+      912
+    ],
+    "category": "List-item",
+    "text": "5.19. Có 25% giá trị của mẫu số liệu nằm giữa $Q_1$ và $Q_3$, đúng hay sai?"
+  },
+  {
+    "bbox": [
+      224,
+      930,
+      349,
+      967
+    ],
+    "category": "List-item",
+    "text": "A. Đúng."
+  },
+  {
+    "bbox": [
+      494,
+      930,
+      588,
+      967
+    ],
+    "category": "List-item",
+    "text": "B. Sai."
+  },
+  {
+    "bbox": [
+      183,
+      983,
+      1091,
+      1025
+    ],
+    "category": "List-item",
+    "text": "5.20. Số đặc trưng nào sau đây đo độ phân tán của mẫu số liệu?"
+  },
+  {
+    "bbox": [
+      224,
+      1039,
+      465,
+      1076
+    ],
+    "category": "List-item",
+    "text": "A. Số trung bình."
+  },
+  {
+    "bbox": [
+      494,
+      1039,
+      594,
+      1076
+    ],
+    "category": "List-item",
+    "text": "B. Mốt."
+  },
+  {
+    "bbox": [
+      803,
+      1039,
+      965,
+      1076
+    ],
+    "category": "List-item",
+    "text": "C. Trung vị."
+  },
+  {
+    "bbox": [
+      1113,
+      1039,
+      1365,
+      1076
+    ],
+    "category": "List-item",
+    "text": "D. Độ lệch chuẩn."
+  },
+  {
+    "bbox": [
+      183,
+      1094,
+      1461,
+      1218
+    ],
+    "category": "List-item",
+    "text": "5.21. Điều trung bình môn học kì I một số môn học của bạn An là 8; 9; 7; 6; 5; 7; 3. Nếu An được cộng thêm mỗi môn 0,5 điểm chuyên cần thì các số đặc trưng nào sau đây của mẫu số liệu không thay đổi?"
+  },
+  {
+    "bbox": [
+      224,
+      1234,
+      465,
+      1271
+    ],
+    "category": "List-item",
+    "text": "A. Số trung bình."
+  },
+  {
+    "bbox": [
+      494,
+      1234,
+      654,
+      1271
+    ],
+    "category": "List-item",
+    "text": "B. Trung vị."
+  },
+  {
+    "bbox": [
+      803,
+      1234,
+      1054,
+      1271
+    ],
+    "category": "List-item",
+    "text": "C. Độ lệch chuẩn."
+  },
+  {
+    "bbox": [
+      1113,
+      1234,
+      1311,
+      1271
+    ],
+    "category": "List-item",
+    "text": "D. Tứ phân vị."
+  },
+  {
+    "bbox": [
+      183,
+      1345,
+      417,
+      1395
+    ],
+    "category": "Section-header",
+    "text": "## B - TỰ LUẬN"
+  },
+  {
+    "bbox": [
+      183,
+      1426,
+      1461,
+      1508
+    ],
+    "category": "List-item",
+    "text": "5.22. Lương khởi điểm của 5 sinh viên vừa tốt nghiệp tại một trường đại học (đơn vị triệu đồng) là:"
+  },
+  {
+    "bbox": [
+      523,
+      1526,
+      570,
+      1563
+    ],
+    "category": "Text",
+    "text": "3,5"
+  },
+  {
+    "bbox": [
+      654,
+      1526,
+      701,
+      1563
+    ],
+    "category": "Text",
+    "text": "9,2"
+  },
+  {
+    "bbox": [
+      785,
+      1526,
+      832,
+      1563
+    ],
+    "category": "Text",
+    "text": "9,2"
+  },
+  {
+    "bbox": [
+      916,
+      1526,
+      963,
+      1563
+    ],
+    "category": "Text",
+    "text": "9,5"
+  },
+  {
+    "bbox": [
+      1052,
+      1526,
+      1121,
+      1563
+    ],
+    "category": "Text",
+    "text": "10,5."
+  },
+  {
+    "bbox": [
+      224,
+      1579,
+      1461,
+      1662
+    ],
+    "category": "Text",
+    "text": "a)解题 thích tại sao nên dùng trung vị để thể hiện mức lương khởi điểm của sinh viên tốt nghiệp từ trường đại học này."
+  },
+  {
+    "bbox": [
+      224,
+      1676,
+      1350,
+      1718
+    ],
+    "category": "Text",
+    "text": "b) Nên dùng khoảng biến thiên hay khoảng tứ phân vị để đo độ phân tán? Vì sao?"
+  },
+  {
+    "bbox": [
+      183,
+      1734,
+      1376,
+      1776
+    ],
+    "category": "List-item",
+    "text": "5.23. Điều Toán và điểm Tiếng Anh của 11 học sinh lớp 10 được cho trong bảng sau:"
+  },
+  {
+    "bbox": [
+      224,
+      1798,
+      1404,
+      1969
+    ],
+    "category": "Table",
+    "text": "<table><thead><tr><th>Học sinh</th><th>A</th><th>B</th><th>C</th><th>D</th><th>E</th><th>F</th><th>G</th><th>H</th><th>I</th><th>J</th><th>K</th></tr></thead><tbody><tr><td>Toán</td><td>62</td><td>91</td><td>43</td><td>31</td><td>57</td><td>63</td><td>80</td><td>37</td><td>43</td><td>5</td><td>78</td></tr><tr><td>Tiếng Anh</td><td>65</td><td>57</td><td>55</td><td>37</td><td>62</td><td>70</td><td>73</td><td>49</td><td>65</td><td>41</td><td>64</td></tr></tbody></table>"
+  },
+  {
+    "bbox": [
+      224,
+      2008,
+      1461,
+      2091
+    ],
+    "category": "Text",
+    "text": "Hãy so sánh mức độ học đều của học sinh trong môn Tiếng Anh và môn Toán thông qua các số đặc trưng: khoảng biến thiên, khoảng tứ phân vị, độ lệch chuẩn."
+  },
+  {
+    "bbox": [
+      1475,
+      2154,
+      1510,
+      2185
+    ],
+    "category": "Page-footer",
+    "text": "89"
+  }
+]

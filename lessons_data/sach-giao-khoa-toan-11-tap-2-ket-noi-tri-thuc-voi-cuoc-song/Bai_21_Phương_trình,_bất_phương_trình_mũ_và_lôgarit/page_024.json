@@ -1,0 +1,302 @@
+[
+  {
+    "bbox": [
+      106,
+      147,
+      725,
+      229
+    ],
+    "category": "Text",
+    "text": "Ví dụ 5.: $16^x > \\frac{1}{8}$."
+  },
+  {
+    "bbox": [
+      150,
+      228,
+      217,
+      262
+    ],
+    "category": "Text",
+    "text": ""
+  },
+  {
+    "bbox": [
+      150,
+      280,
+      874,
+      360
+    ],
+    "category": "Formula",
+    "text": "$$ \\text{Ta có: } 16^x > \\frac{1}{8} \\Leftrightarrow 2^{4x} > 2^{-3} \\Leftrightarrow 4x > -3 \\Leftrightarrow x > -\\frac{3}{4}. $$"
+  },
+  {
+    "bbox": [
+      106,
+      371,
+      836,
+      417
+    ],
+    "category": "Text",
+    "text": "Ví dụ 6.."
+  },
+  {
+    "bbox": [
+      150,
+      435,
+      217,
+      469
+    ],
+    "category": "Text",
+    "text": ""
+  },
+  {
+    "bbox": [
+      150,
+      490,
+      452,
+      530
+    ],
+    "category": "Text",
+    "text": "Ta cần tìm t sao cho"
+  },
+  {
+    "bbox": [
+      150,
+      541,
+      1202,
+      625
+    ],
+    "category": "Formula",
+    "text": "$$ V(t) \\le 300 \\Leftrightarrow 780 \\cdot (0,905)^t \\le 300 \\Leftrightarrow (0,905)^t \\le \\frac{5}{13} \\Leftrightarrow t \\ge \\log_{0,905} \\frac{5}{13} \\approx 9,6. $$"
+  },
+  {
+    "bbox": [
+      150,
+      634,
+      1485,
+      680
+    ],
+    "category": "Text",
+    "text": "Vậy sau khoảng 10 năm sử dụng, giá trị của chiếc xe đó còn lại không quá 300 triệu đồng."
+  },
+  {
+    "bbox": [
+      106,
+      735,
+      776,
+      781
+    ],
+    "category": "Text",
+    "text": "Lyên tập 3."
+  },
+  {
+    "bbox": [
+      150,
+      794,
+      397,
+      837
+    ],
+    "category": "Formula",
+    "text": "$$ \\text{a) } 0,1^{2x-1} \\le 0,1^{2-x}; $$"
+  },
+  {
+    "bbox": [
+      594,
+      794,
+      779,
+      837
+    ],
+    "category": "Formula",
+    "text": "$$ \\text{b) } 3 \\cdot 2^{x+1} \\le 1. $$"
+  },
+  {
+    "bbox": [
+      150,
+      888,
+      735,
+      939
+    ],
+    "category": "Section-header",
+    "text": "4. BẤT PHƯƠNG TRÌNH LÔGARIT"
+  },
+  {
+    "bbox": [
+      106,
+      957,
+      969,
+      1003
+    ],
+    "category": "Text",
+    "text": "H04. $y = \\log_2 x$ $y = 2$"
+  },
+  {
+    "bbox": [
+      150,
+      1024,
+      956,
+      1199
+    ],
+    "category": "Text",
+    "text": "Cho đồ thị của các hàm số $y = \\log_2 x$ và $y = 2$ như Hình 6.8. Tìm khoảng giá trị của $x$ mà đồ thị hàm số $y = \\log_2 x$ nằm phía trên đường thẳng $y = 2$ và từ đó suy ra tập nghiệm của bất phương trình $\\log_2 x > 2$."
+  },
+  {
+    "bbox": [
+      976,
+      846,
+      1531,
+      1256
+    ],
+    "category": "Picture",
+    "text": ""
+  },
+  {
+    "bbox": [
+      1205,
+      1205,
+      1324,
+      1236
+    ],
+    "category": "Caption",
+    "text": "Hình 6.8"
+  },
+  {
+    "bbox": [
+      170,
+      1304,
+      1478,
+      1389
+    ],
+    "category": "List-item",
+    "text": "- Bất phương trình lôgarit cơ bản có dạng $\\log_a x > b$ (hoặc $\\log_a x \\ge b$, $\\log_a x < b$, $\\log_a x \\le b$) với $a > 0$, $a \\ne 1$."
+  },
+  {
+    "bbox": [
+      170,
+      1406,
+      759,
+      1452
+    ],
+    "category": "List-item",
+    "text": "- Xét bất phương trình dạng $\\log_a x > b$:"
+  },
+  {
+    "bbox": [
+      212,
+      1463,
+      1020,
+      1507
+    ],
+    "category": "List-item",
+    "text": "- Nếu $a > 1$ thì nghiệm của bất phương trình là $x > a^b$."
+  },
+  {
+    "bbox": [
+      212,
+      1518,
+      1121,
+      1562
+    ],
+    "category": "List-item",
+    "text": "- Nếu $0 < a < 1$ thì nghiệm của bất phương trình là $0 < x < a^b$."
+  },
+  {
+    "bbox": [
+      150,
+      1599,
+      245,
+      1639
+    ],
+    "category": "Text",
+    "text": "Chú ý"
+  },
+  {
+    "bbox": [
+      150,
+      1654,
+      1127,
+      1700
+    ],
+    "category": "Text",
+    "text": "a) Các bất phương trình lôgarit cơ bản còn lại được giải tương tự."
+  },
+  {
+    "bbox": [
+      150,
+      1715,
+      779,
+      1761
+    ],
+    "category": "Text",
+    "text": "b) Nếu $a > 1$ thì $\\log_a u > \\log_a v \\Leftrightarrow u > v > 0$."
+  },
+  {
+    "bbox": [
+      194,
+      1774,
+      836,
+      1820
+    ],
+    "category": "Text",
+    "text": "Nếu $0 < a < 1$ thì $\\log_a u > \\log_a v \\Leftrightarrow 0 < u < v$."
+  },
+  {
+    "bbox": [
+      106,
+      1871,
+      975,
+      1917
+    ],
+    "category": "Text",
+    "text": "Ví dụ 7.: $\\log_{0,3}(x + 1) \\le \\log_{0,3}(2x - 1)$."
+  },
+  {
+    "bbox": [
+      150,
+      1934,
+      217,
+      1968
+    ],
+    "category": "Text",
+    "text": ""
+  },
+  {
+    "bbox": [
+      150,
+      1966,
+      401,
+      2045
+    ],
+    "category": "Formula",
+    "text": "$$ \\text{Điều kiện: } x > \\frac{1}{2}. $$"
+  },
+  {
+    "bbox": [
+      150,
+      2043,
+      1334,
+      2085
+    ],
+    "category": "Text",
+    "text": "Vì cơ số $0,3 < 1$ nên bất phương trình trở thành $x + 1 \\ge 2x - 1$, từ đó tìm được $x \\le 2$."
+  },
+  {
+    "bbox": [
+      150,
+      2087,
+      1337,
+      2166
+    ],
+    "category": "Text",
+    "text": "Kết hợp với điều kiện, ta được nghiệm của bất phương trình đã cho là $\\frac{1}{2} < x \\le 2$."
+  },
+  {
+    "bbox": [
+      1509,
+      2205,
+      1549,
+      2239
+    ],
+    "category": "Page-footer",
+    "text": "23"
+  }
+]

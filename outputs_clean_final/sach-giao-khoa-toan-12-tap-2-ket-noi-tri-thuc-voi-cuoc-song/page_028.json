@@ -1,0 +1,100 @@
+[
+  {
+    "bbox": [
+      150,
+      153,
+      1500,
+      242
+    ],
+    "category": "List-item",
+    "text": "4.17. Tính thể tích của khối tròn xoay sinh ra khi quay hình phẳng giới hạn bởi các đường sau xung quanh trục Ox: $y = 2x - x^2$, $y = 0$, $x = 0$, $x = 2$."
+  },
+  {
+    "bbox": [
+      150,
+      267,
+      1500,
+      423
+    ],
+    "category": "List-item",
+    "text": "4.18. Khối chỏm cầu có bán kính $R$ và chiều cao $h$ ($0 < h \\le R$) sinh ra khi quay hình phẳng giới hạn bởi cung tròn có phương trình $y = \\sqrt{R^2 - x^2}$, trục hoành và hai đường thẳng $x = R - h$, $x = R$ xung quanh trục Ox (H.4.30). Tính thể tích của khối chỏm cầu này."
+  },
+  {
+    "bbox": [
+      355,
+      450,
+      1286,
+      871
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      759,
+      888,
+      891,
+      920
+    ],
+    "category": "Caption",
+    "text": "Hình 4.30"
+  },
+  {
+    "bbox": [
+      150,
+      927,
+      1500,
+      1066
+    ],
+    "category": "List-item",
+    "text": "4.19. Cho tam giác vuông $OAB$ có cạnh $OA = a$ nằm trên trục Ox và $\\widehat{AOB} = \\alpha$ ($0 < \\alpha \\le \\frac{\\pi}{4}$). Gọi $\\beta$ là khối tròn xoay sinh ra khi quay miền tam giác $OAB$ xung quanh trục Ox (H.4.31)."
+  },
+  {
+    "bbox": [
+      235,
+      1079,
+      776,
+      1124
+    ],
+    "category": "List-item",
+    "text": "a) Tính thể tích $V$ của $\\beta$ theo $a$ và $\\alpha$."
+  },
+  {
+    "bbox": [
+      235,
+      1135,
+      784,
+      1180
+    ],
+    "category": "List-item",
+    "text": "b) Tìm $\\alpha$ sao cho thể tích $V$ lớn nhất."
+  },
+  {
+    "bbox": [
+      598,
+      1207,
+      1103,
+      1588
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      759,
+      1605,
+      889,
+      1637
+    ],
+    "category": "Caption",
+    "text": "Hình 4.31"
+  },
+  {
+    "bbox": [
+      93,
+      2208,
+      135,
+      2241
+    ],
+    "category": "Page-footer",
+    "text": "26"
+  }
+]

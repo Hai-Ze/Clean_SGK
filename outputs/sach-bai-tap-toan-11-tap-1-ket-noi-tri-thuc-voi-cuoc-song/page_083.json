@@ -1,0 +1,172 @@
+[
+  {
+    "bbox": [
+      137,
+      151,
+      754,
+      247
+    ],
+    "category": "Text",
+    "text": "Ví dụ 2. Biết $\\lim_{x \\to 1} f(x) = 2$. Tính $\\lim_{x \\to 1} \\frac{f(x)}{(x-1)^2}$."
+  },
+  {
+    "bbox": [
+      139,
+      270,
+      203,
+      301
+    ],
+    "category": "Text",
+    "text": "Giải"
+  },
+  {
+    "bbox": [
+      178,
+      317,
+      1253,
+      473
+    ],
+    "category": "Text",
+    "text": "Rõ ràng $(x-1)^2 > 0$, $(x-1)^2 \\to 0$ khi $x \\to 1$. Theo quy tắc giới hạn vô cực (của thương hai hàm số), ta có $\\lim_{x \\to 1} \\frac{f(x)}{(x-1)^2} = +\\infty$."
+  },
+  {
+    "bbox": [
+      137,
+      499,
+      720,
+      588
+    ],
+    "category": "Text",
+    "text": "Ví dụ 3. Tính giới hạn $\\lim_{x \\to 1^-} (x-1)\\sqrt{\\frac{x+2}{1-x^2}}$."
+  },
+  {
+    "bbox": [
+      139,
+      608,
+      203,
+      639
+    ],
+    "category": "Text",
+    "text": "Giải"
+  },
+  {
+    "bbox": [
+      182,
+      653,
+      1194,
+      755
+    ],
+    "category": "Formula",
+    "text": "$$\n\\lim_{x \\to 1^-} (x-1)\\sqrt{\\frac{x+2}{1-x^2}} = -\\lim_{x \\to 1^-} \\sqrt{\\frac{(x+2)(1-x)^2}{1-x^2}} = -\\lim_{x \\to 1^-} \\sqrt{\\frac{(x+2)(1-x)}{1+x}} = 0.\n$$"
+  },
+  {
+    "bbox": [
+      137,
+      780,
+      643,
+      852
+    ],
+    "category": "Text",
+    "text": "Ví dụ 4. Tính $\\lim_{x \\to +\\infty} (\\sqrt{x^2+1} - x - 1)$."
+  },
+  {
+    "bbox": [
+      139,
+      872,
+      203,
+      903
+    ],
+    "category": "Text",
+    "text": "Giải"
+  },
+  {
+    "bbox": [
+      182,
+      918,
+      1203,
+      1043
+    ],
+    "category": "Formula",
+    "text": "$$\n\\lim_{x \\to +\\infty} (\\sqrt{x^2+1} - x - 1) = \\lim_{x \\to +\\infty} \\frac{-2x}{\\sqrt{x^2+1}+x+1} = \\lim_{x \\to +\\infty} \\frac{-2}{\\sqrt{1+\\frac{1}{x^2}}+1+\\frac{1}{x}} = -1.\n$$"
+  },
+  {
+    "bbox": [
+      137,
+      1073,
+      864,
+      1136
+    ],
+    "category": "Text",
+    "text": "Ví dụ 5. Biết $\\lim_{x \\to -\\infty} g(x) = 1$. Tính $\\lim_{x \\to -\\infty} (x^2 - 1)g(x)$."
+  },
+  {
+    "bbox": [
+      139,
+      1157,
+      203,
+      1188
+    ],
+    "category": "Text",
+    "text": "Giải"
+  },
+  {
+    "bbox": [
+      178,
+      1203,
+      954,
+      1393
+    ],
+    "category": "Formula",
+    "text": "$$\n\\begin{gathered} \\text{Ta có } \\lim_{x \\to -\\infty} (x^2 - 1)g(x) = \\lim_{x \\to -\\infty} x^2 \\left[ \\left(1 - \\frac{1}{x^2}\\right)g(x) \\right] = +\\infty \\\\ \\text{(do } \\lim_{x \\to -\\infty} x^2 = +\\infty \\text{ và } \\lim_{x \\to -\\infty} \\left[ \\left(1 - \\frac{1}{x^2}\\right)g(x) \\right] = 1 > 0). \\end{gathered}\n$$"
+  },
+  {
+    "bbox": [
+      137,
+      1417,
+      1055,
+      1514
+    ],
+    "category": "Text",
+    "text": "Ví dụ 6. Cho hàm số $f(x) = \\begin{cases} x + m & \\text{nếu } x < 0, \\\\ x^2 - 1 & \\text{nếu } x \\ge 0 \\end{cases}$ với $m$ là tham số."
+  },
+  {
+    "bbox": [
+      178,
+      1524,
+      968,
+      1569
+    ],
+    "category": "Text",
+    "text": "Biết hàm số $f(x)$ có giới hạn hữu hạn khi $x \\to 0$. Tìm $m$."
+  },
+  {
+    "bbox": [
+      139,
+      1594,
+      203,
+      1625
+    ],
+    "category": "Text",
+    "text": "Giải"
+  },
+  {
+    "bbox": [
+      187,
+      1641,
+      1241,
+      1707
+    ],
+    "category": "Formula",
+    "text": "$$\n\\text{Do } \\lim_{x \\to 0^+} f(x) = \\lim_{x \\to 0^+} (x^2 - 1) = -1, \\lim_{x \\to 0^-} f(x) = \\lim_{x \\to 0^-} (x + m) = m \\text{ nên } m = -1.\n$$"
+  },
+  {
+    "bbox": [
+      139,
+      1803,
+      174,
+      1832
+    ],
+    "category": "Page-footer",
+    "text": "82"
+  }
+]

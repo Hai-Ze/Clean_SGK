@@ -1,0 +1,201 @@
+[
+  {
+    "bbox": [
+      148,
+      158,
+      1146,
+      205
+    ],
+    "category": "Text",
+    "text": "b) $E \\cup F$ là biến cố “Số ghi trên tấm thẻ là số lẻ hoặc số nguyên tố”."
+  },
+  {
+    "bbox": [
+      148,
+      217,
+      998,
+      260
+    ],
+    "category": "Text",
+    "text": "Ta có $E = \\{1; 3; 5; 7; 9; 11; 13; 15\\}; F = \\{2; 3; 5; 7; 11; 13\\}$."
+  },
+  {
+    "bbox": [
+      148,
+      272,
+      799,
+      315
+    ],
+    "category": "Text",
+    "text": "Vậy $G = E \\cup F = \\{1; 2; 3; 5; 7; 9; 11; 13; 15\\}$."
+  },
+  {
+    "bbox": [
+      107,
+      331,
+      1499,
+      460
+    ],
+    "category": "List-item",
+    "text": "L induy tập 1. Một tổ trong lớp 11B có 4 học sinh nữ là Hương, Hồng, Dung, Phương và 5 học sinh nam là Sơn, Tùng, Hoàng, Tiến, Hải. Trong giờ học, giáo viên chọn ngẫu nhiên một học sinh trong tổ đó lên bảng để kiểm tra bài."
+  },
+  {
+    "bbox": [
+      148,
+      475,
+      452,
+      515
+    ],
+    "category": "Text",
+    "text": "Xét các biến cố sau:"
+  },
+  {
+    "bbox": [
+      192,
+      538,
+      657,
+      578
+    ],
+    "category": "Text",
+    "text": "$H$: “Học sinh đó là một bạn nữ”;"
+  },
+  {
+    "bbox": [
+      192,
+      595,
+      852,
+      636
+    ],
+    "category": "Text",
+    "text": "$K$: “Học sinh đó có tên bắt đâu là chữ cái H”."
+  },
+  {
+    "bbox": [
+      148,
+      651,
+      532,
+      694
+    ],
+    "category": "Text",
+    "text": "a) Mô tả không gian mẫu."
+  },
+  {
+    "bbox": [
+      148,
+      706,
+      1497,
+      793
+    ],
+    "category": "Text",
+    "text": "b) Nêu nội dung của biến cố hợp $M = H \\cup K$. Mỗi biến cố $H, K, M$ là tập con nào của không gian mẫu?"
+  },
+  {
+    "bbox": [
+      148,
+      853,
+      431,
+      902
+    ],
+    "category": "Section-header",
+    "text": "2. BIỂN CỐ GIAO"
+  },
+  {
+    "bbox": [
+      107,
+      924,
+      1497,
+      1011
+    ],
+    "category": "List-item",
+    "text": "HĐ2. Trở lại tình huống trong HĐ1. Xét biến cố $D$: “Học sinh đó được điểm giải môn Ngữ văn và điểm giải môn Toán”."
+  },
+  {
+    "bbox": [
+      148,
+      1023,
+      818,
+      1066
+    ],
+    "category": "Text",
+    "text": "a) Hỏi $D$ là tập con nào của không gian mẫu?"
+  },
+  {
+    "bbox": [
+      148,
+      1079,
+      344,
+      1121
+    ],
+    "category": "Text",
+    "text": "b) Tìm $A \\cap B$."
+  },
+  {
+    "bbox": [
+      168,
+      1175,
+      1011,
+      1258
+    ],
+    "category": "Text",
+    "text": "Cho $A$ và $B$ là hai biến cố. Biến cố: “Cả $A$ và $B$ đều xảy ra” được gọi là biến cố giao của $A$ và $B$, kí hiệu là $AB$."
+  },
+  {
+    "bbox": [
+      168,
+      1273,
+      1011,
+      1351
+    ],
+    "category": "Text",
+    "text": "Biến cố giao của $A$ và $B$ là tập con $A \\cap B$ của không gian mẫu $\\Omega$."
+  },
+  {
+    "bbox": [
+      1090,
+      1063,
+      1522,
+      1368
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      1231,
+      1364,
+      1349,
+      1396
+    ],
+    "category": "Caption",
+    "text": "Hình 8.2"
+  },
+  {
+    "bbox": [
+      107,
+      1420,
+      1497,
+      1550
+    ],
+    "category": "List-item",
+    "text": "Ví dụ 2. Một tổ trong lớp 11C có 9 học sinh. Phỏng vấn 9 bạn này với câu hỏi: “Bạn có biết chơi môn thể thao nào trong hai môn này không?”. Nếu biết thì đánh dấu X vào ô ghi tên môn thể thao đó, không biết thì để trống. Kết quả thu được như sau:"
+  },
+  {
+    "bbox": [
+      195,
+      1578,
+      1493,
+      2155
+    ],
+    "category": "Table",
+    "text": "<table><thead><tr><th>Môn thể thao<br>Tên học sinh</th><th>Cầu lông</th><th>Bóng bàn</th></tr></thead><tbody><tr><td>Bảo</td><td>X</td><td></td></tr><tr><td>Đăng</td><td>X</td><td></td></tr><tr><td>Giang</td><td></td><td>X</td></tr><tr><td>Hoa</td><td></td><td></td></tr><tr><td>Long</td><td>X</td><td>X</td></tr><tr><td>Mai</td><td></td><td></td></tr><tr><td>Phúc</td><td>X</td><td>X</td></tr><tr><td>Tuấn</td><td>X</td><td>X</td></tr><tr><td>Yến</td><td>X</td><td></td></tr></tbody></table>"
+  },
+  {
+    "bbox": [
+      92,
+      2204,
+      133,
+      2237
+    ],
+    "category": "Page-footer",
+    "text": "68"
+  }
+]

@@ -1,0 +1,242 @@
+[
+  {
+    "bbox": [
+      178,
+      151,
+      590,
+      195
+    ],
+    "category": "Formula",
+    "text": "d) $P(\\overline{A\\overline{B}}) = 0,2 \\cdot 0,75 = 0,15$."
+  },
+  {
+    "bbox": [
+      178,
+      210,
+      1086,
+      254
+    ],
+    "category": "Formula",
+    "text": "e) $P(\\overline{A\\overline{B}} \\cup \\overline{A\\overline{B}}) = P(\\overline{A\\overline{B}}) + P(\\overline{A\\overline{B}}) = 0,2 \\cdot 0,75 + 0,8 \\cdot 0,25 = 0,35$."
+  },
+  {
+    "bbox": [
+      138,
+      279,
+      713,
+      322
+    ],
+    "category": "Formula",
+    "text": "8.15. $P(A \\cup \\overline{B}) = P(A) + P(\\overline{B}) - P(A\\overline{B})$."
+  },
+  {
+    "bbox": [
+      182,
+      339,
+      764,
+      380
+    ],
+    "category": "Formula",
+    "text": "$$ P(A) = P(AB) + P(A\\overline{B}) = 0,1 + 0,4 = 0,5. $$"
+  },
+  {
+    "bbox": [
+      182,
+      396,
+      1125,
+      435
+    ],
+    "category": "Formula",
+    "text": "$$ P(AB) = P(A) \\cdot P(B) = 0,1. \\text{ Khi đó } 0,1 = 0,5 \\cdot P(B), \\text{ suy ra } P(B) = 0,2. $$"
+  },
+  {
+    "bbox": [
+      182,
+      452,
+      985,
+      497
+    ],
+    "category": "Formula",
+    "text": "$$ P(A \\cup \\overline{B}) = P(A) + P(\\overline{B}) - P(A\\overline{B}) = 0,5 + 0,8 - 0,4 = 0,9. $$"
+  },
+  {
+    "bbox": [
+      394,
+      558,
+      1000,
+      614
+    ],
+    "category": "Section-header",
+    "text": "BÀI TẬP CUỐI CHƯƠNG VIII"
+  },
+  {
+    "bbox": [
+      138,
+      645,
+      386,
+      685
+    ],
+    "category": "Section-header",
+    "text": "A - Trắc nghiệm"
+  },
+  {
+    "bbox": [
+      138,
+      704,
+      246,
+      735
+    ],
+    "category": "List-item",
+    "text": "8.16. B."
+  },
+  {
+    "bbox": [
+      138,
+      758,
+      246,
+      789
+    ],
+    "category": "List-item",
+    "text": "8.17. A."
+  },
+  {
+    "bbox": [
+      138,
+      813,
+      246,
+      844
+    ],
+    "category": "List-item",
+    "text": "8.18. B."
+  },
+  {
+    "bbox": [
+      138,
+      868,
+      246,
+      899
+    ],
+    "category": "List-item",
+    "text": "8.19. A."
+  },
+  {
+    "bbox": [
+      138,
+      922,
+      246,
+      953
+    ],
+    "category": "List-item",
+    "text": "8.20. C."
+  },
+  {
+    "bbox": [
+      138,
+      987,
+      308,
+      1022
+    ],
+    "category": "Section-header",
+    "text": "B - Tự luận"
+  },
+  {
+    "bbox": [
+      138,
+      1040,
+      1232,
+      1081
+    ],
+    "category": "List-item",
+    "text": "8.21. Xét các biến cố A: “Người đó điều trị bệnh X”, B: “Người đó điều trị bệnh Y”."
+  },
+  {
+    "bbox": [
+      178,
+      1092,
+      1057,
+      1166
+    ],
+    "category": "Formula",
+    "text": "a) $P(B) = P(A \\cup B) + P(AB) - P(A) = \\frac{26}{30} + \\frac{12}{30} - \\frac{24}{30} = \\frac{14}{30} = \\frac{7}{15}$."
+  },
+  {
+    "bbox": [
+      178,
+      1184,
+      933,
+      1228
+    ],
+    "category": "Formula",
+    "text": "b) Ta có $B = AB \\cup \\overline{AB}$, suy ra $P(B) = P(AB) + P(\\overline{AB})$,"
+  },
+  {
+    "bbox": [
+      178,
+      1247,
+      912,
+      1322
+    ],
+    "category": "Formula",
+    "text": "do đó $P(\\overline{AB}) = P(B) - P(AB) = \\frac{14}{30} - \\frac{12}{30} = \\frac{2}{30} = \\frac{1}{15}$."
+  },
+  {
+    "bbox": [
+      178,
+      1338,
+      814,
+      1413
+    ],
+    "category": "Formula",
+    "text": "c) $P(\\overline{AB}) = 1 - P(A \\cup B) = 1 - \\frac{26}{30} = \\frac{4}{30} = \\frac{2}{15}$."
+  },
+  {
+    "bbox": [
+      138,
+      1432,
+      1243,
+      1471
+    ],
+    "category": "List-item",
+    "text": "8.22. Xét các biến cố A: “Học sinh đó thích ăn chuối”, B: “Học sinh đó thích ăn cam”."
+  },
+  {
+    "bbox": [
+      178,
+      1484,
+      862,
+      1559
+    ],
+    "category": "Formula",
+    "text": "Ta có $P(A) = \\frac{34}{40}$, $P(B) = \\frac{22}{40}$, $P(\\overline{AB}) = \\frac{2}{40} = \\frac{1}{20}$."
+  },
+  {
+    "bbox": [
+      178,
+      1576,
+      812,
+      1651
+    ],
+    "category": "Formula",
+    "text": "a) $P(A \\cup B) = 1 - P(\\overline{AB}) = 1 - \\frac{2}{40} = \\frac{38}{40} = \\frac{19}{20}$."
+  },
+  {
+    "bbox": [
+      178,
+      1667,
+      1062,
+      1742
+    ],
+    "category": "Formula",
+    "text": "b) $P(AB) = P(A) + P(B) - P(A \\cup B) = \\frac{34}{40} + \\frac{22}{40} - \\frac{38}{40} = \\frac{18}{40} = \\frac{9}{20}$."
+  },
+  {
+    "bbox": [
+      138,
+      1803,
+      190,
+      1832
+    ],
+    "category": "Page-footer",
+    "text": "108"
+  }
+]

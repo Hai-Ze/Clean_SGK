@@ -1,0 +1,229 @@
+[
+  {
+    "bbox": [
+      107,
+      151,
+      950,
+      409
+    ],
+    "category": "Text",
+    "text": "Vận dụng 1. Ta biết rằng hàm cầu liên quan đến giá $p$ của một sản phẩm với nhu cầu của người tiêu dùng, hàm cung liên quan đến giá $p$ của sản phẩm với mức độ sẵn sàng cung cấp sản phẩm của nhà sản xuất.úp"
+  },
+  {
+    "bbox": [
+      148,
+      423,
+      950,
+      681
+    ],
+    "category": "Text",
+    "text": "Điểm cắt nhau $(x_0; p_0)$ của đồ thị hàm cầu $p = D(x)$ và đồ thị hàm cung $p = S(x)$ được gọi là điểm cân bằng."
+  },
+  {
+    "bbox": [
+      148,
+      696,
+      946,
+      782
+    ],
+    "category": "Text",
+    "text": "(Theo R. Larson, Brief Calculus: An Applied Approach, 8th edition, Cengage Learning, 2009)"
+  },
+  {
+    "bbox": [
+      148,
+      796,
+      1281,
+      842
+    ],
+    "category": "Text",
+    "text": "Giả sử hàm cung và hàm cầu của một loại sản phẩm được mô hình hoá bởi:"
+  },
+  {
+    "bbox": [
+      148,
+      856,
+      1497,
+      945
+    ],
+    "category": "Text",
+    "text": "Hàm cầu: $p = -0,36x + 9$ và hàm cung: $p = 0,14x + 2$, trong đó $x$ là số đơn vị sản phẩm. \nTìm thặng dư tiêu dùng và thặng dư sản xuất cho sản phẩm này."
+  },
+  {
+    "bbox": [
+      998,
+      168,
+      1506,
+      652
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      1197,
+      683,
+      1330,
+      716
+    ],
+    "category": "Caption",
+    "text": "Hình 4.19"
+  },
+  {
+    "bbox": [
+      148,
+      986,
+      1080,
+      1044
+    ],
+    "category": "Section-header",
+    "text": "2. ỨNG DỤNG TÍCH PHÂN ĐỀ TÍNH THỂ TÍCH VẬT THỂ"
+  },
+  {
+    "bbox": [
+      148,
+      1058,
+      616,
+      1113
+    ],
+    "category": "Section-header",
+    "text": "a) Tính thể tích của vật thể"
+  },
+  {
+    "bbox": [
+      107,
+      1126,
+      868,
+      1173
+    ],
+    "category": "Text",
+    "text": "HĐ3. NHận biết công thức tính thể tích vật thể"
+  },
+  {
+    "bbox": [
+      148,
+      1190,
+      1032,
+      1277
+    ],
+    "category": "Text",
+    "text": "Xét hình trụ có bán kính đáy $R$, có trục là trục hoành $Ox$, nằm giữa hai mặt phẳng $x = a$ và $x = b$ ($a < b$) (H.4.20)."
+  },
+  {
+    "bbox": [
+      148,
+      1291,
+      604,
+      1335
+    ],
+    "category": "Text",
+    "text": "a) Tính thể tích $V$ của hình trụ."
+  },
+  {
+    "bbox": [
+      148,
+      1370,
+      1035,
+      1457
+    ],
+    "category": "Text",
+    "text": "b) Tính diện tích mặt cắt $S(x)$ khi cắt hình trụ bởi mặt phẳng vuông góc với trục $Ox$ tại điểm có hoành độ là $x$"
+  },
+  {
+    "bbox": [
+      193,
+      1460,
+      948,
+      1574
+    ],
+    "category": "Text",
+    "text": "($a \\le x \\le b$). Từ đó tính $\\int_a^b S(x)dx$ và so sánh với $V$."
+  },
+  {
+    "bbox": [
+      148,
+      1568,
+      638,
+      1613
+    ],
+    "category": "Text",
+    "text": "Công thức tính thể tích vật thể"
+  },
+  {
+    "bbox": [
+      1187,
+      1099,
+      1399,
+      1448
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      1216,
+      1478,
+      1347,
+      1511
+    ],
+    "category": "Caption",
+    "text": "Hình 4.20"
+  },
+  {
+    "bbox": [
+      169,
+      1672,
+      929,
+      1931
+    ],
+    "category": "Text",
+    "text": "Cho một vật thể trong không gian $Oxyz$. Gọi $\\mathcal{B}$ là phần vật thể giới hạn bởi hai mặt phẳng vuông góc với trục $Ox$ tại các điểm có hoành độ $x = a, x = b$. Một mặt phẳng vuông góc với trục $Ox$ tại điểm có hoành độ là $x$ cắt vật thể theo mặt cắt có diện tích là $S(x)$. Giả sử $S(x)$ là hàm số liên tục trên đoạn $[a; b]$."
+  },
+  {
+    "bbox": [
+      169,
+      1945,
+      928,
+      2033
+    ],
+    "category": "Text",
+    "text": "Khi đó thể tích $V$ của phần vật thể $\\mathcal{B}$ được tính bởi công thức"
+  },
+  {
+    "bbox": [
+      444,
+      2014,
+      651,
+      2126
+    ],
+    "category": "Formula",
+    "text": "$$\nV = \\int_a^b S(x)dx.\n$$"
+  },
+  {
+    "bbox": [
+      978,
+      1674,
+      1501,
+      1978
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      1197,
+      2007,
+      1327,
+      2040
+    ],
+    "category": "Caption",
+    "text": "Hình 4.21"
+  },
+  {
+    "bbox": [
+      92,
+      2207,
+      134,
+      2241
+    ],
+    "category": "Page-footer",
+    "text": "22"
+  }
+]

@@ -1,0 +1,172 @@
+[
+  {
+    "bbox": [
+      117,
+      148,
+      180,
+      179
+    ],
+    "category": "Section-header",
+    "text": "Giải"
+  },
+  {
+    "bbox": [
+      117,
+      193,
+      881,
+      234
+    ],
+    "category": "Text",
+    "text": "a) Áp dụng các công thức và phép toán đạo hàm, ta có:"
+  },
+  {
+    "bbox": [
+      158,
+      243,
+      1127,
+      416
+    ],
+    "category": "Formula",
+    "text": "$$ \\begin{aligned} y' &= (\\sqrt{x} + 2)' (x^2 + 1) + (\\sqrt{x} + 2)(x^2 + 1)' = \\frac{1}{2\\sqrt{x}} (x^2 + 1) + (\\sqrt{x} + 2) 2x \\\\ &= \\frac{x^2 + 1}{2\\sqrt{x}} + 2x(\\sqrt{x} + 2). \\end{aligned} $$"
+  },
+  {
+    "bbox": [
+      117,
+      433,
+      239,
+      469
+    ],
+    "category": "Text",
+    "text": "b) Ta có:"
+  },
+  {
+    "bbox": [
+      158,
+      481,
+      1172,
+      572
+    ],
+    "category": "Formula",
+    "text": "$$ y' = \\frac{(x - 1)'(x^2 + 1) - (x - 1)(x^2 + 1)'}{(x^2 + 1)^2} = \\frac{(x^2 + 1) - (x - 1)2x}{(x^2 + 1)^2} = \\frac{-x^2 + 2x + 1}{(x^2 + 1)^2}. $$"
+  },
+  {
+    "bbox": [
+      117,
+      605,
+      843,
+      687
+    ],
+    "category": "Text",
+    "text": "Ví dụ 2. Tính đạo hàm của hàm số $y = \\sin^2\\left(x + \\frac{\\pi}{4}\\right)$."
+  },
+  {
+    "bbox": [
+      117,
+      705,
+      180,
+      736
+    ],
+    "category": "Section-header",
+    "text": "Giải"
+  },
+  {
+    "bbox": [
+      155,
+      758,
+      1165,
+      934
+    ],
+    "category": "Formula",
+    "text": "$$ \\begin{aligned} \\text{Ta có: } y' &= 2\\sin\\left(x + \\frac{\\pi}{4}\\right)\\left(\\sin\\left(x + \\frac{\\pi}{4}\\right)\\right)' = 2\\sin\\left(x + \\frac{\\pi}{4}\\right)\\cos\\left(x + \\frac{\\pi}{4}\\right)\\left(x + \\frac{\\pi}{4}\\right)' \\\\ &= 2\\sin\\left(x + \\frac{\\pi}{4}\\right)\\cos\\left(x + \\frac{\\pi}{4}\\right) = \\sin\\left(2x + \\frac{\\pi}{2}\\right) = \\cos 2x. \\end{aligned} $$"
+  },
+  {
+    "bbox": [
+      117,
+      968,
+      1026,
+      1012
+    ],
+    "category": "Text",
+    "text": "Ví dụ 3. Tính đạo hàm của hàm số $y = x^2 e^{-2x}$ và tìm $x$ để $y' = 0$."
+  },
+  {
+    "bbox": [
+      117,
+      1031,
+      180,
+      1062
+    ],
+    "category": "Section-header",
+    "text": "Giải"
+  },
+  {
+    "bbox": [
+      155,
+      1078,
+      966,
+      1185
+    ],
+    "category": "Formula",
+    "text": "$$ \\begin{aligned} \\text{Ta có: } y' &= (x^2)' e^{-2x} + x^2 (e^{-2x})' = 2xe^{-2x} + x^2 e^{-2x} (-2x)' \\\\ &= 2xe^{-2x} - 2x^2 e^{-2x} = 2(x - x^2)e^{-2x}. \\end{aligned} $$"
+  },
+  {
+    "bbox": [
+      155,
+      1205,
+      838,
+      1292
+    ],
+    "category": "Formula",
+    "text": "$$ \\text{Do } e^{-2x} > 0 \\text{ nên } y' = 0 \\Leftrightarrow x - x^2 = 0 \\Leftrightarrow \\begin{bmatrix} x = 0 \\\\ x = 1 \\end{bmatrix}. $$"
+  },
+  {
+    "bbox": [
+      117,
+      1322,
+      1185,
+      1405
+    ],
+    "category": "Text",
+    "text": "Ví dụ 4. Cho hàm số $f(x) = x + \\tan\\left(x + \\frac{\\pi}{4}\\right)$ và $g(x) = x \\ln|2 - x|$. Tính $\\frac{f'(0)}{g'(0)}$."
+  },
+  {
+    "bbox": [
+      117,
+      1429,
+      180,
+      1460
+    ],
+    "category": "Section-header",
+    "text": "Giải"
+  },
+  {
+    "bbox": [
+      155,
+      1478,
+      850,
+      1642
+    ],
+    "category": "Formula",
+    "text": "$$ \\text{Ta có: } f'(x) = 1 + \\frac{\\left(x + \\frac{\\pi}{4}\\right)'}{\\cos^2\\left(x + \\frac{\\pi}{4}\\right)} = 1 + \\frac{1}{\\cos^2\\left(x + \\frac{\\pi}{4}\\right)}; $$"
+  },
+  {
+    "bbox": [
+      254,
+      1658,
+      898,
+      1746
+    ],
+    "category": "Formula",
+    "text": "$$ g'(x) = \\ln|2 - x| + x \\frac{(2 - x)'}{2 - x} = \\ln|2 - x| - \\frac{x}{2 - x}. $$"
+  },
+  {
+    "bbox": [
+      1195,
+      1803,
+      1229,
+      1831
+    ],
+    "category": "Page-footer",
+    "text": "59"
+  }
+]

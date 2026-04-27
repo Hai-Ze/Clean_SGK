@@ -1,0 +1,171 @@
+[
+  {
+    "bbox": [
+      106,
+      164,
+      1496,
+      276
+    ],
+    "category": "Text",
+    "text": "» **Ví dụ 6.** Sử dụng đồ thị đã vẽ ở Hình 1.16, hãy xác định các giá trị của $x$ trên đoạn $[-\\pi; \\frac{3\\pi}{2}]$ để hàm số $y = \\tan x$:"
+  },
+  {
+    "bbox": [
+      150,
+      286,
+      482,
+      332
+    ],
+    "category": "List-item",
+    "text": "a) NHận giá trị bằng 0;"
+  },
+  {
+    "bbox": [
+      625,
+      289,
+      955,
+      332
+    ],
+    "category": "List-item",
+    "text": "b) NHận giá trị dương."
+  },
+  {
+    "bbox": [
+      150,
+      347,
+      219,
+      382
+    ],
+    "category": "Text",
+    "text": "**Giải**"
+  },
+  {
+    "bbox": [
+      150,
+      405,
+      1170,
+      495
+    ],
+    "category": "Text",
+    "text": "a) Từ đồ thị ta suy ra trên đoạn $[-\\pi; \\frac{3\\pi}{2}]$, $y = 0$ khi $x = -\\pi; x = 0; x = \\pi$."
+  },
+  {
+    "bbox": [
+      150,
+      508,
+      1501,
+      685
+    ],
+    "category": "Text",
+    "text": "b) Hàm số nhận giá trị dương ứng với phần đồ thị nằm trên trục hoành. Từ đồ thị ta suy ra trên đoạn $[-\\pi; \\frac{3\\pi}{2}]$ thì $y > 0$ khi $x \\in (-\\pi; -\\frac{\\pi}{2}) \\cup (0; \\frac{\\pi}{2}) \\cup (\\pi; \\frac{3\\pi}{2})$."
+  },
+  {
+    "bbox": [
+      106,
+      713,
+      1501,
+      888
+    ],
+    "category": "Text",
+    "text": "» **Lpolation tập 6.** Sử dụng đồ thị đã vẽ ở Hình 1.16, hãy xác định các giá trị của $x$ trên đoạn $[-\\pi; \\frac{3\\pi}{2}]$ để hàm số $y = \\tan x$ nhận giá trị âm."
+  },
+  {
+    "bbox": [
+      150,
+      962,
+      1044,
+      1025
+    ],
+    "category": "Section-header",
+    "text": "## 6. ĐỒ THỊ VÀ TÍNH CHẤT CỦA HÀM SỐ $y = \\cot x$"
+  },
+  {
+    "bbox": [
+      106,
+      1052,
+      548,
+      1098
+    ],
+    "category": "Text",
+    "text": "» **HĐ7.** Cho hàm số $y = \\cot x$."
+  },
+  {
+    "bbox": [
+      150,
+      1108,
+      622,
+      1153
+    ],
+    "category": "List-item",
+    "text": "a) Xét tính chẫn, lẻ của hàm số."
+  },
+  {
+    "bbox": [
+      150,
+      1179,
+      1194,
+      1225
+    ],
+    "category": "List-item",
+    "text": "b) Hoàn thành bảng giá trị sau của hàm số $y = \\cot x$ trên khoảng $(0; \\pi)$."
+  },
+  {
+    "bbox": [
+      194,
+      1250,
+      1424,
+      1429
+    ],
+    "category": "Table",
+    "text": "<table><tr><td>$x$</td><td>$\\frac{\\pi}{6}$</td><td>$\\frac{\\pi}{4}$</td><td>$\\frac{\\pi}{3}$</td><td>$\\frac{\\pi}{2}$</td><td>$\\frac{2\\pi}{3}$</td><td>$\\frac{3\\pi}{4}$</td><td>$\\frac{5\\pi}{6}$</td></tr><tr><td>$\\cot x$</td><td>?</td><td>?</td><td>?</td><td>?</td><td>?</td><td>?</td><td>?</td></tr></table>"
+  },
+  {
+    "bbox": [
+      150,
+      1449,
+      1499,
+      1547
+    ],
+    "category": "Text",
+    "text": "Bằng cách lấy nhiều điểm $M(x; \\cot x)$ với $x \\in (0; \\pi)$ và nối lại, ta được đồ thị của hàm số $y = \\cot x$ trên khoảng $(0; \\pi)$."
+  },
+  {
+    "bbox": [
+      150,
+      1567,
+      1499,
+      1665
+    ],
+    "category": "List-item",
+    "text": "c) Bằng cách làm tương tự câu b cho các khoảng khác có độ dài bằng chu kì $T = \\pi$, ta được đồ thị của hàm số $y = \\cot x$ như hình dưới đây."
+  },
+  {
+    "bbox": [
+      292,
+      1665,
+      1294,
+      2148
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      715,
+      2154,
+      856,
+      2187
+    ],
+    "category": "Caption",
+    "text": "Hình 1.17"
+  },
+  {
+    "bbox": [
+      1508,
+      2204,
+      1550,
+      2239
+    ],
+    "category": "Page-footer",
+    "text": "29"
+  }
+]

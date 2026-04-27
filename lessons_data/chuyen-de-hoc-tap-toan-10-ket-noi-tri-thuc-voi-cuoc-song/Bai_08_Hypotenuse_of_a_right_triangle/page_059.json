@@ -1,0 +1,132 @@
+[
+  {
+    "bbox": [
+      212,
+      166,
+      1482,
+      253
+    ],
+    "category": "Text",
+    "text": "Giao của một mặt nón tròn xoay (H.3.23) với một mặt phẳng không đi qua định là một đường tròn hoặc đường conic."
+  },
+  {
+    "bbox": [
+      148,
+      278,
+      1501,
+      495
+    ],
+    "category": "Text",
+    "text": "Khi một máy bay có vận tốc lớn hơn vận tốc âm thanh bay qua, tại một thời điểm, nón âm thanh Mach giao với mặt đất (coi như phẳng) theo một đường tròn hay một đường conic. Chú ý rằng, trên thực tế, tiếng nổ siêu thanh có thể gây phá huỷ vùng trên mặt đất mà máy bay bay qua. Do đó, người ta có quy định về vùng được phép hoạt động của loại máy bay này."
+  },
+  {
+    "bbox": [
+      148,
+      506,
+      812,
+      976
+    ],
+    "category": "Text",
+    "text": "**Chú ý.** Với kiến thức hình học không gian trong chương trình lớp 11, ta sẽ có thể biện luận chi tiết hơn về giao của mặt phẳng với mặt nón, đồng thời thấy được sự tham gia của tâm sai trong từng trường hợp. Chẳng hạn, nếu máy bay bay song song với mặt đất thì tại mỗi thời điểm, giao của nón Mach và mặt đất là một nhánh của hypebol (H.3.24). Tương tự, ánh sáng phát ra từ đèn bàn có thể tạo ra trên tường một vùng sáng được giới hạn bởi một nhánh hypebol (H.3.25)."
+  },
+  {
+    "bbox": [
+      923,
+      525,
+      1404,
+      826
+    ],
+    "category": "Picture",
+    "text": ""
+  },
+  {
+    "bbox": [
+      1102,
+      848,
+      1238,
+      880
+    ],
+    "category": "Caption",
+    "text": "Hình 3.24"
+  },
+  {
+    "bbox": [
+      148,
+      1018,
+      812,
+      1148
+    ],
+    "category": "Text",
+    "text": "**Trải nghiệm.** Dùng pin để tạo thành vùng sáng hình tròn, hay hình conic trên mặt phẳng."
+  },
+  {
+    "bbox": [
+      882,
+      922,
+      1433,
+      1292
+    ],
+    "category": "Picture",
+    "text": ""
+  },
+  {
+    "bbox": [
+      1102,
+      1324,
+      1238,
+      1356
+    ],
+    "category": "Caption",
+    "text": "Hình 3.25"
+  },
+  {
+    "bbox": [
+      148,
+      1405,
+      1272,
+      1461
+    ],
+    "category": "Section-header",
+    "text": "## 2. XÁC ĐỊNH ĐƯỜNG CONIC THEO TÂM SAI VÀ ĐƯỜNG CHUẢN"
+  },
+  {
+    "bbox": [
+      148,
+      1478,
+      1499,
+      1567
+    ],
+    "category": "Text",
+    "text": "Ta đã biết, khi một điểm thay đổi trên một elip, hypebol hay parabol thì tỉ số khoảng cách từ nó tới tiêu điểm và đường chuẩn tương ứng không đổi và luôn bằng tâm sai (H.3.26)."
+  },
+  {
+    "bbox": [
+      643,
+      1614,
+      996,
+      2145
+    ],
+    "category": "Picture",
+    "text": ""
+  },
+  {
+    "bbox": [
+      757,
+      2161,
+      891,
+      2193
+    ],
+    "category": "Caption",
+    "text": "Hình 3.26"
+  },
+  {
+    "bbox": [
+      93,
+      2186,
+      134,
+      2220
+    ],
+    "category": "Page-footer",
+    "text": "58"
+  }
+]

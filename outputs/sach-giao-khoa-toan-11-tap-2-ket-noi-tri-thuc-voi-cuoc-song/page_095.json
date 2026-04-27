@@ -1,0 +1,222 @@
+[
+  {
+    "bbox": [
+      106,
+      143,
+      884,
+      199
+    ],
+    "category": "Section-header",
+    "text": "Ví dụ 10. Tính đạo hàm của hàm số $y = \\ln(x^2 + 1)$."
+  },
+  {
+    "bbox": [
+      149,
+      210,
+      218,
+      245
+    ],
+    "category": "Text",
+    "text": "Giải"
+  },
+  {
+    "bbox": [
+      147,
+      227,
+      1328,
+      333
+    ],
+    "category": "Text",
+    "text": "Vì $x^2 + 1 > 0$ với mọi $x$ nên hàm số xác định trên $\\mathbb{R}$. Ta có: $y' = \\frac{(x^2 + 1)'}{x^2 + 1} = \\frac{2x}{x^2 + 1}$."
+  },
+  {
+    "bbox": [
+      106,
+      340,
+      961,
+      389
+    ],
+    "category": "Section-header",
+    "text": "Lpolation 7. Tính đạo hàm của hàm số $y = \\log_2(2x - 1)$."
+  },
+  {
+    "bbox": [
+      106,
+      404,
+      1497,
+      507
+    ],
+    "category": "Section-header",
+    "text": "Vận dụng 2. Ta đã biết, độ pH của một dung dịch được xác định bởi $\\text{pH} = -\\log[H^+]$, ở đó $[H^+]$ là nồng độ (mol/l) của ion hydrogen. Tính tốc độ thay đổi của pH đối với nồng độ $[H^+]$."
+  },
+  {
+    "bbox": [
+      688,
+      516,
+      957,
+      559
+    ],
+    "category": "Caption",
+    "text": "BẢNG ĐẠO HÀM"
+  },
+  {
+    "bbox": [
+      160,
+      572,
+      1493,
+      1120
+    ],
+    "category": "Table",
+    "text": "<table><tr><td>$(x^n)' = nx^{n-1}$<br>$(\\frac{1}{x})' = -\\frac{1}{x^2}$<br>$(\\sqrt{x})' = \\frac{1}{2\\sqrt{x}}$</td><td>$(\\sin x)' = \\cos x$<br>$(\\cos x)' = -\\sin x$<br>$(\\tan x)' = \\frac{1}{\\cos^2 x}$<br>$(\\cot x)' = -\\frac{1}{\\sin^2 x}$</td><td>$(e^x)' = e^x$<br>$(a^x)' = a^x \\ln a$<br>$(\\ln x)' = \\frac{1}{x}$<br>$(\\log_a x)' = \\frac{1}{x \\ln a}$</td></tr><tr><td>$(u^n)' = nu^{n-1} \\cdot u'$<br>$(\\frac{1}{u})' = -\\frac{u'}{u^2}$<br>$(\\sqrt{u})' = \\frac{u'}{2\\sqrt{u}}$</td><td>$(\\sin u)' = u' \\cdot \\cos u$<br>$(\\cos u)' = -u' \\cdot \\sin u$<br>$(\\tan u)' = \\frac{u'}{\\cos^2 u}$<br>$(\\cot u)' = -\\frac{u'}{\\sin^2 u}$</td><td>$(e^u)' = e^u \\cdot u'$<br>$(a^u)' = a^u \\cdot u' \\cdot \\ln a$<br>$(\\ln u)' = \\frac{u'}{u}$<br>$(\\log_a u)' = \\frac{u'}{u \\ln a}$</td></tr></table>"
+  },
+  {
+    "bbox": [
+      149,
+      1188,
+      294,
+      1238
+    ],
+    "category": "Section-header",
+    "text": "BÀI TẬP"
+  },
+  {
+    "bbox": [
+      149,
+      1261,
+      756,
+      1304
+    ],
+    "category": "List-item",
+    "text": "9.6. Tính đạo hàm của các hàm số sau:"
+  },
+  {
+    "bbox": [
+      234,
+      1313,
+      1088,
+      1366
+    ],
+    "category": "Formula",
+    "text": "$$\n\\text{a) } y = x^3 - 3x^2 + 2x + 1; \\quad \\text{b) } y = x^2 - 4\\sqrt{x} + 3.\n$$"
+  },
+  {
+    "bbox": [
+      149,
+      1381,
+      756,
+      1422
+    ],
+    "category": "List-item",
+    "text": "9.7. Tính đạo hàm của các hàm số sau:"
+  },
+  {
+    "bbox": [
+      234,
+      1432,
+      996,
+      1515
+    ],
+    "category": "Formula",
+    "text": "$$\n\\text{a) } y = \\frac{2x - 1}{x + 2}; \\quad \\text{b) } y = \\frac{2x}{x^2 + 1}.\n$$"
+  },
+  {
+    "bbox": [
+      149,
+      1527,
+      756,
+      1568
+    ],
+    "category": "List-item",
+    "text": "9.8. Tính đạo hàm của các hàm số sau:"
+  },
+  {
+    "bbox": [
+      234,
+      1587,
+      1118,
+      1632
+    ],
+    "category": "Formula",
+    "text": "$$\n\\text{a) } y = x \\sin^2 x; \\quad \\text{b) } y = \\cos^2 x + \\sin 2x;\n$$"
+  },
+  {
+    "bbox": [
+      234,
+      1649,
+      1082,
+      1692
+    ],
+    "category": "Formula",
+    "text": "$$\n\\text{c) } y = \\sin 3x - 3 \\sin x; \\quad \\text{d) } y = \\tan x + \\cot x.\n$$"
+  },
+  {
+    "bbox": [
+      149,
+      1706,
+      756,
+      1747
+    ],
+    "category": "List-item",
+    "text": "9.9. Tính đạo hàm của các hàm số sau:"
+  },
+  {
+    "bbox": [
+      234,
+      1764,
+      1079,
+      1811
+    ],
+    "category": "Formula",
+    "text": "$$\n\\text{a) } y = 2^{3x - x^2}; \\quad \\text{b) } y = \\log_3(4x + 1).\n$$"
+  },
+  {
+    "bbox": [
+      149,
+      1806,
+      1326,
+      1893
+    ],
+    "category": "List-item",
+    "text": "9.10. Cho hàm số $f(x) = 2\\sin^2(3x - \\frac{\\pi}{4})$. Chứng minh rằng $|f'(x)| \\le 6$ với mọi $x$."
+  },
+  {
+    "bbox": [
+      149,
+      1893,
+      1497,
+      1981
+    ],
+    "category": "List-item",
+    "text": "9.11. Một vật chuyển động rơi tự do có phương trình $h(t) = 100 - 4,9t^2$, ở đó độ cao $h$ so với mặt đất tính bằng mét và thời gian $t$ tính bằng giây. Tính vận tốc của vật:"
+  },
+  {
+    "bbox": [
+      234,
+      1995,
+      1097,
+      2041
+    ],
+    "category": "Formula",
+    "text": "$$\n\\text{a) Ati thời điểm } t = 5 \\text{ giây;} \\quad \\text{b) Khi vật chậm đất.}\n$$"
+  },
+  {
+    "bbox": [
+      149,
+      2055,
+      1497,
+      2183
+    ],
+    "category": "List-item",
+    "text": "9.12. Chuyển động của một hạt trên một dây rung được cho bởi $s(t) = 12 + 0,5 \\sin(4\\pi t)$, trong đó $s$ tính bằng centimét và $t$ tính bằng giây. Tính vận tốc của hạt sau $t$ giây. Vận tốc cực đại của hạt là bao nhiêu?"
+  },
+  {
+    "bbox": [
+      93,
+      2205,
+      134,
+      2238
+    ],
+    "category": "Page-footer",
+    "text": "94"
+  }
+]

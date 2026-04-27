@@ -1,0 +1,222 @@
+[
+  {
+    "bbox": [
+      200,
+      179,
+      1454,
+      271
+    ],
+    "category": "Text",
+    "text": "Vậy công ty bán với giá 70 nghìn đồng mỗi chiếc thì doanh thu đạt cực đại là 735 triệu đồng. Số áo phông bán được trong trường hợp đó là:"
+  },
+  {
+    "bbox": [
+      503,
+      286,
+      1151,
+      334
+    ],
+    "category": "Formula",
+    "text": "$$ n = 21\\,000 - 150 \\cdot 70 = 10\\,500 \\text{ (chiếc).} $$"
+  },
+  {
+    "bbox": [
+      200,
+      357,
+      928,
+      407
+    ],
+    "category": "Text",
+    "text": "c) Đổi: $675$ triệu đồng $= 675\\,000$ nghìn đồng."
+  },
+  {
+    "bbox": [
+      200,
+      420,
+      1012,
+      469
+    ],
+    "category": "Text",
+    "text": "Xét bất phương trình $-150x^2 + 21\\,000x \\ge 675\\,000$"
+  },
+  {
+    "bbox": [
+      543,
+      488,
+      1357,
+      529
+    ],
+    "category": "Formula",
+    "text": "$$ \\Leftrightarrow -150x^2 + 21\\,000x - 675\\,000 \\ge 0 \\Leftrightarrow 50 \\le x \\le 90. $$"
+  },
+  {
+    "bbox": [
+      200,
+      547,
+      1454,
+      638
+    ],
+    "category": "Text",
+    "text": "Vậy với giá bán từ 50 nghìn đồng đến 90 nghìn đồng mỗi miếng thì công ty sẽ đạt được ít nhất 675 triệu đồng doanh thu."
+  },
+  {
+    "bbox": [
+      136,
+      669,
+      1454,
+      856
+    ],
+    "category": "List-item",
+    "text": "6. a) Giả sử $y = at^2 + bt + c$ ($a \\neq 0$) là hàm số mô tả số lượng điện thoại di động bán được qua từng năm, trong đó $t$ là số năm tính từ năm 2010. Do giả thiết $(0; 19)$ là định của đồ thị hàm số nên $b = 0$ và $c = 19$.úp (9; 100) thuộc đồ thị hàm số nên ta có $100 = a \\cdot 9^2 + 19 \\Leftrightarrow a = 1$."
+  },
+  {
+    "bbox": [
+      200,
+      886,
+      771,
+      935
+    ],
+    "category": "Text",
+    "text": "Vậy hàm số cần tìm là: $y = t^2 + 19$."
+  },
+  {
+    "bbox": [
+      200,
+      953,
+      771,
+      999
+    ],
+    "category": "Text",
+    "text": "b) Năm 2024 tương ứng với $t = 14$."
+  },
+  {
+    "bbox": [
+      200,
+      1014,
+      1245,
+      1062
+    ],
+    "category": "Text",
+    "text": "Do đó, số lượng điện thoại di động bán được trong năm 2024 là:"
+  },
+  {
+    "bbox": [
+      562,
+      1078,
+      1089,
+      1126
+    ],
+    "category": "Formula",
+    "text": "$$ y = 14^2 + 19 = 215 \\text{ (nghìn miếng).} $$"
+  },
+  {
+    "bbox": [
+      200,
+      1147,
+      823,
+      1196
+    ],
+    "category": "Text",
+    "text": "c) Xét bất phương trình $t^2 + 19 > 300$."
+  },
+  {
+    "bbox": [
+      200,
+      1219,
+      1032,
+      1268
+    ],
+    "category": "Text",
+    "text": "Bất phương trình đó tương đương với $t^2 - 281 > 0$."
+  },
+  {
+    "bbox": [
+      200,
+      1292,
+      1196,
+      1340
+    ],
+    "category": "Text",
+    "text": "Nghiệm của phương trình $t^2 - 281 = 0$ là $t \\approx -16,8$; $t \\approx 16,8$."
+  },
+  {
+    "bbox": [
+      200,
+      1357,
+      1454,
+      1449
+    ],
+    "category": "Text",
+    "text": "Vậy từ năm 2027 trở đi (đến năm 2030) thì số điện thoại di động bán được vượt 300 nghìn miếng."
+  },
+  {
+    "bbox": [
+      136,
+      1487,
+      1454,
+      1596
+    ],
+    "category": "List-item",
+    "text": "7. Hàm số đã cho có tập xác định là toàn bộ tập số thực $\\mathbb{R}$ khi và chỉ khi $x^2 + 2mx - 2m + 3 \\ge 0$ với mọi $x \\in \\mathbb{R}$."
+  },
+  {
+    "bbox": [
+      200,
+      1640,
+      1439,
+      1689
+    ],
+    "category": "Text",
+    "text": "Xét $f(x) = x^2 + 2mx - 2m + 3$ có $\\Delta' = m^2 - (-2m + 3) = m^2 + 2m - 3$ và $a = 1 > 0$."
+  },
+  {
+    "bbox": [
+      200,
+      1722,
+      1265,
+      1767
+    ],
+    "category": "Text",
+    "text": "Ta có $f(x) \\ge 0 \\forall x \\in \\mathbb{R} \\Leftrightarrow \\Delta' \\le 0 \\Leftrightarrow m^2 + 2m - 3 \\le 0 \\Leftrightarrow -3 \\le m \\le 1$."
+  },
+  {
+    "bbox": [
+      200,
+      1798,
+      460,
+      1844
+    ],
+    "category": "Text",
+    "text": "Vậy $-3 \\le m \\le 1$."
+  },
+  {
+    "bbox": [
+      136,
+      1878,
+      635,
+      1936
+    ],
+    "category": "List-item",
+    "text": "8. a) $\\sqrt{3x^2 - 4x + 1} = \\sqrt{x^2 - x}$."
+  },
+  {
+    "bbox": [
+      200,
+      1973,
+      1298,
+      2023
+    ],
+    "category": "Text",
+    "text": "Bình phương cả hai vế ta được phương trình: $3x^2 - 4x + 1 = x^2 - x$."
+  },
+  {
+    "bbox": [
+      1397,
+      2157,
+      1454,
+      2190
+    ],
+    "category": "Page-footer",
+    "text": "135"
+  }
+]

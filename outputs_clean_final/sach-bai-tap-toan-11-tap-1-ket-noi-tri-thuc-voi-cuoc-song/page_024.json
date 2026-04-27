@@ -1,0 +1,112 @@
+[
+  {
+    "bbox": [
+      154,
+      151,
+      1109,
+      402
+    ],
+    "category": "Formula",
+    "text": "$$ \\begin{aligned} \\text{c) Ta có } \\sin(x + 30^\\circ)\\cos(2x - 150^\\circ) = 0 &\\Leftrightarrow \\begin{cases} \\sin(x + 30^\\circ) = 0 \\\\ \\cos(2x - 150^\\circ) = 0 \\end{cases} \\\\ &\\Leftrightarrow \\begin{cases} x + 30^\\circ = k180^\\circ \\\\ 2x - 150^\\circ = 90^\\circ + k180^\\circ \\end{cases} \\Leftrightarrow \\begin{cases} x = -30^\\circ + k180^\\circ \\\\ x = 120^\\circ + k90^\\circ \\end{cases} \\quad (k \\in \\mathbb{Z}). \\end{aligned} $$"
+  },
+  {
+    "bbox": [
+      154,
+      414,
+      468,
+      455
+    ],
+    "category": "Text",
+    "text": "d) Điều kiện $\\cos x \\neq 0$."
+  },
+  {
+    "bbox": [
+      154,
+      467,
+      1101,
+      902
+    ],
+    "category": "Formula",
+    "text": "$$ \\begin{aligned} \\text{Ta có } (3\\tan x - \\sqrt{3})(2\\sin x - 1) = 0 &\\Leftrightarrow \\begin{cases} \\tan x = \\frac{\\sqrt{3}}{3} \\\\ \\sin x = \\frac{1}{2} \\end{cases} \\Leftrightarrow \\begin{cases} \\tan x = \\tan \\frac{\\pi}{6} \\\\ \\sin x = \\sin \\frac{\\pi}{6} \\end{cases} \\\\ &\\Leftrightarrow \\begin{cases} x = \\frac{\\pi}{6} + k\\pi \\\\ x = \\frac{\\pi}{6} + k2\\pi \\\\ x = \\frac{5\\pi}{6} + k2\\pi \\end{cases} \\Leftrightarrow \\begin{cases} x = \\frac{\\pi}{6} + k\\pi \\\\ x = \\frac{5\\pi}{6} + k2\\pi \\end{cases} \\quad (k \\in \\mathbb{Z}). \\end{aligned} $$"
+  },
+  {
+    "bbox": [
+      154,
+      919,
+      1228,
+      1042
+    ],
+    "category": "Text",
+    "text": "Vì góc $x$ với $\\sin x = \\frac{1}{2}$ thoả mãn điều kiện $\\cos x \\neq 0$, nên nghiệm của phương trình là"
+  },
+  {
+    "bbox": [
+      445,
+      1054,
+      935,
+      1127
+    ],
+    "category": "Formula",
+    "text": "$$ x = \\frac{\\pi}{6} + k\\pi \\text{ và } x = \\frac{5\\pi}{6} + k2\\pi \\quad (k \\in \\mathbb{Z}). $$"
+  },
+  {
+    "bbox": [
+      115,
+      1151,
+      1228,
+      1235
+    ],
+    "category": "Text",
+    "text": "**Ví dụ 4.** Tìm tất cả các nghiệm của phương trình $\\sin x = \\cos x$ trên đoạn $[-5\\pi; 10\\pi]$."
+  },
+  {
+    "bbox": [
+      118,
+      1258,
+      179,
+      1289
+    ],
+    "category": "Text",
+    "text": "**Giải**"
+  },
+  {
+    "bbox": [
+      154,
+      1303,
+      1103,
+      1574
+    ],
+    "category": "Formula",
+    "text": "$$ \\begin{aligned} \\text{Ta có } \\sin x = \\cos x &\\Leftrightarrow \\sin x = \\sin\\left(\\frac{\\pi}{2} - x\\right) \\\\ &\\Leftrightarrow \\begin{cases} x = \\frac{\\pi}{2} - x + k2\\pi \\\\ x = \\pi - \\left(\\frac{\\pi}{2} - x\\right) + k2\\pi \\end{cases} \\Leftrightarrow x = \\frac{\\pi}{4} + k\\pi \\quad (k \\in \\mathbb{Z}). \\end{aligned} $$"
+  },
+  {
+    "bbox": [
+      154,
+      1593,
+      976,
+      1667
+    ],
+    "category": "Text",
+    "text": "Vì $x \\in [-5\\pi; 10\\pi]$ nên $-5\\pi \\le \\frac{\\pi}{4} + k\\pi \\le 10\\pi \\Leftrightarrow -\\frac{21}{4} \\le k \\le \\frac{39}{4}$."
+  },
+  {
+    "bbox": [
+      154,
+      1682,
+      735,
+      1723
+    ],
+    "category": "Text",
+    "text": "Mặt khác, vì $k \\in \\mathbb{Z}$ nên $k \\in \\{-5; -4; \\dots; 9\\}$."
+  },
+  {
+    "bbox": [
+      1195,
+      1803,
+      1228,
+      1831
+    ],
+    "category": "Page-footer",
+    "text": "23"
+  }
+]

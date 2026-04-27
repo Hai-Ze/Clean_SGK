@@ -1,0 +1,162 @@
+[
+  {
+    "bbox": [
+      151,
+      115,
+      745,
+      166
+    ],
+    "category": "Text",
+    "text": "Lập bảng biến thiên của hàm số:"
+  },
+  {
+    "bbox": [
+      151,
+      183,
+      1555,
+      574
+    ],
+    "category": "Table",
+    "text": "<table><tr><td>x</td><td>-∞</td><td>0</td><td>1</td><td>+∞</td></tr><tr><td>y'</td><td>-</td><td>0</td><td>-</td><td>0</td><td>+</td></tr><tr><td>y</td><td>+∞</td><td>0</td><td>-1</td><td>+∞</td></tr></table>"
+  },
+  {
+    "bbox": [
+      166,
+      598,
+      996,
+      675
+    ],
+    "category": "Text",
+    "text": "Từ bảng biến thiên ta được: $\\min_{\\mathbb{R}} y = y(1) = -1$;"
+  },
+  {
+    "bbox": [
+      169,
+      691,
+      760,
+      744
+    ],
+    "category": "Text",
+    "text": "Hàm số không có giá trị lớn nhất."
+  },
+  {
+    "bbox": [
+      171,
+      760,
+      989,
+      813
+    ],
+    "category": "Text",
+    "text": "b) Tập xác định của hàm số là khoảng $(1; +\\infty)$."
+  },
+  {
+    "bbox": [
+      174,
+      824,
+      1328,
+      939
+    ],
+    "category": "Text",
+    "text": "Ta có: $y' = \\frac{2x(x-1) - x^2}{(x-1)^2} = \\frac{x^2 - 2x}{(x-1)^2}$; $y' = 0 \\Leftrightarrow x = 2$ (vì $x > 1$)."
+  },
+  {
+    "bbox": [
+      179,
+      952,
+      757,
+      1003
+    ],
+    "category": "Text",
+    "text": "Lập bảng biến thiên của hàm số:"
+  },
+  {
+    "bbox": [
+      330,
+      1011,
+      1356,
+      1353
+    ],
+    "category": "Table",
+    "text": "<table><tr><td>x</td><td>1</td><td>2</td><td>+∞</td></tr><tr><td>y'</td><td>-</td><td>0</td><td>+</td></tr><tr><td>y</td><td>+∞</td><td>4</td><td>+∞</td></tr></table>"
+  },
+  {
+    "bbox": [
+      182,
+      1372,
+      1013,
+      1447
+    ],
+    "category": "Text",
+    "text": "Từ bảng biến thiên ta được: $\\min_{(1;+\\infty)} y = y(2) = 4$."
+  },
+  {
+    "bbox": [
+      182,
+      1464,
+      1118,
+      1517
+    ],
+    "category": "Text",
+    "text": "Hàm số không có giá trị lớn nhất trên khoảng $(1; +\\infty)$."
+  },
+  {
+    "bbox": [
+      131,
+      1534,
+      820,
+      1589
+    ],
+    "category": "Text",
+    "text": "1.13. a) Tập xác định của hàm số là $\\mathbb{R}$."
+  },
+  {
+    "bbox": [
+      182,
+      1611,
+      1099,
+      1666
+    ],
+    "category": "Text",
+    "text": "Ta có: $y' = -3x^2 + 6x$; $y' = 0 \\Leftrightarrow x = 0$ hoặc $x = 2$."
+  },
+  {
+    "bbox": [
+      182,
+      1685,
+      760,
+      1741
+    ],
+    "category": "Text",
+    "text": "Lập bảng biến thiên của hàm số:"
+  },
+  {
+    "bbox": [
+      180,
+      1754,
+      1566,
+      2111
+    ],
+    "category": "Table",
+    "text": "<table><tr><td>x</td><td>-∞</td><td>0</td><td>2</td><td>+∞</td></tr><tr><td>y'</td><td>-</td><td>0</td><td>+</td><td>0</td><td>-</td></tr><tr><td>y</td><td>+∞</td><td>2</td><td>6</td><td>-∞</td></tr></table>"
+  },
+  {
+    "bbox": [
+      182,
+      2111,
+      1555,
+      2171
+    ],
+    "category": "Text",
+    "text": "Từ bảng biến thiên, ta thấy hàm số không có cả giá trị lớn nhất và giá trị nhỏ nhất."
+  },
+  {
+    "bbox": [
+      1527,
+      2230,
+      1566,
+      2263
+    ],
+    "category": "Page-footer",
+    "text": "77"
+  }
+]

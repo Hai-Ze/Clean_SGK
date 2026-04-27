@@ -1,0 +1,184 @@
+[
+  {
+    "bbox": [
+      221,
+      154,
+      414,
+      193
+    ],
+    "category": "Page-header",
+    "text": "Em có biết?"
+  },
+  {
+    "bbox": [
+      197,
+      226,
+      401,
+      407
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      284,
+      468,
+      312,
+      497
+    ],
+    "category": "Caption",
+    "text": "a)"
+  },
+  {
+    "bbox": [
+      439,
+      226,
+      644,
+      461
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      532,
+      468,
+      561,
+      497
+    ],
+    "category": "Caption",
+    "text": "b)"
+  },
+  {
+    "bbox": [
+      700,
+      226,
+      907,
+      461
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      795,
+      468,
+      822,
+      497
+    ],
+    "category": "Caption",
+    "text": "c)"
+  },
+  {
+    "bbox": [
+      963,
+      226,
+      1168,
+      461
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      1055,
+      468,
+      1082,
+      497
+    ],
+    "category": "Caption",
+    "text": "d)"
+  },
+  {
+    "bbox": [
+      1226,
+      226,
+      1433,
+      461
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      1318,
+      468,
+      1345,
+      497
+    ],
+    "category": "Caption",
+    "text": "e)"
+  },
+  {
+    "bbox": [
+      763,
+      519,
+      884,
+      548
+    ],
+    "category": "Caption",
+    "text": "Hình 1.53"
+  },
+  {
+    "bbox": [
+      181,
+      582,
+      1464,
+      1276
+    ],
+    "category": "Text",
+    "text": "Ta bắt đầu với một hình tam giác đều (Hình a)). Chia mỗi cạnh của tam giác đó thành 3 đoạn thẳng có độ dài bằng nhau và vẽ một tam giác đều nhận đoạn ở giữa làm cạnh đồng thời bỏ đi đoạn ở giữa đó, ta được Hình b).Tiếp tục chia mỗi cạnh của Hình b) thành 3 đoạn thẳng có độ dài bằng nhau và vẽ một tam giác đều nhận đoạn ở giữa làm cạnh đồng thời bỏ đi đoạn ở giữa đó, ta được Hình c). Lặp lại quá trình trên, từ Hình c) ta tạo nên Hình d), từ Hình d), ta tạo nên Hình e), và cứ thế, ta sẽ được một dãy các hình, được gọi là dãy hình bông tuyết Koch (được đặt theo tên nhà toán học người Thụy Biển, Helge von Koch). Ta hoàn toàn có thể chứng minh được rằng, nếu tam giác đều ban đầu có cạnh là $a$ thì bông tuyết Koch thứ $n$ có chu vi là $\\left(\\frac{4}{3}\\right)^{n-1} \\cdot 3a$ và có diện tích bằng $\\left(8 - 3\\left(\\frac{4}{9}\\right)^{n-1}\\right) \\cdot \\frac{a^2\\sqrt{3}}{20}$. “Giới hạn” của dãy bông tuyết trên (khi $n$ tiến ra vô tận) được gọi là bông tuyết Knock. Như vậy, bông tuyết Koch có chu vi bằng vô tận $\\lim_{n \\to \\infty} \\left(\\frac{4}{3}\\right)^{n-1} \\cdot 3a = \\infty$, nhưng có diện tích hữu hạn và bằng $\\frac{8}{5}$ lần diện tích tam giác đều ban đầu $\\left(\\lim_{n \\to \\infty} \\left(8 - 3\\left(\\frac{4}{9}\\right)^{n-1}\\right) \\cdot \\frac{a^2\\sqrt{3}}{20} \\right) = \\frac{2a^2\\sqrt{3}}{5}$."
+  },
+  {
+    "bbox": [
+      181,
+      1290,
+      1464,
+      1633
+    ],
+    "category": "Text",
+    "text": "Mặc dù trong quá trình trên chúng ta chỉ tuân theo một quy tắc và lặp đi lặp lại nhiều lần, nhưng sau một số bước ta sẽ nhận được những hình stale khác xa so với hình ban đầu. Hình được tạo thành từ một hình cơ bản sau một quá trình lặp đi lặp lại một quy tắc được gọi là hình fractal. Bằng máy tính người ta dễ dàng tạo nên các hình fractal. Các cấu trúc fractal cũng phổ biến trong tự nhiên. Điều đáng lưu ý ở đây là mặc dù cấu trúc ban đầu có thể rất đơn giản nhưng sau một số bước đã tạo nên những cấu trúc�ức tap đến đáng kinh ngạc.Mac khác, vì theo một quy tắc và lặp đi lặp lại nhiều lần, nên cấu trúc fractal cho ta hình ảnh mang tính tự đồng dạng như cây đồng dạng với cành cây."
+  },
+  {
+    "bbox": [
+      174,
+      1662,
+      552,
+      1993
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      624,
+      1662,
+      1003,
+      1993
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      1093,
+      1662,
+      1472,
+      1993
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      621,
+      2014,
+      1028,
+      2047
+    ],
+    "category": "Caption",
+    "text": "Hình 1.54. Một số cấu trúc fractal"
+  },
+  {
+    "bbox": [
+      93,
+      2206,
+      135,
+      2239
+    ],
+    "category": "Page-footer",
+    "text": "32"
+  }
+]

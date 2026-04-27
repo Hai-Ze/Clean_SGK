@@ -1,0 +1,182 @@
+[
+  {
+    "bbox": [
+      138,
+      181,
+      1478,
+      309
+    ],
+    "category": "List-item",
+    "text": "b) Do $\\overrightarrow{NA} = 2\\overrightarrow{NB}$ nên $\\overrightarrow{OA} - 2\\overrightarrow{OB} = (1-2)\\overrightarrow{ON} = -\\overrightarrow{ON}$, suy ra $\\overrightarrow{ON} = 2\\overrightarrow{OB} - \\overrightarrow{OA}$.\nTừ đó, do $\\overrightarrow{OA} = (1; 2)$, $\\overrightarrow{OB} = (3; -4)$ nên $\\overrightarrow{ON} = (5; -10)$.因此 $N(5; -10)$."
+  },
+  {
+    "bbox": [
+      141,
+      333,
+      301,
+      376
+    ],
+    "category": "Section-header",
+    "text": "### NHận xét"
+  },
+  {
+    "bbox": [
+      187,
+      392,
+      1485,
+      560
+    ],
+    "category": "Text",
+    "text": "Một cách khái quát, với hai điểm $A(a_1; a_2)$, $B(b_1; b_2)$ thì điểm $P$ thoả mãn $\\overrightarrow{PA} = k\\overrightarrow{PB} (k \\neq 1)$ có toạ độ $\\left(\\frac{a_1 - kb_1}{1-k}, \\frac{a_2 - kb_2}{1-k}\\right)$."
+  },
+  {
+    "bbox": [
+      138,
+      589,
+      1443,
+      640
+    ],
+    "category": "Text",
+    "text": "**Ví dụ 2.** Trong mặt phẳng toạ độ Oxy cho ba điểm $A(2; -1)$, $B(1; 4)$ và $C(-2; 3)$."
+  },
+  {
+    "bbox": [
+      138,
+      658,
+      1075,
+      707
+    ],
+    "category": "List-item",
+    "text": "a) Chứng minh rằng $A, B, C$ là ba đỉnh của một tam giác."
+  },
+  {
+    "bbox": [
+      138,
+      720,
+      885,
+      767
+    ],
+    "category": "List-item",
+    "text": "b) Tìm toạ độ trọng tâm $G$ của tam giác $ABC$."
+  },
+  {
+    "bbox": [
+      141,
+      788,
+      217,
+      826
+    ],
+    "category": "Section-header",
+    "text": "###解"
+  },
+  {
+    "bbox": [
+      138,
+      844,
+      1478,
+      1000
+    ],
+    "category": "List-item",
+    "text": "a) Từ giả thiết suy ra $\\overrightarrow{AB} = (-1; 5)$, $\\overrightarrow{AC} = (-4; 4)$. Do $\\frac{-1}{-4} \\neq \\frac{5}{4}$ nên các vecto $\\overrightarrow{AB}$ và $\\overrightarrow{AC}$ không cùng phương. Suy ra $A, B, C$ là ba đỉnh của một tam giác."
+  },
+  {
+    "bbox": [
+      138,
+      1010,
+      1403,
+      1325
+    ],
+    "category": "List-item",
+    "text": "b) Gọi $G(x; y)$ là trọng tâm của tam giác $ABC$. Khi đó $\\begin{cases} x = \\frac{2+1+(-2)}{3} = \\frac{1}{3} \\\\ y = \\frac{(-1)+4+3}{3} = 2. \\end{cases}$\nSuy ra $G\\left(\\frac{1}{3}; 2\\right)$."
+  },
+  {
+    "bbox": [
+      138,
+      1355,
+      1476,
+      1478
+    ],
+    "category": "Text",
+    "text": "**Ví dụ 3.** Trong mặt phẳng toạ độ Oxy cho hai điểm $A, B$ thoả mãn $\\overrightarrow{OA} = 2\\vec{i} - 3\\vec{j}$, $\\overrightarrow{OB} = 3\\vec{i} + 2\\vec{j}$."
+  },
+  {
+    "bbox": [
+      138,
+      1497,
+      923,
+      1546
+    ],
+    "category": "List-item",
+    "text": "a) Chứng minh rằng $O, A, B$ không thẳng hàng."
+  },
+  {
+    "bbox": [
+      138,
+      1557,
+      1245,
+      1606
+    ],
+    "category": "List-item",
+    "text": "b) Tìm toạ độ của điểm $C$ sao cho tức giác $ABCO$ là hình bình hành."
+  },
+  {
+    "bbox": [
+      138,
+      1617,
+      1149,
+      1665
+    ],
+    "category": "List-item",
+    "text": "c) Tìm toạ độ của điểm $D$ thuộc trục hoành sao cho $DA = DB$."
+  },
+  {
+    "bbox": [
+      141,
+      1687,
+      217,
+      1725
+    ],
+    "category": "Section-header",
+    "text": "###解"
+  },
+  {
+    "bbox": [
+      138,
+      1743,
+      1478,
+      1900
+    ],
+    "category": "List-item",
+    "text": "a) Từ giả thiết suy ra $\\overrightarrow{OA} = (2; -3)$ và $\\overrightarrow{OB} = (3; 2)$. Vì $\\frac{2}{3} \\neq \\frac{-3}{2}$ nên hai vecto $\\overrightarrow{OA}$ và $\\overrightarrow{OB}$ không cùng phương, hay $O, A, B$ không thẳng hàng."
+  },
+  {
+    "bbox": [
+      138,
+      1918,
+      1485,
+      2041
+    ],
+    "category": "List-item",
+    "text": "b) Từ giả thiết suy ra $\\overrightarrow{AB} = (1; 5)$. Giả sử tìm được điểm $C$ sao cho tức giác $ABCO$ là hình bình hành. Khi đó do $\\overrightarrow{OC} = \\overrightarrow{AB}$ nên $\\overrightarrow{OC} = (1; 5)$. Suy ra $C(1; 5)$."
+  },
+  {
+    "bbox": [
+      138,
+      2058,
+      1372,
+      2125
+    ],
+    "category": "List-item",
+    "text": "c) Xét điểm $D(d; 0) \\in Ox$. Khi đó $DA = \\sqrt{(2-d)^2 + 9}$, $DB = \\sqrt{(3-d)^2 + 4}$."
+  },
+  {
+    "bbox": [
+      1440,
+      2197,
+      1485,
+      2230
+    ],
+    "category": "Page-footer",
+    "text": "57"
+  }
+]

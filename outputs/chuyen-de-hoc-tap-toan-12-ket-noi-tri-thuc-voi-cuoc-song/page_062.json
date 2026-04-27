@@ -1,0 +1,221 @@
+[
+  {
+    "bbox": [
+      144,
+      186,
+      303,
+      268
+    ],
+    "category": "Page-header",
+    "text": "Bài 7"
+  },
+  {
+    "bbox": [
+      418,
+      179,
+      1332,
+      336
+    ],
+    "category": "Page-header",
+    "text": "ĐẦU TƯ TÀI CHÍNH.\nLẬP KẾ HOẠCH TÀI CHÍNH CÁ NHÂN"
+  },
+  {
+    "bbox": [
+      188,
+      422,
+      412,
+      470
+    ],
+    "category": "Section-header",
+    "text": "## THUẬT NGỮ"
+  },
+  {
+    "bbox": [
+      188,
+      481,
+      328,
+      516
+    ],
+    "category": "List-item",
+    "text": "- Đầu tư"
+  },
+  {
+    "bbox": [
+      188,
+      537,
+      353,
+      568
+    ],
+    "category": "List-item",
+    "text": "- Niên kim"
+  },
+  {
+    "bbox": [
+      188,
+      587,
+      507,
+      620
+    ],
+    "category": "List-item",
+    "text": "- Số tiền của niên kim"
+  },
+  {
+    "bbox": [
+      188,
+      641,
+      597,
+      676
+    ],
+    "category": "List-item",
+    "text": "- Giá trị hiện tại của niên kim"
+  },
+  {
+    "bbox": [
+      658,
+      414,
+      1038,
+      466
+    ],
+    "category": "Section-header",
+    "text": "## KIẾN THỨC, KĨ NĂNG"
+  },
+  {
+    "bbox": [
+      658,
+      481,
+      1478,
+      555
+    ],
+    "category": "List-item",
+    "text": "- thiết lập kế hoạch tài chính cá nhân cho các nhu cầu dài hạn như giáo dục hoặc sống tự lập."
+  },
+  {
+    "bbox": [
+      658,
+      568,
+      1478,
+      639
+    ],
+    "category": "List-item",
+    "text": "- Vận dụng kiến thức toán học trong việc giải quyết một số vấn đề về đầu tư."
+  },
+  {
+    "bbox": [
+      149,
+      758,
+      750,
+      1057
+    ],
+    "category": "Text",
+    "text": "Anh Nam trúng giải xổ số độc đắc trị giá 5 tỉ đồng, và số tiền trúng thưởng này sẽ được trả dẫn 500 triệu mỗi năm trong vòng 10 năm. Tính giá trị hiện tại của số tiền trúng thưởng nếu anh Nam có thể tìm được một hình thức đầu tư với lãi suất kép 10% mỗi năm."
+  },
+  {
+    "bbox": [
+      905,
+      761,
+      1455,
+      1057
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      149,
+      1123,
+      683,
+      1181
+    ],
+    "category": "Section-header",
+    "text": "## 1. MỘT SỐ VẤN ĐỀ VỀ ĐẦU TƯ"
+  },
+  {
+    "bbox": [
+      149,
+      1227,
+      1499,
+      1355
+    ],
+    "category": "Text",
+    "text": "Trong tài chính, đầu tư là một hoạt động sử dụng những nguồn lực ở hiện tại (gọi chung là vốn) như tiền bạc, vật chất, nhân công, trí tuệ, thời gian, ... để đạt được lợi nhuận và lợi ích kinh tế lớn hơn trong tương lai so với nguồn lực đã bỏ ra."
+  },
+  {
+    "bbox": [
+      149,
+      1372,
+      1499,
+      1458
+    ],
+    "category": "Text",
+    "text": "Bất kì hình thức đầu tư sinh lợi nhuận nào cũng luôn đi cùng với rủi ro. Song mức độ rủi ro cao hay thấp, lợi nhuận ít hay nhiều sẽ phụ thuộc vào loại hình đầu tư lựa chọn."
+  },
+  {
+    "bbox": [
+      149,
+      1473,
+      723,
+      1517
+    ],
+    "category": "Text",
+    "text": "Những kênh đầu tư phổ biến bao gồm:"
+  },
+  {
+    "bbox": [
+      149,
+      1529,
+      1499,
+      1614
+    ],
+    "category": "List-item",
+    "text": "- Gửi tiếtniêm ngân hàng: Là hình thức đầu tư phổ biến, phù hợp với những người tiếtniêm để chi tiêu trong ngắn hạn và trung hạn."
+  },
+  {
+    "bbox": [
+      149,
+      1626,
+      1499,
+      1710
+    ],
+    "category": "List-item",
+    "text": "- Tích trữ vàng và ngoại tệ: Mua vàng và ngoại tệ để tích trữ, đến khi nào thấy giá thị trường cao thì bán ra để lấy lãi. Hình thức đầu tư này cũng có những rủi ro như mất cấp, hụt giá."
+  },
+  {
+    "bbox": [
+      149,
+      1722,
+      1499,
+      1806
+    ],
+    "category": "List-item",
+    "text": "- Đầu tư bất động sản: Đây là hình thức đầu tư có khả năng sinh lời cao, tuy nhiên cần số vốn đầu tư lớn, kinh nghiệm và thời gian “theo đổi” trong dài hạn."
+  },
+  {
+    "bbox": [
+      149,
+      1818,
+      1499,
+      1942
+    ],
+    "category": "List-item",
+    "text": "- Đầu tư chứng khoán: Đây là kênh đầu tư có tính thanh khoản cao, không待 wait hỏi vốn lớn, nhưng待 wait hỏi phải có thời gian và kiến thức chuyên môn nhất định, đặc biệt là sự nhay bén trước khi quyết định đầu tư."
+  },
+  {
+    "bbox": [
+      149,
+      1956,
+      1499,
+      2156
+    ],
+    "category": "Text",
+    "text": "Hiện nay, bên cạnh hình thức tự đầu tư, hình thức đầu tư qua các quỹ đầu tư chuyên nghiệp cũng là xu hướng được nhiều nhà đầu tư cá nhân lựa chọn. Theo đó, tiền đầu tư của nhà đầu tư được gộp chung với các nhà đầu tư khác và được quản lí bởi những chuyên gia tài chính chuyên nghiệp. Các chuyên gia sẽ thay mặt nhà đầu tư để mua – bán và kiểm soát tính rủi ro của các khoản đầu tư."
+  },
+  {
+    "bbox": [
+      93,
+      2207,
+      134,
+      2240
+    ],
+    "category": "Page-footer",
+    "text": "60"
+  }
+]

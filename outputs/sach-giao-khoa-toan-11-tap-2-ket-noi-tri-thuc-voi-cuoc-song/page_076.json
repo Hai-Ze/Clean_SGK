@@ -1,0 +1,182 @@
+[
+  {
+    "bbox": [
+      147,
+      153,
+      1500,
+      240
+    ],
+    "category": "Text",
+    "text": "Do đó, xác suất để chọn ngẫu nhiên một học sinh của trường X học khá môn Ngữ văn hoặc học khá môn Toán là 0,44."
+  },
+  {
+    "bbox": [
+      147,
+      257,
+      1426,
+      301
+    ],
+    "category": "Text",
+    "text": "Vậy tỉ lệ học sinh học khá môn Ngữ văn hoặc học khá môn Toán của trường X là 44%."
+  },
+  {
+    "bbox": [
+      106,
+      344,
+      1500,
+      517
+    ],
+    "category": "List-item",
+    "text": "Luyên tập 3. Phỏng vấn 30 học sinh lớp 11A về môn thể thao yêu thích thu được kết quả có 19 bạn thích môn Bóng đá, 17 bạn thích môn Bóng bàn và 15 bạn thích cả hai môn đó. Chọn ngẫu nhiên một học sinh của lớp 11A. Tính xác suất để chọn được học sinh thích ít nhất một trong hai môn Bóng đá hoặc Bóng bàn."
+  },
+  {
+    "bbox": [
+      106,
+      555,
+      961,
+      601
+    ],
+    "category": "List-item",
+    "text": "Vận dụng.解题步骤。解题步骤。"
+  },
+  {
+    "bbox": [
+      147,
+      614,
+      1500,
+      847
+    ],
+    "category": "Text",
+    "text": "Gọi ý. Chọn ngẫu nhiên một người dân trên 50 tuổi của tỉnh X. Gọi A là biến cố “Người đó mắc bệnh tim”; B là biến cố “Người đó mắc bệnh=huyết áp”; E là biến cố “Người đó không mắc cả bệnh tim và bệnh=huyết áp”. Khi đó $\\bar{E}$ là biến cố “Người đó mắc bệnh tim hoặc mắc bệnh=huyết áp”. Ta có $\\bar{E} = A \\cup B$. Áp dụng công thức cộng xác suất và công thức xác suất của biến cố đối với tính $P(E)$."
+  },
+  {
+    "bbox": [
+      147,
+      907,
+      295,
+      958
+    ],
+    "category": "Section-header",
+    "text": "BÀI TẬP"
+  },
+  {
+    "bbox": [
+      147,
+      975,
+      1500,
+      1145
+    ],
+    "category": "List-item",
+    "text": "8.6. Một集合待定 8 个元素，其中 6 个是红色，2 个是蓝色，有 2 个集合 $A$ 和 $B$，其中 $A$ 是“红色元素”，$B$ 是“蓝色元素”。集合 $A$ 和 $B$ 的交集是“红色元素”，并集是“红色元素和蓝色元素”。"
+  },
+  {
+    "bbox": [
+      147,
+      1159,
+      1500,
+      1291
+    ],
+    "category": "List-item",
+    "text": "8.7. Lớp 11A của một trường có 40 học sinh, trong đó có 14 bạn thích聲樂，13 bạn thích聲樂trẻ và 5 bạn thích cả聲樂 cổ điển và聲樂trẻ. Chọn ngẫu nhiên một bạn trong lớp. Tính xác suất để:"
+  },
+  {
+    "bbox": [
+      234,
+      1305,
+      881,
+      1349
+    ],
+    "category": "List-item",
+    "text": "a) Bạn đó thích聲樂 cổ điển hoặc聲樂trẻ;"
+  },
+  {
+    "bbox": [
+      234,
+      1365,
+      984,
+      1409
+    ],
+    "category": "List-item",
+    "text": "b) Bạn đó không thích cả聲樂 cổ điển và聲樂trẻ."
+  },
+  {
+    "bbox": [
+      147,
+      1424,
+      1500,
+      1549
+    ],
+    "category": "List-item",
+    "text": "8.8. Một khu phố có 50 hộ gia đình nuôi chó hoặc nuôi mèo, trong đó có 18 hộ nuôi chó, 16 hộ nuôi mèo và 7 hộ nuôi cả chó và mèo. Chọn ngẫu nhiên một hộ trong khu phố trên. Tính xác suất để:"
+  },
+  {
+    "bbox": [
+      234,
+      1572,
+      738,
+      1614
+    ],
+    "category": "List-item",
+    "text": "a) Hộ đó nuôi chó hoặc nuôi mèo;"
+  },
+  {
+    "bbox": [
+      234,
+      1631,
+      769,
+      1673
+    ],
+    "category": "List-item",
+    "text": "b) Hộ đó không nuôi cả chó và mèo."
+  },
+  {
+    "bbox": [
+      147,
+      1688,
+      1500,
+      1818
+    ],
+    "category": "List-item",
+    "text": "8.9. Một nhà xuất bản phát hành hai cuốn sách A và B. Thống kê cho thấy có 50% người mua sách A; 70% người mua sách B; 30% người mua cả sách A và sách B. Chọn ngẫu nhiên một người mua. Tính xác suất để:"
+  },
+  {
+    "bbox": [
+      234,
+      1833,
+      1096,
+      1877
+    ],
+    "category": "List-item",
+    "text": "a) Người mua đó mua ít nhất một trong hai sách A hoặc B;"
+  },
+  {
+    "bbox": [
+      234,
+      1894,
+      975,
+      1938
+    ],
+    "category": "List-item",
+    "text": "b) Người mua đó không mua cả sách A và sách B."
+  },
+  {
+    "bbox": [
+      147,
+      1953,
+      1500,
+      2167
+    ],
+    "category": "List-item",
+    "text": "8.10. tại các trường trung học phổ thông của một tỉnh, thống kê cho thấy có 63% giáo viên môn Toán tham khảo bộ sách giáo khoa A, 56% giáo viên môn Toán tham khảo bộ sách giáo khoa B và 28,5% giáo viên môn Toán tham khảo cả hai bộ sách giáo khoa A và B. Tính tỉ lệ giáo viên môn Toán các trường trung học phổ thông của tỉnh đó không tham khảo cả hai bộ sách giáo khoa A và B."
+  },
+  {
+    "bbox": [
+      1509,
+      2203,
+      1551,
+      2239
+    ],
+    "category": "Page-footer",
+    "text": "75"
+  }
+]

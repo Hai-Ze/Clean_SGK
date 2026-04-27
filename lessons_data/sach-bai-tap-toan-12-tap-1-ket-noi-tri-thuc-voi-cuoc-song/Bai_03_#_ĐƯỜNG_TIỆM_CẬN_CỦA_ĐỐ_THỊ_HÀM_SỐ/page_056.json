@@ -1,0 +1,72 @@
+[
+  {
+    "bbox": [
+      207,
+      135,
+      1596,
+      252
+    ],
+    "category": "Text",
+    "text": "là 5 đơn vị, xào định toạ độ của các định $O'$, $A'$, $B'$ thuộc mặt dưới của hình hợp thứ hai."
+  },
+  {
+    "bbox": [
+      486,
+      268,
+      1296,
+      857
+    ],
+    "category": "Picture",
+    "text": ""
+  },
+  {
+    "bbox": [
+      154,
+      894,
+      1572,
+      1058
+    ],
+    "category": "List-item",
+    "text": "2.48. Mộtschếc gây có chiều dài 2,5 m được đặt trong góc phòng như hình sau đây. Một đâu củaschếc gây nằm trên bàn nhà, cách hai busc tương lần lượt là 1 m và 0,8 m. Dầu còn lại củaschếc gây nằm trên móp tương."
+  },
+  {
+    "bbox": [
+      552,
+      1067,
+      1147,
+      1494
+    ],
+    "category": "Picture",
+    "text": ""
+  },
+  {
+    "bbox": [
+      187,
+      1521,
+      1558,
+      1617
+    ],
+    "category": "List-item",
+    "text": "a) Hãy lập một hệ toạ độ Oxyz phù hợp và tìm toạ độ của đâu gây nằm trên bàn nhà."
+  },
+  {
+    "bbox": [
+      184,
+      1632,
+      1264,
+      1692
+    ],
+    "category": "List-item",
+    "text": "b) Tính khoảng cách từ đâu gây trôn móp tương đến bàn nhà."
+  },
+  {
+    "bbox": [
+      115,
+      2242,
+      158,
+      2280
+    ],
+    "category": "Page-footer",
+    "text": "58"
+  }
+]

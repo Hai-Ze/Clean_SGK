@@ -1,0 +1,240 @@
+[
+  {
+    "bbox": [
+      148,
+      158,
+      1501,
+      356
+    ],
+    "category": "List-item",
+    "text": "b) Tứ giác $ABCD$ là hình vuông có độ dài mỗi cạnh là $a$ nên độ dài đường chéo $AC$ là $\\sqrt{2}a$.\nTam giác $SAC$ có $SA = SC = a$ và $AC = \\sqrt{2}a$ nên tam giác $SAC$ vuông cân tại $S$, suy ra $\\widehat{SAC} = 45^\\circ$. Do đó $\\overline{AS} \\cdot \\overline{AC} = |\\overline{AS}| \\cdot |\\overline{AC}| \\cdot \\cos \\widehat{SAC} = a \\cdot \\sqrt{2}a \\cdot \\frac{\\sqrt{2}}{2} = a^2$."
+  },
+  {
+    "bbox": [
+      107,
+      377,
+      1282,
+      425
+    ],
+    "category": "Text",
+    "text": "L induy tập 10. Trong Ví dụ 10, hãy tính các tích vô hướng $\\overline{AS} \\cdot \\overline{BD}$ và $\\overline{AS} \\cdot \\overline{CD}$."
+  },
+  {
+    "bbox": [
+      148,
+      447,
+      1501,
+      584
+    ],
+    "category": "Text",
+    "text": "Nhận xét. Tích vô hướng của hai vecto trong không gian cũng có các tính chất giống như các tính chất của tích vô hướng của hai vecto trong mặt phẳng. Cụ thể, nếu $\\vec{a}, \\vec{b}, \\vec{c}$ là các vecto trong không gian và $k$ là một số thực thì ta có:"
+  },
+  {
+    "bbox": [
+      278,
+      596,
+      487,
+      641
+    ],
+    "category": "Formula",
+    "text": "$$\n\\vec{a} \\cdot \\vec{b} = \\vec{b} \\cdot \\vec{a};\n$$"
+  },
+  {
+    "bbox": [
+      278,
+      654,
+      716,
+      702
+    ],
+    "category": "Formula",
+    "text": "$$\nk(\\vec{a} \\cdot \\vec{b}) = (k\\vec{a}) \\cdot \\vec{b} = \\vec{a} \\cdot (k\\vec{b});\n$$"
+  },
+  {
+    "bbox": [
+      278,
+      715,
+      649,
+      761
+    ],
+    "category": "Formula",
+    "text": "$$\n\\vec{a} \\cdot (\\vec{b} + \\vec{c}) = \\vec{a} \\cdot \\vec{b} + \\vec{a} \\cdot \\vec{c}.\n$$"
+  },
+  {
+    "bbox": [
+      107,
+      788,
+      1035,
+      936
+    ],
+    "category": "Text",
+    "text": "Ví dụ 11. Cho tức diện $ABCD$ có $AC$ và $BD$ cùng vuông góc với $AB$. Gọi $M, N$ lần lượt là trung điểm của hai cạnh $AB, CD$ (H.2.27). Chứng minh rằng:"
+  },
+  {
+    "bbox": [
+      148,
+      953,
+      472,
+      1035
+    ],
+    "category": "Formula",
+    "text": "$$\n\\text{a) } \\overline{MN} = \\frac{1}{2}(\\overline{AC} + \\overline{BD});\n$$"
+  },
+  {
+    "bbox": [
+      148,
+      1050,
+      376,
+      1098
+    ],
+    "category": "Formula",
+    "text": "$$\n\\text{b) } \\overline{MN} \\cdot \\overline{AB} = 0.\n$$"
+  },
+  {
+    "bbox": [
+      148,
+      1133,
+      218,
+      1170
+    ],
+    "category": "Text",
+    "text": "Giải"
+  },
+  {
+    "bbox": [
+      148,
+      1189,
+      955,
+      1237
+    ],
+    "category": "Formula",
+    "text": "$$\n\\text{a) Ta có: } \\overline{MN} = \\overline{MA} + \\overline{AC} + \\overline{CN} \\text{ và } \\overline{MN} = \\overline{MB} + \\overline{BD} + \\overline{DN}.\n$$"
+  },
+  {
+    "bbox": [
+      193,
+      1258,
+      944,
+      1306
+    ],
+    "category": "Formula",
+    "text": "$$\n\\text{Do đó } 2\\overline{MN} = (\\overline{MA} + \\overline{MB}) + (\\overline{AC} + \\overline{BD}) + (\\overline{CN} + \\overline{DN}).\n$$"
+  },
+  {
+    "bbox": [
+      193,
+      1323,
+      1246,
+      1371
+    ],
+    "category": "Formula",
+    "text": "$$\n\\text{Vì } M, N \\text{ lần lượt là trung điểm của } AB, CD \\text{ nên } \\overline{MA} + \\overline{MB} = \\overline{CN} + \\overline{DN} = \\vec{0}.\n$$"
+  },
+  {
+    "bbox": [
+      193,
+      1390,
+      901,
+      1471
+    ],
+    "category": "Formula",
+    "text": "$$\n\\text{Suy ra } 2\\overline{MN} = \\overline{AC} + \\overline{BD}, \\text{ hay } \\overline{MN} = \\frac{1}{2}(\\overline{AC} + \\overline{BD}).\n$$"
+  },
+  {
+    "bbox": [
+      148,
+      1484,
+      781,
+      1532
+    ],
+    "category": "Formula",
+    "text": "$$\n\\text{b) Từ giả thiết, ta có } \\overline{AC} \\cdot \\overline{AB} = \\overline{BD} \\cdot \\overline{AB} = 0.\n$$"
+  },
+  {
+    "bbox": [
+      193,
+      1549,
+      1110,
+      1632
+    ],
+    "category": "Formula",
+    "text": "$$\n\\text{Vì vậy, } \\overline{MN} \\cdot \\overline{AB} = \\frac{1}{2}(\\overline{AC} + \\overline{BD}) \\cdot \\overline{AB} = \\frac{1}{2}\\overline{AC} \\cdot \\overline{AB} + \\frac{1}{2}\\overline{BD} \\cdot \\overline{AB} = 0.\n$$"
+  },
+  {
+    "bbox": [
+      107,
+      1641,
+      1376,
+      1689
+    ],
+    "category": "Text",
+    "text": "L induy tập 11. Cho hình lập phương $ABCD.A'B'C'D'$. Chứng minh rằng $\\overline{A'C} \\cdot \\overline{B'D'} = 0$."
+  },
+  {
+    "bbox": [
+      107,
+      1724,
+      1501,
+      2063
+    ],
+    "category": "Text",
+    "text": "Vận dụng 4. Như đã biết, nếu có một lực $\\vec{F}$ tác động vào một vật tại điểm $M$ và làm cho vật đó di chuyển một quăng đường $MN$ thì công $A$ sinh ra được tính theo công thức $A = \\vec{F} \\cdot \\overline{MN}$, trong đó lực $F$ có độ lớn tính bằng Newton, quăng đường $MN$ tính bằng mét và công $A$ tính bằng Jun (H.2.28). Do đó, nếu dùng một lực $\\vec{F}$ có độ lớn không đổi để làm một vật di chuyển một quăng đường không đổi thì công sinh ra sẽ lớn nhất khi lực tác động cùng hướng với chuyển động của vật. Hãy giải thích vì sao."
+  },
+  {
+    "bbox": [
+      148,
+      2082,
+      1035,
+      2178
+    ],
+    "category": "Text",
+    "text": "Kết quả trên có thể được áp dụng như thế nào khi kéo (hoặc đẩy) các vật nặng?"
+  },
+  {
+    "bbox": [
+      1098,
+      792,
+      1487,
+      1217
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      1238,
+      1240,
+      1376,
+      1275
+    ],
+    "category": "Caption",
+    "text": "Hình 2.27"
+  },
+  {
+    "bbox": [
+      1107,
+      1899,
+      1483,
+      2136
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      1219,
+      2141,
+      1353,
+      2174
+    ],
+    "category": "Caption",
+    "text": "Hình 2.28"
+  },
+  {
+    "bbox": [
+      1510,
+      2210,
+      1549,
+      2245
+    ],
+    "category": "Page-footer",
+    "text": "57"
+  }
+]

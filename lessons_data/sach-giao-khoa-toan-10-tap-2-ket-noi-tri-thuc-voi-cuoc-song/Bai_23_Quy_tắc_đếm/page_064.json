@@ -1,0 +1,252 @@
+[
+  {
+    "bbox": [
+      143,
+      204,
+      181,
+      245
+    ],
+    "category": "Picture",
+    "text": ""
+  },
+  {
+    "bbox": [
+      181,
+      204,
+      1022,
+      376
+    ],
+    "category": "Text",
+    "text": "H04. Để lấp ghế vào một phòng chiếu phim, các ghế được gắn[nhã] bằng một chữ cái in hoa (trong bảng 26 chữ cái tiếng Anh từ A đến Z) đứng trước và một số nguyên từ 1 đến 20, chẳng hạn X15, Z2, ..."
+  },
+  {
+    "bbox": [
+      181,
+      385,
+      928,
+      429
+    ],
+    "category": "Text",
+    "text": "Hỏi có thể gắn[nhã] tối đa được cho bao nhiêu ghế?"
+  },
+  {
+    "bbox": [
+      1101,
+      220,
+      1434,
+      469
+    ],
+    "category": "Picture",
+    "text": ""
+  },
+  {
+    "bbox": [
+      181,
+      493,
+      1463,
+      623
+    ],
+    "category": "Text",
+    "text": "Ta nhận thấy muốn làm một việc có hai công đoạn lần lượt thì trước hết ta xét xem công đoạn một có bao nhiêu cách, sau đó với mỗi cách của công đoạn một, ta tính xem công đoạn hai có bao nhiêu cách. Khi đó số cách thực hiện công việc tính theo quy tắc sau:"
+  },
+  {
+    "bbox": [
+      243,
+      662,
+      433,
+      704
+    ],
+    "category": "Section-header",
+    "text": "Quy tắc nhân"
+  },
+  {
+    "bbox": [
+      226,
+      713,
+      1343,
+      756
+    ],
+    "category": "Text",
+    "text": "Giả sử một công việc nào đó phải hoàn thành qua hai công đoạn liên tiếp nhau:"
+  },
+  {
+    "bbox": [
+      226,
+      767,
+      785,
+      809
+    ],
+    "category": "List-item",
+    "text": "- Công đoạn một có $m_1$ cách thực hiện,"
+  },
+  {
+    "bbox": [
+      226,
+      816,
+      1328,
+      862
+    ],
+    "category": "List-item",
+    "text": "- Với mỗi cách thực hiện công đoạn một, có $m_2$ cách thực hiện công đoạn hai."
+  },
+  {
+    "bbox": [
+      226,
+      868,
+      949,
+      913
+    ],
+    "category": "Text",
+    "text": "Khi đó số cách thực hiện công việc là: $m_1 \\cdot m_2$ cách."
+  },
+  {
+    "bbox": [
+      181,
+      988,
+      275,
+      1026
+    ],
+    "category": "Section-header",
+    "text": "Chú ý"
+  },
+  {
+    "bbox": [
+      181,
+      1035,
+      1461,
+      1121
+    ],
+    "category": "Text",
+    "text": "Quy tắc nhân áp dụng để tính số cách thực hiện một công việc có nhiều công đoạn, các công đoạn nối tiếp nhau và những công đoạn này độc lập với nhau."
+  },
+  {
+    "bbox": [
+      143,
+      1163,
+      181,
+      1204
+    ],
+    "category": "Picture",
+    "text": ""
+  },
+  {
+    "bbox": [
+      181,
+      1163,
+      1025,
+      1333
+    ],
+    "category": "Text",
+    "text": "Ví dụ 3. Một người muốn mua vé tàu ngồi đi từ Hà Nội vào Vinh. Có ba chuyển tàu là SE5, SE7 và SE35. Trên mỗi tàu có 2 loại vé ngồi khác nhau: ngồi correct hoặc ngồi mềm. Hỏi có bao nhiêu loại vé ngồi khác nhau để người đó lựa chọn?"
+  },
+  {
+    "bbox": [
+      181,
+      1373,
+      248,
+      1406
+    ],
+    "category": "Section-header",
+    "text": "Giải"
+  },
+  {
+    "bbox": [
+      181,
+      1420,
+      989,
+      1463
+    ],
+    "category": "Text",
+    "text": "Để mua được vé tàu, người đó phải thực hiện hai công đoạn:"
+  },
+  {
+    "bbox": [
+      322,
+      1481,
+      832,
+      1521
+    ],
+    "category": "Text",
+    "text": "Chọn chuyển tàu → Chọn loại vé"
+  },
+  {
+    "bbox": [
+      181,
+      1528,
+      1025,
+      1658
+    ],
+    "category": "Text",
+    "text": "Có 3 cách chọn chuyển tàu, với mỗi chuyển tàu có 2 cách chọn loại vé ngồi. Áp dụng quy tắc nhân, ta có số cách chọn loại vé là: $3 \\cdot 2 = 6$ (cách)."
+  },
+  {
+    "bbox": [
+      1132,
+      1180,
+      1389,
+      1644
+    ],
+    "category": "Picture",
+    "text": ""
+  },
+  {
+    "bbox": [
+      181,
+      1690,
+      1022,
+      1814
+    ],
+    "category": "Text",
+    "text": "Chú ý. Ta cũng có thể dùng quy tắc cộng. Người mua vé có thể lựa chọn một trong ba trường hợp: SE5, SE7 hoặc SE35."
+  },
+  {
+    "bbox": [
+      181,
+      1827,
+      1022,
+      1957
+    ],
+    "category": "Text",
+    "text": "Nếu lựa chọn SE5, có hai loại vé: loại vé SE5 ngồi correct và SE5 ngồi mềm. Tương tự cho trường hợp SE7 và trường hợp SE35."
+  },
+  {
+    "bbox": [
+      181,
+      1966,
+      819,
+      2009
+    ],
+    "category": "Text",
+    "text": "Mối trường hợp có hai loại vé. Tổng cộng có:"
+  },
+  {
+    "bbox": [
+      368,
+      2019,
+      832,
+      2059
+    ],
+    "category": "Formula",
+    "text": "$$ 2 + 2 + 2 = 6 \\text{ (cách chọn loại vé).} $$"
+  },
+  {
+    "bbox": [
+      1046,
+      1711,
+      1457,
+      2061
+    ],
+    "category": "Picture",
+    "text": ""
+  },
+  {
+    "bbox": [
+      1475,
+      2154,
+      1512,
+      2185
+    ],
+    "category": "Page-footer",
+    "text": "63"
+  }
+]

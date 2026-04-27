@@ -1,0 +1,202 @@
+[
+  {
+    "bbox": [
+      175,
+      116,
+      1225,
+      166
+    ],
+    "category": "Text",
+    "text": "Ta có $n(A) = 11 + 6 = 17$, $n(B) = 11 + 5 + 3 = 19$, $n(AB) = 11$."
+  },
+  {
+    "bbox": [
+      175,
+      186,
+      929,
+      283
+    ],
+    "category": "Text",
+    "text": "Do đó $P(A) = \\frac{17}{37}$; $P(B) = \\frac{19}{37}$; $P(AB) = \\frac{11}{37}$."
+  },
+  {
+    "bbox": [
+      175,
+      311,
+      669,
+      425
+    ],
+    "category": "Text",
+    "text": "Vậy $P(A|B) = \\frac{P(AB)}{P(B)} = \\frac{11}{19}$."
+  },
+  {
+    "bbox": [
+      175,
+      456,
+      641,
+      569
+    ],
+    "category": "Text",
+    "text": "b) $P(B|A) = \\frac{P(AB)}{P(A)} = \\frac{11}{17}$."
+  },
+  {
+    "bbox": [
+      130,
+      602,
+      1491,
+      654
+    ],
+    "category": "Text",
+    "text": "6.21. a) Gọi A là biến cố: “Hộ đó nuôi 2 vật nuôi”; B là biến cố: “Hộ đó có 4 người”."
+  },
+  {
+    "bbox": [
+      181,
+      675,
+      503,
+      731
+    ],
+    "category": "Text",
+    "text": "Cần tính $P(A|B)$."
+  },
+  {
+    "bbox": [
+      181,
+      756,
+      981,
+      805
+    ],
+    "category": "Text",
+    "text": "Ta có: $n(B) = 7 + 12 + 11 + 7 = 37$; $n(AB) = 11$."
+  },
+  {
+    "bbox": [
+      181,
+      826,
+      738,
+      920
+    ],
+    "category": "Text",
+    "text": "Do đó: $P(B) = \\frac{37}{98}$; $P(AB) = \\frac{11}{98}$."
+  },
+  {
+    "bbox": [
+      181,
+      946,
+      675,
+      1057
+    ],
+    "category": "Text",
+    "text": "Vậy $P(A|B) = \\frac{P(AB)}{P(B)} = \\frac{11}{37}$."
+  },
+  {
+    "bbox": [
+      181,
+      1078,
+      1534,
+      1131
+    ],
+    "category": "Text",
+    "text": "b) Gọi C là biến cố: “Hộ đó có 3 người”; D là biến cố: “Hộ đó có ít nhất 2 vật nuôi”."
+  },
+  {
+    "bbox": [
+      181,
+      1152,
+      503,
+      1207
+    ],
+    "category": "Text",
+    "text": "Cần tính $P(C|D)$."
+  },
+  {
+    "bbox": [
+      181,
+      1232,
+      987,
+      1281
+    ],
+    "category": "Text",
+    "text": "Ta có: $n(D) = 29 + 16 = 45$; $n(CD) = 9 + 3 = 12$."
+  },
+  {
+    "bbox": [
+      181,
+      1302,
+      741,
+      1396
+    ],
+    "category": "Text",
+    "text": "Do đó: $P(D) = \\frac{45}{98}$; $P(CD) = \\frac{12}{98}$."
+  },
+  {
+    "bbox": [
+      175,
+      1423,
+      763,
+      1536
+    ],
+    "category": "Text",
+    "text": "Vậy $P(C|D) = \\frac{P(CD)}{P(D)} = \\frac{12}{45} = \\frac{4}{15}$."
+  },
+  {
+    "bbox": [
+      175,
+      1561,
+      1546,
+      1671
+    ],
+    "category": "Text",
+    "text": "c) Gọi E là biến cố: “Hộ đó có ít nhất một vật nuôi”; F là biến cố: “Hộ đó có ít nhất 4 người”."
+  },
+  {
+    "bbox": [
+      175,
+      1692,
+      499,
+      1748
+    ],
+    "category": "Text",
+    "text": "Cần tính $P(E|F)$."
+  },
+  {
+    "bbox": [
+      175,
+      1775,
+      1029,
+      1824
+    ],
+    "category": "Text",
+    "text": "Ta có: $n(F) = 37 + 21 = 58$; $n(EF) = 30 + 18 = 48$."
+  },
+  {
+    "bbox": [
+      175,
+      1845,
+      738,
+      1943
+    ],
+    "category": "Text",
+    "text": "Do đó: $P(F) = \\frac{58}{98}$; $P(EF) = \\frac{48}{98}$."
+  },
+  {
+    "bbox": [
+      175,
+      1972,
+      752,
+      2087
+    ],
+    "category": "Text",
+    "text": "Vậy $P(E|F) = \\frac{P(EF)}{P(F)} = \\frac{48}{58} = \\frac{24}{29}$."
+  },
+  {
+    "bbox": [
+      121,
+      2214,
+      164,
+      2250
+    ],
+    "category": "Page-footer",
+    "text": "98"
+  }
+]

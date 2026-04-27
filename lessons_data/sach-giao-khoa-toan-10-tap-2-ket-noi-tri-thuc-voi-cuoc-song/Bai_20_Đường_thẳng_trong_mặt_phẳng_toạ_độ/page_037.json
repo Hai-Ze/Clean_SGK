@@ -1,0 +1,272 @@
+[
+  {
+    "bbox": [
+      177,
+      235,
+      357,
+      313
+    ],
+    "category": "Page-header",
+    "text": "Bài 20"
+  },
+  {
+    "bbox": [
+      425,
+      235,
+      1312,
+      354
+    ],
+    "category": "Page-header",
+    "text": "VỊ TRÍ TƯƠNG ĐỐI GIỮA HAI ĐƯỜNG THỂNG. GÓC VÀ KHOẢNG CÁCH"
+  },
+  {
+    "bbox": [
+      260,
+      454,
+      467,
+      501
+    ],
+    "category": "Section-header",
+    "text": "THUẬT NGỮ"
+  },
+  {
+    "bbox": [
+      260,
+      514,
+      533,
+      548
+    ],
+    "category": "List-item",
+    "text": "- Góc, khoảng cách"
+  },
+  {
+    "bbox": [
+      260,
+      562,
+      550,
+      636
+    ],
+    "category": "List-item",
+    "text": "- Vị trí tương đối giữa hai đường thẳng"
+  },
+  {
+    "bbox": [
+      652,
+      448,
+      996,
+      497
+    ],
+    "category": "Section-header",
+    "text": "KIỂN THỨC, KĨ NĂNG"
+  },
+  {
+    "bbox": [
+      652,
+      511,
+      1426,
+      583
+    ],
+    "category": "List-item",
+    "text": "- NHận biết hai đường thẳng cắt nhau, song song, trùng nhau, vuông góc."
+  },
+  {
+    "bbox": [
+      652,
+      594,
+      1313,
+      633
+    ],
+    "category": "List-item",
+    "text": "- thiết lập công thức tính góc giữa hai đường thẳng."
+  },
+  {
+    "bbox": [
+      652,
+      644,
+      1349,
+      682
+    ],
+    "category": "List-item",
+    "text": "- Tính khoảng cách từ một điểm đến một đường thẳng."
+  },
+  {
+    "bbox": [
+      652,
+      694,
+      1427,
+      764
+    ],
+    "category": "List-item",
+    "text": "- Vận dụng các công thức tính góc và khoảng cách để giải một số bài toán có liên quan đến thực tiễn."
+  },
+  {
+    "bbox": [
+      182,
+      812,
+      1464,
+      929
+    ],
+    "category": "Text",
+    "text": "Trong mặt phẳng toạ độ, mỗi đường thẳng đều có đối tượng đại số tương ứng, gọi là phương trình của nó. Vì vậy các yếu tố liên quan tới đường thẳng được thể hiện như thế nào qua phương trình tương ứng?"
+  },
+  {
+    "bbox": [
+      182,
+      981,
+      955,
+      1035
+    ],
+    "category": "Section-header",
+    "text": "1. VỊ TRÍ TƯƠNG ĐỐI GIỮA HAI ĐƯỜNG THỂNG"
+  },
+  {
+    "bbox": [
+      182,
+      1042,
+      907,
+      1084
+    ],
+    "category": "Text",
+    "text": "HĐ1. Trong mặt phẳng toạ độ, cho hai đường thẳng"
+  },
+  {
+    "bbox": [
+      694,
+      1101,
+      949,
+      1139
+    ],
+    "category": "Formula",
+    "text": "$$ \\Delta_1: x - 2y + 3 = 0, $$"
+  },
+  {
+    "bbox": [
+      694,
+      1151,
+      949,
+      1189
+    ],
+    "category": "Formula",
+    "text": "$$ \\Delta_2: 3x - y - 1 = 0. $$"
+  },
+  {
+    "bbox": [
+      182,
+      1200,
+      1106,
+      1243
+    ],
+    "category": "Text",
+    "text": "a) điểm M(1; 2) có thuộc cả hai đường thẳng nói trên hay không?"
+  },
+  {
+    "bbox": [
+      182,
+      1279,
+      544,
+      1371
+    ],
+    "category": "Text",
+    "text": "b) giải hệ $$ \\begin{cases} x - 2y + 3 = 0 \\\\ 3x - y - 1 = 0. \\end{cases} $$"
+  },
+  {
+    "bbox": [
+      182,
+      1383,
+      1461,
+      1428
+    ],
+    "category": "Text",
+    "text": "c) Chỉ ra mối quan hệ giữa toạ độ giao điểm của $\\Delta_1$ và $\\Delta_2$ với nghiệm của hệ phương trình trên."
+  },
+  {
+    "bbox": [
+      182,
+      1460,
+      1464,
+      1589
+    ],
+    "category": "Text",
+    "text": "Nhận xét. Mỗi đường thẳng trong mặt phẳng toạ độ là tập hợp những điểm có toạ độ thoả mãn phương trình của đường thẳng đó. Vì vậy, bài toán tìm giao điểm của hai đường thẳng được quy về bài toán giải hệ gồm hai phương trình tương ứng."
+  },
+  {
+    "bbox": [
+      182,
+      1598,
+      807,
+      1640
+    ],
+    "category": "Text",
+    "text": "Trên mặt phẳng toạ độ, xét hai đường thẳng"
+  },
+  {
+    "bbox": [
+      504,
+      1642,
+      1137,
+      1686
+    ],
+    "category": "Formula",
+    "text": "$$ \\Delta_1: a_1x + b_1y + c_1 = 0 \\text{ và } \\Delta_2: a_2x + b_2y + c_2 = 0. $$"
+  },
+  {
+    "bbox": [
+      182,
+      1689,
+      1158,
+      1736
+    ],
+    "category": "Text",
+    "text": "Khi đó, toạ độ giao điểm của $\\Delta_1$ và $\\Delta_2$ là nghiệm của hệ phương trình:"
+  },
+  {
+    "bbox": [
+      686,
+      1745,
+      1464,
+      1839
+    ],
+    "category": "Formula",
+    "text": "$$ \\begin{cases} a_1x + b_1y + c_1 = 0 \\\\ a_2x + b_2y + c_2 = 0. \\end{cases} \\quad (*) $$"
+  },
+  {
+    "bbox": [
+      202,
+      1879,
+      1020,
+      1927
+    ],
+    "category": "Text",
+    "text": "$\\Delta_1$ cắt $\\Delta_2$ tại $M(x_0; y_0) \\Leftrightarrow$ hệ (*) có nghiệm duy nhất $(x_0; y_0)$."
+  },
+  {
+    "bbox": [
+      202,
+      1935,
+      772,
+      1978
+    ],
+    "category": "Text",
+    "text": "$\\Delta_1$ song song với $\\Delta_2 \\Leftrightarrow$ hệ (*) vô nghiệm."
+  },
+  {
+    "bbox": [
+      202,
+      1984,
+      699,
+      2029
+    ],
+    "category": "Text",
+    "text": "$\\Delta_1$ trùng $\\Delta_2 \\Leftrightarrow$ hệ (*) có vô số nghiệm."
+  },
+  {
+    "bbox": [
+      130,
+      2153,
+      169,
+      2185
+    ],
+    "category": "Page-footer",
+    "text": "36"
+  }
+]

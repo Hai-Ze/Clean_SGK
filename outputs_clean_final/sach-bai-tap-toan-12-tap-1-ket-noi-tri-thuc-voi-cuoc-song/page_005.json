@@ -1,0 +1,202 @@
+[
+  {
+    "bbox": [
+      119,
+      139,
+      200,
+      181
+    ],
+    "category": "Section-header",
+    "text": "Giải"
+  },
+  {
+    "bbox": [
+      119,
+      214,
+      1539,
+      275
+    ],
+    "category": "List-item",
+    "text": "a) Vận tốc của chất điểm là $v(t) = x'(t) = 3t^2 - 18t + 15$; $v(t) = 0 \\Leftrightarrow t = 1$ hoặc $t = 5$."
+  },
+  {
+    "bbox": [
+      172,
+      288,
+      1543,
+      410
+    ],
+    "category": "Text",
+    "text": "Chất điểm chuyển động sang phải khi $v > 0$, tức là khi $t \\in (0;1)$ hoặc $t \\in (5;+\\infty)$; chất điểm chuyển động sang trái khi $v < 0$, tức là khi $t \\in (1;5)$."
+  },
+  {
+    "bbox": [
+      123,
+      426,
+      782,
+      479
+    ],
+    "category": "List-item",
+    "text": "b) Ta có bảng biến thiên của hàm số:"
+  },
+  {
+    "bbox": [
+      177,
+      493,
+      1541,
+      876
+    ],
+    "category": "Table",
+    "text": "<table><tr><td>$t$</td><td>0</td><td>1</td><td>5</td><td>$+\\infty$</td></tr><tr><td>$v = x'(t)$</td><td></td><td>+</td><td>0</td><td>-</td><td>0</td><td>+</td></tr><tr><td>$x(t)$</td><td>3</td><td>10</td><td>-22</td><td>$+\\infty$</td></tr></table>"
+  },
+  {
+    "bbox": [
+      187,
+      892,
+      1543,
+      995
+    ],
+    "category": "Text",
+    "text": "Chất điểm chuyển hướng tại các thời điểm mà vận tốc đổi dấu (từ âm sang dương, hoặc từ dương sang âm), tức là tại thời điểm $t = 1$ giây hoặc $t = 5$ giây."
+  },
+  {
+    "bbox": [
+      187,
+      1006,
+      1338,
+      1060
+    ],
+    "category": "List-item",
+    "text": "c) Gia tốc của chất điểm là $a(t) = v'(t) = 6t - 18$; $a(t) = 0 \\Leftrightarrow t = 3$."
+  },
+  {
+    "bbox": [
+      187,
+      1078,
+      1543,
+      1180
+    ],
+    "category": "Text",
+    "text": "Vận tốc của chất điểm tăng (tương ứng, giảm) khi gia tốc của chất điểm dương (tương ứng, âm)."
+  },
+  {
+    "bbox": [
+      187,
+      1192,
+      1412,
+      1245
+    ],
+    "category": "Text",
+    "text": "Do đó, vận tốc của chất điểm tăng khi $t \\in (3;+\\infty)$ và giảm khi $t \\in (0;3)$."
+  },
+  {
+    "bbox": [
+      135,
+      1279,
+      648,
+      1330
+    ],
+    "category": "Section-header",
+    "text": "Ví dụ 4. (Vận dụng thực tiễn)"
+  },
+  {
+    "bbox": [
+      135,
+      1342,
+      1550,
+      1443
+    ],
+    "category": "Text",
+    "text": "Doanh thu hằng tháng $R$ của một sản phẩm mới trong một khoảng thời gian dự kiến tuân theo hàm logistic:"
+  },
+  {
+    "bbox": [
+      519,
+      1461,
+      1165,
+      1563
+    ],
+    "category": "Formula",
+    "text": "$$ R = R(t) = \\frac{20\\,000}{1 + 50e^{-t}} - \\frac{20\\,000}{51}, \\quad t \\ge 0, $$"
+  },
+  {
+    "bbox": [
+      135,
+      1583,
+      863,
+      1638
+    ],
+    "category": "Text",
+    "text": "trong đó thời gian $t$ được tính bằng tháng."
+  },
+  {
+    "bbox": [
+      135,
+      1650,
+      1555,
+      1754
+    ],
+    "category": "List-item",
+    "text": "a) Tìm tốc độ thay đổi doanh thu bán hàng $R'(t)$. Có nhận xét gì về doanh thu bán hàng hằng tháng?"
+  },
+  {
+    "bbox": [
+      135,
+      1766,
+      1351,
+      1821
+    ],
+    "category": "List-item",
+    "text": "b) Tốc độ thay đổi doanh thu bán hàng tăng khi nào và giảm khi nào?"
+  },
+  {
+    "bbox": [
+      135,
+      1832,
+      1236,
+      1887
+    ],
+    "category": "List-item",
+    "text": "c) Khi nào tốc độ thay đổi doanh thu bán hàng đạt mức tối đa?"
+  },
+  {
+    "bbox": [
+      135,
+      1913,
+      212,
+      1955
+    ],
+    "category": "Section-header",
+    "text": "Giải"
+  },
+  {
+    "bbox": [
+      135,
+      1974,
+      895,
+      2028
+    ],
+    "category": "List-item",
+    "text": "a) Tập xác định của hàm số $R(t)$ là $[0;+\\infty)$."
+  },
+  {
+    "bbox": [
+      182,
+      2052,
+      1553,
+      2185
+    ],
+    "category": "Text",
+    "text": "Tốc độ thay đổi doanh thu bán hàng là $R'(t) = \\frac{-20\\,000 \\cdot (-50e^{-t})}{(1 + 50e^{-t})^2} = \\frac{1\\,000\\,000e^{-t}}{(1 + 50e^{-t})^2}$."
+  },
+  {
+    "bbox": [
+      1539,
+      2260,
+      1561,
+      2295
+    ],
+    "category": "Page-footer",
+    "text": "7"
+  }
+]

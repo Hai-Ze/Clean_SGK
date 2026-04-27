@@ -1,0 +1,303 @@
+[
+  {
+    "bbox": [
+      185,
+      201,
+      951,
+      254
+    ],
+    "category": "Section-header",
+    "text": "## 4. CÔNG THỨC TÍNH DIỆN TÍCH TAM GIÁC"
+  },
+  {
+    "bbox": [
+      185,
+      286,
+      1466,
+      374
+    ],
+    "category": "Text",
+    "text": "Ta đã biết tính diện tích một tam giác theo chiều cao và độ dài cạnh đáy tương ứng. Liệu còn công thức nào khác để tính diện tích tam giác hay không?"
+  },
+  {
+    "bbox": [
+      145,
+      391,
+      185,
+      430
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      185,
+      391,
+      1099,
+      433
+    ],
+    "category": "Text",
+    "text": "### HĐ4. Cho tam giác $ABC$ với $l$ là tâm đường tròn nội tiếp tam giác."
+  },
+  {
+    "bbox": [
+      185,
+      443,
+      1049,
+      525
+    ],
+    "category": "List-item",
+    "text": "a) Nêu mối liên hệ giữa diện tích tam giác $ABC$ và diện tích các tam giác $IBC, ICA, IAB$."
+  },
+  {
+    "bbox": [
+      185,
+      538,
+      823,
+      578
+    ],
+    "category": "List-item",
+    "text": "b) Tính diện tích tam giác $ABC$ theo $r, a, b, c$."
+  },
+  {
+    "bbox": [
+      201,
+      620,
+      1037,
+      698
+    ],
+    "category": "Formula",
+    "text": "$$ \\text{Công thức tính diện tích tam giác } ABC: S = pr = \\frac{(a+b+c)r}{2} $$"
+  },
+  {
+    "bbox": [
+      1087,
+      342,
+      1489,
+      609
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      1206,
+      613,
+      1336,
+      643
+    ],
+    "category": "Caption",
+    "text": "Hình 3.13"
+  },
+  {
+    "bbox": [
+      145,
+      748,
+      185,
+      787
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      185,
+      749,
+      798,
+      789
+    ],
+    "category": "Text",
+    "text": "### HĐ5. Cho tam giác $ABC$ với đường cao $BD$."
+  },
+  {
+    "bbox": [
+      185,
+      799,
+      636,
+      839
+    ],
+    "category": "List-item",
+    "text": "a) Biểu thị $BD$ theo $AB$ và $\\sin A$."
+  },
+  {
+    "bbox": [
+      185,
+      851,
+      1135,
+      893
+    ],
+    "category": "List-item",
+    "text": "b) Viết công thức tính diện tích $S$ của tam giác $ABC$ theo $b, c, \\sin A$."
+  },
+  {
+    "bbox": [
+      235,
+      912,
+      592,
+      1177
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      614,
+      1177,
+      745,
+      1208
+    ],
+    "category": "Caption",
+    "text": "Hình 3.14"
+  },
+  {
+    "bbox": [
+      779,
+      912,
+      1111,
+      1173
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      201,
+      1260,
+      1288,
+      1339
+    ],
+    "category": "Formula",
+    "text": "$$ \\text{Công thức tính diện tích tam giác } ABC: S = \\frac{1}{2}bc \\sin A = \\frac{1}{2}ca \\sin B = \\frac{1}{2}ab \\sin C. $$"
+  },
+  {
+    "bbox": [
+      145,
+      1391,
+      185,
+      1430
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      185,
+      1385,
+      1126,
+      1427
+    ],
+    "category": "Text",
+    "text": "### Ví dụ 5. Tính diện tích $S$ của tam giác $ABC$ có $c = 4, b = 6, \\hat{A} = 150^\\circ$."
+  },
+  {
+    "bbox": [
+      185,
+      1452,
+      369,
+      1491
+    ],
+    "category": "Text",
+    "text": "Giải (H.3.15)"
+  },
+  {
+    "bbox": [
+      185,
+      1505,
+      779,
+      1583
+    ],
+    "category": "Formula",
+    "text": "$$ \\text{Ta có: } S = \\frac{1}{2}bc \\sin A = \\frac{1}{2} \\cdot 6 \\cdot 4 \\cdot \\sin 150^\\circ = 6. $$"
+  },
+  {
+    "bbox": [
+      1007,
+      1435,
+      1459,
+      1557
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      1165,
+      1549,
+      1296,
+      1579
+    ],
+    "category": "Caption",
+    "text": "Hình 3.15"
+  },
+  {
+    "bbox": [
+      145,
+      1610,
+      185,
+      1648
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      185,
+      1602,
+      1165,
+      1648
+    ],
+    "category": "Text",
+    "text": "### L induy tập 4. Tính diện tích của tam giác $ABC$ có $b = 2, \\hat{B} = 30^\\circ, \\hat{C} = 45^\\circ$."
+  },
+  {
+    "bbox": [
+      185,
+      1664,
+      1033,
+      1741
+    ],
+    "category": "Text",
+    "text": "Chú ý. Do $\\sin A = \\frac{a}{2R}$ nên từ công thức $S = \\frac{1}{2}bc \\sin A$, ta có:"
+  },
+  {
+    "bbox": [
+      201,
+      1777,
+      888,
+      1854
+    ],
+    "category": "Formula",
+    "text": "$$ \\text{Công thức tính diện tích tam giác } ABC: S = \\frac{abc}{4R}. $$"
+  },
+  {
+    "bbox": [
+      145,
+      1908,
+      185,
+      1947
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      185,
+      1906,
+      1462,
+      1992
+    ],
+    "category": "Text",
+    "text": "###. Ta đã biết tính cos $A$ theo độ dài các cạnh của tam giác $ABC$. Liệu sin $A$ và diện tích $S$ có tính được theo độ dài các cạnh của tam giác $ABC$ hay không?"
+  },
+  {
+    "bbox": [
+      201,
+      2036,
+      1151,
+      2086
+    ],
+    "category": "Formula",
+    "text": "$$ \\text{Công thức Heron. Trong tam giác } ABC: S = \\sqrt{p(p-a)(p-b)(p-c)}. $$"
+  },
+  {
+    "bbox": [
+      1476,
+      2154,
+      1509,
+      2185
+    ],
+    "category": "Page-footer",
+    "text": "41"
+  }
+]

@@ -1,0 +1,182 @@
+[
+  {
+    "bbox": [
+      142,
+      226,
+      1307,
+      268
+    ],
+    "category": "List-item",
+    "text": "Luyên tập 3. Hãy chỉ ra một vecto chỉ phương của đường thẳng $\\Delta: 2x - y + 1 = 0$."
+  },
+  {
+    "bbox": [
+      142,
+      323,
+      1466,
+      410
+    ],
+    "category": "List-item",
+    "text": "HĐ4. Chuyển động của một vật thể được thể hiện trên mặt phẳng Oxy. Vật thể khởi hành từ $A(2; 1)$ và chuyển động thẳng đều với vecto vận tốc là $\\vec{v}(3; 4)$."
+  },
+  {
+    "bbox": [
+      184,
+      426,
+      1464,
+      507
+    ],
+    "category": "List-item",
+    "text": "a) Hỏi vật thể chuyển động trên đường thẳng nào (chỉ ra điểm đi qua và vecto chỉ phương của đường thẳng đó)?"
+  },
+  {
+    "bbox": [
+      184,
+      516,
+      1464,
+      607
+    ],
+    "category": "List-item",
+    "text": "b) Chứng minh rằng, tại thời điểm $t$ ($t > 0$) tính từ khi khởi hành, vật thể ở vị trí có toạ độ là $(2+3t; 1+4t)$."
+  },
+  {
+    "bbox": [
+      227,
+      706,
+      1444,
+      792
+    ],
+    "category": "Text",
+    "text": "Cho đường thẳng $\\Delta$ đi qua điểm $A(x_0; y_0)$ và có vecto chỉ phương $\\vec{u}(a; b)$. Khi đó điểm $M(x; y)$ thuộc đường thẳng $\\Delta$ khi và chỉ khi tồn tại số thực $t$ sao cho $\\overline{AM} = t\\vec{u}$, hay"
+  },
+  {
+    "bbox": [
+      747,
+      807,
+      1447,
+      901
+    ],
+    "category": "Formula",
+    "text": "$$\n\\begin{cases} x = x_0 + at \\\\ y = y_0 + bt. \\end{cases} \\qquad (2)\n$$"
+  },
+  {
+    "bbox": [
+      227,
+      917,
+      1279,
+      961
+    ],
+    "category": "Text",
+    "text": "Hệ (2) được gọi là phương trình tham số của đường thẳng $\\Delta$ ($t$ là tham số)."
+  },
+  {
+    "bbox": [
+      142,
+      1081,
+      1464,
+      1181
+    ],
+    "category": "List-item",
+    "text": "Ví dụ 5. Lập phương trình tham số của đường thẳng $\\Delta$ đi qua điểm $A(2; -3)$ và có vecto chỉ phương $\\vec{u}(4; -1)$."
+  },
+  {
+    "bbox": [
+      184,
+      1194,
+      247,
+      1227
+    ],
+    "category": "Text",
+    "text": "Giải"
+  },
+  {
+    "bbox": [
+      184,
+      1245,
+      820,
+      1288
+    ],
+    "category": "Text",
+    "text": "Phương trình tham số của đường thẳng $\\Delta$ là"
+  },
+  {
+    "bbox": [
+      747,
+      1323,
+      899,
+      1413
+    ],
+    "category": "Formula",
+    "text": "$$\n\\begin{cases} x = 2 + 4t \\\\ y = -3 - t. \\end{cases}\n$$"
+  },
+  {
+    "bbox": [
+      142,
+      1488,
+      1464,
+      1578
+    ],
+    "category": "List-item",
+    "text": "Luyên tập 4. Lập phương trình tham số của đường thẳng $\\Delta$ đi qua điểm $M(-1; 2)$ và song song với đường thẳng $d: 3x - 4y - 1 = 0$."
+  },
+  {
+    "bbox": [
+      142,
+      1677,
+      1397,
+      1724
+    ],
+    "category": "List-item",
+    "text": "Ví dụ 6. Lập phương trình tham số của đường thẳng đi qua hai điểm $A(2; 3)$ và $B(1; 5)$."
+  },
+  {
+    "bbox": [
+      184,
+      1735,
+      247,
+      1768
+    ],
+    "category": "Text",
+    "text": "Giải"
+  },
+  {
+    "bbox": [
+      184,
+      1786,
+      1464,
+      1832
+    ],
+    "category": "Text",
+    "text": "Đường thẳng $AB$ đi qua $A(2; 3)$ và có vecto chỉ phương $\\overline{AB} = (-1; 2)$, do đó có phương trình"
+  },
+  {
+    "bbox": [
+      184,
+      1848,
+      494,
+      1941
+    ],
+    "category": "Formula",
+    "text": "$$\n\\text{tham số là } \\begin{cases} x = 2 - t \\\\ y = 3 + 2t. \\end{cases}\n$$"
+  },
+  {
+    "bbox": [
+      142,
+      1992,
+      1464,
+      2081
+    ],
+    "category": "List-item",
+    "text": "Luyên tập 5. Lập phương trình tham số và phương trình tổng quát của đường thẳng đi qua hai điểm phân biệt $A(x_1; y_1)$, $B(x_2; y_2)$ cho trước."
+  },
+  {
+    "bbox": [
+      1475,
+      2154,
+      1511,
+      2187
+    ],
+    "category": "Page-footer",
+    "text": "33"
+  }
+]

@@ -1,0 +1,198 @@
+[
+  {
+    "bbox": [
+      148,
+      149,
+      546,
+      207
+    ],
+    "category": "Section-header",
+    "text": "# 1. GÓC LƯỢNG GIÁC"
+  },
+  {
+    "bbox": [
+      148,
+      231,
+      1114,
+      286
+    ],
+    "category": "Section-header",
+    "text": "## a) Khái niệm góc lượng giác và số đo của góc lượng giác"
+  },
+  {
+    "bbox": [
+      107,
+      293,
+      148,
+      337
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      148,
+      295,
+      799,
+      339
+    ],
+    "category": "Section-header",
+    "text": "### H01. NHận biết khái niệm góc lượng giác"
+  },
+  {
+    "bbox": [
+      148,
+      348,
+      958,
+      394
+    ],
+    "category": "Text",
+    "text": "Trên đồng hồ ở Hình 1.2, kim phút đang chỉ đúng số 2."
+  },
+  {
+    "bbox": [
+      148,
+      407,
+      1087,
+      497
+    ],
+    "category": "List-item",
+    "text": "a) Phải quay kim phút may phần của một vòng tròn theo chiều quay ngược chiều kim đồng hồ để nó chỉ đúng số 12?"
+  },
+  {
+    "bbox": [
+      148,
+      509,
+      1087,
+      600
+    ],
+    "category": "List-item",
+    "text": "b) Phải quay kim phút may phần của một vòng tròn theo chiều quay của kim đồng hồ để nó chỉ đúng số 12?"
+  },
+  {
+    "bbox": [
+      148,
+      613,
+      1087,
+      702
+    ],
+    "category": "List-item",
+    "text": "c) Có bao nhiêu cách quay kim phút theo một chiều xác định để kim phút từ vị trí chỉ đúng số 2 về vị trí chỉ đúng số 12?"
+  },
+  {
+    "bbox": [
+      1148,
+      221,
+      1432,
+      506
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      1193,
+      524,
+      1389,
+      605
+    ],
+    "category": "Caption",
+    "text": "12 giờ 10 phút Hình 1.2"
+  },
+  {
+    "bbox": [
+      168,
+      743,
+      1482,
+      867
+    ],
+    "category": "Text",
+    "text": "Trong mặt phẳng, cho hai tia $Ou, Ov$. Xét tia $Om$ cùng nằm trong mặt phẳng này. Nếu tia $Om$ quay quanh điểm $O$, theo một chiều nhất định từ $Ou$ đến $Ov$, thì ta nói nó quét một **góc lượng giác** với tia đâu $Ou$, tia cuối $Ov$ và kí hiệu là $(Ou, Ov)$."
+  },
+  {
+    "bbox": [
+      148,
+      909,
+      1497,
+      1033
+    ],
+    "category": "Text",
+    "text": "Góc lượng giác $(Ou, Ov)$ chỉ được xác định khi ta biết được chuyển động quay của tia $Om$ từ tia đâu $Ou$ đến tia cuối $Ov$ (H.1.3). Ta quy ước: Chiều quay ngược với chiều quay của kim đồng hồ là **chiều dương**, chiều quay cùng chiều kim đồng hồ là **chiều âm**."
+  },
+  {
+    "bbox": [
+      207,
+      1052,
+      1470,
+      1325
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      745,
+      1318,
+      864,
+      1350
+    ],
+    "category": "Caption",
+    "text": "Hình 1.3"
+  },
+  {
+    "bbox": [
+      148,
+      1368,
+      1497,
+      1507
+    ],
+    "category": "Text",
+    "text": "Khi đó, nếu tia $Om$ quay theo chiều dương đúng một vòng ta nói tia $Om$ quay góc $360^\\circ$, quay đúng 2 vòng ta nói nó quay góc $720^\\circ$; quay theo chiều âm nửa vòng ta nói nó quay góc $-180^\\circ$, quay theo chiều âm 1,5 vòng ta nói nó quay góc $-1,5 \\cdot 360^\\circ = -540^\\circ$, ..."
+  },
+  {
+    "bbox": [
+      148,
+      1529,
+      1497,
+      1617
+    ],
+    "category": "Text",
+    "text": "Khi tia $Om$ quay góc $\\alpha^\\circ$ thì ta nói góc lượng giác mà tia đó quét nên có số đo $\\alpha^\\circ$. Số đo của **góc lượng giác** có tia đâu $Ou$, tia cuối $Ov$ được kí hiệu là $sđ(Ou, Ov)$."
+  },
+  {
+    "bbox": [
+      148,
+      1642,
+      1497,
+      1889
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      168,
+      1939,
+      1424,
+      1985
+    ],
+    "category": "Text",
+    "text": "Mối góc lượng giác gốc $O$ được xác định bởi tia đâu $Ou$, tia cuối $Ov$ và số đo của nó."
+  },
+  {
+    "bbox": [
+      148,
+      2034,
+      1499,
+      2170
+    ],
+    "category": "Text",
+    "text": "**Chú ý.** Cho hai tia $Ou, Ov$ thì có vô số góc lượng giác tia đâu $Ou$, tia cuối $Ov$. Mối góc lượng giác như thế đều kí hiệu là $(Ou, Ov)$. Số đo của các góc lượng giác này sai khác nhau một bội nguyên của $360^\\circ$."
+  },
+  {
+    "bbox": [
+      102,
+      2204,
+      125,
+      2237
+    ],
+    "category": "Page-footer",
+    "text": "6"
+  }
+]

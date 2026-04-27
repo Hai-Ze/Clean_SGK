@@ -1,0 +1,252 @@
+[
+  {
+    "bbox": [
+      148,
+      157,
+      246,
+      198
+    ],
+    "category": "Section-header",
+    "text": "## Chú ý"
+  },
+  {
+    "bbox": [
+      148,
+      208,
+      1497,
+      293
+    ],
+    "category": "List-item",
+    "text": "* Vì phép chiếu vuông góc lên một mặt phẳng là một trường hợp đặc biệt của phép chiếu song song nên nó có mọi tính chất của phép chiếu song song."
+  },
+  {
+    "bbox": [
+      148,
+      305,
+      1497,
+      437
+    ],
+    "category": "List-item",
+    "text": "* Phép chiếu vuông góc lên mặt phẳng ($P$) còn được gọi đơn giản là phép chiếu lên mặt phẳng ($P$). Hình chiếu vuông góc $\\mathcal{H}'$ của hình $\\mathcal{H}$ trên mặt phẳng ($P$) còn được gọi là hình chiếu của $\\mathcal{H}$ trên mặt phẳng ($P$)."
+  },
+  {
+    "bbox": [
+      114,
+      476,
+      188,
+      549
+    ],
+    "category": "Picture",
+    "text": ""
+  },
+  {
+    "bbox": [
+      192,
+      496,
+      1497,
+      586
+    ],
+    "category": "List-item",
+    "text": "a) Nếu $A$ là một điểm không thuộc mặt phẳng ($P$) và $A'$ là hình chiếu của $A$ trên ($P$) thì đường thẳng $AA'$ có quan hệ gì với mặt phẳng ($P$)?"
+  },
+  {
+    "bbox": [
+      192,
+      598,
+      1489,
+      646
+    ],
+    "category": "List-item",
+    "text": "b) Nếu đường thẳng $a$ vuông góc với mặt phẳng ($P$) thì hình chiếu của $a$ trên ($P$) là gì?"
+  },
+  {
+    "bbox": [
+      107,
+      725,
+      146,
+      767
+    ],
+    "category": "Picture",
+    "text": ""
+  },
+  {
+    "bbox": [
+      148,
+      725,
+      953,
+      939
+    ],
+    "category": "Text",
+    "text": "### HĐ2. Cho đường thẳng $a$ và mặt phẳng ($P$) không vuông góc với nhau. Xét $b$ là một đường thẳng nằm trong ($P$). Trên $a$, lấy hai điểm $M, N$ tuỳ ý. Gọi $M', N'$ tương ứng là hình chiếu của $M, N$ trên mặt phẳng ($P$) (H.7.34)."
+  },
+  {
+    "bbox": [
+      148,
+      952,
+      951,
+      1036
+    ],
+    "category": "List-item",
+    "text": "a) Hình chiếu của $a$ trên mặt phẳng ($P$) là đường thẳng nào?"
+  },
+  {
+    "bbox": [
+      148,
+      1055,
+      951,
+      1145
+    ],
+    "category": "List-item",
+    "text": "b) Nếu $b$ vuông góc với $M'N'$ thì $b$ có vuông góc với $a$ hay không?"
+  },
+  {
+    "bbox": [
+      148,
+      1158,
+      951,
+      1247
+    ],
+    "category": "List-item",
+    "text": "c) Nếu $b$ vuông góc với $a$ thì $b$ có vuông góc với $M'N'$ hay không?"
+  },
+  {
+    "bbox": [
+      977,
+      736,
+      1497,
+      1121
+    ],
+    "category": "Picture",
+    "text": ""
+  },
+  {
+    "bbox": [
+      1167,
+      1163,
+      1304,
+      1196
+    ],
+    "category": "Caption",
+    "text": "Hình 7.34"
+  },
+  {
+    "bbox": [
+      148,
+      1284,
+      572,
+      1326
+    ],
+    "category": "Text",
+    "text": "Định lí ba đường vuông góc:"
+  },
+  {
+    "bbox": [
+      168,
+      1358,
+      929,
+      1573
+    ],
+    "category": "Text",
+    "text": "Cho đường thẳng $a$ và mặt phẳng ($P$) không vuông góc với nhau. Khi đó, một đường thẳng $b$ nằm trong mặt phẳng ($P$) vuông góc với đường thẳng $a$ khi và chỉ khi $b$ vuông góc với hình chiếu vuông góc $a'$ của $a$ trên ($P$)."
+  },
+  {
+    "bbox": [
+      1041,
+      1284,
+      1485,
+      1521
+    ],
+    "category": "Text",
+    "text": "Định lí ba đường vuông góc cho phép chuyển việc kiểm tra tính vuông góc giữa $a$ và $b$ (có thể chéo nhau) sang kiểm tra tính vuông góc giữa $b$ và $a'$ (cùng thuộc mặt phẳng ($P$))."
+  },
+  {
+    "bbox": [
+      1257,
+      1540,
+      1445,
+      1711
+    ],
+    "category": "Picture",
+    "text": ""
+  },
+  {
+    "bbox": [
+      107,
+      1652,
+      146,
+      1694
+    ],
+    "category": "Picture",
+    "text": ""
+  },
+  {
+    "bbox": [
+      148,
+      1652,
+      1033,
+      1780
+    ],
+    "category": "Text",
+    "text": "### Ví dụ 1. Trên một sân phẳng nằm ngang, tại các điểm $A, B, C, D$, người ta dụng các cột thẳng đứng $AM, BN, CP, DQ$ và nối các sợi dây thẳng giữa $M$ và $P, N$ và $Q$ như Hình 7.35."
+  },
+  {
+    "bbox": [
+      148,
+      1793,
+      992,
+      1840
+    ],
+    "category": "List-item",
+    "text": "a) Hãy chỉ ra hình chiếu của các dây $MP$ và $NQ$ trên sân."
+  },
+  {
+    "bbox": [
+      148,
+      1854,
+      878,
+      1900
+    ],
+    "category": "List-item",
+    "text": "b) Chứng minh rằng nếu $BD \\perp AC$ thì $BD \\perp MP$."
+  },
+  {
+    "bbox": [
+      148,
+      1913,
+      1033,
+      2043
+    ],
+    "category": "List-item",
+    "text": "c) Chứng minh rằng nếu $ABCD$ là một hình bình hành thì các trung điểm $E, F$ tương ứng của các đoạn thẳng $MP$ và $NQ$ có cùng hình chiếu trên sân."
+  },
+  {
+    "bbox": [
+      1067,
+      1738,
+      1503,
+      2117
+    ],
+    "category": "Picture",
+    "text": ""
+  },
+  {
+    "bbox": [
+      1215,
+      2127,
+      1351,
+      2159
+    ],
+    "category": "Caption",
+    "text": "Hình 7.35"
+  },
+  {
+    "bbox": [
+      1508,
+      2204,
+      1550,
+      2238
+    ],
+    "category": "Page-footer",
+    "text": "39"
+  }
+]

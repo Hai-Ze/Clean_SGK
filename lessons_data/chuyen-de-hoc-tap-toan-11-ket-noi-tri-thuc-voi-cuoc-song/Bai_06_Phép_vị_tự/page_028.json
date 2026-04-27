@@ -1,0 +1,282 @@
+[
+  {
+    "bbox": [
+      167,
+      188,
+      939,
+      362
+    ],
+    "category": "Text",
+    "text": "Cho điểm O và số thực $k \\neq 0$. Phép biến hình biến mỗi điểm $M$ thành điểm $M'$ sao cho $\\overline{OM'} = k\\overline{OM}$ được gọi là phép vị tự tâm O, tỉ số $k$, kí hiệu là $V_{(O,k)}$.úm O gọi là tâm vị tự, $k$ gọi là tỉ số vị tự."
+  },
+  {
+    "bbox": [
+      1021,
+      166,
+      1458,
+      407
+    ],
+    "category": "Picture",
+    "text": ""
+  },
+  {
+    "bbox": [
+      1230,
+      425,
+      1354,
+      454
+    ],
+    "category": "Caption",
+    "text": "Hình 1.42"
+  },
+  {
+    "bbox": [
+      115,
+      476,
+      188,
+      548
+    ],
+    "category": "Picture",
+    "text": ""
+  },
+  {
+    "bbox": [
+      193,
+      496,
+      1499,
+      612
+    ],
+    "category": "Text",
+    "text": "Phép vị tự $V_{(O, k)}$ biến điểm O thành điểm nào? Nếu phép vị tự $V_{(O, k)}$ biến điểm $M$ thành điểm $M'$ thì phép vị tự $V_{(O, \\frac{1}{k})}$ biến điểm $M'$ thành điểm nào?"
+  },
+  {
+    "bbox": [
+      107,
+      684,
+      147,
+      725
+    ],
+    "category": "Picture",
+    "text": ""
+  },
+  {
+    "bbox": [
+      150,
+      682,
+      1031,
+      768
+    ],
+    "category": "Text",
+    "text": "Ví dụ 1. Cho tam giác ABC có ba đường trung tuyến AM, BN, CP và trọng tâm G."
+  },
+  {
+    "bbox": [
+      150,
+      783,
+      950,
+      829
+    ],
+    "category": "List-item",
+    "text": "a) Tìm ảnh của các điểm A, N, P qua phép vị tự $V_{(A,2)}$."
+  },
+  {
+    "bbox": [
+      150,
+      843,
+      964,
+      913
+    ],
+    "category": "List-item",
+    "text": "b) Tìm ảnh của các điểm A, B, C qua phép vị tự $V_{(G, -\\frac{1}{2})}$."
+  },
+  {
+    "bbox": [
+      150,
+      907,
+      217,
+      941
+    ],
+    "category": "Text",
+    "text": "Giải"
+  },
+  {
+    "bbox": [
+      1090,
+      575,
+      1502,
+      930
+    ],
+    "category": "Picture",
+    "text": ""
+  },
+  {
+    "bbox": [
+      1230,
+      947,
+      1354,
+      976
+    ],
+    "category": "Caption",
+    "text": "Hình 1.43"
+  },
+  {
+    "bbox": [
+      150,
+      1001,
+      1493,
+      1102
+    ],
+    "category": "List-item",
+    "text": "a) Phép vị tự $V_{(A, 2)}$ biến điểm A thành điểm A. Do $\\overline{AC} = 2\\overline{AN}$, $\\overline{AB} = 2\\overline{AP}$ nên phép vị tự $V_{(A, 2)}$ biến các điểm N, P tương ứng thành các điểm C, B."
+  },
+  {
+    "bbox": [
+      191,
+      1117,
+      1267,
+      1162
+    ],
+    "category": "Text",
+    "text": "Vậy ảnh của các điểm A, N, P qua phép vị tự $V_{(A, 2)}$ tương ứng là A, C, B."
+  },
+  {
+    "bbox": [
+      150,
+      1180,
+      1496,
+      1321
+    ],
+    "category": "List-item",
+    "text": "b) Vì G là trọng tâm của tam giác ABC nên $\\overline{GM} = -\\frac{1}{2}\\overline{GA}$, $\\overline{GN} = -\\frac{1}{2}\\overline{GB}$, $\\overline{GP} = -\\frac{1}{2}\\overline{GC}$. Do đó, ảnh của các điểm A, B, C qua phép vị tự $V_{(G, -\\frac{1}{2})}$ tương ứng là M, N, P."
+  },
+  {
+    "bbox": [
+      107,
+      1354,
+      147,
+      1395
+    ],
+    "category": "Picture",
+    "text": ""
+  },
+  {
+    "bbox": [
+      150,
+      1352,
+      1496,
+      1437
+    ],
+    "category": "Text",
+    "text": "Lazien set 1. Chứng minh rằng, phép vị tự $V_{(O,1)}$ là phép đồng nhất, phép vị tự $V_{(O, -1)}$ là phép đối xứng tâm O."
+  },
+  {
+    "bbox": [
+      107,
+      1483,
+      147,
+      1524
+    ],
+    "category": "Picture",
+    "text": ""
+  },
+  {
+    "bbox": [
+      150,
+      1481,
+      1499,
+      1595
+    ],
+    "category": "Text",
+    "text": "Vận dụng 1. Quan sát hai bước tranh chú bé ôm gà ở phần mở đâu bài học và chỉ ra phép vị tự biến bước tranh nhỏ thành bước tranh lớn và phép vị tự biến bước tranh lớn thành bước tranh nhỏ."
+  },
+  {
+    "bbox": [
+      150,
+      1661,
+      388,
+      1709
+    ],
+    "category": "Section-header",
+    "text": "2. TÍNH CHẤT"
+  },
+  {
+    "bbox": [
+      107,
+      1732,
+      147,
+      1773
+    ],
+    "category": "Picture",
+    "text": ""
+  },
+  {
+    "bbox": [
+      150,
+      1729,
+      1031,
+      1813
+    ],
+    "category": "Text",
+    "text": "HĐ2. Cho phép vị tự tâm O, tỉ số $k$ biến điểm $M$ thành điểm $M'$, điểm $N$ thành điểm $N'$."
+  },
+  {
+    "bbox": [
+      150,
+      1829,
+      1031,
+      1916
+    ],
+    "category": "List-item",
+    "text": "a) Biểu diễn các vecto $\\overline{OM'}$, $\\overline{ON'}$ tương ứng theo các vecto $\\overline{OM}$, $\\overline{ON}$."
+  },
+  {
+    "bbox": [
+      150,
+      1932,
+      642,
+      1977
+    ],
+    "category": "List-item",
+    "text": "b) Giải thích vì sao $\\overline{M'N'} = k\\overline{MN}$."
+  },
+  {
+    "bbox": [
+      1135,
+      1668,
+      1481,
+      1930
+    ],
+    "category": "Picture",
+    "text": ""
+  },
+  {
+    "bbox": [
+      1230,
+      1954,
+      1354,
+      1983
+    ],
+    "category": "Caption",
+    "text": "Hình 1.44"
+  },
+  {
+    "bbox": [
+      170,
+      2034,
+      1449,
+      2126
+    ],
+    "category": "Text",
+    "text": "Nếu một phép vị tự tâm O, tỉ số $k$ biến điểm $M$ thành điểm $M'$, điểm $N$ thành điểm $N'$ thì $\\overline{M'N'} = k\\overline{MN}$ (và do đó, $M'N' = |k|MN$)."
+  },
+  {
+    "bbox": [
+      1509,
+      2206,
+      1549,
+      2240
+    ],
+    "category": "Page-footer",
+    "text": "27"
+  }
+]

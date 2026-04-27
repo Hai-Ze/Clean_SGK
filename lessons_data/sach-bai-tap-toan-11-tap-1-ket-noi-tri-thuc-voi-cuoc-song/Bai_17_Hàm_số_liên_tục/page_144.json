@@ -1,0 +1,202 @@
+[
+  {
+    "bbox": [
+      117,
+      151,
+      787,
+      262
+    ],
+    "category": "List-item",
+    "text": "4.58. (H.4.70) a) Vì $NP$ là đường trung bình của tam giác $ABC$ nên $BC \\parallel NP$, suy ra $BC \\parallel (MNP)$."
+  },
+  {
+    "bbox": [
+      157,
+      265,
+      787,
+      447
+    ],
+    "category": "Text",
+    "text": "b) Trong mặt phẳng ($ABB'A'$) gọi $E$ là giao điểm của $MN$ và $A'B'$. Trong mặt phẳng ($ACC'A'$) gọi $F$ là giao điểm của $MP$ và $A'C'$. Khi đó $EF$ là giao tuyến của hai mặt phẳng ($MNP$) và ($A'B'C'$)."
+  },
+  {
+    "bbox": [
+      157,
+      452,
+      787,
+      634
+    ],
+    "category": "Text",
+    "text": "c) Vì $NP \\parallel BC$ và $BC \\parallel B'C'$ nên $NP \\parallel B'C'$, suy ra $NP \\parallel (A'B'C')$. Miets phẳng ($MNP$) chứa đường thẳng $NP$ song song với mặt phẳng ($A'B'C'$) nên giao tuyến $d$ của hai mặt phẳng đó song song với $B'C'$, suy ra $d \\parallel NP$."
+  },
+  {
+    "bbox": [
+      832,
+      140,
+      1218,
+      490
+    ],
+    "category": "Picture",
+    "text": ""
+  },
+  {
+    "bbox": [
+      978,
+      501,
+      1117,
+      532
+    ],
+    "category": "Caption",
+    "text": "Hình 4.70"
+  },
+  {
+    "bbox": [
+      117,
+      646,
+      787,
+      723
+    ],
+    "category": "List-item",
+    "text": "4.59. (H.4.71) a) Giao tuyến là đường thẳng $m$ qua $S$ và song song với $AB$."
+  },
+  {
+    "bbox": [
+      157,
+      725,
+      787,
+      836
+    ],
+    "category": "Text",
+    "text": "b) Miets phẳng ($P$) chứa đường thẳng $AD$ song song với mặt phẳng ($SBC$) nên giao tuyến $EF$ của hai mặt phẳng đó song song với $AD$."
+  },
+  {
+    "bbox": [
+      157,
+      841,
+      608,
+      878
+    ],
+    "category": "Text",
+    "text": "Vậy tứ giác $AEFD$ là hình thang."
+  },
+  {
+    "bbox": [
+      157,
+      880,
+      787,
+      955
+    ],
+    "category": "Text",
+    "text": "c) Trong mặt phẳng ($AEFD$) gọi $L$ là giao điểm của hai đường thẳng $AF$ và $DE$."
+  },
+  {
+    "bbox": [
+      157,
+      957,
+      787,
+      1033
+    ],
+    "category": "Text",
+    "text": "Trong mặt phẳng ($SBC$) gọi $K$ là giao điểm của hai đường thẳng $BF$ và $CE$."
+  },
+  {
+    "bbox": [
+      157,
+      1035,
+      787,
+      1111
+    ],
+    "category": "Text",
+    "text": "Giao tuyến của hai mặt phẳng ($ECD$) và ($FAB$) là đường thẳng $KL$."
+  },
+  {
+    "bbox": [
+      157,
+      1113,
+      787,
+      1261
+    ],
+    "category": "Text",
+    "text": "d) Hai mặt phẳng ($ECD$) và ($FAB$) lần lượt chứa hai đường thẳng song song là $CD$ và $AB$ nên giao tuyến $KL$ của hai mặt phẳng đó song song với $AB$. Do đó $KL$ song song với $m$."
+  },
+  {
+    "bbox": [
+      820,
+      644,
+      1234,
+      1048
+    ],
+    "category": "Picture",
+    "text": ""
+  },
+  {
+    "bbox": [
+      978,
+      1075,
+      1117,
+      1106
+    ],
+    "category": "Caption",
+    "text": "Hình 4.71"
+  },
+  {
+    "bbox": [
+      134,
+      1273,
+      787,
+      1383
+    ],
+    "category": "List-item",
+    "text": "4.60. (H.4.72) a) Trong mặt phẳng ($SAD$) gọi $E$ là giao điểm của $AO$ và $SD$ thì $E$ là giao điểm của $AO$ và mặt phẳng ($SCD$)."
+  },
+  {
+    "bbox": [
+      173,
+      1385,
+      787,
+      1574
+    ],
+    "category": "Text",
+    "text": "b) Trong mặt phẳng ($SAD$) gọi $F$ là giao điểm của $SO$ và $AD$. Trong hình thang $ABCD$, đường thẳng $AC$ cắt $BF$ tại $G$. Khi đó $SG$ là giao tuyến của hai mặt phẳng ($SBO$) và ($SAC$)."
+  },
+  {
+    "bbox": [
+      173,
+      1578,
+      787,
+      1695
+    ],
+    "category": "Text",
+    "text": "c) Trong mặt phẳng ($SBO$) gọi $H$ là giao điểm của $BO$ và $SG$ thì $H$ là giao điểm của đường thẳng $BO$ và mặt phẳng ($SAC$)."
+  },
+  {
+    "bbox": [
+      820,
+      1265,
+      1234,
+      1716
+    ],
+    "category": "Picture",
+    "text": ""
+  },
+  {
+    "bbox": [
+      978,
+      1732,
+      1117,
+      1763
+    ],
+    "category": "Caption",
+    "text": "Hình 4.72"
+  },
+  {
+    "bbox": [
+      1193,
+      1823,
+      1241,
+      1851
+    ],
+    "category": "Page-footer",
+    "text": "143"
+  }
+]

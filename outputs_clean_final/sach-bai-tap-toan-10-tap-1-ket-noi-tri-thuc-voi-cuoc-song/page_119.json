@@ -1,0 +1,191 @@
+[
+  {
+    "bbox": [
+      216,
+      176,
+      1476,
+      226
+    ],
+    "category": "Text",
+    "text": "Từ đó tìm được $x = 0, y = 3$. trực tâm của tam giác $ABC$ là điểm $H(0; 3)$."
+  },
+  {
+    "bbox": [
+      216,
+      231,
+      891,
+      281
+    ],
+    "category": "Text",
+    "text": "c) HD. Sử dụng kết quả của bài tập 4.15."
+  },
+  {
+    "bbox": [
+      216,
+      289,
+      494,
+      386
+    ],
+    "category": "Text",
+    "text": "Đáp số: $I(\\frac{1}{2}, \\frac{3}{2})$."
+  },
+  {
+    "bbox": [
+      166,
+      412,
+      1506,
+      642
+    ],
+    "category": "List-item",
+    "text": "4.38. Do lực $\\vec{F}$ không đổi, tác động lên chất điểm trong suốt quá trình chuyển động của chất điểm, nên công sinh bởi lực $\\vec{F}$ khi chất điểm chuyển động theo đường gấp khúc từ $M$ tới $N$ rồi từ $N$ tới $P$ bằng $A_1 = \\vec{F} \\cdot \\overline{MN} + \\vec{F} \\cdot \\overline{NP}$ (1) và công sinh bởi lực $\\vec{F}$ khi chất điểm chuyển động thẳng từ $M$ tới $P$ bằng"
+  },
+  {
+    "bbox": [
+      660,
+      648,
+      1431,
+      706
+    ],
+    "category": "Formula",
+    "text": "$$ A_2 = \\vec{F} \\cdot \\overline{MP}. \\qquad (2) $$"
+  },
+  {
+    "bbox": [
+      216,
+      722,
+      1115,
+      781
+    ],
+    "category": "Text",
+    "text": "Từ (1), (2), để ý rằng $\\overline{MP} = \\overline{MN} + \\overline{NP}$, suy ra $A_1 = A_2$."
+  },
+  {
+    "bbox": [
+      494,
+      841,
+      1182,
+      910
+    ],
+    "category": "Section-header",
+    "text": "BÀI TẬP CUỐI CHƯƠNG IV"
+  },
+  {
+    "bbox": [
+      166,
+      946,
+      465,
+      995
+    ],
+    "category": "Section-header",
+    "text": "A - Trắc nghiệm"
+  },
+  {
+    "bbox": [
+      216,
+      1006,
+      1506,
+      1276
+    ],
+    "category": "Table",
+    "text": "<table><tr><td>4.39. A</td><td>4.43. A</td><td>4.47. B</td><td>4.51. C</td><td>4.55. C</td></tr><tr><td>4.40. C</td><td>4.44. B</td><td>4.48. A</td><td>4.52. B</td><td>4.56. A</td></tr><tr><td>4.41. B</td><td>4.45. C</td><td>4.49. B</td><td>4.53. D</td><td>4.57. B</td></tr><tr><td>4.42. D</td><td>4.46. D</td><td>4.50. C</td><td>4.54. B</td><td>4.58. A</td></tr></table>"
+  },
+  {
+    "bbox": [
+      166,
+      1310,
+      371,
+      1355
+    ],
+    "category": "Section-header",
+    "text": "B - Tự luận"
+  },
+  {
+    "bbox": [
+      166,
+      1382,
+      1171,
+      1435
+    ],
+    "category": "List-item",
+    "text": "4.59. (H.4.41) a) Những vecto bằng vecto $\\overline{AB} : \\overline{AB}, \\overline{NM}, \\overline{DC}$;"
+  },
+  {
+    "bbox": [
+      216,
+      1454,
+      734,
+      1558
+    ],
+    "category": "Text",
+    "text": "Những vecto cùng hướng với vecto $\\overline{AB} : \\overline{AB}, \\overline{NM}, \\overline{NO}, \\overline{OM}, \\overline{DC}$."
+  },
+  {
+    "bbox": [
+      216,
+      1583,
+      736,
+      1924
+    ],
+    "category": "Text",
+    "text": "b) Do $ABCD$ là hình bình hành nên $O$ là trung điểm chung của $AC$ và $BD$. Do $M$ là trung điểm của $BC$ nên $I$ là trọng tâm của tam giác $ABC$, do $N$ là trung điểm của $DA$ nên $J$ là trọng tâm của tam giác $CDA$."
+  },
+  {
+    "bbox": [
+      762,
+      1460,
+      1506,
+      1858
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      1060,
+      1888,
+      1207,
+      1922
+    ],
+    "category": "Caption",
+    "text": "Hình 4.41"
+  },
+  {
+    "bbox": [
+      216,
+      1940,
+      1189,
+      1992
+    ],
+    "category": "Text",
+    "text": "Theo quy tắc ba điểm ta có $\\overline{BA} + \\overline{BC} = \\overline{BD}$. (1)"
+  },
+  {
+    "bbox": [
+      216,
+      2000,
+      1436,
+      2057
+    ],
+    "category": "Text",
+    "text": "Do $I$ là trọng tâm của tam giác $ABC$ nên $\\overline{BA} + \\overline{BC} = \\overline{BA} + \\overline{BB} + \\overline{BC} = 3\\overline{BI}$."
+  },
+  {
+    "bbox": [
+      216,
+      2067,
+      1189,
+      2120
+    ],
+    "category": "Text",
+    "text": "Từ đó và (1) suy ra $\\overline{BD} = 3\\overline{BI}$. (2)"
+  },
+  {
+    "bbox": [
+      166,
+      2196,
+      228,
+      2230
+    ],
+    "category": "Page-footer",
+    "text": "118"
+  }
+]

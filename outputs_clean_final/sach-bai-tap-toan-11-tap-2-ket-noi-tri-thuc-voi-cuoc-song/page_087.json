@@ -1,0 +1,258 @@
+[
+  {
+    "bbox": [
+      274,
+      175,
+      1119,
+      294
+    ],
+    "category": "Page-header",
+    "text": "CHƯƠNG VII – QUAN HỆ VUÔNG GÓC TRONG KHÔNG GIAN"
+  },
+  {
+    "bbox": [
+      167,
+      370,
+      1071,
+      428
+    ],
+    "category": "Section-header",
+    "text": "Bài 22 HAI ĐƯỜNG THỂNG VUÔNG GÓC"
+  },
+  {
+    "bbox": [
+      138,
+      474,
+      564,
+      510
+    ],
+    "category": "Text",
+    "text": "7.1. (H.7.21) Vì $BC // AD$ nên"
+  },
+  {
+    "bbox": [
+      183,
+      526,
+      699,
+      572
+    ],
+    "category": "Formula",
+    "text": "$$ (BC, SA) = (AD, SA) = \\overline{SAD} = 60^{\\circ} \\text{ và} $$"
+  },
+  {
+    "bbox": [
+      183,
+      591,
+      573,
+      633
+    ],
+    "category": "Formula",
+    "text": "$$ (BC, SM) = (AD, SM) = 90^{\\circ}. $$"
+  },
+  {
+    "bbox": [
+      927,
+      463,
+      1242,
+      665
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      990,
+      675,
+      1107,
+      702
+    ],
+    "category": "Caption",
+    "text": "Hình 7.21"
+  },
+  {
+    "bbox": [
+      138,
+      706,
+      870,
+      742
+    ],
+    "category": "Text",
+    "text": "7.2. (H.7.22) Vì $ABCD$ là hình thoi và $A'C' // AC$ nên"
+  },
+  {
+    "bbox": [
+      183,
+      756,
+      581,
+      797
+    ],
+    "category": "Formula",
+    "text": "$$ (A'C', BD) = (AC, BD) = 90^{\\circ}. $$"
+  },
+  {
+    "bbox": [
+      178,
+      815,
+      430,
+      847
+    ],
+    "category": "Text",
+    "text": "Vì $BB' // AA'$ nên"
+  },
+  {
+    "bbox": [
+      183,
+      866,
+      825,
+      910
+    ],
+    "category": "Formula",
+    "text": "$$ (AD, BB') = (AD, AA') = 180^{\\circ} - \\overline{A'AD} = 60^{\\circ} \\text{ và} $$"
+  },
+  {
+    "bbox": [
+      183,
+      930,
+      707,
+      977
+    ],
+    "category": "Formula",
+    "text": "$$ (A'D, BB') = (A'D, AA') = \\overline{AA'D} = 30^{\\circ}. $$"
+  },
+  {
+    "bbox": [
+      911,
+      736,
+      1252,
+      941
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      1004,
+      951,
+      1124,
+      978
+    ],
+    "category": "Caption",
+    "text": "Hình 7.22"
+  },
+  {
+    "bbox": [
+      138,
+      999,
+      897,
+      1121
+    ],
+    "category": "Text",
+    "text": "7.3. (H.7.23) Lấy $K$ là trung điểm của cạnh $BC$, ta có: $NK$ và $MK$ lần lượt là đường trung bình của tam giác $BCD$ và tam giác $ABC$ nên $NK = a$, $MK = a\\sqrt{2}$."
+  },
+  {
+    "bbox": [
+      178,
+      1135,
+      897,
+      1268
+    ],
+    "category": "Text",
+    "text": "Do đó, $MN^2 = 3a^2 = NK^2 + MK^2$ suy ra tam giác $MNK$ vuông tại $K$, hay $MK \\perp NK$, mà $MK // AB$ và $NK // CD$ nên $(AB, CD) = (MK, NK) = 90^{\\circ}$, hay $AB \\perp CD$."
+  },
+  {
+    "bbox": [
+      955,
+      1008,
+      1232,
+      1236
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      1029,
+      1254,
+      1148,
+      1281
+    ],
+    "category": "Caption",
+    "text": "Hình 7.23"
+  },
+  {
+    "bbox": [
+      138,
+      1288,
+      1252,
+      1377
+    ],
+    "category": "Text",
+    "text": "7.4. (H.7.24) a) Ta có: $BD^2 = SB^2 + SD^2 = 2a^2$ nên $\\triangle SBD$ vuông tại $S$, mà $MN // SB$, suy ra $(MN, SD) = (SB, SD) = 90^{\\circ}$."
+  },
+  {
+    "bbox": [
+      178,
+      1391,
+      823,
+      1429
+    ],
+    "category": "Text",
+    "text": "Với $O$ là giao điểm của $AC$ và $BD$ thì $MO // SC$."
+  },
+  {
+    "bbox": [
+      178,
+      1442,
+      757,
+      1484
+    ],
+    "category": "Formula",
+    "text": "$$ \\text{Khi đó } (MO, SB) = (SC, SB) = \\overline{BSC} = 60^{\\circ}. $$"
+  },
+  {
+    "bbox": [
+      178,
+      1503,
+      859,
+      1546
+    ],
+    "category": "Text",
+    "text": "b) Vì $ON // BC$ nên $(SN, BC) = (SN, ON) = \\overline{SNO}$."
+  },
+  {
+    "bbox": [
+      178,
+      1558,
+      1035,
+      1727
+    ],
+    "category": "Text",
+    "text": "Ta có $SO = \\frac{a\\sqrt{2}}{2}$; $ON = \\frac{a}{2}$ và tam giác $SNO$ vuông tại $O$ nên $\\tan \\overline{SNO} = \\frac{SO}{ON} = \\sqrt{2}$. Vì $\\tan(SN, BC) = \\sqrt{2}$."
+  },
+  {
+    "bbox": [
+      881,
+      1356,
+      1242,
+      1585
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      959,
+      1601,
+      1079,
+      1628
+    ],
+    "category": "Caption",
+    "text": "Hình 7.24"
+  },
+  {
+    "bbox": [
+      138,
+      1804,
+      174,
+      1831
+    ],
+    "category": "Page-footer",
+    "text": "86"
+  }
+]

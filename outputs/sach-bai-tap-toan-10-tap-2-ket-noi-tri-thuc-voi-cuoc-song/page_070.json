@@ -1,0 +1,202 @@
+[
+  {
+    "bbox": [
+      181,
+      174,
+      755,
+      223
+    ],
+    "category": "List-item",
+    "text": "b) Xác suất để có 4 nam và 2 nữ là"
+  },
+  {
+    "bbox": [
+      181,
+      240,
+      274,
+      328
+    ],
+    "category": "List-item",
+    "text": "A. $\\frac{2}{7}$"
+  },
+  {
+    "bbox": [
+      495,
+      240,
+      582,
+      328
+    ],
+    "category": "List-item",
+    "text": "B. $\\frac{3}{7}$"
+  },
+  {
+    "bbox": [
+      852,
+      240,
+      943,
+      328
+    ],
+    "category": "List-item",
+    "text": "C. $\\frac{4}{7}$"
+  },
+  {
+    "bbox": [
+      1209,
+      240,
+      1300,
+      328
+    ],
+    "category": "List-item",
+    "text": "D. $\\frac{5}{7}$"
+  },
+  {
+    "bbox": [
+      181,
+      344,
+      703,
+      393
+    ],
+    "category": "List-item",
+    "text": "c) Xác suất để có ít nhất 3 nữ là"
+  },
+  {
+    "bbox": [
+      181,
+      410,
+      293,
+      499
+    ],
+    "category": "List-item",
+    "text": "A. $\\frac{17}{42}$"
+  },
+  {
+    "bbox": [
+      495,
+      410,
+      604,
+      499
+    ],
+    "category": "List-item",
+    "text": "B. $\\frac{23}{42}$"
+  },
+  {
+    "bbox": [
+      852,
+      410,
+      963,
+      499
+    ],
+    "category": "List-item",
+    "text": "C. $\\frac{25}{42}$"
+  },
+  {
+    "bbox": [
+      1209,
+      410,
+      1320,
+      499
+    ],
+    "category": "List-item",
+    "text": "D. $\\frac{19}{42}$"
+  },
+  {
+    "bbox": [
+      137,
+      553,
+      352,
+      602
+    ],
+    "category": "Section-header",
+    "text": "## B – Tự luận"
+  },
+  {
+    "bbox": [
+      137,
+      627,
+      1452,
+      721
+    ],
+    "category": "List-item",
+    "text": "9.24. Gieo ba con xúc xắc cân đối. Tính xác suất để tổng số chấm xuất hiện trên ba con xúc xắc bằng 7."
+  },
+  {
+    "bbox": [
+      137,
+      747,
+      1452,
+      882
+    ],
+    "category": "List-item",
+    "text": "9.25. Một cửa hàng bán ba loại kem: xoài, số cô la và sữa. Một học sinh chọn mua ba cốc kem một cách ngẫu nhiên. Tính xác suất để ba cốc kem chọn được thuộc hai loại."
+  },
+  {
+    "bbox": [
+      137,
+      906,
+      1452,
+      1046
+    ],
+    "category": "List-item",
+    "text": "9.26. Hai thầy trò đến dự một buổi hội thảo. Ban tổ chức xếp ngẫu nhiên 6 đại biểu trong đó có hai thầy trò ngồi trên một chiếc ghế dài. Tính xác suất để hai thầy trò ngồi cạnh nhau."
+  },
+  {
+    "bbox": [
+      137,
+      1070,
+      1452,
+      1164
+    ],
+    "category": "List-item",
+    "text": "9.27. Có ba cặp� vợ chồng, trong đó có hai vợ chồng ông bà An đến dự một bữa ti economic. He được xếp ngẫu nhiên ngồi xung quanh một chiếc bàn tròn."
+  },
+  {
+    "bbox": [
+      181,
+      1174,
+      858,
+      1223
+    ],
+    "category": "List-item",
+    "text": "a) Không gian mẫu có bao nhiêu phần tử."
+  },
+  {
+    "bbox": [
+      181,
+      1231,
+      1452,
+      1372
+    ],
+    "category": "Text",
+    "text": "Hai cách xếp chỗ ngồi quanh bàn tròn được coi là như nhau nếu đối với mỗi người A trong nhóm, trong hai cách xếp đó, người ngồi bên trái A và bên phải A không thay đổi."
+  },
+  {
+    "bbox": [
+      181,
+      1381,
+      1161,
+      1430
+    ],
+    "category": "List-item",
+    "text": "b) Tính xác suất để hai vợ chồng ông bà An ngồi cạnh nhau."
+  },
+  {
+    "bbox": [
+      137,
+      1452,
+      1452,
+      1592
+    ],
+    "category": "List-item",
+    "text": "9.28. Một chiếc hộp待 6 quả cầu trắng, 4 quả cầu đỏ và 2 quả cầu đen. Chọn ngẫu nhiên 6 quả cầu. Tính xác suất để chọn được 3 quả trắng, 2 quả đỏ và 1 quả đen."
+  },
+  {
+    "bbox": [
+      1413,
+      2158,
+      1452,
+      2192
+    ],
+    "category": "Page-footer",
+    "text": "69"
+  }
+]

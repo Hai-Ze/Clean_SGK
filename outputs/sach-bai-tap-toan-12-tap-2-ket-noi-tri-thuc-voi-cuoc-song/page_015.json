@@ -1,0 +1,172 @@
+[
+  {
+    "bbox": [
+      134,
+      116,
+      214,
+      156
+    ],
+    "category": "Section-header",
+    "text": "Giải"
+  },
+  {
+    "bbox": [
+      183,
+      182,
+      1051,
+      259
+    ],
+    "category": "Formula",
+    "text": "$$\n\\text{Ta có } v(t) = \\int a(t)dt = \\int 4\\pi \\cos t dt = 4\\pi \\sin t + C.\n$$"
+  },
+  {
+    "bbox": [
+      183,
+      293,
+      1002,
+      357
+    ],
+    "category": "Formula",
+    "text": "$$\n\\text{Do } v(0) = 0 \\text{ suy ra } C = 0. \\text{ Vậy } v(t) = 4\\pi \\sin t.\n$$"
+  },
+  {
+    "bbox": [
+      183,
+      381,
+      1244,
+      441
+    ],
+    "category": "Text",
+    "text": "Vận tốc trung bình của vật trong khoảng thời gian $0 \\le t \\le \\pi$ là"
+  },
+  {
+    "bbox": [
+      426,
+      475,
+      1256,
+      608
+    ],
+    "category": "Formula",
+    "text": "$$\n\\frac{1}{\\pi} \\int_{0}^{\\pi} v(t) dt = \\frac{1}{\\pi} \\int_{0}^{\\pi} 4\\pi \\sin t dt = -4 \\cos t \\Big|_{0}^{\\pi} = 8 \\text{ (cm/s).}\n$$"
+  },
+  {
+    "bbox": [
+      134,
+      639,
+      644,
+      691
+    ],
+    "category": "Section-header",
+    "text": "Ví dụ 4. (Vận dụng thực tiễn)"
+  },
+  {
+    "bbox": [
+      188,
+      700,
+      1544,
+      1003
+    ],
+    "category": "Text",
+    "text": "Đơn đặt hàng của nhà máy cho một loại máy điều hoà không khí là khoảng 6 000 chiếc mỗi tuần khi giá là 331 USD/chiếc và khoảng 8 000 chiếc mỗi tuần khi giá là 303 USD/chiếc. Hàm cung được cho bởi $p = 0,0275x$, trong đó $x$ là số lượng máy điều hoà được bán với giá $p$ USD một chiếc. Tìm thặng dư tiêu dùng và thặng dư sản xuất (giả sử hàm cầu là hàm bậc nhất)."
+  },
+  {
+    "bbox": [
+      144,
+      1038,
+      222,
+      1077
+    ],
+    "category": "Section-header",
+    "text": "Giải"
+  },
+  {
+    "bbox": [
+      191,
+      1092,
+      1538,
+      1278
+    ],
+    "category": "Text",
+    "text": "Hàm cầu có dạng $p = ax + b$. Do đơn đặt hàng của nhà máy cho một loại máy điều hoà không khí là 6 000 chiếc mỗi tuần khi giá là 331 USD/chiếc và 8 000 chiếc mỗi tuần khi giá là 303 USD/chiếc nên ta có:"
+  },
+  {
+    "bbox": [
+      548,
+      1301,
+      1118,
+      1414
+    ],
+    "category": "Formula",
+    "text": "$$\n\\begin{cases} 331 = 6\\,000a + b \\\\ 303 = 8\\,000a + b \\end{cases} \\Leftrightarrow \\begin{cases} a = -0,014 \\\\ b = 415. \\end{cases}\n$$"
+  },
+  {
+    "bbox": [
+      188,
+      1446,
+      791,
+      1499
+    ],
+    "category": "Formula",
+    "text": "$$\n\\text{Vậy hàm cầu là } p = -0,014x + 415.\n$$"
+  },
+  {
+    "bbox": [
+      188,
+      1523,
+      1451,
+      1580
+    ],
+    "category": "Formula",
+    "text": "$$\n\\text{Xét phương trình } -0,014x + 415 = 0,0275x \\Leftrightarrow x = 10\\,000, \\text{ khi đó } p = 275.\n$$"
+  },
+  {
+    "bbox": [
+      188,
+      1615,
+      567,
+      1663
+    ],
+    "category": "Text",
+    "text": "Thặng dư tiêu dùng là"
+  },
+  {
+    "bbox": [
+      426,
+      1689,
+      1244,
+      1825
+    ],
+    "category": "Formula",
+    "text": "$$\n\\int_{0}^{10\\,000} (-0,014x + 415 - 275) dx = 700\\,000 \\text{ (USD).}\n$$"
+  },
+  {
+    "bbox": [
+      179,
+      1855,
+      549,
+      1910
+    ],
+    "category": "Text",
+    "text": "Thặng dư sản xuất là"
+  },
+  {
+    "bbox": [
+      458,
+      1935,
+      1203,
+      2072
+    ],
+    "category": "Formula",
+    "text": "$$\n\\int_{0}^{10\\,000} (275 - 0,0275x) dx = 1\\,375\\,000 \\text{ (USD).}\n$$"
+  },
+  {
+    "bbox": [
+      124,
+      2205,
+      165,
+      2241
+    ],
+    "category": "Page-footer",
+    "text": "16"
+  }
+]

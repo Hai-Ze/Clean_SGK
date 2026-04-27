@@ -1,0 +1,170 @@
+[
+  {
+    "bbox": [
+      165,
+      133,
+      1264,
+      211
+    ],
+    "category": "Text",
+    "text": "a) Gọi $M, N$ lần lượt là trung điểm của các cạnh $AD, BC$. Chứng minh rằng $EF // MN$, từ đó suy ra $EF // AB$."
+  },
+  {
+    "bbox": [
+      165,
+      214,
+      1208,
+      255
+    ],
+    "category": "Text",
+    "text": "b) Xác định các giao tuyến của mặt phẳng ($AEF$) với các mặt của hình chóp."
+  },
+  {
+    "bbox": [
+      165,
+      257,
+      1264,
+      336
+    ],
+    "category": "Text",
+    "text": "c) Trong các giao tuyến tìm được ở câu b, giao tuyến nào song song với đường thẳng $EF$?"
+  },
+  {
+    "bbox": [
+      127,
+      349,
+      1264,
+      422
+    ],
+    "category": "List-item",
+    "text": "4.19. Cho tức diện $ABCD$. Một mặt phẳng cắt bốn cạnh $AB, BC, CD, DA$ lần lượt tại các điểm $M, N, P, Q$."
+  },
+  {
+    "bbox": [
+      165,
+      425,
+      1264,
+      504
+    ],
+    "category": "Text",
+    "text": "a) Chứng minh rằng các đường thẳng $MN, PQ, AC$ đối một song song hoặc đồng quy."
+  },
+  {
+    "bbox": [
+      165,
+      507,
+      1264,
+      585
+    ],
+    "category": "Text",
+    "text": "b) Chứng minh rằng các đường thẳng $MQ, NP, BD$ đối một song song hoặc đồng quy."
+  },
+  {
+    "bbox": [
+      127,
+      598,
+      793,
+      815
+    ],
+    "category": "List-item",
+    "text": "4.20. Một chiếc thang được đặt sao cho hai đâu của chân thang dựa vào tường, hai đâu còn lại nằm trên sàn nhà (H.4.12). Biết rằng chiếc thang có dạng hình chữ nhật, hãy giải thích vì sao hai đâu của chân thang nằm trên sàn nhà lại cách đều đường chân tường."
+  },
+  {
+    "bbox": [
+      915,
+      591,
+      1208,
+      855
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      992,
+      866,
+      1130,
+      898
+    ],
+    "category": "Caption",
+    "text": "Hình 4.12"
+  },
+  {
+    "bbox": [
+      127,
+      917,
+      1264,
+      1027
+    ],
+    "category": "List-item",
+    "text": "4.21. Bạn Hà lấy một tờ giấy hình chữ nhật và gấp tờ giấy sao cho hai mép của tờ giấy song song với nhau (H.4.13). Hà thấy rằng dù gấp thế nào thì đường nếp gấp vẫn luôn song song với hai mép của tờ giấy. Hãy giải thích vì sao."
+  },
+  {
+    "bbox": [
+      391,
+      1036,
+      1041,
+      1281
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      647,
+      1296,
+      784,
+      1328
+    ],
+    "category": "Caption",
+    "text": "Hình 4.13"
+  },
+  {
+    "bbox": [
+      640,
+      1403,
+      752,
+      1444
+    ],
+    "category": "Section-header",
+    "text": "BÀI 12"
+  },
+  {
+    "bbox": [
+      197,
+      1481,
+      1193,
+      1542
+    ],
+    "category": "Section-header",
+    "text": "ĐƯỜNG THỂNG VÀ MẠT PHẢNG SONG SONG"
+  },
+  {
+    "bbox": [
+      127,
+      1595,
+      492,
+      1635
+    ],
+    "category": "Section-header",
+    "text": "A. KIẾN THỨC CẦN NHỚ"
+  },
+  {
+    "bbox": [
+      127,
+      1656,
+      857,
+      1740
+    ],
+    "category": "List-item",
+    "text": "1. Vị trí tương đối của đường thẳng và mặt phẳng Cho đường thẳng $d$ và mặt phẳng ($\\alpha$)."
+  },
+  {
+    "bbox": [
+      127,
+      1823,
+      162,
+      1849
+    ],
+    "category": "Page-footer",
+    "text": "60"
+  }
+]

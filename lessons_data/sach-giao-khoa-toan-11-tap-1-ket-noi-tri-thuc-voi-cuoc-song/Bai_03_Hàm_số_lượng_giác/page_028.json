@@ -1,0 +1,212 @@
+[
+  {
+    "bbox": [
+      148,
+      166,
+      1500,
+      258
+    ],
+    "category": "List-item",
+    "text": "c) Bằng cách làm tương tự câu b cho các đoạn khác có độ dài bằng chu kì $T = 2\\pi$, ta được đồ thị của hàm số $y = \\cos x$ như hình dưới đây."
+  },
+  {
+    "bbox": [
+      213,
+      282,
+      1444,
+      524
+    ],
+    "category": "Picture",
+    "text": ""
+  },
+  {
+    "bbox": [
+      679,
+      553,
+      818,
+      585
+    ],
+    "category": "Caption",
+    "text": "Hình 1.15"
+  },
+  {
+    "bbox": [
+      148,
+      613,
+      1500,
+      705
+    ],
+    "category": "List-item",
+    "text": "d) Từ đồ thị ở Hình 1.15, hãy cho biết tập giá trị, các khoảng đồng biến, các khoảng nghịch biến của hàm số $y = \\cos x$."
+  },
+  {
+    "bbox": [
+      255,
+      768,
+      522,
+      813
+    ],
+    "category": "Text",
+    "text": "Hàm số $y = \\cos x$:"
+  },
+  {
+    "bbox": [
+      255,
+      828,
+      923,
+      871
+    ],
+    "category": "List-item",
+    "text": "- Có tập xác định là $\\mathbb{R}$ và tập giá trị là $[-1; 1]$;"
+  },
+  {
+    "bbox": [
+      255,
+      882,
+      929,
+      925
+    ],
+    "category": "List-item",
+    "text": "- Là hàm số chẫn và tuần hoàn với chu kì $2\\pi$;"
+  },
+  {
+    "bbox": [
+      255,
+      938,
+      1389,
+      1032
+    ],
+    "category": "List-item",
+    "text": "- Đồng biến trên mỗi khoảng $(-\\pi + k2\\pi; k2\\pi)$ và nghịch biến trên mỗi khoảng $(k2\\pi; \\pi + k2\\pi)$, $k \\in \\mathbb{Z}$;"
+  },
+  {
+    "bbox": [
+      255,
+      1041,
+      1098,
+      1086
+    ],
+    "category": "List-item",
+    "text": "- Có đồ thị là một đường hình sin đối xứng qua trục tung."
+  },
+  {
+    "bbox": [
+      106,
+      1141,
+      1500,
+      1252
+    ],
+    "category": "List-item",
+    "text": ">> **Ví dụ 5.** Sử dụng đồ thị ở Hình 1.15, hãy xác định các giá trị của $x$ trên đoạn $[-\\frac{3\\pi}{2}; \\frac{\\pi}{2}]$ để hàm số $y = \\cos x$:"
+  },
+  {
+    "bbox": [
+      148,
+      1263,
+      482,
+      1308
+    ],
+    "category": "List-item",
+    "text": "a) nhận giá trị bằng 0;"
+  },
+  {
+    "bbox": [
+      625,
+      1265,
+      901,
+      1308
+    ],
+    "category": "List-item",
+    "text": "b) nhận giá trị âm."
+  },
+  {
+    "bbox": [
+      148,
+      1321,
+      217,
+      1357
+    ],
+    "category": "Text",
+    "text": "**Giải**"
+  },
+  {
+    "bbox": [
+      148,
+      1364,
+      1272,
+      1455
+    ],
+    "category": "List-item",
+    "text": "a) Từ đồ thị ta suy ra trên đoạn $[-\\frac{3\\pi}{2}; \\frac{\\pi}{2}]$, $y = 0$ khi $x = -\\frac{3\\pi}{2}$, $x = -\\frac{\\pi}{2}$, $x = \\frac{\\pi}{2}$."
+  },
+  {
+    "bbox": [
+      148,
+      1455,
+      1500,
+      1590
+    ],
+    "category": "List-item",
+    "text": "b) Hàm số nhận giá trị âm ứng với phần đồ thị nằm dưới trục hoành. Từ đồ thị ta suy ra trên đoạn $[-\\frac{3\\pi}{2}; \\frac{\\pi}{2}]$, thì $y < 0$ khi $x \\in (-\\frac{3\\pi}{2}; -\\frac{\\pi}{2})$."
+  },
+  {
+    "bbox": [
+      106,
+      1606,
+      903,
+      1651
+    ],
+    "category": "List-item",
+    "text": ">> **Lpolation tập 5.** Tìm tập giá trị của hàm số $y = -3 \\cos x$."
+  },
+  {
+    "bbox": [
+      106,
+      1662,
+      1500,
+      1934
+    ],
+    "category": "List-item",
+    "text": ">> **Vận dụng 2.** Trong Vật lí, ta biết rằng phương trình tổng quát của một vật dao động điều hoà cho bởi công thức $x(t) = A \\cos(\\omega t + \\varphi)$, trong đó $t$ là thời điểm (tính bằng giây), $x(t)$ là li độ của vật tại thời điểm $t$, $A$ là biên độ dao động ($A > 0$), $\\omega t + \\varphi$ là pha của dao động tại thời điểm $t$ và $\\varphi \\in [-\\pi; \\pi]$ là pha ban đâu của dao động. Dao động điều hoà này có chu kì $T = \\frac{2\\pi}{\\omega}$ (tức là khoảng thời gian để vật thực hiện một dao động toàn phần)."
+  },
+  {
+    "bbox": [
+      148,
+      1951,
+      1262,
+      1996
+    ],
+    "category": "Text",
+    "text": "Giả sử một vật dao động điều hoà theo phương trình $x(t) = -5 \\cos 4\\pi t$ (cm)."
+  },
+  {
+    "bbox": [
+      148,
+      2007,
+      958,
+      2052
+    ],
+    "category": "List-item",
+    "text": "a) Hãy xác định biên độ và pha ban đâu của dao động."
+  },
+  {
+    "bbox": [
+      148,
+      2063,
+      1500,
+      2148
+    ],
+    "category": "List-item",
+    "text": "b) Tính pha của dao động tại thời điểm $t = 2$ (giây). Hỏi trong khoảng thời gian 2 giây, vật thực hiện được bao nhiêu dao động toàn phần?"
+  },
+  {
+    "bbox": [
+      1508,
+      2203,
+      1550,
+      2239
+    ],
+    "category": "Page-footer",
+    "text": "27"
+  }
+]

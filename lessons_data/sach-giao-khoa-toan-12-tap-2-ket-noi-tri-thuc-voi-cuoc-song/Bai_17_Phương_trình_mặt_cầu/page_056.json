@@ -1,0 +1,232 @@
+[
+  {
+    "bbox": [
+      126,
+      185,
+      332,
+      283
+    ],
+    "category": "Page-header",
+    "text": "Bài 17"
+  },
+  {
+    "bbox": [
+      518,
+      212,
+      1185,
+      293
+    ],
+    "category": "Page-header",
+    "text": "PHƯƠNG TRÌNH MẠT CẦU"
+  },
+  {
+    "bbox": [
+      188,
+      411,
+      404,
+      460
+    ],
+    "category": "Section-header",
+    "text": "THUẬT NGỮ"
+  },
+  {
+    "bbox": [
+      188,
+      472,
+      529,
+      510
+    ],
+    "category": "List-item",
+    "text": "- Phương trình mặt cầu"
+  },
+  {
+    "bbox": [
+      188,
+      523,
+      625,
+      560
+    ],
+    "category": "List-item",
+    "text": "- Tâm và bán kính của mặt cầu"
+  },
+  {
+    "bbox": [
+      676,
+      405,
+      1039,
+      456
+    ],
+    "category": "Section-header",
+    "text": "KIẾN THỨC, KĨ NĂNG"
+  },
+  {
+    "bbox": [
+      676,
+      472,
+      1157,
+      510
+    ],
+    "category": "List-item",
+    "text": "- NHận biết phương trình mặt cầu."
+  },
+  {
+    "bbox": [
+      676,
+      523,
+      1467,
+      560
+    ],
+    "category": "List-item",
+    "text": "- Xác định tâm và bán kính mặt cầu khi biết phương trình."
+  },
+  {
+    "bbox": [
+      676,
+      575,
+      1406,
+      614
+    ],
+    "category": "List-item",
+    "text": "- Lập phương trình mặt cầu khi biết tâm và bán kính."
+  },
+  {
+    "bbox": [
+      676,
+      627,
+      1470,
+      702
+    ],
+    "category": "List-item",
+    "text": "- Vận dụng kiến thức về phương trình mặt cầu để giải quyết một số bài toán liên quan đến thực tiễn."
+  },
+  {
+    "bbox": [
+      150,
+      761,
+      688,
+      1097
+    ],
+    "category": "Text",
+    "text": "Bằng ứng dụng Google Maps, thực hiện phép đo khoảng cách trên bề mặt Trái Đất từ vị trí 10°N, 15°E đến vị trí 80°N, 70°E ta sẽ được khoảng cách 8271,74 km (H.5.40). Cơ sở toán học cho việc thiết lập phần mềm tính công thức khoảng cách trên bề mặt Trái Đất là gì?"
+  },
+  {
+    "bbox": [
+      150,
+      1242,
+      639,
+      1297
+    ],
+    "category": "Section-header",
+    "text": "1. PHƯƠNG TRÌNH MẠT CẦU"
+  },
+  {
+    "bbox": [
+      150,
+      1311,
+      745,
+      1440
+    ],
+    "category": "Text",
+    "text": "Mặt cầu tâm I/ bán kính R (R > 0) là tập các điểm trong không gian cách I một khoảng bằng R."
+  },
+  {
+    "bbox": [
+      150,
+      1456,
+      1499,
+      1712
+    ],
+    "category": "Text",
+    "text": "Một điểm M được gọi là nằm trong mặt cầu tâm I/ bán kính R nếu $IM < R$ và được gọi là nằm ngoài mặt cầu đó nếu $IM > R$. Mỗi đường thẳng đi qua tâm mặt cầu đều cắt mặt cầu tại hai điểm phân biệt, đoạn thẳng nối hai điểm đó được gọi là một đường kính của mặt cầu. Mỗi đường kính của mặt cầu đều có trung điểm là tâm mặt cầu và có độ dài bằng hai lần bán kính mặt cầu."
+  },
+  {
+    "bbox": [
+      824,
+      757,
+      1496,
+      1452
+    ],
+    "category": "Picture",
+    "text": ""
+  },
+  {
+    "bbox": [
+      842,
+      1458,
+      1489,
+      1532
+    ],
+    "category": "Caption",
+    "text": "Hình 5.40. Do khoảng cách trên bề mặt Trái Đất bằng Google Maps"
+  },
+  {
+    "bbox": [
+      150,
+      1731,
+      972,
+      1773
+    ],
+    "category": "Section-header",
+    "text": "H01. Tim phương trình mặt cầu biết tâm và bán kính"
+  },
+  {
+    "bbox": [
+      150,
+      1788,
+      975,
+      1959
+    ],
+    "category": "Text",
+    "text": "Trong không gian Oxyz, cho mặt cầu (S) tâm I(a; b; c) bán kính R (H.5.41). Khi đó, một điểm M(x; y; z) thuộc mặt cầu (S) khi và chỉ khi toạ độ của nó thoả mãn điều kiện gì?"
+  },
+  {
+    "bbox": [
+      181,
+      1976,
+      904,
+      2060
+    ],
+    "category": "Text",
+    "text": "Trong không gian Oxyz, mặt cầu (S) tâm I(a; b; c) bán kính R có phương trình"
+  },
+  {
+    "bbox": [
+      301,
+      2071,
+      784,
+      2125
+    ],
+    "category": "Formula",
+    "text": "$$ (x - a)^2 + (y - b)^2 + (z - c)^2 = R^2. $$"
+  },
+  {
+    "bbox": [
+      1025,
+      1709,
+      1500,
+      2097
+    ],
+    "category": "Picture",
+    "text": ""
+  },
+  {
+    "bbox": [
+      1223,
+      2109,
+      1356,
+      2140
+    ],
+    "category": "Caption",
+    "text": "Hình 5.41"
+  },
+  {
+    "bbox": [
+      94,
+      2207,
+      134,
+      2240
+    ],
+    "category": "Page-footer",
+    "text": "54"
+  }
+]

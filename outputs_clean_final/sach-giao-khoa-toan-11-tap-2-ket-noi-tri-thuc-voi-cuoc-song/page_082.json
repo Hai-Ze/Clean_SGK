@@ -1,0 +1,269 @@
+[
+  {
+    "bbox": [
+      148,
+      211,
+      525,
+      381
+    ],
+    "category": "Section-header",
+    "text": "# CHƯƠNG IX ĐẠO HÀM"
+  },
+  {
+    "bbox": [
+      148,
+      529,
+      719,
+      742
+    ],
+    "category": "Text",
+    "text": "Chương này trình bày khái niệm và các quy tắc tính đạo hàm, công thức tính đạo hàm của một số hàm số sơ cấp cơ bản, cũng như ý nghĩa hình học và ý nghĩa cơ học của đạo hàm."
+  },
+  {
+    "bbox": [
+      727,
+      252,
+      1652,
+      748
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      143,
+      836,
+      319,
+      919
+    ],
+    "category": "Section-header",
+    "text": "##�Bài 31"
+  },
+  {
+    "bbox": [
+      529,
+      840,
+      1195,
+      986
+    ],
+    "category": "Section-header",
+    "text": "## ĐỊNH NGHĨA VÀ Ý NGHĨA CỦA ĐẠO HÀM"
+  },
+  {
+    "bbox": [
+      188,
+      1054,
+      403,
+      1103
+    ],
+    "category": "Section-header",
+    "text": "### THUẬT NGỮ"
+  },
+  {
+    "bbox": [
+      188,
+      1116,
+      529,
+      1153
+    ],
+    "category": "List-item",
+    "text": "- Đạo hàm tại một điểm"
+  },
+  {
+    "bbox": [
+      188,
+      1170,
+      565,
+      1207
+    ],
+    "category": "List-item",
+    "text": "- Đạo hàm trên một khoảng"
+  },
+  {
+    "bbox": [
+      188,
+      1219,
+      565,
+      1257
+    ],
+    "category": "List-item",
+    "text": "- Hệ số góc của tiếp tuyến"
+  },
+  {
+    "bbox": [
+      188,
+      1272,
+      450,
+      1308
+    ],
+    "category": "List-item",
+    "text": "- Vận tốc tức thời"
+  },
+  {
+    "bbox": [
+      188,
+      1323,
+      552,
+      1360
+    ],
+    "category": "List-item",
+    "text": "- Tốc độ biến đổi tức thời"
+  },
+  {
+    "bbox": [
+      617,
+      1048,
+      978,
+      1099
+    ],
+    "category": "Section-header",
+    "text": "### KIỂN THỨC, KĨ NĂNG"
+  },
+  {
+    "bbox": [
+      617,
+      1116,
+      1395,
+      1153
+    ],
+    "category": "List-item",
+    "text": "- NHận biết một số bài toán dẫn đến khái niệm đạo hàm."
+  },
+  {
+    "bbox": [
+      617,
+      1167,
+      1454,
+      1242
+    ],
+    "category": "List-item",
+    "text": "- NHận biết định nghĩa đạo hàm. Tính đạo hàm của một số hàm đơn giản bằng định nghĩa."
+  },
+  {
+    "bbox": [
+      617,
+      1254,
+      1456,
+      1328
+    ],
+    "category": "List-item",
+    "text": "- NHận biết ý nghĩa hình học của đạo hàm. thiết lập phương trình tiếp tuyến của đồ thị hàm số tại một điểm thuộc đồ thị."
+  },
+  {
+    "bbox": [
+      617,
+      1342,
+      1456,
+      1414
+    ],
+    "category": "List-item",
+    "text": "- Vận dụng định nghĩa đạo hàm vào giải quyết một số bài toán thực tiễn."
+  },
+  {
+    "bbox": [
+      148,
+      1487,
+      1034,
+      1702
+    ],
+    "category": "Text",
+    "text": "Nếu một quả bóng đượcobarơi tự do từ đài quan sát trên sân thường của toà nhà Landmark 81 (Thành phố Hồ Chí Minh) cao 461,3 m xuống mặt đất. Có tính được vận tốc của quả bóng khi nó chạm đất hay không? (Bỏ qua sức cản không khí)."
+  },
+  {
+    "bbox": [
+      1087,
+      1487,
+      1496,
+      1739
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      1087,
+      1746,
+      1496,
+      1779
+    ],
+    "category": "Caption",
+    "text": "Hình 9.1. Toà nhà Landmark 81"
+  },
+  {
+    "bbox": [
+      148,
+      1739,
+      1057,
+      1794
+    ],
+    "category": "Section-header",
+    "text": "### 1. MỘT SỐ BÀI TOÁN DẪN ĐẾN KHÁI NIỆM ĐẠO HÀM"
+  },
+  {
+    "bbox": [
+      148,
+      1800,
+      1027,
+      1856
+    ],
+    "category": "Section-header",
+    "text": "#### a) Vận tốc tức thời của một vật chuyển động thẳng"
+  },
+  {
+    "bbox": [
+      148,
+      1871,
+      1032,
+      1999
+    ],
+    "category": "Text",
+    "text": "HĐ1. Một vật di chuyển trên một đường thẳng (H.9.2). Quăng đường $s$ của chuyển động là một hàm số của thời gian $t$, $s = s(t)$ (được gọi là phương trình của chuyển động)."
+  },
+  {
+    "bbox": [
+      148,
+      2014,
+      1032,
+      2104
+    ],
+    "category": "List-item",
+    "text": "a) Tính vận tốc trung bình của vật trong khoảng thời gian từ $t_0$ đến $t$."
+  },
+  {
+    "bbox": [
+      148,
+      2100,
+      832,
+      2188
+    ],
+    "category": "List-item",
+    "text": "b) Glioi hạn $\\lim_{t \\to t_0} \\frac{s(t) - s(t_0)}{t - t_0}$ cho ta biết điều gì?"
+  },
+  {
+    "bbox": [
+      1083,
+      1910,
+      1520,
+      2162
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      1233,
+      2175,
+      1350,
+      2205
+    ],
+    "category": "Caption",
+    "text": "Hình 9.2"
+  },
+  {
+    "bbox": [
+      1509,
+      2205,
+      1548,
+      2238
+    ],
+    "category": "Page-footer",
+    "text": "81"
+  }
+]

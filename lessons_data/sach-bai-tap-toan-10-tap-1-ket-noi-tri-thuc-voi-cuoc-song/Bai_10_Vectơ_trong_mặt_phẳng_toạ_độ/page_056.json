@@ -1,0 +1,182 @@
+[
+  {
+    "bbox": [
+      138,
+      179,
+      551,
+      226
+    ],
+    "category": "Text",
+    "text": "4.20. Cho tam giác ABC."
+  },
+  {
+    "bbox": [
+      186,
+      242,
+      955,
+      296
+    ],
+    "category": "Formula",
+    "text": "a) Tìm điểm K thoả mãn $\\overrightarrow{KA} + 2\\overrightarrow{KB} + 3\\overrightarrow{KC} = \\vec{0}$."
+  },
+  {
+    "bbox": [
+      186,
+      315,
+      1348,
+      375
+    ],
+    "category": "Formula",
+    "text": "b) Tìm tập hợp các điểm M thoả mãn $|\\overrightarrow{MA} + 2\\overrightarrow{MB} + 3\\overrightarrow{MC}| = |\\overrightarrow{MB} - \\overrightarrow{MC}|$."
+  },
+  {
+    "bbox": [
+      138,
+      402,
+      1488,
+      617
+    ],
+    "category": "Text",
+    "text": "4.21. Một vật đồng chất được thỏa vào một cốc chất lỏng. Ở trạng thái cân bằng, vật chìm một nữa thể tích trong chất lỏng. Tìm mối liên hệ giữa trọng lực $\\overrightarrow{P}$ của vật và lực đẩy Archimedes $\\overrightarrow{F}$ mà chất lỏng tác động lên vật. Tính tỉ số giữa trọng lượng riêng của vật và của chất lỏng."
+  },
+  {
+    "bbox": [
+      742,
+      724,
+      878,
+      776
+    ],
+    "category": "Section-header",
+    "text": "BÀI 10"
+  },
+  {
+    "bbox": [
+      327,
+      814,
+      1293,
+      891
+    ],
+    "category": "Section-header",
+    "text": "VECTƠ TRONG MẠT PHẢNG TOẠ ĐỘ"
+  },
+  {
+    "bbox": [
+      138,
+      959,
+      570,
+      1006
+    ],
+    "category": "Section-header",
+    "text": "A – Kiến thức cần nhớ"
+  },
+  {
+    "bbox": [
+      138,
+      1040,
+      697,
+      1087
+    ],
+    "category": "Text",
+    "text": "1. Trục toạ độ, toạ độ đối với trục"
+  },
+  {
+    "bbox": [
+      186,
+      1099,
+      1488,
+      1267
+    ],
+    "category": "Text",
+    "text": "Trục toạ độ (còn gọi là trục hay trục số) là một đường thẳng, mà trên đó đã xác định một điểm O và một vecto $\\vec{e}$ có độ dài bằng 1. Điều O gọi là gốc toạ độ, vecto $\\vec{e}$ gọi là vecto đơn vị của trục."
+  },
+  {
+    "bbox": [
+      186,
+      1286,
+      1144,
+      1343
+    ],
+    "category": "Text",
+    "text": "Điểm M trên trục biểu diễn số $x_0$ nếu $\\overrightarrow{OM} = x_0\\vec{e}$ (H.4.10)."
+  },
+  {
+    "bbox": [
+      423,
+      1363,
+      1196,
+      1421
+    ],
+    "category": "Picture",
+    "text": ""
+  },
+  {
+    "bbox": [
+      736,
+      1445,
+      888,
+      1481
+    ],
+    "category": "Caption",
+    "text": "Hình 4.10"
+  },
+  {
+    "bbox": [
+      138,
+      1512,
+      864,
+      1605
+    ],
+    "category": "Text",
+    "text": "2. Hệ trục toạ độ, toạ độ đối với hệ trục toạ độ"
+  },
+  {
+    "bbox": [
+      186,
+      1617,
+      866,
+      1902
+    ],
+    "category": "Text",
+    "text": "Hệ trục toạ độ là một hệ gồm hai trục Ox (với vecto đơn vị $\\vec{i}$) và trục Oy (với vecto đơn vị $\\vec{j}$) vuông góc với nhau tại gốc chung O. Trục Ox được gọi là trục hoành, trục Oy được gọi là trục tung (H.4.11)."
+  },
+  {
+    "bbox": [
+      186,
+      1917,
+      866,
+      2104
+    ],
+    "category": "Text",
+    "text": "Với mỗi vecto $\\vec{u}$ trên mặt phẳng Oxy, có duy nhất catch số thực $(x_0; y_0)$ sao cho $\\vec{u} = x_0\\vec{i} + y_0\\vec{j}$."
+  },
+  {
+    "bbox": [
+      909,
+      1526,
+      1484,
+      2066
+    ],
+    "category": "Picture",
+    "text": ""
+  },
+  {
+    "bbox": [
+      1121,
+      2099,
+      1271,
+      2135
+    ],
+    "category": "Caption",
+    "text": "Hình 4.11"
+  },
+  {
+    "bbox": [
+      1440,
+      2196,
+      1486,
+      2230
+    ],
+    "category": "Page-footer",
+    "text": "55"
+  }
+]

@@ -1,0 +1,191 @@
+[
+  {
+    "bbox": [
+      513,
+      151,
+      841,
+      213
+    ],
+    "category": "Page-header",
+    "text": "BÀI 24"
+  },
+  {
+    "bbox": [
+      195,
+      233,
+      1148,
+      351
+    ],
+    "category": "Section-header",
+    "text": "# PHÉP CHIẾU VUÔNG GÓC. GÓC GIỮA ĐƯỜNG THẢNG VÀ MẠT PHẢNG"
+  },
+  {
+    "bbox": [
+      116,
+      388,
+      474,
+      426
+    ],
+    "category": "Section-header",
+    "text": "## A – Kiến thức cần nhớ"
+  },
+  {
+    "bbox": [
+      116,
+      449,
+      1231,
+      529
+    ],
+    "category": "List-item",
+    "text": "1. Phép chiếu song song lên mặt phẳng ($P$) theo phương $\\Delta$ vuông góc với ($P$) được gọi là phép chiếu vuông góc lên mặt phẳng ($P$)."
+  },
+  {
+    "bbox": [
+      116,
+      542,
+      712,
+      583
+    ],
+    "category": "List-item",
+    "text": "2. Góc giữa đường thẳng và mặt phẳng ($P$)"
+  },
+  {
+    "bbox": [
+      153,
+      591,
+      1231,
+      671
+    ],
+    "category": "List-item",
+    "text": "- Nếu đường thẳng $a$ vuông góc với mặt phẳng ($P$) thì góc giữa đường thẳng $a$ và mặt phẳng ($P$) bằng $90^\\circ$."
+  },
+  {
+    "bbox": [
+      153,
+      679,
+      1231,
+      761
+    ],
+    "category": "List-item",
+    "text": "- Nếu đường thẳng $a$ không vuông góc với mặt phẳng ($P$) thì góc giữa $a$ và hình chiếu $a'$ của nó trên ($P$) là góc giữa đường thẳng $a$ và mặt phẳng ($P$)."
+  },
+  {
+    "bbox": [
+      116,
+      777,
+      1080,
+      818
+    ],
+    "category": "List-item",
+    "text": "3. Gọi $\\alpha$ là góc giữa đường thẳng $a$ và mặt phẳng ($P$) thì $0^\\circ \\le \\alpha \\le 90^\\circ$."
+  },
+  {
+    "bbox": [
+      116,
+      859,
+      261,
+      900
+    ],
+    "category": "Section-header",
+    "text": "## B – Ví dụ"
+  },
+  {
+    "bbox": [
+      116,
+      921,
+      1231,
+      1050
+    ],
+    "category": "Text",
+    "text": "**Ví dụ 1.** Cho hình chóp $S.ABC$ có đáy là tam giác $ABC$ đều cạnh bằng $3a$, các cạnh bên $SA, SB, SC$ bằng nhau và bằng $2a\\sqrt{3}$. Tính góc giữa đường thẳng $SA$ và mặt phẳng ($ABC$)."
+  },
+  {
+    "bbox": [
+      116,
+      1065,
+      289,
+      1103
+    ],
+    "category": "Text",
+    "text": "**Giải.** (H.7.7)"
+  },
+  {
+    "bbox": [
+      153,
+      1112,
+      888,
+      1316
+    ],
+    "category": "Text",
+    "text": "Gọi $H$ là hình chiếu của $S$ trên mặt phẳng ($ABC$), khi đó các tam giác $SHA, SHB, SHC$ là những tam giác vuông tại $H$. Theo định lí Pythagore, ta có: $HA = HB = HC$, do đó $H$ là tâm của tam giác đều $ABC$. Ta tính được $AH = a\\sqrt{3}$."
+  },
+  {
+    "bbox": [
+      925,
+      1024,
+      1226,
+      1278
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      1013,
+      1285,
+      1121,
+      1314
+    ],
+    "category": "Caption",
+    "text": "Hình 7.7"
+  },
+  {
+    "bbox": [
+      153,
+      1331,
+      1231,
+      1410
+    ],
+    "category": "Text",
+    "text": "Vì $AH$ là hình chiếu của $SA$ trên mặt phẳng ($ABC$) nên góc giữa $SA$ và mặt phẳng ($ABC$) bằng góc giữa đường thẳng $SA$ và đường thẳng $AH$."
+  },
+  {
+    "bbox": [
+      153,
+      1423,
+      1213,
+      1500
+    ],
+    "category": "Text",
+    "text": "Xét tam giác $SAH$ vuông tại $H$, ta có: $\\cos \\widehat{SAH} = \\frac{AH}{SA} = \\frac{1}{2}$, suy ra $\\widehat{SAH} = 60^\\circ$."
+  },
+  {
+    "bbox": [
+      153,
+      1512,
+      821,
+      1553
+    ],
+    "category": "Text",
+    "text": "Vậy góc giữa $SA$ và mặt phẳng ($ABC$) bằng $60^\\circ$."
+  },
+  {
+    "bbox": [
+      116,
+      1578,
+      1231,
+      1745
+    ],
+    "category": "Text",
+    "text": "**Ví dụ 2.** Cho hình lăng trụ tam giác $ABC.A'B'C'$ có đáy là tam giác $ABC$ cân tại $A$, góc $BAC$ bằng $120^\\circ$ và $AB = 2a$. Hình chiếu của $A'$ trên mặt phẳng ($ABC$) trùng với trung điểm $H$ của $BC$, biết $AA' = a\\sqrt{2}$. Tính góc giữa đường thẳng $AA'$ và mặt phẳng ($ABC$)."
+  },
+  {
+    "bbox": [
+      1195,
+      1803,
+      1231,
+      1831
+    ],
+    "category": "Page-footer",
+    "text": "29"
+  }
+]

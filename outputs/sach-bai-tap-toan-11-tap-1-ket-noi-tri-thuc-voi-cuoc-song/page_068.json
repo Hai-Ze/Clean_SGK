@@ -1,0 +1,231 @@
+[
+  {
+    "bbox": [
+      103,
+      134,
+      1241,
+      209
+    ],
+    "category": "Text",
+    "text": "**Ví dụ 3.** Cho hình lăng trụ tam giác $ABC.A'B'C'$. Gọi $M$ là trung điểm của cạnh $BC$. Gọi $M'$ là giao điểm của đường thẳng $B'C'$ và mặt phẳng $(AMA')$ (H.4.26)."
+  },
+  {
+    "bbox": [
+      142,
+      209,
+      577,
+      248
+    ],
+    "category": "List-item",
+    "text": "a) Chứng minh rằng $AM // A'M'$."
+  },
+  {
+    "bbox": [
+      142,
+      252,
+      854,
+      292
+    ],
+    "category": "List-item",
+    "text": "b) Chứng minh rằng $M'$ là trung điểm của cạnh $B'C'$."
+  },
+  {
+    "bbox": [
+      105,
+      310,
+      167,
+      341
+    ],
+    "category": "Text",
+    "text": "**Giải**"
+  },
+  {
+    "bbox": [
+      142,
+      353,
+      847,
+      537
+    ],
+    "category": "Text",
+    "text": "a) Vì $ABC.A'B'C'$ là hình lăng trụ nên hai mặt phẳng $(ABC)$ và $(A'B'C')$ song song với nhau. Giao tuyến của mặt phẳng $(AMA')$ với hai mặt phẳng $(ABC)$ và $(A'B'C')$ lần lượt là $AM$ và $A'M'$ nên $AM // A'M'$."
+  },
+  {
+    "bbox": [
+      142,
+      547,
+      847,
+      773
+    ],
+    "category": "Text",
+    "text": "b) Vì các cạnh bên của hình lăng trụ đối một song song nên $AA' // BB'$. Vì $AA'$ không nằm trong mặt phẳng $(BB'C'C)$ nên $AA' // (BB'C'C)$. Miets face $(AMA')$ chứa đường thẳng $AA'$ song song với mặt phẳng $(BB'C'C)$ nên giao tuyến của hai mặt phẳng này song song với $AA'$, tức là $MM' // AA'$."
+  },
+  {
+    "bbox": [
+      142,
+      777,
+      1224,
+      854
+    ],
+    "category": "Text",
+    "text": "Tứ giác $BCC'B'$ là hình bình hành có $M$ là trung điểm của $BC$ và $MM' // AA'$ nên $M'$ là trung điểm của $B'C'$."
+  },
+  {
+    "bbox": [
+      876,
+      294,
+      1217,
+      643
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      998,
+      658,
+      1136,
+      689
+    ],
+    "category": "Caption",
+    "text": "Hình 4.26"
+  },
+  {
+    "bbox": [
+      103,
+      869,
+      1241,
+      980
+    ],
+    "category": "Text",
+    "text": "**Nhận xét.** Để chứng minh hai đường thẳng song song với nhau, ngoài các phương pháp đã học trong bài 11, ta có thể chứng minh hai đường thẳng đó là giao tuyến của một mặt phẳng với hai mặt phẳng song song."
+  },
+  {
+    "bbox": [
+      103,
+      1011,
+      266,
+      1051
+    ],
+    "category": "Section-header",
+    "text": "## C. BÀI TẬP"
+  },
+  {
+    "bbox": [
+      103,
+      1069,
+      1241,
+      1144
+    ],
+    "category": "Text",
+    "text": "4.29. Cho hình bình hành $ABCD$. Qua $A, B, C, D$ lần lượt về bốn đường thẳng $a, b, c, d$ đối một song song và không nằm trong mặt phẳng $(ABCD)$."
+  },
+  {
+    "bbox": [
+      142,
+      1146,
+      1195,
+      1185
+    ],
+    "category": "List-item",
+    "text": "a) Chứng minh rằng hai mặt phẳng $mp(a, b)$ và $mp(c, d)$ song song với nhau."
+  },
+  {
+    "bbox": [
+      142,
+      1187,
+      1195,
+      1227
+    ],
+    "category": "List-item",
+    "text": "b) Chứng minh rằng hai mặt phẳng $mp(a, d)$ và $mp(b, c)$ song song với nhau."
+  },
+  {
+    "bbox": [
+      142,
+      1231,
+      1241,
+      1308
+    ],
+    "category": "List-item",
+    "text": "c) Một mặt phẳng cắt bốn đường thẳng $a, b, c, d$ lần lượt tại $A', B', C', D'$. Chứng minh rằng tức giác $A'B'C'D'$ là hình bình hành."
+  },
+  {
+    "bbox": [
+      103,
+      1323,
+      1241,
+      1399
+    ],
+    "category": "Text",
+    "text": "4.30. Cho tức diện $ABCD$ và một điểm $O$ nằm trong tam giác $BCD$. Gọi $(P)$ là mặt phẳng qua $O$ và song song với mặt phẳng $(ABD)$."
+  },
+  {
+    "bbox": [
+      142,
+      1399,
+      1009,
+      1439
+    ],
+    "category": "List-item",
+    "text": "a) Xác định giao tuyến của mặt phẳng $(P)$ và mặt phẳng $(BCD)$."
+  },
+  {
+    "bbox": [
+      142,
+      1443,
+      1136,
+      1483
+    ],
+    "category": "List-item",
+    "text": "b) Xác định giao tuyến của mặt phẳng $(P)$ và các mặt còn lại của tức diện."
+  },
+  {
+    "bbox": [
+      103,
+      1497,
+      1241,
+      1572
+    ],
+    "category": "Text",
+    "text": "4.31. Cho hình chóp $S.ABCD$ có đáy $ABCD$ là hình bình hành. Gọi $E$ là một điểm bất kí thuộc cạnh $SA$ và $(P)$ là mặt phẳng qua $E$ song song với mặt phẳng $(ABCD)$."
+  },
+  {
+    "bbox": [
+      142,
+      1574,
+      1136,
+      1614
+    ],
+    "category": "List-item",
+    "text": "a) Xác định giao tuyến của mặt phẳng $(P)$ và các mặt bên của hình chóp."
+  },
+  {
+    "bbox": [
+      142,
+      1616,
+      945,
+      1656
+    ],
+    "category": "List-item",
+    "text": "b) Hình tạo bởi các giao tuyến là hình gì?解题因何而生。"
+  },
+  {
+    "bbox": [
+      103,
+      1672,
+      1241,
+      1747
+    ],
+    "category": "Text",
+    "text": "4.32. Cho hình lăng trụ tức giác $ABCD.A'B'C'D'$ có đáy $ABCD$ là hình thang. Chứng minh rằng đáy $A'B'C'D'$ là hình thang."
+  },
+  {
+    "bbox": [
+      1206,
+      1823,
+      1241,
+      1850
+    ],
+    "category": "Page-footer",
+    "text": "67"
+  }
+]

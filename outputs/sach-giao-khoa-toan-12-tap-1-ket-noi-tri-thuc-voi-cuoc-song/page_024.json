@@ -1,0 +1,218 @@
+[
+  {
+    "bbox": [
+      235,
+      145,
+      655,
+      555
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      438,
+      557,
+      469,
+      591
+    ],
+    "category": "Caption",
+    "text": "a)"
+  },
+  {
+    "bbox": [
+      931,
+      145,
+      1450,
+      563
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      1092,
+      565,
+      1123,
+      599
+    ],
+    "category": "Caption",
+    "text": "b)"
+  },
+  {
+    "bbox": [
+      192,
+      630,
+      655,
+      1052
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      438,
+      1052,
+      467,
+      1084
+    ],
+    "category": "Caption",
+    "text": "c)"
+  },
+  {
+    "bbox": [
+      165,
+      1110,
+      777,
+      1204
+    ],
+    "category": "Text",
+    "text": "a) và c). Đường thẳng $x = x_0$ là tiệm cận đứng của đồ thị (khi $x \\to x_0$)."
+  },
+  {
+    "bbox": [
+      931,
+      618,
+      1450,
+      1052
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      1085,
+      1052,
+      1116,
+      1084
+    ],
+    "category": "Caption",
+    "text": "d)"
+  },
+  {
+    "bbox": [
+      870,
+      1110,
+      1488,
+      1204
+    ],
+    "category": "Text",
+    "text": "b) và d). Đường thẳng $x = x_0$ là tiệm cận đứng của đồ thị (khi $x \\to x_0$)."
+  },
+  {
+    "bbox": [
+      754,
+      1223,
+      889,
+      1254
+    ],
+    "category": "Caption",
+    "text": "Hình 1.23"
+  },
+  {
+    "bbox": [
+      107,
+      1271,
+      1061,
+      1352
+    ],
+    "category": "List-item",
+    "text": "» Ví dụ 3.统一tiệm cận đứng của đồ thị hàm số $y = f(x) = \\frac{3-x}{x+2}$."
+  },
+  {
+    "bbox": [
+      151,
+      1349,
+      217,
+      1382
+    ],
+    "category": "Text",
+    "text": "Giải"
+  },
+  {
+    "bbox": [
+      151,
+      1398,
+      1499,
+      1539
+    ],
+    "category": "Text",
+    "text": "Ta có: $\\lim_{x \\to -2^+} f(x) = \\lim_{x \\to -2^+} \\frac{3-x}{x+2} = +\\infty$. Tương tự, $\\lim_{x \\to -2^-} f(x) = -\\infty$. Vì vậy đồ thị hàm số $f(x)$ có tiệm cận đứng là đường thẳng $x = -2$."
+  },
+  {
+    "bbox": [
+      107,
+      1557,
+      1076,
+      1642
+    ],
+    "category": "List-item",
+    "text": "» Ví dụ 4.统一tiệm cận đứng của đồ thị hàm số $y = f(x) = \\frac{x^2+2}{x}$."
+  },
+  {
+    "bbox": [
+      151,
+      1638,
+      217,
+      1671
+    ],
+    "category": "Text",
+    "text": "Giải"
+  },
+  {
+    "bbox": [
+      151,
+      1685,
+      1499,
+      1818
+    ],
+    "category": "Text",
+    "text": "Ta có: $\\lim_{x \\to 0^+} f(x) = \\lim_{x \\to 0^+} \\frac{x^2+2}{x} = +\\infty$. Tương tự, $\\lim_{x \\to 0^-} f(x) = -\\infty$. Vì vậy đồ thị hàm số $f(x)$ có tiệm cận đứng là đường thẳng $x = 0$."
+  },
+  {
+    "bbox": [
+      107,
+      1836,
+      1481,
+      1919
+    ],
+    "category": "List-item",
+    "text": "» Lpolation tập 2.统一các tiệm cận ngang và tiệm cận đứng của đồ thị hàm số $y = f(x) = \\frac{2x+1}{x-4}$."
+  },
+  {
+    "bbox": [
+      107,
+      1927,
+      1499,
+      1973
+    ],
+    "category": "List-item",
+    "text": "» Vận dụng 2.Để loại bỏ $p\\%$ một loài tảo độc khỏi một hồ nước, người ta ước tính chi phí bỏ ra là"
+  },
+  {
+    "bbox": [
+      500,
+      1991,
+      1146,
+      2075
+    ],
+    "category": "Formula",
+    "text": "$$\nC(p) = \\frac{45p}{100-p} \\text{ (triệu đồng), với } 0 \\le p < 100.\n$$"
+  },
+  {
+    "bbox": [
+      151,
+      2098,
+      1497,
+      2142
+    ],
+    "category": "Text",
+    "text": "Tìm tiệm cận đứng của đồ thị hàm số $C(p)$ và nêu ý nghĩa thực tiễn của đường tiệm cận này."
+  },
+  {
+    "bbox": [
+      94,
+      2212,
+      133,
+      2243
+    ],
+    "category": "Page-footer",
+    "text": "22"
+  }
+]

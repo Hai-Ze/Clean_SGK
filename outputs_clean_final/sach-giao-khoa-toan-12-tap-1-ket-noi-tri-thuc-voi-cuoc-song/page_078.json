@@ -1,0 +1,211 @@
+[
+  {
+    "bbox": [
+      150,
+      146,
+      599,
+      202
+    ],
+    "category": "Section-header",
+    "text": "# 1. KHOẢNG BIẾN THIÊN"
+  },
+  {
+    "bbox": [
+      107,
+      229,
+      1499,
+      325
+    ],
+    "category": "List-item",
+    "text": "»**HĐ1.** Trong tình huống mở đầu, gọi $x_1, x_2, \\dots, x_{30}$ là nhiệt độ cao nhất trong ngày của 30 ngày tháng Sáu năm 2021 (mẫu số liệu gốc)."
+  },
+  {
+    "bbox": [
+      150,
+      350,
+      1264,
+      395
+    ],
+    "category": "List-item",
+    "text": "a) Có thể tính chính xác khoảng biến thiên cho mẫu số liệu gốc hay không?"
+  },
+  {
+    "bbox": [
+      150,
+      411,
+      955,
+      457
+    ],
+    "category": "List-item",
+    "text": "b) Giá trị lớn nhất, giá trị nhỏ nhất $x_i$ có thể nhận là gì?"
+  },
+  {
+    "bbox": [
+      150,
+      471,
+      1251,
+      516
+    ],
+    "category": "List-item",
+    "text": "c) Hãy đưa ra một giá trị xấp xỉ cho khoảng biến thiên của mẫu số liệu gốc."
+  },
+  {
+    "bbox": [
+      150,
+      540,
+      576,
+      584
+    ],
+    "category": "Text",
+    "text": "Cho mẫu số liệu ghép nhóm:"
+  },
+  {
+    "bbox": [
+      302,
+      601,
+      1345,
+      722
+    ],
+    "category": "Table",
+    "text": "<table><tr><td>Nhóm</td><td>$[a_1; a_2)$</td><td>...</td><td>$[a_i; a_{i+1})$</td><td>...</td><td>$[a_k; a_{k+1})$</td></tr><tr><td>Tần số</td><td>$m_1$</td><td>...</td><td>$m_i$</td><td>...</td><td>$m_k$</td></tr></table>"
+  },
+  {
+    "bbox": [
+      596,
+      740,
+      1052,
+      780
+    ],
+    "category": "Caption",
+    "text": "Bảng 3.1. Mẫu số liệu ghép nhóm"
+  },
+  {
+    "bbox": [
+      150,
+      805,
+      1099,
+      853
+    ],
+    "category": "Text",
+    "text": "trong đó các tần số $m_1 > 0, m_k > 0$ và $n = m_1 + \\dots + m_k$ là cỡ mẫu."
+  },
+  {
+    "bbox": [
+      320,
+      891,
+      1308,
+      939
+    ],
+    "category": "Text",
+    "text": "Khoảng biến thiên của mẫu số liệu ghép nhóm trên là $R = a_{k+1} - a_1$."
+  },
+  {
+    "bbox": [
+      115,
+      988,
+      188,
+      1061
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      194,
+      1011,
+      1498,
+      1106
+    ],
+    "category": "Text",
+    "text": "Chỉ ra rằng khoảng biến thiên của mẫu số liệu ghép nhóm trong Bảng 3.1 lớn hơn khoảng biến thiên của mẫu số liệu gốc."
+  },
+  {
+    "bbox": [
+      150,
+      1138,
+      1498,
+      1287
+    ],
+    "category": "Text",
+    "text": "**Ý nghĩa.** Khoảng biến thiên của mẫu số liệu ghép nhóm xấp xỉ cho khoảng biến thiên của mẫu số liệu gốc. Khoảng biến thiên được dùng để đo mức độ phân tán của mẫu số liệu ghép nhóm. Khoảng biến thiên càng lớn thì mẫu số liệu càng phân tán."
+  },
+  {
+    "bbox": [
+      107,
+      1321,
+      1498,
+      1416
+    ],
+    "category": "List-item",
+    "text": "»**Ví dụ 1.** Thống kê thời gian sử dụng mạng xã hội trong ngày của các bạn Tổ 1, Tổ 2 lớp 12A, được kết quả như bảng sau:"
+  },
+  {
+    "bbox": [
+      150,
+      1442,
+      1490,
+      1648
+    ],
+    "category": "Table",
+    "text": "<table><tr><td>Thời gian sử dụng (phút)</td><td>[0; 10)</td><td>[10; 30)</td><td>[30; 60)</td><td>[60; 90)</td></tr><tr><td>Số học sinh Tổ 1</td><td>2</td><td>4</td><td>3</td><td>1</td></tr><tr><td>Số học sinh Tổ 2</td><td>5</td><td>1</td><td>3</td><td>0</td></tr></table>"
+  },
+  {
+    "bbox": [
+      150,
+      1688,
+      1498,
+      1784
+    ],
+    "category": "Text",
+    "text": "Tìm khoảng biến thiên cho thời gian sử dụng mạng xã hội của học sinh mỗi tổ và giải thích ý nghĩa."
+  },
+  {
+    "bbox": [
+      150,
+      1813,
+      216,
+      1848
+    ],
+    "category": "Section-header",
+    "text": "##"
+  },
+  {
+    "bbox": [
+      150,
+      1878,
+      1498,
+      1974
+    ],
+    "category": "Text",
+    "text": "Gọi $R_1, R_2$ tương ứng là khoảng biến thiên của mẫu số liệu ghép nhóm về thời gian sử dụng mạng xã hội trong ngày của các bạn Tổ 1 và Tổ 2."
+  },
+  {
+    "bbox": [
+      150,
+      2001,
+      777,
+      2047
+    ],
+    "category": "Text",
+    "text": "Ta có: $R_1 = 90 - 0 = 90$ và $R_2 = 60 - 0 = 60$."
+  },
+  {
+    "bbox": [
+      150,
+      2067,
+      1498,
+      2163
+    ],
+    "category": "Text",
+    "text": "Do $R_1 > R_2$ nên ta có thể kết luận rằng thời gian sử dụng mạng xã hội trong ngày của các bạn Tổ 1 phân tán hơn thời gian sử dụng mạng xã hội của các bạn Tổ 2."
+  },
+  {
+    "bbox": [
+      94,
+      2211,
+      133,
+      2243
+    ],
+    "category": "Page-footer",
+    "text": "76"
+  }
+]

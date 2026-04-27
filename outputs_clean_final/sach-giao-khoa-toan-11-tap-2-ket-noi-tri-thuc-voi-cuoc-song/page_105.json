@@ -1,0 +1,247 @@
+[
+  {
+    "bbox": [
+      148,
+      153,
+      1501,
+      276
+    ],
+    "category": "List-item",
+    "text": "* **Gọi ý thực hiện:** Đối với mỗi hình này ta có thể dùng thước để đo độ dài các cạnh. Từ đó, dựa vào kiến thức về các hình này để suy ra chiều cao và diện tích của mặt cần thiết, từ đó tính thể tích."
+  },
+  {
+    "bbox": [
+      148,
+      296,
+      821,
+      348
+    ],
+    "category": "Section-header",
+    "text": "### 3. VỀ HÌNH VỚI PHẦN MỀM GEOGEBRA"
+  },
+  {
+    "bbox": [
+      148,
+      360,
+      1498,
+      451
+    ],
+    "category": "Text",
+    "text": "Em có thể vẽ hình trên máy tính với phần mềm GeoGebra, chẳng hạn để vẽ một hình lăng trụ, em có thể thực hiện theo các bước sau:"
+  },
+  {
+    "bbox": [
+      148,
+      463,
+      720,
+      506
+    ],
+    "category": "Text",
+    "text": "**Bước 1.** Vẽ một đáy của hình lăng trụ."
+  },
+  {
+    "bbox": [
+      148,
+      506,
+      991,
+      571
+    ],
+    "category": "Text",
+    "text": "Chọn công cụ Da giác và vẽ một đa giác với số cạnh tuỳ ý."
+  },
+  {
+    "bbox": [
+      148,
+      574,
+      767,
+      617
+    ],
+    "category": "Text",
+    "text": "**Bước 2.** Vẽ đáy thứ hai của hình lăng trụ."
+  },
+  {
+    "bbox": [
+      148,
+      627,
+      1498,
+      712
+    ],
+    "category": "Text",
+    "text": "Chọn đa giác vừa vẽ và thực hiện lệch “Duplicate” để nhận được một bản sao của đa giác đó. Kéo và thả bản sao đến vị trí mới."
+  },
+  {
+    "bbox": [
+      148,
+      727,
+      736,
+      770
+    ],
+    "category": "Text",
+    "text": "**Bước 3.** Vẽ các cạnh của hình lăng trụ."
+  },
+  {
+    "bbox": [
+      148,
+      780,
+      1336,
+      825
+    ],
+    "category": "Text",
+    "text": "Nối các định của đa giác ban đâu với các định tương ứng thuộc bản sao của nó."
+  },
+  {
+    "bbox": [
+      148,
+      838,
+      659,
+      881
+    ],
+    "category": "Text",
+    "text": "**Bước 4.** Hoàn thành hình lăng trụ."
+  },
+  {
+    "bbox": [
+      148,
+      891,
+      939,
+      936
+    ],
+    "category": "Text",
+    "text": "Chọn các đường khuất và thay nét liền thành nét đứt."
+  },
+  {
+    "bbox": [
+      148,
+      941,
+      1127,
+      984
+    ],
+    "category": "Text",
+    "text": "Hình T.3 minh hoạ các bước vẽ hình lăng trụ tam giác $ABC.A'B'C'$."
+  },
+  {
+    "bbox": [
+      272,
+      999,
+      595,
+      1380
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      391,
+      1324,
+      473,
+      1351
+    ],
+    "category": "Caption",
+    "text": "Bước 1"
+  },
+  {
+    "bbox": [
+      619,
+      999,
+      1393,
+      1380
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      983,
+      1324,
+      1066,
+      1351
+    ],
+    "category": "Caption",
+    "text": "Bước 2"
+  },
+  {
+    "bbox": [
+      272,
+      1403,
+      595,
+      1790
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      391,
+      1746,
+      473,
+      1773
+    ],
+    "category": "Caption",
+    "text": "Bước 3"
+  },
+  {
+    "bbox": [
+      619,
+      1403,
+      1393,
+      1790
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      983,
+      1746,
+      1066,
+      1773
+    ],
+    "category": "Caption",
+    "text": "Bước 4"
+  },
+  {
+    "bbox": [
+      782,
+      1813,
+      900,
+      1845
+    ],
+    "category": "Caption",
+    "text": "Hình T.3"
+  },
+  {
+    "bbox": [
+      148,
+      1882,
+      1034,
+      2014
+    ],
+    "category": "Text",
+    "text": "**Chú ý.** Để vẽ hình lăng trụ đứng, em chỉ cần di chuyển bản sao của đáy sao cho đường nối các định tương ứng là các đường thẳng đứng (H.T.4)."
+  },
+  {
+    "bbox": [
+      1106,
+      1794,
+      1413,
+      2152
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      1199,
+      2168,
+      1317,
+      2200
+    ],
+    "category": "Caption",
+    "text": "Hình T.4"
+  },
+  {
+    "bbox": [
+      86,
+      2204,
+      143,
+      2239
+    ],
+    "category": "Page-footer",
+    "text": "104"
+  }
+]

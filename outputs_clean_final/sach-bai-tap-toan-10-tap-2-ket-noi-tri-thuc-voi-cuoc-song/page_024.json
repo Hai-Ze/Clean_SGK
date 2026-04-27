@@ -1,0 +1,321 @@
+[
+  {
+    "bbox": [
+      136,
+      181,
+      523,
+      271
+    ],
+    "category": "Text",
+    "text": "6.36. Hàm số $y = \\frac{1}{x}$ có"
+  },
+  {
+    "bbox": [
+      182,
+      295,
+      902,
+      346
+    ],
+    "category": "List-item",
+    "text": "A. Tập xác định là $\\mathbb{R} \\setminus \\{0\\}$ và tập giá trị là $\\mathbb{R}$."
+  },
+  {
+    "bbox": [
+      182,
+      373,
+      906,
+      424
+    ],
+    "category": "List-item",
+    "text": "B. Tập xác định và tập giá trị cùng là $\\mathbb{R} \\setminus \\{0\\}$."
+  },
+  {
+    "bbox": [
+      182,
+      449,
+      908,
+      500
+    ],
+    "category": "List-item",
+    "text": "C. Tập xác định là $\\mathbb{R}$ và tập giá trị là $\\mathbb{R} \\setminus \\{0\\}$."
+  },
+  {
+    "bbox": [
+      182,
+      522,
+      829,
+      568
+    ],
+    "category": "List-item",
+    "text": "D. Tập xác định và tập giá trị cùng là $\\mathbb{R}$."
+  },
+  {
+    "bbox": [
+      136,
+      597,
+      1442,
+      649
+    ],
+    "category": "Text",
+    "text": "6.37. Với những giá trị nào của $m$ thì hàm số $f(x) = (m+1)x + 2$ đồng biến trên $\\mathbb{R}$?"
+  },
+  {
+    "bbox": [
+      182,
+      674,
+      356,
+      713
+    ],
+    "category": "List-item",
+    "text": "A. $m > -1$."
+  },
+  {
+    "bbox": [
+      495,
+      674,
+      643,
+      713
+    ],
+    "category": "List-item",
+    "text": "B. $m = 1$."
+  },
+  {
+    "bbox": [
+      852,
+      674,
+      1004,
+      713
+    ],
+    "category": "List-item",
+    "text": "C. $m < 0$."
+  },
+  {
+    "bbox": [
+      1210,
+      674,
+      1360,
+      713
+    ],
+    "category": "List-item",
+    "text": "D. $m = 0$."
+  },
+  {
+    "bbox": [
+      136,
+      744,
+      1036,
+      794
+    ],
+    "category": "Text",
+    "text": "6.38. Đồ thị trong hình vẽ dưới đây là của hàm số nào?"
+  },
+  {
+    "bbox": [
+      558,
+      805,
+      1079,
+      1171
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      182,
+      1191,
+      373,
+      1292
+    ],
+    "category": "List-item",
+    "text": "A. $y = \\left|\\frac{1}{2}x\\right|$."
+  },
+  {
+    "bbox": [
+      495,
+      1214,
+      707,
+      1268
+    ],
+    "category": "List-item",
+    "text": "B. $y = |3 - x|$."
+  },
+  {
+    "bbox": [
+      852,
+      1214,
+      1014,
+      1268
+    ],
+    "category": "List-item",
+    "text": "C. $y = |x|$."
+  },
+  {
+    "bbox": [
+      1210,
+      1214,
+      1386,
+      1268
+    ],
+    "category": "List-item",
+    "text": "D. $y = |2x|$."
+  },
+  {
+    "bbox": [
+      136,
+      1326,
+      1048,
+      1376
+    ],
+    "category": "Text",
+    "text": "6.39. Trục đối xứng của parabol $(P): y = 2x^2 + 6x + 3$ là"
+  },
+  {
+    "bbox": [
+      182,
+      1407,
+      348,
+      1471
+    ],
+    "category": "List-item",
+    "text": "A. $y = -3$."
+  },
+  {
+    "bbox": [
+      495,
+      1407,
+      669,
+      1496
+    ],
+    "category": "List-item",
+    "text": "B. $y = -\\frac{3}{2}$."
+  },
+  {
+    "bbox": [
+      852,
+      1407,
+      1014,
+      1471
+    ],
+    "category": "List-item",
+    "text": "C. $x = -3$."
+  },
+  {
+    "bbox": [
+      1210,
+      1407,
+      1382,
+      1496
+    ],
+    "category": "List-item",
+    "text": "D. $x = -\\frac{3}{2}$."
+  },
+  {
+    "bbox": [
+      136,
+      1532,
+      761,
+      1580
+    ],
+    "category": "Text",
+    "text": "6.40. Parabol $y = -4x - 2x^2$ có định là"
+  },
+  {
+    "bbox": [
+      182,
+      1608,
+      367,
+      1656
+    ],
+    "category": "List-item",
+    "text": "A. $I(-1; 1)$."
+  },
+  {
+    "bbox": [
+      495,
+      1608,
+      685,
+      1656
+    ],
+    "category": "List-item",
+    "text": "B. $I(-1; 2)$."
+  },
+  {
+    "bbox": [
+      852,
+      1608,
+      1014,
+      1656
+    ],
+    "category": "List-item",
+    "text": "C. $I(1; 1)$."
+  },
+  {
+    "bbox": [
+      1210,
+      1608,
+      1382,
+      1656
+    ],
+    "category": "List-item",
+    "text": "D. $I(2; 0)$."
+  },
+  {
+    "bbox": [
+      136,
+      1694,
+      1183,
+      1744
+    ],
+    "category": "Text",
+    "text": "6.41. Cho hàm số $y = x^2 - 2x + 3$. Mệnh đề nào dưới đây đúng?"
+  },
+  {
+    "bbox": [
+      182,
+      1768,
+      744,
+      1819
+    ],
+    "category": "List-item",
+    "text": "A. Hàm số đồng biến trên $(-\\infty; 2)$."
+  },
+  {
+    "bbox": [
+      182,
+      1844,
+      768,
+      1895
+    ],
+    "category": "List-item",
+    "text": "B. Hàm số nghịch biến trên $(-\\infty; 2)$."
+  },
+  {
+    "bbox": [
+      182,
+      1920,
+      739,
+      1971
+    ],
+    "category": "List-item",
+    "text": "C. Hàm số đồng biến trên $(-\\infty; 1)$."
+  },
+  {
+    "bbox": [
+      182,
+      1996,
+      761,
+      2047
+    ],
+    "category": "List-item",
+    "text": "D. Hàm số nghịch biến trên $(-\\infty; 1)$."
+  },
+  {
+    "bbox": [
+      1412,
+      2159,
+      1453,
+      2193
+    ],
+    "category": "Page-footer",
+    "text": "23"
+  }
+]

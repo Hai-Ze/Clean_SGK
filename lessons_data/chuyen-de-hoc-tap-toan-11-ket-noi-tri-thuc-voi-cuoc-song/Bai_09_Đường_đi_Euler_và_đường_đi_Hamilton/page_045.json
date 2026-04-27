@@ -1,0 +1,282 @@
+[
+  {
+    "bbox": [
+      107,
+      223,
+      147,
+      266
+    ],
+    "category": "Picture",
+    "text": ""
+  },
+  {
+    "bbox": [
+      147,
+      223,
+      755,
+      343
+    ],
+    "category": "Text",
+    "text": "Luyên tập 2. Đồ thị nào trong Hình 2.23 có đường đi Hamilton? Hãy chỉ ra một đường đi Hamilton của nó."
+  },
+  {
+    "bbox": [
+      812,
+      193,
+      1161,
+      438
+    ],
+    "category": "Picture",
+    "text": ""
+  },
+  {
+    "bbox": [
+      969,
+      446,
+      1000,
+      478
+    ],
+    "category": "Caption",
+    "text": "a)"
+  },
+  {
+    "bbox": [
+      1254,
+      193,
+      1496,
+      438
+    ],
+    "category": "Picture",
+    "text": ""
+  },
+  {
+    "bbox": [
+      1364,
+      446,
+      1395,
+      478
+    ],
+    "category": "Caption",
+    "text": "b)"
+  },
+  {
+    "bbox": [
+      1083,
+      487,
+      1203,
+      517
+    ],
+    "category": "Text",
+    "text": "Hình 2.23"
+  },
+  {
+    "bbox": [
+      150,
+      527,
+      296,
+      577
+    ],
+    "category": "Section-header",
+    "text": "BÀI TẬP"
+  },
+  {
+    "bbox": [
+      150,
+      592,
+      1499,
+      673
+    ],
+    "category": "List-item",
+    "text": "2.7. Mỗi đồ thị sau có một chu trình Euler hoặc một chu trình Hamilton hay không? Hãy vẽ một chu trình Euler hoặc một chu trình Hamilton khi có thể."
+  },
+  {
+    "bbox": [
+      157,
+      722,
+      395,
+      965
+    ],
+    "category": "Picture",
+    "text": ""
+  },
+  {
+    "bbox": [
+      262,
+      961,
+      293,
+      992
+    ],
+    "category": "Caption",
+    "text": "a)"
+  },
+  {
+    "bbox": [
+      457,
+      681,
+      743,
+      961
+    ],
+    "category": "Picture",
+    "text": ""
+  },
+  {
+    "bbox": [
+      585,
+      961,
+      616,
+      992
+    ],
+    "category": "Caption",
+    "text": "b)"
+  },
+  {
+    "bbox": [
+      823,
+      747,
+      1062,
+      949
+    ],
+    "category": "Picture",
+    "text": ""
+  },
+  {
+    "bbox": [
+      928,
+      961,
+      958,
+      992
+    ],
+    "category": "Caption",
+    "text": "c)"
+  },
+  {
+    "bbox": [
+      1144,
+      706,
+      1487,
+      949
+    ],
+    "category": "Picture",
+    "text": ""
+  },
+  {
+    "bbox": [
+      1302,
+      961,
+      1333,
+      992
+    ],
+    "category": "Caption",
+    "text": "d)"
+  },
+  {
+    "bbox": [
+      763,
+      1006,
+      886,
+      1035
+    ],
+    "category": "Text",
+    "text": "Hình 2.24"
+  },
+  {
+    "bbox": [
+      150,
+      1055,
+      1499,
+      1101
+    ],
+    "category": "List-item",
+    "text": "2.8. Có thể nào đi dạo chơi qua các cây cầu trong Hình 2.25, mỗi cây cầu vừa đúng một lần?"
+  },
+  {
+    "bbox": [
+      677,
+      1123,
+      1009,
+      1450
+    ],
+    "category": "Picture",
+    "text": ""
+  },
+  {
+    "bbox": [
+      756,
+      1435,
+      892,
+      1466
+    ],
+    "category": "Text",
+    "text": "Hình 2.25"
+  },
+  {
+    "bbox": [
+      150,
+      1528,
+      905,
+      1615
+    ],
+    "category": "List-item",
+    "text": "2.9. Cho đồ thị G như Hình 2.26. Tìm một chu trình Hamilton xuất phát từ đỉnh S của G."
+  },
+  {
+    "bbox": [
+      1040,
+      1462,
+      1449,
+      1660
+    ],
+    "category": "Picture",
+    "text": ""
+  },
+  {
+    "bbox": [
+      1223,
+      1685,
+      1344,
+      1714
+    ],
+    "category": "Text",
+    "text": "Hình 2.26"
+  },
+  {
+    "bbox": [
+      150,
+      1761,
+      905,
+      1842
+    ],
+    "category": "List-item",
+    "text": "2.10. Cho đồ thị G như Hình 2.27. Tìm một đường đi Hamilton từ S đến R."
+  },
+  {
+    "bbox": [
+      1069,
+      1761,
+      1489,
+      1952
+    ],
+    "category": "Picture",
+    "text": ""
+  },
+  {
+    "bbox": [
+      1194,
+      1978,
+      1313,
+      2007
+    ],
+    "category": "Text",
+    "text": "Hình 2.27"
+  },
+  {
+    "bbox": [
+      94,
+      2206,
+      135,
+      2239
+    ],
+    "category": "Page-footer",
+    "text": "44"
+  }
+]

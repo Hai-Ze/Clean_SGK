@@ -1,0 +1,141 @@
+[
+  {
+    "bbox": [
+      184,
+      214,
+      1463,
+      443
+    ],
+    "category": "Table",
+    "text": "<table><tr><td>Thời gian</td><td>10-6-2020</td><td>27-7-2020</td><td>30-12-2020</td><td>10-5-2021</td></tr><tr><td>Giá mỗi cổ phiếu (đồng)</td><td>102 200</td><td>86 000</td><td>108 800</td><td>91 000</td></tr><tr><td>Số cổ phiếu</td><td>5 000</td><td>5 000</td><td>5 000</td><td>5 000</td></tr><tr><td>Tổng</td><td colspan=\"4\">511 000 000</td></tr></table>"
+  },
+  {
+    "bbox": [
+      184,
+      466,
+      1463,
+      550
+    ],
+    "category": "List-item",
+    "text": "a) Nếu cô Lan bán 5 000 cổ phiếu của công ty A vào các thời điểm sau thì tổng số tiền tương ứng cô Lan thu được là bao nhiêu?"
+  },
+  {
+    "bbox": [
+      549,
+      563,
+      1093,
+      599
+    ],
+    "category": "Text",
+    "text": "27-7-2020; 30-12-2020; 10-5-2021."
+  },
+  {
+    "bbox": [
+      184,
+      612,
+      1463,
+      731
+    ],
+    "category": "List-item",
+    "text": "b) Nếu ngày 10-6-2020 cô Lan dùng số tiền 511 000 000 đồng để gửi tiết kiêm với lãi suất 6%/năm cho kì hạn một tháng thì ngày 10-5-2021, tổng số tiền cô Lan nhận được là bao nhiêu?"
+  },
+  {
+    "bbox": [
+      184,
+      756,
+      340,
+      795
+    ],
+    "category": "Section-header",
+    "text": "TRAO ĐỐI"
+  },
+  {
+    "bbox": [
+      184,
+      824,
+      649,
+      945
+    ],
+    "category": "List-item",
+    "text": "a) Với tình huống trên, cô Lan nên đầu tư như thế nào để hiệu quả nhất?"
+  },
+  {
+    "bbox": [
+      184,
+      968,
+      649,
+      1090
+    ],
+    "category": "List-item",
+    "text": "b) Nếu so sánh giữa việc gửi tiết kiêm và đầu tư, cô Lan nên chọn hình thức nào?"
+  },
+  {
+    "bbox": [
+      807,
+      715,
+      985,
+      752
+    ],
+    "category": "Section-header",
+    "text": "Em có biết?"
+  },
+  {
+    "bbox": [
+      772,
+      773,
+      1429,
+      857
+    ],
+    "category": "Text",
+    "text": "Tiết kiêm và đầu tư là nền tảng cho các hoạt động về tài chính."
+  },
+  {
+    "bbox": [
+      772,
+      875,
+      1429,
+      1133
+    ],
+    "category": "Text",
+    "text": "Về cơ bản, có thể hiểu tiết kiêm là việc lưu giữ giá trị, biến sức mua hiện tại thành sức mua trong tương lai; còn đầu tư là nhằm gia tăng giá trị. Đầu tư liên quan đến việc đưa tài chính vào các khoản đầu tư, chẳng hạn như cổ phiếu, với hi vọng tài chính sẽ tăng lên."
+  },
+  {
+    "bbox": [
+      142,
+      1191,
+      1451,
+      1362
+    ],
+    "category": "List-item",
+    "text": "Vận dụng 1. Anh Ten có 898 200 000 đồng dự định đầu tư. Anh Ten mong muốn sau 2 năm sẽ nhận được số tiền (cả gốc lần lãi) là 1 tỉ đồng. Ngày 9-12-2020, Anh Ten quyết định đầu tư mua cổ phiếu của công ty B. Giá mỗi cổ phiếu là 24 950 đồng. Biểu đồ chứng khoán của công ty B được cho trong Hình T.2."
+  },
+  {
+    "bbox": [
+      149,
+      1380,
+      1482,
+      2012
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      763,
+      2054,
+      874,
+      2084
+    ],
+    "category": "Caption",
+    "text": "Hình T.2"
+  },
+  {
+    "bbox": [
+      129,
+      2153,
+      168,
+      2184
+    ],
+    "category": "Page-footer",
+    "text": "94"
+  }
+]

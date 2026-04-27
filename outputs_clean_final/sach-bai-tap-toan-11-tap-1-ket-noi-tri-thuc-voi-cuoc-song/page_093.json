@@ -1,0 +1,132 @@
+[
+  {
+    "bbox": [
+      129,
+      140,
+      921,
+      241
+    ],
+    "category": "List-item",
+    "text": "1.5. a) Ta có: $\\sin a + \\cos a = m$ nên $(\\sin a + \\cos a)^2 = m^2$ hay $1 + 2\\sin a \\cos a = m^2$."
+  },
+  {
+    "bbox": [
+      168,
+      256,
+      634,
+      334
+    ],
+    "category": "Text",
+    "text": "Từ đó suy ra $\\sin a \\cos a = \\frac{m^2 - 1}{2}$."
+  },
+  {
+    "bbox": [
+      168,
+      352,
+      1019,
+      497
+    ],
+    "category": "Formula",
+    "text": "$$ \\begin{aligned} \\text{b) } \\sin^3 a + \\cos^3 a &= (\\sin a + \\cos a)^3 - 3\\sin a \\cos a(\\sin a + \\cos a) \\\\ &= m^3 - 3m \\frac{m^2 - 1}{2} = \\frac{3m - m^3}{2}. \\end{aligned} $$"
+  },
+  {
+    "bbox": [
+      168,
+      515,
+      903,
+      699
+    ],
+    "category": "Formula",
+    "text": "$$ \\begin{aligned} \\text{c) } \\sin^4 a + \\cos^4 a &= (\\sin^2 a + \\cos^2 a)^2 - 2\\sin^2 a \\cos^2 a \\\\ &= 1 - 2\\sin^2 a \\cos^2 a = 1 - \\frac{(m^2 - 1)^2}{2}. \\end{aligned} $$"
+  },
+  {
+    "bbox": [
+      129,
+      728,
+      1193,
+      827
+    ],
+    "category": "List-item",
+    "text": "1.6. a) $VT = \\cos^4 x - \\sin^4 x = (\\cos^2 x - \\sin^2 x)(\\cos^2 x + \\sin^2 x) = \\cos^2 x - \\sin^2 x$ $= \\cos^2 x - (1 - \\cos^2 x) = 2\\cos^2 x - 1 = VP$."
+  },
+  {
+    "bbox": [
+      168,
+      843,
+      291,
+      878
+    ],
+    "category": "Text",
+    "text": "b) Ta có"
+  },
+  {
+    "bbox": [
+      181,
+      891,
+      1193,
+      1034
+    ],
+    "category": "Formula",
+    "text": "$$ \\begin{aligned} VT &= \\tan^2 x - \\sin^2 x = \\frac{\\sin^2 x}{\\cos^2 x} - \\sin^2 x = \\frac{\\sin^2 x (1 - \\cos^2 x)}{\\cos^2 x} = \\frac{\\sin^2 x}{\\cos^2 x} \\cdot \\sin^2 x \\\\ &= \\tan^2 x \\cdot \\sin^2 x = VP. \\end{aligned} $$"
+  },
+  {
+    "bbox": [
+      168,
+      1057,
+      1100,
+      1229
+    ],
+    "category": "Formula",
+    "text": "$$ \\begin{aligned} \\text{c) } VT &= (\\sin x + \\cos x)^2 + (\\sin x - \\cos x)^2 \\\\ &= \\sin^2 x + 2\\sin x \\cos x + \\cos^2 x + \\sin^2 x - 2\\sin x \\cos x + \\cos^2 x \\\\ &= 2\\sin^2 x + 2\\cos^2 x = 2(\\sin^2 x + \\cos^2 x) = 2 = VP. \\end{aligned} $$"
+  },
+  {
+    "bbox": [
+      129,
+      1258,
+      1043,
+      1405
+    ],
+    "category": "Formula",
+    "text": "$$ \\begin{aligned} 1.7. \\quad A &= 2 \\cos^4 x - \\sin^4 x + \\sin^2 x \\cos^2 x + 3 \\sin^2 x \\\\ &= \\cos^4 x - \\sin^4 x + \\cos^4 x + \\sin^2 x \\cos^2 x + 3 \\sin^2 x \\\\ &= \\cos^2 x - \\sin^2 x + \\cos^2 x + 3 \\sin^2 x = 2\\cos^2 x + 2\\sin^2 x = 2. \\end{aligned} $$"
+  },
+  {
+    "bbox": [
+      129,
+      1433,
+      1265,
+      1557
+    ],
+    "category": "List-item",
+    "text": "1.8. a) Trong 1 giây, bánh xe quay được $\\frac{12}{6} = 2$ vòng, tức là quay được một góc $4\\pi$ (rad) hay $720^\\circ$."
+  },
+  {
+    "bbox": [
+      168,
+      1578,
+      994,
+      1615
+    ],
+    "category": "Text",
+    "text": "b) Trong 1 phút, quăng đường mà người đi xe đã đi được là:"
+  },
+  {
+    "bbox": [
+      485,
+      1622,
+      947,
+      1656
+    ],
+    "category": "Formula",
+    "text": "$$ I = 430 \\cdot 4\\pi \\cdot 60 = 103200\\pi (\\text{mm}). $$"
+  },
+  {
+    "bbox": [
+      129,
+      1824,
+      161,
+      1849
+    ],
+    "category": "Page-footer",
+    "text": "92"
+  }
+]

@@ -1,0 +1,212 @@
+[
+  {
+    "bbox": [
+      258,
+      134,
+      628,
+      525
+    ],
+    "category": "Picture",
+    "text": ""
+  },
+  {
+    "bbox": [
+      264,
+      540,
+      547,
+      578
+    ],
+    "category": "Caption",
+    "text": "a) Hình chóp tứ giác"
+  },
+  {
+    "bbox": [
+      831,
+      152,
+      1158,
+      525
+    ],
+    "category": "Picture",
+    "text": ""
+  },
+  {
+    "bbox": [
+      902,
+      540,
+      1111,
+      578
+    ],
+    "category": "Caption",
+    "text": "b) Hình tức diện"
+  },
+  {
+    "bbox": [
+      655,
+      583,
+      775,
+      615
+    ],
+    "category": "Text",
+    "text": "Hình 4.1"
+  },
+  {
+    "bbox": [
+      127,
+      655,
+      256,
+      695
+    ],
+    "category": "Section-header",
+    "text": "## B. VÍ DỤ"
+  },
+  {
+    "bbox": [
+      127,
+      713,
+      1264,
+      787
+    ],
+    "category": "List-item",
+    "text": "**Ví dụ 1.** Cho hình chóp $S.ABCD$ (H.4.2). Xác định giao tuyến của hai mặt phẳng ($SAC$) và ($SBD$)."
+  },
+  {
+    "bbox": [
+      127,
+      802,
+      191,
+      834
+    ],
+    "category": "Section-header",
+    "text": "###"
+  },
+  {
+    "bbox": [
+      165,
+      842,
+      896,
+      1035
+    ],
+    "category": "Text",
+    "text": "Trong mặt phẳng ($ABCD$), gọi $E$ là giao điểm của hai đường chéo $AC$, $BD$ của tứ giác $ABCD$. Vì $E$ thuộc $AC$ nên $E$ thuộc mặt phẳng ($SAC$). Vì $E$ thuộc $BD$ nên $E$ thuộc mặt phẳng ($SBD$). Do đó $E$ là một điểm chung của hai mặt phẳng ($SAC$) và ($SBD$)."
+  },
+  {
+    "bbox": [
+      165,
+      1037,
+      896,
+      1116
+    ],
+    "category": "Text",
+    "text": "Hiển nhiên $S$ cũng là một điểm chung của hai mặt phẳng ($SAC$) và ($SBD$)."
+  },
+  {
+    "bbox": [
+      165,
+      1118,
+      896,
+      1197
+    ],
+    "category": "Text",
+    "text": "Từ các grand định trên suy ra đường thẳng $SE$ là giao tuyến của hai mặt phẳng ($SAC$) và ($SBD$)."
+  },
+  {
+    "bbox": [
+      127,
+      1211,
+      892,
+      1286
+    ],
+    "category": "List-item",
+    "text": "**Nhận xét.** Để xác định giao tuyến của hai mặt phẳng, ta tìm hai điểm chung của hai mặt phẳng đó."
+  },
+  {
+    "bbox": [
+      127,
+      1297,
+      892,
+      1408
+    ],
+    "category": "List-item",
+    "text": "**Ví dụ 2.** Cho tức diện $ABCD$ và $O$ là một điểm nằm trong tam giác $BCD$ (H.4.3). Xác định giao điểm của đường thẳng $BC$ và mặt phẳng ($AOD$)."
+  },
+  {
+    "bbox": [
+      127,
+      1423,
+      191,
+      1455
+    ],
+    "category": "Section-header",
+    "text": "###"
+  },
+  {
+    "bbox": [
+      165,
+      1462,
+      892,
+      1616
+    ],
+    "category": "Text",
+    "text": "Vì điểm $O$ nằm trong tam giác $BCD$ nên đường thẳng $OD$ cắt cạnh $BC$ tại $E$. Vì $E$ thuộc $OD$ nên $E$ thuộc mặt phẳng ($AOD$). Vì $E$ cũng thuộc $BC$ nên $E$ là giao điểm của đường thẳng $BC$ và mặt phẳng ($AOD$)."
+  },
+  {
+    "bbox": [
+      127,
+      1618,
+      892,
+      1759
+    ],
+    "category": "List-item",
+    "text": "**Nhận xét.** Để xác định giao điểm của một đường thẳng và một mặt phẳng, ta tìm giao điểm của đường thẳng đó với một đường thẳng nằm trong mặt phẳng đã cho."
+  },
+  {
+    "bbox": [
+      915,
+      807,
+      1262,
+      1188
+    ],
+    "category": "Picture",
+    "text": ""
+  },
+  {
+    "bbox": [
+      1020,
+      1199,
+      1141,
+      1231
+    ],
+    "category": "Caption",
+    "text": "Hình 4.2"
+  },
+  {
+    "bbox": [
+      915,
+      1289,
+      1241,
+      1661
+    ],
+    "category": "Picture",
+    "text": ""
+  },
+  {
+    "bbox": [
+      1037,
+      1677,
+      1158,
+      1709
+    ],
+    "category": "Caption",
+    "text": "Hình 4.3"
+  },
+  {
+    "bbox": [
+      127,
+      1823,
+      162,
+      1850
+    ],
+    "category": "Page-footer",
+    "text": "54"
+  }
+]

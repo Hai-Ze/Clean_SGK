@@ -1,0 +1,202 @@
+[
+  {
+    "bbox": [
+      166,
+      182,
+      1508,
+      293
+    ],
+    "category": "Text",
+    "text": "Nhận xét. Ta có thể xác định góc giữa hai vecto $\\overrightarrow{OB}$, $\\overrightarrow{CB}$ như sau: Lấy $O'$ đối xứng với $O$ qua $B$ và $C'$ đối xứng với $C$ qua $B$ (H.4.14)."
+  },
+  {
+    "bbox": [
+      166,
+      310,
+      1501,
+      367
+    ],
+    "category": "Text",
+    "text": "Khi đó, do $\\overrightarrow{BO'} = \\overrightarrow{OB}$, $\\overrightarrow{BC'} = \\overrightarrow{CB}$, nên $(\\overrightarrow{OB}; \\overrightarrow{CB}) = (\\overrightarrow{BO'}; \\overrightarrow{BC'}) = \\overrightarrow{O'BC'} = \\overrightarrow{OBC} = 30^\\circ$."
+  },
+  {
+    "bbox": [
+      416,
+      384,
+      1203,
+      661
+    ],
+    "category": "Picture",
+    "text": ""
+  },
+  {
+    "bbox": [
+      754,
+      633,
+      908,
+      667
+    ],
+    "category": "Caption",
+    "text": "Hình 4.14"
+  },
+  {
+    "bbox": [
+      166,
+      677,
+      1506,
+      775
+    ],
+    "category": "Text",
+    "text": "Ví dụ 2. Cho nửa đường tròn với đường kính $AB = 2R$. Gọi $M$ và $N$ là hai điểm trên nửa đường tròn sao cho hai dây cung $AM$ và $BN$ cắt nhau tại một điểm $I$."
+  },
+  {
+    "bbox": [
+      166,
+      786,
+      818,
+      843
+    ],
+    "category": "Text",
+    "text": "a) Chứng minh rằng $\\overrightarrow{AI} \\cdot \\overrightarrow{AM} = \\overrightarrow{AI} \\cdot \\overrightarrow{AB}$."
+  },
+  {
+    "bbox": [
+      166,
+      855,
+      732,
+      910
+    ],
+    "category": "Text",
+    "text": "b) Tính $\\overrightarrow{AI} \\cdot \\overrightarrow{AM} + \\overrightarrow{BI} \\cdot \\overrightarrow{BN}$ theo $R$."
+  },
+  {
+    "bbox": [
+      166,
+      932,
+      245,
+      971
+    ],
+    "category": "Text",
+    "text": "Giải"
+  },
+  {
+    "bbox": [
+      166,
+      990,
+      888,
+      1095
+    ],
+    "category": "Text",
+    "text": "a) Do $M$ thuộc nửa đường tròn với đường kính $AB$ nên $\\overrightarrow{AMB} = 90^\\circ$ (H.4.15a)."
+  },
+  {
+    "bbox": [
+      215,
+      1116,
+      890,
+      1235
+    ],
+    "category": "Text",
+    "text": "Suy ra $AM = AB \\cdot \\cos \\overrightarrow{BAM}$. Từ đó, để ý rằng $\\overrightarrow{BAM} = (\\overrightarrow{AI}; \\overrightarrow{AB})$, ta có"
+  },
+  {
+    "bbox": [
+      221,
+      1258,
+      1458,
+      1317
+    ],
+    "category": "Formula",
+    "text": "$$ \\overrightarrow{AI} \\cdot \\overrightarrow{AM} = |\\overrightarrow{AI}| \\cdot |\\overrightarrow{AM}| \\cdot \\cos(\\overrightarrow{AI}; \\overrightarrow{AM}) = AI \\cdot AM = AI \\cdot AB \\cdot \\cos \\overrightarrow{BAM} = \\overrightarrow{AI} \\cdot \\overrightarrow{AB}. $$"
+  },
+  {
+    "bbox": [
+      166,
+      1342,
+      1309,
+      1400
+    ],
+    "category": "Text",
+    "text": "b) Tương tự như phần a), ta cũng được $\\overrightarrow{BI} \\cdot \\overrightarrow{BN} = \\overrightarrow{BI} \\cdot \\overrightarrow{BA} = -\\overrightarrow{BI} \\cdot \\overrightarrow{AB}$."
+  },
+  {
+    "bbox": [
+      215,
+      1418,
+      1224,
+      1541
+    ],
+    "category": "Formula",
+    "text": "$$ \\begin{aligned} \\text{Suy ra } \\overrightarrow{AI} \\cdot \\overrightarrow{AM} + \\overrightarrow{BI} \\cdot \\overrightarrow{BN} &= \\overrightarrow{AI} \\cdot \\overrightarrow{AB} - \\overrightarrow{BI} \\cdot \\overrightarrow{AB} = \\overrightarrow{AB} \\cdot (\\overrightarrow{AI} - \\overrightarrow{BI}) \\\\ &= \\overrightarrow{AB} \\cdot (\\overrightarrow{AI} + \\overrightarrow{IB}) = \\overrightarrow{AB}^2 = 4R^2. \\end{aligned} $$"
+  },
+  {
+    "bbox": [
+      974,
+      872,
+      1463,
+      1160
+    ],
+    "category": "Picture",
+    "text": ""
+  },
+  {
+    "bbox": [
+      1134,
+      1192,
+      1304,
+      1226
+    ],
+    "category": "Caption",
+    "text": "Hình 4.15a"
+  },
+  {
+    "bbox": [
+      166,
+      1566,
+      1508,
+      1735
+    ],
+    "category": "Text",
+    "text": "Nhận xét. Một cách khái quát, ta chứng minh được $\\vec{a} \\cdot \\vec{b} = \\vec{a} \\cdot \\vec{b'}$, trong đó $\\vec{b'}$ là hình chiếu vuông góc của vecto $\\vec{b}$ trên giá của vecto $\\vec{a}$ (H.4.15b). Kết quả này được gọi là định lí chiếu."
+  },
+  {
+    "bbox": [
+      318,
+      1740,
+      696,
+      2070
+    ],
+    "category": "Picture",
+    "text": ""
+  },
+  {
+    "bbox": [
+      825,
+      1742,
+      1355,
+      2070
+    ],
+    "category": "Picture",
+    "text": ""
+  },
+  {
+    "bbox": [
+      754,
+      2086,
+      926,
+      2120
+    ],
+    "category": "Caption",
+    "text": "Hình 4.15b"
+  },
+  {
+    "bbox": [
+      166,
+      2197,
+      211,
+      2230
+    ],
+    "category": "Page-footer",
+    "text": "62"
+  }
+]

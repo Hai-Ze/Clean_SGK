@@ -1,0 +1,282 @@
+[
+  {
+    "bbox": [
+      147,
+      175,
+      1500,
+      271
+    ],
+    "category": "Text",
+    "text": "Chú ý. Khi $\\Delta$ vuông góc với $(P)$, ta còn nói $(P)$ vuông góc với $\\Delta$ hoặc $\\Delta$ và $(P)$ vuông góc với nhau, kí hiệu $\\Delta \\perp (P)$."
+  },
+  {
+    "bbox": [
+      115,
+      330,
+      188,
+      402
+    ],
+    "category": "Picture",
+    "text": ""
+  },
+  {
+    "bbox": [
+      192,
+      350,
+      1039,
+      438
+    ],
+    "category": "Text",
+    "text": "Nếu đường thẳng $\\Delta$ và mặt phẳng $(P)$ vuông góc với nhau thì chúng có cắt nhau hay không?"
+  },
+  {
+    "bbox": [
+      107,
+      491,
+      147,
+      532
+    ],
+    "category": "Picture",
+    "text": ""
+  },
+  {
+    "bbox": [
+      147,
+      489,
+      1039,
+      606
+    ],
+    "category": "Text",
+    "text": "» **H02.** Gấp tấm bìa cứng hình chữ nhật sao cho nếp gấp chia tấm bìa thành hai hình chữ nhật, sau đó đặt nó lên mặt bàn như Hình 7.11."
+  },
+  {
+    "bbox": [
+      147,
+      621,
+      1039,
+      708
+    ],
+    "category": "List-item",
+    "text": "a) Bằng cách trên, ta tạo được đường thẳng $AB$ vuông góc với hai đường thẳng nào thuộc mặt bàn?"
+  },
+  {
+    "bbox": [
+      147,
+      719,
+      1039,
+      850
+    ],
+    "category": "List-item",
+    "text": "b) Trên mặt bàn, qua điểm $A$ kẻ một đường thẳng $a$ tuỳ ý. Dùng ê ke, hãy kiểm tra trên mô hình xem $AB$ có vuông góc với $a$ hay không."
+  },
+  {
+    "bbox": [
+      147,
+      861,
+      641,
+      905
+    ],
+    "category": "Text",
+    "text": "Người ta chứng minh được rằng:"
+  },
+  {
+    "bbox": [
+      168,
+      958,
+      862,
+      1082
+    ],
+    "category": "Text",
+    "text": "Nếu một đường thẳng vuông góc với hai đường thẳng cắt nhau thuộc cùng một mặt phẳng thì nó vuông góc với mặt phẳng đó."
+  },
+  {
+    "bbox": [
+      1122,
+      347,
+      1445,
+      697
+    ],
+    "category": "Picture",
+    "text": ""
+  },
+  {
+    "bbox": [
+      1212,
+      706,
+      1343,
+      737
+    ],
+    "category": "Caption",
+    "text": "Hình 7.11"
+  },
+  {
+    "bbox": [
+      1056,
+      784,
+      1500,
+      1137
+    ],
+    "category": "Picture",
+    "text": ""
+  },
+  {
+    "bbox": [
+      1217,
+      1159,
+      1352,
+      1190
+    ],
+    "category": "Caption",
+    "text": "Hình 7.12"
+  },
+  {
+    "bbox": [
+      115,
+      1127,
+      188,
+      1198
+    ],
+    "category": "Picture",
+    "text": ""
+  },
+  {
+    "bbox": [
+      192,
+      1148,
+      1039,
+      1268
+    ],
+    "category": "Text",
+    "text": "Nếu một đường thẳng vuông góc với hai cạnh của một tam giác thì đường thẳng đó có vuông góc với cạnh còn lại hay không?"
+  },
+  {
+    "bbox": [
+      107,
+      1318,
+      147,
+      1359
+    ],
+    "category": "Picture",
+    "text": ""
+  },
+  {
+    "bbox": [
+      147,
+      1318,
+      1039,
+      1456
+    ],
+    "category": "Text",
+    "text": "» **Ví dụ 1.** Cho hình chóp $S.ABC$ có đáy là tam giác $ABC$ vuông tại $B$ và cạnh $SA$ vuông góc với các cạnh $AB, AC$. Chứng minh rằng $BC \\perp (SAB)$."
+  },
+  {
+    "bbox": [
+      147,
+      1473,
+      354,
+      1515
+    ],
+    "category": "Text",
+    "text": "**Giải.** (H.7.13)"
+  },
+  {
+    "bbox": [
+      147,
+      1519,
+      928,
+      1616
+    ],
+    "category": "Text",
+    "text": "Vì $SA$ vuông góc với hai đường thẳng $AB$ và $AC$ nên $SA \\perp (ABC)$. Suy ra $SA \\perp BC$."
+  },
+  {
+    "bbox": [
+      147,
+      1631,
+      753,
+      1673
+    ],
+    "category": "Text",
+    "text": "Tam giác $ABC$ vuông tại $B$ nên $BC \\perp BA$."
+  },
+  {
+    "bbox": [
+      147,
+      1677,
+      928,
+      1774
+    ],
+    "category": "Text",
+    "text": "Vì $BC$ vuông góc với hai đường thẳng $SA$ và $BA$ nên $BC \\perp (SAB)$."
+  },
+  {
+    "bbox": [
+      107,
+      1826,
+      147,
+      1867
+    ],
+    "category": "Picture",
+    "text": ""
+  },
+  {
+    "bbox": [
+      147,
+      1826,
+      1039,
+      1969
+    ],
+    "category": "Text",
+    "text": "» **Lpolation tập 1.** Cho hình chóp $S.ABCD$ có đáy $ABCD$ là hình bình hành tâm $O$, $SA = SC$ và $SB = SD$ (H.7.14). Chứng minh rằng $SO \\perp (ABCD)$."
+  },
+  {
+    "bbox": [
+      1118,
+      1226,
+      1463,
+      1627
+    ],
+    "category": "Picture",
+    "text": ""
+  },
+  {
+    "bbox": [
+      1217,
+      1648,
+      1352,
+      1679
+    ],
+    "category": "Caption",
+    "text": "Hình 7.13"
+  },
+  {
+    "bbox": [
+      1030,
+      1716,
+      1536,
+      2118
+    ],
+    "category": "Picture",
+    "text": ""
+  },
+  {
+    "bbox": [
+      1212,
+      2130,
+      1352,
+      2161
+    ],
+    "category": "Caption",
+    "text": "Hình 7.14"
+  },
+  {
+    "bbox": [
+      93,
+      2204,
+      135,
+      2239
+    ],
+    "category": "Page-footer",
+    "text": "32"
+  }
+]

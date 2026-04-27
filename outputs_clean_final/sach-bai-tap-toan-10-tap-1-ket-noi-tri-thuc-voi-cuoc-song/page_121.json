@@ -1,0 +1,210 @@
+[
+  {
+    "bbox": [
+      216,
+      182,
+      1306,
+      237
+    ],
+    "category": "Text",
+    "text": "Do Q thuộc đoạn $BN$ sao cho $BQ = xQN$ nên $\\overline{QB} = -x\\overline{QN}$. Suy ra"
+  },
+  {
+    "bbox": [
+      302,
+      250,
+      1376,
+      347
+    ],
+    "category": "Formula",
+    "text": "$$ (1+x)\\overline{AQ} = \\overline{AB} + x\\overline{AN} = \\overline{AB} + x(\\overline{AD} + \\overline{DN}) = \\left(1+\\frac{x}{2}\\right)\\overline{AB} + x\\overline{AD} $$"
+  },
+  {
+    "bbox": [
+      216,
+      362,
+      824,
+      458
+    ],
+    "category": "Formula",
+    "text": "$$ \\text{hay } \\overline{AQ} = \\frac{(2+x)}{2(1+x)}\\vec{u} + \\frac{x}{1+x}\\vec{v}. \\quad (2) $$"
+  },
+  {
+    "bbox": [
+      216,
+      473,
+      821,
+      567
+    ],
+    "category": "Text",
+    "text": "b) Từ (1) và (2) suy ra $A, P, Q$ thẳng hàng khi và chỉ khi"
+  },
+  {
+    "bbox": [
+      222,
+      575,
+      697,
+      779
+    ],
+    "category": "Formula",
+    "text": "$$ \\frac{2+x}{2(1+x)} : \\frac{1}{3} = \\frac{x}{1+x} : \\frac{1}{3} \\\\ \\Leftrightarrow \\frac{2+x}{2(1+x)} = \\frac{x}{1+x} \\Leftrightarrow x = 2. $$"
+  },
+  {
+    "bbox": [
+      216,
+      794,
+      821,
+      845
+    ],
+    "category": "Text",
+    "text": "Vậy với $x = 2$ thì $A, P, Q$ thẳng hàng."
+  },
+  {
+    "bbox": [
+      838,
+      364,
+      1506,
+      790
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      1098,
+      812,
+      1248,
+      845
+    ],
+    "category": "Caption",
+    "text": "Hình 4.43"
+  },
+  {
+    "bbox": [
+      166,
+      862,
+      1218,
+      915
+    ],
+    "category": "Text",
+    "text": "**4.63. HD.** Sử dụng kết quả Ví dụ 3, Bài 9, ta được $3\\overline{GG'} = 2\\overline{BA}$."
+  },
+  {
+    "bbox": [
+      166,
+      928,
+      840,
+      1078
+    ],
+    "category": "Text",
+    "text": "**4.64.** (H.4.44) a) Do $E$ là trung điểm của $AB$, $F$ là trung điểm của $CD$ nên $\\overline{AE} = \\overline{EB}$, $\\overline{FC} = \\overline{DF}$."
+  },
+  {
+    "bbox": [
+      216,
+      1098,
+      840,
+      1334
+    ],
+    "category": "Text",
+    "text": "Do $K$ là trung điểm của $AF$, $L$ là trung điểm của $CE$, $M$ là trung điểm của $BF$, $N$ là trung điểm của $DE$, nên theo kết quả của bài tập 4.12, Toán 10, Tập một, ta có"
+  },
+  {
+    "bbox": [
+      222,
+      1344,
+      804,
+      1397
+    ],
+    "category": "Formula",
+    "text": "$$ 2\\overline{KL} = \\overline{AE} + \\overline{FC} = \\overline{EB} + \\overline{DF} = 2\\overline{NM} $$"
+  },
+  {
+    "bbox": [
+      216,
+      1412,
+      840,
+      1514
+    ],
+    "category": "Text",
+    "text": "Suy ra $\\overline{KL} = \\overline{NM}$ và do đó $KLMN$ là một hình bình hành."
+  },
+  {
+    "bbox": [
+      216,
+      1530,
+      840,
+      1670
+    ],
+    "category": "Text",
+    "text": "b) Do $KLMN$ là hình bình hành và $I$ là giao điểm của $KM, LN$ nên $I$ là trung điểm chung của $KM, LN$."
+  },
+  {
+    "bbox": [
+      891,
+      928,
+      1520,
+      1600
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      1132,
+      1615,
+      1283,
+      1648
+    ],
+    "category": "Caption",
+    "text": "Hình 4.44"
+  },
+  {
+    "bbox": [
+      216,
+      1680,
+      1506,
+      1823
+    ],
+    "category": "Text",
+    "text": "Suy ra $2\\overline{EI} = \\overline{EN} + \\overline{EL} = \\frac{1}{2}\\overline{ED} + \\frac{1}{2}\\overline{EC} = \\overline{EF}$. Do đó $E, I, F$ thẳng hàng, hơn nữa $I$ là trung điểm của $EF$."
+  },
+  {
+    "bbox": [
+      166,
+      1837,
+      1432,
+      1929
+    ],
+    "category": "Text",
+    "text": "**4.65.** a) Do $M$ là trung điểm của $AB$ nên $\\overline{BM} = \\frac{1}{2}\\overline{BA} = -\\frac{1}{2}\\overline{AB}$ (H.4.45). (1)"
+  },
+  {
+    "bbox": [
+      216,
+      1934,
+      1508,
+      2028
+    ],
+    "category": "Text",
+    "text": "Gọi $E$ là hình chiếu vuông góc của $C$ trên $AD$. Khi đó tử giác $ABCE$ là một hình chữ nhật."
+  },
+  {
+    "bbox": [
+      216,
+      2035,
+      1432,
+      2124
+    ],
+    "category": "Formula",
+    "text": "$$ \\text{Suy ra } EA = CB = 1 = \\frac{1}{3}DA \\text{ và do đó } \\overline{CB} = \\overline{EA} = \\frac{1}{3}\\overline{DA} = -\\frac{1}{3}\\overline{AD}. \\quad (2) $$"
+  },
+  {
+    "bbox": [
+      169,
+      2197,
+      229,
+      2230
+    ],
+    "category": "Page-footer",
+    "text": "120"
+  }
+]

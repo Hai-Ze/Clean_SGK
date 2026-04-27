@@ -1,0 +1,151 @@
+[
+  {
+    "bbox": [
+      183,
+      204,
+      1052,
+      247
+    ],
+    "category": "List-item",
+    "text": "- Tính phương sai, độ lệch chuẩn, khoảng biến thiên (H.T.7)."
+  },
+  {
+    "bbox": [
+      183,
+      262,
+      1462,
+      843
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      1078,
+      882,
+      1190,
+      912
+    ],
+    "category": "Caption",
+    "text": "Hình T.7"
+  },
+  {
+    "bbox": [
+      183,
+      940,
+      1251,
+      983
+    ],
+    "category": "Text",
+    "text": "**Chú ý.** Để tính $\\hat{s}^2$ và $\\hat{s}$ ta thay VARP bởi VAR và thay STDEVP bởi STDEV."
+  },
+  {
+    "bbox": [
+      183,
+      1003,
+      1034,
+      1043
+    ],
+    "category": "Section-header",
+    "text": "b) Dùng chức năng phân tích dữ liệu trên thanh công cụ"
+  },
+  {
+    "bbox": [
+      183,
+      1060,
+      886,
+      1229
+    ],
+    "category": "Text",
+    "text": "Ngoài các hàm tính các số đặc trưng riêng lẻ, phần mềm bảng tính cho phép in ra một bảng tổng hợp gồm nhiều số đặc trưng khác nhau. Cách thực hiện như sau:"
+  },
+  {
+    "bbox": [
+      226,
+      1243,
+      619,
+      1283
+    ],
+    "category": "List-item",
+    "text": "1. Nhập số liệu vào một cột."
+  },
+  {
+    "bbox": [
+      226,
+      1298,
+      815,
+      1373
+    ],
+    "category": "List-item",
+    "text": "2. Trên menu chọn Tools → Data Analysis → Descriptive Statistics."
+  },
+  {
+    "bbox": [
+      226,
+      1388,
+      886,
+      1576
+    ],
+    "category": "List-item",
+    "text": "3. Ati Input Range chọn vùng dữ liệu (A1: A46). Nháy chọn Label in first row. Ati Output Range chọn một ô trống để xác định vị trí intelecti kết quả tích và nháy chọn Summary statistics."
+  },
+  {
+    "bbox": [
+      183,
+      1595,
+      273,
+      1634
+    ],
+    "category": "Section-header",
+    "text": "Chú ý"
+  },
+  {
+    "bbox": [
+      183,
+      1651,
+      886,
+      1823
+    ],
+    "category": "Text",
+    "text": "- Trong hình bên, phương sai và độ lệch chuẩn tính theo công thức tính $\\hat{s}^2$ và $\\hat{s}$ tương ứng. Có một vài số đặc trưng chưa được giới thiệu trong phạm vi Toán 10."
+  },
+  {
+    "bbox": [
+      183,
+      1840,
+      886,
+      1925
+    ],
+    "category": "Text",
+    "text": "- Để tính những số đặc trưng cho hai mẫu số liệu ta nhập số liệu vào hai cột và tiến hành tương tự."
+  },
+  {
+    "bbox": [
+      949,
+      1290,
+      1465,
+      2010
+    ],
+    "category": "Table",
+    "text": "<table><thead><tr><th colspan=\"2\">Diem thi</th></tr></thead><tbody><tr><td>Mean</td><td>63.1333333</td></tr><tr><td>Standard Error</td><td>1.70014854</td></tr><tr><td>Median</td><td>65</td></tr><tr><td>Mode</td><td>60</td></tr><tr><td>Standard Deviation</td><td>11.4049431</td></tr><tr><td>Sample Variance</td><td>130.072727</td></tr><tr><td>Kurtosis</td><td>2.43808457</td></tr><tr><td>Knewness</td><td>-0.7116263</td></tr><tr><td>Range</td><td>61</td></tr><tr><td>Minimum</td><td>29</td></tr><tr><td>Maximum</td><td>90</td></tr><tr><td>Sum</td><td>2841</td></tr><tr><td>Count</td><td>45</td></tr></tbody></table>"
+  },
+  {
+    "bbox": [
+      1174,
+      2051,
+      1286,
+      2081
+    ],
+    "category": "Caption",
+    "text": "Hình T.8"
+  },
+  {
+    "bbox": [
+      1470,
+      2153,
+      1516,
+      2185
+    ],
+    "category": "Page-footer",
+    "text": "101"
+  }
+]

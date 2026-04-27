@@ -1,0 +1,297 @@
+[
+  {
+    "bbox": [
+      135,
+      135,
+      311,
+      233
+    ],
+    "category": "Page-header",
+    "text": "Bài 11"
+  },
+  {
+    "bbox": [
+      392,
+      161,
+      1253,
+      235
+    ],
+    "category": "Page-header",
+    "text": "HAI ĐƯỜNG THỂNG SONG SONG"
+  },
+  {
+    "bbox": [
+      188,
+      405,
+      406,
+      451
+    ],
+    "category": "Section-header",
+    "text": "THUẬT NGỮ"
+  },
+  {
+    "bbox": [
+      188,
+      457,
+      451,
+      531
+    ],
+    "category": "List-item",
+    "text": "- Hai đường thẳng đồng phẳng"
+  },
+  {
+    "bbox": [
+      188,
+      535,
+      451,
+      605
+    ],
+    "category": "List-item",
+    "text": "- Hai đường thẳng chéo nhau"
+  },
+  {
+    "bbox": [
+      490,
+      399,
+      855,
+      451
+    ],
+    "category": "Section-header",
+    "text": "KIẾN THỨC, KĨ NĂNG"
+  },
+  {
+    "bbox": [
+      490,
+      457,
+      1446,
+      531
+    ],
+    "category": "List-item",
+    "text": "- NHận biết vị trí tương đối của hai đường thẳng trong không gian: hai đường thẳng trùng nhau, song song, cắt nhau, chéo nhau."
+  },
+  {
+    "bbox": [
+      490,
+      535,
+      1446,
+      609
+    ],
+    "category": "List-item",
+    "text": "- Giải thích tính chất cơ bản của hai đường thẳng song song trong không gian."
+  },
+  {
+    "bbox": [
+      490,
+      611,
+      1446,
+      686
+    ],
+    "category": "List-item",
+    "text": "- Vận dụng kiến thức về hai đường thẳng song song để mô tả một số hình ảnh trong thực tiễn."
+  },
+  {
+    "bbox": [
+      148,
+      747,
+      814,
+      1033
+    ],
+    "category": "Text",
+    "text": "Để giải quyết vấn đề tắc đường ở các thành phố lớn, có rất nhiều giải pháp được đưa ra. Trong đó giải pháp xây dựng các hệ thống cầu vượt, đường hoặc đường sát trên cao đã và đang được đưa vào thực tế ở Việt Nam. Toán học mô tả vị trí tương quan giữa các tuyến đường trên như thế nào?"
+  },
+  {
+    "bbox": [
+      875,
+      758,
+      1488,
+      1124
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      1132,
+      1144,
+      1268,
+      1176
+    ],
+    "category": "Caption",
+    "text": "Hình 4.13"
+  },
+  {
+    "bbox": [
+      148,
+      1198,
+      1033,
+      1261
+    ],
+    "category": "Section-header",
+    "text": "1. VỊ TRÍ TƯƠNG ĐỐI CỦA HAI ĐƯỜNG THỂNG"
+  },
+  {
+    "bbox": [
+      148,
+      1290,
+      1253,
+      1333
+    ],
+    "category": "Text",
+    "text": "H01. Quan sát bốn tuyến đường trong Hình 4.13 và trả lời các câu hỏi sau:"
+  },
+  {
+    "bbox": [
+      148,
+      1344,
+      679,
+      1389
+    ],
+    "category": "List-item",
+    "text": "a) Hai tuyến đường nào giao nhau?"
+  },
+  {
+    "bbox": [
+      148,
+      1398,
+      775,
+      1445
+    ],
+    "category": "List-item",
+    "text": "b) Hai tuyến đường nào không giao nhau?"
+  },
+  {
+    "bbox": [
+      148,
+      1454,
+      685,
+      1501
+    ],
+    "category": "List-item",
+    "text": "c) Hai tuyến đường nào song song?"
+  },
+  {
+    "bbox": [
+      170,
+      1557,
+      855,
+      1600
+    ],
+    "category": "Text",
+    "text": "Cho hai đường thẳng $a$ và $b$ trong không gian."
+  },
+  {
+    "bbox": [
+      170,
+      1608,
+      1482,
+      1692
+    ],
+    "category": "List-item",
+    "text": "- Nếu $a$ và $b$ cùng nằm trong một mặt phẳng thì ta nói $a$ và $b$ đồng phẳng. Khi đó, $a$ và $b$ có thể cắt nhau, song song với nhau hoặc trùng nhau."
+  },
+  {
+    "bbox": [
+      170,
+      1700,
+      1477,
+      1784
+    ],
+    "category": "List-item",
+    "text": "- Nếu $a$ và $b$ không cùng nằm trong bất kì mặt phẳng nào thì ta nói $a$ và $b$ chéo nhau. Khi đó, ta cũng nói $a$ chéo với $b$, hoặc $b$ chéo với $a$."
+  },
+  {
+    "bbox": [
+      177,
+      1859,
+      521,
+      2037
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      197,
+      2048,
+      412,
+      2134
+    ],
+    "category": "Caption",
+    "text": "$a \\cap b = \\{M\\}$\n$a$ cắt $b$ tại $M$"
+  },
+  {
+    "bbox": [
+      488,
+      1859,
+      832,
+      2037
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      488,
+      2048,
+      757,
+      2136
+    ],
+    "category": "Caption",
+    "text": "$a // b$\n$a$ song song với $b$"
+  },
+  {
+    "bbox": [
+      798,
+      1859,
+      1142,
+      2037
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      846,
+      2048,
+      1038,
+      2136
+    ],
+    "category": "Caption",
+    "text": "$a = b$\n$a$ trùng với $b$"
+  },
+  {
+    "bbox": [
+      1174,
+      1848,
+      1517,
+      2048
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      1255,
+      2061,
+      1392,
+      2093
+    ],
+    "category": "Caption",
+    "text": "Hình 4.15"
+  },
+  {
+    "bbox": [
+      557,
+      2155,
+      695,
+      2187
+    ],
+    "category": "Caption",
+    "text": "Hình 4.14"
+  },
+  {
+    "bbox": [
+      94,
+      2204,
+      135,
+      2238
+    ],
+    "category": "Page-footer",
+    "text": "78"
+  }
+]

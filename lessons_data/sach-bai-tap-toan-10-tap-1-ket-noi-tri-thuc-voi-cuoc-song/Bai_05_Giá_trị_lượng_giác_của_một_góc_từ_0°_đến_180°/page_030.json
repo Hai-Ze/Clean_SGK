@@ -1,0 +1,172 @@
+[
+  {
+    "bbox": [
+      176,
+      192,
+      1445,
+      348
+    ],
+    "category": "Page-header",
+    "text": "CHƯƠNG III HỆ THỨC LƯỢNG TRONG TAM GIÁC"
+  },
+  {
+    "bbox": [
+      608,
+      552,
+      1003,
+      627
+    ],
+    "category": "Section-header",
+    "text": "BÀI 5"
+  },
+  {
+    "bbox": [
+      320,
+      652,
+      1299,
+      790
+    ],
+    "category": "Section-header",
+    "text": "GIÁ TRỊ LƯỢNG GIÁC CỦA MỘT GÓC TỪ 0° ĐẾN 180°"
+  },
+  {
+    "bbox": [
+      140,
+      867,
+      569,
+      913
+    ],
+    "category": "Section-header",
+    "text": "A – Kiến thức cần nhớ"
+  },
+  {
+    "bbox": [
+      140,
+      952,
+      747,
+      1119
+    ],
+    "category": "List-item",
+    "text": "1. palette $M(x_0; y_0)$ nằm trên nửa đường tròn đơn vị sao cho $\\overarc{xOM} = \\alpha$ (H.3.1)."
+  },
+  {
+    "bbox": [
+      188,
+      1135,
+      304,
+      1175
+    ],
+    "category": "Text",
+    "text": "Khi đó:"
+  },
+  {
+    "bbox": [
+      194,
+      1199,
+      566,
+      1244
+    ],
+    "category": "Formula",
+    "text": "$$ \\sin \\alpha = y_0, \\cos \\alpha = x_0, $$"
+  },
+  {
+    "bbox": [
+      192,
+      1273,
+      622,
+      1363
+    ],
+    "category": "Formula",
+    "text": "$$ \\tan \\alpha = \\frac{\\sin \\alpha}{\\cos \\alpha} \\quad (\\alpha \\neq 90^{\\circ}), $$"
+  },
+  {
+    "bbox": [
+      192,
+      1392,
+      766,
+      1479
+    ],
+    "category": "Formula",
+    "text": "$$ \\cot \\alpha = \\frac{\\cos \\alpha}{\\sin \\alpha} \\quad (\\alpha \\neq 0^{\\circ}, \\alpha \\neq 180^{\\circ}), $$"
+  },
+  {
+    "bbox": [
+      192,
+      1503,
+      779,
+      1593
+    ],
+    "category": "Formula",
+    "text": "$$ \\tan \\alpha = \\frac{1}{\\cot \\alpha} \\quad (\\alpha \\notin \\{0^{\\circ}; 90^{\\circ}; 180^{\\circ}\\}). $$"
+  },
+  {
+    "bbox": [
+      140,
+      1638,
+      759,
+      1681
+    ],
+    "category": "List-item",
+    "text": "2. Khi $\\alpha = 0^{\\circ}$ thì $\\sin \\alpha = 0, \\cos \\alpha = 1$."
+  },
+  {
+    "bbox": [
+      188,
+      1719,
+      773,
+      1762
+    ],
+    "category": "Text",
+    "text": "Khi $\\alpha = 90^{\\circ}$ thì $\\sin \\alpha = 1, \\cos \\alpha = 0$."
+  },
+  {
+    "bbox": [
+      188,
+      1799,
+      1374,
+      1843
+    ],
+    "category": "Text",
+    "text": "Khi $0^{\\circ} < \\alpha < 90^{\\circ}$ thì $0 < \\sin \\alpha < 1, 0 < \\cos \\alpha < 1, \\tan \\alpha > 0$ và $\\cot \\alpha > 0$."
+  },
+  {
+    "bbox": [
+      188,
+      1881,
+      1435,
+      1924
+    ],
+    "category": "Text",
+    "text": "Khi $90^{\\circ} < \\alpha < 180^{\\circ}$ thì $0 < \\sin \\alpha < 1, -1 < \\cos \\alpha < 0, \\tan \\alpha < 0$ và $\\cot \\alpha < 0$."
+  },
+  {
+    "bbox": [
+      820,
+      965,
+      1482,
+      1405
+    ],
+    "category": "Picture",
+    "text": ""
+  },
+  {
+    "bbox": [
+      1082,
+      1446,
+      1211,
+      1481
+    ],
+    "category": "Caption",
+    "text": "Hình 3.1"
+  },
+  {
+    "bbox": [
+      1440,
+      2197,
+      1484,
+      2230
+    ],
+    "category": "Page-footer",
+    "text": "29"
+  }
+]

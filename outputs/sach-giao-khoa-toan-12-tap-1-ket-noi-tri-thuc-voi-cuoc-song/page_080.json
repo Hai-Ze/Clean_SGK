@@ -1,0 +1,162 @@
+[
+  {
+    "bbox": [
+      151,
+      157,
+      218,
+      192
+    ],
+    "category": "Section-header",
+    "text": "Giải"
+  },
+  {
+    "bbox": [
+      151,
+      222,
+      1499,
+      427
+    ],
+    "category": "List-item",
+    "text": "a) Cỡ mẫu là $n = 3 + 12 + 15 + 8 = 38$. Gọi $x_1, \\dots, x_{38}$ là thời gian chờ khám bệnh của 38 bệnh nhân này và giả sử rằng dãy số liệu gốc này đã được sắp xếp theo thứ tự tăng dẫn. Tứ phân vị thứ nhất của mẫu số liệu gốc là $x_{10}$ nên nhóm chứa tức phân vị thứ nhất là nhóm $[5; 10)$ và ta có:"
+  },
+  {
+    "bbox": [
+      627,
+      442,
+      1020,
+      566
+    ],
+    "category": "Formula",
+    "text": "$$\nQ_1 = 5 + \\left[ \\frac{\\frac{38}{4} - 3}{12} \\right] \\cdot 5 \\approx 7,71.\n$$"
+  },
+  {
+    "bbox": [
+      193,
+      598,
+      1498,
+      688
+    ],
+    "category": "Text",
+    "text": "Tứ phân vị thứ ba của mẫu số liệu gốc là $x_{29}$ nên nhóm chứa tức phân vị thứ ba là nhóm $[10; 15)$ và ta có:"
+  },
+  {
+    "bbox": [
+      590,
+      704,
+      1058,
+      829
+    ],
+    "category": "Formula",
+    "text": "$$\nQ_3 = 10 + \\left[ \\frac{\\frac{3 \\cdot 38}{4} - 15}{15} \\right] \\cdot 5 = 14,5.\n$$"
+  },
+  {
+    "bbox": [
+      193,
+      875,
+      1479,
+      920
+    ],
+    "category": "Text",
+    "text": "Vậy khoảng tức phân vị của mẫu số liệu ghép nhóm là: $\\Delta_Q = Q_3 - Q_1 \\approx 14,5 - 7,71 = 6,79$."
+  },
+  {
+    "bbox": [
+      151,
+      946,
+      1498,
+      1039
+    ],
+    "category": "List-item",
+    "text": "b) Do $\\Delta_Q = 6,79 < 9,23$ nên thời gian chờ của bệnh nhân tại phòng khám Y phân tán hơn thời gian chờ của bệnh nhân tại phòng khám X."
+  },
+  {
+    "bbox": [
+      107,
+      1072,
+      1498,
+      1166
+    ],
+    "category": "Text",
+    "text": "Luyên tập 2. Một người ghi lại thời gian đàm thoại của một số cuộc gọi cho kết quả như bảng sau:"
+  },
+  {
+    "bbox": [
+      394,
+      1192,
+      1251,
+      1507
+    ],
+    "category": "Table",
+    "text": "<table><thead><tr><td>Thời gian t (phút)</td><td>Số cuộc gọi</td></tr></thead><tbody><tr><td>0 ≤ t < 1</td><td>8</td></tr><tr><td>1 ≤ t < 2</td><td>17</td></tr><tr><td>2 ≤ t < 3</td><td>25</td></tr><tr><td>3 ≤ t < 4</td><td>20</td></tr><tr><td>4 ≤ t < 5</td><td>10</td></tr></tbody></table>"
+  },
+  {
+    "bbox": [
+      151,
+      1548,
+      983,
+      1591
+    ],
+    "category": "Text",
+    "text": "Tính khoảng tức phân vị của mẫu số liệu ghép nhóm trên."
+  },
+  {
+    "bbox": [
+      107,
+      1622,
+      1498,
+      1714
+    ],
+    "category": "Text",
+    "text": "Vận dụng. Hãy giải bài toán trong tình huống mở đầu bằng cách sử dụng khoảng biến thiên và khoảng tức phân vị của mẫu số liệu ghép nhóm."
+  },
+  {
+    "bbox": [
+      151,
+      1773,
+      308,
+      1827
+    ],
+    "category": "Section-header",
+    "text": "BÀI TẬP"
+  },
+  {
+    "bbox": [
+      151,
+      1869,
+      1498,
+      1964
+    ],
+    "category": "List-item",
+    "text": "3.1. Thống kê số thẻ vàng của mỗi câu lạc bộ trong giải ngoại hạng Anh夏季 giải 2021 – 2022 cho kết quả như sau:"
+  },
+  {
+    "bbox": [
+      193,
+      1993,
+      1396,
+      2080
+    ],
+    "category": "Text",
+    "text": "101 79 79 78 75 73 68 67 67 63\n63 61 60 59 57 55 55 50 47 42."
+  },
+  {
+    "bbox": [
+      1140,
+      2116,
+      1498,
+      2153
+    ],
+    "category": "Text",
+    "text": "(Theo premierleague.com)"
+  },
+  {
+    "bbox": [
+      94,
+      2211,
+      134,
+      2243
+    ],
+    "category": "Page-footer",
+    "text": "78"
+  }
+]

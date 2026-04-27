@@ -1,0 +1,212 @@
+[
+  {
+    "bbox": [
+      182,
+      174,
+      721,
+      223
+    ],
+    "category": "Text",
+    "text": "b) Tính xác suất của các biến cố:"
+  },
+  {
+    "bbox": [
+      182,
+      231,
+      1021,
+      281
+    ],
+    "category": "Text",
+    "text": "A: “Trong ba lần gieo có hai lần sấp, một lần ngửa”;"
+  },
+  {
+    "bbox": [
+      182,
+      290,
+      906,
+      340
+    ],
+    "category": "Text",
+    "text": "B: “Trong ba lần gieo có ít nhất một lần sấp”."
+  },
+  {
+    "bbox": [
+      139,
+      360,
+      213,
+      398
+    ],
+    "category": "Text",
+    "text": "**Giải**"
+  },
+  {
+    "bbox": [
+      182,
+      414,
+      1219,
+      464
+    ],
+    "category": "Text",
+    "text": "a) Kí hiệu S là đồng tiền ra mặt sấp, N là đồng tiền ra mặt ngửa."
+  },
+  {
+    "bbox": [
+      182,
+      473,
+      538,
+      522
+    ],
+    "category": "Text",
+    "text": "Ta có sơ đồ hình cây:"
+  },
+  {
+    "bbox": [
+      182,
+      524,
+      1421,
+      881
+    ],
+    "category": "Picture",
+    "text": ""
+  },
+  {
+    "bbox": [
+      182,
+      899,
+      1246,
+      944
+    ],
+    "category": "Text",
+    "text": "Các nhánh cây là: SSS, SSN, SNS, SNN, NSS, NSN, NNS, NNN."
+  },
+  {
+    "bbox": [
+      182,
+      960,
+      1267,
+      1005
+    ],
+    "category": "Text",
+    "text": "Vậy $\\Omega = \\{SSS; SSN; SNS; SNN; NSS; NSN; NNS; NNN\\}$, $n(\\Omega) = 8$."
+  },
+  {
+    "bbox": [
+      182,
+      1022,
+      980,
+      1111
+    ],
+    "category": "Formula",
+    "text": "$$ \\text{b) } A = \\{SSN; SNS; NSS\\}, n(A) = 3. \\text{ Vậy } P(A) = \\frac{3}{8}. $$"
+  },
+  {
+    "bbox": [
+      195,
+      1134,
+      1336,
+      1224
+    ],
+    "category": "Formula",
+    "text": "$$ B = \\{SSS; SSN; SNS; SNN; NSS; NSN; NNS\\}, n(B) = 7. \\text{ Vậy } P(B) = \\frac{7}{8}. $$"
+  },
+  {
+    "bbox": [
+      135,
+      1253,
+      1454,
+      1347
+    ],
+    "category": "Text",
+    "text": "**Ví dụ 3.** Gieo ba con xúc xắc cân đối. Tính xác suất để có ít nhất một con xúc xắc xuất hiện mặt 6 chấm."
+  },
+  {
+    "bbox": [
+      139,
+      1369,
+      213,
+      1407
+    ],
+    "category": "Text",
+    "text": "**Giải**"
+  },
+  {
+    "bbox": [
+      182,
+      1422,
+      1276,
+      1470
+    ],
+    "category": "Text",
+    "text": "Gọi E là biến cố “Có ít nhất một con xúc xắc xuất hiện mặt 6 chấm”."
+  },
+  {
+    "bbox": [
+      182,
+      1483,
+      1399,
+      1531
+    ],
+    "category": "Text",
+    "text": "Ta có $\\Omega = \\{(a; b; c), 1 \\le a, b, c \\le 6\\}$. Theo quy tắc nhân $n(\\Omega) = 6 \\cdot 6 \\cdot 6 = 216$."
+  },
+  {
+    "bbox": [
+      182,
+      1548,
+      1454,
+      1639
+    ],
+    "category": "Text",
+    "text": "Tuy nhiên khó kiểm đếm trực tiếp được $n(E)$. Ta chuyển qua tính xác suất của biến cố đối."
+  },
+  {
+    "bbox": [
+      182,
+      1658,
+      1454,
+      1751
+    ],
+    "category": "Text",
+    "text": "Ta có $\\bar{E}$: “Không có con xúc xắc nào xuất hiện mặt 6 chấm” là biến cố đối của E."
+  },
+  {
+    "bbox": [
+      182,
+      1768,
+      1263,
+      1825
+    ],
+    "category": "Text",
+    "text": "$\\bar{E} = \\{(i; j; k), 1 \\le i, j, k \\le 5\\}$. Theo quy tắc nhân $n(\\bar{E}) = 5 \\cdot 5 \\cdot 5 = 125$."
+  },
+  {
+    "bbox": [
+      182,
+      1847,
+      402,
+      1939
+    ],
+    "category": "Formula",
+    "text": "$$ P(\\bar{E}) = \\frac{125}{216}. $$"
+  },
+  {
+    "bbox": [
+      182,
+      1960,
+      862,
+      2053
+    ],
+    "category": "Formula",
+    "text": "$$ \\text{Do đó } P(E) = 1 - P(\\bar{E}) = 1 - \\frac{125}{216} = \\frac{91}{216}. $$"
+  },
+  {
+    "bbox": [
+      1413,
+      2159,
+      1454,
+      2193
+    ],
+    "category": "Page-footer",
+    "text": "65"
+  }
+]

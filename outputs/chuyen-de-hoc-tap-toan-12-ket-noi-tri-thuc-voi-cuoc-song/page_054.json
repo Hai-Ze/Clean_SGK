@@ -1,0 +1,272 @@
+[
+  {
+    "bbox": [
+      151,
+      158,
+      218,
+      193
+    ],
+    "category": "Section-header",
+    "text": "Giải"
+  },
+  {
+    "bbox": [
+      151,
+      223,
+      853,
+      267
+    ],
+    "category": "Text",
+    "text": "a) Sức mua của 1 triệu đồng sau 3 năm nữa là:"
+  },
+  {
+    "bbox": [
+      522,
+      286,
+      1129,
+      339
+    ],
+    "category": "Formula",
+    "text": "$$\nA = 1 \\cdot (1 - 0,04)^3 = 0,884736 \\text{ (triệu đồng).}\n$$"
+  },
+  {
+    "bbox": [
+      193,
+      360,
+      1250,
+      403
+    ],
+    "category": "Text",
+    "text": "Vậy sau 3 năm nữa thì sức mua của 1 triệu đồng chỉ còn 884 736 đồng."
+  },
+  {
+    "bbox": [
+      151,
+      424,
+      1171,
+      475
+    ],
+    "category": "Text",
+    "text": "b) Ta có: $A = 0,9; P = 1; n = 2$. Do đó, từ công thức $A = P(1-g)^2$ suy ra"
+  },
+  {
+    "bbox": [
+      607,
+      473,
+      1039,
+      562
+    ],
+    "category": "Formula",
+    "text": "$$\ng = 1 - \\sqrt{\\frac{A}{P}} = 1 - \\sqrt{\\frac{0,9}{1}} \\approx 0,051.\n$$"
+  },
+  {
+    "bbox": [
+      193,
+      583,
+      1013,
+      626
+    ],
+    "category": "Text",
+    "text": "Vậy tỉ lệ lạm phát trung bình hằng năm là khoảng 5,1%."
+  },
+  {
+    "bbox": [
+      107,
+      657,
+      1499,
+      742
+    ],
+    "category": "Text",
+    "text": "L induy tập 4. Giả sử tỉ lệ lạm phát trung bình hằng năm là 4%. Sử dụng công thức tính sức mua ở Ví dụ 4, hãy cho biết mất bao nhiêu năm thì sức mua giảm xuống chỉ còn một nữa?"
+  },
+  {
+    "bbox": [
+      151,
+      777,
+      900,
+      831
+    ],
+    "category": "Section-header",
+    "text": "b) Các giá trị thực chất có tính đến lạm phát"
+  },
+  {
+    "bbox": [
+      151,
+      844,
+      1498,
+      931
+    ],
+    "category": "Text",
+    "text": "Nếu $r$ là lãi suất năm của thị trường (biểu thị dưới dạng số thập phân), 1 đồng đầu tư vào đầu năm sẽ trở thành $(1 + r)$ đồng vào cuối năm."
+  },
+  {
+    "bbox": [
+      151,
+      931,
+      1493,
+      1032
+    ],
+    "category": "Text",
+    "text": "Tuy nhiên, nếu tỉ lệ lạm phát của nền kinh tế là $g$, thì sức mua của $(1 + r)$ đồng chỉ là $\\frac{1+r}{1+g}$.\nTừ đó, lãi suất thực là"
+  },
+  {
+    "bbox": [
+      677,
+      1024,
+      1014,
+      1122
+    ],
+    "category": "Formula",
+    "text": "$$\nr_{thuc} = \\frac{1+r}{1+g} - 1 = \\frac{r-g}{1+g}.\n$$"
+  },
+  {
+    "bbox": [
+      151,
+      1143,
+      1496,
+      1229
+    ],
+    "category": "Text",
+    "text": "Dễ thấy khi $g = 0$ thì $r_{thuc} = r$ và lãi suất thực dương nếu lãi suất gửi lớn hơn tỉ lệ lạm phát, lãi suất thực âm nếu lãi suất gửi nhỏ hơn tỉ lệ lạm phát."
+  },
+  {
+    "bbox": [
+      107,
+      1259,
+      1498,
+      1345
+    ],
+    "category": "Text",
+    "text": "Ví dụ 5. Anh Nam gửi tiết kiêm 500 triệu đồng kì hạn 12 tháng, với lãi suất năm là 9%. Giả sử tỉ lệ lạm phát của nền kinh tế năm đó là 4%. Cuối kì hạn gửi, anh Nam rút tiền cả vốn lẫn lãi."
+  },
+  {
+    "bbox": [
+      151,
+      1360,
+      1498,
+      1448
+    ],
+    "category": "List-item",
+    "text": "a) Thu nhập thực (tức là số tiền lãi thu được tính theo lãi suất thực, đã tính đến yếu tố lạm phát) cho khoản gửi tiết kiêm của anh Nam là bao nhiêu?"
+  },
+  {
+    "bbox": [
+      151,
+      1463,
+      1498,
+      1549
+    ],
+    "category": "List-item",
+    "text": "b) Thu nhập thực sau thuế của anh Nam là bao nhiêu, nếu giả sử anh Nam phải nộp thuế thu nhập cá nhân 10%?"
+  },
+  {
+    "bbox": [
+      151,
+      1580,
+      218,
+      1615
+    ],
+    "category": "Section-header",
+    "text": "Giải"
+  },
+  {
+    "bbox": [
+      151,
+      1638,
+      987,
+      1681
+    ],
+    "category": "Text",
+    "text": "Ta có: $P = 500$ (triệu đồng); $r = 9\\% = 0,09$; $g = 4\\% = 0,04$."
+  },
+  {
+    "bbox": [
+      151,
+      1696,
+      983,
+      1740
+    ],
+    "category": "Text",
+    "text": "a) Lãi suất thực cho khoản gửi tiết kiêm của anh Nam là:"
+  },
+  {
+    "bbox": [
+      598,
+      1755,
+      1087,
+      1843
+    ],
+    "category": "Formula",
+    "text": "$$\nr_{thuc} = \\frac{r-g}{1+g} = \\frac{0,09-0,04}{1+0,04} \\approx 0,048.\n$$"
+  },
+  {
+    "bbox": [
+      151,
+      1845,
+      668,
+      1885
+    ],
+    "category": "Text",
+    "text": "Vậy thu nhập thực của anh Nam là"
+  },
+  {
+    "bbox": [
+      612,
+      1893,
+      1038,
+      1936
+    ],
+    "category": "Formula",
+    "text": "$$\n500 \\cdot 0,048 = 24 \\text{ (triệu đồng).}\n$$"
+  },
+  {
+    "bbox": [
+      151,
+      1944,
+      900,
+      1987
+    ],
+    "category": "Text",
+    "text": "b) Lãi suất thực sau thuế khi chưa tính lạm phát là:"
+  },
+  {
+    "bbox": [
+      530,
+      2006,
+      1158,
+      2052
+    ],
+    "category": "Formula",
+    "text": "$$\nr_{sau\\ tax} = 9\\% \\cdot (100\\% - 10\\%) = 8,1\\% = 0,081.\n$$"
+  },
+  {
+    "bbox": [
+      151,
+      2065,
+      958,
+      2106
+    ],
+    "category": "Text",
+    "text": "Do đó thu nhập thực sau khi tính thuế của anh Nam là:"
+  },
+  {
+    "bbox": [
+      532,
+      2114,
+      1118,
+      2199
+    ],
+    "category": "Formula",
+    "text": "$$\n500 \\cdot \\frac{0,081 - 0,04}{1 + 0,04} \\approx 19,712 \\text{ (triệu đồng).}\n$$"
+  },
+  {
+    "bbox": [
+      94,
+      2208,
+      133,
+      2241
+    ],
+    "category": "Page-footer",
+    "text": "52"
+  }
+]

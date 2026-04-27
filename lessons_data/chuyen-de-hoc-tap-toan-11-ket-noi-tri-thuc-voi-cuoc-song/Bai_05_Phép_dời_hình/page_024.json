@@ -1,0 +1,262 @@
+[
+  {
+    "bbox": [
+      150,
+      157,
+      246,
+      197
+    ],
+    "category": "Section-header",
+    "text": "## Chú ý"
+  },
+  {
+    "bbox": [
+      150,
+      215,
+      1497,
+      306
+    ],
+    "category": "List-item",
+    "text": "* Phép biến hình $f$ trong Luyên tập trên có được bằng cách thực hiện liên tiếp phép đối xứng trục $Oy$ và phép tịnh tiến theo vecto $\\vec{u} = (0; 3)$."
+  },
+  {
+    "bbox": [
+      150,
+      316,
+      1143,
+      476
+    ],
+    "category": "List-item",
+    "text": "* Thực hiện liên tiếp hai phép dời hình $h$ và $g$ ($h$ trước, $g$ sau) ta cũng được một phép dời hình, tức là, nếu $h$ biến mỗi điểm $M$ thành điểm $M'$, $g$ biến điểm $M'$ thành $M''$, thì phép biến hình biến mỗi điểm $M$ thành điểm $M''$ cũng là một phép dời hình (H.1.35)."
+  },
+  {
+    "bbox": [
+      1207,
+      328,
+      1532,
+      515
+    ],
+    "category": "Picture",
+    "text": ""
+  },
+  {
+    "bbox": [
+      1327,
+      546,
+      1449,
+      575
+    ],
+    "category": "Caption",
+    "text": "Hình 1.35"
+  },
+  {
+    "bbox": [
+      106,
+      638,
+      1499,
+      767
+    ],
+    "category": "Text",
+    "text": ">> **Ví dụ 2.** Cho hình bình hành $ABCD$ có hai đường chéo cắt nhau tại $O$. Một đường thẳng đi qua $O$ (khác đường chéo) cắt các cạnh $AB$, $CD$ tương ứng tại $M, N$ (H.1.36). Chứng minh rằng hai tử giác $AMND$ và $CNMB$ bằng nhau."
+  },
+  {
+    "bbox": [
+      150,
+      786,
+      217,
+      820
+    ],
+    "category": "Section-header",
+    "text": "###"
+  },
+  {
+    "bbox": [
+      150,
+      849,
+      945,
+      893
+    ],
+    "category": "Text",
+    "text": "Ta có $O$ là trung điểm của các đường chéo $AC$ và $BD$."
+  },
+  {
+    "bbox": [
+      150,
+      905,
+      818,
+      950
+    ],
+    "category": "Text",
+    "text": "Ta có $\\overline{MAO} = \\overline{OCN}$, $AO = CO$, $\\overline{AOM} = \\overline{CON}$."
+  },
+  {
+    "bbox": [
+      150,
+      972,
+      772,
+      1012
+    ],
+    "category": "Text",
+    "text": "Do đó $\\Delta OAM = \\Delta OCN$, suy ra $OM = ON$."
+  },
+  {
+    "bbox": [
+      150,
+      1027,
+      1499,
+      1115
+    ],
+    "category": "Text",
+    "text": "Phép đối xứng tâm $O$ biến các điểm $A, M, N, D$ tương ứng thành các điểm $C, N, M, B$, do đó biến tử giác $AMND$ thành tử giác $CNMB$. vậy hai tử giác $AMND$ và $CNMB$ bằng nhau."
+  },
+  {
+    "bbox": [
+      1040,
+      744,
+      1458,
+      973
+    ],
+    "category": "Picture",
+    "text": ""
+  },
+  {
+    "bbox": [
+      1196,
+      985,
+      1317,
+      1014
+    ],
+    "category": "Caption",
+    "text": "Hình 1.36"
+  },
+  {
+    "bbox": [
+      106,
+      1176,
+      1419,
+      1220
+    ],
+    "category": "Text",
+    "text": ">> **Vận dụng.** Trong tình huống mở đầu, bằng quan sát (H.1.33), hãy chỉ ra phép dời hình:"
+  },
+  {
+    "bbox": [
+      150,
+      1234,
+      594,
+      1278
+    ],
+    "category": "List-item",
+    "text": "a) Biến Hình a) thành Hình b)."
+  },
+  {
+    "bbox": [
+      910,
+      1234,
+      1352,
+      1278
+    ],
+    "category": "List-item",
+    "text": "b) Biến Hình b) thành Hình c)."
+  },
+  {
+    "bbox": [
+      150,
+      1294,
+      594,
+      1338
+    ],
+    "category": "List-item",
+    "text": "c) Biến Hình a) thành Hình c)."
+  },
+  {
+    "bbox": [
+      910,
+      1294,
+      1352,
+      1338
+    ],
+    "category": "List-item",
+    "text": "d) Biến Hình c) thành Hình a)."
+  },
+  {
+    "bbox": [
+      150,
+      1461,
+      296,
+      1512
+    ],
+    "category": "Section-header",
+    "text": "## BÀI TẬP"
+  },
+  {
+    "bbox": [
+      150,
+      1523,
+      1499,
+      1613
+    ],
+    "category": "List-item",
+    "text": "1.16. Trong mặt phẳng toạ độ $Oy$, cho vecto $\\vec{u} = (0; 1)$. Những khẳng định nào trong các khẳng định sau là đúng?"
+  },
+  {
+    "bbox": [
+      235,
+      1627,
+      1267,
+      1673
+    ],
+    "category": "List-item",
+    "text": "a) Phép đối xứng trục $Oy$ biến mỗi điểm $M(x; y)$ thành điểm $M'(-x; y)$."
+  },
+  {
+    "bbox": [
+      235,
+      1685,
+      1347,
+      1733
+    ],
+    "category": "List-item",
+    "text": "b) Phép tịnh tiến theo vecto $\\vec{u}$ biến điểm $M'(-x; y)$ thành điểm $M''(-x; y + 1)$."
+  },
+  {
+    "bbox": [
+      235,
+      1747,
+      1497,
+      1847
+    ],
+    "category": "List-item",
+    "text": "c) Thực hiện liên tiếp hai phép dời hình $\\Delta_{Oy}$ và $T_{\\vec{u}}$ ($\\Delta_{Oy}$ trước, $T_{\\vec{u}}$ sau) ta được phép dời hình biến mỗi điểm $M(x; y)$ thành điểm $M''(-x; y + 1)$."
+  },
+  {
+    "bbox": [
+      235,
+      1861,
+      1497,
+      1950
+    ],
+    "category": "List-item",
+    "text": "d) Phép dời hình có được bằng cách thực hiện liên tiếp hai phép dời hình $\\Delta_{Oy}$ và $T_{\\vec{u}}$ biến điểm $A(1; 2)$ thành điểm $A''(-1; 1)$."
+  },
+  {
+    "bbox": [
+      150,
+      1964,
+      1499,
+      2090
+    ],
+    "category": "List-item",
+    "text": "1.17. Bằng quan sát, hãy chỉ ra trong mỗi hình trong Hình 1.37 một phép dời hình biến hình vuông $A$ thành hình vuông $A'$, đồng thời biến hình bình hành $B$ thành hình bình hành $B'$."
+  },
+  {
+    "bbox": [
+      1509,
+      2206,
+      1549,
+      2240
+    ],
+    "category": "Page-footer",
+    "text": "23"
+  }
+]

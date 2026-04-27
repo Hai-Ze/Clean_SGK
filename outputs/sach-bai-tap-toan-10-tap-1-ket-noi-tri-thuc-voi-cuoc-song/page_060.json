@@ -1,0 +1,191 @@
+[
+  {
+    "bbox": [
+      138,
+      176,
+      1279,
+      227
+    ],
+    "category": "List-item",
+    "text": "4.25. Trong mặt phẳng toạ độ Oxy cho hai điểm $M(-3; 2)$ và $N(2; 7)$."
+  },
+  {
+    "bbox": [
+      186,
+      246,
+      1342,
+      296
+    ],
+    "category": "List-item",
+    "text": "a) Tìm toạ độ của điểm $P$ thuộc trục tung sao cho $M, N, P$ thẳng hàng."
+  },
+  {
+    "bbox": [
+      186,
+      308,
+      1004,
+      358
+    ],
+    "category": "List-item",
+    "text": "b) Tìm toạ độ của điểm $Q$ đối xứng với $N$ qua $Oy$."
+  },
+  {
+    "bbox": [
+      186,
+      369,
+      1130,
+      419
+    ],
+    "category": "List-item",
+    "text": "c) Tìm toạ độ của điểm $R$ đối xứng với $M$ qua trục hoành."
+  },
+  {
+    "bbox": [
+      138,
+      440,
+      1251,
+      490
+    ],
+    "category": "List-item",
+    "text": "4.26. Trong mặt phẳng toạ độ Oxy cho hai điểm $C(1; 6)$ và $D(11; 2)$."
+  },
+  {
+    "bbox": [
+      186,
+      510,
+      1484,
+      615
+    ],
+    "category": "List-item",
+    "text": "a) Tìm toạ độ của điểm $E$ thuộc trục tung sao cho vecto $\\overrightarrow{EC} + \\overrightarrow{ED}$ có độ dài ngắn nhất."
+  },
+  {
+    "bbox": [
+      186,
+      626,
+      1484,
+      733
+    ],
+    "category": "List-item",
+    "text": "b) Tìm toạ độ của điểm $F$ thuộc trục hoành sao cho $|2\\overrightarrow{FC} + 3\\overrightarrow{FD}|$ đạt giá trị nhỏ nhất."
+  },
+  {
+    "bbox": [
+      186,
+      750,
+      1066,
+      809
+    ],
+    "category": "List-item",
+    "text": "c) Tìm tập hợp các điểm $M$ sao cho $|\\overrightarrow{MC} + \\overrightarrow{MD}| = CD$."
+  },
+  {
+    "bbox": [
+      138,
+      835,
+      1378,
+      885
+    ],
+    "category": "List-item",
+    "text": "4.27. Trong mặt phẳng toạ độ Oxy cho ba điểm $A(1; 2)$, $B(3; 4)$ và $C(2; -1)$."
+  },
+  {
+    "bbox": [
+      186,
+      905,
+      1484,
+      1003
+    ],
+    "category": "List-item",
+    "text": "a) Chứng minh rằng $A, B, C$ là ba định của một tam giác. Tìm toạ độ trọng tâm của tam giác đó."
+  },
+  {
+    "bbox": [
+      186,
+      1016,
+      1466,
+      1066
+    ],
+    "category": "List-item",
+    "text": "b) Tìm toạ độ tâm $I$ của đường tròn ngoại tiếp và trực tâm $H$ của tam giác $ABC$."
+  },
+  {
+    "bbox": [
+      138,
+      1084,
+      1484,
+      1321
+    ],
+    "category": "List-item",
+    "text": "4.28. Để kéo đường dây điện bằng qua một hồ hình chữ nhật $ABCD$ với độ dài $AB = 200 \\text{ m}$, $AD = 180 \\text{ m}$, người ta dự định làm 4 cột điện liên tiếp cách đều, cột thứ nhất nằm trên bờ $AB$ và cách định $A$ khoảng cách 20 m, cột thứ tư nằm trên bờ $CD$ và cách định $C$ khoảng cách 30 m. Tính các khoảng cách từ vị trí các cột thứ hai, thứ ba đến các bờ $AB, AD$."
+  },
+  {
+    "bbox": [
+      743,
+      1426,
+      872,
+      1475
+    ],
+    "category": "Section-header",
+    "text": "BÀI 11"
+  },
+  {
+    "bbox": [
+      365,
+      1523,
+      1251,
+      1581
+    ],
+    "category": "Section-header",
+    "text": "TÍCH VÔ HƯỚNG CỦA HAI VECTƠ"
+  },
+  {
+    "bbox": [
+      138,
+      1650,
+      569,
+      1696
+    ],
+    "category": "Section-header",
+    "text": "A – Kiến thức cần nhớ"
+  },
+  {
+    "bbox": [
+      138,
+      1727,
+      908,
+      2097
+    ],
+    "category": "List-item",
+    "text": "1. Góc giữa hai vecto: Cho hai vecto $\\vec{u}$ và $\\vec{v}$ khác vecto $\\vec{0}$. Từ một điểm $A$ nào đó, vẽ $\\overrightarrow{AB} = \\vec{u}, \\overrightarrow{AC} = \\vec{v}$ (H.4.12). Khi đó số đo của góc $\\widehat{BAC}$ được gọi là số đo của góc giữa hai vecto $\\vec{u}$ và $\\vec{v}$ hay đơn giản là góc giữa hai vecto $\\vec{u}, \\vec{v}$, kí hiệu $(\\vec{u}, \\vec{v})$."
+  },
+  {
+    "bbox": [
+      1033,
+      1671,
+      1486,
+      2063
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      1182,
+      2092,
+      1335,
+      2125
+    ],
+    "category": "Caption",
+    "text": "Hình 4.12"
+  },
+  {
+    "bbox": [
+      1440,
+      2197,
+      1484,
+      2230
+    ],
+    "category": "Page-footer",
+    "text": "59"
+  }
+]

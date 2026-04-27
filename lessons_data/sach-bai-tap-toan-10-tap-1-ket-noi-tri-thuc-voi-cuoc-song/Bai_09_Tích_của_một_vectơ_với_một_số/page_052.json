@@ -1,0 +1,212 @@
+[
+  {
+    "bbox": [
+      138,
+      178,
+      973,
+      271
+    ],
+    "category": "List-item",
+    "text": "4.10. Cho tam giác $ABC$. Gọi $D, E, F$ theo thứ tự là trung điểm của các cạnh $BC, CA, AB$."
+  },
+  {
+    "bbox": [
+      186,
+      286,
+      745,
+      343
+    ],
+    "category": "List-item",
+    "text": "a) Xác định vecto $\\overrightarrow{AF} - \\overrightarrow{BD} + \\overrightarrow{CE}$."
+  },
+  {
+    "bbox": [
+      186,
+      360,
+      1039,
+      416
+    ],
+    "category": "List-item",
+    "text": "b) Xác định điểm $M$ thoả mãn $\\overrightarrow{AF} - \\overrightarrow{BD} + \\overrightarrow{CE} = \\overrightarrow{MA}$."
+  },
+  {
+    "bbox": [
+      186,
+      435,
+      701,
+      492
+    ],
+    "category": "List-item",
+    "text": "c) Chứng minh rằng $\\overrightarrow{MC} = \\overrightarrow{AB}$."
+  },
+  {
+    "bbox": [
+      138,
+      519,
+      982,
+      771
+    ],
+    "category": "List-item",
+    "text": "4.11. Trên Hình 4.7 biểu diễn ba lực $\\overrightarrow{F_1}, \\overrightarrow{F_2}, \\overrightarrow{F_3}$ cùng tác động vào một vật ở vị trí cân bằng $A$. Cho biết $|\\overrightarrow{F_1}| = 30\\text{N}, |\\overrightarrow{F_2}| = 40\\text{N}$. Tính cường độ của lực $\\overrightarrow{F_3}$."
+  },
+  {
+    "bbox": [
+      1140,
+      178,
+      1452,
+      707
+    ],
+    "category": "Picture",
+    "text": ""
+  },
+  {
+    "bbox": [
+      1232,
+      728,
+      1369,
+      763
+    ],
+    "category": "Caption",
+    "text": "Hình 4.7"
+  },
+  {
+    "bbox": [
+      138,
+      805,
+      1487,
+      1016
+    ],
+    "category": "List-item",
+    "text": "4.12. Trên mặt phẳng, chất điểm $A$ chịu tác dụng của ba lực $\\overrightarrow{F_1}, \\overrightarrow{F_2}, \\overrightarrow{F_3}$ và ở trạng thái cân bằng. Góc giữa hai vecto $\\overrightarrow{F_1}, \\overrightarrow{F_2}$ bằng $60^\\circ$. Tính độ lớn của $\\overrightarrow{F_3}$, biết $|\\overrightarrow{F_1}| = |\\overrightarrow{F_2}| = 2\\sqrt{3} \\text{ N}$."
+  },
+  {
+    "bbox": [
+      755,
+      1127,
+      863,
+      1179
+    ],
+    "category": "Section-header",
+    "text": "BÀI 9"
+  },
+  {
+    "bbox": [
+      341,
+      1224,
+      1279,
+      1294
+    ],
+    "category": "Section-header",
+    "text": "TÍCH CỦA MỘT VECTƠ VỚI MỘT SỐ"
+  },
+  {
+    "bbox": [
+      138,
+      1362,
+      571,
+      1408
+    ],
+    "category": "Section-header",
+    "text": "A – Kiến thức cần nhớ"
+  },
+  {
+    "bbox": [
+      138,
+      1438,
+      1195,
+      1496
+    ],
+    "category": "List-item",
+    "text": "1. Tích của vecto $\\vec{a} \\neq \\vec{0}$ với số thực $k$, kí hiệu $k\\vec{a}$, là một vecto:"
+  },
+  {
+    "bbox": [
+      186,
+      1515,
+      592,
+      1575
+    ],
+    "category": "List-item",
+    "text": "- có độ dài bằng $|k| \\cdot |\\vec{a}|$;"
+  },
+  {
+    "bbox": [
+      186,
+      1592,
+      1270,
+      1650
+    ],
+    "category": "List-item",
+    "text": "- cùng hướng với $\\vec{a}$ khi $k \\ge 0$ và ngược hướng với $\\vec{a}$ khi $k < 0$;"
+  },
+  {
+    "bbox": [
+      138,
+      1677,
+      1185,
+      1731
+    ],
+    "category": "List-item",
+    "text": "2. Tính chất. Cho hai vecto $\\vec{a}, \\vec{b}$ và cho hai số thực $k, t$. Khi đó"
+  },
+  {
+    "bbox": [
+      186,
+      1752,
+      454,
+      1810
+    ],
+    "category": "Formula",
+    "text": "- $k(\\vec{a}) = (kt)\\vec{a}$;"
+  },
+  {
+    "bbox": [
+      186,
+      1833,
+      884,
+      1891
+    ],
+    "category": "Formula",
+    "text": "- $k(\\vec{a} + \\vec{b}) = k\\vec{a} + k\\vec{b}; k(\\vec{a} - \\vec{b}) = k\\vec{a} - k\\vec{b}$;"
+  },
+  {
+    "bbox": [
+      186,
+      1912,
+      529,
+      1970
+    ],
+    "category": "Formula",
+    "text": "- $(k + t)\\vec{a} = k\\vec{a} + t\\vec{a}$;"
+  },
+  {
+    "bbox": [
+      186,
+      1991,
+      532,
+      2047
+    ],
+    "category": "Formula",
+    "text": "- $1\\vec{a} = \\vec{a}, (-1)\\vec{a} = -\\vec{a}$;"
+  },
+  {
+    "bbox": [
+      186,
+      2068,
+      704,
+      2124
+    ],
+    "category": "Formula",
+    "text": "- $k\\vec{a} = \\vec{0} \\Leftrightarrow k = 0$ hoặc $\\vec{a} = \\vec{0}$."
+  },
+  {
+    "bbox": [
+      1440,
+      2196,
+      1482,
+      2230
+    ],
+    "category": "Page-footer",
+    "text": "51"
+  }
+]

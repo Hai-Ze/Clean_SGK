@@ -1,0 +1,211 @@
+[
+  {
+    "bbox": [
+      138,
+      179,
+      214,
+      217
+    ],
+    "category": "Section-header",
+    "text": "Giải"
+  },
+  {
+    "bbox": [
+      183,
+      232,
+      1454,
+      326
+    ],
+    "category": "Text",
+    "text": "Trong Hình 6.1 và Hình 6.3, ta thấy rằng mỗi giá trị của $x$ cho hai giá trị của $y$ nên Hình 6.1 và Hình 6.3 không phải là đồ thị của hàm số."
+  },
+  {
+    "bbox": [
+      183,
+      345,
+      1448,
+      501
+    ],
+    "category": "Text",
+    "text": "Trong Hình 6.2, với mỗi giá trị của $x$ chỉ có duy nhất giá trị tương ứng của $y$ nên Hình 6.2 là đồ thị của hàm số. Tập xác định của hàm số là $D = [-2; 2]$. Tập giá trị của hàm số là $[0; 8]$."
+  },
+  {
+    "bbox": [
+      138,
+      527,
+      1452,
+      635
+    ],
+    "category": "Text",
+    "text": "**Ví dụ 3.** Vẽ đồ thị của hàm số $y = |x|$. Từ đồ thị, hãy nêu khoảng đồng biến, khoảng nghịch biến và tập giá trị của hàm số."
+  },
+  {
+    "bbox": [
+      138,
+      655,
+      214,
+      693
+    ],
+    "category": "Section-header",
+    "text": "Giải"
+  },
+  {
+    "bbox": [
+      183,
+      714,
+      288,
+      752
+    ],
+    "category": "Text",
+    "text": "Ta có:"
+  },
+  {
+    "bbox": [
+      188,
+      765,
+      578,
+      875
+    ],
+    "category": "Formula",
+    "text": "$$ y = |x| = \\begin{cases} x & \\text{nếu } x \\ge 0 \\\\ -x & \\text{nếu } x < 0. \\end{cases} $$"
+  },
+  {
+    "bbox": [
+      183,
+      892,
+      888,
+      1052
+    ],
+    "category": "Text",
+    "text": "Với $x \\ge 0$, đồ thị hàm số $y = x$ là phần đường thẳng đi qua điểm $O(0; 0)$ và điểm $(1; 1)$ và nằm bên phải trục tung."
+  },
+  {
+    "bbox": [
+      183,
+      1061,
+      1454,
+      1163
+    ],
+    "category": "Text",
+    "text": "Với $x < 0$, đồ thị hàm số $y = -x$ là phần đường thẳng đi qua điểm $(-1; 1)$ và điểm $(-2; 2)$ và nằm bên trái trục tung (H.6.4)."
+  },
+  {
+    "bbox": [
+      183,
+      1173,
+      1448,
+      1277
+    ],
+    "category": "Text",
+    "text": "Hàm số đồng biến trên khoảng $(0; +\\infty)$, nghịch biến trên khoảng $(-\\infty; 0)$. Tập giá trị của hàm số là $[0; +\\infty)$."
+  },
+  {
+    "bbox": [
+      915,
+      655,
+      1448,
+      957
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      1117,
+      973,
+      1252,
+      1008
+    ],
+    "category": "Caption",
+    "text": "Hình 6.4"
+  },
+  {
+    "bbox": [
+      138,
+      1308,
+      1454,
+      1446
+    ],
+    "category": "Text",
+    "text": "**Ví dụ 4.** Một hiệu chuyên cho thuê xe máy niêm yết giá như sau: Giá thuê xe là 110 nghìn đồng một ngày cho ba ngày đâu tiên và 80 nghìn đồng cho mỗi ngày tiếp theo."
+  },
+  {
+    "bbox": [
+      183,
+      1455,
+      1448,
+      1505
+    ],
+    "category": "Text",
+    "text": "a) Tính tổng số tiền phải trả $T$ (nghìn đồng) theo số ngày $x$ mà khách thuê xe."
+  },
+  {
+    "bbox": [
+      183,
+      1514,
+      1452,
+      1616
+    ],
+    "category": "Text",
+    "text": "Công thức $T = T(x)$ thu được có phải là hàm số của $x$ hay không? Nếu có, hãy vẽ đồ thị của hàm số $T(x)$."
+  },
+  {
+    "bbox": [
+      183,
+      1635,
+      1220,
+      1685
+    ],
+    "category": "Text",
+    "text": "b) Tính $T(2)$, $T(4)$, $T(10)$ và cho biết ý nghĩa của mỗi giá trị này."
+  },
+  {
+    "bbox": [
+      183,
+      1702,
+      1454,
+      1795
+    ],
+    "category": "Text",
+    "text": "c) Với số tiền là 2 triệu đồng thì khách có thể thuê xe trong tối đa bao nhiêu ngày liên tiếp?"
+  },
+  {
+    "bbox": [
+      138,
+      1817,
+      214,
+      1855
+    ],
+    "category": "Section-header",
+    "text": "Giải"
+  },
+  {
+    "bbox": [
+      188,
+      1877,
+      1176,
+      1987
+    ],
+    "category": "Formula",
+    "text": "$$ T = \\begin{cases} 110x & \\text{nếu } 0 \\le x \\le 3 \\\\ 330 + 80(x - 3) & \\text{nếu } x > 3 \\end{cases} = \\begin{cases} 110x & \\text{nếu } 0 \\le x \\le 3 \\\\ 80x + 90 & \\text{nếu } x > 3. \\end{cases} $$"
+  },
+  {
+    "bbox": [
+      183,
+      2004,
+      787,
+      2053
+    ],
+    "category": "Text",
+    "text": "Công thức $T = T(x)$ là hàm số của $x$."
+  },
+  {
+    "bbox": [
+      1433,
+      2159,
+      1454,
+      2192
+    ],
+    "category": "Page-footer",
+    "text": "5"
+  }
+]

@@ -1,0 +1,226 @@
+[
+  {
+    "bbox": [
+      151,
+      154,
+      654,
+      209
+    ],
+    "category": "Section-header",
+    "text": "### 3. ĐƯỜNG TIỆM CẬN XIÊN"
+  },
+  {
+    "bbox": [
+      107,
+      238,
+      147,
+      282
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      151,
+      238,
+      722,
+      284
+    ],
+    "category": "Section-header",
+    "text": "#### HĐ3. NHận biết đường tiệm cận xiên"
+  },
+  {
+    "bbox": [
+      151,
+      302,
+      1034,
+      432
+    ],
+    "category": "Text",
+    "text": "Cho hàm số $y = f(x) = x - 1 + \\frac{2}{x+1}$ có đồ thị (C) và đường thẳng $y = x - 1$ như Hình 1.24."
+  },
+  {
+    "bbox": [
+      151,
+      453,
+      1034,
+      596
+    ],
+    "category": "List-item",
+    "text": "a) Với $x > -1$, xét điểm $M(x; f(x))$ thuộc (C). Gọi $H$ là hình chiếu vuông góc của $M$ trên đường thẳng $y = x - 1$. Có nhận xét gì về khoảng cách $MH$ khi $x \\to +\\infty$?"
+  },
+  {
+    "bbox": [
+      151,
+      616,
+      1034,
+      712
+    ],
+    "category": "List-item",
+    "text": "b) Chứng tỏ rằng $\\lim_{x \\to +\\infty} [f(x) - (x - 1)] = 0$. Tính chất này thể hiện trên Hình 1.24 như thế nào?"
+  },
+  {
+    "bbox": [
+      1080,
+      258,
+      1516,
+      702
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      1217,
+      748,
+      1351,
+      781
+    ],
+    "category": "Caption",
+    "text": "Hình 1.24"
+  },
+  {
+    "bbox": [
+      168,
+      827,
+      1483,
+      928
+    ],
+    "category": "Text",
+    "text": "Đường thẳng $y = ax + b$ ($a \\neq 0$) gọi là đường tiệm cận xiên (gọi tắt là tiệm cận xiên) của đồ thị hàm số $y = f(x)$ nếu"
+  },
+  {
+    "bbox": [
+      436,
+      953,
+      1212,
+      1011
+    ],
+    "category": "Formula",
+    "text": "$$\n\\lim_{x \\to +\\infty} [f(x) - (ax + b)] = 0 \\text{ hoặc } \\lim_{x \\to -\\infty} [f(x) - (ax + b)] = 0.\n$$"
+  },
+  {
+    "bbox": [
+      165,
+      1088,
+      818,
+      1529
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      195,
+      1567,
+      736,
+      1645
+    ],
+    "category": "Text",
+    "text": "Đường thẳng $y = ax + b$ là tiệm cận xiên của đồ thị (khi $x \\to +\\infty$)."
+  },
+  {
+    "bbox": [
+      913,
+      1088,
+      1466,
+      1533
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      917,
+      1567,
+      1454,
+      1645
+    ],
+    "category": "Text",
+    "text": "Đường thẳng $y = ax + b$ là tiệm cận xiên của đồ thị (khi $x \\to -\\infty$)."
+  },
+  {
+    "bbox": [
+      758,
+      1674,
+      893,
+      1707
+    ],
+    "category": "Caption",
+    "text": "Hình 1.25"
+  },
+  {
+    "bbox": [
+      107,
+      1765,
+      147,
+      1808
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      151,
+      1745,
+      1075,
+      1877
+    ],
+    "category": "Text",
+    "text": "#### Ví dụ 5. Cho hàm số $y = f(x) = x + \\frac{1}{x+2}$. Tìm tiệm cận xiên của đồ thị hàm số $f(x)$."
+  },
+  {
+    "bbox": [
+      151,
+      1904,
+      217,
+      1940
+    ],
+    "category": "Text",
+    "text": "**Giải**"
+  },
+  {
+    "bbox": [
+      151,
+      1950,
+      1073,
+      2031
+    ],
+    "category": "Text",
+    "text": "Ta có: $\\lim_{x \\to +\\infty} [f(x) - x] = \\lim_{x \\to +\\infty} \\frac{1}{x+2} = 0$. Tương tự $\\lim_{x \\to -\\infty} [f(x) - x] = 0$."
+  },
+  {
+    "bbox": [
+      151,
+      2042,
+      1058,
+      2088
+    ],
+    "category": "Text",
+    "text": "Vậy đồ thị hàm số $f(x)$ có tiệm cận xiên là đường thẳng $y = x$."
+  },
+  {
+    "bbox": [
+      1184,
+      1791,
+      1439,
+      1863
+    ],
+    "category": "Formula",
+    "text": "$$\n\\lim_{x \\to +\\infty} \\frac{1}{x} = \\lim_{x \\to -\\infty} \\frac{1}{x} = 0.\n$$"
+  },
+  {
+    "bbox": [
+      1151,
+      1897,
+      1458,
+      2131
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      1511,
+      2212,
+      1550,
+      2244
+    ],
+    "category": "Page-footer",
+    "text": "23"
+  }
+]

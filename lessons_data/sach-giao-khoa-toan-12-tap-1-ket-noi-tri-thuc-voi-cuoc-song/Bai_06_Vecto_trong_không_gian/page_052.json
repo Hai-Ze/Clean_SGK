@@ -1,0 +1,322 @@
+[
+  {
+    "bbox": [
+      107,
+      150,
+      1083,
+      196
+    ],
+    "category": "Section-header",
+    "text": "Luyên tập 3. Trong Ví dụ 3, hãy tính độ dài của vecto $\\overline{AC} + \\overline{C'D'}$."
+  },
+  {
+    "bbox": [
+      150,
+      219,
+      1500,
+      311
+    ],
+    "category": "Text",
+    "text": "Chú ý. Tương tự như phép cộng vecto trong mặt phẳng, phép cộng vecto trong không gian có các tính chất sau:"
+  },
+  {
+    "bbox": [
+      150,
+      321,
+      1186,
+      366
+    ],
+    "category": "List-item",
+    "text": "- Tính chất giao hoán: Nếu $\\vec{a}$ và $\\vec{b}$ là hai vecto bất kì thì $\\vec{a} + \\vec{b} = \\vec{b} + \\vec{a}$."
+  },
+  {
+    "bbox": [
+      150,
+      370,
+      1323,
+      418
+    ],
+    "category": "List-item",
+    "text": "- Tính chất kết hợp: Nếu $\\vec{a}$, $\\vec{b}$ và $\\vec{c}$ là ba vecto bất kì thì $(\\vec{a} + \\vec{b}) + \\vec{c} = \\vec{a} + (\\vec{b} + \\vec{c})$."
+  },
+  {
+    "bbox": [
+      150,
+      424,
+      1271,
+      470
+    ],
+    "category": "List-item",
+    "text": "- Tính chất cộng với vecto $\\vec{0}$: Nếu $\\vec{a}$ là một vecto bất kì thì $\\vec{a} + \\vec{0} = \\vec{0} + \\vec{a} = \\vec{a}$."
+  },
+  {
+    "bbox": [
+      192,
+      494,
+      1500,
+      643
+    ],
+    "category": "Text",
+    "text": "Từ tính chất kết hợp của phép cộng vecto trong không gian, ta có thể viết tổng của ba vecto $\\vec{a}$, $\\vec{b}$ và $\\vec{c}$ là $\\vec{a} + \\vec{b} + \\vec{c}$ mà không cần sử dụng các dấu ngoặc. Tương tự đối với tổng của nhiều vecto trong không gian."
+  },
+  {
+    "bbox": [
+      107,
+      666,
+      1271,
+      713
+    ],
+    "category": "Section-header",
+    "text": "Ví dụ 4. Cho diện $ABCD$ (H.2.13). Chứng minh rằng $\\overline{AC} + \\overline{BD} = \\overline{AD} + \\overline{BC}$."
+  },
+  {
+    "bbox": [
+      150,
+      734,
+      218,
+      769
+    ],
+    "category": "Text",
+    "text": "Giải"
+  },
+  {
+    "bbox": [
+      150,
+      788,
+      1032,
+      835
+    ],
+    "category": "Text",
+    "text": "Theo quy tắc ba điểm trong không gian, ta có $\\overline{AC} = \\overline{AD} + \\overline{DC}$."
+  },
+  {
+    "bbox": [
+      150,
+      842,
+      1032,
+      938
+    ],
+    "category": "Text",
+    "text": "Từ đó lần lượt áp dụng tính chất của phép cộng vecto trong không gian, ta được:"
+  },
+  {
+    "bbox": [
+      198,
+      957,
+      858,
+      1063
+    ],
+    "category": "Formula",
+    "text": "$$ \\begin{aligned} \\overline{AC} + \\overline{BD} &= (\\overline{AD} + \\overline{DC}) + \\overline{BD} = \\overline{AD} + (\\overline{DC} + \\overline{BD}) \\\\ &= \\overline{AD} + (\\overline{BD} + \\overline{DC}) = \\overline{AD} + \\overline{BC}. \\end{aligned} $$"
+  },
+  {
+    "bbox": [
+      1136,
+      740,
+      1446,
+      1082
+    ],
+    "category": "Picture",
+    "text": ""
+  },
+  {
+    "bbox": [
+      1215,
+      1102,
+      1350,
+      1134
+    ],
+    "category": "Caption",
+    "text": "Hình 2.13"
+  },
+  {
+    "bbox": [
+      107,
+      1093,
+      1032,
+      1138
+    ],
+    "category": "Section-header",
+    "text": "Luyên tập 4. Cho diện $ABCD$ (H.2.13). Chứng minh rằng"
+  },
+  {
+    "bbox": [
+      158,
+      1142,
+      462,
+      1183
+    ],
+    "category": "Formula",
+    "text": "$$ \\overline{AB} + \\overline{CD} = \\overline{AD} + \\overline{CB}. $$"
+  },
+  {
+    "bbox": [
+      107,
+      1222,
+      648,
+      1268
+    ],
+    "category": "Section-header",
+    "text": "HĐ4."
+  },
+  {
+    "bbox": [
+      150,
+      1286,
+      712,
+      1327
+    ],
+    "category": "Text",
+    "text": "Cho hình hợp $ABCD.A'B'C'D'$ (H.2.14)."
+  },
+  {
+    "bbox": [
+      150,
+      1341,
+      714,
+      1440
+    ],
+    "category": "List-item",
+    "text": "a) Hai vecto $\\overline{AB} + \\overline{AD}$ và $\\overline{AC}$ có bằng nhau hay không?"
+  },
+  {
+    "bbox": [
+      150,
+      1452,
+      714,
+      1552
+    ],
+    "category": "List-item",
+    "text": "b) Hai vecto $\\overline{AB} + \\overline{AD} + \\overline{AA'}$ và $\\overline{AC'}$ có bằng nhau hay không?"
+  },
+  {
+    "bbox": [
+      738,
+      1207,
+      1136,
+      1488
+    ],
+    "category": "Picture",
+    "text": ""
+  },
+  {
+    "bbox": [
+      807,
+      1509,
+      942,
+      1541
+    ],
+    "category": "Caption",
+    "text": "Hình 2.14"
+  },
+  {
+    "bbox": [
+      1183,
+      1168,
+      1481,
+      1282
+    ],
+    "category": "Text",
+    "text": "Ta có thể áp dụng quy tắc hình bình hành trong không gian."
+  },
+  {
+    "bbox": [
+      1153,
+      1313,
+      1412,
+      1559
+    ],
+    "category": "Picture",
+    "text": ""
+  },
+  {
+    "bbox": [
+      150,
+      1585,
+      833,
+      1631
+    ],
+    "category": "Text",
+    "text": "Kết quả sau đây được gọi là quy tắc hình hợp."
+  },
+  {
+    "bbox": [
+      329,
+      1683,
+      1292,
+      1729
+    ],
+    "category": "Formula",
+    "text": "$$ \\text{Cho hình hợp } ABCD.A'B'C'D'. \\text{ Khi đó, ta có } \\overline{AB} + \\overline{AD} + \\overline{AA'} = \\overline{AC'}. $$"
+  },
+  {
+    "bbox": [
+      107,
+      1765,
+      178,
+      1839
+    ],
+    "category": "Picture",
+    "text": ""
+  },
+  {
+    "bbox": [
+      192,
+      1788,
+      1378,
+      1835
+    ],
+    "category": "Text",
+    "text": "Trong Hình 2.14, hãy phát biểu quy tắc hình hợp với các vecto có điểm đâu là $B$."
+  },
+  {
+    "bbox": [
+      107,
+      1864,
+      1421,
+      1911
+    ],
+    "category": "Section-header",
+    "text": "Ví dụ 5. Cho hình hợp $ABCD.A'B'C'D'$ (H.2.14). Chứng minh rằng $\\overline{BC} + \\overline{DC} + \\overline{AA'} = \\overline{AC'}$."
+  },
+  {
+    "bbox": [
+      150,
+      1938,
+      218,
+      1973
+    ],
+    "category": "Text",
+    "text": "Giải"
+  },
+  {
+    "bbox": [
+      150,
+      1985,
+      1500,
+      2081
+    ],
+    "category": "Text",
+    "text": "Vì $ABCD$ là hình bình hành nên $\\overline{BC} = \\overline{AD}$ và $\\overline{DC} = \\overline{AB}$. Áp dụng quy tắc hình hợp suy ra $\\overline{BC} + \\overline{DC} + \\overline{AA'} = \\overline{AD} + \\overline{AB} + \\overline{AA'} = \\overline{AC'}$."
+  },
+  {
+    "bbox": [
+      107,
+      2106,
+      1497,
+      2153
+    ],
+    "category": "Section-header",
+    "text": "Luyên tập 5. Cho hình hợp chữ nhật $ABCD.A'B'C'D'$. Chứng minh rằng $\\overline{BB'} + \\overline{CD} + \\overline{AD} = \\overline{BD'}$."
+  },
+  {
+    "bbox": [
+      94,
+      2211,
+      134,
+      2244
+    ],
+    "category": "Page-footer",
+    "text": "50"
+  }
+]

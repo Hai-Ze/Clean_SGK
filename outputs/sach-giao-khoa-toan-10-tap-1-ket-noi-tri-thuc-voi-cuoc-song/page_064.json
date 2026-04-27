@@ -1,0 +1,251 @@
+[
+  {
+    "bbox": [
+      203,
+      226,
+      1446,
+      344
+    ],
+    "category": "Text",
+    "text": "Với hai điểm $M(x; y)$ và $N(x'; y')$ thì $\\overline{MN} = (x' - x; y' - y)$ và khoảng cách giữa hai điểm $M, N$ là $MN = |\\overline{MN}| = \\sqrt{(x' - x)^2 + (y' - y)^2}$."
+  },
+  {
+    "bbox": [
+      142,
+      428,
+      1225,
+      472
+    ],
+    "category": "Section-header",
+    "text": "### Ví dụ 3. Trong mặt phẳng toạ độ Oxy, cho ba điểm $A(1; -2)$, $B(3; 2)$, $C(7; 4)$."
+  },
+  {
+    "bbox": [
+      182,
+      478,
+      1307,
+      523
+    ],
+    "category": "List-item",
+    "text": "a) Tìm toạ độ của các vecto $\\overline{AB}$, $\\overline{BC}$. So sánh các khoảng cách từ $B$ tới $A$ và $C$."
+  },
+  {
+    "bbox": [
+      182,
+      532,
+      829,
+      576
+    ],
+    "category": "List-item",
+    "text": "b) Ba điểm $A, B, C$ có thẳng hàng hay không?"
+  },
+  {
+    "bbox": [
+      182,
+      585,
+      833,
+      628
+    ],
+    "category": "List-item",
+    "text": "c) Tìm điểm $D(x; y)$ để $ABCD$ là một hình thoi."
+  },
+  {
+    "bbox": [
+      182,
+      648,
+      248,
+      682
+    ],
+    "category": "Section-header",
+    "text": "####解"
+  },
+  {
+    "bbox": [
+      182,
+      695,
+      1062,
+      741
+    ],
+    "category": "List-item",
+    "text": "a) Ta có $\\overline{AB} = (3 - 1; 2 - (-2)) = (2; 4)$, $\\overline{BC} = (7 - 3; 4 - 2) = (4; 2)$."
+  },
+  {
+    "bbox": [
+      224,
+      765,
+      848,
+      808
+    ],
+    "category": "Text",
+    "text": "Các khoảng cách từ $B$ tới $A$ và $C$ lần lượt là:"
+  },
+  {
+    "bbox": [
+      395,
+      825,
+      1176,
+      889
+    ],
+    "category": "Formula",
+    "text": "$$\nAB = |\\overline{AB}| = \\sqrt{2^2 + 4^2} = 2\\sqrt{5}; \\quad BC = |\\overline{BC}| = \\sqrt{4^2 + 2^2} = 2\\sqrt{5}.\n$$"
+  },
+  {
+    "bbox": [
+      224,
+      896,
+      780,
+      939
+    ],
+    "category": "Text",
+    "text": "Do đó các khoảng cách này bằng nhau."
+  },
+  {
+    "bbox": [
+      182,
+      954,
+      1466,
+      1084
+    ],
+    "category": "List-item",
+    "text": "b) Hai vecto $\\overline{AB} = (2; 4)$, $\\overline{BC} = (4; 2)$ không cùng phương (vì $\\frac{2}{4} \\neq \\frac{4}{2}$). Do đó các điểm $A, B, C$ không cùng nằm trên một đường thẳng. vậy chúng không thẳng hàng."
+  },
+  {
+    "bbox": [
+      182,
+      1100,
+      1017,
+      1192
+    ],
+    "category": "List-item",
+    "text": "c) Các điểm $A, B, C$ không thẳng hàng và $BA = BC$ nên $ABCD$ là một hình thoi khi và chỉ khi $\\overline{AD} = \\overline{BC}$."
+  },
+  {
+    "bbox": [
+      224,
+      1219,
+      753,
+      1265
+    ],
+    "category": "Text",
+    "text": "Do $\\overline{AD} = (x - 1; y + 2)$, $\\overline{BC} = (4; 2)$ nên"
+  },
+  {
+    "bbox": [
+      224,
+      1270,
+      686,
+      1362
+    ],
+    "category": "Formula",
+    "text": "$$\n\\overline{AD} = \\overline{BC} \\Leftrightarrow \\begin{cases} x - 1 = 4 \\\\ y + 2 = 2 \\end{cases} \\Leftrightarrow \\begin{cases} x = 5 \\\\ y = 0. \\end{cases}\n$$"
+  },
+  {
+    "bbox": [
+      224,
+      1371,
+      622,
+      1415
+    ],
+    "category": "Text",
+    "text": "Vậy điểm cần tìm là $D(5; 0)$."
+  },
+  {
+    "bbox": [
+      1025,
+      1108,
+      1374,
+      1364
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      1077,
+      1368,
+      1203,
+      1397
+    ],
+    "category": "Caption",
+    "text": "Hình 4.36"
+  },
+  {
+    "bbox": [
+      142,
+      1550,
+      1186,
+      1594
+    ],
+    "category": "Section-header",
+    "text": "### Lpolation tập 2. Trong mặt phẳng toạ độ Oxy, cho hai điểm $A(2; 1)$, $B(3; 3)$."
+  },
+  {
+    "bbox": [
+      224,
+      1599,
+      891,
+      1642
+    ],
+    "category": "List-item",
+    "text": "a) Các điểm $O, A, B$ có thẳng hàng hay không?"
+  },
+  {
+    "bbox": [
+      224,
+      1648,
+      975,
+      1692
+    ],
+    "category": "List-item",
+    "text": "b) Tìm điểm $M(x; y)$ để $OABM$ là một hình bình hành."
+  },
+  {
+    "bbox": [
+      142,
+      1778,
+      1154,
+      1822
+    ],
+    "category": "Section-header",
+    "text": "### Ví dụ 4. Trong mặt phẳng toạ độ Oxy, cho ba điểm không thẳng hàng:"
+  },
+  {
+    "bbox": [
+      648,
+      1833,
+      997,
+      1873
+    ],
+    "category": "Formula",
+    "text": "$$\nA(1; 3), B(-2; 6), C(5; 1).\n$$"
+  },
+  {
+    "bbox": [
+      182,
+      1891,
+      833,
+      1934
+    ],
+    "category": "List-item",
+    "text": "a) Tìm toạ độ trung điểm $I$ của đoạn thẳng $AB$."
+  },
+  {
+    "bbox": [
+      182,
+      1946,
+      818,
+      1986
+    ],
+    "category": "List-item",
+    "text": "b) Tìm toạ độ trọng tâm $G$ của tam giác $ABC$."
+  },
+  {
+    "bbox": [
+      1475,
+      2154,
+      1511,
+      2185
+    ],
+    "category": "Page-footer",
+    "text": "63"
+  }
+]

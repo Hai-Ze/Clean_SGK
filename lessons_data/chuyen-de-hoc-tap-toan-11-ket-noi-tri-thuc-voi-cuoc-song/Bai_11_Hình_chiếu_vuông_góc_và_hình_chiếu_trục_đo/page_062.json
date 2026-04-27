@@ -1,0 +1,142 @@
+[
+  {
+    "bbox": [
+      106,
+      153,
+      1500,
+      283
+    ],
+    "category": "List-item",
+    "text": "Vận dụng 3. Xoay một hình lập phương để có thể quan sát được cả ba mặt của nó. Khi đó các phần quan sát được của hình lập phương có tạo thành hình chiếu trục đo của nó hay không? Hãy giải thích tại sao."
+  },
+  {
+    "bbox": [
+      106,
+      320,
+      1036,
+      535
+    ],
+    "category": "List-item",
+    "text": "HĐ6. Giả sử hình chữ nhật $\\mathcal{H}$ trong HĐ1 được gắn thêm các trục $Ox, Oy, Oz$ đối một vuông góc dọc theo chiều dài, chiều rộng và chiều cao của $\\mathcal{H}$. Gọi $O'x', O'y'$ và $O'z'$ lần lượt là hình chiếu của các trục đó lên mặt phẳng ($P$) theo phương $l$ (H.3.21)."
+  },
+  {
+    "bbox": [
+      147,
+      544,
+      1034,
+      639
+    ],
+    "category": "List-item",
+    "text": "a) Hình chiếu của các góc $\\widehat{xOy}, \\widehat{yOz}, \\widehat{zOx}$ là các góc nào trên mặt phẳng hình chiếu?"
+  },
+  {
+    "bbox": [
+      147,
+      652,
+      1034,
+      844
+    ],
+    "category": "List-item",
+    "text": "b) Giả sử $M, N$ là hai điểm thuộc trục $Oz$ và $M', N'$ là hình chiếu tương ứng thuộc trục $O'z'$. So sánh hai tỉ số $\\frac{O'M'}{OM}$ và $\\frac{O'N'}{ON}$."
+  },
+  {
+    "bbox": [
+      1100,
+      345,
+      1483,
+      468
+    ],
+    "category": "Text",
+    "text": "Nhắc lại tính chất bảo toàn tỉ số độ dài đoạn thẳng của phép chiếu song song."
+  },
+  {
+    "bbox": [
+      1249,
+      490,
+      1429,
+      630
+    ],
+    "category": "Picture",
+    "text": ""
+  },
+  {
+    "bbox": [
+      335,
+      861,
+      1284,
+      1603
+    ],
+    "category": "Picture",
+    "text": ""
+  },
+  {
+    "bbox": [
+      763,
+      1621,
+      883,
+      1650
+    ],
+    "category": "Caption",
+    "text": "Hình 3.21"
+  },
+  {
+    "bbox": [
+      169,
+      1715,
+      1478,
+      1795
+    ],
+    "category": "Text",
+    "text": "Cho hình $\\mathcal{H}$ và các trục $Ox, Oy, Oz$ đối một vuông góc được đặt dọc theo ba chiều của hình $\\mathcal{H}$."
+  },
+  {
+    "bbox": [
+      169,
+      1806,
+      1304,
+      1852
+    ],
+    "category": "List-item",
+    "text": "- Hình chiếu $O'x', O'y', O'z'$ của các trục $Ox, Oy, Oz$ được gọi là các trục đo."
+  },
+  {
+    "bbox": [
+      169,
+      1861,
+      1121,
+      1912
+    ],
+    "category": "List-item",
+    "text": "- Các góc $\\widehat{x'O'y'}, \\widehat{y'O'z'}, \\widehat{z'O'x'}$ được gọi là các góc trục đo."
+  },
+  {
+    "bbox": [
+      169,
+      1917,
+      1478,
+      2006
+    ],
+    "category": "List-item",
+    "text": "- Hệ số biến dạng theo mỗi trục là tỉ số độ dài hình chiếu của một đoạn thẳng nằm trên trục đó hoặc song song với trục đó với độ dài thực tế của đoạn thẳng đó."
+  },
+  {
+    "bbox": [
+      169,
+      2008,
+      1478,
+      2133
+    ],
+    "category": "Text",
+    "text": "Trong Hình 3.26, các tỉ số $p = \\frac{O'A'}{OA}$, $q = \\frac{O'B'}{OB}$ và $r = \\frac{O'C'}{OC}$ lần lượt được gọi là hệ số biến dạng theo trục $O'x', O'y'$ và $O'z'$."
+  },
+  {
+    "bbox": [
+      1509,
+      2205,
+      1548,
+      2239
+    ],
+    "category": "Page-footer",
+    "text": "61"
+  }
+]

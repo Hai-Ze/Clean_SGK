@@ -1,0 +1,202 @@
+[
+  {
+    "bbox": [
+      95,
+      118,
+      312,
+      164
+    ],
+    "category": "List-item",
+    "text": "16. Chọn B."
+  },
+  {
+    "bbox": [
+      166,
+      191,
+      1521,
+      313
+    ],
+    "category": "List-item",
+    "text": "HD. Toạ độ tâm $I$ và bán kính $R$ của mặt cầu (S) lần lượt là $I(1;2;-3)$;\n$R = \\sqrt{1+4+9-9} = \\sqrt{5}$."
+  },
+  {
+    "bbox": [
+      101,
+      337,
+      1024,
+      390
+    ],
+    "category": "List-item",
+    "text": "17. Chọn D. HD. Khoảng biến thiên là: $8,5 - 6 = 2,5$."
+  },
+  {
+    "bbox": [
+      101,
+      411,
+      319,
+      456
+    ],
+    "category": "List-item",
+    "text": "18. Chọn B."
+  },
+  {
+    "bbox": [
+      175,
+      478,
+      1521,
+      598
+    ],
+    "category": "List-item",
+    "text": "HD. $n = 20$. Tứ phân vị thứ nhất $Q_1 = 6,75$. Tứ phân vị thứ ba là $Q_3 = 7,5$.\nDo đó $\\Delta_Q = 0,75$."
+  },
+  {
+    "bbox": [
+      108,
+      624,
+      324,
+      669
+    ],
+    "category": "List-item",
+    "text": "19. Chọn A."
+  },
+  {
+    "bbox": [
+      179,
+      690,
+      1526,
+      792
+    ],
+    "category": "List-item",
+    "text": "HD. Chọn giá trị đại diện cho mỗi nhóm sau đó tính số trung bình và độ lệch chuẩn theo định nghĩa."
+  },
+  {
+    "bbox": [
+      111,
+      806,
+      328,
+      851
+    ],
+    "category": "List-item",
+    "text": "20. Chọn A."
+  },
+  {
+    "bbox": [
+      183,
+      870,
+      1523,
+      983
+    ],
+    "category": "List-item",
+    "text": "HD. Gọi $A$ là biến cố: “Lá bài có chất rô”; $B$ là biến cố: “Lá bài có số chans”. Ta cần tính $P(A|B)$."
+  },
+  {
+    "bbox": [
+      186,
+      1003,
+      1516,
+      1121
+    ],
+    "category": "Text",
+    "text": "Có 5 số chans {2; 4; 6; 8; 10}. Có 4 chất {rô; cơ; bích; nhép} nên có $5 \\cdot 4 = 20$ lá bài có số chans. Vậy $n(B) = 20$."
+  },
+  {
+    "bbox": [
+      186,
+      1146,
+      1412,
+      1208
+    ],
+    "category": "Text",
+    "text": "Có 5 lá bài số chans chất rô {2 rô; 4 rô; 6 rô; 8 rô; 10 rô}. Vậy $n(AB) = 5$."
+  },
+  {
+    "bbox": [
+      186,
+      1234,
+      1253,
+      1344
+    ],
+    "category": "Formula",
+    "text": "$$\n\\text{Do đó } P(AB) = \\frac{5}{52}, P(B) = \\frac{20}{52} \\Rightarrow P(A|B) = \\frac{P(AB)}{P(B)} = \\frac{5}{20} = \\frac{1}{4}.\n$$"
+  },
+  {
+    "bbox": [
+      115,
+      1366,
+      334,
+      1410
+    ],
+    "category": "List-item",
+    "text": "21. Chọn B."
+  },
+  {
+    "bbox": [
+      186,
+      1429,
+      1526,
+      1543
+    ],
+    "category": "List-item",
+    "text": "HD. Kí hiệu $G$ là con女, $T$ là con trai. Gọi $A$ là biến cố: “Cả hai là con女”; $B$ là biến cố: “Người con đầu là con女”. Ta phải tính $P(A|B)$."
+  },
+  {
+    "bbox": [
+      186,
+      1567,
+      1177,
+      1626
+    ],
+    "category": "Formula",
+    "text": "$$\n\\text{Ta có } B = \\{GT; GG\\} \\Rightarrow n(B) = 2; AB = \\{GG\\} \\Rightarrow n(AB) = 1.\n$$"
+  },
+  {
+    "bbox": [
+      186,
+      1652,
+      936,
+      1747
+    ],
+    "category": "Formula",
+    "text": "$$\n\\text{Vậy } P(B) = \\frac{1}{2}, P(AB) = \\frac{1}{4} \\Rightarrow P(A|B) = \\frac{1}{2}.\n$$"
+  },
+  {
+    "bbox": [
+      115,
+      1771,
+      334,
+      1815
+    ],
+    "category": "List-item",
+    "text": "22. Chọn D."
+  },
+  {
+    "bbox": [
+      186,
+      1830,
+      1532,
+      1946
+    ],
+    "category": "List-item",
+    "text": "HD. Gọi $A$ là biến cố: “Tổng số chấm bằng 6”; $B$ là biến cố: “Số chấm trên hai con xúc xắc bé hơn 5”. Cần tìm $P(A|B)$."
+  },
+  {
+    "bbox": [
+      186,
+      1971,
+      1532,
+      2129
+    ],
+    "category": "Formula",
+    "text": "$$\nB = \\{(1; 1); (1; 2); (1; 3); (1; 4); (2; 1); (2; 2); (2; 3); (2; 4); (3; 1); (3; 2); (3; 3); (3; 4); (4; 1); (4; 2); (4; 3); (4; 4)\\}. \\text{ Suy ra } n(B) = 16. \\text{ Vậy } P(B) = \\frac{16}{36}.\n$$"
+  },
+  {
+    "bbox": [
+      119,
+      2211,
+      181,
+      2247
+    ],
+    "category": "Page-footer",
+    "text": "102"
+  }
+]

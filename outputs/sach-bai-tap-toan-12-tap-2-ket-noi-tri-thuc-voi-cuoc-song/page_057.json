@@ -1,0 +1,362 @@
+[
+  {
+    "bbox": [
+      152,
+      133,
+      1559,
+      268
+    ],
+    "category": "List-item",
+    "text": "Câu 10. Trong không gian Oxyz, cho mặt cầu $(S): (x+3)^2 + (y+1)^2 + (z-1)^2 = 2$. Xác định toạ độ tâm của mặt cầu $(S)$."
+  },
+  {
+    "bbox": [
+      201,
+      299,
+      463,
+      354
+    ],
+    "category": "List-item",
+    "text": "A. $I(-3; 1; -1)$."
+  },
+  {
+    "bbox": [
+      921,
+      302,
+      1155,
+      357
+    ],
+    "category": "List-item",
+    "text": "B. $I(3; 1; -1)$."
+  },
+  {
+    "bbox": [
+      201,
+      388,
+      443,
+      443
+    ],
+    "category": "List-item",
+    "text": "C. $I(3; -1; 1)$."
+  },
+  {
+    "bbox": [
+      921,
+      392,
+      1178,
+      447
+    ],
+    "category": "List-item",
+    "text": "D. $I(-3; -1; 1)$."
+  },
+  {
+    "bbox": [
+      152,
+      475,
+      1564,
+      604
+    ],
+    "category": "List-item",
+    "text": "Câu 11. Trong không gian Oxyz, phương trình nào sau đây là phương trình mặt cầu có tâm là $I(2; -1; -2)$, bán kính bằng 3?"
+  },
+  {
+    "bbox": [
+      205,
+      635,
+      797,
+      698
+    ],
+    "category": "List-item",
+    "text": "A. $(x+2)^2 + (y-1)^2 + (z-2)^2 = 9$."
+  },
+  {
+    "bbox": [
+      921,
+      635,
+      1505,
+      698
+    ],
+    "category": "List-item",
+    "text": "B. $(x-2)^2 + (y+1)^2 + (z+2)^2 = 9$."
+  },
+  {
+    "bbox": [
+      205,
+      729,
+      800,
+      792
+    ],
+    "category": "List-item",
+    "text": "C. $(x-2)^2 + (y+1)^2 + (z+2)^2 = 3$."
+  },
+  {
+    "bbox": [
+      921,
+      729,
+      1505,
+      792
+    ],
+    "category": "List-item",
+    "text": "D. $(x+2)^2 + (y-1)^2 + (z-2)^2 = 3$."
+  },
+  {
+    "bbox": [
+      152,
+      822,
+      1559,
+      954
+    ],
+    "category": "List-item",
+    "text": "Câu 12. Trong không gian Oxyz, cho mặt cầu $(S): x^2 + y^2 + z^2 - 4x + 2y + 3 = 0$. Bán kính của mặt cầu $(S)$ là"
+  },
+  {
+    "bbox": [
+      213,
+      985,
+      298,
+      1034
+    ],
+    "category": "List-item",
+    "text": "A. 3."
+  },
+  {
+    "bbox": [
+      545,
+      985,
+      658,
+      1034
+    ],
+    "category": "List-item",
+    "text": "B. $\\sqrt{3}$."
+  },
+  {
+    "bbox": [
+      921,
+      985,
+      1038,
+      1034
+    ],
+    "category": "List-item",
+    "text": "C. $\\sqrt{2}$."
+  },
+  {
+    "bbox": [
+      1299,
+      985,
+      1392,
+      1034
+    ],
+    "category": "List-item",
+    "text": "D. 2."
+  },
+  {
+    "bbox": [
+      164,
+      1069,
+      1309,
+      1163
+    ],
+    "category": "List-item",
+    "text": "Câu 13. Cho $P(A) = \\frac{2}{7}$; $P(B|A) = \\frac{1}{4}$; $P(B|\\bar{A}) = \\frac{1}{5}$. Giá trị $P(B)$ là"
+  },
+  {
+    "bbox": [
+      213,
+      1194,
+      312,
+      1285
+    ],
+    "category": "List-item",
+    "text": "A. $\\frac{1}{7}$."
+  },
+  {
+    "bbox": [
+      545,
+      1194,
+      658,
+      1285
+    ],
+    "category": "List-item",
+    "text": "B. $\\frac{3}{14}$."
+  },
+  {
+    "bbox": [
+      921,
+      1194,
+      1029,
+      1285
+    ],
+    "category": "List-item",
+    "text": "C. $\\frac{1}{14}$."
+  },
+  {
+    "bbox": [
+      1299,
+      1194,
+      1400,
+      1285
+    ],
+    "category": "List-item",
+    "text": "D. $\\frac{2}{7}$."
+  },
+  {
+    "bbox": [
+      164,
+      1316,
+      1559,
+      1454
+    ],
+    "category": "List-item",
+    "text": "Câu 14. Cho hai biến cố $A, B$ sao cho $P(A) = 0,4$; $P(A|B) = 0,7$; $P(B|A) = 0,3$. Tính $P(\\bar{B})$."
+  },
+  {
+    "bbox": [
+      213,
+      1514,
+      355,
+      1563
+    ],
+    "category": "List-item",
+    "text": "A. 0,21."
+  },
+  {
+    "bbox": [
+      545,
+      1514,
+      687,
+      1563
+    ],
+    "category": "List-item",
+    "text": "B. 0,28."
+  },
+  {
+    "bbox": [
+      921,
+      1492,
+      1038,
+      1585
+    ],
+    "category": "List-item",
+    "text": "C. $\\frac{6}{35}$."
+  },
+  {
+    "bbox": [
+      1299,
+      1492,
+      1441,
+      1585
+    ],
+    "category": "List-item",
+    "text": "D. $\\frac{29}{35}$."
+  },
+  {
+    "bbox": [
+      152,
+      1614,
+      1158,
+      1671
+    ],
+    "category": "List-item",
+    "text": "Câu 15. Heo nguyên hàm của hàm số $f(x) = 3x^2 + \\sin x$ là"
+  },
+  {
+    "bbox": [
+      205,
+      1706,
+      511,
+      1755
+    ],
+    "category": "List-item",
+    "text": "A. $x^3 + \\cos x + C$."
+  },
+  {
+    "bbox": [
+      921,
+      1706,
+      1227,
+      1755
+    ],
+    "category": "List-item",
+    "text": "B. $6x + \\cos x + C$."
+  },
+  {
+    "bbox": [
+      205,
+      1784,
+      511,
+      1833
+    ],
+    "category": "List-item",
+    "text": "C. $x^3 - \\cos x + C$."
+  },
+  {
+    "bbox": [
+      921,
+      1784,
+      1227,
+      1833
+    ],
+    "category": "List-item",
+    "text": "D. $6x - \\cos x + C$."
+  },
+  {
+    "bbox": [
+      152,
+      1864,
+      1132,
+      2028
+    ],
+    "category": "List-item",
+    "text": "Câu 16. Cho $\\int_{0}^{\\frac{\\pi}{2}} f(x) dx = 5$. Tính $I = \\int_{0}^{\\frac{\\pi}{2}} [f(x) + 2 \\sin x] dx$."
+  },
+  {
+    "bbox": [
+      201,
+      2069,
+      288,
+      2128
+    ],
+    "category": "List-item",
+    "text": "A. 7."
+  },
+  {
+    "bbox": [
+      668,
+      2069,
+      827,
+      2159
+    ],
+    "category": "List-item",
+    "text": "B. $5 + \\frac{\\pi}{2}$."
+  },
+  {
+    "bbox": [
+      1054,
+      2087,
+      1203,
+      2136
+    ],
+    "category": "List-item",
+    "text": "C. $5 + \\pi$."
+  },
+  {
+    "bbox": [
+      1441,
+      2087,
+      1528,
+      2136
+    ],
+    "category": "List-item",
+    "text": "D. 3."
+  },
+  {
+    "bbox": [
+      1533,
+      2232,
+      1579,
+      2271
+    ],
+    "category": "Page-footer",
+    "text": "59"
+  }
+]

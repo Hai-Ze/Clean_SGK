@@ -1,0 +1,232 @@
+[
+  {
+    "bbox": [
+      106,
+      155,
+      1497,
+      200
+    ],
+    "category": "Section-header",
+    "text": "### Ví dụ 3. Một套hộd 4 viên bi màu đỏ và 5 viên bi màu xanh, có cùng kích thước và khối lượng."
+  },
+  {
+    "bbox": [
+      148,
+      219,
+      1497,
+      310
+    ],
+    "category": "List-item",
+    "text": "a) Bạn Minh lấy ngẫu nhiên một viên bi, ghi lại màu của viên bi được lấy ra rồi trả lại viên bi vào套hộd.Tiếp theo, bạn Hùng lấy ngẫu nhiên một viên bi từ套hộd đó. Xét hai biến cố sau:"
+  },
+  {
+    "bbox": [
+      257,
+      333,
+      769,
+      377
+    ],
+    "category": "List-item",
+    "text": "A: “Minh lấy được viên bi màu đỏ”;"
+  },
+  {
+    "bbox": [
+      257,
+      400,
+      812,
+      445
+    ],
+    "category": "List-item",
+    "text": "B: “Hùng lấy được viên bi màu xanh”."
+  },
+  {
+    "bbox": [
+      193,
+      468,
+      812,
+      513
+    ],
+    "category": "Text",
+    "text": "Chứng tỏ rằng hai biến cố A và B độc lập."
+  },
+  {
+    "bbox": [
+      148,
+      536,
+      1497,
+      625
+    ],
+    "category": "List-item",
+    "text": "b) Bạn Sơn lấy ngẫu nhiên một viên bi và không trả lại vào套hộd.Tiếp theo, bạn Tùng lấy ngẫu nhiên một viên bi từ套hộd đó. Xét hai biến cố sau:"
+  },
+  {
+    "bbox": [
+      257,
+      648,
+      761,
+      692
+    ],
+    "category": "List-item",
+    "text": "C: “Sơn lấy được viên bi màu đỏ”;"
+  },
+  {
+    "bbox": [
+      257,
+      715,
+      812,
+      760
+    ],
+    "category": "List-item",
+    "text": "D: “Tùng lấy được viên bi màu xanh”."
+  },
+  {
+    "bbox": [
+      193,
+      783,
+      917,
+      829
+    ],
+    "category": "Text",
+    "text": "Chứng tỏ rằng hai biến cố C và D không độc lập."
+  },
+  {
+    "bbox": [
+      148,
+      856,
+      217,
+      892
+    ],
+    "category": "Section-header",
+    "text": "###解"
+  },
+  {
+    "bbox": [
+      148,
+      938,
+      1497,
+      1065
+    ],
+    "category": "List-item",
+    "text": "a) Nếu A xảy ra, tức là Minh lấy được viên bi màu đỏ. Vì Minh trả lại viên bi đã lấy vào套hộd nên trong套hộd có 4 viên bi màu đỏ và 5 viên bi màu xanh. Vậy $P(B) = \\frac{5}{9}$."
+  },
+  {
+    "bbox": [
+      193,
+      1084,
+      1497,
+      1212
+    ],
+    "category": "Text",
+    "text": "Nếu A không xảy ra, tức là Minh lấy được viên bi màu xanh. Vì Minh trả lại viên bi đã lấy vào套hộd nên trong套hộd vẫn có 4 viên bi màu đỏ và 5 viên bi màu xanh. Vậy $P(B) = \\frac{5}{9}$."
+  },
+  {
+    "bbox": [
+      193,
+      1233,
+      1497,
+      1318
+    ],
+    "category": "Text",
+    "text": "Như vậy, xác suất xảy ra của biến cố B không thay đổi bởi việc xảy ra hay không xảy ra của biến cố A."
+  },
+  {
+    "bbox": [
+      193,
+      1329,
+      1281,
+      1408
+    ],
+    "category": "Text",
+    "text": "Vì Hùng lấy sau Minh nên $P(A) = \\frac{4}{9}$ dù biến cố B xảy ra hay không xảy ra."
+  },
+  {
+    "bbox": [
+      193,
+      1415,
+      483,
+      1458
+    ],
+    "category": "Text",
+    "text": "Vậy A và B độc lập."
+  },
+  {
+    "bbox": [
+      148,
+      1494,
+      1497,
+      1613
+    ],
+    "category": "List-item",
+    "text": "b) Nếu C xảy ra, tức là Sơn lấy được viên bi màu đỏ. Vì Sơn không trả lại viên bi đó vào套hộd nên trong套hộd có 8 viên bi với 3 viên bi màu đỏ và 5 viên bi màu xanh. Vậy $P(D) = \\frac{5}{8}$."
+  },
+  {
+    "bbox": [
+      193,
+      1618,
+      1497,
+      1744
+    ],
+    "category": "Text",
+    "text": "Nếu C không xảy ra, tức là Sơn lấy được viên bi màu xanh. Vì Sơn không trả lại viên bi đã lấy vào套hộd nên trong套hộd có 4 viên bi màu đỏ và 4 viên bi màu xanh. Vậy $P(D) = \\frac{4}{8}$."
+  },
+  {
+    "bbox": [
+      193,
+      1747,
+      1497,
+      1836
+    ],
+    "category": "Text",
+    "text": "Như vậy, xác suất xảy ra của biến cố D đã thay đổi phụ thuộc vào việc biến cố C xảy ra hay không xảy ra. Do đó, hai biến cố C và D không độc lập."
+  },
+  {
+    "bbox": [
+      106,
+      1885,
+      1063,
+      1930
+    ],
+    "category": "Section-header",
+    "text": "### Lociyên tập 3. Trở lại tình huống trong HĐ3. Xét hai biến cố sau:"
+  },
+  {
+    "bbox": [
+      193,
+      1943,
+      1245,
+      1989
+    ],
+    "category": "List-item",
+    "text": "E: “Số chấm xuất hiện trên con xúc xắc bạn Minh gieo là số nguyên tố”;"
+  },
+  {
+    "bbox": [
+      193,
+      2004,
+      1296,
+      2049
+    ],
+    "category": "List-item",
+    "text": "B: “Số chấm xuất hiện trên con xúc xắc bạn Sơn gieo là số chia hết cho 3”."
+  },
+  {
+    "bbox": [
+      148,
+      2064,
+      841,
+      2109
+    ],
+    "category": "Text",
+    "text": "Hai biến cố E và B độc lập hay không độc lập?"
+  },
+  {
+    "bbox": [
+      93,
+      2203,
+      135,
+      2239
+    ],
+    "category": "Page-footer",
+    "text": "70"
+  }
+]

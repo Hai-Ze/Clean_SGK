@@ -1,0 +1,248 @@
+[
+  {
+    "bbox": [
+      148,
+      146,
+      319,
+      201
+    ],
+    "category": "Section-header",
+    "text": "# 1. ĐỒ THỊ"
+  },
+  {
+    "bbox": [
+      148,
+      208,
+      475,
+      262
+    ],
+    "category": "Section-header",
+    "text": "## a) Khái niệm đồ thị"
+  },
+  {
+    "bbox": [
+      107,
+      276,
+      148,
+      319
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      148,
+      276,
+      644,
+      319
+    ],
+    "category": "Section-header",
+    "text": "### HĐ1. NHận biết khái niệm đồ thị"
+  },
+  {
+    "bbox": [
+      148,
+      335,
+      1499,
+      465
+    ],
+    "category": "Text",
+    "text": "Có bốn bạn học sinh khối 11 là An, Bình, Cường và Dung, trong đó: An là bạn của Bình và Cường, nhưng không là bạn của Dung; Dung là bạn của Cường, nhưng không là bạn của Bình; Bình là bạn của Cường."
+  },
+  {
+    "bbox": [
+      148,
+      478,
+      1499,
+      568
+    ],
+    "category": "List-item",
+    "text": "a) Hãy biểu diễn mỗi bạn An, Bình, Cường, Dung bằng một điểm trên mặt phẳng và dùng chữ cái đâu (in hoa) trong tên của họ để đặt tên cho các điểm này."
+  },
+  {
+    "bbox": [
+      148,
+      582,
+      1499,
+      671
+    ],
+    "category": "List-item",
+    "text": "b) Nếu hai người là bạn của nhau, hãy nối các điểm biểu diễn tương ứng bằng một đoạn thẳng (hay đoạn đường cong)."
+  },
+  {
+    "bbox": [
+      148,
+      685,
+      1444,
+      730
+    ],
+    "category": "List-item",
+    "text": "c) Từ hình vẽ thu được ở HĐ1b, hãy cho biết: ai có nhiều bạn nhất và ai có ít bạn nhất?"
+  },
+  {
+    "bbox": [
+      148,
+      744,
+      1499,
+      833
+    ],
+    "category": "Text",
+    "text": "Hình vẽ thu được ở HĐ1b (diễn tả mối quan hệ bạn bè giữa bốn học sinh đã cho) gọi là một đồ thị. Tổng quát ta có định nghĩa sau:"
+  },
+  {
+    "bbox": [
+      169,
+      886,
+      1478,
+      1014
+    ],
+    "category": "Text",
+    "text": "Một đồ thị là một tập hợp hữu hạn các điểm (gọi là các định của đồ thị) cùng với tập hợp các đoạn đường cong hay thẳng (gọi là cạnh của đồ thị) có đâu mút tại các định của đồ thị."
+  },
+  {
+    "bbox": [
+      148,
+      1086,
+      1499,
+      1215
+    ],
+    "category": "Text",
+    "text": "**Chú ý.** Theo định nghĩa của đồ thị, các cạnh của đồ thị thẳng hay cong, dài hay ngắn, các định ở vị trí nào đều không quan trọng, mà bản chất là đồ thị có bao nhiêu định, bao nhiêu cạnh và định nào được nối với định nào."
+  },
+  {
+    "bbox": [
+      148,
+      1229,
+      1033,
+      1482
+    ],
+    "category": "Text",
+    "text": "Ta thường kí hiệu $V(G)$ là tập hợp các định và $E(G)$ là tập hợp các cạnh của đồ thị $G$, và viết $G = (V, E)$. Cạnh nối hai định $A$ và $B$ thường được kí hiệu là $AB$ hoặc $BA$, và khi đó $A$ và $B$ gọi là hai định kể nhau. Nếu hai đâu mút của cạnh trùng nhau tại định $C$ thì ta gọi cạnh ấy là một khuyến, kí hiệu là $CC$."
+  },
+  {
+    "bbox": [
+      148,
+      1499,
+      1033,
+      1585
+    ],
+    "category": "Text",
+    "text": "Hình 2.1 cho ta một đồ thị có 4 định là $A, B, C, D$ và 5 cạnh là $AB, AC, AD, BC$ và $CC$."
+  },
+  {
+    "bbox": [
+      1130,
+      1272,
+      1421,
+      1505
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      1232,
+      1523,
+      1348,
+      1556
+    ],
+    "category": "Caption",
+    "text": "Hình 2.1"
+  },
+  {
+    "bbox": [
+      107,
+      1653,
+      148,
+      1696
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      148,
+      1650,
+      1033,
+      1736
+    ],
+    "category": "Section-header",
+    "text": "### Ví dụ 1. Viết tập hợp các định và tập hợp các cạnh của đồ thị $G$ trong Hình 2.2."
+  },
+  {
+    "bbox": [
+      148,
+      1755,
+      217,
+      1790
+    ],
+    "category": "Section-header",
+    "text": "####"
+  },
+  {
+    "bbox": [
+      148,
+      1812,
+      637,
+      1856
+    ],
+    "category": "Text",
+    "text": "Tập hợp các định của đồ thị $G$ là"
+  },
+  {
+    "bbox": [
+      355,
+      1874,
+      644,
+      1916
+    ],
+    "category": "Formula",
+    "text": "$$ V(G) = \\{A, B, C, D\\}. $$"
+  },
+  {
+    "bbox": [
+      148,
+      1932,
+      644,
+      1976
+    ],
+    "category": "Text",
+    "text": "Tập hợp các cạnh của đồ thị $G$ là"
+  },
+  {
+    "bbox": [
+      352,
+      1994,
+      743,
+      2036
+    ],
+    "category": "Formula",
+    "text": "$$ E(G) = \\{AB, AC, BC, CD\\}. $$"
+  },
+  {
+    "bbox": [
+      1109,
+      1810,
+      1465,
+      2032
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      1232,
+      2054,
+      1348,
+      2087
+    ],
+    "category": "Caption",
+    "text": "Hình 2.2"
+  },
+  {
+    "bbox": [
+      1508,
+      2205,
+      1550,
+      2240
+    ],
+    "category": "Page-footer",
+    "text": "35"
+  }
+]

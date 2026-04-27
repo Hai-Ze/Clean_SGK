@@ -1,0 +1,262 @@
+[
+  {
+    "bbox": [
+      108,
+      143,
+      1501,
+      228
+    ],
+    "category": "List-item",
+    "text": "Luyên tập 3. Trong Ví dụ 3, hãy xác định giao tuyến của mặt phẳng (EMQ) và mặt phẳng (ABCD)."
+  },
+  {
+    "bbox": [
+      150,
+      291,
+      912,
+      345
+    ],
+    "category": "Section-header",
+    "text": "### 3. ĐỊNH LÍ THALÈS TRONG KHÔNG GIAN"
+  },
+  {
+    "bbox": [
+      108,
+      368,
+      1035,
+      532
+    ],
+    "category": "List-item",
+    "text": "HĐ5. Cho ba mặt phẳng (P), (Q) và (R) đối một song song. Hai đường thẳng phân biệt $d$ và $d'$ cắt ba mặt phẳng lần lượt tại $A, B, C$ và $A', B', C'$ ($C$ khác $C'$). Gọi $D$ là giao điểm của $AC'$ và (Q) (H.4.48)."
+  },
+  {
+    "bbox": [
+      150,
+      546,
+      1033,
+      630
+    ],
+    "category": "List-item",
+    "text": "a) Các.cấp đường thẳng $BD$ và $CC'$, $B'D$ và $AA'$ có song song với nhau không?"
+  },
+  {
+    "bbox": [
+      150,
+      632,
+      933,
+      718
+    ],
+    "category": "List-item",
+    "text": "b) Các tỉ số $\\frac{AB}{BC'}$, $\\frac{AD}{DC'}$ và $\\frac{A'B'}{B'C'}$ có bằng nhau không?"
+  },
+  {
+    "bbox": [
+      150,
+      736,
+      1033,
+      820
+    ],
+    "category": "Text",
+    "text": "Kết quả sau còn được biết đến như định lí Thalès trong không gian."
+  },
+  {
+    "bbox": [
+      1108,
+      307,
+      1468,
+      682
+    ],
+    "category": "Picture",
+    "text": ""
+  },
+  {
+    "bbox": [
+      1210,
+      682,
+      1346,
+      712
+    ],
+    "category": "Caption",
+    "text": "Hình 4.48"
+  },
+  {
+    "bbox": [
+      1100,
+      748,
+      1482,
+      824
+    ],
+    "category": "Text",
+    "text": "Nhắc lại định lí Thalès trong hình học phẳng."
+  },
+  {
+    "bbox": [
+      168,
+      858,
+      1010,
+      945
+    ],
+    "category": "Text",
+    "text": "Ba mặt phẳng đối một song song chắn trên hai cát tuyến phân biệt bất kì những đoạn thẳng tương ứng tỉ lệ."
+  },
+  {
+    "bbox": [
+      150,
+      974,
+      798,
+      1057
+    ],
+    "category": "Text",
+    "text": "Trong Hình 4.48 ta có $\\frac{AB}{A'B'} = \\frac{BC}{B'C'} = \\frac{AC}{A'C'}$."
+  },
+  {
+    "bbox": [
+      1151,
+      832,
+      1422,
+      1086
+    ],
+    "category": "Picture",
+    "text": ""
+  },
+  {
+    "bbox": [
+      108,
+      1077,
+      1035,
+      1352
+    ],
+    "category": "List-item",
+    "text": "Ví dụ 4. Cho hình diện SABC. Trên cạnh SA lấy các điểm $A_1, A_2$ sao cho $A_2A_1 = 2A_1A$. Gọi (P) và (Q) là hai mặt phẳng song song với mặt phẳng (ABC) và lần lượt đi qua $A_1, A_2$. ặt phẳng (P) cắt các cạnh $SB, SC$ lần lượt tại $B_1, C_1$. ặt phẳng (Q) cắt các cạnh $SB, SC$ lần lượt tại $B_2, C_2$ (H.4.49). Chứng minh $B_2B_1 = 2B_1B$ và $C_2C_1 = 2C_1C$."
+  },
+  {
+    "bbox": [
+      150,
+      1365,
+      217,
+      1399
+    ],
+    "category": "Text",
+    "text": "Giải"
+  },
+  {
+    "bbox": [
+      150,
+      1415,
+      1031,
+      1581
+    ],
+    "category": "Text",
+    "text": "Áp dụng định lí Thalès cho ba mặt phẳng đối một song song (P), (Q), (ABC) và hai cát tuyến SA, SB, ta có $\\frac{A_2A_1}{A_1A} = \\frac{B_2B_1}{B_1B}$. Vì $A_2A_1 = 2A_1A$ nên $B_2B_1 = 2B_1B$."
+  },
+  {
+    "bbox": [
+      150,
+      1589,
+      963,
+      1636
+    ],
+    "category": "Text",
+    "text": "Tương tự với hai cát tuyến SA, SC suy ra $C_2C_1 = 2C_1C$."
+  },
+  {
+    "bbox": [
+      1070,
+      1162,
+      1501,
+      1647
+    ],
+    "category": "Picture",
+    "text": ""
+  },
+  {
+    "bbox": [
+      1232,
+      1665,
+      1366,
+      1697
+    ],
+    "category": "Caption",
+    "text": "Hình 4.49"
+  },
+  {
+    "bbox": [
+      108,
+      1648,
+      1033,
+      1730
+    ],
+    "category": "List-item",
+    "text": "Luyên tập 4. Trong HĐ5, cho $AB = 2$ cm, $BC = 4$ cm và $A'B' = 3$ cm. Tính độ dài của đoạn thẳng $B'C'$."
+  },
+  {
+    "bbox": [
+      150,
+      1763,
+      767,
+      1818
+    ],
+    "category": "Section-header",
+    "text": "### 4. HÌNH LĂNG TRỤ VÀ HÌNH HỘP"
+  },
+  {
+    "bbox": [
+      108,
+      1838,
+      1497,
+      1922
+    ],
+    "category": "List-item",
+    "text": "HĐ6. Các hình ảnh dưới đây có đặc điểm chung nào với hình lăng trụ đứng tam giác mà em đã học ở lớp 7?"
+  },
+  {
+    "bbox": [
+      150,
+      1951,
+      521,
+      2177
+    ],
+    "category": "Picture",
+    "text": ""
+  },
+  {
+    "bbox": [
+      536,
+      1951,
+      798,
+      2177
+    ],
+    "category": "Picture",
+    "text": ""
+  },
+  {
+    "bbox": [
+      811,
+      1951,
+      1159,
+      2177
+    ],
+    "category": "Picture",
+    "text": ""
+  },
+  {
+    "bbox": [
+      1178,
+      1951,
+      1499,
+      2177
+    ],
+    "category": "Picture",
+    "text": ""
+  },
+  {
+    "bbox": [
+      1509,
+      2205,
+      1548,
+      2238
+    ],
+    "category": "Page-footer",
+    "text": "91"
+  }
+]

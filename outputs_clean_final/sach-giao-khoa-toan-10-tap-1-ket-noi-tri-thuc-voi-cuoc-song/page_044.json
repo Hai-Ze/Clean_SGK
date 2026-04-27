@@ -1,0 +1,168 @@
+[
+  {
+    "bbox": [
+      182,
+      209,
+      833,
+      468
+    ],
+    "category": "List-item",
+    "text": "3.9. Trên nóc một toà nhà có một cột ăng-ten cao 5 m. Từ một vị trí quan sát A cao 7 m so với mặt đất có thể nhìn thấy đỉnh B và chân C của cột ăng-ten, với các góc tương ứng là 50° và 40° so với phương nằm ngang (H.3.18)."
+  },
+  {
+    "bbox": [
+      223,
+      477,
+      713,
+      519
+    ],
+    "category": "List-item",
+    "text": "a) Tính các góc của tam giác ABC."
+  },
+  {
+    "bbox": [
+      223,
+      528,
+      652,
+      569
+    ],
+    "category": "List-item",
+    "text": "b) Tính chiều cao của toà nhà."
+  },
+  {
+    "bbox": [
+      953,
+      212,
+      1424,
+      593
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      1121,
+      620,
+      1249,
+      650
+    ],
+    "category": "Caption",
+    "text": "Hình 3.18"
+  },
+  {
+    "bbox": [
+      182,
+      690,
+      833,
+      864
+    ],
+    "category": "List-item",
+    "text": "3.10. Từ bãi biển Vũng Chùa, Quảng Bình, ta có thể ngắm được Đảo Yến. Hãy đề xuất một cách xác định bề rộng của hòn đảo (theo chiều ta ngắm được)."
+  },
+  {
+    "bbox": [
+      862,
+      693,
+      1436,
+      1005
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      802,
+      1027,
+      1453,
+      1065
+    ],
+    "category": "Caption",
+    "text": "Đảo Yến, nhìn từ bãi biển Vùng Chùa, Quảng Bình"
+  },
+  {
+    "bbox": [
+      182,
+      1141,
+      840,
+      1401
+    ],
+    "category": "List-item",
+    "text": "3.11. Để tránh, đường giao thông hiện tại phải đi vòng như mô hình trong Hình 3.19. Để rút ngắn khoảng cách và tránh sạt lở núi, người ta dự định làm đường hầm xuyên núi, nối thẳng từ A tới D. Hỏi độ dài đường mới sẽ giảm bao nhiêu kilômét so với đường cũ?"
+  },
+  {
+    "bbox": [
+      938,
+      1126,
+      1367,
+      1535
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      1004,
+      1541,
+      1130,
+      1571
+    ],
+    "category": "Caption",
+    "text": "Hình 3.19"
+  },
+  {
+    "bbox": [
+      263,
+      1587,
+      445,
+      1624
+    ],
+    "category": "Section-header",
+    "text": "Em có biết?"
+  },
+  {
+    "bbox": [
+      221,
+      1648,
+      1123,
+      2036
+    ],
+    "category": "Text",
+    "text": "Heron (Heron of Alexandria) là một nhà phát minh, nhà toán học Hy Lạp, sống vào khoảng thế kỉ I. Macro dù cố máy với động cơ hơi nước đâu tiên trên thế giới ra đời ở thế kỉ XVIII – một sự kiện quan trọng góp phần tạo nên cuộc cách mạng công nghiệp lần thứ nhất, nhưng chính Heron là người đâu tiên mô tả một mô hình đơn giản cho phép biến hơi nước thành chuyển động quay. Trong toán học, Heron mô tả cách tính diện tích của các đa giác đều từ 3 tới 12 cạnh, diện tích một số mặt và thể tích một số hình trong không gian."
+  },
+  {
+    "bbox": [
+      300,
+      2058,
+      1121,
+      2093
+    ],
+    "category": "Text",
+    "text": "(Theo https://mathshistory.st-andrews.ac.uk/Biographies/Heron/)"
+  },
+  {
+    "bbox": [
+      1161,
+      1683,
+      1428,
+      2010
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      1161,
+      2025,
+      1417,
+      2054
+    ],
+    "category": "Caption",
+    "text": "Heron of Alexandria"
+  },
+  {
+    "bbox": [
+      1476,
+      2154,
+      1511,
+      2184
+    ],
+    "category": "Page-footer",
+    "text": "43"
+  }
+]

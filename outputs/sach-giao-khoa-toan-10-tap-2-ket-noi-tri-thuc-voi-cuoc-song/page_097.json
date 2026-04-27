@@ -1,0 +1,232 @@
+[
+  {
+    "bbox": [
+      182,
+      203,
+      1252,
+      248
+    ],
+    "category": "List-item",
+    "text": "8. a) Biểu diễn miền nghiệm $D$ của hệ bất phương trình bậc nhất hai ẩn sau:"
+  },
+  {
+    "bbox": [
+      763,
+      259,
+      926,
+      447
+    ],
+    "category": "Formula",
+    "text": "$$\n\\begin{cases} x + y \\le 6 \\\\ 2x - y \\le 2 \\\\ x \\ge 0 \\\\ y \\ge 0. \\end{cases}\n$$"
+  },
+  {
+    "bbox": [
+      222,
+      461,
+      1457,
+      541
+    ],
+    "category": "List-item",
+    "text": "b) Từ kết quả câu a, tìm giá trị lớn nhất và giá trị nhỏ nhất của biểu thức $F(x, y) = 2x + 3y$ trên miền $D$."
+  },
+  {
+    "bbox": [
+      182,
+      548,
+      1465,
+      651
+    ],
+    "category": "List-item",
+    "text": "9. Cho hàm số $y = f(x) = ax^2 + bx + c$ với đồ thị là parabol ($P$) có định $I\\left(\\frac{5}{2}; -\\frac{1}{4}\\right)$ và đi qua điểm $A(1; 2)$."
+  },
+  {
+    "bbox": [
+      222,
+      669,
+      1465,
+      820
+    ],
+    "category": "List-item",
+    "text": "a) Biết rằng phương trình của parabol có thể viết dưới dạng $y = a(x - h)^2 + k$, trong đó $I(h; k)$ là toạ độ định của parabol. Hãy xác định phương trình của parabol ($P$) đã cho và vẽ parabol này."
+  },
+  {
+    "bbox": [
+      222,
+      832,
+      1465,
+      917
+    ],
+    "category": "List-item",
+    "text": "b) Từ parabol ($P$) đã vẽ ở câu a, hãy cho biết khoảng đồng biến và khoảng nghịch biến của hàm số $y = f(x)$."
+  },
+  {
+    "bbox": [
+      222,
+      929,
+      688,
+      974
+    ],
+    "category": "List-item",
+    "text": "c)解出 bất phương trình $f(x) \\ge 0$."
+  },
+  {
+    "bbox": [
+      182,
+      996,
+      827,
+      1038
+    ],
+    "category": "List-item",
+    "text": "10. 解出 các phương trình chứa căn thức sau:"
+  },
+  {
+    "bbox": [
+      222,
+      1054,
+      666,
+      1105
+    ],
+    "category": "Formula",
+    "text": "a) $\\sqrt{2x^2 - 6x + 3} = \\sqrt{x^2 - 3x + 1}$;"
+  },
+  {
+    "bbox": [
+      833,
+      1054,
+      1192,
+      1105
+    ],
+    "category": "Formula",
+    "text": "b) $\\sqrt{x^2 + 18x - 9} = 2x - 3$."
+  },
+  {
+    "bbox": [
+      182,
+      1127,
+      1465,
+      1211
+    ],
+    "category": "List-item",
+    "text": "11. Từ các chữ số 0; 1; 2; ...; 9, có thể lập được tất cả bao nhiêu số tự nhiên nhỏ hơn 1 000, chia hết cho 5 và gồm các chữ số khác nhau?"
+  },
+  {
+    "bbox": [
+      182,
+      1231,
+      1457,
+      1277
+    ],
+    "category": "List-item",
+    "text": "12. Viết khai triển nhị thức Newton của $(2x - 1)^n$, biết $n$ là số tự nhiên thoả mãn $A_n^2 + 24C_n^1 = 140$."
+  },
+  {
+    "bbox": [
+      182,
+      1298,
+      1465,
+      1393
+    ],
+    "category": "List-item",
+    "text": "13. Từ các công thức tính diện tích tam giác đã được học, hãy chứng minh rằng, trong tam giác $ABC$, ta có"
+  },
+  {
+    "bbox": [
+      571,
+      1430,
+      1074,
+      1523
+    ],
+    "category": "Formula",
+    "text": "$$\nr = \\frac{\\sqrt{(b+c-a)(c+a-b)(a+b-c)}}{2\\sqrt{a+b+c}}.\n$$"
+  },
+  {
+    "bbox": [
+      182,
+      1543,
+      1465,
+      1624
+    ],
+    "category": "List-item",
+    "text": "14. Cho hình vuông $ABCD$ có cạnh bằng $a$. Gọi $M, N$ tương ứng là trung điểm của các cạnh $AB, BC$."
+  },
+  {
+    "bbox": [
+      222,
+      1636,
+      1005,
+      1683
+    ],
+    "category": "List-item",
+    "text": "a) Biểu thị các vecto $\\overline{DM}, \\overline{AN}$ theo các vecto $\\overline{AB}, \\overline{AD}$."
+  },
+  {
+    "bbox": [
+      222,
+      1695,
+      1087,
+      1741
+    ],
+    "category": "List-item",
+    "text": "b) Tính $\\overline{DM} \\cdot \\overline{AN}$ và tìm góc giữa hai đường thẳng $DM$ và $AN$."
+  },
+  {
+    "bbox": [
+      182,
+      1771,
+      1389,
+      1814
+    ],
+    "category": "List-item",
+    "text": "15. Trong mặt phẳng toạ độ, cho tam giác $ABC$ có ba định $A(-1; 3), B(1; 2), C(4; -2)$."
+  },
+  {
+    "bbox": [
+      222,
+      1826,
+      760,
+      1871
+    ],
+    "category": "List-item",
+    "text": "a) Viết phương trình đường thẳng $BC$."
+  },
+  {
+    "bbox": [
+      222,
+      1885,
+      664,
+      1928
+    ],
+    "category": "List-item",
+    "text": "b) Tính diện tích tam giác $ABC$."
+  },
+  {
+    "bbox": [
+      222,
+      1940,
+      1273,
+      1985
+    ],
+    "category": "List-item",
+    "text": "c) Viết phương trình đường tròn có tâm $A$ và tiếp xúc với đường thẳng $BC$."
+  },
+  {
+    "bbox": [
+      182,
+      1997,
+      1465,
+      2122
+    ],
+    "category": "List-item",
+    "text": "16. Trên mặt phẳng toạ độ, hai vật thể khởi hành cùng lúc tại hai địa điểm $A(1; 1)$ và $B(-1; 2)$ với các vecto vận tốc tương ứng là $\\vec{v}_A = (1; 2), \\vec{v}_B = (1; -4)$. Hỏi hai vật thể đó có gặp nhau hay không?"
+  },
+  {
+    "bbox": [
+      129,
+      2153,
+      170,
+      2186
+    ],
+    "category": "Page-footer",
+    "text": "96"
+  }
+]

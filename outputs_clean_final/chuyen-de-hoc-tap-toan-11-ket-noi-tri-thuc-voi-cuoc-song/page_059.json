@@ -1,0 +1,120 @@
+[
+  {
+    "bbox": [
+      107,
+      152,
+      1502,
+      329
+    ],
+    "category": "List-item",
+    "text": "» **HĐ4.** Trong HĐ2, gọi $(P_3)$ là mặt phẳng hình chiếu cạnh và $A_3$ là hình chiếu cạnh của $A$. Gọi $Oz$ là giao tuyến của $(P_1)$ và $(P_3)$, $Oy$ là giao tuyến của $(P_2)$ và $(P_3)$. Quay mặt phẳng $(P_2)$ quanh $Ox$ sao cho $(P_2)$ với $(P_1)$ và quay mặt phẳng $(P_3)$ quanh $Oz$ sao cho $(P_3)$ với $(P_1)$, khi đó ba điểm $A_1, A_2, A_3$ cùng thuộc mặt phẳng $(P_1)$ (H.3.14)."
+  },
+  {
+    "bbox": [
+      148,
+      338,
+      1500,
+      431
+    ],
+    "category": "Text",
+    "text": "a) Đường thẳng $A_1A_3$ có vuông góc với đường thẳng $Oz$ hay không? Khoảng cách từ $A_3$ đến $Oz$ có bằng khoảng cách từ $A_2$ đến $Oz$ hay không?"
+  },
+  {
+    "bbox": [
+      148,
+      440,
+      1351,
+      492
+    ],
+    "category": "Text",
+    "text": "b) Trong mặt phẳng $(P_1)$, trình bày cách xác định điểm $A_3$ khi biết hai điểm $A_1, A_2$."
+  },
+  {
+    "bbox": [
+      160,
+      497,
+      1472,
+      1040
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      762,
+      1044,
+      887,
+      1075
+    ],
+    "category": "Caption",
+    "text": "Hình 3.14"
+  },
+  {
+    "bbox": [
+      169,
+      1127,
+      1479,
+      1209
+    ],
+    "category": "Text",
+    "text": "Trong mặt phẳng $(P_1)$, một trong ba điểm $A_1, A_2, A_3$ hoàn toàn được xác định nếu biết hai điểm còn lại."
+  },
+  {
+    "bbox": [
+      107,
+      1242,
+      1500,
+      1327
+    ],
+    "category": "List-item",
+    "text": "» **Ví dụ 5.** Hình 3.15a thể hiện hình chiếu đứng và hình chiếu bằng của đoạn thẳng $AB$ trong không gian. Xác định hình chiếu cạnh của đoạn thẳng đó."
+  },
+  {
+    "bbox": [
+      160,
+      1348,
+      1490,
+      1907
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      762,
+      1898,
+      887,
+      1929
+    ],
+    "category": "Caption",
+    "text": "Hình 3.15"
+  },
+  {
+    "bbox": [
+      150,
+      1929,
+      216,
+      1964
+    ],
+    "category": "Section-header",
+    "text": "Giải"
+  },
+  {
+    "bbox": [
+      148,
+      1973,
+      1500,
+      2172
+    ],
+    "category": "Text",
+    "text": "Hình chiếu cạnh của đoạn thẳng $AB$ có hai đâu mút là hình chiếu cạnh $A_3$ của $A$ và $B_3$ của $B$. Để xác định $A_3$ ta làm như sau: Qua điểm $A_2$ vẽ đường thẳng vuông góc với $Oz$ tại $C$ và trên $Ox$ lấy điểm $D$ sao cho $OC = OD$ (H.3.15b). Đường thẳng qua $A_1$ và vuông góc với $Oz$ cắt đường thẳng qua $D$ và vuông góc với $Ox$ tại $A_3$. Tương tự xác định $B_3$. Nối $A_3$ và $B_3$ ta nhận được hình chiếu cạnh của đoạn thẳng $AB$."
+  },
+  {
+    "bbox": [
+      93,
+      2205,
+      135,
+      2239
+    ],
+    "category": "Page-footer",
+    "text": "58"
+  }
+]

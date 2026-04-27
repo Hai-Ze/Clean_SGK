@@ -1,0 +1,142 @@
+[
+  {
+    "bbox": [
+      63,
+      138,
+      1488,
+      194
+    ],
+    "category": "Text",
+    "text": "1.34. Từ đồ thị của hàm số $f'(x)$, ta có bảng biến thiên của hàm số $f(x)$ như sau:"
+  },
+  {
+    "bbox": [
+      115,
+      208,
+      1517,
+      583
+    ],
+    "category": "Table",
+    "text": "<table><tr><td>$x$</td><td>$-\\infty$</td><td>$-1$</td><td>$2$</td><td>$+\\infty$</td></tr><tr><td>$f'(x)$</td><td>$+$</td><td>$0$</td><td>$-$</td><td>$0$</td><td>$+$</td></tr><tr><td>$f(x)$</td><td colspan=\"5\">$y_{CĐ}$ $y_{CT}$</td></tr></table>"
+  },
+  {
+    "bbox": [
+      130,
+      606,
+      1519,
+      792
+    ],
+    "category": "Text",
+    "text": "Do đó, hàm số $f(x)$ đồng biến trên từng khoảng $(-\\infty; -1)$ và $(2; +\\infty)$, nghịch biến trên khoảng $(-1; 2)$. again, hàm số $f(x)$ đạt cực đại tại $x = -1$, đạt cực tiểu tại $x = 2$."
+  },
+  {
+    "bbox": [
+      87,
+      814,
+      1517,
+      948
+    ],
+    "category": "Text",
+    "text": "1.35. Từ đồ thị của hàm $a(t)$, $t \\in [1;5]$, ta có bảng biến thiên của hàm vận tốc $v(t)$ như sau:"
+  },
+  {
+    "bbox": [
+      289,
+      970,
+      1314,
+      1338
+    ],
+    "category": "Table",
+    "text": "<table><tr><td>$t$</td><td>$1$</td><td>$3$</td><td>$5$</td></tr><tr><td>$v'(t)$</td><td>$+$</td><td>$0$</td><td>$-$</td></tr><tr><td>$v(t)$</td><td>$v(1)$</td><td>$v(3)$</td><td>$v(5)$</td></tr></table>"
+  },
+  {
+    "bbox": [
+      141,
+      1356,
+      1521,
+      1461
+    ],
+    "category": "Text",
+    "text": "Từ bảng biến thiên, ta thấy vật chuyển động với vận tốc lớn nhất tại giây thứ ba ($t = 3$)."
+  },
+  {
+    "bbox": [
+      90,
+      1478,
+      1517,
+      1534
+    ],
+    "category": "Text",
+    "text": "1.36. Gọi $y$ (cm) là chiều dài của tờ giấy. Theo giả thiết, ta có $(x - 4)(y - 6) = 300$."
+  },
+  {
+    "bbox": [
+      141,
+      1553,
+      529,
+      1648
+    ],
+    "category": "Formula",
+    "text": "$$ \\text{Suy ra } y = 6 + \\frac{300}{x - 4}. $$"
+  },
+  {
+    "bbox": [
+      141,
+      1664,
+      852,
+      1721
+    ],
+    "category": "Text",
+    "text": "a) Diện tích của tờ giấy được thiết kế là:"
+  },
+  {
+    "bbox": [
+      572,
+      1736,
+      1040,
+      1841
+    ],
+    "category": "Formula",
+    "text": "$$ S(x) = xy = \\frac{x(6x + 276)}{x - 4}. $$"
+  },
+  {
+    "bbox": [
+      141,
+      1866,
+      928,
+      1925
+    ],
+    "category": "Text",
+    "text": "b) Khảo sát sự biến thiên của hàm số $S(x)$:"
+  },
+  {
+    "bbox": [
+      141,
+      1954,
+      529,
+      2011
+    ],
+    "category": "Text",
+    "text": "Tập xác định: $(4; +\\infty)$."
+  },
+  {
+    "bbox": [
+      141,
+      2038,
+      966,
+      2137
+    ],
+    "category": "Text",
+    "text": "Sự biến thiên: Ta có $S(x) = 6x + 300 + \\frac{1200}{x - 4}$."
+  },
+  {
+    "bbox": [
+      1486,
+      2261,
+      1528,
+      2296
+    ],
+    "category": "Page-footer",
+    "text": "89"
+  }
+]

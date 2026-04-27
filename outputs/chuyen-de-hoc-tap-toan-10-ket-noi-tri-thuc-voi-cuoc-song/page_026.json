@@ -1,0 +1,170 @@
+[
+  {
+    "bbox": [
+      146,
+      64,
+      887,
+      429
+    ],
+    "category": "Section-header",
+    "text": "## CHUYÊN ĐỀ 2\nPHƯƠNG PHÁP\nQUY NẠP TOÁN HỌC.\nNHỊ THỨC NEWTON"
+  },
+  {
+    "bbox": [
+      157,
+      734,
+      802,
+      992
+    ],
+    "category": "Text",
+    "text": "Chuyên đề này giới thiệu phương pháp quy nạp toán học (một phương pháp hiệu quả để chứng minh những mindh đề toán học phụ thuộc số tự nhiên $n$) và công thức nhị thức Newton trong trường hợp tổng quát, cũng như những ứng dụng phong Cap của chúng."
+  },
+  {
+    "bbox": [
+      151,
+      1135,
+      311,
+      1216
+    ],
+    "category": "Section-header",
+    "text": "##�Bài 3"
+  },
+  {
+    "bbox": [
+      516,
+      1138,
+      1166,
+      1283
+    ],
+    "category": "Section-header",
+    "text": "## PHƯƠNG PHÁP QUY NẠP\nTOÁN HỌC"
+  },
+  {
+    "bbox": [
+      231,
+      1372,
+      407,
+      1416
+    ],
+    "category": "Section-header",
+    "text": "### Thuật ngữ"
+  },
+  {
+    "bbox": [
+      231,
+      1427,
+      521,
+      1465
+    ],
+    "category": "List-item",
+    "text": "- Mindh đề toán học"
+  },
+  {
+    "bbox": [
+      231,
+      1482,
+      566,
+      1552
+    ],
+    "category": "List-item",
+    "text": "- Phương pháp quy nạp toán học"
+  },
+  {
+    "bbox": [
+      643,
+      1368,
+      948,
+      1416
+    ],
+    "category": "Section-header",
+    "text": "### Kiến thức, kĩ năng"
+  },
+  {
+    "bbox": [
+      643,
+      1427,
+      1456,
+      1505
+    ],
+    "category": "List-item",
+    "text": "- Mô tả các bước chứng minh tính đúng đắn của một mindh đề toán học bằng phương pháp quy nạp toán học."
+  },
+  {
+    "bbox": [
+      643,
+      1518,
+      1456,
+      1593
+    ],
+    "category": "List-item",
+    "text": "- Chứng minh tính đúng đắn của một mindh đề toán học bằng phương pháp quy nạp toán học."
+  },
+  {
+    "bbox": [
+      643,
+      1605,
+      1456,
+      1678
+    ],
+    "category": "List-item",
+    "text": "- Vận dụng phương pháp quy nạp để giải quyết một số vấn đề thực tiễn."
+  },
+  {
+    "bbox": [
+      148,
+      1787,
+      798,
+      1997
+    ],
+    "category": "Text",
+    "text": "Trong toán học ta thường phải chứng minh những mindh đề phụ thuộc vào số tự nhiên $n$. Phương pháp quy nạp toán học là một trong những phương pháp rất hiệu quả để chứng minh những mindh đề như vậy."
+  },
+  {
+    "bbox": [
+      856,
+      1840,
+      1223,
+      2019
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      962,
+      2041,
+      1075,
+      2074
+    ],
+    "category": "Caption",
+    "text": "Bước 1"
+  },
+  {
+    "bbox": [
+      1223,
+      1778,
+      1556,
+      2017
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      1306,
+      2041,
+      1421,
+      2074
+    ],
+    "category": "Caption",
+    "text": "Bước 2"
+  },
+  {
+    "bbox": [
+      1510,
+      2187,
+      1549,
+      2220
+    ],
+    "category": "Page-footer",
+    "text": "25"
+  }
+]

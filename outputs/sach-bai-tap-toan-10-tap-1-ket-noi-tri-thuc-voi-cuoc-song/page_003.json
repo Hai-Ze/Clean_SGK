@@ -1,0 +1,21 @@
+[
+  {
+    "bbox": [
+      447,
+      868,
+      1202,
+      1252
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      507,
+      1315,
+      1138,
+      1514
+    ],
+    "category": "Text",
+    "text": "KẾT NÕI TRI THỨC\nVỚI CUỘC SỐNG"
+  }
+]

@@ -1,0 +1,248 @@
+[
+  {
+    "bbox": [
+      226,
+      146,
+      419,
+      185
+    ],
+    "category": "Page-header",
+    "text": "Em có biết?"
+  },
+  {
+    "bbox": [
+      184,
+      202,
+      1462,
+      291
+    ],
+    "category": "Text",
+    "text": "Tính các số hạng của một dãy số cho bởi hệ thức truy hồi bằng máy tính cầm tay hoặc phần mềm bảng tính Excel."
+  },
+  {
+    "bbox": [
+      184,
+      302,
+      1450,
+      347
+    ],
+    "category": "Text",
+    "text": "• Ta có thể sử dụng máy tính cầm tay để tính lần lượt các số hạng của dãy số truy hồi."
+  },
+  {
+    "bbox": [
+      184,
+      363,
+      1302,
+      410
+    ],
+    "category": "Text",
+    "text": "Quay lại Ví dụ 9, ta có dãy số truy hồi với: $A_0 = 1$; $A_n = 1,005A_{n-1} + 0,5(n \\ge 1)$."
+  },
+  {
+    "bbox": [
+      184,
+      421,
+      1193,
+      466
+    ],
+    "category": "Text",
+    "text": "Để tìm các số hạng của dãy số trên, ta nhập vào máy tính biểu thức:"
+  },
+  {
+    "bbox": [
+      635,
+      486,
+      1017,
+      523
+    ],
+    "category": "Formula",
+    "text": "$$ x = x + 1: A = 1,005A + 0,5 $$"
+  },
+  {
+    "bbox": [
+      184,
+      541,
+      673,
+      585
+    ],
+    "category": "Text",
+    "text": "bằng cách bấm tổ hợp phím sau:"
+  },
+  {
+    "bbox": [
+      213,
+      600,
+      1435,
+      635
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      184,
+      662,
+      1462,
+      750
+    ],
+    "category": "Text",
+    "text": "ở đó, $x$ tương ứng với chỉ số của các số hạng trong dãy (chính là $n$), $A$ là giá trị của số hạng $A_n$ (hay chính là $A_x$)."
+  },
+  {
+    "bbox": [
+      580,
+      761,
+      899,
+      894
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      184,
+      859,
+      563,
+      902
+    ],
+    "category": "Text",
+    "text": "Khi đó, màn hìnhHiển thị:"
+  },
+  {
+    "bbox": [
+      184,
+      911,
+      1459,
+      955
+    ],
+    "category": "Text",
+    "text": "Ta tiếp tục bấm phím CALC và lần lượt nhập các giá trị $x = 0$, $A = 1$, sau đó bấm phím =,"
+  },
+  {
+    "bbox": [
+      467,
+      962,
+      1070,
+      1092
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      184,
+      1057,
+      450,
+      1100
+    ],
+    "category": "Text",
+    "text": "màn hìnhHiển thị:"
+  },
+  {
+    "bbox": [
+      184,
+      1126,
+      895,
+      1216
+    ],
+    "category": "Text",
+    "text": "Tức là $A_1 = 1,505$.Tiếp tục bấm phím = liên tục, ta thu được $A_2 \\approx 2,013$; $A_3 \\approx 2,523,\\dots$"
+  },
+  {
+    "bbox": [
+      184,
+      1227,
+      895,
+      1357
+    ],
+    "category": "Text",
+    "text": "Vậy để tìm số hạng thứ $n$, ta bấm phím = cho tới khi $x$ lại ở giá trị $n$, khi đó ta tìm được giá trị $A_n$."
+  },
+  {
+    "bbox": [
+      184,
+      1369,
+      895,
+      1527
+    ],
+    "category": "Text",
+    "text": "• bên cạnh việc sử dụng máy tính cầm tay để tính lần lượt các số hạng của dãy số truy hồi, ta có thể sử dụng bảng tính Excel để tính số hạng này như hình bên."
+  },
+  {
+    "bbox": [
+      184,
+      1545,
+      1154,
+      1757
+    ],
+    "category": "Text",
+    "text": "Mở bảng tính Excel, ta lập ra hai cột, một cột là chỉ số $n$, một cột là giá trị của số hạng thứ $n$. Ta nhập giá trị đâu tiên của chỉ số $n$ là 0, sau đó đặt con trở chuột ở góc dưới bên phải của ô số 0, bấm phím Ctrl, ta thấy xuất hiện biểu tượng dấu cộng và kéo chuột xuống, ta được một dãy số theo thứ tự như hình bên."
+  },
+  {
+    "bbox": [
+      184,
+      1773,
+      1154,
+      1945
+    ],
+    "category": "Text",
+    "text": "Tiếp tục, ta nhập giá trị đâu tiên của dãy số $A_0 = 1$, ở ô B2. Ati ô B3, ta nhập $=1.005*$B2+0.5 (tức là ta lấy 1,005 nhân với kết quả ở ô B2 rồi cộng với 0,5) và nhân Enter, ta thu được kết quả $A_1 = 1,505$."
+  },
+  {
+    "bbox": [
+      184,
+      1961,
+      1154,
+      2090
+    ],
+    "category": "Text",
+    "text": "Ta tiếp tục đặt con trở chuột ở góc dưới bên phải của ô B3, bấm phím Ctrl, ta thấy xuất hiện biểu tượng dấu cộng và kéo chuột xuống, ta được các số hạng cần tìm."
+  },
+  {
+    "bbox": [
+      184,
+      2109,
+      654,
+      2152
+    ],
+    "category": "Text",
+    "text": "Tức là $A_2 \\approx 2,013$; $A_3 \\approx 2,523,\\dots$"
+  },
+  {
+    "bbox": [
+      934,
+      1142,
+      1449,
+      1449
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      1194,
+      1561,
+      1448,
+      1813
+    ],
+    "category": "Table",
+    "text": "<table><thead><tr><td>Chỉ số n</td><td>Số hạng thứ n</td></tr></thead><tbody><tr><td>0</td><td>1</td></tr><tr><td>1</td><td>1.505</td></tr><tr><td>2</td><td></td></tr><tr><td>3</td><td></td></tr><tr><td>4</td><td></td></tr><tr><td>5</td><td></td></tr><tr><td>6</td><td></td></tr><tr><td>7</td><td></td></tr></tbody></table>"
+  },
+  {
+    "bbox": [
+      1194,
+      1846,
+      1448,
+      2098
+    ],
+    "category": "Table",
+    "text": "<table><thead><tr><td>1</td><td>A</td><td>B</td></tr><tr><td>1</td><td>Chỉ số n</td><td>Số hạng thứ n</td></tr></thead><tbody><tr><td>2</td><td>0</td><td>1</td></tr><tr><td>3</td><td>1</td><td>1.505</td></tr><tr><td>4</td><td>2</td><td>2.012525</td></tr><tr><td>5</td><td>3</td><td>2.522587625</td></tr><tr><td>6</td><td>4</td><td>3.035200563</td></tr><tr><td>7</td><td>5</td><td>3.550376566</td></tr><tr><td>8</td><td>6</td><td>4.068128449</td></tr><tr><td>9</td><td>7</td><td>4.588469091</td></tr></tbody></table>"
+  },
+  {
+    "bbox": [
+      1509,
+      2208,
+      1548,
+      2240
+    ],
+    "category": "Page-footer",
+    "text": "69"
+  }
+]

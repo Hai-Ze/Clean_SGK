@@ -1,0 +1,122 @@
+[
+  {
+    "bbox": [
+      138,
+      146,
+      766,
+      185
+    ],
+    "category": "Section-header",
+    "text": "## 2. giới hạn hữu hạn của hàm số tại vô cực"
+  },
+  {
+    "bbox": [
+      177,
+      193,
+      1251,
+      396
+    ],
+    "category": "Text",
+    "text": "a) giới hạn tại vô cực: Cho hàm số $y = f(x)$ xác định trên khoảng $(a; +\\infty)$. Ta nói hàm số $f(x)$ có giới hạn là số $L$ khi $x \\to +\\infty$ nếu với dãy số $(x_n)$ bất kì, $x_n > a$ và $x_n \\to +\\infty$, ta có $f(x_n) \\to L$, kí hiệu $\\lim_{x \\to +\\infty} f(x) = L$ hay $f(x) \\to L$ khi $x \\to +\\infty$."
+  },
+  {
+    "bbox": [
+      177,
+      409,
+      1253,
+      611
+    ],
+    "category": "Text",
+    "text": "Tương tự, cho hàm số $y = f(x)$ xác định trên khoảng $(-\\infty; b)$. Ta nói hàm số $f(x)$ có giới hạn là số $L$ khi $x \\to -\\infty$ nếu với dãy số $(x_n)$ bất kì, $x_n < b$ và $x_n \\to -\\infty$, ta có $f(x_n) \\to L$, kí hiệu $\\lim_{x \\to -\\infty} f(x) = L$ hay $f(x) \\to L$ khi $x \\to -\\infty$."
+  },
+  {
+    "bbox": [
+      177,
+      619,
+      1251,
+      698
+    ],
+    "category": "Text",
+    "text": "b) Các quy tắc tính giới hạn hữu hạn của hàm số tại một điểm trên cũng đúng cho giới hạn hữu hạn tại vô cực."
+  },
+  {
+    "bbox": [
+      138,
+      713,
+      778,
+      753
+    ],
+    "category": "Section-header",
+    "text": "## 3. giới hạn vô cực của hàm số tại một điểm"
+  },
+  {
+    "bbox": [
+      177,
+      761,
+      1251,
+      1056
+    ],
+    "category": "Text",
+    "text": "a) giới hạn vô cực: Giả sử khoảng $(a; b)$ chứa điểm $x_0$ và hàm số $y = f(x)$ xác định trên $(a; b) \\setminus \\{x_0\\}$. Ta nói hàm số $f(x)$ có giới hạn $+\\infty$ khi $x \\to x_0$ nếu với dãy số $(x_n)$ bất kì, $x_n \\in (a; b) \\setminus \\{x_0\\}$, $x_n \\to x_0$, ta có $f(x_n) \\to +\\infty$, kí hiệu $\\lim_{x \\to x_0} f(x) = +\\infty$. Ta nói hàm số $f(x)$ có giới hạn $-\\infty$ khi $x \\to x_0$, kí hiệu $\\lim_{x \\to x_0} f(x) = -\\infty$, nếu $\\lim_{x \\to x_0} [-f(x)] = +\\infty$."
+  },
+  {
+    "bbox": [
+      177,
+      1071,
+      1251,
+      1294
+    ],
+    "category": "Text",
+    "text": "b) giới hạn vô cực một bên: Cho hàm số $y = f(x)$ xác định trên khoảng $(x_0; b)$. Ta nói hàm số $f(x)$ có giới hạn $+\\infty$ khi $x \\to x_0$ về bên phải nếu với dãy số $(x_n)$ bất kì thoả mãn $x_0 < x_n < b$, $x_n \\to x_0$, ta có $f(x_n) \\to +\\infty$, kí hiệu $\\lim_{x \\to x_0^+} f(x) = +\\infty$."
+  },
+  {
+    "bbox": [
+      177,
+      1308,
+      1251,
+      1480
+    ],
+    "category": "Text",
+    "text": "Tương tự, với hàm số $y = f(x)$ xác định trên khoảng $(a; x_0)$, ta nói hàm số $f(x)$ có giới hạn $+\\infty$ khi $x \\to x_0$ về bên trái nếu với dãy số $(x_n)$ bất kì thoả mãn $a < x_n < x_0$, $x_n \\to x_0$, ta có $f(x_n) \\to +\\infty$, kí hiệu $\\lim_{x \\to x_0^-} f(x) = +\\infty$."
+  },
+  {
+    "bbox": [
+      177,
+      1496,
+      1251,
+      1606
+    ],
+    "category": "Text",
+    "text": "Các giới hạn một bên $\\lim_{x \\to x_0^+} f(x) = -\\infty$ và $\\lim_{x \\to x_0^-} f(x) = -\\infty$ được định nghĩa tương tự."
+  },
+  {
+    "bbox": [
+      177,
+      1608,
+      703,
+      1649
+    ],
+    "category": "Text",
+    "text": "c) Một số quy tắc tính giới hạn vô cực:"
+  },
+  {
+    "bbox": [
+      177,
+      1655,
+      754,
+      1699
+    ],
+    "category": "List-item",
+    "text": "- Quy tắc tìm giới hạn của tích $f(x)g(x)$."
+  },
+  {
+    "bbox": [
+      138,
+      1803,
+      174,
+      1831
+    ],
+    "category": "Page-footer",
+    "text": "80"
+  }
+]

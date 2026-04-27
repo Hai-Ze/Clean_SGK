@@ -1,0 +1,342 @@
+[
+  {
+    "bbox": [
+      106,
+      166,
+      146,
+      211
+    ],
+    "category": "Picture",
+    "text": ""
+  },
+  {
+    "bbox": [
+      146,
+      166,
+      1033,
+      254
+    ],
+    "category": "Text",
+    "text": "Ví dụ 7. Cho đồ thị đầy đủ có 4 đỉnh như Hình 2.8. Tìm những chu trình sơ cấp xuất phát từ đỉnh A và có: độ dài 3; độ dài 4."
+  },
+  {
+    "bbox": [
+      146,
+      271,
+      219,
+      308
+    ],
+    "category": "Text",
+    "text": "Giải"
+  },
+  {
+    "bbox": [
+      146,
+      327,
+      1033,
+      412
+    ],
+    "category": "Text",
+    "text": "Những chu trình sơ cấp có độ dài 3 xuất phát từ đỉnh A là: ABCA, ABDA, ACBA, ACDA, ADBA, ADCA."
+  },
+  {
+    "bbox": [
+      146,
+      429,
+      1033,
+      515
+    ],
+    "category": "Text",
+    "text": "Những chu trình sơ cấp có độ dài 4 xuất phát từ đỉnh A là: ABCDA, ABDCA, ACBDA, ACDBA, ADBCA, ADCBA."
+  },
+  {
+    "bbox": [
+      106,
+      584,
+      146,
+      628
+    ],
+    "category": "Picture",
+    "text": ""
+  },
+  {
+    "bbox": [
+      146,
+      584,
+      1033,
+      703
+    ],
+    "category": "Text",
+    "text": "Lpolation tập 5. Cho đồ thị đầy đủ có 5 đỉnh như Hình 2.9. Tìm những chu trình sơ cấp xuất phát từ đỉnh A và có: độ dài 4; độ dài 5."
+  },
+  {
+    "bbox": [
+      1135,
+      152,
+      1422,
+      399
+    ],
+    "category": "Picture",
+    "text": ""
+  },
+  {
+    "bbox": [
+      1231,
+      410,
+      1351,
+      443
+    ],
+    "category": "Caption",
+    "text": "Hình 2.8"
+  },
+  {
+    "bbox": [
+      1131,
+      469,
+      1451,
+      755
+    ],
+    "category": "Picture",
+    "text": ""
+  },
+  {
+    "bbox": [
+      1231,
+      752,
+      1351,
+      782
+    ],
+    "category": "Caption",
+    "text": "Hình 2.9"
+  },
+  {
+    "bbox": [
+      1119,
+      800,
+      1412,
+      1046
+    ],
+    "category": "Picture",
+    "text": ""
+  },
+  {
+    "bbox": [
+      1225,
+      1043,
+      1361,
+      1075
+    ],
+    "category": "Caption",
+    "text": "Hình 2.10"
+  },
+  {
+    "bbox": [
+      146,
+      773,
+      634,
+      826
+    ],
+    "category": "Section-header",
+    "text": "b) Tính liên thông của đồ thị"
+  },
+  {
+    "bbox": [
+      106,
+      841,
+      146,
+      885
+    ],
+    "category": "Picture",
+    "text": ""
+  },
+  {
+    "bbox": [
+      146,
+      841,
+      793,
+      885
+    ],
+    "category": "Text",
+    "text": "H06. NHận biết tính liên thông của đồ thị"
+  },
+  {
+    "bbox": [
+      146,
+      900,
+      593,
+      945
+    ],
+    "category": "Text",
+    "text": "Trong đồ thị ở Hình 2.10, hãy:"
+  },
+  {
+    "bbox": [
+      146,
+      960,
+      775,
+      1005
+    ],
+    "category": "List-item",
+    "text": "a) Tìm một đường đi từ đỉnh A đến đỉnh E."
+  },
+  {
+    "bbox": [
+      146,
+      1018,
+      1033,
+      1065
+    ],
+    "category": "List-item",
+    "text": "b) Có tồn tại một đường đi từ đỉnh A đến đỉnh F hay không?"
+  },
+  {
+    "bbox": [
+      168,
+      1116,
+      1346,
+      1162
+    ],
+    "category": "Text",
+    "text": "Hai đỉnh A và B của một đồ thị gọi là liên thông nếu có một đường đi nối A và B."
+  },
+  {
+    "bbox": [
+      168,
+      1175,
+      1242,
+      1222
+    ],
+    "category": "Text",
+    "text": "Một đồ thị G được gọi là liên thông nếu mọi cặp đỉnh của G là liên thông."
+  },
+  {
+    "bbox": [
+      168,
+      1235,
+      1478,
+      1324
+    ],
+    "category": "Text",
+    "text": "Một cạnh CD của đồ thị G gọi là một cầu nếu khi bỏ cạnh CD thì hai đỉnh C và D không còn liên thông nữa."
+  },
+  {
+    "bbox": [
+      168,
+      1337,
+      1478,
+      1427
+    ],
+    "category": "Text",
+    "text": "Mối đồ thị G không liên thông đều được chia thành một số đồ thị (gọi là đồ thị con của G) liên thông, đi qua nhau, mỗi đồ thị con đó gọi là một thành phần liên thông của G."
+  },
+  {
+    "bbox": [
+      106,
+      1492,
+      146,
+      1536
+    ],
+    "category": "Picture",
+    "text": ""
+  },
+  {
+    "bbox": [
+      146,
+      1492,
+      1033,
+      1573
+    ],
+    "category": "Text",
+    "text": "Ví dụ 8. Tìm các thành phần liên thông của đồ thị trong Hình 2.11."
+  },
+  {
+    "bbox": [
+      146,
+      1596,
+      219,
+      1633
+    ],
+    "category": "Text",
+    "text": "Giải"
+  },
+  {
+    "bbox": [
+      146,
+      1652,
+      1033,
+      1782
+    ],
+    "category": "Text",
+    "text": "Đồ thị ở Hình 2.11 có hai thành phần liên thông: một thành phần gồm 3 đỉnh A, B, C và các cạnh AB, AC, BC; một thành phần gồm hai đỉnh D, E và cạnh DE."
+  },
+  {
+    "bbox": [
+      146,
+      1799,
+      642,
+      1846
+    ],
+    "category": "Text",
+    "text": "Người ta chứng minh được rằng:"
+  },
+  {
+    "bbox": [
+      168,
+      1877,
+      1196,
+      1924
+    ],
+    "category": "Text",
+    "text": "Một đồ thị $2n$ đỉnh, mỗi đỉnh có bậc ít nhất bằng $n$, là đồ thị liên thông."
+  },
+  {
+    "bbox": [
+      1073,
+      1463,
+      1472,
+      1774
+    ],
+    "category": "Picture",
+    "text": ""
+  },
+  {
+    "bbox": [
+      1211,
+      1791,
+      1346,
+      1825
+    ],
+    "category": "Caption",
+    "text": "Hình 2.11"
+  },
+  {
+    "bbox": [
+      106,
+      2004,
+      146,
+      2048
+    ],
+    "category": "Picture",
+    "text": ""
+  },
+  {
+    "bbox": [
+      146,
+      2004,
+      1499,
+      2133
+    ],
+    "category": "Text",
+    "text": "Ví dụ 9. Giả sử một lớp có 40 học sinh. Biết rằng mỗi em có số điện thoại của ít nhất là 20 bạn trong lớp và nếu bạn A có số điện thoại của bạn B thì bạn B cũng có số điện thoại của bạn A. Chứng minh rằng bất cứ hai em nào trong lớp cũng có số điện thoại của nhau."
+  },
+  {
+    "bbox": [
+      1508,
+      2205,
+      1551,
+      2240
+    ],
+    "category": "Page-footer",
+    "text": "39"
+  }
+]

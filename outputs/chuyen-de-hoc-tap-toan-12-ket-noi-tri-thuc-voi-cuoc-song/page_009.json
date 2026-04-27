@@ -1,0 +1,262 @@
+[
+  {
+    "bbox": [
+      193,
+      145,
+      1119,
+      190
+    ],
+    "category": "Text",
+    "text": "Biến cố {X = 1} là biến cố: “Có đúng 1 lần xuất hiện mặt ngửa”."
+  },
+  {
+    "bbox": [
+      193,
+      201,
+      1135,
+      282
+    ],
+    "category": "Text",
+    "text": "{X = 1} là tập {SSN; SNS; NSS} có 3 phần tử. Vì vậy $P(X = 1) = \\frac{3}{8}$."
+  },
+  {
+    "bbox": [
+      193,
+      288,
+      1119,
+      333
+    ],
+    "category": "Text",
+    "text": "Biến cố {X = 2} là biến cố: “Có đúng 2 lần xuất hiện mặt ngửa”."
+  },
+  {
+    "bbox": [
+      193,
+      346,
+      1140,
+      426
+    ],
+    "category": "Text",
+    "text": "{X = 2} là tập {SNN; NSN; NNS} có 3 phần tử. Vì vậy $P(X = 2) = \\frac{3}{8}$."
+  },
+  {
+    "bbox": [
+      193,
+      433,
+      1053,
+      478
+    ],
+    "category": "Text",
+    "text": "Biến cố {X = 3} là biến cố: “Cả ba lần xuất hiện mặt ngửa”."
+  },
+  {
+    "bbox": [
+      193,
+      490,
+      966,
+      568
+    ],
+    "category": "Text",
+    "text": "{X = 3} là tập {NNN} có 1 phần tử. Vì vậy $P(X = 3) = \\frac{1}{8}$."
+  },
+  {
+    "bbox": [
+      220,
+      583,
+      1428,
+      673
+    ],
+    "category": "Text",
+    "text": "Giả sử X là một biến ngẫu nhiên rời rạc nhận các giá trị $x_1, x_2, \\dots, x_{n-1}, x_n$ với các xác suất tương ứng là $p_1, p_2, \\dots, p_{n-1}, p_n$, tức là $P(X = x_i) = p_i$ ($i = 1, 2, \\dots, n$)."
+  },
+  {
+    "bbox": [
+      220,
+      686,
+      1402,
+      730
+    ],
+    "category": "Text",
+    "text": "Bảng sau đây được gọi là bảng phân bố xác suất của biến ngẫu nhiên rời rạc X:"
+  },
+  {
+    "bbox": [
+      308,
+      747,
+      1339,
+      870
+    ],
+    "category": "Table",
+    "text": "<table><tr><td>X</td><td>x<sub>1</sub></td><td>x<sub>2</sub></td><td>...</td><td>x<sub>n-1</sub></td><td>x<sub>n</sub></td></tr><tr><td>P</td><td>p<sub>1</sub></td><td>p<sub>2</sub></td><td>...</td><td>p<sub>n-1</sub></td><td>p<sub>n</sub></td></tr></table>"
+  },
+  {
+    "bbox": [
+      107,
+      922,
+      1341,
+      966
+    ],
+    "category": "Section-header",
+    "text": "## HĐ2. Củng cố khái niệm bảng phân bố xác suất của biến ngẫu nhiên rời rạc"
+  },
+  {
+    "bbox": [
+      150,
+      981,
+      1497,
+      1068
+    ],
+    "category": "Text",
+    "text": "Hãy nêu số thích hợp với dấu “?” để hoàn thành bảng phân bố xác suất của biến ngẫu nhiên rời rạc X trong Ví dụ 1."
+  },
+  {
+    "bbox": [
+      394,
+      1086,
+      1249,
+      1192
+    ],
+    "category": "Table",
+    "text": "<table><tr><td>X</td><td>0</td><td>1</td><td>2</td><td>3</td></tr><tr><td>P</td><td>?</td><td>?</td><td>?</td><td>?</td></tr></table>"
+  },
+  {
+    "bbox": [
+      325,
+      1252,
+      1303,
+      1296
+    ],
+    "category": "Text",
+    "text": "Trong bảng phân bố xác suất của biến ngẫu nhiên rời rạc X, ta có:"
+  },
+  {
+    "bbox": [
+      636,
+      1317,
+      1011,
+      1358
+    ],
+    "category": "Formula",
+    "text": "$$\np_1 + p_2 + \\dots + p_{n-1} + p_n = 1.\n$$"
+  },
+  {
+    "bbox": [
+      107,
+      1403,
+      1246,
+      1447
+    ],
+    "category": "Section-header",
+    "text": "## Ví dụ 2. Cho biến ngẫu nhiên rời rạc X với bảng phân bố xác suất như sau:"
+  },
+  {
+    "bbox": [
+      394,
+      1461,
+      1249,
+      1567
+    ],
+    "category": "Table",
+    "text": "<table><tr><td>X</td><td>1</td><td>2</td><td>3</td><td>4</td></tr><tr><td>P</td><td>a</td><td>a</td><td>3a</td><td>3a</td></tr></table>"
+  },
+  {
+    "bbox": [
+      150,
+      1580,
+      246,
+      1615
+    ],
+    "category": "Text",
+    "text": "Tìm a."
+  },
+  {
+    "bbox": [
+      150,
+      1631,
+      217,
+      1666
+    ],
+    "category": "Text",
+    "text": "Giải"
+  },
+  {
+    "bbox": [
+      150,
+      1663,
+      735,
+      1742
+    ],
+    "category": "Formula",
+    "text": "$$\n\\text{Ta có } a + a + 3a + 3a = 1. \\text{ Suy ra } a = \\frac{1}{8}.\n$$"
+  },
+  {
+    "bbox": [
+      107,
+      1761,
+      1497,
+      1846
+    ],
+    "category": "Section-header",
+    "text": "## Ví dụ 3. Giả sử số vụ vi phạm Luật Giao thông trên một đoạn đường vào tối thứ Bảy là một biến ngẫu nhiên rời rạc X với bảng phân bố xác suất như sau:"
+  },
+  {
+    "bbox": [
+      223,
+      1861,
+      1422,
+      1984
+    ],
+    "category": "Table",
+    "text": "<table><tr><td>X</td><td>0</td><td>1</td><td>2</td><td>3</td><td>4</td><td>5</td></tr><tr><td>P</td><td>0,1</td><td>0,2</td><td>0,3</td><td>0,2</td><td>0,15</td><td>0,05</td></tr></table>"
+  },
+  {
+    "bbox": [
+      150,
+      1999,
+      575,
+      2042
+    ],
+    "category": "Text",
+    "text": "Tính xác suất để tối thứ Bảy:"
+  },
+  {
+    "bbox": [
+      150,
+      2047,
+      902,
+      2090
+    ],
+    "category": "List-item",
+    "text": "a) Xây ra nhiều nhất 1 vụ vi phạm Luật Giao thông;"
+  },
+  {
+    "bbox": [
+      150,
+      2095,
+      839,
+      2138
+    ],
+    "category": "List-item",
+    "text": "b) Xây ra ít nhất 3 vụ vi phạm Luật Giao thông;"
+  },
+  {
+    "bbox": [
+      150,
+      2142,
+      837,
+      2185
+    ],
+    "category": "List-item",
+    "text": "c) Xây ra ít nhất 2 vụ vi phạm Luật Giao thông."
+  },
+  {
+    "bbox": [
+      1518,
+      2208,
+      1539,
+      2241
+    ],
+    "category": "Page-footer",
+    "text": "7"
+  }
+]

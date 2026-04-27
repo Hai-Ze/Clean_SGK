@@ -1,0 +1,128 @@
+[
+  {
+    "bbox": [
+      141,
+      193,
+      386,
+      329
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      165,
+      335,
+      360,
+      399
+    ],
+    "category": "Text",
+    "text": "KẾT NỐI TRI THỨC\nVỚI CUỘC SƯNG"
+  },
+  {
+    "bbox": [
+      518,
+      205,
+      899,
+      242
+    ],
+    "category": "Text",
+    "text": "HÀ HUY KHOÁI (Tổng Chủ biên)"
+  },
+  {
+    "bbox": [
+      518,
+      244,
+      1381,
+      281
+    ],
+    "category": "Text",
+    "text": "CUNG THẾ ANH – TRẤN VĂN TẤN – ĐĂNG HÙNG THẤNG (đồng Chủ biên)"
+  },
+  {
+    "bbox": [
+      518,
+      285,
+      1488,
+      322
+    ],
+    "category": "Text",
+    "text": "HẠ VỦ ANH – TRẤN MẠNH CƯỜNG – PHAN THỊ HÀ DƯƠNG – NGUYỂN ĐẠT ĐĂNG"
+  },
+  {
+    "bbox": [
+      518,
+      326,
+      1259,
+      363
+    ],
+    "category": "Text",
+    "text": "PHẠM HOÀNG HÀ – ĐĂNG ĐÌNH HANH – PHAN THANH HỒNG"
+  },
+  {
+    "bbox": [
+      518,
+      367,
+      1376,
+      404
+    ],
+    "category": "Text",
+    "text": "NGUYỂN THỊ KIM SƠN – DƯƠNG ANH TUẤN – NGUYỂN CHU GIA VƯỢNG"
+  },
+  {
+    "bbox": [
+      258,
+      498,
+      1012,
+      769
+    ],
+    "category": "Title",
+    "text": "TOÁN"
+  },
+  {
+    "bbox": [
+      1147,
+      585,
+      1376,
+      836
+    ],
+    "category": "Text",
+    "text": "10\nTẬP HAI"
+  },
+  {
+    "bbox": [
+      138,
+      897,
+      914,
+      1574
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      141,
+      2025,
+      229,
+      2145
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      241,
+      2097,
+      868,
+      2145
+    ],
+    "category": "Text",
+    "text": "NHÀ XUẤT BẢN GIÁO DỤC VIỆT NAM"
+  },
+  {
+    "bbox": [
+      1261,
+      1914,
+      1499,
+      2153
+    ],
+    "category": "Picture"
+  }
+]

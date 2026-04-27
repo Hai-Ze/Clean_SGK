@@ -1,0 +1,182 @@
+[
+  {
+    "bbox": [
+      115,
+      144,
+      1231,
+      223
+    ],
+    "category": "List-item",
+    "text": "6.10. a) Thay $t = 687$ vào công thức ta được khoảng cách từ Sao Hoả đến mặt Trời là"
+  },
+  {
+    "bbox": [
+      393,
+      234,
+      991,
+      285
+    ],
+    "category": "Formula",
+    "text": "$$\nd = \\sqrt[3]{6t^2} = \\sqrt[3]{6 \\cdot 687^2} \\approx 141,48 \\text{ (triệu dặm).}\n$$"
+  },
+  {
+    "bbox": [
+      154,
+      295,
+      1228,
+      337
+    ],
+    "category": "List-item",
+    "text": "b) Thay $t = 365$ vào công thức ta được khoảng cách từ Trái Đất đến mặt Trời là:"
+  },
+  {
+    "bbox": [
+      402,
+      347,
+      983,
+      398
+    ],
+    "category": "Formula",
+    "text": "$$\nd = \\sqrt[3]{6t^2} = \\sqrt[3]{6 \\cdot 365^2} \\approx 92,81 \\text{ (triệu dặm).}\n$$"
+  },
+  {
+    "bbox": [
+      144,
+      480,
+      515,
+      527
+    ],
+    "category": "Section-header",
+    "text": "Bài 19 LÔGARIT"
+  },
+  {
+    "bbox": [
+      115,
+      567,
+      559,
+      641
+    ],
+    "category": "Formula",
+    "text": "$$\n6.11. \\text{ a) } \\log_2 \\frac{1}{64} = \\log_2 2^{-6} = -6.\n$$"
+  },
+  {
+    "bbox": [
+      154,
+      660,
+      506,
+      704
+    ],
+    "category": "Formula",
+    "text": "$$\n\\text{b) } \\log 1\\,000 = \\log 10^3 = 3.\n$$"
+  },
+  {
+    "bbox": [
+      154,
+      721,
+      968,
+      797
+    ],
+    "category": "Formula",
+    "text": "$$\n\\text{c) } \\log_5 1\\,250 - \\log_5 10 = \\log_5 \\frac{1\\,250}{10} = \\log_5 125 = \\log_5 5^3 = 3.\n$$"
+  },
+  {
+    "bbox": [
+      154,
+      814,
+      559,
+      858
+    ],
+    "category": "Formula",
+    "text": "$$\n\\text{d) } 4^{\\log_2 3} = (2^{\\log_2 3})^2 = 3^2 = 9.\n$$"
+  },
+  {
+    "bbox": [
+      115,
+      883,
+      185,
+      915
+    ],
+    "category": "Text",
+    "text": "6.12."
+  },
+  {
+    "bbox": [
+      154,
+      932,
+      1201,
+      1045
+    ],
+    "category": "Formula",
+    "text": "$$\n\\text{a) } \\log_a (x + \\sqrt{x^2 - 1}) + \\log_a (x - \\sqrt{x^2 - 1}) = \\log_a [(x + \\sqrt{x^2 - 1})(x - \\sqrt{x^2 - 1})] = \\log_a 1 = 0.\n$$"
+  },
+  {
+    "bbox": [
+      154,
+      1063,
+      919,
+      1165
+    ],
+    "category": "Formula",
+    "text": "$$\n\\text{b) } \\ln(1 + e^{2x}) = \\ln[e^{2x}(1 + e^{-2x})] = \\ln e^{2x} + \\ln(1 + e^{-2x}) = 2x + \\ln(1 + e^{-2x}).\n$$"
+  },
+  {
+    "bbox": [
+      115,
+      1194,
+      1045,
+      1238
+    ],
+    "category": "Formula",
+    "text": "$$\n6.13. \\text{ a) } \\log_2 48 = \\log_2(3 \\cdot 2^4) = \\log_2 3 + \\log_2 2^4 \\approx 1,585 + 4 = 5,585.\n$$"
+  },
+  {
+    "bbox": [
+      154,
+      1256,
+      981,
+      1349
+    ],
+    "category": "Formula",
+    "text": "$$\n\\text{b) } \\log_4 27 = \\frac{\\log_2 27}{\\log_2 4} = \\frac{\\log_2 3^3}{\\log_2 2^2} = \\frac{3\\log_2 3}{2} \\approx \\frac{3}{2} \\cdot 1,585 = 2,3775.\n$$"
+  },
+  {
+    "bbox": [
+      115,
+      1372,
+      873,
+      1456
+    ],
+    "category": "Formula",
+    "text": "$$\n6.14. \\text{ Ta có: } \\log_{15} 10 = \\frac{\\log_5 10}{\\log_5 15} = \\frac{\\log_5(2 \\cdot 5)}{\\log_5(3 \\cdot 5)} = \\frac{\\log_5 2 + 1}{\\log_5 3 + 1}.\n$$"
+  },
+  {
+    "bbox": [
+      154,
+      1473,
+      805,
+      1556
+    ],
+    "category": "Formula",
+    "text": "$$\n\\text{Mà } \\log_5 3 = \\frac{1}{\\log_3 5} = \\frac{1}{a} \\text{ và } \\log_5 2 = \\frac{1}{\\log_2 5} = \\frac{1}{2b}\n$$"
+  },
+  {
+    "bbox": [
+      154,
+      1575,
+      630,
+      1723
+    ],
+    "category": "Formula",
+    "text": "$$\n\\text{nên } \\log_{15} 10 = \\frac{\\frac{1}{2b} + 1}{\\frac{1}{a} + 1} = \\frac{(1 + 2b)a}{2b(a + 1)}.\n$$"
+  },
+  {
+    "bbox": [
+      1195,
+      1803,
+      1231,
+      1831
+    ],
+    "category": "Page-footer",
+    "text": "75"
+  }
+]

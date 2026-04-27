@@ -1,0 +1,222 @@
+[
+  {
+    "bbox": [
+      214,
+      183,
+      1504,
+      275
+    ],
+    "category": "Text",
+    "text": "- Nhờ vào kết quả của Ví dụ 2, Bass 9, ta chứng minh được $\\overrightarrow{MA} = \\frac{1}{3}(\\overrightarrow{BA} + 2\\overrightarrow{CA})$."
+  },
+  {
+    "bbox": [
+      254,
+      285,
+      1508,
+      442
+    ],
+    "category": "Text",
+    "text": "Suy ra $\\overrightarrow{MA} \\cdot \\overrightarrow{MB} = \\frac{2}{9}(\\overrightarrow{BA} \\cdot \\overrightarrow{CB} + 2\\overrightarrow{CA} \\cdot \\overrightarrow{CB})$. Byi vậy cũng có thể tính tích vô hướng $\\overrightarrow{MA} \\cdot \\overrightarrow{MB}$ nhờ vào việc tính các tích vô hướng $\\overrightarrow{BA} \\cdot \\overrightarrow{CB}$ và $\\overrightarrow{CA} \\cdot \\overrightarrow{CB}$."
+  },
+  {
+    "bbox": [
+      166,
+      465,
+      1306,
+      517
+    ],
+    "category": "Text",
+    "text": "**Ví dụ 4.** Trong mặt phẳng toạ độ Oxy cho hai điểm $A(1; 3)$ và $B(7; 1)$."
+  },
+  {
+    "bbox": [
+      166,
+      536,
+      713,
+      584
+    ],
+    "category": "Text",
+    "text": "a) Tính chu vi của tam giác OAB."
+  },
+  {
+    "bbox": [
+      166,
+      594,
+      1435,
+      645
+    ],
+    "category": "Text",
+    "text": "b) Chứng minh rằng $OA$ vuông góc với $AB$. Tính diện tích của tam giác OAB."
+  },
+  {
+    "bbox": [
+      166,
+      661,
+      1042,
+      717
+    ],
+    "category": "Text",
+    "text": "c) Gọi $M$ là trung điểm của $AB$. Tính số đo góc $\\widehat{BOM}$."
+  },
+  {
+    "bbox": [
+      166,
+      739,
+      245,
+      778
+    ],
+    "category": "Text",
+    "text": "**Giải**"
+  },
+  {
+    "bbox": [
+      166,
+      802,
+      692,
+      852
+    ],
+    "category": "Text",
+    "text": "a) Do $A(1; 3)$ và $B(7; 1)$ suy ra"
+  },
+  {
+    "bbox": [
+      220,
+      876,
+      1497,
+      942
+    ],
+    "category": "Formula",
+    "text": "$$\nOA = \\sqrt{1^2 + 3^2} = \\sqrt{10}; \\quad OB = \\sqrt{7^2 + 1^2} = \\sqrt{50}; \\quad AB = \\sqrt{(7-1)^2 + (1-3)^2} = \\sqrt{40}.\n$$"
+  },
+  {
+    "bbox": [
+      216,
+      963,
+      835,
+      1014
+    ],
+    "category": "Text",
+    "text": "Suy ra chu vi của tam giác OAB bằng"
+  },
+  {
+    "bbox": [
+      220,
+      1024,
+      1049,
+      1078
+    ],
+    "category": "Formula",
+    "text": "$$\nOA + AB + OB = \\sqrt{10} + \\sqrt{50} + \\sqrt{40} = 5\\sqrt{2} + 3\\sqrt{10}.\n$$"
+  },
+  {
+    "bbox": [
+      166,
+      1106,
+      1506,
+      1210
+    ],
+    "category": "Text",
+    "text": "b) Theo kết quả của phần a), ta có $OA^2 + AB^2 = 10 + 40 = 50 = OB^2$. Từ đó, theo định lí Pythagore tam giác OAB vuông tại $A$, hay $OA \\perp AB$."
+  },
+  {
+    "bbox": [
+      216,
+      1230,
+      1376,
+      1320
+    ],
+    "category": "Formula",
+    "text": "$$\n\\text{Suy ra diện tích tam giác OAB bằng } S_{OAB} = \\frac{1}{2} \\cdot OA \\cdot AB = 10 \\text{ (đ.v.d.t).}\n$$"
+  },
+  {
+    "bbox": [
+      166,
+      1338,
+      1502,
+      1405
+    ],
+    "category": "Text",
+    "text": "c) Do $M$ là trung điểm của $AB$ nên $M(4; 2)$. Suy ra $OM = \\sqrt{4^2 + 2^2} = \\sqrt{20}$ và do đó"
+  },
+  {
+    "bbox": [
+      220,
+      1426,
+      1009,
+      1542
+    ],
+    "category": "Formula",
+    "text": "$$\n\\cos(\\overrightarrow{OB}; \\overrightarrow{OM}) = \\frac{\\overrightarrow{OB} \\cdot \\overrightarrow{OM}}{|\\overrightarrow{OB}| \\cdot |\\overrightarrow{OM}|} = \\frac{7 \\cdot 4 + 1 \\cdot 2}{\\sqrt{50} \\cdot \\sqrt{20}} = \\frac{3}{\\sqrt{10}}.\n$$"
+  },
+  {
+    "bbox": [
+      216,
+      1567,
+      1341,
+      1624
+    ],
+    "category": "Formula",
+    "text": "$$\n\\text{Suy ra } 0^{\\circ} < (\\overrightarrow{OB}; \\overrightarrow{OM}) < 90^{\\circ} \\text{ và do đó } \\widehat{BOM} = (\\overrightarrow{OB}; \\overrightarrow{OM}) \\approx 18^{\\circ}26'6''.\n$$"
+  },
+  {
+    "bbox": [
+      166,
+      1649,
+      1508,
+      1748
+    ],
+    "category": "Text",
+    "text": "**Nhận xét.** Ta có thể chứng minh được $OA$ vuông góc với $AB$ nhờ vào tích vô hướng, mà không cần phải tính độ dài của các đoạn thẳng như sau:"
+  },
+  {
+    "bbox": [
+      166,
+      1765,
+      897,
+      1821
+    ],
+    "category": "Text",
+    "text": "Từ giả thiết suy ra $\\overrightarrow{OA} = (1; 3)$, $\\overrightarrow{AB} = (6; -2)$."
+  },
+  {
+    "bbox": [
+      166,
+      1846,
+      759,
+      1902
+    ],
+    "category": "Formula",
+    "text": "$$\n\\text{Suy ra } \\overrightarrow{OA} \\cdot \\overrightarrow{AB} = 1 \\cdot 6 + 3 \\cdot (-2) = 0.\n$$"
+  },
+  {
+    "bbox": [
+      166,
+      1928,
+      1136,
+      1983
+    ],
+    "category": "Text",
+    "text": "Từ đó, do các vecto $\\overrightarrow{OA}$, $\\overrightarrow{AB}$ đều khác $\\vec{0}$, suy ra $OA \\perp AB$."
+  },
+  {
+    "bbox": [
+      166,
+      2003,
+      1508,
+      2110
+    ],
+    "category": "Text",
+    "text": "Một cách khái quát, để chứng minh hai đường thẳng $MN$ và $PQ$ vuông góc với nhau, ta chứng minh $\\overrightarrow{MN} \\cdot \\overrightarrow{PQ} = 0$."
+  },
+  {
+    "bbox": [
+      166,
+      2196,
+      210,
+      2231
+    ],
+    "category": "Page-footer",
+    "text": "64"
+  }
+]

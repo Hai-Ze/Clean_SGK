@@ -1,0 +1,192 @@
+[
+  {
+    "bbox": [
+      165,
+      183,
+      1081,
+      293
+    ],
+    "category": "List-item",
+    "text": "14. a) Bán kính của (C) bằng $R = d(O, \\Delta) = \\frac{|-25|}{\\sqrt{3^2 + 4^2}} = 5$."
+  },
+  {
+    "bbox": [
+      229,
+      327,
+      918,
+      377
+    ],
+    "category": "Text",
+    "text": "Vậy phương trình của (C) là: $x^2 + y^2 = 25$."
+  },
+  {
+    "bbox": [
+      229,
+      398,
+      1488,
+      555
+    ],
+    "category": "Text",
+    "text": "b) Vì $\\Delta$ tiếp xúc với (C) tại tiếp điểm $H$ nên ta có $OH \\perp \\Delta$. Do đó $\\overline{u_{OH}} = \\overline{n_{\\Delta}} = (3; 4)$. Suy ra $\\overline{n_{OH}} = (4; -3)$. Phương trình của đường thẳng $OH$ là $4x - 3y = 0$."
+  },
+  {
+    "bbox": [
+      229,
+      581,
+      1149,
+      627
+    ],
+    "category": "Text",
+    "text": "Ta có $H = OH \\cap \\Delta$, do đó toạ độ của $H$ là nghiệm của hệ"
+  },
+  {
+    "bbox": [
+      632,
+      652,
+      1078,
+      760
+    ],
+    "category": "Formula",
+    "text": "$$ \\begin{cases} 3x + 4y - 25 = 0 \\\\ 4x - 3y = 0 \\end{cases} \\Leftrightarrow \\begin{cases} x = 3 \\\\ y = 4 \\end{cases}. $$"
+  },
+  {
+    "bbox": [
+      229,
+      783,
+      426,
+      828
+    ],
+    "category": "Text",
+    "text": "Vậy $H(3; 4)$."
+  },
+  {
+    "bbox": [
+      165,
+      854,
+      1486,
+      950
+    ],
+    "category": "List-item",
+    "text": "15. a) Vị trí ban đâu của vật thể ứng với $t = 0$, suy ra vật thể ở vị trí có toạ độ là $A_1(4; 0)$."
+  },
+  {
+    "bbox": [
+      229,
+      975,
+      1486,
+      1071
+    ],
+    "category": "Text",
+    "text": "Vị trí kết thúc của vật thể ứng với $t = 180$, suy ra vật thể ở vị trí có toạ độ là $A_2(-4; 0)$."
+  },
+  {
+    "bbox": [
+      229,
+      1099,
+      1410,
+      1165
+    ],
+    "category": "Text",
+    "text": "b) Từ đẳng thức $(\\sin t^\\circ)^2 + (\\cos t^\\circ)^2 = 1$ và toạ độ của vật thể $M$, ta suy ra"
+  },
+  {
+    "bbox": [
+      229,
+      1198,
+      789,
+      1313
+    ],
+    "category": "Formula",
+    "text": "$$ \\left(\\frac{y_M}{3}\\right)^2 + \\left(\\frac{x_M}{4}\\right)^2 = 1 \\Leftrightarrow \\frac{x_M^2}{16} + \\frac{y_M^2}{9} = 1. $$"
+  },
+  {
+    "bbox": [
+      229,
+      1336,
+      1255,
+      1385
+    ],
+    "category": "Text",
+    "text": "Do đó vật thể chuyển động trên đường elip (E) có phương trình"
+  },
+  {
+    "bbox": [
+      758,
+      1403,
+      952,
+      1499
+    ],
+    "category": "Formula",
+    "text": "$$ \\frac{x^2}{16} + \\frac{y^2}{9} = 1. $$"
+  },
+  {
+    "bbox": [
+      229,
+      1516,
+      1486,
+      1612
+    ],
+    "category": "Text",
+    "text": "Khi $t$ thay đổi trên đoạn $[0; 180]$ thì $\\sin t^\\circ$ thay đổi trên đoạn $[0; 1]$ và $\\cos t^\\circ$ thay đổi trên đoạn $[-1; 1]$. Do đó $4\\cos t^\\circ \\in [-4; 4]$ và $3\\sin t^\\circ \\in [0; 3]$."
+  },
+  {
+    "bbox": [
+      229,
+      1623,
+      1486,
+      1713
+    ],
+    "category": "Text",
+    "text": "Vậy quỹ đạo của vật thể (hay là tập hợp điểm $M$) là half đường elip (E) nằm trên trục hoành."
+  },
+  {
+    "bbox": [
+      165,
+      1744,
+      1228,
+      1792
+    ],
+    "category": "List-item",
+    "text": "16. a) Lượngveda trung bình cả năm của Đà Nẵng là $\\bar{x} \\approx 115,79$;"
+  },
+  {
+    "bbox": [
+      229,
+      1822,
+      1139,
+      1869
+    ],
+    "category": "Text",
+    "text": "Lượngveda trung bình cả năm của Hà Nội là $\\bar{y} \\approx 95,08$."
+  },
+  {
+    "bbox": [
+      229,
+      1892,
+      1268,
+      1940
+    ],
+    "category": "Text",
+    "text": "Vậy Đà Nẵng có lượngveda trung bình cả năm cao hơn Hà Nội."
+  },
+  {
+    "bbox": [
+      229,
+      1951,
+      1477,
+      2041
+    ],
+    "category": "Text",
+    "text": "b) Khoảng biến thiên, khoảng tức phân vị và độ lệch chuẩn của hai mẫu số liệu là:"
+  },
+  {
+    "bbox": [
+      165,
+      2157,
+      223,
+      2190
+    ],
+    "category": "Page-footer",
+    "text": "138"
+  }
+]

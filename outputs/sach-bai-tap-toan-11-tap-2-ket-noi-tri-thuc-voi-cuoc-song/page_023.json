@@ -1,0 +1,212 @@
+[
+  {
+    "bbox": [
+      140,
+      153,
+      323,
+      194
+    ],
+    "category": "Section-header",
+    "text": "B – Tự luận"
+  },
+  {
+    "bbox": [
+      140,
+      215,
+      567,
+      255
+    ],
+    "category": "Text",
+    "text": "6.53. Tính giá trị của biểu thức:"
+  },
+  {
+    "bbox": [
+      484,
+      271,
+      908,
+      347
+    ],
+    "category": "Formula",
+    "text": "$$\nA = 2\\log_{4} 8 - 3\\log_{1} 16 + 4^{\\frac{\\log_{2} 3}{8}}\n$$"
+  },
+  {
+    "bbox": [
+      140,
+      376,
+      584,
+      414
+    ],
+    "category": "Text",
+    "text": "6.54.解出下列方程："
+  },
+  {
+    "bbox": [
+      179,
+      430,
+      543,
+      498
+    ],
+    "category": "Formula",
+    "text": "$$\n\\text{a) } 32^{\\frac{x+5}{x-7}} = 0,25 \\cdot 128^{\\frac{x+17}{x-3}}\n$$"
+  },
+  {
+    "bbox": [
+      179,
+      519,
+      541,
+      560
+    ],
+    "category": "Formula",
+    "text": "$$\n\\text{b) } \\log_{2} x + \\log_{2} (x - 1) = 1.\n$$"
+  },
+  {
+    "bbox": [
+      140,
+      587,
+      635,
+      627
+    ],
+    "category": "Text",
+    "text": "6.55. 解下列不等式："
+  },
+  {
+    "bbox": [
+      179,
+      643,
+      446,
+      733
+    ],
+    "category": "Formula",
+    "text": "$$\n\\text{a) } \\left(\\frac{1}{2}\\right)^{3x-1} \\geq 4 \\cdot 2^x;\n$$"
+  },
+  {
+    "bbox": [
+      179,
+      754,
+      603,
+      795
+    ],
+    "category": "Formula",
+    "text": "$$\n\\text{b) } 2\\log(x - 1) > \\log(3 - x) + 1.\n$$"
+  },
+  {
+    "bbox": [
+      140,
+      831,
+      1246,
+      872
+    ],
+    "category": "Text",
+    "text": "6.56. a) Vẽ đồ thị của hai hàm số $y = e^x$ và $y = \\ln x$ trên cùng một hệ trục toạ độ."
+  },
+  {
+    "bbox": [
+      179,
+      888,
+      1252,
+      1014
+    ],
+    "category": "Text",
+    "text": "b) Chứng minh rằng hai đồ thị trên đối xứng nhau qua đường thẳng $y = x$,\ntức là nếu điểm $M$ nằm trên một đồ thị thì điểm $M'$ đối xứng với $M$ qua đường\nthẳng $y = x$ sẽ nằm trên đồ thị còn lại."
+  },
+  {
+    "bbox": [
+      140,
+      1045,
+      717,
+      1089
+    ],
+    "category": "Text",
+    "text": "6.57. Cho hàm số $f(x) = \\log_3 (2x + 1) - 2$."
+  },
+  {
+    "bbox": [
+      179,
+      1105,
+      620,
+      1145
+    ],
+    "category": "Text",
+    "text": "a) Tìm tập xác định của hàm số."
+  },
+  {
+    "bbox": [
+      179,
+      1155,
+      979,
+      1195
+    ],
+    "category": "Text",
+    "text": "b) Tính $f(40)$. Xác định điểm tương ứng trên đồ thị hàm số."
+  },
+  {
+    "bbox": [
+      179,
+      1207,
+      1168,
+      1249
+    ],
+    "category": "Text",
+    "text": "c) Tìm $x$ sao cho $f(x) = 3$. Xác định điểm tương ứng trên đồ thị hàm số."
+  },
+  {
+    "bbox": [
+      179,
+      1266,
+      765,
+      1306
+    ],
+    "category": "Text",
+    "text": "d) Tìm giao điểm của đồ thị với trục hoành."
+  },
+  {
+    "bbox": [
+      140,
+      1327,
+      1252,
+      1443
+    ],
+    "category": "Text",
+    "text": "6.58. Nếu tỉ lệ lạm phát trung bình hằng năm là 4% thì chi phí $C$ cho việc mua một loại hàng hoá hoặc sử dụng một dịch vụ nào đó sẽ được mô hình hoá bằng công thức:"
+  },
+  {
+    "bbox": [
+      556,
+      1459,
+      833,
+      1508
+    ],
+    "category": "Formula",
+    "text": "$$\nC(t) = P(1 + 0,04)^t,\n$$"
+  },
+  {
+    "bbox": [
+      179,
+      1523,
+      1252,
+      1602
+    ],
+    "category": "Text",
+    "text": "trong đó $t$ là thời gian (tính bằng năm) kể từ thời điểm hiện tại và $P$ là chi phí hiện tại cho hàng hoá hoặc dịch vụ đó."
+  },
+  {
+    "bbox": [
+      179,
+      1611,
+      1252,
+      1727
+    ],
+    "category": "Text",
+    "text": "Giả sử hiện tại chi phí cho mỗi lần thay dầu ô tô là 800 nghìn đồng. Hãy ước tính chi phí cho mỗi lần thay dầu ô tô sau 5 năm nữa (kết quả tính theo đơn vị nghìn đồng và làm tròn đến hàng đơn vị)."
+  },
+  {
+    "bbox": [
+      140,
+      1803,
+      174,
+      1831
+    ],
+    "category": "Page-footer",
+    "text": "22"
+  }
+]

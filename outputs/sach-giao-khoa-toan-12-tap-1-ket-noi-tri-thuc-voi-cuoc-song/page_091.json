@@ -1,0 +1,151 @@
+[
+  {
+    "bbox": [
+      148,
+      163,
+      1501,
+      301
+    ],
+    "category": "Text",
+    "text": "Tương tự, để tìm giá trị nhỏ nhất của hàm số trên một đoạn $[a; b]$ cho trước, ta dùng lệch Min ($<\\text{hàm số}>$, $<a>$, $<b>$); kết quả trả về sẽ là toạ độ của một điểm, tung độ của điểm đó chính là giá trị nhỏ nhất cần tìm."
+  },
+  {
+    "bbox": [
+      151,
+      311,
+      739,
+      519
+    ],
+    "category": "Formula",
+    "text": "$$\n\\begin{array}{c} \\text{1} \\\\ \\bullet \\\\ \\text{Min}(x^4 - 3x^2 + 2, 0, 3) \\\\ \\rightarrow \\left(\\frac{\\sqrt{6}}{2}, \\frac{-1}{4}\\right) \\end{array}\n$$"
+  },
+  {
+    "bbox": [
+      151,
+      552,
+      1124,
+      615
+    ],
+    "category": "Section-header",
+    "text": "### 3. TÌM CÁC ĐƯỜNG TIỆM CẬN CỦA ĐỒ THỊ HÀM SỐ"
+  },
+  {
+    "bbox": [
+      151,
+      637,
+      1499,
+      730
+    ],
+    "category": "Text",
+    "text": "Để tìm các đường tiệm cận của đồ thị hàm số đã cho, ta dùng lệch Asymptote ($<\\text{hàm số}>$); kết quả sẽ được intelecti ngay bên dưới."
+  },
+  {
+    "bbox": [
+      151,
+      748,
+      811,
+      930
+    ],
+    "category": "Formula",
+    "text": "$$\n\\begin{array}{c} \\text{1} \\\\ \\bullet \\\\ \\text{Asymptote}\\left(\\frac{x^2 - 4x + 5}{x - 3}\\right) \\\\ \\rightarrow \\{y = x - 1, x = 3\\} \\end{array}\n$$"
+  },
+  {
+    "bbox": [
+      972,
+      761,
+      1484,
+      877
+    ],
+    "category": "Text",
+    "text": "Kết quả bên có nghĩa: Hàm số đã cho có 2 đường tiệm cận là tiệm cận xiên $y = x - 1$ và tiệm cận đứng $x = 3$."
+  },
+  {
+    "bbox": [
+      151,
+      951,
+      749,
+      1113
+    ],
+    "category": "Formula",
+    "text": "$$\n\\begin{array}{c} \\text{1} \\\\ \\bullet \\\\ \\text{Asymptote}\\left((x - 2) \\cdot \\frac{x^2}{x - 2}\\right) \\\\ \\rightarrow \\{\\} \\end{array}\n$$"
+  },
+  {
+    "bbox": [
+      972,
+      997,
+      1484,
+      1076
+    ],
+    "category": "Text",
+    "text": "Kết quả bên có nghĩa: Hàm số đã cho không có đường tiệm cận."
+  },
+  {
+    "bbox": [
+      151,
+      1143,
+      559,
+      1207
+    ],
+    "category": "Section-header",
+    "text": "### 4. VỀ ĐỒ THỊ HÀM SỐ"
+  },
+  {
+    "bbox": [
+      151,
+      1240,
+      1499,
+      1331
+    ],
+    "category": "Text",
+    "text": "Khởi động GeoGebra và chọn View $\\rightarrow$ Graphics 2 để vẽ đồ thị của hàm số. Khi đó, màn hình intelecti sẵn hệ trục toạ độ dạng dưới ô vuông."
+  },
+  {
+    "bbox": [
+      151,
+      1346,
+      1061,
+      1401
+    ],
+    "category": "Section-header",
+    "text": "#### a) Vẽ đồ thị của hàm đa thức (không cần vẽ tiệm cận)"
+  },
+  {
+    "bbox": [
+      194,
+      1412,
+      1371,
+      1457
+    ],
+    "category": "Text",
+    "text": "Nhập hàm số vào ô lệch, màn hình sẽ intelecti đồ thị của hàm số cần vẽ (H.T.1)."
+  },
+  {
+    "bbox": [
+      222,
+      1484,
+      1424,
+      2114
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      766,
+      2138,
+      882,
+      2170
+    ],
+    "category": "Caption",
+    "text": "Hình T.1"
+  },
+  {
+    "bbox": [
+      1511,
+      2211,
+      1550,
+      2243
+    ],
+    "category": "Page-footer",
+    "text": "89"
+  }
+]

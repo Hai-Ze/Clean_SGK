@@ -1,0 +1,172 @@
+[
+  {
+    "bbox": [
+      138,
+      142,
+      217,
+      182
+    ],
+    "category": "Section-header",
+    "text": "Giải"
+  },
+  {
+    "bbox": [
+      186,
+      190,
+      939,
+      251
+    ],
+    "category": "Text",
+    "text": "a) Gọi A là biến cố: “Người này thích cam”;"
+  },
+  {
+    "bbox": [
+      295,
+      251,
+      951,
+      311
+    ],
+    "category": "Text",
+    "text": "B là biến cố: “Người này thích chuối”."
+  },
+  {
+    "bbox": [
+      186,
+      324,
+      1018,
+      438
+    ],
+    "category": "Text",
+    "text": "Ta cần tính $P(B|A)$. Ta có $P(B|A) = \\frac{P(AB)}{P(A)}$."
+  },
+  {
+    "bbox": [
+      190,
+      459,
+      1449,
+      555
+    ],
+    "category": "Text",
+    "text": "Có $191 + 34 = 225$ người thích cam nên $n(A) = 225$. Do đó $P(A) = \\frac{225}{400}$."
+  },
+  {
+    "bbox": [
+      190,
+      588,
+      1099,
+      646
+    ],
+    "category": "Text",
+    "text": "AB là biến cố: “Người này thích chuối và thích cam”."
+  },
+  {
+    "bbox": [
+      190,
+      644,
+      1560,
+      814
+    ],
+    "category": "Text",
+    "text": "Có 191 người thích chuối và thích cam nên $n(AB) = 191$. Do đó $P(AB) = \\frac{191}{400}$."
+  },
+  {
+    "bbox": [
+      190,
+      838,
+      716,
+      949
+    ],
+    "category": "Text",
+    "text": "Vậy $P(B|A) = \\frac{P(AB)}{P(A)} = \\frac{191}{225}$."
+  },
+  {
+    "bbox": [
+      190,
+      961,
+      1556,
+      1056
+    ],
+    "category": "Text",
+    "text": "b) Có $191 + 149 = 340$ người thích chuối nên $n(B) = 340$. Do đó $P(B) = \\frac{340}{400}$."
+  },
+  {
+    "bbox": [
+      200,
+      1096,
+      1231,
+      1153
+    ],
+    "category": "Text",
+    "text": "$\\bar{AB}$ là biến cố: “Người này thích chuối và không thích cam”."
+  },
+  {
+    "bbox": [
+      190,
+      1160,
+      1560,
+      1355
+    ],
+    "category": "Text",
+    "text": "Có 149 người thích chuối và không thích cam nên $n(\\bar{AB}) = 149$. Do đó $P(\\bar{AB}) = \\frac{149}{400}$."
+  },
+  {
+    "bbox": [
+      190,
+      1377,
+      712,
+      1504
+    ],
+    "category": "Text",
+    "text": "Vậy $P(\\bar{A}|B) = \\frac{P(\\bar{AB})}{P(B)} = \\frac{149}{340}$."
+  },
+  {
+    "bbox": [
+      140,
+      1568,
+      405,
+      1623
+    ],
+    "category": "Section-header",
+    "text": "C – Biosap"
+  },
+  {
+    "bbox": [
+      138,
+      1651,
+      1459,
+      1756
+    ],
+    "category": "List-item",
+    "text": "6.1. Cho $P(A) = \\frac{2}{5}$; $P(B) = \\frac{1}{3}$; $P(A \\cup B) = \\frac{1}{2}$. Tính $P(A|B)$ và $P(B|A)$."
+  },
+  {
+    "bbox": [
+      138,
+      1781,
+      1574,
+      1951
+    ],
+    "category": "List-item",
+    "text": "6.2. Một túi待用 5 viên bi đỏ và 3 viên bi xanh. Sơn lấy ngẫu nhiên một viên bi đưa cho Tùng rồi Tùng lấy ngẫu nhiên tiếp một viên bi. Tính xác suất để hai viên bi lấy ra có ít nhất một viên bi đỏ."
+  },
+  {
+    "bbox": [
+      138,
+      1965,
+      1574,
+      2135
+    ],
+    "category": "List-item",
+    "text": "6.3. Một集合 chứa 20张票的票的面值{1; 2; ...; 20}. Nam rút ngẫu nhiên một张票的票的面值给Hà rồi Hà rút ngẫu nhiên tiếp một张票的票的面值. Tính xác suất để cả hai票的票的面值都被记录下来."
+  },
+  {
+    "bbox": [
+      138,
+      2242,
+      180,
+      2277
+    ],
+    "category": "Page-footer",
+    "text": "42"
+  }
+]

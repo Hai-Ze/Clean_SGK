@@ -1,0 +1,235 @@
+[
+  {
+    "bbox": [
+      292,
+      133,
+      1399,
+      283
+    ],
+    "category": "Page-header",
+    "text": "VỀ VECTƠ TỔNG CỦA BA VECTƠ TRONG KHÔNG GIAN BĂNG PHẦN MỀM GEOGEBRA"
+  },
+  {
+    "bbox": [
+      172,
+      354,
+      345,
+      402
+    ],
+    "category": "Section-header",
+    "text": "## MỤC TIÊU"
+  },
+  {
+    "bbox": [
+      172,
+      409,
+      1121,
+      451
+    ],
+    "category": "Text",
+    "text": "Sử dụng phần mềm GeoGebra, vẽ vecto tổng của ba vecto cho trước."
+  },
+  {
+    "bbox": [
+      145,
+      510,
+      1492,
+      558
+    ],
+    "category": "Text",
+    "text": "Hoạt động: Lấy bốn điểm A, B, C, D trong không gian ba chiều và vẽ vecto $\\vec{u} = \\overline{AB} + \\overline{AC} + \\overline{AD}$."
+  },
+  {
+    "bbox": [
+      145,
+      571,
+      500,
+      616
+    ],
+    "category": "Text",
+    "text": "Hướng dẫn thực hiện:"
+  },
+  {
+    "bbox": [
+      145,
+      642,
+      744,
+      728
+    ],
+    "category": "Text",
+    "text": "Bước 1. Mở phần mềm GeoGebra, vào mục Phối cảnh\\Vẽ đồ họa 3D (H.T.4)."
+  },
+  {
+    "bbox": [
+      145,
+      740,
+      744,
+      864
+    ],
+    "category": "Text",
+    "text": "Bấm chuột trái, chọn “Hiển thị hệ trục toạ độ” để tắt phần Hiển thị hệ trục toạ độ (H.T.5)."
+  },
+  {
+    "bbox": [
+      770,
+      605,
+      1061,
+      1047
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      856,
+      1054,
+      971,
+      1084
+    ],
+    "category": "Caption",
+    "text": "Hình T.4"
+  },
+  {
+    "bbox": [
+      1083,
+      605,
+      1496,
+      1047
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      1210,
+      1054,
+      1328,
+      1084
+    ],
+    "category": "Caption",
+    "text": "Hình T.5"
+  },
+  {
+    "bbox": [
+      150,
+      1113,
+      1033,
+      1205
+    ],
+    "category": "Text",
+    "text": "Bước 2. Chọn công cụ “Điểm mới” để vẽ các điểm A, B, C, D trên mặt phẳng màu xám (H.T.6)."
+  },
+  {
+    "bbox": [
+      150,
+      1222,
+      1033,
+      1398
+    ],
+    "category": "Text",
+    "text": "Chú ý. Ta có thể di chuyển các điểm bằng cách kích chuột phải vào điểm để hiện ra các mũi tên di chuyển 4 chiều và 2 chiều, sau đó di chuyển điểm theo hướng tương ứng với chiều�eи ten."
+  },
+  {
+    "bbox": [
+      202,
+      1414,
+      346,
+      1534
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      625,
+      1401,
+      667,
+      1536
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      1078,
+      1125,
+      1490,
+      1477
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      1230,
+      1505,
+      1347,
+      1536
+    ],
+    "category": "Caption",
+    "text": "Hình T.6"
+  },
+  {
+    "bbox": [
+      150,
+      1559,
+      1033,
+      1651
+    ],
+    "category": "Text",
+    "text": "Bước 3. Sử dụng công cụ vẽ vecto qua 2 điểm (H.T.7) để vẽ ba vecto $\\overline{AB}$, $\\overline{AC}$, $\\overline{AD}$."
+  },
+  {
+    "bbox": [
+      150,
+      1666,
+      1033,
+      1758
+    ],
+    "category": "Text",
+    "text": "Bước 4. Sử dụng công cụ “Đường song song” (H.T.8) để vẽ các đường thẳng song song với các vecto $\\overline{AB}$, $\\overline{AC}$."
+  },
+  {
+    "bbox": [
+      394,
+      1771,
+      785,
+      2099
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      514,
+      2121,
+      633,
+      2152
+    ],
+    "category": "Caption",
+    "text": "Hình T.8"
+  },
+  {
+    "bbox": [
+      1081,
+      1613,
+      1494,
+      2097
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      1234,
+      2121,
+      1349,
+      2152
+    ],
+    "category": "Caption",
+    "text": "Hình T.7"
+  },
+  {
+    "bbox": [
+      94,
+      2211,
+      133,
+      2243
+    ],
+    "category": "Page-footer",
+    "text": "92"
+  }
+]

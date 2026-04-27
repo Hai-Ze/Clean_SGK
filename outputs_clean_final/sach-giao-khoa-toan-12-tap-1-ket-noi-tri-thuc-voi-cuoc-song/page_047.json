@@ -1,0 +1,140 @@
+[
+  {
+    "bbox": [
+      147,
+      153,
+      1141,
+      425
+    ],
+    "category": "Section-header",
+    "text": "## CHƯƠNG II ### VECTƠ VÀ HỆ TRỤC TOẠ ĐỘ TRONG KHÔNG GIAN"
+  },
+  {
+    "bbox": [
+      147,
+      551,
+      906,
+      936
+    ],
+    "category": "Text",
+    "text": "Vecto trong mặt phẳng là một công cụ hữu hiệu để biểu diễn các đối tượng hình học và các đại lượng có hướng trong mặt phẳng. Với mục đích tương tự, người ta cũng đưa ra khái niệm vecto trong không gian. Khái niệm này là cơ sở để xây dựng toạ độ trong không gian, từ đó cho phép đại số hoá các bài toán hình học không gian và giải quyết chúng bằng các biến đổi đại số."
+  },
+  {
+    "bbox": [
+      975,
+      544,
+      1481,
+      885
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      923,
+      907,
+      1517,
+      983
+    ],
+    "category": "Text",
+    "text": "Tờ tiền 200 Phò-răng của Thụy Sĩ gọi lên hình ảnh về một hệ toạ độ trong không gian."
+  },
+  {
+    "bbox": [
+      136,
+      1073,
+      1178,
+      1177
+    ],
+    "category": "Section-header",
+    "text": "### Bass 6 ### VECTƠ TRONG KHÔNG GIAN"
+  },
+  {
+    "bbox": [
+      188,
+      1307,
+      407,
+      1355
+    ],
+    "category": "Section-header",
+    "text": "#### THUẬT NGỮ"
+  },
+  {
+    "bbox": [
+      188,
+      1362,
+      505,
+      1399
+    ],
+    "category": "Text",
+    "text": "Vecto trong không gian"
+  },
+  {
+    "bbox": [
+      572,
+      1303,
+      931,
+      1353
+    ],
+    "category": "Section-header",
+    "text": "#### KIẾN THỨC, KĨ NĂNG"
+  },
+  {
+    "bbox": [
+      572,
+      1360,
+      1054,
+      1399
+    ],
+    "category": "List-item",
+    "text": "- NHận biết vecto trong không gian."
+  },
+  {
+    "bbox": [
+      572,
+      1404,
+      1426,
+      1442
+    ],
+    "category": "List-item",
+    "text": "- NHận biết và thực hiện các phép toán vecto trong không gian."
+  },
+  {
+    "bbox": [
+      147,
+      1549,
+      851,
+      2010
+    ],
+    "category": "Text",
+    "text": "Ở lớp 10, ta đã biết về vecto trong mặt phẳng và biết sử dụng vecto để biểu thị các đại lượng có hướng và độ lớn trong mặt phẳng, ví dụ như vận tốc hay lực. Đối với các đại lượng có hướng trong không gian, ta có thể sử dụng vecto để biểu diễn chúng hay không? Các phép toán vecto trong trường hợp này giống và khác như thế nào với các phép toán vecto trong mặt phẳng?"
+  },
+  {
+    "bbox": [
+      900,
+      1525,
+      1500,
+      2034
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      963,
+      2059,
+      1501,
+      2132
+    ],
+    "category": "Text",
+    "text": "Hình 2.1. Các mũi tên chỉ đường gọi lên hình ảnh về vecto trong không gian."
+  },
+  {
+    "bbox": [
+      1510,
+      2211,
+      1550,
+      2244
+    ],
+    "category": "Page-footer",
+    "text": "45"
+  }
+]

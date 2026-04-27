@@ -1,0 +1,152 @@
+[
+  {
+    "bbox": [
+      178,
+      148,
+      771,
+      213
+    ],
+    "category": "Formula",
+    "text": "$$\n\\text{c) } a^{-\\sqrt{3}} : a^{(\\sqrt{3}-1)^2} = a^{-\\sqrt{3}} : a^{4-2\\sqrt{3}} = a^{-4+\\sqrt{3}}.\n$$"
+  },
+  {
+    "bbox": [
+      178,
+      230,
+      683,
+      299
+    ],
+    "category": "Formula",
+    "text": "$$\n\\text{d) } \\sqrt[3]{a} \\cdot \\sqrt[4]{a} \\cdot \\sqrt[12]{a^5} = a^{\\frac{1}{3}} \\cdot a^{\\frac{1}{4}} \\cdot a^{\\frac{5}{12}} = a.\n$$"
+  },
+  {
+    "bbox": [
+      138,
+      326,
+      695,
+      434
+    ],
+    "category": "Formula",
+    "text": "$$\n\\text{6.6. Vì } \\frac{a-b}{\\frac{3}{a^4} + \\frac{1}{a^2}b^4} = \\frac{a-b}{\\frac{1}{a^2}\\left(\\frac{1}{a^4} + \\frac{1}{b^4}\\right)} \\text{ nên}\n$$"
+  },
+  {
+    "bbox": [
+      182,
+      455,
+      1231,
+      747
+    ],
+    "category": "Formula",
+    "text": "$$\n\\begin{aligned} B &= \\frac{a-b}{\\frac{3}{a^4} + \\frac{1}{a^2}b^4} - \\frac{\\frac{1}{a^2} - \\frac{1}{b^2}}{\\frac{1}{a^4} + \\frac{1}{b^4}} = \\frac{a-b}{\\frac{1}{a^2}\\left(\\frac{1}{a^4} + \\frac{1}{b^4}\\right)} - \\frac{\\frac{1}{a^2} - \\frac{1}{b^2}}{\\frac{1}{a^4} + \\frac{1}{b^4}} = \\frac{a-b-a^2\\left(\\frac{1}{a^2} - \\frac{1}{b^2}\\right)}{\\frac{1}{a^2}\\left(\\frac{1}{a^4} + \\frac{1}{b^4}\\right)} \\\\ &= \\frac{\\frac{1}{a^2}b^2 - b}{\\frac{1}{a^2}\\left(\\frac{1}{a^4} + \\frac{1}{b^4}\\right)} = \\frac{b^2\\left(\\frac{1}{a^2} - \\frac{1}{b^2}\\right)}{\\frac{1}{a^2}\\left(\\frac{1}{a^4} + \\frac{1}{b^4}\\right)}. \\end{aligned}\n$$"
+  },
+  {
+    "bbox": [
+      178,
+      767,
+      764,
+      836
+    ],
+    "category": "Formula",
+    "text": "$$\n\\text{Ta có: } a^{\\frac{1}{2}} - b^{\\frac{1}{2}} = \\left(a^{\\frac{1}{4}} - b^{\\frac{1}{4}}\\right)\\left(a^{\\frac{1}{4}} + b^{\\frac{1}{4}}\\right) \\text{ nên}\n$$"
+  },
+  {
+    "bbox": [
+      182,
+      856,
+      856,
+      998
+    ],
+    "category": "Formula",
+    "text": "$$\nB = \\frac{b^2 \\cdot \\left(a^{\\frac{1}{4}} - b^{\\frac{1}{4}}\\right)\\left(a^{\\frac{1}{4}} + b^{\\frac{1}{4}}\\right)}{\\frac{1}{a^2}\\left(a^{\\frac{1}{4}} + b^{\\frac{1}{4}}\\right)} = \\left(\\frac{b}{a}\\right)^{\\frac{1}{2}} \\cdot \\left(a^{\\frac{1}{4}} - b^{\\frac{1}{4}}\\right).\n$$"
+  },
+  {
+    "bbox": [
+      178,
+      1019,
+      812,
+      1147
+    ],
+    "category": "Formula",
+    "text": "$$\n\\text{Do đó } A = \\left(\\frac{b}{a}\\right)^{\\frac{1}{2}} \\cdot \\left(a^{\\frac{1}{4}} - b^{\\frac{1}{4}}\\right) \\cdot \\frac{1}{\\frac{1}{a^4} - \\frac{1}{b^4}} = \\left(\\frac{b}{a}\\right)^{\\frac{1}{2}}.\n$$"
+  },
+  {
+    "bbox": [
+      138,
+      1175,
+      1203,
+      1252
+    ],
+    "category": "Formula",
+    "text": "$$\n\\text{6.7. Thay } t = 3\\frac{1}{2} = \\frac{7}{2} \\text{ (giờ) vào công thức ta được số vi khuẩn sau } 3\\frac{1}{2} \\text{ giờ là}\n$$"
+  },
+  {
+    "bbox": [
+      472,
+      1272,
+      961,
+      1339
+    ],
+    "category": "Formula",
+    "text": "$$\nN = 100 \\cdot 2^{\\frac{t}{2}} = 100 \\cdot 2^{\\frac{7}{2}} \\approx 336 \\text{ (con).}\n$$"
+  },
+  {
+    "bbox": [
+      138,
+      1355,
+      1146,
+      1396
+    ],
+    "category": "Formula",
+    "text": "$$\n\\text{6.8. Thay } L = 19,6 \\text{ vào công thức ta được chu kì dao động của con lắc là}\n$$"
+  },
+  {
+    "bbox": [
+      443,
+      1413,
+      949,
+      1500
+    ],
+    "category": "Formula",
+    "text": "$$\nT = 2\\pi\\sqrt{\\frac{L}{9,8}} = 2\\pi\\sqrt{\\frac{19,6}{9,8}} \\approx 8,9 \\text{ (giây).}\n$$"
+  },
+  {
+    "bbox": [
+      138,
+      1527,
+      776,
+      1565
+    ],
+    "category": "Formula",
+    "text": "$$\n\\text{6.9. a) Theo định luật thứ ba của Kepler, ta có:}\n$$"
+  },
+  {
+    "bbox": [
+      446,
+      1577,
+      754,
+      1631
+    ],
+    "category": "Formula",
+    "text": "$$\np^2 = d^3 \\text{ hay } p = \\sqrt{d^3}.\n$$"
+  },
+  {
+    "bbox": [
+      178,
+      1647,
+      1077,
+      1699
+    ],
+    "category": "Formula",
+    "text": "$$\n\\text{b) Thay } p = 29,46 \\text{ vào công thức } p = \\sqrt{d^3}, \\text{ ta được } d \\approx 9,54 \\text{ AU.}\n$$"
+  },
+  {
+    "bbox": [
+      138,
+      1803,
+      174,
+      1831
+    ],
+    "category": "Page-footer",
+    "text": "74"
+  }
+]

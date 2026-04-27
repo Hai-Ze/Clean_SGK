@@ -1,0 +1,192 @@
+[
+  {
+    "bbox": [
+      235,
+      122,
+      814,
+      179
+    ],
+    "category": "Text",
+    "text": "Thay $t = 0$ ta được $h(0) = C = 0$."
+  },
+  {
+    "bbox": [
+      235,
+      208,
+      716,
+      268
+    ],
+    "category": "Text",
+    "text": "Vậy $h(t) = 150t - 4,9t^2$ (m)."
+  },
+  {
+    "bbox": [
+      235,
+      289,
+      980,
+      346
+    ],
+    "category": "Text",
+    "text": "a) Sau $t = 3$ (giây), độ cao của viên đạn là:"
+  },
+  {
+    "bbox": [
+      554,
+      360,
+      1228,
+      423
+    ],
+    "category": "Formula",
+    "text": "$$ h = h(3) = 150 \\cdot 3 - 4,9 \\cdot 3^2 = 405,9 \\text{ (m).} $$"
+  },
+  {
+    "bbox": [
+      235,
+      447,
+      1336,
+      548
+    ],
+    "category": "Text",
+    "text": "b) Viên đạn đạt độ cao lớn nhất tại thời điểm $t_{max} = \\frac{150}{9,8}$. Khi đó"
+  },
+  {
+    "bbox": [
+      572,
+      583,
+      1202,
+      642
+    ],
+    "category": "Formula",
+    "text": "$$ h_{max} = 150t_{max} - 4,9t_{max}^2 \\approx 1148,0 \\text{ (m).} $$"
+  },
+  {
+    "bbox": [
+      187,
+      674,
+      373,
+      715
+    ],
+    "category": "Text",
+    "text": "4.9. Ta có:"
+  },
+  {
+    "bbox": [
+      700,
+      739,
+      1065,
+      795
+    ],
+    "category": "Formula",
+    "text": "$$ F'(u) = f(u), \\forall u \\in K. $$"
+  },
+  {
+    "bbox": [
+      235,
+      826,
+      353,
+      867
+    ],
+    "category": "Text",
+    "text": "Do đó:"
+  },
+  {
+    "bbox": [
+      240,
+      903,
+      1215,
+      967
+    ],
+    "category": "Formula",
+    "text": "$$ F(u(x))' = F'(u(x)) \\cdot u'(x) = f(u(x)) \\cdot u'(x), \\text{ với mọi } x \\in J. $$"
+  },
+  {
+    "bbox": [
+      235,
+      995,
+      872,
+      1082
+    ],
+    "category": "Formula",
+    "text": "$$ \\text{Vậy } \\int f(u(x)) \\cdot u'(x) dx = F(u(x)) + C. $$"
+  },
+  {
+    "bbox": [
+      235,
+      1106,
+      390,
+      1157
+    ],
+    "category": "Text",
+    "text": "Áp dụng:"
+  },
+  {
+    "bbox": [
+      235,
+      1184,
+      1057,
+      1435
+    ],
+    "category": "Formula",
+    "text": "$$ \\begin{aligned} \\int (2x + 1)^5 dx &= \\int (2x + 1)^5 \\frac{(2x + 1)'}{2} dx \\\\ &= \\frac{1}{2} \\cdot \\frac{(2x + 1)^6}{6} + C = \\frac{(2x + 1)^6}{12} + C; \\end{aligned} $$"
+  },
+  {
+    "bbox": [
+      235,
+      1469,
+      1150,
+      1722
+    ],
+    "category": "Formula",
+    "text": "$$ \\begin{aligned} \\int \\frac{1}{\\sqrt{2x + 1}} dx &= \\int \\frac{1}{\\sqrt{2x + 1}} \\cdot \\frac{(2x + 1)'}{2} dx \\\\ &= \\int \\frac{1}{2\\sqrt{2x + 1}} \\cdot (2x + 1)' dx = \\sqrt{2x + 1} + C. \\end{aligned} $$"
+  },
+  {
+    "bbox": [
+      171,
+      1754,
+      424,
+      1801
+    ],
+    "category": "Text",
+    "text": "4.10. a) Ta có:"
+  },
+  {
+    "bbox": [
+      606,
+      1822,
+      1138,
+      1928
+    ],
+    "category": "Formula",
+    "text": "$$ \\frac{2x - 1}{x + 1} = \\frac{2(x + 1) - 3}{x + 1} = 2 - \\frac{3}{x + 1}. $$"
+  },
+  {
+    "bbox": [
+      222,
+      1954,
+      338,
+      1995
+    ],
+    "category": "Text",
+    "text": "Do đó:"
+  },
+  {
+    "bbox": [
+      363,
+      2024,
+      1379,
+      2120
+    ],
+    "category": "Formula",
+    "text": "$$ \\int \\frac{2x - 1}{x + 1} dx = \\int 2dx - 3 \\int \\frac{1}{x + 1} \\cdot (x + 1)' dx = 2x - 3 \\ln|x + 1| + C. $$"
+  },
+  {
+    "bbox": [
+      171,
+      2215,
+      212,
+      2250
+    ],
+    "category": "Page-footer",
+    "text": "68"
+  }
+]

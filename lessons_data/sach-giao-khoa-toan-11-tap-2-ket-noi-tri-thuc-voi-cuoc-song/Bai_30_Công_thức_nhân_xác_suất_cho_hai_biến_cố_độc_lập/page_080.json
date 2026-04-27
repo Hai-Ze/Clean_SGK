@@ -1,0 +1,392 @@
+[
+  {
+    "bbox": [
+      474,
+      218,
+      1196,
+      297
+    ],
+    "category": "Page-header",
+    "text": "BÀI TẬP CUỐI CHƯƠNG VIII"
+  },
+  {
+    "bbox": [
+      148,
+      417,
+      468,
+      473
+    ],
+    "category": "Section-header",
+    "text": "A - TRẮC NGHIỆM"
+  },
+  {
+    "bbox": [
+      235,
+      487,
+      1231,
+      532
+    ],
+    "category": "Text",
+    "text": "Sử dụng dữ kiện sau để trả lời các câu hỏi trong các import 8.16, 8.17."
+  },
+  {
+    "bbox": [
+      235,
+      546,
+      1499,
+      678
+    ],
+    "category": "Text",
+    "text": "Một 20 tám thẻ cùng loại được đánh số từ 1 đến 20. Rút ngẫu nhiều một tám thẻ trong. Gọi A là biến cố “Rút được tám thẻ ghi số chăn lớn hơn 9”; B là biến cố “Rút được tám thẻ ghi số không nhỏ hơn 8 và không lớn hơn 15”."
+  },
+  {
+    "bbox": [
+      148,
+      691,
+      591,
+      736
+    ],
+    "category": "List-item",
+    "text": "8.16. Số phần tử của $A \\cup B$ là"
+  },
+  {
+    "bbox": [
+      235,
+      755,
+      323,
+      790
+    ],
+    "category": "List-item",
+    "text": "A. 11."
+  },
+  {
+    "bbox": [
+      493,
+      755,
+      581,
+      790
+    ],
+    "category": "List-item",
+    "text": "B. 10."
+  },
+  {
+    "bbox": [
+      801,
+      755,
+      892,
+      790
+    ],
+    "category": "List-item",
+    "text": "C. 12."
+  },
+  {
+    "bbox": [
+      1129,
+      755,
+      1218,
+      790
+    ],
+    "category": "List-item",
+    "text": "D. 13."
+  },
+  {
+    "bbox": [
+      148,
+      811,
+      554,
+      855
+    ],
+    "category": "List-item",
+    "text": "8.17. Số phần tử của $AB$ là"
+  },
+  {
+    "bbox": [
+      235,
+      874,
+      306,
+      909
+    ],
+    "category": "List-item",
+    "text": "A. 5."
+  },
+  {
+    "bbox": [
+      493,
+      874,
+      564,
+      909
+    ],
+    "category": "List-item",
+    "text": "B. 6."
+  },
+  {
+    "bbox": [
+      801,
+      874,
+      874,
+      909
+    ],
+    "category": "List-item",
+    "text": "C. 3."
+  },
+  {
+    "bbox": [
+      1129,
+      874,
+      1198,
+      909
+    ],
+    "category": "List-item",
+    "text": "D. 4."
+  },
+  {
+    "bbox": [
+      235,
+      956,
+      1231,
+      1001
+    ],
+    "category": "Text",
+    "text": "Sử dụng dữ kiện sau để trả lời các câu hỏi trong các import 8.18, 8.19."
+  },
+  {
+    "bbox": [
+      235,
+      1016,
+      1499,
+      1146
+    ],
+    "category": "Text",
+    "text": "Tại một hội thảo quốc tế có 50 nhà khoa học, trong đó có 31 người thành thạo tiếng Anh, 21 người thành thạo tiếng Pháp và 5 người thành thạo cả tiếng Anh và tiếng . Chọn ngẫu nhiên một người trong hội thảo."
+  },
+  {
+    "bbox": [
+      148,
+      1169,
+      1499,
+      1256
+    ],
+    "category": "List-item",
+    "text": "8.18. Xác suất để người được chọn thành thạo ít nhất một trong hai thứ tiếng Anh hoặc là"
+  },
+  {
+    "bbox": [
+      235,
+      1264,
+      343,
+      1345
+    ],
+    "category": "List-item",
+    "text": "A. $\\frac{47}{50}$."
+  },
+  {
+    "bbox": [
+      493,
+      1264,
+      591,
+      1345
+    ],
+    "category": "List-item",
+    "text": "B. $\\frac{37}{50}$."
+  },
+  {
+    "bbox": [
+      801,
+      1264,
+      910,
+      1345
+    ],
+    "category": "List-item",
+    "text": "C. $\\frac{39}{50}$."
+  },
+  {
+    "bbox": [
+      1129,
+      1264,
+      1237,
+      1345
+    ],
+    "category": "List-item",
+    "text": "D. $\\frac{41}{50}$."
+  },
+  {
+    "bbox": [
+      148,
+      1366,
+      1438,
+      1411
+    ],
+    "category": "List-item",
+    "text": "8.19. Xác suất để người được chọn không thành thạo cả hai thứ tiếng Anh hay là"
+  },
+  {
+    "bbox": [
+      235,
+      1419,
+      343,
+      1500
+    ],
+    "category": "List-item",
+    "text": "A. $\\frac{7}{50}$."
+  },
+  {
+    "bbox": [
+      493,
+      1419,
+      591,
+      1500
+    ],
+    "category": "List-item",
+    "text": "B. $\\frac{3}{50}$."
+  },
+  {
+    "bbox": [
+      801,
+      1419,
+      910,
+      1500
+    ],
+    "category": "List-item",
+    "text": "C. $\\frac{9}{50}$."
+  },
+  {
+    "bbox": [
+      1129,
+      1419,
+      1237,
+      1500
+    ],
+    "category": "List-item",
+    "text": "D. $\\frac{11}{50}$."
+  },
+  {
+    "bbox": [
+      235,
+      1529,
+      1231,
+      1574
+    ],
+    "category": "Text",
+    "text": "Sử dụng dữ kiện sau để trả lời các câu hỏi trong các import 8.20, 8.21."
+  },
+  {
+    "bbox": [
+      235,
+      1588,
+      1499,
+      1718
+    ],
+    "category": "Text",
+    "text": "Một lớp có 40 học sinh, trong đó có 23 học sinh thích bóng chuyển, 18 học sinh thích bóng rổ, 26 học sinh thích bóng chuyển hoặc bóng rổ hoặc cả hai. Chọn ngẫu nhiên một học sinh trong lớp."
+  },
+  {
+    "bbox": [
+      148,
+      1750,
+      1343,
+      1795
+    ],
+    "category": "List-item",
+    "text": "8.20. Xác suất để chọn được học sinh không thích cả bóng chuyển và bóng rổ là"
+  },
+  {
+    "bbox": [
+      235,
+      1811,
+      343,
+      1892
+    ],
+    "category": "List-item",
+    "text": "A. $\\frac{18}{40}$."
+  },
+  {
+    "bbox": [
+      493,
+      1811,
+      591,
+      1892
+    ],
+    "category": "List-item",
+    "text": "B. $\\frac{14}{40}$."
+  },
+  {
+    "bbox": [
+      801,
+      1811,
+      910,
+      1892
+    ],
+    "category": "List-item",
+    "text": "C. $\\frac{19}{40}$."
+  },
+  {
+    "bbox": [
+      1129,
+      1811,
+      1237,
+      1892
+    ],
+    "category": "List-item",
+    "text": "D. $\\frac{21}{40}$."
+  },
+  {
+    "bbox": [
+      148,
+      1913,
+      1377,
+      1958
+    ],
+    "category": "List-item",
+    "text": "8.21. Xác suất để chọn được học sinh thích bóng chuyển và không thích bóng rổ là"
+  },
+  {
+    "bbox": [
+      235,
+      1974,
+      343,
+      2055
+    ],
+    "category": "List-item",
+    "text": "A. $\\frac{7}{40}$."
+  },
+  {
+    "bbox": [
+      493,
+      1974,
+      591,
+      2055
+    ],
+    "category": "List-item",
+    "text": "B. $\\frac{9}{40}$."
+  },
+  {
+    "bbox": [
+      801,
+      1974,
+      910,
+      2055
+    ],
+    "category": "List-item",
+    "text": "C. $\\frac{8}{40}$."
+  },
+  {
+    "bbox": [
+      1129,
+      1974,
+      1237,
+      2055
+    ],
+    "category": "List-item",
+    "text": "D. $\\frac{11}{40}$."
+  },
+  {
+    "bbox": [
+      1509,
+      2204,
+      1550,
+      2239
+    ],
+    "category": "Page-footer",
+    "text": "79"
+  }
+]

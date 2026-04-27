@@ -1,0 +1,172 @@
+[
+  {
+    "bbox": [
+      115,
+      143,
+      1232,
+      298
+    ],
+    "category": "List-item",
+    "text": "8.8. Một nhóm có 50 người được phỏng vấn họ đã mua cành đào hay cây quất vàoep Tết vừa qua, trong đó có 31 người mua cành đào, 12 người mua cây quất và 5 người mua cả cành đào và cây quất. Chọn ngẫu nhiên một người. Tính xác suất để người đó:"
+  },
+  {
+    "bbox": [
+      154,
+      306,
+      596,
+      347
+    ],
+    "category": "List-item",
+    "text": "a) Mua cành đào hoặc cây quất."
+  },
+  {
+    "bbox": [
+      154,
+      355,
+      723,
+      397
+    ],
+    "category": "List-item",
+    "text": "b) Mua cành đào và không mua cây quất."
+  },
+  {
+    "bbox": [
+      154,
+      404,
+      819,
+      446
+    ],
+    "category": "List-item",
+    "text": "c) Không mua cành đào và không mua cây quất."
+  },
+  {
+    "bbox": [
+      154,
+      453,
+      723,
+      494
+    ],
+    "category": "List-item",
+    "text": "d) Mua cây quất và không mua cành đào."
+  },
+  {
+    "bbox": [
+      616,
+      581,
+      728,
+      624
+    ],
+    "category": "Section-header",
+    "text": "BÀI 30"
+  },
+  {
+    "bbox": [
+      345,
+      658,
+      1001,
+      779
+    ],
+    "category": "Section-header",
+    "text": "CÔNG THỨC NHÂN XÁC SUẤT\nCHO HAI BIẾN CỐ ĐỘC LẬP"
+  },
+  {
+    "bbox": [
+      115,
+      818,
+      473,
+      857
+    ],
+    "category": "Section-header",
+    "text": "A - Kiến thức cần nhớ"
+  },
+  {
+    "bbox": [
+      115,
+      875,
+      1230,
+      955
+    ],
+    "category": "List-item",
+    "text": "- Hai biến cố A và B được gọi là độc lập nếu việc xảy ra hay không xảy ra của biến cố này không ảnh hưởng tới xác suất xảy ra của biến cố kia."
+  },
+  {
+    "bbox": [
+      115,
+      965,
+      1230,
+      1055
+    ],
+    "category": "List-item",
+    "text": "- Nếu encounter (A, B) độc lập thì các encounter (A, B), (A, B̄), (Ā, B), (Ā, B̄) cũng độc lập."
+  },
+  {
+    "bbox": [
+      115,
+      1064,
+      1114,
+      1156
+    ],
+    "category": "List-item",
+    "text": "- Nếu hai biến cố A và B độc lập với nhau thì ta có: $P(AB) = P(A)P(B)$.\nCông thức này gọi là công thức nhân cho hai biến cố độc lập."
+  },
+  {
+    "bbox": [
+      115,
+      1194,
+      261,
+      1235
+    ],
+    "category": "Section-header",
+    "text": "B - Ví dụ"
+  },
+  {
+    "bbox": [
+      115,
+      1256,
+      1230,
+      1487
+    ],
+    "category": "Text",
+    "text": "Ví dụ 1. Một vận động viên thi bắn súng. Biết rằng xác suất để vận động viên đó bắn trúng vòng 10 là 0,2; bắn trúng vòng 9 là 0,25 và bắn trúng vòng 8 là 0,3. Nếu bắn trúng vòng k thì được k điểm. Vận động viên thực hiện bắn hai lần. Giả sử hai lần bắn của của vận động viên là độc lập. Vận động viên đạt huy chương vàng nếu được 20 điểm, đạt huy chương bạc nếu được 19 điểm và đạt huy chương đồng nếu được 18 điểm. Tính xác suất để vận động viên đạt được huy chương đồng."
+  },
+  {
+    "bbox": [
+      115,
+      1504,
+      179,
+      1536
+    ],
+    "category": "Section-header",
+    "text": "Giải"
+  },
+  {
+    "bbox": [
+      154,
+      1550,
+      1230,
+      1628
+    ],
+    "category": "Text",
+    "text": "Gọi A, B, C tương ứng là các biến cố: “Vận động viên bắn trúng vòng 10”, “Vận động viên bắn trúng vòng 9”, “Vận động viên bắn trúng vòng 8”."
+  },
+  {
+    "bbox": [
+      154,
+      1635,
+      1230,
+      1753
+    ],
+    "category": "Text",
+    "text": "Gọi G là biến cố: “Vận động viên đạt được huy chương đồng”; U là biến cố: “Vận động viên hai lần bắn trúng vòng 9”, V là biến cố: “Vận động viên một lần bắn trúng vòng 10, một lần bắn trúng vòng 8”."
+  },
+  {
+    "bbox": [
+      1195,
+      1803,
+      1230,
+      1831
+    ],
+    "category": "Page-footer",
+    "text": "49"
+  }
+]

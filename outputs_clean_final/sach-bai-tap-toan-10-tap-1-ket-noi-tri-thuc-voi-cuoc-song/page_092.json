@@ -1,0 +1,111 @@
+[
+  {
+    "bbox": [
+      185,
+      177,
+      1488,
+      364
+    ],
+    "category": "Text",
+    "text": "Tính giá trị của $F$ tại các định của ngũ giác: $F(0; 6) = 480$, $F(4; 5) = 640$, $F(6; 3) = 600$, $F(7; 0) = 420$ và $F(0; 0) = 0$. So sánh các giá trị đó ta được giá trị lớn nhất cần tìm là $F(4; 5) = 640$. vậy cần pha chế 4 lít nước loại A và 5 lít nước loại B để số điểm thưởng nhận được là lớn nhất."
+  },
+  {
+    "bbox": [
+      475,
+      427,
+      1145,
+      497
+    ],
+    "category": "Section-header",
+    "text": "BÀI TẬP CUỐI CHƯƠNG II"
+  },
+  {
+    "bbox": [
+      140,
+      525,
+      435,
+      575
+    ],
+    "category": "Section-header",
+    "text": "A - Trắc nghiệm"
+  },
+  {
+    "bbox": [
+      140,
+      592,
+      1484,
+      778
+    ],
+    "category": "Table",
+    "text": "<table><tr><td>2.10. C</td><td>2.13. D</td><td>2.16. C</td><td>2.19. D</td><td>2.22. A</td></tr><tr><td>2.11. B</td><td>2.14. A</td><td>2.17. B</td><td>2.20. C</td><td>2.23. B</td></tr><tr><td>2.12. C</td><td>2.15. D</td><td>2.18. B</td><td>2.21. B</td><td>2.24. A</td></tr></table>"
+  },
+  {
+    "bbox": [
+      140,
+      796,
+      1486,
+      846
+    ],
+    "category": "Text",
+    "text": "2.24. Gọi $x$ và $y$ tương ứng là số bao loại $X$ và loại $Y$. Khi đó, theo đề bài ta có hệ"
+  },
+  {
+    "bbox": [
+      185,
+      852,
+      729,
+      1123
+    ],
+    "category": "Formula",
+    "text": "$$ \\text{bất phương trình } \\begin{cases} x \\ge 0 \\\\ y \\ge 0 \\\\ 2x + y \\ge 12 \\\\ 2x + 9y \\ge 36 \\\\ 2x + 3y \\ge 24. \\end{cases} $$"
+  },
+  {
+    "bbox": [
+      185,
+      1138,
+      1486,
+      1235
+    ],
+    "category": "Text",
+    "text": "Miền nghiệm của hệ là miền có các định là $A(0; 12)$, $B(3; 6)$, $C(9; 2)$, $D(18; 0)$ (miền không bị gạch)."
+  },
+  {
+    "bbox": [
+      302,
+      1248,
+      1314,
+      1896
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      185,
+      1915,
+      1335,
+      1966
+    ],
+    "category": "Text",
+    "text": "Chi phí để mua hai loại thức ăn là $F(x; y) = 250x + 200y$ (nghìn đồng)."
+  },
+  {
+    "bbox": [
+      185,
+      1975,
+      1486,
+      2115
+    ],
+    "category": "Text",
+    "text": "Thay giá trị tại các định ta có $F(0; 12) = 2400$, $F(3; 6) = 1950$, $F(9; 2) = 2650$, $F(18; 0) = 4500$. Do đó, giá trị nhỏ nhất là $F(3; 6) = 1950$. vậy chi phí nhỏ nhất để mua hai loại thức ăn là 1,95 triệu đồng."
+  },
+  {
+    "bbox": [
+      1440,
+      2197,
+      1481,
+      2229
+    ],
+    "category": "Page-footer",
+    "text": "91"
+  }
+]

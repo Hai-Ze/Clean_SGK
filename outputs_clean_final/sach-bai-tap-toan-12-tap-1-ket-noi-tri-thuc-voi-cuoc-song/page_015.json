@@ -1,0 +1,181 @@
+[
+  {
+    "bbox": [
+      646,
+      158,
+      1068,
+      235
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      348,
+      158,
+      1364,
+      346
+    ],
+    "category": "Section-header",
+    "text": "BÀI 3 # ĐƯỜNG TIỆM CẬN CỦA ĐỐ THỊ HÀM SỐ"
+  },
+  {
+    "bbox": [
+      140,
+      415,
+      624,
+      473
+    ],
+    "category": "Section-header",
+    "text": "## A. Kiến thức cần nhớ"
+  },
+  {
+    "bbox": [
+      140,
+      507,
+      626,
+      558
+    ],
+    "category": "Section-header",
+    "text": "### 1. Đường tiệm cận ngang"
+  },
+  {
+    "bbox": [
+      140,
+      563,
+      1569,
+      700
+    ],
+    "category": "List-item",
+    "text": "a) Đường thẳng $y = y_0$ gọi là đường tiệm cận ngang (gọi tất là tiệm cận ngang) của đồ thị hàm số $y = f(x)$ nếu"
+  },
+  {
+    "bbox": [
+      535,
+      718,
+      1174,
+      797
+    ],
+    "category": "Formula",
+    "text": "$$ \\lim_{x \\to +\\infty} f(x) = y_0 \\text{ hoặc } \\lim_{x \\to -\\infty} f(x) = y_0. $$"
+  },
+  {
+    "bbox": [
+      140,
+      812,
+      1565,
+      918
+    ],
+    "category": "List-item",
+    "text": "b) Tiệm cận ngang của đồ thị hàm số là hình ảnh hình học của giới hạn tại vô cực của hàm số đó."
+  },
+  {
+    "bbox": [
+      140,
+      951,
+      609,
+      999
+    ],
+    "category": "Section-header",
+    "text": "### 2. Đường tiệm cận đứng"
+  },
+  {
+    "bbox": [
+      140,
+      1004,
+      1561,
+      1128
+    ],
+    "category": "List-item",
+    "text": "a) Đường thẳng $x = x_0$ gọi là đường tiệm cận đứng (gọi tất là tiệm cận đứng) của đồ thị hàm số $y = f(x)$ nếu ít nhất một trong các điều kiện sau được thoả mãn:"
+  },
+  {
+    "bbox": [
+      570,
+      1147,
+      1137,
+      1232
+    ],
+    "category": "Formula",
+    "text": "$$ \\lim_{x \\to x_0^+} f(x) = +\\infty; \\quad \\lim_{x \\to x_0^-} f(x) = -\\infty; $$"
+  },
+  {
+    "bbox": [
+      570,
+      1251,
+      1137,
+      1336
+    ],
+    "category": "Formula",
+    "text": "$$ \\lim_{x \\to x_0^+} f(x) = -\\infty; \\quad \\lim_{x \\to x_0^-} f(x) = +\\infty. $$"
+  },
+  {
+    "bbox": [
+      140,
+      1351,
+      1561,
+      1456
+    ],
+    "category": "List-item",
+    "text": "b) Tiệm cận đứng của đồ thị hàm số là hình ảnh hình học của giới hạn vô cực của hàm số đó."
+  },
+  {
+    "bbox": [
+      140,
+      1488,
+      585,
+      1537
+    ],
+    "category": "Section-header",
+    "text": "### 3. Đường tiệm cận xiên"
+  },
+  {
+    "bbox": [
+      140,
+      1544,
+      1561,
+      1792
+    ],
+    "category": "List-item",
+    "text": "a) Đường thẳng $y = ax + b (a \\neq 0)$ gọi là đường tiệm cận xiên (gọi tất là tiệm cận xiên) của đồ thị hàm số $y = f(x)$ nếu $\\lim_{x \\to +\\infty} [f(x) - (ax + b)] = 0$ hoặc $\\lim_{x \\to -\\infty} [f(x) - (ax + b)] = 0$."
+  },
+  {
+    "bbox": [
+      140,
+      1805,
+      1551,
+      1927
+    ],
+    "category": "List-item",
+    "text": "b) Đường thẳng $y = ax + b (a \\neq 0)$ là tiệm cận xiên của đồ thị hàm số $y = f(x)$ khi và chỉ khi"
+  },
+  {
+    "bbox": [
+      521,
+      1941,
+      1174,
+      2045
+    ],
+    "category": "Formula",
+    "text": "$$ a = \\lim_{x \\to +\\infty} \\frac{f(x)}{x}, \\quad b = \\lim_{x \\to +\\infty} [f(x) - ax], $$"
+  },
+  {
+    "bbox": [
+      467,
+      2064,
+      1224,
+      2169
+    ],
+    "category": "Formula",
+    "text": "$$ \\text{hoặc } a = \\lim_{x \\to -\\infty} \\frac{f(x)}{x}, \\quad b = \\lim_{x \\to -\\infty} [f(x) - ax]. $$"
+  },
+  {
+    "bbox": [
+      1510,
+      2248,
+      1551,
+      2285
+    ],
+    "category": "Page-footer",
+    "text": "17"
+  }
+]

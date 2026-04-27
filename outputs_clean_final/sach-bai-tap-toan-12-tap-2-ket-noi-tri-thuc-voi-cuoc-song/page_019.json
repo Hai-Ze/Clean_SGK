@@ -1,0 +1,191 @@
+[
+  {
+    "bbox": [
+      124,
+      114,
+      1543,
+      307
+    ],
+    "category": "List-item",
+    "text": "4.37. Cho hàm số $y = f(x)$ liên tục trên $[a; b]$ và $f(x) \\le 0, \\forall x \\in [a; b]$. Diện tích hình phẳng giới hạn bởi đồ thị hàm số $y = f(x)$, trực Ox và hai đường thẳng $x = a, x = b$ được tính bằng công thức"
+  },
+  {
+    "bbox": [
+      176,
+      341,
+      448,
+      475
+    ],
+    "category": "Formula",
+    "text": "A. $S = \\int_{a}^{b} f(x)dx$."
+  },
+  {
+    "bbox": [
+      780,
+      333,
+      1075,
+      469
+    ],
+    "category": "Formula",
+    "text": "B. $S = -\\int_{a}^{b} f(x)dx$."
+  },
+  {
+    "bbox": [
+      179,
+      508,
+      474,
+      642
+    ],
+    "category": "Formula",
+    "text": "C. $S = \\pi \\int_{a}^{b} f(x)dx$."
+  },
+  {
+    "bbox": [
+      780,
+      502,
+      1109,
+      638
+    ],
+    "category": "Formula",
+    "text": "D. $S = \\pi \\int_{a}^{b} [f(x)]^2 dx$."
+  },
+  {
+    "bbox": [
+      129,
+      657,
+      1536,
+      844
+    ],
+    "category": "List-item",
+    "text": "4.38. Một đất nước tiêu thụ dầu theo tốc độ xác định bởi $r(t) = 20 \\cdot e^{0.2t}$ tỉ thúng mỗi năm, trong đó $t$ là thời gian tính theo năm, $0 \\le t \\le 10$. Trong khoảng 10 năm kể trên, nước đó đã tiêu thụ lượng dầu là"
+  },
+  {
+    "bbox": [
+      182,
+      868,
+      346,
+      920
+    ],
+    "category": "Formula",
+    "text": "A. $r(10)$."
+  },
+  {
+    "bbox": [
+      778,
+      864,
+      1049,
+      917
+    ],
+    "category": "Formula",
+    "text": "B. $r(10) - r(0)$."
+  },
+  {
+    "bbox": [
+      184,
+      954,
+      398,
+      1084
+    ],
+    "category": "Formula",
+    "text": "C. $\\int_{0}^{10} r'(t)dt$."
+  },
+  {
+    "bbox": [
+      778,
+      950,
+      976,
+      1081
+    ],
+    "category": "Formula",
+    "text": "D. $\\int_{0}^{10} r(t)dt$."
+  },
+  {
+    "bbox": [
+      144,
+      1105,
+      658,
+      1258
+    ],
+    "category": "List-item",
+    "text": "4.39. Cho $S$ là diện tích phần hình phẳng được tô màu như Hình 4.7."
+  },
+  {
+    "bbox": [
+      776,
+      1112,
+      1458,
+      1610
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      1058,
+      1605,
+      1186,
+      1639
+    ],
+    "category": "Caption",
+    "text": "Hình 4.7"
+  },
+  {
+    "bbox": [
+      174,
+      1697,
+      770,
+      1749
+    ],
+    "category": "Text",
+    "text": "Khi đó biểu thức tính diện tích $S$ là"
+  },
+  {
+    "bbox": [
+      172,
+      1777,
+      591,
+      1911
+    ],
+    "category": "Formula",
+    "text": "A. $S = \\int_{a}^{b} |f(x) - g(x)| dx$."
+  },
+  {
+    "bbox": [
+      744,
+      1771,
+      1490,
+      1905
+    ],
+    "category": "Formula",
+    "text": "B. $S = \\int_{a}^{m} |f(x) - g(x)| dx + \\int_{m}^{b} |g(x) - f(x)| dx$."
+  },
+  {
+    "bbox": [
+      172,
+      1942,
+      682,
+      2077
+    ],
+    "category": "Formula",
+    "text": "C. $S = \\int_{a}^{m} |f(x)| dx + \\int_{m}^{b} |g(x)| dx$."
+  },
+  {
+    "bbox": [
+      748,
+      1938,
+      1257,
+      2073
+    ],
+    "category": "Formula",
+    "text": "D. $S = \\int_{a}^{m} |g(x)| dx + \\int_{m}^{b} |f(x)| dx$."
+  },
+  {
+    "bbox": [
+      120,
+      2226,
+      163,
+      2259
+    ],
+    "category": "Page-footer",
+    "text": "20"
+  }
+]

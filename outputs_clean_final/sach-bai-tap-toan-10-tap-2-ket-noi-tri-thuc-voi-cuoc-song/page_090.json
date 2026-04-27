@@ -1,0 +1,100 @@
+[
+  {
+    "bbox": [
+      136,
+      184,
+      1456,
+      447
+    ],
+    "category": "List-item",
+    "text": "6.59. a) Đồ thị hàm số $y = x^2 - 3x + 2$ được vẽ trong Hình 6.29 dưới đây. Việc giải bất phương trình $x^2 - 3x + 2 \\ge 0$ ứng với việc tìm các khoảng mà phần đồ thị tương ứng của nó nằm phía trên trục hoành. Từ Hình 6.29 ta thấy khi $x \\le 1$ và $x \\ge 2$ thì đồ thị hàm số $y = x^2 - 3x + 2$ nằm phía trên trục hoành. vậy tập nghiệm của bất phương trình là $(-\\infty; 1] \\cup [2; +\\infty)$."
+  },
+  {
+    "bbox": [
+      612,
+      486,
+      976,
+      841
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      719,
+      867,
+      874,
+      903
+    ],
+    "category": "Caption",
+    "text": "Hình 6.29"
+  },
+  {
+    "bbox": [
+      200,
+      936,
+      1456,
+      1149
+    ],
+    "category": "List-item",
+    "text": "b) Đồ thị hàm số $y = x^2 - x - 6$ được vẽ trong Hình 6.30. Việc giải bất phương trình $x^2 - x - 6 < 0$ ứng với việc tìm các khoảng mà phần đồ thị tương ứng của nó nằm phía dưới trục hoành. Từ Hình 6.30 ta thấy khi $-2 < x < 3$ thì đồ thị hàm số $y = x^2 - x - 6$ nằm phía dưới trục hoành."
+  },
+  {
+    "bbox": [
+      200,
+      1179,
+      979,
+      1231
+    ],
+    "category": "Text",
+    "text": "Vậy tập nghiệm của bất phương trình là $(-2; 3)$."
+  },
+  {
+    "bbox": [
+      616,
+      1259,
+      1031,
+      1621
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      719,
+      1643,
+      874,
+      1679
+    ],
+    "category": "Caption",
+    "text": "Hình 6.30"
+  },
+  {
+    "bbox": [
+      136,
+      1722,
+      1456,
+      1882
+    ],
+    "category": "List-item",
+    "text": "6.60. a) Hàm số $y = \\frac{1}{\\sqrt{mx^2 - 2mx + 5}}$ có tập xác định là $\\mathbb{R}$ nếu và chỉ nếu $mx^2 - 2mx + 5 > 0$ với mọi $x \\in \\mathbb{R}$."
+  },
+  {
+    "bbox": [
+      200,
+      1917,
+      1456,
+      2064
+    ],
+    "category": "Text",
+    "text": "- Khi $m = 0$ thì hàm số cho bởi công thức $y = \\frac{1}{\\sqrt{5}}$, lúc này hàm số có tập xác định là $\\mathbb{R}$."
+  },
+  {
+    "bbox": [
+      1413,
+      2158,
+      1456,
+      2190
+    ],
+    "category": "Page-footer",
+    "text": "89"
+  }
+]

@@ -1,0 +1,152 @@
+[
+  {
+    "bbox": [
+      165,
+      132,
+      1265,
+      251
+    ],
+    "category": "Text",
+    "text": "Vậy hàm số đã cho là hàm số tuần hoàn. Chú ý rằng, chu kì của hàm số này là $\\frac{\\pi}{\\omega}$."
+  },
+  {
+    "bbox": [
+      127,
+      272,
+      1109,
+      340
+    ],
+    "category": "Text",
+    "text": "Chú ý. Tương tự, hàm số $y = A \\cot(\\omega x + \\varphi)$ cũng tuần hoàn chu kì $\\frac{\\pi}{\\omega}$."
+  },
+  {
+    "bbox": [
+      165,
+      353,
+      815,
+      436
+    ],
+    "category": "Formula",
+    "text": "c) Ta có $3\\sin 2x + 3\\cos 2x = 3\\sqrt{2}\\sin\\left(2x + \\frac{\\pi}{4}\\right)$."
+  },
+  {
+    "bbox": [
+      165,
+      444,
+      1035,
+      486
+    ],
+    "category": "Text",
+    "text": "Theo câu a, hàm số $y = 3\\sin 2x + 3\\cos 2x$ tuần hoàn chu kì $\\pi$."
+  },
+  {
+    "bbox": [
+      165,
+      497,
+      284,
+      535
+    ],
+    "category": "Text",
+    "text": "d) Ta có"
+  },
+  {
+    "bbox": [
+      165,
+      544,
+      1214,
+      761
+    ],
+    "category": "Formula",
+    "text": "$$ \\begin{aligned} & 3\\sin\\left(2x + \\frac{\\pi}{6}\\right) + 3\\sin\\left(2x - \\frac{\\pi}{3}\\right) \\\\ &= 3 \\cdot 2\\sin\\frac{\\left(2x + \\frac{\\pi}{6}\\right) + \\left(2x - \\frac{\\pi}{3}\\right)}{2}\\cos\\frac{\\left(2x + \\frac{\\pi}{6}\\right) - \\left(2x - \\frac{\\pi}{3}\\right)}{2} = 3\\sqrt{2}\\sin\\left(2x - \\frac{\\pi}{12}\\right). \\end{aligned} $$"
+  },
+  {
+    "bbox": [
+      165,
+      774,
+      1265,
+      896
+    ],
+    "category": "Text",
+    "text": "Vậy theo câu a, hàm số $y = 3\\sin\\left(2x + \\frac{\\pi}{6}\\right) + 3\\sin\\left(2x - \\frac{\\pi}{3}\\right)$ là hàm số tuần hoàn chu kì $\\pi$."
+  },
+  {
+    "bbox": [
+      127,
+      915,
+      1256,
+      957
+    ],
+    "category": "Text",
+    "text": "1.20. a) Đẳng thức $\\tan x \\cot x = 1$ đúng với mọi $x$ khi $\\tan x$ và $\\cot x$ có nghĩa, tức là"
+  },
+  {
+    "bbox": [
+      165,
+      964,
+      1214,
+      1051
+    ],
+    "category": "Formula",
+    "text": "$$ \\begin{cases} \\sin x \\neq 0 \\\\ \\cos x \\neq 0 \\end{cases} \\Leftrightarrow 2\\sin x \\cos x \\neq 0 \\Leftrightarrow \\sin 2x \\neq 0 \\Leftrightarrow 2x \\neq k\\pi \\Leftrightarrow x \\neq k\\frac{\\pi}{2} \\ (k \\in \\mathbb{Z}). $$"
+  },
+  {
+    "bbox": [
+      165,
+      1068,
+      1265,
+      1231
+    ],
+    "category": "Formula",
+    "text": "b) Đẳng thức $1 + \\tan^2 x = \\frac{1}{\\cos^2 x}$ đúng với mọi $x$ khi $\\cos x \\neq 0$, tức là $x \\neq \\frac{\\pi}{2} + k\\pi \\ (k \\in \\mathbb{Z})$."
+  },
+  {
+    "bbox": [
+      165,
+      1244,
+      1265,
+      1375
+    ],
+    "category": "Formula",
+    "text": "c) Đẳng thức $1 + \\cot^2 x = \\frac{1}{\\sin^2 x}$ đúng với mọi $x$ khi $\\sin x \\neq 0$, tức là $x \\neq k\\pi \\ (k \\in \\mathbb{Z})$."
+  },
+  {
+    "bbox": [
+      165,
+      1392,
+      913,
+      1466
+    ],
+    "category": "Formula",
+    "text": "d) Đẳng thức $\\tan x + \\cot x = \\frac{2}{\\sin 2x}$ đúng với mọi $x$ khi"
+  },
+  {
+    "bbox": [
+      165,
+      1479,
+      1214,
+      1567
+    ],
+    "category": "Formula",
+    "text": "$$ \\begin{cases} \\sin x \\neq 0 \\\\ \\cos x \\neq 0 \\end{cases} \\Leftrightarrow 2\\sin x \\cos x \\neq 0 \\Leftrightarrow \\sin 2x \\neq 0 \\Leftrightarrow 2x \\neq k\\pi \\Leftrightarrow x \\neq k\\frac{\\pi}{2} \\ (k \\in \\mathbb{Z}). $$"
+  },
+  {
+    "bbox": [
+      127,
+      1584,
+      1265,
+      1657
+    ],
+    "category": "Text",
+    "text": "1.21. a) Lấy đối xứng đồ thị hàm số $y = \\cos x$ qua trục hoành ta được đồ thị hàm số $y = -\\cos x$."
+  },
+  {
+    "bbox": [
+      127,
+      1823,
+      162,
+      1850
+    ],
+    "category": "Page-footer",
+    "text": "98"
+  }
+]

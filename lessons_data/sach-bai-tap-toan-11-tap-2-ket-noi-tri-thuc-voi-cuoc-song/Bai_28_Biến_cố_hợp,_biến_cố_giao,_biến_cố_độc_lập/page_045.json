@@ -1,0 +1,192 @@
+[
+  {
+    "bbox": [
+      256,
+      156,
+      1138,
+      285
+    ],
+    "category": "Page-header",
+    "text": "CHƯƠNG VIII CÁC QUY TẮC TÍNH XÁC SUẤT"
+  },
+  {
+    "bbox": [
+      532,
+      458,
+      861,
+      523
+    ],
+    "category": "Section-header",
+    "text": "BÀI 28"
+  },
+  {
+    "bbox": [
+      183,
+      540,
+      1209,
+      600
+    ],
+    "category": "Section-header",
+    "text": "BIẾN CỐ HỢP, BIẾN CỐ GIAO, BIẾN CỐ ĐỘC LẬP"
+  },
+  {
+    "bbox": [
+      139,
+      656,
+      497,
+      694
+    ],
+    "category": "Section-header",
+    "text": "A – Kiến thức cần nhớ"
+  },
+  {
+    "bbox": [
+      139,
+      710,
+      1253,
+      787
+    ],
+    "category": "List-item",
+    "text": "- Cho A và B là hai biến cố. Biến cố: “A hoặc B xảy ra” được gọi là biến cố hợp của A và B và được kí hiệu là $A \\cup B$."
+  },
+  {
+    "bbox": [
+      139,
+      798,
+      1253,
+      878
+    ],
+    "category": "List-item",
+    "text": "- Giả sử A, B là tập con của không gian mẫu $\\Omega$. Biến cố hợp của A và B là tập con $A \\cup B$ của không gian mẫu $\\Omega$."
+  },
+  {
+    "bbox": [
+      139,
+      886,
+      1253,
+      965
+    ],
+    "category": "List-item",
+    "text": "- Cho A và B là hai biến cố. Biến cố: “A và B đều xảy ra” được gọi là biến cố giao của A và B và được kí hiệu là $AB$."
+  },
+  {
+    "bbox": [
+      139,
+      975,
+      1253,
+      1054
+    ],
+    "category": "List-item",
+    "text": "- Giả sử A, B là tập con của không gian mẫu $\\Omega$. Biến cố giao $AB$ là tập con $A \\cap B$ của không gian mẫu $\\Omega$."
+  },
+  {
+    "bbox": [
+      139,
+      1063,
+      1253,
+      1142
+    ],
+    "category": "List-item",
+    "text": "- Hai biến cố A và B được gọi là độc lập nếu việc xảy ra hay không xảy ra của biến cố này không ảnh hưởng tới xác suất xảy ra của biến cố kia."
+  },
+  {
+    "bbox": [
+      139,
+      1155,
+      1253,
+      1238
+    ],
+    "category": "List-item",
+    "text": "- Nếu cặp biến cố $(A, B)$ độc lập thì các cặp biến cố $(A, \\bar{B})$; $(\\bar{A}; B)$ và $(\\bar{A}, \\bar{B})$ cũng độc lập."
+  },
+  {
+    "bbox": [
+      139,
+      1278,
+      285,
+      1318
+    ],
+    "category": "Section-header",
+    "text": "B – Ví dụ"
+  },
+  {
+    "bbox": [
+      139,
+      1340,
+      1253,
+      1419
+    ],
+    "category": "Text",
+    "text": "Ví dụ 1. Hai xạ thủ X, Y mỗi người bắn một viên đạn vào một mục tiêu. Xét các biến cố A: “Xạ thủ X bắn trúng”; B: “Xạ thủ Y bắn trúng”."
+  },
+  {
+    "bbox": [
+      139,
+      1430,
+      1075,
+      1473
+    ],
+    "category": "Text",
+    "text": "Nêu nội dung của các biến cố $AB, A \\cup B, \\bar{A}\\bar{B}, \\bar{A}B, A\\bar{B}, A\\bar{B} \\cup \\bar{A}\\bar{B}$."
+  },
+  {
+    "bbox": [
+      139,
+      1492,
+      202,
+      1523
+    ],
+    "category": "Text",
+    "text": "Giải"
+  },
+  {
+    "bbox": [
+      179,
+      1539,
+      617,
+      1577
+    ],
+    "category": "List-item",
+    "text": "- $AB$: “Cả hai xạ thủ bắn trúng”."
+  },
+  {
+    "bbox": [
+      179,
+      1586,
+      772,
+      1627
+    ],
+    "category": "List-item",
+    "text": "- $A \\cup B$: “Có ít nhất một xạ thủ bắn trúng”."
+  },
+  {
+    "bbox": [
+      179,
+      1639,
+      628,
+      1681
+    ],
+    "category": "List-item",
+    "text": "- $\\bar{A}\\bar{B}$: “Cả hai xạ thủ bắn trượt”."
+  },
+  {
+    "bbox": [
+      179,
+      1695,
+      830,
+      1740
+    ],
+    "category": "List-item",
+    "text": "- $\\bar{A}B$: “Xạ thủ X bắn trượt, xạ thủ Y bắn trúng”."
+  },
+  {
+    "bbox": [
+      139,
+      1803,
+      174,
+      1831
+    ],
+    "category": "Page-footer",
+    "text": "44"
+  }
+]

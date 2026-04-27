@@ -1,0 +1,182 @@
+[
+  {
+    "bbox": [
+      147,
+      144,
+      1376,
+      242
+    ],
+    "category": "Text",
+    "text": "Do $\\frac{3n}{4} = 60$ nên nhóm chứa phân vị thứ ba là [40,5; 45,5). Ta có:"
+  },
+  {
+    "bbox": [
+      471,
+      262,
+      1170,
+      365
+    ],
+    "category": "Formula",
+    "text": "$$ Q_3 = 40,5 + \\frac{60 - (5 + 15 + 30)}{20} \\cdot 5 = 43. $$"
+  },
+  {
+    "bbox": [
+      152,
+      390,
+      1048,
+      445
+    ],
+    "category": "Text",
+    "text": "Do đó, khoảng phân vị là $\\Delta_Q = 43 - 35,5 = 7,5$."
+  },
+  {
+    "bbox": [
+      103,
+      468,
+      1547,
+      683
+    ],
+    "category": "List-item",
+    "text": "3.4. Thành tích nhây cao của các bạn lớp 12A có 1 giá trị bất thường thuộc [1,1; 1,2) và thành tích nhây cao của các bạn lớp 12B có 1 giá trị bất thường thuộc [1,7; 1,8), vì vậy ta nên dùng khoảng phân vị để loại bỏ ảnh hưởng của các giá trị bất thường này."
+  },
+  {
+    "bbox": [
+      152,
+      778,
+      1191,
+      846
+    ],
+    "category": "Section-header",
+    "text": "BÀI 10 PHƯƠNG SAI VÀ ĐỘ LỆCH CHUẢN"
+  },
+  {
+    "bbox": [
+      112,
+      899,
+      1313,
+      957
+    ],
+    "category": "List-item",
+    "text": "3.5. Chọn giá trị đại diện cho mỗi nhóm số liệu ta có mẫu số liệu sau:"
+  },
+  {
+    "bbox": [
+      163,
+      967,
+      1531,
+      1142
+    ],
+    "category": "Table",
+    "text": "<table><tr><td>Giá trị đại diện (giờ)</td><td>6,75</td><td>7,25</td><td>7,75</td><td>8,25</td></tr><tr><td>Số học sinh</td><td>5</td><td>12</td><td>15</td><td>3</td></tr></table>"
+  },
+  {
+    "bbox": [
+      163,
+      1160,
+      457,
+      1209
+    ],
+    "category": "Text",
+    "text": "Số trung bình là:"
+  },
+  {
+    "bbox": [
+      338,
+      1228,
+      1305,
+      1322
+    ],
+    "category": "Formula",
+    "text": "$$ \\bar{x} = \\frac{1}{35}(5 \\cdot 6,75 + 12 \\cdot 7,25 + 15 \\cdot 7,75 + 3 \\cdot 8,25) \\approx 7,48. $$"
+  },
+  {
+    "bbox": [
+      163,
+      1340,
+      470,
+      1391
+    ],
+    "category": "Text",
+    "text": "Độ lệch chuẩn là:"
+  },
+  {
+    "bbox": [
+      384,
+      1404,
+      1253,
+      1513
+    ],
+    "category": "Formula",
+    "text": "$$ s = \\sqrt{\\frac{1}{35}(5 \\cdot 6,75^2 + \\dots + 3 \\cdot 8,25^2) - 7,48^2} \\approx 0,39. $$"
+  },
+  {
+    "bbox": [
+      108,
+      1554,
+      402,
+      1605
+    ],
+    "category": "List-item",
+    "text": "3.6. a) $s_g \\approx 5,14$."
+  },
+  {
+    "bbox": [
+      159,
+      1614,
+      640,
+      1666
+    ],
+    "category": "List-item",
+    "text": "b) Bảng số liệu ghép nhóm:"
+  },
+  {
+    "bbox": [
+      155,
+      1682,
+      1525,
+      1855
+    ],
+    "category": "Table",
+    "text": "<table><tr><td>Chiều cao (cm)</td><td>[15; 20)</td><td>[20; 25)</td><td>[25; 30)</td><td>[30; 35)</td></tr><tr><td>Số cây</td><td>4</td><td>5</td><td>6</td><td>5</td></tr></table>"
+  },
+  {
+    "bbox": [
+      152,
+      1868,
+      1337,
+      1923
+    ],
+    "category": "Text",
+    "text": "Ta tính được số trung bình là $\\bar{x} = 25,5$; độ lệch chuẩn là $s_n \\approx 5,34$."
+  },
+  {
+    "bbox": [
+      152,
+      1948,
+      1516,
+      2008
+    ],
+    "category": "List-item",
+    "text": "c) Nên dùng giá trị $s_g$ để đo mức độ phân tán về chiều cao của 20 cây xoan giống."
+  },
+  {
+    "bbox": [
+      99,
+      2023,
+      1523,
+      2179
+    ],
+    "category": "List-item",
+    "text": "3.7. a) Độ lệch chuẩn của mẫu số liệu ghép nhóm về thành tích 20 lần luyện tập (đơn vị tính là phút) của một vận động viên chạy cự li 1 000 m cho biết mức độ ổn định trong thành tích của vận động viên này."
+  },
+  {
+    "bbox": [
+      1458,
+      2236,
+      1516,
+      2270
+    ],
+    "category": "Page-footer",
+    "text": "115"
+  }
+]

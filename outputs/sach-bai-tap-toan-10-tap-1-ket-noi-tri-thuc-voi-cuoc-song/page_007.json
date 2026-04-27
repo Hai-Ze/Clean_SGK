@@ -1,0 +1,222 @@
+[
+  {
+    "bbox": [
+      168,
+      188,
+      346,
+      237
+    ],
+    "category": "Section-header",
+    "text": "## B – Ví dụ"
+  },
+  {
+    "bbox": [
+      168,
+      262,
+      1507,
+      359
+    ],
+    "category": "Text",
+    "text": "**Ví dụ 1.** Trong các câu sau, câu nào làatanh đề? Câu nào không làatanh đề? Xác định tính đúng sai của cácatanh đề."
+  },
+  {
+    "bbox": [
+      216,
+      374,
+      1118,
+      420
+    ],
+    "category": "List-item",
+    "text": "a) Hình vuông có hai đường chéo vuông góc với nhau."
+  },
+  {
+    "bbox": [
+      216,
+      432,
+      1013,
+      482
+    ],
+    "category": "List-item",
+    "text": "b) Sông Hương ch恰好 ngang qua thành phố Huế."
+  },
+  {
+    "bbox": [
+      216,
+      496,
+      865,
+      543
+    ],
+    "category": "List-item",
+    "text": "c) Năm 2022 không phải là năm nhuận."
+  },
+  {
+    "bbox": [
+      216,
+      559,
+      632,
+      605
+    ],
+    "category": "List-item",
+    "text": "d) Hôm nay trời đẹp quá!"
+  },
+  {
+    "bbox": [
+      216,
+      621,
+      436,
+      665
+    ],
+    "category": "Formula",
+    "text": "e) $3x + 2 = 5$."
+  },
+  {
+    "bbox": [
+      216,
+      686,
+      406,
+      731
+    ],
+    "category": "Formula",
+    "text": "g) $4 > 6 \\cdot 5$."
+  },
+  {
+    "bbox": [
+      168,
+      754,
+      244,
+      792
+    ],
+    "category": "Section-header",
+    "text": "###解"
+  },
+  {
+    "bbox": [
+      216,
+      811,
+      1507,
+      903
+    ],
+    "category": "Text",
+    "text": "Những câu a, b, c, g làmindh đề. Các câu a, b, c là nhữngmindh đề đúng, câu g làmindh đề sai."
+  },
+  {
+    "bbox": [
+      216,
+      921,
+      1507,
+      1018
+    ],
+    "category": "Text",
+    "text": "Câu d làcâu cảm thán, không phải làmindh đề. Câu e không xác định được tính đúng sai, không phải làmindh đề (câu e làmindh đề chứa biến)."
+  },
+  {
+    "bbox": [
+      168,
+      1047,
+      1507,
+      1147
+    ],
+    "category": "Text",
+    "text": "**Ví dụ 2.** Cho mindh đề P: “$\\sqrt{2}$ là số hữu tỉ”. Hãy phát biểu mindh đề phủ định của mindh đề P."
+  },
+  {
+    "bbox": [
+      168,
+      1175,
+      244,
+      1213
+    ],
+    "category": "Section-header",
+    "text": "###解"
+  },
+  {
+    "bbox": [
+      216,
+      1236,
+      1507,
+      1384
+    ],
+    "category": "Text",
+    "text": "Mindh đề Q: “$\\sqrt{2}$ không phải là số hữu tỉ” nhận được từ mindh đề P bằng cách thêm cụm từ “không phải” trước vị ngữ. Mindh đề Q làmindh đề phủ định của mindh đề P."
+  },
+  {
+    "bbox": [
+      216,
+      1398,
+      1507,
+      1615
+    ],
+    "category": "Text",
+    "text": "Vì với mỗi số thực chỉ xảy ra một trong hai trường hợp: là số hữu tỉ hoặc là số vô tỉ, không có trường hợp khác. Do vậy khi viết “$\\sqrt{2}$ không phải là số hữu tỉ” sẽ cùng nghĩa với “$\\sqrt{2}$ là số vô tỉ”. Vì vậy mindh đề R: “$\\sqrt{2}$ là số vô tỉ” cũng là mindh đề phủ định của mindh đề P."
+  },
+  {
+    "bbox": [
+      216,
+      1627,
+      1427,
+      1677
+    ],
+    "category": "Text",
+    "text": "Vậy cả hai mindh đề Q và R đều là cácmindh đề phủ định của mindh đề P."
+  },
+  {
+    "bbox": [
+      168,
+      1702,
+      676,
+      1750
+    ],
+    "category": "Text",
+    "text": "**Ví dụ 3.** Cho hai mindh đề sau:"
+  },
+  {
+    "bbox": [
+      216,
+      1766,
+      1507,
+      1861
+    ],
+    "category": "Text",
+    "text": "P: “Tứ giác ABCD là hình thoi” và Q: “Tứ giác ABCD có hai đường chéo vuông góc”."
+  },
+  {
+    "bbox": [
+      216,
+      1875,
+      734,
+      1925
+    ],
+    "category": "Text",
+    "text": "Hãy phát biểu mindh đề $P \\Rightarrow Q$."
+  },
+  {
+    "bbox": [
+      168,
+      1948,
+      244,
+      1986
+    ],
+    "category": "Section-header",
+    "text": "###解"
+  },
+  {
+    "bbox": [
+      216,
+      2009,
+      1507,
+      2106
+    ],
+    "category": "Text",
+    "text": "Mindh đề $P \\Rightarrow Q$: “Nếu tứ giác ABCD là hình thoi thì tứ giác ABCD có hai đường chéo vuông góc”."
+  },
+  {
+    "bbox": [
+      168,
+      2197,
+      191,
+      2229
+    ],
+    "category": "Page-footer",
+    "text": "6"
+  }
+]

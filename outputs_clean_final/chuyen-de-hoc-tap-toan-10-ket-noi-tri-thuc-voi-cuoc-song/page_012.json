@@ -1,0 +1,212 @@
+[
+  {
+    "bbox": [
+      106,
+      145,
+      769,
+      189
+    ],
+    "category": "Section-header",
+    "text": "Luyên tập 3.a) b) c) các hệ phương trình sau:"
+  },
+  {
+    "bbox": [
+      148,
+      212,
+      456,
+      362
+    ],
+    "category": "Formula",
+    "text": "$$ a) \\begin{cases} 2x + y - 3z = 3 \\\\ x + y + 3z = 2 \\\\ 3x - 2y + z = -1; \\end{cases} $$"
+  },
+  {
+    "bbox": [
+      577,
+      212,
+      878,
+      362
+    ],
+    "category": "Formula",
+    "text": "$$ b) \\begin{cases} 4x + y + 3z = -3 \\\\ 2x + y - z = 1 \\\\ 5x + 2y = 1; \\end{cases} $$"
+  },
+  {
+    "bbox": [
+      1018,
+      212,
+      1326,
+      362
+    ],
+    "category": "Formula",
+    "text": "$$ c) \\begin{cases} x + 2z = -2 \\\\ 2x + y - z = 1 \\\\ 4x + y + 3z = -3. \\end{cases} $$"
+  },
+  {
+    "bbox": [
+      106,
+      395,
+      1499,
+      485
+    ],
+    "category": "Section-header",
+    "text": "Ví dụ 6. tình huống mở đầu. Gọi x, y, z (triệu đồng) lần lượt là số tiền đâu tư của ông An vào ba quỹ: thị trường tiền tệ, trái phiếu Chính phủ và một ngân hàng. Khi đó"
+  },
+  {
+    "bbox": [
+      740,
+      503,
+      956,
+      543
+    ],
+    "category": "Formula",
+    "text": "$$ x + y + z = 240. $$"
+  },
+  {
+    "bbox": [
+      148,
+      553,
+      1498,
+      631
+    ],
+    "category": "Text",
+    "text": "Vì số tiền đâu tư vào quỹ trong ngân hàng nhiều hơn quỹ trái phiếu Chính phủ là 80 triệu đồng nên ta có"
+  },
+  {
+    "bbox": [
+      632,
+      651,
+      1014,
+      692
+    ],
+    "category": "Formula",
+    "text": "$$ z = y + 80, \\text{ hay } -y + z = 80. $$"
+  },
+  {
+    "bbox": [
+      148,
+      701,
+      1016,
+      747
+    ],
+    "category": "Text",
+    "text": "Do tổng số tiền lãi trong một năm là 13,4 triệu đồng nên ta có"
+  },
+  {
+    "bbox": [
+      618,
+      765,
+      1031,
+      805
+    ],
+    "category": "Formula",
+    "text": "$$ 0,03x + 0,04y + 0,07z = 13,4. $$"
+  },
+  {
+    "bbox": [
+      148,
+      821,
+      825,
+      865
+    ],
+    "category": "Text",
+    "text": "Từ đó, ta được hệ phương trình bậc nhất ba ẩn"
+  },
+  {
+    "bbox": [
+      622,
+      882,
+      1074,
+      1027
+    ],
+    "category": "Formula",
+    "text": "$$ \\begin{cases} x + y + z = 240 \\\\ -y + z = 80 \\\\ 0,03x + 0,04y + 0,07z = 13,4. \\end{cases} $$"
+  },
+  {
+    "bbox": [
+      148,
+      1038,
+      681,
+      1082
+    ],
+    "category": "Text",
+    "text": "Ta giải hệ bằng phương pháp Gauss."
+  },
+  {
+    "bbox": [
+      148,
+      1097,
+      1498,
+      1184
+    ],
+    "category": "Text",
+    "text": "Nhân hai vế của phương trình thứ nhất của hệ với (-0,03) rồi cộng với phương trình thứ ba theo từng vế tương ứng, ta được hệ phương trình"
+  },
+  {
+    "bbox": [
+      652,
+      1198,
+      998,
+      1346
+    ],
+    "category": "Formula",
+    "text": "$$ \\begin{cases} x + y + z = 240 \\\\ -y + z = 80 \\\\ 0,01y + 0,04z = 6,2. \\end{cases} $$"
+  },
+  {
+    "bbox": [
+      148,
+      1355,
+      1498,
+      1438
+    ],
+    "category": "Text",
+    "text": "Nhân hai vế của phương trình thứ hai của hệ với 0,01 rồi cộng với phương trình thứ ba theo từng vế tương ứng, ta được hệ phương trình dạng tam giác"
+  },
+  {
+    "bbox": [
+      707,
+      1452,
+      945,
+      1600
+    ],
+    "category": "Formula",
+    "text": "$$ \\begin{cases} x + y + z = 240 \\\\ -y + z = 80 \\\\ 0,05z = 7. \\end{cases} $$"
+  },
+  {
+    "bbox": [
+      148,
+      1611,
+      1498,
+      1688
+    ],
+    "category": "Text",
+    "text": "Từ phương trình thứ ba ta có $z = 140$. Thế vào phương trình thứ hai ta được $y = 60$. Cuối cùng ta có $x = 240 - 140 - 60 = 40$."
+  },
+  {
+    "bbox": [
+      148,
+      1706,
+      1498,
+      1793
+    ],
+    "category": "Text",
+    "text": "Vậy số tiền ông An đâu tư vào ba quỹ: thị trường tiền tệ, trái phiếu Chính phủ và một ngân hàng lần lượt là 40 triệu đồng, 60 triệu đồng, 140 triệu đồng."
+  },
+  {
+    "bbox": [
+      106,
+      1824,
+      1499,
+      2032
+    ],
+    "category": "Section-header",
+    "text": "Vận dụng 1. Hà mua văn phòng phẩm cho nhóm bạn cùng lớp gồm Hà, Lan và Minh hết tổng cộng 820 nghìn đồng. Hà quên không lưu hoá đơn của mỗi bạn, nhưng nhớ được rằng số tiền trả cho Lan ít hơn một nữa số tiền trả cho Hà là 5 nghìn đồng, số tiền trả cho Minh nhiều hơn số tiền trả cho Lan là 210 nghìn đồng. Hỏi mỗi bạn Lan và Minh phải trả cho Hà bao nhiêu tiền?"
+  },
+  {
+    "bbox": [
+      1513,
+      2186,
+      1546,
+      2221
+    ],
+    "category": "Page-footer",
+    "text": "11"
+  }
+]

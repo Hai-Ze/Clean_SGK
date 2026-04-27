@@ -1,0 +1,232 @@
+[
+  {
+    "bbox": [
+      184,
+      209,
+      247,
+      241
+    ],
+    "category": "Section-header",
+    "text": "Giải"
+  },
+  {
+    "bbox": [
+      184,
+      265,
+      1465,
+      436
+    ],
+    "category": "Text",
+    "text": "Lực đẩy Archimedes và trọng lực đều tác động lên vật A theo phương thẳng đứng, hai lực này cùng phương nhưng ngược hướng. Do đó, Hình 4.11a không đúng. Vật A chìm xuống đáy nên trọng lực $P$ (có hướng từ trên xuống) lớn hơn lực đẩy Archimedes $F$ (có hướng từ dưới lên). Do vậy, Hình 4.11c không đúng."
+  },
+  {
+    "bbox": [
+      184,
+      443,
+      1465,
+      529
+    ],
+    "category": "Text",
+    "text": "Vậy hình biểu diễn đúng là Hình 4.11b. Theo đó, vecto biểu diễn lực $\\vec{P}$ có độ dài gấp 3 lần độ dài của vecto biểu diễn lực $\\vec{F}$."
+  },
+  {
+    "bbox": [
+      184,
+      543,
+      1465,
+      748
+    ],
+    "category": "Text",
+    "text": "Độ lớn của trọng lực và lực đẩy Archimedes tác động lên A là: $|\\vec{P}| = d' \\cdot V$, $|\\vec{F}| = d \\cdot V$, trong đó $V$ (m$^3$) là thể tích của vật A và $d', d$ (N/m$^3$) tương ứng là trọng lượng riêng của vật A và của chất lỏng. Do $|\\vec{P}| = 3|\\vec{F}|$ (theo H.4.11b) nên $d' = 3d$. vậy trọng lượng riêng của vật A gấp 3 lần trọng lượng riêng của chất lỏng trong cốc."
+  },
+  {
+    "bbox": [
+      142,
+      783,
+      184,
+      823
+    ],
+    "category": "Picture",
+    "text": ""
+  },
+  {
+    "bbox": [
+      184,
+      783,
+      1465,
+      910
+    ],
+    "category": "Text",
+    "text": "Vận dụng. Hai ca nô A và B chạy trênlassong với các vận tốc riêng có cùng độ lớn là 15 km/h. Tuy vậy, ca nô A chạy xuôi dòng còn ca nô B chạy ngược dòng. Vận tốc của dòng nước trênlassong là 3 km/h."
+  },
+  {
+    "bbox": [
+      184,
+      918,
+      1465,
+      1004
+    ],
+    "category": "List-item",
+    "text": "a) Hãy thể hiện trên hình vẽ, vecto vận tốc $\\vec{v}$ của dòng nước và các vecto vận tốc thực tế $\\vec{v}_a, \\vec{v}_b$ của các ca nô A, B."
+  },
+  {
+    "bbox": [
+      184,
+      1010,
+      1465,
+      1097
+    ],
+    "category": "List-item",
+    "text": "b) Trong các vecto $\\vec{v}, \\vec{v}_a, \\vec{v}_b$, những.cấp vecto nào cùng phương và những. cấp vecto nào ngược hướng?"
+  },
+  {
+    "bbox": [
+      184,
+      1107,
+      338,
+      1160
+    ],
+    "category": "Section-header",
+    "text": "BÀI TẬP"
+  },
+  {
+    "bbox": [
+      184,
+      1180,
+      1279,
+      1226
+    ],
+    "category": "List-item",
+    "text": "4.1. Cho ba vecto $\\vec{a}, \\vec{b}, \\vec{c}$ đều khác $\\vec{0}$. Những kh�ng định nào sau đây là đúng?"
+  },
+  {
+    "bbox": [
+      224,
+      1231,
+      679,
+      1277
+    ],
+    "category": "List-item",
+    "text": "a) $\\vec{a}, \\vec{b}, \\vec{c}$ đều cùng hướng với $\\vec{0}$;"
+  },
+  {
+    "bbox": [
+      224,
+      1282,
+      1067,
+      1328
+    ],
+    "category": "List-item",
+    "text": "b) Nếu $\\vec{b}$ không cùng hướng với $\\vec{a}$ thì $\\vec{b}$ ngược hướng với $\\vec{a}$;"
+  },
+  {
+    "bbox": [
+      224,
+      1333,
+      1102,
+      1379
+    ],
+    "category": "List-item",
+    "text": "c) Nếu $\\vec{a}$ và $\\vec{b}$ đều cùng phương với $\\vec{c}$ thì $\\vec{a}$ và $\\vec{b}$ cùng phương;"
+  },
+  {
+    "bbox": [
+      224,
+      1384,
+      1079,
+      1438
+    ],
+    "category": "List-item",
+    "text": "d) Nếu $\\vec{a}$ và $\\vec{b}$ đều cùng hướng với $\\vec{c}$ thì $\\vec{a}$ và $\\vec{b}$ cùng hướng."
+  },
+  {
+    "bbox": [
+      184,
+      1458,
+      1007,
+      1542
+    ],
+    "category": "List-item",
+    "text": "4.2. Trong Hình 4.12, hãy chỉ ra các vecto cùng phương, các cấp vecto ngược hướng và các cấp vecto bằng nhau."
+  },
+  {
+    "bbox": [
+      184,
+      1559,
+      1007,
+      1641
+    ],
+    "category": "List-item",
+    "text": "4.3. Chứng minh rằng tử giác $ABCD$ là một hình bình hành khi và chỉ khi $\\overline{BC} = \\overline{AD}$."
+  },
+  {
+    "bbox": [
+      184,
+      1662,
+      1007,
+      1877
+    ],
+    "category": "List-item",
+    "text": "4.4. Cho hình vuông $ABCD$ có hai đường chéo cắt nhau tại $O$. Hãy chỉ ra tập hợp $S$ gồm tất cả các vecto khác $\\vec{0}$, có điểm đâu và điểm cuối thuộc tập hợp $\\{A; B; C; D; O\\}$. Hãy chia tập $S$ thành các nhóm sao cho hai vecto thuộc cùng một nhóm khi và chỉ khi chúng bằng nhau."
+  },
+  {
+    "bbox": [
+      1052,
+      1372,
+      1430,
+      1815
+    ],
+    "category": "Picture",
+    "text": ""
+  },
+  {
+    "bbox": [
+      1260,
+      1783,
+      1386,
+      1813
+    ],
+    "category": "Caption",
+    "text": "Hình 4.12"
+  },
+  {
+    "bbox": [
+      184,
+      1891,
+      1442,
+      1937
+    ],
+    "category": "List-item",
+    "text": "4.5. Trên mặt phẳng toạ độ $Oxy$, hãy vẽ các vecto $\\overline{OA}, \\overline{MN}$ với $A(1; 2), M(0; -1), N(3; 5)$."
+  },
+  {
+    "bbox": [
+      224,
+      1944,
+      812,
+      1988
+    ],
+    "category": "List-item",
+    "text": "a) Chỉ ra mối quan hệ giữa hai vecto trên."
+  },
+  {
+    "bbox": [
+      224,
+      1997,
+      1465,
+      2123
+    ],
+    "category": "List-item",
+    "text": "b) Một vật thể khởi hành từ $M$ và chuyển động thẳng đều với vận tốc (tính theo giờ) được biểu diễn bởi vecto $\\vec{v} = \\overline{OA}$. Hỏi vật thể đó có đi qua $N$ hay không? Nếu có thì sau bao lâu vật sẽ tới $N$?"
+  },
+  {
+    "bbox": [
+      130,
+      2154,
+      168,
+      2185
+    ],
+    "category": "Page-footer",
+    "text": "50"
+  }
+]

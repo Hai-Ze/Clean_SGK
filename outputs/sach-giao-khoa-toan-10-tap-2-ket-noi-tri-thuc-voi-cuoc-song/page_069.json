@@ -1,0 +1,241 @@
+[
+  {
+    "bbox": [
+      184,
+      209,
+      247,
+      241
+    ],
+    "category": "Section-header",
+    "text": "Giải"
+  },
+  {
+    "bbox": [
+      184,
+      256,
+      1020,
+      341
+    ],
+    "category": "Text",
+    "text": "Mối cách chọn lần lượt 4 trong 30 học sinh để trồng bốn cây khác nhau là một chỉnh hợp chập 4 của 30."
+  },
+  {
+    "bbox": [
+      184,
+      350,
+      686,
+      394
+    ],
+    "category": "Text",
+    "text": "Vậy số cách chọn là $A_{30}^4 = 657\\,720$."
+  },
+  {
+    "bbox": [
+      184,
+      406,
+      274,
+      443
+    ],
+    "category": "Section-header",
+    "text": "Chú ý"
+  },
+  {
+    "bbox": [
+      184,
+      454,
+      1020,
+      535
+    ],
+    "category": "List-item",
+    "text": "- Hoán vị sắp xếp tất cả các phần tử của tập hợp, còn chỉnh hợp chọn ra một số phần tử và sắp xếp chúng."
+  },
+  {
+    "bbox": [
+      184,
+      545,
+      1020,
+      641
+    ],
+    "category": "List-item",
+    "text": "- Mối hoán vị của $n$ phần tử cũng chính là một chỉnh hợp chập $n$ của $n$ phần tử đó. Vì vậy $P_n = A_n^n$."
+  },
+  {
+    "bbox": [
+      1088,
+      225,
+      1446,
+      456
+    ],
+    "category": "Text",
+    "text": "Ngày 28-11-1959, Chủ tịch Hồ Chí Minh đã phát động ngày “Tết trồng cây” với mong muốn: Trong mười năm, đất nước ta phong cảnh sẽ ngày càng tơi đẹp hơn, khí hậu điều hoà hơn, ..."
+  },
+  {
+    "bbox": [
+      1251,
+      496,
+      1438,
+      669
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      142,
+      698,
+      1462,
+      783
+    ],
+    "category": "Text",
+    "text": "L induy tập 2. Trong một giải đưa ngựa gồm 12 con ngựa, người ta chỉ quan tâm đến 3 con ngựa: con nhanh nhất, nhanh nhì và nhanh thứ ba. Hỏi có bao nhiêu kết quả có thể xảy ra?"
+  },
+  {
+    "bbox": [
+      184,
+      863,
+      355,
+      914
+    ],
+    "category": "Section-header",
+    "text": "3. TỔ HỢP"
+  },
+  {
+    "bbox": [
+      142,
+      925,
+      430,
+      965
+    ],
+    "category": "Text",
+    "text": "H03. Trở lại HĐ2."
+  },
+  {
+    "bbox": [
+      184,
+      981,
+      1168,
+      1022
+    ],
+    "category": "List-item",
+    "text": "a) Hãy cho biết sự khác biệt khi chọn ra hai bạn ở câu HĐ2a và HĐ2b."
+  },
+  {
+    "bbox": [
+      184,
+      1037,
+      1462,
+      1114
+    ],
+    "category": "List-item",
+    "text": "b) Từ kết quả tính được ở câu HĐ2b (áp dụng chỉnh hợp), hãy chỉ ra cách tính kết quả ở câu HĐ2a."
+  },
+  {
+    "bbox": [
+      184,
+      1132,
+      320,
+      1169
+    ],
+    "category": "Section-header",
+    "text": "Nhận xét"
+  },
+  {
+    "bbox": [
+      184,
+      1181,
+      1462,
+      1309
+    ],
+    "category": "Text",
+    "text": "Mối cách chọn ra 2 bạn từ 4 bạn ở HĐ2a được gọi là một tổ hợp chập 2 của 4. Vì không cần sắp xếp thứ tự hai bạn được chọn nên số cách chọn sẽ giảm đi $2!$ lần so với việc chọn ra hai bạn có sắp xếp thứ tự (ở câu HĐ2b)."
+  },
+  {
+    "bbox": [
+      184,
+      1343,
+      412,
+      1385
+    ],
+    "category": "Text",
+    "text": "Tổng quát ta có:"
+  },
+  {
+    "bbox": [
+      227,
+      1424,
+      1444,
+      1505
+    ],
+    "category": "Text",
+    "text": "Một tổ hợp chập $k$ của $n$ là một cách chọn $k$ phần tử từ một tập hợp $n$ phần tử (với $k, n$ là các số tự nhiên, $0 \\le k \\le n$)."
+  },
+  {
+    "bbox": [
+      227,
+      1512,
+      1193,
+      1555
+    ],
+    "category": "Text",
+    "text": "Số các tổ hợp chập $k$ của $n$, kí hiệu là $C_n^k$, được tính bằng công thức"
+  },
+  {
+    "bbox": [
+      642,
+      1558,
+      1004,
+      1642
+    ],
+    "category": "Formula",
+    "text": "$$\nC_n^k = \\frac{n!}{(n-k)!k!} \\quad (0 \\le k \\le n).\n$$"
+  },
+  {
+    "bbox": [
+      184,
+      1713,
+      274,
+      1750
+    ],
+    "category": "Section-header",
+    "text": "Chú ý"
+  },
+  {
+    "bbox": [
+      184,
+      1769,
+      353,
+      1848
+    ],
+    "category": "List-item",
+    "text": "- $C_n^k = \\frac{A_n^k}{k!}$."
+  },
+  {
+    "bbox": [
+      184,
+      1848,
+      1462,
+      1958
+    ],
+    "category": "List-item",
+    "text": "- Chỉnh hợp và tổ hợp có điểm giống nhau là đều chọn một số phần tử trong một tập hợp, nhưng khác nhau ở chỗ, chỉnh hợp là chọn có xếp thứ tự, còn tổ hợp là chọn không xếp thứ tự."
+  },
+  {
+    "bbox": [
+      142,
+      2031,
+      1462,
+      2106
+    ],
+    "category": "Text",
+    "text": "Ví dụ 3. Có 7 bạn học sinh muốn chơi cờ cá ngựa, nhưng mỗi ván chỉ có 4 người chơi. Hỏi có bao nhiêu cách chọn 4 bạn chơi cờ cá ngựa?"
+  },
+  {
+    "bbox": [
+      131,
+      2154,
+      168,
+      2185
+    ],
+    "category": "Page-footer",
+    "text": "68"
+  }
+]

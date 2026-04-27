@@ -1,0 +1,251 @@
+[
+  {
+    "bbox": [
+      142,
+      206,
+      1464,
+      334
+    ],
+    "category": "List-item",
+    "text": "L induy tập 2. At ki World Cup năm 2018, vòng bảng gồm có 32 đội tham gia, được chia vào 8 bảng, mỗi bảng 4 đội thi đấu vòng tròn (mối đội chơi một trận với từng đội khác trong cùng bảng). Hỏi tổng cộng vòng bảng có bao nhiêu trận đấu?"
+  },
+  {
+    "bbox": [
+      183,
+      376,
+      964,
+      429
+    ],
+    "category": "Section-header",
+    "text": "3. KẾT HỢP QUY TẮC CỘNG VÀ QUY TẮC NHÂN"
+  },
+  {
+    "bbox": [
+      183,
+      442,
+      1464,
+      526
+    ],
+    "category": "Text",
+    "text": "Trong các ví dụ trước, chúng ta chỉ cần áp dụng một quy tắc đum. Tuy nhiên, hầu hết các bài toán đum trong thực tế sẽ phúc tap hơn và thường phải áp dụng cả hai quy tắc."
+  },
+  {
+    "bbox": [
+      142,
+      584,
+      1466,
+      759
+    ],
+    "category": "List-item",
+    "text": "Ví dụ 4. Để tổ chức bữa ti economic, người ta chọn thực đơn gồm một món khai vị, một món chính và một món tráng miếng. Nhà hàng đưa ra danh sách: khai vị có 2 loại súp và 3 loại sa lát; món chính có 4 loại thịt, 3 loại cá và 3 loại tôm; tráng miếng có 5 loại kem và 3 loại bánh. Hỏi có thể thiết kế bao nhiêu thực đơn khác nhau?"
+  },
+  {
+    "bbox": [
+      183,
+      774,
+      247,
+      808
+    ],
+    "category": "Text",
+    "text": "Giải"
+  },
+  {
+    "bbox": [
+      183,
+      822,
+      967,
+      864
+    ],
+    "category": "Text",
+    "text": "Để chọn thực đơn, ta chia thành 3 công đoạn chọn món."
+  },
+  {
+    "bbox": [
+      183,
+      876,
+      1072,
+      1002
+    ],
+    "category": "Text",
+    "text": "Công đoạn 1, chọn món khai vị: vì có hai phương án là súp hoặc sa lát nên ta áp dụng quy tắc cộng. Số cách chọn là: $2 + 3 = 5$ (cách)."
+  },
+  {
+    "bbox": [
+      183,
+      1013,
+      1072,
+      1054
+    ],
+    "category": "Text",
+    "text": "Công đoạn 2, chọn món chính: tương tự, ta có số cách chọn là:"
+  },
+  {
+    "bbox": [
+      183,
+      1076,
+      482,
+      1115
+    ],
+    "category": "Formula",
+    "text": "$$\n4 + 3 + 3 = 10 \\text{ (cách).}\n$$"
+  },
+  {
+    "bbox": [
+      183,
+      1126,
+      1398,
+      1167
+    ],
+    "category": "Text",
+    "text": "Công đoạn 3, chọn món tráng miếng: tương tự, ta có số cách chọn là: $5 + 3 = 8$ (cách)."
+  },
+  {
+    "bbox": [
+      183,
+      1175,
+      1282,
+      1217
+    ],
+    "category": "Text",
+    "text": "Tổng kết, theo quy tắc nhân, số cách chọn thực đơn là: $5 \\cdot 10 \\cdot 8 = 400$ (cách)."
+  },
+  {
+    "bbox": [
+      1112,
+      817,
+      1421,
+      1052
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      183,
+      1237,
+      1466,
+      1322
+    ],
+    "category": "Text",
+    "text": "Chú ý. Quy tắc cộng được áp dụng khi công việc được chia thành các phương án phân biệt (thực hiện một trong các phương án để hoàn thành công việc)."
+  },
+  {
+    "bbox": [
+      183,
+      1332,
+      1464,
+      1417
+    ],
+    "category": "Text",
+    "text": "Quy tắc nhân được áp dụng khi công việc có nhiều công đoạn nối tiếp nhau (phải thực hiện tất cả các công đoạn để hoàn thành công việc)."
+  },
+  {
+    "bbox": [
+      142,
+      1451,
+      1254,
+      1494
+    ],
+    "category": "List-item",
+    "text": "L induy tập 3. Từ các chữ số 0, 1, 2, 3 có thể lập được bao nhiêu số thoả mãn:"
+  },
+  {
+    "bbox": [
+      183,
+      1507,
+      789,
+      1548
+    ],
+    "category": "List-item",
+    "text": "a) Là số tự nhiên có ba chữ số khác nhau?"
+  },
+  {
+    "bbox": [
+      183,
+      1563,
+      864,
+      1606
+    ],
+    "category": "List-item",
+    "text": "b) Là số tự nhiên chẫn có ba chữ số khác nhau?"
+  },
+  {
+    "bbox": [
+      142,
+      1648,
+      1464,
+      1732
+    ],
+    "category": "List-item",
+    "text": "Ví dụ 5. Trở lại tình huống mở đầu, ta thấy có hai trường hợp: độ dài của mật khẩu là 2 hoặc 3 kí tự."
+  },
+  {
+    "bbox": [
+      225,
+      1748,
+      1440,
+      1791
+    ],
+    "category": "List-item",
+    "text": "- Trường hợp 1: độ dài mật khẩu là 2 kí tự. Chọn từng kí tự và áp dụng quy tắc nhân."
+  },
+  {
+    "bbox": [
+      265,
+      1804,
+      1240,
+      1848
+    ],
+    "category": "Text",
+    "text": "Kí tự đầu tiên có 26 cách chọn trong các chữ cái in thường tiếng Anh."
+  },
+  {
+    "bbox": [
+      265,
+      1862,
+      1083,
+      1904
+    ],
+    "category": "Text",
+    "text": "Kí tự thứ hai có 10 cách chọn trong các chữ số từ 0 đến 9."
+  },
+  {
+    "bbox": [
+      265,
+      1919,
+      1425,
+      1962
+    ],
+    "category": "Text",
+    "text": "Vậy, theo quy tắc nhân, ta có $26 \\cdot 10 = 260$ cách chọn mật khẩu trong trường hợp 1."
+  },
+  {
+    "bbox": [
+      225,
+      1976,
+      847,
+      2018
+    ],
+    "category": "List-item",
+    "text": "- Trường hợp 2: độ dài mật khẩu là 3 kí tự."
+  },
+  {
+    "bbox": [
+      265,
+      2033,
+      1259,
+      2075
+    ],
+    "category": "Text",
+    "text": "Tương tự như trường hợp 1, ta có $26 \\cdot 10^2 = 2600$ cách chọn mật khẩu."
+  },
+  {
+    "bbox": [
+      130,
+      2153,
+      169,
+      2185
+    ],
+    "category": "Page-footer",
+    "text": "64"
+  }
+]

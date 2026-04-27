@@ -1,0 +1,142 @@
+[
+  {
+    "bbox": [
+      771,
+      186,
+      906,
+      237
+    ],
+    "category": "Page-header",
+    "text": "BÀI 14"
+  },
+  {
+    "bbox": [
+      323,
+      283,
+      1349,
+      353
+    ],
+    "category": "Section-header",
+    "text": "# CÁC SỐ ĐẠC TRƯNG ĐO ĐỘ PHÂN TÁN"
+  },
+  {
+    "bbox": [
+      166,
+      413,
+      593,
+      459
+    ],
+    "category": "Section-header",
+    "text": "## A - Kiến thức cần nhớ"
+  },
+  {
+    "bbox": [
+      166,
+      490,
+      1506,
+      638
+    ],
+    "category": "List-item",
+    "text": "- Các số đặc trưng đo độ phân tán là các số cho ta biết thông tin về sự biến động mẫu số liệu. Các số này càng lớn thì số liệu biến động càng nhiều hay càng phân tán."
+  },
+  {
+    "bbox": [
+      166,
+      662,
+      1506,
+      759
+    ],
+    "category": "List-item",
+    "text": "- Khoảng biến thiên, kí hiệu là $R$, là hiệu số giữa giá trị lớn nhất và giá trị nhỏ nhất trong mẫu số liệu."
+  },
+  {
+    "bbox": [
+      166,
+      788,
+      1506,
+      952
+    ],
+    "category": "List-item",
+    "text": "- Khoảng tử phân vị, kí hiệu là $\\Delta_Q$, là hiệu số tử phân vị thứ ba và tử phân vị thứ nhất tức là: $\\Delta_Q = Q_3 - Q_1$. Khoảng tử phân vị đo độ phân tán của 50% số liệu ở giữa của dãy số liệu đã được sắp xếp."
+  },
+  {
+    "bbox": [
+      166,
+      983,
+      1506,
+      1159
+    ],
+    "category": "List-item",
+    "text": "- Với dãy số liệu $x_1, x_2, \\dots, x_n$, nếu gọi số trung bình là $\\bar{x}$ thì phương sai là giá trị $$s^2 = \\frac{1}{n} \\sum_{i=1}^{n} (x_i - \\bar{x})^2.$$"
+  },
+  {
+    "bbox": [
+      166,
+      1198,
+      1305,
+      1261
+    ],
+    "category": "List-item",
+    "text": "- Căn bậc hai của phương sai, $s = \\sqrt{s^2}$, được gọi là độ lệch chuẩn."
+  },
+  {
+    "bbox": [
+      166,
+      1292,
+      1506,
+      1546
+    ],
+    "category": "List-item",
+    "text": "- Trong mẫu số liệu có khi gặp những giá trị quá lớn hoặc quá nhỏ so với đa số các giá trị khác, chúng được gọi là các giá trị bất thường. Để xác định giá trị bất thường ta sử dụng quy tắc sau: các giá trị lớn hơn $Q_3 + 1,5 \\cdot \\Delta_Q$ hoặc bé hơn $Q_1 - 1,5 \\cdot \\Delta_Q$, trong đó $\\Delta_Q$ là khoảng tử phân vị, được xem là giá trị bất thường."
+  },
+  {
+    "bbox": [
+      166,
+      1596,
+      342,
+      1645
+    ],
+    "category": "Section-header",
+    "text": "## B - Ví dụ"
+  },
+  {
+    "bbox": [
+      166,
+      1674,
+      1506,
+      1770
+    ],
+    "category": "Text",
+    "text": "Ví dụ 1. Nhiệt độ trung bình (đơn vị: °C) các tháng trong năm tại Hà Nội và Thành phố Hồ Chí Minh được cho trong bảng sau:"
+  },
+  {
+    "bbox": [
+      166,
+      1790,
+      1504,
+      2046
+    ],
+    "category": "Table",
+    "text": "<table><tr><td>Tháng</td><td>1</td><td>2</td><td>3</td><td>4</td><td>5</td><td>6</td><td>7</td><td>8</td><td>9</td><td>10</td><td>11</td><td>12</td></tr><tr><td>Hà Nội</td><td>16,4</td><td>17,0</td><td>20,2</td><td>23,7</td><td>27,3</td><td>28,8</td><td>28,9</td><td>28,2</td><td>27,2</td><td>24,6</td><td>21,4</td><td>18,2</td></tr><tr><td>Thành phố Hồ Chí Minh</td><td>25,8</td><td>26,7</td><td>27,9</td><td>28,9</td><td>28,3</td><td>27,5</td><td>27,1</td><td>27,1</td><td>26,8</td><td>26,7</td><td>26,4</td><td>25,7</td></tr></table>"
+  },
+  {
+    "bbox": [
+      1142,
+      2069,
+      1506,
+      2106
+    ],
+    "category": "Text",
+    "text": "(Theo weatherspark.com)"
+  },
+  {
+    "bbox": [
+      166,
+      2196,
+      208,
+      2229
+    ],
+    "category": "Page-footer",
+    "text": "78"
+  }
+]

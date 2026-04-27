@@ -1,0 +1,242 @@
+[
+  {
+    "bbox": [
+      140,
+      148,
+      203,
+      179
+    ],
+    "category": "Section-header",
+    "text": "Giải"
+  },
+  {
+    "bbox": [
+      138,
+      200,
+      1207,
+      304
+    ],
+    "category": "List-item",
+    "text": "a) Thay $[H^+] = 0,001$ vào công thức, ta được $pH = -\\log[H^+] = -\\log 0,001 = 3$.\nVậy độ pH của dung dịch bằng 3."
+  },
+  {
+    "bbox": [
+      138,
+      318,
+      1217,
+      435
+    ],
+    "category": "List-item",
+    "text": "b) Thay $pH = 8$ vào công thức, ta được $8 = -\\log[H^+]$, do đó $[H^+] = 10^{-8} \\text{ mol/l}$.\nVậy nồng độ ion hydrogen trong dung dịch đó là $[H^+] = 10^{-8}$."
+  },
+  {
+    "bbox": [
+      138,
+      444,
+      1253,
+      523
+    ],
+    "category": "List-item",
+    "text": "c) Thay vào công thức ta thấy khi $pH$ tăng 1 đơn vị thì nồng độ ion hydrogen giảm đi 10 lần."
+  },
+  {
+    "bbox": [
+      138,
+      561,
+      315,
+      602
+    ],
+    "category": "Section-header",
+    "text": "C – Bioscience"
+  },
+  {
+    "bbox": [
+      138,
+      627,
+      289,
+      659
+    ],
+    "category": "Text",
+    "text": "6.11. Tính:"
+  },
+  {
+    "bbox": [
+      179,
+      680,
+      331,
+      753
+    ],
+    "category": "Formula",
+    "text": "a) $\\log_2 \\frac{1}{64}$;"
+  },
+  {
+    "bbox": [
+      451,
+      698,
+      624,
+      735
+    ],
+    "category": "Formula",
+    "text": "b) $\\log 1000$;"
+  },
+  {
+    "bbox": [
+      745,
+      698,
+      1048,
+      735
+    ],
+    "category": "Formula",
+    "text": "c) $\\log_5 1250 - \\log_5 10$;"
+  },
+  {
+    "bbox": [
+      1120,
+      692,
+      1243,
+      735
+    ],
+    "category": "Formula",
+    "text": "d) $4^{\\log_2 3}$."
+  },
+  {
+    "bbox": [
+      138,
+      779,
+      466,
+      819
+    ],
+    "category": "Text",
+    "text": "6.12. Chứng minh rằng:"
+  },
+  {
+    "bbox": [
+      179,
+      828,
+      796,
+      883
+    ],
+    "category": "Formula",
+    "text": "a) $\\log_a (x + \\sqrt{x^2 - 1}) + \\log_a (x - \\sqrt{x^2 - 1}) = 0$;"
+  },
+  {
+    "bbox": [
+      179,
+      901,
+      637,
+      946
+    ],
+    "category": "Formula",
+    "text": "b) $\\ln(1 + e^{2x}) = 2x + \\ln(1 + e^{-2x})$."
+  },
+  {
+    "bbox": [
+      138,
+      977,
+      599,
+      1017
+    ],
+    "category": "Text",
+    "text": "6.13. Biết $\\log_2 3 \\approx 1,585$. Hãy tính:"
+  },
+  {
+    "bbox": [
+      179,
+      1034,
+      322,
+      1071
+    ],
+    "category": "Formula",
+    "text": "a) $\\log_2 48$;"
+  },
+  {
+    "bbox": [
+      643,
+      1034,
+      788,
+      1071
+    ],
+    "category": "Formula",
+    "text": "b) $\\log_4 27$."
+  },
+  {
+    "bbox": [
+      138,
+      1095,
+      1055,
+      1135
+    ],
+    "category": "Text",
+    "text": "6.14. Đặt $a = \\log_3 5$, $b = \\log_4 5$. Hãy biểu diễn $\\log_{15} 10$ theo $a$ và $b$."
+  },
+  {
+    "bbox": [
+      138,
+      1161,
+      628,
+      1201
+    ],
+    "category": "Text",
+    "text": "6.15. Tìm $\\log_{49} 32$, biết $\\log_2 14 = a$."
+  },
+  {
+    "bbox": [
+      138,
+      1225,
+      495,
+      1259
+    ],
+    "category": "Text",
+    "text": "6.16. So sánh các số sau:"
+  },
+  {
+    "bbox": [
+      179,
+      1288,
+      451,
+      1361
+    ],
+    "category": "Formula",
+    "text": "a) $\\log_3 4$ và $\\log_4 \\frac{1}{3}$;"
+  },
+  {
+    "bbox": [
+      643,
+      1276,
+      903,
+      1343
+    ],
+    "category": "Formula",
+    "text": "b) $2^{\\log_6 3}$ và $3^{\\log_6 \\frac{1}{2}}$."
+  },
+  {
+    "bbox": [
+      138,
+      1386,
+      1253,
+      1531
+    ],
+    "category": "Text",
+    "text": "6.17. Biết rằng số chữ số của một số nguyên dương $N$ viết trong hệ thập phân được cho bởi công thức $[\\log N] + 1$, ở đó $[\\log N]$ là phần nguyên của số thực dương $\\log N$. Tìm số các chữ số của $2^{2023}$ khi viết trong hệ thập phân."
+  },
+  {
+    "bbox": [
+      138,
+      1557,
+      1253,
+      1736
+    ],
+    "category": "Text",
+    "text": "6.18. Khi gửi tiếtniêm $P$ (đồng) theo thể thức trả lãi kép định kì với lãi suất mỗi kì là $r$ ($r$ cho dưới dạng số thập phân) thì số tiền $A$ (cả vốn lấn lãi) nhận được sau $t$ kì gửi là $A = P(1 + r)^t$ (đồng). Tính thời gian gửi tiếtniêm cần thiết để số tiền ban đầu tăng cấp đối."
+  },
+  {
+    "bbox": [
+      140,
+      1803,
+      175,
+      1831
+    ],
+    "category": "Page-footer",
+    "text": "10"
+  }
+]

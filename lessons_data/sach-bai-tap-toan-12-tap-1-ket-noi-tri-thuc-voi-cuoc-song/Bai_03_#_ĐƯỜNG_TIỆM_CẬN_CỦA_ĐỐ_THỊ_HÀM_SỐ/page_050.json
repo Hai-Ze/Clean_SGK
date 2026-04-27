@@ -1,0 +1,192 @@
+[
+  {
+    "bbox": [
+      92,
+      136,
+      175,
+      176
+    ],
+    "category": "Section-header",
+    "text": "Giải"
+  },
+  {
+    "bbox": [
+      92,
+      206,
+      1524,
+      323
+    ],
+    "category": "List-item",
+    "text": "a) Ta có $\\vec{a} + \\vec{b} = (1+2; -3+4; 2+m) = (3; 1; 2+m) = (3; 1; 7)$, suy ra $2+m = 7$, hay $m = 5$."
+  },
+  {
+    "bbox": [
+      92,
+      348,
+      1503,
+      412
+    ],
+    "category": "List-item",
+    "text": "b) Ta có $\\vec{a} \\cdot \\vec{b} = 1 \\cdot 2 + (-3) \\cdot 4 + 2m = -10 + 2m = -8$, suy ra $2m = 2$, hay $m = 1$."
+  },
+  {
+    "bbox": [
+      92,
+      439,
+      1528,
+      560
+    ],
+    "category": "List-item",
+    "text": "c) Ta có $|\\vec{b}| = \\sqrt{2^2 + 4^2 + m^2} = \\sqrt{20 + m^2} = 6$, suy ra $m^2 = 16$, hay $m = 4$ hoặc $m = -4$."
+  },
+  {
+    "bbox": [
+      92,
+      595,
+      1518,
+      648
+    ],
+    "category": "Text",
+    "text": "Ví dụ 2. Trong không gian Oxyz, cho ba điểm $A(-1; 2; 0)$, $M(5; 2; 4)$ và $G(-3; 8; 6)$."
+  },
+  {
+    "bbox": [
+      105,
+      660,
+      1133,
+      712
+    ],
+    "category": "List-item",
+    "text": "a) Tìm toạ độ của điểm $B$ sao cho $M$ là trung điểm của $AB$."
+  },
+  {
+    "bbox": [
+      105,
+      724,
+      1303,
+      776
+    ],
+    "category": "List-item",
+    "text": "b) Tìm toạ độ của điểm $C$ sao cho $G$ là trọng tâm của tam giác $ABC$."
+  },
+  {
+    "bbox": [
+      111,
+      799,
+      192,
+      839
+    ],
+    "category": "Section-header",
+    "text": "Giải"
+  },
+  {
+    "bbox": [
+      111,
+      859,
+      742,
+      910
+    ],
+    "category": "List-item",
+    "text": "a) Gọi toạ độ của điểm $B$ là $(x; y; z)$."
+  },
+  {
+    "bbox": [
+      162,
+      920,
+      1278,
+      973
+    ],
+    "category": "Text",
+    "text": "Vì $M$ là trung điểm của đoạn thẳng $AB$ nên toạ độ của điểm $M$ là"
+  },
+  {
+    "bbox": [
+      651,
+      992,
+      987,
+      1090
+    ],
+    "category": "Formula",
+    "text": "$$ \\left( \\frac{-1+x}{2}; \\frac{2+y}{2}; \\frac{z}{2} \\right). $$"
+  },
+  {
+    "bbox": [
+      166,
+      1119,
+      778,
+      1429
+    ],
+    "category": "Formula",
+    "text": "$$ \\text{Do đó } \\begin{cases} \\frac{-1+x}{2} = 5 \\\\ \\frac{2+y}{2} = 2 \\\\ \\frac{z}{2} = 4 \\end{cases}, \\text{ suy ra } \\begin{cases} x = 11 \\\\ y = 2 \\\\ z = 8. \\end{cases} $$"
+  },
+  {
+    "bbox": [
+      166,
+      1455,
+      444,
+      1503
+    ],
+    "category": "Text",
+    "text": "Vậy $B(11; 2; 8)$."
+  },
+  {
+    "bbox": [
+      111,
+      1513,
+      753,
+      1567
+    ],
+    "category": "List-item",
+    "text": "b) Gọi toạ độ của điểm $C$ là $(a; b; c)$."
+  },
+  {
+    "bbox": [
+      162,
+      1575,
+      1146,
+      1626
+    ],
+    "category": "Text",
+    "text": "Vì $G$ là trọng tâm của tam giác $ABC$ nên toạ độ của $G$ là"
+  },
+  {
+    "bbox": [
+      298,
+      1642,
+      1355,
+      1751
+    ],
+    "category": "Formula",
+    "text": "$$ \\left( \\frac{-1+11+a}{3}; \\frac{2+2+b}{3}; \\frac{0+8+c}{3} \\right) = \\left( \\frac{10+a}{3}; \\frac{4+b}{3}; \\frac{8+c}{3} \\right). $$"
+  },
+  {
+    "bbox": [
+      166,
+      1781,
+      833,
+      2103
+    ],
+    "category": "Formula",
+    "text": "$$ \\text{Do đó } \\begin{cases} \\frac{10+a}{3} = -3 \\\\ \\frac{4+b}{3} = 8 \\\\ \\frac{8+c}{3} = 6 \\end{cases}, \\text{ suy ra } \\begin{cases} a = -19 \\\\ b = 20 \\\\ c = 10. \\end{cases} $$"
+  },
+  {
+    "bbox": [
+      162,
+      2128,
+      515,
+      2176
+    ],
+    "category": "Text",
+    "text": "Vậy $C(-19; 20; 10)$."
+  },
+  {
+    "bbox": [
+      114,
+      2250,
+      158,
+      2286
+    ],
+    "category": "Page-footer",
+    "text": "52"
+  }
+]

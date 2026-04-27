@@ -1,0 +1,202 @@
+[
+  {
+    "bbox": [
+      141,
+      136,
+      733,
+      175
+    ],
+    "category": "Text",
+    "text": "Vậy phương trình đã cho tương đương với"
+  },
+  {
+    "bbox": [
+      147,
+      182,
+      557,
+      263
+    ],
+    "category": "Formula",
+    "text": "$$ \\cos\\left(2x + \\frac{\\pi}{5}\\right) = \\cos\\left(\\frac{7\\pi}{6} - 3x\\right) $$"
+  },
+  {
+    "bbox": [
+      147,
+      280,
+      981,
+      451
+    ],
+    "category": "Formula",
+    "text": "$$ \\Leftrightarrow \\begin{cases} 2x + \\frac{\\pi}{5} = \\frac{7\\pi}{6} - 3x + k2\\pi \\\\ 2x + \\frac{\\pi}{5} = -\\left(\\frac{7\\pi}{6} - 3x\\right) + k2\\pi \\end{cases} \\Leftrightarrow \\begin{cases} x = \\frac{29\\pi}{150} + k\\frac{2\\pi}{5} \\\\ x = \\frac{41\\pi}{30} - k2\\pi \\end{cases} (k \\in \\mathbb{Z}). $$"
+  },
+  {
+    "bbox": [
+      141,
+      465,
+      805,
+      547
+    ],
+    "category": "Formula",
+    "text": "$$ \\text{c) Ta có } \\tan x + \\cot x = 0 \\Leftrightarrow \\tan x = \\tan\\left(x - \\frac{\\pi}{2}\\right) $$"
+  },
+  {
+    "bbox": [
+      147,
+      567,
+      819,
+      637
+    ],
+    "category": "Formula",
+    "text": "$$ \\Leftrightarrow x = x - \\frac{\\pi}{2} + k\\pi \\Leftrightarrow -\\frac{\\pi}{2} + k\\pi = 0 (k \\in \\mathbb{Z}). \\text{ Vô lí.} $$"
+  },
+  {
+    "bbox": [
+      141,
+      647,
+      645,
+      685
+    ],
+    "category": "Text",
+    "text": "Vậy phương trình đã cho vô nghiệm."
+  },
+  {
+    "bbox": [
+      141,
+      694,
+      1104,
+      775
+    ],
+    "category": "Formula",
+    "text": "$$ \\text{d) Điều kiện } \\cos x \\neq 0. \\text{ Ta có } \\sin x + \\tan x = 0 \\Leftrightarrow \\sin x \\left(1 + \\frac{1}{\\cos x}\\right) = 0 $$"
+  },
+  {
+    "bbox": [
+      225,
+      790,
+      858,
+      878
+    ],
+    "category": "Formula",
+    "text": "$$ \\Leftrightarrow \\begin{cases} \\sin x = 0 \\\\ \\cos x = -1 \\end{cases} \\Leftrightarrow \\sin x = 0 \\Leftrightarrow x = k\\pi (k \\in \\mathbb{Z}). $$"
+  },
+  {
+    "bbox": [
+      141,
+      886,
+      1242,
+      974
+    ],
+    "category": "Text",
+    "text": "Vì $x = k\\pi$ thoả mãn điều kiện $\\cos x \\neq 0$ nên nghiệm của phương trình đã cho là $x = k\\pi (k \\in \\mathbb{Z})$."
+  },
+  {
+    "bbox": [
+      105,
+      1002,
+      971,
+      1089
+    ],
+    "category": "Formula",
+    "text": "$$ \\text{1.27. a) Ta có } (2 + \\cos x)(3 \\cos 2x - 1) = 0 \\Leftrightarrow \\begin{cases} 2 + \\cos x = 0 \\\\ 3 \\cos 2x - 1 = 0 \\end{cases}. $$"
+  },
+  {
+    "bbox": [
+      141,
+      1099,
+      707,
+      1136
+    ],
+    "category": "Text",
+    "text": "- Phương trình $2 + \\cos x = 0$ vô nghiệm."
+  },
+  {
+    "bbox": [
+      141,
+      1147,
+      707,
+      1220
+    ],
+    "category": "Text",
+    "text": "- Gọi $\\alpha$ là góc thoả mãn $\\cos \\alpha = \\frac{1}{3}$. Vậy"
+  },
+  {
+    "bbox": [
+      147,
+      1241,
+      1206,
+      1311
+    ],
+    "category": "Formula",
+    "text": "$$ 3 \\cos 2x - 1 = 0 \\Leftrightarrow \\cos 2x = \\cos \\alpha \\Leftrightarrow 2x = \\pm \\alpha + k2\\pi \\Leftrightarrow x = \\pm \\frac{\\alpha}{2} + k\\pi (k \\in \\mathbb{Z}). $$"
+  },
+  {
+    "bbox": [
+      141,
+      1320,
+      971,
+      1357
+    ],
+    "category": "Formula",
+    "text": "$$ \\text{b) Ta có } 2 \\sin 2x - \\sin 4x = 0 \\Leftrightarrow 2 \\sin 2x - 2 \\sin 2x \\cos 2x = 0 $$"
+  },
+  {
+    "bbox": [
+      551,
+      1368,
+      1126,
+      1456
+    ],
+    "category": "Formula",
+    "text": "$$ \\Leftrightarrow 2 \\sin 2x (1 - \\cos 2x) = 0 \\Leftrightarrow \\begin{cases} \\sin 2x = 0 \\\\ \\cos 2x = 1 \\end{cases}. $$"
+  },
+  {
+    "bbox": [
+      141,
+      1467,
+      1106,
+      1505
+    ],
+    "category": "Text",
+    "text": "Vì $\\cos 2x = 1$ kéo theo $\\sin 2x = 0$, nên phương trình tương đương với"
+  },
+  {
+    "bbox": [
+      406,
+      1524,
+      976,
+      1593
+    ],
+    "category": "Formula",
+    "text": "$$ \\sin 2x = 0 \\Leftrightarrow 2x = k\\pi \\Leftrightarrow x = k\\frac{\\pi}{2} (k \\in \\mathbb{Z}). $$"
+  },
+  {
+    "bbox": [
+      141,
+      1607,
+      1114,
+      1674
+    ],
+    "category": "Formula",
+    "text": "$$ \\text{c) Ta có } \\cos^6 x - \\sin^6 x = 0 \\Leftrightarrow (\\cos^2 x)^3 = (\\sin^2 x)^3 \\Leftrightarrow \\cos^2 x = \\sin^2 x $$"
+  },
+  {
+    "bbox": [
+      233,
+      1691,
+      736,
+      1729
+    ],
+    "category": "Formula",
+    "text": "$$ \\Leftrightarrow \\cos^2 x - \\sin^2 x = 0 \\Leftrightarrow \\cos 2x = 0. $$"
+  },
+  {
+    "bbox": [
+      1193,
+      1823,
+      1242,
+      1850
+    ],
+    "category": "Page-footer",
+    "text": "103"
+  }
+]

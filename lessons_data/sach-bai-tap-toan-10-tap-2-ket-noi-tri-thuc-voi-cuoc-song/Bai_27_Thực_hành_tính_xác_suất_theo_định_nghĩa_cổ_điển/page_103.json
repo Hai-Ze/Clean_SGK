@@ -1,0 +1,132 @@
+[
+  {
+    "bbox": [
+      228,
+      178,
+      1488,
+      274
+    ],
+    "category": "Text",
+    "text": "Lưu ý. Trong câu b, nếu không để ý đến điều kiện hai đường thẳng song song thì ta có thể sẽ không loại được trường hợp tiếp tuyến trùng với $\\Delta$."
+  },
+  {
+    "bbox": [
+      164,
+      303,
+      985,
+      353
+    ],
+    "category": "Text",
+    "text": "7.26. a) Khoảng cách từ $O$ đến đường thẳng $\\Delta$ là"
+  },
+  {
+    "bbox": [
+      568,
+      382,
+      1140,
+      519
+    ],
+    "category": "Formula",
+    "text": "$$ d(O, \\Delta) = \\frac{|-1|}{\\sqrt{(\\sin \\alpha^{\\circ})^2 + (\\cos \\alpha^{\\circ})^2}} = 1. $$"
+  },
+  {
+    "bbox": [
+      228,
+      548,
+      1098,
+      595
+    ],
+    "category": "Text",
+    "text": "b) Gọi $(C)$ là đường tròn có tâm $O$ và bán kính $R = 1$."
+  },
+  {
+    "bbox": [
+      228,
+      617,
+      1485,
+      731
+    ],
+    "category": "Text",
+    "text": "Vì $d(O, \\Delta) = 1 = R$ nên $(C)$ luôn tiếp xúc với $\\Delta$. vậy phương trình đường tròn $(C)$ cần tìm là $x^2 + y^2 = 1$."
+  },
+  {
+    "bbox": [
+      164,
+      771,
+      1018,
+      818
+    ],
+    "category": "Text",
+    "text": "7.27. Từ cách xác định toạ độ của chất điểm $M$ ta có"
+  },
+  {
+    "bbox": [
+      554,
+      848,
+      1156,
+      1051
+    ],
+    "category": "Formula",
+    "text": "$$ \\begin{cases} x_M = 3 + 5 \\sin t^{\\circ} \\\\ y_M = 4 + 5 \\cos t^{\\circ} \\end{cases} \\Leftrightarrow \\begin{cases} x_M - 3 = 5 \\sin t^{\\circ} \\\\ y_M - 4 = 5 \\cos t^{\\circ} \\end{cases} \\Rightarrow (x_M - 3)^2 + (y_M - 4)^2 = 25. $$"
+  },
+  {
+    "bbox": [
+      228,
+      1077,
+      1485,
+      1184
+    ],
+    "category": "Text",
+    "text": "Vậy chất điểm $M$ luôn thuộc đường tròn $(C)$ có tâm $I(3;4)$ và có bán kính $R = 5$. mặt khác gốc toạ độ $O$ cũng thuộc đường tròn $(C)$. Do đó ta có"
+  },
+  {
+    "bbox": [
+      737,
+      1204,
+      971,
+      1243
+    ],
+    "category": "Formula",
+    "text": "$$ OM \\le 2R = 10. $$"
+  },
+  {
+    "bbox": [
+      228,
+      1260,
+      1485,
+      1348
+    ],
+    "category": "Text",
+    "text": "Dấu bằng xảy ra khi và chỉ khi $OM$ là đường kính của đường tròn $(C)$, nghĩa là $I$ là trung điểm của $OM$, điều đó tương đương với"
+  },
+  {
+    "bbox": [
+      351,
+      1371,
+      1365,
+      1566
+    ],
+    "category": "Formula",
+    "text": "$$ \\begin{cases} x_M = 2x_I - x_O = 6 \\\\ y_M = 2y_I - y_O = 8 \\end{cases} \\Leftrightarrow \\begin{cases} \\sin t^{\\circ} = \\frac{3}{5} \\\\ \\cos t^{\\circ} = \\frac{4}{5} \\end{cases} \\text{ (có } t \\in (0;180) \\text{ thoả mãn hệ).} $$"
+  },
+  {
+    "bbox": [
+      228,
+      1583,
+      436,
+      1632
+    ],
+    "category": "Text",
+    "text": "Vậy $M(6;8)$."
+  },
+  {
+    "bbox": [
+      164,
+      2157,
+      222,
+      2190
+    ],
+    "category": "Page-footer",
+    "text": "102"
+  }
+]

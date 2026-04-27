@@ -1,0 +1,271 @@
+[
+  {
+    "bbox": [
+      106,
+      154,
+      1209,
+      200
+    ],
+    "category": "Section-header",
+    "text": "Ví dụ 1. Xác định số hạng đầu và số hạng tổng quát của mỗi dãy số sau:"
+  },
+  {
+    "bbox": [
+      149,
+      210,
+      814,
+      255
+    ],
+    "category": "List-item",
+    "text": "a) Dãy số $(u_n)$ các số tự nhiên lẻ: 1, 3, 5, 7 ..."
+  },
+  {
+    "bbox": [
+      149,
+      258,
+      1153,
+      304
+    ],
+    "category": "List-item",
+    "text": "b) Dãy số $(v_n)$ các số nguyên dương chia hết cho 5: 5, 10, 15, 20, ..."
+  },
+  {
+    "bbox": [
+      149,
+      321,
+      217,
+      355
+    ],
+    "category": "Section-header",
+    "text": "Giải"
+  },
+  {
+    "bbox": [
+      149,
+      372,
+      1125,
+      418
+    ],
+    "category": "List-item",
+    "text": "a) Dãy $(u_n)$ có số hạng đầu $u_1 = 1$ và số hạng tổng quát $u_n = 2n - 1$."
+  },
+  {
+    "bbox": [
+      149,
+      422,
+      1080,
+      469
+    ],
+    "category": "List-item",
+    "text": "b) Dãy $(v_n)$ có số hạng đầu $v_1 = 5$ và số hạng tổng quát $v_n = 5n$."
+  },
+  {
+    "bbox": [
+      106,
+      504,
+      642,
+      550
+    ],
+    "category": "Section-header",
+    "text": "HĐ2. Nhận biết dãy số hữu hạn"
+  },
+  {
+    "bbox": [
+      149,
+      563,
+      1496,
+      609
+    ],
+    "category": "List-item",
+    "text": "a) Liệt kê tất cả các số chính phương nhỏ hơn 50 và sắp xếp chúng theo thứ tự từ bé đến lớn."
+  },
+  {
+    "bbox": [
+      149,
+      614,
+      1408,
+      661
+    ],
+    "category": "List-item",
+    "text": "b) Viết công thức số hạng $u_n$ của các số tìm được ở câu a) và nêu rõ điều kiện của $n$."
+  },
+  {
+    "bbox": [
+      373,
+      719,
+      1298,
+      804
+    ],
+    "category": "List-item",
+    "text": "- Mỗi hàm số $u$ xác định trên tập $M = \\{1; 2; 3; \\dots, m\\}$ với $m \\in \\mathbb{N}^*$ được gọi là một dãy số hữu hạn."
+  },
+  {
+    "bbox": [
+      373,
+      811,
+      1172,
+      905
+    ],
+    "category": "List-item",
+    "text": "- Dạng khai triển của dãy số hữu hạn là $u_1, u_2, \\dots, u_m$.\nSố $u_1$ gọi là số hạng đầu, số $u_m$ gọi là số hạng cuối."
+  },
+  {
+    "bbox": [
+      106,
+      976,
+      1496,
+      1057
+    ],
+    "category": "Section-header",
+    "text": "Ví dụ 2. Xét dãy số hữu hạn gồm các số tự nhiên lẻ nhỏ hơn 20, sắp xếp theo thứ tự từ bé đến lớn."
+  },
+  {
+    "bbox": [
+      149,
+      1077,
+      942,
+      1122
+    ],
+    "category": "List-item",
+    "text": "a) Liệt kê tất cả các số hạng của dãy số hữu hạn này."
+  },
+  {
+    "bbox": [
+      149,
+      1127,
+      905,
+      1173
+    ],
+    "category": "List-item",
+    "text": "b) Tìm số hạng đầu và số hạng cuối của dãy số đó."
+  },
+  {
+    "bbox": [
+      149,
+      1190,
+      217,
+      1224
+    ],
+    "category": "Section-header",
+    "text": "Giải"
+  },
+  {
+    "bbox": [
+      149,
+      1241,
+      1048,
+      1286
+    ],
+    "category": "List-item",
+    "text": "a) Các số hạng của dãy số là: 1, 3, 5, 7, 9, 11, 13, 15, 17, 19."
+  },
+  {
+    "bbox": [
+      149,
+      1288,
+      1172,
+      1333
+    ],
+    "category": "List-item",
+    "text": "b) Số hạng đầu của dãy số này là 1 và số hạng cuối của dãy số là 19."
+  },
+  {
+    "bbox": [
+      106,
+      1348,
+      1496,
+      1434
+    ],
+    "category": "Section-header",
+    "text": "L winh tập 1. a) Xét dãy số gồm tất cả các số tự nhiên chia cho 5 dư 1 theo thứ tự tăng dẫn. Xác định số hạng tổng quát của dãy số."
+  },
+  {
+    "bbox": [
+      149,
+      1448,
+      1496,
+      1536
+    ],
+    "category": "List-item",
+    "text": "b) Viết dãy số hữu hạn gồm năm số hạng đầu của dãy số trong câu a. Xác định số hạng đầu và số hạng cuối của dãy số hữu hạn này."
+  },
+  {
+    "bbox": [
+      149,
+      1594,
+      748,
+      1655
+    ],
+    "category": "Section-header",
+    "text": "2. CÁC CÁCH CHO MỘT DÃY SỐ"
+  },
+  {
+    "bbox": [
+      106,
+      1682,
+      786,
+      1728
+    ],
+    "category": "Section-header",
+    "text": "HĐ3. Nhận biết các cách cho một dãy số"
+  },
+  {
+    "bbox": [
+      149,
+      1740,
+      1096,
+      1838
+    ],
+    "category": "Text",
+    "text": "Xét dãy số $(u_n)$ gồm tất cả các số nguyên dương chia hết cho 5:\n5, 10, 15, 20, 25, 30, ..."
+  },
+  {
+    "bbox": [
+      149,
+      1855,
+      899,
+      1902
+    ],
+    "category": "List-item",
+    "text": "a) Viết công thức số hạng tổng quát $u_n$ của dãy số."
+  },
+  {
+    "bbox": [
+      149,
+      1915,
+      1102,
+      2046
+    ],
+    "category": "List-item",
+    "text": "b) Xác định số hạng đầu và viết công thức tính số hạng thứ $n$ theo số hạng thứ $n-1$ của dãy số. Công thức thu được gọi là hệ thức truy hồi."
+  },
+  {
+    "bbox": [
+      1150,
+      1642,
+      1496,
+      1720
+    ],
+    "category": "Text",
+    "text": "Hãy để ý đến hiệu hai số\nhạng liên tiếp của dãy số."
+  },
+  {
+    "bbox": [
+      1156,
+      1761,
+      1488,
+      2010
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      1510,
+      2205,
+      1549,
+      2238
+    ],
+    "category": "Page-footer",
+    "text": "43"
+  }
+]

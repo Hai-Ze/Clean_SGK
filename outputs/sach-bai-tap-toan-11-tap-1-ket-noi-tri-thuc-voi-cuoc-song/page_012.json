@@ -1,0 +1,232 @@
+[
+  {
+    "bbox": [
+      155,
+      150,
+      750,
+      233
+    ],
+    "category": "Text",
+    "text": "Tính $\\sin x, \\cos x, \\sin\\left(x + \\frac{\\pi}{3}\\right), \\cos\\left(2x - \\frac{\\pi}{4}\\right)$."
+  },
+  {
+    "bbox": [
+      118,
+      254,
+      571,
+      294
+    ],
+    "category": "Text",
+    "text": "1.12. Chứng minh đăng thức sau"
+  },
+  {
+    "bbox": [
+      395,
+      300,
+      1011,
+      374
+    ],
+    "category": "Formula",
+    "text": "$$\n\\sin^4 a + \\cos^4 a = 1 - \\frac{1}{2}\\sin^2 2a = \\frac{3}{4} + \\frac{1}{4}\\cos 4a.\n$$"
+  },
+  {
+    "bbox": [
+      118,
+      392,
+      657,
+      432
+    ],
+    "category": "Text",
+    "text": "1.13. Tính giá trị của các biểu thức sau:"
+  },
+  {
+    "bbox": [
+      174,
+      440,
+      591,
+      512
+    ],
+    "category": "Formula",
+    "text": "$$\n\\text{a) } A = \\sin\\frac{\\pi}{9} - \\sin\\frac{5\\pi}{9} + \\sin\\frac{7\\pi}{9};\n$$"
+  },
+  {
+    "bbox": [
+      732,
+      456,
+      1204,
+      493
+    ],
+    "category": "Formula",
+    "text": "$$\n\\text{b) } B = \\sin 6^\\circ \\sin 42^\\circ \\sin 66^\\circ \\sin 78^\\circ.\n$$"
+  },
+  {
+    "bbox": [
+      118,
+      532,
+      442,
+      572
+    ],
+    "category": "Text",
+    "text": "1.14. Chứng minh rằng:"
+  },
+  {
+    "bbox": [
+      174,
+      579,
+      627,
+      659
+    ],
+    "category": "Formula",
+    "text": "$$\n\\text{a) } \\cos a - \\sin a = \\sqrt{2} \\cos\\left(a + \\frac{\\pi}{4}\\right);\n$$"
+  },
+  {
+    "bbox": [
+      738,
+      579,
+      1204,
+      659
+    ],
+    "category": "Formula",
+    "text": "$$\n\\text{b) } \\sin a + \\sqrt{3} \\cos a = 2 \\sin\\left(a + \\frac{\\pi}{3}\\right).\n$$"
+  },
+  {
+    "bbox": [
+      118,
+      681,
+      919,
+      722
+    ],
+    "category": "Text",
+    "text": "1.15. Chứng minh rằng trong mọi tam giác $ABC$ ta đều có"
+  },
+  {
+    "bbox": [
+      403,
+      730,
+      977,
+      803
+    ],
+    "category": "Formula",
+    "text": "$$\n\\sin A + \\sin B + \\sin C = 4 \\cos \\frac{A}{2} \\cos \\frac{B}{2} \\cos \\frac{C}{2}.\n$$"
+  },
+  {
+    "bbox": [
+      627,
+      901,
+      716,
+      942
+    ],
+    "category": "Section-header",
+    "text": "BÀI 3"
+  },
+  {
+    "bbox": [
+      431,
+      985,
+      914,
+      1041
+    ],
+    "category": "Section-header",
+    "text": "HÀM SỐ LƯỢNG GIÁC"
+  },
+  {
+    "bbox": [
+      118,
+      1077,
+      481,
+      1116
+    ],
+    "category": "Section-header",
+    "text": "A. KIẾN THỨC CẦN NHỚ"
+  },
+  {
+    "bbox": [
+      118,
+      1137,
+      505,
+      1175
+    ],
+    "category": "Text",
+    "text": "1. Hàm số chẫn, hàm số lẻ"
+  },
+  {
+    "bbox": [
+      155,
+      1181,
+      681,
+      1221
+    ],
+    "category": "Text",
+    "text": "Cho hàm số $y = f(x)$ có tập xác định $D$."
+  },
+  {
+    "bbox": [
+      155,
+      1224,
+      1228,
+      1304
+    ],
+    "category": "Text",
+    "text": "- Hàm số $y = f(x)$ là hàm số chẫn nếu với mọi $x \\in D$ ta có $-x \\in D$ và $f(-x) = f(x)$."
+  },
+  {
+    "bbox": [
+      155,
+      1314,
+      1228,
+      1394
+    ],
+    "category": "Text",
+    "text": "- Hàm số $y = f(x)$ là hàm số lẻ nếu với mọi $x \\in D$ ta có $-x \\in D$ và $f(-x) = -f(x)$."
+  },
+  {
+    "bbox": [
+      155,
+      1404,
+      1228,
+      1485
+    ],
+    "category": "Text",
+    "text": "- Đồ thị của hàm số chẫn nhận trục $Oy$ làm trục đối xứng, còn đồ thị hàm số lẻ nhận gốc toạ độ $O$ làm tâm đối xứng."
+  },
+  {
+    "bbox": [
+      155,
+      1491,
+      1228,
+      1612
+    ],
+    "category": "Text",
+    "text": "- Để vẽ đồ thị của hàm số chẫn (tương ứng, hàm số lẻ), ta chỉ cần vẽ phần đồ thị của nó ở bên phải trục $Oy$ sau đó lấy đối xứng phần đồ thị này qua trục $Oy$ (tương ứng, qua gốc toạ độ $O$) là được đồ thị trên toàn tập xác định."
+  },
+  {
+    "bbox": [
+      118,
+      1629,
+      420,
+      1664
+    ],
+    "category": "Text",
+    "text": "2. Hàm số tuần hoàn"
+  },
+  {
+    "bbox": [
+      155,
+      1671,
+      1228,
+      1747
+    ],
+    "category": "Text",
+    "text": "- Hàm số $y = f(x)$ có tập xác định $D$ gọi là hàm số tuần hoàn nếu tồn tại số $T \\neq 0$ sao cho với mọi $x \\in D$, ta có:"
+  },
+  {
+    "bbox": [
+      1197,
+      1804,
+      1225,
+      1831
+    ],
+    "category": "Page-footer",
+    "text": "11"
+  }
+]

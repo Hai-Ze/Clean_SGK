@@ -1,0 +1,102 @@
+[
+  {
+    "bbox": [
+      207,
+      182,
+      897,
+      401
+    ],
+    "category": "Formula",
+    "text": "$$ \\Leftrightarrow y = \\begin{cases} 5\\,973x & \\text{với } x \\le 10 \\\\ 7\\,052x - 10\\,790 & \\text{với } 10 < x \\le 20 \\\\ 8\\,669x - 43\\,130 & \\text{với } 20 < x \\le 30 \\\\ 15\\,929x - 260\\,930 & \\text{với } x > 30 \\end{cases} $$"
+  },
+  {
+    "bbox": [
+      137,
+      434,
+      1089,
+      484
+    ],
+    "category": "Text",
+    "text": "6.10. a) Phương trình chuyển động của xe máy là: $y = 40t$."
+  },
+  {
+    "bbox": [
+      203,
+      512,
+      1309,
+      562
+    ],
+    "category": "Text",
+    "text": "Phương trình chuyển động của ô tô là: $y = 20 + 80(t - 2) = 80t - 140$."
+  },
+  {
+    "bbox": [
+      203,
+      586,
+      405,
+      630
+    ],
+    "category": "Text",
+    "text": "b) Hình 6.21"
+  },
+  {
+    "bbox": [
+      457,
+      647,
+      1197,
+      1676
+    ],
+    "category": "Picture",
+    "text": ""
+  },
+  {
+    "bbox": [
+      719,
+      1676,
+      869,
+      1712
+    ],
+    "category": "Caption",
+    "text": "Hình 6.21"
+  },
+  {
+    "bbox": [
+      203,
+      1750,
+      1452,
+      1847
+    ],
+    "category": "Text",
+    "text": "c) Hai đồ thị cắt nhau tại điểm $(3,5; 140)$, suy ra ô tô đổi kịp xe máy khi $t = 3,5$, tức là đổi kịp lúc 9 giờ 30 phút tại vị trí cách địa điểm $A$ là 140 km."
+  },
+  {
+    "bbox": [
+      203,
+      1871,
+      1452,
+      1968
+    ],
+    "category": "Text",
+    "text": "d) Xét phương trình $40t = 80t - 140 \\Leftrightarrow 40t = 140 \\Leftrightarrow t = 3,5$. Khi $t = 3,5$ thì $y = 40 \\cdot 3,5 = 140$."
+  },
+  {
+    "bbox": [
+      203,
+      1992,
+      1429,
+      2041
+    ],
+    "category": "Text",
+    "text": "Vậy ô tô đổi kịp xe máy lúc 9 giờ 30 phút tại vị trí cách địa điểm $A$ là 140 km."
+  },
+  {
+    "bbox": [
+      1414,
+      2157,
+      1452,
+      2188
+    ],
+    "category": "Page-footer",
+    "text": "77"
+  }
+]

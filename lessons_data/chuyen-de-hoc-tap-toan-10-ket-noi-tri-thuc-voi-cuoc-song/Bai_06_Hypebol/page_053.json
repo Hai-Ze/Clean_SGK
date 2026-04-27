@@ -1,0 +1,202 @@
+[
+  {
+    "bbox": [
+      148,
+      143,
+      639,
+      184
+    ],
+    "category": "Text",
+    "text": "Do đó $b^2 = c^2 - a^2 = 12^2 - 4^2 = 128$."
+  },
+  {
+    "bbox": [
+      148,
+      188,
+      983,
+      275
+    ],
+    "category": "Text",
+    "text": "Vậy phương trình chính tắc của hypebol là $\\frac{x^2}{16} - \\frac{y^2}{128} = 1$."
+  },
+  {
+    "bbox": [
+      106,
+      306,
+      1497,
+      393
+    ],
+    "category": "List-item",
+    "text": "L cruc 4. Trong mặt phẳng toạ độ Oxy, hypebol (H) có phương trình chính tắc, có tâm sai $e = 2$ và một đường chuẩn là $x = 8$. Lập phương trình chính tắc của (H)."
+  },
+  {
+    "bbox": [
+      106,
+      432,
+      1497,
+      561
+    ],
+    "category": "List-item",
+    "text": "Ví dụ 6. thích vì sao ta có thể dùng hình vẽ một hypebol (H) bất kì với tâm sai $e = 3,3567$ như là một hình ảnh thu nhỏ của hypebol chứa quỹ đạo của sao chổi Borisov mà ta đã gặp ở đâu bài học."
+  },
+  {
+    "bbox": [
+      148,
+      581,
+      218,
+      617
+    ],
+    "category": "Section-header",
+    "text": "Giải"
+  },
+  {
+    "bbox": [
+      148,
+      635,
+      1497,
+      853
+    ],
+    "category": "Text",
+    "text": "Giả sử hình (H) có độ dài trục thực bằng $2a$ mét, tiêu cự bằng $2c$ mét, và hypebol chứa quỹ đạo của sao chổi Borisov có độ dài trục thực bằng $2a'$ mét, tiêu cự bằng $2c'$ mét. Ta có, $\\frac{c}{a} = 3,3567 = \\frac{c'}{a'}$. vậy, nếu đặt $k = \\frac{a'}{a} = \\frac{c'}{c}$ thì (H) là bản vẽ thu nhỏ của hypebol chứa sao chổi Borisov, với tỉ lệ $1 : k$."
+  },
+  {
+    "bbox": [
+      148,
+      867,
+      1497,
+      955
+    ],
+    "category": "Text",
+    "text": "Nhận xét. Qua Ví dụ 6 ta thấy, tâm sai của hypebol (tương tự của elip) quyết định hình dạng của hypebol (elip)."
+  },
+  {
+    "bbox": [
+      106,
+      988,
+      987,
+      1287
+    ],
+    "category": "List-item",
+    "text": "Vận dụng. Một sao chổi đi qua hệ mặt Trời theo quỹ đạo là một nhánh hypebol nhận tâm mặt Trời là một tiêu điểm, khoảng cách gần nhất từ sao chổi này đến tâm mặt Trời là $3 \\cdot 10^8$ km và tâm sai của quỹ đạo hypebol là 3,6 (H.3.15). Hãy lập phương trình chính tắc của hypebol chứa quỹ đạo, với 1 đơn vị đo trên mặt phẳng toạ độ ứng với $10^8$ km trên thực tế."
+  },
+  {
+    "bbox": [
+      1057,
+      958,
+      1392,
+      1240
+    ],
+    "category": "Picture",
+    "text": ""
+  },
+  {
+    "bbox": [
+      1190,
+      1277,
+      1328,
+      1309
+    ],
+    "category": "Caption",
+    "text": "Hình 3.15"
+  },
+  {
+    "bbox": [
+      148,
+      1318,
+      294,
+      1370
+    ],
+    "category": "Section-header",
+    "text": "BÀI TẬP"
+  },
+  {
+    "bbox": [
+      192,
+      1382,
+      1497,
+      1521
+    ],
+    "category": "Text",
+    "text": "3.7. Trong mặt phẳng toạ độ, cho hypebol có phương trình chính tắc $\\frac{x^2}{9} - \\frac{y^2}{4} = 1$. Xác định toạ độ các đỉnh, độ dài các trục, tâm sai và phương trình các đường chuẩn của hypebol."
+  },
+  {
+    "bbox": [
+      192,
+      1538,
+      1497,
+      1677
+    ],
+    "category": "Text",
+    "text": "3.8. Trong mặt phẳng toạ độ, cho hypebol có phương trình chính tắc $\\frac{x^2}{9} - \\frac{y^2}{7} = 1$. Tính bán kính qua tiêu của một điểm $M$ thuộc hypebol và có hoành độ bằng 12."
+  },
+  {
+    "bbox": [
+      192,
+      1687,
+      1497,
+      1772
+    ],
+    "category": "Text",
+    "text": "3.9. Trong mặt phẳng toạ độ, hypebol (H) có phương trình chính tắc. Lập phương trình chính tắc của (H) trong mỗi trường hợp sau:"
+  },
+  {
+    "bbox": [
+      192,
+      1782,
+      887,
+      1827
+    ],
+    "category": "Text",
+    "text": "a) (H) có half trục thực bằng 4, tiêu cự bằng 10;"
+  },
+  {
+    "bbox": [
+      192,
+      1827,
+      1075,
+      1906
+    ],
+    "category": "Text",
+    "text": "b) (H) có tiêu cự bằng $2\\sqrt{13}$, một đường tiệm cận là $y = \\frac{2}{3}x$;"
+  },
+  {
+    "bbox": [
+      192,
+      1906,
+      917,
+      1958
+    ],
+    "category": "Text",
+    "text": "c) (H) có tâm sai $e = \\sqrt{5}$, và đi qua điểm $(\\sqrt{10}; 6)$."
+  },
+  {
+    "bbox": [
+      192,
+      1968,
+      1497,
+      2052
+    ],
+    "category": "Text",
+    "text": "3.10. Một hypebol mà độ dài trục thực bằng độ dài trục ảo được gọi là hypebol vuông. Tìm tâm sai và phương trình hai đường tiệm cận của hypebol vuông."
+  },
+  {
+    "bbox": [
+      192,
+      2062,
+      1497,
+      2144
+    ],
+    "category": "Text",
+    "text": "3.11. Chứng minh rằng tích các khoảng cách từ một điểm bất kì thuộc hypebol đến hai đường tiệm cận của nó là một số không đổi."
+  },
+  {
+    "bbox": [
+      93,
+      2186,
+      135,
+      2222
+    ],
+    "category": "Page-footer",
+    "text": "52"
+  }
+]

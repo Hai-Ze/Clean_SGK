@@ -1,0 +1,432 @@
+[
+  {
+    "bbox": [
+      498,
+      168,
+      1152,
+      248
+    ],
+    "category": "Page-header",
+    "text": "BÀI TẬP CUỐI CHƯƠNG I"
+  },
+  {
+    "bbox": [
+      149,
+      360,
+      498,
+      423
+    ],
+    "category": "Section-header",
+    "text": "A - TRẮC NGHIỆM"
+  },
+  {
+    "bbox": [
+      149,
+      447,
+      1500,
+      580
+    ],
+    "category": "List-item",
+    "text": "1.24. Biểu diễn các góc lượng giác $\\alpha = -\\frac{5\\pi}{6}$, $\\beta = \\frac{\\pi}{3}$, $\\gamma = \\frac{25\\pi}{3}$, $\\delta = \\frac{17\\pi}{6}$ trên đường tròn lượng giác. Các góc nào có điểm biểu diễn trùng nhau?"
+  },
+  {
+    "bbox": [
+      192,
+      586,
+      333,
+      627
+    ],
+    "category": "List-item",
+    "text": "A. $\\beta$ và $\\gamma$."
+  },
+  {
+    "bbox": [
+      836,
+      586,
+      985,
+      627
+    ],
+    "category": "List-item",
+    "text": "B. $\\alpha, \\beta, \\gamma$."
+  },
+  {
+    "bbox": [
+      192,
+      645,
+      341,
+      686
+    ],
+    "category": "List-item",
+    "text": "C. $\\beta, \\gamma, \\delta$."
+  },
+  {
+    "bbox": [
+      836,
+      645,
+      979,
+      686
+    ],
+    "category": "List-item",
+    "text": "D. $\\alpha$ và $\\beta$."
+  },
+  {
+    "bbox": [
+      149,
+      715,
+      971,
+      760
+    ],
+    "category": "List-item",
+    "text": "1.25. Trong các khẳng định sau, khẳng định nào là sai?"
+  },
+  {
+    "bbox": [
+      192,
+      788,
+      485,
+      829
+    ],
+    "category": "List-item",
+    "text": "A. $\\sin(\\pi - \\alpha) = \\sin \\alpha$."
+  },
+  {
+    "bbox": [
+      836,
+      788,
+      1142,
+      829
+    ],
+    "category": "List-item",
+    "text": "B. $\\cos(\\pi - \\alpha) = \\cos \\alpha$."
+  },
+  {
+    "bbox": [
+      192,
+      857,
+      510,
+      898
+    ],
+    "category": "List-item",
+    "text": "C. $\\sin(\\pi + \\alpha) = -\\sin \\alpha$."
+  },
+  {
+    "bbox": [
+      836,
+      857,
+      1166,
+      898
+    ],
+    "category": "List-item",
+    "text": "D. $\\cos(\\pi + \\alpha) = -\\cos \\alpha$."
+  },
+  {
+    "bbox": [
+      149,
+      927,
+      971,
+      972
+    ],
+    "category": "List-item",
+    "text": "1.26. Trong các khẳng định sau, khẳng định nào là sai?"
+  },
+  {
+    "bbox": [
+      192,
+      994,
+      752,
+      1039
+    ],
+    "category": "List-item",
+    "text": "A. $\\cos(a - b) = \\cos a \\cos b - \\sin a \\sin b$."
+  },
+  {
+    "bbox": [
+      836,
+      994,
+      1380,
+      1039
+    ],
+    "category": "List-item",
+    "text": "B. $\\sin(a - b) = \\sin a \\cos b - \\cos a \\sin b$."
+  },
+  {
+    "bbox": [
+      192,
+      1065,
+      745,
+      1106
+    ],
+    "category": "List-item",
+    "text": "C. $\\cos(a + b) = \\cos a \\cos b - \\sin a \\sin b$."
+  },
+  {
+    "bbox": [
+      836,
+      1065,
+      1377,
+      1106
+    ],
+    "category": "List-item",
+    "text": "D. $\\sin(a + b) = \\sin a \\cos b + \\cos a \\sin b$."
+  },
+  {
+    "bbox": [
+      149,
+      1143,
+      1341,
+      1192
+    ],
+    "category": "List-item",
+    "text": "1.27. Rút gọn biểu thức $M = \\cos(a + b)\\cos(a - b) - \\sin(a + b)\\sin(a - b)$, ta được"
+  },
+  {
+    "bbox": [
+      192,
+      1218,
+      395,
+      1257
+    ],
+    "category": "List-item",
+    "text": "A. $M = \\sin 4a$."
+  },
+  {
+    "bbox": [
+      492,
+      1218,
+      764,
+      1257
+    ],
+    "category": "List-item",
+    "text": "B. $M = 1 - 2\\cos^2 a$."
+  },
+  {
+    "bbox": [
+      836,
+      1218,
+      1096,
+      1257
+    ],
+    "category": "List-item",
+    "text": "C. $M = 1 - 2\\sin^2 a$."
+  },
+  {
+    "bbox": [
+      1152,
+      1218,
+      1361,
+      1257
+    ],
+    "category": "List-item",
+    "text": "D. $M = \\cos 4a$."
+  },
+  {
+    "bbox": [
+      149,
+      1291,
+      703,
+      1336
+    ],
+    "category": "List-item",
+    "text": "1.28. Khẳng định nào sau đây là sai?"
+  },
+  {
+    "bbox": [
+      192,
+      1338,
+      804,
+      1381
+    ],
+    "category": "List-item",
+    "text": "A. Hàm số $y = \\cos x$ có tập xác định là $\\mathbb{R}$."
+  },
+  {
+    "bbox": [
+      192,
+      1383,
+      827,
+      1426
+    ],
+    "category": "List-item",
+    "text": "B. Hàm số $y = \\cos x$ có tập giá trị là $[-1; 1]$."
+  },
+  {
+    "bbox": [
+      192,
+      1428,
+      691,
+      1471
+    ],
+    "category": "List-item",
+    "text": "C. Hàm số $y = \\cos x$ là hàm số lẻ."
+  },
+  {
+    "bbox": [
+      192,
+      1473,
+      857,
+      1518
+    ],
+    "category": "List-item",
+    "text": "D. Hàm số $y = \\cos x$ tuần hoàn với chu kì $2\\pi$."
+  },
+  {
+    "bbox": [
+      149,
+      1532,
+      1099,
+      1577
+    ],
+    "category": "List-item",
+    "text": "1.29. Trong các hàm số sau đây, hàm số nào là hàm tuần hoàn?"
+  },
+  {
+    "bbox": [
+      192,
+      1595,
+      424,
+      1636
+    ],
+    "category": "List-item",
+    "text": "A. $y = \\tan x + x$."
+  },
+  {
+    "bbox": [
+      535,
+      1595,
+      729,
+      1636
+    ],
+    "category": "List-item",
+    "text": "B. $y = x^2 + 1$."
+  },
+  {
+    "bbox": [
+      836,
+      1595,
+      1015,
+      1636
+    ],
+    "category": "List-item",
+    "text": "C. $y = \\cot x$."
+  },
+  {
+    "bbox": [
+      1177,
+      1577,
+      1361,
+      1658
+    ],
+    "category": "List-item",
+    "text": "D. $y = \\frac{\\sin x}{x}$."
+  },
+  {
+    "bbox": [
+      149,
+      1674,
+      1500,
+      1812
+    ],
+    "category": "List-item",
+    "text": "1.30. Đồ thị của các hàm số $y = \\sin x$ và $y = \\cos x$ cắt nhau tại bao nhiêu điểm có hoành độ thuộc đoạn $[-2\\pi; \\frac{5\\pi}{2}]$?"
+  },
+  {
+    "bbox": [
+      192,
+      1840,
+      265,
+      1878
+    ],
+    "category": "List-item",
+    "text": "A. 5."
+  },
+  {
+    "bbox": [
+      535,
+      1840,
+      606,
+      1878
+    ],
+    "category": "List-item",
+    "text": "B. 6."
+  },
+  {
+    "bbox": [
+      836,
+      1840,
+      907,
+      1878
+    ],
+    "category": "List-item",
+    "text": "C. 4."
+  },
+  {
+    "bbox": [
+      1177,
+      1840,
+      1248,
+      1878
+    ],
+    "category": "List-item",
+    "text": "D. 7."
+  },
+  {
+    "bbox": [
+      149,
+      1886,
+      834,
+      1965
+    ],
+    "category": "List-item",
+    "text": "1.31. Tập xác định của hàm số $y = \\frac{\\cos x}{\\sin x - 1}$ là"
+  },
+  {
+    "bbox": [
+      192,
+      1987,
+      475,
+      2040
+    ],
+    "category": "List-item",
+    "text": "A. $\\mathbb{R} \\setminus \\{k2\\pi | k \\in \\mathbb{Z}\\}$."
+  },
+  {
+    "bbox": [
+      836,
+      1971,
+      1183,
+      2060
+    ],
+    "category": "List-item",
+    "text": "B. $\\mathbb{R} \\setminus \\{\\frac{\\pi}{2} + k2\\pi | k \\in \\mathbb{Z}\\}$."
+  },
+  {
+    "bbox": [
+      192,
+      2064,
+      524,
+      2153
+    ],
+    "category": "List-item",
+    "text": "C. $\\mathbb{R} \\setminus \\{\\frac{\\pi}{2} + k\\pi | k \\in \\mathbb{Z}\\}$."
+  },
+  {
+    "bbox": [
+      836,
+      2082,
+      1101,
+      2135
+    ],
+    "category": "List-item",
+    "text": "D. $\\mathbb{R} \\setminus \\{k\\pi | k \\in \\mathbb{Z}\\}$."
+  },
+  {
+    "bbox": [
+      94,
+      2204,
+      135,
+      2239
+    ],
+    "category": "Page-footer",
+    "text": "40"
+  }
+]

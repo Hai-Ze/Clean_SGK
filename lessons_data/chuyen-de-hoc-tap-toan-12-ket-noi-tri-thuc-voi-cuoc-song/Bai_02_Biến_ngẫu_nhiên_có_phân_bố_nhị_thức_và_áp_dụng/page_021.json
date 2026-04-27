@@ -1,0 +1,202 @@
+[
+  {
+    "bbox": [
+      150,
+      154,
+      1499,
+      245
+    ],
+    "category": "Text",
+    "text": "Chú ý. Người ta chứng minh được rằng kì vọng, phương sai và độ lệch chuẩn của biến ngẫu nhiên $X \\sim B(n, p)$ được cho bởi các công thức sau:"
+  },
+  {
+    "bbox": [
+      662,
+      258,
+      981,
+      429
+    ],
+    "category": "Formula",
+    "text": "$$ \\begin{aligned} E(X) &= n \\cdot p; \\\\ V(X) &= n \\cdot p \\cdot (1-p); \\\\ \\sigma(X) &= \\sqrt{n \\cdot p \\cdot (1-p)}. \\end{aligned} $$"
+  },
+  {
+    "bbox": [
+      107,
+      482,
+      1499,
+      611
+    ],
+    "category": "Text",
+    "text": "» Ví dụ 4. Trong một trò chơi, người chơi gieo một xúc xắc cân đối, đồng chất liên tiếp 18 lần một cách độc lập. Người chơi thẳng cuộc nếu có ít nhất 3 lần xúc xắc xuất hiện mặt 6 chấm. Gọi $X$ là số lần xúc xắc xuất hiện mặt 6 chấm."
+  },
+  {
+    "bbox": [
+      150,
+      626,
+      909,
+      670
+    ],
+    "category": "List-item",
+    "text": "a) Gọi tên phân bố xác suất của biến ngẫu nhiên $X$."
+  },
+  {
+    "bbox": [
+      150,
+      686,
+      788,
+      730
+    ],
+    "category": "List-item",
+    "text": "b) Tính xác suất để người chơi thẳng cuộc."
+  },
+  {
+    "bbox": [
+      150,
+      745,
+      925,
+      790
+    ],
+    "category": "List-item",
+    "text": "c) Tính kì vọng, phương sai và độ lệch chuẩn của $X$."
+  },
+  {
+    "bbox": [
+      150,
+      810,
+      218,
+      845
+    ],
+    "category": "Section-header",
+    "text": "Giải"
+  },
+  {
+    "bbox": [
+      150,
+      865,
+      1499,
+      951
+    ],
+    "category": "List-item",
+    "text": "a) Phép thử $T$ là: “Gieo con xúc xắc cân đối, đồng chất”. $E$ là biến cố: “Con xúc xắc xuất hiện mặt 6 chấm”."
+  },
+  {
+    "bbox": [
+      192,
+      951,
+      1499,
+      1156
+    ],
+    "category": "Text",
+    "text": "Ta có $P(E) = \\frac{1}{6}$. $X$ là số lần xuất hiện biến cố $E$ trong 18 lần thực hiện lặp lại phép thử $T$ một cách độc lập. Theo NHận xét (sau HĐ2), khi đó $X$ là biến ngẫu nhiên có phân bố nhị thức với $n = 18$; $p = \\frac{1}{6}$."
+  },
+  {
+    "bbox": [
+      150,
+      1176,
+      1002,
+      1227
+    ],
+    "category": "List-item",
+    "text": "b) Gọi $E$ là biến cố “Người chơi thẳng”. Ta có $E = \\{X \\ge 3\\}$."
+  },
+  {
+    "bbox": [
+      192,
+      1235,
+      1044,
+      1289
+    ],
+    "category": "Text",
+    "text": "Biến cố đối $\\bar{E}$: “Người chơi thua cuộc” là biến cố $\\{X \\le 2\\}$."
+  },
+  {
+    "bbox": [
+      192,
+      1297,
+      761,
+      1342
+    ],
+    "category": "Text",
+    "text": "Theo chú ý về phân bố nhị thức, ta có:"
+  },
+  {
+    "bbox": [
+      442,
+      1358,
+      1201,
+      1456
+    ],
+    "category": "Formula",
+    "text": "$$ P(X \\le 2) = \\left(\\frac{5}{6}\\right)^{18} + C_{18}^{1} \\cdot \\frac{1}{6} \\cdot \\left(\\frac{5}{6}\\right)^{17} + C_{18}^{2} \\cdot \\left(\\frac{1}{6}\\right)^{2} \\cdot \\left(\\frac{5}{6}\\right)^{16}. $$"
+  },
+  {
+    "bbox": [
+      192,
+      1489,
+      286,
+      1524
+    ],
+    "category": "Text",
+    "text": "Do đó"
+  },
+  {
+    "bbox": [
+      284,
+      1524,
+      1359,
+      1722
+    ],
+    "category": "Formula",
+    "text": "$$ \\begin{aligned} P(E) &= 1 - P(\\bar{E}) = 1 - \\left(\\frac{5}{6}\\right)^{18} - C_{18}^{1} \\cdot \\frac{1}{6} \\cdot \\left(\\frac{5}{6}\\right)^{17} - C_{18}^{2} \\left(\\frac{1}{6}\\right)^{2} \\cdot \\left(\\frac{5}{6}\\right)^{16} \\\\ &= 1 - \\frac{5^{18}}{6^{18}} - \\frac{18 \\cdot 5^{17}}{6^{18}} - \\frac{153 \\cdot 5^{16}}{6^{18}} = \\frac{6^{18} - 5^{18} - 18 \\cdot 5^{17} - 153 \\cdot 5^{16}}{6^{18}} \\approx 0,5973. \\end{aligned} $$"
+  },
+  {
+    "bbox": [
+      150,
+      1751,
+      827,
+      1796
+    ],
+    "category": "List-item",
+    "text": "c) Áp dụng công thức tính $E(X)$ và $V(X)$ ta có:"
+  },
+  {
+    "bbox": [
+      206,
+      1813,
+      560,
+      1893
+    ],
+    "category": "Formula",
+    "text": "$$ E(X) = n \\cdot p = 18 \\cdot \\frac{1}{6} = 3; $$"
+  },
+  {
+    "bbox": [
+      197,
+      1898,
+      713,
+      1979
+    ],
+    "category": "Formula",
+    "text": "$$ V(X) = n \\cdot p(1-p) = 18 \\cdot \\frac{1}{6} \\cdot \\frac{5}{6} = 2,5; $$"
+  },
+  {
+    "bbox": [
+      197,
+      1985,
+      524,
+      2039
+    ],
+    "category": "Formula",
+    "text": "$$ \\sigma(X) = \\sqrt{2,5} \\approx 1,5811. $$"
+  },
+  {
+    "bbox": [
+      1512,
+      2208,
+      1549,
+      2241
+    ],
+    "category": "Page-footer",
+    "text": "19"
+  }
+]

@@ -1,0 +1,211 @@
+[
+  {
+    "bbox": [
+      532,
+      151,
+      861,
+      213
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      594,
+      237,
+      802,
+      282
+    ],
+    "category": "Section-header",
+    "text": "# LÔGARIT"
+  },
+  {
+    "bbox": [
+      139,
+      332,
+      498,
+      368
+    ],
+    "category": "Section-header",
+    "text": "## A – Kiến thức cần nhớ"
+  },
+  {
+    "bbox": [
+      139,
+      397,
+      1253,
+      489
+    ],
+    "category": "List-item",
+    "text": "1. Cho $a$ là một số thực dương khác 1 và $M$ là một số thực dương. Số thực $\\alpha$ để $a^{\\alpha} = M$ được gọi là lôgarit cơ số $a$ của $M$ và kí hiệu là $\\log_a M$."
+  },
+  {
+    "bbox": [
+      545,
+      517,
+      849,
+      557
+    ],
+    "category": "Formula",
+    "text": "$$\n\\alpha = \\log_a M \\Leftrightarrow a^{\\alpha} = M.\n$$"
+  },
+  {
+    "bbox": [
+      179,
+      575,
+      1253,
+      648
+    ],
+    "category": "Text",
+    "text": "Chú ý. Không có lôgarit của số âm và số 0. Cơ số của lôgarit phải dương và khác 1."
+  },
+  {
+    "bbox": [
+      139,
+      674,
+      457,
+      713
+    ],
+    "category": "List-item",
+    "text": "2. Tính chất của lôgarit"
+  },
+  {
+    "bbox": [
+      179,
+      723,
+      877,
+      763
+    ],
+    "category": "List-item",
+    "text": "- Với $0 < a \\neq 1$, $M > 0$ và $\\alpha$ là số thực tuỳ ý, ta có:"
+  },
+  {
+    "bbox": [
+      376,
+      783,
+      1012,
+      828
+    ],
+    "category": "Formula",
+    "text": "$$\n\\log_a 1 = 0; \\log_a a = 1; a^{\\log_a M} = M; \\log_a a^{\\alpha} = \\alpha.\n$$"
+  },
+  {
+    "bbox": [
+      179,
+      847,
+      1253,
+      926
+    ],
+    "category": "List-item",
+    "text": "- Giả sử $a$ là số thực dương khác 1, $M$ và $N$ là các số thực dương, $\\alpha$ là số thực tuỳ ý. Khi đó:"
+  },
+  {
+    "bbox": [
+      445,
+      938,
+      834,
+      978
+    ],
+    "category": "Formula",
+    "text": "$$\n\\log_a (MN) = \\log_a M + \\log_a N;\n$$"
+  },
+  {
+    "bbox": [
+      445,
+      1000,
+      824,
+      1079
+    ],
+    "category": "Formula",
+    "text": "$$\n\\log_a \\left( \\frac{M}{N} \\right) = \\log_a M - \\log_a N;\n$$"
+  },
+  {
+    "bbox": [
+      445,
+      1102,
+      708,
+      1143
+    ],
+    "category": "Formula",
+    "text": "$$\n\\log_a M^{\\alpha} = \\alpha \\log_a M.\n$$"
+  },
+  {
+    "bbox": [
+      179,
+      1161,
+      1253,
+      1247
+    ],
+    "category": "List-item",
+    "text": "- Với các cơ số lôgarit $a$ và $b$ bất kì ($0 < a \\neq 1, 0 < b \\neq 1$) và $M$ là số thực dương tuỳ ý, ta luôn có:"
+  },
+  {
+    "bbox": [
+      579,
+      1258,
+      812,
+      1339
+    ],
+    "category": "Formula",
+    "text": "$$\n\\log_a M = \\frac{\\log_b M}{\\log_b a}.\n$$"
+  },
+  {
+    "bbox": [
+      139,
+      1366,
+      1253,
+      1444
+    ],
+    "category": "List-item",
+    "text": "3. Lôgarit cơ số 10 của một số dương $M$ gọi là lôgarit thập phân của $M$, kí hiệu là $\\log M$ hoặc $\\lg M$."
+  },
+  {
+    "bbox": [
+      179,
+      1461,
+      1241,
+      1501
+    ],
+    "category": "Text",
+    "text": "Lôgarit cơ số $e$ của một số dương $M$ gọi là lôgarit tự nhiên của $M$, kí hiệu là $\\ln M$."
+  },
+  {
+    "bbox": [
+      139,
+      1541,
+      284,
+      1579
+    ],
+    "category": "Section-header",
+    "text": "## B – Ví dụ"
+  },
+  {
+    "bbox": [
+      139,
+      1602,
+      1202,
+      1642
+    ],
+    "category": "Text",
+    "text": "Ví dụ 1. (Rút gọn biểu thức) Cho $a$ là một số thực dương. Rút gọn biểu thức sau:"
+  },
+  {
+    "bbox": [
+      488,
+      1656,
+      901,
+      1743
+    ],
+    "category": "Formula",
+    "text": "$$\nA = \\log_{\\frac{1}{3}} a - \\log_{\\sqrt{3}} a^2 + \\log_{9} \\frac{1}{a}.\n$$"
+  },
+  {
+    "bbox": [
+      139,
+      1804,
+      157,
+      1830
+    ],
+    "category": "Page-footer",
+    "text": "8"
+  }
+]

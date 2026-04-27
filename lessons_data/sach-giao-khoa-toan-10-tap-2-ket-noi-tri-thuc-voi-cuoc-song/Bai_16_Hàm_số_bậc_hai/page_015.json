@@ -1,0 +1,172 @@
+[
+  {
+    "bbox": [
+      182,
+      207,
+      1463,
+      346
+    ],
+    "category": "Text",
+    "text": "Ta thấy điểm $I\\left(-\\frac{b}{2a}; -\\frac{\\Delta}{4a}\\right)$ thuộc đồ thị hàm số bậc hai và là một điểm đặc biệt, nó đóng vai trò như điểm $O(0; 0)$ của đồ thị hàm số $y = ax^2$. Cụ thể:"
+  },
+  {
+    "bbox": [
+      223,
+      349,
+      1466,
+      467
+    ],
+    "category": "List-item",
+    "text": "- Nếu $a > 0$ thì $y = a\\left(x + \\frac{b}{2a}\\right)^2 - \\frac{\\Delta}{4a} \\ge -\\frac{\\Delta}{4a}$ với mọi $x$. Như vậy điểm $I$ là điểm thấp nhất trên đồ thị."
+  },
+  {
+    "bbox": [
+      223,
+      467,
+      1466,
+      584
+    ],
+    "category": "List-item",
+    "text": "- Nếu $a < 0$ thì $y = a\\left(x + \\frac{b}{2a}\\right)^2 - \\frac{\\Delta}{4a} \\le -\\frac{\\Delta}{4a}$ với mọi $x$. Như vậy điểm $I$ là điểm cao nhất trên đồ thị."
+  },
+  {
+    "bbox": [
+      182,
+      599,
+      1466,
+      698
+    ],
+    "category": "Text",
+    "text": "Gọi $(P_0)$ là parabol $y = ax^2$. Nếu ta “dịch chuyển” $(P_0)$ theo vecto $\\overline{OI}$ thì ta sẽ thu được đồ thị $(P)$ của hàm số $y = ax^2 + bx + c$ có dạng như Hình 6.11."
+  },
+  {
+    "bbox": [
+      341,
+      736,
+      666,
+      1123
+    ],
+    "category": "Picture",
+    "text": ""
+  },
+  {
+    "bbox": [
+      245,
+      1143,
+      763,
+      1215
+    ],
+    "category": "Caption",
+    "text": "a) Đồ thị hàm số $y = ax^2 + bx + c$ với $a > 0$ (trường hợp parabol cắt trục hoành)"
+  },
+  {
+    "bbox": [
+      978,
+      736,
+      1303,
+      1123
+    ],
+    "category": "Picture",
+    "text": ""
+  },
+  {
+    "bbox": [
+      879,
+      1143,
+      1402,
+      1215
+    ],
+    "category": "Caption",
+    "text": "b) Đồ thị hàm số $y = ax^2 + bx + c$ với $a < 0$ (trường hợp parabol cắt trục hoành)"
+  },
+  {
+    "bbox": [
+      760,
+      1253,
+      886,
+      1284
+    ],
+    "category": "Caption",
+    "text": "Hình 6.11"
+  },
+  {
+    "bbox": [
+      188,
+      1319,
+      1038,
+      1363
+    ],
+    "category": "Text",
+    "text": "Nhận xét. Đồ thị hàm số bậc hai $y = ax^2 + bx + c$ là một parabol."
+  },
+  {
+    "bbox": [
+      226,
+      1446,
+      1444,
+      1680
+    ],
+    "category": "List-item",
+    "text": "- Đồ thị hàm số $y = ax^2 + bx + c$ ($a \\neq 0$) là một đường parabol có **đỉnh** là điểm $I\\left(-\\frac{b}{2a}; -\\frac{\\Delta}{4a}\\right)$, có **trục đối xứng** là đường thẳng $x = -\\frac{b}{2a}$. Parabol này quay bề lõm lên trên nếu $a > 0$, xuống dưới nếu $a < 0$."
+  },
+  {
+    "bbox": [
+      226,
+      1695,
+      1208,
+      1739
+    ],
+    "category": "List-item",
+    "text": "- Để vẽ đường parabol $y = ax^2 + bx + c$ ta tiến hành theo các bước sau:"
+  },
+  {
+    "bbox": [
+      205,
+      1742,
+      746,
+      1825
+    ],
+    "category": "List-item",
+    "text": "1. Xác định toạ độ đỉnh $I\\left(-\\frac{b}{2a}; -\\frac{\\Delta}{4a}\\right)$;"
+  },
+  {
+    "bbox": [
+      205,
+      1829,
+      617,
+      1903
+    ],
+    "category": "List-item",
+    "text": "2. Vẽ trục đối xứng $x = -\\frac{b}{2a}$;"
+  },
+  {
+    "bbox": [
+      205,
+      1903,
+      1446,
+      1986
+    ],
+    "category": "List-item",
+    "text": "3. Xác định toạ độ các giao điểm của parabol với trục tung, trục hoành (nếu có) và một vài điểm đặc biệt trên parabol;"
+  },
+  {
+    "bbox": [
+      205,
+      1999,
+      407,
+      2038
+    ],
+    "category": "List-item",
+    "text": "4. Vẽ parabol."
+  },
+  {
+    "bbox": [
+      133,
+      2154,
+      169,
+      2185
+    ],
+    "category": "Page-footer",
+    "text": "14"
+  }
+]

@@ -1,0 +1,182 @@
+[
+  {
+    "bbox": [
+      374,
+      151,
+      973,
+      207
+    ],
+    "category": "Section-header",
+    "text": "# BÀI TẬP ÔN TẬP CUỐI NĂM"
+  },
+  {
+    "bbox": [
+      115,
+      247,
+      365,
+      287
+    ],
+    "category": "Section-header",
+    "text": "## A – Trắc nghiệm"
+  },
+  {
+    "bbox": [
+      115,
+      304,
+      1230,
+      535
+    ],
+    "category": "Table",
+    "text": "<table><tr><td>1</td><td>2</td><td>3</td><td>4</td><td>5</td><td>6</td><td>7</td><td>8</td><td>9</td><td>10</td><td>11</td><td>12</td></tr><tr><td>C</td><td>D</td><td>D</td><td>A</td><td>B</td><td>B</td><td>C</td><td>D</td><td>B</td><td>B</td><td>C</td><td>C</td></tr><tr><td>13</td><td>14</td><td>15</td><td>16</td><td>17</td><td>18</td><td>19</td><td>20</td><td>21</td><td>22</td><td>23</td><td>24</td></tr><tr><td>C</td><td>C</td><td>A</td><td>B</td><td>C</td><td>B</td><td>C</td><td>B</td><td>A</td><td>B</td><td>A</td><td>D</td></tr></table>"
+  },
+  {
+    "bbox": [
+      115,
+      562,
+      287,
+      599
+    ],
+    "category": "Section-header",
+    "text": "## B – Tự luận"
+  },
+  {
+    "bbox": [
+      115,
+      619,
+      672,
+      701
+    ],
+    "category": "Text",
+    "text": "25. Ta tính được: $\\cos x = -\\frac{2\\sqrt{2}}{3}$. Khi đó:"
+  },
+  {
+    "bbox": [
+      120,
+      715,
+      1211,
+      800
+    ],
+    "category": "Formula",
+    "text": "$$ \\cos\\left(2x - \\frac{\\pi}{3}\\right) = \\frac{1}{2}\\cos 2x + \\frac{\\sqrt{3}}{2}\\sin 2x = \\frac{1}{2}(1 - 2\\sin^2 x) + \\sqrt{3}\\sin x \\cos x = \\frac{7 + 4\\sqrt{6}}{18}. $$"
+  },
+  {
+    "bbox": [
+      115,
+      821,
+      1211,
+      913
+    ],
+    "category": "Formula",
+    "text": "$$ \\begin{aligned} \\text{26. a) Vế phải} &= 4 \\sin x \\sin(60^\\circ - x) \\sin(60^\\circ + x) = 2 \\sin x [\\cos 2x - \\cos 120^\\circ] \\\\ &= 2 \\sin x \\cos 2x + \\sin x = \\sin 3x + \\sin(-x) + \\sin x = \\sin 3x = \\text{Vế trái.} \\end{aligned} $$"
+  },
+  {
+    "bbox": [
+      153,
+      933,
+      1219,
+      1105
+    ],
+    "category": "Formula",
+    "text": "$$ \\begin{aligned} \\text{b) Vế trái} &= \\frac{\\sin x - \\sin 2x + \\sin 3x}{\\cos x - \\cos 2x + \\cos 3x} = \\frac{2\\sin 2x \\cos x - \\sin 2x}{2\\cos 2x \\cos x - \\cos 2x} = \\frac{\\sin 2x(2\\cos x - 1)}{\\cos 2x(2\\cos x - 1)} \\\\ &= \\frac{\\sin 2x}{\\cos 2x} = \\tan 2x = \\text{Vế phải.} \\end{aligned} $$"
+  },
+  {
+    "bbox": [
+      115,
+      1132,
+      772,
+      1171
+    ],
+    "category": "Formula",
+    "text": "$$ \\text{27. a) Ta có } u_{n+1} = 5(n + 1) - 7 = 5n - 2, \\text{ suy ra} $$"
+  },
+  {
+    "bbox": [
+      295,
+      1187,
+      797,
+      1225
+    ],
+    "category": "Formula",
+    "text": "$$ u_{n+1} - u_n = 5n - 2 - (5n - 7) = 5 \\quad \\forall n. $$"
+  },
+  {
+    "bbox": [
+      153,
+      1242,
+      745,
+      1285
+    ],
+    "category": "Text",
+    "text": "Vậy $(u_n)$ là cấp số cộng và $u_1 = -2, d = 5$."
+  },
+  {
+    "bbox": [
+      153,
+      1305,
+      953,
+      1386
+    ],
+    "category": "Text",
+    "text": "Lại có $\\frac{u_2}{u_1} = \\frac{3}{-2} \\neq \\frac{u_3}{u_2} = \\frac{8}{3}$ nên $(u_n)$ không là cấp số nhân."
+  },
+  {
+    "bbox": [
+      153,
+      1407,
+      945,
+      1451
+    ],
+    "category": "Formula",
+    "text": "$$ \\text{b) Ta có } u_{n+1} = 9 \\cdot 2^{n+1} = 18 \\cdot 2^n, \\text{ suy ra } u_{n+1} : u_n = 2 \\quad \\forall n. $$"
+  },
+  {
+    "bbox": [
+      153,
+      1466,
+      745,
+      1509
+    ],
+    "category": "Text",
+    "text": "Vậy $(u_n)$ là cấp số nhân và $u_1 = 18, q = 2$."
+  },
+  {
+    "bbox": [
+      153,
+      1527,
+      1208,
+      1571
+    ],
+    "category": "Text",
+    "text": "Lại có $u_2 - u_1 = 36 - 18 \\neq u_3 - u_2 = 72 - 36$ nên $(u_n)$ không là cấp số cộng."
+  },
+  {
+    "bbox": [
+      153,
+      1590,
+      965,
+      1671
+    ],
+    "category": "Formula",
+    "text": "$$ \\text{c) Ta có } \\frac{u_2}{u_1} = \\frac{3}{1} \\neq \\frac{u_3}{u_2} = \\frac{7}{3} \\text{ nên } (u_n) \\text{ không là cấp số nhân.} $$"
+  },
+  {
+    "bbox": [
+      153,
+      1688,
+      1135,
+      1732
+    ],
+    "category": "Text",
+    "text": "Lại có $u_2 - u_1 = 3 - 1 \\neq u_3 - u_2 = 7 - 3$ nên $(u_n)$ không là cấp số cộng."
+  },
+  {
+    "bbox": [
+      1182,
+      1803,
+      1230,
+      1831
+    ],
+    "category": "Page-footer",
+    "text": "117"
+  }
+]

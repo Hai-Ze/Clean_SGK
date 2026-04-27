@@ -1,0 +1,211 @@
+[
+  {
+    "bbox": [
+      151,
+      156,
+      1342,
+      200
+    ],
+    "category": "Text",
+    "text": "Phương pháp đơn giản nhất là **phương pháp hình thang**, có nội dung như sau:"
+  },
+  {
+    "bbox": [
+      151,
+      214,
+      930,
+      258
+    ],
+    "category": "Text",
+    "text": "Giả sử $f(x)$ là hàm số liên tục trên đoạn $[a; b]$. Khi đó:"
+  },
+  {
+    "bbox": [
+      379,
+      268,
+      1307,
+      382
+    ],
+    "category": "Formula",
+    "text": "$$ \\int_a^b f(x) dx \\approx \\frac{b-a}{2n} [f(x_0) + 2f(x_1) + 2f(x_2) + \\dots + 2f(x_{n-1}) + f(x_n)], $$"
+  },
+  {
+    "bbox": [
+      151,
+      386,
+      1499,
+      519
+    ],
+    "category": "Text",
+    "text": "ở đó đoạn $[a; b]$ được chia thành $n$ đoạn con $[x_0; x_1]$, $[x_1; x_2]$, ..., $[x_{n-1}; x_n]$, mỗi đoạn có độ dài là $\\Delta x = \\frac{b-a}{n}$."
+  },
+  {
+    "bbox": [
+      151,
+      519,
+      795,
+      602
+    ],
+    "category": "Text",
+    "text": "Khi $f(x)$ là hàm liên tục và không âm trên đoạn $[a; b]$, ta có:"
+  },
+  {
+    "bbox": [
+      151,
+      614,
+      795,
+      831
+    ],
+    "category": "Text",
+    "text": "**Ý nghĩa hình học:** Diện tích của hình phẳng giới hạn bởi đồ thị $y = f(x)$, trục hoành và hai đường thẳng $x = a$, $x = b$ xấp xỉ với tổng diện tích của các hình thang con $A_1, A_2, \\dots, A_n$ (H.T3)."
+  },
+  {
+    "bbox": [
+      151,
+      845,
+      795,
+      1018
+    ],
+    "category": "Text",
+    "text": "**Đánh giá sai số:** Người ta chứng minh được rằng nếu $f''(x)$ liên tục trên đoạn $[a; b]$ thì sai số $|E|$ của phương pháp hình thang được đánh giá như sau:"
+  },
+  {
+    "bbox": [
+      817,
+      533,
+      1556,
+      1014
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      514,
+      1024,
+      1130,
+      1117
+    ],
+    "category": "Formula",
+    "text": "$$ |E| \\le \\frac{(b-a)^3 M}{12n^2}, \\text{ trong đó } M = \\max_{x \\in [a; b]} |f''(x)|. $$"
+  },
+  {
+    "bbox": [
+      151,
+      1107,
+      1499,
+      1259
+    ],
+    "category": "Text",
+    "text": "**Thuật toán:** Để tính xấp xỉ $\\int_a^b f(x) dx$ với độ chính xác không vượt quá số $\\varepsilon$ cho trước, ta thực hiện lần lượt các bước sau:"
+  },
+  {
+    "bbox": [
+      151,
+      1273,
+      1195,
+      1415
+    ],
+    "category": "Text",
+    "text": "Bước 1. Tính $f''(x)$ và tìm $M = \\max_{x \\in [a; b]} |f''(x)|$ (hoặc đánh giá $\\max_{x \\in [a; b]} |f''(x)| \\le M$, nếu việc tìm chính xác là khó)."
+  },
+  {
+    "bbox": [
+      151,
+      1429,
+      1158,
+      1473
+    ],
+    "category": "Text",
+    "text": "Bước 2. Với sai số $\\varepsilon$ cho trước, tìm số tự nhiên $n$ (nhỏ nhất) sao cho"
+  },
+  {
+    "bbox": [
+      705,
+      1481,
+      978,
+      1572
+    ],
+    "category": "Formula",
+    "text": "$$ |E| \\le \\frac{(b-a)^3 M}{12n^2} < \\varepsilon. $$"
+  },
+  {
+    "bbox": [
+      151,
+      1585,
+      1499,
+      1671
+    ],
+    "category": "Text",
+    "text": "Bước 3. Chia đoạn $[a; b]$ thành $n$ đoạn con có độ dài bằng nhau và áp dụng công thức hình thang."
+  },
+  {
+    "bbox": [
+      107,
+      1693,
+      1061,
+      1805
+    ],
+    "category": "Text",
+    "text": ">> **Ví dụ.** Tính gần đúng $\\int_0^1 e^{-x^2} dx$ với độ chính xác nhỏ hơn 0,01."
+  },
+  {
+    "bbox": [
+      151,
+      1788,
+      217,
+      1823
+    ],
+    "category": "Text",
+    "text": "**Giải**"
+  },
+  {
+    "bbox": [
+      151,
+      1841,
+      697,
+      1892
+    ],
+    "category": "Text",
+    "text": "a) Ta có: $f(x) = e^{-x^2}$; $f'(x) = -2xe^{-x^2}$;"
+  },
+  {
+    "bbox": [
+      260,
+      1885,
+      1490,
+      1979
+    ],
+    "category": "Formula",
+    "text": "$$ f''(x) = 4x^2e^{-x^2} - 2e^{-x^2}; f'''(x) = 4x(3 - 2x^2)e^{-x^2}; f'''(x) = 0 \\Leftrightarrow x = 0 \\text{ hoặc } x = \\pm\\sqrt{\\frac{3}{2}}. $$"
+  },
+  {
+    "bbox": [
+      194,
+      1977,
+      890,
+      2084
+    ],
+    "category": "Formula",
+    "text": "$$ \\text{Ta có: } f''(0) = -2; f''\\left(\\pm\\sqrt{\\frac{3}{2}}\\right) = \\frac{4}{e\\sqrt{e}}; f''(1) = \\frac{2}{e}. $$"
+  },
+  {
+    "bbox": [
+      194,
+      2096,
+      697,
+      2164
+    ],
+    "category": "Formula",
+    "text": "$$ \\text{Do đó } M = \\max_{x \\in [0;1]} |f''(x)| = |f''(0)| = 2. $$"
+  },
+  {
+    "bbox": [
+      1510,
+      2208,
+      1549,
+      2241
+    ],
+    "category": "Page-footer",
+    "text": "83"
+  }
+]

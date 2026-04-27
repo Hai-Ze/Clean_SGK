@@ -1,0 +1,222 @@
+[
+  {
+    "bbox": [
+      178,
+      346,
+      1079,
+      492
+    ],
+    "category": "Text",
+    "text": "Nhà xuất bản Giáo dục Việt Nam xin trân trọng cảmony các tác giả có tác phẩm, tư liệu được sử dụng, trích dẫn trong cuốn sách này."
+  },
+  {
+    "bbox": [
+      183,
+      651,
+      686,
+      703
+    ],
+    "category": "Section-header",
+    "text": "### Chịu trách nhiệm xuất bản:"
+  },
+  {
+    "bbox": [
+      183,
+      691,
+      1496,
+      761
+    ],
+    "category": "Text",
+    "text": "Chủ tịch Hội đồng thành viên klôm Tổng Giám đốc NGUYỄN TIẾN THANH"
+  },
+  {
+    "bbox": [
+      183,
+      826,
+      689,
+      874
+    ],
+    "category": "Section-header",
+    "text": "### Chịu trách nhiệm nội dung:"
+  },
+  {
+    "bbox": [
+      183,
+      876,
+      755,
+      931
+    ],
+    "category": "Text",
+    "text": "Tổng blôn tập PHẠM VĨNH THÁI"
+  },
+  {
+    "bbox": [
+      183,
+      985,
+      1030,
+      1045
+    ],
+    "category": "Text",
+    "text": "Blôn tập nội dung: VỮ THỊ VÂN - LƯU THẾ SƠN"
+  },
+  {
+    "bbox": [
+      183,
+      1045,
+      898,
+      1099
+    ],
+    "category": "Text",
+    "text": "Thiết kế sách: NGUYỄN THÀNH TRUNG"
+  },
+  {
+    "bbox": [
+      183,
+      1101,
+      761,
+      1157
+    ],
+    "category": "Text",
+    "text": "Trình bày bia: NGUYỄN BÍCH LA"
+  },
+  {
+    "bbox": [
+      183,
+      1157,
+      1096,
+      1212
+    ],
+    "category": "Text",
+    "text": "Sửa bản in: PHẠM THỊ TÌNH - NGUYỄN DUY LONG"
+  },
+  {
+    "bbox": [
+      183,
+      1212,
+      1178,
+      1268
+    ],
+    "category": "Text",
+    "text": "Chế bản: CTCP DỊCH VỤ XUẤT BẢN GIÁO DỤC HÀ NỘI"
+  },
+  {
+    "bbox": [
+      183,
+      1324,
+      1144,
+      1376
+    ],
+    "category": "Section-header",
+    "text": "### Bản quyền thuộc Nhà xuất bản Giáo dục Việt Nam."
+  },
+  {
+    "bbox": [
+      183,
+      1382,
+      1473,
+      1528
+    ],
+    "category": "Text",
+    "text": "Tất cả các phần của nội dung cuốn sách này đều không được sao chép, lưu trữ, chuyển thể dưới bất kì hình thức nào khi chưa có sự cho phép bằng văn bản của Nhà xuất bản Giáo dục Việt Nam."
+  },
+  {
+    "bbox": [
+      183,
+      1615,
+      793,
+      1671
+    ],
+    "category": "Section-header",
+    "text": "## BÀI TẬP TOÁN 12 - Tập hai"
+  },
+  {
+    "bbox": [
+      183,
+      1684,
+      543,
+      1723
+    ],
+    "category": "Text",
+    "text": "Mã số: G1BHZT002H24"
+  },
+  {
+    "bbox": [
+      178,
+      1755,
+      898,
+      1801
+    ],
+    "category": "Text",
+    "text": "In 10.000 bản, (QĐ In số 07BT), khô 17 x 24 cm."
+  },
+  {
+    "bbox": [
+      178,
+      1803,
+      943,
+      1851
+    ],
+    "category": "Text",
+    "text": "Đơn vị In: Công ty TNHH một thành viên In Đăk Lăk"
+  },
+  {
+    "bbox": [
+      178,
+      1853,
+      1294,
+      1899
+    ],
+    "category": "Text",
+    "text": "Địa chỉ: 45 Nguyễn Tất Thành, P. Tân An, TP. Buôn Ma Thuột, tỉnh Đăk Lăk"
+  },
+  {
+    "bbox": [
+      178,
+      1903,
+      789,
+      1944
+    ],
+    "category": "Text",
+    "text": "Số ĐKXB: 02-2024/CXBIPH/29-2316/GD"
+  },
+  {
+    "bbox": [
+      178,
+      1952,
+      1069,
+      1994
+    ],
+    "category": "Text",
+    "text": "Số QĐXB: 56 SBT/QĐ-GD-HCM ngày 28 tháng 5 năm 2024"
+  },
+  {
+    "bbox": [
+      178,
+      1996,
+      825,
+      2044
+    ],
+    "category": "Text",
+    "text": "In xong và nộp lưu chiếu tháng 6 năm 2024."
+  },
+  {
+    "bbox": [
+      178,
+      2048,
+      804,
+      2090
+    ],
+    "category": "Text",
+    "text": "Mã số ISBN: Tập một: 978-604-0-39163-6"
+  },
+  {
+    "bbox": [
+      369,
+      2098,
+      804,
+      2139
+    ],
+    "category": "Text",
+    "text": "Tập hai: 978-604-0-39164-3"
+  }
+]

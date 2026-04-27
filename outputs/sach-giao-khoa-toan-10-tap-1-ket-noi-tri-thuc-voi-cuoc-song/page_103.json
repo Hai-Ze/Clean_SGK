@@ -1,0 +1,162 @@
+[
+  {
+    "bbox": [
+      448,
+      195,
+      1196,
+      273
+    ],
+    "category": "Section-header",
+    "text": "BẢNG TRA CỨU THUẬT NGỮ"
+  },
+  {
+    "bbox": [
+      181,
+      335,
+      784,
+      590
+    ],
+    "category": "List-item",
+    "text": "B Bất phương trình bậc nhất hai ẩn 22\nBảng giá trị lượng giác của các góc đặc biệt 34\nBiểu thức toạ độ của tích vô hướng 68\nBình phương vô hướng của một vecto 67"
+  },
+  {
+    "bbox": [
+      181,
+      597,
+      752,
+      810
+    ],
+    "category": "List-item",
+    "text": "C Công thức diện tích tam giác 41\nCông thức Heron 41\nCông thức khoảng cách giữa hai điểm 62\nCông thức tính góc giữa hai vecto 66"
+  },
+  {
+    "bbox": [
+      181,
+      812,
+      782,
+      1241
+    ],
+    "category": "List-item",
+    "text": "Đ Điều kiện cần 8\nĐiều kiện cần và đủ 8\nĐiều kiện để ba điểm thẳng hàng 49\nĐiều kiện để hai vecto cùng phương 49\nĐiều kiện đủ 8\nĐịnh lí côsin 39\nĐịnh lí sin 39\nĐộ dài của vecto 47\nĐộ lệch chuẩn 86\nĐoạn 16"
+  },
+  {
+    "bbox": [
+      181,
+      1246,
+      697,
+      1459
+    ],
+    "category": "List-item",
+    "text": "G Giá của một vecto 48\nGiá trị lượng giác của một góc 34\nGiải tam giác 40\nGiao (của hai tập hợp) 17\nGóc giữa hai vecto 66"
+  },
+  {
+    "bbox": [
+      181,
+      1462,
+      770,
+      1677
+    ],
+    "category": "List-item",
+    "text": "H Hệ bất phương trình bậc nhất hai ẩn 26\nHệ thức lượng trong tam giác 38\nHiệu (của hai tập hợp) 18\nHiệu của hai vecto 53\nHợp (của hai tập hợp) 17"
+  },
+  {
+    "bbox": [
+      181,
+      1680,
+      531,
+      1848
+    ],
+    "category": "List-item",
+    "text": "K Khoảng 16\nKhoảng biến thiên 84\nKhoảng tử phân vị 85\nKí hiệu ∨ và ⊓ 10"
+  },
+  {
+    "bbox": [
+      181,
+      1851,
+      528,
+      1977
+    ],
+    "category": "List-item",
+    "text": "M Miệt phẳng toạ độ 61\nMInd đề 6\nMInd đề chứa biến 7"
+  },
+  {
+    "bbox": [
+      889,
+      335,
+      1441,
+      720
+    ],
+    "category": "List-item",
+    "text": "MInd đề đào 9\nMInd đề kéo theo 8\nMInd đề phủ định 7\nMInd đề tương đương 9\nMInd đề toán học 6\nMiền nghiệm của bất phương trình bậc nhất hai ẩn 24\nMiền nghiệm của hệ bất phương trình bậc nhất hai ẩn 27"
+  },
+  {
+    "bbox": [
+      849,
+      727,
+      1262,
+      810
+    ],
+    "category": "List-item",
+    "text": "N Nửa đường tròn đơn vị 34\nNửa khoảng 16"
+  },
+  {
+    "bbox": [
+      849,
+      812,
+      1102,
+      896
+    ],
+    "category": "List-item",
+    "text": "P Phần bù 18\nPhương sai 86"
+  },
+  {
+    "bbox": [
+      849,
+      899,
+      1267,
+      983
+    ],
+    "category": "List-item",
+    "text": "Q Quy tắc ba điểm 52\nQuy tắc hình bình hành 52"
+  },
+  {
+    "bbox": [
+      849,
+      985,
+      1128,
+      1026
+    ],
+    "category": "List-item",
+    "text": "S Số trung bình 78"
+  },
+  {
+    "bbox": [
+      849,
+      1031,
+      1380,
+      1632
+    ],
+    "category": "List-item",
+    "text": "T Tập hợp 12\nTập hợp bằng nhau 14\nTập hợp con 14\nTập rỗng 13\nTích của vecto với một số 55\nTích vô hướng của hai vecto 67\nTính chất của phép cộng vecto 51\nTính chất của phép nhân vecto với một số 57\nTính chất của tích vô hướng 69\nToạ độ của vecto 61\nTổng của hai vecto 51\nTrung vị 79\nTứ phân vị 80"
+  },
+  {
+    "bbox": [
+      849,
+      1635,
+      1224,
+      1977
+    ],
+    "category": "List-item",
+    "text": "V Vecto 47\nVecto bằng nhau 48\nVecto cùng hướng 48\nVecto cùng phương 48\nVecto đối 52\nVecto đơn vị 60\nVecto ngược hướng 48\nVecto-không 48"
+  },
+  {
+    "bbox": [
+      122,
+      2152,
+      177,
+      2186
+    ],
+    "category": "Page-footer",
+    "text": "102"
+  }
+]

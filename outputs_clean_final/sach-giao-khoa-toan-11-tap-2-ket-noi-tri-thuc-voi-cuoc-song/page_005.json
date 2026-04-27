@@ -1,0 +1,211 @@
+[
+  {
+    "bbox": [
+      122,
+      210,
+      771,
+      450
+    ],
+    "category": "Section-header",
+    "text": "# CHƯƠNG VI HÀM SỐ MỮ VÀ HÀM SỐ LÔGARIT"
+  },
+  {
+    "bbox": [
+      146,
+      704,
+      1500,
+      921
+    ],
+    "category": "Text",
+    "text": "Trong chương này, luỹ thua với số mũ nguyên được mở rộng cho số mũ hữu tỉ, số mũ thực và từ đó hình thành khái niệm lôgarit. Đây là những phép tính được sử dụng nhiều trong khoa học, kĩ thuật và đời sống. Trên cơ sở đó, hai hàm số quan trọng là hàm số mũ và hàm số lôgarit được giới thiệu. Phần cuối chương trình bày cách giải một số phương trình, bất phương trình mũ và lôgarit đơn giản."
+  },
+  {
+    "bbox": [
+      144,
+      994,
+      331,
+      1076
+    ],
+    "category": "Section-header",
+    "text": "## 18"
+  },
+  {
+    "bbox": [
+      480,
+      1028,
+      1191,
+      1104
+    ],
+    "category": "Section-header",
+    "text": "## LUỸ THỦA VỚI SỐ MỮ THỰC"
+  },
+  {
+    "bbox": [
+      188,
+      1226,
+      404,
+      1276
+    ],
+    "category": "Section-header",
+    "text": "### THUẬT NGỮ"
+  },
+  {
+    "bbox": [
+      188,
+      1287,
+      317,
+      1322
+    ],
+    "category": "List-item",
+    "text": "- Cơ số"
+  },
+  {
+    "bbox": [
+      188,
+      1341,
+      374,
+      1375
+    ],
+    "category": "List-item",
+    "text": "- Căn bậc $n$"
+  },
+  {
+    "bbox": [
+      188,
+      1394,
+      422,
+      1472
+    ],
+    "category": "List-item",
+    "text": "- Luỹ thua với số mũ nguyên"
+  },
+  {
+    "bbox": [
+      188,
+      1489,
+      404,
+      1562
+    ],
+    "category": "List-item",
+    "text": "- Luỹ thua với số mũ hữu tỉ"
+  },
+  {
+    "bbox": [
+      188,
+      1582,
+      404,
+      1659
+    ],
+    "category": "List-item",
+    "text": "- Luỹ thua với số mũ thực"
+  },
+  {
+    "bbox": [
+      188,
+      1675,
+      322,
+      1709
+    ],
+    "category": "List-item",
+    "text": "- Số mũ"
+  },
+  {
+    "bbox": [
+      618,
+      1220,
+      978,
+      1272
+    ],
+    "category": "Section-header",
+    "text": "### KIẾN THỨC, KĨ NĂNG"
+  },
+  {
+    "bbox": [
+      618,
+      1287,
+      1458,
+      1395
+    ],
+    "category": "List-item",
+    "text": "- NHận biết khái niệm luỹ thua với số mũ nguyên của một số thực khác 0; luỹ thua với số mũ hữu tỉ và luỹ thua với số mũ thực của một số thực dương."
+  },
+  {
+    "bbox": [
+      618,
+      1408,
+      1458,
+      1483
+    ],
+    "category": "List-item",
+    "text": "- Giải thích các tính chất của luỹ thua với số mũ nguyên, luỹ thua với số mũ hữu tỉ và luỹ thua với số mũ thực."
+  },
+  {
+    "bbox": [
+      618,
+      1496,
+      1458,
+      1570
+    ],
+    "category": "List-item",
+    "text": "- Sử dụng tính chất của phép tính luỹ thua trong tính toán các biểu thức số và rút gọn các biểu thức chứa biến."
+  },
+  {
+    "bbox": [
+      618,
+      1582,
+      1458,
+      1657
+    ],
+    "category": "List-item",
+    "text": "- Tính giá trị biểu thức số có chứa phép tính luỹ thua bằng cách sử dụng máy tính cấm tay."
+  },
+  {
+    "bbox": [
+      618,
+      1668,
+      1458,
+      1744
+    ],
+    "category": "List-item",
+    "text": "- Giải quyết một số vấn đề có liên quan đến môn học khác hoặc thực tiễn gắn với phép tính luỹ thua."
+  },
+  {
+    "bbox": [
+      148,
+      1814,
+      1039,
+      2070
+    ],
+    "category": "Text",
+    "text": "Ngân hàng thường tính lãi suất cho khách hàng theo thể thức lãi kép theo định kì, tức là nếu đến kì hạn người gửi không rút lãi ra thì tiền lãi được tính vào vốn của kì kế tiếp. Nếu một người gửi số tiền $P$ với lãi suất $r$ mỗi kì thì sau $N$ kì, số tiền người đó thu được (cả vốn lẫn lãi) được tính theo công thức lãi kép sau:"
+  },
+  {
+    "bbox": [
+      500,
+      2081,
+      692,
+      2131
+    ],
+    "category": "Formula",
+    "text": "$$ A=P(1+r)^N. $$"
+  },
+  {
+    "bbox": [
+      1071,
+      1840,
+      1496,
+      2126
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      103,
+      2206,
+      125,
+      2237
+    ],
+    "category": "Page-footer",
+    "text": "4"
+  }
+]

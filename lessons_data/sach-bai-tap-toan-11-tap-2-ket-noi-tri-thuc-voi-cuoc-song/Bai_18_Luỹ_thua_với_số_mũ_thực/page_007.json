@@ -1,0 +1,292 @@
+[
+  {
+    "bbox": [
+      140,
+      148,
+      203,
+      179
+    ],
+    "category": "Section-header",
+    "text": "Giải"
+  },
+  {
+    "bbox": [
+      179,
+      198,
+      739,
+      274
+    ],
+    "category": "Text",
+    "text": "a) Từ giả thiết, ta có $d = 1$ và $l = \\frac{95}{100}l_0$."
+  },
+  {
+    "bbox": [
+      179,
+      293,
+      941,
+      374
+    ],
+    "category": "Text",
+    "text": "Thay vào biểu thức $l = l_0 \\cdot a^d$, ta được: $a^d = \\frac{l}{l_0} = \\frac{95}{100}$."
+  },
+  {
+    "bbox": [
+      179,
+      395,
+      773,
+      471
+    ],
+    "category": "Text",
+    "text": "Mà $d = 1$ nên $a = \\frac{95}{100} = \\frac{19}{20}$. Vì $a = \\frac{19}{20}$."
+  },
+  {
+    "bbox": [
+      179,
+      483,
+      560,
+      524
+    ],
+    "category": "Text",
+    "text": "b) Từ giả thiết, ta có $d = 15$."
+  },
+  {
+    "bbox": [
+      179,
+      540,
+      996,
+      613
+    ],
+    "category": "Text",
+    "text": "Thay $d = 15$ và $a = \\frac{19}{20}$ vào công thức $l = l_0 \\cdot a^d$, ta được:"
+  },
+  {
+    "bbox": [
+      529,
+      634,
+      863,
+      725
+    ],
+    "category": "Formula",
+    "text": "$$ \\frac{l}{l_0} = a^d = \\left(\\frac{19}{20}\\right)^{15} \\approx 0,46. $$"
+  },
+  {
+    "bbox": [
+      179,
+      742,
+      1253,
+      818
+    ],
+    "category": "Text",
+    "text": "Như vậy, tại độ sâu 15 m ở vùng biển đó, cường độ ánh sáng bằng khoảng 46% cường độ ánh sáng tại mặt nước biển."
+  },
+  {
+    "bbox": [
+      140,
+      858,
+      315,
+      898
+    ],
+    "category": "Section-header",
+    "text": "C - Bios"
+  },
+  {
+    "bbox": [
+      140,
+      924,
+      271,
+      956
+    ],
+    "category": "Section-header",
+    "text": "6.1. Tính:"
+  },
+  {
+    "bbox": [
+      179,
+      1009,
+      304,
+      1054
+    ],
+    "category": "List-item",
+    "text": "a) $\\sqrt[3]{-27}$;"
+  },
+  {
+    "bbox": [
+      467,
+      986,
+      575,
+      1054
+    ],
+    "category": "List-item",
+    "text": "b) $25^{\\frac{3}{2}}$;"
+  },
+  {
+    "bbox": [
+      753,
+      986,
+      865,
+      1054
+    ],
+    "category": "List-item",
+    "text": "c) $32^{\\frac{2}{5}}$;"
+  },
+  {
+    "bbox": [
+      1048,
+      974,
+      1189,
+      1073
+    ],
+    "category": "List-item",
+    "text": "d) $(\\frac{27}{8})^{\\frac{2}{3}}$."
+  },
+  {
+    "bbox": [
+      140,
+      1098,
+      761,
+      1142
+    ],
+    "category": "Section-header",
+    "text": "6.2. So sánh cơ số $a$ ($a > 0$) với 1, biết rằng:"
+  },
+  {
+    "bbox": [
+      179,
+      1162,
+      342,
+      1230
+    ],
+    "category": "List-item",
+    "text": "a) $a^{\\frac{3}{4}} > a^{\\frac{5}{6}}$;"
+  },
+  {
+    "bbox": [
+      644,
+      1162,
+      823,
+      1230
+    ],
+    "category": "List-item",
+    "text": "b) $a^{\\frac{11}{6}} < a^{\\frac{15}{8}}$."
+  },
+  {
+    "bbox": [
+      140,
+      1250,
+      569,
+      1289
+    ],
+    "category": "Section-header",
+    "text": "6.3. Rút snगन कर कर कर कर"
+  },
+  {
+    "bbox": [
+      179,
+      1301,
+      377,
+      1354
+    ],
+    "category": "List-item",
+    "text": "a) $\\sqrt[5]{32x^{15}y^{20}}$;"
+  },
+  {
+    "bbox": [
+      644,
+      1301,
+      898,
+      1354
+    ],
+    "category": "List-item",
+    "text": "b) $6\\sqrt[3]{9x^2} \\cdot 3\\sqrt[3]{24x}$."
+  },
+  {
+    "bbox": [
+      140,
+      1377,
+      569,
+      1415
+    ],
+    "category": "Section-header",
+    "text": "6.4. Rút snगन कर कर कर कर"
+  },
+  {
+    "bbox": [
+      179,
+      1433,
+      518,
+      1477
+    ],
+    "category": "List-item",
+    "text": "a) $2\\sqrt{12} - 3\\sqrt{27} + 2\\sqrt{48}$;"
+  },
+  {
+    "bbox": [
+      644,
+      1427,
+      1241,
+      1481
+    ],
+    "category": "List-item",
+    "text": "b) $8xy - \\sqrt{25x^2y^2} + \\sqrt[3]{8x^3y^3} \\ (x > 0, y > 0)$."
+  },
+  {
+    "bbox": [
+      140,
+      1504,
+      914,
+      1543
+    ],
+    "category": "Section-header",
+    "text": "6.5. Cho $a$ là số thực dương. Rút snगन कर कर कर कर"
+  },
+  {
+    "bbox": [
+      179,
+      1563,
+      352,
+      1626
+    ],
+    "category": "List-item",
+    "text": "a) $(a^{\\sqrt{6}})^{\\sqrt{24}}$;"
+  },
+  {
+    "bbox": [
+      644,
+      1555,
+      856,
+      1647
+    ],
+    "category": "List-item",
+    "text": "b) $a^{\\sqrt{2}} (\\frac{1}{a})^{\\sqrt{2}-1}$;"
+  },
+  {
+    "bbox": [
+      179,
+      1667,
+      419,
+      1729
+    ],
+    "category": "List-item",
+    "text": "c) $a^{-\\sqrt{3}} : a^{(\\sqrt{3}-1)^2}$;"
+  },
+  {
+    "bbox": [
+      644,
+      1678,
+      894,
+      1729
+    ],
+    "category": "List-item",
+    "text": "d) $\\sqrt[3]{a} \\cdot \\sqrt[4]{a} \\cdot \\sqrt[12]{a^5}$."
+  },
+  {
+    "bbox": [
+      140,
+      1804,
+      158,
+      1831
+    ],
+    "category": "Page-footer",
+    "text": "6"
+  }
+]

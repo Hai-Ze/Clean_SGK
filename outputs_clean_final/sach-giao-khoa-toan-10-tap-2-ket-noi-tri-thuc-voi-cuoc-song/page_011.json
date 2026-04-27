@@ -1,0 +1,381 @@
+[
+  {
+    "bbox": [
+      214,
+      228,
+      1334,
+      271
+    ],
+    "category": "Text",
+    "text": "Quá trình mô hình hoá bằng cách dùng hàm số thường bao gồm các bước sau:"
+  },
+  {
+    "bbox": [
+      214,
+      271,
+      720,
+      312
+    ],
+    "category": "Section-header",
+    "text": "### Bước 1: Diễn tả mô hình bằng lời"
+  },
+  {
+    "bbox": [
+      214,
+      312,
+      1430,
+      388
+    ],
+    "category": "Text",
+    "text": "Xác định đại lượng cần mô hình hoá và diễn tả bằng lời sự phụ thuộc của nó vào những đại lượng khác trong bài toán."
+  },
+  {
+    "bbox": [
+      214,
+      388,
+      552,
+      427
+    ],
+    "category": "Section-header",
+    "text": "### Bước 2: Chọn biến số"
+  },
+  {
+    "bbox": [
+      214,
+      427,
+      1430,
+      543
+    ],
+    "category": "Text",
+    "text": "Xác định tất cả các đại lượng được dùng để diễn tả sự phụ thuộc bằng lời ở Bước 1. Dùng kí hiệu, chẳng hạn $x$, để chỉ một đại lượng thích hợp nào đó và biểu diễn các đại lượng khác theo $x$."
+  },
+  {
+    "bbox": [
+      214,
+      543,
+      612,
+      583
+    ],
+    "category": "Section-header",
+    "text": "### Bước 3: Thiết lập mô hình"
+  },
+  {
+    "bbox": [
+      214,
+      583,
+      1430,
+      623
+    ],
+    "category": "Text",
+    "text": "Biểu diễn sự phụ thuộc ở Bước 1 như là một hàm số của biến số $x$ đã được chọn ở Bước 2."
+  },
+  {
+    "bbox": [
+      214,
+      623,
+      612,
+      663
+    ],
+    "category": "Section-header",
+    "text": "### Bước 4: Sử dụng mô hình"
+  },
+  {
+    "bbox": [
+      214,
+      663,
+      1246,
+      704
+    ],
+    "category": "Text",
+    "text": "Sử dụng hàm số đã thiết lập ở Bước 3 để trả lời các câu hỏi của bài toán."
+  },
+  {
+    "bbox": [
+      214,
+      704,
+      698,
+      744
+    ],
+    "category": "Text",
+    "text": "Kiểm tra sự phù hợp của mô hình."
+  },
+  {
+    "bbox": [
+      214,
+      744,
+      1286,
+      785
+    ],
+    "category": "Text",
+    "text": "Dưới đây ta xét một ví dụ đơn giản minh hoạ cho quá trình mô hình hoá này."
+  },
+  {
+    "bbox": [
+      214,
+      785,
+      1430,
+      863
+    ],
+    "category": "Text",
+    "text": "Ví dụ. Bác An dùng 20 m lưới thép gai rào thành một mảnh vường hình chữ nhật để trồng rau."
+  },
+  {
+    "bbox": [
+      214,
+      863,
+      947,
+      906
+    ],
+    "category": "List-item",
+    "text": "a) thiết lập hàm số mô tả diện tích của mảnh vường."
+  },
+  {
+    "bbox": [
+      214,
+      906,
+      1304,
+      951
+    ],
+    "category": "List-item",
+    "text": "b) Bác An có thể rào thành mảnh vường có diện tích bằng $21 \\text{ m}^2$ được không?"
+  },
+  {
+    "bbox": [
+      214,
+      951,
+      1430,
+      996
+    ],
+    "category": "List-item",
+    "text": "c) Chiều rộng của mảnh vường phải như thế nào để diện tích của mảnh vường lớn hơn $24 \\text{ m}^2$?"
+  },
+  {
+    "bbox": [
+      214,
+      996,
+      1430,
+      1079
+    ],
+    "category": "List-item",
+    "text": "d) tìm kích thước của mảnh vường hình chữ nhật có diện tích lớn nhất mà bác An có thể rào được."
+  },
+  {
+    "bbox": [
+      214,
+      1081,
+      279,
+      1117
+    ],
+    "category": "Section-header",
+    "text": "###"
+  },
+  {
+    "bbox": [
+      214,
+      1117,
+      687,
+      1159
+    ],
+    "category": "Section-header",
+    "text": "### Bước 1. Diễn tả mô hình bằng lời"
+  },
+  {
+    "bbox": [
+      214,
+      1159,
+      383,
+      1200
+    ],
+    "category": "Text",
+    "text": "Ta biết rằng"
+  },
+  {
+    "bbox": [
+      214,
+      1200,
+      1078,
+      1241
+    ],
+    "category": "Text",
+    "text": "Diện tích mảnh vường hình chữ nhật = chiều rộng $\\times$ chiều dài."
+  },
+  {
+    "bbox": [
+      214,
+      1241,
+      527,
+      1279
+    ],
+    "category": "Section-header",
+    "text": "### Bước 2. Chọn biến số"
+  },
+  {
+    "bbox": [
+      214,
+      1279,
+      1137,
+      1357
+    ],
+    "category": "Text",
+    "text": "Có hai đại lượng thay đổi là chiều rộng và chiều dài. Vì ta muốn lập hàm số chỉ phụ thuộc vào một biến số ta chọn, chẳng hạn"
+  },
+  {
+    "bbox": [
+      498,
+      1357,
+      1142,
+      1397
+    ],
+    "category": "Formula",
+    "text": "$$ x = \\text{chiều rộng của mảnh vường hình chữ nhật.} $$"
+  },
+  {
+    "bbox": [
+      214,
+      1397,
+      1430,
+      1515
+    ],
+    "category": "Text",
+    "text": "Ta cần tính chiều dài của mảnh vường hình chữ nhật theo $x$. Do chu vi của mảnh vường hình chữ nhật không đổi bằng $20 \\text{ m}$ và half chu vi bằng tổng của chiều rộng và chiều dài nên chiều dài của mảnh vường sẽ là $10 - x$ (m)."
+  },
+  {
+    "bbox": [
+      1166,
+      1124,
+      1409,
+      1285
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      214,
+      1515,
+      581,
+      1555
+    ],
+    "category": "Section-header",
+    "text": "### Bước 3. thiết lập mô hình"
+  },
+  {
+    "bbox": [
+      214,
+      1555,
+      813,
+      1594
+    ],
+    "category": "Text",
+    "text": "Diện tích của mảnh vường hình chữ nhật là"
+  },
+  {
+    "bbox": [
+      427,
+      1594,
+      1216,
+      1638
+    ],
+    "category": "Formula",
+    "text": "$$ S(x) = \\text{chiều rộng} \\times \\text{chiều dài} = x(10 - x) = -x^2 + 10x \\text{ (m).} $$"
+  },
+  {
+    "bbox": [
+      214,
+      1638,
+      1250,
+      1679
+    ],
+    "category": "Text",
+    "text": "Như vậy, ở đây diện tích $S(x)$ của mảnh vường là hàm số của chiều rộng $x$."
+  },
+  {
+    "bbox": [
+      214,
+      1679,
+      581,
+      1718
+    ],
+    "category": "Section-header",
+    "text": "### Bước 4. sử dụng mô hình"
+  },
+  {
+    "bbox": [
+      214,
+      1718,
+      1430,
+      1795
+    ],
+    "category": "Text",
+    "text": "Ta có thể sử dụng mô hình đã thiết lập để trả lời các câu hỏi ở phần b, c, d. Chẳng hạn, với câu hỏi ở phần b, ta cần tìm chiều rộng $x$ của mảnh vường sao cho"
+  },
+  {
+    "bbox": [
+      458,
+      1795,
+      1187,
+      1836
+    ],
+    "category": "Formula",
+    "text": "$$ S(x) = 21 \\text{ hay } -x^2 + 10x = 21, \\text{ hay } x^2 - 10x + 21 = 0. $$"
+  },
+  {
+    "bbox": [
+      214,
+      1836,
+      1125,
+      1877
+    ],
+    "category": "Text",
+    "text": "Giải phương trình bậc hai này ta được hai nghiệm $x = 3$ và $x = 7$."
+  },
+  {
+    "bbox": [
+      214,
+      1877,
+      1430,
+      1916
+    ],
+    "category": "Text",
+    "text": "Vì chiều rộng phải nhỏ hơn hoặc bằng chiều dài nên chỉ có nghiệm $x = 3$ là thoả mãn."
+  },
+  {
+    "bbox": [
+      214,
+      1916,
+      1400,
+      1955
+    ],
+    "category": "Text",
+    "text": "Khi đó mảnh vường hình chữ nhật có chiều rộng là $3 \\text{ m}$ và chiều dài là $10 - 3 = 7 \\text{ (m).}$"
+  },
+  {
+    "bbox": [
+      214,
+      1955,
+      1430,
+      2031
+    ],
+    "category": "Text",
+    "text": "Vậy bác An có thể dùng 20 m hàng rào dây thép gai để rào thành mảnh vường hình chữ nhật có diện tích bằng $21 \\text{ m}^2$."
+  },
+  {
+    "bbox": [
+      214,
+      2031,
+      1430,
+      2108
+    ],
+    "category": "Text",
+    "text": "Trong các bài sau, các em sẽ được học những kiến thức toán học cần thiết để sử dụng hàm số $S(x)$ trả lời cho các câu hỏi ở phần c và phần d."
+  },
+  {
+    "bbox": [
+      132,
+      2153,
+      169,
+      2187
+    ],
+    "category": "Page-footer",
+    "text": "10"
+  }
+]

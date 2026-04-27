@@ -1,0 +1,337 @@
+[
+  {
+    "bbox": [
+      151,
+      146,
+      1133,
+      204
+    ],
+    "category": "Section-header",
+    "text": "## 5. ĐIỀU KIỆN ĐỀ HAI MẠT PHẢNG SONG SONG VỚI NHAU"
+  },
+  {
+    "bbox": [
+      107,
+      235,
+      148,
+      278
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      151,
+      235,
+      1169,
+      280
+    ],
+    "category": "Section-header",
+    "text": "### HĐ9. Tim điều kiện để hai mặt phẳng song song hoặc trùng nhau"
+  },
+  {
+    "bbox": [
+      151,
+      290,
+      789,
+      335
+    ],
+    "category": "Text",
+    "text": "Trong không gian Oxyz, cho hai mặt phẳng"
+  },
+  {
+    "bbox": [
+      379,
+      349,
+      755,
+      389
+    ],
+    "category": "Formula",
+    "text": "$$ (\\alpha) : Ax + By + Cz + D = 0, $$"
+  },
+  {
+    "bbox": [
+      383,
+      399,
+      782,
+      440
+    ],
+    "category": "Formula",
+    "text": "$$ (\\beta) : A'x + B'y + C'z + D' = 0, $$"
+  },
+  {
+    "bbox": [
+      151,
+      466,
+      996,
+      555
+    ],
+    "category": "Text",
+    "text": "với các vecto pháp tuyến $\\vec{n} = (A; B; C)$, $\\vec{n}' = (A'; B'; C')$ tương ứng."
+  },
+  {
+    "bbox": [
+      151,
+      571,
+      1005,
+      658
+    ],
+    "category": "Text",
+    "text": "Nếu hai mặt phẳng $(\\alpha)$ và $(\\beta)$ song song hoặc trùng nhau thì các vecto pháp tuyến $\\vec{n}$, $\\vec{n}'$ có mối quan hệ gì?"
+  },
+  {
+    "bbox": [
+      1104,
+      288,
+      1482,
+      607
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      1211,
+      622,
+      1343,
+      653
+    ],
+    "category": "Caption",
+    "text": "Hình 5.11"
+  },
+  {
+    "bbox": [
+      188,
+      706,
+      825,
+      750
+    ],
+    "category": "Text",
+    "text": "Trong không gian Oxyz, cho hai mặt phẳng"
+  },
+  {
+    "bbox": [
+      440,
+      760,
+      1222,
+      801
+    ],
+    "category": "Formula",
+    "text": "$$ (\\alpha) : Ax + By + Cz + D = 0, (\\beta) : A'x + B'y + C'z + D' = 0, $$"
+  },
+  {
+    "bbox": [
+      188,
+      807,
+      1286,
+      851
+    ],
+    "category": "Text",
+    "text": "với các vecto pháp tuyến $\\vec{n} = (A; B; C)$, $\\vec{n}' = (A'; B'; C')$ tương ứng. Khi đó:"
+  },
+  {
+    "bbox": [
+      573,
+      860,
+      1082,
+      959
+    ],
+    "category": "Formula",
+    "text": "$$ (\\alpha) // (\\beta) \\Leftrightarrow \\begin{cases} \\vec{n}' = k\\vec{n} \\\\ D' \\neq kD \\end{cases} \\text{ với } k \\text{ nào đó.} $$"
+  },
+  {
+    "bbox": [
+      151,
+      1013,
+      248,
+      1052
+    ],
+    "category": "Section-header",
+    "text": "#### Chú ý"
+  },
+  {
+    "bbox": [
+      151,
+      1064,
+      1499,
+      1147
+    ],
+    "category": "List-item",
+    "text": "- Nếu hai mặt phẳng song song với nhau thì vecto pháp tuyến của mặt phẳng này cũng là vecto pháp tuyến của mặt phẳng kia."
+  },
+  {
+    "bbox": [
+      151,
+      1171,
+      1351,
+      1215
+    ],
+    "category": "List-item",
+    "text": "- Hai mặt phẳng $(\\alpha)$ và $(\\beta)$ trùng nhau khi và chỉ khi tồn tại số $k$ khác 0 sao cho"
+  },
+  {
+    "bbox": [
+      581,
+      1235,
+      1070,
+      1272
+    ],
+    "category": "Formula",
+    "text": "$$ A' = kA, B' = kB, C' = kC, D' = kD. $$"
+  },
+  {
+    "bbox": [
+      107,
+      1301,
+      148,
+      1342
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      151,
+      1301,
+      923,
+      1342
+    ],
+    "category": "Section-header",
+    "text": "### Ví dụ 11. Trong không gian Oxyz, cho hai mặt phẳng:"
+  },
+  {
+    "bbox": [
+      413,
+      1352,
+      1245,
+      1402
+    ],
+    "category": "Formula",
+    "text": "$$ (\\alpha) : 3x - y + z + \\sqrt{2} = 0 \\text{ và } (\\beta) : 3\\sqrt{2}x - \\sqrt{2}y + \\sqrt{2}z + 1 = 0. $$"
+  },
+  {
+    "bbox": [
+      151,
+      1420,
+      875,
+      1461
+    ],
+    "category": "Text",
+    "text": "Hỏi $(\\alpha)$ và $(\\beta)$ có song song với nhau hay không?"
+  },
+  {
+    "bbox": [
+      151,
+      1481,
+      217,
+      1515
+    ],
+    "category": "Section-header",
+    "text": "####"
+  },
+  {
+    "bbox": [
+      151,
+      1531,
+      1491,
+      1591
+    ],
+    "category": "Text",
+    "text": "Các mặt phẳng trên có vecto pháp tuyến tương ứng là $\\vec{n}_{\\alpha} = (3; -1; 1)$, $\\vec{n}_{\\beta} = (3\\sqrt{2}; -\\sqrt{2}; \\sqrt{2})$."
+  },
+  {
+    "bbox": [
+      151,
+      1599,
+      1326,
+      1653
+    ],
+    "category": "Text",
+    "text": "Do $\\vec{n}_{\\beta} = \\sqrt{2} \\cdot \\vec{n}_{\\alpha}$ và $1 \\neq \\sqrt{2} \\cdot \\sqrt{2}$ nên hai mặt phẳng $(\\alpha)$ và $(\\beta)$ song song với nhau."
+  },
+  {
+    "bbox": [
+      107,
+      1691,
+      148,
+      1732
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      151,
+      1688,
+      986,
+      1732
+    ],
+    "category": "Section-header",
+    "text": "### Lpolation tập 10. Trong không gian Oxyz, cho hai mặt phẳng:"
+  },
+  {
+    "bbox": [
+      421,
+      1752,
+      1219,
+      1792
+    ],
+    "category": "Formula",
+    "text": "$$ (\\alpha) : 5x + 2y - 4z + 6 = 0 \\text{ và } (\\beta) : 10x + 4y - 2z + 12 = 0. $$"
+  },
+  {
+    "bbox": [
+      151,
+      1812,
+      921,
+      1852
+    ],
+    "category": "List-item",
+    "text": "a) Hỏi $(\\alpha)$ và $(\\beta)$ có song song với nhau hay không?"
+  },
+  {
+    "bbox": [
+      151,
+      1867,
+      1488,
+      1912
+    ],
+    "category": "List-item",
+    "text": "b) Chứng minh rằng điểm $M(1; -3; 5)$ không thuộc mặt phẳng $(\\alpha)$ nhưng thuộc mặt phẳng $(\\beta)$."
+  },
+  {
+    "bbox": [
+      151,
+      1927,
+      1266,
+      1972
+    ],
+    "category": "List-item",
+    "text": "c) Viết phương trình mặt phẳng $(P)$ đi qua $M(1; -3; 5)$ và song song với $(\\alpha)$."
+  },
+  {
+    "bbox": [
+      107,
+      2019,
+      148,
+      2060
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      151,
+      2017,
+      1498,
+      2143
+    ],
+    "category": "Section-header",
+    "text": "### Vận dụng 4. Trong một kì thi tuyển sinh có ba môn thi Toán, Văn, Tiếng Anh. Trong không gian Oxyz, người ta biểu diễn kết quả thi của mỗi thí sinh bởi điểm có hoành độ, tung độ, cao độ tương ứng là điểm Toán, Văn, Tiếng Anh của thí sinh đó."
+  },
+  {
+    "bbox": [
+      1510,
+      2208,
+      1548,
+      2240
+    ],
+    "category": "Page-footer",
+    "text": "37"
+  }
+]

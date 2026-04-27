@@ -1,0 +1,252 @@
+[
+  {
+    "bbox": [
+      106,
+      154,
+      1499,
+      241
+    ],
+    "category": "Text",
+    "text": "Ví dụ 1. Xác suất thành công khi làm một thí nghiệm $T$ là 0,4. Một nhóm gồm 9 học sinh độc lập với nhau tiến hành thí nghiệm $T$. Tính xác suất để:"
+  },
+  {
+    "bbox": [
+      150,
+      259,
+      974,
+      301
+    ],
+    "category": "List-item",
+    "text": "a) Có đúng 6 học sinh thực hiện thí nghiệm thành công;"
+  },
+  {
+    "bbox": [
+      150,
+      316,
+      994,
+      361
+    ],
+    "category": "List-item",
+    "text": "b) Có ít nhất 1 học sinh thực hiện thí nghiệm thành công;"
+  },
+  {
+    "bbox": [
+      150,
+      376,
+      1057,
+      421
+    ],
+    "category": "List-item",
+    "text": "c) Có nhiều nhất 7 học sinh thực hiện thí nghiệm thành công."
+  },
+  {
+    "bbox": [
+      150,
+      439,
+      218,
+      474
+    ],
+    "category": "Section-header",
+    "text": "Giải"
+  },
+  {
+    "bbox": [
+      150,
+      495,
+      1166,
+      543
+    ],
+    "category": "Text",
+    "text": "Gọi $E$ là biến cố: “Thí nghiệm $T$ thành công”. Ta có $P(E) = 0,4$; $n = 9$."
+  },
+  {
+    "bbox": [
+      150,
+      555,
+      1268,
+      603
+    ],
+    "category": "List-item",
+    "text": "a) Gọi $E_k$ ($0 \\le k \\le 6$) là biến cố: “Có đúng $k$ học sinh thực hiện thành công”."
+  },
+  {
+    "bbox": [
+      193,
+      618,
+      656,
+      659
+    ],
+    "category": "Text",
+    "text": "Theo công thức Bernoulli ta có:"
+  },
+  {
+    "bbox": [
+      468,
+      673,
+      1175,
+      722
+    ],
+    "category": "Formula",
+    "text": "$$ P(E_6) = C_9^6 \\cdot 0,4^6 \\cdot 0,6^3 = 84 \\cdot 0,4^6 \\cdot 0,6^3 \\approx 0,0743. $$"
+  },
+  {
+    "bbox": [
+      150,
+      735,
+      1271,
+      780
+    ],
+    "category": "List-item",
+    "text": "b) Gọi $M$ là biến cố: “Có ít nhất 1 học sinh thực hiện thí nghiệm thành công”."
+  },
+  {
+    "bbox": [
+      193,
+      792,
+      1497,
+      882
+    ],
+    "category": "Text",
+    "text": "Biến cố đối $\\overline{M}$ của $M$ là: “Không có học sinh nào thực hiện thí nghiệm thành công”, hay $\\overline{M} = E_0$."
+  },
+  {
+    "bbox": [
+      193,
+      892,
+      966,
+      948
+    ],
+    "category": "Formula",
+    "text": "$$ \\text{Vậy } P(M) = 1 - P(\\overline{M}) = 1 - P(E_0) = 1 - 0,6^9 \\approx 0,9899. $$"
+  },
+  {
+    "bbox": [
+      150,
+      956,
+      1335,
+      1001
+    ],
+    "category": "List-item",
+    "text": "c) Gọi $N$ là biến cố: “Có nhiều nhất 7 học sinh thực hiện thí nghiệm thành công”."
+  },
+  {
+    "bbox": [
+      193,
+      1013,
+      1497,
+      1105
+    ],
+    "category": "Text",
+    "text": "Biến cố đối $\\overline{N}$ của $N$ là biến cố: “Có 8 học sinh hoặc 9 học sinh thực hiện thí nghiệm thành công”, tức là xảy ra một trong các biến cố $E_8$ hoặc $E_9$, hay $\\overline{N} = E_8 \\cup E_9$."
+  },
+  {
+    "bbox": [
+      193,
+      1122,
+      262,
+      1162
+    ],
+    "category": "Text",
+    "text": "Vậy:"
+  },
+  {
+    "bbox": [
+      351,
+      1173,
+      1337,
+      1293
+    ],
+    "category": "Formula",
+    "text": "$$ \\begin{aligned} P(\\overline{N}) &= P(E_8 \\cup E_9) = P(E_8) + P(E_9) = C_9^8 \\cdot 0,4^8 \\cdot 0,6 + 0,4^9 \\approx 0,0038 \\\\ \\Rightarrow P(N) &= 1 - P(\\overline{N}) \\approx 1 - 0,0038 = 0,9962. \\end{aligned} $$"
+  },
+  {
+    "bbox": [
+      106,
+      1339,
+      1499,
+      1468
+    ],
+    "category": "Text",
+    "text": "Lpolation tập 1. Hai bạn An và Bình thi đấu bóng bàn. Xác suất thẳng của An trong một ván là 0,4. Hai bạn thi đấu đủ 3 ván đấu. Người nào có số ván đấu thẳng nhiều hơn là người thẳng trận đấu đó. Giả sử các ván đấu là độc lập. Tính xác suất để An thẳng trong trận đấu."
+  },
+  {
+    "bbox": [
+      106,
+      1524,
+      1499,
+      1613
+    ],
+    "category": "Text",
+    "text": "Ví dụ 2. Trở lại tình huống mở đầu. Tính xác suất thẳng của người chơi khi chọn chơi theo phương án 1."
+  },
+  {
+    "bbox": [
+      150,
+      1631,
+      218,
+      1666
+    ],
+    "category": "Section-header",
+    "text": "Giải"
+  },
+  {
+    "bbox": [
+      150,
+      1687,
+      1497,
+      1773
+    ],
+    "category": "Text",
+    "text": "Gọi $T$ là phép thử: “Gieo một xúc xắc cân đối, đồng chất”; $E$ là biến cố: “Xúc xắc xuất hiện mặt 6 chấm”."
+  },
+  {
+    "bbox": [
+      150,
+      1775,
+      803,
+      1855
+    ],
+    "category": "Formula",
+    "text": "$$ \\text{Xét phép thử lặp với } n = 12 \\text{ và } p = P(E) = \\frac{1}{6}. $$"
+  },
+  {
+    "bbox": [
+      150,
+      1857,
+      1497,
+      1944
+    ],
+    "category": "Text",
+    "text": "Gọi $B$ là biến cố: “Người chơi thẳng”. $B$ cũng là biến cố: “Trong phép thử lặp $T$, với $n = 12$, biến cố $E$ xuất hiện ít nhất hai lần”."
+  },
+  {
+    "bbox": [
+      150,
+      1956,
+      1497,
+      2049
+    ],
+    "category": "Text",
+    "text": "Xét biến cố đối $\\overline{B}$: “Trong phép thử lặp $T$, biến cố $E$ xuất hiện nhiều nhất một lần”. Ta có $\\overline{B} = E_0 \\cup E_1$. Theo quy tắc cộng xác suất và công thức Bernoulli, ta có:"
+  },
+  {
+    "bbox": [
+      375,
+      2061,
+      1271,
+      2160
+    ],
+    "category": "Formula",
+    "text": "$$ P(\\overline{B}) = P(E_0 \\cup E_1) = P(E_0) + P(E_1) = \\left(\\frac{5}{6}\\right)^{12} + C_{12}^{1} \\left(\\frac{1}{6}\\right)^{1} \\cdot \\left(\\frac{5}{6}\\right)^{11}. $$"
+  },
+  {
+    "bbox": [
+      96,
+      2207,
+      135,
+      2242
+    ],
+    "category": "Page-footer",
+    "text": "16"
+  }
+]

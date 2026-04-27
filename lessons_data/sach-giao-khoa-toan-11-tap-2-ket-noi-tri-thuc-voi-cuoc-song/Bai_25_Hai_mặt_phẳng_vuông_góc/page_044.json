@@ -1,0 +1,142 @@
+[
+  {
+    "bbox": [
+      148,
+      152,
+      1500,
+      296
+    ],
+    "category": "List-item",
+    "text": "7.13. Cho điểm S nằm ngoài mặt phẳng (P), có hình chiếu H trên (P). Với mỗi điểm M bất kí (không trùng H) trên mặt phẳng (P), ta gọi đoạn thẳng SM là đường xiên, đoạn thẳng HM là hình chiếu trên (P) của đường xiên đó. Chứng minh rằng:"
+  },
+  {
+    "bbox": [
+      234,
+      311,
+      1500,
+      406
+    ],
+    "category": "List-item",
+    "text": "a) Hai đường xiên SM và SM' bằng nhau khi và chỉ khi hai hình chiếu HM, HM' tương ứng của chúng bằng nhau;"
+  },
+  {
+    "bbox": [
+      234,
+      417,
+      1500,
+      462
+    ],
+    "category": "List-item",
+    "text": "b) Đường xiên SM lớn hơn đường xiên SM' nếu hình chiếu HM lớn hơn hình chiếu HM'."
+  },
+  {
+    "bbox": [
+      148,
+      477,
+      1500,
+      693
+    ],
+    "category": "List-item",
+    "text": "7.14. Trong một khoảng thời gian đâu kể từ khi cất cânh, máy bay bay theo một đường thẳng. Góc cất cânh của nó là góc giữa đường thẳng đó và mặt phẳng nằm ngang nơi cất cânh. Hai máy bay cất cânh và bay thẳng với cùng độ lớn vận tốc trong 5 phút đầu, với các góc cất cânh lần lượt là 10°, 15°. Hỏi sau 1 phút kể từ khi cất cânh, máy bay nào ở độ cao so với mặt đất (phẳng, nằm ngang) lớn hơn?"
+  },
+  {
+    "bbox": [
+      234,
+      709,
+      1500,
+      799
+    ],
+    "category": "Text",
+    "text": "Chú ý. độ cao của máy bay so với mặt đất là khoảng cách từ máy bay (coi là một điểm) đến hình chiếu của nó trên mặt đất."
+  },
+  {
+    "bbox": [
+      148,
+      818,
+      1500,
+      913
+    ],
+    "category": "List-item",
+    "text": "7.15. Hãy nêu cách đo góc giữa đường thẳng chứa tia sáng mặt trời và mặt phẳng nằm ngang tại một vị trí và một thời điểm."
+  },
+  {
+    "bbox": [
+      234,
+      929,
+      1500,
+      1162
+    ],
+    "category": "Text",
+    "text": "Chú ý. Góc giữa đường thẳng chứa tia sáng mặt trời lúc giữa trưa với mặt phẳng nằm ngang tại vị trí đó được gọi là góc mặt Trời. Giữa trưa là thời điểm ban ngày mà tâm mặt Trời thuộc mặt phẳng chứa kinh tuyến đi qua điểm đang xét. Góc mặt Trời ảnh hưởng tới sự hấpvisy nhiệt từ mặt Trời của Trái Đất, tạo nên các trong năm trên Trái Đất."
+  },
+  {
+    "bbox": [
+      221,
+      1176,
+      413,
+      1215
+    ],
+    "category": "Section-header",
+    "text": "Em có biết?"
+  },
+  {
+    "bbox": [
+      181,
+      1234,
+      1461,
+      1407
+    ],
+    "category": "Text",
+    "text": "Hai thời điểm được đề cập ở phần b trong Vận dụng ở trang 42 thuộc các ngày 22 tháng 6 và 22 tháng 12 trong năm (theo nationalgeographic.org), chúng tương ứng với thời điểm cực Bắc của Trái Đất nghiêng về phía mặt Trời và thời điểm cực Nam của Trái Đất nghiêng về phía mặt Trời như được mô tả trong Hình 7.43."
+  },
+  {
+    "bbox": [
+      181,
+      1424,
+      720,
+      1978
+    ],
+    "category": "Text",
+    "text": "Trong cả ngày 22 tháng 6 của năm, hình chiếu của trục Trái Đất trên mặt phẳng quỹ đạo (P) gần như chính là đường thẳng $\\Delta$ nối giữa tâm Trái Đất, tâm mặt Trời và cực Bắc của Trái Đất nghiêng về phía mặt Trời (H.7.43). Do đó, góc giữa trục Trái Đất và đường nối hai tâm xấp xỉ bằng 66,5°. Face khác, Face Trời chiếu sáng halfa Trái Đất được cắt bởi mặt phẳng vuông góc với $\\Delta$. Vì vậy, trong cả ngày 22 tháng 6, mặc dù Trái Đất quay quanh trục và di chuyển trên"
+  },
+  {
+    "bbox": [
+      181,
+      1976,
+      1461,
+      2148
+    ],
+    "category": "Text",
+    "text": "quỹ đạo, nhưng gần như toàn bộ vùng có vĩ độ Bắc lớn hơn 66,5° (phía bắc vòng Bắc Cực) luôn được Face Trời chiếu sáng. Điều này giúp em trả lời được câu hỏi trong phần mở đâu bài học này. Ta cũng có điều tương tự đối với vùng có vĩ độ lớn hơn 66,5° (phía nam vùng Nam Cực) trong ngày 22 tháng 12."
+  },
+  {
+    "bbox": [
+      741,
+      1415,
+      1465,
+      1918
+    ],
+    "category": "Picture",
+    "text": ""
+  },
+  {
+    "bbox": [
+      1044,
+      1934,
+      1176,
+      1966
+    ],
+    "category": "Caption",
+    "text": "Hình 7.43"
+  },
+  {
+    "bbox": [
+      1510,
+      2205,
+      1550,
+      2238
+    ],
+    "category": "Page-footer",
+    "text": "43"
+  }
+]

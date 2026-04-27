@@ -1,0 +1,312 @@
+[
+  {
+    "bbox": [
+      192,
+      208,
+      1437,
+      293
+    ],
+    "category": "Text",
+    "text": "Chú ý. Người ta chứng minh được kết quả trong HĐ2d đối với cả các trường hợp góc A là góc vuông hoặc nhọn."
+  },
+  {
+    "bbox": [
+      491,
+      336,
+      988,
+      376
+    ],
+    "category": "Text",
+    "text": "Định lí côsin. Trong tam giác ABC:"
+  },
+  {
+    "bbox": [
+      595,
+      378,
+      925,
+      415
+    ],
+    "category": "Formula",
+    "text": "$$ a^2 = b^2 + c^2 - 2bc \\cos A, $$"
+  },
+  {
+    "bbox": [
+      595,
+      421,
+      925,
+      458
+    ],
+    "category": "Formula",
+    "text": "$$ b^2 = c^2 + a^2 - 2ca \\cos B, $$"
+  },
+  {
+    "bbox": [
+      595,
+      463,
+      925,
+      500
+    ],
+    "category": "Formula",
+    "text": "$$ c^2 = a^2 + b^2 - 2ab \\cos C. $$"
+  },
+  {
+    "bbox": [
+      141,
+      522,
+      211,
+      594
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      224,
+      553,
+      1376,
+      594
+    ],
+    "category": "Text",
+    "text": "Định lí Pythagore có phải là một trường hợp đặc biệt của Định lí côsin hay không?"
+  },
+  {
+    "bbox": [
+      141,
+      623,
+      181,
+      665
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      183,
+      619,
+      909,
+      706
+    ],
+    "category": "Text",
+    "text": "Ví dụ 1. Cho tam giác ABC có $\\hat{A} = 120^\\circ$ và $AB = 5$, $AC = 8$. Tính độ dài cạnh BC."
+  },
+  {
+    "bbox": [
+      183,
+      712,
+      352,
+      750
+    ],
+    "category": "Text",
+    "text": "Giải (H.3.9)"
+  },
+  {
+    "bbox": [
+      183,
+      753,
+      840,
+      795
+    ],
+    "category": "Text",
+    "text": "Áp dụng Định lí côsin cho tam giác ABC, ta có:"
+  },
+  {
+    "bbox": [
+      187,
+      812,
+      923,
+      937
+    ],
+    "category": "Formula",
+    "text": "$$ \\begin{aligned} BC^2 &= AB^2 + AC^2 - 2AB \\cdot AC \\cdot \\cos 120^\\circ \\\\ &= 5^2 + 8^2 - 2 \\cdot 5 \\cdot 8 \\cdot \\left(-\\frac{1}{2}\\right) = 129. \\text{ Vậy } BC = \\sqrt{129}. \\end{aligned} $$"
+  },
+  {
+    "bbox": [
+      974,
+      721,
+      1465,
+      881
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      1158,
+      886,
+      1271,
+      916
+    ],
+    "category": "Caption",
+    "text": "Hình 3.9"
+  },
+  {
+    "bbox": [
+      141,
+      968,
+      181,
+      1008
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      183,
+      966,
+      1463,
+      1050
+    ],
+    "category": "Text",
+    "text": "Khám phá. Từ Định lí côsin, hãy viết các công thức tính $\\cos A$, $\\cos B$, $\\cos C$ theo độ dài các cạnh $a$, $b$, $c$ của tam giác ABC."
+  },
+  {
+    "bbox": [
+      141,
+      1069,
+      181,
+      1109
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      183,
+      1064,
+      1463,
+      1152
+    ],
+    "category": "Text",
+    "text": "Lpolation tập 1. Cho tam giác ABC có $AB = 5$, $AC = 8$ và $\\hat{A} = 45^\\circ$. Tính độ dài các cạnh và độ lớn các góc còn lại của tam giác."
+  },
+  {
+    "bbox": [
+      141,
+      1165,
+      181,
+      1205
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      183,
+      1161,
+      1463,
+      1246
+    ],
+    "category": "Text",
+    "text": "Trải nghiệm. Vẽ một tam giác ABC, sau đó đo độ dài các cạnh, số đo góc A và kiểm tra tính đúng đắn của Định lí côsin tại định A đối với tam giác đó."
+  },
+  {
+    "bbox": [
+      141,
+      1260,
+      181,
+      1300
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      183,
+      1256,
+      1229,
+      1300
+    ],
+    "category": "Text",
+    "text": "Vận dụng 1. Dùng Định lí côsin, tính khoảng cách được đề cập trong HĐ1b."
+  },
+  {
+    "bbox": [
+      183,
+      1354,
+      444,
+      1406
+    ],
+    "category": "Section-header",
+    "text": "## 2. ĐỊNH LÍ SIN"
+  },
+  {
+    "bbox": [
+      141,
+      1441,
+      181,
+      1481
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      183,
+      1439,
+      978,
+      1481
+    ],
+    "category": "Text",
+    "text": "HĐ3. Trong mỗi hình dưới đây, hãy tính $R$ theo $a$ và $\\sin A$."
+  },
+  {
+    "bbox": [
+      338,
+      1498,
+      747,
+      1894
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      530,
+      1913,
+      561,
+      1948
+    ],
+    "category": "Caption",
+    "text": "a)"
+  },
+  {
+    "bbox": [
+      892,
+      1488,
+      1322,
+      1894
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      1060,
+      1913,
+      1089,
+      1948
+    ],
+    "category": "Caption",
+    "text": "b)"
+  },
+  {
+    "bbox": [
+      765,
+      1937,
+      893,
+      1967
+    ],
+    "category": "Caption",
+    "text": "Hình 3.10"
+  },
+  {
+    "bbox": [
+      344,
+      2012,
+      1175,
+      2089
+    ],
+    "category": "Text",
+    "text": "Định lí sin. Trong tam giác ABC: $\\frac{a}{\\sin A} = \\frac{b}{\\sin B} = \\frac{c}{\\sin C} = 2R$."
+  },
+  {
+    "bbox": [
+      1475,
+      2154,
+      1511,
+      2185
+    ],
+    "category": "Page-footer",
+    "text": "39"
+  }
+]

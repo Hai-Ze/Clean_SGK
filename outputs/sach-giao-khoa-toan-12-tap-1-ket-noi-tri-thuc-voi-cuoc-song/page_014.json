@@ -1,0 +1,232 @@
+[
+  {
+    "bbox": [
+      107,
+      148,
+      836,
+      235
+    ],
+    "category": "Text",
+    "text": ">> **Ví dụ 7.** Tìm cực trị của hàm số $y = \\frac{x^2 - 2x + 9}{x - 2}$."
+  },
+  {
+    "bbox": [
+      151,
+      231,
+      218,
+      265
+    ],
+    "category": "Text",
+    "text": "Giải"
+  },
+  {
+    "bbox": [
+      151,
+      288,
+      676,
+      336
+    ],
+    "category": "Text",
+    "text": "Tập xác định của hàm số là $\\mathbb{R} \\setminus \\{2\\}$."
+  },
+  {
+    "bbox": [
+      151,
+      358,
+      1363,
+      470
+    ],
+    "category": "Formula",
+    "text": "$$\n\\text{Ta có: } y' = \\frac{(2x-2)(x-2) - (x^2-2x+9)}{(x-2)^2} = \\frac{x^2-4x-5}{(x-2)^2}; y' = 0 \\Leftrightarrow x = -1 \\text{ hoặc } x = 5.\n$$"
+  },
+  {
+    "bbox": [
+      151,
+      480,
+      636,
+      525
+    ],
+    "category": "Text",
+    "text": "Lập bảng biến thiên của hàm số:"
+  },
+  {
+    "bbox": [
+      225,
+      560,
+      1373,
+      768
+    ],
+    "category": "Table",
+    "text": "<table><tr><td>$x$</td><td>$-\\infty$</td><td>$-1$</td><td>$2$</td><td>$5$</td><td>$+\\infty$</td></tr><tr><td>$y'$</td><td>$+$</td><td>$0$</td><td>$-$</td><td>$-$</td><td>$0$</td><td>$+$</td></tr><tr><td>$y$</td><td>$-\\infty$</td><td>$-4$</td><td>$-\\infty$</td><td>$+\\infty$</td><td>$8$</td><td>$+\\infty$</td></tr></table>"
+  },
+  {
+    "bbox": [
+      151,
+      812,
+      532,
+      854
+    ],
+    "category": "Text",
+    "text": "Từ bảng biến thiên, ta có:"
+  },
+  {
+    "bbox": [
+      151,
+      869,
+      881,
+      915
+    ],
+    "category": "Text",
+    "text": "Hàm số đạt cực đại tại $x = -1$ và $y_{CD} = y(-1) = -4$."
+  },
+  {
+    "bbox": [
+      151,
+      928,
+      838,
+      974
+    ],
+    "category": "Text",
+    "text": "Hàm số đạt cực tiểu tại $x = 5$ và $y_{CT} = y(5) = 8$."
+  },
+  {
+    "bbox": [
+      107,
+      991,
+      754,
+      1072
+    ],
+    "category": "Text",
+    "text": ">> **Ví dụ 8.** Tìm cực trị của hàm số $y = \\frac{x+1}{x-1}$."
+  },
+  {
+    "bbox": [
+      151,
+      1086,
+      218,
+      1120
+    ],
+    "category": "Text",
+    "text": "Giải"
+  },
+  {
+    "bbox": [
+      151,
+      1143,
+      673,
+      1190
+    ],
+    "category": "Text",
+    "text": "Tập xác định của hàm số là $\\mathbb{R} \\setminus \\{1\\}$."
+  },
+  {
+    "bbox": [
+      151,
+      1213,
+      932,
+      1315
+    ],
+    "category": "Formula",
+    "text": "$$\n\\text{Ta có: } y' = \\frac{(x-1)-(x+1)}{(x-1)^2} = \\frac{-2}{(x-1)^2} < 0, \\text{ với mọi } x \\neq 1.\n$$"
+  },
+  {
+    "bbox": [
+      151,
+      1326,
+      636,
+      1371
+    ],
+    "category": "Text",
+    "text": "Lập bảng biến thiên của hàm số:"
+  },
+  {
+    "bbox": [
+      261,
+      1402,
+      1383,
+      1648
+    ],
+    "category": "Table",
+    "text": "<table><tr><td>$x$</td><td>$-\\infty$</td><td>$1$</td><td>$+\\infty$</td></tr><tr><td>$y'$</td><td>$-$</td><td>$-$</td><td>$-$</td></tr><tr><td>$y$</td><td>$1$</td><td>$-\\infty$</td><td>$+\\infty$</td><td>$1$</td></tr></table>"
+  },
+  {
+    "bbox": [
+      151,
+      1671,
+      902,
+      1715
+    ],
+    "category": "Text",
+    "text": "Từ bảng biến thiên suy ra hàm số không có cực trị."
+  },
+  {
+    "bbox": [
+      107,
+      1752,
+      805,
+      1797
+    ],
+    "category": "Text",
+    "text": ">> **Lpolation tập 5.** Tìm cực trị của các hàm số sau:"
+  },
+  {
+    "bbox": [
+      151,
+      1822,
+      422,
+      1866
+    ],
+    "category": "Formula",
+    "text": "a) $y = x^4 - 3x^2 + 1$;"
+  },
+  {
+    "bbox": [
+      810,
+      1801,
+      1092,
+      1888
+    ],
+    "category": "Formula",
+    "text": "b) $y = \\frac{-x^2 + 2x - 1}{x + 2}$."
+  },
+  {
+    "bbox": [
+      107,
+      1911,
+      1501,
+      2052
+    ],
+    "category": "Text",
+    "text": ">> **Vận dụng 2.** Một vật được phóng thẳng đứng lên trên từ độ cao 2 m với vận tốc ban đầu là 24,5 m/s. Trong Vật lí, ta biết rằng khi bỏ qua sức cản của không khí thì độ cao $h$ (mét) của vật sau $t$ (giây) được cho bởi công thức"
+  },
+  {
+    "bbox": [
+      661,
+      2068,
+      986,
+      2110
+    ],
+    "category": "Formula",
+    "text": "$$\nh(t) = 2 + 24,5t - 4,9t^2.\n$$"
+  },
+  {
+    "bbox": [
+      151,
+      2123,
+      875,
+      2167
+    ],
+    "category": "Text",
+    "text": "Hỏi tại thời điểm nào thì vật đạt độ cao lớn nhất?"
+  },
+  {
+    "bbox": [
+      97,
+      2211,
+      134,
+      2244
+    ],
+    "category": "Page-footer",
+    "text": "12"
+  }
+]

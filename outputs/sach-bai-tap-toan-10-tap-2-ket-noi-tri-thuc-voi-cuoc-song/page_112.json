@@ -1,0 +1,152 @@
+[
+  {
+    "bbox": [
+      553,
+      181,
+      1455,
+      271
+    ],
+    "category": "Page-header",
+    "text": "CHƯƠNG VIII – ĐẠI SỐ TỔ HỢP"
+  },
+  {
+    "bbox": [
+      178,
+      338,
+      875,
+      417
+    ],
+    "category": "Section-header",
+    "text": "BÀI 23. QUY TẮC ĐẾM"
+  },
+  {
+    "bbox": [
+      137,
+      475,
+      1455,
+      614
+    ],
+    "category": "List-item",
+    "text": "8.1. Để có một combo, khách hàng cần chọn bánh mì và chọn nước ngọt. Có 5 cách chọn bánh mì và 4 cách chọn nước ngọt. Theo quy tắc nhân, số các loại combo khác nhau là: $5 \\cdot 4 = 20$."
+  },
+  {
+    "bbox": [
+      137,
+      648,
+      1455,
+      837
+    ],
+    "category": "List-item",
+    "text": "8.2. Một khán giả có thể vào phòng chiếu phim bằng một cửa đi vào bất kì, do đó có 4 cách đi vào phòng chiếu phim. Sau khi vào phòng, khán giả có thể đi ra khỏi phòng bằng một cửa đi ra bất kì, như vậy, khán giả có 2 cách đi ra. Vì thế, theo quy tắc nhân, số cách mà một khán giả đi vào phòng rồi sau đó ra về là:"
+  },
+  {
+    "bbox": [
+      673,
+      866,
+      923,
+      910
+    ],
+    "category": "Formula",
+    "text": "$$\n4 \\cdot 2 = 8 \\text{ (cách).}\n$$"
+  },
+  {
+    "bbox": [
+      137,
+      945,
+      1455,
+      1129
+    ],
+    "category": "List-item",
+    "text": "8.3. Để chọn mẫu áo, câu lạc bộ cần thực hiện việc lựa chọn các mục:型式 áo, chất liệu, hoạ tiết và màu áo. Có 2 cách chọn型式 áo, 4 cách chọn chất liệu áo, 5 cách chọn hoạ tiết và 7 cách chọn màu áo. Vì thế, theo quy tắc nhân, số cách chọn mẫu áo là:"
+  },
+  {
+    "bbox": [
+      605,
+      1162,
+      984,
+      1207
+    ],
+    "category": "Formula",
+    "text": "$$\n2 \\cdot 4 \\cdot 5 \\cdot 7 = 280 \\text{ (cách).}\n$$"
+  },
+  {
+    "bbox": [
+      137,
+      1247,
+      1455,
+      1452
+    ],
+    "category": "List-item",
+    "text": "8.4. Mỗi số thuê bao đầu số 081 của nhà mạng đó có dạng 081abcdefg, trong đó mỗi kí hiệu a,b,c,d,e,f,g có thể là bất kì 1 trong các chữ số 0; 1; 2; 3; 4; 5; 6; 7; 8; 9. Như vậy, theo quy tắc nhân thì số các thuê bao có đầu số 081 là:"
+  },
+  {
+    "bbox": [
+      487,
+      1485,
+      1105,
+      1536
+    ],
+    "category": "Formula",
+    "text": "$$\n10^7 = 10\\,000\\,000 \\text{ (số)} = 10 \\text{ (triệu số).}\n$$"
+  },
+  {
+    "bbox": [
+      202,
+      1562,
+      1455,
+      1656
+    ],
+    "category": "Text",
+    "text": "Tương tự, số các thuê bao của mỗi đầu số 082, 083, 084, 085, 088, 091 và 094 cũng là 10 triệu."
+  },
+  {
+    "bbox": [
+      202,
+      1675,
+      1361,
+      1724
+    ],
+    "category": "Text",
+    "text": "Như vậy, theo quy tắc cộng thì kho số thuê bao của nhà mạng có tất cả"
+  },
+  {
+    "bbox": [
+      428,
+      1741,
+      1232,
+      1788
+    ],
+    "category": "Formula",
+    "text": "$$\n10 + 10 + 10 + 10 + 10 + 10 + 10 + 10 = 80 \\text{ (triệu số).}\n$$"
+  },
+  {
+    "bbox": [
+      202,
+      1808,
+      1455,
+      1903
+    ],
+    "category": "Text",
+    "text": "Do đó, nếu không có thêm các đầu số mới và không thu hồi các thuê bao đã cấp thì nhà mạng đó còn có thể cấp cho"
+  },
+  {
+    "bbox": [
+      591,
+      1926,
+      1064,
+      1971
+    ],
+    "category": "Formula",
+    "text": "$$\n80 - 35 = 45 \\text{ (triệu thuê bao).}\n$$"
+  },
+  {
+    "bbox": [
+      1398,
+      2158,
+      1448,
+      2189
+    ],
+    "category": "Page-footer",
+    "text": "111"
+  }
+]

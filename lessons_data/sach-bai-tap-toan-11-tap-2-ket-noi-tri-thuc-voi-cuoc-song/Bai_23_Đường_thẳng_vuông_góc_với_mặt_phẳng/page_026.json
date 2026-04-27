@@ -1,0 +1,132 @@
+[
+  {
+    "bbox": [
+      117,
+      147,
+      289,
+      184
+    ],
+    "category": "Text",
+    "text": "**Giải.** (H.7.2)"
+  },
+  {
+    "bbox": [
+      152,
+      196,
+      851,
+      514
+    ],
+    "category": "Text",
+    "text": "Ta có tam giác $SAC$ vuông tại $S$ và $O$ là trung điểm của $AC$ nên $SO = \\frac{1}{2}AC$. Ta lại có $ABCD$ là hình chữ nhật nên $AC = BD$, suy ra $SO = \\frac{1}{2}BD$, mà $O$ là trung điểm của $BD$ nên tam giác $SBD$ vuông tại $S$ hay $SD \\perp SB$. Vì $OM \\parallel SD$ và $SD \\perp SB$ nên $OM \\perp SB$."
+  },
+  {
+    "bbox": [
+      868,
+      209,
+      1227,
+      473
+    ],
+    "category": "Picture",
+    "text": ""
+  },
+  {
+    "bbox": [
+      980,
+      485,
+      1086,
+      512
+    ],
+    "category": "Caption",
+    "text": "Hình 7.2"
+  },
+  {
+    "bbox": [
+      114,
+      540,
+      1231,
+      655
+    ],
+    "category": "Text",
+    "text": "**Ví dụ 3.** Tháp Phước Duyên ở Chùa Thiên Mụ (Huế) cao bảy tầng, sàn của mỗi tầng đều là hình bát giác đều. Hãy tính góc giữa hai cạnh $AB$ và $CD$ được thể hiện trên hình sau:"
+  },
+  {
+    "bbox": [
+      493,
+      668,
+      891,
+      1084
+    ],
+    "category": "Picture",
+    "text": ""
+  },
+  {
+    "bbox": [
+      117,
+      1109,
+      289,
+      1146
+    ],
+    "category": "Text",
+    "text": "**Giải.** (H.7.3)"
+  },
+  {
+    "bbox": [
+      152,
+      1157,
+      860,
+      1361
+    ],
+    "category": "Text",
+    "text": "Ta có: $CD \\parallel EF$ nên $(AB, CD) = (AB, EF)$, với $AB, EF$ là hai cạnh của một hình bát giác đều. Góc ngoài của một bát giác đều bằng $\\frac{360^\\circ}{8} = 45^\\circ$ nên $(AB, EF) = 90^\\circ$, suy ra $(AB, CD) = 90^\\circ$."
+  },
+  {
+    "bbox": [
+      880,
+      1116,
+      1225,
+      1445
+    ],
+    "category": "Picture",
+    "text": ""
+  },
+  {
+    "bbox": [
+      995,
+      1468,
+      1101,
+      1496
+    ],
+    "category": "Caption",
+    "text": "Hình 7.3"
+  },
+  {
+    "bbox": [
+      117,
+      1556,
+      289,
+      1596
+    ],
+    "category": "Section-header",
+    "text": "## C – Bios"
+  },
+  {
+    "bbox": [
+      117,
+      1620,
+      1231,
+      1731
+    ],
+    "category": "List-item",
+    "text": "7.1. Cho hình chóp $S.ABCD$ có đáy $ABCD$ là hình bình hành, tam giác $SAD$ là tam giác đều và $M$ là trung điểm của cạnh $AD$. Tính góc giữa hai đường thẳng $BC$ và $SA$; $BC$ và $SM$."
+  },
+  {
+    "bbox": [
+      1195,
+      1803,
+      1231,
+      1831
+    ],
+    "category": "Page-footer",
+    "text": "25"
+  }
+]

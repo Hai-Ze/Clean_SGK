@@ -1,0 +1,261 @@
+[
+  {
+    "bbox": [
+      106,
+      168,
+      1013,
+      267
+    ],
+    "category": "Section-header",
+    "text": "### HĐ2. NHận biết mối quan hệ giữa tính đơn điệu và dấu của đạo hàm"
+  },
+  {
+    "bbox": [
+      148,
+      305,
+      1011,
+      462
+    ],
+    "category": "Formula",
+    "text": "$$ \\text{Xét hàm số } y = \\begin{cases} -x & \\text{nếu } x < -1 \\\\ 1 & \\text{nếu } -1 \\le x \\le 1 \\\\ x & \\text{nếu } x > 1 \\end{cases} $$"
+  },
+  {
+    "bbox": [
+      1062,
+      138,
+      1526,
+      449
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      1226,
+      476,
+      1347,
+      508
+    ],
+    "category": "Caption",
+    "text": "Hình 1.6"
+  },
+  {
+    "bbox": [
+      150,
+      529,
+      1500,
+      673
+    ],
+    "category": "List-item",
+    "text": "a) Xét dấu đạo hàm của hàm số trên các khoảng $(-\\infty; -1)$, $(1; +\\infty)$. Nêu nhận xét về mối quan hệ giữa tính đồng biến, nghịch biến và dấu đạo hàm của hàm số trên mỗi khoảng này."
+  },
+  {
+    "bbox": [
+      150,
+      693,
+      1125,
+      740
+    ],
+    "category": "List-item",
+    "text": "b) Có nhận xét gì về đạo hàm $y'$ và hàm số $y$ trên khoảng $(-1; 1)$?"
+  },
+  {
+    "bbox": [
+      150,
+      761,
+      276,
+      808
+    ],
+    "category": "Section-header",
+    "text": "### ĐỊNH LÍ"
+  },
+  {
+    "bbox": [
+      285,
+      841,
+      982,
+      884
+    ],
+    "category": "Text",
+    "text": "Cho hàm số $y = f(x)$ có đạo hàm trên khoảng $K$."
+  },
+  {
+    "bbox": [
+      285,
+      903,
+      1321,
+      949
+    ],
+    "category": "List-item",
+    "text": "a) Nếu $f'(x) > 0$ với mọi $x \\in K$ thì hàm số $f(x)$ đồng biến trên khoảng $K$."
+  },
+  {
+    "bbox": [
+      285,
+      967,
+      1347,
+      1012
+    ],
+    "category": "List-item",
+    "text": "b) Nếu $f'(x) < 0$ với mọi $x \\in K$ thì hàm số $f(x)$ nghịch biến trên khoảng $K$."
+  },
+  {
+    "bbox": [
+      150,
+      1048,
+      247,
+      1089
+    ],
+    "category": "Section-header",
+    "text": "### Chú ý"
+  },
+  {
+    "bbox": [
+      150,
+      1102,
+      1499,
+      1196
+    ],
+    "category": "List-item",
+    "text": "- Định lí trên vẫn đúng trong trường hợp $f'(x)$ bằng 0 tại một số hữu hạn điểm trong khoảng $K$."
+  },
+  {
+    "bbox": [
+      150,
+      1207,
+      1499,
+      1301
+    ],
+    "category": "List-item",
+    "text": "- Người ta chứng minh được rằng, nếu $f'(x) = 0$ với mọi $x \\in K$ thì hàm số $f(x)$ không đổi trên khoảng $K$."
+  },
+  {
+    "bbox": [
+      106,
+      1333,
+      1378,
+      1379
+    ],
+    "category": "Section-header",
+    "text": "### Ví dụ 2. Tìm các khoảng đồng biến, khoảng nghịch biến của hàm số $y = x^2 - 4x + 2$."
+  },
+  {
+    "bbox": [
+      150,
+      1394,
+      218,
+      1429
+    ],
+    "category": "Section-header",
+    "text": "####"
+  },
+  {
+    "bbox": [
+      150,
+      1448,
+      599,
+      1491
+    ],
+    "category": "Text",
+    "text": "Tập xác định của hàm số là $\\mathbb{R}$."
+  },
+  {
+    "bbox": [
+      150,
+      1509,
+      1066,
+      1555
+    ],
+    "category": "Text",
+    "text": "Ta có: $y' = 2x - 4$; $y' > 0$ với $x \\in (2; +\\infty)$; $y' < 0$ với $x \\in (-\\infty; 2)$."
+  },
+  {
+    "bbox": [
+      150,
+      1569,
+      1326,
+      1617
+    ],
+    "category": "Text",
+    "text": "Do đó, hàm số đồng biến trên khoảng $(2; +\\infty)$, nghịch biến trên khoảng $(-\\infty; 2)$."
+  },
+  {
+    "bbox": [
+      106,
+      1645,
+      1453,
+      1691
+    ],
+    "category": "Section-header",
+    "text": "### Lpolation tập 2. Tìm các khoảng đồng biến, khoảng nghịch biến của hàm số $y = -x^2 + 2x + 3$."
+  },
+  {
+    "bbox": [
+      150,
+      1731,
+      1119,
+      1786
+    ],
+    "category": "Section-header",
+    "text": "### b) Sử dụng bảng biến thiên xét tính đơn điệu của hàm số"
+  },
+  {
+    "bbox": [
+      106,
+      1803,
+      1041,
+      1849
+    ],
+    "category": "Section-header",
+    "text": "### HĐ3. Xét tính đơn điệu của hàm số bằng bảng biến thiên"
+  },
+  {
+    "bbox": [
+      150,
+      1873,
+      741,
+      1918
+    ],
+    "category": "Text",
+    "text": "Cho hàm số $y = f(x) = x^3 - 3x^2 + 2x + 1$."
+  },
+  {
+    "bbox": [
+      150,
+      1942,
+      932,
+      1987
+    ],
+    "category": "List-item",
+    "text": "a) Tính đạo hàm $f'(x)$ và tìm các điểm $x$ mà $f'(x) = 0$."
+  },
+  {
+    "bbox": [
+      150,
+      2012,
+      1499,
+      2108
+    ],
+    "category": "List-item",
+    "text": "b) Lập bảng biến thiên của hàm số, tức là lập bảng thể hiện dấu của đạo hàm và sự đồng biến, nghịch biến của hàm số trên các khoảng tương ứng."
+  },
+  {
+    "bbox": [
+      150,
+      2132,
+      1077,
+      2177
+    ],
+    "category": "List-item",
+    "text": "c) Nêu kết luận về khoảng đồng biến, nghịch biến của hàm số."
+  },
+  {
+    "bbox": [
+      1518,
+      2211,
+      1541,
+      2243
+    ],
+    "category": "Page-footer",
+    "text": "7"
+  }
+]

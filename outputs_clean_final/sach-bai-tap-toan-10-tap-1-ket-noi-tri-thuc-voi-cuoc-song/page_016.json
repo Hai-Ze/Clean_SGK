@@ -1,0 +1,192 @@
+[
+  {
+    "bbox": [
+      142,
+      181,
+      579,
+      225
+    ],
+    "category": "Text",
+    "text": "1.37. Cho hai tập hợp sau:"
+  },
+  {
+    "bbox": [
+      446,
+      248,
+      1167,
+      294
+    ],
+    "category": "Formula",
+    "text": "$$ A = \\{x \\in \\mathbb{R} \\mid |x| \\le 4\\}; B = \\{x \\in \\mathbb{R} \\mid -3 < x \\le 8\\}. $$"
+  },
+  {
+    "bbox": [
+      187,
+      309,
+      990,
+      358
+    ],
+    "category": "Text",
+    "text": "a) Viết hai tập hợp trên dưới dạng khoảng, đoạn."
+  },
+  {
+    "bbox": [
+      187,
+      376,
+      980,
+      421
+    ],
+    "category": "Text",
+    "text": "b) Xác định các tập hợp sau: $A \\cap B$; $A \\setminus B$; $B \\setminus A$."
+  },
+  {
+    "bbox": [
+      142,
+      448,
+      1485,
+      547
+    ],
+    "category": "Text",
+    "text": "1.38. Cho hai tập hợp $A = [a; 5]$ và $B = [-2; 3]$, với $a < 5$. Số $a$ cần thoả mãn điều kiện gì để $A \\cap B = \\emptyset$?"
+  },
+  {
+    "bbox": [
+      142,
+      577,
+      587,
+      622
+    ],
+    "category": "Text",
+    "text": "1.39. Cho các tập hợp sau:"
+  },
+  {
+    "bbox": [
+      187,
+      637,
+      860,
+      685
+    ],
+    "category": "Formula",
+    "text": "$$ A = \\{x \\mid x \\text{ là số nguyên tố và } 20 \\le x \\le 30\\}; $$"
+  },
+  {
+    "bbox": [
+      187,
+      702,
+      819,
+      748
+    ],
+    "category": "Formula",
+    "text": "$$ B = \\{x \\mid x \\text{ là bội của 18 và } 20 \\le x \\le 30\\}; $$"
+  },
+  {
+    "bbox": [
+      187,
+      771,
+      1475,
+      822
+    ],
+    "category": "Text",
+    "text": "C là tập hợp các nghiệm nguyên dương của phương trình $x^3 - 52x^2 + 667x = 0$."
+  },
+  {
+    "bbox": [
+      187,
+      835,
+      1482,
+      885
+    ],
+    "category": "Text",
+    "text": "Hãy điền Đ vào ô trống nếumệnh đề đúng, điền S vào ô trống nếumệnh đề sai."
+  },
+  {
+    "bbox": [
+      187,
+      895,
+      461,
+      956
+    ],
+    "category": "List-item",
+    "text": "a) $25 \\in A$ ☐;"
+  },
+  {
+    "bbox": [
+      662,
+      895,
+      923,
+      956
+    ],
+    "category": "List-item",
+    "text": "b) $A \\subset B$ ☐;"
+  },
+  {
+    "bbox": [
+      1156,
+      895,
+      1389,
+      956
+    ],
+    "category": "List-item",
+    "text": "c) $A = C$ ☐."
+  },
+  {
+    "bbox": [
+      142,
+      990,
+      1485,
+      1134
+    ],
+    "category": "Text",
+    "text": "1.40. Lớp 10A có 40 học sinh, trong đó có 20 học sinh thích môn Ngữ văn, 18 học sinh thích môn Toán, 4 học sinh thích cả hai môn Ngữ văn và Toán. Hỏi có bao nhiêu học sinh không thích môn nào trong hai môn Ngữ văn và Toán?"
+  },
+  {
+    "bbox": [
+      142,
+      1161,
+      1485,
+      1309
+    ],
+    "category": "Text",
+    "text": "1.41. Thống kê tại một trung tâm mua sắm gồm 46 cửa hàng, với 26 cửa hàng có bán quần áo, 16 cửa hàng có bán giày và 34 cửa hàng bán ít nhất một trong hai mặt hàng này. Hỏi:"
+  },
+  {
+    "bbox": [
+      187,
+      1323,
+      1036,
+      1371
+    ],
+    "category": "Text",
+    "text": "a) Có bao nhiêu cửa hàng bán cả quần áo và giày?"
+  },
+  {
+    "bbox": [
+      187,
+      1386,
+      1378,
+      1434
+    ],
+    "category": "Text",
+    "text": "b) Có bao nhiêu cửa hàng chỉ bán một trong hai loại quần áo hoặc giày?"
+  },
+  {
+    "bbox": [
+      187,
+      1451,
+      1241,
+      1498
+    ],
+    "category": "Text",
+    "text": "c) Có bao nhiêu cửa hàng không bán cả hai loại hàng hoá trên?"
+  },
+  {
+    "bbox": [
+      1442,
+      2197,
+      1485,
+      2230
+    ],
+    "category": "Page-footer",
+    "text": "15"
+  }
+]

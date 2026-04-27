@@ -1,0 +1,280 @@
+[
+  {
+    "bbox": [
+      182,
+      205,
+      537,
+      252
+    ],
+    "category": "Section-header",
+    "text": "## b. Mệnh đề chứa biến"
+  },
+  {
+    "bbox": [
+      182,
+      269,
+      856,
+      312
+    ],
+    "category": "Text",
+    "text": "Xét câu “$n$ chia hết cho 2” (với $n$ là số tự nhiên)."
+  },
+  {
+    "bbox": [
+      182,
+      329,
+      1439,
+      372
+    ],
+    "category": "Text",
+    "text": "Ta chưa known định được tính đúng sai của câu này, do đó nó chưa phải là một mệnh đề."
+  },
+  {
+    "bbox": [
+      182,
+      388,
+      1459,
+      432
+    ],
+    "category": "Text",
+    "text": "Tuy nhiên, nếu thay $n$ bằng số tự nhiên cụ thể thì câu này cho ta một mệnh đề. Chẳng hạn:"
+  },
+  {
+    "bbox": [
+      182,
+      448,
+      1153,
+      491
+    ],
+    "category": "List-item",
+    "text": "- Với $n = 5$ ta được mệnh đề “5 chia hết cho 2”. Đây là mệnh đề sai."
+  },
+  {
+    "bbox": [
+      182,
+      507,
+      1218,
+      551
+    ],
+    "category": "List-item",
+    "text": "- Với $n = 10$ ta được mệnh đề “10 chia hết cho 2”. Đây là mệnh đề đúng."
+  },
+  {
+    "bbox": [
+      182,
+      567,
+      1039,
+      610
+    ],
+    "category": "Text",
+    "text": "Ta nói rằng câu “$n$ chia hết cho 2” là một mệnh đề chứa biến."
+  },
+  {
+    "bbox": [
+      142,
+      606,
+      212,
+      675
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      223,
+      625,
+      1465,
+      707
+    ],
+    "category": "Text",
+    "text": "Xét câu “$x > 5$”. Hãy tìm hai giá trị thực của $x$ để từ câu đã cho, ta nhận được một mệnh đề đúng và một mệnh đề sai."
+  },
+  {
+    "bbox": [
+      182,
+      784,
+      592,
+      842
+    ],
+    "category": "Section-header",
+    "text": "## 2. MỆNH ĐỀ PHỦ ĐỊNH"
+  },
+  {
+    "bbox": [
+      142,
+      884,
+      742,
+      926
+    ],
+    "category": "Text",
+    "text": "» HĐ2. Quan sát biển báo trong hình bên."
+  },
+  {
+    "bbox": [
+      182,
+      941,
+      750,
+      1025
+    ],
+    "category": "Text",
+    "text": "Khoa nói: “Đây là biển báo đường dành cho người đi bộ”."
+  },
+  {
+    "bbox": [
+      182,
+      1038,
+      716,
+      1081
+    ],
+    "category": "Text",
+    "text": "An không đồng ý với ý kiến của Khoa."
+  },
+  {
+    "bbox": [
+      182,
+      1094,
+      750,
+      1178
+    ],
+    "category": "Text",
+    "text": "Hãy phát biểu ý kiến của An dưới dạng một mệnh đề."
+  },
+  {
+    "bbox": [
+      182,
+      1201,
+      1465,
+      1287
+    ],
+    "category": "Text",
+    "text": "Để phủ định một mệnh đề $P$, người ta thường thêm (hoặc bớt) từ “không” hoặc “không phải” vào trước vị ngữ của mệnh đề $P$. Ta kí hiệu mệnh đề phủ định của mệnh đề $P$ là $\\overline{P}$."
+  },
+  {
+    "bbox": [
+      790,
+      784,
+      1484,
+      1166
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      204,
+      1338,
+      1445,
+      1435
+    ],
+    "category": "Text",
+    "text": "Mệnh đề $P$ và mệnh đề $\\overline{P}$ là hai phát biểu trái nhau. Nếu $P$ đúng thì $\\overline{P}$ sai, còn nếu $P$ sai thì $\\overline{P}$ đúng."
+  },
+  {
+    "bbox": [
+      142,
+      1478,
+      1011,
+      1520
+    ],
+    "category": "Text",
+    "text": "» Ví dụ 2. Phát biểu mệnh đề phủ định của mỗi mệnh đề sau:"
+  },
+  {
+    "bbox": [
+      182,
+      1537,
+      574,
+      1579
+    ],
+    "category": "Text",
+    "text": "$P$: “17 là số chính phương”;"
+  },
+  {
+    "bbox": [
+      182,
+      1598,
+      766,
+      1640
+    ],
+    "category": "Text",
+    "text": "$Q$: “Hình không phải là hình lăng trụ”."
+  },
+  {
+    "bbox": [
+      182,
+      1659,
+      249,
+      1693
+    ],
+    "category": "Text",
+    "text": "Giải"
+  },
+  {
+    "bbox": [
+      182,
+      1708,
+      1123,
+      1752
+    ],
+    "category": "Text",
+    "text": "Mệnh đề phủ định của $P$ là $\\overline{P}$: “17 không phải là số chính phương”."
+  },
+  {
+    "bbox": [
+      182,
+      1760,
+      992,
+      1804
+    ],
+    "category": "Text",
+    "text": "Mệnh đề phủ định của $Q$ là $\\overline{Q}$: “Hình là hình lăng trụ”."
+  },
+  {
+    "bbox": [
+      142,
+      1823,
+      1465,
+      1907
+    ],
+    "category": "Text",
+    "text": "» Lpolation tập 2. Phát biểu mệnh đề phủ định của mỗi mệnh đề sau và xác định tính đúng sai của mệnh đề phủ định đó."
+  },
+  {
+    "bbox": [
+      182,
+      1918,
+      541,
+      1957
+    ],
+    "category": "Text",
+    "text": "$P$: “2 022 chia hết cho 5”;"
+  },
+  {
+    "bbox": [
+      182,
+      1970,
+      803,
+      2013
+    ],
+    "category": "Text",
+    "text": "$Q$: “Bất phương trình $2x + 1 > 0$ có nghiệm”."
+  },
+  {
+    "bbox": [
+      142,
+      2036,
+      1465,
+      2122
+    ],
+    "category": "Text",
+    "text": "» Vận dụng. Cho mệnh đề $Q$: “Châu Á là châu lục có diện tích lớn nhất trên thế giới”. Phát biểu mệnh đề phủ định $\\overline{Q}$ và xác định tính đúng sai của hai mệnh đề $Q$ và $\\overline{Q}$."
+  },
+  {
+    "bbox": [
+      1484,
+      2153,
+      1505,
+      2185
+    ],
+    "category": "Page-footer",
+    "text": "7"
+  }
+]

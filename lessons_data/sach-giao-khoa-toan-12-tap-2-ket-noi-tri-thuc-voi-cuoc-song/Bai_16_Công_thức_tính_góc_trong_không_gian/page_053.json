@@ -1,0 +1,272 @@
+[
+  {
+    "bbox": [
+      98,
+      161,
+      1033,
+      247
+    ],
+    "category": "Section-header",
+    "text": "Ví dụ 1. Trong không gian Oxyz, tính góc giữa hai đường thẳng:"
+  },
+  {
+    "bbox": [
+      330,
+      255,
+      832,
+      403
+    ],
+    "category": "Formula",
+    "text": "$$ \\Delta: \\begin{cases} x = 1 + t \\\\ y = -1 + t \\\\ z = 3 \\end{cases} \\text{ và } \\Delta': \\begin{cases} x = 1 + 2s \\\\ y = -2 + 2s \\\\ z = 4 + s. \\end{cases} $$"
+  },
+  {
+    "bbox": [
+      142,
+      394,
+      209,
+      429
+    ],
+    "category": "Text",
+    "text": "Giải"
+  },
+  {
+    "bbox": [
+      142,
+      449,
+      1033,
+      537
+    ],
+    "category": "Text",
+    "text": "Hai đường thẳng $\\Delta$ và $\\Delta'$ tương ứng có các vecto chỉ phương $\\vec{u} = (1; 1; 0)$, $\\vec{u}' = (2; 2; 1)$. Khi đó:"
+  },
+  {
+    "bbox": [
+      154,
+      543,
+      1015,
+      645
+    ],
+    "category": "Formula",
+    "text": "$$ \\cos(\\Delta, \\Delta') = |\\cos(\\vec{u}, \\vec{u}')| = \\frac{|1 \\cdot 2 + 1 \\cdot 2 + 0 \\cdot 1|}{\\sqrt{1^2 + 1^2 + 0^2} \\cdot \\sqrt{2^2 + 2^2 + 1^2}} = \\frac{2\\sqrt{2}}{3}. $$"
+  },
+  {
+    "bbox": [
+      142,
+      657,
+      424,
+      700
+    ],
+    "category": "Text",
+    "text": "Vậy $(\\Delta, \\Delta') \\approx 19,5^\\circ$."
+  },
+  {
+    "bbox": [
+      1081,
+      218,
+      1459,
+      399
+    ],
+    "category": "Text",
+    "text": "Trong bài học này, nếu không nói gì thêm, ta quy ước tính góc theo đơn vị độ và làm tròn đến chữ số thập phân thứ nhất."
+  },
+  {
+    "bbox": [
+      1208,
+      452,
+      1389,
+      611
+    ],
+    "category": "Picture",
+    "text": ""
+  },
+  {
+    "bbox": [
+      107,
+      732,
+      1246,
+      777
+    ],
+    "category": "Section-header",
+    "text": "Lpolation tập 1. Trong không gian Oxyz, tính góc giữa trục Oz và đường thẳng"
+  },
+  {
+    "bbox": [
+      653,
+      791,
+      987,
+      873
+    ],
+    "category": "Formula",
+    "text": "$$ \\Delta: \\frac{x-3}{1} = \\frac{y+1}{2} = \\frac{z-1}{-2}. $$"
+  },
+  {
+    "bbox": [
+      150,
+      923,
+      1246,
+      978
+    ],
+    "category": "Section-header",
+    "text": "2. CÔNG THỨC TÍNH GÓC GIỮA ĐƯỜNG THỂNG VÀ MẠT PHẢNG"
+  },
+  {
+    "bbox": [
+      107,
+      997,
+      1157,
+      1087
+    ],
+    "category": "Section-header",
+    "text": "HĐ2. Tìm mối quan hệ của góc giữa đường thẳng và mặt phẳng với góc giữa vecto chỉ phương và vecto pháp tuyến tương ứng"
+  },
+  {
+    "bbox": [
+      150,
+      1101,
+      1159,
+      1232
+    ],
+    "category": "Text",
+    "text": "Trong không gian Oxyz, cho đường thẳng $\\Delta$ và mặt phẳng ($P$). Xét $\\vec{u} = (a; b; c)$ là một vecto chỉ phương của $\\Delta$ và $\\vec{n} = (A; B; C)$ (với giá $\\Delta'$) là một vecto pháp tuyến của ($P$). (H.5.35)"
+  },
+  {
+    "bbox": [
+      150,
+      1247,
+      965,
+      1292
+    ],
+    "category": "List-item",
+    "text": "a) Hãy tìm mối quan hệ giữa các góc $(\\Delta, (P))$ và $(\\Delta, \\Delta')$."
+  },
+  {
+    "bbox": [
+      150,
+      1304,
+      1098,
+      1356
+    ],
+    "category": "List-item",
+    "text": "b) Có nhận xét gì về mối quan hệ giữa $\\sin(\\Delta, \\Delta')$ và $|\\cos(\\vec{u}, \\vec{n})|$?"
+  },
+  {
+    "bbox": [
+      1177,
+      1000,
+      1507,
+      1304
+    ],
+    "category": "Picture",
+    "text": ""
+  },
+  {
+    "bbox": [
+      1274,
+      1314,
+      1409,
+      1346
+    ],
+    "category": "Caption",
+    "text": "Hình 5.35"
+  },
+  {
+    "bbox": [
+      176,
+      1396,
+      1482,
+      1484
+    ],
+    "category": "Text",
+    "text": "Trong không gian Oxyz, cho đường thẳng $\\Delta$ có vecto chỉ phương $\\vec{u} = (a; b; c)$ và mặt phẳng ($P$) có vecto pháp tuyến $\\vec{n} = (A; B; C)$. Khi đó:"
+  },
+  {
+    "bbox": [
+      426,
+      1492,
+      1228,
+      1589
+    ],
+    "category": "Formula",
+    "text": "$$ \\sin(\\Delta, (P)) = |\\cos(\\vec{u}, \\vec{n})| = \\frac{|aA + bB + cC|}{\\sqrt{a^2 + b^2 + c^2} \\cdot \\sqrt{A^2 + B^2 + C^2}}. $$"
+  },
+  {
+    "bbox": [
+      107,
+      1635,
+      1497,
+      1686
+    ],
+    "category": "Section-header",
+    "text": "Ví dụ 2. Trong không gian Oxyz, tính góc tạo bởi trục Ox và mặt phẳng ($P$) : $\\sqrt{2}x - y + z + 2 = 0$."
+  },
+  {
+    "bbox": [
+      150,
+      1703,
+      217,
+      1738
+    ],
+    "category": "Text",
+    "text": "Giải"
+  },
+  {
+    "bbox": [
+      150,
+      1754,
+      1497,
+      1841
+    ],
+    "category": "Text",
+    "text": "Trục Ox có vecto chỉ phương $\\vec{i} = (1; 0; 0)$, mặt phẳng ($P$) có vecto pháp tuyến $\\vec{n} = (\\sqrt{2}; -1; 1)$. Ta có:"
+  },
+  {
+    "bbox": [
+      446,
+      1845,
+      1198,
+      1966
+    ],
+    "category": "Formula",
+    "text": "$$ \\sin(\\text{Ox}, (P)) = \\frac{|1 \\cdot \\sqrt{2} + 0 \\cdot (-1) + 0 \\cdot 1|}{\\sqrt{1^2 + 0^2 + 0^2} \\cdot \\sqrt{\\sqrt{2}^2 + (-1)^2 + 1^2}} = \\frac{\\sqrt{2}}{2}. $$"
+  },
+  {
+    "bbox": [
+      150,
+      1983,
+      557,
+      2026
+    ],
+    "category": "Text",
+    "text": "Vậy Ox tạo với ($P$) góc $45^\\circ$."
+  },
+  {
+    "bbox": [
+      107,
+      2053,
+      1451,
+      2098
+    ],
+    "category": "Section-header",
+    "text": "Lpolation tập 2. Trong không gian Oxyz, tính góc giữa đường thẳng $\\Delta$ và mặt phẳng ($P$), với:"
+  },
+  {
+    "bbox": [
+      480,
+      2122,
+      1163,
+      2204
+    ],
+    "category": "Formula",
+    "text": "$$ \\Delta: \\frac{x+2}{-1} = \\frac{y-4}{2} = \\frac{z+1}{1}, (P) : x - y + z - 1 = 0. $$"
+  },
+  {
+    "bbox": [
+      1510,
+      2207,
+      1547,
+      2242
+    ],
+    "category": "Page-footer",
+    "text": "51"
+  }
+]

@@ -1,0 +1,272 @@
+[
+  {
+    "bbox": [
+      148,
+      146,
+      498,
+      197
+    ],
+    "category": "Section-header",
+    "text": "## 2. HÀM SỐ LÔGARIT"
+  },
+  {
+    "bbox": [
+      107,
+      233,
+      621,
+      277
+    ],
+    "category": "Section-header",
+    "text": "### HĐ3. NHẬN BIẾT HÀM SỐ LÔGARIT"
+  },
+  {
+    "bbox": [
+      148,
+      292,
+      1499,
+      383
+    ],
+    "category": "List-item",
+    "text": "a) Tính $y = \\log_2 x$ khi $x$ lần lượt nhận các giá trị 1; 2; 4. Với mỗi giá trị của $x > 0$ có bao nhiêu giá trị của $y = \\log_2 x$ tương ứng?"
+  },
+  {
+    "bbox": [
+      148,
+      396,
+      1064,
+      442
+    ],
+    "category": "List-item",
+    "text": "b) Với những giá trị nào của $x$, biểu thức $y = \\log_2 x$ có nghĩa?"
+  },
+  {
+    "bbox": [
+      427,
+      479,
+      899,
+      523
+    ],
+    "category": "Text",
+    "text": "Cho $a$ là số thực dương khác 1."
+  },
+  {
+    "bbox": [
+      427,
+      533,
+      1215,
+      581
+    ],
+    "category": "Text",
+    "text": "Hàm số $y = \\log_a x$ được gọi là hàm số lôgarit cơ số $a$."
+  },
+  {
+    "bbox": [
+      114,
+      618,
+      188,
+      690
+    ],
+    "category": "Picture",
+    "text": ""
+  },
+  {
+    "bbox": [
+      192,
+      639,
+      1447,
+      684
+    ],
+    "category": "Text",
+    "text": "Trong các hàm số sau, những hàm số nào là hàm số lôgarit? Khi đó hãy chỉ ra cơ số."
+  },
+  {
+    "bbox": [
+      148,
+      702,
+      353,
+      749
+    ],
+    "category": "Formula",
+    "text": "a) $y = \\log_{\\sqrt{3}} x$;"
+  },
+  {
+    "bbox": [
+      457,
+      702,
+      665,
+      749
+    ],
+    "category": "Formula",
+    "text": "b) $y = \\log_{2^{-2}} x$;"
+  },
+  {
+    "bbox": [
+      768,
+      702,
+      957,
+      749
+    ],
+    "category": "Formula",
+    "text": "c) $y = \\log_x 2$;"
+  },
+  {
+    "bbox": [
+      1041,
+      702,
+      1235,
+      774
+    ],
+    "category": "Formula",
+    "text": "d) $y = \\log_{\\frac{1}{x}} 5$."
+  },
+  {
+    "bbox": [
+      107,
+      783,
+      1004,
+      827
+    ],
+    "category": "Section-header",
+    "text": "### HĐ4. NHẬN DẠNG ĐỒ THỊ VÀ TÍNH CHẤT CỦA HÀM SỐ LÔGARIT"
+  },
+  {
+    "bbox": [
+      148,
+      837,
+      585,
+      883
+    ],
+    "category": "Text",
+    "text": "Cho hàm số lôgarit $y = \\log_2 x$."
+  },
+  {
+    "bbox": [
+      148,
+      908,
+      605,
+      951
+    ],
+    "category": "List-item",
+    "text": "a) Hoàn thành bảng giá trị sau:"
+  },
+  {
+    "bbox": [
+      192,
+      976,
+      1276,
+      1117
+    ],
+    "category": "Table",
+    "text": "<table><tr><td>$x$</td><td>$2^{-3}$</td><td>$2^{-2}$</td><td>$2^{-1}$</td><td>1</td><td>2</td><td>$2^2$</td><td>$2^3$</td></tr><tr><td>$y = \\log_2 x$</td><td>?</td><td>?</td><td>?</td><td>?</td><td>?</td><td>?</td><td>?</td></tr></table>"
+  },
+  {
+    "bbox": [
+      148,
+      1138,
+      1498,
+      1230
+    ],
+    "category": "List-item",
+    "text": "b) Trong mặt phẳng toạ độ Oxy, biểu diễn các điểm $(x; y)$ trong bảng giá trị ở câu a. Bằng cách làm tương tự, lấy nhiều điểm $(x; \\log_2 x)$ và nối lại ta được đồ thị của hàm số $y = \\log_2 x$."
+  },
+  {
+    "bbox": [
+      148,
+      1247,
+      1498,
+      1297
+    ],
+    "category": "List-item",
+    "text": "c) Từ đồ thị đã vẽ ở câu b, hãy kết luận về tập giá trị và tính chất biến thiên của hàm số $y = \\log_2 x$."
+  },
+  {
+    "bbox": [
+      170,
+      1360,
+      541,
+      1405
+    ],
+    "category": "Text",
+    "text": "Hàm số lôgarit $y = \\log_a x$:"
+  },
+  {
+    "bbox": [
+      170,
+      1421,
+      863,
+      1463
+    ],
+    "category": "List-item",
+    "text": "- Có tập xác định là $(0; +\\infty)$ và tập giá trị là $\\mathbb{R}$;"
+  },
+  {
+    "bbox": [
+      170,
+      1467,
+      1276,
+      1513
+    ],
+    "category": "List-item",
+    "text": "- Đồng biến trên $(0; +\\infty)$ khi $a > 1$ và nghịch biến trên $(0; +\\infty)$ khi $0 < a < 1$;"
+  },
+  {
+    "bbox": [
+      170,
+      1522,
+      518,
+      1563
+    ],
+    "category": "List-item",
+    "text": "- Liên tục trên $(0; +\\infty)$;"
+  },
+  {
+    "bbox": [
+      170,
+      1565,
+      1244,
+      1611
+    ],
+    "category": "List-item",
+    "text": "- Có đồ thị đi qua các điểm $(1; 0)$, $(a; 1)$ và luôn nằm bên phải trục tung."
+  },
+  {
+    "bbox": [
+      182,
+      1670,
+      667,
+      2080
+    ],
+    "category": "Picture",
+    "text": ""
+  },
+  {
+    "bbox": [
+      962,
+      1670,
+      1445,
+      2080
+    ],
+    "category": "Picture",
+    "text": ""
+  },
+  {
+    "bbox": [
+      459,
+      2114,
+      1038,
+      2157
+    ],
+    "category": "Caption",
+    "text": "Hình 6.3. Dạng đồ thị của hàm số $y = \\log_a x$"
+  },
+  {
+    "bbox": [
+      96,
+      2204,
+      134,
+      2238
+    ],
+    "category": "Page-footer",
+    "text": "18"
+  }
+]

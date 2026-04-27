@@ -1,0 +1,252 @@
+[
+  {
+    "bbox": [
+      144,
+      183,
+      333,
+      267
+    ],
+    "category": "Page-header",
+    "text": "Bài 10"
+  },
+  {
+    "bbox": [
+      346,
+      183,
+      1338,
+      333
+    ],
+    "category": "Page-header",
+    "text": "BÀI TOÁN TÌM ĐƯỜNG ĐI TỐI ƯU TRONG MỘT VÀI TRƯỜNG HỢP ĐƠN GIẢN"
+  },
+  {
+    "bbox": [
+      188,
+      416,
+      404,
+      465
+    ],
+    "category": "Section-header",
+    "text": "## THUẬT NGỮ"
+  },
+  {
+    "bbox": [
+      188,
+      471,
+      473,
+      510
+    ],
+    "category": "List-item",
+    "text": "- Đồ thị có trọng số"
+  },
+  {
+    "bbox": [
+      188,
+      519,
+      354,
+      558
+    ],
+    "category": "List-item",
+    "text": "- Trọng số"
+  },
+  {
+    "bbox": [
+      618,
+      411,
+      978,
+      462
+    ],
+    "category": "Section-header",
+    "text": "## KIẾN THỨC, KĨ NĂNG"
+  },
+  {
+    "bbox": [
+      618,
+      471,
+      1456,
+      546
+    ],
+    "category": "List-item",
+    "text": "- NHận biết được thuật toán về tìm đường đi tối ưu trong những trường hợp đơn giản."
+  },
+  {
+    "bbox": [
+      618,
+      554,
+      1456,
+      628
+    ],
+    "category": "List-item",
+    "text": "- Sử dụng kiến thức về đồ thị để giải quyết một số tình huống liên quan đến thực tiễn."
+  },
+  {
+    "bbox": [
+      148,
+      665,
+      1497,
+      789
+    ],
+    "category": "Text",
+    "text": "Trong bài học này chúng ta sẽ sử dụng kiến thức về đồ thị để giải quyết một số tình huống liên quan đến thực tiễn như bài toán tìm đường đi thoả mãn điều kiện cho trước (ngắn nhất, nhanh nhất, có chi phí rẻ nhất, ...) trong một vài trường hợp đơn giản."
+  },
+  {
+    "bbox": [
+      148,
+      814,
+      853,
+      866
+    ],
+    "category": "Section-header",
+    "text": "## 1. BÀI TOÁN TÌM ĐƯỜNG ĐI NGẮN NHẤT"
+  },
+  {
+    "bbox": [
+      107,
+      885,
+      147,
+      927
+    ],
+    "category": "Picture",
+    "text": ""
+  },
+  {
+    "bbox": [
+      148,
+      885,
+      697,
+      1095
+    ],
+    "category": "Text",
+    "text": "HĐ. Cho sơ đồ như trên Hình 2.28, ở đó A, B, C, D, E, F là các địa điểm nối với nhau bởi các con đường với độ dài của mỗi con đường được cho như trên hình."
+  },
+  {
+    "bbox": [
+      148,
+      1148,
+      697,
+      1273
+    ],
+    "category": "List-item",
+    "text": "a) Hãy chỉ ra 2 đường đi từ A đến F và so sánh độ dài của hai đường đi đó."
+  },
+  {
+    "bbox": [
+      148,
+      1284,
+      697,
+      1327
+    ],
+    "category": "List-item",
+    "text": "b) Với mỗi đỉnh V của sơ đồ trên Hình"
+  },
+  {
+    "bbox": [
+      192,
+      1327,
+      1497,
+      1455
+    ],
+    "category": "Text",
+    "text": "2.28, ta gắn số $I(V)$ là khoảng cách ngắn nhất để đi từ A đến V và gọi là *nhãn veeh viễn* của đỉnh V. Như vậy, ta có ngay $I(A) = 0$. Dựa vào Hình 2.28, hãy tìm các nhân veeh viễn $I(B)$, $I(C)$ của hai đỉnh kề với A là B, C."
+  },
+  {
+    "bbox": [
+      148,
+      1462,
+      1497,
+      1678
+    ],
+    "category": "Text",
+    "text": "Để giải quyết bài toán tìm đường đi ngắn nhất nối A với F, chúng ta sẽ xem sơ đồ đã cho như một đồ thị liên thông và mỗi cạnh được gắn với một số không âm, số đó chính là độ dài của con đường. Những đồ thị như vậy gọi là đồ thị có trọng số và con số được gắn với một cạnh gọi là trọng số của cạnh đó. Bass toán đã cho trở thành tìm một đường đi từ A đến F với tổng các trọng số nhỏ nhất, tức là cần xác định nhân veeh viễn $I(F)$."
+  },
+  {
+    "bbox": [
+      695,
+      897,
+      1473,
+      1244
+    ],
+    "category": "Picture",
+    "text": ""
+  },
+  {
+    "bbox": [
+      1026,
+      1270,
+      1146,
+      1300
+    ],
+    "category": "Caption",
+    "text": "Hình 2.28"
+  },
+  {
+    "bbox": [
+      170,
+      1705,
+      1477,
+      1794
+    ],
+    "category": "List-item",
+    "text": "- Đồ thị có trọng số là một đồ thị liên thông và mỗi cạnh được gắn với một số không âm, gọi là **trọng số** của cạnh đó."
+  },
+  {
+    "bbox": [
+      170,
+      1808,
+      1481,
+      1981
+    ],
+    "category": "List-item",
+    "text": "- Để tìm đường đi ngắn nhất từ đỉnh A đến đỉnh F của một đồ thị có trọng số, ta xuất phát từ đỉnh A và di chuyển theo các cạnh của đồ thị. Với mỗi đỉnh V, ta gắn một số $I(V)$ là khoảng cách ngắn nhất để đi từ A đến V, gọi là *nhãnh veeh viễn* của đỉnh V. Như vậy, để tìm độ dài của đường đi ngắn nhất nối A với F, ta cần tìm $I(F)$."
+  },
+  {
+    "bbox": [
+      107,
+      2012,
+      147,
+      2054
+    ],
+    "category": "Picture",
+    "text": ""
+  },
+  {
+    "bbox": [
+      148,
+      2012,
+      1497,
+      2054
+    ],
+    "category": "Text",
+    "text": "Ví dụ 1. Tìm độ dài của đường đi ngắn nhất nối A với F trong đồ thị có trọng số trên Hình 2.28"
+  },
+  {
+    "bbox": [
+      148,
+      2074,
+      217,
+      2108
+    ],
+    "category": "Section-header",
+    "text": "###"
+  },
+  {
+    "bbox": [
+      148,
+      2132,
+      717,
+      2174
+    ],
+    "category": "Text",
+    "text": "Ta áp dụng thuật toán đã mô tả ở trên."
+  },
+  {
+    "bbox": [
+      93,
+      2205,
+      135,
+      2239
+    ],
+    "category": "Page-footer",
+    "text": "46"
+  }
+]

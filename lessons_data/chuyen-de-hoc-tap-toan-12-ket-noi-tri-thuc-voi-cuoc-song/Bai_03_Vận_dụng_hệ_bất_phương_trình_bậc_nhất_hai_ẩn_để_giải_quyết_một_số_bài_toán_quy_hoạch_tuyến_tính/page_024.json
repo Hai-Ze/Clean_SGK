@@ -1,0 +1,162 @@
+[
+  {
+    "bbox": [
+      446,
+      191,
+      1288,
+      285
+    ],
+    "category": "Page-header",
+    "text": "BÀI TẬP CUỐI CHUYÊN ĐỀ 1"
+  },
+  {
+    "bbox": [
+      151,
+      343,
+      1499,
+      511
+    ],
+    "category": "List-item",
+    "text": "1.13. Một chiếc hộ ba tấm thẻ cùng loại ghi số 0, ghi số 1 và ghi số 2. Bạn An rút thẻ ba lần một cách độc lập, mỗi lần rút một tấm thẻ từ trong túi, ghi lại số trên tấm thẻ rồi trả lại thẻ vào hộ. Gọi X là tổng ba số An nhận được sau ba lần rút thẻ. Lập bảng phân bố xác suất của X."
+  },
+  {
+    "bbox": [
+      151,
+      522,
+      1499,
+      652
+    ],
+    "category": "List-item",
+    "text": "1.14. Có ba chiếc túi I, II và III. Túi I có chứa 5 viên bi trắng và 5 viên bi đen cùng kích thước, khối lượng. Túi II và III mỗi túi có chứa 2 viên bi trắng và 8 viên bi đen. Bạn Minh lấy ngẫu nhiên từ mỗi túi một viên bi. Gọi X là số viên bi trắng lấy được."
+  },
+  {
+    "bbox": [
+      235,
+      658,
+      779,
+      702
+    ],
+    "category": "List-item",
+    "text": "a) Lập bảng phân bố xác suất của X."
+  },
+  {
+    "bbox": [
+      235,
+      709,
+      1331,
+      754
+    ],
+    "category": "List-item",
+    "text": "b) Chứng minh rằng X không phải là biến ngẫu nhiên có phân bố."
+  },
+  {
+    "bbox": [
+      151,
+      759,
+      1499,
+      1112
+    ],
+    "category": "List-item",
+    "text": "1.15. Một cuộc thi gồm hai loại câu hỏi: Câu hỏi loại 1 và câu hỏi loại 2. Ở vòng 1 thí sinh bốc ngẫu nhiên câu hỏi loại $i \\in \\{1; 2\\}$. Nếu trả lời sai thì thí sinh dùng cuộc thi tại đây. Nếu trả lời đúng, thí sinh sẽ đi tiếp vào vòng 2, tiếp tục bốc ngẫu nhiên một câu hỏi loại $j \\in \\{1; 2\\} (j \\neq i)$. Sau khi thí sinh trả lời câu hỏi này, cuộc thi kết thúc. Thí sinh sẽ nhận được $V_i$ điểm nếu trả lời đúng câu hỏi loại $i \\in \\{1; 2\\}$. Giả thiết rằng việc trả lời đúng câu hỏi vòng 1 sẽ không ảnh hưởng đến xác suất trả lời đúng hay sai câu hỏi ở vòng 2. Bạn An tham gia cuộc thi. Gọi $E_i$ là biến cố: “An trả lời đúng câu hỏi loại $i$” ($i \\in \\{1; 2\\}$). Giả sử $P(E_i) = p_i$."
+  },
+  {
+    "bbox": [
+      235,
+      1118,
+      1306,
+      1162
+    ],
+    "category": "List-item",
+    "text": "a) Với điều kiện nào thì ở vòng 1, An nên bốc ngẫu nhiên câu hỏi loại 1?"
+  },
+  {
+    "bbox": [
+      235,
+      1170,
+      1497,
+      1254
+    ],
+    "category": "List-item",
+    "text": "b) Giả sử $p_1 = 0,6, p_2 = 0,8, V_1 = 20, V_2 = 10$. Khi đó ở vòng 1, An nên bốc ngẫu nhiên câu hỏi loại nào?"
+  },
+  {
+    "bbox": [
+      151,
+      1263,
+      1499,
+      1435
+    ],
+    "category": "List-item",
+    "text": "1.16. Hai kì thủ Hoà và Trường thi một trận đấu cờ. Biết rằng thể lệ ở mỗi ván đấu trong trận này không có kết quả hoà. Xác suất thẳng của Trường trong một ván là 0,4. Trận đấu gồm 7 ván. Người nào thẳng một số ván lớn hơn là người thẳng cuộc. Tính xác suất để Trường là người thẳng cuộc."
+  },
+  {
+    "bbox": [
+      151,
+      1442,
+      1499,
+      1572
+    ],
+    "category": "List-item",
+    "text": "1.17. Một hệ thông tin có $n$ thành phần hoạt động độc lập với nhau. Xác suất hoạt động của mỗi thành phần là $p$. Hệ hoạt động nếu có ít nhất một nữa các thành phần hoạt động. Với giá trị nào của $p$ thì hệ 5 thành phần tốt hơn hệ 3 thành phần?"
+  },
+  {
+    "bbox": [
+      151,
+      1578,
+      1499,
+      1749
+    ],
+    "category": "List-item",
+    "text": "1.18. Một cửa hàng cho thuê xe ô tô tự lái. Chi phí cửa hàng phải tiêu tốn cho một chiếc xe là a triệu đồng/ngày. Mỗi chiếc xe được cho thuê thì cửa hàng thu về được 1 triệu đồng/ngày. Biết rằng nhu cầu cho thuê trong một ngày là một biến ngẫu nhiên rời rạc X có bảng phân bố xác suất như sau:"
+  },
+  {
+    "bbox": [
+      351,
+      1758,
+      1378,
+      1865
+    ],
+    "category": "Table",
+    "text": "<table><tr><td>X</td><td>0</td><td>1</td><td>2</td><td>3</td><td>4</td></tr><tr><td>P</td><td>0,0608</td><td>0,1703</td><td>0,2384</td><td>0,2225</td><td>0,308</td></tr></table>"
+  },
+  {
+    "bbox": [
+      235,
+      1871,
+      1499,
+      1998
+    ],
+    "category": "List-item",
+    "text": "a) Giả sử cửa hàng có 3 chiếc ô tô cho thuê. Gọi Y là số tiền cửa hàng thu được trong 1 ngày. Lập bảng phân bố xác suất của Y. Hỏi trung bình một ngày cửa hàng thu được bao nhiêu tiền từ việc cho thuê xe?"
+  },
+  {
+    "bbox": [
+      235,
+      2007,
+      1499,
+      2135
+    ],
+    "category": "List-item",
+    "text": "b) Giả sử cửa hàng có 4 chiếc ô tô cho thuê. Gọi Z là số tiền cửa hàng thu được trong 1 ngày. Lập bảng phân bố xác suất của Z. Hỏi trung bình một ngày cửa hàng thu được bao nhiêu tiền từ việc cho thuê xe?"
+  },
+  {
+    "bbox": [
+      235,
+      2145,
+      1282,
+      2187
+    ],
+    "category": "List-item",
+    "text": "c) Với giá trị nào của a thì cửa hàng chỉ nên duy trì 3 xe ô tô cho thuê?"
+  },
+  {
+    "bbox": [
+      93,
+      2207,
+      133,
+      2241
+    ],
+    "category": "Page-footer",
+    "text": "22"
+  }
+]

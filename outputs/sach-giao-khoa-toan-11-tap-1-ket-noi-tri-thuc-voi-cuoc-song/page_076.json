@@ -1,0 +1,187 @@
+[
+  {
+    "bbox": [
+      147,
+      153,
+      1500,
+      279
+    ],
+    "category": "Text",
+    "text": "**Chú ý.** Mặt phẳng được xác định bởi điểm $A$ và đường thẳng $d$ không chứa $A$ được kí hiệu là $mp(A, d)$. Mặt phẳng được xác định bởi hai đường thẳng cắt nhau $a$ và $b$ được kí hiệu là $mp(a, b)$."
+  },
+  {
+    "bbox": [
+      106,
+      292,
+      1035,
+      416
+    ],
+    "category": "List-item",
+    "text": "» **Ví dụ 4.** Cho hai đường thẳng cắt nhau $a$, $b$ và gọi $S$ là một điểm không thuộc $mp(a, b)$ (H.4.10). Xác định giao tuyến của $mp(S, a)$ và $mp(S, b)$."
+  },
+  {
+    "bbox": [
+      150,
+      432,
+      217,
+      466
+    ],
+    "category": "Text",
+    "text": "**Giải**"
+  },
+  {
+    "bbox": [
+      147,
+      484,
+      1037,
+      650
+    ],
+    "category": "Text",
+    "text": "Gọi $M$ là giao điểm của $a$ và $b$. Vì $M$ thuộc $a$ nên $M$ thuộc $mp(S, a)$. Vì $M$ thuộc $b$ nên $M$ thuộc $mp(S, b)$. Hai điểm $S, M$ cùng thuộc $mp(S, a)$ và $mp(S, b)$ nên giao tuyến của hai mặt phẳng đó là đường thẳng $SM$."
+  },
+  {
+    "bbox": [
+      1067,
+      290,
+      1500,
+      548
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      1217,
+      582,
+      1353,
+      614
+    ],
+    "category": "Caption",
+    "text": "Hình 4.10"
+  },
+  {
+    "bbox": [
+      106,
+      673,
+      1035,
+      798
+    ],
+    "category": "List-item",
+    "text": "» **Lpolation tập 4.** Trong Ví dụ 4, vẽ một đường thẳng $c$ cắt cả hai đường thẳng $a$ và $b$. Xác định giao tuyến của hai mặt phẳng: $mp(S, a)$ và $mp(S, c)$; $mp(S, b)$ và $mp(S, c)$."
+  },
+  {
+    "bbox": [
+      106,
+      820,
+      1035,
+      1017
+    ],
+    "category": "List-item",
+    "text": "» **Vận dụng 2.** Để tránh cho cửa ra vào không bị va đập vào các đồ dùng xung quanh (do mở cửa quá mạnh hoặc do gió to đập cửa), người ta thường sử dụng một phụ kiện là hít cửa nam châm. Hãy giải thích tại sao khi cửa được hút tới vị trí của nam châm thì cánh cửa được giữ cố định."
+  },
+  {
+    "bbox": [
+      1085,
+      658,
+      1497,
+      1009
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      150,
+      1062,
+      760,
+      1118
+    ],
+    "category": "Section-header",
+    "text": "## 4. HÌNH CHÓP VÀ HÌNH TỨ DIỆN"
+  },
+  {
+    "bbox": [
+      106,
+      1137,
+      1500,
+      1221
+    ],
+    "category": "List-item",
+    "text": "» **HĐ7.** Các hình ảnh dưới đây có đặc điểm chung nào với hình chóp tam giác đều mà em đã học ở lớp 8?"
+  },
+  {
+    "bbox": [
+      242,
+      1275,
+      631,
+      1502
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      714,
+      1292,
+      947,
+      1502
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      1070,
+      1275,
+      1431,
+      1502
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      169,
+      1556,
+      1481,
+      1726
+    ],
+    "category": "List-item",
+    "text": "- Cho đa giác lồi $A_1A_2...A_n$ và một điểm $S$ nằm ngoài mặt phẳng chứa đa giác đó. Nối $S$ với các định $A_1, A_2, ..., A_n$ để được $n$ tam giác $SA_1A_2, SA_2A_3, ..., SA_nA_1$. Hình gồm $n$ tam giác $SA_1A_2, SA_2A_3, ..., SA_nA_1$ và đa giác $A_1A_2...A_n$ được gọi là **hình chóp** và kí hiệu là $S.A_1A_2...A_n$."
+  },
+  {
+    "bbox": [
+      169,
+      1731,
+      1481,
+      1895
+    ],
+    "category": "List-item",
+    "text": "- Trong hình chóp $S.A_1A_2...A_n$, điểm $S$ được gọi là **định** và đa giác $A_1A_2...A_n$ được gọi là **mặt đáy**; các tam giác $SA_1A_2, SA_2A_3, ..., SA_nA_1$ được gọi là các **mặt bên**; các cạnh $SA_1, SA_2, ..., SA_n$ được gọi là các **cạnh bên**; các cạnh $A_1A_2, A_2A_3, ..., A_nA_1$ được gọi là các **cạnh đáy**."
+  },
+  {
+    "bbox": [
+      150,
+      1948,
+      245,
+      1987
+    ],
+    "category": "Text",
+    "text": "**Chú ý**"
+  },
+  {
+    "bbox": [
+      150,
+      2003,
+      1500,
+      2086
+    ],
+    "category": "Text",
+    "text": "Tên của hình chóp được gọi dựa theo tên của đa giác đáy, ví dụ hình chóp có đáy là tư giác được gọi là hình chóp tư giác."
+  },
+  {
+    "bbox": [
+      1510,
+      2204,
+      1551,
+      2238
+    ],
+    "category": "Page-footer",
+    "text": "75"
+  }
+]

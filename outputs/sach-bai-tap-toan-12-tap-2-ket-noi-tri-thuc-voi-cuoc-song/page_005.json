@@ -1,0 +1,162 @@
+[
+  {
+    "bbox": [
+      145,
+      138,
+      226,
+      178
+    ],
+    "category": "Section-header",
+    "text": "Giải"
+  },
+  {
+    "bbox": [
+      193,
+      198,
+      1142,
+      263
+    ],
+    "category": "Formula",
+    "text": "a) Ta có: $4x(x-1)^2 = 4x(x^2 - 2x + 1) = 4x^3 - 8x^2 + 4x$."
+  },
+  {
+    "bbox": [
+      193,
+      294,
+      312,
+      335
+    ],
+    "category": "Text",
+    "text": "Do đó:"
+  },
+  {
+    "bbox": [
+      403,
+      360,
+      1232,
+      586
+    ],
+    "category": "Formula",
+    "text": "$$\n\\begin{aligned}\n\\int 4x(x-1)^2 dx &= \\int 4x^3 dx - \\int 8x^2 dx + \\int 4x dx \\\\\n&= 4 \\cdot \\frac{x^4}{4} - 8 \\cdot \\frac{x^3}{3} + 4 \\cdot \\frac{x^2}{2} + C = x^4 - \\frac{8}{3}x^3 + 2x^2 + C.\n\\end{aligned}\n$$"
+  },
+  {
+    "bbox": [
+      188,
+      615,
+      1070,
+      734
+    ],
+    "category": "Formula",
+    "text": "b) Ta có: $\\frac{(2x+1)^2}{x^3} = \\frac{4x^2+4x+1}{x^3} = \\frac{4}{x} + \\frac{4}{x^2} + \\frac{1}{x^3}$."
+  },
+  {
+    "bbox": [
+      188,
+      759,
+      308,
+      800
+    ],
+    "category": "Text",
+    "text": "Do đó:"
+  },
+  {
+    "bbox": [
+      397,
+      829,
+      1232,
+      1066
+    ],
+    "category": "Formula",
+    "text": "$$\n\\begin{aligned}\n\\int \\frac{(2x+1)^2}{x^3} dx &= \\int \\frac{4}{x} dx + \\int \\frac{4}{x^2} dx + \\int \\frac{1}{x^3} dx \\\\\n&= 4 \\ln|x| + 4 \\left(-\\frac{1}{x}\\right) + \\frac{x^{-2}}{-2} + C = 4 \\ln|x| - \\frac{4}{x} - \\frac{1}{2x^2} + C.\n\\end{aligned}\n$$"
+  },
+  {
+    "bbox": [
+      133,
+      1111,
+      367,
+      1156
+    ],
+    "category": "Section-header",
+    "text": "Ví dụ 3. Tìm:"
+  },
+  {
+    "bbox": [
+      182,
+      1177,
+      502,
+      1265
+    ],
+    "category": "Formula",
+    "text": "a) $\\int (e^{2x} + e^{-x}) dx$;"
+  },
+  {
+    "bbox": [
+      641,
+      1175,
+      920,
+      1261
+    ],
+    "category": "Formula",
+    "text": "b) $\\int (2^x - 1)^2 dx$."
+  },
+  {
+    "bbox": [
+      133,
+      1303,
+      212,
+      1343
+    ],
+    "category": "Section-header",
+    "text": "Giải"
+  },
+  {
+    "bbox": [
+      176,
+      1364,
+      932,
+      1739
+    ],
+    "category": "Formula",
+    "text": "$$\n\\begin{aligned}\n\\text{a) } \\int (e^{2x} + e^{-x}) dx &= \\int e^{2x} dx + \\int e^{-x} dx \\\\\n&= \\int (e^2)^x dx + \\int (e^{-1})^x dx = \\frac{(e^2)^x}{\\ln e^2} + \\frac{(e^{-1})^x}{\\ln e^{-1}} + C \\\\\n&= \\frac{e^{2x}}{2} + \\frac{e^{-x}}{-1} + C = \\frac{1}{2} e^{2x} - e^{-x} + C.\n\\end{aligned}\n$$"
+  },
+  {
+    "bbox": [
+      162,
+      1766,
+      1054,
+      1842
+    ],
+    "category": "Formula",
+    "text": "b) Ta có: $(2^x - 1)^2 = (2^x)^2 - 2 \\cdot 2^x + 1 = 4^x - 2 \\cdot 2^x + 1$."
+  },
+  {
+    "bbox": [
+      159,
+      1878,
+      279,
+      1919
+    ],
+    "category": "Text",
+    "text": "Do đó:"
+  },
+  {
+    "bbox": [
+      364,
+      1938,
+      1112,
+      2169
+    ],
+    "category": "Formula",
+    "text": "$$\n\\begin{aligned}\n\\int (2^x - 1)^2 dx &= \\int 4^x dx - \\int 2 \\cdot 2^x dx + \\int 1 dx \\\\\n&= \\frac{4^x}{\\ln 4} - 2 \\cdot \\frac{2^x}{\\ln 2} + x + C = \\frac{4^x}{2 \\ln 2} - \\frac{2^{x+1}}{\\ln 2} + x + C.\n\\end{aligned}\n$$"
+  },
+  {
+    "bbox": [
+      1498,
+      2237,
+      1522,
+      2269
+    ],
+    "category": "Page-footer",
+    "text": "5"
+  }
+]

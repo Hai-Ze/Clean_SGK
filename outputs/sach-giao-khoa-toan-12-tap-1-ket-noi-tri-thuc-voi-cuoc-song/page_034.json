@@ -1,0 +1,261 @@
+[
+  {
+    "bbox": [
+      151,
+      151,
+      1500,
+      251
+    ],
+    "category": "List-item",
+    "text": "- Đồ thị hàm số nhận giao điểm $I(-1; -1)$ của hai đường tiệm cận làm tâm đối xứng và nhận hai đường phân giác của góc tạo bởi hai đường tiệm cận này làm các trục đối xứng."
+  },
+  {
+    "bbox": [
+      151,
+      272,
+      1500,
+      388
+    ],
+    "category": "Text",
+    "text": "Chú ý. Đồ thị của hàm số phân thức $y = \\frac{ax^2 + bx + c}{px + q}$ ($a \\neq 0, p \\neq 0$, đa thức tử không chia hết cho đa thức mẫu):"
+  },
+  {
+    "bbox": [
+      151,
+      399,
+      1239,
+      447
+    ],
+    "category": "List-item",
+    "text": "- nhận giao điểm của tiệm cận đứng và tiệm cận xiên làm tâm đối xứng;"
+  },
+  {
+    "bbox": [
+      151,
+      460,
+      1500,
+      552
+    ],
+    "category": "List-item",
+    "text": "- nhận hai đường phân giác của các góc tạo bởi hai đường tiệm cận này làm các trục đối xứng."
+  },
+  {
+    "bbox": [
+      105,
+      573,
+      1272,
+      664
+    ],
+    "category": "Text",
+    "text": "Luyện tập 3. Khảo sát sự biến thiên và vẽ đồ thị của hàm số $y = \\frac{-x^2 + 3x - 1}{x - 2}$."
+  },
+  {
+    "bbox": [
+      151,
+      706,
+      309,
+      761
+    ],
+    "category": "Section-header",
+    "text": "BÀI TẬP"
+  },
+  {
+    "bbox": [
+      151,
+      773,
+      1061,
+      818
+    ],
+    "category": "Text",
+    "text": "1.21. Khảo sát sự biến thiên và vẽ đồ thị của các hàm số sau:"
+  },
+  {
+    "bbox": [
+      191,
+      842,
+      476,
+      887
+    ],
+    "category": "Formula",
+    "text": "a) $y = -x^3 + 3x + 1$;"
+  },
+  {
+    "bbox": [
+      619,
+      842,
+      951,
+      887
+    ],
+    "category": "Formula",
+    "text": "b) $y = x^3 + 3x^2 - x - 1$."
+  },
+  {
+    "bbox": [
+      151,
+      908,
+      1061,
+      953
+    ],
+    "category": "Text",
+    "text": "1.22. Khảo sát sự biến thiên và vẽ đồ thị của các hàm số sau:"
+  },
+  {
+    "bbox": [
+      191,
+      970,
+      388,
+      1052
+    ],
+    "category": "Formula",
+    "text": "a) $y = \\frac{2x+1}{x+1}$;"
+  },
+  {
+    "bbox": [
+      619,
+      970,
+      808,
+      1052
+    ],
+    "category": "Formula",
+    "text": "b) $y = \\frac{x+3}{1-x}$."
+  },
+  {
+    "bbox": [
+      151,
+      1061,
+      1061,
+      1106
+    ],
+    "category": "Text",
+    "text": "1.23. Khảo sát sự biến thiên và vẽ đồ thị của các hàm số sau:"
+  },
+  {
+    "bbox": [
+      191,
+      1126,
+      464,
+      1214
+    ],
+    "category": "Formula",
+    "text": "a) $y = \\frac{2x^2 - x + 4}{x - 1}$;"
+  },
+  {
+    "bbox": [
+      619,
+      1126,
+      883,
+      1214
+    ],
+    "category": "Formula",
+    "text": "b) $y = \\frac{x^2 + 2x + 1}{x + 3}$."
+  },
+  {
+    "bbox": [
+      151,
+      1231,
+      1500,
+      1323
+    ],
+    "category": "Text",
+    "text": "1.24. Một cốc chứa 30 ml dung dịch KOH (potassium hydroxide) với nồng độ 100 mg/ml. Một bình chứa dung dịch KOH khác với nồng độ 8 mg/ml được trộn vào cốc."
+  },
+  {
+    "bbox": [
+      191,
+      1336,
+      1357,
+      1381
+    ],
+    "category": "List-item",
+    "text": "a) Tính nồng độ KOH trong cốc sau khi trộn $x$ (ml) từ bình chứa, kí hiệu là $C(x)$."
+  },
+  {
+    "bbox": [
+      191,
+      1392,
+      1500,
+      1487
+    ],
+    "category": "List-item",
+    "text": "b) Coi $C(x)$ là hàm số xác định với $x \\ge 0$. Khảo sát sự biến thiên và vẽ đồ thị của hàm số này."
+  },
+  {
+    "bbox": [
+      191,
+      1499,
+      1452,
+      1544
+    ],
+    "category": "List-item",
+    "text": "c) Giải thích tại sao nồng độ KOH trong cốc giảm theo $x$ nhưng luôn lớn hơn 8 mg/ml."
+  },
+  {
+    "bbox": [
+      151,
+      1567,
+      1039,
+      1803
+    ],
+    "category": "Text",
+    "text": "1.25. Trong Vật lí, ta biết rằng khi mắc song song hai điện trở $R_1$ và $R_2$ thì điện trở tương đương $R$ của mạch điện được tính theo công thức $R = \\frac{R_1R_2}{R_1 + R_2}$ (theo Vật lí đại cương, NXB Giáo dục Việt Nam, 2016)."
+  },
+  {
+    "bbox": [
+      1088,
+      1562,
+      1497,
+      1761
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      1225,
+      1782,
+      1361,
+      1815
+    ],
+    "category": "Caption",
+    "text": "Hình 1.33"
+  },
+  {
+    "bbox": [
+      191,
+      1826,
+      1500,
+      1968
+    ],
+    "category": "Text",
+    "text": "Giả sử một điện trở 8 $\\Omega$ được mắc song song với một biến trở như Hình 1.33. Nếu điện trở đó được kí hiệu là $x$ ($\\Omega$) thì điện trở tương đương $R$ là hàm số của $x$. Vẽ đồ thị của hàm số $y = R(x)$, $x > 0$ và dựa vào đồ thị đã vẽ, hãy cho biết:"
+  },
+  {
+    "bbox": [
+      191,
+      1981,
+      1119,
+      2026
+    ],
+    "category": "List-item",
+    "text": "a) Điện trở tương đương của mạch thay đổi thế nào khi $x$ tăng."
+  },
+  {
+    "bbox": [
+      191,
+      2039,
+      1261,
+      2084
+    ],
+    "category": "List-item",
+    "text": "b) tại sao điện trở tương đương của mạch không bao giờ vượt quá 8 $\\Omega$."
+  },
+  {
+    "bbox": [
+      95,
+      2211,
+      133,
+      2244
+    ],
+    "category": "Page-footer",
+    "text": "32"
+  }
+]

@@ -1,0 +1,412 @@
+[
+  {
+    "bbox": [
+      115,
+      149,
+      1231,
+      319
+    ],
+    "category": "List-item",
+    "text": "3. Nghiêm lớn nhất của phương trình lượng giác $\\cos(2x - \\frac{\\pi}{3}) = \\sin x$ trong đoạn $[-\\frac{\\pi}{2}, \\frac{5\\pi}{4}]$ là"
+  },
+  {
+    "bbox": [
+      153,
+      334,
+      265,
+      407
+    ],
+    "category": "List-item",
+    "text": "A. $-\\frac{\\pi}{6}$."
+  },
+  {
+    "bbox": [
+      413,
+      334,
+      506,
+      407
+    ],
+    "category": "List-item",
+    "text": "B. $\\frac{5\\pi}{6}$."
+  },
+  {
+    "bbox": [
+      670,
+      334,
+      764,
+      407
+    ],
+    "category": "List-item",
+    "text": "C. $\\frac{5\\pi}{18}$."
+  },
+  {
+    "bbox": [
+      949,
+      334,
+      1061,
+      407
+    ],
+    "category": "List-item",
+    "text": "D. $\\frac{17\\pi}{18}$."
+  },
+  {
+    "bbox": [
+      115,
+      430,
+      1231,
+      520
+    ],
+    "category": "List-item",
+    "text": "4. Cho cấp số cộng $(u_n)$ có $u_1 = 1, u_{10} = -17$. Số hạng thứ 100 của cấp số cộng này là"
+  },
+  {
+    "bbox": [
+      153,
+      532,
+      273,
+      564
+    ],
+    "category": "List-item",
+    "text": "A. -197."
+  },
+  {
+    "bbox": [
+      413,
+      532,
+      531,
+      564
+    ],
+    "category": "List-item",
+    "text": "B. -199."
+  },
+  {
+    "bbox": [
+      670,
+      532,
+      790,
+      564
+    ],
+    "category": "List-item",
+    "text": "C. -170."
+  },
+  {
+    "bbox": [
+      949,
+      532,
+      1048,
+      564
+    ],
+    "category": "List-item",
+    "text": "D. 289."
+  },
+  {
+    "bbox": [
+      115,
+      582,
+      1231,
+      662
+    ],
+    "category": "List-item",
+    "text": "5. Cho cấp số nhân có số hạng thứ năm bằng 48 và số hạng thứ mười hai bằng -6 144. Số hạng thứ mười của cấp số nhân này bằng"
+  },
+  {
+    "bbox": [
+      153,
+      673,
+      281,
+      705
+    ],
+    "category": "List-item",
+    "text": "A. 1 536."
+  },
+  {
+    "bbox": [
+      413,
+      673,
+      556,
+      705
+    ],
+    "category": "List-item",
+    "text": "B. -1 536."
+  },
+  {
+    "bbox": [
+      670,
+      673,
+      798,
+      705
+    ],
+    "category": "List-item",
+    "text": "C. 3 072."
+  },
+  {
+    "bbox": [
+      949,
+      673,
+      1092,
+      705
+    ],
+    "category": "List-item",
+    "text": "D. -3 072."
+  },
+  {
+    "bbox": [
+      115,
+      723,
+      1231,
+      803
+    ],
+    "category": "List-item",
+    "text": "6. Số thập phân vô hạn tuần hoàn $x = 1, (2) = 1,2222...$ viết được dưới dạng phân số tối简 là"
+  },
+  {
+    "bbox": [
+      153,
+      813,
+      246,
+      884
+    ],
+    "category": "List-item",
+    "text": "A. $1\\frac{2}{9}$."
+  },
+  {
+    "bbox": [
+      413,
+      813,
+      500,
+      884
+    ],
+    "category": "List-item",
+    "text": "B. $\\frac{11}{9}$."
+  },
+  {
+    "bbox": [
+      670,
+      813,
+      764,
+      884
+    ],
+    "category": "List-item",
+    "text": "C. $\\frac{10}{9}$."
+  },
+  {
+    "bbox": [
+      949,
+      813,
+      1043,
+      884
+    ],
+    "category": "List-item",
+    "text": "D. $\\frac{22}{18}$."
+  },
+  {
+    "bbox": [
+      115,
+      904,
+      704,
+      945
+    ],
+    "category": "List-item",
+    "text": "7. Trong cácoorh n emh th de sau, m emh de sa là"
+  },
+  {
+    "bbox": [
+      153,
+      955,
+      375,
+      1029
+    ],
+    "category": "List-item",
+    "text": "A. $\\lim_{x \\to 0^-} \\frac{1}{x} = -\\infty$."
+  },
+  {
+    "bbox": [
+      413,
+      955,
+      635,
+      1029
+    ],
+    "category": "List-item",
+    "text": "B. $\\lim_{x \\to 0^+} \\frac{1}{x} = +\\infty$."
+  },
+  {
+    "bbox": [
+      670,
+      955,
+      907,
+      1029
+    ],
+    "category": "List-item",
+    "text": "C. $\\lim_{x \\to 0^-} \\frac{1}{x^2} = -\\infty$."
+  },
+  {
+    "bbox": [
+      949,
+      955,
+      1193,
+      1029
+    ],
+    "category": "List-item",
+    "text": "D. $\\lim_{x \\to 0^+} \\frac{1}{\\sqrt[3]{x}} = +\\infty$."
+  },
+  {
+    "bbox": [
+      115,
+      1066,
+      1170,
+      1197
+    ],
+    "category": "List-item",
+    "text": "8. Giá trị của $m$ để hàm số $f(x) = \\begin{cases} \\frac{x^2 + 3x + 2}{x + 1} & \\text{khi } x > -1 \\\\ -2x + m & \\text{khi } x \\le -1 \\end{cases}$ liên tục trên $\\mathbb{R}$ là"
+  },
+  {
+    "bbox": [
+      153,
+      1215,
+      220,
+      1247
+    ],
+    "category": "List-item",
+    "text": "A. 3."
+  },
+  {
+    "bbox": [
+      413,
+      1215,
+      477,
+      1247
+    ],
+    "category": "List-item",
+    "text": "B. 1."
+  },
+  {
+    "bbox": [
+      670,
+      1215,
+      755,
+      1247
+    ],
+    "category": "List-item",
+    "text": "C. -3."
+  },
+  {
+    "bbox": [
+      949,
+      1215,
+      1034,
+      1247
+    ],
+    "category": "List-item",
+    "text": "D. -1."
+  },
+  {
+    "bbox": [
+      115,
+      1271,
+      814,
+      1312
+    ],
+    "category": "List-item",
+    "text": "9. Hàm số đồng biến trên toàn bộ tập số thực $\\mathbb{R}$ là"
+  },
+  {
+    "bbox": [
+      153,
+      1325,
+      308,
+      1388
+    ],
+    "category": "List-item",
+    "text": "A. $y = 2^{-x}$."
+  },
+  {
+    "bbox": [
+      413,
+      1325,
+      593,
+      1408
+    ],
+    "category": "List-item",
+    "text": "B. $y = \\left(\\frac{\\pi}{e}\\right)^x$."
+  },
+  {
+    "bbox": [
+      670,
+      1351,
+      825,
+      1388
+    ],
+    "category": "List-item",
+    "text": "C. $y = \\ln x$."
+  },
+  {
+    "bbox": [
+      949,
+      1351,
+      1121,
+      1388
+    ],
+    "category": "List-item",
+    "text": "D. $y = \\log x$."
+  },
+  {
+    "bbox": [
+      115,
+      1435,
+      926,
+      1532
+    ],
+    "category": "List-item",
+    "text": "10. Tập nghiệm của bất phương trình $\\left(\\frac{1}{2}\\right)^{2x^2-x+1} \\le \\left(\\frac{1}{4}\\right)^x$ là"
+  },
+  {
+    "bbox": [
+      153,
+      1544,
+      283,
+      1627
+    ],
+    "category": "List-item",
+    "text": "A. $\\left[\\frac{1}{2}; 1\\right]$."
+  },
+  {
+    "bbox": [
+      670,
+      1544,
+      946,
+      1627
+    ],
+    "category": "List-item",
+    "text": "B. $\\left(-\\infty; \\frac{1}{2}\\right] \\cup [1; +\\infty)$."
+  },
+  {
+    "bbox": [
+      153,
+      1641,
+      286,
+      1724
+    ],
+    "category": "List-item",
+    "text": "C. $\\left(\\frac{1}{2}; 1\\right)$."
+  },
+  {
+    "bbox": [
+      670,
+      1641,
+      950,
+      1724
+    ],
+    "category": "List-item",
+    "text": "D. $\\left(-\\infty; \\frac{1}{2}\\right) \\cup (1; +\\infty)$."
+  },
+  {
+    "bbox": [
+      1195,
+      1803,
+      1231,
+      1831
+    ],
+    "category": "Page-footer",
+    "text": "67"
+  }
+]

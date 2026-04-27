@@ -1,0 +1,162 @@
+[
+  {
+    "bbox": [
+      251,
+      154,
+      1444,
+      316
+    ],
+    "category": "Page-header",
+    "text": "CHƯƠNG III – CÁC SỐ ĐẠC TRƯNG ĐO MỨC ĐỘ PHÂN TÁN CỦA MẪU SỐ LIỆU GHÉP NHÓM"
+  },
+  {
+    "bbox": [
+      169,
+      444,
+      286,
+      499
+    ],
+    "category": "Section-header",
+    "text": "BÀI 9"
+  },
+  {
+    "bbox": [
+      396,
+      444,
+      1009,
+      588
+    ],
+    "category": "Section-header",
+    "text": "KHOẢNG BIẾN THIÊN VÀ KHOẢNG TỨ PHÂN VỊ"
+  },
+  {
+    "bbox": [
+      126,
+      611,
+      1456,
+      676
+    ],
+    "category": "List-item",
+    "text": "3.1. a) Khoảng biến thiên của mẫu số liệu ghép nhóm là $R_n = 80 - 40 = 40$."
+  },
+  {
+    "bbox": [
+      177,
+      688,
+      1552,
+      870
+    ],
+    "category": "List-item",
+    "text": "b) Khoảng biến thiên của mẫu số liệu gốc là $R_g = 72 - 46 = 26$. Để đo độ phân tán của mẫu số liệu về chiều cao của 20 cây cam giống này ta dùng $R_g$ sẽ chính xác hơn."
+  },
+  {
+    "bbox": [
+      126,
+      918,
+      1546,
+      1058
+    ],
+    "category": "List-item",
+    "text": "3.2. a) Cỡ mẫu là $n = 10 + 40 + 80 + 50 + 20 = 200$. Do $\\frac{n}{4} = 50$ nên tứ phân vị thứ nhất là $Q_1 = 2$."
+  },
+  {
+    "bbox": [
+      177,
+      1080,
+      1285,
+      1173
+    ],
+    "category": "Text",
+    "text": "Do $\\frac{3n}{4} = 150$ nên nhóm chứa tứ phân vị thứ 3 là [2,5; 3). Ta có:"
+  },
+  {
+    "bbox": [
+      458,
+      1204,
+      1196,
+      1297
+    ],
+    "category": "Formula",
+    "text": "$$\nQ_3 = 2,5 + \\frac{150 - (10 + 40 + 80)}{50} \\cdot 0,5 = 2,7.\n$$"
+  },
+  {
+    "bbox": [
+      171,
+      1318,
+      954,
+      1370
+    ],
+    "category": "Text",
+    "text": "Vậy khoảng tứ phân vị là $\\Delta_Q = 2,7 - 2 = 0,7$."
+  },
+  {
+    "bbox": [
+      167,
+      1395,
+      1532,
+      1572
+    ],
+    "category": "List-item",
+    "text": "b) Gọi $x_1 \\le x_2 \\le \\dots \\le x_{200}$ là khối lượng của 200 con cá thì giá trị của khoảng tứ phân vị của mẫu số liệu gốc chỉ phụ thuộc vào $x_{51}, x_{52}, \\dots, x_{150}$, do đó nó không phụ thuộc vào cân nặng của 10 con cá có khối lượng nhỏ nhất."
+  },
+  {
+    "bbox": [
+      113,
+      1583,
+      1530,
+      1737
+    ],
+    "category": "List-item",
+    "text": "3.3. a) Các nhóm số liệu là 26-30; 31-35; 36-40; 41-45; 46-50 với tần số tương ứng là 5, 15, 30, 20, 10. Nhóm 26-30 có tần số 5 nghĩa là có 5 thí sinh có điểm thi tiếng Anh thuộc tập {26; 27; 28; 29; 30}."
+  },
+  {
+    "bbox": [
+      161,
+      1749,
+      1376,
+      1804
+    ],
+    "category": "List-item",
+    "text": "b) Hiệu chỉnh các nhóm ta thu được bảng tần số ghép nhóm như sau:"
+  },
+  {
+    "bbox": [
+      157,
+      1816,
+      1525,
+      1972
+    ],
+    "category": "Table",
+    "text": "<table><tr><td>Nhóm</td><td>[25,5; 30,5)</td><td>[30,5; 35,5)</td><td>[35,5; 40,5)</td><td>[40,5; 45,5)</td><td>[45,5; 50,5)</td></tr><tr><td>Tần số</td><td>5</td><td>15</td><td>30</td><td>20</td><td>10</td></tr></table>"
+  },
+  {
+    "bbox": [
+      155,
+      1975,
+      1032,
+      2027
+    ],
+    "category": "Text",
+    "text": "Tổng số thí sinh là $n = 5 + 15 + 30 + 20 + 10 = 80$."
+  },
+  {
+    "bbox": [
+      155,
+      2055,
+      625,
+      2140
+    ],
+    "category": "Text",
+    "text": "Do $\\frac{n}{4} = 20$ nên $Q_1 = 35,5$."
+  },
+  {
+    "bbox": [
+      103,
+      2234,
+      163,
+      2267
+    ],
+    "category": "Page-footer",
+    "text": "114"
+  }
+]

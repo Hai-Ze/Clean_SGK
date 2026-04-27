@@ -1,0 +1,122 @@
+[
+  {
+    "bbox": [
+      68,
+      156,
+      1342,
+      265
+    ],
+    "category": "Text",
+    "text": "1.33. a) Khảo sát sự biến thiên và vẽ đồ thị của hàm số $y = \\frac{x^2 - 4x + 8}{x - 2}$."
+  },
+  {
+    "bbox": [
+      118,
+      288,
+      507,
+      348
+    ],
+    "category": "Text",
+    "text": "Tập xác định: $\\mathbb{R} \\setminus \\{2\\}$."
+  },
+  {
+    "bbox": [
+      122,
+      377,
+      809,
+      475
+    ],
+    "category": "Text",
+    "text": "Sự biến thiên: Ta có $y = x - 2 + \\frac{4}{x - 2}$."
+  },
+  {
+    "bbox": [
+      126,
+      501,
+      1124,
+      629
+    ],
+    "category": "List-item",
+    "text": "- $y' = \\frac{x^2 - 4x}{(x - 2)^2}$, $y' = 0$ khi và chỉ khi $x = 0$ hoặc $x = 4$."
+  },
+  {
+    "bbox": [
+      126,
+      651,
+      1486,
+      783
+    ],
+    "category": "List-item",
+    "text": "- Hàm số đồng biến trên từng khoảng $(-\\infty; 0)$ và $(4; +\\infty)$, nghịch biến trên từng khoảng $(0; 2)$ và $(2; 4)$."
+  },
+  {
+    "bbox": [
+      132,
+      801,
+      1478,
+      924
+    ],
+    "category": "List-item",
+    "text": "- Hàm số đạt cực đại tại $x = 0$ với $y_{CĐ} = -4$, hàm số đạt cực tiểu tại $x = 4$ với $y_{CT} = 4$."
+  },
+  {
+    "bbox": [
+      132,
+      942,
+      1486,
+      1052
+    ],
+    "category": "List-item",
+    "text": "- Tiệm cận: Đồ thị của hàm số có tiệm cận đứng là đường thẳng $x = 2$, tiệm cận xiên là đường thẳng $y = x - 2$."
+  },
+  {
+    "bbox": [
+      132,
+      1072,
+      469,
+      1123
+    ],
+    "category": "List-item",
+    "text": "- Bảng biến thiên:"
+  },
+  {
+    "bbox": [
+      130,
+      1136,
+      1488,
+      1509
+    ],
+    "category": "Table",
+    "text": "<table><tr><td>$x$</td><td>$-\\infty$</td><td>0</td><td>2</td><td>4</td><td>$+\\infty$</td></tr><tr><td>$y'$</td><td>+</td><td>0</td><td>-</td><td>-</td><td>0</td><td>+</td></tr><tr><td>$y$</td><td>$-\\infty$</td><td>$-4$</td><td>$-\\infty$</td><td>$4$</td><td>$+\\infty$</td><td>$+\\infty$</td></tr></table>"
+  },
+  {
+    "bbox": [
+      124,
+      1524,
+      740,
+      1923
+    ],
+    "category": "Text",
+    "text": "Đồ thị: Đồ thị của hàm số cắt trục tung tại điểm $(0; -4)$, đồ thị hàm số không cắt trục hoành. Tâm đối xứng của đồ thị là điểm $(2; 0)$, hai trục đối xứng của đồ thị là hai đường phân giác của các góc tạo bởi hai đường tiệm cận."
+  },
+  {
+    "bbox": [
+      761,
+      1534,
+      1490,
+      2231
+    ],
+    "category": "Picture",
+    "text": ""
+  },
+  {
+    "bbox": [
+      1448,
+      2266,
+      1490,
+      2303
+    ],
+    "category": "Page-footer",
+    "text": "87"
+  }
+]

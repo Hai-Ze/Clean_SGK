@@ -1,0 +1,188 @@
+[
+  {
+    "bbox": [
+      126,
+      132,
+      1266,
+      209
+    ],
+    "category": "List-item",
+    "text": "4.14. a) Trong mặt phẳng (SCD), vẽ $MN // CD$ ($N \\in SD$). Giao tuyến của mặt phẳng (MAB) và các mặt của hình chóp là các đường thẳng AB, BM, MN, NA (H.4.44a)."
+  },
+  {
+    "bbox": [
+      165,
+      211,
+      565,
+      249
+    ],
+    "category": "List-item",
+    "text": "b) Tương tự câu a (H.4.44b)."
+  },
+  {
+    "bbox": [
+      228,
+      255,
+      657,
+      697
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      779,
+      255,
+      1206,
+      697
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      638,
+      697,
+      775,
+      729
+    ],
+    "category": "Caption",
+    "text": "Hình 4.44"
+  },
+  {
+    "bbox": [
+      126,
+      751,
+      319,
+      788
+    ],
+    "category": "List-item",
+    "text": "4.15. (H.4.45)"
+  },
+  {
+    "bbox": [
+      165,
+      790,
+      691,
+      867
+    ],
+    "category": "List-item",
+    "text": "a) Trong mặt phẳng (SAD), gọi P là giao điểm của AN và DM."
+  },
+  {
+    "bbox": [
+      165,
+      871,
+      691,
+      987
+    ],
+    "category": "Text",
+    "text": "Trong mặt phẳng (NAB), vẽ đường thẳng $d$ đi qua P và song song với AB thì $d$ là giao tuyến cần tìm."
+  },
+  {
+    "bbox": [
+      165,
+      992,
+      691,
+      1063
+    ],
+    "category": "List-item",
+    "text": "b) Theo cách dụng thì $d$ song song với AB."
+  },
+  {
+    "bbox": [
+      779,
+      739,
+      1216,
+      1175
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      929,
+      1187,
+      1068,
+      1219
+    ],
+    "category": "Caption",
+    "text": "Hình 4.45"
+  },
+  {
+    "bbox": [
+      136,
+      1239,
+      780,
+      1423
+    ],
+    "category": "List-item",
+    "text": "4.16. (H.4.46) a) Trong mặt phẳng (ABC), gọi E là giao điểm của AN và CM. Trong mặt phẳng (ACD), gọi F là giao điểm của AP và CQ. Đường thẳng EF là giao tuyến của hai mặt phẳng (ANP) và (CMQ)."
+  },
+  {
+    "bbox": [
+      174,
+      1425,
+      780,
+      1535
+    ],
+    "category": "Text",
+    "text": "Vì $MQ$ và $NP$ lần lượt là đường trung bình của các tam giác $ABD$ và $CBD$ nên $MQ // BD // NP$, suy ra $EF // MQ // NP // BD$."
+  },
+  {
+    "bbox": [
+      174,
+      1537,
+      780,
+      1613
+    ],
+    "category": "List-item",
+    "text": "b) Giao tuyến là đường thẳng qua A và song song với BD."
+  },
+  {
+    "bbox": [
+      174,
+      1615,
+      780,
+      1690
+    ],
+    "category": "List-item",
+    "text": "c) Giao tuyến là đường thẳng qua C và song song với BD."
+  },
+  {
+    "bbox": [
+      174,
+      1692,
+      780,
+      1768
+    ],
+    "category": "List-item",
+    "text": "d) Các giao tuyến đều song song với BD nên chúng đối một song song với nhau."
+  },
+  {
+    "bbox": [
+      811,
+      1239,
+      1254,
+      1710
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      958,
+      1723,
+      1096,
+      1755
+    ],
+    "category": "Caption",
+    "text": "Hình 4.46"
+  },
+  {
+    "bbox": [
+      130,
+      1823,
+      178,
+      1850
+    ],
+    "category": "Page-footer",
+    "text": "134"
+  }
+]

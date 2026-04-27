@@ -1,0 +1,270 @@
+[
+  {
+    "bbox": [
+      154,
+      147,
+      824,
+      233
+    ],
+    "category": "Text",
+    "text": "suy ra $AK = 2a\\sqrt{\\frac{3}{19}}$. Vì vậy $d(A, (SBC)) = 2a\\sqrt{\\frac{3}{19}}$."
+  },
+  {
+    "bbox": [
+      154,
+      244,
+      1233,
+      329
+    ],
+    "category": "Text",
+    "text": "c) Dựng hình bình hành $ABCD$ thì $AB \\parallel (SCD)$ và mặt phẳng $(SCD)$ chứa $SC$ nên $d(AB, SC) = d(AB, (SCD))$. Mà $d(AB, (SCD)) = d(A, (SCD))$, tính tương"
+  },
+  {
+    "bbox": [
+      154,
+      337,
+      1137,
+      423
+    ],
+    "category": "Text",
+    "text": "tự như câu b ta được: $d(A, (SCD)) = 2a\\sqrt{\\frac{3}{19}}$. Vì vậy $d(AB, SC) = 2a\\sqrt{\\frac{3}{19}}$."
+  },
+  {
+    "bbox": [
+      116,
+      445,
+      307,
+      481
+    ],
+    "category": "Section-header",
+    "text": "### 7.29. (H.7.48)"
+  },
+  {
+    "bbox": [
+      154,
+      493,
+      839,
+      532
+    ],
+    "category": "Text",
+    "text": "a) Kẻ $SH$ vuông góc với $BC$ tại $H$ thì $SH \\perp (ABC)$,"
+  },
+  {
+    "bbox": [
+      154,
+      532,
+      612,
+      613
+    ],
+    "category": "Text",
+    "text": "suy ra $d(S, (ABC)) = SH = \\frac{a\\sqrt{3}}{2}$."
+  },
+  {
+    "bbox": [
+      154,
+      626,
+      839,
+      707
+    ],
+    "category": "Text",
+    "text": "b) Kẻ $HK$ vuông góc với $AC$ tại $K$, $HQ$ vuông góc với $SK$ tại $Q$ thì $d(H, (SAC)) = HQ$."
+  },
+  {
+    "bbox": [
+      154,
+      732,
+      839,
+      803
+    ],
+    "category": "Text",
+    "text": "Ta có: $AB = \\frac{a}{2}$, $HK = \\frac{a}{4}$ và tam giác $SHK$ vuông"
+  },
+  {
+    "bbox": [
+      154,
+      807,
+      851,
+      891
+    ],
+    "category": "Text",
+    "text": "tại $H$, đường cao $HQ$ nên $HQ = \\frac{SH \\cdot HK}{SK} = \\frac{a\\sqrt{39}}{26}$."
+  },
+  {
+    "bbox": [
+      154,
+      903,
+      1162,
+      986
+    ],
+    "category": "Text",
+    "text": "Lại có $H$ là trung điểm của $BC$ nên $d(B, (SAC)) = 2d(H, (SAC)) = \\frac{a\\sqrt{39}}{13}$."
+  },
+  {
+    "bbox": [
+      154,
+      999,
+      1177,
+      1037
+    ],
+    "category": "Text",
+    "text": "c) Dựng hình bình hành $ABMC$, chứng minh được $ABMC$ là hình chữ nhật."
+  },
+  {
+    "bbox": [
+      154,
+      1043,
+      901,
+      1083
+    ],
+    "category": "Text",
+    "text": "Khi đó $AB \\parallel (SCM)$ và mặt phẳng $(SMC)$ chứa $SC$ nên"
+  },
+  {
+    "bbox": [
+      154,
+      1095,
+      982,
+      1137
+    ],
+    "category": "Text",
+    "text": "$d(AB, SC) = d(AB, (SCM)) = d(B, (SCM)) = 2d(H, (SCM))$."
+  },
+  {
+    "bbox": [
+      154,
+      1154,
+      1229,
+      1193
+    ],
+    "category": "Text",
+    "text": "Kẻ $HN$ vuông góc với $CM$ tại $N$, $HE$ vuông góc với $SN$ tại $N$ thì $HE \\perp (SCM)$,"
+  },
+  {
+    "bbox": [
+      154,
+      1201,
+      1229,
+      1283
+    ],
+    "category": "Text",
+    "text": "suy ra $d(H, (SCM)) = HE$. Ta có: $HN = \\frac{BM}{2} = \\frac{a\\sqrt{3}}{4}$, tam giác $SHN$ vuông tại $H$,"
+  },
+  {
+    "bbox": [
+      154,
+      1289,
+      1107,
+      1372
+    ],
+    "category": "Text",
+    "text": "đường cao $HE$ nên $HE = \\frac{SH \\cdot HN}{SN} = \\frac{a\\sqrt{15}}{10}$. Vì vậy $d(AB, SC) = \\frac{a\\sqrt{15}}{5}$."
+  },
+  {
+    "bbox": [
+      861,
+      458,
+      1231,
+      763
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      957,
+      772,
+      1077,
+      799
+    ],
+    "category": "Caption",
+    "text": "Hình 7.48"
+  },
+  {
+    "bbox": [
+      116,
+      1395,
+      307,
+      1431
+    ],
+    "category": "Section-header",
+    "text": "### 7.30. (H.7.49)"
+  },
+  {
+    "bbox": [
+      154,
+      1439,
+      615,
+      1477
+    ],
+    "category": "Text",
+    "text": "a) Kẻ $AH$ vuông góc với $BD$ tại $H$."
+  },
+  {
+    "bbox": [
+      154,
+      1488,
+      574,
+      1526
+    ],
+    "category": "Text",
+    "text": "Khi đó $AH \\perp (BB'D'D)$, suy ra"
+  },
+  {
+    "bbox": [
+      154,
+      1541,
+      709,
+      1625
+    ],
+    "category": "Text",
+    "text": "$d(A, (BB'D'D)) = AH = \\frac{AB \\cdot AD}{BD} = \\frac{a\\sqrt{6}}{3}$."
+  },
+  {
+    "bbox": [
+      154,
+      1641,
+      525,
+      1678
+    ],
+    "category": "Text",
+    "text": "b) Ta có: $CD' \\parallel (A'BD)$ nên"
+  },
+  {
+    "bbox": [
+      154,
+      1690,
+      761,
+      1733
+    ],
+    "category": "Text",
+    "text": "$d(CD', BD) = d(CD', (A'BD)) = d(C, (A'BD))$."
+  },
+  {
+    "bbox": [
+      822,
+      1405,
+      1226,
+      1698
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      924,
+      1709,
+      1044,
+      1737
+    ],
+    "category": "Caption",
+    "text": "Hình 7.49"
+  },
+  {
+    "bbox": [
+      1195,
+      1803,
+      1231,
+      1831
+    ],
+    "category": "Page-footer",
+    "text": "95"
+  }
+]

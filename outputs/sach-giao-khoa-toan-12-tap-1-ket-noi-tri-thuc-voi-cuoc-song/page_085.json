@@ -1,0 +1,222 @@
+[
+  {
+    "bbox": [
+      148,
+      152,
+      1501,
+      285
+    ],
+    "category": "Text",
+    "text": "Như vậy, độ lệch chuẩn của mẫu số liệu về số tiền thu được hàng tháng khi đầu tư vào lĩnh vực B cao hơn khi đầu tư vào lĩnh vực A. Người ta nói rằng, đầu tư vào lĩnh vực B là \"rủi ro\" hơn."
+  },
+  {
+    "bbox": [
+      148,
+      301,
+      1501,
+      387
+    ],
+    "category": "Text",
+    "text": "Ví dụ sau cho thấy không phải lúc nào ta cũng có thể dùng độ lệch chuẩn của lợi nhuận thu được để so sánh độ rủi ro của các phương án đầu tư."
+  },
+  {
+    "bbox": [
+      107,
+      400,
+      1501,
+      483
+    ],
+    "category": "Text",
+    "text": "Ví dụ 3. Thống kê lợi nhuận hàng tháng (đơn vị: triệu đồng) trong 20 tháng của hai nhà đầu tư được cho như sau:"
+  },
+  {
+    "bbox": [
+      150,
+      508,
+      1498,
+      631
+    ],
+    "category": "Table",
+    "text": "<table><tr><td>Lợi nhuận</td><td>[10; 20)</td><td>[20; 30)</td><td>[30; 40)</td><td>[40; 50)</td><td>[50; 60)</td></tr><tr><td>Số tháng</td><td>2</td><td>4</td><td>8</td><td>4</td><td>2</td></tr></table>"
+  },
+  {
+    "bbox": [
+      475,
+      640,
+      1169,
+      680
+    ],
+    "category": "Caption",
+    "text": "Bảng 3.2. Lợi nhuận theo tháng của nhà đầu tư nhỏ"
+  },
+  {
+    "bbox": [
+      150,
+      705,
+      1498,
+      828
+    ],
+    "category": "Table",
+    "text": "<table><tr><td>Lợi nhuận</td><td>[510; 520)</td><td>[520; 530)</td><td>[530; 540)</td><td>[540; 550)</td><td>[550; 560)</td></tr><tr><td>Số tháng</td><td>4</td><td>3</td><td>6</td><td>3</td><td>4</td></tr></table>"
+  },
+  {
+    "bbox": [
+      479,
+      837,
+      1165,
+      877
+    ],
+    "category": "Caption",
+    "text": "Bảng 3.3. Lợi nhuận theo tháng của nhà đầu tư lớn"
+  },
+  {
+    "bbox": [
+      148,
+      888,
+      1501,
+      975
+    ],
+    "category": "Text",
+    "text": "Tính độ lệch chuẩn của hai mẫu số liệu ghép nhóm trên. Có nên dựa vào độ lệch chuẩn để so sánh độ rủi ro của hai nhà đầu tư này không?"
+  },
+  {
+    "bbox": [
+      150,
+      991,
+      218,
+      1027
+    ],
+    "category": "Section-header",
+    "text": "Giải"
+  },
+  {
+    "bbox": [
+      150,
+      1044,
+      1347,
+      1090
+    ],
+    "category": "Text",
+    "text": "Chọn điểm đại diện cho các nhóm số liệu ta tính được các số đặc trưng như sau:"
+  },
+  {
+    "bbox": [
+      150,
+      1103,
+      1124,
+      1147
+    ],
+    "category": "Text",
+    "text": "Lợi nhuận trung bình một tháng của các nhà đầu tư tương ứng là:"
+  },
+  {
+    "bbox": [
+      150,
+      1166,
+      1498,
+      1249
+    ],
+    "category": "Formula",
+    "text": "$$\n\\bar{x}_A = \\frac{1}{20}(2 \\cdot 15 + \\dots + 2 \\cdot 55) = 35 \\text{ (triệu đồng); } \\bar{x}_B = \\frac{1}{20}(4 \\cdot 515 + \\dots + 4 \\cdot 555) = 535 \\text{ (triệu đồng).}\n$$"
+  },
+  {
+    "bbox": [
+      150,
+      1257,
+      1248,
+      1303
+    ],
+    "category": "Text",
+    "text": "Độ lệch chuẩn của lợi nhuận hàng tháng của hai nhà đầu tư tương ứng là:"
+  },
+  {
+    "bbox": [
+      282,
+      1316,
+      962,
+      1410
+    ],
+    "category": "Formula",
+    "text": "$$\ns_A = \\sqrt{\\frac{1}{20}(2 \\cdot 15^2 + \\dots + 2 \\cdot 55^2) - (35)^2} \\approx 10,95;\n$$"
+  },
+  {
+    "bbox": [
+      282,
+      1429,
+      1008,
+      1520
+    ],
+    "category": "Formula",
+    "text": "$$\ns_B = \\sqrt{\\frac{1}{20}(4 \\cdot 515^2 + \\dots + 4 \\cdot 555^2) - (535)^2} \\approx 13,78.\n$$"
+  },
+  {
+    "bbox": [
+      148,
+      1555,
+      1501,
+      1698
+    ],
+    "category": "Text",
+    "text": "Độ lệch chuẩn cho lợi nhuận hàng tháng của nhà đầu tư lớn cao hơn của nhà đầu tư nhỏ. Lợi nhuận trung bình của hai nhà đầu tư khác nhau rất nhiều, do đó ta không nên dùng độ lệch chuẩn để so sánh mức độ rủi ro của hai nhà đầu tư này."
+  },
+  {
+    "bbox": [
+      148,
+      1718,
+      1501,
+      1813
+    ],
+    "category": "Text",
+    "text": "Nhận xét. Ta không nên dùng phương sai hay độ lệch chuẩn để so sánh độ rủi ro của hai phương án đầu tư khi lợi nhuận trung bình của hai phương án đầu tư này khác nhau rất nhiều."
+  },
+  {
+    "bbox": [
+      233,
+      1832,
+      425,
+      1871
+    ],
+    "category": "Section-header",
+    "text": "Em có biết?"
+  },
+  {
+    "bbox": [
+      188,
+      1886,
+      1457,
+      2014
+    ],
+    "category": "Text",
+    "text": "Để so sánh độ phân tán của hai mẫu số liệu khi đơn vị đo trên hai mẫu số liệu khác nhau hoặc giá trị trung bình của hai mẫu số liệu này khác nhau rất nhiều người ta dùng hệ số biến thiên CV (Coefficient of Variation). Hệ số biến thiên được tính theo công thức:"
+  },
+  {
+    "bbox": [
+      761,
+      2021,
+      889,
+      2095
+    ],
+    "category": "Formula",
+    "text": "$$\nCV = \\frac{s}{\\bar{x}},\n$$"
+  },
+  {
+    "bbox": [
+      188,
+      2106,
+      1156,
+      2152
+    ],
+    "category": "Text",
+    "text": "trong đó s là độ lệch chuẩn và $\\bar{x}$ là số trung bình của mẫu số liệu."
+  },
+  {
+    "bbox": [
+      1510,
+      2211,
+      1550,
+      2243
+    ],
+    "category": "Page-footer",
+    "text": "83"
+  }
+]

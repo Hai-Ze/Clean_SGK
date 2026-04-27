@@ -1,0 +1,222 @@
+[
+  {
+    "bbox": [
+      107,
+      177,
+      1036,
+      274
+    ],
+    "category": "List-item",
+    "text": "Ví dụ 5. Hình 1.8 là đồ thị của hàm số $y = f(x)$. Hãy tìm các cực trị của hàm số."
+  },
+  {
+    "bbox": [
+      151,
+      302,
+      217,
+      338
+    ],
+    "category": "Text",
+    "text": "Giải"
+  },
+  {
+    "bbox": [
+      151,
+      366,
+      505,
+      410
+    ],
+    "category": "Text",
+    "text": "Từ đồ thị hàm số, ta có:"
+  },
+  {
+    "bbox": [
+      151,
+      436,
+      864,
+      484
+    ],
+    "category": "Text",
+    "text": "Hàm số đạt cực tiểu tại $x = -1$ và $y_{CT} = y(-1) = 2$."
+  },
+  {
+    "bbox": [
+      151,
+      505,
+      822,
+      553
+    ],
+    "category": "Text",
+    "text": "Hàm số đạt cực đại tại $x = 0$ và $y_{CD} = y(0) = 3$."
+  },
+  {
+    "bbox": [
+      151,
+      574,
+      829,
+      621
+    ],
+    "category": "Text",
+    "text": "Hàm số đạt cực tiểu tại $x = 1$ và $y_{CT} = y(1) = 2$."
+  },
+  {
+    "bbox": [
+      1077,
+      147,
+      1519,
+      646
+    ],
+    "category": "Picture",
+    "text": ""
+  },
+  {
+    "bbox": [
+      1213,
+      657,
+      1334,
+      690
+    ],
+    "category": "Caption",
+    "text": "Hình 1.8"
+  },
+  {
+    "bbox": [
+      107,
+      788,
+      1033,
+      885
+    ],
+    "category": "List-item",
+    "text": "Lpolation tập 4. Hình 1.9 là đồ thị của hàm số $y = f(x)$. Hãy tìm các cực trị của hàm số."
+  },
+  {
+    "bbox": [
+      1084,
+      722,
+      1500,
+      1181
+    ],
+    "category": "Picture",
+    "text": ""
+  },
+  {
+    "bbox": [
+      1218,
+      1200,
+      1338,
+      1232
+    ],
+    "category": "Caption",
+    "text": "Hình 1.9"
+  },
+  {
+    "bbox": [
+      151,
+      1216,
+      673,
+      1268
+    ],
+    "category": "Section-header",
+    "text": "b) Cách tìm cực trị của hàm số"
+  },
+  {
+    "bbox": [
+      107,
+      1284,
+      834,
+      1331
+    ],
+    "category": "List-item",
+    "text": "HĐ5. NHận biết cách tìm cực trị của hàm số"
+  },
+  {
+    "bbox": [
+      151,
+      1363,
+      677,
+      1445
+    ],
+    "category": "Text",
+    "text": "Cho hàm số $y = \\frac{1}{3}x^3 - 3x^2 + 8x + 1$."
+  },
+  {
+    "bbox": [
+      151,
+      1460,
+      1190,
+      1506
+    ],
+    "category": "List-item",
+    "text": "a) Tính đạo hàm $f'(x)$ và tìm các điểm mà tại đó đạo hàm $f'(x)$ bằng 0."
+  },
+  {
+    "bbox": [
+      151,
+      1518,
+      673,
+      1562
+    ],
+    "category": "List-item",
+    "text": "b) Lập bảng biến thiên của hàm số."
+  },
+  {
+    "bbox": [
+      151,
+      1574,
+      1002,
+      1619
+    ],
+    "category": "List-item",
+    "text": "c) Từ bảng biến thiên suy ra các điểm cực trị của hàm số."
+  },
+  {
+    "bbox": [
+      151,
+      1666,
+      275,
+      1712
+    ],
+    "category": "Section-header",
+    "text": "ĐỊNH LÍ"
+  },
+  {
+    "bbox": [
+      214,
+      1758,
+      1454,
+      1857
+    ],
+    "category": "Text",
+    "text": "Giả sử hàm số $y = f(x)$ liên tục trên khoảng $(a; b)$ chứa điểm $x_0$ và có đạo hàm trên các khoảng $(a; x_0)$ và $(x_0; b)$. Khi đó:"
+  },
+  {
+    "bbox": [
+      214,
+      1878,
+      1454,
+      1976
+    ],
+    "category": "List-item",
+    "text": "a) Nếu $f'(x) < 0$ với mọi $x \\in (a; x_0)$ và $f'(x) > 0$ với mọi $x \\in (x_0; b)$ thì $x_0$ là một điểm cực tiểu của hàm số $f(x)$."
+  },
+  {
+    "bbox": [
+      214,
+      1999,
+      1454,
+      2096
+    ],
+    "category": "List-item",
+    "text": "b) Nếu $f'(x) > 0$ với mọi $x \\in (a; x_0)$ và $f'(x) < 0$ với mọi $x \\in (x_0; b)$ thì $x_0$ là một điểm cực đại của hàm số $f(x)$."
+  },
+  {
+    "bbox": [
+      97,
+      2211,
+      135,
+      2244
+    ],
+    "category": "Page-footer",
+    "text": "10"
+  }
+]

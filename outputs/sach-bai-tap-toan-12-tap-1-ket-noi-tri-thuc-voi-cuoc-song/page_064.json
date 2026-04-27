@@ -1,0 +1,162 @@
+[
+  {
+    "bbox": [
+      118,
+      123,
+      1376,
+      189
+    ],
+    "category": "Text",
+    "text": "3.6. Chiều cao của 20 cây xoan giống (đơn vị là cm) được cho như sau:"
+  },
+  {
+    "bbox": [
+      246,
+      193,
+      1469,
+      319
+    ],
+    "category": "Text",
+    "text": "15 19 24 31 27 23 18 19 25 29\n23 33 34 27 31 24 27 21 29 30."
+  },
+  {
+    "bbox": [
+      171,
+      324,
+      907,
+      388
+    ],
+    "category": "Text",
+    "text": "a) Tính độ lệch chuẩn $s_g$ của mẫu số liệu."
+  },
+  {
+    "bbox": [
+      171,
+      408,
+      1532,
+      524
+    ],
+    "category": "Text",
+    "text": "b) Hoàn thiện bảng số liệu ghép nhóm sau và tính độ lệch chuẩn $s_n$ của mẫu số liệu ghép nhóm này:"
+  },
+  {
+    "bbox": [
+      173,
+      537,
+      1529,
+      698
+    ],
+    "category": "Table",
+    "text": "<table><tr><td>Chiều cao (cm)</td><td>[15; 20)</td><td>[20; 25)</td><td>[25; 30)</td><td>[30; 35)</td></tr><tr><td>Số cây</td><td>?</td><td>?</td><td>?</td><td>?</td></tr></table>"
+  },
+  {
+    "bbox": [
+      175,
+      706,
+      1527,
+      824
+    ],
+    "category": "Text",
+    "text": "c) Nên dùng giá trị $s_g$ hay $s_n$ để đo mức độ phân tán về chiều cao của 20 cây xoan giống này?"
+  },
+  {
+    "bbox": [
+      126,
+      846,
+      1376,
+      911
+    ],
+    "category": "Text",
+    "text": "3.7. độ lệch chuẩn của mỗi mẫu số liệu ghép nhóm sau cho biết điều gì?"
+  },
+  {
+    "bbox": [
+      175,
+      909,
+      1524,
+      1016
+    ],
+    "category": "Text",
+    "text": "a) Mẫu số liệu ghép nhóm về thành tích 20 lần luyện tập (đơn vị tính là phút) của một vận động viên chạy cự li 1 000 mét."
+  },
+  {
+    "bbox": [
+      175,
+      1020,
+      1522,
+      1134
+    ],
+    "category": "Text",
+    "text": "b) Mẫu số liệu ghép nhóm về kết quả 20 lần đo khoảng cách từ Trái Đất đến một卧i sao (đơn vị là năm ánh sáng) khi dùng một thiết bị đo mới được chế tạo."
+  },
+  {
+    "bbox": [
+      126,
+      1148,
+      1522,
+      1241
+    ],
+    "category": "Text",
+    "text": "3.8. Doanh thu theo tháng của một cửa hàng trong hai năm 2022 và 2023 được cho như sau:"
+  },
+  {
+    "bbox": [
+      169,
+      1263,
+      1520,
+      1495
+    ],
+    "category": "Table",
+    "text": "<table><tr><td>Doanh thu (triệu đồng)</td><td>[15; 20)</td><td>[20; 25)</td><td>[25; 30)</td><td>[30; 35)</td></tr><tr><td>Số tháng năm 2022</td><td>1</td><td>5</td><td>4</td><td>2</td></tr><tr><td>Số tháng năm 2023</td><td>3</td><td>4</td><td>3</td><td>2</td></tr></table>"
+  },
+  {
+    "bbox": [
+      167,
+      1493,
+      1522,
+      1600
+    ],
+    "category": "Text",
+    "text": "Tính độ lệch chuẩn của hai mẫu số liệu ghép nhóm và cho biết trong năm nào cửa hàng này có doanh thu hằng tháng ổn định hơn."
+  },
+  {
+    "bbox": [
+      115,
+      1621,
+      1524,
+      1728
+    ],
+    "category": "Text",
+    "text": "3.9. Lợi nhuận của 20 nhà đầu tư quy mô nhỏ ở hai lĩnh vực A và B được cho như sau (lợi nhuận âm được hiểu là lỗ vốn):"
+  },
+  {
+    "bbox": [
+      157,
+      1742,
+      1524,
+      2095
+    ],
+    "category": "Table",
+    "text": "<table><tr><td>Lợi nhuận (tỉ đồng)</td><td>[-1; -0,5)</td><td>[-0,5; 0)</td><td>[0; 0,5)</td><td>[0,5; 1)</td><td>[1; 1,5)</td></tr><tr><td>Số nhà đầu tư vào lĩnh vực A</td><td>2</td><td>3</td><td>7</td><td>5</td><td>3</td></tr><tr><td>Số nhà đầu tư vào lĩnh vực B</td><td>1</td><td>3</td><td>10</td><td>4</td><td>2</td></tr></table>"
+  },
+  {
+    "bbox": [
+      157,
+      2087,
+      869,
+      2146
+    ],
+    "category": "Text",
+    "text": "Hỏi đầu tư vào lĩnh vực nào “rủi ro” hơn?"
+  },
+  {
+    "bbox": [
+      107,
+      2227,
+      151,
+      2261
+    ],
+    "category": "Page-footer",
+    "text": "66"
+  }
+]

@@ -1,0 +1,192 @@
+[
+  {
+    "bbox": [
+      181,
+      177,
+      1454,
+      335
+    ],
+    "category": "Text",
+    "text": "Vậy phương trình (5) có nghiệm khi và chỉ khi phương trình (*) có nghiệm. Điều này tương đương với $\\Delta = (m-1)^2 - 4m \\ge 0$ hay $m^2 - 6m + 1 \\ge 0$. Từ đó ta được $m \\le 3 - 2\\sqrt{2}$ hoặc $m \\ge 3 + 2\\sqrt{2}$."
+  },
+  {
+    "bbox": [
+      137,
+      386,
+      344,
+      435
+    ],
+    "category": "Section-header",
+    "text": "## C – Bass tập"
+  },
+  {
+    "bbox": [
+      137,
+      463,
+      662,
+      508
+    ],
+    "category": "Text",
+    "text": "6.28."
+  },
+  {
+    "bbox": [
+      184,
+      525,
+      742,
+      582
+    ],
+    "category": "Formula",
+    "text": "a) $\\sqrt{-x^2 + 77x - 212} = \\sqrt{x^2 + x - 2}$;"
+  },
+  {
+    "bbox": [
+      852,
+      525,
+      1310,
+      582
+    ],
+    "category": "Formula",
+    "text": "b) $\\sqrt{x^2 + 25x - 26} = \\sqrt{x - x^2}$;"
+  },
+  {
+    "bbox": [
+      184,
+      606,
+      740,
+      662
+    ],
+    "category": "Formula",
+    "text": "c) $\\sqrt{4x^2 + 8x - 37} = \\sqrt{-x^2 - 2x + 3}$."
+  },
+  {
+    "bbox": [
+      137,
+      694,
+      662,
+      739
+    ],
+    "category": "Text",
+    "text": "6.29."
+  },
+  {
+    "bbox": [
+      184,
+      756,
+      613,
+      813
+    ],
+    "category": "Formula",
+    "text": "a) $\\sqrt{2x^2 - 13x + 16} = 6 - x$;"
+  },
+  {
+    "bbox": [
+      852,
+      756,
+      1283,
+      813
+    ],
+    "category": "Formula",
+    "text": "b) $\\sqrt{3x^2 - 33x + 55} = x - 5$;"
+  },
+  {
+    "bbox": [
+      184,
+      836,
+      571,
+      893
+    ],
+    "category": "Formula",
+    "text": "c) $\\sqrt{-x^2 + 3x + 1} = x - 4$."
+  },
+  {
+    "bbox": [
+      137,
+      926,
+      662,
+      971
+    ],
+    "category": "Text",
+    "text": "6.30."
+  },
+  {
+    "bbox": [
+      184,
+      989,
+      482,
+      1046
+    ],
+    "category": "Formula",
+    "text": "a) $\\sqrt{2x - 3} = x - 3$;"
+  },
+  {
+    "bbox": [
+      852,
+      989,
+      1268,
+      1046
+    ],
+    "category": "Formula",
+    "text": "b) $(x - 3)\\sqrt{x^2 + 4} = x^2 - 9$."
+  },
+  {
+    "bbox": [
+      137,
+      1077,
+      1227,
+      1125
+    ],
+    "category": "Text",
+    "text": "6.31."
+  },
+  {
+    "bbox": [
+      538,
+      1155,
+      1055,
+      1210
+    ],
+    "category": "Formula",
+    "text": "$$ \\sqrt{2x^2 + x + 1} = \\sqrt{x^2 + mx + m - 1}. $$"
+  },
+  {
+    "bbox": [
+      155,
+      1238,
+      1059,
+      1655
+    ],
+    "category": "Text",
+    "text": "6.32. 66cm66cm$\\pi = 3,14$"
+  },
+  {
+    "bbox": [
+      1123,
+      1215,
+      1420,
+      1692
+    ],
+    "category": "Picture",
+    "text": ""
+  },
+  {
+    "bbox": [
+      1098,
+      1704,
+      1446,
+      1748
+    ],
+    "category": "Caption",
+    "text": ""
+  },
+  {
+    "bbox": [
+      1413,
+      2159,
+      1449,
+      2192
+    ],
+    "category": "Page-footer",
+    "text": "21"
+  }
+]

@@ -1,0 +1,110 @@
+[
+  {
+    "bbox": [
+      150,
+      150,
+      686,
+      206
+    ],
+    "category": "Section-header",
+    "text": "## b) Vẽ đồ thị của hàm phân thức"
+  },
+  {
+    "bbox": [
+      150,
+      221,
+      1500,
+      313
+    ],
+    "category": "List-item",
+    "text": "- Bước 1. Vẽ tiêm cận của đồ thị hàm phân thức bằng cách sử dụng câu lệnh đã được giới thiệu trong Mục 3."
+  },
+  {
+    "bbox": [
+      150,
+      329,
+      1332,
+      376
+    ],
+    "category": "List-item",
+    "text": "- Bước 2. Vẽ đồ thị hàm phân thức bằng cách nhập hàm số vào ô lệnh (H.T.2)."
+  },
+  {
+    "bbox": [
+      150,
+      392,
+      1495,
+      1069
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      766,
+      1092,
+      884,
+      1126
+    ],
+    "category": "Caption",
+    "text": "Hình T.2"
+  },
+  {
+    "bbox": [
+      150,
+      1148,
+      630,
+      1192
+    ],
+    "category": "List-item",
+    "text": "- Vẽ đồ thị của các hàm số khác"
+  },
+  {
+    "bbox": [
+      150,
+      1211,
+      1500,
+      1302
+    ],
+    "category": "List-item",
+    "text": "- Bước 1. Vẽ tiêm cận của đồ thị hàm số (nếu có) bằng cách sử dụng câu lệnh đã được giới thiệu ở Mục 3."
+  },
+  {
+    "bbox": [
+      150,
+      1318,
+      1278,
+      1365
+    ],
+    "category": "List-item",
+    "text": "- Bước 2. Vẽ đồ thị của hàm số bằng cách nhập hàm số vào ô lệnh (H.T.3)."
+  },
+  {
+    "bbox": [
+      150,
+      1383,
+      1497,
+      2099
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      766,
+      2126,
+      884,
+      2160
+    ],
+    "category": "Caption",
+    "text": "Hình T.3"
+  },
+  {
+    "bbox": [
+      94,
+      2211,
+      135,
+      2244
+    ],
+    "category": "Page-footer",
+    "text": "90"
+  }
+]

@@ -1,0 +1,42 @@
+[
+  {
+    "bbox": [
+      387,
+      132,
+      1262,
+      214
+    ],
+    "category": "Section-header",
+    "text": "BẢNG GIẢI THÍCH THUẬT NGỮ"
+  },
+  {
+    "bbox": [
+      149,
+      270,
+      1496,
+      1274
+    ],
+    "category": "Table",
+    "text": "<table><thead><tr><td>Thuật ngữ</td><td>Giải thích</td></tr></thead><tbody><tr><td>Đường conic</td><td>Tập hợp các điểm của mặt phẳng có tỉ số khoảng cách từ nó tới một điểm cố định F và một đường thẳng cố định Δ (không đi qua F) bằng một hằng số e.úp điểm cố định F gọi là tiêu điểm, đường thẳng cố định Δ gọi là đường chuẩn ứng với tiêu điểm F và hằng số e gọi là tâm sai của conic.</td></tr><tr><td>Hệ phương trình bậc nhất ba ẩn</td><td>Hệ gồm một số phương trình bậc nhất ba ẩn x, y, z mà ta phải tìm nghiệm chung của chúng. Mối nghiệm chung đó gọi là một nghiệm của hệ phương trình bậc nhất ba ẩn đã cho.</td></tr><tr><td>Phương pháp Gauss</td><td>Phương pháp giải hệ phương trình bậc nhất nhiều ẩn bằng cách biến đổi tương đương hệ đã cho về một hệ dạng tam giác hoặc hệ dạng hình thang.</td></tr><tr><td>Phương pháp quy nạp toán học</td><td>Một phương pháp chứng minh toán học thường dùng để chứng minh tính đúng đắn của các мыnh đề toán học phụ thuộc vào số tự nhiên n.</td></tr><tr><td>Phương trình bậc nhất ba ẩn</td><td>Phương trình bậc nhất ba ẩn x, y, z là phương trình có dạng ax + by + cz = d, trong đó các hệ số a, b, c không đồng thời bằng 0.</td></tr><tr><td>Phương pháp quy nạp toán học</td><td>Phương pháp quy nạp toán học</td></tr><tr><td>Tam giác Pascal</td><td>Bảng tam giác mà hàng thứ n gồm các hệ số trong khai triển nhị thức Newton của (a + b)<sup>n</sup>.</td></tr></tbody></table>"
+  },
+  {
+    "bbox": [
+      540,
+      1286,
+      1099,
+      1459
+    ],
+    "category": "Text",
+    "text": "KẾT NỐI TRI THỨC\nVỚI CUỘC SỐNG"
+  },
+  {
+    "bbox": [
+      1508,
+      2186,
+      1549,
+      2219
+    ],
+    "category": "Page-footer",
+    "text": "63"
+  }
+]

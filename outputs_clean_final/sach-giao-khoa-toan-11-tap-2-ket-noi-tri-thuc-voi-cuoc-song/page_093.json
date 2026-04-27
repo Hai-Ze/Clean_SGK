@@ -1,0 +1,281 @@
+[
+  {
+    "bbox": [
+      106,
+      151,
+      1013,
+      243
+    ],
+    "category": "List-item",
+    "text": "Luyên tập 4. Tính đạo hàm của hàm số $y = 2\\cos\\left(\\frac{\\pi}{4} - 2x\\right)$."
+  },
+  {
+    "bbox": [
+      149,
+      254,
+      981,
+      308
+    ],
+    "category": "List-item",
+    "text": "c) Đạo hàm của các hàm số $y = \\tan x$ và $y = \\cot x$"
+  },
+  {
+    "bbox": [
+      106,
+      329,
+      1357,
+      376
+    ],
+    "category": "List-item",
+    "text": "HĐ7. Xây dựng công thức tính đạo hàm của các hàm số $y = \\tan x$ và $y = \\cot x$"
+  },
+  {
+    "bbox": [
+      149,
+      381,
+      1494,
+      464
+    ],
+    "category": "Text",
+    "text": "a) Bằng cách viết $y = \\tan x = \\frac{\\sin x}{\\cos x}$ ($x \\neq \\frac{\\pi}{2} + k\\pi, k \\in \\mathbb{Z}$), tính đạo hàm của hàm số $y = \\tan x$."
+  },
+  {
+    "bbox": [
+      149,
+      473,
+      1494,
+      561
+    ],
+    "category": "Text",
+    "text": "b) Sử dụng đằng thức $\\cot x = \\tan\\left(\\frac{\\pi}{2} - x\\right)$ với $x \\neq k\\pi$ ($k \\in \\mathbb{Z}$), tính đạo hàm của hàm số $y = \\cot x$."
+  },
+  {
+    "bbox": [
+      168,
+      588,
+      1322,
+      673
+    ],
+    "category": "List-item",
+    "text": "- Hàm số $y = \\tan x$ có đạo hàm tại mọi $x \\neq \\frac{\\pi}{2} + k\\pi$ ($k \\in \\mathbb{Z}$) và $(\\tan x)' = \\frac{1}{\\cos^2 x}$."
+  },
+  {
+    "bbox": [
+      168,
+      684,
+      1273,
+      766
+    ],
+    "category": "List-item",
+    "text": "- Hàm số $y = \\cot x$ có đạo hàm tại mọi $x \\neq k\\pi$ ($k \\in \\mathbb{Z}$) và $(\\cot x)' = -\\frac{1}{\\sin^2 x}$."
+  },
+  {
+    "bbox": [
+      168,
+      759,
+      1179,
+      808
+    ],
+    "category": "List-item",
+    "text": "- Đối với các hàm số hợp $y = \\tan u$ và $y = \\cot u$, với $u = u(x)$, ta có"
+  },
+  {
+    "bbox": [
+      311,
+      825,
+      1334,
+      906
+    ],
+    "category": "Formula",
+    "text": "$$ (\\tan u)' = \\frac{u'}{\\cos^2 u}; (\\cot u)' = -\\frac{u'}{\\sin^2 u} \\text{ (giả thiết } \\tan u \\text{ và } \\cot u \\text{ có nghĩa).} $$"
+  },
+  {
+    "bbox": [
+      106,
+      945,
+      908,
+      1033
+    ],
+    "category": "List-item",
+    "text": "Ví dụ 8. Tính đạo hàm của hàm số $y = \\tan\\left(2x + \\frac{\\pi}{4}\\right)$."
+  },
+  {
+    "bbox": [
+      149,
+      1028,
+      217,
+      1063
+    ],
+    "category": "Text",
+    "text": "Giải"
+  },
+  {
+    "bbox": [
+      149,
+      1040,
+      762,
+      1223
+    ],
+    "category": "Formula",
+    "text": "$$ \\text{Ta có: } y' = \\frac{\\left(2x + \\frac{\\pi}{4}\\right)'}{\\cos^2\\left(2x + \\frac{\\pi}{4}\\right)} = \\frac{2}{\\cos^2\\left(2x + \\frac{\\pi}{4}\\right)}. $$"
+  },
+  {
+    "bbox": [
+      106,
+      1225,
+      1133,
+      1313
+    ],
+    "category": "List-item",
+    "text": "Luyên tập 5. Tính đạo hàm của hàm số $y = 2\\tan^2 x + 3\\cot\\left(\\frac{\\pi}{3} - 2x\\right)$."
+  },
+  {
+    "bbox": [
+      106,
+      1326,
+      1498,
+      1520
+    ],
+    "category": "List-item",
+    "text": "Vận dụng 1. Một vật chuyển động có phương trình $s(t) = 4\\cos\\left(2\\pi t - \\frac{\\pi}{8}\\right)$ (m), với $t$ là thời gian tính bằng giây. Tính vận tốc của vật khi $t = 5$ giây (làm tròn kết quả đến chữ số thập phân thứ nhất)."
+  },
+  {
+    "bbox": [
+      149,
+      1558,
+      1041,
+      1614
+    ],
+    "category": "Section-header",
+    "text": "5. ĐẠO HÀM CỦA HÀM SỐ MỮ VÀ HÀM SỐ LÔGARIT"
+  },
+  {
+    "bbox": [
+      149,
+      1621,
+      1069,
+      1675
+    ],
+    "category": "List-item",
+    "text": "a) Goi hạn liên quan đến hàm số mũ và hàm số lôgarit"
+  },
+  {
+    "bbox": [
+      106,
+      1686,
+      1025,
+      1733
+    ],
+    "category": "List-item",
+    "text": "HĐ8. Goi hạn cơ bản của hàm số mũ và hàm số lôgarit"
+  },
+  {
+    "bbox": [
+      149,
+      1739,
+      970,
+      1820
+    ],
+    "category": "Text",
+    "text": "a) Sử dụng phép đổi biến $t = \\frac{1}{x}$, tìm giới hạn $\\lim_{x \\to 0} (1+x)^{\\frac{1}{x}}$."
+  },
+  {
+    "bbox": [
+      149,
+      1817,
+      955,
+      1891
+    ],
+    "category": "Text",
+    "text": "b) Với $y = (1+x)^{\\frac{1}{x}}$, tính $\\ln y$ và tìm giới hạn của $\\lim_{x \\to 0} \\ln y$."
+  },
+  {
+    "bbox": [
+      149,
+      1891,
+      966,
+      1975
+    ],
+    "category": "Text",
+    "text": "c) Đặt $t = e^x - 1$. Tính $x$ theo $t$ và tìm giới hạn $\\lim_{x \\to 0} \\frac{e^x - 1}{x}$."
+  },
+  {
+    "bbox": [
+      149,
+      1991,
+      647,
+      2034
+    ],
+    "category": "Text",
+    "text": "Nhận xét. Ta có các giới hạn sau:"
+  },
+  {
+    "bbox": [
+      400,
+      2053,
+      626,
+      2131
+    ],
+    "category": "Formula",
+    "text": "$$ \\lim_{x \\to 0} (1+x)^{\\frac{1}{x}} = e; $$"
+  },
+  {
+    "bbox": [
+      719,
+      2050,
+      952,
+      2135
+    ],
+    "category": "Formula",
+    "text": "$$ \\lim_{x \\to 0} \\frac{\\ln(1+x)}{x} = 1; $$"
+  },
+  {
+    "bbox": [
+      1046,
+      2053,
+      1240,
+      2135
+    ],
+    "category": "Formula",
+    "text": "$$ \\lim_{x \\to 0} \\frac{e^x - 1}{x} = 1. $$"
+  },
+  {
+    "bbox": [
+      1147,
+      1606,
+      1398,
+      1691
+    ],
+    "category": "Formula",
+    "text": "$$ \\lim_{t \\to +\\infty} \\left(1 + \\frac{1}{t}\\right)^t = e. $$"
+  },
+  {
+    "bbox": [
+      1147,
+      1699,
+      1398,
+      1784
+    ],
+    "category": "Formula",
+    "text": "$$ \\lim_{t \\to -\\infty} \\left(1 + \\frac{1}{t}\\right)^t = e. $$"
+  },
+  {
+    "bbox": [
+      1227,
+      1805,
+      1440,
+      1993
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      93,
+      2205,
+      135,
+      2238
+    ],
+    "category": "Page-footer",
+    "text": "92"
+  }
+]

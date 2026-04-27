@@ -1,0 +1,212 @@
+[
+  {
+    "bbox": [
+      154,
+      148,
+      811,
+      192
+    ],
+    "category": "List-item",
+    "text": "- $\\overline{AB}$: “Xạ thủ X bắn trúng, xạ thủ Y bắn trượt”."
+  },
+  {
+    "bbox": [
+      154,
+      205,
+      746,
+      248
+    ],
+    "category": "List-item",
+    "text": "- $\\overline{AB} \\cup \\overline{AB}$: “Chỉ có một xạ thủ bắn trúng”."
+  },
+  {
+    "bbox": [
+      115,
+      267,
+      1230,
+      384
+    ],
+    "category": "Text",
+    "text": "**Ví dụ 2.** Có haichiếchộpA, B mỗihộphộdựng30tấmthẻ, đánh số từ 1 đến 30. Từ mỗihộphộrút ngẫu nhiên mộttấmthẻ. Kí hiệua, b là số ghi trên theltương ứng rút từhộpA vàhộpB."
+  },
+  {
+    "bbox": [
+      115,
+      392,
+      934,
+      432
+    ],
+    "category": "Text",
+    "text": "Gọi M là biến cố: “a là số chắn”; N là biến cố: “b là số chắn”."
+  },
+  {
+    "bbox": [
+      115,
+      442,
+      534,
+      478
+    ],
+    "category": "Text",
+    "text": "Xét biến cố E: “a + b là số lẻ”."
+  },
+  {
+    "bbox": [
+      115,
+      496,
+      545,
+      540
+    ],
+    "category": "Text",
+    "text": "Chứng tỏ rằng $E = \\overline{MN} \\cup \\overline{MN}$."
+  },
+  {
+    "bbox": [
+      115,
+      557,
+      179,
+      589
+    ],
+    "category": "Section-header",
+    "text": "Giải"
+  },
+  {
+    "bbox": [
+      154,
+      607,
+      1228,
+      651
+    ],
+    "category": "Text",
+    "text": "Nếu $\\overline{MN}$ xảy ra thì a là số chắn, b là số lẻ, do đó $a + b$ lẻ tức là E xảy ra."
+  },
+  {
+    "bbox": [
+      154,
+      656,
+      1228,
+      697
+    ],
+    "category": "Text",
+    "text": "Nếu $\\overline{MN}$ xảy ra thì a là số lẻ, b là số chắn, do đó $a + b$ lẻ tức là E xảy ra."
+  },
+  {
+    "bbox": [
+      154,
+      697,
+      1228,
+      783
+    ],
+    "category": "Text",
+    "text": "Ngược lại, nếu E xảy ra thì a và b phải khác tính chắn lẻ. Nếu a chắn, b lẻ thì $\\overline{MN}$ xảy ra. Nếu a lẻ, b chắn thì $\\overline{MN}$ xảy ra."
+  },
+  {
+    "bbox": [
+      154,
+      795,
+      432,
+      838
+    ],
+    "category": "Text",
+    "text": "Vậy $E = \\overline{MN} \\cup \\overline{MN}$."
+  },
+  {
+    "bbox": [
+      115,
+      857,
+      1230,
+      974
+    ],
+    "category": "Text",
+    "text": "**Ví dụ 3.** Có hai lọ hoa. Lọ I cắm 5 bông hoa hồng và 3 bông hoa cúc. Lọ II cắm 4 bông hoa hồng và 5 bông hoa thược dược. Lấy ngẫu nhiên đồng thời từ mỗi lọ một bông hoa. Xét hai biến cố sau:"
+  },
+  {
+    "bbox": [
+      202,
+      983,
+      1138,
+      1024
+    ],
+    "category": "Text",
+    "text": "A: “Lấy được bông hoa hồng từ lọ I”, B: “Lấy bông hoa hồng từ lọ II”."
+  },
+  {
+    "bbox": [
+      115,
+      1032,
+      531,
+      1073
+    ],
+    "category": "Text",
+    "text": "Chứng tỏ rằng A và B độc lập."
+  },
+  {
+    "bbox": [
+      115,
+      1091,
+      179,
+      1123
+    ],
+    "category": "Section-header",
+    "text": "Giải"
+  },
+  {
+    "bbox": [
+      154,
+      1135,
+      1228,
+      1253
+    ],
+    "category": "Text",
+    "text": "Dù A có xảy ra (lấy được bông hoa hồng) hay A không xảy ra (lấy được bông hoa cúc) ta đều có $P(B) = \\frac{4}{9}$."
+  },
+  {
+    "bbox": [
+      154,
+      1266,
+      1228,
+      1386
+    ],
+    "category": "Text",
+    "text": "Dù B có xảy ra (lấy được bông hoa hồng) hay B không xảy ra (lấy được bông hoa thược dược) ta đều có $P(A) = \\frac{5}{8}$."
+  },
+  {
+    "bbox": [
+      154,
+      1398,
+      1228,
+      1478
+    ],
+    "category": "Text",
+    "text": "Việc xảy ra hay không xảy ra của biến cố này không ảnh hưởng tới xác suất xảy ra của biến cố kia. vậy A và B độc lập."
+  },
+  {
+    "bbox": [
+      115,
+      1517,
+      290,
+      1558
+    ],
+    "category": "Section-header",
+    "text": "C -Board"
+  },
+  {
+    "bbox": [
+      115,
+      1579,
+      1230,
+      1734
+    ],
+    "category": "List-item",
+    "text": "8.1. Mộthộphộdựng70tấmthẻ, đánh số từ 1 đến 70. Rút ngẫu nhiên mộttấmthẻ. Kí hiệua là số ghi trên the. GọiA là biến cố: “a là ước của 28”, B là biến cố: “a là ước của 70”. Xét biến cố C: “a là ước của 14”. Chứng tỏ C là biến cố giao của A và B."
+  },
+  {
+    "bbox": [
+      1195,
+      1803,
+      1230,
+      1831
+    ],
+    "category": "Page-footer",
+    "text": "45"
+  }
+]

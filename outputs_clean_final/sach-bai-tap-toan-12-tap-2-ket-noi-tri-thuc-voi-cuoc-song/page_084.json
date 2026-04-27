@@ -1,0 +1,142 @@
+[
+  {
+    "bbox": [
+      82,
+      133,
+      324,
+      185
+    ],
+    "category": "Section-header",
+    "text": "B – Tự luận"
+  },
+  {
+    "bbox": [
+      82,
+      204,
+      1528,
+      450
+    ],
+    "category": "List-item",
+    "text": "5.38. a) Ta có: $\\overrightarrow{AB} = (-3;-1;1)$, $\\overrightarrow{AC} = (1;-2;3) \\Rightarrow [\\overrightarrow{AB}, \\overrightarrow{AC}] = (-1;10;7)$ là một vecto pháp tuyến của mặt phẳng (ABC). Phương trình mặt phẳng (ABC) là: $-1(x-2)+10(y-3)+7(z+1) = 0 \\Leftrightarrow x-10y-7z+21 = 0$."
+  },
+  {
+    "bbox": [
+      158,
+      481,
+      1519,
+      558
+    ],
+    "category": "List-item",
+    "text": "b) Ta có $\\overrightarrow{AB} = (-3;-1;1)$ là một vecto chỉ phương của đường thẳng $AB$."
+  },
+  {
+    "bbox": [
+      162,
+      568,
+      1517,
+      873
+    ],
+    "category": "Text",
+    "text": "Phương trình tham số của đường thẳng $AB$ là: $\\begin{cases} x = 2 - 3t \\\\ y = 3 - t \\\\ z = -1 + t \\end{cases}$, phương trình chính tắc của đường thẳng $AB$ là: $\\frac{x-2}{-3} = \\frac{y-3}{-1} = \\frac{z+1}{1}$."
+  },
+  {
+    "bbox": [
+      97,
+      912,
+      1508,
+      981
+    ],
+    "category": "List-item",
+    "text": "5.39. a) Đường thẳng $\\Delta$ đi qua $M(2;1;-1)$, nhận $\\overrightarrow{u_\\Delta} = (3;2;1)$ làm vecto chỉ phương."
+  },
+  {
+    "bbox": [
+      168,
+      1020,
+      1502,
+      1088
+    ],
+    "category": "Text",
+    "text": "Đường thẳng $\\Delta'$ đi qua $N(-1;2;3)$, nhận $\\overrightarrow{u_{\\Delta'}} = (1;-1;2)$ làm vecto chỉ phương."
+  },
+  {
+    "bbox": [
+      168,
+      1121,
+      1449,
+      1212
+    ],
+    "category": "Text",
+    "text": "Ta có: $[\\overrightarrow{u_\\Delta}, \\overrightarrow{u_{\\Delta'}}] = (5;-5;-5)$ và $\\overrightarrow{MN} = (-3;1;4)$ nên $[\\overrightarrow{u_\\Delta}, \\overrightarrow{u_{\\Delta'}}] \\cdot \\overrightarrow{MN} = -40 \\neq 0$."
+  },
+  {
+    "bbox": [
+      168,
+      1248,
+      881,
+      1303
+    ],
+    "category": "Text",
+    "text": "Do đó hai đường thẳng $\\Delta$, $\\Delta'$ chéo nhau."
+  },
+  {
+    "bbox": [
+      168,
+      1334,
+      1059,
+      1492
+    ],
+    "category": "Formula",
+    "text": "$$ \\text{b) Ta có: } \\cos(\\Delta, \\Delta') = |\\cos(\\overrightarrow{u_\\Delta}, \\overrightarrow{u_{\\Delta'}})| = \\frac{|\\overrightarrow{u_\\Delta} \\cdot \\overrightarrow{u_{\\Delta'}}|}{|\\overrightarrow{u_\\Delta}| \\cdot |\\overrightarrow{u_{\\Delta'}}|} = \\frac{\\sqrt{21}}{14}. $$"
+  },
+  {
+    "bbox": [
+      168,
+      1536,
+      1502,
+      1715
+    ],
+    "category": "Text",
+    "text": "c) Đường thẳng $d$ nhận $\\overrightarrow{u_\\Delta} = (3;2;1)$ làm vecto chỉ phương. Phương trình chính tắc của đường thẳng $d$ là: $\\frac{x+3}{3} = \\frac{y-2}{2} = \\frac{z-2}{1}$."
+  },
+  {
+    "bbox": [
+      97,
+      1756,
+      843,
+      1868
+    ],
+    "category": "Formula",
+    "text": "$$ 5.40. \\text{ a) Ta có: } d(I,(P)) = \\frac{|3+4+2+3|}{\\sqrt{1+4+4}} = 4. $$"
+  },
+  {
+    "bbox": [
+      168,
+      1908,
+      988,
+      1973
+    ],
+    "category": "Formula",
+    "text": "$$ \\text{b) Bán kính của mặt cầu (S) là } R = d(I,(P)) = 4. $$"
+  },
+  {
+    "bbox": [
+      168,
+      2012,
+      1228,
+      2081
+    ],
+    "category": "Formula",
+    "text": "$$ \\text{Phương trình mặt cầu (S) là: } (x-3)^2 + (y+2)^2 + (z+1)^2 = 16. $$"
+  },
+  {
+    "bbox": [
+      1457,
+      2221,
+      1499,
+      2256
+    ],
+    "category": "Page-footer",
+    "text": "87"
+  }
+]

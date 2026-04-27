@@ -1,0 +1,142 @@
+[
+  {
+    "bbox": [
+      147,
+      151,
+      1499,
+      281
+    ],
+    "category": "Text",
+    "text": "Ở 3 độ Richter, động đất chỉ có ảnh hưởng trong một vùng có diện tích nhỏ; ở 4 đến 5 độ Richter, động đất gây ra một số thiệt hại nhỏ; ở 6 đến 8 độ Richter, động đất gây ra thiệt hại lớn; ở 9 độ Richter, thiệt hại là cực kì lớn."
+  },
+  {
+    "bbox": [
+      106,
+      307,
+      147,
+      351
+    ],
+    "category": "Picture",
+    "text": ""
+  },
+  {
+    "bbox": [
+      147,
+      307,
+      922,
+      351
+    ],
+    "category": "Section-header",
+    "text": "### Vận dụng 4. (Tính cường độ của một trận động đất)"
+  },
+  {
+    "bbox": [
+      147,
+      365,
+      1499,
+      535
+    ],
+    "category": "Text",
+    "text": "Trận động đất năm 1906 ở San Francisco có cường độ ước tính là 8,3 độ Richter. Trong cùng năm đó, một trận động đất mạnh đã xảy ra ở biên giới Colombia-Ecuador với cường độ mạnh gấp 4 lần. Hỏi trận động đất ở biên giới Colombia-Ecuador có cường độ là bao nhiêu độ Richter?"
+  },
+  {
+    "bbox": [
+      1171,
+      547,
+      1499,
+      588
+    ],
+    "category": "Text",
+    "text": "(Theo britannica.com)"
+  },
+  {
+    "bbox": [
+      147,
+      625,
+      486,
+      675
+    ],
+    "category": "Section-header",
+    "text": "### c) Thang đo decibel"
+  },
+  {
+    "bbox": [
+      147,
+      689,
+      1499,
+      957
+    ],
+    "category": "Text",
+    "text": "Tai người nhay cảm với nhiều cường độ âm thanh khác nhau. chúng ta lấy cường độ tham chiếu $I_0 = 10^{-12}$ W/m² (woát trên mét vuông) ở tần số 1 000 hertz, nó đo âm thanh nhỏ nhất mà tai người có thể phát hiện được (gọi là ngưỡng nghe). Cảm giác tâm lí về âm lượng thay đổi theo lôgarit của cường độ (định luật Weber-Fechner), do đó mức cường độ âm $L$, đo bằng decibel (dB), được định nghĩa là $L = 10 \\log \\frac{I}{I_0}$."
+  },
+  {
+    "bbox": [
+      147,
+      969,
+      1499,
+      1056
+    ],
+    "category": "Text",
+    "text": "Mức cường độ âm đặc trưng cho độ to nhỏ của âm. Công thức trên cho thấy: Khi cường độ của âm tăng lên $10^2, 10^3, \\dots$ lần thì cảm giác về độ to nhỏ của âm tăng lên gấp 2, 3, ... lần."
+  },
+  {
+    "bbox": [
+      362,
+      1098,
+      1322,
+      1899
+    ],
+    "category": "Table",
+    "text": "<table><thead><tr><th colspan=\"2\">Mức cường độ âm của một số âm thanh thường nghe<br>(ngưỡng làm heavy tai là khoảng 120 dB)</th></tr><tr><th>Nguồn âm thanh</th><th>L (dB)</th></tr></thead><tbody><tr><td>Máy bay phản lực cất cảnh</td><td>140</td></tr><tr><td>Buổi hoà nhạc rock</td><td>120</td></tr><tr><td>Tàu điện ngầm</td><td>100</td></tr><tr><td>Nhiều xe cộ lưu thông</td><td>80</td></tr><tr><td>Giao thông bình thường</td><td>70</td></tr><tr><td>Cuộc trò chuyện bình thường</td><td>50</td></tr><tr><td>Thì thầm</td><td>30</td></tr><tr><td>Tiếng lá xào xạc</td><td>10 – 20</td></tr><tr><td>Ngưỡng nghe</td><td>0</td></tr></tbody></table>"
+  },
+  {
+    "bbox": [
+      1028,
+      1920,
+      1322,
+      1956
+    ],
+    "category": "Text",
+    "text": "(Theo britannica.com)"
+  },
+  {
+    "bbox": [
+      106,
+      2018,
+      147,
+      2062
+    ],
+    "category": "Picture",
+    "text": ""
+  },
+  {
+    "bbox": [
+      147,
+      2018,
+      722,
+      2062
+    ],
+    "category": "Section-header",
+    "text": "### Vận dụng 5. (Tính mức cường độ âm)"
+  },
+  {
+    "bbox": [
+      147,
+      2074,
+      1499,
+      2161
+    ],
+    "category": "Text",
+    "text": "Cường độ của âm thanh giao thông tại một ngã tư đông đúc đo được là $2,0 \\cdot 10^{-5}$ W/m². Find mức cường độ âm tính bằng decibel."
+  },
+  {
+    "bbox": [
+      1503,
+      2203,
+      1556,
+      2239
+    ],
+    "category": "Page-footer",
+    "text": "101"
+  }
+]

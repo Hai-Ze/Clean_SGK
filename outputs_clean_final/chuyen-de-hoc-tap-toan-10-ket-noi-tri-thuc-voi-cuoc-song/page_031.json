@@ -1,0 +1,231 @@
+[
+  {
+    "bbox": [
+      106,
+      145,
+      147,
+      187
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      149,
+      145,
+      578,
+      187
+    ],
+    "category": "Section-header",
+    "text": "Vận dụng (Công thức lãi kép)"
+  },
+  {
+    "bbox": [
+      149,
+      202,
+      1499,
+      332
+    ],
+    "category": "Text",
+    "text": "Lãi suất gửi tiết kiêm trong ngân hàng thường được tính theo thể thức lãi kép theo định kì. Theo thể thức này, nếu đến kì hạn người gửi không rút lãi ra thì tiền lãi được tính vào vốn của kì kế tiếp. Giả sử một người gửi số tiền $A$ với lãi suất $r$ không đổi trong mỗi kì."
+  },
+  {
+    "bbox": [
+      192,
+      345,
+      1499,
+      429
+    ],
+    "category": "List-item",
+    "text": "a) Tính tổng số tiền (cả vốn lẫn lãi) $T_1, T_2, T_3$ mà người đó nhận được sau kì thứ 1, sau kì thứ 2 và sau kì thứ 3."
+  },
+  {
+    "bbox": [
+      192,
+      447,
+      1499,
+      535
+    ],
+    "category": "List-item",
+    "text": "b) Dự đoán công thức tính tổng số tiền (cả vốn lẫn lãi) $T_n$ mà người đó thu được sau $n$ kì. Hãy chứng minh công thức nhận được đó bằng quy nạp."
+  },
+  {
+    "bbox": [
+      149,
+      580,
+      294,
+      631
+    ],
+    "category": "Section-header",
+    "text": "BÀI TẬP"
+  },
+  {
+    "bbox": [
+      192,
+      658,
+      1499,
+      742
+    ],
+    "category": "Text",
+    "text": "2.1. Sử dụng phương pháp quy nạp toán học, chứng minh các đằng thức sau đúng với mọi số tự nhiên $n \\ge 1$."
+  },
+  {
+    "bbox": [
+      192,
+      769,
+      643,
+      810
+    ],
+    "category": "Formula",
+    "text": "$$ \\text{a) } 2 + 4 + 6 + \\dots + 2n = n(n+1); $$"
+  },
+  {
+    "bbox": [
+      192,
+      860,
+      783,
+      942
+    ],
+    "category": "Formula",
+    "text": "$$ \\text{b) } 1^2 + 2^2 + 3^2 + \\dots + n^2 = \\frac{n(n+1)(2n+1)}{6}. $$"
+  },
+  {
+    "bbox": [
+      192,
+      961,
+      1499,
+      1047
+    ],
+    "category": "Text",
+    "text": "2.2. Mỗi kh� định sau là đúng hay sai? Nếu em nghĩ là nó đúng, hãy chứng minh nó. Nếu em nghĩ là nó sai, hãy đưa ra một phản ví dụ."
+  },
+  {
+    "bbox": [
+      192,
+      1062,
+      1051,
+      1107
+    ],
+    "category": "Formula",
+    "text": "$$ \\text{a) } p(n) = n^2 - n + 11 \\text{ là số nguyên tố với mọi số tự nhiên } n; $$"
+  },
+  {
+    "bbox": [
+      192,
+      1122,
+      706,
+      1165
+    ],
+    "category": "Formula",
+    "text": "$$ \\text{b) } n^2 > n \\text{ với mọi số tự nhiên } n \\ge 2. $$"
+  },
+  {
+    "bbox": [
+      192,
+      1182,
+      1259,
+      1225
+    ],
+    "category": "Text",
+    "text": "2.3. Chứng minh rằng $n^3 - n + 3$ chia hết cho 3 với mọi số tự nhiên $n \\ge 1$."
+  },
+  {
+    "bbox": [
+      192,
+      1240,
+      1219,
+      1285
+    ],
+    "category": "Text",
+    "text": "2.4. Chứng minh rằng $n^2 - n + 41$ là số lẻ với mọi số nguyên dương $n$."
+  },
+  {
+    "bbox": [
+      192,
+      1300,
+      1288,
+      1345
+    ],
+    "category": "Text",
+    "text": "2.5. Chứng minh rằng nếu $x > -1$ thì $(1 + x)^n \\ge 1 + nx$ với mọi số tự nhiên $n$."
+  },
+  {
+    "bbox": [
+      192,
+      1356,
+      836,
+      1440
+    ],
+    "category": "Text",
+    "text": "2.6. Cho tổng $S_n = \\frac{1}{1 \\cdot 2} + \\frac{1}{2 \\cdot 3} + \\dots + \\frac{1}{n(n+1)}$."
+  },
+  {
+    "bbox": [
+      192,
+      1453,
+      454,
+      1500
+    ],
+    "category": "Text",
+    "text": "a) Tính $S_1, S_2, S_3$."
+  },
+  {
+    "bbox": [
+      192,
+      1527,
+      1147,
+      1576
+    ],
+    "category": "Text",
+    "text": "b) Dự đoán công thức tính tổng $S_n$ và chứng minh bằng quy nạp."
+  },
+  {
+    "bbox": [
+      192,
+      1587,
+      1499,
+      1718
+    ],
+    "category": "Text",
+    "text": "2.7. Sử dụng phương pháp quy nạp toán học, chứng minh rằng số đường chéo của một đa giác $n$ cạnh ($n \\ge 4$) là $\\frac{n(n-3)}{2}$."
+  },
+  {
+    "bbox": [
+      192,
+      1725,
+      1499,
+      1853
+    ],
+    "category": "Text",
+    "text": "2.8. Ta sẽ “lập luận” bằng quy nạp toán học để chỉ ra rằng: “Mại con mèo đều có cùng màu”. Ta gọi $P(n)$ với $n$ nguyên dương là nh đề sau: “Mại con mèo trong một đàn gồm $n$ con đều có cùng màu”."
+  },
+  {
+    "bbox": [
+      192,
+      1868,
+      1499,
+      1956
+    ],
+    "category": "Text",
+    "text": "Bước 1. Với $n = 1$ thì nh đề $P(1)$ là “Mại con mèo trong một đàn gồm 1 con đều có cùng màu”. Hiển nhiên nh đề này là đúng!"
+  },
+  {
+    "bbox": [
+      192,
+      1971,
+      1499,
+      2123
+    ],
+    "category": "Text",
+    "text": "Bước 2. Giả sử $P(k)$ đúng với một số nguyên dương $k$ nào đó. Xét một đàn mèo gồm $k + 1$ con. Gọi chúng là $M_1, M_2, \\dots, M_{k+1}$. Bỏ con mèo $M_{k+1}$ ra khỏi đàn, ta nhận được một đàn mèo gồm $k$ con là $M_1, M_2, \\dots, M_k$. Theo giả thiết quy nạp, các con mèo có"
+  },
+  {
+    "bbox": [
+      93,
+      2186,
+      135,
+      2221
+    ],
+    "category": "Page-footer",
+    "text": "30"
+  }
+]

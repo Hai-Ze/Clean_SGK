@@ -1,0 +1,182 @@
+[
+  {
+    "bbox": [
+      162,
+      130,
+      698,
+      233
+    ],
+    "category": "Text",
+    "text": "Ta có: $P(A) = \\frac{10}{16}$; $P(\\bar{A}) = \\frac{6}{16}$;"
+  },
+  {
+    "bbox": [
+      293,
+      254,
+      805,
+      357
+    ],
+    "category": "Formula",
+    "text": "$$ P(B|A) = \\frac{5}{13}; P(B|\\bar{A}) = \\frac{4}{13}. $$"
+  },
+  {
+    "bbox": [
+      162,
+      367,
+      1392,
+      474
+    ],
+    "category": "Formula",
+    "text": "$$ \\text{Vậy } P(B) = P(A) \\cdot P(B|A) + P(\\bar{A}) \\cdot P(B|\\bar{A}) = \\frac{10}{16} \\cdot \\frac{5}{13} + \\frac{6}{16} \\cdot \\frac{4}{13} = \\frac{37}{104}. $$"
+  },
+  {
+    "bbox": [
+      96,
+      494,
+      924,
+      552
+    ],
+    "category": "Text",
+    "text": "Câu 34. Gọi biến cố $M$: “Người đó macc bệnh”;"
+  },
+  {
+    "bbox": [
+      460,
+      556,
+      1186,
+      613
+    ],
+    "category": "Text",
+    "text": "$D$: “Người đó có xét nghiệm dương tính”."
+  },
+  {
+    "bbox": [
+      169,
+      629,
+      1230,
+      697
+    ],
+    "category": "Formula",
+    "text": "$$ \\text{Ta có } P(M) = 0,01\\% = 0,0001 \\Rightarrow P(\\bar{M}) = 1 - 0,0001 = 0,9999. $$"
+  },
+  {
+    "bbox": [
+      169,
+      706,
+      1521,
+      825
+    ],
+    "category": "Text",
+    "text": "Trong số những người không macc bệnh nhưng có 5% số người có xét nghiệm dương tính nên"
+  },
+  {
+    "bbox": [
+      619,
+      837,
+      989,
+      907
+    ],
+    "category": "Formula",
+    "text": "$$ P(D|\\bar{M}) = 5\\% = 0,05. $$"
+  },
+  {
+    "bbox": [
+      173,
+      919,
+      1513,
+      1044
+    ],
+    "category": "Text",
+    "text": "Nếu một người macc bệnh thì xác suất xét nghiệm cho kết quả dương tính là 90% nên $P(D|M) = 90\\% = 0,9$."
+  },
+  {
+    "bbox": [
+      173,
+      1050,
+      1513,
+      1175
+    ],
+    "category": "Text",
+    "text": "Khi một người xét nghiệm có kết quả dương tính thì khả năng macc bệnh của người đó là $P(M|D)$. Áp dụng công thức Bayes, ta có"
+  },
+  {
+    "bbox": [
+      413,
+      1193,
+      1261,
+      1446
+    ],
+    "category": "Formula",
+    "text": "$$ \\begin{aligned} P(M|D) &= \\frac{P(M) \\cdot P(D|M)}{P(M) \\cdot P(D|M) + P(\\bar{M}) \\cdot P(D|\\bar{M})} \\\\ &= \\frac{0,0001 \\cdot 0,9}{0,0001 \\cdot 0,9 + 0,9999 \\cdot 0,05} = 0,1797\\%. \\end{aligned} $$"
+  },
+  {
+    "bbox": [
+      96,
+      1466,
+      1241,
+      1524
+    ],
+    "category": "Text",
+    "text": "Câu 35. Gọi $A$ là biến cố: “Vận động viên được chọn thuộc đội I”;"
+  },
+  {
+    "bbox": [
+      320,
+      1528,
+      1220,
+      1580
+    ],
+    "category": "Text",
+    "text": "$V$ là biến cố: “Vận động viên đạt huy chương vàng”."
+  },
+  {
+    "bbox": [
+      167,
+      1596,
+      924,
+      1697
+    ],
+    "category": "Formula",
+    "text": "$$ \\text{Ta có: } P(A) = \\frac{6}{14} = \\frac{3}{7}; P(\\bar{A}) = 1 - P(A) = \\frac{4}{7}; $$"
+  },
+  {
+    "bbox": [
+      285,
+      1716,
+      837,
+      1787
+    ],
+    "category": "Formula",
+    "text": "$$ P(V|A) = 0,65; P(V|\\bar{A}) = 0,55. $$"
+  },
+  {
+    "bbox": [
+      162,
+      1803,
+      1508,
+      1919
+    ],
+    "category": "Text",
+    "text": "Xác suất để vận động viên được chọn thuộc đội I khi vận động viên ấy đạt huy chương vàng được tính theo công thức Bayes là"
+  },
+  {
+    "bbox": [
+      169,
+      1928,
+      1354,
+      2116
+    ],
+    "category": "Formula",
+    "text": "$$ P(A|V) = \\frac{P(A) \\cdot P(V|A)}{P(A) \\cdot P(V|A) + P(\\bar{A}) \\cdot P(V|\\bar{A})} = \\frac{\\frac{3}{7} \\cdot 0,65}{\\frac{3}{7} \\cdot 0,65 + \\frac{4}{7} \\cdot 0,55} = \\frac{39}{83}. $$"
+  },
+  {
+    "bbox": [
+      96,
+      2241,
+      159,
+      2276
+    ],
+    "category": "Page-footer",
+    "text": "118"
+  }
+]

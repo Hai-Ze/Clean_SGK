@@ -1,0 +1,251 @@
+[
+  {
+    "bbox": [
+      115,
+      151,
+      943,
+      237
+    ],
+    "category": "List-item",
+    "text": "5.39. Cho hàm số $f(x) = \\frac{x(x-1)}{\\sqrt{x-1}}$. Hàm số này liên tục trên"
+  },
+  {
+    "bbox": [
+      153,
+      248,
+      293,
+      291
+    ],
+    "category": "List-item",
+    "text": "A. $(1; +\\infty)$."
+  },
+  {
+    "bbox": [
+      418,
+      248,
+      561,
+      291
+    ],
+    "category": "List-item",
+    "text": "B. $(-\\infty; 1)$."
+  },
+  {
+    "bbox": [
+      720,
+      248,
+      857,
+      291
+    ],
+    "category": "List-item",
+    "text": "C. $[1; +\\infty)$."
+  },
+  {
+    "bbox": [
+      1023,
+      248,
+      1163,
+      291
+    ],
+    "category": "List-item",
+    "text": "D. $(-\\infty; 1]$."
+  },
+  {
+    "bbox": [
+      115,
+      321,
+      860,
+      365
+    ],
+    "category": "List-item",
+    "text": "5.40. Cho phương trình $x^7 + x^5 = 1$. Mệnh đề đúng là"
+  },
+  {
+    "bbox": [
+      153,
+      369,
+      587,
+      405
+    ],
+    "category": "List-item",
+    "text": "A. Phương trình có nghiệm âm."
+  },
+  {
+    "bbox": [
+      153,
+      415,
+      807,
+      455
+    ],
+    "category": "List-item",
+    "text": "B. Phương trình có nghiệm trong khoảng $(0; 1)$."
+  },
+  {
+    "bbox": [
+      153,
+      474,
+      807,
+      514
+    ],
+    "category": "List-item",
+    "text": "C. Phương trình có nghiệm trong khoảng $(1; 2)$."
+  },
+  {
+    "bbox": [
+      153,
+      528,
+      537,
+      565
+    ],
+    "category": "List-item",
+    "text": "D. Phương trình vô nghiệm."
+  },
+  {
+    "bbox": [
+      115,
+      600,
+      293,
+      641
+    ],
+    "category": "Section-header",
+    "text": "B. TỰ LUẬN"
+  },
+  {
+    "bbox": [
+      115,
+      667,
+      914,
+      739
+    ],
+    "category": "List-item",
+    "text": "5.41. Cho dãy số $(u_n)$ thoả mãn $|u_n| \\le 1$. Tính $\\lim_{n \\to +\\infty} \\frac{u_n}{n+1}$."
+  },
+  {
+    "bbox": [
+      115,
+      757,
+      967,
+      845
+    ],
+    "category": "List-item",
+    "text": "5.42. Tìm giới hạn của dãy số $(u_n)$ với $u_n = \\frac{n\\sqrt{1+2+\\cdots+n}}{2n^2+3}$."
+  },
+  {
+    "bbox": [
+      115,
+      861,
+      1071,
+      903
+    ],
+    "category": "List-item",
+    "text": "5.43. Viết các số thập phân vô hạn tuần hoàn sau dưới dạng phân số:"
+  },
+  {
+    "bbox": [
+      153,
+      910,
+      307,
+      951
+    ],
+    "category": "List-item",
+    "text": "a) $-0,(31)$;"
+  },
+  {
+    "bbox": [
+      618,
+      910,
+      767,
+      951
+    ],
+    "category": "List-item",
+    "text": "b) $2,(121)$."
+  },
+  {
+    "bbox": [
+      115,
+      974,
+      833,
+      1175
+    ],
+    "category": "List-item",
+    "text": "5.44. Cho hình vuông $H_1$ có cạnh bằng $a$. Chia mỗi cạnh của hình vuông này thành bốn phần bằng nhau và nối các điểm chia một cách thích hợp để có hình vuông $H_2$. Lặp lại cách làm như trên với hình vuông $H_2$ để được hình vuông $H_3$."
+  },
+  {
+    "bbox": [
+      153,
+      1183,
+      833,
+      1315
+    ],
+    "category": "Text",
+    "text": "Tiếp tục quá trình trên ta nhận được dãy hình vuông $H_1, H_2, H_3, \\dots, H_n, \\dots$. Gọi $s_n$ là diện tích của hình vuông $H_n$."
+  },
+  {
+    "bbox": [
+      153,
+      1330,
+      307,
+      1368
+    ],
+    "category": "List-item",
+    "text": "a) Tính $s_n$."
+  },
+  {
+    "bbox": [
+      153,
+      1378,
+      676,
+      1421
+    ],
+    "category": "List-item",
+    "text": "b) Tính tổng $T = s_1 + s_2 + \\cdots + s_n + \\cdots$"
+  },
+  {
+    "bbox": [
+      857,
+      991,
+      1181,
+      1309
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      115,
+      1448,
+      1029,
+      1543
+    ],
+    "category": "List-item",
+    "text": "5.45. Tìm $a$ là số thực thoả mãn $\\lim_{x \\to +\\infty} \\left( \\frac{2x^2 + 1}{x^2 + 2x + 3} + a^2 + 3a \\right) = 0$."
+  },
+  {
+    "bbox": [
+      115,
+      1564,
+      497,
+      1602
+    ],
+    "category": "List-item",
+    "text": "5.46. Tính các giới hạn sau:"
+  },
+  {
+    "bbox": [
+      153,
+      1609,
+      502,
+      1693
+    ],
+    "category": "List-item",
+    "text": "a) $\\lim_{x \\to -\\infty} \\frac{x(x+1)(2x-1)}{5x^3 + x + 7}$;"
+  },
+  {
+    "bbox": [
+      1196,
+      1804,
+      1228,
+      1831
+    ],
+    "category": "Page-footer",
+    "text": "89"
+  }
+]

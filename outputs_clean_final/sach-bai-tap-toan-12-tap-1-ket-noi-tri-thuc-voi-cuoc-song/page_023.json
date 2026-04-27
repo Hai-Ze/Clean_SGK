@@ -1,0 +1,160 @@
+[
+  {
+    "bbox": [
+      67,
+      138,
+      286,
+      192
+    ],
+    "category": "Section-header",
+    "text": "## C. Bios"
+  },
+  {
+    "bbox": [
+      67,
+      214,
+      1154,
+      269
+    ],
+    "category": "Text",
+    "text": "1.31. Khảo sát sự biến thiên và vẽ đồ thị của các hàm số sau:"
+  },
+  {
+    "bbox": [
+      120,
+      284,
+      520,
+      343
+    ],
+    "category": "Formula",
+    "text": "a) $y = x^3 - 6x^2 + 9x$;"
+  },
+  {
+    "bbox": [
+      845,
+      284,
+      1299,
+      343
+    ],
+    "category": "Formula",
+    "text": "b) $y = x^3 + 3x^2 + 6x + 4$."
+  },
+  {
+    "bbox": [
+      73,
+      376,
+      1154,
+      431
+    ],
+    "category": "Text",
+    "text": "1.32. Khảo sát sự biến thiên và vẽ đồ thị của các hàm số sau:"
+  },
+  {
+    "bbox": [
+      126,
+      446,
+      394,
+      543
+    ],
+    "category": "Formula",
+    "text": "a) $y = \\frac{3x + 5}{x + 2}$;"
+  },
+  {
+    "bbox": [
+      847,
+      446,
+      1095,
+      543
+    ],
+    "category": "Formula",
+    "text": "b) $y = \\frac{2x - 1}{x - 1}$."
+  },
+  {
+    "bbox": [
+      79,
+      572,
+      1154,
+      627
+    ],
+    "category": "Text",
+    "text": "1.33. Khảo sát sự biến thiên và vẽ đồ thị của các hàm số sau:"
+  },
+  {
+    "bbox": [
+      131,
+      642,
+      486,
+      747
+    ],
+    "category": "Formula",
+    "text": "a) $y = \\frac{x^2 - 4x + 8}{x - 2}$;"
+  },
+  {
+    "bbox": [
+      847,
+      642,
+      1214,
+      747
+    ],
+    "category": "Formula",
+    "text": "b) $y = \\frac{2x^2 + 3x - 5}{x + 1}$."
+  },
+  {
+    "bbox": [
+      83,
+      772,
+      1501,
+      887
+    ],
+    "category": "Text",
+    "text": "1.34. Cho hàm số $y = f(x)$ có đạo hàm $f'(x)$ xác định trên $\\mathbb{R}$ và $f'(x)$ có đồ thị như hình vẽ sau:"
+  },
+  {
+    "bbox": [
+      446,
+      907,
+      1136,
+      1435
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      131,
+      1452,
+      1504,
+      1566
+    ],
+    "category": "Text",
+    "text": "Tìm các khoảng đồng biến, khoảng nghịch biến và các điểm cực trị của hàm số $y = f(x)$."
+  },
+  {
+    "bbox": [
+      83,
+      1585,
+      1506,
+      1697
+    ],
+    "category": "Text",
+    "text": "1.35. Gia tốc $a(t)$ của một vật chuyển động, $t$ tính theo giây, từ giây thứ nhất đến giây thứ 5 là một hàm liên tục có đồ thị như hình sau:"
+  },
+  {
+    "bbox": [
+      505,
+      1709,
+      1085,
+      2172
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      1466,
+      2247,
+      1508,
+      2282
+    ],
+    "category": "Page-footer",
+    "text": "25"
+  }
+]

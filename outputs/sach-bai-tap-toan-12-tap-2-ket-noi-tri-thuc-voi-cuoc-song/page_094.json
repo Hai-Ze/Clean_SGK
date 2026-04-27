@@ -1,0 +1,222 @@
+[
+  {
+    "bbox": [
+      192,
+      123,
+      858,
+      227
+    ],
+    "category": "Formula",
+    "text": "$$\nP(A) = \\frac{22}{40}; P(B) = \\frac{25}{40}; P(\\overline{A\\overline{B}}) = \\frac{3}{40}.\n$$"
+  },
+  {
+    "bbox": [
+      188,
+      242,
+      946,
+      341
+    ],
+    "category": "Formula",
+    "text": "$$\n\\text{Từ đó: } P(A \\cup B) = 1 - P(\\overline{A\\overline{B}}) = 1 - \\frac{3}{40} = \\frac{37}{40}.\n$$"
+  },
+  {
+    "bbox": [
+      192,
+      360,
+      1143,
+      462
+    ],
+    "category": "Formula",
+    "text": "$$\nP(AB) = P(A) + P(B) - P(A \\cup B) = \\frac{22}{40} + \\frac{25}{40} - \\frac{37}{40} = \\frac{10}{40}.\n$$"
+  },
+  {
+    "bbox": [
+      188,
+      489,
+      763,
+      605
+    ],
+    "category": "Formula",
+    "text": "$$\n\\text{Vậy } P(B|A) = \\frac{P(AB)}{P(A)} = \\frac{10}{22} = \\frac{5}{11}.\n$$"
+  },
+  {
+    "bbox": [
+      142,
+      649,
+      376,
+      698
+    ],
+    "category": "Section-header",
+    "text": "## B – Tự luận"
+  },
+  {
+    "bbox": [
+      142,
+      718,
+      1048,
+      770
+    ],
+    "category": "Text",
+    "text": "6.18. a) Gọi A là biến cố: “Chọn được học sinh nam”;"
+  },
+  {
+    "bbox": [
+      353,
+      778,
+      1157,
+      829
+    ],
+    "category": "Text",
+    "text": "B là biến cố: “Chọn được học sinh chơi violon”."
+  },
+  {
+    "bbox": [
+      192,
+      842,
+      1248,
+      916
+    ],
+    "category": "Formula",
+    "text": "$$\n\\text{Ta có: } P(A) = 0,4; P(\\overline{A}) = 0,6; P(B|A) = 0,3; P(B|\\overline{A}) = 0,2.\n$$"
+  },
+  {
+    "bbox": [
+      192,
+      945,
+      973,
+      1001
+    ],
+    "category": "Formula",
+    "text": "$$\n\\text{Vậy } P(AB) = P(A) \\cdot P(B|A) = 0,4 \\cdot 0,3 = 0,12.\n$$"
+  },
+  {
+    "bbox": [
+      192,
+      1016,
+      956,
+      1070
+    ],
+    "category": "Text",
+    "text": "b) Theo công thức xác suất toàn phần, ta có:"
+  },
+  {
+    "bbox": [
+      192,
+      1083,
+      1397,
+      1153
+    ],
+    "category": "Formula",
+    "text": "$$\nP(B) = P(A) \\cdot P(B|A) + P(\\overline{A}) \\cdot P(B|\\overline{A}) = 0,4 \\cdot 0,3 + 0,6 \\cdot 0,2 = 0,24.\n$$"
+  },
+  {
+    "bbox": [
+      142,
+      1185,
+      1122,
+      1237
+    ],
+    "category": "Text",
+    "text": "6.19. a) Gọi A là biến cố: “Học sinh đó đạt bài thi tự luận”."
+  },
+  {
+    "bbox": [
+      340,
+      1243,
+      1189,
+      1294
+    ],
+    "category": "Text",
+    "text": "B là biến cố: “Học sinh đó đạt bài thi trắc nghiệm”."
+  },
+  {
+    "bbox": [
+      188,
+      1312,
+      935,
+      1406
+    ],
+    "category": "Formula",
+    "text": "$$\n\\text{Ta có } P(A) = \\frac{26}{30}; P(B) = \\frac{25}{30}; P(\\overline{A\\overline{B}}) = \\frac{3}{30}.\n$$"
+  },
+  {
+    "bbox": [
+      188,
+      1427,
+      928,
+      1523
+    ],
+    "category": "Formula",
+    "text": "$$\n\\text{Suy ra } P(A \\cup B) = 1 - P(\\overline{A\\overline{B}}) = 1 - \\frac{3}{30} = \\frac{27}{30}.\n$$"
+  },
+  {
+    "bbox": [
+      188,
+      1544,
+      1128,
+      1641
+    ],
+    "category": "Formula",
+    "text": "$$\nP(AB) = P(A) + P(B) - P(A \\cup B) = \\frac{26}{30} + \\frac{25}{30} - \\frac{27}{30} = \\frac{24}{30}.\n$$"
+  },
+  {
+    "bbox": [
+      181,
+      1664,
+      673,
+      1777
+    ],
+    "category": "Formula",
+    "text": "$$\n\\text{Vậy } P(A|B) = \\frac{P(AB)}{P(B)} = \\frac{24}{25}.\n$$"
+  },
+  {
+    "bbox": [
+      178,
+      1804,
+      725,
+      1919
+    ],
+    "category": "Formula",
+    "text": "$$\n\\text{b) } P(B|A) = \\frac{P(AB)}{P(A)} = \\frac{24}{26} = \\frac{12}{13}.\n$$"
+  },
+  {
+    "bbox": [
+      127,
+      1949,
+      879,
+      2003
+    ],
+    "category": "Text",
+    "text": "6.20. a) Gọi A là biến cố: “Đó là trận thắng”;"
+  },
+  {
+    "bbox": [
+      337,
+      2013,
+      1049,
+      2064
+    ],
+    "category": "Text",
+    "text": "B là biến cố: “Đó là trận đá trên sân nhà”;"
+  },
+  {
+    "bbox": [
+      337,
+      2075,
+      1236,
+      2126
+    ],
+    "category": "Text",
+    "text": "AB là biến cố: “Đó là trận thắng và đá trên sân nhà”."
+  },
+  {
+    "bbox": [
+      1488,
+      2225,
+      1530,
+      2260
+    ],
+    "category": "Page-footer",
+    "text": "97"
+  }
+]

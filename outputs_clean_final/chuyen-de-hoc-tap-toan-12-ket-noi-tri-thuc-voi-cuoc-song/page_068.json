@@ -1,0 +1,172 @@
+[
+  {
+    "bbox": [
+      148,
+      153,
+      1501,
+      413
+    ],
+    "category": "Text",
+    "text": "**Nhận xét.** Để thực hiện những dự định lớn trong tương lai như tiết kiệm tiền để học đại học, mua nhà, mua xe, đi du lịch, hay tiết kiệm tiền chuẩn bị cho khi nghỉ hưu,... chúng ta cần lập kế hoạch để tích luỹ được số tiền cần thiết. Ta có thể sử dụng công thức tính niên kim hoặc các hệ thức truy hồi để tính số tiền mà ta sẽ tích luỹ được sau một khoảng thời gian hoặc ước lượng khoảng thời gian cần thiết để tích luỹ đủ số tiền cần thiết, nếu mỗi kiper gửi ta có thể gửi đều đặn một số tiền cố định nào đó."
+  },
+  {
+    "bbox": [
+      106,
+      490,
+      1501,
+      705
+    ],
+    "category": "List-item",
+    "text": ">> **Ví dụ 6.** Để tiết kiệm tiền cho việc học đại học sau này của con, cô Lan quyết định gửi 1 triệu đồng mỗi tháng vào một tài khoản tích luỹ được ngân hàng đảm bảo lãi suất và trả lãi kép 0,5% hằng tháng. Cô bắt đâu chương trình tiết kiệm này khi con cô tròn 3 tuổi. Cô Lan sẽ tiết kiệm được bao nhiêu tiền vào thời điểm gửi khoản tiền lần thứ 180? Lúc này con cô bao nhiêu tuổi?"
+  },
+  {
+    "bbox": [
+      151,
+      724,
+      218,
+      759
+    ],
+    "category": "Section-header",
+    "text": "Giải"
+  },
+  {
+    "bbox": [
+      151,
+      781,
+      1015,
+      824
+    ],
+    "category": "Text",
+    "text": "Ta sử dụng công thức tính số tiền của một niên kim. Ta có:"
+  },
+  {
+    "bbox": [
+      495,
+      840,
+      1149,
+      883
+    ],
+    "category": "Formula",
+    "text": "$$ P = 1 \\text{ (triệu đồng); } i = 0,5\\% = 0,005; n = 180. $$"
+  },
+  {
+    "bbox": [
+      151,
+      899,
+      1107,
+      943
+    ],
+    "category": "Text",
+    "text": "Số tiền mà cô Lan tích luỹ được khi gửi khoản tiền lần thứ 180 là"
+  },
+  {
+    "bbox": [
+      375,
+      945,
+      1276,
+      1043
+    ],
+    "category": "Formula",
+    "text": "$$ A = P \\cdot \\frac{(1+i)^n - 1}{i} = 1 \\cdot \\frac{(1+0,005)^{180} - 1}{0,005} \\approx 290,819 \\text{ (triệu đồng).} $$"
+  },
+  {
+    "bbox": [
+      151,
+      1053,
+      1497,
+      1098
+    ],
+    "category": "Text",
+    "text": "Mối năm có 12 kiper tiền, nên thời gian để gửi khoản tiền lần thứ 180 là 180 : 12 = 15 (năm)."
+  },
+  {
+    "bbox": [
+      151,
+      1112,
+      1497,
+      1199
+    ],
+    "category": "Text",
+    "text": "Vì cô Lan bắt đâu gửi tiết kiệm tích luỹ khi con cô được 3 tuổi, nên khi cô gửi khoản tiền lần thứ 180 thì con cô 18 tuổi."
+  },
+  {
+    "bbox": [
+      106,
+      1274,
+      1501,
+      1446
+    ],
+    "category": "List-item",
+    "text": ">> **Lpolation tập 5.** Để tiết kiệm tiền cho việc nghỉ hưu, anh Nam 35 tuổi, quyết định gửi 36 triệu đồng mỗi năm vào Tài khoản Hưu trí Cá nhân trong vòng 30 năm tới. Giá trị của tài khoản sẽ là bao nhiêu khi anh Nam gửi tiền lần thứ 30? Giả sử lãi suất của tài khoản là 6% mỗi năm, được tính lãi kép hằng năm."
+  },
+  {
+    "bbox": [
+      106,
+      1528,
+      1501,
+      1700
+    ],
+    "category": "List-item",
+    "text": ">> **Ví dụ 7.** Chị Hương cần 5 triệu đồng mỗi tháng trong 10 tháng tiếp theo để trang trải các chi phí sinh hoạt trong 1 năm khi học ở trường đại học. Nếu một quỹ thị trường tiền tệ trả lãi kép 0,75% hằng tháng thì bây giờ chị Hương phải xin bố mẹ bao nhiêu tiền gửi vào quỹ đó, để có thể rút ra 5 triệu đồng mỗi tháng trong 10 tháng tiếp theo?"
+  },
+  {
+    "bbox": [
+      151,
+      1719,
+      218,
+      1754
+    ],
+    "category": "Section-header",
+    "text": "Giải"
+  },
+  {
+    "bbox": [
+      151,
+      1776,
+      923,
+      1819
+    ],
+    "category": "Text",
+    "text": "Ta có: $P = 5$ (triệu đồng); $n = 10$; $i = 0,75\\% = 0,0075$."
+  },
+  {
+    "bbox": [
+      151,
+      1835,
+      1271,
+      1879
+    ],
+    "category": "Text",
+    "text": "Số tiền chị Hương cần gửi vào quỹ thị trường tiền tệ tại thời điểm bây giờ là"
+  },
+  {
+    "bbox": [
+      364,
+      1887,
+      1285,
+      1987
+    ],
+    "category": "Formula",
+    "text": "$$ V = P \\cdot \\frac{1 - (1+i)^{-n}}{i} = 5 \\cdot \\frac{1 - (1+0,0075)^{-10}}{0,0075} \\approx 47,998 \\text{ (triệu đồng).} $$"
+  },
+  {
+    "bbox": [
+      106,
+      2030,
+      947,
+      2076
+    ],
+    "category": "List-item",
+    "text": ">> **Lpolation tập 6.** Giải quyết bài toán ở Tình huống mở đầu."
+  },
+  {
+    "bbox": [
+      93,
+      2208,
+      134,
+      2241
+    ],
+    "category": "Page-footer",
+    "text": "66"
+  }
+]

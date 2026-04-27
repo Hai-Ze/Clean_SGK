@@ -1,0 +1,182 @@
+[
+  {
+    "bbox": [
+      132,
+      123,
+      1474,
+      221
+    ],
+    "category": "List-item",
+    "text": "31. a) Ta có $v(t) = \\frac{3}{2}t^2 - 8t + c$; $v(0) = 15$. Từ đó suy ra $c = 15$; $a + b + c = 10$."
+  },
+  {
+    "bbox": [
+      204,
+      241,
+      1442,
+      296
+    ],
+    "category": "List-item",
+    "text": "b) Quăng đường ô tô đi được sau 10 giây kể từ lúc bắt đầu tăng tốc là"
+  },
+  {
+    "bbox": [
+      212,
+      317,
+      977,
+      454
+    ],
+    "category": "Formula",
+    "text": "$$\ns = \\int_{0}^{10} v(t) dt = \\int_{0}^{10} \\left( \\frac{3}{2}t^2 - 8t + 15 \\right) dt = 250 \\text{ (m).}\n$$"
+  },
+  {
+    "bbox": [
+      138,
+      485,
+      1366,
+      621
+    ],
+    "category": "List-item",
+    "text": "32. Diện tích hình phẳng là $S = \\int_{4}^{9} |\\sqrt{x} - 2| dx = \\int_{4}^{9} (\\sqrt{x} - 2) dx = \\frac{8}{3} \\text{ (dvdt).}$"
+  },
+  {
+    "bbox": [
+      140,
+      652,
+      1452,
+      786
+    ],
+    "category": "List-item",
+    "text": "33. Thế tích khối tròn xoay tạo thành là $V = \\pi \\int_{1}^{2} (x^2 - 3x + 2)^2 dx = \\frac{\\pi}{30} \\text{ (dvtt).}$"
+  },
+  {
+    "bbox": [
+      142,
+      808,
+      328,
+      851
+    ],
+    "category": "List-item",
+    "text": "34. Ta có:"
+  },
+  {
+    "bbox": [
+      218,
+      878,
+      1488,
+      1090
+    ],
+    "category": "Formula",
+    "text": "$$\n\\begin{aligned} (\\overrightarrow{AB} + \\overrightarrow{AD}) \\cdot \\overrightarrow{BC} &= \\overrightarrow{AB} \\cdot \\overrightarrow{BC} + \\overrightarrow{AD} \\cdot (\\overrightarrow{AC} - \\overrightarrow{AB}) = \\overrightarrow{AB} \\cdot \\overrightarrow{BC} + \\overrightarrow{AD} \\cdot \\overrightarrow{AC} - \\overrightarrow{AD} \\cdot \\overrightarrow{AB} \\\\ &= a \\cdot a \\cdot \\cos 120^\\circ + a \\cdot a \\cdot \\cos 60^\\circ - a \\cdot a \\cdot \\cos 60^\\circ = -\\frac{a^2}{2}. \\end{aligned}\n$$"
+  },
+  {
+    "bbox": [
+      144,
+      1116,
+      809,
+      1181
+    ],
+    "category": "List-item",
+    "text": "35. a) Ta có: $\\overrightarrow{u}_{\\Delta} = (1; 2; 2)$, $\\overrightarrow{n}_{P} = (2; 1; -1)$"
+  },
+  {
+    "bbox": [
+      219,
+      1207,
+      1291,
+      1365
+    ],
+    "category": "Formula",
+    "text": "$$\n\\Rightarrow \\sin(\\Delta, (P)) = |\\cos(\\overrightarrow{u}_{\\Delta}, \\overrightarrow{n}_{P})| = \\frac{|\\overrightarrow{u}_{\\Delta} \\cdot \\overrightarrow{n}_{P}|}{|\\overrightarrow{u}_{\\Delta}| \\cdot |\\overrightarrow{n}_{P}|} = \\frac{\\sqrt{6}}{9} \\Rightarrow (\\Delta, (P)) \\approx 15,8^\\circ.\n$$"
+  },
+  {
+    "bbox": [
+      212,
+      1392,
+      1555,
+      1473
+    ],
+    "category": "List-item",
+    "text": "b) Ta có: $\\overrightarrow{n}_{Q} = [\\overrightarrow{u}_{\\Delta}, \\overrightarrow{n}_{P}] = (-4; 5; -3)$ là một vecto pháp tuyến của mặt phẳng (Q)."
+  },
+  {
+    "bbox": [
+      212,
+      1504,
+      1412,
+      1559
+    ],
+    "category": "Text",
+    "text": "Mặt phẳng (Q) đi qua $A(2; -2; 3)$ nên phương trình mặt phẳng (Q) là:"
+  },
+  {
+    "bbox": [
+      215,
+      1590,
+      1226,
+      1648
+    ],
+    "category": "Formula",
+    "text": "$$\n-4(x - 2) + 5(y + 2) - 3(z - 3) = 0 \\Leftrightarrow 4x - 5y + 3z - 27 = 0.\n$$"
+  },
+  {
+    "bbox": [
+      138,
+      1677,
+      977,
+      1734
+    ],
+    "category": "List-item",
+    "text": "36. a) Мặt cầu có tâm $I(0; 0; 2)$, bán kính $R = 3$."
+  },
+  {
+    "bbox": [
+      208,
+      1757,
+      1023,
+      1812
+    ],
+    "category": "List-item",
+    "text": "b) Khoảng cách từ tâm $I$ đến mặt phẳng (P) là:"
+  },
+  {
+    "bbox": [
+      212,
+      1833,
+      1463,
+      1945
+    ],
+    "category": "Formula",
+    "text": "$$\nd = d(I, (P)) = \\frac{|-2 + 8|}{\\sqrt{4 + 4 + 1}} = 2 < R = 3 \\text{ nên mặt phẳng (P) cắt mặt cầu (S).}\n$$"
+  },
+  {
+    "bbox": [
+      204,
+      1968,
+      1189,
+      2023
+    ],
+    "category": "Text",
+    "text": "Bán kính của đường tròn là giao tuyến của (P) và (S) là:"
+  },
+  {
+    "bbox": [
+      208,
+      2044,
+      691,
+      2104
+    ],
+    "category": "Formula",
+    "text": "$$\nr = \\sqrt{R^2 - d^2} = \\sqrt{9 - 4} = \\sqrt{5}.\n$$"
+  },
+  {
+    "bbox": [
+      134,
+      2227,
+      197,
+      2263
+    ],
+    "category": "Page-footer",
+    "text": "110"
+  }
+]

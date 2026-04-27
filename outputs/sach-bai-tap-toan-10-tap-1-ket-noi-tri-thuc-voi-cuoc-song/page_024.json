@@ -1,0 +1,112 @@
+[
+  {
+    "bbox": [
+      138,
+      178,
+      1077,
+      226
+    ],
+    "category": "Text",
+    "text": "Bước 2. Tính giá trị của $F$ tại các định của tức giác $ABCD$."
+  },
+  {
+    "bbox": [
+      138,
+      237,
+      1167,
+      284
+    ],
+    "category": "Text",
+    "text": "Ta có: $F(5; 4) = 32, F(10; 2) = 46, F(10; 9) = 67, F(2,5; 9) = 37$."
+  },
+  {
+    "bbox": [
+      138,
+      294,
+      1486,
+      394
+    ],
+    "category": "Text",
+    "text": "So sánh các giá trị này ta thấy $F(5; 4)$ là nhỏ nhất. Do đó, giá trị nhỏ nhất của $F(x; y)$ với $(x; y)$ thoả mãn hệ bất phương trình trên là $F(5; 4) = 32$."
+  },
+  {
+    "bbox": [
+      138,
+      402,
+      1486,
+      501
+    ],
+    "category": "Text",
+    "text": "Vậy người ta cần mua 5 tấn nguyên liệu loại I và 4 tấn nguyên liệu loại II để chi phí là nhỏ nhất."
+  },
+  {
+    "bbox": [
+      138,
+      561,
+      351,
+      611
+    ],
+    "category": "Section-header",
+    "text": "## C – Bioscience"
+  },
+  {
+    "bbox": [
+      138,
+      640,
+      1486,
+      739
+    ],
+    "category": "Text",
+    "text": "2.6. Biểu diễn miền nghiệm của các hệ bất phương trình sau trên mặt phẳng toạ độ:"
+  },
+  {
+    "bbox": [
+      186,
+      758,
+      1301,
+      977
+    ],
+    "category": "Formula",
+    "text": "$$\n\\text{a) } \\begin{cases} x \\ge -1 \\\\ y \\ge 0 \\\\ x + y \\le 4; \\end{cases} \\quad \\text{b) } \\begin{cases} x > 0 \\\\ y > 0 \\\\ x - y - 4 < 0; \\end{cases} \\quad \\text{c) } \\begin{cases} y \\le 3 \\\\ x \\le 3 \\\\ x \\ge -1 \\\\ y \\ge -2. \\end{cases}\n$$"
+  },
+  {
+    "bbox": [
+      138,
+      1010,
+      1486,
+      1229
+    ],
+    "category": "Text",
+    "text": "2.7. Tìm giá trị lớn nhất và giá trị nhỏ nhất của biểu thức $F(x; y) = 2x + 3y$ với $(x; y)$ thuộc miền nghiệm của hệ bất phương trình $\\begin{cases} x + y \\le 6 \\\\ x \\ge 0 \\\\ y \\ge 0. \\end{cases}$"
+  },
+  {
+    "bbox": [
+      138,
+      1270,
+      1486,
+      1557
+    ],
+    "category": "Text",
+    "text": "2.8. Tìm giá trị lớn nhất và giá trị nhỏ nhất của biểu thức $F(x; y) = 4x - 3y$ trên miền nghiệm của hệ bất phương trình $\\begin{cases} x + y \\ge -4 \\\\ x + y \\le 5 \\\\ x - y \\le 5 \\\\ x - y \\ge -4. \\end{cases}$"
+  },
+  {
+    "bbox": [
+      138,
+      1591,
+      1486,
+      1937
+    ],
+    "category": "Text",
+    "text": "2.9. Trong một cuộc thi pha chế, mỗi đội chơi được sử dụng tối đa 12 g Paraffin, 9 lít nước và 315 g đường để pha chế hai loại nước A và B. Để pha chế 1 lít nước A cần 45 g đường, 1 lít nước và 0,5 g Paraffin; để pha chế 1 lít nước B cần 15 g đường, 1 lít nước và 2 g Paraffin. Mối lít nước A nhận được 60 điểm thưởng, mỗi lít nước B nhận được 80 điểm thưởng. Hỏi cần pha chế bao nhiêu lít nước mỗi loại để đội chơi được số điểm thưởng là lớn nhất?"
+  },
+  {
+    "bbox": [
+      1440,
+      2197,
+      1486,
+      2231
+    ],
+    "category": "Page-footer",
+    "text": "23"
+  }
+]

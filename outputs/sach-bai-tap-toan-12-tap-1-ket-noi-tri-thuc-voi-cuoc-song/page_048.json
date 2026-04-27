@@ -1,0 +1,150 @@
+[
+  {
+    "bbox": [
+      124,
+      120,
+      914,
+      276
+    ],
+    "category": "List-item",
+    "text": "2.23. Ở mỗi góc sân bóng đá thường được cắm một cột cờ vuông góc với mặt sân như hình bên."
+  },
+  {
+    "bbox": [
+      176,
+      288,
+      914,
+      549
+    ],
+    "category": "Text",
+    "text": "a) Có thể thiết lập một hệ trục toạ độ Oxyz với gốc O là chân cột cờ, hai trục Ox, Oy lần lượt trùng với hai vạch kẻ sơn và tia Oz trùng với cột cờ hay không?解题因因 sao."
+  },
+  {
+    "bbox": [
+      179,
+      567,
+      1550,
+      687
+    ],
+    "category": "Text",
+    "text": "b) Giả sử cột cờ có chiều cao 1,5 m. Hãy xác định toạ độ của điểm đầu cột cờ đối với hệ toạ độ ở câu a (đơn vị đo trong không gian lấy theo mét)."
+  },
+  {
+    "bbox": [
+      938,
+      120,
+      1555,
+      558
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      132,
+      698,
+      835,
+      1260
+    ],
+    "category": "List-item",
+    "text": "2.24. Trong không gian xét hệ toạ độ Oxyz có gốc O trùng với vị trí của một giàn khoan trên biển, mặt phẳng (Oxy) trùng với mặt biển với trục Ox hướng về phía Tây, trục Oy hướng về phía Nam và trục Oz hướng thẳng đứng lên trời. Đơn vị đo được lấy theo kilômét. tại giàn khoan người ta đặt một chiếc radar để theo dõi hành trình của một chiếc tàu ngầm hoạt động trong khu vực gần giàn khoan."
+  },
+  {
+    "bbox": [
+      183,
+      1271,
+      1503,
+      1342
+    ],
+    "category": "Text",
+    "text": "a) Hãy giải thích vì sao toạ độ của tàu ngầm luôn có dạng $(x; y; z)$ với $z \\le 0$."
+  },
+  {
+    "bbox": [
+      183,
+      1337,
+      1080,
+      1400
+    ],
+    "category": "Text",
+    "text": "b) Khi nào thì toạ độ của chiếc tàu ngầm là $(x; y; 0)$?"
+  },
+  {
+    "bbox": [
+      860,
+      728,
+      1538,
+      1252
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      770,
+      1515,
+      889,
+      1569
+    ],
+    "category": "Section-header",
+    "text": "BÀI 8"
+  },
+  {
+    "bbox": [
+      471,
+      1604,
+      1191,
+      1759
+    ],
+    "category": "Section-header",
+    "text": "BIỂU THỨC TOẠ ĐỘ\nCỦA CÁC PHÉP TOÁN VECTƠ"
+  },
+  {
+    "bbox": [
+      124,
+      1806,
+      595,
+      1864
+    ],
+    "category": "Section-header",
+    "text": "A. Kiến thức cần nhớ"
+  },
+  {
+    "bbox": [
+      124,
+      1907,
+      1507,
+      1989
+    ],
+    "category": "List-item",
+    "text": "1. Trong không gian Oxyz, cho hai vectơ $\\vec{a} = (x; y; z)$ và $\\vec{b} = (x'; y'; z')$. Ta có:"
+  },
+  {
+    "bbox": [
+      174,
+      1984,
+      746,
+      2057
+    ],
+    "category": "Formula",
+    "text": "$$\n\\bullet \\vec{a} + \\vec{b} = (x + x'; y + y'; z + z');\n$$"
+  },
+  {
+    "bbox": [
+      174,
+      2067,
+      746,
+      2140
+    ],
+    "category": "Formula",
+    "text": "$$\n\\bullet \\vec{a} - \\vec{b} = (x - x'; y - y'; z - z');\n$$"
+  },
+  {
+    "bbox": [
+      121,
+      2225,
+      164,
+      2259
+    ],
+    "category": "Page-footer",
+    "text": "50"
+  }
+]

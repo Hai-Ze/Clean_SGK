@@ -1,0 +1,172 @@
+[
+  {
+    "bbox": [
+      178,
+      152,
+      521,
+      215
+    ],
+    "category": "Formula",
+    "text": "b) $\\lim_{x \\to \\infty} (x^3 - 1)(2 - x^5)$;"
+  },
+  {
+    "bbox": [
+      178,
+      231,
+      555,
+      303
+    ],
+    "category": "Formula",
+    "text": "c) $\\lim_{x \\to +\\infty} (\\sqrt[3]{x^3 + x^2 + 1} - x)$."
+  },
+  {
+    "bbox": [
+      138,
+      327,
+      767,
+      384
+    ],
+    "category": "Text",
+    "text": "5.47. Tính $\\lim_{x \\to \\infty} (1-x)(1-2x)...(1-2018x)$."
+  },
+  {
+    "bbox": [
+      138,
+      409,
+      604,
+      484
+    ],
+    "category": "Text",
+    "text": "5.48. Biết $\\lim_{x \\to 0} \\frac{\\sin x}{x} = 1$. Hãy tính:"
+  },
+  {
+    "bbox": [
+      178,
+      496,
+      353,
+      573
+    ],
+    "category": "Formula",
+    "text": "a) $\\lim_{x \\to 0} \\frac{\\sin x}{x^3}$;"
+  },
+  {
+    "bbox": [
+      642,
+      496,
+      829,
+      573
+    ],
+    "category": "Formula",
+    "text": "b) $\\lim_{x \\to 0^+} \\frac{\\sin x}{x^2}$;"
+  },
+  {
+    "bbox": [
+      1045,
+      496,
+      1229,
+      573
+    ],
+    "category": "Formula",
+    "text": "c) $\\lim_{x \\to 0^-} \\frac{\\sin x}{x^2}$."
+  },
+  {
+    "bbox": [
+      138,
+      598,
+      446,
+      671
+    ],
+    "category": "Text",
+    "text": "5.49. Tính $\\lim_{x \\to 0} x \\sin \\frac{1}{x}$."
+  },
+  {
+    "bbox": [
+      138,
+      690,
+      1253,
+      823
+    ],
+    "category": "Text",
+    "text": "5.50. Cho hàm số $f(x) = \\frac{\\sqrt{x-1} - \\sqrt{1-x}}{x}$. Phải bổ sung thêm giá trị $f(0)$ bằng bao nhiêu để hàm số $f(x)$ liên tục tại $x = 0$?"
+  },
+  {
+    "bbox": [
+      138,
+      847,
+      683,
+      972
+    ],
+    "category": "Text",
+    "text": "5.51. Cho hàm số $f(x) = \\begin{cases} \\frac{1}{x} & \\text{nếu } x \\neq 0 \\\\ 2 & \\text{nếu } x = 0 \\end{cases}$."
+  },
+  {
+    "bbox": [
+      178,
+      984,
+      653,
+      1026
+    ],
+    "category": "Formula",
+    "text": "a) Chứng minh rằng $f(-1) \\cdot f(1) < 0$."
+  },
+  {
+    "bbox": [
+      178,
+      1038,
+      1253,
+      1123
+    ],
+    "category": "Formula",
+    "text": "b) Chứng minh rằng phương trình $f(x) = 0$ không có nghiệm thuộc khoảng $(-1, 1)$."
+  },
+  {
+    "bbox": [
+      178,
+      1134,
+      1108,
+      1176
+    ],
+    "category": "Formula",
+    "text": "c) Có kết luận gì về tính liên tục của hàm số $f(x)$ trên đoạn $[-1, 1]$?"
+  },
+  {
+    "bbox": [
+      138,
+      1197,
+      1253,
+      1276
+    ],
+    "category": "Text",
+    "text": "5.52. Một điểm dịch vụ trông giữ xe ô tô thu phí 30 nghìn đồng trong giờ đầu tiên và thu thêm 20 nghìn đồng cho mỗi giờ tiếp theo."
+  },
+  {
+    "bbox": [
+      178,
+      1282,
+      1032,
+      1325
+    ],
+    "category": "Formula",
+    "text": "a) Viết hàm số $f(x)$ mô tả số tiền phí theo thời gian trông giữ."
+  },
+  {
+    "bbox": [
+      178,
+      1336,
+      663,
+      1377
+    ],
+    "category": "Formula",
+    "text": "b) Xét tính liên tục của hàm số này."
+  },
+  {
+    "bbox": [
+      138,
+      1803,
+      175,
+      1831
+    ],
+    "category": "Page-footer",
+    "text": "90"
+  }
+]

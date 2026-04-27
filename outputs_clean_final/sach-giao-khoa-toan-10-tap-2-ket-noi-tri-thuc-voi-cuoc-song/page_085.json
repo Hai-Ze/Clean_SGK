@@ -1,0 +1,179 @@
+[
+  {
+    "bbox": [
+      141,
+      205,
+      1466,
+      334
+    ],
+    "category": "List-item",
+    "text": "Luyên tập 1. Một tổ trong lớp 10B có 12 học sinh, trong đó có 7 học sinh nam và 5 học sinh nữ. Giáo viên chọn ngẫu nhiên 6 học sinh trong tổ để kiểm tra vở bài tập Toán. Tính xác suất để trong 6 học sinh được chọn số học sinh nữ bằng số học sinh nam."
+  },
+  {
+    "bbox": [
+      182,
+      402,
+      672,
+      454
+    ],
+    "category": "Section-header",
+    "text": "## 2. SỬ DỤNG SƠ ĐỒ HÌNH CÂY"
+  },
+  {
+    "bbox": [
+      141,
+      470,
+      866,
+      815
+    ],
+    "category": "List-item",
+    "text": "H02. Trong trò chơi \"Vòng quay may mắn\", người chơi sẽ quay hai bánh xe. Mũi tên ở bánh xe thứ nhất có thể ở một trong hai vị trí: Loại xe 50 cc và Loại xe 110 cc. Mũi tên ở bánh xe thứ hai có thể ở một trong bốn vị trí: màu đen, màu trắng, màu đỏ và màu xanh. Vị trí của mũi tên trên hai bánh xe sẽ xác định người chơi nhận được loại xe nào, màu gì."
+  },
+  {
+    "bbox": [
+      935,
+      470,
+      1415,
+      745
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      182,
+      833,
+      1462,
+      877
+    ],
+    "category": "Text",
+    "text": "Phép thử T là quay hai bánh xe. Hãy vẽ sơ đồ hình cây mô tả các phần tử của không gian mẫu."
+  },
+  {
+    "bbox": [
+      225,
+      931,
+      1447,
+      1055
+    ],
+    "category": "Text",
+    "text": "Trong một số bài toán, phép thử T được hình thành từ một vài phép thử, chẳng hạn: gieo xúc xắc liên tiếp bốn lần; lấy ba viên bi, mỗi viên từ một hội;... Khi đó ta sử dụng sơ đồ hình cây để có thể mô tả đầy đủ, trực quan không gian mẫu và biến cố cần tính xác suất."
+  },
+  {
+    "bbox": [
+      141,
+      1121,
+      1466,
+      1250
+    ],
+    "category": "List-item",
+    "text": "Ví dụ 2. Có bachiếch hộ. Hộp I có chứa ba viên bi: 1 viên màu đỏ, 1 viên màu xanh và 1 viên màu vàng. Hộp II chứa hai viên bi: 1 viên màu xanh và 1 viên màu vàng. Hộp III chứa hai viên bi: 1 viên màu đỏ và 1 viên màu xanh. Từ mỗi hộ ta lấy ngẫu nhiên một viên bi."
+  },
+  {
+    "bbox": [
+      182,
+      1263,
+      1087,
+      1307
+    ],
+    "category": "List-item",
+    "text": "a) Vẽ sơ đồ hình cây để mô tả các phần tử của không gian mẫu."
+  },
+  {
+    "bbox": [
+      182,
+      1320,
+      1207,
+      1364
+    ],
+    "category": "List-item",
+    "text": "b) Tính xác suất để trong ba viên bi lấy ra có đúng một viên bi màu xanh."
+  },
+  {
+    "bbox": [
+      182,
+      1388,
+      247,
+      1423
+    ],
+    "category": "Text",
+    "text": "Giải"
+  },
+  {
+    "bbox": [
+      182,
+      1445,
+      1189,
+      1486
+    ],
+    "category": "List-item",
+    "text": "a) Kí hiệu Đ, X, V tương ứng là viên bi màu đỏ, màu xanh và màu vàng."
+  },
+  {
+    "bbox": [
+      272,
+      1521,
+      885,
+      1823
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      986,
+      1541,
+      1284,
+      1611
+    ],
+    "category": "Text",
+    "text": "Đường đi màu đỏ ứng với kết quả có thể ĐXĐ."
+  },
+  {
+    "bbox": [
+      1068,
+      1657,
+      1279,
+      1819
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      182,
+      1875,
+      1450,
+      1918
+    ],
+    "category": "Text",
+    "text": "Các kết quả có thể là: ĐXĐ, ĐXX, ĐVĐ, ĐVX, XXĐ, XXX, XVĐ, XVX, VXĐ, VXX, VVĐ, VVX."
+  },
+  {
+    "bbox": [
+      182,
+      1930,
+      1337,
+      1971
+    ],
+    "category": "Text",
+    "text": "Do đó $\\Omega = \\{ĐXĐ; ĐXX; ĐVĐ; ĐVX; XXĐ; XXX; XVĐ; XVX; VXĐ; VXX; VVĐ; VVX\\}$."
+  },
+  {
+    "bbox": [
+      182,
+      1981,
+      389,
+      2021
+    ],
+    "category": "Text",
+    "text": "Vậy $n(\\Omega) = 12$."
+  },
+  {
+    "bbox": [
+      130,
+      2153,
+      169,
+      2185
+    ],
+    "category": "Page-footer",
+    "text": "84"
+  }
+]

@@ -1,0 +1,182 @@
+[
+  {
+    "bbox": [
+      174,
+      136,
+      332,
+      178
+    ],
+    "category": "Text",
+    "text": "4.5. Tim:"
+  },
+  {
+    "bbox": [
+      224,
+      213,
+      534,
+      301
+    ],
+    "category": "Formula",
+    "text": "a) $\\int (2^x + 3^x)^2 dx$;"
+  },
+  {
+    "bbox": [
+      827,
+      213,
+      1149,
+      301
+    ],
+    "category": "Formula",
+    "text": "b) $\\int (e^x - e^{-x})^2 dx$."
+  },
+  {
+    "bbox": [
+      174,
+      338,
+      332,
+      380
+    ],
+    "category": "Text",
+    "text": "4.6. Tim:"
+  },
+  {
+    "bbox": [
+      224,
+      415,
+      614,
+      523
+    ],
+    "category": "Formula",
+    "text": "a) $\\int \\left( 2 \\cos x + \\frac{3}{\\sqrt{x}} \\right) dx$;"
+  },
+  {
+    "bbox": [
+      827,
+      426,
+      1212,
+      514
+    ],
+    "category": "Formula",
+    "text": "b) $\\int (3\\sqrt{x} - 4 \\sin x) dx$."
+  },
+  {
+    "bbox": [
+      174,
+      561,
+      332,
+      603
+    ],
+    "category": "Text",
+    "text": "4.7. Tim:"
+  },
+  {
+    "bbox": [
+      224,
+      640,
+      564,
+      742
+    ],
+    "category": "Formula",
+    "text": "a) $\\int \\left( x + \\sin^2 \\frac{x}{2} \\right) dx$;"
+  },
+  {
+    "bbox": [
+      827,
+      649,
+      1236,
+      737
+    ],
+    "category": "Formula",
+    "text": "b) $\\int (2 \\tan x + \\cot x)^2 dx$."
+  },
+  {
+    "bbox": [
+      174,
+      772,
+      1583,
+      957
+    ],
+    "category": "Text",
+    "text": "4.8. Một viên đạn được bắn thẳng đứng lên trên từ mặt đất với vận tốc tại thời điểm $t$ ($t = 0$ là thời điểm viên đạn được bắn lên) cho bởi $v(t) = 150 - 9,8t$ (m/s). Tim độ cao của viên đạn (tính từ mặt đất):"
+  },
+  {
+    "bbox": [
+      224,
+      983,
+      530,
+      1031
+    ],
+    "category": "Text",
+    "text": "a) Sau $t = 3$ giây;"
+  },
+  {
+    "bbox": [
+      224,
+      1055,
+      1577,
+      1161
+    ],
+    "category": "Text",
+    "text": "b) Khi nó đạt độ cao lớn nhất (làm tròn kết quả đến chữ số thập phân thứ nhất của mét)."
+  },
+  {
+    "bbox": [
+      167,
+      1192,
+      1572,
+      1425
+    ],
+    "category": "Text",
+    "text": "4.9. Cho $F(u)$ là một nguyên hàm của hàm số $f(u)$ trên khoảng $K$ và $u(x)$, $x \\in J$, là hàm số có đạo hàm liên tục, $u(x) \\in K$ với mọi $x \\in J$. Tim $\\int f(u(x)) \\cdot u'(x) dx$."
+  },
+  {
+    "bbox": [
+      210,
+      1466,
+      968,
+      1564
+    ],
+    "category": "Text",
+    "text": "Áp dụng: Tim $\\int (2x + 1)^5 dx$ và $\\int \\frac{1}{\\sqrt{2x + 1}} dx$."
+  },
+  {
+    "bbox": [
+      157,
+      1601,
+      335,
+      1643
+    ],
+    "category": "Text",
+    "text": "4.10. Tim:"
+  },
+  {
+    "bbox": [
+      203,
+      1678,
+      448,
+      1776
+    ],
+    "category": "Formula",
+    "text": "a) $\\int \\frac{2x - 1}{x + 1} dx$;"
+  },
+  {
+    "bbox": [
+      804,
+      1687,
+      1152,
+      1776
+    ],
+    "category": "Formula",
+    "text": "b) $\\int (3 + 2 \\sin^2 x) dx$."
+  },
+  {
+    "bbox": [
+      137,
+      2225,
+      160,
+      2258
+    ],
+    "category": "Page-footer",
+    "text": "8"
+  }
+]

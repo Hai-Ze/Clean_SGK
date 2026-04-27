@@ -1,0 +1,121 @@
+[
+  {
+    "bbox": [
+      141,
+      194,
+      388,
+      402
+    ],
+    "category": "Page-header",
+    "text": "KẾT NỐI TRI THỨC VỚI CUỘC SỐNG"
+  },
+  {
+    "bbox": [
+      530,
+      207,
+      914,
+      243
+    ],
+    "category": "Page-header",
+    "text": "HÀ HUY KHOÁI (Tổng Chủ biên)"
+  },
+  {
+    "bbox": [
+      530,
+      246,
+      1397,
+      283
+    ],
+    "category": "Page-header",
+    "text": "CUNG THẾ ANH – TRẦN VĂN TẤN – ĐẠNG HÙNG THẤNG (đồng Chủ biên)"
+  },
+  {
+    "bbox": [
+      530,
+      286,
+      1499,
+      323
+    ],
+    "category": "Page-header",
+    "text": "HẠ VỮ ANH – TRẦN MẠNH CƯỜNG – PHAN THỊ HÀ DƯƠNG – NGUYỂN ĐẠT ĐĂNG"
+  },
+  {
+    "bbox": [
+      530,
+      326,
+      1275,
+      363
+    ],
+    "category": "Page-header",
+    "text": "PHẠM HOÀNG HÀ – ĐẠNG ĐÌNH HANH – PHAN THANH HỔNG"
+  },
+  {
+    "bbox": [
+      530,
+      366,
+      1388,
+      403
+    ],
+    "category": "Page-header",
+    "text": "NGUYỂN THỊ KIM SƠN – DƯƠNG ANH TUẤN – NGUYỂN CHU GIA VƯỢNG"
+  },
+  {
+    "bbox": [
+      215,
+      494,
+      967,
+      765
+    ],
+    "category": "Title",
+    "text": "TOÁN"
+  },
+  {
+    "bbox": [
+      1111,
+      586,
+      1340,
+      817
+    ],
+    "category": "Text",
+    "text": "10 TẬP MỘT"
+  },
+  {
+    "bbox": [
+      38,
+      848,
+      1607,
+      2007
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      141,
+      2026,
+      230,
+      2146
+    ],
+    "category": "Page-footer",
+    "text": "GD"
+  },
+  {
+    "bbox": [
+      242,
+      2097,
+      871,
+      2146
+    ],
+    "category": "Page-footer",
+    "text": "NHÀ XUẤT BẢN GIÁO DỤC VIỆT NAM"
+  },
+  {
+    "bbox": [
+      1259,
+      1913,
+      1497,
+      2153
+    ],
+    "category": "Page-footer",
+    "text": "NHÀ XUẤT BẢN GIÁO DỤC VIỆT NAM BẢN MẪU Tháng 12 - 2021"
+  }
+]

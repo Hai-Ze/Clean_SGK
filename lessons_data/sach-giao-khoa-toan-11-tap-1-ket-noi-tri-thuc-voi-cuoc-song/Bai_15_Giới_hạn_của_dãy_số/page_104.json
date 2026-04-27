@@ -1,0 +1,222 @@
+[
+  {
+    "bbox": [
+      148,
+      190,
+      396,
+      245
+    ],
+    "category": "Section-header",
+    "text": "B - TỰ LUẬN"
+  },
+  {
+    "bbox": [
+      148,
+      281,
+      1499,
+      370
+    ],
+    "category": "List-item",
+    "text": "4.41. Cho hình chóp $S.ABCD$ có đáy $ABCD$ là hình thang, $AB // CD$ và $AB < CD$. Xác định giao tuyến của hai mặt phẳng sau:"
+  },
+  {
+    "bbox": [
+      192,
+      392,
+      484,
+      433
+    ],
+    "category": "List-item",
+    "text": "a) $(SAD)$ và $(SBC)$;"
+  },
+  {
+    "bbox": [
+      192,
+      456,
+      479,
+      497
+    ],
+    "category": "List-item",
+    "text": "b) $(SAB)$ và $(SCD)$;"
+  },
+  {
+    "bbox": [
+      192,
+      519,
+      479,
+      560
+    ],
+    "category": "List-item",
+    "text": "c) $(SAC)$ và $(SBD)$."
+  },
+  {
+    "bbox": [
+      148,
+      578,
+      1499,
+      665
+    ],
+    "category": "List-item",
+    "text": "4.42. Cho hình lăng trụ tam giác $ABC.A'B'C'$. Gọi $M, N, P$ lần lượt là trung điểm của các cạnh $AB, BC$ và $AA'$."
+  },
+  {
+    "bbox": [
+      192,
+      681,
+      1174,
+      726
+    ],
+    "category": "List-item",
+    "text": "a) Xác định giao điểm của mặt phẳng $(MNP)$ với đường thẳng $B'C$."
+  },
+  {
+    "bbox": [
+      192,
+      729,
+      1394,
+      809
+    ],
+    "category": "List-item",
+    "text": "b) Gọi $K$ là giao điểm của mặt phẳng $(MNP)$ với đường thẳng $B'C$. Tính tỉ số $\\frac{KB'}{KC}$."
+  },
+  {
+    "bbox": [
+      148,
+      821,
+      1499,
+      905
+    ],
+    "category": "List-item",
+    "text": "4.43. Cho hình chóp $S.ABCD$ có đáy $ABCD$ là hình bình hành. Trên cạnh $SC$ và cạnh $AB$ lần lượt lấy điểm $M$ và $N$ sao cho $CM = 2SM$ và $BN = 2AN$."
+  },
+  {
+    "bbox": [
+      192,
+      905,
+      1419,
+      987
+    ],
+    "category": "List-item",
+    "text": "a) Xác định giao điểm $K$ của mặt phẳng $(ABM)$ với đường thẳng $SD$. Tính tỉ số $\\frac{SK}{SD}$."
+  },
+  {
+    "bbox": [
+      192,
+      979,
+      693,
+      1023
+    ],
+    "category": "List-item",
+    "text": "b) Chứng minh rằng $MN // (SAD)$."
+  },
+  {
+    "bbox": [
+      148,
+      1045,
+      1499,
+      1129
+    ],
+    "category": "List-item",
+    "text": "4.44. Cho hình chóp $S.ABCD$ có đáy $ABCD$ là hình bình hành. Gọi $G, K$ lần lượt là trọng tâm của các tam giác $SAD, SCD$."
+  },
+  {
+    "bbox": [
+      192,
+      1142,
+      711,
+      1187
+    ],
+    "category": "List-item",
+    "text": "a) Chứng minh rằng $GK // (ABCD)$."
+  },
+  {
+    "bbox": [
+      192,
+      1204,
+      1499,
+      1336
+    ],
+    "category": "List-item",
+    "text": "b) Mặt phẳng chứa đường thẳng $GK$ và song song với mặt phẳng $(ABCD)$ cắt các cạnh $SA, SB, SC, SD$ lần lượt tại $M, N, E, F$. Chứng minh rằng tử giác $MNEF$ là hình bình hành."
+  },
+  {
+    "bbox": [
+      148,
+      1353,
+      1422,
+      1398
+    ],
+    "category": "List-item",
+    "text": "4.45. Cho hình $ABCD.A'B'C'D'$. Gọi $M, N$ lần lượt là trung điểm của cạnh $AD, A'B'$."
+  },
+  {
+    "bbox": [
+      148,
+      1410,
+      420,
+      1455
+    ],
+    "category": "Text",
+    "text": "Chứng minh rằng:"
+  },
+  {
+    "bbox": [
+      192,
+      1468,
+      966,
+      1511
+    ],
+    "category": "List-item",
+    "text": "a) $BD // B'D', (A'BD) // (CB'D')$ và $MN // (BDD'B')$;"
+  },
+  {
+    "bbox": [
+      192,
+      1522,
+      1068,
+      1567
+    ],
+    "category": "List-item",
+    "text": "b) Đường thẳng $AC'$ đi qua trọng tâm $G$ của tam giác $A'BD$."
+  },
+  {
+    "bbox": [
+      148,
+      1584,
+      1499,
+      1676
+    ],
+    "category": "List-item",
+    "text": "4.46. Cho tử diện $ABCD$. Trên cạnh $AB$ lấy điểm $M$ sao cho $BM = 3AM$.� phẳng $(P)$ đi qua $M$ song song với hai đường thẳng $AD$ và $BC$."
+  },
+  {
+    "bbox": [
+      192,
+      1688,
+      1151,
+      1733
+    ],
+    "category": "List-item",
+    "text": "a) Xác định giao điểm $K$ của mặt phẳng $(P)$ với đường thẳng $CD$."
+  },
+  {
+    "bbox": [
+      192,
+      1735,
+      444,
+      1816
+    ],
+    "category": "List-item",
+    "text": "b) Tính tỉ số $\\frac{KC}{CD}$."
+  },
+  {
+    "bbox": [
+      1504,
+      2204,
+      1558,
+      2239
+    ],
+    "category": "Page-footer",
+    "text": "103"
+  }
+]

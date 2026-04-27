@@ -1,0 +1,258 @@
+[
+  {
+    "bbox": [
+      150,
+      146,
+      217,
+      180
+    ],
+    "category": "Section-header",
+    "text": "Giải"
+  },
+  {
+    "bbox": [
+      150,
+      199,
+      1101,
+      251
+    ],
+    "category": "Text",
+    "text": "Ta có $a^2 = 64$, $b^2 = 39$. Suy ra $a = 8$, $b = \\sqrt{39}$ và $c = \\sqrt{a^2 - b^2} = 5$."
+  },
+  {
+    "bbox": [
+      147,
+      282,
+      1498,
+      435
+    ],
+    "category": "Text",
+    "text": "Vậy elip có hai tiêu điểm là $F_1(-5; 0)$, $F_2(5; 0)$ và tâm sai là $e = \\frac{c}{a} = \\frac{5}{8} = 0,625$. Đường chuẩn ứng với tiêu điểm $F_1$ là $\\Delta_1: x = -\\frac{64}{5}$ và đường chuẩn ứng với tiêu điểm $F_2$ là $\\Delta_2: x = \\frac{64}{5}$."
+  },
+  {
+    "bbox": [
+      106,
+      462,
+      1498,
+      595
+    ],
+    "category": "Text",
+    "text": "L induy tập 4. Cho elip có phương trình chính tắc $\\frac{x^2}{36} + \\frac{y^2}{25} = 1$. Tìm tâm sai và các đường chuẩn của elip. Tính các bán kính qua tiêu của điểm $M$ thuộc elip và có hoành độ bằng $-2$."
+  },
+  {
+    "bbox": [
+      150,
+      616,
+      1492,
+      734
+    ],
+    "category": "Text",
+    "text": "Nhận xét. Trong phương trình chính tắc của elip, vì tâm sai $e = \\frac{c}{a} = \\frac{\\sqrt{a^2 - b^2}}{\\sqrt{a^2}} = \\sqrt{1 - (\\frac{b}{a})^2}$ nên:"
+  },
+  {
+    "bbox": [
+      192,
+      766,
+      1498,
+      895
+    ],
+    "category": "List-item",
+    "text": "- $e$ càng nhỏ (càng gần về 0) thì $\\frac{b}{a}$ càng lớn và do đó elip càng “béo” (càng gần đường tròn);"
+  },
+  {
+    "bbox": [
+      192,
+      906,
+      1350,
+      988
+    ],
+    "category": "List-item",
+    "text": "- $e$ càng lớn (càng gần tới 1) thì $\\frac{b}{a}$ càng nhỏ và do đó elip càng “dẹt” (H.3.7)."
+  },
+  {
+    "bbox": [
+      250,
+      997,
+      458,
+      1205
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      302,
+      1217,
+      405,
+      1252
+    ],
+    "category": "Text",
+    "text": "$e = 0,1$"
+  },
+  {
+    "bbox": [
+      507,
+      1006,
+      724,
+      1194
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      563,
+      1217,
+      669,
+      1252
+    ],
+    "category": "Text",
+    "text": "$e = 0,5$"
+  },
+  {
+    "bbox": [
+      770,
+      1015,
+      1000,
+      1183
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      825,
+      1217,
+      948,
+      1252
+    ],
+    "category": "Text",
+    "text": "$e = 0,68$"
+  },
+  {
+    "bbox": [
+      1048,
+      1035,
+      1342,
+      1171
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      1134,
+      1217,
+      1255,
+      1252
+    ],
+    "category": "Text",
+    "text": "$e = 0,86$"
+  },
+  {
+    "bbox": [
+      766,
+      1294,
+      885,
+      1326
+    ],
+    "category": "Caption",
+    "text": "Hình 3.7"
+  },
+  {
+    "bbox": [
+      106,
+      1358,
+      1499,
+      1488
+    ],
+    "category": "Text",
+    "text": "Vận dụng 2. Mặt Trăng chuyển động theo một quỹ đạo hình elip nhận tâm Trái Đất là một tiêu điểm. Các khoảng cách lớn nhất và nhỏ nhất từ các vị trí của Mặt Trăng đến tâm Trái Đất tương ứng là 400 000 km và 363 000 km (Theo: nssdc.gsfc.nasa.gov)."
+  },
+  {
+    "bbox": [
+      150,
+      1570,
+      294,
+      1621
+    ],
+    "category": "Section-header",
+    "text": "BÀI TẬP"
+  },
+  {
+    "bbox": [
+      192,
+      1688,
+      565,
+      1774
+    ],
+    "category": "Text",
+    "text": "3.1. Cho elip $\\frac{x^2}{12} + \\frac{y^2}{4} = 1$."
+  },
+  {
+    "bbox": [
+      192,
+      1788,
+      882,
+      1831
+    ],
+    "category": "List-item",
+    "text": "a) Xác định các đỉnh và độ dài các trục của elip."
+  },
+  {
+    "bbox": [
+      192,
+      1841,
+      909,
+      1885
+    ],
+    "category": "List-item",
+    "text": "b) Xác định tâm sai và các đường chuẩn của elip."
+  },
+  {
+    "bbox": [
+      192,
+      1895,
+      1446,
+      1940
+    ],
+    "category": "List-item",
+    "text": "c) Tính các bán kính qua tiêu của điểm $M$ thuộc elip, biết điểm $M$ có hoành độ bằng $-3$."
+  },
+  {
+    "bbox": [
+      192,
+      1952,
+      1160,
+      1997
+    ],
+    "category": "Text",
+    "text": "3.2. Viết phương trình chính tắc của elip trong mỗi trường hợp sau:"
+  },
+  {
+    "bbox": [
+      192,
+      2008,
+      790,
+      2052
+    ],
+    "category": "List-item",
+    "text": "a) độ dài trục lớn bằng 8, tiêu cự bằng 6;"
+  },
+  {
+    "bbox": [
+      192,
+      2052,
+      863,
+      2144
+    ],
+    "category": "List-item",
+    "text": "b) độ dài trục lớn bằng 8 và tâm sai bằng $\\frac{\\sqrt{3}}{2}$."
+  },
+  {
+    "bbox": [
+      94,
+      2187,
+      135,
+      2221
+    ],
+    "category": "Page-footer",
+    "text": "44"
+  }
+]

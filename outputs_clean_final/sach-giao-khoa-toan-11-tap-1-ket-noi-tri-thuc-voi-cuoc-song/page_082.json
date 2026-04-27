@@ -1,0 +1,237 @@
+[
+  {
+    "bbox": [
+      106,
+      154,
+      1036,
+      279
+    ],
+    "category": "List-item",
+    "text": "Ví dụ 3. Cho tử diện $ABCD$. Gọi $M, N, P, Q, R, S$ lần lượt là trung điểm của các đoạn thẳng $AB, CD, AD, BC, AC, BD$ (H.4.22)."
+  },
+  {
+    "bbox": [
+      148,
+      291,
+      944,
+      336
+    ],
+    "category": "Text",
+    "text": "a) Chứng minh rằng tử giác $MPNQ$ là hình bình hành."
+  },
+  {
+    "bbox": [
+      148,
+      347,
+      1032,
+      434
+    ],
+    "category": "Text",
+    "text": "b) Chứng minh rằng các đoạn thẳng $MN, PQ, RS$ cùng đi qua trung điểm của mỗi đoạn."
+  },
+  {
+    "bbox": [
+      148,
+      448,
+      218,
+      484
+    ],
+    "category": "Text",
+    "text": "Giải"
+  },
+  {
+    "bbox": [
+      148,
+      504,
+      1034,
+      751
+    ],
+    "category": "List-item",
+    "text": "a) Trong tam giác $ABC$, ta có $MQ$ là đường trung bình nên $MQ \\parallel AC$ và $MQ = \\frac{1}{2} AC$. Tương tự với tam giác $ACD$, ta có $PN \\parallel AC$ và $PN = \\frac{1}{2} AC$. Do đó $MQ \\parallel PN$ và $MQ = PN$, suy ra tử giác $MPNQ$ là hình bình hành."
+  },
+  {
+    "bbox": [
+      148,
+      764,
+      1034,
+      929
+    ],
+    "category": "List-item",
+    "text": "b) Từ câu a suy ra hai đoạn thẳng $MN$ và $PQ$ cắt nhau tại trung điểm của mỗi đoạn. Tương tự, hai đoạn thẳng $MN$ và $RS$ cắt nhau tại trung điểm của mỗi đoạn. Do đó, các đoạn thẳng $MN, PQ, RS$ cùng đi qua trung điểm của mỗi đoạn."
+  },
+  {
+    "bbox": [
+      106,
+      951,
+      1030,
+      1034
+    ],
+    "category": "List-item",
+    "text": "L induy tập 3. Trong Ví dụ 1, chứng minh rằng bốn điểm $C, D, E, F$ đồng phẳng và tử giác $CDFE$ là hình bình hành."
+  },
+  {
+    "bbox": [
+      106,
+      1066,
+      1034,
+      1191
+    ],
+    "category": "List-item",
+    "text": "HĐ4. Cho hai mặt phẳng ($P$) và ($Q$) cắt nhau theo giao tuyến $c$. Một mặt phẳng ($R$) cắt ($P$) và ($Q$) lần lượt theo các giao tuyến $a$ và $b$ khác $c$."
+  },
+  {
+    "bbox": [
+      148,
+      1202,
+      1034,
+      1289
+    ],
+    "category": "Text",
+    "text": "a) Nếu hai đường thẳng $a$ và $c$ cắt nhau tại $M$ thì đường thẳng $b$ có đi qua $M$ hay không (H.4.23)? Giải thích vì sao."
+  },
+  {
+    "bbox": [
+      148,
+      1300,
+      1034,
+      1425
+    ],
+    "category": "Text",
+    "text": "b) Nếu hai đường thẳng $a$ và $c$ song song với nhau thì hai đường thẳng $b$ và $c$ có song song với nhau hay không (H.4.24)? Giải thích vì sao."
+  },
+  {
+    "bbox": [
+      1102,
+      172,
+      1491,
+      526
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      1225,
+      535,
+      1361,
+      568
+    ],
+    "category": "Caption",
+    "text": "Hình 4.22"
+  },
+  {
+    "bbox": [
+      1102,
+      653,
+      1468,
+      730
+    ],
+    "category": "Text",
+    "text": "Nêu các dấu hiệu nhận biết tử giác là hình bình hành."
+  },
+  {
+    "bbox": [
+      1155,
+      748,
+      1412,
+      987
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      1094,
+      1038,
+      1491,
+      1152
+    ],
+    "category": "Text",
+    "text": "Nếu hai đường thẳng $b$ và $c$ cắt nhau tại $N$ thì ta có thể sử dụng lại kết quả ở câu a."
+  },
+  {
+    "bbox": [
+      1129,
+      1176,
+      1442,
+      1410
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      397,
+      1436,
+      719,
+      1823
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      492,
+      1821,
+      629,
+      1852
+    ],
+    "category": "Caption",
+    "text": "Hình 4.23"
+  },
+  {
+    "bbox": [
+      922,
+      1436,
+      1244,
+      1823
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      1021,
+      1821,
+      1158,
+      1852
+    ],
+    "category": "Caption",
+    "text": "Hình 4.24"
+  },
+  {
+    "bbox": [
+      148,
+      1869,
+      1332,
+      1916
+    ],
+    "category": "Text",
+    "text": "Kết quả sau đây còn được biết đến với tên gọi \"Định lí về ba đường giao tuyến\"."
+  },
+  {
+    "bbox": [
+      167,
+      1949,
+      1481,
+      2036
+    ],
+    "category": "Text",
+    "text": "Nếu ba mặt phẳng đối một cắt nhau theo ba giao tuyến phân biệt thì ba giao tuyến đó đồng quy hoặc đối một song song với nhau."
+  },
+  {
+    "bbox": [
+      148,
+      2067,
+      1499,
+      2192
+    ],
+    "category": "Text",
+    "text": "Chú ý. Từ kết quả trên có thể suy ra rằng: Nếu hai mặt phẳng chứa hai đường thẳng song song với nhau thì giao tuyến của chúng (nếu có) song song với hai đường thẳng đó hoặc trùng với một trong hai đường thẳng đó."
+  },
+  {
+    "bbox": [
+      1509,
+      2204,
+      1548,
+      2238
+    ],
+    "category": "Page-footer",
+    "text": "81"
+  }
+]

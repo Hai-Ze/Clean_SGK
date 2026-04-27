@@ -1,0 +1,71 @@
+[
+  {
+    "bbox": [
+      106,
+      143,
+      367,
+      362
+    ],
+    "category": "Page-header",
+    "text": "KẾT NỐI TRI THỨC\nVỚI CUỘC SỐNG"
+  },
+  {
+    "bbox": [
+      744,
+      155,
+      1457,
+      280
+    ],
+    "category": "Page-header",
+    "text": "HÀ HUY KHOÁI (Tổng Chủ biên)\nCUNG THẾ ANH – ĐÃNG HÙNG THẢNG (đồng Chủ biên)\nNGUYỄN ĐẠT ĐÃNG – NGUYỄN THỊ KIM SƠN"
+  },
+  {
+    "bbox": [
+      211,
+      417,
+      1385,
+      805
+    ],
+    "category": "Title",
+    "text": "CHUYÊN ĐỀ HỌC TẬP\nTOÁN 12"
+  },
+  {
+    "bbox": [
+      0,
+      833,
+      1652,
+      2052
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      142,
+      2073,
+      235,
+      2198
+    ],
+    "category": "Page-footer",
+    "text": "GD"
+  },
+  {
+    "bbox": [
+      247,
+      2148,
+      909,
+      2200
+    ],
+    "category": "Page-footer",
+    "text": "NHÀ XUẤT BẢN GIÁO DỤC VIỆT NAM"
+  },
+  {
+    "bbox": [
+      1303,
+      1954,
+      1554,
+      2207
+    ],
+    "category": "Page-footer",
+    "text": "NHA XUẤT BẢN GIÁO DỤC VIỆT NAM\nBẢN MẪU\nTháng 1 - 2024"
+  }
+]

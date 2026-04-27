@@ -1,0 +1,92 @@
+[
+  {
+    "bbox": [
+      138,
+      144,
+      592,
+      185
+    ],
+    "category": "Text",
+    "text": "28. Ta biết rằng 5 năm là 20 quý."
+  },
+  {
+    "bbox": [
+      177,
+      190,
+      1254,
+      350
+    ],
+    "category": "Text",
+    "text": "Phương án 1: Theo giả thiết, số tiền lương kĩ sư nhận được theo mỗi quý là cấp số cộng với số hạng đầu $u_1 = 64,5$ và công sai $d = 10$. Do đó, tổng số tiền lương kĩ sư nhận được sau 5 năm là $S_{20} = \\frac{(2u_1 + 19d) \\cdot 20}{2} = 3\\,190$ (triệu đồng)."
+  },
+  {
+    "bbox": [
+      177,
+      357,
+      1254,
+      576
+    ],
+    "category": "Text",
+    "text": "Phương án 2: Theo giả thiết, số tiền lương kĩ sư nhận được theo mỗi quý là cấp số nhân với số hạng đầu $v_1 = 24$ và công bội $q = 1,2$. Do đó, tổng số tiền lương kĩ sư nhận được sau 5 năm là $S'_{20} = v_1 \\frac{1-q^{20}}{1-q} \\approx 4\\,480,51$ (triệu đồng).\nVậy kĩ sư nên chọn phương án 2."
+  },
+  {
+    "bbox": [
+      138,
+      594,
+      551,
+      635
+    ],
+    "category": "Text",
+    "text": "29. a) Ta có $u_1 = 1, u_2 = 1$ và"
+  },
+  {
+    "bbox": [
+      142,
+      644,
+      1246,
+      1042
+    ],
+    "category": "Formula",
+    "text": "$$\n\\begin{aligned}\nu_{n+2} &= \\frac{(1+\\sqrt{5})^{n+2} - (1-\\sqrt{5})^{n+2}}{2^{n+2}\\sqrt{5}} \\\\\n&= \\frac{[(1+\\sqrt{5})^{n+1} - (1-\\sqrt{5})^{n+1}][1+\\sqrt{5}+1-\\sqrt{5}] - (1+\\sqrt{5})(1-\\sqrt{5})[(1+\\sqrt{5})^n - (1-\\sqrt{5})^n]}{2^{n+2}\\sqrt{5}} \\\\\n&= \\frac{[(1+\\sqrt{5})^{n+1} - (1-\\sqrt{5})^{n+1}] \\cdot 2 + 4 \\cdot [(1+\\sqrt{5})^n - (1-\\sqrt{5})^n]}{2^{n+2}\\sqrt{5}} \\\\\n&= \\frac{(1+\\sqrt{5})^{n+1} - (1-\\sqrt{5})^{n+1}}{2^{n+1}\\sqrt{5}} + \\frac{(1+\\sqrt{5})^n - (1-\\sqrt{5})^n}{2^n\\sqrt{5}} = u_{n+1} + u_n.\n\\end{aligned}\n$$"
+  },
+  {
+    "bbox": [
+      138,
+      1051,
+      547,
+      1092
+    ],
+    "category": "Text",
+    "text": "Vậy $(u_n)$ là dãy số Fibonacci."
+  },
+  {
+    "bbox": [
+      138,
+      1106,
+      1252,
+      1315
+    ],
+    "category": "Table",
+    "text": "<table><tr><td>b)</td><td>n</td><td>1</td><td>2</td><td>3</td><td>4</td><td>5</td><td>6</td><td>7</td><td>8</td><td>9</td><td>10</td><td>11</td></tr><tr><td></td><td>u<sub>n</sub></td><td>1</td><td>1</td><td>2</td><td>3</td><td>5</td><td>8</td><td>13</td><td>21</td><td>34</td><td>55</td><td>89</td></tr><tr><td></td><td>u<sub>n+1</sub>/u<sub>n</sub></td><td>1</td><td>2</td><td>1,5</td><td>5/3</td><td>8/5</td><td>13/8</td><td>21/13</td><td>34/21</td><td>55/34</td><td>89/55</td><td></td></tr></table>"
+  },
+  {
+    "bbox": [
+      138,
+      1331,
+      1246,
+      1744
+    ],
+    "category": "Formula",
+    "text": "$$\n\\begin{aligned}\n\\text{Ta có: } \\lim_{n \\to +\\infty} \\frac{u_{n+1}}{u_n} &= \\lim_{n \\to +\\infty} \\frac{(1+\\sqrt{5})^{n+1} - (1-\\sqrt{5})^{n+1}}{2^{n+1}\\sqrt{5}} : \\frac{(1+\\sqrt{5})^n - (1-\\sqrt{5})^n}{2^n\\sqrt{5}} \\\\\n&= \\lim_{n \\to +\\infty} \\frac{1}{2} \\cdot \\frac{(1+\\sqrt{5})^{n+1} - (1-\\sqrt{5})^{n+1}}{(1+\\sqrt{5})^n - (1-\\sqrt{5})^n} = \\lim_{n \\to +\\infty} \\frac{1}{2} \\cdot \\frac{1+\\sqrt{5} - (1-\\sqrt{5})\\left(\\frac{1-\\sqrt{5}}{1+\\sqrt{5}}\\right)^n}{1-\\left(\\frac{1-\\sqrt{5}}{1+\\sqrt{5}}\\right)^n} = \\frac{1+\\sqrt{5}}{2} \\\\\n\\text{(do } \\left|\\frac{1-\\sqrt{5}}{1+\\sqrt{5}}\\right| < 1 \\text{ nên } \\lim_{n \\to +\\infty} \\left(\\frac{1-\\sqrt{5}}{1+\\sqrt{5}}\\right)^n = 0\\text{).}\n\\end{aligned}\n$$"
+  },
+  {
+    "bbox": [
+      138,
+      1803,
+      190,
+      1831
+    ],
+    "category": "Page-footer",
+    "text": "118"
+  }
+]

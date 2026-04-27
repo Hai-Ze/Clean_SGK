@@ -1,0 +1,162 @@
+[
+  {
+    "bbox": [
+      95,
+      144,
+      1149,
+      203
+    ],
+    "category": "Text",
+    "text": "1.15. Tim giá trị lớn nhất và giá trị nhỏ nhất của hàm số sau:"
+  },
+  {
+    "bbox": [
+      498,
+      214,
+      1116,
+      343
+    ],
+    "category": "Formula",
+    "text": "$$\nf(x) = \\begin{cases} 2x - 1 & \\text{nếu } 0 \\le x \\le 2 \\\\ x^2 - 5x + 9 & \\text{nếu } 2 < x \\le 3. \\end{cases}\n$$"
+  },
+  {
+    "bbox": [
+      104,
+      378,
+      1519,
+      488
+    ],
+    "category": "Text",
+    "text": "1.16. Lợi nhuận thu được $P$ của một công ty khi dùng số tiền $s$ chi cho广ảng cáo được cho bởi công thức"
+  },
+  {
+    "bbox": [
+      483,
+      505,
+      1135,
+      601
+    ],
+    "category": "Formula",
+    "text": "$$\nP = P(s) = -\\frac{1}{10}s^3 + 6s^2 + 400, s \\ge 0.\n$$"
+  },
+  {
+    "bbox": [
+      165,
+      618,
+      1070,
+      673
+    ],
+    "category": "Text",
+    "text": "Ở đây các số tiền được tính bằng đơn vị nghìn USD."
+  },
+  {
+    "bbox": [
+      165,
+      681,
+      1448,
+      738
+    ],
+    "category": "Text",
+    "text": "a) Tim số tiền công ty phải chi cho广ảng cáo để mang lại lợi nhuận tối đa."
+  },
+  {
+    "bbox": [
+      165,
+      747,
+      1516,
+      849
+    ],
+    "category": "Text",
+    "text": "b) Lợi nhuận thu được của công ty thay đổi thế nào khi số tiền chi cho广ảng cáo thay đổi?"
+  },
+  {
+    "bbox": [
+      124,
+      874,
+      1519,
+      1139
+    ],
+    "category": "Text",
+    "text": "1.17. Giả sử một chi� xe tải khi di chuyển với tốc độ $x$ dặm/giờ sẽ tiêu thụ nhiên liệu ở mức $\\frac{1}{200}\\left(\\frac{2500}{x} + x\\right)$ gallon/dặm. Nếu giá nhiên liệu là 3,6 USD/gallon thì chi phí nhiên liệu $C$ (tính bằng USD) khi lái xe 200 dặm với tốc độ $x$ dặm/giờ được cho bởi công thức"
+  },
+  {
+    "bbox": [
+      567,
+      1154,
+      1072,
+      1257
+    ],
+    "category": "Formula",
+    "text": "$$\nC = C(x) = 3,6 \\cdot \\left( \\frac{2500}{x} + x \\right).\n$$"
+  },
+  {
+    "bbox": [
+      181,
+      1276,
+      1521,
+      1438
+    ],
+    "category": "Text",
+    "text": "Ở đây, dặm và gallon là những đơn vị đo lường phổ biến của Mỹ. Biết rằng tốc độ (dặm/giờ) của xe tải trên một tuyến đường cao tốc bị hạn chế trong khoảng [10;75]. Hỏi:"
+  },
+  {
+    "bbox": [
+      181,
+      1459,
+      1094,
+      1512
+    ],
+    "category": "Text",
+    "text": "a) Lái xe ở tốc độ nào thì chi phí nhiên liệu sẽ ít nhất?"
+  },
+  {
+    "bbox": [
+      181,
+      1523,
+      1527,
+      1723
+    ],
+    "category": "Text",
+    "text": "b) Nếu người lái xe tải được trả lương 28 USD/giờ và tiền lương được cộng vào chi phí nhiên liệu thì tốc độ di chuyển của xe tải là bao nhiêu để chi phí tiếtniêm nhất (tức là tổng chi phí mà công ty phải trả cho lái xe và chi phí nhiên liệu là nhỏ nhất)?"
+  },
+  {
+    "bbox": [
+      136,
+      1748,
+      1530,
+      1904
+    ],
+    "category": "Text",
+    "text": "1.18. Hai nguồn nhiệt đặt cách nhau $s$ mét, một nguồn có cường độ $a$ đặt ở điểm $A$ và một nguồn có cường độ $b$ đặt ở điểm $B$. Cường độ nhiệt tại điểm $P$ nằm trên đoạn thẳng nối $A$ và $B$ được tính theo công thức"
+  },
+  {
+    "bbox": [
+      674,
+      1922,
+      983,
+      2038
+    ],
+    "category": "Formula",
+    "text": "$$\nl = \\frac{a}{x^2} + \\frac{b}{(s - x)^2},\n$$"
+  },
+  {
+    "bbox": [
+      186,
+      2060,
+      1530,
+      2157
+    ],
+    "category": "Text",
+    "text": "trong đó $x$ (m) là khoảng cách giữa $P$ và $A$. Ati điểm nào nằm giữa $A$ và $B$, nhiệt độ sẽ thấp nhất?"
+  },
+  {
+    "bbox": [
+      1493,
+      2259,
+      1532,
+      2295
+    ],
+    "category": "Page-footer",
+    "text": "15"
+  }
+]

@@ -1,0 +1,268 @@
+[
+  {
+    "bbox": [
+      148,
+      152,
+      1498,
+      241
+    ],
+    "category": "Text",
+    "text": "Trong ngôn ngữ của lí thuyết đồ thị, bài toán người đưa thư tương đương với bài toán tìm chu trình ngắn nhất đi qua tất cả các cạnh của một đồ thị cho trước."
+  },
+  {
+    "bbox": [
+      148,
+      253,
+      1500,
+      514
+    ],
+    "category": "Text",
+    "text": "Bài toán này có thể phát biểu dưới dạng một đồ thị có trọng số, ở đó đồ thị ứng với hệ thống các con đường, và trọng số của mỗi cạnh là độ dài của con đường tương ứng. Các cạnh của đồ thị này mô tả các con đường cần phải đi qua, các định của đồ thị là điểm đầu và điểm cuối của các con đường đó (và có thể không phải là điểm cần phát thư). Khi đó ta cần tìm một chu trình có tổng trọng số nhỏ nhất và chứa mỗi cạnh ít nhất một lần. Trong trường hợp tổng quát, nói chung đây là một bài toán khá phúc tạp."
+  },
+  {
+    "bbox": [
+      148,
+      526,
+      1498,
+      574
+    ],
+    "category": "Text",
+    "text": "Trong mục này, ta chỉ xét hai tình huống đơn giản (liên quan đến đồ thị có trọng số, liên thông):"
+  },
+  {
+    "bbox": [
+      152,
+      586,
+      1500,
+      675
+    ],
+    "category": "List-item",
+    "text": "1) alignment"
+  },
+  {
+    "bbox": [
+      152,
+      688,
+      1500,
+      820
+    ],
+    "category": "List-item",
+    "text": "2) alignment"
+  },
+  {
+    "bbox": [
+      148,
+      836,
+      1029,
+      879
+    ],
+    "category": "Text",
+    "text": "Dưới đây ta xét hai ví dụ minh hoạ cho hai trường hợp này."
+  },
+  {
+    "bbox": [
+      107,
+      895,
+      146,
+      939
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      148,
+      895,
+      1017,
+      1023
+    ],
+    "category": "Text",
+    "text": "Ví dụ 2. Cho đồ thị có trọng số như Hình 2.30. Chứng tỏ rằng đồ thị có chu trình Euler và hãy tìm một chu trình Euler xuất phát từ định A."
+  },
+  {
+    "bbox": [
+      148,
+      1041,
+      218,
+      1077
+    ],
+    "category": "Text",
+    "text": "Giải"
+  },
+  {
+    "bbox": [
+      148,
+      1097,
+      1017,
+      1184
+    ],
+    "category": "Text",
+    "text": "Vì đồ thị là liên thông và các định đều có bậc chẫn (ở đây đều là bậc 4) nên đồ thị có chu trình Euler."
+  },
+  {
+    "bbox": [
+      148,
+      1200,
+      1013,
+      1245
+    ],
+    "category": "Text",
+    "text": "Một chu trình Euler xuất phát từ định A là ABCBECDEADA."
+  },
+  {
+    "bbox": [
+      1040,
+      879,
+      1529,
+      1232
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      1235,
+      1232,
+      1359,
+      1261
+    ],
+    "category": "Caption",
+    "text": "Hình 2.30"
+  },
+  {
+    "bbox": [
+      148,
+      1259,
+      1500,
+      1390
+    ],
+    "category": "Text",
+    "text": "Chú ý. Nếu đồ thị có chu trình Euler thì độ dài quăng đường phải đi trong lời giải của bài toán người đưa thư chính là tổng các trọng số gắn trên các cạnh của đồ thị."
+  },
+  {
+    "bbox": [
+      107,
+      1412,
+      146,
+      1456
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      148,
+      1410,
+      868,
+      1454
+    ],
+    "category": "Text",
+    "text": "Ví dụ 3. Cho một đồ thị có trọng số như Hình 2.31."
+  },
+  {
+    "bbox": [
+      148,
+      1454,
+      869,
+      1581
+    ],
+    "category": "Text",
+    "text": "Tìm một chu trình xuất phát từ định A của đồ thị, có tổng trọng số nhỏ nhất và chứa mỗi cạnh ít nhất một lần."
+  },
+  {
+    "bbox": [
+      148,
+      1601,
+      218,
+      1637
+    ],
+    "category": "Text",
+    "text": "Giải"
+  },
+  {
+    "bbox": [
+      148,
+      1655,
+      869,
+      1787
+    ],
+    "category": "Text",
+    "text": "Đồ thị chỉ có hai định bậc lẻ là A và D nên ta có thể tìm được một đường đi Euler từ A đến D (đường đi này đi qua mỗi cạnh đúng một lần)."
+  },
+  {
+    "bbox": [
+      896,
+      1407,
+      1517,
+      1757
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      1142,
+      1761,
+      1262,
+      1790
+    ],
+    "category": "Caption",
+    "text": "Hình 2.31"
+  },
+  {
+    "bbox": [
+      148,
+      1845,
+      1221,
+      1890
+    ],
+    "category": "Text",
+    "text": "Một đường đi Euler từ A đến D là AEABEDBCD và tổng độ dài của nó là"
+  },
+  {
+    "bbox": [
+      577,
+      1907,
+      1069,
+      1945
+    ],
+    "category": "Formula",
+    "text": "$$\n6 + 8 + 1 + 7 + 5 + 4 + 2 + 3 = 36.\n$$"
+  },
+  {
+    "bbox": [
+      148,
+      1963,
+      1500,
+      2050
+    ],
+    "category": "Text",
+    "text": "Để quay trở lại điểm xuất phát và có đường đi ngắn nhất, ta cần tìm một đường đi ngắn nhất từ D đến A theo thuật toán đã mô tả ở Mục 1."
+  },
+  {
+    "bbox": [
+      148,
+      2066,
+      1099,
+      2112
+    ],
+    "category": "Text",
+    "text": "Đường đi ngắn nhất từ D đến A là DBA và có độ dài là $4 + 1 = 5$."
+  },
+  {
+    "bbox": [
+      148,
+      2126,
+      1232,
+      2172
+    ],
+    "category": "Text",
+    "text": "Vậy một chu trình cần tìm là AEABEDBCDBA và có độ dài là $36 + 5 = 41$."
+  },
+  {
+    "bbox": [
+      93,
+      2205,
+      135,
+      2241
+    ],
+    "category": "Page-footer",
+    "text": "48"
+  }
+]

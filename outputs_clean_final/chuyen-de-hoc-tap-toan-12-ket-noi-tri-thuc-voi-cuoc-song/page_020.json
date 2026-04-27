@@ -1,0 +1,191 @@
+[
+  {
+    "bbox": [
+      148,
+      154,
+      1500,
+      327
+    ],
+    "category": "Text",
+    "text": "**Nhận xét.** Cho $T$ là một phép thử và $E$ là một biến cố liên quan tới phép thử $T$. Ta thực hiện phép thử $T$ lặp lại $n$ lần một cách độc lập. Ở mỗi lần thực hiện phép thử $T$, biến cố $E$ có xác suất xuất hiện bằng $p$, $P(E) = p$. Gọi $X$ là số lần xuất hiện biến cố $E$ trong $n$ lần thực hiện lặp lại phép thử $T$. Khi đó $X \\sim B(n, p)$."
+  },
+  {
+    "bbox": [
+      150,
+      341,
+      574,
+      387
+    ],
+    "category": "Section-header",
+    "text": "## Chú ý về phân bố nhị thức"
+  },
+  {
+    "bbox": [
+      150,
+      400,
+      1497,
+      450
+    ],
+    "category": "Text",
+    "text": "Cho $X$ là biến ngẫu nhiên với $X \\sim B(n, p)$. Khi đó, với mỗi số nguyên dương $k$ ($1 \\le k \\le n$) ta có:"
+  },
+  {
+    "bbox": [
+      150,
+      453,
+      1046,
+      507
+    ],
+    "category": "Formula",
+    "text": "$$ \\text{a) } P(X \\le k) = C_n^0 (1-p)^n + C_n^1 p (1-p)^{n-1} + \\dots + C_n^k p^k (1-p)^{n-k}; $$"
+  },
+  {
+    "bbox": [
+      150,
+      512,
+      1046,
+      567
+    ],
+    "category": "Formula",
+    "text": "$$ \\text{b) } P(X \\ge k) = C_n^k p^k (1-p)^{n-k} + C_n^{k+1} p^{k+1} (1-p)^{n-k-1} + \\dots + C_n^n p^n. $$"
+  },
+  {
+    "bbox": [
+      107,
+      616,
+      866,
+      659
+    ],
+    "category": "Text",
+    "text": "### Ví dụ 3. Bạn Minh tham gia một trò chơi như sau:"
+  },
+  {
+    "bbox": [
+      150,
+      664,
+      1500,
+      922
+    ],
+    "category": "Text",
+    "text": "Trên mặt sàn có vẽ một trục số (H.1.2). Ban đầu, Minh đứng tại vị trí 0 trên trục số và tung một đồng xu cân đối, đồng chất một cách độc lập. Nếu đồng xu ra mặt ngửa (kí hiệu là $N$) thì di chuyển 1 đơn vị theo chiều dương. Nếu đồng xu ra mặt sấp (kí hiệu là $S$) thì di chuyển 1 đơn vị theo chiều âm. Minh thực hiện 8 lần tung đồng xu một cách độc lập. Nếu Minh di chuyển được ít nhất 4 đơn vị theo chiều dương thì sẽ thẳng cuộc. (Chẳng hạn, nếu kết quả 8 lần tung đồng xu là $N-S-N-N-N-N-N-N$ thì Minh thẳng.)"
+  },
+  {
+    "bbox": [
+      403,
+      935,
+      1212,
+      1056
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      770,
+      1081,
+      879,
+      1111
+    ],
+    "category": "Caption",
+    "text": "Hình 1.2"
+  },
+  {
+    "bbox": [
+      150,
+      1132,
+      838,
+      1176
+    ],
+    "category": "Text",
+    "text": "Gọi $X$ là số lần đồng xu của Minh ra mặt ngửa."
+  },
+  {
+    "bbox": [
+      150,
+      1183,
+      909,
+      1227
+    ],
+    "category": "Text",
+    "text": "a) Gọi tên phân bố xác suất của biến ngẫu nhiên $X$."
+  },
+  {
+    "bbox": [
+      150,
+      1234,
+      635,
+      1278
+    ],
+    "category": "Text",
+    "text": "b) Tính xác suất thẳng của Minh."
+  },
+  {
+    "bbox": [
+      150,
+      1289,
+      217,
+      1324
+    ],
+    "category": "Section-header",
+    "text": "###"
+  },
+  {
+    "bbox": [
+      150,
+      1336,
+      1500,
+      1588
+    ],
+    "category": "List-item",
+    "text": "a) Phép thử $T$ là: “Tung đồng xu cân đối, đồng chất”. $E$ là biến cố: “Đồng xu ra mặt ngửa”. Ta có $P(E) = \\frac{1}{2}$. $X$ là số lần xuất hiện biến cố $E$ trong 8 lần thực hiện lặp lại phép thử $T$ một cách độc lập. Theo NHận xét (sau HĐ2), khi đó $X$ là biến ngẫu nhiên có phân bố nhị thức với $n = 8$; $p = \\frac{1}{2}$."
+  },
+  {
+    "bbox": [
+      150,
+      1583,
+      1500,
+      1729
+    ],
+    "category": "List-item",
+    "text": "b) Vì $X$ là số lần đồng xu của Minh ra mặt ngửa nên số lần đồng xu của Minh ra mặt sấp là $8 - X$. Minh di chuyển được $X - (8 - X) = 2X - 8$ đơn vị theo chiều dương. Minh thẳng cuộc nếu $2X - 8 \\ge 4$, tức là $X \\ge 6$."
+  },
+  {
+    "bbox": [
+      193,
+      1744,
+      1446,
+      1790
+    ],
+    "category": "Text",
+    "text": "Vậy xác suất để Minh thẳng cuộc là $P(X \\ge 6)$. Theo chú ý về phân bố nhị thức, ta có:"
+  },
+  {
+    "bbox": [
+      254,
+      1803,
+      1391,
+      1900
+    ],
+    "category": "Formula",
+    "text": "$$ P(X \\ge 6) = C_8^6 \\cdot \\left(\\frac{1}{2}\\right)^8 + C_8^7 \\cdot \\left(\\frac{1}{2}\\right)^8 + C_8^8 \\cdot \\left(\\frac{1}{2}\\right)^8 = \\frac{1}{256} \\cdot (28 + 8 + 1) = \\frac{37}{256} \\approx 0,1445. $$"
+  },
+  {
+    "bbox": [
+      107,
+      1964,
+      1500,
+      2093
+    ],
+    "category": "Text",
+    "text": "### Lpolation tập 3. Khi tham gia một trò chơi, người chơi gieo một con xúc xắc cân đối, đồng chất một cách độc lập liên tiếp 5 lần. Mỗi lần gieo nếu số chấm xuất hiện lớn hơn 4 thì người chơi được 10 điểm. Tính xác suất để người chơi nhận được ít nhất 30 điểm."
+  },
+  {
+    "bbox": [
+      96,
+      2208,
+      135,
+      2241
+    ],
+    "category": "Page-footer",
+    "text": "18"
+  }
+]

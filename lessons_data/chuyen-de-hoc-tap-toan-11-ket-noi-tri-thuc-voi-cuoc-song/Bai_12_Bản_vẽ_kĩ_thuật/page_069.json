@@ -1,0 +1,132 @@
+[
+  {
+    "bbox": [
+      144,
+      184,
+      333,
+      266
+    ],
+    "category": "Page-header",
+    "text": "Bài 12"
+  },
+  {
+    "bbox": [
+      646,
+      226,
+      1072,
+      301
+    ],
+    "category": "Page-header",
+    "text": "BẢN VỀ KĨ THUẬT"
+  },
+  {
+    "bbox": [
+      205,
+      413,
+      583,
+      465
+    ],
+    "category": "Section-header",
+    "text": "KIỂN THỨC, KĨ NĂNG"
+  },
+  {
+    "bbox": [
+      205,
+      479,
+      951,
+      519
+    ],
+    "category": "List-item",
+    "text": "- nhận biết được nguyên tắc cơ bản trong vẽ kĩ thuật."
+  },
+  {
+    "bbox": [
+      205,
+      531,
+      981,
+      570
+    ],
+    "category": "List-item",
+    "text": "- đọc được thông tin từ một số bản vẽ kĩ thuật đơn giản."
+  },
+  {
+    "bbox": [
+      205,
+      586,
+      707,
+      623
+    ],
+    "category": "List-item",
+    "text": "- vẽ được bản vẽ kĩ thuật đơn giản."
+  },
+  {
+    "bbox": [
+      149,
+      691,
+      1498,
+      814
+    ],
+    "category": "Text",
+    "text": "Bản vẽ kĩ thuật của một vật thể là tài liệu mô tả chính xác hình dạng, kết cấu và kích thước của vật thể đó. Bản vẽ kĩ thuật cần tuân thủ các nguyên tắc nào? Làm thế nào để đọc được thông tin từ một bản vẽ kĩ thuật và lập một bản vẽ kĩ thuật đơn giản?"
+  },
+  {
+    "bbox": [
+      176,
+      843,
+      1495,
+      1731
+    ],
+    "category": "Picture",
+    "text": ""
+  },
+  {
+    "bbox": [
+      557,
+      1736,
+      1125,
+      1772
+    ],
+    "category": "Caption",
+    "text": "Hình 3.32. Bản vẽ kĩ thuật của một chi tiết máy"
+  },
+  {
+    "bbox": [
+      149,
+      1804,
+      965,
+      1862
+    ],
+    "category": "Section-header",
+    "text": "1. MỘT SỐ TIÊU CHUẢN CỦA BẢN VỀ KĨ THUẬT"
+  },
+  {
+    "bbox": [
+      149,
+      1874,
+      1495,
+      1962
+    ],
+    "category": "Text",
+    "text": "Bản vẽ kĩ thuật đều có khung bản vẽ, khung tên và luôn được vẽ trên một khô giấy nhất định. Kích thước của các khô giấy chính được cho như trong bảng dưới đây."
+  },
+  {
+    "bbox": [
+      149,
+      1984,
+      1498,
+      2162
+    ],
+    "category": "Table",
+    "text": "<table><thead><tr><th>Khổ giấy</th><th>A0</th><th>A1</th><th>A2</th><th>A3</th><th>A4</th></tr></thead><tbody><tr><td>Kích thước (mm x mm)</td><td>1 189 x 841</td><td>841 x 594</td><td>594 x 420</td><td>420 x 297</td><td>297 x 210</td></tr></tbody></table>"
+  },
+  {
+    "bbox": [
+      93,
+      2205,
+      133,
+      2238
+    ],
+    "category": "Page-footer",
+    "text": "68"
+  }
+]

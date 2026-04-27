@@ -1,0 +1,259 @@
+[
+  {
+    "bbox": [
+      147,
+      150,
+      994,
+      419
+    ],
+    "category": "Section-header",
+    "text": "## CHƯƠNG II\n# DÃY SỐ. CẤP SỐ CỘNG VÀ CẤP SỐ NHÂN"
+  },
+  {
+    "bbox": [
+      147,
+      481,
+      1080,
+      646
+    ],
+    "category": "Text",
+    "text": "Chương này giới thiệu những khái niệm cơ bản về dãy số (hữ hạn và vô hạn), một loại hàm số mà biến số là những số nguyên dương, và trình bày một cách hệ thống hai dãy số đặc biệt, có nhiều ứng dụng trong thực tiễn là cấp số cộng và cấp số nhân."
+  },
+  {
+    "bbox": [
+      1104,
+      351,
+      1506,
+      635
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      136,
+      711,
+      286,
+      807
+    ],
+    "category": "Section-header",
+    "text": "##�Bài 5"
+  },
+  {
+    "bbox": [
+      722,
+      742,
+      929,
+      809
+    ],
+    "category": "Section-header",
+    "text": "## DÃY SỐ"
+  },
+  {
+    "bbox": [
+      187,
+      938,
+      406,
+      985
+    ],
+    "category": "Section-header",
+    "text": "### THUẬT NGỮ"
+  },
+  {
+    "bbox": [
+      187,
+      989,
+      313,
+      1027
+    ],
+    "category": "List-item",
+    "text": "- Dãy số"
+  },
+  {
+    "bbox": [
+      187,
+      1031,
+      378,
+      1071
+    ],
+    "category": "List-item",
+    "text": "- Dãy số tăng"
+  },
+  {
+    "bbox": [
+      187,
+      1075,
+      383,
+      1115
+    ],
+    "category": "List-item",
+    "text": "- Dãy số giảm"
+  },
+  {
+    "bbox": [
+      187,
+      1119,
+      416,
+      1159
+    ],
+    "category": "List-item",
+    "text": "- Dãy số bị chặn"
+  },
+  {
+    "bbox": [
+      530,
+      932,
+      892,
+      983
+    ],
+    "category": "Section-header",
+    "text": "### KIẾN THỨC, KĨ NĂNG"
+  },
+  {
+    "bbox": [
+      530,
+      989,
+      1119,
+      1027
+    ],
+    "category": "List-item",
+    "text": "- NHận biết dãy số hữu hạn, dãy số vô hạn."
+  },
+  {
+    "bbox": [
+      530,
+      1031,
+      1457,
+      1106
+    ],
+    "category": "List-item",
+    "text": "- Thể hiện cách cho dãy số bằng liệt kê các số hạng; bằng công thức tổng quát; bằng hệ thức truy hồi; bằng cách mô tả."
+  },
+  {
+    "bbox": [
+      530,
+      1110,
+      1457,
+      1185
+    ],
+    "category": "List-item",
+    "text": "- NHận biết tính chất tăng, giảm, bị chặn của dãy số trong những trường hợp đơn giản."
+  },
+  {
+    "bbox": [
+      147,
+      1217,
+      1499,
+      1444
+    ],
+    "category": "Text",
+    "text": "Năm 2020, số dân của một thành phố trực thuộc tỉnh là khoảng 500 nghìn người. Người ta ước tính rằng số dân của thành phố đó sẽ tăng trưởng với tốc độ khoảng 2% mỗi năm. Khi đó số dân $P_n$ (nghìn người) của thành phố đó sau $n$ năm, kể từ năm 2020, được tính bằng công thức $P_n = 500(1+0,02)^n$. Hỏi nếu tăng trưởng theo quy luật như vậy thì vào năm 2030, số dân của thành phố đó là khoảng bao nhiêu nghìn người?"
+  },
+  {
+    "bbox": [
+      147,
+      1471,
+      590,
+      1532
+    ],
+    "category": "Section-header",
+    "text": "### 1. ĐỊNH NGHĨA DÃY SỐ"
+  },
+  {
+    "bbox": [
+      107,
+      1552,
+      147,
+      1594
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      147,
+      1552,
+      613,
+      1594
+    ],
+    "category": "Section-header",
+    "text": "#### HĐ1. NHận biết dãy số vô hạn"
+  },
+  {
+    "bbox": [
+      147,
+      1606,
+      1164,
+      1694
+    ],
+    "category": "Text",
+    "text": "Viết năm số chính phương đầu theo thứ tự tăng dẫn. Từ đó, dự đoán công thức tính số chính phương thứ $n$."
+  },
+  {
+    "bbox": [
+      147,
+      1706,
+      1164,
+      1791
+    ],
+    "category": "Text",
+    "text": "Từ công thức nhận được, ta có quy tắc để viết được dãy gồm tất cả các số chính phương."
+  },
+  {
+    "bbox": [
+      1204,
+      1562,
+      1506,
+      1675
+    ],
+    "category": "Text",
+    "text": "Số chính phương là số bằng bình phương của một số tự nhiên."
+  },
+  {
+    "bbox": [
+      1248,
+      1706,
+      1508,
+      2170
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      169,
+      1819,
+      1207,
+      1906
+    ],
+    "category": "List-item",
+    "text": "- Mỗi hàm số $u$ xác định trên tập các số nguyên dương $\\mathbb{N}^*$ được gọi là một **dãy số vô hạn** (gọi tắt là dãy số), kí hiệu là $u = u(n)$."
+  },
+  {
+    "bbox": [
+      169,
+      1914,
+      1207,
+      2098
+    ],
+    "category": "List-item",
+    "text": "- Ta thường viết $u_n$ thay cho $u(n)$ và kí hiệu dãy số $u = u(n)$ bởi $(u_n)$, do đó dãy số $(u_n)$ được viết dưới dạng khai triển $u_1, u_2, u_3, \\dots, u_n, \\dots$\nSố $u_1$ gọi là **số hạng đầu**, $u_n$ là số hạng thứ $n$ và gọi là **số hạng tổng quát** của dãy số."
+  },
+  {
+    "bbox": [
+      147,
+      2123,
+      1118,
+      2172
+    ],
+    "category": "Text",
+    "text": "Chú ý. Nếu $\\forall n \\in \\mathbb{N}^*$, $u_n = c$ thì $(u_n)$ được gọi là dãy số không đổi."
+  },
+  {
+    "bbox": [
+      93,
+      2204,
+      135,
+      2239
+    ],
+    "category": "Page-footer",
+    "text": "42"
+  }
+]

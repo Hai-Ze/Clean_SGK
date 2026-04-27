@@ -1,0 +1,112 @@
+[
+  {
+    "bbox": [
+      413,
+      143,
+      1240,
+      225
+    ],
+    "category": "Section-header",
+    "text": "BẢNG TRA CỨU THUẬT NGỮ"
+  },
+  {
+    "bbox": [
+      178,
+      286,
+      549,
+      381
+    ],
+    "category": "List-item",
+    "text": "A Ảnh của một điểm 6 Ảnh của một hình 7"
+  },
+  {
+    "bbox": [
+      179,
+      390,
+      775,
+      530
+    ],
+    "category": "List-item",
+    "text": "B.Bài toán người đưa thư 47 Bài toán tìm đường đi ngắn nhất 47 Bộc của đỉnh 37"
+  },
+  {
+    "bbox": [
+      179,
+      540,
+      575,
+      896
+    ],
+    "category": "List-item",
+    "text": "C. Cạnh 35 Cầu 39 Chu trình 38 Chu trình đơn giản 38 Chu trình Euler 41 Chu trình Hamilton 43 Chu trình sơ cấp 38"
+  },
+  {
+    "bbox": [
+      179,
+      905,
+      577,
+      1779
+    ],
+    "category": "List-item",
+    "text": "Đ. Đa đồ thị 36 Đỉnh 35 Đỉnh cô lập 37 Đỉnh treo 37 Định lí bắt tay 37 Định lí Dirac 43 Định lí Euler 42 Định lí Ore 43 Đồ thị 35 Đồ thị có trọng số 46 Đồ thị con 39 Đồ thị đầy đủ 37 Đơn đồ thị 36 Đường đi 38 Đường đi đơn giản 38 Đường đi Euler 41 Đường đi Hamilton 43 Đường đi sơ cấp 38"
+  },
+  {
+    "bbox": [
+      179,
+      1788,
+      441,
+      1829
+    ],
+    "category": "List-item",
+    "text": "G Góc quay 16"
+  },
+  {
+    "bbox": [
+      881,
+      286,
+      1498,
+      677
+    ],
+    "category": "List-item",
+    "text": "H Hai hình bằng nhau 21 Hai hình đồng dạng 31 Hệ số biến dạng 61 Hình chiếu đứng 55 Hình chiếu bằng 55 Hình chiếu cạnh 55 Hình chiếu trục đo 60 Hình chiếu trục đo vuông góc đều 63"
+  },
+  {
+    "bbox": [
+      881,
+      686,
+      1113,
+      727
+    ],
+    "category": "List-item",
+    "text": "K Khuyên 35"
+  },
+  {
+    "bbox": [
+      881,
+      736,
+      1281,
+      1174
+    ],
+    "category": "List-item",
+    "text": "P. Phép biến hình 6 Phép dời hình 21 Phép đối xứng tâm 18 Phép đối xứng trục 12 Phép đồng dạng 30 Phép đồng nhất 6 Phép quay 16 Phép tịnh tiến 9 Phép vị tự 27"
+  },
+  {
+    "bbox": [
+      881,
+      1183,
+      1332,
+      1523
+    ],
+    "category": "List-item",
+    "text": "T. Mệnh of the mệnh 27 Tâm đối xứng 18 Tâm quay 16 Tỉ số của phép vị tự 27 Tỉ số đồng dạng 30 Thành phần liên thông 39 Trọng số 46"
+  },
+  {
+    "bbox": [
+      93,
+      2205,
+      135,
+      2239
+    ],
+    "category": "Page-footer",
+    "text": "82"
+  }
+]

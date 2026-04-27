@@ -1,0 +1,182 @@
+[
+  {
+    "bbox": [
+      151,
+      151,
+      1486,
+      206
+    ],
+    "category": "Section-header",
+    "text": "### d) Sử dụng máy tính cầm tay để đổi số đo góc và tìm giá trị lượng giác của góc"
+  },
+  {
+    "bbox": [
+      151,
+      216,
+      1499,
+      300
+    ],
+    "category": "Text",
+    "text": "Có thể dùng máy tính cầm tay để tính giá trị lượng giác của góc lượng giác và đổi số đo độ của cung tròn ra radian và ngược lại."
+  },
+  {
+    "bbox": [
+      106,
+      317,
+      1499,
+      423
+    ],
+    "category": "List-item",
+    "text": "» Ví dụ 6. Sử dụng máy tính cầm tay để tính: $\\sin(-\\frac{9\\pi}{4})$; $\\tan 63^{\\circ}52'41''$ (làm tròn kết quả đến chữ số thập phân thứ tư)."
+  },
+  {
+    "bbox": [
+      151,
+      438,
+      216,
+      473
+    ],
+    "category": "Text",
+    "text": "Giải"
+  },
+  {
+    "bbox": [
+      151,
+      496,
+      1528,
+      835
+    ],
+    "category": "Table",
+    "text": "<table><thead><tr><th>Tính</th><th>Bấm phím</th><th>Màn hình hiện</th><th>Kết quả</th></tr></thead><tbody><tr><td>$\\sin(-\\frac{9\\pi}{4})$</td><td>MODE MODE MODE 2 sin ( - ) 9 SHIFT () ÷ 4 ) =</td><td>-0.707106781</td><td>-0,7071</td></tr><tr><td>$\\tan 63^{\\circ}52'41''$</td><td>MODE MODE MODE 1 tan 6 3 ... 5 2 ... 4 1 ... =</td><td>2.039276645</td><td>2,0393</td></tr></tbody></table>"
+  },
+  {
+    "bbox": [
+      106,
+      868,
+      1229,
+      948
+    ],
+    "category": "List-item",
+    "text": "» Ví dụ 7. a) Đổi $33^{\\circ}45'$ sang radian; b) Đổi $\\frac{3}{4}$ (rad) sang độ."
+  },
+  {
+    "bbox": [
+      151,
+      945,
+      216,
+      979
+    ],
+    "category": "Text",
+    "text": "Giải"
+  },
+  {
+    "bbox": [
+      151,
+      1011,
+      1528,
+      1415
+    ],
+    "category": "Table",
+    "text": "<table><thead><tr><th>Đổi số đo</th><th>Bấm phím</th><th>Màn hình hiện</th><th>Kết quả</th></tr></thead><tbody><tr><td>$33^{\\circ}45'$</td><td>MODE MODE MODE 2 3 3 ... 4 5 ... SHIFT (DRG ►) 1 =</td><td>0.589048622</td><td>0,5890 (rad)</td></tr><tr><td>$\\frac{3}{4}$ (rad)</td><td>MODE MODE MODE 1 ( 3 ÷ 4 ) SHIFT (DRG ►) 2 = ...</td><td>42°58'19\"</td><td>42°58'19\"</td></tr></tbody></table>"
+  },
+  {
+    "bbox": [
+      106,
+      1473,
+      773,
+      1519
+    ],
+    "category": "List-item",
+    "text": "» Lpolation tập 5. Sử dụng máy tính cầm tay để:"
+  },
+  {
+    "bbox": [
+      151,
+      1538,
+      594,
+      1616
+    ],
+    "category": "List-item",
+    "text": "a) Tính: $\\cos\\frac{3\\pi}{7}$; $\\tan(-37^{\\circ}25')$;"
+  },
+  {
+    "bbox": [
+      151,
+      1624,
+      618,
+      1668
+    ],
+    "category": "List-item",
+    "text": "b) Đổi $179^{\\circ}23'30''$ sang radian;"
+  },
+  {
+    "bbox": [
+      151,
+      1686,
+      495,
+      1766
+    ],
+    "category": "List-item",
+    "text": "c) Đổi $\\frac{7}{9}$ (rad) sang độ."
+  },
+  {
+    "bbox": [
+      151,
+      1838,
+      986,
+      1894
+    ],
+    "category": "Section-header",
+    "text": "## 4. QUAN HỆ GIỮA CÁC GIÁ TRỊ LƯỢNG GIÁC"
+  },
+  {
+    "bbox": [
+      151,
+      1921,
+      757,
+      1971
+    ],
+    "category": "Section-header",
+    "text": "### a) Các công thức lượng giác cơ bản"
+  },
+  {
+    "bbox": [
+      106,
+      1981,
+      924,
+      2026
+    ],
+    "category": "List-item",
+    "text": "» HĐ5. NHận biết các công thức lượng giác cơ bản"
+  },
+  {
+    "bbox": [
+      151,
+      2041,
+      1127,
+      2085
+    ],
+    "category": "List-item",
+    "text": "a) Dựa vào định nghĩa của $\\sin \\alpha$ và $\\cos \\alpha$, hãy tính $\\sin^2 \\alpha + \\cos^2 \\alpha$."
+  },
+  {
+    "bbox": [
+      151,
+      2101,
+      1233,
+      2145
+    ],
+    "category": "List-item",
+    "text": "b) Sử dụng kết quả của HĐ5a và định nghĩa của $\\tan \\alpha$, hãy tính $1 + \\tan^2 \\alpha$."
+  },
+  {
+    "bbox": [
+      1512,
+      2204,
+      1549,
+      2238
+    ],
+    "category": "Page-footer",
+    "text": "13"
+  }
+]

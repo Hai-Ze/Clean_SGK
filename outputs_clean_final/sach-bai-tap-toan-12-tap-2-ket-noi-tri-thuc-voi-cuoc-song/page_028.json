@@ -1,0 +1,181 @@
+[
+  {
+    "bbox": [
+      756,
+      124,
+      906,
+      178
+    ],
+    "category": "Page-header",
+    "text": "BÀI 16"
+  },
+  {
+    "bbox": [
+      624,
+      166,
+      1039,
+      210
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      306,
+      245,
+      1359,
+      307
+    ],
+    "category": "Section-header",
+    "text": "# CÔNG THỨC TÍNH GÓC TRONG KHÔNG GIAN"
+  },
+  {
+    "bbox": [
+      126,
+      370,
+      668,
+      429
+    ],
+    "category": "Section-header",
+    "text": "## A – Kiến thức cần nhớ"
+  },
+  {
+    "bbox": [
+      129,
+      440,
+      681,
+      495
+    ],
+    "category": "Section-header",
+    "text": "### 1. Góc giữa hai đường thẳng"
+  },
+  {
+    "bbox": [
+      181,
+      501,
+      1551,
+      642
+    ],
+    "category": "Text",
+    "text": "Trong không gian Oxyz, cho hai đường thẳng $\\Delta, \\Delta'$ lần lượt có vecto chỉ phương là $\\vec{u} = (a; b; c)$ và $\\vec{u'} = (a'; b'; c')$. Ta có:"
+  },
+  {
+    "bbox": [
+      295,
+      666,
+      1389,
+      823
+    ],
+    "category": "Formula",
+    "text": "$$ \\cos(\\Delta, \\Delta') = |\\cos(\\vec{u}, \\vec{u'})| = \\frac{|\\vec{u} \\cdot \\vec{u'}|}{|\\vec{u}| \\cdot |\\vec{u'}|} = \\frac{|aa' + bb' + cc'|}{\\sqrt{a^2 + b^2 + c^2} \\cdot \\sqrt{a'^2 + b'^2 + c'^2}} $$"
+  },
+  {
+    "bbox": [
+      139,
+      843,
+      875,
+      898
+    ],
+    "category": "Section-header",
+    "text": "### 2. Góc giữa đường thẳng và mặt phẳng"
+  },
+  {
+    "bbox": [
+      191,
+      904,
+      1547,
+      1042
+    ],
+    "category": "Text",
+    "text": "Trong không gian Oxyz, cho đường thẳng $\\Delta$ có vecto chỉ phương $\\vec{u} = (a; b; c)$ và mặt phẳng $(P)$ có vecto pháp tuyến $\\vec{n} = (A; B; C)$. Ta có:"
+  },
+  {
+    "bbox": [
+      308,
+      1065,
+      1385,
+      1192
+    ],
+    "category": "Formula",
+    "text": "$$ \\sin(\\Delta, (P)) = |\\cos(\\vec{u}, \\vec{n})| = \\frac{|\\vec{u} \\cdot \\vec{n}|}{|\\vec{u}| \\cdot |\\vec{n}|} = \\frac{|aA + bB + cC|}{\\sqrt{a^2 + b^2 + c^2} \\cdot \\sqrt{A^2 + B^2 + C^2}} $$"
+  },
+  {
+    "bbox": [
+      144,
+      1214,
+      641,
+      1268
+    ],
+    "category": "Section-header",
+    "text": "### 3. Góc giữa hai mặt phẳng"
+  },
+  {
+    "bbox": [
+      195,
+      1276,
+      1559,
+      1418
+    ],
+    "category": "Text",
+    "text": "Trong không gian Oxyz, cho hai mặt phẳng $(P), (P')$ lần lượt có vecto pháp tuyến là $\\vec{n} = (A; B; C)$ và $\\vec{n'} = (A'; B'; C')$. Ta có:"
+  },
+  {
+    "bbox": [
+      250,
+      1438,
+      1456,
+      1595
+    ],
+    "category": "Formula",
+    "text": "$$ \\cos((P), (P')) = |\\cos(\\vec{n}, \\vec{n'})| = \\frac{|\\vec{n} \\cdot \\vec{n'}|}{|\\vec{n}| \\cdot |\\vec{n'}|} = \\frac{|AA' + BB' + CC'|}{\\sqrt{A^2 + B^2 + C^2} \\cdot \\sqrt{A'^2 + B'^2 + C'^2}} $$"
+  },
+  {
+    "bbox": [
+      195,
+      1599,
+      1569,
+      1730
+    ],
+    "category": "Text",
+    "text": "Trong bài học này, nếu không nói gì thêm, ta quy ước tính góc theo đơn vị độ và làm tròn đến chữ số thập phân thứ nhất."
+  },
+  {
+    "bbox": [
+      146,
+      1787,
+      364,
+      1842
+    ],
+    "category": "Section-header",
+    "text": "## B – Ví dụ"
+  },
+  {
+    "bbox": [
+      144,
+      1857,
+      1276,
+      1921
+    ],
+    "category": "Text",
+    "text": "Ví dụ 1. Trong không gian Oxyz, tính góc giữa hai đường thẳng:"
+  },
+  {
+    "bbox": [
+      531,
+      1926,
+      1247,
+      2102
+    ],
+    "category": "Formula",
+    "text": "$$ \\Delta: \\frac{x-1}{2} = \\frac{y+1}{-2} = \\frac{z-3}{1} \\text{ và } \\Delta': \\begin{cases} x = t \\\\ y = 1 + 2t \\\\ z = -3 + t \\end{cases} $$"
+  },
+  {
+    "bbox": [
+      151,
+      2219,
+      194,
+      2254
+    ],
+    "category": "Page-footer",
+    "text": "30"
+  }
+]

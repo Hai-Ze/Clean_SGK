@@ -1,0 +1,170 @@
+[
+  {
+    "bbox": [
+      154,
+      131,
+      987,
+      540
+    ],
+    "category": "List-item",
+    "text": "2. Trong không gian Oxyz, cho một điểm M tuỳ ý. Bộ ba số $(x; y; z)$ duy nhất sao cho $\\overrightarrow{OM} = x\\vec{i} + y\\vec{j} + z\\vec{k}$ được gọi là toạ độ của điểm M đối với hệ toạ độ Oxyz. Khi đó ta viết $M = (x; y; z)$ hoặc $M(x; y; z)$, trong đó $x$ là hoành độ, $y$ là tung độ và $z$ là cao độ của $M$."
+  },
+  {
+    "bbox": [
+      1075,
+      136,
+      1597,
+      553
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      164,
+      578,
+      1597,
+      700
+    ],
+    "category": "List-item",
+    "text": "3. Trong không gian Oxyz, cho vecto $\\vec{a}$ tuỳ ý. Bộ ba số $(x; y; z)$ duy nhất sao cho $\\vec{a} = x\\vec{i} + y\\vec{j} + z\\vec{k}$ được gọi là toạ độ của vecto $\\vec{a}$ đối với hệ toạ độ Oxyz."
+  },
+  {
+    "bbox": [
+      218,
+      718,
+      969,
+      779
+    ],
+    "category": "Text",
+    "text": "Khi đó ta viết $\\vec{a} = (x; y; z)$ hoặc $\\vec{a}(x; y; z)$."
+  },
+  {
+    "bbox": [
+      218,
+      806,
+      1364,
+      862
+    ],
+    "category": "Text",
+    "text": "Toạ độ của vecto $\\vec{a}$ cũng là toạ độ của điểm $M$ sao cho $\\overrightarrow{OM} = \\vec{a}$."
+  },
+  {
+    "bbox": [
+      221,
+      885,
+      1589,
+      947
+    ],
+    "category": "Text",
+    "text": "Chú ý. Trong không gian Oxyz, cho hai vecto $\\vec{a} = (x; y; z)$ và $\\vec{b} = (x'; y'; z')$."
+  },
+  {
+    "bbox": [
+      221,
+      959,
+      869,
+      1128
+    ],
+    "category": "Text",
+    "text": "Khi đó $\\vec{a} = \\vec{b}$ nếu và chỉ nếu $\\begin{cases} x = x' \\\\ y = y' \\\\ z = z' \\end{cases}$."
+  },
+  {
+    "bbox": [
+      168,
+      1170,
+      1485,
+      1226
+    ],
+    "category": "List-item",
+    "text": "4. Trong không gian Oxyz, cho hai điểm $M(x_M; y_M; z_M)$ và $N(x_N; y_N; z_N)$."
+  },
+  {
+    "bbox": [
+      221,
+      1252,
+      347,
+      1292
+    ],
+    "category": "Text",
+    "text": "Khi đó:"
+  },
+  {
+    "bbox": [
+      570,
+      1305,
+      1186,
+      1366
+    ],
+    "category": "Formula",
+    "text": "$$ \\overrightarrow{MN} = (x_N - x_M; y_N - y_M; z_N - z_M). $$"
+  },
+  {
+    "bbox": [
+      168,
+      1424,
+      344,
+      1476
+    ],
+    "category": "Section-header",
+    "text": "## B. Ví dụ"
+  },
+  {
+    "bbox": [
+      162,
+      1502,
+      1591,
+      1660
+    ],
+    "category": "Text",
+    "text": "Ví dụ 1. Cho hình lập phương $ABCD.A'B'C'D'$. Có thể lập một hệ toạ độ Oxyz có gốc $O$ trùng với định $D$, mặt phẳng $(Oxy)$ trùng với mặt phẳng $(ABCD)$ và trục $Oz$ trùng với đường thẳng $DD'$ hay không? Nếu có, hãy mô tả một hệ toạ độ như vậy."
+  },
+  {
+    "bbox": [
+      168,
+      1687,
+      245,
+      1727
+    ],
+    "category": "Text",
+    "text": "Giải"
+  },
+  {
+    "bbox": [
+      210,
+      1748,
+      1084,
+      2008
+    ],
+    "category": "Text",
+    "text": "Hình lập phương $ABCD.A'B'C'D'$ có cạnh $DD'$ vuông góc với mặt phẳng $(ABCD)$, do đó có thể lập hệ toạ độ Oxyz với $O$ trùng $D$, mặt phẳng $(Oxy)$ trùng với mặt phẳng $(ABCD)$ và trục $Oz$ trùng với đường thẳng $DD'$."
+  },
+  {
+    "bbox": [
+      208,
+      2020,
+      1082,
+      2178
+    ],
+    "category": "Text",
+    "text": "Một hệ toạ độ như vậy gồm gốc $O$ trùng với định $D$, các trục $Ox, Oy, Oz$ lần lượt trùng với các đường thẳng $DA, DC, DD'$."
+  },
+  {
+    "bbox": [
+      1110,
+      1758,
+      1587,
+      2162
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      1539,
+      2243,
+      1584,
+      2277
+    ],
+    "category": "Page-footer",
+    "text": "47"
+  }
+]

@@ -1,0 +1,182 @@
+[
+  {
+    "bbox": [
+      139,
+      182,
+      942,
+      238
+    ],
+    "category": "List-item",
+    "text": "3.9. Cho tam giác $ABC$ có $a = 4$, $\\hat{C} = 60^\\circ$, $b = 5$."
+  },
+  {
+    "bbox": [
+      186,
+      263,
+      932,
+      310
+    ],
+    "category": "List-item",
+    "text": "a) Tính các góc và cạnh còn lại của tam giác."
+  },
+  {
+    "bbox": [
+      186,
+      325,
+      689,
+      372
+    ],
+    "category": "List-item",
+    "text": "b) Tính diện tích của tam giác."
+  },
+  {
+    "bbox": [
+      186,
+      385,
+      1172,
+      435
+    ],
+    "category": "List-item",
+    "text": "c) Tính độ dài đường trung tuyến kẻ từ định $A$ của tam giác."
+  },
+  {
+    "bbox": [
+      139,
+      459,
+      1486,
+      620
+    ],
+    "category": "List-item",
+    "text": "3.10. Một tàu cá xuất phát từ đảo $A$, chạy 50 km theo hướng $N24^\\circ E$ đến đảo $B$ để lấy thêm ngư cụ, rồi chuyển hướng $N36^\\circ W$ chạy tiếp 130 km đến ngư trường $C$."
+  },
+  {
+    "bbox": [
+      186,
+      631,
+      1486,
+      729
+    ],
+    "category": "List-item",
+    "text": "a) Tính khoảng cách từ vị trí xuất phát $A$ đến $C$ (làm tròn đến hàng đơn vị, theo đơn vị đo kilômét)."
+  },
+  {
+    "bbox": [
+      186,
+      742,
+      1322,
+      792
+    ],
+    "category": "List-item",
+    "text": "b) Tìm hướng từ $A$ đến $C$ (làm tròn đến hàng đơn vị, theo đơn vị độ)."
+  },
+  {
+    "bbox": [
+      139,
+      815,
+      1486,
+      1039
+    ],
+    "category": "List-item",
+    "text": "3.11. Một tàu du lịch xuất phát từ Biển Đồ Sơn (Hải Phòng), chạy theo hướng $N80^\\circ E$ với vận tốc 20 km/h. Sau khi đi được 30 phút, tàu chuyển sang hướng $E20^\\circ S$ giữ nguyên vận tốc và chạy tiếp 36 phút nữa đến đảo Cát Bà. Hỏi khi đó tàu du lịch cách vị trí xuất phát bao nhiêu kilômet?"
+  },
+  {
+    "bbox": [
+      139,
+      1067,
+      1486,
+      1275
+    ],
+    "category": "List-item",
+    "text": "3.12. Một cây cổ thu mọc thẳng đứng bên lề một con dốc có độ dốc $10^\\circ$ so với phương nằm ngang. Từ một điểm dưới chân dốc, cách gốc cây 31 m người ta nhìn định ngọn cây dưới một góc $40^\\circ$ so với phương nằm ngang. Hãy tính chiều cao của cây."
+  },
+  {
+    "bbox": [
+      139,
+      1286,
+      859,
+      1336
+    ],
+    "category": "List-item",
+    "text": "3.13. Cho tam giác $ABC$. Chứng minh rằng:"
+  },
+  {
+    "bbox": [
+      186,
+      1349,
+      842,
+      1449
+    ],
+    "category": "Formula",
+    "text": "$$ a) \\cot A + \\cot B + \\cot C = \\frac{a^2 + b^2 + c^2}{4S}; $$"
+  },
+  {
+    "bbox": [
+      186,
+      1466,
+      805,
+      1558
+    ],
+    "category": "Formula",
+    "text": "$$ b) m_a^2 + m_b^2 + m_c^2 = \\frac{3}{4}(a^2 + b^2 + c^2). $$"
+  },
+  {
+    "bbox": [
+      139,
+      1590,
+      1273,
+      1702
+    ],
+    "category": "List-item",
+    "text": "3.14. Cho tam giác $ABC$ có hai trung tuyến kẻ từ $A$ và $B$ vuông góc. Chứng minh rằng:"
+  },
+  {
+    "bbox": [
+      186,
+      1715,
+      475,
+      1766
+    ],
+    "category": "Formula",
+    "text": "$$ a) a^2 + b^2 = 5c^2; $$"
+  },
+  {
+    "bbox": [
+      186,
+      1787,
+      636,
+      1834
+    ],
+    "category": "Formula",
+    "text": "$$ b) \\cot C = 2(\\cot A + \\cot B). $$"
+  },
+  {
+    "bbox": [
+      139,
+      1855,
+      1486,
+      2007
+    ],
+    "category": "List-item",
+    "text": "3.15. Cho tam giác $ABC$ có các góc thoả mãn $\\frac{\\sin A}{1} = \\frac{\\sin B}{2} = \\frac{\\sin C}{\\sqrt{3}}$. Tính số đo các góc của tam giác."
+  },
+  {
+    "bbox": [
+      139,
+      2028,
+      1486,
+      2130
+    ],
+    "category": "List-item",
+    "text": "3.16. Cho tam giác $ABC$ có $S = 2R^2 \\sin A \\sin B$. Chứng minh rằng tam giác $ABC$ là một tam giác vuông."
+  },
+  {
+    "bbox": [
+      1440,
+      2196,
+      1486,
+      2231
+    ],
+    "category": "Page-footer",
+    "text": "39"
+  }
+]

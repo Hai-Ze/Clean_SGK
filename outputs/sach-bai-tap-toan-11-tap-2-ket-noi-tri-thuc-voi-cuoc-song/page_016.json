@@ -1,0 +1,182 @@
+[
+  {
+    "bbox": [
+      115,
+      143,
+      1231,
+      223
+    ],
+    "category": "List-item",
+    "text": "6.27. Nếu một ô kính ngăn khoảng 3% ánh sáng truyền qua nó thì phần trăm ánh sáng $p$ truyền qua $n$ ô kính liên tiếp được cho gần đúng bởi hàm số sau:"
+  },
+  {
+    "bbox": [
+      528,
+      242,
+      815,
+      287
+    ],
+    "category": "Formula",
+    "text": "$$\np(n) = 100 \\cdot (0,97)^n.\n$$"
+  },
+  {
+    "bbox": [
+      155,
+      303,
+      1007,
+      343
+    ],
+    "category": "List-item",
+    "text": "a) Có bao nhiêu phần trăm ánh sáng sẽ truyền qua 10 ô kính?"
+  },
+  {
+    "bbox": [
+      155,
+      352,
+      1007,
+      392
+    ],
+    "category": "List-item",
+    "text": "b) Có bao nhiêu phần trăm ánh sáng sẽ truyền qua 25 ô kính?"
+  },
+  {
+    "bbox": [
+      155,
+      401,
+      955,
+      441
+    ],
+    "category": "Text",
+    "text": "(Kết quả ở câu a và câu b được làm tròn đến hàng đơn vị)."
+  },
+  {
+    "bbox": [
+      115,
+      459,
+      1231,
+      576
+    ],
+    "category": "List-item",
+    "text": "6.28. Số tiền ban đầu 120 triệu đồng được gửi tiếtniêm với lãi suất năm không đổi là 6%. Tính số tiền (cả vốn lẫn lãi) thu được sau 5 năm nếu nó được tính lãi kép:"
+  },
+  {
+    "bbox": [
+      155,
+      585,
+      327,
+      626
+    ],
+    "category": "List-item",
+    "text": "a) hằng quý;"
+  },
+  {
+    "bbox": [
+      155,
+      635,
+      355,
+      675
+    ],
+    "category": "List-item",
+    "text": "b) hằng tháng;"
+  },
+  {
+    "bbox": [
+      155,
+      686,
+      295,
+      723
+    ],
+    "category": "List-item",
+    "text": "c) liên tục."
+  },
+  {
+    "bbox": [
+      155,
+      732,
+      1231,
+      810
+    ],
+    "category": "Text",
+    "text": "(Kết quả được tính theo đơn vị triệu đồng và làm tròn đến chữ số thập phân thứ ba)."
+  },
+  {
+    "bbox": [
+      115,
+      830,
+      1231,
+      946
+    ],
+    "category": "List-item",
+    "text": "6.29. Chu kì bán rã của đồng vị phóng xạ Radi 226 là khoảng 1 600 năm. Giả sử khối lượng $m$ (tính bằng gam) còn lại sau $t$ năm của một lượng Radi 226 được cho bởi công thức:"
+  },
+  {
+    "bbox": [
+      550,
+      961,
+      794,
+      1063
+    ],
+    "category": "Formula",
+    "text": "$$\nm = 25 \\cdot \\left(\\frac{1}{2}\\right)^{\\frac{t}{1600}}.\n$$"
+  },
+  {
+    "bbox": [
+      155,
+      1079,
+      1121,
+      1119
+    ],
+    "category": "List-item",
+    "text": "a) Khối lượng ban đầu (khi $t = 0$) của lượng Radi 226 đó là bao nhiêu?"
+  },
+  {
+    "bbox": [
+      155,
+      1128,
+      1075,
+      1168
+    ],
+    "category": "List-item",
+    "text": "b) Sau 2 500 năm khối lượng của lượng Radi 226 đó là bao nhiêu?"
+  },
+  {
+    "bbox": [
+      115,
+      1188,
+      1231,
+      1417
+    ],
+    "category": "List-item",
+    "text": "6.30. Trong Vật lí, mức cường độ âm (tính bằng deciben, kí hiệu là dB) được tính bởi công thức $L = 10 \\log \\frac{l}{l_0}$, trong đó $l$ là cường độ âm tính theo $W/m^2$ và $l_0 = 10^{-12} W/m^2$ là cường độ âm chuẩn, tức là cường độ âm thấp nhất mà tai người có thể nghe được."
+  },
+  {
+    "bbox": [
+      155,
+      1428,
+      1231,
+      1510
+    ],
+    "category": "List-item",
+    "text": "a) Tính mức cường độ âm của một cuộc trò chuyện bình thường có cường độ âm là $10^{-7} W/m^2$."
+  },
+  {
+    "bbox": [
+      155,
+      1524,
+      1231,
+      1604
+    ],
+    "category": "List-item",
+    "text": "b) Khi cường độ âm tăng lên 1 000 lần thì mức cường độ âm (đại lượng đặc trưng cho độ to nhỏ của âm) thay đổi thế nào?"
+  },
+  {
+    "bbox": [
+      1197,
+      1803,
+      1231,
+      1831
+    ],
+    "category": "Page-footer",
+    "text": "15"
+  }
+]

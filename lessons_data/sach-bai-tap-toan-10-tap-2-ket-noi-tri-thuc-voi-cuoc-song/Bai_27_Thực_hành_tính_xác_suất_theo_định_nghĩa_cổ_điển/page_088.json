@@ -1,0 +1,92 @@
+[
+  {
+    "bbox": [
+      198,
+      177,
+      1455,
+      347
+    ],
+    "category": "Text",
+    "text": "b) Tập xác định và tập giá trị của hàm số này đều là $\\mathbb{R}$. Hàm số này đồng biến trên khoảng $(-\\infty; -1)$ và $(0; +\\infty)$ còn nghịch biến trên khoảng $(-1; 0)$. Đồ thị của hàm số được vẽ trong Hình 6.26."
+  },
+  {
+    "bbox": [
+      608,
+      369,
+      1035,
+      891
+    ],
+    "category": "Picture",
+    "text": ""
+  },
+  {
+    "bbox": [
+      718,
+      918,
+      873,
+      955
+    ],
+    "category": "Caption",
+    "text": "Hình 6.26"
+  },
+  {
+    "bbox": [
+      136,
+      1026,
+      1455,
+      1232
+    ],
+    "category": "List-item",
+    "text": "6.57. a) Parabol có bề lõm quay xuống nên $a < 0$. Parabol cắt trục Oy tại điểm $(0; c)$ nằm phía trên trục Ox nên $c > 0$. Trục đối xứng $x = -\\frac{b}{2a} < 0$ kết hợp với $a < 0$ suy ra $b < 0$. Vậy $a < 0, b < 0, c > 0$."
+  },
+  {
+    "bbox": [
+      198,
+      1257,
+      1455,
+      1462
+    ],
+    "category": "List-item",
+    "text": "b) Parabol có bề lõm quay lên nên $a > 0$. Parabol cắt trục tại điểm $(0; c)$ nằm phía trên trục Ox nên $c > 0$. Trục đối xứng $x = -\\frac{b}{2a} > 0$ kết hợp với $a > 0$ suy ra $b < 0$. Vậy $a > 0, b < 0, c > 0$."
+  },
+  {
+    "bbox": [
+      198,
+      1480,
+      1455,
+      1686
+    ],
+    "category": "List-item",
+    "text": "c) Parabol có bề lõm quay lên nên $a > 0$. Parabol đi qua gốc toạ độ $O(0; 0)$ nên $c = 0$. Trục đối xứng $x = -\\frac{b}{2a} < 0$ kết hợp với $a > 0$ suy ra $b > 0$. Vậy $a > 0, b > 0, c = 0$."
+  },
+  {
+    "bbox": [
+      198,
+      1704,
+      1455,
+      1909
+    ],
+    "category": "List-item",
+    "text": "d) Parabol có bề lõm quay xuống nên $a < 0$. Parabol cắt trục Oy tại điểm $(0; c)$ nằm phía dưới trục Ox nên $c < 0$. Trục đối xứng $x = -\\frac{b}{2a} > 0$ kết hợp với $a < 0$ suy ra $b > 0$. Vậy $a < 0, b > 0, c < 0$."
+  },
+  {
+    "bbox": [
+      136,
+      1947,
+      1455,
+      2058
+    ],
+    "category": "List-item",
+    "text": "6.58. a) Đồ thị hàm số $y = -x + 3$ và $y = -x^2 - 4x + 1$ được vẽ trong Hình 6.27 dưới đây. Hai đồ thị này cắt nhau tại hai điểm $A(-2; 5)$ và $B(-1; 4)$."
+  },
+  {
+    "bbox": [
+      1412,
+      2157,
+      1452,
+      2189
+    ],
+    "category": "Page-footer",
+    "text": "87"
+  }
+]

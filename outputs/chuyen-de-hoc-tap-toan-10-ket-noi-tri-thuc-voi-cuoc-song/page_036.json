@@ -1,0 +1,290 @@
+[
+  {
+    "bbox": [
+      196,
+      154,
+      572,
+      201
+    ],
+    "category": "Text",
+    "text": "Tính chất của các số $C_n^k$:"
+  },
+  {
+    "bbox": [
+      213,
+      227,
+      856,
+      276
+    ],
+    "category": "Formula",
+    "text": "$$\n\\bullet C_n^k = C_n^{n-k} \\quad (0 \\le k \\le n) \\text{ (Tính chất đối xứng).}\n$$"
+  },
+  {
+    "bbox": [
+      213,
+      302,
+      883,
+      350
+    ],
+    "category": "Formula",
+    "text": "$$\n\\bullet C_{n-1}^{k-1} + C_{n-1}^k = C_n^k \\quad (1 \\le k \\le n) \\text{ (Hệ thức Pascal).}\n$$"
+  },
+  {
+    "bbox": [
+      115,
+      370,
+      188,
+      441
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      196,
+      397,
+      1454,
+      442
+    ],
+    "category": "Text",
+    "text": "Hãy chứng minh các công thức trên bằng cách sử dụng công thức tính số các tổ hợp."
+  },
+  {
+    "bbox": [
+      150,
+      478,
+      783,
+      527
+    ],
+    "category": "Section-header",
+    "text": "## 2. CÔNG THỨC NHỊ THỨC NEWTON"
+  },
+  {
+    "bbox": [
+      107,
+      547,
+      1497,
+      634
+    ],
+    "category": "List-item",
+    "text": "HĐ4. Quan sát khai triển nhị thức của $(a+b)^n$ với $n \\in \\{1; 2; 3; 4; 5\\}$ ở HĐ3, hãy dự đoán công thức khai triển trong trường hợp tổng quát."
+  },
+  {
+    "bbox": [
+      473,
+      689,
+      1472,
+      738
+    ],
+    "category": "Formula",
+    "text": "$$\n(a + b)^n = C_n^0 a^n + C_n^1 a^{n-1} b + \\dots + C_n^{n-1} ab^{n-1} + C_n^n b^n. \\quad (1)\n$$"
+  },
+  {
+    "bbox": [
+      150,
+      782,
+      336,
+      821
+    ],
+    "category": "Text",
+    "text": "Chứng minh"
+  },
+  {
+    "bbox": [
+      150,
+      838,
+      744,
+      881
+    ],
+    "category": "Text",
+    "text": "Ta chứng minh (1) bằng quy nạp theo $n$."
+  },
+  {
+    "bbox": [
+      193,
+      901,
+      462,
+      937
+    ],
+    "category": "Text",
+    "text": "- Khi $n = 1$, ta có"
+  },
+  {
+    "bbox": [
+      653,
+      956,
+      1043,
+      1003
+    ],
+    "category": "Formula",
+    "text": "$$\n(a + b)^1 = a + b = C_1^0 a + C_1^1 b.\n$$"
+  },
+  {
+    "bbox": [
+      150,
+      1019,
+      643,
+      1060
+    ],
+    "category": "Text",
+    "text": "Vậy công thức (1) đúng khi $n = 1$."
+  },
+  {
+    "bbox": [
+      193,
+      1074,
+      913,
+      1118
+    ],
+    "category": "Text",
+    "text": "- Với giả thiết (1) là đúng với $n = m$, tức là ta có"
+  },
+  {
+    "bbox": [
+      482,
+      1134,
+      1215,
+      1182
+    ],
+    "category": "Formula",
+    "text": "$$\n(a + b)^m = C_m^0 a^m + C_m^1 a^{m-1} b + \\dots + C_m^{m-1} ab^{m-1} + C_m^m b^m.\n$$"
+  },
+  {
+    "bbox": [
+      193,
+      1194,
+      1051,
+      1237
+    ],
+    "category": "Text",
+    "text": "Ta sẽ chứng minh rằng (1) cũng đúng khi $n = m + 1$, tức là"
+  },
+  {
+    "bbox": [
+      441,
+      1253,
+      1495,
+      1302
+    ],
+    "category": "Formula",
+    "text": "$$\n(a + b)^{m+1} = C_{m+1}^0 a^{m+1} + C_{m+1}^1 a^m b + \\dots + C_{m+1}^m ab^m + C_{m+1}^{m+1} b^{m+1}. \\quad (2)\n$$"
+  },
+  {
+    "bbox": [
+      150,
+      1300,
+      369,
+      1340
+    ],
+    "category": "Text",
+    "text": "Thật vậy, ta có"
+  },
+  {
+    "bbox": [
+      172,
+      1369,
+      1525,
+      1677
+    ],
+    "category": "Formula",
+    "text": "$$\n\\begin{aligned} (a + b)^{m+1} &= (a + b)^m (a + b) \\\\ &= (C_m^0 a^m + C_m^1 a^{m-1} b + \\dots + C_m^k a^{m-k} b^k + \\dots + C_m^{m-1} ab^{m-1} + C_m^m b^m) (a + b) \\\\ &= (C_m^0 a^m + C_m^1 a^{m-1} b + \\dots + C_m^k a^{m-k} b^k + \\dots + C_m^{m-1} ab^{m-1} + C_m^m b^m) a + \\\\ &\\quad + (C_m^0 a^m + C_m^1 a^{m-1} b + \\dots + C_m^k a^{m-k} b^k + \\dots + C_m^{m-1} ab^{m-1} + C_m^m b^m) b \\\\ &= C_m^0 a^{m+1} + (C_m^1 + C_m^0) a^m b + \\dots + (C_m^k + C_m^{k-1}) a^{m+1-k} b^k + \\dots + (C_m^m + C_m^{m-1}) ab^m + C_m^m b^{m+1}. \\end{aligned}\n$$"
+  },
+  {
+    "bbox": [
+      150,
+      1702,
+      1041,
+      1751
+    ],
+    "category": "Text",
+    "text": "Vì $C_m^0 = 1 = C_{m+1}^0$, $C_m^m = 1 = C_{m+1}^{m+1}$, $C_m^k + C_m^{k-1} = C_{m+1}^k$, nên ta có (2)."
+  },
+  {
+    "bbox": [
+      150,
+      1762,
+      1215,
+      1805
+    ],
+    "category": "Text",
+    "text": "Vậy công thức nhị thức Newton là đúng với mọi số nguyên dương $n$."
+  },
+  {
+    "bbox": [
+      150,
+      1819,
+      1454,
+      1868
+    ],
+    "category": "Text",
+    "text": "Chú ý. Số hạng thứ $(k + 1)$ trong khai triển của $(a + b)^n$ thành dạng (1) là $T_{k+1} = C_n^k a^{n-k} b^k$."
+  },
+  {
+    "bbox": [
+      107,
+      1882,
+      146,
+      1926
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      150,
+      1882,
+      834,
+      1926
+    ],
+    "category": "Text",
+    "text": "Ví dụ 3. Viết khai triển nhị thức Newton $(a + b)^6$."
+  },
+  {
+    "bbox": [
+      150,
+      1945,
+      216,
+      1978
+    ],
+    "category": "Text",
+    "text": "Giải"
+  },
+  {
+    "bbox": [
+      150,
+      2004,
+      233,
+      2038
+    ],
+    "category": "Text",
+    "text": "Ta có"
+  },
+  {
+    "bbox": [
+      341,
+      2030,
+      1302,
+      2126
+    ],
+    "category": "Formula",
+    "text": "$$\n\\begin{aligned} (a + b)^6 &= C_6^0 a^6 + C_6^1 a^5 b + C_6^2 a^4 b^2 + C_6^3 a^3 b^3 + C_6^4 a^2 b^4 + C_6^5 ab^5 + C_6^6 b^6 \\\\ &= a^6 + 6a^5 b + 15a^4 b^2 + 20a^3 b^3 + 15a^2 b^4 + 6ab^5 + b^6. \\end{aligned}\n$$"
+  },
+  {
+    "bbox": [
+      150,
+      2143,
+      1298,
+      2188
+    ],
+    "category": "Text",
+    "text": "Như vậy, ta tìm lại được kết quả của Ví dụ 1, nhưng bằng phương pháp khác."
+  },
+  {
+    "bbox": [
+      1510,
+      2188,
+      1549,
+      2220
+    ],
+    "category": "Page-footer",
+    "text": "35"
+  }
+]

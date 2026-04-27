@@ -1,0 +1,182 @@
+[
+  {
+    "bbox": [
+      105,
+      139,
+      877,
+      187
+    ],
+    "category": "Text",
+    "text": "1.60. a) Tập xác định của hàm số là $D = \\mathbb{R} \\setminus \\{k\\pi | k \\in \\mathbb{Z}\\}$."
+  },
+  {
+    "bbox": [
+      143,
+      203,
+      1075,
+      244
+    ],
+    "category": "Text",
+    "text": "Nếu kí hiệu $f(x) = \\sin^3 x - \\cot x$ thì với mọi $x \\in D$ ta có: $-x \\in D$ và"
+  },
+  {
+    "bbox": [
+      207,
+      264,
+      1194,
+      321
+    ],
+    "category": "Formula",
+    "text": "$$\nf(-x) = \\sin^3(-x) - \\cot(-x) = -\\sin^3 x + \\cot x = -(\\sin^3 x - \\cot x) = -f(x).\n$$"
+  },
+  {
+    "bbox": [
+      143,
+      329,
+      591,
+      370
+    ],
+    "category": "Text",
+    "text": "Vậy hàm số đã cho là hàm số lẻ."
+  },
+  {
+    "bbox": [
+      143,
+      379,
+      903,
+      461
+    ],
+    "category": "Text",
+    "text": "b) Tập xác định của hàm số là $D = \\mathbb{R} \\setminus \\{\\frac{\\pi}{2} + k\\pi | k \\in \\mathbb{Z}\\}$."
+  },
+  {
+    "bbox": [
+      143,
+      479,
+      1086,
+      558
+    ],
+    "category": "Text",
+    "text": "Nếu kí hiệu $f(x) = \\frac{\\cos x + \\tan^2 x}{\\cos x}$ thì với mọi $x \\in D$ ta có: $-x \\in D$ và"
+  },
+  {
+    "bbox": [
+      207,
+      575,
+      914,
+      658
+    ],
+    "category": "Formula",
+    "text": "$$\nf(-x) = \\frac{\\cos(-x) + \\tan^2(-x)}{\\cos(-x)} = \\frac{\\cos x + \\tan^2 x}{\\cos x} = f(x).\n$$"
+  },
+  {
+    "bbox": [
+      143,
+      668,
+      633,
+      709
+    ],
+    "category": "Text",
+    "text": "Vậy hàm số đã cho là hàm số chData."
+  },
+  {
+    "bbox": [
+      143,
+      715,
+      746,
+      754
+    ],
+    "category": "Text",
+    "text": "c) Nếu kí hiệu $f(x) = \\sin 2x + \\cos x$ thì ta có"
+  },
+  {
+    "bbox": [
+      143,
+      770,
+      830,
+      808
+    ],
+    "category": "Formula",
+    "text": "$$\nf(-1) = \\sin 2(-1) + \\cos(-1) = -\\sin 2 + \\cos 1 \\neq \\pm f(1).\n$$"
+  },
+  {
+    "bbox": [
+      143,
+      817,
+      925,
+      858
+    ],
+    "category": "Text",
+    "text": "Vậy hàm số đã cho là hàm số không chData cũng không lẻ."
+  },
+  {
+    "bbox": [
+      143,
+      864,
+      261,
+      900
+    ],
+    "category": "Text",
+    "text": "d) Ta có"
+  },
+  {
+    "bbox": [
+      148,
+      910,
+      914,
+      1190
+    ],
+    "category": "Formula",
+    "text": "$$\n\\begin{aligned} y &= 2\\cos\\left(\\frac{3\\pi}{4} + x\\right)\\sin\\left(\\frac{\\pi}{4} - x\\right) \\\\ &= \\sin\\left[\\left(\\frac{\\pi}{4} - x\\right) + \\left(\\frac{3\\pi}{4} + x\\right)\\right] + \\sin\\left[\\left(\\frac{\\pi}{4} - x\\right) - \\left(\\frac{3\\pi}{4} + x\\right)\\right] \\\\ &= \\sin\\pi - \\sin\\left(\\frac{\\pi}{2} + 2x\\right) = -\\cos 2x \\end{aligned}\n$$"
+  },
+  {
+    "bbox": [
+      143,
+      1200,
+      361,
+      1236
+    ],
+    "category": "Text",
+    "text": "là hàm số chData."
+  },
+  {
+    "bbox": [
+      105,
+      1266,
+      1242,
+      1497
+    ],
+    "category": "Text",
+    "text": "1.61. a) Hàm số $y = \\sin\\frac{x}{2}$ tuần hoàn với chu kì $T_1 = 4\\pi$, hàm số $y = \\cos 3x$ tuần hoàn với chu kì $T_2 = \\frac{2\\pi}{3}$. Ta có $4\\pi = 6 \\times \\frac{2\\pi}{3}$. Ta chỉ ra rằng hàm số $f(x) = \\sin\\frac{x}{2} + \\cos 3x$ tuần hoàn như sau:"
+  },
+  {
+    "bbox": [
+      143,
+      1508,
+      1153,
+      1676
+    ],
+    "category": "Formula",
+    "text": "$$\n\\begin{aligned} f(x + 4\\pi) &= \\sin\\frac{x + 4\\pi}{2} + \\cos 3(x + 4\\pi) \\\\ &= \\sin\\left(\\frac{x}{2} + 2\\pi\\right) + \\cos(3x + 12\\pi) = \\sin\\frac{x}{2} + \\cos 3x = f(x) \\quad \\forall x \\in \\mathbb{R}. \\end{aligned}\n$$"
+  },
+  {
+    "bbox": [
+      143,
+      1686,
+      772,
+      1727
+    ],
+    "category": "Text",
+    "text": "Chú ý rằng, chu kì của hàm số này là $T = 4\\pi$."
+  },
+  {
+    "bbox": [
+      1194,
+      1823,
+      1242,
+      1850
+    ],
+    "category": "Page-footer",
+    "text": "113"
+  }
+]

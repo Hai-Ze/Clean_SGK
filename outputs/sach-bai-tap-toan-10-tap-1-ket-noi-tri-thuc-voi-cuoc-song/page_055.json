@@ -1,0 +1,251 @@
+[
+  {
+    "bbox": [
+      166,
+      176,
+      800,
+      227
+    ],
+    "category": "Text",
+    "text": "b) Gọi $J$ là trung điểm của $IC$ (H.4.9b)."
+  },
+  {
+    "bbox": [
+      216,
+      243,
+      858,
+      294
+    ],
+    "category": "Text",
+    "text": "Khi đó $JA = 3JC$ và do đó $\\overrightarrow{JA} = -3\\overrightarrow{JC}$."
+  },
+  {
+    "bbox": [
+      216,
+      312,
+      429,
+      358
+    ],
+    "category": "Text",
+    "text": "Từ đó suy ra"
+  },
+  {
+    "bbox": [
+      220,
+      370,
+      956,
+      424
+    ],
+    "category": "Formula",
+    "text": "$$\n\\overrightarrow{NA} + 3\\overrightarrow{NC} = (\\overrightarrow{NJ} + \\overrightarrow{JA}) + 3(\\overrightarrow{NJ} + \\overrightarrow{JC}) = 4\\overrightarrow{NJ}.\n$$"
+  },
+  {
+    "bbox": [
+      216,
+      444,
+      940,
+      578
+    ],
+    "category": "Formula",
+    "text": "$$\n\\text{Do đó } |\\overrightarrow{NA} + 3\\overrightarrow{NC}| = 4|\\overrightarrow{NB}| \\Leftrightarrow 4|\\overrightarrow{NJ}| = 4|\\overrightarrow{NB}| \\Leftrightarrow |\\overrightarrow{NJ}| = |\\overrightarrow{NB}|,\n$$"
+  },
+  {
+    "bbox": [
+      216,
+      590,
+      849,
+      637
+    ],
+    "category": "Text",
+    "text": "tức là $N$ thuộc trung trực của đoạn $JB$."
+  },
+  {
+    "bbox": [
+      216,
+      647,
+      1306,
+      697
+    ],
+    "category": "Text",
+    "text": "Vậy tập hợp các điểm $N$ cần tìm là đường trung trực của đoạn $JB$."
+  },
+  {
+    "bbox": [
+      1067,
+      168,
+      1506,
+      592
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      1200,
+      604,
+      1350,
+      637
+    ],
+    "category": "Caption",
+    "text": "Hình 4.9b"
+  },
+  {
+    "bbox": [
+      166,
+      746,
+      378,
+      796
+    ],
+    "category": "Section-header",
+    "text": "## C – Bass tập"
+  },
+  {
+    "bbox": [
+      166,
+      821,
+      1509,
+      926
+    ],
+    "category": "List-item",
+    "text": "4.13. Cho tam giác $ABC$. Gọi $D, E$ tương ứng là trung điểm của $BC, CA$. Hãy biểu thị các vecto $\\overrightarrow{AB}, \\overrightarrow{BC}, \\overrightarrow{CA}$ theo hai vecto $\\overrightarrow{AD}$ và $\\overrightarrow{BE}$."
+  },
+  {
+    "bbox": [
+      166,
+      958,
+      1508,
+      1060
+    ],
+    "category": "List-item",
+    "text": "4.14. Cho tam giác $OAB$ vuông cân, với $OA = OB = a$. Hãy xác định độ dài của các vecto sau $\\overrightarrow{OA} + \\overrightarrow{OB}, \\overrightarrow{OA} - \\overrightarrow{OB}, \\overrightarrow{OA} + 2\\overrightarrow{OB}, 2\\overrightarrow{OA} - 3\\overrightarrow{OB}$."
+  },
+  {
+    "bbox": [
+      166,
+      1089,
+      1502,
+      1138
+    ],
+    "category": "List-item",
+    "text": "4.15. Cho tam giác $ABC$ có trực tâm $H$, trọng tâm $G$ và tâm đường tròn ngoại tiếp $O$."
+  },
+  {
+    "bbox": [
+      216,
+      1152,
+      1234,
+      1208
+    ],
+    "category": "List-item",
+    "text": "a) Gọi $M$ là trung điểm của $BC$. Chứng minh rằng $\\overrightarrow{AH} = 2\\overrightarrow{OM}$."
+  },
+  {
+    "bbox": [
+      216,
+      1220,
+      922,
+      1277
+    ],
+    "category": "List-item",
+    "text": "b) Chứng minh rằng $\\overrightarrow{OA} + \\overrightarrow{OB} + \\overrightarrow{OC} = \\overrightarrow{OH}$."
+  },
+  {
+    "bbox": [
+      216,
+      1287,
+      1325,
+      1337
+    ],
+    "category": "List-item",
+    "text": "c) Chứng minh rằng ba điểm $G, H, O$ cùng thuộc một đường thẳng."
+  },
+  {
+    "bbox": [
+      166,
+      1354,
+      1508,
+      1449
+    ],
+    "category": "List-item",
+    "text": "4.16. Cho tức giác $ABCD$. Gọi $M, N$ theo thứ tự là trung điểm các cạnh $AB, CD$ và gọi $I$ là trung điểm của $MN$. Chứng minh rằng với điểm $O$ bất kì đều có"
+  },
+  {
+    "bbox": [
+      608,
+      1458,
+      1068,
+      1510
+    ],
+    "category": "Formula",
+    "text": "$$\n\\overrightarrow{OA} + \\overrightarrow{OB} + \\overrightarrow{OC} + \\overrightarrow{OD} = 4\\overrightarrow{OI}.\n$$"
+  },
+  {
+    "bbox": [
+      166,
+      1534,
+      1508,
+      1676
+    ],
+    "category": "List-item",
+    "text": "4.17. Cho lục giác $ABCDEF$. Gọi $M, N, P, Q, R, S$ theo thứ tự là trung điểm của các cạnh $AB, BC, CD, DE, EF, FA$. Chứng minh rằng hai tam giác $MPR$ và $NQS$ có cùng trọng tâm."
+  },
+  {
+    "bbox": [
+      166,
+      1692,
+      1508,
+      1787
+    ],
+    "category": "List-item",
+    "text": "4.18. Cho tam giác $ABC$ đều với trọng tâm $O$. $M$ là một điểm tuỳ ý nằm trong tam giác. Gọi $D, E, F$ theo thứ tự là hình chiếu vuông góc của $M$ trên $BC, CA, AB$."
+  },
+  {
+    "bbox": [
+      216,
+      1803,
+      925,
+      1893
+    ],
+    "category": "Formula",
+    "text": "$$\n\\text{Chứng minh rằng } \\overrightarrow{MD} + \\overrightarrow{ME} + \\overrightarrow{MF} = \\frac{3}{2}\\overrightarrow{MO}.\n$$"
+  },
+  {
+    "bbox": [
+      166,
+      1918,
+      577,
+      1964
+    ],
+    "category": "List-item",
+    "text": "4.19. Cho tam giác $ABC$."
+  },
+  {
+    "bbox": [
+      216,
+      1980,
+      961,
+      2035
+    ],
+    "category": "List-item",
+    "text": "a) Tìm điểm $M$ sao cho $\\overrightarrow{MA} + \\overrightarrow{MB} + 2\\overrightarrow{MC} = \\overrightarrow{0}$."
+  },
+  {
+    "bbox": [
+      216,
+      2055,
+      1072,
+      2111
+    ],
+    "category": "List-item",
+    "text": "b) Xác định điểm $N$ thoả mãn $4\\overrightarrow{NA} - 2\\overrightarrow{NB} + \\overrightarrow{NC} = \\overrightarrow{0}$."
+  },
+  {
+    "bbox": [
+      166,
+      2196,
+      211,
+      2230
+    ],
+    "category": "Page-footer",
+    "text": "54"
+  }
+]

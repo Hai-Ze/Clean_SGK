@@ -1,0 +1,242 @@
+[
+  {
+    "bbox": [
+      229,
+      179,
+      920,
+      228
+    ],
+    "category": "Text",
+    "text": "- Công đoạn 2: xếp chỗ cho các bạn nam."
+  },
+  {
+    "bbox": [
+      229,
+      239,
+      1486,
+      332
+    ],
+    "category": "Text",
+    "text": "Số cách xếp chỗ cho 3 bạn nữ vào 3 chỗ ngồi chính là số hoán vị của 3, nghĩa là:"
+  },
+  {
+    "bbox": [
+      678,
+      350,
+      1038,
+      396
+    ],
+    "category": "Formula",
+    "text": "$$\nP_3 = 3 \\cdot 2 \\cdot 1 = 6 \\text{ (cách).}\n$$"
+  },
+  {
+    "bbox": [
+      229,
+      420,
+      1219,
+      470
+    ],
+    "category": "Text",
+    "text": "Tương tự, số cách xếp chỗ cho 3 bạn nam vào 3 chỗ ngồi là:"
+  },
+  {
+    "bbox": [
+      678,
+      489,
+      1038,
+      535
+    ],
+    "category": "Formula",
+    "text": "$$\nP_3 = 3 \\cdot 2 \\cdot 1 = 6 \\text{ (cách).}\n$$"
+  },
+  {
+    "bbox": [
+      229,
+      558,
+      1381,
+      608
+    ],
+    "category": "Text",
+    "text": "Vì vậy, theo quy tắc nhân, số cách xếp chỗ ngồi của mỗi phương án là:"
+  },
+  {
+    "bbox": [
+      723,
+      624,
+      990,
+      668
+    ],
+    "category": "Formula",
+    "text": "$$\n6 \\cdot 6 = 36 \\text{ (cách).}\n$$"
+  },
+  {
+    "bbox": [
+      229,
+      683,
+      1196,
+      733
+    ],
+    "category": "Text",
+    "text": "Như vậy, theo quy tắc cộng thì tổng số các cách xếp chỗ là:"
+  },
+  {
+    "bbox": [
+      695,
+      750,
+      1022,
+      794
+    ],
+    "category": "Formula",
+    "text": "$$\n36 + 36 = 72 \\text{ (cách).}\n$$"
+  },
+  {
+    "bbox": [
+      229,
+      811,
+      1219,
+      861
+    ],
+    "category": "Text",
+    "text": "b) Để xếp các bạn nữ ngồi liên tiếp nhau, ta có 4 phương án:"
+  },
+  {
+    "bbox": [
+      229,
+      872,
+      1058,
+      920
+    ],
+    "category": "List-item",
+    "text": "- Phương án 1: các bạn nữ ngồi các ghế 1, 2 và 3;"
+  },
+  {
+    "bbox": [
+      229,
+      934,
+      1058,
+      982
+    ],
+    "category": "List-item",
+    "text": "- Phương án 2: các bạn nữ ngồi các ghế 2, 3 và 4;"
+  },
+  {
+    "bbox": [
+      229,
+      996,
+      1058,
+      1044
+    ],
+    "category": "List-item",
+    "text": "- Phương án 3: các bạn nữ ngồi các ghế 3, 4 và 5;"
+  },
+  {
+    "bbox": [
+      229,
+      1058,
+      1058,
+      1106
+    ],
+    "category": "List-item",
+    "text": "- Phương án 4: các bạn nữ ngồi các ghế 4, 5 và 6."
+  },
+  {
+    "bbox": [
+      229,
+      1120,
+      1486,
+      1211
+    ],
+    "category": "Text",
+    "text": "Với mỗi phương án, việc xếp chỗ cho nhóm bạn có thể được thực hiện qua hai công đoạn:"
+  },
+  {
+    "bbox": [
+      229,
+      1225,
+      892,
+      1273
+    ],
+    "category": "List-item",
+    "text": "- Công đoạn 1: xếp chỗ cho các bạn nữ;"
+  },
+  {
+    "bbox": [
+      229,
+      1287,
+      920,
+      1335
+    ],
+    "category": "List-item",
+    "text": "- Công đoạn 2: xếp chỗ cho các bạn nam."
+  },
+  {
+    "bbox": [
+      229,
+      1348,
+      1486,
+      1524
+    ],
+    "category": "Text",
+    "text": "Tương tự như a), số cách xếp chỗ cho 3 bạn nữ vào 3 chỗ ngồi và số cách xếp chỗ cho 3 bạn nam vào 3 chỗ ngồi đều bằng 6. Do đó, số cách xếp chỗ theo mỗi phương án đều là 36. Vì vậy, theo quy tắc cộng, tổng số các cách ngồi là:"
+  },
+  {
+    "bbox": [
+      611,
+      1541,
+      1103,
+      1585
+    ],
+    "category": "Formula",
+    "text": "$$\n36 + 36 + 36 + 36 = 144 \\text{ (cách).}\n$$"
+  },
+  {
+    "bbox": [
+      164,
+      1618,
+      1486,
+      1811
+    ],
+    "category": "Text",
+    "text": "8.32. Giả sử nhóm bạn gồm $n$ người. Số các catch song ca chính là số các cách chọn ra 2 người từ $n$ người đó, nghĩa là bằng $C_n^2 = \\frac{n(n-1)}{2}$. Mỗi catch song ca hát với nhau trong đúng 2 phút nên tổng thời gian hát, tính theo phút là:"
+  },
+  {
+    "bbox": [
+      691,
+      1838,
+      1018,
+      1927
+    ],
+    "category": "Formula",
+    "text": "$$\n2 \\cdot \\frac{n(n-1)}{2} = n(n-1).\n$$"
+  },
+  {
+    "bbox": [
+      229,
+      1950,
+      1255,
+      1996
+    ],
+    "category": "Text",
+    "text": "Suy ra $n(n-1) = 30$, hay $(n+5)(n-6) = 0$. Từ đó suy ra $n = 6$."
+  },
+  {
+    "bbox": [
+      229,
+      2021,
+      674,
+      2067
+    ],
+    "category": "Text",
+    "text": "Vậy, nhóm bạn có 6 người."
+  },
+  {
+    "bbox": [
+      164,
+      2157,
+      222,
+      2190
+    ],
+    "category": "Page-footer",
+    "text": "122"
+  }
+]

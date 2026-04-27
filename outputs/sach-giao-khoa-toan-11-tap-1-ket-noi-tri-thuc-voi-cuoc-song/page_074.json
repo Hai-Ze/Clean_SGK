@@ -1,0 +1,252 @@
+[
+  {
+    "bbox": [
+      148,
+      181,
+      736,
+      561
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      838,
+      166,
+      985,
+      565
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      1084,
+      183,
+      1499,
+      559
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      106,
+      603,
+      146,
+      645
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      148,
+      603,
+      1030,
+      685
+    ],
+    "category": "Text",
+    "text": "HĐ4. Căng một sợi dây sao cho hai đầu của sợi dây nằm trên mặt bàn. Khi đó, sợi dây có nằm trên mặt bàn hay không?"
+  },
+  {
+    "bbox": [
+      168,
+      742,
+      1012,
+      865
+    ],
+    "category": "Text",
+    "text": "Nếu một đường thẳng có hai điểm phân biệt thuộc một mặt phẳng thì tất cả các điểm của đường thẳng đều thuộc mặt phẳng đó."
+  },
+  {
+    "bbox": [
+      1093,
+      595,
+      1486,
+      887
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      148,
+      926,
+      1502,
+      1011
+    ],
+    "category": "Text",
+    "text": "Chú ý. Nếu mọi điểm của đường thẳng $d$ đều thuộc mặt phẳng ($P$) thì ta nói đường thẳng $d$ nằm trong ($P$) hoặc ($P$) chứa $d$. Khi đó ta kí hiệu là $d \\subset (P)$ hoặc $(P) \\supset d$."
+  },
+  {
+    "bbox": [
+      106,
+      1062,
+      146,
+      1104
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      148,
+      1062,
+      1234,
+      1106
+    ],
+    "category": "Text",
+    "text": "Ví dụ 2. Cho tam giác $ABC$ và một điểm $M$ thuộc đường thẳng $BC$ (H.4.6)."
+  },
+  {
+    "bbox": [
+      148,
+      1120,
+      893,
+      1165
+    ],
+    "category": "List-item",
+    "text": "a) điểm $M$ có thuộc mặt phẳng ($ABC$) hay không?"
+  },
+  {
+    "bbox": [
+      148,
+      1171,
+      1101,
+      1216
+    ],
+    "category": "List-item",
+    "text": "b) đường thẳng $AM$ có nằm trong mặt phẳng ($ABC$) hay không?"
+  },
+  {
+    "bbox": [
+      148,
+      1246,
+      217,
+      1281
+    ],
+    "category": "Text",
+    "text": "Giải"
+  },
+  {
+    "bbox": [
+      148,
+      1302,
+      1099,
+      1432
+    ],
+    "category": "List-item",
+    "text": "a) Đường thẳng $BC$ có hai điểm phân biệt $B, C$ thuộc mặt phẳng ($ABC$) nên đường thẳng $BC$ nằm trong mặt phẳng ($ABC$). Vì $M$ thuộc đường thẳng $BC$ nên $M$ thuộc mặt phẳng ($ABC$)."
+  },
+  {
+    "bbox": [
+      148,
+      1446,
+      1099,
+      1534
+    ],
+    "category": "List-item",
+    "text": "b) Đường thẳng $AM$ có hai điểm phân biệt $A, M$ thuộc mặt phẳng ($ABC$) nên đường thẳng $AM$ nằm trong mặt phẳng ($ABC$)."
+  },
+  {
+    "bbox": [
+      1129,
+      1148,
+      1519,
+      1434
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      1265,
+      1461,
+      1382,
+      1493
+    ],
+    "category": "Caption",
+    "text": "Hình 4.6"
+  },
+  {
+    "bbox": [
+      106,
+      1575,
+      146,
+      1617
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      148,
+      1573,
+      1498,
+      1659
+    ],
+    "category": "Text",
+    "text": "L induy tập 2. Trong Ví dụ 2, lấy điểm $N$ thuộc đường thẳng $AB$ sao cho $N$ khác $M$. Đường thẳng $MN$ có thuộc mặt phẳng ($ABC$) hay không?"
+  },
+  {
+    "bbox": [
+      106,
+      1699,
+      146,
+      1741
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      148,
+      1699,
+      1032,
+      1783
+    ],
+    "category": "Text",
+    "text": "HĐ5. Trong Hình 4.7, mặt nước và thành bể có giao nhau theo đường thẳng hay không?"
+  },
+  {
+    "bbox": [
+      168,
+      1826,
+      1012,
+      1947
+    ],
+    "category": "Text",
+    "text": "Nếu hai mặt phẳng phân biệt có điểm chung thì các điểm chung của hai mặt phẳng là một đường thẳng đi qua điểm chung đó."
+  },
+  {
+    "bbox": [
+      1084,
+      1676,
+      1497,
+      1943
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      1231,
+      1958,
+      1350,
+      1990
+    ],
+    "category": "Caption",
+    "text": "Hình 4.7"
+  },
+  {
+    "bbox": [
+      148,
+      2007,
+      1499,
+      2094
+    ],
+    "category": "Text",
+    "text": "Chú ý. Đường thẳng chung $d$ (nếu có) của hai mặt phẳng phân biệt ($P$) và ($Q$) được gọi là giao tuyến của hai mặt phẳng đó và kí hiệu là $d = (P) \\cap (Q)$."
+  },
+  {
+    "bbox": [
+      1509,
+      2205,
+      1550,
+      2238
+    ],
+    "category": "Page-footer",
+    "text": "73"
+  }
+]

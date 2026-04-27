@@ -1,0 +1,162 @@
+[
+  {
+    "bbox": [
+      117,
+      153,
+      1231,
+      271
+    ],
+    "category": "Page-header",
+    "text": "LỜI GIẢI - HƯỚNG DÃN - ĐÁP SỐ"
+  },
+  {
+    "bbox": [
+      157,
+      445,
+      1187,
+      505
+    ],
+    "category": "Page-header",
+    "text": "CHƯƠNG VI - HÀM SỐ MỮ VÀ HÀM LÔGARIT"
+  },
+  {
+    "bbox": [
+      142,
+      636,
+      925,
+      695
+    ],
+    "category": "Section-header",
+    "text": "Bài 18 LUỸ THÙA VỚI SỐ MỮ THỰC"
+  },
+  {
+    "bbox": [
+      117,
+      757,
+      507,
+      812
+    ],
+    "category": "Formula",
+    "text": "$$\n6.1. \\text{a) } \\sqrt[3]{-27} = \\sqrt[3]{(-3)^3} = -3.\n$$"
+  },
+  {
+    "bbox": [
+      154,
+      843,
+      545,
+      930
+    ],
+    "category": "Formula",
+    "text": "$$\n\\text{c) } 32^{\\frac{2}{5}} = (2^5)^{\\frac{2}{5}} = 2^{-2} = \\frac{1}{4}.\n$$"
+  },
+  {
+    "bbox": [
+      720,
+      742,
+      1096,
+      809
+    ],
+    "category": "Formula",
+    "text": "$$\n\\text{b) } 25^{\\frac{3}{2}} = (5^2)^{\\frac{3}{2}} = 5^3 = 125.\n$$"
+  },
+  {
+    "bbox": [
+      720,
+      831,
+      1157,
+      935
+    ],
+    "category": "Formula",
+    "text": "$$\n\\text{d) } \\left(\\frac{27}{8}\\right)^{\\frac{2}{3}} = \\left(\\frac{3}{2}\\right)^{3 \\cdot \\frac{2}{3}} = \\left(\\frac{3}{2}\\right)^2 = \\frac{9}{4}.\n$$"
+  },
+  {
+    "bbox": [
+      117,
+      963,
+      675,
+      1051
+    ],
+    "category": "Formula",
+    "text": "$$\n6.2. \\text{a) Do } \\frac{3}{4} < \\frac{5}{6} \\text{ và } a^{\\frac{3}{4}} > a^{\\frac{5}{6}} \\text{ nên } a < 1.\n$$"
+  },
+  {
+    "bbox": [
+      154,
+      1068,
+      698,
+      1155
+    ],
+    "category": "Formula",
+    "text": "$$\n\\text{b) Do } \\frac{11}{6} < \\frac{15}{8} \\text{ và } a^{\\frac{11}{6}} < a^{\\frac{15}{8}} \\text{ nên } a > 1.\n$$"
+  },
+  {
+    "bbox": [
+      117,
+      1181,
+      792,
+      1246
+    ],
+    "category": "Formula",
+    "text": "$$\n6.3. \\text{a) } \\sqrt[5]{32x^{15}y^{20}} = \\sqrt[5]{2^5 \\cdot (x^3)^5 \\cdot (y^4)^5} = 2x^3y^4.\n$$"
+  },
+  {
+    "bbox": [
+      154,
+      1262,
+      1073,
+      1315
+    ],
+    "category": "Formula",
+    "text": "$$\n\\text{b) } 6\\sqrt[3]{9x^2} \\cdot 3\\sqrt[3]{24x} = 18\\sqrt[3]{9x^2 \\cdot 24x} = 18\\sqrt[3]{6^3 \\cdot x^3} = 18 \\cdot 6 \\cdot x = 108x.\n$$"
+  },
+  {
+    "bbox": [
+      117,
+      1336,
+      953,
+      1444
+    ],
+    "category": "Formula",
+    "text": "$$\n6.4. \\text{a) } 2\\sqrt{12} - 3\\sqrt{27} + 2\\sqrt{48} = 2\\sqrt{3 \\cdot 2^2} - 3\\sqrt{3 \\cdot 3^2} + 2\\sqrt{3 \\cdot 4^2} \\\\ = 4\\sqrt{3} - 9\\sqrt{3} + 8\\sqrt{3} = 3\\sqrt{3}.\n$$"
+  },
+  {
+    "bbox": [
+      154,
+      1461,
+      915,
+      1516
+    ],
+    "category": "Formula",
+    "text": "$$\n\\text{b) } 8xy - \\sqrt{25x^2y^2} + \\sqrt[3]{8x^3y^3} = 8xy - 5xy + 2xy = 5xy.\n$$"
+  },
+  {
+    "bbox": [
+      117,
+      1542,
+      548,
+      1607
+    ],
+    "category": "Formula",
+    "text": "$$\n6.5. \\text{a) } (a\\sqrt[6]{6})^{\\sqrt{24}} = a\\sqrt[6]{6 \\cdot 24} = a^{12}.\n$$"
+  },
+  {
+    "bbox": [
+      154,
+      1619,
+      606,
+      1717
+    ],
+    "category": "Formula",
+    "text": "$$\n\\text{b) } a^{\\sqrt{2}} \\left(\\frac{1}{a}\\right)^{\\sqrt{2}-1} = a^{\\sqrt{2}} \\cdot a^{1-\\sqrt{2}} = a.\n$$"
+  },
+  {
+    "bbox": [
+      1195,
+      1803,
+      1231,
+      1831
+    ],
+    "category": "Page-footer",
+    "text": "73"
+  }
+]

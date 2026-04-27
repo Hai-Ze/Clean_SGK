@@ -1,0 +1,312 @@
+[
+  {
+    "bbox": [
+      138,
+      176,
+      1486,
+      336
+    ],
+    "category": "List-item",
+    "text": "4.41. Cho hình bình hành $ABCD$ tâm $O$. Gọi $K, L, M, N$ tương ứng là trung điểm các cạnh $AB, BC, CD, DA$. Trong các vecto có đâu mút lấy từ các điểm $A, B, C, D, K, L, M, O$, có bao nhiêu vecto bằng vecto $\\overrightarrow{AK}$?"
+  },
+  {
+    "bbox": [
+      185,
+      354,
+      266,
+      392
+    ],
+    "category": "List-item",
+    "text": "A. 2."
+  },
+  {
+    "bbox": [
+      748,
+      354,
+      823,
+      392
+    ],
+    "category": "List-item",
+    "text": "B. 6."
+  },
+  {
+    "bbox": [
+      185,
+      416,
+      266,
+      454
+    ],
+    "category": "List-item",
+    "text": "C. 4."
+  },
+  {
+    "bbox": [
+      748,
+      416,
+      823,
+      454
+    ],
+    "category": "List-item",
+    "text": "D. 8."
+  },
+  {
+    "bbox": [
+      138,
+      488,
+      1486,
+      594
+    ],
+    "category": "List-item",
+    "text": "4.42. Cho hình thoi $ABCD$ có độ dài các cạnh bằng 1 và $\\widehat{DAB} = 120^\\circ$. Khẳng định nào sau đây là đúng?"
+  },
+  {
+    "bbox": [
+      185,
+      614,
+      399,
+      663
+    ],
+    "category": "List-item",
+    "text": "A. $\\overrightarrow{AB} = \\overrightarrow{CD}$."
+  },
+  {
+    "bbox": [
+      748,
+      614,
+      961,
+      663
+    ],
+    "category": "List-item",
+    "text": "B. $\\overrightarrow{BD} = \\overrightarrow{AC}$."
+  },
+  {
+    "bbox": [
+      185,
+      689,
+      379,
+      748
+    ],
+    "category": "List-item",
+    "text": "C. $|\\overrightarrow{BD}| = 1$."
+  },
+  {
+    "bbox": [
+      748,
+      689,
+      942,
+      748
+    ],
+    "category": "List-item",
+    "text": "D. $|\\overrightarrow{AC}| = 1$."
+  },
+  {
+    "bbox": [
+      138,
+      772,
+      1486,
+      883
+    ],
+    "category": "List-item",
+    "text": "4.43. Cho tam giác $ABC$ đều, trọng tâm $G$, có độ dài các cạnh bằng 3. độ dài của vecto $\\overrightarrow{AG}$ bằng"
+  },
+  {
+    "bbox": [
+      185,
+      926,
+      295,
+      975
+    ],
+    "category": "List-item",
+    "text": "A. $\\sqrt{3}$."
+  },
+  {
+    "bbox": [
+      748,
+      902,
+      886,
+      1002
+    ],
+    "category": "List-item",
+    "text": "B. $\\frac{3\\sqrt{3}}{2}$."
+  },
+  {
+    "bbox": [
+      185,
+      1026,
+      307,
+      1126
+    ],
+    "category": "List-item",
+    "text": "C. $\\frac{\\sqrt{3}}{2}$."
+  },
+  {
+    "bbox": [
+      748,
+      1050,
+      876,
+      1101
+    ],
+    "category": "List-item",
+    "text": "D. $2\\sqrt{3}$."
+  },
+  {
+    "bbox": [
+      138,
+      1157,
+      1486,
+      1265
+    ],
+    "category": "List-item",
+    "text": "4.44. Cho tam giác $ABC$ vuông tại $A$ và $AB = 3, AC = 4$. độ dài của vecto $\\overrightarrow{CB} + \\overrightarrow{AB}$ bằng"
+  },
+  {
+    "bbox": [
+      185,
+      1285,
+      315,
+      1334
+    ],
+    "category": "List-item",
+    "text": "A. $\\sqrt{13}$."
+  },
+  {
+    "bbox": [
+      748,
+      1285,
+      893,
+      1334
+    ],
+    "category": "List-item",
+    "text": "B. $2\\sqrt{13}$."
+  },
+  {
+    "bbox": [
+      185,
+      1362,
+      266,
+      1400
+    ],
+    "category": "List-item",
+    "text": "C. 4."
+  },
+  {
+    "bbox": [
+      748,
+      1362,
+      823,
+      1400
+    ],
+    "category": "List-item",
+    "text": "D. 2."
+  },
+  {
+    "bbox": [
+      138,
+      1434,
+      1486,
+      1552
+    ],
+    "category": "List-item",
+    "text": "4.45. Cho tam giác $ABC$ có $AB = 2, BC = 4$ và $\\widehat{ABC} = 60^\\circ$. độ dài của vecto $\\overrightarrow{AC} - \\overrightarrow{BA}$ bằng"
+  },
+  {
+    "bbox": [
+      185,
+      1580,
+      266,
+      1618
+    ],
+    "category": "List-item",
+    "text": "A. 2."
+  },
+  {
+    "bbox": [
+      748,
+      1572,
+      876,
+      1623
+    ],
+    "category": "List-item",
+    "text": "B. $\\sqrt{19}$."
+  },
+  {
+    "bbox": [
+      185,
+      1682,
+      266,
+      1720
+    ],
+    "category": "List-item",
+    "text": "C. 4."
+  },
+  {
+    "bbox": [
+      748,
+      1648,
+      886,
+      1748
+    ],
+    "category": "List-item",
+    "text": "D. $\\frac{\\sqrt{19}}{2}$."
+  },
+  {
+    "bbox": [
+      138,
+      1790,
+      1486,
+      1898
+    ],
+    "category": "List-item",
+    "text": "4.46. Cho tam giác $ABC$ và điểm $I$ sao cho $\\overrightarrow{IB} + 2\\overrightarrow{IC} = \\vec{0}$. Khẳng định nào sau đây là một khẳng định đúng?"
+  },
+  {
+    "bbox": [
+      185,
+      1918,
+      503,
+      1967
+    ],
+    "category": "List-item",
+    "text": "A. $\\overrightarrow{AI} = 2\\overrightarrow{AC} - \\overrightarrow{AB}$."
+  },
+  {
+    "bbox": [
+      748,
+      1918,
+      1062,
+      1967
+    ],
+    "category": "List-item",
+    "text": "B. $\\overrightarrow{AI} = \\overrightarrow{AB} - 2\\overrightarrow{AC}$."
+  },
+  {
+    "bbox": [
+      185,
+      1993,
+      517,
+      2093
+    ],
+    "category": "List-item",
+    "text": "C. $\\overrightarrow{AI} = \\frac{\\overrightarrow{AB} - 2\\overrightarrow{AC}}{-3}$."
+  },
+  {
+    "bbox": [
+      748,
+      1993,
+      1074,
+      2093
+    ],
+    "category": "List-item",
+    "text": "D. $\\overrightarrow{AI} = \\frac{\\overrightarrow{AB} + 2\\overrightarrow{AC}}{3}$."
+  },
+  {
+    "bbox": [
+      1440,
+      2196,
+      1486,
+      2230
+    ],
+    "category": "Page-footer",
+    "text": "67"
+  }
+]

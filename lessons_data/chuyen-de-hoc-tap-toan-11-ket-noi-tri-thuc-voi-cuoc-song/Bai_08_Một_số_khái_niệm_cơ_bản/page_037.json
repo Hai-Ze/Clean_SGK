@@ -1,0 +1,242 @@
+[
+  {
+    "bbox": [
+      106,
+      153,
+      1501,
+      366
+    ],
+    "category": "List-item",
+    "text": "Luyên tập 1. Bảng F của giải vô dịch bóng đá thế giới World Cup 2018 gồm bốn đội: Đức, Hàn Quốc, Mexico và Thụy Biển. Biểu diễn các đội này bằng các điểm phân biệt kí hiệu lần lượt là D, H, M, T (vẽ sao cho không có ba điểm nào thẳng hàng để dễ quan sát) và nếu hai đội nào đấu với nhau thì ta nối hai điểm tương ứng bằng một đoạn thẳng, ta sẽ được một đồ thị G."
+  },
+  {
+    "bbox": [
+      148,
+      381,
+      971,
+      427
+    ],
+    "category": "Text",
+    "text": "Viết tập hợp các đỉnh và tập hợp các cạnh của đồ thị G."
+  },
+  {
+    "bbox": [
+      148,
+      453,
+      579,
+      507
+    ],
+    "category": "Section-header",
+    "text": "b) Đơn đồ thị và đa đồ thị"
+  },
+  {
+    "bbox": [
+      106,
+      520,
+      718,
+      565
+    ],
+    "category": "List-item",
+    "text": "HĐ2. NHận biết khái niệm đơn đồ thị"
+  },
+  {
+    "bbox": [
+      148,
+      581,
+      583,
+      625
+    ],
+    "category": "Text",
+    "text": "Xét đồ thị cho trong Hình 2.2."
+  },
+  {
+    "bbox": [
+      148,
+      640,
+      625,
+      685
+    ],
+    "category": "List-item",
+    "text": "a) Đồ thị trên có khuyến không?"
+  },
+  {
+    "bbox": [
+      148,
+      699,
+      1363,
+      745
+    ],
+    "category": "List-item",
+    "text": "b) Có hai đỉnh nào của đồ thị được nối với nhau bằng nhiều hơn một cạnh không?"
+  },
+  {
+    "bbox": [
+      170,
+      771,
+      1478,
+      858
+    ],
+    "category": "Text",
+    "text": "Một đồ thị không có khuyến, trong đó hai đỉnh được nối bằng nhiều nhất một cạnh (không có hai cạnh nào cùng nối một catch đỉnh) gọi là một đơn đồ thị."
+  },
+  {
+    "bbox": [
+      170,
+      873,
+      1478,
+      959
+    ],
+    "category": "Text",
+    "text": "Một đồ thị không có khuyến, trong đó hai đỉnh có thể nối bằng nhiều cạnh, gọi là một đa đồ thị."
+  },
+  {
+    "bbox": [
+      148,
+      982,
+      1499,
+      1064
+    ],
+    "category": "Text",
+    "text": "Chú ý. Trong cuốn sách này, khi chỉ nói từ “đồ thị” thì ta hiểu là đơn đồ thị. Khi nào cần xét đa đồ thị thì ta sẽ nói rõ."
+  },
+  {
+    "bbox": [
+      106,
+      1079,
+      1131,
+      1125
+    ],
+    "category": "List-item",
+    "text": "Ví dụ 2. Hình nào sau đây biểu diễn một đơn đồ thị? Một đa đồ thị?"
+  },
+  {
+    "bbox": [
+      298,
+      1146,
+      1371,
+      1425
+    ],
+    "category": "Picture",
+    "text": ""
+  },
+  {
+    "bbox": [
+      765,
+      1443,
+      884,
+      1475
+    ],
+    "category": "Caption",
+    "text": "Hình 2.3"
+  },
+  {
+    "bbox": [
+      148,
+      1481,
+      217,
+      1516
+    ],
+    "category": "Section-header",
+    "text": "Giải"
+  },
+  {
+    "bbox": [
+      148,
+      1537,
+      1356,
+      1582
+    ],
+    "category": "Text",
+    "text": "Hình a) không có khuyến và có hai cạnh nối hai đỉnh Z và W, nên là một đa đồ thị."
+  },
+  {
+    "bbox": [
+      148,
+      1598,
+      1294,
+      1643
+    ],
+    "category": "Text",
+    "text": "Hình b) có khuyến nên không phải là đơn đồ thị, cũng không phải là đa đồ thị."
+  },
+  {
+    "bbox": [
+      148,
+      1657,
+      1497,
+      1742
+    ],
+    "category": "Text",
+    "text": "Hình c) không có khuyến và hai đỉnh chỉ được nối bằng nhiều nhất một cạnh nên là một đơn đồ thị."
+  },
+  {
+    "bbox": [
+      106,
+      1776,
+      1010,
+      1821
+    ],
+    "category": "List-item",
+    "text": "Luyên tập 2. Vẽ đồ thị G với các đỉnh và các cạnh như sau:"
+  },
+  {
+    "bbox": [
+      451,
+      1837,
+      1195,
+      1881
+    ],
+    "category": "Formula",
+    "text": "$$ V(G) = \\{U, W, X, Z\\} \\text{ và } E(G) = \\{UW, WX, WZ, XZ\\}. $$"
+  },
+  {
+    "bbox": [
+      148,
+      1895,
+      672,
+      1940
+    ],
+    "category": "Text",
+    "text": "G có phải là một đơn đồ thị không?"
+  },
+  {
+    "bbox": [
+      148,
+      1969,
+      421,
+      2025
+    ],
+    "category": "Section-header",
+    "text": "c) Đồ thị đầy đủ"
+  },
+  {
+    "bbox": [
+      106,
+      2038,
+      597,
+      2083
+    ],
+    "category": "List-item",
+    "text": "HĐ3. NHận biết đồ thị đầy đủ"
+  },
+  {
+    "bbox": [
+      148,
+      2097,
+      1497,
+      2185
+    ],
+    "category": "Text",
+    "text": "Xét đồ thị nhận được trong Luyên tập 1. Có catch đỉnh nào của đồ thị này mà không có cạnh nào nối chúng không?"
+  },
+  {
+    "bbox": [
+      93,
+      2205,
+      135,
+      2239
+    ],
+    "category": "Page-footer",
+    "text": "36"
+  }
+]

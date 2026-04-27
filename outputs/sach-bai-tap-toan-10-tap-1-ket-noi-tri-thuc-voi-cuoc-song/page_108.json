@@ -1,0 +1,230 @@
+[
+  {
+    "bbox": [
+      185,
+      182,
+      1486,
+      383
+    ],
+    "category": "Text",
+    "text": "Do $A$ ở vị trí cân bằng nên hai lực $\\overrightarrow{F}$ và $\\overrightarrow{F_3}$ có cùng cường độ và ngược hướng, tức là các vecto $\\overrightarrow{AD}$ và $\\overrightarrow{AE}$ đối nhau. Byi vậy, cường độ của lực $\\overrightarrow{F_3}$ bằng $|\\overrightarrow{F_3}| = |\\overrightarrow{F}| = AE = 6$ (N)."
+  },
+  {
+    "bbox": [
+      181,
+      472,
+      1292,
+      544
+    ],
+    "category": "Section-header",
+    "text": "Bài 9 TÍCH CỦA MỘT VECTƠ VỚI MỘT SỐ"
+  },
+  {
+    "bbox": [
+      138,
+      598,
+      813,
+      695
+    ],
+    "category": "List-item",
+    "text": "4.13. Do $D, E$ theo thứ tự là trung điểm của $BC, CA$ (H.4.26), nên"
+  },
+  {
+    "bbox": [
+      192,
+      711,
+      798,
+      799
+    ],
+    "category": "Formula",
+    "text": "$$\n\\overrightarrow{DE} = -\\frac{1}{2}\\overrightarrow{AB} \\quad (1)\n$$"
+  },
+  {
+    "bbox": [
+      192,
+      821,
+      798,
+      875
+    ],
+    "category": "Formula",
+    "text": "$$\n\\overrightarrow{BC} = 2\\overrightarrow{BD} = 2\\overrightarrow{DC}. \\quad (2)\n$$"
+  },
+  {
+    "bbox": [
+      187,
+      887,
+      656,
+      937
+    ],
+    "category": "Text",
+    "text": "Theo quy tắc ba điểm, ta có:"
+  },
+  {
+    "bbox": [
+      192,
+      951,
+      798,
+      1005
+    ],
+    "category": "Formula",
+    "text": "$$\n\\overrightarrow{AB} = \\overrightarrow{AD} + \\overrightarrow{DE} + \\overrightarrow{EB} \\quad (3)\n$$"
+  },
+  {
+    "bbox": [
+      192,
+      1021,
+      798,
+      1075
+    ],
+    "category": "Formula",
+    "text": "$$\n\\overrightarrow{BC} = 2\\overrightarrow{BD} = 2\\overrightarrow{AD} - 2\\overrightarrow{AB} \\quad (4)\n$$"
+  },
+  {
+    "bbox": [
+      192,
+      1097,
+      798,
+      1186
+    ],
+    "category": "Formula",
+    "text": "$$\n\\overrightarrow{CA} = \\overrightarrow{DA} - \\overrightarrow{DC} = -\\overrightarrow{AD} - \\frac{1}{2}\\overrightarrow{BC}. \\quad (5)\n$$"
+  },
+  {
+    "bbox": [
+      187,
+      1210,
+      1272,
+      1300
+    ],
+    "category": "Formula",
+    "text": "$$\n\\text{Từ (1) và (3) suy ra } \\overrightarrow{AB} = \\overrightarrow{AD} - \\frac{1}{2}\\overrightarrow{AB} - \\overrightarrow{BE} \\Rightarrow \\overrightarrow{AB} = \\frac{2}{3}\\overrightarrow{AD} - \\frac{2}{3}\\overrightarrow{BE}.\n$$"
+  },
+  {
+    "bbox": [
+      187,
+      1322,
+      1275,
+      1419
+    ],
+    "category": "Formula",
+    "text": "$$\n\\text{Từ (3) và (4) suy ra } \\overrightarrow{BC} = 2\\overrightarrow{AD} - 2\\left(\\frac{2}{3}\\overrightarrow{AD} - \\frac{2}{3}\\overrightarrow{BE}\\right) = \\frac{2}{3}\\overrightarrow{AD} + \\frac{4}{3}\\overrightarrow{BE}.\n$$"
+  },
+  {
+    "bbox": [
+      187,
+      1443,
+      1275,
+      1540
+    ],
+    "category": "Formula",
+    "text": "$$\n\\text{Từ (4) và (5) suy ra } \\overrightarrow{CA} = -\\overrightarrow{AD} - \\left(\\frac{1}{3}\\overrightarrow{AD} + \\frac{2}{3}\\overrightarrow{BE}\\right) = -\\frac{4}{3}\\overrightarrow{AD} - \\frac{2}{3}\\overrightarrow{BE}.\n$$"
+  },
+  {
+    "bbox": [
+      920,
+      631,
+      1483,
+      1065
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      1124,
+      1104,
+      1275,
+      1139
+    ],
+    "category": "Caption",
+    "text": "Hình 4.26"
+  },
+  {
+    "bbox": [
+      138,
+      1572,
+      1071,
+      1725
+    ],
+    "category": "List-item",
+    "text": "4.14. a) Theo quy tắc hình bình hành, $\\overrightarrow{OA} + \\overrightarrow{OB} = \\overrightarrow{OC}$ với $C$ là định thứ tư của hình bình hành $OACB$ dụng trên hai cạnh $OA, OB$ (H.4.27a)."
+  },
+  {
+    "bbox": [
+      187,
+      1737,
+      1071,
+      1830
+    ],
+    "category": "Text",
+    "text": "Do tam giác $OAB$ vuông cân tại $O$, nên $OACB$ là hình vuông. Khi đó"
+  },
+  {
+    "bbox": [
+      325,
+      1842,
+      880,
+      1902
+    ],
+    "category": "Formula",
+    "text": "$$\n|\\overrightarrow{OC}| = OC = \\sqrt{OA^2 + OB^2} = a\\sqrt{2}.\n$$"
+  },
+  {
+    "bbox": [
+      187,
+      1924,
+      862,
+      1979
+    ],
+    "category": "Text",
+    "text": "b) Theo quy tắc ba điểm, $\\overrightarrow{OA} - \\overrightarrow{OB} = \\overrightarrow{BA}$."
+  },
+  {
+    "bbox": [
+      187,
+      1991,
+      940,
+      2039
+    ],
+    "category": "Text",
+    "text": "Từ đó, do tam giác $OAB$ vuông cân tại $O$, nên"
+  },
+  {
+    "bbox": [
+      325,
+      2051,
+      609,
+      2107
+    ],
+    "category": "Formula",
+    "text": "$$\n|\\overrightarrow{BA}| = AB = a\\sqrt{2}.\n$$"
+  },
+  {
+    "bbox": [
+      1149,
+      1631,
+      1474,
+      1985
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      1228,
+      2011,
+      1397,
+      2046
+    ],
+    "category": "Caption",
+    "text": "Hình 4.27a"
+  },
+  {
+    "bbox": [
+      1424,
+      2197,
+      1486,
+      2230
+    ],
+    "category": "Page-footer",
+    "text": "107"
+  }
+]

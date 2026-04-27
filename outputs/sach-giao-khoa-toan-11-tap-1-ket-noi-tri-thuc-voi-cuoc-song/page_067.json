@@ -1,0 +1,251 @@
+[
+  {
+    "bbox": [
+      150,
+      144,
+      887,
+      206
+    ],
+    "category": "Section-header",
+    "text": "## 4. MỐT CỦA MẪU SỐ LIỆU GHÉP NHÓM"
+  },
+  {
+    "bbox": [
+      107,
+      234,
+      718,
+      278
+    ],
+    "category": "Text",
+    "text": "» **HĐ4.** Với số liệu cho trong L induy tập 1:"
+  },
+  {
+    "bbox": [
+      150,
+      290,
+      1497,
+      376
+    ],
+    "category": "List-item",
+    "text": "a) Có thể tìm được giá trị chính xác cho mốt của mẫu số liệu gốc về thời gian xem ti vi của học sinh không?"
+  },
+  {
+    "bbox": [
+      150,
+      383,
+      1487,
+      429
+    ],
+    "category": "List-item",
+    "text": "b) Mốt thuộc nhóm nào là hợp lí nhất? Nên lấy số nào trong nhóm để ước lượng cho mốt?"
+  },
+  {
+    "bbox": [
+      150,
+      440,
+      872,
+      484
+    ],
+    "category": "Text",
+    "text": "Cho mẫu số liệu ghép nhóm như trong Bảng 3.2."
+  },
+  {
+    "bbox": [
+      168,
+      526,
+      1242,
+      570
+    ],
+    "category": "Text",
+    "text": "Để tìm mốt của mẫu số liệu ghép nhóm, ta thực hiện theo các bước sau:"
+  },
+  {
+    "bbox": [
+      168,
+      582,
+      1478,
+      634
+    ],
+    "category": "Text",
+    "text": "Bước 1. Xác định nhóm có tần số lớn nhất (gọi là nhóm chứa mốt), giả sử là nhóm $j: [a_j, a_{j+1})$."
+  },
+  {
+    "bbox": [
+      168,
+      639,
+      1166,
+      737
+    ],
+    "category": "Text",
+    "text": "Bước 2. Mốt được xác định là: $M_0 = a_j + \\frac{m_j - m_{j-1}}{(m_j - m_{j-1}) + (m_j - m_{j+1})} \\cdot h$"
+  },
+  {
+    "bbox": [
+      168,
+      747,
+      1376,
+      797
+    ],
+    "category": "Text",
+    "text": "trong đó $m_j$ là tần số của nhóm $j$ (quy ước $m_0 = m_{k+1} = 0$) và $h$ là độ dài của nhóm."
+  },
+  {
+    "bbox": [
+      150,
+      836,
+      813,
+      993
+    ],
+    "category": "Text",
+    "text": "Lưu ý. Người ta chỉ định nghĩa mốt cho mẫu ghép nhóm có độ dài các nhóm bằng nhau. Một mẫu có thể không có mốt hoặc có nhiều hơn một mốt."
+  },
+  {
+    "bbox": [
+      895,
+      853,
+      1467,
+      929
+    ],
+    "category": "Text",
+    "text": "Khi tần số của các nhóm số liệu bằng nhau thì mẫu số liệu ghép nhóm không có mốt."
+  },
+  {
+    "bbox": [
+      1183,
+      942,
+      1447,
+      1140
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      107,
+      1159,
+      1413,
+      1203
+    ],
+    "category": "Text",
+    "text": "» **Ví dụ 4.** Bảng số liệu ghép nhóm sau cho biết chiều cao (cm) của 50 học sinh lớp 11A."
+  },
+  {
+    "bbox": [
+      150,
+      1228,
+      1497,
+      1345
+    ],
+    "category": "Table",
+    "text": "<table><tr><td>Khoảng chiều cao (cm)</td><td>[145; 150)</td><td>[150; 155)</td><td>[155; 160)</td><td>[160; 165)</td><td>[165; 170)</td></tr><tr><td>Số học sinh</td><td>7</td><td>14</td><td>10</td><td>10</td><td>9</td></tr></table>"
+  },
+  {
+    "bbox": [
+      150,
+      1372,
+      1343,
+      1416
+    ],
+    "category": "Text",
+    "text": "Tính mốt của mẫu số liệu ghép nhóm này. Có thể kết luận gì từ giá trị tính được?"
+  },
+  {
+    "bbox": [
+      150,
+      1431,
+      216,
+      1466
+    ],
+    "category": "Text",
+    "text": "Giải"
+  },
+  {
+    "bbox": [
+      150,
+      1483,
+      1497,
+      1573
+    ],
+    "category": "Text",
+    "text": "Tần số lớn nhất là 14 nên nhóm chứa mốt là nhóm [150; 155). Ta có, $j = 2$, $a_2 = 150$, $m_2 = 14$, $m_1 = 7$, $m_3 = 10$, $h = 5$. Do đó"
+  },
+  {
+    "bbox": [
+      569,
+      1568,
+      1191,
+      1660
+    ],
+    "category": "Formula",
+    "text": "$$\nM_0 = 150 + \\frac{14 - 7}{(14 - 7) + (14 - 10)} \\cdot 5 \\approx 153,18.\n$$"
+  },
+  {
+    "bbox": [
+      150,
+      1670,
+      1013,
+      1714
+    ],
+    "category": "Text",
+    "text": "Số học sinh có chiều cao khoảng 153,18 cm là nhiều nhất."
+  },
+  {
+    "bbox": [
+      107,
+      1728,
+      1437,
+      1772
+    ],
+    "category": "Text",
+    "text": "» **L induy tập 3.** Thời gian (phút) để học sinh hoàn thành một câu hỏi thi được cho như sau:"
+  },
+  {
+    "bbox": [
+      150,
+      1796,
+      1497,
+      1912
+    ],
+    "category": "Table",
+    "text": "<table><tr><td>Thời gian (phút)</td><td>[0,5; 10,5)</td><td>[10,5; 20,5)</td><td>[20,5; 30,5)</td><td>[30,5; 40,5)</td><td>[40,5; 50,5)</td></tr><tr><td>Số học sinh</td><td>2</td><td>10</td><td>6</td><td>4</td><td>3</td></tr></table>"
+  },
+  {
+    "bbox": [
+      150,
+      1930,
+      758,
+      1974
+    ],
+    "category": "Text",
+    "text": "Tìm mốt của mẫu số liệu ghép nhóm này."
+  },
+  {
+    "bbox": [
+      150,
+      1987,
+      1497,
+      2072
+    ],
+    "category": "Text",
+    "text": "Ý nghĩa. Mốt của mẫu số liệu ghép nhóm xấp xỉ cho mốt của mẫu số liệu gốc, nó được dùng để đo xu thế trung tâm của mẫu số liệu."
+  },
+  {
+    "bbox": [
+      107,
+      2086,
+      1497,
+      2169
+    ],
+    "category": "Text",
+    "text": "» **Vận dụng.** Hãy tính các số đặc trưng cho mẫu số liệu trong Bảng 3.1 và giải thích ý nghĩa của các giá trị thu được."
+  },
+  {
+    "bbox": [
+      93,
+      2204,
+      134,
+      2237
+    ],
+    "category": "Page-footer",
+    "text": "66"
+  }
+]

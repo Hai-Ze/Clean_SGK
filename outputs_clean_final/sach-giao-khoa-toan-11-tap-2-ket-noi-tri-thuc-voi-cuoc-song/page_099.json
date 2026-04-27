@@ -1,0 +1,181 @@
+[
+  {
+    "bbox": [
+      148,
+      178,
+      904,
+      226
+    ],
+    "category": "List-item",
+    "text": "9.26. Xét hàm số luỹ thua $y = x^{\\alpha}$ với $\\alpha$ là số thực."
+  },
+  {
+    "bbox": [
+      234,
+      240,
+      820,
+      284
+    ],
+    "category": "List-item",
+    "text": "a) Tim tập xác định của hàm số đã cho."
+  },
+  {
+    "bbox": [
+      234,
+      298,
+      1202,
+      345
+    ],
+    "category": "List-item",
+    "text": "b) Bằng cách viết $y = x^{\\alpha} = e^{\\alpha \\ln x}$, tính đạo hàm của hàm số đã cho."
+  },
+  {
+    "bbox": [
+      148,
+      371,
+      1252,
+      427
+    ],
+    "category": "List-item",
+    "text": "9.27. Cho hàm số $f(x) = \\sqrt{3x+1}$. Đặt $g(x) = f(1) + 4(x^2-1)f'(1)$. Tính $g(2)$."
+  },
+  {
+    "bbox": [
+      148,
+      436,
+      766,
+      518
+    ],
+    "category": "List-item",
+    "text": "9.28. Cho hàm số $f(x) = \\frac{x+1}{x-1}$. Tính $f''(1)$."
+  },
+  {
+    "bbox": [
+      148,
+      528,
+      1337,
+      581
+    ],
+    "category": "List-item",
+    "text": "9.29. Cho hàm số $f(x)$ thoả mãn $f(1) = 2$ và $f'(x) = x^2f(x)$ với mọi $x$. Tính $f''(1)$."
+  },
+  {
+    "bbox": [
+      148,
+      605,
+      1499,
+      695
+    ],
+    "category": "List-item",
+    "text": "9.30. Viết phương trình tiếp tuyến của đồ thị hàm số $y = x^3 + 3x^2 - 1$ tại điểm có hoành độ bằng 1."
+  },
+  {
+    "bbox": [
+      148,
+      722,
+      1499,
+      900
+    ],
+    "category": "List-item",
+    "text": "9.31. Đồ thị của hàm số $y = \\frac{a}{x}$ ($a$ là hằng số dương) là một đường hyperbol. Chứng minh rằng tiếp tuyến tại một điểm bất ki của đường hyperbol đó tạo với các trục toạ độ một tam giác có diện tích không đổi."
+  },
+  {
+    "bbox": [
+      148,
+      913,
+      1499,
+      1045
+    ],
+    "category": "List-item",
+    "text": "9.32. Hình 9.10 biểu diễn đồ thị của ba hàm số. Hàm số thứ nhất là hàm vị trí của một chiếc ô tô, hàm số thứ hai biểu thị vận tốc và hàm số thứ ba biểu thị gia tốc của ô tô đó. Hãy xác định đồ thị của mỗi hàm số này và giải thích."
+  },
+  {
+    "bbox": [
+      682,
+      1075,
+      1117,
+      1374
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      833,
+      1397,
+      969,
+      1430
+    ],
+    "category": "Caption",
+    "text": "Hình 9.10"
+  },
+  {
+    "bbox": [
+      148,
+      1468,
+      1499,
+      1559
+    ],
+    "category": "List-item",
+    "text": "9.33. Vị trí của một vật chuyển động thẳng được cho bởi phương trình: $s = f(t) = t^3 - 6t^2 + 9t$, trong đó $t$ tính bằng giây và $s$ tính bằng mét."
+  },
+  {
+    "bbox": [
+      234,
+      1573,
+      1163,
+      1619
+    ],
+    "category": "List-item",
+    "text": "a) Tính vận tốc của vật tại các thời điểm $t = 2$ giây và $t = 4$ giây."
+  },
+  {
+    "bbox": [
+      234,
+      1633,
+      860,
+      1678
+    ],
+    "category": "List-item",
+    "text": "b) Ati những thời điểm nào vật đứng yên?"
+  },
+  {
+    "bbox": [
+      234,
+      1691,
+      897,
+      1737
+    ],
+    "category": "List-item",
+    "text": "c) Tim gia tốc của vật tại thời điểm $t = 4$ giây."
+  },
+  {
+    "bbox": [
+      234,
+      1751,
+      1122,
+      1796
+    ],
+    "category": "List-item",
+    "text": "d) Tính tổng quăng đường vật đi được trong 5 giây đâu tiên."
+  },
+  {
+    "bbox": [
+      234,
+      1810,
+      1227,
+      1856
+    ],
+    "category": "List-item",
+    "text": "e) Trong 5 giây đâu tiên, khi nào vật tăng tốc, khi nào vật giảm tốc?"
+  },
+  {
+    "bbox": [
+      93,
+      2205,
+      134,
+      2238
+    ],
+    "category": "Page-footer",
+    "text": "98"
+  }
+]

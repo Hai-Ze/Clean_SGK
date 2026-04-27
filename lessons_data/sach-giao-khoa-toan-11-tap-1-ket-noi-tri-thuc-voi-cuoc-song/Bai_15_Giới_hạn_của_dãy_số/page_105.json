@@ -1,0 +1,212 @@
+[
+  {
+    "bbox": [
+      148,
+      151,
+      802,
+      462
+    ],
+    "category": "Section-header",
+    "text": "## CHƯƠNG V GIỚI HẠN. HÀM SỐ LIÊN TỤC"
+  },
+  {
+    "bbox": [
+      148,
+      569,
+      1008,
+      816
+    ],
+    "category": "Text",
+    "text": "Chương này trình bày khái niệm giới hạn của dãy số, của hàm số và một số định lí, quy tắc tìm giới hạn. chúng là cơ sở cho việc nghiên cứu các nội dung khác của giải tích và cho phép giải quyết nhiều bài toán của khoa học và thực tiễn. Khái niệm hàm số liên tục và một vài tính chất đơn giản của chúng được trình bày ở phần cuối chương."
+  },
+  {
+    "bbox": [
+      1056,
+      381,
+      1520,
+      806
+    ],
+    "category": "Picture",
+    "text": ""
+  },
+  {
+    "bbox": [
+      124,
+      889,
+      321,
+      986
+    ],
+    "category": "Section-header",
+    "text": "###Board 15"
+  },
+  {
+    "bbox": [
+      522,
+      922,
+      1130,
+      998
+    ],
+    "category": "Section-header",
+    "text": "GIỚI HẠN CỦA DÃY SỐ"
+  },
+  {
+    "bbox": [
+      188,
+      1116,
+      406,
+      1164
+    ],
+    "category": "Section-header",
+    "text": "THUẬT NGỮ"
+  },
+  {
+    "bbox": [
+      188,
+      1169,
+      487,
+      1207
+    ],
+    "category": "List-item",
+    "text": "- giới hạn của dãy số"
+  },
+  {
+    "bbox": [
+      188,
+      1216,
+      531,
+      1252
+    ],
+    "category": "List-item",
+    "text": "- Các phép toán giới hạn"
+  },
+  {
+    "bbox": [
+      188,
+      1256,
+      527,
+      1293
+    ],
+    "category": "List-item",
+    "text": "- Cấp số nhân lùi vô hạn"
+  },
+  {
+    "bbox": [
+      188,
+      1299,
+      533,
+      1371
+    ],
+    "category": "List-item",
+    "text": "- Tổng của cấp số nhân lùi vô hạn"
+  },
+  {
+    "bbox": [
+      573,
+      1116,
+      933,
+      1164
+    ],
+    "category": "Section-header",
+    "text": "KIẾN THỨC, KĨ NĂNG"
+  },
+  {
+    "bbox": [
+      573,
+      1169,
+      1146,
+      1207
+    ],
+    "category": "List-item",
+    "text": "- nhận biết khái niệm giới hạn của dãy số."
+  },
+  {
+    "bbox": [
+      573,
+      1216,
+      1055,
+      1252
+    ],
+    "category": "List-item",
+    "text": "- giải thích một số giới hạn cơ bản."
+  },
+  {
+    "bbox": [
+      573,
+      1256,
+      1452,
+      1328
+    ],
+    "category": "List-item",
+    "text": "- Vận dụng các phép toán giới hạn để tìm giới hạn của một số dãy số đơn giản."
+  },
+  {
+    "bbox": [
+      573,
+      1333,
+      1452,
+      1442
+    ],
+    "category": "List-item",
+    "text": "- Tính tổng của một cấp số nhân lùi vô hạn và vận dụng được kết quả đó để giải quyết một số tình huống thực tiễn giả định hoặc liên quan đến thực tiễn."
+  },
+  {
+    "bbox": [
+      148,
+      1489,
+      1498,
+      1653
+    ],
+    "category": "Text",
+    "text": "Nghịch lí Zeno. Achilles (A-sin, một nhân vật trong thần thoại Hy Lạp, được mô tả là có thể chạy nhanh như gun) interpretations theo một con rùa trên một đường thẳng. Vị trí xuất phát của Achilles là $A_1$, cách vị trí xuất phát $R_1$ của rùa một quăng đường có chiều dài là $a$ (H.5.1). Zeno lí luận rằng, mặc dù chạy nhanh hơn nhưng Achilles không bao giờ interpretations rùa."
+  },
+  {
+    "bbox": [
+      166,
+      1680,
+      1431,
+      1802
+    ],
+    "category": "Picture",
+    "text": ""
+  },
+  {
+    "bbox": [
+      765,
+      1815,
+      882,
+      1847
+    ],
+    "category": "Caption",
+    "text": "Hình 5.1"
+  },
+  {
+    "bbox": [
+      148,
+      1868,
+      1498,
+      1995
+    ],
+    "category": "Text",
+    "text": "Thật vậy, trước tiên Achilles phải đến được vị trí $A_2 = R_1$ và trong khoảng thời gian này, rùa đã di chuyển đến vị trí $R_2$. Sau đó, Achilles phải đến được vị trí $A_3 = R_2$, lúc này rùa đã di chuyển đến vị trí $R_3, \\dots$. Cứ như vậy, Achilles không bao giờ interpretations rùa."
+  },
+  {
+    "bbox": [
+      148,
+      2005,
+      1498,
+      2170
+    ],
+    "category": "Text",
+    "text": "Zeno (490 – 429 trước Công nguyên) là một triết gia Hy Lạp, đến từ thành phố Elea (miền nam nước Ý ngày nay). Trong số các nghịch lí của Zeno, nghịch lí Achilles interpretations rùa được coi là đã thúc đẩy sự hình thành khái niệm giới hạn, một công cụ thiết yếu của toán học, được sử dụng để nghiên cứu các quá trình liên quan đến sự vô hạn."
+  },
+  {
+    "bbox": [
+      87,
+      2204,
+      142,
+      2239
+    ],
+    "category": "Page-footer",
+    "text": "104"
+  }
+]

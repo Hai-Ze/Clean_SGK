@@ -1,0 +1,212 @@
+[
+  {
+    "bbox": [
+      138,
+      178,
+      892,
+      226
+    ],
+    "category": "Text",
+    "text": "b) Tính tích vô hướng của các cặp vecto sau:"
+  },
+  {
+    "bbox": [
+      305,
+      242,
+      1312,
+      294
+    ],
+    "category": "Text",
+    "text": "$\\overline{AB}$ và $\\overline{AC}$, $\\overline{AB}$ và $\\overline{BC}$, $\\overline{OA}$ và $\\overline{OB}$, $\\overline{OA}$ và $\\overline{BC}$, $\\overline{OB}$ và $\\overline{CB}$."
+  },
+  {
+    "bbox": [
+      141,
+      317,
+      217,
+      354
+    ],
+    "category": "Text",
+    "text": "Giải"
+  },
+  {
+    "bbox": [
+      138,
+      374,
+      1085,
+      428
+    ],
+    "category": "Text",
+    "text": "a) Do tam giác $ABC$ đều, nên $\\widehat{CAB} = \\widehat{ABC} = \\widehat{BCA} = 60^\\circ$."
+  },
+  {
+    "bbox": [
+      186,
+      445,
+      701,
+      503
+    ],
+    "category": "Formula",
+    "text": "$$ \\text{Suy ra } (\\overline{AB}; \\overline{AC}) = \\widehat{CAB} = 60^\\circ. $$"
+  },
+  {
+    "bbox": [
+      186,
+      520,
+      1487,
+      625
+    ],
+    "category": "Text",
+    "text": "Gọi $D$ là điểm đối xứng với $B$ qua $CA$ (H.4.13). Khi đó tứ giác $ABCD$ là một hình thoi, do đó $\\overline{AD} = \\overline{BC}$ và $\\widehat{BAD} = 180^\\circ - \\widehat{ABC} = 120^\\circ$."
+  },
+  {
+    "bbox": [
+      186,
+      647,
+      902,
+      703
+    ],
+    "category": "Formula",
+    "text": "$$ \\text{Suy ra } (\\overline{AB}; \\overline{BC}) = (\\overline{AB}; \\overline{AD}) = \\widehat{BAD} = 120^\\circ. $$"
+  },
+  {
+    "bbox": [
+      186,
+      722,
+      791,
+      1027
+    ],
+    "category": "Text",
+    "text": "Gọi $M$ là trung điểm của $BC$ và $N$ là trung điểm của $OA$, $P$ là điểm đối xứng với $M$ qua $C$. Khi đó, do $O$ là tâm của tam giác đều $ABC$, nên $A, N, O, M$ thẳng hàng, $AM \\perp BC$, $\\widehat{MN} = \\overline{OA}$ và $\\overline{MP} = \\overline{BC}$."
+  },
+  {
+    "bbox": [
+      186,
+      1047,
+      770,
+      1103
+    ],
+    "category": "Formula",
+    "text": "$$ \\text{Suy ra } (\\overline{OA}; \\overline{BC}) = (\\widehat{MN}; \\overline{MP}) = 90^\\circ. $$"
+  },
+  {
+    "bbox": [
+      186,
+      1120,
+      783,
+      1273
+    ],
+    "category": "Text",
+    "text": "Lấy điểm $Q$ đối xứng với $O$ qua $M$. Khi đó tứ giác $BOCQ$ là một hình thoi, có $\\widehat{OCQ} = 60^\\circ$."
+  },
+  {
+    "bbox": [
+      186,
+      1299,
+      885,
+      1357
+    ],
+    "category": "Formula",
+    "text": "$$ \\text{Suy ra } (\\overline{OB}; \\overline{CB}) = (\\overline{CQ}; \\overline{CB}) = \\widehat{BCQ} = 30^\\circ. $$"
+  },
+  {
+    "bbox": [
+      1124,
+      1299,
+      1276,
+      1335
+    ],
+    "category": "Caption",
+    "text": "Hình 4.13"
+  },
+  {
+    "bbox": [
+      811,
+      718,
+      1490,
+      1265
+    ],
+    "category": "Picture",
+    "text": ""
+  },
+  {
+    "bbox": [
+      138,
+      1373,
+      1169,
+      1498
+    ],
+    "category": "Text",
+    "text": "b) Do $AM \\perp BC$ nên $AM = \\sqrt{AB^2 - BM^2} = \\sqrt{1^2 - (\\frac{1}{2})^2} = \\frac{\\sqrt{3}}{2}$."
+  },
+  {
+    "bbox": [
+      186,
+      1511,
+      1471,
+      1614
+    ],
+    "category": "Text",
+    "text": "Do $O$ là tâm của tam giác đều $ABC$, nên $|\\overline{OA}| = |\\overline{OB}| = OA = \\frac{2}{3}AM = \\frac{2}{3} \\cdot \\frac{\\sqrt{3}}{2} = \\frac{\\sqrt{3}}{3}$."
+  },
+  {
+    "bbox": [
+      186,
+      1631,
+      1220,
+      1721
+    ],
+    "category": "Formula",
+    "text": "$$ \\text{Suy ra } \\overline{AB} \\cdot \\overline{AC} = |\\overline{AB}| \\cdot |\\overline{AC}| \\cdot \\cos(\\overline{AB}; \\overline{AC}) = 1 \\cdot 1 \\cdot \\cos 60^\\circ = \\frac{1}{2}; $$"
+  },
+  {
+    "bbox": [
+      309,
+      1734,
+      1255,
+      1825
+    ],
+    "category": "Formula",
+    "text": "$$ \\overline{AB} \\cdot \\overline{BC} = |\\overline{AB}| \\cdot |\\overline{BC}| \\cdot \\cos(\\overline{AB}; \\overline{BC}) = 1 \\cdot 1 \\cdot \\cos 120^\\circ = -\\frac{1}{2}; $$"
+  },
+  {
+    "bbox": [
+      309,
+      1821,
+      1338,
+      1923
+    ],
+    "category": "Formula",
+    "text": "$$ \\overline{OA} \\cdot \\overline{OB} = |\\overline{OA}| \\cdot |\\overline{OB}| \\cdot \\cos(\\overline{OA}; \\overline{OB}) = \\frac{\\sqrt{3}}{3} \\cdot \\frac{\\sqrt{3}}{3} \\cdot \\cos 120^\\circ = -\\frac{1}{6}; $$"
+  },
+  {
+    "bbox": [
+      309,
+      1921,
+      1242,
+      2022
+    ],
+    "category": "Formula",
+    "text": "$$ \\overline{OA} \\cdot \\overline{BC} = |\\overline{OA}| \\cdot |\\overline{BC}| \\cdot \\cos(\\overline{OA}; \\overline{BC}) = \\frac{\\sqrt{3}}{3} \\cdot 1 \\cdot \\cos 90^\\circ = 0; $$"
+  },
+  {
+    "bbox": [
+      309,
+      2022,
+      1244,
+      2123
+    ],
+    "category": "Formula",
+    "text": "$$ \\overline{OB} \\cdot \\overline{CB} = |\\overline{OB}| \\cdot |\\overline{CB}| \\cdot \\cos(\\overline{OB}; \\overline{CB}) = \\frac{\\sqrt{3}}{3} \\cdot 1 \\cdot \\cos 30^\\circ = \\frac{1}{2}. $$"
+  },
+  {
+    "bbox": [
+      1440,
+      2197,
+      1481,
+      2230
+    ],
+    "category": "Page-footer",
+    "text": "61"
+  }
+]

@@ -1,0 +1,162 @@
+[
+  {
+    "bbox": [
+      201,
+      178,
+      765,
+      519
+    ],
+    "category": "Picture",
+    "text": ""
+  },
+  {
+    "bbox": [
+      385,
+      528,
+      542,
+      563
+    ],
+    "category": "Caption",
+    "text": "Hình 6.17"
+  },
+  {
+    "bbox": [
+      1003,
+      179,
+      1391,
+      528
+    ],
+    "category": "Picture",
+    "text": ""
+  },
+  {
+    "bbox": [
+      1105,
+      531,
+      1259,
+      565
+    ],
+    "category": "Caption",
+    "text": "Hình 6.18"
+  },
+  {
+    "bbox": [
+      201,
+      587,
+      826,
+      638
+    ],
+    "category": "Text",
+    "text": "b) (H.6.18) Đồ thị của hàm số $y = 3x^2$:"
+  },
+  {
+    "bbox": [
+      201,
+      664,
+      1444,
+      780
+    ],
+    "category": "Text",
+    "text": "Tập giá trị của hàm số là $[0; +\\infty)$. Hàm số nghịch biến trên khoảng $(-\\infty; 0)$ và đồng biến trên khoảng $(0; +\\infty)$."
+  },
+  {
+    "bbox": [
+      201,
+      801,
+      685,
+      850
+    ],
+    "category": "Text",
+    "text": "c) (H.6.19) Đồ thị của hàm số"
+  },
+  {
+    "bbox": [
+      207,
+      870,
+      566,
+      982
+    ],
+    "category": "Formula",
+    "text": "$$ y = \\begin{cases} x^2 & \\text{nếu } x \\ge 0 \\\\ -x - 1 & \\text{nếu } x < 0. \\end{cases} $$"
+  },
+  {
+    "bbox": [
+      201,
+      1002,
+      1453,
+      1108
+    ],
+    "category": "Text",
+    "text": "Trong half khoảng $[0; +\\infty)$, đồ thị của hàm số đã cho trùng với đồ thị của hàm số $y = x^2$."
+  },
+  {
+    "bbox": [
+      201,
+      1129,
+      1453,
+      1229
+    ],
+    "category": "Text",
+    "text": "Trong khoảng $(-\\infty; 0)$, đồ thị của hàm số đã cho trùng với đồ thị của hàm số $y = -x - 1$."
+  },
+  {
+    "bbox": [
+      608,
+      1255,
+      1042,
+      1585
+    ],
+    "category": "Picture",
+    "text": ""
+  },
+  {
+    "bbox": [
+      735,
+      1607,
+      888,
+      1642
+    ],
+    "category": "Caption",
+    "text": "Hình 6.19"
+  },
+  {
+    "bbox": [
+      201,
+      1670,
+      1444,
+      1783
+    ],
+    "category": "Text",
+    "text": "Tập giá trị của hàm số là $(-1; +\\infty)$. Hàm số đồng biến trên khoảng $(0; +\\infty)$ và nghịch biến trên khoảng $(-\\infty; 0)$."
+  },
+  {
+    "bbox": [
+      137,
+      1827,
+      465,
+      1915
+    ],
+    "category": "Formula",
+    "text": "$$ 6.7. \\text{ a) } F = \\frac{9}{5}C + 32. $$"
+  },
+  {
+    "bbox": [
+      201,
+      1942,
+      1474,
+      2067
+    ],
+    "category": "Table",
+    "text": "<table><tr><td>C (Celsius)</td><td>-10</td><td>0</td><td>10</td><td>20</td><td>30</td><td>40</td></tr><tr><td>F(Fahrenheit)</td><td>14</td><td>32</td><td>50</td><td>68</td><td>86</td><td>104</td></tr></table>"
+  },
+  {
+    "bbox": [
+      1414,
+      2157,
+      1453,
+      2189
+    ],
+    "category": "Page-footer",
+    "text": "75"
+  }
+]

@@ -1,0 +1,212 @@
+[
+  {
+    "bbox": [
+      491,
+      145,
+      935,
+      214
+    ],
+    "category": "Formula",
+    "text": "$$\n\\cos x = 0 \\Leftrightarrow x = \\frac{\\pi}{2} + k\\pi (k \\in \\mathbb{Z}).\n$$"
+  },
+  {
+    "bbox": [
+      165,
+      223,
+      1015,
+      324
+    ],
+    "category": "Text",
+    "text": "b) Điều kiện $\\sin x \\ge 0$. Vì $0 \\le \\sqrt{\\sin x} \\le 1$ nên $0 \\le 2\\sqrt{\\sin x} \\le 2$,\ndo đó $1 \\le 2\\sqrt{\\sin x} + 1 \\le 3$ với mọi $x$ thoả mãn $0 \\le \\sin x \\le 1$."
+  },
+  {
+    "bbox": [
+      165,
+      335,
+      1032,
+      377
+    ],
+    "category": "Text",
+    "text": "Vậy giá trị lớn nhất của hàm số là 3, đạt được khi $\\sin x = 1$ hay"
+  },
+  {
+    "bbox": [
+      573,
+      393,
+      856,
+      459
+    ],
+    "category": "Formula",
+    "text": "$$\nx = \\frac{\\pi}{2} + k2\\pi (k \\in \\mathbb{Z}).\n$$"
+  },
+  {
+    "bbox": [
+      165,
+      467,
+      1208,
+      508
+    ],
+    "category": "Text",
+    "text": "Giá trị nhỏ nhất của hàm số là 1, đạt được khi $\\sin x = 0$ hay $x = k\\pi (k \\in \\mathbb{Z})$."
+  },
+  {
+    "bbox": [
+      165,
+      522,
+      1183,
+      597
+    ],
+    "category": "Formula",
+    "text": "$$\n\\text{c) Ta có } y = 3\\cos^2 x + 4\\cos 2x = 3 \\cdot \\frac{1 + \\cos 2x}{2} + 4\\cos 2x = \\frac{3}{2} + \\frac{11}{2}\\cos 2x.\n$$"
+  },
+  {
+    "bbox": [
+      165,
+      611,
+      791,
+      685
+    ],
+    "category": "Formula",
+    "text": "$$\n\\text{Vì } -1 \\le \\cos 2x \\le 1 \\text{ nên } -\\frac{11}{2} \\le \\frac{11}{2}\\cos 2x \\le \\frac{11}{2},\n$$"
+  },
+  {
+    "bbox": [
+      165,
+      698,
+      1035,
+      773
+    ],
+    "category": "Formula",
+    "text": "$$\n\\text{do đó } -4 = \\frac{3}{2} - \\frac{11}{2} \\le \\frac{3}{2} + \\frac{11}{2}\\cos 2x \\le \\frac{3}{2} + \\frac{11}{2} = 7 \\text{ với mọi } x \\in \\mathbb{R}.\n$$"
+  },
+  {
+    "bbox": [
+      165,
+      779,
+      845,
+      820
+    ],
+    "category": "Text",
+    "text": "Vậy giá trị lớn nhất của hàm số là 7, đạt được khi"
+  },
+  {
+    "bbox": [
+      428,
+      824,
+      1002,
+      861
+    ],
+    "category": "Formula",
+    "text": "$$\n\\cos 2x = 1 \\Leftrightarrow 2x = k2\\pi \\Leftrightarrow x = k\\pi (k \\in \\mathbb{Z})\n$$"
+  },
+  {
+    "bbox": [
+      165,
+      870,
+      850,
+      911
+    ],
+    "category": "Text",
+    "text": "và giá trị nhỏ nhất của hàm số là -4, đạt được khi"
+  },
+  {
+    "bbox": [
+      361,
+      925,
+      1068,
+      993
+    ],
+    "category": "Formula",
+    "text": "$$\n\\cos 2x = -1 \\Leftrightarrow 2x = \\pi + k2\\pi \\Leftrightarrow x = \\frac{\\pi}{2} + k\\pi (k \\in \\mathbb{Z}).\n$$"
+  },
+  {
+    "bbox": [
+      165,
+      1001,
+      761,
+      1082
+    ],
+    "category": "Formula",
+    "text": "$$\n\\text{d) Ta có } y = \\sin x + \\cos x = \\sqrt{2} \\sin \\left( x + \\frac{\\pi}{4} \\right).\n$$"
+  },
+  {
+    "bbox": [
+      165,
+      1096,
+      1142,
+      1177
+    ],
+    "category": "Formula",
+    "text": "$$\n\\text{Vì } -1 \\le \\sin \\left( x + \\frac{\\pi}{4} \\right) \\le 1 \\text{ nên } -\\sqrt{2} \\le \\sqrt{2} \\sin \\left( x + \\frac{\\pi}{4} \\right) \\le \\sqrt{2}, \\text{ với mọi } x \\in \\mathbb{R}.\n$$"
+  },
+  {
+    "bbox": [
+      165,
+      1188,
+      1088,
+      1268
+    ],
+    "category": "Formula",
+    "text": "$$\n\\text{Vậy giá trị lớn nhất của hàm số là } \\sqrt{2}, \\text{ đạt được khi } \\sin \\left( x + \\frac{\\pi}{4} \\right) = 1\n$$"
+  },
+  {
+    "bbox": [
+      332,
+      1283,
+      961,
+      1351
+    ],
+    "category": "Formula",
+    "text": "$$\n\\Leftrightarrow x + \\frac{\\pi}{4} = \\frac{\\pi}{2} + k2\\pi \\text{ hay } x = \\frac{\\pi}{4} + k2\\pi (k \\in \\mathbb{Z}).\n$$"
+  },
+  {
+    "bbox": [
+      165,
+      1360,
+      1078,
+      1441
+    ],
+    "category": "Formula",
+    "text": "$$\n\\text{Giá trị nhỏ nhất của hàm số là } -\\sqrt{2}, \\text{ đạt được khi } \\sin \\left( x + \\frac{\\pi}{4} \\right) = -1\n$$"
+  },
+  {
+    "bbox": [
+      332,
+      1456,
+      1012,
+      1529
+    ],
+    "category": "Formula",
+    "text": "$$\n\\Leftrightarrow x + \\frac{\\pi}{4} = -\\frac{\\pi}{2} + k2\\pi \\text{ hay } x = -\\frac{3\\pi}{4} + k2\\pi (k \\in \\mathbb{Z}).\n$$"
+  },
+  {
+    "bbox": [
+      129,
+      1538,
+      1264,
+      1653
+    ],
+    "category": "List-item",
+    "text": "1.18. a) Tập xác định của hàm số là $D = \\mathbb{R} \\setminus \\{0\\}$. Nếu kí hiệu $f(x) = \\frac{\\cos 2x}{x^3}$ thì với mọi $x \\in D$, ta có"
+  },
+  {
+    "bbox": [
+      382,
+      1659,
+      1051,
+      1742
+    ],
+    "category": "Formula",
+    "text": "$$\n-x \\in D \\text{ và } f(-x) = \\frac{\\cos 2(-x)}{(-x)^3} = -\\frac{\\cos 2x}{x^3} = -f(x).\n$$"
+  },
+  {
+    "bbox": [
+      129,
+      1823,
+      162,
+      1849
+    ],
+    "category": "Page-footer",
+    "text": "96"
+  }
+]

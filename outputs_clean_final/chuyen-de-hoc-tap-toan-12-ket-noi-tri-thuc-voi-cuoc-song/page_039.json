@@ -1,0 +1,220 @@
+[
+  {
+    "bbox": [
+      151,
+      149,
+      249,
+      185
+    ],
+    "category": "Text",
+    "text": "Khi đó"
+  },
+  {
+    "bbox": [
+      427,
+      179,
+      1217,
+      281
+    ],
+    "category": "Formula",
+    "text": "$$ T'(x) = \\frac{x}{5\\sqrt{4+x^2}} - \\frac{1}{5} = \\frac{1}{5}\\left(\\frac{x}{\\sqrt{4+x^2}} - 1\\right) < 0, \\forall x \\in [0; 6]. $$"
+  },
+  {
+    "bbox": [
+      151,
+      308,
+      1499,
+      474
+    ],
+    "category": "Text",
+    "text": "Hàm số $T(x)$ nghịch biến trên đoạn $[0; 6]$ nên giá trị nhỏ nhất của $T(x)$ đạt được khi $x = 6$, tức là khi $Q$ trùng $B$. vậy nếu chiếc truyền được gắn thêm động cơ và chạy với vận tốc 5 km/h thì anh ấy có thể lựa chọn quăng đường đi ngắn nhất là $AB$, tức là đi truyền thẳng từ $A$ về $B$."
+  },
+  {
+    "bbox": [
+      107,
+      491,
+      1499,
+      595
+    ],
+    "category": "Text",
+    "text": "L indun tập 1. Một vật được ném từ mặt đất lên trời xiên góc $\\alpha$ so với phương nằm ngang với vận tốc ban đâu $v_0 = 9$ m/s (H.2.10). Khi đó quỹ đạo chuyển động của vật tuân theo phương"
+  },
+  {
+    "bbox": [
+      151,
+      606,
+      1066,
+      859
+    ],
+    "category": "Text",
+    "text": "trình $y = \\frac{-g}{2v_0^2\\cos^2\\alpha}x^2 + x\\tan\\alpha$, ở đó $x$ (mét) là khoảng cách vật bay được theo phương ngang từ điểm ném, $y$ (mét) là độ cao so với mặt đất của vật trong quá trình bay, $g$ là gia tốc trọng trường (theo Vật lí đại cương, Nhà xuất bản Giáo dục Việt Nam, 2016)."
+  },
+  {
+    "bbox": [
+      151,
+      875,
+      1066,
+      1004
+    ],
+    "category": "List-item",
+    "text": "a) Tính độ cao nhất của vật trên quỹ đạo và xác định thời điểm mà vật đạt được độ cao đó (giả sử gia tốc trọng trường là $g = 9,8$ m/s²)."
+  },
+  {
+    "bbox": [
+      151,
+      1019,
+      1062,
+      1064
+    ],
+    "category": "List-item",
+    "text": "b) Xác định góc ném $\\alpha$ để tầm ném xa của vật đạt giá trị lớn nhất."
+  },
+  {
+    "bbox": [
+      1113,
+      599,
+      1515,
+      1008
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      1258,
+      1064,
+      1379,
+      1093
+    ],
+    "category": "Caption",
+    "text": "Hình 2.10"
+  },
+  {
+    "bbox": [
+      107,
+      1086,
+      692,
+      1130
+    ],
+    "category": "Text",
+    "text": "Ví dụ 2. (Định luật phản xạ ánh sáng)"
+  },
+  {
+    "bbox": [
+      151,
+      1144,
+      1499,
+      1316
+    ],
+    "category": "Text",
+    "text": "Xét sự phản xạ ánh sáng trên một gương phẳng: Tia sáng đi từ điểm $A$ đến điểm $P$ trên gương phẳng, sau đó bị phản xạ đến điểm $B$ (H.2.11). Theo nguyên lí Fermat, tia sáng di chuyển sao cho đường truyền $APB$ là ngắn nhất. Chứng minh rằng khi đó góc tới $i$ bằng góc phản xạ $i'$."
+  },
+  {
+    "bbox": [
+      151,
+      1336,
+      217,
+      1371
+    ],
+    "category": "Section-header",
+    "text": "Giải"
+  },
+  {
+    "bbox": [
+      151,
+      1392,
+      1499,
+      1478
+    ],
+    "category": "Text",
+    "text": "Theo nguyên lí Fermat, khi đường truyền $APB$ ngắn nhất thì mặt phẳng ($APB$) vuông góc với mặt phẳng gương."
+  },
+  {
+    "bbox": [
+      151,
+      1493,
+      1499,
+      1623
+    ],
+    "category": "Text",
+    "text": "Mặt phẳng qua $A, B$ và vuông góc với gương phẳng, cắt gương phẳng theo đường thẳng $d$. Gọi hình chiếu của $A, B$ xuống gương phẳng lần lượt là $A', B'$. Đặt $AA' = a, BB' = b$ và $A'B' = c$ không đổi."
+  },
+  {
+    "bbox": [
+      151,
+      1639,
+      919,
+      1721
+    ],
+    "category": "Text",
+    "text": "Giả sử điểm $P$ tuỳ ý trên $d$, nằm trong đoạn $A'B'$ sao cho $A'P = x, 0 \\le x \\le c$."
+  },
+  {
+    "bbox": [
+      151,
+      1741,
+      919,
+      1823
+    ],
+    "category": "Text",
+    "text": "Kí hiệu chiếu dài đường gấp khúc $APB$ là $L(x)$. Từ hình vẽ ta có"
+  },
+  {
+    "bbox": [
+      151,
+      1834,
+      919,
+      1888
+    ],
+    "category": "Formula",
+    "text": "$$ L(x) = AP + PB = \\sqrt{a^2 + x^2} + \\sqrt{b^2 + (c-x)^2}, \\quad 0 \\le x \\le c. $$"
+  },
+  {
+    "bbox": [
+      151,
+      1906,
+      919,
+      2116
+    ],
+    "category": "Text",
+    "text": "Theo nguyên lí Fermat, ánh sáng tuân theo nguyên tắc đường đi ngắn nhất. vậy điểm $P$ thuộc đường thẳng $d$ sao cho chiều dài đường gấp khúc $APB$ (tức là $L(x)$) ngắn nhất. Lấy đạo hàm của hàm số $L(x)$ ta có"
+  },
+  {
+    "bbox": [
+      508,
+      2121,
+      1136,
+      2211
+    ],
+    "category": "Formula",
+    "text": "$$ L'(x) = \\frac{x}{\\sqrt{a^2 + x^2}} - \\frac{c-x}{\\sqrt{b^2 + (c-x)^2}}, \\quad 0 \\le x \\le c. $$"
+  },
+  {
+    "bbox": [
+      933,
+      1598,
+      1569,
+      2025
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      1192,
+      2032,
+      1308,
+      2061
+    ],
+    "category": "Caption",
+    "text": "Hình 2.11"
+  },
+  {
+    "bbox": [
+      1510,
+      2208,
+      1549,
+      2241
+    ],
+    "category": "Page-footer",
+    "text": "37"
+  }
+]

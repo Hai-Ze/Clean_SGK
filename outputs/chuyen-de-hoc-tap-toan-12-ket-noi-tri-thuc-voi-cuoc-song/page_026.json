@@ -1,0 +1,222 @@
+[
+  {
+    "bbox": [
+      150,
+      146,
+      1271,
+      205
+    ],
+    "category": "Section-header",
+    "text": "# 1. GIỚI THIỆU BÀI TOÁN QUY HOẠCH TUYỂN TÍNH HAI BIỂN"
+  },
+  {
+    "bbox": [
+      107,
+      217,
+      1499,
+      300
+    ],
+    "category": "List-item",
+    "text": "»**H01.** Trong bài toán mở đầu, gọi $x$ và $y$ lần lượt là số kilôgam sản phẩm loại I và loại II cần sản xuất."
+  },
+  {
+    "bbox": [
+      150,
+      312,
+      1499,
+      399
+    ],
+    "category": "List-item",
+    "text": "a) Kí hiệu $F(x; y)$ là lợi nhuận của xí nghiệp khi sản xuất $x$ kg sản phẩm loại I và $y$ kg sản phẩm loại II. Viết biểu thức tính $F(x; y)$ theo $x$ và $y$."
+  },
+  {
+    "bbox": [
+      150,
+      404,
+      1497,
+      450
+    ],
+    "category": "List-item",
+    "text": "b) Lập hệ bất phương trình bậc nhất hai ẩn ràng buộc $x$ và $y$ thoả mãn yêu cầu của bài toán."
+  },
+  {
+    "bbox": [
+      150,
+      455,
+      1497,
+      544
+    ],
+    "category": "List-item",
+    "text": "c) Biểu diễn trên mặt phẳng toạ độ để thấy rằng miền nghiệm của hệ bất phương trình tìm được trong ý b là một miền夫 giác. Tìm toạ độ các đỉnh của miền夫 giác này."
+  },
+  {
+    "bbox": [
+      150,
+      549,
+      1499,
+      636
+    ],
+    "category": "List-item",
+    "text": "d) Tính giá trị của $F(x; y)$ tại các đỉnh của miền夫 giác tìm được trong ý b, từ đó dự đoán về mức lợi nhuận cao nhất."
+  },
+  {
+    "bbox": [
+      150,
+      651,
+      807,
+      695
+    ],
+    "category": "Text",
+    "text": "Trong thực tiễn, ta thường gặp bài toán sau:"
+  },
+  {
+    "bbox": [
+      170,
+      715,
+      1482,
+      802
+    ],
+    "category": "Text",
+    "text": "Tìm giá trị lớn nhất (tương ứng, giá trị nhỏ nhất) của biểu thức $F(x; y) = Ax + By$ trên miền nghiệm $S$ của một hệ bất phương trình bậc nhất hai ẩn:"
+  },
+  {
+    "bbox": [
+      714,
+      813,
+      1045,
+      1014
+    ],
+    "category": "Formula",
+    "text": "$$\nS: \\begin{cases} a_1x + b_1y \\le c_1 \\\\ a_2x + b_2y \\le c_2 \\\\ \\dots \\\\ a_nx + b_ny \\le c_n \\end{cases} \\quad (1)\n$$"
+  },
+  {
+    "bbox": [
+      170,
+      1035,
+      1052,
+      1079
+    ],
+    "category": "Text",
+    "text": "ở đó $A, B$ là hai số thực cho trước, không đồng thời bằng 0."
+  },
+  {
+    "bbox": [
+      170,
+      1086,
+      1482,
+      1173
+    ],
+    "category": "Text",
+    "text": "Các bài toán như vậy gọi là bài toán quy hoạch tuyến tính hai biến. Biểu thức $F(x; y)$ ở trên gọi là hàm mục tiêu."
+  },
+  {
+    "bbox": [
+      150,
+      1209,
+      248,
+      1248
+    ],
+    "category": "Section-header",
+    "text": "## Chú ý"
+  },
+  {
+    "bbox": [
+      150,
+      1264,
+      1499,
+      1483
+    ],
+    "category": "List-item",
+    "text": "a) Mỗi bất phương trình trong hệ (1) gọi là một ràng buộc. Nếu $(x_0; y_0)$ là một nghiệm của hệ (1) thì ta nói $(x_0; y_0)$ là một phương án chấp nhận được hoặc phương án khả thi của bài toán. Tập các phương án chấp nhận được còn gọi là miền chấp nhận được. Nếu $F(x; y)$ đạt giá trị lớn nhất (tương ứng, giá trị nhỏ nhất) trên miền nghiệm $S$ tại $(x_0; y_0)$ thì catch $(x_0; y_0)$ gọi là một phương án tối ưu của bài toán và giá trị $F(x_0; y_0)$ gọi là giá trị tối ưu."
+  },
+  {
+    "bbox": [
+      150,
+      1495,
+      1035,
+      1539
+    ],
+    "category": "List-item",
+    "text": "b) Bass toán quy hoạch tuyến tính trên được kí hiệu như sau:"
+  },
+  {
+    "bbox": [
+      653,
+      1558,
+      1099,
+      1598
+    ],
+    "category": "Formula",
+    "text": "$$\nF(x; y) = Ax + By \\rightarrow \\max (\\min)\n$$"
+  },
+  {
+    "bbox": [
+      193,
+      1622,
+      463,
+      1662
+    ],
+    "category": "Text",
+    "text": "với các ràng buộc"
+  },
+  {
+    "bbox": [
+      762,
+      1656,
+      988,
+      1856
+    ],
+    "category": "Formula",
+    "text": "$$\n\\begin{cases} a_1x + b_1y \\le c_1 \\\\ a_2x + b_2y \\le c_2 \\\\ \\dots \\\\ a_nx + b_ny \\le c_n. \\end{cases}\n$$"
+  },
+  {
+    "bbox": [
+      150,
+      1877,
+      1239,
+      1922
+    ],
+    "category": "List-item",
+    "text": "c) Trong hệ (1), một số ràng buộc có thể được viết dưới dạng $ax + by \\ge c$."
+  },
+  {
+    "bbox": [
+      107,
+      1963,
+      1499,
+      2050
+    ],
+    "category": "List-item",
+    "text": "»**Ví dụ 1.** Một công ty sản xuất hai loại thực phẩm X, Y. Nguyên liệu để sản xuất gồm ba loại là bột, đường và dầu thực vật, với lượng dự trữ tương ứng là 15 tấn, 12 tấn, 10 tấn. Để sản xuất:"
+  },
+  {
+    "bbox": [
+      150,
+      2055,
+      1308,
+      2101
+    ],
+    "category": "List-item",
+    "text": "- 1 tấn thực phẩm loại X cần 0,5 tấn bột, 0,5 tấn đường, 0,2 tấn dầu thực vật;"
+  },
+  {
+    "bbox": [
+      150,
+      2106,
+      1308,
+      2152
+    ],
+    "category": "List-item",
+    "text": "- 1 tấn thực phẩm loại Y cần 0,6 tấn bột, 0,3 tấn đường, 0,5 tấn dầu thực vật."
+  },
+  {
+    "bbox": [
+      93,
+      2208,
+      135,
+      2241
+    ],
+    "category": "Page-footer",
+    "text": "24"
+  }
+]

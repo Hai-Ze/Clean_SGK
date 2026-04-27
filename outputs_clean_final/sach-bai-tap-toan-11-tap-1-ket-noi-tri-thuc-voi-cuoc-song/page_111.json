@@ -1,0 +1,132 @@
+[
+  {
+    "bbox": [
+      166,
+      137,
+      285,
+      173
+    ],
+    "category": "Text",
+    "text": "b) Ta có"
+  },
+  {
+    "bbox": [
+      171,
+      182,
+      1161,
+      365
+    ],
+    "category": "Formula",
+    "text": "$$ \\begin{aligned} B &= \\cos\\left(\\frac{\\pi}{6} - x\\right) - \\sin\\left(\\frac{\\pi}{3} + x\\right) \\\\ &= \\cos\\left(\\frac{\\pi}{6} - x\\right) - \\cos\\left[\\frac{\\pi}{2} - \\left(\\frac{\\pi}{3} + x\\right)\\right] = \\cos\\left(\\frac{\\pi}{6} - x\\right) - \\cos\\left(\\frac{\\pi}{6} - x\\right) = 0 \\quad \\forall x. \\end{aligned} $$"
+  },
+  {
+    "bbox": [
+      166,
+      382,
+      1245,
+      558
+    ],
+    "category": "Formula",
+    "text": "$$ \\begin{aligned} \\text{c) Ta có } C &= \\sin^2 x + \\cos\\left(\\frac{\\pi}{3} - x\\right)\\cos\\left(\\frac{\\pi}{3} + x\\right) = \\sin^2 x + \\frac{1}{2}\\left(\\cos\\frac{2\\pi}{3} + \\cos(-2x)\\right) \\\\ &= \\sin^2 x + \\frac{1}{2}\\left(-\\frac{1}{2} + \\cos 2x\\right) = \\sin^2 x + \\frac{1}{2}\\left(-\\frac{1}{2} + \\left(1 - 2\\sin^2 x\\right)\\right) = \\frac{1}{4} \\quad \\forall x. \\end{aligned} $$"
+  },
+  {
+    "bbox": [
+      166,
+      578,
+      1120,
+      765
+    ],
+    "category": "Formula",
+    "text": "$$ \\begin{aligned} \\text{d) Ta có } D &= \\frac{1 - \\cos 2x + \\sin 2x}{1 + \\cos 2x + \\sin 2x} \\cdot \\cot x = \\frac{2 \\sin^2 x + 2 \\sin x \\cos x}{2 \\cos^2 x + 2 \\sin x \\cos x} \\cdot \\cot x \\\\ &= \\frac{2 \\sin x (\\sin x + \\cos x)}{2 \\cos x (\\sin x + \\cos x)} \\cdot \\cot x = \\tan x \\cdot \\cot x = 1 \\quad \\forall x. \\end{aligned} $$"
+  },
+  {
+    "bbox": [
+      129,
+      793,
+      1146,
+      887
+    ],
+    "category": "Formula",
+    "text": "$$ \\begin{aligned} \\text{1.57. a) Ta có } f(t) &= f_1(t) + f_2(t) \\\\ &= C \\sin \\omega t + C \\sin(\\omega t + \\alpha) = C \\sin \\omega t + C(\\sin \\omega t \\cos \\alpha + \\cos \\omega t \\sin \\alpha). \\end{aligned} $$"
+  },
+  {
+    "bbox": [
+      166,
+      903,
+      1058,
+      1001
+    ],
+    "category": "Formula",
+    "text": "$$ \\begin{aligned} \\text{Vậy } f(t) &= C(1 + \\cos \\alpha)\\sin \\omega t + C \\sin \\alpha \\cos \\omega t = A \\sin \\omega t + B \\cos \\omega t \\\\ \\text{với } A &= C(1 + \\cos \\alpha), B = C \\sin \\alpha. \\end{aligned} $$"
+  },
+  {
+    "bbox": [
+      166,
+      1025,
+      586,
+      1091
+    ],
+    "category": "Text",
+    "text": "b) Khi $C = 10$ và $\\alpha = \\frac{\\pi}{3}$, ta có"
+  },
+  {
+    "bbox": [
+      166,
+      1107,
+      1241,
+      1187
+    ],
+    "category": "Formula",
+    "text": "$$ f(t) = 10 \\sin \\omega t + 10 \\sin \\left( \\omega t + \\frac{\\pi}{3} \\right) = 10 \\cdot 2 \\sin \\left( \\omega t + \\frac{\\pi}{6} \\right) \\cos \\frac{\\pi}{6} = 10\\sqrt{3} \\sin \\left( \\omega t + \\frac{\\pi}{6} \\right). $$"
+  },
+  {
+    "bbox": [
+      166,
+      1201,
+      1264,
+      1328
+    ],
+    "category": "Text",
+    "text": "Vậy biên độ và pha ban đâu của sóng âm kết hợp lần lượt là $k = 10\\sqrt{3}$ và $\\varphi = \\frac{\\pi}{6}$."
+  },
+  {
+    "bbox": [
+      129,
+      1354,
+      1264,
+      1476
+    ],
+    "category": "Formula",
+    "text": "$$ \\begin{aligned} \\text{1.58. a) Biểu thức } \\cos\\frac{2x}{x-1} &\\text{ có nghĩa khi } x \\neq 1. \\text{ Vậy tập xác định của hàm số là} \\\\ D &= \\mathbb{R} \\setminus \\{1\\}. \\end{aligned} $$"
+  },
+  {
+    "bbox": [
+      166,
+      1490,
+      1083,
+      1652
+    ],
+    "category": "Formula",
+    "text": "$$ \\begin{aligned} \\text{b) Biểu thức } \\frac{1}{\\cos x - \\cos 3x} &\\text{ có nghĩa khi} \\\\ \\cos x \\neq \\cos 3x &\\Leftrightarrow 3x \\neq \\pm x + k2\\pi \\Leftrightarrow x \\neq k\\frac{\\pi}{2}, (k \\in \\mathbb{Z}). \\end{aligned} $$"
+  },
+  {
+    "bbox": [
+      166,
+      1666,
+      893,
+      1747
+    ],
+    "category": "Formula",
+    "text": "$$ \\text{Vậy tập xác định của hàm số là } D = \\mathbb{R} \\setminus \\left\\{ k\\frac{\\pi}{2} \\mid k \\in \\mathbb{Z} \\right\\}. $$"
+  },
+  {
+    "bbox": [
+      129,
+      1823,
+      178,
+      1850
+    ],
+    "category": "Page-footer",
+    "text": "110"
+  }
+]

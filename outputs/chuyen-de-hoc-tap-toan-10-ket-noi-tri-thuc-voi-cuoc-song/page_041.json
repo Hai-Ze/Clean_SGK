@@ -1,0 +1,257 @@
+[
+  {
+    "bbox": [
+      148,
+      139,
+      602,
+      191
+    ],
+    "category": "Section-header",
+    "text": "# 1. HÌNH DẠNG CỦA ELIP"
+  },
+  {
+    "bbox": [
+      106,
+      218,
+      148,
+      261
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      148,
+      197,
+      1042,
+      285
+    ],
+    "category": "Text",
+    "text": "HĐ1. Cho elip có phương trình chính tắc $\\frac{x^2}{a^2} + \\frac{y^2}{b^2} = 1$ (H.3.1)."
+  },
+  {
+    "bbox": [
+      192,
+      303,
+      893,
+      388
+    ],
+    "category": "List-item",
+    "text": "a) Tìm toạ độ các giao điểm của elip với các trục toạ độ."
+  },
+  {
+    "bbox": [
+      192,
+      404,
+      893,
+      538
+    ],
+    "category": "List-item",
+    "text": "b) Hãy giải thích vì sao, nếu điểm $M(x_0; y_0)$ thuộc elip thì các điểm có toạ độ $(x_0; -y_0)$, $(-x_0; y_0)$, $(-x_0; -y_0)$ cũng thuộc elip."
+  },
+  {
+    "bbox": [
+      192,
+      548,
+      893,
+      632
+    ],
+    "category": "List-item",
+    "text": "c) Với điểm $M(x_0; y_0)$ thuộc elip, hãy so sánh $OM^2$ với $a^2, b^2$."
+  },
+  {
+    "bbox": [
+      940,
+      290,
+      1531,
+      741
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      1179,
+      749,
+      1297,
+      781
+    ],
+    "category": "Caption",
+    "text": "Hình 3.1"
+  },
+  {
+    "bbox": [
+      210,
+      829,
+      1026,
+      916
+    ],
+    "category": "Text",
+    "text": "Cho elip có phương trình chính tắc $\\frac{x^2}{a^2} + \\frac{y^2}{b^2} = 1$. Khi đó"
+  },
+  {
+    "bbox": [
+      226,
+      922,
+      1268,
+      967
+    ],
+    "category": "List-item",
+    "text": "- Elip có hai trục đối xứng là $Ox, Oy$ và tâm đối xứng là gốc toạ độ $O$."
+  },
+  {
+    "bbox": [
+      226,
+      981,
+      1274,
+      1032
+    ],
+    "category": "List-item",
+    "text": "- Các điểm $A_1(-a; 0)$, $A_2(a; 0)$, $B_1(0; -b)$, $B_2(0; b)$ được gọi là các đỉnh."
+  },
+  {
+    "bbox": [
+      226,
+      1041,
+      1289,
+      1091
+    ],
+    "category": "List-item",
+    "text": "- Các đoạn thẳng $A_1A_2$, $B_1B_2$ tương ứng được gọi là trục lớn, trục nhỏ."
+  },
+  {
+    "bbox": [
+      226,
+      1102,
+      974,
+      1145
+    ],
+    "category": "List-item",
+    "text": "- Độ dài trục lớn, trục nhỏ tương ứng là $2a$ và $2b$."
+  },
+  {
+    "bbox": [
+      226,
+      1163,
+      688,
+      1205
+    ],
+    "category": "List-item",
+    "text": "- $b \\le OM \\le a$ với $M$ thuộc elip."
+  },
+  {
+    "bbox": [
+      226,
+      1219,
+      1467,
+      1306
+    ],
+    "category": "List-item",
+    "text": "- Hình chữ nhật với bốn đỉnh $P(-a; b)$, $Q(-a; -b)$, $R(a; -b)$, $S(a; b)$ gọi là hình chữ nhật cơ sở của elip."
+  },
+  {
+    "bbox": [
+      106,
+      1417,
+      148,
+      1460
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      148,
+      1393,
+      893,
+      1525
+    ],
+    "category": "Text",
+    "text": "Ví dụ 1. Cho elip $\\frac{x^2}{100} + \\frac{y^2}{25} = 1$. Tính diện tích của tử giác có bốn đỉnh là bốn đỉnh của elip."
+  },
+  {
+    "bbox": [
+      148,
+      1544,
+      216,
+      1579
+    ],
+    "category": "Text",
+    "text": "Giải"
+  },
+  {
+    "bbox": [
+      148,
+      1599,
+      893,
+      1694
+    ],
+    "category": "Text",
+    "text": "Các trục lớn, trục nhỏ của elip tương ứng (H.3.2) có độ dài $2a = 2\\sqrt{100} = 20$ và $2b = 2\\sqrt{25} = 10$."
+  },
+  {
+    "bbox": [
+      148,
+      1712,
+      893,
+      1841
+    ],
+    "category": "Text",
+    "text": "Do đó, elip có các đỉnh là $A_1(-10; 0)$, $A_2(10; 0)$, $B_1(0; -5)$, $B_2(0; 5)$. Tứ giác $A_1B_1A_2B_2$ có hai đường chéo vuông góc với nhau, nên có diện tích là"
+  },
+  {
+    "bbox": [
+      269,
+      1852,
+      770,
+      1934
+    ],
+    "category": "Formula",
+    "text": "$$\nS = \\frac{1}{2} A_1A_2 \\cdot B_1B_2 = \\frac{1}{2} \\cdot 20 \\cdot 10 = 100.\n$$"
+  },
+  {
+    "bbox": [
+      985,
+      1415,
+      1515,
+      1786
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      1204,
+      1813,
+      1324,
+      1845
+    ],
+    "category": "Caption",
+    "text": "Hình 3.2"
+  },
+  {
+    "bbox": [
+      106,
+      1991,
+      148,
+      2034
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      148,
+      1986,
+      1498,
+      2073
+    ],
+    "category": "Text",
+    "text": "Lpolation tập 1. Viết phương trình chính tắc của elip với độ dài trục lớn bằng 10 và tiêu cự bằng 6."
+  },
+  {
+    "bbox": [
+      94,
+      2187,
+      135,
+      2222
+    ],
+    "category": "Page-footer",
+    "text": "40"
+  }
+]

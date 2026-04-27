@@ -1,0 +1,42 @@
+[
+  {
+    "bbox": [
+      569,
+      157,
+      774,
+      201
+    ],
+    "category": "Section-header",
+    "text": "MỤC LỤC"
+  },
+  {
+    "bbox": [
+      1146,
+      258,
+      1227,
+      295
+    ],
+    "category": "Text",
+    "text": "Trang"
+  },
+  {
+    "bbox": [
+      113,
+      306,
+      1231,
+      1751
+    ],
+    "category": "Table",
+    "text": "<table><tr><td>Chương VI. HÀM SỐ MỮ VÀ HÀM SỐ LÔGARIT</td><td>4</td></tr><tr><td>Bài 18. Luỹ thua với số mũ thực</td><td>4</td></tr><tr><td>Bài 19. Lôgarit</td><td>8</td></tr><tr><td>Bài 20. Hàm số mũ và hàm số lôgarit</td><td>11</td></tr><tr><td>Bài 21. Phương trình, bất phương trình mũ và lôgarit</td><td>16</td></tr><tr><td>Bài tập cuối chương VI</td><td>20</td></tr><tr><td>Chương VII. QUAN HỆ VUÔNG GÓC TRONG KHÔNG GIAN</td><td>24</td></tr><tr><td>Bài 22. Hai đường thẳng vuông góc</td><td>24</td></tr><tr><td>Bài 23. Đường thẳng vuông góc với mặt phẳng</td><td>26</td></tr><tr><td>Bài 24. Phép chiếu vuông góc. Góc giữa đường thẳng và mặt phẳng</td><td>29</td></tr><tr><td>Bài 25. Hai mặt phẳng vuông góc</td><td>31</td></tr><tr><td>Bài 26. Khoảng cách</td><td>35</td></tr><tr><td>Bài 27. Thế tích</td><td>38</td></tr><tr><td>Bài tập cuối chương VII</td><td>41</td></tr><tr><td>Chương VIII. CÁC QUY TẮC TÍNH XÁC SUẤT</td><td>44</td></tr><tr><td>Bài 28. Biến cố hợp, biến cố giao, biến cố độc lập</td><td>44</td></tr><tr><td>Bài 29. Công thức cộng xác suất</td><td>47</td></tr><tr><td>Bài 30. Công thức nhân xác suất cho hai biến cố độc lập</td><td>49</td></tr><tr><td>Bài tập cuối chương VIII</td><td>51</td></tr><tr><td>Chương IX. ĐẠO HÀM</td><td>54</td></tr><tr><td>Bài 31. Định nghĩa và ý nghĩa của đạo hàm</td><td>54</td></tr><tr><td>Bài 32. Các quy tắc tính đạo hàm</td><td>58</td></tr><tr><td>Bài 33. Đạo hàm cấp hai</td><td>61</td></tr><tr><td>Bài tập cuối chương IX</td><td>63</td></tr><tr><td>Bài tập ôn tập cuối năm</td><td>66</td></tr><tr><td>LỜI GIẢI – HƯỚNG DẪN – ĐÁP SỐ</td><td>73</td></tr><tr><td>Chương VI</td><td>73</td></tr><tr><td>Chương VII</td><td>86</td></tr><tr><td>Chương VIII</td><td>103</td></tr><tr><td>Chương IX</td><td>111</td></tr></table>"
+  },
+  {
+    "bbox": [
+      1210,
+      1802,
+      1227,
+      1829
+    ],
+    "category": "Page-footer",
+    "text": "3"
+  }
+]

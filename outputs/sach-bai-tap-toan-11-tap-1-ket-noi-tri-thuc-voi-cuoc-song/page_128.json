@@ -1,0 +1,202 @@
+[
+  {
+    "bbox": [
+      104,
+      134,
+      996,
+      174
+    ],
+    "category": "Text",
+    "text": "2.49. Ta tính tổng tiền lương của anh Nam theo từng phương án:"
+  },
+  {
+    "bbox": [
+      141,
+      174,
+      1239,
+      252
+    ],
+    "category": "Text",
+    "text": "- Phương án 1: Eoí năm ngoài mức lương cố định như trên, sẽ được thưởng thêm 50 triệu đồng thì sau 5 năm tổng số tiền lương của anh Nam là"
+  },
+  {
+    "bbox": [
+      446,
+      255,
+      937,
+      294
+    ],
+    "category": "Formula",
+    "text": "$$\n5 \\cdot 300 + 5 \\cdot 50 = 1750 \\text{ (triệu đồng).}\n$$"
+  },
+  {
+    "bbox": [
+      141,
+      306,
+      1239,
+      384
+    ],
+    "category": "Text",
+    "text": "- Phương án 2: Eoí năm lương sẽ tăng thêm 10% so với lương năm trước đó, bắt đầu kể từ năm thứ hai thì sau 5 năm tổng số tiền lương của anh Nam là"
+  },
+  {
+    "bbox": [
+      148,
+      394,
+      1168,
+      487
+    ],
+    "category": "Formula",
+    "text": "$$\n\\begin{aligned} & 300 + 300 \\cdot (1 + 10\\%) + 300 \\cdot (1 + 10\\%)^2 + 300 \\cdot (1 + 10\\%)^3 + 300 \\cdot (1 + 10\\%)^4 \\\\ &= 1831,53 \\text{ (triệu đồng).} \\end{aligned}\n$$"
+  },
+  {
+    "bbox": [
+      141,
+      498,
+      1241,
+      576
+    ],
+    "category": "Text",
+    "text": "- Phương án 3: Eoí năm lương sẽ tăng thêm 30 triệu so với lương năm trước đó, bắt đầu kể từ năm thứ hai thì sau 5 năm tổng số tiền lương của anh Nam là"
+  },
+  {
+    "bbox": [
+      350,
+      580,
+      1036,
+      620
+    ],
+    "category": "Formula",
+    "text": "$$\n300 + 330 + 360 + 390 + 420 = 1800 \\text{ (triệu đồng).}\n$$"
+  },
+  {
+    "bbox": [
+      141,
+      631,
+      1239,
+      702
+    ],
+    "category": "Text",
+    "text": "Vậy anh Nam nên sử dụng Phương án 2 để nhận được tổng lương sau 5 năm là cao nhất."
+  },
+  {
+    "bbox": [
+      104,
+      722,
+      723,
+      763
+    ],
+    "category": "Text",
+    "text": "2.50. a) Ta viết lần lượt các số hạng của dãy:"
+  },
+  {
+    "bbox": [
+      148,
+      770,
+      326,
+      806
+    ],
+    "category": "Formula",
+    "text": "$$\nu_2 = qu_1 + d;\n$$"
+  },
+  {
+    "bbox": [
+      148,
+      826,
+      1036,
+      869
+    ],
+    "category": "Formula",
+    "text": "$$\nu_3 = qu_2 + d = q(qu_1 + d) + d = q^2u_1 + qd + d = q^2u_1 + d(q + 1);\n$$"
+  },
+  {
+    "bbox": [
+      148,
+      889,
+      1053,
+      1047
+    ],
+    "category": "Formula",
+    "text": "$$\n\\begin{aligned} u_4 &= qu_3 + d = q(q^2u_1 + qd + d) + d \\\\ &= q^3u_1 + q^2d + qd + d = q^3u_1 + d(q^2 + q + 1) = q^3u_1 + d \\frac{1-q^3}{1-q}. \\end{aligned}\n$$"
+  },
+  {
+    "bbox": [
+      141,
+      1058,
+      907,
+      1099
+    ],
+    "category": "Text",
+    "text": "Làm tương tự ta được công thức số hạng tổng quát $u_n$:"
+  },
+  {
+    "bbox": [
+      292,
+      1117,
+      1086,
+      1204
+    ],
+    "category": "Formula",
+    "text": "$$\nu_n = q^{n-1}u_1 + d(q^{n-2} + q^{n-3} + \\dots + 1) = q^{n-1}u_1 + d \\frac{1-q^{n-1}}{1-q}.\n$$"
+  },
+  {
+    "bbox": [
+      141,
+      1210,
+      678,
+      1251
+    ],
+    "category": "Text",
+    "text": "b) Ta viết tổng $n$ số hạng đầu như sau"
+  },
+  {
+    "bbox": [
+      148,
+      1261,
+      1079,
+      1361
+    ],
+    "category": "Formula",
+    "text": "$$\n\\begin{aligned} S_n &= u_1 + u_2 + \\dots + u_n = u_1 + (qu_1 + d) + (qu_2 + d) + \\dots + (qu_{n-1} + d) \\\\ &= u_1 + qS_{n-1} + (n-1)d = qS_{n-1} + a + (n-1)d. \\end{aligned}\n$$"
+  },
+  {
+    "bbox": [
+      141,
+      1376,
+      1103,
+      1418
+    ],
+    "category": "Text",
+    "text": "Như vậy, ta được $(S_n)$ cũng là một cấp số nhân cộng với $S_1 = u_1 = a$."
+  },
+  {
+    "bbox": [
+      141,
+      1431,
+      1084,
+      1472
+    ],
+    "category": "Text",
+    "text": "Áp dụng công thức số hạng tổng quát vừa tìm được để tính $S_n$ ta có"
+  },
+  {
+    "bbox": [
+      210,
+      1492,
+      1172,
+      1578
+    ],
+    "category": "Formula",
+    "text": "$$\nS_n = q^{n-1}S_1 + [a + (n-1)d] \\frac{1-q^{n-1}}{1-q} = q^{n-1}a + [a + (n-1)d] \\frac{1-q^{n-1}}{1-q}.\n$$"
+  },
+  {
+    "bbox": [
+      1193,
+      1823,
+      1241,
+      1850
+    ],
+    "category": "Page-footer",
+    "text": "127"
+  }
+]

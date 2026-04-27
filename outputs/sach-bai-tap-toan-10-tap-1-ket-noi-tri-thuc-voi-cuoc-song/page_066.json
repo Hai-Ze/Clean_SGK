@@ -1,0 +1,222 @@
+[
+  {
+    "bbox": [
+      140,
+      188,
+      351,
+      237
+    ],
+    "category": "Section-header",
+    "text": "## C – Bios"
+  },
+  {
+    "bbox": [
+      140,
+      262,
+      1066,
+      311
+    ],
+    "category": "Text",
+    "text": "4.29. Cho tam giác đều $ABC$ có độ dài các cạnh bằng 1."
+  },
+  {
+    "bbox": [
+      186,
+      328,
+      1486,
+      434
+    ],
+    "category": "Text",
+    "text": "a) Gọi $M$ là trung điểm của $BC$. Tính tích vô hướng của các catch $\\overrightarrow{MA}$ và $\\overrightarrow{BA}$, $\\overrightarrow{MA}$ và $\\overrightarrow{AC}$."
+  },
+  {
+    "bbox": [
+      186,
+      456,
+      1327,
+      510
+    ],
+    "category": "Text",
+    "text": "b) Gọi $N$ là điểm đối xứng với $B$ qua $C$. Tính tích vô hướng $\\overrightarrow{AM} \\cdot \\overrightarrow{AN}$."
+  },
+  {
+    "bbox": [
+      186,
+      522,
+      1486,
+      628
+    ],
+    "category": "Text",
+    "text": "c) Lấy điểm $P$ thuộc đoạn $AN$ sao cho $AP = 3PN$. Hãy biểu thị các catch $\\overrightarrow{AP}$, $\\overrightarrow{MP}$ theo hai catch $\\overrightarrow{AB}$ và $\\overrightarrow{AC}$. Tính độ dài đoạn $MP$."
+  },
+  {
+    "bbox": [
+      140,
+      667,
+      1468,
+      721
+    ],
+    "category": "Text",
+    "text": "4.30. Cho hình chữ nhật $ABCD$ có $AB = 1$, $BC = \\sqrt{2}$. Gọi $M$ là trung điểm của $AD$."
+  },
+  {
+    "bbox": [
+      186,
+      740,
+      1337,
+      790
+    ],
+    "category": "Text",
+    "text": "a) Chứng minh rằng các đường thẳng $AC$ và $BM$ vuông góc với nhau."
+  },
+  {
+    "bbox": [
+      186,
+      799,
+      1486,
+      897
+    ],
+    "category": "Text",
+    "text": "b) Gọi $H$ là giao điểm của $AC$, $BM$. Gọi $N$ là trung điểm của $AH$ và $P$ là trung điểm của $CD$. Chứng minh rằng tam giác $NBP$ là một tam giác vuông."
+  },
+  {
+    "bbox": [
+      140,
+      926,
+      1486,
+      1076
+    ],
+    "category": "Text",
+    "text": "4.31. Cho tam giác $ABC$ có $\\hat{A} < 90^{\\circ}$. Dựng ra phía ngoài tam giác hai tam giác vuông cân định $A$ là $ABD$ và $ACE$. Gọi $M, N, P$ theo thứ tự là trung điểm $BC, BD, CE$. Chứng minh rằng:"
+  },
+  {
+    "bbox": [
+      186,
+      1088,
+      602,
+      1135
+    ],
+    "category": "Text",
+    "text": "a) $AM$ vuông góc với $DE$;"
+  },
+  {
+    "bbox": [
+      186,
+      1148,
+      597,
+      1195
+    ],
+    "category": "Text",
+    "text": "b) $BE$ vuông góc với $CD$;"
+  },
+  {
+    "bbox": [
+      186,
+      1208,
+      927,
+      1255
+    ],
+    "category": "Text",
+    "text": "c) Tam giác $MNP$ là một tam giác vuông cân."
+  },
+  {
+    "bbox": [
+      140,
+      1282,
+      1267,
+      1342
+    ],
+    "category": "Text",
+    "text": "4.32. Cho hai catch $\\vec{a}$ và $\\vec{b}$ thoả mãn $|\\vec{a}| = 6$, $|\\vec{b}| = 8$ và $|\\vec{a} + \\vec{b}| = 10$."
+  },
+  {
+    "bbox": [
+      186,
+      1365,
+      738,
+      1425
+    ],
+    "category": "Text",
+    "text": "a) Tính tích vô hướng $\\vec{a} \\cdot (\\vec{a} + \\vec{b})$."
+  },
+  {
+    "bbox": [
+      186,
+      1438,
+      994,
+      1495
+    ],
+    "category": "Text",
+    "text": "b) Tính số đo của góc giữa hai catch $\\vec{a}$ và $\\vec{a} + \\vec{b}$."
+  },
+  {
+    "bbox": [
+      140,
+      1520,
+      1486,
+      1661
+    ],
+    "category": "Text",
+    "text": "4.33. Cho tam giác $ABC$ không cân. Gọi $D, E, F$ theo thứ tự là chân các đường cao kẻ từ $A, B, C$; gọi $M, N, P$ tương ứng là trung điểm các cạnh $BC, CA, AB$. Chứng minh rằng"
+  },
+  {
+    "bbox": [
+      530,
+      1666,
+      1085,
+      1715
+    ],
+    "category": "Formula",
+    "text": "$$\n\\overrightarrow{MD} \\cdot \\overrightarrow{BC} + \\overrightarrow{NE} \\cdot \\overrightarrow{CA} + \\overrightarrow{PF} \\cdot \\overrightarrow{AB} = 0.\n$$"
+  },
+  {
+    "bbox": [
+      140,
+      1745,
+      1229,
+      1795
+    ],
+    "category": "Text",
+    "text": "4.34. Trong mặt phẳng toạ độ $Oxy$ cho hai điểm $A(2; 1)$ và $B(4; 3)$."
+  },
+  {
+    "bbox": [
+      186,
+      1804,
+      1486,
+      1902
+    ],
+    "category": "Text",
+    "text": "a) Tìm toạ độ của điểm $C$ thuộc trục hoành sao cho tam giác $ABC$ vuông tại $A$. Tính chu vi và diện tích của tam giác $ABC$."
+  },
+  {
+    "bbox": [
+      186,
+      1915,
+      1258,
+      1964
+    ],
+    "category": "Text",
+    "text": "b) Tìm toạ độ của điểm $D$ sao cho tam giác $ABD$ vuông cân tại $A$."
+  },
+  {
+    "bbox": [
+      140,
+      1987,
+      1486,
+      2122
+    ],
+    "category": "Text",
+    "text": "4.35. Trong mặt phẳng toạ độ $Oxy$ cho hai điểm $A(1; 4)$ và $C(9; 2)$ là hai định của hình vuông $ABCD$. Tìm toạ độ các định $B, D$, biết rằng tung độ của $B$ là một số âm."
+  },
+  {
+    "bbox": [
+      1440,
+      2197,
+      1486,
+      2230
+    ],
+    "category": "Page-footer",
+    "text": "65"
+  }
+]

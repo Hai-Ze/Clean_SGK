@@ -1,0 +1,442 @@
+[
+  {
+    "bbox": [
+      488,
+      218,
+      1180,
+      298
+    ],
+    "category": "Page-header",
+    "text": "BÀI TẬP CUỐI CHƯƠNG VI"
+  },
+  {
+    "bbox": [
+      148,
+      421,
+      468,
+      477
+    ],
+    "category": "Section-header",
+    "text": "A - TRẮC NGHIỆM"
+  },
+  {
+    "bbox": [
+      148,
+      491,
+      1499,
+      538
+    ],
+    "category": "List-item",
+    "text": "6.27. Cho hai số thực dương $x, y$ và hai số thực $\\alpha, \\beta$ tuỳ ý. Khẳng định nào sau đây là sai?"
+  },
+  {
+    "bbox": [
+      234,
+      552,
+      483,
+      593
+    ],
+    "category": "List-item",
+    "text": "A. $x^{\\alpha} \\cdot x^{\\beta} = x^{\\alpha+\\beta}$."
+  },
+  {
+    "bbox": [
+      802,
+      547,
+      1095,
+      598
+    ],
+    "category": "List-item",
+    "text": "B. $x^{\\alpha} \\cdot y^{\\beta} = (xy)^{\\alpha+\\beta}$."
+  },
+  {
+    "bbox": [
+      234,
+      605,
+      463,
+      652
+    ],
+    "category": "List-item",
+    "text": "C. $(x^{\\alpha})^{\\beta} = x^{\\alpha \\cdot \\beta}$."
+  },
+  {
+    "bbox": [
+      802,
+      608,
+      1072,
+      657
+    ],
+    "category": "List-item",
+    "text": "D. $(xy)^{\\alpha} = x^{\\alpha} \\cdot y^{\\alpha}$."
+  },
+  {
+    "bbox": [
+      148,
+      665,
+      956,
+      736
+    ],
+    "category": "List-item",
+    "text": "6.28. Rút gọn biểu thức $\\sqrt[5]{x\\sqrt[3]{x\\sqrt{x}}} : x^{\\frac{5}{8}}$ ($x > 0$) ta được"
+  },
+  {
+    "bbox": [
+      234,
+      744,
+      338,
+      789
+    ],
+    "category": "List-item",
+    "text": "A. $\\sqrt[4]{x}$."
+  },
+  {
+    "bbox": [
+      493,
+      744,
+      592,
+      789
+    ],
+    "category": "List-item",
+    "text": "B. $\\sqrt{x}$."
+  },
+  {
+    "bbox": [
+      802,
+      744,
+      904,
+      789
+    ],
+    "category": "List-item",
+    "text": "C. $\\sqrt[3]{x}$."
+  },
+  {
+    "bbox": [
+      1128,
+      744,
+      1230,
+      789
+    ],
+    "category": "List-item",
+    "text": "D. $\\sqrt[5]{x}$."
+  },
+  {
+    "bbox": [
+      148,
+      807,
+      1306,
+      853
+    ],
+    "category": "List-item",
+    "text": "6.29. Cho hai số thực dương $a, b$ với $a \\neq 1$. Khẳng định nào sau đây là đúng?"
+  },
+  {
+    "bbox": [
+      234,
+      865,
+      605,
+      918
+    ],
+    "category": "List-item",
+    "text": "A. $\\log_a(a^3b^2) = 3 + \\log_a b$."
+  },
+  {
+    "bbox": [
+      802,
+      865,
+      1193,
+      918
+    ],
+    "category": "List-item",
+    "text": "B. $\\log_a(a^3b^2) = 3 + 2\\log_a b$."
+  },
+  {
+    "bbox": [
+      234,
+      913,
+      609,
+      991
+    ],
+    "category": "List-item",
+    "text": "C. $\\log_a(a^3b^2) = \\frac{3}{2} + \\log_a b$."
+  },
+  {
+    "bbox": [
+      802,
+      913,
+      1201,
+      991
+    ],
+    "category": "List-item",
+    "text": "D. $\\log_a(a^3b^2) = \\frac{1}{3} + \\frac{1}{2}\\log_a b$."
+  },
+  {
+    "bbox": [
+      148,
+      1004,
+      1403,
+      1050
+    ],
+    "category": "List-item",
+    "text": "6.30. Cho bốn số thực dương $a, b, x, y$ với $a, b \\neq 1$. Khẳng định nào sau đây là sai?"
+  },
+  {
+    "bbox": [
+      234,
+      1062,
+      645,
+      1113
+    ],
+    "category": "List-item",
+    "text": "A. $\\log_a(xy) = \\log_a x + \\log_b y$."
+  },
+  {
+    "bbox": [
+      802,
+      1055,
+      1171,
+      1133
+    ],
+    "category": "List-item",
+    "text": "B. $\\log_a \\frac{x}{y} = \\log_a x - \\log_a y$."
+  },
+  {
+    "bbox": [
+      234,
+      1126,
+      502,
+      1211
+    ],
+    "category": "List-item",
+    "text": "C. $\\log_a \\frac{1}{x} = \\frac{1}{\\log_a x}$."
+  },
+  {
+    "bbox": [
+      802,
+      1143,
+      1149,
+      1187
+    ],
+    "category": "List-item",
+    "text": "D. $\\log_a b \\cdot \\log_b x = \\log_a x$."
+  },
+  {
+    "bbox": [
+      148,
+      1218,
+      1154,
+      1264
+    ],
+    "category": "List-item",
+    "text": "6.31. Đặt $\\log_2 5 = a, \\log_3 5 = b$. Khi đó, $\\log_6 5$ tính theo $a$ và $b$ bằng"
+  },
+  {
+    "bbox": [
+      234,
+      1271,
+      369,
+      1352
+    ],
+    "category": "List-item",
+    "text": "A. $\\frac{ab}{a+b}$."
+  },
+  {
+    "bbox": [
+      509,
+      1271,
+      643,
+      1352
+    ],
+    "category": "List-item",
+    "text": "B. $\\frac{1}{a+b}$."
+  },
+  {
+    "bbox": [
+      802,
+      1286,
+      956,
+      1327
+    ],
+    "category": "List-item",
+    "text": "C. $a^2 + b^2$."
+  },
+  {
+    "bbox": [
+      1128,
+      1286,
+      1252,
+      1327
+    ],
+    "category": "List-item",
+    "text": "D. $a + b$."
+  },
+  {
+    "bbox": [
+      148,
+      1362,
+      1004,
+      1408
+    ],
+    "category": "List-item",
+    "text": "6.32. Cho hàm số $y = 2^x$. Khẳng định nào sau đây là sai?"
+  },
+  {
+    "bbox": [
+      234,
+      1432,
+      729,
+      1475
+    ],
+    "category": "List-item",
+    "text": "A. Tập xác định của hàm số là $\\mathbb{R}$."
+  },
+  {
+    "bbox": [
+      234,
+      1500,
+      761,
+      1545
+    ],
+    "category": "List-item",
+    "text": "B. Tập giá trị của hàm số là $(0; +\\infty)$."
+  },
+  {
+    "bbox": [
+      234,
+      1567,
+      1000,
+      1612
+    ],
+    "category": "List-item",
+    "text": "C. Đồ thị của hàm số cắt trục Ox tại đúng một điểm."
+  },
+  {
+    "bbox": [
+      234,
+      1636,
+      924,
+      1681
+    ],
+    "category": "List-item",
+    "text": "D. Hàm số đồng biến trên tập xác định của nó."
+  },
+  {
+    "bbox": [
+      148,
+      1695,
+      1078,
+      1741
+    ],
+    "category": "List-item",
+    "text": "6.33. Hàm số nào sau đây đồng biến trên tập xác định của nó?"
+  },
+  {
+    "bbox": [
+      234,
+      1776,
+      442,
+      1819
+    ],
+    "category": "List-item",
+    "text": "A. $y = \\log_{0,5} x$."
+  },
+  {
+    "bbox": [
+      535,
+      1776,
+      687,
+      1819
+    ],
+    "category": "List-item",
+    "text": "B. $y = e^{-x}$."
+  },
+  {
+    "bbox": [
+      802,
+      1751,
+      984,
+      1839
+    ],
+    "category": "List-item",
+    "text": "C. $y = \\left(\\frac{1}{3}\\right)^x$."
+  },
+  {
+    "bbox": [
+      1128,
+      1776,
+      1287,
+      1819
+    ],
+    "category": "List-item",
+    "text": "D. $y = \\ln x$."
+  },
+  {
+    "bbox": [
+      148,
+      1858,
+      1095,
+      1946
+    ],
+    "category": "List-item",
+    "text": "6.34. Cho đồ thị ba hàm số $y = \\log_a x$, $y = \\log_b x$ và $y = \\log_c x$ như hình bên. Mệnh đề nào sau đây là đúng?"
+  },
+  {
+    "bbox": [
+      234,
+      1965,
+      416,
+      2002
+    ],
+    "category": "List-item",
+    "text": "A. $a > b > c$."
+  },
+  {
+    "bbox": [
+      535,
+      1965,
+      715,
+      2002
+    ],
+    "category": "List-item",
+    "text": "B. $b > a > c$."
+  },
+  {
+    "bbox": [
+      234,
+      2025,
+      416,
+      2062
+    ],
+    "category": "List-item",
+    "text": "C. $a > b > c$."
+  },
+  {
+    "bbox": [
+      535,
+      2025,
+      715,
+      2062
+    ],
+    "category": "List-item",
+    "text": "D. $b > c > a$."
+  },
+  {
+    "bbox": [
+      1122,
+      1855,
+      1446,
+      2163
+    ],
+    "category": "Picture",
+    "text": ""
+  },
+  {
+    "bbox": [
+      1508,
+      2204,
+      1550,
+      2239
+    ],
+    "category": "Page-footer",
+    "text": "25"
+  }
+]

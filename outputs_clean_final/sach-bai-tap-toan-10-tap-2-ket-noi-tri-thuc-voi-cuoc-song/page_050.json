@@ -1,0 +1,292 @@
+[
+  {
+    "bbox": [
+      136,
+      181,
+      1455,
+      341
+    ],
+    "category": "List-item",
+    "text": "7.49. Cho đường thẳng $d: 4x + 3y - 2 = 0$ và đường thẳng $k: \\begin{cases} x = -1 + 3t \\\\ y = 2 - 4t \\end{cases}$. Vị trí tương đối của hai đường thẳng $d$ và $k$ là"
+  },
+  {
+    "bbox": [
+      182,
+      352,
+      416,
+      397
+    ],
+    "category": "List-item",
+    "text": "A. nhau."
+  },
+  {
+    "bbox": [
+      853,
+      352,
+      1076,
+      397
+    ],
+    "category": "List-item",
+    "text": "B. song song."
+  },
+  {
+    "bbox": [
+      182,
+      407,
+      785,
+      456
+    ],
+    "category": "List-item",
+    "text": "C. cắt nhau nhưng không vuông góc."
+  },
+  {
+    "bbox": [
+      853,
+      411,
+      1078,
+      456
+    ],
+    "category": "List-item",
+    "text": "D. vuông góc."
+  },
+  {
+    "bbox": [
+      136,
+      484,
+      1455,
+      586
+    ],
+    "category": "List-item",
+    "text": "7.50. Phương trình chính tắc của elip (E) đi qua điểm $M(8;0)$ và có tiêu cự bằng 6 là"
+  },
+  {
+    "bbox": [
+      182,
+      607,
+      449,
+      701
+    ],
+    "category": "List-item",
+    "text": "A. $\\frac{x^2}{64} + \\frac{y^2}{100} = 1$."
+  },
+  {
+    "bbox": [
+      853,
+      607,
+      1097,
+      701
+    ],
+    "category": "List-item",
+    "text": "B. $\\frac{x^2}{64} + \\frac{y^2}{28} = 1$."
+  },
+  {
+    "bbox": [
+      182,
+      722,
+      431,
+      817
+    ],
+    "category": "List-item",
+    "text": "C. $\\frac{x^2}{64} + \\frac{y^2}{73} = 1$."
+  },
+  {
+    "bbox": [
+      853,
+      722,
+      1100,
+      817
+    ],
+    "category": "List-item",
+    "text": "D. $\\frac{x^2}{64} + \\frac{y^2}{55} = 1$."
+  },
+  {
+    "bbox": [
+      136,
+      851,
+      1455,
+      958
+    ],
+    "category": "List-item",
+    "text": "7.51. Cho điểm $I(1;-1)$ và đường thẳng $d: x - y + 2 = 0$. Phương trình đường tròn tâm $I$ tiếp xúc với đường thẳng $d$ là"
+  },
+  {
+    "bbox": [
+      182,
+      974,
+      564,
+      1023
+    ],
+    "category": "List-item",
+    "text": "A. $(x - 1)^2 + (y + 1)^2 = 4$."
+  },
+  {
+    "bbox": [
+      853,
+      974,
+      1232,
+      1023
+    ],
+    "category": "List-item",
+    "text": "B. $(x + 1)^2 + (y - 1)^2 = 4$."
+  },
+  {
+    "bbox": [
+      182,
+      1044,
+      564,
+      1093
+    ],
+    "category": "List-item",
+    "text": "C. $(x - 1)^2 + (y + 1)^2 = 8$."
+  },
+  {
+    "bbox": [
+      853,
+      1044,
+      1239,
+      1093
+    ],
+    "category": "List-item",
+    "text": "D. $(x + 1)^2 + (y - 1)^2 = 8$."
+  },
+  {
+    "bbox": [
+      136,
+      1123,
+      1455,
+      1233
+    ],
+    "category": "List-item",
+    "text": "7.52. Cho đường thẳng $d: x - y + 3 = 0$. Phương trình đường thẳng song song với $d$ và cách $d$ một khoảng là $\\sqrt{2}$ là"
+  },
+  {
+    "bbox": [
+      193,
+      1246,
+      707,
+      1293
+    ],
+    "category": "List-item",
+    "text": "A. $x + y + 1 = 0$ và $x + y + 3 = 0$."
+  },
+  {
+    "bbox": [
+      853,
+      1246,
+      1097,
+      1293
+    ],
+    "category": "List-item",
+    "text": "B. $x - y - 1 = 0$."
+  },
+  {
+    "bbox": [
+      193,
+      1312,
+      453,
+      1357
+    ],
+    "category": "List-item",
+    "text": "C. $x - y + 3 = 0$."
+  },
+  {
+    "bbox": [
+      853,
+      1312,
+      1367,
+      1357
+    ],
+    "category": "List-item",
+    "text": "D. $x - y + 3 = 0$ và $x - y - 1 = 0$."
+  },
+  {
+    "bbox": [
+      136,
+      1409,
+      352,
+      1460
+    ],
+    "category": "Section-header",
+    "text": "B - Tự luận"
+  },
+  {
+    "bbox": [
+      136,
+      1488,
+      1455,
+      1605
+    ],
+    "category": "List-item",
+    "text": "7.53. Trong mặt phẳng Oxy, cho điểm $M(-3;2)$ và vecto $\\vec{u} = (2;-5)$. Viết phương trình tham số của đường thẳng $d$ đi qua $M$ và nhận $\\vec{u}$ là một vecto chỉ phương."
+  },
+  {
+    "bbox": [
+      136,
+      1633,
+      1455,
+      1750
+    ],
+    "category": "List-item",
+    "text": "7.54. Trong mặt phẳng Oxy, cho điểm $N(2;-1)$ và vecto $\\vec{n} = (3;-1)$. Viết phương trình tổng quát của đường thẳng $d$ đi qua $N$ và nhận $\\vec{n}$ là một vecto pháp tuyến."
+  },
+  {
+    "bbox": [
+      136,
+      1778,
+      995,
+      1827
+    ],
+    "category": "List-item",
+    "text": "7.55. Cho tam giác $ABC$ với $A(1;-1), B(3;5), C(-2;4)$."
+  },
+  {
+    "bbox": [
+      182,
+      1842,
+      1011,
+      1891
+    ],
+    "category": "List-item",
+    "text": "a) Viết phương trình tham số của đường thẳng $AB$."
+  },
+  {
+    "bbox": [
+      182,
+      1900,
+      1076,
+      1949
+    ],
+    "category": "List-item",
+    "text": "b) Viết phương trình đường cao $AH$ của tam giác $ABC$."
+  },
+  {
+    "bbox": [
+      182,
+      1957,
+      1044,
+      2006
+    ],
+    "category": "List-item",
+    "text": "c) Tính khoảng cách từ điểm $A$ đến đường thẳng $BC$."
+  },
+  {
+    "bbox": [
+      182,
+      2014,
+      1037,
+      2063
+    ],
+    "category": "List-item",
+    "text": "d) Tính sin của góc giữa hai đường thẳng $AB$ và $AC$."
+  },
+  {
+    "bbox": [
+      1413,
+      2158,
+      1455,
+      2193
+    ],
+    "category": "Page-footer",
+    "text": "49"
+  }
+]

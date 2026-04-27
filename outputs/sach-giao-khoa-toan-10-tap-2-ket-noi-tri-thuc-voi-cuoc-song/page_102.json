@@ -1,0 +1,560 @@
+[
+  {
+    "bbox": [
+      338,
+      185,
+      468,
+      481
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      246,
+      488,
+      559,
+      517
+    ],
+    "category": "Text",
+    "text": "HUÂN CHƯƠNG HỐ CHÍ MINH"
+  },
+  {
+    "bbox": [
+      325,
+      592,
+      1406,
+      640
+    ],
+    "category": "Section-header",
+    "text": "## BỘ SÁCH GIÁO KHOA LỚP 10 – KẾT NỐI TRI THỨC VỚI CUỘC SỐNG"
+  },
+  {
+    "bbox": [
+      286,
+      673,
+      448,
+      696
+    ],
+    "category": "List-item",
+    "text": "1. Toán 10, tập một"
+  },
+  {
+    "bbox": [
+      286,
+      701,
+      442,
+      725
+    ],
+    "category": "List-item",
+    "text": "2. Toán 10, tập hai"
+  },
+  {
+    "bbox": [
+      286,
+      730,
+      513,
+      754
+    ],
+    "category": "List-item",
+    "text": "3. Chuyên đề học tập Toán 10"
+  },
+  {
+    "bbox": [
+      286,
+      759,
+      471,
+      783
+    ],
+    "category": "List-item",
+    "text": "4. Ngữ văn 10, tập một"
+  },
+  {
+    "bbox": [
+      286,
+      788,
+      464,
+      811
+    ],
+    "category": "List-item",
+    "text": "5. Ngữ văn 10, tập hai"
+  },
+  {
+    "bbox": [
+      286,
+      816,
+      538,
+      840
+    ],
+    "category": "List-item",
+    "text": "6. Chuyên đề học tập Ngữ văn 10"
+  },
+  {
+    "bbox": [
+      286,
+      845,
+      398,
+      869
+    ],
+    "category": "List-item",
+    "text": "7. Lịch sử 10"
+  },
+  {
+    "bbox": [
+      286,
+      874,
+      527,
+      897
+    ],
+    "category": "List-item",
+    "text": "8. Chuyên đề học tập Lịch sử 10"
+  },
+  {
+    "bbox": [
+      286,
+      902,
+      386,
+      926
+    ],
+    "category": "List-item",
+    "text": "9. Địa lí 10"
+  },
+  {
+    "bbox": [
+      286,
+      931,
+      516,
+      955
+    ],
+    "category": "List-item",
+    "text": "10. Chuyên đề học tập Địa lí 10"
+  },
+  {
+    "bbox": [
+      286,
+      960,
+      553,
+      984
+    ],
+    "category": "List-item",
+    "text": "11. Giáo dục Kinh tế và Pháp luật 10"
+  },
+  {
+    "bbox": [
+      286,
+      989,
+      684,
+      1013
+    ],
+    "category": "List-item",
+    "text": "12. Chuyên đề học tập Giáo dục Kinh tế và Pháp luật 10"
+  },
+  {
+    "bbox": [
+      286,
+      1018,
+      386,
+      1041
+    ],
+    "category": "List-item",
+    "text": "13. Vật lí 10"
+  },
+  {
+    "bbox": [
+      286,
+      1046,
+      516,
+      1070
+    ],
+    "category": "List-item",
+    "text": "14. Chuyên đề học tập Vật lí 10"
+  },
+  {
+    "bbox": [
+      286,
+      1075,
+      406,
+      1099
+    ],
+    "category": "List-item",
+    "text": "15. Hoá học 10"
+  },
+  {
+    "bbox": [
+      286,
+      1104,
+      535,
+      1128
+    ],
+    "category": "List-item",
+    "text": "16. Chuyên đề học tập Hoá học 10"
+  },
+  {
+    "bbox": [
+      286,
+      1133,
+      409,
+      1156
+    ],
+    "category": "List-item",
+    "text": "17. Sinh học 10"
+  },
+  {
+    "bbox": [
+      286,
+      1161,
+      540,
+      1185
+    ],
+    "category": "List-item",
+    "text": "18. Chuyên đề học tập Sinh học 10"
+  },
+  {
+    "bbox": [
+      286,
+      1190,
+      592,
+      1214
+    ],
+    "category": "List-item",
+    "text": "19. Công nghệ 10 – 设计 kế và Công nghệ"
+  },
+  {
+    "bbox": [
+      286,
+      1219,
+      722,
+      1243
+    ],
+    "category": "List-item",
+    "text": "20. Chuyên đề học tập Công nghệ 10 – 设计 kế và Công nghệ"
+  },
+  {
+    "bbox": [
+      286,
+      1248,
+      586,
+      1271
+    ],
+    "category": "List-item",
+    "text": "21. Công nghệ 10 – Công nghệ trống trọt"
+  },
+  {
+    "bbox": [
+      286,
+      1276,
+      716,
+      1300
+    ],
+    "category": "List-item",
+    "text": "22. Chuyên đề học tập Công nghệ 10 – Công nghệ trống trọt"
+  },
+  {
+    "bbox": [
+      286,
+      1305,
+      401,
+      1329
+    ],
+    "category": "List-item",
+    "text": "23. Tin học 10"
+  },
+  {
+    "bbox": [
+      855,
+      673,
+      1315,
+      696
+    ],
+    "category": "List-item",
+    "text": "24. Chuyên đề học tập Tin học 10 – Định hướng Tin học ứng dụng"
+  },
+  {
+    "bbox": [
+      855,
+      701,
+      1324,
+      725
+    ],
+    "category": "List-item",
+    "text": "25. Chuyên đề học tập Tin học 10 – Định hướng Khoa học máy tính"
+  },
+  {
+    "bbox": [
+      855,
+      730,
+      1223,
+      754
+    ],
+    "category": "List-item",
+    "text": "26. Mĩ thuật 10 – 设计 kế mĩ thuật đa phương tiện"
+  },
+  {
+    "bbox": [
+      855,
+      759,
+      1098,
+      783
+    ],
+    "category": "List-item",
+    "text": "27. Mĩ thuật 10 – 设计 kế đố hoạ"
+  },
+  {
+    "bbox": [
+      855,
+      788,
+      1125,
+      811
+    ],
+    "category": "List-item",
+    "text": "28. Mĩ thuật 10 – 设计 kế thời trang"
+  },
+  {
+    "bbox": [
+      855,
+      816,
+      1246,
+      840
+    ],
+    "category": "List-item",
+    "text": "29. Mĩ thuật 10 – 设计 kế mĩ thuật sân khấu, điện ảnh"
+  },
+  {
+    "bbox": [
+      855,
+      845,
+      1168,
+      869
+    ],
+    "category": "List-item",
+    "text": "30. Mĩ thuật 10 – Lí luận và lịch sử mĩ thuật"
+  },
+  {
+    "bbox": [
+      855,
+      874,
+      1065,
+      897
+    ],
+    "category": "List-item",
+    "text": "31. Mĩ thuật 10 – Điều black"
+  },
+  {
+    "bbox": [
+      855,
+      902,
+      1059,
+      926
+    ],
+    "category": "List-item",
+    "text": "32. Mĩ thuật 10 – Kiến trúc"
+  },
+  {
+    "bbox": [
+      855,
+      931,
+      1045,
+      955
+    ],
+    "category": "List-item",
+    "text": "33. Mĩ thuật 10 – Hội hoạ"
+  },
+  {
+    "bbox": [
+      855,
+      960,
+      1112,
+      984
+    ],
+    "category": "List-item",
+    "text": "34. Mĩ thuật 10 – Đố hoạ (tranh in)"
+  },
+  {
+    "bbox": [
+      855,
+      989,
+      1139,
+      1013
+    ],
+    "category": "List-item",
+    "text": "35. Mĩ thuật 10 – 设计 kế công nghiệp"
+  },
+  {
+    "bbox": [
+      855,
+      1018,
+      1107,
+      1041
+    ],
+    "category": "List-item",
+    "text": "36. Chuyên đề học tập Mĩ thuật 10"
+  },
+  {
+    "bbox": [
+      855,
+      1046,
+      976,
+      1070
+    ],
+    "category": "List-item",
+    "text": "37. Âm乐 10"
+  },
+  {
+    "bbox": [
+      855,
+      1075,
+      1107,
+      1099
+    ],
+    "category": "List-item",
+    "text": "38. Chuyên đề học tập Âm乐 10"
+  },
+  {
+    "bbox": [
+      855,
+      1104,
+      1182,
+      1128
+    ],
+    "category": "List-item",
+    "text": "39. Hoạt động trải nghiệm, hướng nghiệp 10"
+  },
+  {
+    "bbox": [
+      855,
+      1133,
+      1115,
+      1156
+    ],
+    "category": "List-item",
+    "text": "40. Giáo dục thể chất 10 – Cấu lông"
+  },
+  {
+    "bbox": [
+      855,
+      1161,
+      1112,
+      1185
+    ],
+    "category": "List-item",
+    "text": "41. Giáo dục thể chất 10 – Bóng đá"
+  },
+  {
+    "bbox": [
+      855,
+      1190,
+      1139,
+      1214
+    ],
+    "category": "List-item",
+    "text": "42. Giáo dục Quốc phòng và An ninh 10"
+  },
+  {
+    "bbox": [
+      855,
+      1219,
+      1051,
+      1243
+    ],
+    "category": "List-item",
+    "text": "43. Tiếng Anh 10, tập một"
+  },
+  {
+    "bbox": [
+      855,
+      1248,
+      1045,
+      1271
+    ],
+    "category": "List-item",
+    "text": "44. Tiếng Anh 10, tập hai"
+  },
+  {
+    "bbox": [
+      443,
+      1431,
+      898,
+      1472
+    ],
+    "category": "Section-header",
+    "text": "### Các đơn vị đầu mối phát hành"
+  },
+  {
+    "bbox": [
+      443,
+      1487,
+      1151,
+      1562
+    ],
+    "category": "List-item",
+    "text": "- **Miền Bắc:** CTCP Đầu tư và Phát triển Giáo dục Hà Nội\nCTCP Sách và 设计 bị Giáo dục miền Bắc"
+  },
+  {
+    "bbox": [
+      443,
+      1570,
+      1172,
+      1645
+    ],
+    "category": "List-item",
+    "text": "- **Miền Trung:** CTCP Đầu tư và Phát triển Giáo dục Đà Nẵng\nCTCP Sách và 设计 bị Giáo dục miền Trung"
+  },
+  {
+    "bbox": [
+      443,
+      1653,
+      1229,
+      1726
+    ],
+    "category": "List-item",
+    "text": "- **Miền Nam:** CTCP Đầu tư và Phát triển Giáo dục Phương Nam\nCTCP Sách và 设计 bị Giáo dục miền Nam"
+  },
+  {
+    "bbox": [
+      443,
+      1735,
+      1136,
+      1771
+    ],
+    "category": "List-item",
+    "text": "- **Cửu Long:** CTCP Sách và 设计 bị Giáo dục Cửu Long"
+  },
+  {
+    "bbox": [
+      443,
+      1789,
+      1001,
+      1829
+    ],
+    "category": "Text",
+    "text": "Sách điện tử: http://hanhtrangso.nxbgd.vn"
+  },
+  {
+    "bbox": [
+      272,
+      2009,
+      676,
+      2073
+    ],
+    "category": "Text",
+    "text": "Kích hoạt để mở học liệu điện tử: Cào lớp nhũ trên tem để nhận mã số. Truy cập http://hanhtrangso.nxbgd.vn và nhập mã số tại biểu tượng chia khoa."
+  },
+  {
+    "bbox": [
+      830,
+      2015,
+      885,
+      2073
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      1273,
+      2095,
+      1410,
+      2125
+    ],
+    "category": "Text",
+    "text": "Giá: ...... đ"
+  }
+]

@@ -1,0 +1,81 @@
+[
+  {
+    "bbox": [
+      86,
+      141,
+      354,
+      362
+    ],
+    "category": "Page-header",
+    "text": "KẾT NỐI TRI THỨC\nVỚI CUỘC SỐNG"
+  },
+  {
+    "bbox": [
+      927,
+      154,
+      1563,
+      276
+    ],
+    "category": "Page-header",
+    "text": "HÀ HUY KHOÁI (Tổng Chủ biên)\nCUNG THẾ ANH – TRẦN VĂN TẤN (đồng Chủ biên)\nLÊ VĂN CƯỜNG – PHẠM ANH MINH"
+  },
+  {
+    "bbox": [
+      194,
+      415,
+      1002,
+      802
+    ],
+    "category": "Title",
+    "text": "CHUYÊN ĐỀ HỌC TẬP\nTOÁN"
+  },
+  {
+    "bbox": [
+      1186,
+      593,
+      1366,
+      771
+    ],
+    "category": "Text",
+    "text": "11"
+  },
+  {
+    "bbox": [
+      0,
+      832,
+      1652,
+      2052
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      122,
+      2072,
+      217,
+      2197
+    ],
+    "category": "Page-footer",
+    "text": "GD"
+  },
+  {
+    "bbox": [
+      230,
+      2145,
+      906,
+      2197
+    ],
+    "category": "Page-footer",
+    "text": "NHÀ XUẤT BẢN GIÁO DỤC VIỆT NAM"
+  },
+  {
+    "bbox": [
+      1305,
+      1952,
+      1561,
+      2206
+    ],
+    "category": "Page-footer",
+    "text": "NHÀ XUẤT BẢN GIÁO DỤC VIỆT NAM\nBẢN MẪU\nTháng 11 - 2022"
+  }
+]

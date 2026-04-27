@@ -1,0 +1,110 @@
+[
+  {
+    "bbox": [
+      251,
+      191,
+      721,
+      498
+    ],
+    "category": "Section-header",
+    "text": "HOẠT ĐỘNG THỰC HÀNH TRẢI NGHIỆM"
+  },
+  {
+    "bbox": [
+      36,
+      63,
+      1609,
+      1106
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      468,
+      1205,
+      1174,
+      1346
+    ],
+    "category": "Section-header",
+    "text": "TÌM HIỂU MỘT SỐ KIẾN THỨC VỀ TÀI CHÍNH"
+  },
+  {
+    "bbox": [
+      552,
+      1296,
+      1092,
+      1371
+    ],
+    "category": "Text",
+    "text": "KẾT NỐI THỨC"
+  },
+  {
+    "bbox": [
+      587,
+      1376,
+      1062,
+      1458
+    ],
+    "category": "Text",
+    "text": "VỚI CUỘC SỐNG"
+  },
+  {
+    "bbox": [
+      218,
+      1473,
+      384,
+      1520
+    ],
+    "category": "Section-header",
+    "text": "MỤC TIÊU"
+  },
+  {
+    "bbox": [
+      259,
+      1526,
+      896,
+      1571
+    ],
+    "category": "List-item",
+    "text": "- Hiểu sự khác biệt giữa tiếtniêm và đâu tư."
+  },
+  {
+    "bbox": [
+      259,
+      1576,
+      1395,
+      1658
+    ],
+    "category": "List-item",
+    "text": "- Thực hành thiết lập kế hoạch đâu tư cá nhân để đạt được tỉ lệ tăng trưởng như mongi."
+  },
+  {
+    "bbox": [
+      182,
+      1725,
+      805,
+      1972
+    ],
+    "category": "Text",
+    "text": "Tiếtniêm và đâu tư là các phương thức khác biệt đóng vai trò quan trọng trong kế hoạch xây dựng tài sản và phân bổ ngân sách chi tiêu của em.ài học này giúp em thực hành ứng dụng các kiến thức toán học vào thực tiễn, đặc biệt là trong quản lí tài chính."
+  },
+  {
+    "bbox": [
+      830,
+      1733,
+      1453,
+      2112
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      1475,
+      2154,
+      1509,
+      2185
+    ],
+    "category": "Page-footer",
+    "text": "91"
+  }
+]

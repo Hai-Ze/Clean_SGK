@@ -1,0 +1,222 @@
+[
+  {
+    "bbox": [
+      126,
+      135,
+      351,
+      193
+    ],
+    "category": "Section-header",
+    "text": "## C.ài Bài tập"
+  },
+  {
+    "bbox": [
+      126,
+      234,
+      1569,
+      353
+    ],
+    "category": "Text",
+    "text": "2.25. Trong không gian Oxyz, cho ba vecto $\\vec{a} = (3; 0; 4)$, $\\vec{b} = (2; 7; 7)$ và $\\vec{c} = (2; 7; 2)$."
+  },
+  {
+    "bbox": [
+      179,
+      390,
+      1182,
+      453
+    ],
+    "category": "List-item",
+    "text": "a) Tìm toạ độ của các vecto $\\vec{a} - \\vec{b} + \\vec{c}$ và $2\\vec{a} + 3\\vec{b} - 4\\vec{c}$."
+  },
+  {
+    "bbox": [
+      179,
+      471,
+      1018,
+      532
+    ],
+    "category": "List-item",
+    "text": "b) Tính các tích vô hướng $(-\\vec{a}) \\cdot \\vec{b}$ và $(3\\vec{a}) \\cdot \\vec{c}$."
+  },
+  {
+    "bbox": [
+      179,
+      553,
+      949,
+      621
+    ],
+    "category": "List-item",
+    "text": "c) Tính côsin của các góc $(\\vec{a}, \\vec{b})$ và $(\\vec{a}, \\vec{c})$."
+  },
+  {
+    "bbox": [
+      126,
+      661,
+      1438,
+      734
+    ],
+    "category": "Text",
+    "text": "2.26. Trong không gian Oxyz, cho hai vecto $\\vec{a} = (m; 3; 6)$ và $\\vec{b} = (1; 2; 3)$."
+  },
+  {
+    "bbox": [
+      179,
+      740,
+      1058,
+      801
+    ],
+    "category": "Text",
+    "text": "Xác định giá trị của $m$ trong mỗi trường hợp sau:"
+  },
+  {
+    "bbox": [
+      179,
+      807,
+      582,
+      872
+    ],
+    "category": "Formula",
+    "text": "$$ \\text{a) } \\vec{a} - 2\\vec{b} = (3; -1; 0); $$"
+  },
+  {
+    "bbox": [
+      179,
+      893,
+      419,
+      949
+    ],
+    "category": "Formula",
+    "text": "$$ \\text{b) } \\vec{a} \\cdot \\vec{b} = 10; $$"
+  },
+  {
+    "bbox": [
+      179,
+      969,
+      357,
+      1023
+    ],
+    "category": "Formula",
+    "text": "$$ \\text{c) } |\\vec{a}| = 9. $$"
+  },
+  {
+    "bbox": [
+      126,
+      1062,
+      1557,
+      1167
+    ],
+    "category": "Text",
+    "text": "2.27. Trong không gian Oxyz, cho tức diện ABCD với $A(1; 3; -3)$, $B(2; 0; 5)$, $C(6; 9; -5)$ và $D(-1; -4; 3)$."
+  },
+  {
+    "bbox": [
+      179,
+      1180,
+      957,
+      1232
+    ],
+    "category": "List-item",
+    "text": "a) Tìm toạ độ trọng tâm $I$ của tam giác $ABC$."
+  },
+  {
+    "bbox": [
+      179,
+      1241,
+      1337,
+      1296
+    ],
+    "category": "List-item",
+    "text": "b) Tìm toạ độ của điểm $G$ thuộc đoạn thẳng $DI$ sao cho $DG = 3IG$."
+  },
+  {
+    "bbox": [
+      126,
+      1321,
+      1557,
+      1484
+    ],
+    "category": "Text",
+    "text": "2.28. Cho tức diện ABCD. Trọng tâm $G$ của tức diện là điểm duy nhất thoả mãn đằng thức $\\overrightarrow{GA} + \\overrightarrow{GB} + \\overrightarrow{GC} + \\overrightarrow{GD} = \\vec{0}$. Chứng minh rằng toạ độ của điểm $G$ được cho bởi công thức:"
+  },
+  {
+    "bbox": [
+      179,
+      1507,
+      1525,
+      1604
+    ],
+    "category": "Formula",
+    "text": "$$ x_G = \\frac{x_A + x_B + x_C + x_D}{4}; \\quad y_G = \\frac{y_A + y_B + y_C + y_D}{4}; \\quad z_G = \\frac{z_A + z_B + z_C + z_D}{4}. $$"
+  },
+  {
+    "bbox": [
+      118,
+      1637,
+      1557,
+      1737
+    ],
+    "category": "Text",
+    "text": "2.29. Trong không gian Oxyz, cho tam giác $ABC$ với $A(3; 5; 2)$, $B(0; 6; 2)$ và $C(2; 3; 6)$. Hãy giải tam giác $ABC$."
+  },
+  {
+    "bbox": [
+      114,
+      1766,
+      1087,
+      1918
+    ],
+    "category": "Text",
+    "text": "2.30. Cho hình lập phương $ABCD.A'B'C'D'$ có độ dài mỗi cạnh bằng 1. Xét hệ toạ độ Oxyz gắn với hình lập phương như hình vẽ bên."
+  },
+  {
+    "bbox": [
+      163,
+      1933,
+      961,
+      1984
+    ],
+    "category": "List-item",
+    "text": "a) Tìm toạ độ các định của hình lập phương."
+  },
+  {
+    "bbox": [
+      163,
+      1999,
+      987,
+      2050
+    ],
+    "category": "List-item",
+    "text": "b) Tìm toạ độ trọng tâm $G$ của tam giác $B'CD'$."
+  },
+  {
+    "bbox": [
+      163,
+      2060,
+      1043,
+      2115
+    ],
+    "category": "List-item",
+    "text": "c) Chứng minh rằng ba điểm $O, G, A$ thẳng hàng."
+  },
+  {
+    "bbox": [
+      1115,
+      1782,
+      1548,
+      2195
+    ],
+    "category": "Picture",
+    "text": ""
+  },
+  {
+    "bbox": [
+      111,
+      2258,
+      155,
+      2295
+    ],
+    "category": "Page-footer",
+    "text": "54"
+  }
+]

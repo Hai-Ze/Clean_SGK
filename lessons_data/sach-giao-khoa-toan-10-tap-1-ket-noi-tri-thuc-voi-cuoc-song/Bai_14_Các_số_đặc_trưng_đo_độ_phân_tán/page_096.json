@@ -1,0 +1,182 @@
+[
+  {
+    "bbox": [
+      223,
+      207,
+      1463,
+      289
+    ],
+    "category": "Text",
+    "text": "Dựa vào biểu đồ trên, hãy tính số tiền mà anh Tiến thu được khi bán cổ phiếu của công ty B tại các thời điểm sau:"
+  },
+  {
+    "bbox": [
+      223,
+      310,
+      416,
+      349
+    ],
+    "category": "List-item",
+    "text": "a) 15-3-2021;"
+  },
+  {
+    "bbox": [
+      594,
+      310,
+      788,
+      349
+    ],
+    "category": "List-item",
+    "text": "b) 15-4-2021;"
+  },
+  {
+    "bbox": [
+      1008,
+      310,
+      1195,
+      349
+    ],
+    "category": "List-item",
+    "text": "c) 18-5-2021."
+  },
+  {
+    "bbox": [
+      182,
+      415,
+      709,
+      473
+    ],
+    "category": "Section-header",
+    "text": "## 2. THUẾ THU NHẬP CÁ NHÂN"
+  },
+  {
+    "bbox": [
+      142,
+      502,
+      1020,
+      591
+    ],
+    "category": "Text",
+    "text": "HĐ3. Thuế suất biểu luỹ tiến từng phần được phân loại chi tiết trong bảng sau:"
+  },
+  {
+    "bbox": [
+      182,
+      613,
+      1017,
+      1236
+    ],
+    "category": "Table",
+    "text": "<table><thead><tr><td>Bộc thuế</td><td>Phần thu nhập tính thuế/tháng (triệu đồng)</td><td>Thuế suất (%)</td></tr></thead><tbody><tr><td>1</td><td>Đến 05</td><td>5</td></tr><tr><td>2</td><td>Trên 05 đến 10</td><td>10</td></tr><tr><td>3</td><td>Trên 10 đến 18</td><td>15</td></tr><tr><td>4</td><td>Trên 18 đến 32</td><td>20</td></tr><tr><td>5</td><td>Trên 32 đến 52</td><td>25</td></tr><tr><td>6</td><td>Trên 52 đến 80</td><td>30</td></tr><tr><td>7</td><td>Trên 80</td><td>35</td></tr></tbody></table>"
+  },
+  {
+    "bbox": [
+      1075,
+      628,
+      1459,
+      908
+    ],
+    "category": "List-item",
+    "text": "- Thuế thu nhập cá nhân là khoản tiền (thuế) mà người có thu nhập phải trích nộp một phần vào ngân sách nhà nước sau khi đã tính các khoản được giảm trừ. Các khoản giảm trừ thông thường bao gồm:"
+  },
+  {
+    "bbox": [
+      1100,
+      917,
+      1370,
+      949
+    ],
+    "category": "List-item",
+    "text": "- Giảm trừ bản thân;"
+  },
+  {
+    "bbox": [
+      1100,
+      959,
+      1454,
+      991
+    ],
+    "category": "List-item",
+    "text": "- Giảm trừ người phụ thuộc."
+  },
+  {
+    "bbox": [
+      1075,
+      998,
+      1459,
+      1173
+    ],
+    "category": "List-item",
+    "text": "- Thuế suất thuế thu nhập cá nhân là tỉ lệ phần trăm dùng để tính số thuế phải nộp căn cứ vào phần thu nhập tính thuế của mỗi người."
+  },
+  {
+    "bbox": [
+      182,
+      1280,
+      1017,
+      1444
+    ],
+    "category": "List-item",
+    "text": "a) Hãy lập công thức hàm số bậc nhất mô tả sự phụ thuộc của thuế thu nhập cá nhân vào phần thu nhập tính thuế/tháng với mức thu nhập tính thuế/tháng không quá 5 triệu đồng và vẽ đồ thị hàm số này."
+  },
+  {
+    "bbox": [
+      182,
+      1454,
+      1017,
+      1657
+    ],
+    "category": "List-item",
+    "text": "b) Hãy lập công thức hàm số bậc nhất mô tả sự phụ thuộc của thuế thu nhập cá nhân vào phần thu nhập tính thuế/tháng với mức thu nhập tính thuế/tháng trên 5 triệu đồng và không quá 10 triệu đồng. Vẽ đồ thị hàm số này."
+  },
+  {
+    "bbox": [
+      182,
+      1667,
+      1463,
+      1872
+    ],
+    "category": "List-item",
+    "text": "c) Anh Nam làm việc ở một ngân hàng với mức thu nhập chịu thuế đều đặn là 28 triệu đồng/tháng và có một người phụ thuộc (một con nhỏ dưới 18 tuổi). Hãy giúp anh Nam tính số thuế thu nhập cá nhân mà anh phải nộp trong một năm, biết rằng các khoản giảm trừ được tính bao gồm giảm trừ bản thân cho anh Nam (11 triệu đồng/tháng) và giảm trừ người phụ thuộc (4,4 triệu đồng/tháng cho mỗi người phụ thuộc)."
+  },
+  {
+    "bbox": [
+      1075,
+      1353,
+      1463,
+      1458
+    ],
+    "category": "List-item",
+    "text": "- Thu nhập tính thuế = Thu nhập chịu thuế – Các khoản giảm trừ."
+  },
+  {
+    "bbox": [
+      1075,
+      1466,
+      1463,
+      1536
+    ],
+    "category": "List-item",
+    "text": "- Thuế thu nhập cá nhân = Thu nhập tính thuế × Thuế suất."
+  },
+  {
+    "bbox": [
+      142,
+      1910,
+      1463,
+      2038
+    ],
+    "category": "Text",
+    "text": "Vận dụng 2. Hãy sử dụng bảng thuế suất biểu luỹ tiến từng phần được cho trong HĐ3 để xây dựng công thức tính thuế thu nhập cá nhân theo từng trường hợp (căn cứ vào phần thu nhập tính thuế)."
+  },
+  {
+    "bbox": [
+      1474,
+      2153,
+      1510,
+      2184
+    ],
+    "category": "Page-footer",
+    "text": "95"
+  }
+]

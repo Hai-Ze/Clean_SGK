@@ -1,0 +1,212 @@
+[
+  {
+    "bbox": [
+      92,
+      132,
+      992,
+      190
+    ],
+    "category": "Section-header",
+    "text": "4. Tích của một số với một vecto trong không gian"
+  },
+  {
+    "bbox": [
+      145,
+      211,
+      1545,
+      332
+    ],
+    "category": "Text",
+    "text": "- Trong không gian, tích của một số thực $k \\neq 0$ với một vecto $\\vec{a} \\neq \\vec{0}$ là một vecto, kí hiệu là $k\\vec{a}$, được xác định như sau:"
+  },
+  {
+    "bbox": [
+      200,
+      346,
+      1539,
+      406
+    ],
+    "category": "List-item",
+    "text": "- cùng hướng với vecto $\\vec{a}$ nếu $k > 0$, ngurọo hướng với vecto $\\vec{a}$ nếu $k < 0$;"
+  },
+  {
+    "bbox": [
+      200,
+      420,
+      668,
+      489
+    ],
+    "category": "List-item",
+    "text": "- có độ dài bằng $|k| \\cdot |\\vec{a}|$."
+  },
+  {
+    "bbox": [
+      150,
+      507,
+      687,
+      570
+    ],
+    "category": "Text",
+    "text": "- Quy ước $0\\vec{a} = \\vec{0}$ và $k\\vec{0} = \\vec{0}$."
+  },
+  {
+    "bbox": [
+      150,
+      588,
+      808,
+      649
+    ],
+    "category": "Text",
+    "text": "- Nếu $k\\vec{a} = \\vec{0}$ thì $k = 0$ hoặc $\\vec{a} = \\vec{0}$."
+  },
+  {
+    "bbox": [
+      150,
+      667,
+      1482,
+      729
+    ],
+    "category": "Text",
+    "text": "- Nếu $\\vec{a}$ và $\\vec{b}$ là hai vecto trong không gian và $h, k$ là hai số thực thì ta có:"
+  },
+  {
+    "bbox": [
+      210,
+      745,
+      548,
+      799
+    ],
+    "category": "Formula",
+    "text": "$$\nh(k\\vec{a}) = (hk)\\vec{a};\n$$"
+  },
+  {
+    "bbox": [
+      210,
+      818,
+      625,
+      871
+    ],
+    "category": "Formula",
+    "text": "$$\n(h + k)\\vec{a} = h\\vec{a} + k\\vec{a};\n$$"
+  },
+  {
+    "bbox": [
+      210,
+      890,
+      625,
+      951
+    ],
+    "category": "Formula",
+    "text": "$$\nk(\\vec{a} + \\vec{b}) = k\\vec{a} + k\\vec{b};\n$$"
+  },
+  {
+    "bbox": [
+      210,
+      969,
+      625,
+      1022
+    ],
+    "category": "Formula",
+    "text": "$$\n1\\vec{a} = \\vec{a}; (-1)\\vec{a} = -\\vec{a}.\n$$"
+  },
+  {
+    "bbox": [
+      108,
+      1059,
+      968,
+      1112
+    ],
+    "category": "Section-header",
+    "text": "5. Tích vô hướng của hai vecto trong không gian"
+  },
+  {
+    "bbox": [
+      158,
+      1126,
+      1543,
+      1384
+    ],
+    "category": "Text",
+    "text": "- Trong không gian, cho hai vecto $\\vec{a}, \\vec{b}$ đều khác $\\vec{0}$. Lấy một điểm $O$ bất kí và gọi $A, B$ là hai điểm sao cho $\\overline{OA} = \\vec{a}, \\overline{OB} = \\vec{b}$. Khi đó góc $\\widehat{AOB}$ ($0^\\circ \\le \\widehat{AOB} \\le 180^\\circ$) được gọi là góc giữa hai vecto $\\vec{a}$ và $\\vec{b}$ trong không gian và kí hiệu là $(\\vec{a}, \\vec{b})$."
+  },
+  {
+    "bbox": [
+      158,
+      1400,
+      1543,
+      1532
+    ],
+    "category": "Text",
+    "text": "- Nếu góc giữa hai vecto $\\vec{a}$ và $\\vec{b}$ là $90^\\circ$ thì ta nói $\\vec{a}, \\vec{b}$ vuông góc với nhau và kí hiệu là $\\vec{a} \\perp \\vec{b}$."
+  },
+  {
+    "bbox": [
+      158,
+      1550,
+      1545,
+      1679
+    ],
+    "category": "Text",
+    "text": "- Trong không gian cho hai vecto $\\vec{a}, \\vec{b}$ đều khác $\\vec{0}$. Tích vô hướng của hai vecto $\\vec{a}, \\vec{b}$ là một số, kí hiệu là $\\vec{a} \\cdot \\vec{b}$, được xác định bởi công thức:"
+  },
+  {
+    "bbox": [
+      638,
+      1693,
+      1072,
+      1758
+    ],
+    "category": "Formula",
+    "text": "$$\n\\vec{a} \\cdot \\vec{b} = |\\vec{a}| \\cdot |\\vec{b}| \\cdot \\cos(\\vec{a}, \\vec{b}).\n$$"
+  },
+  {
+    "bbox": [
+      158,
+      1784,
+      995,
+      1847
+    ],
+    "category": "Text",
+    "text": "- Quy ước nếu $\\vec{a} = \\vec{0}$ hoặc $\\vec{b} = \\vec{0}$ thì $\\vec{a} \\cdot \\vec{b} = 0$."
+  },
+  {
+    "bbox": [
+      158,
+      1863,
+      1243,
+      1924
+    ],
+    "category": "Text",
+    "text": "- Cho hai vecto $\\vec{a}, \\vec{b}$ đều khác $\\vec{0}$. Khi đó: $\\vec{a} \\perp \\vec{b} \\Leftrightarrow \\vec{a} \\cdot \\vec{b} = 0$."
+  },
+  {
+    "bbox": [
+      158,
+      1948,
+      778,
+      2017
+    ],
+    "category": "Text",
+    "text": "- Với mọi vecto $\\vec{a}$, ta có $\\vec{a}^2 = |\\vec{a}|^2$."
+  },
+  {
+    "bbox": [
+      158,
+      2037,
+      1138,
+      2161
+    ],
+    "category": "Text",
+    "text": "- Nếu $\\vec{a}, \\vec{b}$ là hai vecto khác $\\vec{0}$ thì $\\cos(\\vec{a}, \\vec{b}) = \\frac{\\vec{a} \\cdot \\vec{b}}{|\\vec{a}| \\cdot |\\vec{b}|}$."
+  },
+  {
+    "bbox": [
+      108,
+      2261,
+      154,
+      2298
+    ],
+    "category": "Page-footer",
+    "text": "40"
+  }
+]

@@ -1,0 +1,432 @@
+[
+  {
+    "bbox": [
+      163,
+      174,
+      1486,
+      265
+    ],
+    "category": "List-item",
+    "text": "9.17. Chọn ngẫu nhiên 5 học sinh trong một danh sách được đánh số thứ tự từ 1 đến 199."
+  },
+  {
+    "bbox": [
+      211,
+      278,
+      1429,
+      328
+    ],
+    "category": "List-item",
+    "text": "a) Xác suất để cả 5 học sinh được chọn có số thứ tự nhỏ hơn 100 xấp xỉ là"
+  },
+  {
+    "bbox": [
+      211,
+      342,
+      361,
+      383
+    ],
+    "category": "List-item",
+    "text": "A. 0,028."
+  },
+  {
+    "bbox": [
+      522,
+      342,
+      671,
+      383
+    ],
+    "category": "List-item",
+    "text": "B. 0,029."
+  },
+  {
+    "bbox": [
+      879,
+      342,
+      1032,
+      383
+    ],
+    "category": "List-item",
+    "text": "C. 0,027."
+  },
+  {
+    "bbox": [
+      1236,
+      342,
+      1377,
+      383
+    ],
+    "category": "List-item",
+    "text": "D. 0,026."
+  },
+  {
+    "bbox": [
+      211,
+      398,
+      1422,
+      448
+    ],
+    "category": "List-item",
+    "text": "b) Xác suất để cả 5 học sinh được chọn có số thứ tự lớn hơn 149 xấp xỉ là"
+  },
+  {
+    "bbox": [
+      211,
+      462,
+      402,
+      503
+    ],
+    "category": "List-item",
+    "text": "A. 0,00089."
+  },
+  {
+    "bbox": [
+      522,
+      462,
+      709,
+      503
+    ],
+    "category": "List-item",
+    "text": "B. 0,00083."
+  },
+  {
+    "bbox": [
+      879,
+      462,
+      1072,
+      503
+    ],
+    "category": "List-item",
+    "text": "C. 0,00088."
+  },
+  {
+    "bbox": [
+      1236,
+      462,
+      1428,
+      503
+    ],
+    "category": "List-item",
+    "text": "D. 0,00086."
+  },
+  {
+    "bbox": [
+      163,
+      531,
+      1486,
+      626
+    ],
+    "category": "List-item",
+    "text": "9.18. Một túi 3 viên bi trắng và 5 viên bi đen. Chọn ngẫu nhiên 3 viên bi. Xác suất để trong 3 viên bi đó có cả bi trắng và bi đen là"
+  },
+  {
+    "bbox": [
+      211,
+      642,
+      319,
+      733
+    ],
+    "category": "List-item",
+    "text": "A. $\\frac{13}{15}$."
+  },
+  {
+    "bbox": [
+      522,
+      642,
+      626,
+      733
+    ],
+    "category": "List-item",
+    "text": "B. $\\frac{9}{11}$."
+  },
+  {
+    "bbox": [
+      879,
+      642,
+      989,
+      733
+    ],
+    "category": "List-item",
+    "text": "C. $\\frac{43}{56}$."
+  },
+  {
+    "bbox": [
+      1236,
+      642,
+      1349,
+      733
+    ],
+    "category": "List-item",
+    "text": "D. $\\frac{45}{56}$."
+  },
+  {
+    "bbox": [
+      163,
+      763,
+      1486,
+      903
+    ],
+    "category": "List-item",
+    "text": "9.19. Mũi tên của bánh xe trong trò chơi “Chiếc nón kì diệu” có thể lại ở một trong 7 vị trí. Người chơi được quay 3 lần. Xác suất để mũi tên lại ở ba vị trí khác nhau là"
+  },
+  {
+    "bbox": [
+      211,
+      921,
+      323,
+      1012
+    ],
+    "category": "List-item",
+    "text": "A. $\\frac{30}{49}$."
+  },
+  {
+    "bbox": [
+      522,
+      921,
+      634,
+      1012
+    ],
+    "category": "List-item",
+    "text": "B. $\\frac{29}{50}$."
+  },
+  {
+    "bbox": [
+      879,
+      921,
+      969,
+      1012
+    ],
+    "category": "List-item",
+    "text": "C. $\\frac{3}{5}$."
+  },
+  {
+    "bbox": [
+      1236,
+      921,
+      1342,
+      1012
+    ],
+    "category": "List-item",
+    "text": "D. $\\frac{7}{11}$."
+  },
+  {
+    "bbox": [
+      163,
+      1041,
+      1486,
+      1132
+    ],
+    "category": "List-item",
+    "text": "9.20. Gieo đồng thời hai con xúc xắc cân đối. Xác suất để số chấm xuất hiện trên hai con xúc xắc hơn kém nhau 2 là"
+  },
+  {
+    "bbox": [
+      211,
+      1153,
+      319,
+      1244
+    ],
+    "category": "List-item",
+    "text": "A. $\\frac{5}{22}$."
+  },
+  {
+    "bbox": [
+      522,
+      1153,
+      611,
+      1244
+    ],
+    "category": "List-item",
+    "text": "B. $\\frac{1}{5}$."
+  },
+  {
+    "bbox": [
+      879,
+      1153,
+      969,
+      1244
+    ],
+    "category": "List-item",
+    "text": "C. $\\frac{2}{9}$."
+  },
+  {
+    "bbox": [
+      1236,
+      1153,
+      1347,
+      1244
+    ],
+    "category": "List-item",
+    "text": "D. $\\frac{7}{34}$."
+  },
+  {
+    "bbox": [
+      163,
+      1273,
+      1486,
+      1368
+    ],
+    "category": "List-item",
+    "text": "9.21. Chọn ngẫu nhiên hai số từ tập hợp $S = \\{1; 2; \\dots; 19\\}$ rồi nhân hai số đó với nhau. Xác suất để kết quả là một số lẻ là"
+  },
+  {
+    "bbox": [
+      211,
+      1386,
+      319,
+      1477
+    ],
+    "category": "List-item",
+    "text": "A. $\\frac{9}{19}$."
+  },
+  {
+    "bbox": [
+      522,
+      1386,
+      634,
+      1477
+    ],
+    "category": "List-item",
+    "text": "B. $\\frac{10}{19}$."
+  },
+  {
+    "bbox": [
+      879,
+      1386,
+      989,
+      1477
+    ],
+    "category": "List-item",
+    "text": "C. $\\frac{4}{19}$."
+  },
+  {
+    "bbox": [
+      1236,
+      1386,
+      1347,
+      1477
+    ],
+    "category": "List-item",
+    "text": "D. $\\frac{5}{19}$."
+  },
+  {
+    "bbox": [
+      163,
+      1506,
+      1486,
+      1599
+    ],
+    "category": "List-item",
+    "text": "9.22. Gieo ba con xúc xắc cân đối và đồng chất. Xác suất để số chấm xuất hiện trên mặt của ba con xúc xắc khác nhau là"
+  },
+  {
+    "bbox": [
+      211,
+      1617,
+      300,
+      1708
+    ],
+    "category": "List-item",
+    "text": "A. $\\frac{5}{9}$."
+  },
+  {
+    "bbox": [
+      522,
+      1617,
+      611,
+      1708
+    ],
+    "category": "List-item",
+    "text": "B. $\\frac{4}{9}$."
+  },
+  {
+    "bbox": [
+      879,
+      1617,
+      969,
+      1708
+    ],
+    "category": "List-item",
+    "text": "C. $\\frac{7}{9}$."
+  },
+  {
+    "bbox": [
+      1236,
+      1617,
+      1327,
+      1708
+    ],
+    "category": "List-item",
+    "text": "D. $\\frac{2}{9}$."
+  },
+  {
+    "bbox": [
+      163,
+      1742,
+      1486,
+      1837
+    ],
+    "category": "List-item",
+    "text": "9.23. Một khách done có 6 phòng đơn. Có 10 khách thuê phòng trong đó có 6 nam và 4 nữ. Người quản lí chọn ngẫu nhiên 6 người cho nhận phòng."
+  },
+  {
+    "bbox": [
+      211,
+      1846,
+      797,
+      1895
+    ],
+    "category": "List-item",
+    "text": "a) Xác suất để cả 6 người là nam là"
+  },
+  {
+    "bbox": [
+      211,
+      1913,
+      343,
+      2004
+    ],
+    "category": "List-item",
+    "text": "A. $\\frac{11}{210}$."
+  },
+  {
+    "bbox": [
+      522,
+      1913,
+      649,
+      2004
+    ],
+    "category": "List-item",
+    "text": "B. $\\frac{1}{105}$."
+  },
+  {
+    "bbox": [
+      879,
+      1913,
+      1012,
+      2004
+    ],
+    "category": "List-item",
+    "text": "C. $\\frac{1}{210}$."
+  },
+  {
+    "bbox": [
+      1236,
+      1913,
+      1371,
+      2004
+    ],
+    "category": "List-item",
+    "text": "D. $\\frac{7}{210}$."
+  },
+  {
+    "bbox": [
+      163,
+      2158,
+      206,
+      2193
+    ],
+    "category": "Page-footer",
+    "text": "68"
+  }
+]

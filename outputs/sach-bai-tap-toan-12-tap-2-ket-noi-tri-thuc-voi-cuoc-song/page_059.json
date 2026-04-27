@@ -1,0 +1,282 @@
+[
+  {
+    "bbox": [
+      122,
+      111,
+      1536,
+      239
+    ],
+    "category": "List-item",
+    "text": "Câu 22. Trong không gian Oxyz, cho hai điểm $M(1; 0; 1)$ và $N(3; 2; -1)$. Đường thẳng $MN$ có phương trình tham số là"
+  },
+  {
+    "bbox": [
+      175,
+      274,
+      407,
+      446
+    ],
+    "category": "Formula",
+    "text": "$$\nA. \\begin{cases} x = 1 + 2t \\\\ y = 2t \\\\ z = 1 + t. \\end{cases}\n$$"
+  },
+  {
+    "bbox": [
+      529,
+      276,
+      744,
+      451
+    ],
+    "category": "Formula",
+    "text": "$$\nB. \\begin{cases} x = 1 + t \\\\ y = t \\\\ z = 1 + t. \\end{cases}\n$$"
+  },
+  {
+    "bbox": [
+      889,
+      279,
+      1102,
+      454
+    ],
+    "category": "Formula",
+    "text": "$$\nC. \\begin{cases} x = 1 + t \\\\ y = t \\\\ z = 1 - t. \\end{cases}\n$$"
+  },
+  {
+    "bbox": [
+      1272,
+      281,
+      1488,
+      456
+    ],
+    "category": "Formula",
+    "text": "$$\nD. \\begin{cases} x = 1 - t \\\\ y = t \\\\ z = 1 + t. \\end{cases}\n$$"
+  },
+  {
+    "bbox": [
+      128,
+      498,
+      1532,
+      627
+    ],
+    "category": "List-item",
+    "text": "Câu 23. Trong không gian Oxyz, cho hai điểm $A(2; 4; 1)$, $B(-2; 2; -3)$. Phương trình mặt cầu đường kính $AB$ là"
+  },
+  {
+    "bbox": [
+      181,
+      664,
+      676,
+      726
+    ],
+    "category": "Formula",
+    "text": "$$\nA. x^2 + (y - 3)^2 + (z + 1)^2 = 9.\n$$"
+  },
+  {
+    "bbox": [
+      889,
+      670,
+      1404,
+      732
+    ],
+    "category": "Formula",
+    "text": "$$\nB. x^2 + (y - 3)^2 + (z - 1)^2 = 36.\n$$"
+  },
+  {
+    "bbox": [
+      183,
+      772,
+      679,
+      834
+    ],
+    "category": "Formula",
+    "text": "$$\nC. x^2 + (y + 3)^2 + (z - 1)^2 = 9.\n$$"
+  },
+  {
+    "bbox": [
+      889,
+      778,
+      1406,
+      840
+    ],
+    "category": "Formula",
+    "text": "$$\nD. x^2 + (y - 3)^2 + (z + 1)^2 = 36.\n$$"
+  },
+  {
+    "bbox": [
+      186,
+      893,
+      972,
+      946
+    ],
+    "category": "Text",
+    "text": "Sử dụng dữ kiện sau để trả lời các câu 24, 25:"
+  },
+  {
+    "bbox": [
+      186,
+      975,
+      1530,
+      1146
+    ],
+    "category": "Text",
+    "text": "Bạn An có một Puti gồm 8 viên bi đen và 6 viên bi trắng. An lấy ngẫu nhiên một viên bi trong Puti để cho Việt, rồi lại lấy ngẫu nhiên tiếp một viên bi nữa trong Puti và cũng đưa cho Việt."
+  },
+  {
+    "bbox": [
+      135,
+      1176,
+      1055,
+      1233
+    ],
+    "category": "List-item",
+    "text": "Câu 24. Xác suất để Việt nhận được 2 viên bi trắng là"
+  },
+  {
+    "bbox": [
+      184,
+      1264,
+      281,
+      1357
+    ],
+    "category": "List-item",
+    "text": "A. $\\frac{3}{7}$."
+  },
+  {
+    "bbox": [
+      514,
+      1267,
+      628,
+      1360
+    ],
+    "category": "List-item",
+    "text": "B. $\\frac{15}{91}$."
+  },
+  {
+    "bbox": [
+      889,
+      1271,
+      1007,
+      1364
+    ],
+    "category": "List-item",
+    "text": "C. $\\frac{30}{91}$."
+  },
+  {
+    "bbox": [
+      1266,
+      1275,
+      1404,
+      1369
+    ],
+    "category": "List-item",
+    "text": "D. $\\frac{15}{182}$."
+  },
+  {
+    "bbox": [
+      135,
+      1396,
+      1530,
+      1503
+    ],
+    "category": "List-item",
+    "text": "Câu 25. Xác suất để Việt nhận được viên bi đen ở lần thứ nhất và viên bi trắng ở lần thứ hai là"
+  },
+  {
+    "bbox": [
+      181,
+      1548,
+      304,
+      1642
+    ],
+    "category": "List-item",
+    "text": "A. $\\frac{24}{91}$."
+  },
+  {
+    "bbox": [
+      512,
+      1551,
+      628,
+      1644
+    ],
+    "category": "List-item",
+    "text": "B. $\\frac{4}{13}$."
+  },
+  {
+    "bbox": [
+      889,
+      1554,
+      1004,
+      1647
+    ],
+    "category": "List-item",
+    "text": "C. $\\frac{9}{13}$."
+  },
+  {
+    "bbox": [
+      1268,
+      1559,
+      1387,
+      1652
+    ],
+    "category": "List-item",
+    "text": "D. $\\frac{67}{91}$."
+  },
+  {
+    "bbox": [
+      131,
+      1681,
+      1534,
+      1918
+    ],
+    "category": "List-item",
+    "text": "Câu 26. Một xạ thủ bắn vào bia số 1 và bia số 2. Xác suất để xạ thủ đó bắn trúng bia số 1 là 0,8 và bắn trúng bia số 2 là 0,9. Xác suất để xạ thủ đó bắn trúng cả hai bia là 0,75. Biết xạ thủ đó bắn không trúng bia số 1, xác suất để xạ thủ đó bắn trúng bia số 2 là"
+  },
+  {
+    "bbox": [
+      177,
+      1958,
+      288,
+      2053
+    ],
+    "category": "List-item",
+    "text": "A. $\\frac{41}{50}$."
+  },
+  {
+    "bbox": [
+      510,
+      1961,
+      628,
+      2056
+    ],
+    "category": "List-item",
+    "text": "B. $\\frac{9}{50}$."
+  },
+  {
+    "bbox": [
+      889,
+      1965,
+      985,
+      2059
+    ],
+    "category": "List-item",
+    "text": "C. $\\frac{1}{4}$."
+  },
+  {
+    "bbox": [
+      1272,
+      1972,
+      1372,
+      2065
+    ],
+    "category": "List-item",
+    "text": "D. $\\frac{3}{4}$."
+  },
+  {
+    "bbox": [
+      1490,
+      2211,
+      1529,
+      2246
+    ],
+    "category": "Page-footer",
+    "text": "61"
+  }
+]

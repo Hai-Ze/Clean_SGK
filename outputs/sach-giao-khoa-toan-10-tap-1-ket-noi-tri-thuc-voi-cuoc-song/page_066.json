@@ -1,0 +1,200 @@
+[
+  {
+    "bbox": [
+      185,
+      201,
+      340,
+      255
+    ],
+    "category": "Section-header",
+    "text": "BÀI TẬP"
+  },
+  {
+    "bbox": [
+      185,
+      286,
+      1114,
+      329
+    ],
+    "category": "List-item",
+    "text": "4.16. Trong mặt phẳng toạ độ Oxy, cho các điểm $M(1; 3)$, $N(4; 2)$."
+  },
+  {
+    "bbox": [
+      226,
+      346,
+      904,
+      388
+    ],
+    "category": "List-item",
+    "text": "a) Tính độ dài của các đoạn thẳng $OM$, $ON$, $MN$."
+  },
+  {
+    "bbox": [
+      226,
+      406,
+      883,
+      448
+    ],
+    "category": "List-item",
+    "text": "b) Chứng minh rằng tam giác $OMN$ vuông cân."
+  },
+  {
+    "bbox": [
+      185,
+      463,
+      1461,
+      552
+    ],
+    "category": "List-item",
+    "text": "4.17. Trong mặt phẳng toạ độ Oxy, cho các vecto $\\vec{a} = 3\\vec{i} - 2\\vec{j}$, $\\vec{b} = (4; -1)$ và các điểm $M(-3; 6)$, $N(3; -3)$."
+  },
+  {
+    "bbox": [
+      226,
+      566,
+      902,
+      611
+    ],
+    "category": "List-item",
+    "text": "a) Tìm mối liên hệ giữa các vecto $\\overline{MN}$ và $2\\vec{a} - \\vec{b}$."
+  },
+  {
+    "bbox": [
+      226,
+      628,
+      895,
+      671
+    ],
+    "category": "List-item",
+    "text": "b) Các điểm $O$, $M$, $N$ có thẳng hàng hay không?"
+  },
+  {
+    "bbox": [
+      226,
+      688,
+      962,
+      730
+    ],
+    "category": "List-item",
+    "text": "c) Tìm điểm $P(x; y)$ để $OMNP$ là một hình bình hành."
+  },
+  {
+    "bbox": [
+      185,
+      747,
+      1222,
+      790
+    ],
+    "category": "List-item",
+    "text": "4.18. Trong mặt phẳng toạ độ Oxy, cho các điểm $A(1; 3)$, $B(2; 4)$, $C(-3; 2)$."
+  },
+  {
+    "bbox": [
+      226,
+      807,
+      1061,
+      849
+    ],
+    "category": "List-item",
+    "text": "a) Hãy giải thích vì sao các điểm $A$, $B$, $C$ không thẳng hàng."
+  },
+  {
+    "bbox": [
+      226,
+      866,
+      892,
+      909
+    ],
+    "category": "List-item",
+    "text": "b) Tìm toạ độ trung điểm $M$ của đoạn thẳng $AB$."
+  },
+  {
+    "bbox": [
+      226,
+      926,
+      856,
+      968
+    ],
+    "category": "List-item",
+    "text": "c) Tìm toạ độ trọng tâm $G$ của tam giác $ABC$."
+  },
+  {
+    "bbox": [
+      226,
+      985,
+      1089,
+      1028
+    ],
+    "category": "List-item",
+    "text": "d) Tìm điểm $D(x; y)$ để $O(0; 0)$ là trọng tâm của tam giác $ABD$."
+  },
+  {
+    "bbox": [
+      185,
+      1045,
+      1463,
+      1223
+    ],
+    "category": "List-item",
+    "text": "4.19. Hypotenuse của một tàu thuỷ được thể hiện trên một mặt phẳng toạ độ như sau: Tàu khởi hành từ vị trí $A(1; 2)$ chuyển động thẳng đều với vận tốc (tính theo giờ) được biểu thị bởi vecto $\\vec{v} = (3; 4)$. Xác định vị trí của tàu (trên mặt phẳng toạ độ) tại thời điểm sau khi khởi hành 1,5 giờ."
+  },
+  {
+    "bbox": [
+      185,
+      1242,
+      1463,
+      1326
+    ],
+    "category": "List-item",
+    "text": "4.20. Trong Hình 4.38, quân mã đang ở vị trí có toạ độ $(1; 2)$. Hỏi sau một nước đi, quân mã có thể đến những vị trí nào?"
+  },
+  {
+    "bbox": [
+      297,
+      1358,
+      979,
+      2035
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      584,
+      2045,
+      711,
+      2075
+    ],
+    "category": "Caption",
+    "text": "Hình 4.38"
+  },
+  {
+    "bbox": [
+      1060,
+      1426,
+      1399,
+      1499
+    ],
+    "category": "Text",
+    "text": "Ben có thể tìm hiểu để biết quy tắc đi của quân mã."
+  },
+  {
+    "bbox": [
+      1103,
+      1530,
+      1374,
+      1734
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      1476,
+      2154,
+      1511,
+      2184
+    ],
+    "category": "Page-footer",
+    "text": "65"
+  }
+]

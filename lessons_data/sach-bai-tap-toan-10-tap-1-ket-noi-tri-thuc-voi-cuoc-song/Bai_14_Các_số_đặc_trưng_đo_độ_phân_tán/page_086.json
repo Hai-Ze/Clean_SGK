@@ -1,0 +1,112 @@
+[
+  {
+    "bbox": [
+      142,
+      186,
+      1484,
+      329
+    ],
+    "category": "Page-header",
+    "text": "LỜI GIẢI - HƯỚNG DẪN - ĐÁP SỐ"
+  },
+  {
+    "bbox": [
+      324,
+      547,
+      1297,
+      625
+    ],
+    "category": "Section-header",
+    "text": "## CHƯƠNG I - MỆNH ĐỀ VÀ TẬP HỢP"
+  },
+  {
+    "bbox": [
+      182,
+      775,
+      661,
+      846
+    ],
+    "category": "Section-header",
+    "text": "### Bài 1 MỆNH ĐỀ"
+  },
+  {
+    "bbox": [
+      142,
+      899,
+      876,
+      944
+    ],
+    "category": "List-item",
+    "text": "1.1. a) Sai. b) Sai. c) Đúng."
+  },
+  {
+    "bbox": [
+      142,
+      962,
+      1158,
+      1073
+    ],
+    "category": "List-item",
+    "text": "1.2. a) 106 không phải là hợp số. b) Tổng số đo ba góc trong một tam giác không bằng $180^\\circ$."
+  },
+  {
+    "bbox": [
+      142,
+      1093,
+      1484,
+      1289
+    ],
+    "category": "List-item",
+    "text": "1.3. Mệnh đề $P \\Rightarrow Q$: “Nếu tứ giác $ABCD$ là hình bình hành thì tứ giác $ABCD$ có $AB \\parallel CD$ và $AB = CD$”. Mệnh đề đào $Q \\Rightarrow P$: “Nếu tứ giác $ABCD$ có $AB \\parallel CD$ và $AB = CD$ thì tứ giác $ABCD$ là hình bình hành”."
+  },
+  {
+    "bbox": [
+      142,
+      1311,
+      1484,
+      1457
+    ],
+    "category": "List-item",
+    "text": "1.4. a) Hai góc bằng nhau là điều kiện cần để hai góc đó đối định. b) Số tự nhiên chia hết cho 3 là điều kiện cần để tổng các chữ số của nó chia hết cho 3."
+  },
+  {
+    "bbox": [
+      142,
+      1483,
+      605,
+      1529
+    ],
+    "category": "List-item",
+    "text": "1.5. a) Sai. b) Đúng."
+  },
+  {
+    "bbox": [
+      142,
+      1545,
+      1484,
+      1892
+    ],
+    "category": "List-item",
+    "text": "1.6. a) Mệnh đề $P \\Leftrightarrow Q$: “$x^2 + y^2 = 0$ khi và chỉ khi $x = 0$ và $y = 0$”. Giả sử ta có $x^2 + y^2 = 0$. Vì $x^2 \\ge 0$, $y^2 \\ge 0$ nên $x^2 + y^2 \\ge 0$ với mọi số thực $x, y$. Do vậy từ $x^2 + y^2 = 0$ ta suy ra $x^2 = 0$, $y^2 = 0$. Do đó $x = 0$ và $y = 0$. Vậy mệnh đề $P \\Rightarrow Q$ đúng. Ngược lại, nếu có $x = 0$ và $y = 0$, nhiên nhiên ta suy ra $x^2 + y^2 = 0$. vậy mệnh đề $Q \\Rightarrow P$ đúng. Vậy mệnh đề $P \\Leftrightarrow Q$ đúng."
+  },
+  {
+    "bbox": [
+      186,
+      1899,
+      1477,
+      2131
+    ],
+    "category": "List-item",
+    "text": "b) Mệnh đề $P \\Leftrightarrow Q$: “$x^2 > 0$ khi và chỉ khi $x > 0$”. Giả sử $x^2 > 0$. Vì $x^2 \\ge 0$ với mọi số thực $x$, nên từ $x^2 > 0$ ta suy ra $x^2 \\ne 0$ hay $x \\ne 0$. Điều này không suy ra $x > 0$. Do đó, mệnh đề $P \\Rightarrow Q$ sai. Vậy mệnh đề $P \\Leftrightarrow Q$ sai."
+  },
+  {
+    "bbox": [
+      1441,
+      2197,
+      1484,
+      2229
+    ],
+    "category": "Page-footer",
+    "text": "85"
+  }
+]

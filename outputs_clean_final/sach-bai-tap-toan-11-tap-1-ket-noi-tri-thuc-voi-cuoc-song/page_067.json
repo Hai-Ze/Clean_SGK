@@ -1,0 +1,190 @@
+[
+  {
+    "bbox": [
+      128,
+      138,
+      256,
+      176
+    ],
+    "category": "Section-header",
+    "text": "## B. VÍ DỤ"
+  },
+  {
+    "bbox": [
+      128,
+      205,
+      777,
+      384
+    ],
+    "category": "List-item",
+    "text": "**Ví dụ 1.** Cho hình chóp $S.ABCD$ có đáy $ABCD$ là hình thang ($AB \\parallel CD$). Gọi $E, F, G$ lần lượt là trung điểm của các cạnh $SA, AD, BC$ (H.4.24). Chứng minh rằng hai mặt phẳng ($EFG$) và ($SCD$) song song với nhau."
+  },
+  {
+    "bbox": [
+      128,
+      399,
+      191,
+      430
+    ],
+    "category": "Text",
+    "text": "**Giải**"
+  },
+  {
+    "bbox": [
+      165,
+      440,
+      777,
+      554
+    ],
+    "category": "Text",
+    "text": "Vì $EF$ là đường trung bình của tam giác $SAD$ nên $EF \\parallel SD$. Vì $EF$ không nằm trong mặt phẳng ($SCD$) nên $EF \\parallel (SCD)$."
+  },
+  {
+    "bbox": [
+      165,
+      559,
+      777,
+      673
+    ],
+    "category": "Text",
+    "text": "Vì $FG$ là đường trung bình của hình thang $ABCD$ nên $FG \\parallel CD$. Vì $FG$ không nằm trong mặt phẳng ($SCD$) nên $FG \\parallel (SCD)$."
+  },
+  {
+    "bbox": [
+      165,
+      682,
+      1255,
+      762
+    ],
+    "category": "Text",
+    "text": "Mặt phẳng ($EFG$) chứa hai đường thẳng cắt nhau $EF$ và $FG$ cùng song song với mặt phẳng ($SCD$) nên mặt phẳng ($EFG$) song song với mặt phẳng ($SCD$)."
+  },
+  {
+    "bbox": [
+      128,
+      775,
+      1265,
+      921
+    ],
+    "category": "List-item",
+    "text": "**Nhận xét.** Để chứng minh hai mặt phẳng song song với nhau, ta có thể chứng minh mặt phẳng này chứa hai đường thẳng cắt nhau và cùng song song với mặt phẳng kia. (Học sinh xem lại các cách chứng minh một đường thẳng song song với một mặt phẳng trong bài 12)."
+  },
+  {
+    "bbox": [
+      165,
+      921,
+      1265,
+      999
+    ],
+    "category": "Text",
+    "text": "Ngoài ra để chứng minh hai mặt phẳng song song với nhau ta có thể chứng minh chúng cùng song song với một mặt phẳng thứ ba."
+  },
+  {
+    "bbox": [
+      128,
+      1014,
+      817,
+      1191
+    ],
+    "category": "List-item",
+    "text": "**Ví dụ 2.** Cho tức diện $ABCD$. Gọi $E$ là một điểm bất kì thuộc cạnh $AB$; ($P$) là mặt phẳng đi qua $E$ và song song với mặt phẳng ($BCD$). Xác định các giao tuyến của mặt phẳng ($P$) và các mặt của hình tức diện."
+  },
+  {
+    "bbox": [
+      128,
+      1207,
+      315,
+      1244
+    ],
+    "category": "Text",
+    "text": "**Giải.** (H.4.25)."
+  },
+  {
+    "bbox": [
+      165,
+      1249,
+      817,
+      1478
+    ],
+    "category": "Text",
+    "text": "Mặt phẳng ($P$) song song với mặt phẳng ($BCD$) nên hai giao tuyến của mặt phẳng ($ABC$) và hai mặt phẳng ($P$), ($BCD$) song song với nhau. Trong mặt phẳng ($ABC$) vẽ $EF \\parallel BC$ ($F \\in AC$) thì $EF$ là giao tuyến của mặt phẳng ($P$) và mặt phẳng ($ABC$)."
+  },
+  {
+    "bbox": [
+      165,
+      1521,
+      1260,
+      1599
+    ],
+    "category": "Text",
+    "text": "Tương tự, trong mặt phẳng ($ABD$) vẽ $EG \\parallel BD$ ($G \\in AD$) thì $EG$ là giao tuyến của mặt phẳng ($P$) và mặt phẳng ($ABD$)."
+  },
+  {
+    "bbox": [
+      165,
+      1602,
+      1048,
+      1643
+    ],
+    "category": "Text",
+    "text": "Khi đó $FG$ là giao tuyến của mặt phẳng ($P$) và mặt phẳng ($ACD$)."
+  },
+  {
+    "bbox": [
+      128,
+      1656,
+      1265,
+      1768
+    ],
+    "category": "List-item",
+    "text": "**Chú ý.** Để tìm giao tuyến của hai mặt phẳng ($P$); ($Q$) khi biết ($P$) song song với ($R$), ta tìm một điểm chung $M$ của ($P$); ($Q$) và qua $M$ vẽ đường thẳng song song với giao tuyến của ($Q$); ($R$)."
+  },
+  {
+    "bbox": [
+      817,
+      193,
+      1255,
+      628
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      981,
+      643,
+      1121,
+      673
+    ],
+    "category": "Caption",
+    "text": "Hình 4.24"
+  },
+  {
+    "bbox": [
+      841,
+      1004,
+      1258,
+      1466
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      1003,
+      1481,
+      1141,
+      1511
+    ],
+    "category": "Caption",
+    "text": "Hình 4.25"
+  },
+  {
+    "bbox": [
+      128,
+      1823,
+      162,
+      1849
+    ],
+    "category": "Page-footer",
+    "text": "66"
+  }
+]

@@ -1,0 +1,129 @@
+[
+  {
+    "bbox": [
+      148,
+      151,
+      1499,
+      236
+    ],
+    "category": "List-item",
+    "text": "3.3. Trên hình chiếu của mỗi vật thể (H.3.27) còn thiếu một số nét. Bổ sung các nét còn thiếu đó."
+  },
+  {
+    "bbox": [
+      186,
+      278,
+      1459,
+      541
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      762,
+      554,
+      887,
+      585
+    ],
+    "category": "Caption",
+    "text": "Hình 3.27"
+  },
+  {
+    "bbox": [
+      148,
+      623,
+      1499,
+      713
+    ],
+    "category": "List-item",
+    "text": "3.4. Bạn Hoàng nói rằng, “hình chiếu đứng của một đoạn thẳng luôn có độ dài lớn hơn độ dài của đoạn thẳng đó”. Bạn Hoàng nói đúng hay sai? Vì sao?"
+  },
+  {
+    "bbox": [
+      148,
+      734,
+      1499,
+      824
+    ],
+    "category": "List-item",
+    "text": "3.5. Khi nào thì hình chiếu đứng của một đoạn thẳng $AB$ là một điểm? Khi nào thì hình chiếu bằng của một đoạn thẳng $AB$ là một điểm?"
+  },
+  {
+    "bbox": [
+      148,
+      845,
+      1499,
+      937
+    ],
+    "category": "List-item",
+    "text": "3.6. Cho đoạn thẳng $AB$ và gọi $A_1B_1$ là hình chiếu đứng của $AB$. Biết đường thẳng $AB$ song song với mặt phẳng hình chiếu đứng, chứng minh rằng $AB = A_1B_1$."
+  },
+  {
+    "bbox": [
+      148,
+      1005,
+      1499,
+      1050
+    ],
+    "category": "List-item",
+    "text": "3.7. Trong các hình của Hình 3.28, hình nào là hình chiếu trục đo của hình lăng trụ tam giác?"
+  },
+  {
+    "bbox": [
+      236,
+      1059,
+      1448,
+      1379
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      762,
+      1406,
+      887,
+      1439
+    ],
+    "category": "Caption",
+    "text": "Hình 3.28"
+  },
+  {
+    "bbox": [
+      148,
+      1477,
+      1499,
+      1566
+    ],
+    "category": "List-item",
+    "text": "3.8. Trong các hình của Hình 3.29, hình nào là hình chiếu trục đo vuông góc đều của một hình lập phương? 解答 thích vì sao."
+  },
+  {
+    "bbox": [
+      400,
+      1615,
+      1257,
+      1968
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      762,
+      1978,
+      887,
+      2009
+    ],
+    "category": "Caption",
+    "text": "Hình 3.29"
+  },
+  {
+    "bbox": [
+      1509,
+      2205,
+      1550,
+      2239
+    ],
+    "category": "Page-footer",
+    "text": "65"
+  }
+]

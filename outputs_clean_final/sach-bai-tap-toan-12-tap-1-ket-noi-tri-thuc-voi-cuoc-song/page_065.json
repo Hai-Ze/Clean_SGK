@@ -1,0 +1,422 @@
+[
+  {
+    "bbox": [
+      474,
+      123,
+      1123,
+      201
+    ],
+    "category": "Section-header",
+    "text": "# BÀI TẬP CUỐI CHƯƠNG III"
+  },
+  {
+    "bbox": [
+      96,
+      253,
+      429,
+      312
+    ],
+    "category": "Section-header",
+    "text": "## A. Trắc nghiệm"
+  },
+  {
+    "bbox": [
+      148,
+      318,
+      1378,
+      382
+    ],
+    "category": "Text",
+    "text": "Cho mẫu số liệu ghép nhóm về tuổi thọ của 20 thiết bị điện tử như sau:"
+  },
+  {
+    "bbox": [
+      213,
+      382,
+      1386,
+      547
+    ],
+    "category": "Table",
+    "text": "<table><tr><td>Tuổi thọ (năm)</td><td>[2; 4)</td><td>[4; 6)</td><td>[6; 8)</td><td>[8; 10)</td></tr><tr><td>Tần số</td><td>2</td><td>8</td><td>7</td><td>3</td></tr></table>"
+  },
+  {
+    "bbox": [
+      104,
+      564,
+      1118,
+      623
+    ],
+    "category": "List-item",
+    "text": "3.10. Khoảng biến thiên của mẫu số liệu ghép nhóm trên là"
+  },
+  {
+    "bbox": [
+      153,
+      641,
+      236,
+      678
+    ],
+    "category": "List-item",
+    "text": "A. 2."
+  },
+  {
+    "bbox": [
+      482,
+      638,
+      563,
+      675
+    ],
+    "category": "List-item",
+    "text": "B. 6."
+  },
+  {
+    "bbox": [
+      858,
+      632,
+      940,
+      669
+    ],
+    "category": "List-item",
+    "text": "C. 8."
+  },
+  {
+    "bbox": [
+      1240,
+      623,
+      1346,
+      662
+    ],
+    "category": "List-item",
+    "text": "D. 10."
+  },
+  {
+    "bbox": [
+      104,
+      692,
+      1503,
+      808
+    ],
+    "category": "List-item",
+    "text": "3.11. Khoảng tức phân vị (làm tròn đến chữ số thập phân thứ hai) của mẫu số liệu ghép nhóm trên là"
+  },
+  {
+    "bbox": [
+      156,
+      825,
+      290,
+      865
+    ],
+    "category": "List-item",
+    "text": "A. 2,68."
+  },
+  {
+    "bbox": [
+      484,
+      823,
+      616,
+      863
+    ],
+    "category": "List-item",
+    "text": "B. 4,75."
+  },
+  {
+    "bbox": [
+      858,
+      818,
+      990,
+      859
+    ],
+    "category": "List-item",
+    "text": "C. 6,00."
+  },
+  {
+    "bbox": [
+      1238,
+      811,
+      1376,
+      852
+    ],
+    "category": "List-item",
+    "text": "D. 7,43."
+  },
+  {
+    "bbox": [
+      104,
+      893,
+      1004,
+      945
+    ],
+    "category": "List-item",
+    "text": "3.12. Phương sai của mẫu số liệu ghép nhóm trên là"
+  },
+  {
+    "bbox": [
+      156,
+      962,
+      290,
+      1001
+    ],
+    "category": "List-item",
+    "text": "A. 1,99."
+  },
+  {
+    "bbox": [
+      484,
+      960,
+      616,
+      1000
+    ],
+    "category": "List-item",
+    "text": "B. 2,99."
+  },
+  {
+    "bbox": [
+      858,
+      955,
+      990,
+      996
+    ],
+    "category": "List-item",
+    "text": "C. 3,99."
+  },
+  {
+    "bbox": [
+      1238,
+      950,
+      1376,
+      991
+    ],
+    "category": "List-item",
+    "text": "D. 4,99."
+  },
+  {
+    "bbox": [
+      104,
+      1023,
+      1503,
+      1127
+    ],
+    "category": "List-item",
+    "text": "3.13. Nếu thay các nhóm tương ứng bằng [3; 5), [5; 7), [7; 9), [9; 11) thì khoảng biến thiên sẽ thay đổi như thế nào?"
+  },
+  {
+    "bbox": [
+      156,
+      1145,
+      304,
+      1186
+    ],
+    "category": "List-item",
+    "text": "A. Tăng."
+  },
+  {
+    "bbox": [
+      484,
+      1143,
+      634,
+      1182
+    ],
+    "category": "List-item",
+    "text": "B. Giảm."
+  },
+  {
+    "bbox": [
+      858,
+      1133,
+      1172,
+      1182
+    ],
+    "category": "List-item",
+    "text": "C. Không thay đổi."
+  },
+  {
+    "bbox": [
+      104,
+      1209,
+      1503,
+      1311
+    ],
+    "category": "List-item",
+    "text": "3.14. Nếu thay các nhóm tương ứng bằng [3; 5), [5; 7), [7; 9), [9; 11) thì khoảng tức phân vị sẽ thay đổi như thế nào?"
+  },
+  {
+    "bbox": [
+      156,
+      1328,
+      304,
+      1369
+    ],
+    "category": "List-item",
+    "text": "A. Tăng."
+  },
+  {
+    "bbox": [
+      484,
+      1326,
+      634,
+      1365
+    ],
+    "category": "List-item",
+    "text": "B. Giảm."
+  },
+  {
+    "bbox": [
+      858,
+      1317,
+      1172,
+      1366
+    ],
+    "category": "List-item",
+    "text": "C. Không thay đổi."
+  },
+  {
+    "bbox": [
+      104,
+      1394,
+      1503,
+      1494
+    ],
+    "category": "List-item",
+    "text": "3.15. Nếu thay các nhóm tương ứng bằng [3; 5), [5; 7), [7; 9), [9; 11) thì độ lệch chuẩn sẽ thay đổi như thế nào?"
+  },
+  {
+    "bbox": [
+      156,
+      1511,
+      304,
+      1552
+    ],
+    "category": "List-item",
+    "text": "A. Tăng."
+  },
+  {
+    "bbox": [
+      484,
+      1509,
+      634,
+      1548
+    ],
+    "category": "List-item",
+    "text": "B. Giảm."
+  },
+  {
+    "bbox": [
+      858,
+      1502,
+      1172,
+      1551
+    ],
+    "category": "List-item",
+    "text": "C. Không thay đổi."
+  },
+  {
+    "bbox": [
+      104,
+      1578,
+      1503,
+      1680
+    ],
+    "category": "List-item",
+    "text": "3.16. Nếu thay các tần số tương ứng bằng 1, 9, 9, 1 thì khoảng biến thiên sẽ thay đổi như thế nào?"
+  },
+  {
+    "bbox": [
+      156,
+      1697,
+      304,
+      1738
+    ],
+    "category": "List-item",
+    "text": "A. Tăng."
+  },
+  {
+    "bbox": [
+      484,
+      1695,
+      634,
+      1734
+    ],
+    "category": "List-item",
+    "text": "B. Giảm."
+  },
+  {
+    "bbox": [
+      858,
+      1690,
+      1172,
+      1739
+    ],
+    "category": "List-item",
+    "text": "C. Không thay đổi."
+  },
+  {
+    "bbox": [
+      104,
+      1766,
+      1503,
+      1864
+    ],
+    "category": "List-item",
+    "text": "3.17. Nếu thay các tần số tương ứng bằng 1, 9, 9, 1 thì độ lệch chuẩn sẽ thay đổi như thế nào?"
+  },
+  {
+    "bbox": [
+      156,
+      1885,
+      304,
+      1926
+    ],
+    "category": "List-item",
+    "text": "A. Tăng."
+  },
+  {
+    "bbox": [
+      484,
+      1883,
+      634,
+      1922
+    ],
+    "category": "List-item",
+    "text": "B. Giảm."
+  },
+  {
+    "bbox": [
+      858,
+      1882,
+      1172,
+      1931
+    ],
+    "category": "List-item",
+    "text": "C. Không thay đổi."
+  },
+  {
+    "bbox": [
+      96,
+      1978,
+      325,
+      2032
+    ],
+    "category": "Section-header",
+    "text": "## B. Tự luận"
+  },
+  {
+    "bbox": [
+      96,
+      2058,
+      1508,
+      2164
+    ],
+    "category": "List-item",
+    "text": "3.18. Biểu đồ tần số tương đối ghép nhóm sau cho biết phân bố về khối lượng của 200 bao xi măng trước khi xuất xưởng:"
+  },
+  {
+    "bbox": [
+      1469,
+      2248,
+      1508,
+      2283
+    ],
+    "category": "Page-footer",
+    "text": "67"
+  }
+]

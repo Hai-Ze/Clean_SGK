@@ -1,0 +1,202 @@
+[
+  {
+    "bbox": [
+      148,
+      123,
+      1497,
+      205
+    ],
+    "category": "Text",
+    "text": "Dùng máy tính cầm tay giải hệ sau cùng, ta được $X = 1, Y = 1, Z = \\frac{1}{6}$. Từ đây suy ra $x = y = t = 6z$."
+  },
+  {
+    "bbox": [
+      148,
+      207,
+      1198,
+      251
+    ],
+    "category": "Text",
+    "text": "Chọn $z = 1$ ta được $x = y = t = 6$. Từ đó ta được phương trình cân bằng"
+  },
+  {
+    "bbox": [
+      519,
+      270,
+      1127,
+      343
+    ],
+    "category": "Formula",
+    "text": "$$ 6\\text{CO}_2 + 6\\text{H}_2\\text{O} \\xrightarrow{\\text{ánh sáng}} \\text{C}_6\\text{H}_{12}\\text{O}_6 + 6\\text{O}_2. $$"
+  },
+  {
+    "bbox": [
+      192,
+      390,
+      610,
+      436
+    ],
+    "category": "Section-header",
+    "text": "## ỨNG DỤNG TRONG VẬT LÍ"
+  },
+  {
+    "bbox": [
+      148,
+      450,
+      1497,
+      538
+    ],
+    "category": "Text",
+    "text": "Nhiều bài toán tính điện trở, cường độ dòng điện trong Điện học; tính vận tốc, gia tốc trong Cơ học cũng dẫn đến giải hệ phương trình bậc nhất."
+  },
+  {
+    "bbox": [
+      106,
+      556,
+      1033,
+      775
+    ],
+    "category": "List-item",
+    "text": "Ví dụ 4. (Bài toán tính cường độ dòng điện) Cho đoạn mạch như Hình 1.1. Biết $R_1 = 25 \\Omega, R_2 = 36 \\Omega, R_3 = 45 \\Omega$ và hiệu điện thế giữa hai đâu đoạn mạch $U = 60 \\text{ V}$. Gọi $I_1$ là cường độ dòng điện của mạch chính, $I_2$ và $I_3$ là cường độ dòng điện mạch rẻ. Tính $I_1, I_2$ và $I_3$."
+  },
+  {
+    "bbox": [
+      1085,
+      553,
+      1495,
+      823
+    ],
+    "category": "Picture",
+    "text": ""
+  },
+  {
+    "bbox": [
+      1232,
+      846,
+      1348,
+      878
+    ],
+    "category": "Caption",
+    "text": "Hình 1.1"
+  },
+  {
+    "bbox": [
+      148,
+      782,
+      217,
+      816
+    ],
+    "category": "Text",
+    "text": "Giải"
+  },
+  {
+    "bbox": [
+      148,
+      837,
+      1033,
+      925
+    ],
+    "category": "Text",
+    "text": "Từ sơ đồ mạch điện, ta thấy $I_1, I_2$ và $I_3$ là nghiệm của hệ phương trình"
+  },
+  {
+    "bbox": [
+      154,
+      943,
+      876,
+      1095
+    ],
+    "category": "Formula",
+    "text": "$$ \\begin{cases} I_1 - I_2 - I_3 = 0 \\\\ R_1I_1 + R_2I_2 = U \\quad \\text{hay} \\\\ R_2I_2 - R_3I_3 = 0 \\end{cases} \\quad \\begin{cases} I_1 - I_2 - I_3 = 0 \\\\ 25I_1 + 36I_2 = 60 \\\\ 36I_2 - 45I_3 = 0. \\end{cases} $$"
+  },
+  {
+    "bbox": [
+      148,
+      1119,
+      1249,
+      1201
+    ],
+    "category": "Text",
+    "text": "Dùng máy tính cầm tay giải hệ, ta được $I_1 = \\frac{4}{3} \\text{ A}, I_2 = \\frac{20}{27} \\text{ A}$ và $I_3 = \\frac{16}{27} \\text{ A}$."
+  },
+  {
+    "bbox": [
+      106,
+      1251,
+      1397,
+      1296
+    ],
+    "category": "List-item",
+    "text": "Luyện set 1. Cân bằng phương trình phản ứng hoá học đốt cháy octane trong oxygen"
+  },
+  {
+    "bbox": [
+      617,
+      1308,
+      1027,
+      1355
+    ],
+    "category": "Formula",
+    "text": "$$ \\text{C}_8\\text{H}_{18} + \\text{O}_2 \\rightarrow \\text{CO}_2 + \\text{H}_2\\text{O}. $$"
+  },
+  {
+    "bbox": [
+      148,
+      1378,
+      946,
+      1431
+    ],
+    "category": "Section-header",
+    "text": "## 2. GIẢI BÀI TOÁN CÂN BĂNG CUNG – CẦU"
+  },
+  {
+    "bbox": [
+      148,
+      1449,
+      1497,
+      1577
+    ],
+    "category": "Text",
+    "text": "Các nhà kinh tế học đã chỉ ra rằng, giá cả của một mặt hàng bán trên thị trường phụ thuộc vào ba yếu tố chính. Thứ nhất, phụ thuộc vào giá trị của bản thân hàng hoá đó. Thứ hai, phụ thuộc vào giá trị đồng tiền. Thứ ba, phụ thuộc vào quan hệ cung và cầu về mặt hàng đó."
+  },
+  {
+    "bbox": [
+      148,
+      1593,
+      1497,
+      1849
+    ],
+    "category": "Text",
+    "text": "Trong thị trường nhiều mặt hàng, giá cả của mặt hàng này có ảnh hưởng tới giá cả của mặt hàng khác và giá cả của hàng hoá có ảnh hưởng đến lượng cung và lượng cầu của thị trường. Khi phân tích hoạt động của thị trường hàng hoá, các nhà kinh tế học sử dụng hàm cung và hàm cầu để biểu thị sự phụ thuộc của lượng cung và lượng cầu vào giá cả hàng hoá. Người ta thường phải giải bài toán cân bằng giữa cung và cầu. Vấn đề này thường dẫn đến việc giải hệ phương trình bậc nhất nhiều ẩn."
+  },
+  {
+    "bbox": [
+      148,
+      1864,
+      1497,
+      1993
+    ],
+    "category": "Text",
+    "text": "Để đơn giản, ta xét thị trường thực phẩm gồm ba loại mặt hàng là thị lợn, thị bò và thị gà. Khi thị lợn đắt, thị bò và thị gà rẻ thì người tiêu dùng có xu hướng giảm mua thị lợn, tăng mua thị bò và thị gà."
+  },
+  {
+    "bbox": [
+      106,
+      2011,
+      1497,
+      2098
+    ],
+    "category": "List-item",
+    "text": "H02. Kí hiệu $x, y, z$ lần lượt là giá của 1 kg thị lợn, 1 kg thị bò và 1 kg thị gà, ở đây $x, y, z > 0$ và đơn vị là nghìn đồng. Kí hiệu:"
+  },
+  {
+    "bbox": [
+      96,
+      2186,
+      135,
+      2221
+    ],
+    "category": "Page-footer",
+    "text": "18"
+  }
+]

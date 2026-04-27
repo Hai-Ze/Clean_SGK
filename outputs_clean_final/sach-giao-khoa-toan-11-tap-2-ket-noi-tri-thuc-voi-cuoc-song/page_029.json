@@ -1,0 +1,227 @@
+[
+  {
+    "bbox": [
+      148,
+      146,
+      720,
+      198
+    ],
+    "category": "Section-header",
+    "text": "# 1. GÓC GIỮA HAI ĐƯỜNG THỂNG"
+  },
+  {
+    "bbox": [
+      107,
+      217,
+      147,
+      259
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      148,
+      219,
+      766,
+      432
+    ],
+    "category": "Text",
+    "text": "H01. Trong không gian, cho hai đường thẳng chéo nhau $m$ và $n$. Từ hai điểm phân biệt $O, O'$ tuỳ ý lần lượt kẻ các catch đường thẳng $a, b$ và $a', b'$ tương ứng song song với $m, n$ (H.7.2)."
+  },
+  {
+    "bbox": [
+      148,
+      446,
+      766,
+      535
+    ],
+    "category": "List-item",
+    "text": "a) Mối catch đường thẳng $a, a'$ và $b, b'$ có cùng thuộc một mặt phẳng hay không?"
+  },
+  {
+    "bbox": [
+      148,
+      547,
+      766,
+      843
+    ],
+    "category": "List-item",
+    "text": "b) Lấy các điểm $A, B$ (khác $O$) tương ứng thuộc $a, b$. Đường thẳng qua $A$ song song với $OO'$ cắt $a'$ tại $A'$, đường thẳng qua $B$ song song với $OO'$ cắt $b'$ tại $B'$. thích vì sao $OAA'O', OBB'O', ABB'A'$ là các hình bình hành."
+  },
+  {
+    "bbox": [
+      812,
+      196,
+      1469,
+      780
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      1047,
+      808,
+      1164,
+      840
+    ],
+    "category": "Caption",
+    "text": "Hình 7.2"
+  },
+  {
+    "bbox": [
+      148,
+      878,
+      1308,
+      924
+    ],
+    "category": "List-item",
+    "text": "c) So sánh góc giữa hai đường thẳng $a, b$ và góc giữa hai đường thẳng $a', b'$."
+  },
+  {
+    "bbox": [
+      148,
+      937,
+      1041,
+      983
+    ],
+    "category": "Text",
+    "text": "(Gọi ý: Áp dụng định lí côsin cho các tam giác $OAB, O'A'B'$)."
+  },
+  {
+    "bbox": [
+      168,
+      1063,
+      1478,
+      1154
+    ],
+    "category": "Text",
+    "text": "Góc giữa hai đường thẳng $m$ và $n$ trong không gian, kí hiệu $(m, n)$, là góc giữa hai đường thẳng $a$ và $b$ cùng đi qua một điểm và tương ứng song song với $m$ và $n$."
+  },
+  {
+    "bbox": [
+      148,
+      1242,
+      245,
+      1282
+    ],
+    "category": "Section-header",
+    "text": "## Chú ý"
+  },
+  {
+    "bbox": [
+      148,
+      1303,
+      1499,
+      1398
+    ],
+    "category": "List-item",
+    "text": "- Để xác định góc giữa hai đường thẳng chéo nhau $a$ và $b$, ta có thể lấy một điểm $O$ thuộc đường thẳng $a$ và qua đó kẻ đường thẳng $b'$ song song với $b$. Khi đó $(a, b) = (a, b')$."
+  },
+  {
+    "bbox": [
+      148,
+      1411,
+      914,
+      1459
+    ],
+    "category": "List-item",
+    "text": "- Với hai đường thẳng $a, b$ bất kí: $0° \\le (a, b) \\le 90°$."
+  },
+  {
+    "bbox": [
+      114,
+      1490,
+      187,
+      1562
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      193,
+      1511,
+      1499,
+      1593
+    ],
+    "category": "Text",
+    "text": "Nếu $a$ song song hoặc trùng với $a'$ và $b$ song song hoặc trùng với $b'$ thì $(a, b)$ và $(a', b')$ có mối quan hệ gì?"
+  },
+  {
+    "bbox": [
+      107,
+      1637,
+      147,
+      1679
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      148,
+      1637,
+      1499,
+      1734
+    ],
+    "category": "Text",
+    "text": "Ví dụ 1. Cho hình $ABCD.A'B'C'D'$ có các mặt là các hình vuông. Tính các góc $(AA', CD), (A'C', BD), (AC, DC')$."
+  },
+  {
+    "bbox": [
+      148,
+      1744,
+      338,
+      1784
+    ],
+    "category": "Text",
+    "text": "Giải. (H.7.3)"
+  },
+  {
+    "bbox": [
+      148,
+      1802,
+      1038,
+      1931
+    ],
+    "category": "Text",
+    "text": "Vì $CD // AB$ nên $(AA', CD) = (AA', AB) = 90°$. Tứ giác $ACC'A'$ có các catch cạnh đối bằng nhau nên nó là một hình bình hành. Do đó, $A'C' // AC$. Vì vậy $(A'C', BD) = (AC, BD) = 90°$."
+  },
+  {
+    "bbox": [
+      148,
+      1948,
+      1039,
+      2118
+    ],
+    "category": "Text",
+    "text": "Tương tự, $DC' // AB'$. Vì vậy $(AC, DC') = (AC, AB')$. Tam giác $AB'C$ có ba cạnh bằng nhau (vì là các đường chéo của các hình vuông có độ dài cạnh bằng nhau) nên nó là một tam giác đều. Từ đó, $(AC, DC') = (AC, AB') = 60°$."
+  },
+  {
+    "bbox": [
+      1054,
+      1714,
+      1503,
+      2128
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      1204,
+      2141,
+      1323,
+      2173
+    ],
+    "category": "Caption",
+    "text": "Hình 7.3"
+  },
+  {
+    "bbox": [
+      93,
+      2205,
+      134,
+      2238
+    ],
+    "category": "Page-footer",
+    "text": "28"
+  }
+]

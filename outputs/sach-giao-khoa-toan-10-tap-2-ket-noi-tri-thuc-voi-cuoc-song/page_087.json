@@ -1,0 +1,292 @@
+[
+  {
+    "bbox": [
+      141,
+      205,
+      1466,
+      331
+    ],
+    "category": "List-item",
+    "text": "L induy tập 4. Có ba集合 A, B, C. Hộp A có chứa ba thẻ mang số 1, số 2 và số 3. Hộp B chứa hai thẻ mang số 2 và số 3. Hộp C chứa hai thẻ mang số 1 và số 2. Từ mỗi套合 ta rút ra ngẫu nhiên một thẻ."
+  },
+  {
+    "bbox": [
+      182,
+      346,
+      1087,
+      391
+    ],
+    "category": "List-item",
+    "text": "a) Vẽ sơ đồ hình cây để mô tả các phần tử của không gian mẫu."
+  },
+  {
+    "bbox": [
+      182,
+      400,
+      1466,
+      488
+    ],
+    "category": "List-item",
+    "text": "b) Gọi M là biến cố: “Trong ba thẻ rút ra có ít nhất một thẻ số 1”. Biến cố $\\overline{M}$ là tập con nào của không gian mẫu?"
+  },
+  {
+    "bbox": [
+      182,
+      496,
+      517,
+      553
+    ],
+    "category": "List-item",
+    "text": "c) Tính $P(M)$ và $P(\\overline{M})$."
+  },
+  {
+    "bbox": [
+      141,
+      581,
+      866,
+      624
+    ],
+    "category": "List-item",
+    "text": "Vận dụng. Giải bài toán trong tình huống mở đầu."
+  },
+  {
+    "bbox": [
+      182,
+      630,
+      1349,
+      675
+    ],
+    "category": "Text",
+    "text": "Hướng dẫn. Vì $\\Omega$ là tập tất cả các tập con có 6 phần tử của tập $\\{1; 2;...; 44; 45\\}$ nên"
+  },
+  {
+    "bbox": [
+      744,
+      682,
+      907,
+      731
+    ],
+    "category": "Formula",
+    "text": "$$\nn(\\Omega) = C_{45}^{6}.\n$$"
+  },
+  {
+    "bbox": [
+      182,
+      735,
+      1464,
+      821
+    ],
+    "category": "Text",
+    "text": "Gọi F là biến cố: “Bạn An trúng giải độc đắc”. F là tập hợp có duy nhất một phần tử là tập $\\{5; 13; 20; 31; 32; 35\\}$. vậy $n(F) = 1$. Từ đó tính được $P(F)$."
+  },
+  {
+    "bbox": [
+      182,
+      828,
+      1464,
+      915
+    ],
+    "category": "Text",
+    "text": "Gọi G là biến cố: “Bạn An trúng giải nhất”. G là tập hợp tấp cả các tập con gồm sáu phần tử của tập $\\{1; 2; 3;...; 45\\}$ có tính chất:"
+  },
+  {
+    "bbox": [
+      226,
+      928,
+      1003,
+      972
+    ],
+    "category": "List-item",
+    "text": "1. Năm phần tử của G thuộc tập $\\{5; 13; 20; 31; 32; 35\\}$."
+  },
+  {
+    "bbox": [
+      226,
+      985,
+      1182,
+      1029
+    ],
+    "category": "List-item",
+    "text": "2. Một phần tử còn lại của G không thuộc tập $\\{5; 13; 20; 31; 32; 35\\}$."
+  },
+  {
+    "bbox": [
+      182,
+      1037,
+      942,
+      1079
+    ],
+    "category": "Text",
+    "text": "Mối phần tử của G được hình thành từ hai công đoạn."
+  },
+  {
+    "bbox": [
+      182,
+      1087,
+      1421,
+      1133
+    ],
+    "category": "Text",
+    "text": "Công đoạn 1. Chọn năm phần tử trong tập $\\{5; 13; 20; 31; 32; 35\\}$, có $C_6^5 = 6$ (cách chọn)."
+  },
+  {
+    "bbox": [
+      182,
+      1141,
+      1462,
+      1229
+    ],
+    "category": "Text",
+    "text": "Công đoạn 2. Chọn một phần tử còn lại trong 39 phần tử không thuộc tập $\\{5; 13; 20; 31; 32; 35\\}$, có $C_{39}^1 = 39$ (cách chọn)."
+  },
+  {
+    "bbox": [
+      182,
+      1235,
+      1459,
+      1278
+    ],
+    "category": "Text",
+    "text": "Theo quy tắc nhân, tập G có $6 \\cdot 39 = 234$ (phần tử). vậy $n(G) = 234$. Từ đó tính được $P(G)$."
+  },
+  {
+    "bbox": [
+      182,
+      1338,
+      323,
+      1386
+    ],
+    "category": "Section-header",
+    "text": "BÀI TẬP"
+  },
+  {
+    "bbox": [
+      182,
+      1399,
+      1459,
+      1474
+    ],
+    "category": "List-item",
+    "text": "9.6. Chọn ngẫu nhiên một gia đình có ba con và quan sát giới tính của ba người con này. Tính xác suất của các biến cố sau:"
+  },
+  {
+    "bbox": [
+      226,
+      1488,
+      535,
+      1531
+    ],
+    "category": "List-item",
+    "text": "a) A: “Con đầu là女”;"
+  },
+  {
+    "bbox": [
+      226,
+      1541,
+      735,
+      1583
+    ],
+    "category": "List-item",
+    "text": "b) B: “Có ít nhất một người con trai”."
+  },
+  {
+    "bbox": [
+      182,
+      1594,
+      1459,
+      1669
+    ],
+    "category": "List-item",
+    "text": "9.7. Một套合待dng các tấm thẻ đánh số 10; 11;...; 20. Rút ngẫu nhiên từ套合 hai tấm thẻ. Tính xác suất của các biến cố sau:"
+  },
+  {
+    "bbox": [
+      226,
+      1683,
+      806,
+      1726
+    ],
+    "category": "List-item",
+    "text": "a) C: “Cả hai thẻ rút được đều mang số lẻ”;"
+  },
+  {
+    "bbox": [
+      226,
+      1736,
+      918,
+      1779
+    ],
+    "category": "List-item",
+    "text": "b) D: “Cả hai thẻ rút được đều mang số chẫn”."
+  },
+  {
+    "bbox": [
+      182,
+      1788,
+      1464,
+      1869
+    ],
+    "category": "List-item",
+    "text": "9.8. Mộtchiếch套合待dng 6 viên bi trắng, 4 viên bi đỏ và 2 viên bi đen. Chọn ngẫu nhiên ra 6 viên bi. Tính xác suất để trong 6 viên bi đó có 3 viên bi trắng, 2 viên bi đỏ và 1 viên bi đen."
+  },
+  {
+    "bbox": [
+      182,
+      1878,
+      899,
+      1922
+    ],
+    "category": "List-item",
+    "text": "9.9. Gieo liên tiếp một con xúc xắc và một đồng xu."
+  },
+  {
+    "bbox": [
+      226,
+      1931,
+      1081,
+      1974
+    ],
+    "category": "List-item",
+    "text": "a) Vẽ sơ đồ hình cây mô tả các phần tử của không gian mẫu."
+  },
+  {
+    "bbox": [
+      226,
+      1984,
+      747,
+      2026
+    ],
+    "category": "List-item",
+    "text": "b) Tính xác suất của các biến cố sau:"
+  },
+  {
+    "bbox": [
+      226,
+      2036,
+      692,
+      2079
+    ],
+    "category": "List-item",
+    "text": "F: “Đồng xu xuất hiện mặt ngửa”;"
+  },
+  {
+    "bbox": [
+      226,
+      2089,
+      1311,
+      2133
+    ],
+    "category": "List-item",
+    "text": "G: “Đồng xu xuất hiện mặt sấp hoặc số chấm xuất hiện trên con xúc xắc là 5”."
+  },
+  {
+    "bbox": [
+      130,
+      2153,
+      169,
+      2185
+    ],
+    "category": "Page-footer",
+    "text": "86"
+  }
+]

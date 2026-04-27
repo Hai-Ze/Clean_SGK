@@ -1,0 +1,257 @@
+[
+  {
+    "bbox": [
+      106,
+      155,
+      146,
+      199
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      146,
+      155,
+      1029,
+      199
+    ],
+    "category": "Text",
+    "text": "L cruc 1. Xét sự tương đương của hai phương trình sau:"
+  },
+  {
+    "bbox": [
+      661,
+      216,
+      980,
+      296
+    ],
+    "category": "Formula",
+    "text": "$$\n\\frac{x-1}{x+1} = 0 \\text{ và } x^2 - 1 = 0.\n$$"
+  },
+  {
+    "bbox": [
+      146,
+      312,
+      1499,
+      400
+    ],
+    "category": "Text",
+    "text": "Chú ý. Để giải phương trình, thông thường ta biến đổi phương trình đó thành một phương trình tương đương đơn giản hơn. Các phép biến đổi như vậy gọi là các phép biến đổi tương đương."
+  },
+  {
+    "bbox": [
+      146,
+      410,
+      1499,
+      498
+    ],
+    "category": "Text",
+    "text": "Nếu thực hiện các phép biến đổi sau đây trên một phương trình mà không làm thay đổi điều kiện của nó thì ta được một phương trình mới tương đương với phương trình đã cho:"
+  },
+  {
+    "bbox": [
+      146,
+      508,
+      1038,
+      554
+    ],
+    "category": "Text",
+    "text": "a) 共同 hay trừ hai vế với cùng một số hoặc một biểu thức:"
+  },
+  {
+    "bbox": [
+      540,
+      568,
+      1101,
+      610
+    ],
+    "category": "Formula",
+    "text": "$$\nf(x) = g(x) \\Leftrightarrow f(x) + h(x) = g(x) + h(x).\n$$"
+  },
+  {
+    "bbox": [
+      146,
+      620,
+      1499,
+      700
+    ],
+    "category": "Text",
+    "text": "b) Nhân hoặc chia hai vế với cùng một số khác 0 hoặc với cùng một biểu thức luôn có giá trị khác 0:"
+  },
+  {
+    "bbox": [
+      497,
+      719,
+      1143,
+      762
+    ],
+    "category": "Formula",
+    "text": "$$\nf(x) = g(x) \\Leftrightarrow f(x)h(x) = g(x)h(x), (h(x) \\neq 0).\n$$"
+  },
+  {
+    "bbox": [
+      146,
+      790,
+      673,
+      842
+    ],
+    "category": "Section-header",
+    "text": "2. PHƯƠNG TRÌNH $\\sin x = m$"
+  },
+  {
+    "bbox": [
+      106,
+      881,
+      146,
+      923
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      146,
+      862,
+      1084,
+      945
+    ],
+    "category": "Text",
+    "text": "H 02. NHận biết công thức nghiệm của phương trình $\\sin x = \\frac{1}{2}$"
+  },
+  {
+    "bbox": [
+      146,
+      954,
+      1038,
+      1052
+    ],
+    "category": "Text",
+    "text": "a) Quan sát Hình 1.19, tìm các nghiệm của phương trình đã cho trong half khoảng $[0; 2\\pi)$."
+  },
+  {
+    "bbox": [
+      146,
+      1058,
+      1038,
+      1146
+    ],
+    "category": "Text",
+    "text": "b) Dựa vào tính tuần hoàn của hàm số $\\sin$, hãy viết công thức nghiệm của phương trình đã cho."
+  },
+  {
+    "bbox": [
+      146,
+      1146,
+      1038,
+      1228
+    ],
+    "category": "Text",
+    "text": "Minh hoạ bằng đồ thị: Nghiêm của phương trình $\\sin x = \\frac{1}{2}$"
+  },
+  {
+    "bbox": [
+      146,
+      1232,
+      1038,
+      1346
+    ],
+    "category": "Text",
+    "text": "là hoành độ các giao điểm của đường thẳng $y = \\frac{1}{2}$ và đồ thị hàm số $y = \\sin x$."
+  },
+  {
+    "bbox": [
+      1090,
+      893,
+      1500,
+      1284
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      1227,
+      1302,
+      1365,
+      1336
+    ],
+    "category": "Caption",
+    "text": "Hình 1.19"
+  },
+  {
+    "bbox": [
+      176,
+      1363,
+      1524,
+      1659
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      417,
+      1677,
+      1123,
+      1746
+    ],
+    "category": "Caption",
+    "text": "Hình 1.20. Đường thẳng $y = \\frac{1}{2}$ và đồ thị hàm số $y = \\sin x$"
+  },
+  {
+    "bbox": [
+      146,
+      1764,
+      762,
+      1808
+    ],
+    "category": "Text",
+    "text": "Tổng quát, xét phương trình $\\sin x = m$ (*)."
+  },
+  {
+    "bbox": [
+      146,
+      1822,
+      1038,
+      1910
+    ],
+    "category": "List-item",
+    "text": "- Nếu $|m| > 1$ thì phương trình (*) vô nghiệm vì $|\\sin x| \\le 1$ với mọi $x \\in \\mathbb{R}$."
+  },
+  {
+    "bbox": [
+      146,
+      1910,
+      1038,
+      2142
+    ],
+    "category": "List-item",
+    "text": "- Nếu $|m| \\le 1$ thì tồn tại duy nhất $\\alpha \\in [-\\frac{\\pi}{2}; \\frac{\\pi}{2}]$ thoả mãn $\\sin \\alpha = m$. Khi đó, trên đoạn có độ dài $2\\pi$ là $[-\\frac{\\pi}{2}; \\frac{3\\pi}{2}]$, phương trình (*) có các nghiệm $\\alpha$ và $\\pi - \\alpha$ (H.1.21)."
+  },
+  {
+    "bbox": [
+      1084,
+      1744,
+      1496,
+      2136
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      1235,
+      2154,
+      1355,
+      2186
+    ],
+    "category": "Caption",
+    "text": "Hình 1.21"
+  },
+  {
+    "bbox": [
+      93,
+      2204,
+      135,
+      2239
+    ],
+    "category": "Page-footer",
+    "text": "32"
+  }
+]

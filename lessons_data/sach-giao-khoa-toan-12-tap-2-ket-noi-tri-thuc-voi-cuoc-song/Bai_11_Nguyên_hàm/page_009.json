@@ -1,0 +1,282 @@
+[
+  {
+    "bbox": [
+      107,
+      160,
+      795,
+      208
+    ],
+    "category": "Section-header",
+    "text": "Luyên tập 3. Cho hàm số $f(x) = x^n$ ($n \\in \\mathbb{N}^*$)."
+  },
+  {
+    "bbox": [
+      150,
+      202,
+      1498,
+      336
+    ],
+    "category": "List-item",
+    "text": "a) Chứng minh rằng hàm số $F(x) = \\frac{x^{n+1}}{n+1}$ là một nguyên hàm của hàm số $f(x)$. Từ đó tìm $\\int x^n dx$."
+  },
+  {
+    "bbox": [
+      150,
+      323,
+      1038,
+      398
+    ],
+    "category": "List-item",
+    "text": "b) Từ kết quả câu a, tìm $\\int kx^n dx$ ($k$ là hằng số thực khác 0)."
+  },
+  {
+    "bbox": [
+      107,
+      412,
+      821,
+      457
+    ],
+    "category": "Section-header",
+    "text": "HĐ4. Khám phá nguyên hàm của một tổng"
+  },
+  {
+    "bbox": [
+      150,
+      472,
+      1498,
+      563
+    ],
+    "category": "Text",
+    "text": "Cho $f(x)$ và $g(x)$ là hai hàm số liên tục trên $K$. Giả sử $F(x)$ là một nguyên hàm của $f(x)$, $G(x)$ là một nguyên hàm của $g(x)$ trên $K$."
+  },
+  {
+    "bbox": [
+      150,
+      574,
+      1341,
+      623
+    ],
+    "category": "List-item",
+    "text": "a) Chứng minh $F(x) + G(x)$ là một nguyên hàm của hàm số $f(x) + g(x)$ trên $K$."
+  },
+  {
+    "bbox": [
+      150,
+      623,
+      1048,
+      698
+    ],
+    "category": "List-item",
+    "text": "b) Nêu nhận xét về $\\int [f(x) + g(x)] dx$ và $\\int f(x) dx + \\int g(x) dx$."
+  },
+  {
+    "bbox": [
+      506,
+      744,
+      1145,
+      819
+    ],
+    "category": "Formula",
+    "text": "$$ \\int [f(x) + g(x)] dx = \\int f(x) dx + \\int g(x) dx. $$"
+  },
+  {
+    "bbox": [
+      506,
+      827,
+      1145,
+      902
+    ],
+    "category": "Formula",
+    "text": "$$ \\int [f(x) - g(x)] dx = \\int f(x) dx - \\int g(x) dx. $$"
+  },
+  {
+    "bbox": [
+      107,
+      973,
+      1446,
+      1018
+    ],
+    "category": "Section-header",
+    "text": "Ví dụ 4. Sử dụng kết quả của Luyên tập 3 và tính chất cơ bản của nguyên hàm, hãy tìm:"
+  },
+  {
+    "bbox": [
+      150,
+      1020,
+      383,
+      1094
+    ],
+    "category": "Formula",
+    "text": "a) $\\int (x^2 + x) dx$;"
+  },
+  {
+    "bbox": [
+      580,
+      1020,
+      861,
+      1094
+    ],
+    "category": "Formula",
+    "text": "b) $\\int (4x^3 - 3x^2) dx$."
+  },
+  {
+    "bbox": [
+      150,
+      1096,
+      217,
+      1131
+    ],
+    "category": "Text",
+    "text": "Giải"
+  },
+  {
+    "bbox": [
+      150,
+      1155,
+      242,
+      1190
+    ],
+    "category": "Text",
+    "text": "Ta có:"
+  },
+  {
+    "bbox": [
+      150,
+      1190,
+      810,
+      1276
+    ],
+    "category": "Formula",
+    "text": "a) $\\int (x^2 + x) dx = \\int x^2 dx + \\int x dx = \\frac{x^3}{3} + \\frac{x^2}{2} + C$."
+  },
+  {
+    "bbox": [
+      150,
+      1284,
+      899,
+      1359
+    ],
+    "category": "Formula",
+    "text": "b) $\\int (4x^3 - 3x^2) dx = 4\\int x^3 dx - 3\\int x^2 dx = x^4 - x^3 + C$."
+  },
+  {
+    "bbox": [
+      107,
+      1406,
+      401,
+      1451
+    ],
+    "category": "Section-header",
+    "text": "Luyên tập 4. Tim:"
+  },
+  {
+    "bbox": [
+      150,
+      1453,
+      393,
+      1527
+    ],
+    "category": "Formula",
+    "text": "a) $\\int (3x^2 + 1) dx$;"
+  },
+  {
+    "bbox": [
+      745,
+      1453,
+      982,
+      1527
+    ],
+    "category": "Formula",
+    "text": "b) $\\int (2x - 1)^2 dx$."
+  },
+  {
+    "bbox": [
+      107,
+      1572,
+      834,
+      1617
+    ],
+    "category": "Section-header",
+    "text": "Ví dụ 5. Giải bài toán trong tình huống mở đầu."
+  },
+  {
+    "bbox": [
+      150,
+      1637,
+      217,
+      1672
+    ],
+    "category": "Text",
+    "text": "Giải"
+  },
+  {
+    "bbox": [
+      150,
+      1683,
+      1498,
+      1771
+    ],
+    "category": "Text",
+    "text": "Gọi $S(t)$ ($0 \\le t \\le 30$) là quăng đường máy bay di chuyển được sau $t$ giây kể từ lúc bắt đâu chạy đà."
+  },
+  {
+    "bbox": [
+      150,
+      1778,
+      1498,
+      1864
+    ],
+    "category": "Text",
+    "text": "Ta có $v(t) = S'(t)$. Do đó, $S(t)$ là một nguyên hàm của hàm số vận tốc $v(t)$. Sử dụng tính chất của nguyên hàm ta được"
+  },
+  {
+    "bbox": [
+      428,
+      1864,
+      1257,
+      1945
+    ],
+    "category": "Formula",
+    "text": "$$ S(t) = \\int v(t) dt = \\int (5 + 3t) dt = 5\\int dt + 3\\int t dt = 5t + \\frac{3}{2}t^2 + C. $$"
+  },
+  {
+    "bbox": [
+      150,
+      1934,
+      1131,
+      2015
+    ],
+    "category": "Text",
+    "text": "Theo giả thiết, $S(0) = 0$ nên $C = 0$ và ta được $S(t) = \\frac{3}{2}t^2 + 5t$ (m)."
+  },
+  {
+    "bbox": [
+      150,
+      2017,
+      1407,
+      2098
+    ],
+    "category": "Text",
+    "text": "Máy bay rời đường băng khi $t = 30$ (giây) nên $S = S(30) = \\frac{3}{2} \\cdot 30^2 + 5 \\cdot 30 = 1500$ (m)."
+  },
+  {
+    "bbox": [
+      150,
+      2094,
+      1498,
+      2177
+    ],
+    "category": "Text",
+    "text": "Vậy quăng đường máy bay đã di chuyển từ khi bắt đâu chạy đà đến khi nó rời đường băng là $S = 1500$ m."
+  },
+  {
+    "bbox": [
+      1518,
+      2208,
+      1540,
+      2241
+    ],
+    "category": "Page-footer",
+    "text": "7"
+  }
+]

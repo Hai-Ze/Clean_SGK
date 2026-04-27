@@ -1,0 +1,239 @@
+[
+  {
+    "bbox": [
+      106,
+      154,
+      1035,
+      279
+    ],
+    "category": "List-item",
+    "text": "Ví dụ 3. Cho tam giác $ABC$ và một điểm $S$ không thuộc mặt phẳng ($ABC$). Gọi $M, N$ lần lượt là trung điểm của các đoạn thẳng $AB, AC$ (H.4.8)."
+  },
+  {
+    "bbox": [
+      148,
+      293,
+      1035,
+      376
+    ],
+    "category": "List-item",
+    "text": "a) Chỉ ra một điểm chung của hai mặt phẳng ($SBN$), ($SCM$) và khác điểm $S$."
+  },
+  {
+    "bbox": [
+      148,
+      395,
+      1035,
+      483
+    ],
+    "category": "List-item",
+    "text": "b) Giao tuyến của hai mặt phẳng ($SBN$) và ($SCM$) có đi qua trọng tâm của tam giác $ABC$ hay không?"
+  },
+  {
+    "bbox": [
+      148,
+      496,
+      218,
+      533
+    ],
+    "category": "Text",
+    "text": "Giải"
+  },
+  {
+    "bbox": [
+      148,
+      553,
+      1035,
+      769
+    ],
+    "category": "List-item",
+    "text": "a) Trong tam giác $ABC$, hai đường trung tuyến $BN$ và $CM$ cắt nhau tại trọng tâm $G$ của tam giác.Điểm $G$ thuộc $BN$ nên cũng thuộc mặt phẳng ($SBN$).Điểm $G$ thuộc $CM$ nên cũng thuộc mặt phẳng ($SCM$).Vậy $G$ là một điểm chung của hai mặt phẳng ($SBN$) và ($SCM$)."
+  },
+  {
+    "bbox": [
+      148,
+      783,
+      1035,
+      955
+    ],
+    "category": "List-item",
+    "text": "b) Vì $S, G$ là hai điểm chung của hai mặt phẳng ($SBN$) và ($SCM$) nên giao tuyến của hai mặt phẳng này là đường thẳng $SG$.Đường thẳng này đi qua trọng tâm $G$ của tam giác $ABC$."
+  },
+  {
+    "bbox": [
+      148,
+      963,
+      1035,
+      1127
+    ],
+    "category": "Text",
+    "text": "Nhận xét. Hai đường trung tuyến trong một tam giác cắt nhau tại trọng tâm của tam giác là một tính chất đã được học trong hình học phẳng. Trong ví dụ trên, tính chất này đã được áp dụng cho tam giác $ABC$ trong mặt phẳng ($ABC$)."
+  },
+  {
+    "bbox": [
+      148,
+      1142,
+      862,
+      1188
+    ],
+    "category": "Text",
+    "text": "Trong trường hợp tổng quát, ta có tính chất sau:"
+  },
+  {
+    "bbox": [
+      238,
+      1220,
+      1405,
+      1265
+    ],
+    "category": "Text",
+    "text": "Trên mỗi mặt phẳng, tất cả các kết quả đã biết trong hình học phẳng đều đúng."
+  },
+  {
+    "bbox": [
+      1068,
+      171,
+      1533,
+      588
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      1239,
+      616,
+      1358,
+      649
+    ],
+    "category": "Caption",
+    "text": "Hình 4.8"
+  },
+  {
+    "bbox": [
+      1085,
+      712,
+      1508,
+      825
+    ],
+    "category": "Text",
+    "text": "Để xác định giao tuyến của hai mặt phẳng, ta tìm hai điểm cùng thuộc cả hai mặt phẳng đó."
+  },
+  {
+    "bbox": [
+      1110,
+      862,
+      1461,
+      1127
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      106,
+      1298,
+      1434,
+      1344
+    ],
+    "category": "List-item",
+    "text": "Lpolation tập 3. Trong Ví dụ 3, hãy xác định giao tuyến của hai mặt phẳng ($SBN$) và ($SCM$)."
+  },
+  {
+    "bbox": [
+      148,
+      1388,
+      858,
+      1451
+    ],
+    "category": "Section-header",
+    "text": "3. CÁCH XÁC ĐỊNH MỘT MẠT PHẢNG"
+  },
+  {
+    "bbox": [
+      148,
+      1478,
+      722,
+      1524
+    ],
+    "category": "Text",
+    "text": "Ở mục 2, ta đã thua nhận kết quả sau:"
+  },
+  {
+    "bbox": [
+      169,
+      1559,
+      1444,
+      1605
+    ],
+    "category": "Text",
+    "text": "Một mặt phẳng được hoàn toàn xác định khi biết nó đi qua ba điểm không thẳng hàng."
+  },
+  {
+    "bbox": [
+      148,
+      1640,
+      1168,
+      1686
+    ],
+    "category": "Text",
+    "text": "Mục này sẽ tiếp tục giới thiệu thêm hai cách xác định một mặt phẳng."
+  },
+  {
+    "bbox": [
+      106,
+      1702,
+      1035,
+      1908
+    ],
+    "category": "List-item",
+    "text": "HĐ6. Cho đường thẳng $d$ và điểm $A$ không thuộc $d$.Trên đường thẳng $d$ lấy hai điểm phân biệt $B, C$ (H.4.9). Mietspelling (ABC) có chứa điểm $A$ và đường thẳng $d$ hay không? Mietspelling (ABC) có chứa hai đường thẳng $AB$ và $BC$ hay không?"
+  },
+  {
+    "bbox": [
+      1065,
+      1698,
+      1499,
+      1863
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      1227,
+      1879,
+      1344,
+      1912
+    ],
+    "category": "Caption",
+    "text": "Hình 4.9"
+  },
+  {
+    "bbox": [
+      169,
+      1953,
+      1479,
+      2038
+    ],
+    "category": "List-item",
+    "text": "- Một mặt phẳng được hoàn toàn xác định khi biết nó đi qua một điểm và chứa một đường thẳng không đi qua điểm đó."
+  },
+  {
+    "bbox": [
+      169,
+      2045,
+      1459,
+      2091
+    ],
+    "category": "List-item",
+    "text": "- Một mặt phẳng được hoàn toàn xác định khi biết nó chứa hai đường thẳng cắt nhau."
+  },
+  {
+    "bbox": [
+      93,
+      2203,
+      135,
+      2238
+    ],
+    "category": "Page-footer",
+    "text": "74"
+  }
+]

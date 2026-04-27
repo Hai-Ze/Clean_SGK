@@ -1,0 +1,32 @@
+[
+  {
+    "bbox": [
+      387,
+      142,
+      1262,
+      223
+    ],
+    "category": "Section-header",
+    "text": "BẢNG GIẢI THÍCH THUẬT NGỮ"
+  },
+  {
+    "bbox": [
+      149,
+      280,
+      1494,
+      1688
+    ],
+    "category": "Table",
+    "text": "<table><thead><tr><td>Thuật ngữ</td><td>Giải thích</td></tr></thead><tbody><tr><td>Bài toán người đưa thư (trong Lí thuyết đồ thị)</td><td>Bài toán tìm chu trình ngắn nhất đi qua tất cả các cạnh của một đồ thị cho trước</td></tr><tr><td>Bài toán tìm đường đi tối ưu (trong Lí thuyết đồ thị)</td><td>Bài toán tìm đường đi từ đỉnh A đến đỉnh L trong một đồ thị có trọng số sao cho tổng các trọng số trên các cạnh của đường đi là nhỏ nhất</td></tr><tr><td>Chu trình</td><td>Một đường đi khép kín, tức là đường đi có đâu đường trùng với cuối đường</td></tr><tr><td>Chu trình Euler</td><td>Một chu trình đơn giản chứa mọi cạnh của đồ thị</td></tr><tr><td>Chu trình Hamilton</td><td>Một chu trình sơ cấp chứa mọi đỉnh của đồ thị</td></tr><tr><td>Đồ thị</td><td>Tập hợp hữu hạn các điểm (gọi là các đỉnh của đồ thị) cùng với tập hợp các đoạn đường cong hay thẳng (gọi là cạnh của đồ thị) có đâu mút tại các đỉnh của đồ thị.</td></tr><tr><td>Đồ thị có trọng số</td><td>Đồ thị liên thông và mỗi cạnh được gắn với một số không âm, gọi là trọng số của cạnh đó</td></tr><tr><td>Đơn đồ thị</td><td>Một đồ thị không có khuyến, trong đó hai đỉnh được nối bằng nhiều nhất một cạnh.</td></tr><tr><td>Đường đi</td><td>Một dãy cạnh nối tiếp, nối hai đỉnh nào đó của đồ thị</td></tr><tr><td>Hai đỉnh kề nhau</td><td>Hai đỉnh của đồ thị được nối với nhau bằng một cạnh</td></tr><tr><td>Hai đỉnh liên thông</td><td>Hai đỉnh của một đồ thị gọi là liên thông nếu có một đường đi nối chúng.</td></tr><tr><td>Hai hình bằng nhau</td><td>Nếu có một phép dời hình, biến hình này thành hình kia.</td></tr><tr><td>Hai hình đồng dạng</td><td>Nếu có một phép đồng dạng, biến hình này thành hình kia.</td></tr></tbody></table>"
+  },
+  {
+    "bbox": [
+      1508,
+      2205,
+      1549,
+      2238
+    ],
+    "category": "Page-footer",
+    "text": "83"
+  }
+]

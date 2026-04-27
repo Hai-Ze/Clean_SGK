@@ -1,0 +1,111 @@
+[
+  {
+    "bbox": [
+      98,
+      143,
+      361,
+      362
+    ],
+    "category": "Page-header",
+    "text": "KẾT NỐI TRI THÚC VỚI CUỘC SỐNG"
+  },
+  {
+    "bbox": [
+      496,
+      156,
+      903,
+      194
+    ],
+    "category": "Page-header",
+    "text": "HÀ HUY KHOÁI (Tổng Chủ biên)"
+  },
+  {
+    "bbox": [
+      496,
+      197,
+      1420,
+      236
+    ],
+    "category": "Page-header",
+    "text": "CUNG THẾ ANH – TRẦN VĂN TẤN – ĐĂNG HÙNG THẮNG (đồng Chủ biên)"
+  },
+  {
+    "bbox": [
+      496,
+      238,
+      1459,
+      278
+    ],
+    "category": "Page-header",
+    "text": "TRẦN MẠNH CƯỜNG – LÊ VĂN CƯỜNG – NGUYỂN ĐẠT ĐĂNG – LÊ VĂN HIỆN"
+  },
+  {
+    "bbox": [
+      496,
+      281,
+      1531,
+      320
+    ],
+    "category": "Page-header",
+    "text": "PHAN THANH HỒNG – TRẦN ĐÌNH KẾ – PHẠM ANH MINH – NGUYỂN THỊ KIM SƠN"
+  },
+  {
+    "bbox": [
+      180,
+      458,
+      979,
+      743
+    ],
+    "category": "Title",
+    "text": "TOÁN"
+  },
+  {
+    "bbox": [
+      1156,
+      551,
+      1332,
+      797
+    ],
+    "category": "Text",
+    "text": "11 TẬP MỘT"
+  },
+  {
+    "bbox": [
+      0,
+      832,
+      1652,
+      2048
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      100,
+      2072,
+      192,
+      2196
+    ],
+    "category": "Page-footer",
+    "text": "GD"
+  },
+  {
+    "bbox": [
+      206,
+      2145,
+      878,
+      2196
+    ],
+    "category": "Page-footer",
+    "text": "NHÀ XUẤT BẢN GIÁO DỤC VIỆT NAM"
+  },
+  {
+    "bbox": [
+      1274,
+      1952,
+      1527,
+      2204
+    ],
+    "category": "Page-footer",
+    "text": "NHÀ XUẤT BẢN GIÁO DỤC VIỆT NAM BẢN MẪU Tháng 11 - 2022"
+  }
+]

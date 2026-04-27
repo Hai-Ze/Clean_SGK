@@ -1,0 +1,202 @@
+[
+  {
+    "bbox": [
+      216,
+      121,
+      888,
+      177
+    ],
+    "category": "Text",
+    "text": "Chú ý. Với $k$ là hằng số khác 0, ta có:"
+  },
+  {
+    "bbox": [
+      486,
+      201,
+      1323,
+      307
+    ],
+    "category": "Formula",
+    "text": "$$\n\\int e^{kx} dx = \\frac{e^{kx}}{k} + C; \\int a^{kx} dx = \\frac{a^{kx}}{k \\ln a} + C \\quad (0 < a \\neq 1).\n$$"
+  },
+  {
+    "bbox": [
+      161,
+      334,
+      399,
+      382
+    ],
+    "category": "Text",
+    "text": "Ví dụ 4. Tìm:"
+  },
+  {
+    "bbox": [
+      212,
+      415,
+      654,
+      525
+    ],
+    "category": "Formula",
+    "text": "a) $\\int \\left( 3 \\sin x + \\frac{1}{\\cos^2 x} \\right) dx;$"
+  },
+  {
+    "bbox": [
+      925,
+      422,
+      1341,
+      533
+    ],
+    "category": "Formula",
+    "text": "b) $\\int \\left( \\sin \\frac{x}{2} + \\cos \\frac{x}{2} \\right)^2 dx;$"
+  },
+  {
+    "bbox": [
+      212,
+      553,
+      647,
+      663
+    ],
+    "category": "Formula",
+    "text": "c) $\\int \\left( \\frac{1}{\\sin^2 x} - \\frac{1}{\\cos^2 x} \\right) dx;$"
+  },
+  {
+    "bbox": [
+      922,
+      572,
+      1145,
+      661
+    ],
+    "category": "Formula",
+    "text": "d) $\\int \\tan^2 x dx.$"
+  },
+  {
+    "bbox": [
+      161,
+      692,
+      243,
+      732
+    ],
+    "category": "Text",
+    "text": "Giải"
+  },
+  {
+    "bbox": [
+      212,
+      765,
+      1080,
+      951
+    ],
+    "category": "Formula",
+    "text": "$$\n\\begin{aligned} \\text{a) } \\int \\left( 3 \\sin x + \\frac{1}{\\cos^2 x} \\right) dx &= \\int 3 \\sin x dx + \\int \\frac{1}{\\cos^2 x} dx \\\\ &= 3(-\\cos x) + \\tan x + C = -3 \\cos x + \\tan x + C. \\end{aligned}\n$$"
+  },
+  {
+    "bbox": [
+      209,
+      979,
+      369,
+      1024
+    ],
+    "category": "Text",
+    "text": "b) Ta có:"
+  },
+  {
+    "bbox": [
+      386,
+      1051,
+      1378,
+      1158
+    ],
+    "category": "Formula",
+    "text": "$$\n\\left( \\sin \\frac{x}{2} + \\cos \\frac{x}{2} \\right)^2 = \\sin^2 \\frac{x}{2} + 2 \\sin \\frac{x}{2} \\cos \\frac{x}{2} + \\cos^2 \\frac{x}{2} = 1 + \\sin x.\n$$"
+  },
+  {
+    "bbox": [
+      204,
+      1186,
+      323,
+      1226
+    ],
+    "category": "Text",
+    "text": "Do đó:"
+  },
+  {
+    "bbox": [
+      415,
+      1256,
+      1346,
+      1365
+    ],
+    "category": "Formula",
+    "text": "$$\n\\int \\left( \\sin \\frac{x}{2} + \\cos \\frac{x}{2} \\right)^2 dx = \\int 1 dx + \\int \\sin x dx = x - \\cos x + C.\n$$"
+  },
+  {
+    "bbox": [
+      193,
+      1397,
+      1403,
+      1629
+    ],
+    "category": "Formula",
+    "text": "$$\n\\begin{aligned} \\text{c) } \\int \\left( \\frac{1}{\\sin^2 x} - \\frac{1}{\\cos^2 x} \\right) dx &= \\int \\frac{1}{\\sin^2 x} dx - \\int \\frac{1}{\\cos^2 x} dx = -\\cot x - \\tan x + C \\\\ &= -\\frac{1}{\\sin x \\cos x} + C = -\\frac{2}{\\sin 2x} + C. \\end{aligned}\n$$"
+  },
+  {
+    "bbox": [
+      183,
+      1656,
+      344,
+      1703
+    ],
+    "category": "Text",
+    "text": "d) Ta có:"
+  },
+  {
+    "bbox": [
+      525,
+      1725,
+      1212,
+      1829
+    ],
+    "category": "Formula",
+    "text": "$$\n\\tan^2 x = \\frac{\\sin^2 x}{\\cos^2 x} = \\frac{1 - \\cos^2 x}{\\cos^2 x} = \\frac{1}{\\cos^2 x} - 1.\n$$"
+  },
+  {
+    "bbox": [
+      176,
+      1856,
+      296,
+      1897
+    ],
+    "category": "Text",
+    "text": "Do đó:"
+  },
+  {
+    "bbox": [
+      462,
+      1928,
+      1265,
+      2024
+    ],
+    "category": "Formula",
+    "text": "$$\n\\int \\tan^2 x dx = \\int \\frac{1}{\\cos^2 x} dx - \\int 1 dx = \\tan x - x + C.\n$$"
+  },
+  {
+    "bbox": [
+      170,
+      2052,
+      1304,
+      2148
+    ],
+    "category": "Text",
+    "text": "Chú ý. Ta có thể sử dụng công thức biến đổi $1 + \\tan^2 x = \\frac{1}{\\cos^2 x}$."
+  },
+  {
+    "bbox": [
+      113,
+      2238,
+      138,
+      2272
+    ],
+    "category": "Page-footer",
+    "text": "6"
+  }
+]

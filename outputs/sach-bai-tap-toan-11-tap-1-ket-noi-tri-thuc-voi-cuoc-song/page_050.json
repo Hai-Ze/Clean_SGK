@@ -1,0 +1,232 @@
+[
+  {
+    "bbox": [
+      115,
+      149,
+      243,
+      188
+    ],
+    "category": "Section-header",
+    "text": "## B. VÍ DỤ"
+  },
+  {
+    "bbox": [
+      115,
+      201,
+      1228,
+      415
+    ],
+    "category": "List-item",
+    "text": "Ví dụ 1. độ bão hoà oxygen trong máu (còn được gọi là chỉ số $SpO_2$) biểu thị cho tỉ lệ hemoglobin có oxygen trên tổng lượng hemoglobin trong máu. Chỉ số $SpO_2$ (đơn vị đo là %) từ 97 - 99 là oxygen trong máu tốt, 94 - 96 là oxygen trong máu trung bình, 90 - 93 là oxygen trong máu thấp, dưới 90 là trường hợp cấp cứu trên lâm sàng (Theo: Vinmec.com). Cho chỉ số $SpO_2$ ở một số bệnh nhân Covid-19 người ta thu được kết quả sau:"
+  },
+  {
+    "bbox": [
+      179,
+      422,
+      1162,
+      526
+    ],
+    "category": "Table",
+    "text": "<table><tr><td>SpO<sub>2</sub> (%)</td><td>90 - 93</td><td>94 - 96</td><td>97 - 99</td></tr><tr><td>Số bệnh nhân</td><td>12</td><td>31</td><td>7</td></tr></table>"
+  },
+  {
+    "bbox": [
+      154,
+      534,
+      844,
+      575
+    ],
+    "category": "List-item",
+    "text": "a) Cho biết các nhóm số liệu và tần số tương ứng."
+  },
+  {
+    "bbox": [
+      154,
+      579,
+      1181,
+      619
+    ],
+    "category": "List-item",
+    "text": "b) Tính số trung bình, trung vị và giải thích ý nghĩa của các giá trị thu được."
+  },
+  {
+    "bbox": [
+      115,
+      637,
+      178,
+      667
+    ],
+    "category": "Section-header",
+    "text": "###解"
+  },
+  {
+    "bbox": [
+      154,
+      675,
+      1224,
+      751
+    ],
+    "category": "List-item",
+    "text": "a) Có 3 nhóm số liệu gồm 90 - 93, 94 - 96, 97 - 99 với tần số tương ứng là 12, 31, 7."
+  },
+  {
+    "bbox": [
+      154,
+      756,
+      1203,
+      796
+    ],
+    "category": "List-item",
+    "text": "b) Trước hết, ta hiệu chỉnh các nhóm số liệu và thu được bảng thống kê sau:"
+  },
+  {
+    "bbox": [
+      187,
+      806,
+      1153,
+      911
+    ],
+    "category": "Table",
+    "text": "<table><tr><td>SpO<sub>2</sub> (%)</td><td>[89,5; 93,5)</td><td>[93,5; 96,5)</td><td>[96,5; 99,5)</td></tr><tr><td>Số bệnh nhân</td><td>12</td><td>31</td><td>7</td></tr></table>"
+  },
+  {
+    "bbox": [
+      154,
+      915,
+      897,
+      954
+    ],
+    "category": "Text",
+    "text": "Các giá trị đại diện cho các nhóm số liệu tương ứng là"
+  },
+  {
+    "bbox": [
+      164,
+      960,
+      1076,
+      996
+    ],
+    "category": "Formula",
+    "text": "$$\n(89,5 + 93,5)/2 = 91,5; (93,5 + 96,5)/2 = 95 \\text{ và } (96,5 + 99,5)/2 = 98.\n$$"
+  },
+  {
+    "bbox": [
+      154,
+      1000,
+      883,
+      1039
+    ],
+    "category": "Text",
+    "text": "Cỡ mẫu $n = 12 + 31 + 7 = 50$. Do đó, số trung bình là"
+  },
+  {
+    "bbox": [
+      484,
+      1052,
+      1012,
+      1123
+    ],
+    "category": "Formula",
+    "text": "$$\n\\bar{x} = \\frac{1}{50}(12.91,5 + 31.95 + 7.98) = 94,58.\n$$"
+  },
+  {
+    "bbox": [
+      154,
+      1136,
+      1224,
+      1173
+    ],
+    "category": "Text",
+    "text": "Do có $n/2 = 25$ giá trị nhỏ hơn trung vị nên trung vị thuộc nhóm [93,5; 96,5)."
+  },
+  {
+    "bbox": [
+      154,
+      1174,
+      1181,
+      1211
+    ],
+    "category": "Text",
+    "text": "Ta có, $a_p = 93,5$; $a_{p+1} = 96,5$; $m_1 + ... + m_{p-1} = 12$, $m_p = 31$. Do đó, trung vị là"
+  },
+  {
+    "bbox": [
+      543,
+      1220,
+      953,
+      1293
+    ],
+    "category": "Formula",
+    "text": "$$\nM_e = 93,5 + \\frac{25 - 12}{31} \\cdot 3 \\approx 94,76.\n$$"
+  },
+  {
+    "bbox": [
+      154,
+      1302,
+      1228,
+      1380
+    ],
+    "category": "Text",
+    "text": "Như vậy, chỉ số $SpO_2$ trung bình của 50 bệnh nhân là 94,58; có 25 bệnh nhân có chỉ số $SpO_2$ nhỏ hơn 94,76 và 25 bệnh nhân có chỉ số $SpO_2$ lớn hơn 94,76."
+  },
+  {
+    "bbox": [
+      115,
+      1394,
+      1228,
+      1435
+    ],
+    "category": "Text",
+    "text": "Nhận xét. Nếu chỉ tính số trung bình của mẫu số liệu ghép nhóm thì ta không"
+  },
+  {
+    "bbox": [
+      154,
+      1437,
+      1061,
+      1509
+    ],
+    "category": "Text",
+    "text": "cần hiệu chỉnh nhóm rời rạc $k_1 - k_2$, chọn giá trị đại diện là $\\frac{k_1 + k_2}{2}$."
+  },
+  {
+    "bbox": [
+      115,
+      1516,
+      1228,
+      1585
+    ],
+    "category": "List-item",
+    "text": "Ví dụ 2. Mức thưởng tết (triệu đồng) mà các công nhân một nhà máy nhận được như sau:"
+  },
+  {
+    "bbox": [
+      171,
+      1593,
+      1168,
+      1695
+    ],
+    "category": "Table",
+    "text": "<table><tr><td>Mức thưởng</td><td>[5; 10)</td><td>[10; 15)</td><td>[15; 20)</td><td>[20; 25]</td></tr><tr><td>Số công nhân</td><td>13</td><td>35</td><td>47</td><td>25</td></tr></table>"
+  },
+  {
+    "bbox": [
+      154,
+      1710,
+      1181,
+      1750
+    ],
+    "category": "Text",
+    "text": "Tìm mốt của mẫu số liệu ghép nhóm. Cho biết ý nghĩa của giá trị thu được."
+  },
+  {
+    "bbox": [
+      1195,
+      1803,
+      1228,
+      1830
+    ],
+    "category": "Page-footer",
+    "text": "49"
+  }
+]

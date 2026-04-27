@@ -1,0 +1,239 @@
+[
+  {
+    "bbox": [
+      126,
+      185,
+      336,
+      283
+    ],
+    "category": "Page-header",
+    "text": "Bài 12"
+  },
+  {
+    "bbox": [
+      704,
+      221,
+      996,
+      283
+    ],
+    "category": "Page-header",
+    "text": "TÍCH PHÂN"
+  },
+  {
+    "bbox": [
+      188,
+      395,
+      404,
+      445
+    ],
+    "category": "Section-header",
+    "text": "THUẬT NGỮ"
+  },
+  {
+    "bbox": [
+      188,
+      458,
+      368,
+      494
+    ],
+    "category": "List-item",
+    "text": "- Tích phân"
+  },
+  {
+    "bbox": [
+      188,
+      511,
+      421,
+      547
+    ],
+    "category": "List-item",
+    "text": "- Cận tích phân"
+  },
+  {
+    "bbox": [
+      188,
+      559,
+      564,
+      598
+    ],
+    "category": "List-item",
+    "text": "- Hàm số dưới dấu tích phân"
+  },
+  {
+    "bbox": [
+      615,
+      389,
+      976,
+      441
+    ],
+    "category": "Section-header",
+    "text": "KIỂN THỨC, KĨ NĂNG"
+  },
+  {
+    "bbox": [
+      598,
+      455,
+      1340,
+      494
+    ],
+    "category": "List-item",
+    "text": "- nhận biết định nghĩa và các tính chất của tích phân."
+  },
+  {
+    "bbox": [
+      598,
+      511,
+      1305,
+      547
+    ],
+    "category": "List-item",
+    "text": "- Tính tích phân trong những trường hợp đơn giản."
+  },
+  {
+    "bbox": [
+      598,
+      559,
+      1451,
+      631
+    ],
+    "category": "List-item",
+    "text": "- Vận dụng tích phân để giải một số bài toán liên quan đến thực tiễn."
+  },
+  {
+    "bbox": [
+      150,
+      684,
+      1034,
+      896
+    ],
+    "category": "Text",
+    "text": "Một ô tô đang chạy với vận tốc 20 m/s thì người lái đạp phanh. Sau khi đạp phanh, ô tô chuyển động chậm dần đều với vận tốc $v(t) = -40t + 20$ (m/s), trong đó $t$ là thời gian tính bằng giây kể từ lúc đạp phanh. Hỏi từ lúc đạp phanh đến khi stop, ô tô còn di chuyển bao nhiêu mét?"
+  },
+  {
+    "bbox": [
+      1086,
+      690,
+      1497,
+      974
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      150,
+      943,
+      576,
+      992
+    ],
+    "category": "Section-header",
+    "text": "1. KHÁI NIỆM TÍCH PHÂN"
+  },
+  {
+    "bbox": [
+      150,
+      1003,
+      634,
+      1055
+    ],
+    "category": "Section-header",
+    "text": "a) Diện tích hình thang cong"
+  },
+  {
+    "bbox": [
+      150,
+      1072,
+      415,
+      1112
+    ],
+    "category": "Section-header",
+    "text": "Hình thang cong"
+  },
+  {
+    "bbox": [
+      150,
+      1126,
+      1497,
+      1214
+    ],
+    "category": "Text",
+    "text": "Hình phẳng giới hạn bởi đồ thị $y = f(x)$, trục hoành và hai đường thẳng $x = a, x = b$ ($a < b$), trong đó $f(x)$ là hàm liên tục không âm trên đoạn $[a; b]$, gọi là một hình thang cong."
+  },
+  {
+    "bbox": [
+      107,
+      1257,
+      1401,
+      1302
+    ],
+    "category": "Text",
+    "text": "Ví dụ 1. Những hình phẳng được tô màu dưới đây có phải là hình thang cong không?"
+  },
+  {
+    "bbox": [
+      360,
+      1331,
+      644,
+      1750
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      1028,
+      1357,
+      1287,
+      1750
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      767,
+      1767,
+      882,
+      1797
+    ],
+    "category": "Caption",
+    "text": "Hình 4.4"
+  },
+  {
+    "bbox": [
+      150,
+      1852,
+      217,
+      1887
+    ],
+    "category": "Section-header",
+    "text": "Giải"
+  },
+  {
+    "bbox": [
+      150,
+      1908,
+      1497,
+      1992
+    ],
+    "category": "Text",
+    "text": "Hình 4.4a là hình thang cong giới hạn bởi đồ thị $y = x^2$, trục hoành và hai đường thẳng $x = 1, x = 2$."
+  },
+  {
+    "bbox": [
+      150,
+      2011,
+      1497,
+      2095
+    ],
+    "category": "Text",
+    "text": "Hình 4.4b là hình thang cong giới hạn bởi đồ thị $y = x^3$, trục hoành và hai đường thẳng $x = 0, x = 1$."
+  },
+  {
+    "bbox": [
+      96,
+      2208,
+      134,
+      2241
+    ],
+    "category": "Page-footer",
+    "text": "12"
+  }
+]

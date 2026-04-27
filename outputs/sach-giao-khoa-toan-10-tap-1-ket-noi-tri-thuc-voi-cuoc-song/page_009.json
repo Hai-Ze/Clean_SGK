@@ -1,0 +1,344 @@
+[
+  {
+    "bbox": [
+      184,
+      196,
+      876,
+      256
+    ],
+    "category": "Section-header",
+    "text": "### 3. MỆNH ĐỀ KÉO THEO, MỆNH ĐỀ ĐẢO"
+  },
+  {
+    "bbox": [
+      184,
+      285,
+      521,
+      332
+    ],
+    "category": "Section-header",
+    "text": "#### a. Mệnh đề kéo theo"
+  },
+  {
+    "bbox": [
+      142,
+      351,
+      181,
+      391
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      184,
+      353,
+      909,
+      435
+    ],
+    "category": "Text",
+    "text": "H03. Cập từ quan hệ nào sau đây phù hợp với vị trí bị che khuất trong câu ghép ở hình bên?"
+  },
+  {
+    "bbox": [
+      184,
+      446,
+      406,
+      483
+    ],
+    "category": "List-item",
+    "text": "A. Nếu ... thì ..."
+  },
+  {
+    "bbox": [
+      184,
+      501,
+      455,
+      539
+    ],
+    "category": "List-item",
+    "text": "B. Tuy ... nhưng ..."
+  },
+  {
+    "bbox": [
+      964,
+      309,
+      1042,
+      354
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      964,
+      312,
+      1448,
+      481
+    ],
+    "category": "Text",
+    "text": "sử dụng rược bia khi tham gia giao thông có thể bị xử phạt hành chính hoặc xử lí hình sự tuỳ theo mức độ vi phạm."
+  },
+  {
+    "bbox": [
+      1184,
+      354,
+      1256,
+      399
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      142,
+      588,
+      181,
+      627
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      184,
+      589,
+      501,
+      623
+    ],
+    "category": "Text",
+    "text": "H04. Cho hai câu sau:"
+  },
+  {
+    "bbox": [
+      184,
+      648,
+      782,
+      687
+    ],
+    "category": "Text",
+    "text": "P: \"Tam giác ABC là tam giác vuông tại A\";"
+  },
+  {
+    "bbox": [
+      184,
+      706,
+      748,
+      747
+    ],
+    "category": "Text",
+    "text": "Q: \"Tam giác ABC có $AB^2 + AC^2 = BC^2$\"."
+  },
+  {
+    "bbox": [
+      184,
+      765,
+      845,
+      807
+    ],
+    "category": "Text",
+    "text": "Hãy phát biểu câu ghép có dạng \"Nếu P thì Q\"."
+  },
+  {
+    "bbox": [
+      942,
+      589,
+      1256,
+      827
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      203,
+      867,
+      1295,
+      909
+    ],
+    "category": "Text",
+    "text": "Mệnh đề \"Nếu P thì Q\" được gọi là một **mệnh đề kéo theo** và kí hiệu là $P \\Rightarrow Q$."
+  },
+  {
+    "bbox": [
+      142,
+      966,
+      181,
+      1005
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      184,
+      966,
+      793,
+      1005
+    ],
+    "category": "Text",
+    "text": "Ví dụ 3. Cho tức giác ABCD, xét hai câu sau:"
+  },
+  {
+    "bbox": [
+      184,
+      1023,
+      1038,
+      1065
+    ],
+    "category": "Text",
+    "text": "P: \"Tứ giác ABCD có tổng số đo hai góc đối diện bằng $180^\\circ$\";"
+  },
+  {
+    "bbox": [
+      184,
+      1083,
+      758,
+      1125
+    ],
+    "category": "Text",
+    "text": "Q: \"ABCD là tức giác nội tiếp đường tròn\"."
+  },
+  {
+    "bbox": [
+      184,
+      1142,
+      933,
+      1224
+    ],
+    "category": "Text",
+    "text": "Phát biểu mệnh đề $P \\Rightarrow Q$ và cho biết tính đúng sai của mệnh đề đó."
+  },
+  {
+    "bbox": [
+      1017,
+      968,
+      1349,
+      1269
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      184,
+      1248,
+      247,
+      1281
+    ],
+    "category": "Section-header",
+    "text": "#####解"
+  },
+  {
+    "bbox": [
+      184,
+      1304,
+      1464,
+      1391
+    ],
+    "category": "Text",
+    "text": "P $\\Rightarrow$ Q: \"Nếu tức giác ABCD có tổng số đo hai góc đối diện bằng $180^\\circ$ thì ABCD là tức giác nội tiếp đường tròn\"."
+  },
+  {
+    "bbox": [
+      184,
+      1407,
+      749,
+      1450
+    ],
+    "category": "Text",
+    "text": "Mệnh đề kéo theo này là mệnh đề đúng."
+  },
+  {
+    "bbox": [
+      184,
+      1473,
+      1382,
+      1515
+    ],
+    "category": "Text",
+    "text": "Các định lí toán học là những mệnh đề đúng và thường có dạng $P \\Rightarrow Q$. Khi đó ta nói:"
+  },
+  {
+    "bbox": [
+      203,
+      1563,
+      1053,
+      1663
+    ],
+    "category": "Text",
+    "text": "P là giả thiết của định lí, Q là kết luận của định lí, hoặc \"P là điều kiện đủ để có Q\" hoặc \"Q là điều kiện cần để có P\"."
+  },
+  {
+    "bbox": [
+      184,
+      1728,
+      432,
+      1775
+    ],
+    "category": "Section-header",
+    "text": "#### b. Mệnh đề đảo"
+  },
+  {
+    "bbox": [
+      142,
+      1795,
+      181,
+      1834
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      184,
+      1795,
+      486,
+      1830
+    ],
+    "category": "Text",
+    "text": "H05. Xét hai câu sau:"
+  },
+  {
+    "bbox": [
+      184,
+      1854,
+      1118,
+      1895
+    ],
+    "category": "Text",
+    "text": "P: \"Phương trình bậc hai $ax^2 + bx + c = 0$ có hai nghiệm phân biệt\";"
+  },
+  {
+    "bbox": [
+      184,
+      1913,
+      1188,
+      1954
+    ],
+    "category": "Text",
+    "text": "Q: \"Phương trình bậc hai $ax^2 + bx + c = 0$ có biệt thức $\\Delta = b^2 - 4ac > 0$\"."
+  },
+  {
+    "bbox": [
+      184,
+      1966,
+      654,
+      2008
+    ],
+    "category": "List-item",
+    "text": "a) Hãy phát biểu mệnh đề $P \\Rightarrow Q$."
+  },
+  {
+    "bbox": [
+      184,
+      2019,
+      654,
+      2061
+    ],
+    "category": "List-item",
+    "text": "b) Hãy phát biểu mệnh đề $Q \\Rightarrow P$."
+  },
+  {
+    "bbox": [
+      138,
+      2155,
+      159,
+      2184
+    ],
+    "category": "Page-footer",
+    "text": "8"
+  }
+]

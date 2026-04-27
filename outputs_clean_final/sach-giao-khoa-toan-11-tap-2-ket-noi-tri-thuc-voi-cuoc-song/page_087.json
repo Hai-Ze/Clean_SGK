@@ -1,0 +1,240 @@
+[
+  {
+    "bbox": [
+      148,
+      152,
+      1500,
+      284
+    ],
+    "category": "Text",
+    "text": "Hướng dẫn. Chọn hệ trục toạ độ sao cho định cầu là gốc toạ độ và mặt cắt của cây cầu có hình dạng parabol $y = -ax^2$ (với $a$ là hằng số dương). Hệ số góc xác định độ dốc của mặt cầu là $k = y' = -2ax$, $-200 \\le x \\le 200$."
+  },
+  {
+    "bbox": [
+      148,
+      296,
+      1472,
+      343
+    ],
+    "category": "Text",
+    "text": "Do đó, $|k| = 2a|x| \\le 400a$. Vì độ dốc của mặt cầu không quá $10^\\circ$ nên ta có: $400a \\le \\tan 10^\\circ$."
+  },
+  {
+    "bbox": [
+      148,
+      356,
+      1094,
+      403
+    ],
+    "category": "Text",
+    "text": "Từ đó tính được chiều cao giới hạn từ định cầu đến mặt đường."
+  },
+  {
+    "bbox": [
+      148,
+      457,
+      294,
+      508
+    ],
+    "category": "Section-header",
+    "text": "BÀI TẬP"
+  },
+  {
+    "bbox": [
+      148,
+      522,
+      1030,
+      568
+    ],
+    "category": "List-item",
+    "text": "9.1. Tính (bằng định nghĩa) đạo hàm của các hàm số sau:"
+  },
+  {
+    "bbox": [
+      234,
+      582,
+      568,
+      628
+    ],
+    "category": "Formula",
+    "text": "a) $y = x^2 - x$ tại $x_0 = 1$;"
+  },
+  {
+    "bbox": [
+      910,
+      582,
+      1242,
+      628
+    ],
+    "category": "Formula",
+    "text": "b) $y = -x^3$ tại $x_0 = -1$."
+  },
+  {
+    "bbox": [
+      148,
+      642,
+      1046,
+      687
+    ],
+    "category": "List-item",
+    "text": "9.2. Sử dụng định nghĩa, tìm đạo hàm của các hàm số sau:"
+  },
+  {
+    "bbox": [
+      234,
+      701,
+      813,
+      747
+    ],
+    "category": "Formula",
+    "text": "a) $y = kx^2 + c$ (với $k, c$ là các hằng số);"
+  },
+  {
+    "bbox": [
+      910,
+      701,
+      1048,
+      747
+    ],
+    "category": "Formula",
+    "text": "b) $y = x^3$."
+  },
+  {
+    "bbox": [
+      148,
+      761,
+      1101,
+      807
+    ],
+    "category": "List-item",
+    "text": "9.3. Viết phương trình tiếp tuyến của parabol $y = -x^2 + 4x$, biết:"
+  },
+  {
+    "bbox": [
+      234,
+      821,
+      707,
+      867
+    ],
+    "category": "Formula",
+    "text": "a)Tiếp điểm có hoành độ $x_0 = 1$;"
+  },
+  {
+    "bbox": [
+      234,
+      881,
+      689,
+      927
+    ],
+    "category": "Formula",
+    "text": "b)Tiếp điểm có tung độ $y_0 = 0$."
+  },
+  {
+    "bbox": [
+      148,
+      941,
+      1500,
+      1068
+    ],
+    "category": "List-item",
+    "text": "9.4. Một vật được phóng theo phương thẳng đứng lên trên từ mặt đất với vận tốc ban đâu là $19,6 \\text{ m/s}$ thì độ cao $h$ của nó (tính bằng mét) sau $t$ giây được cho bởi công thức $h = 19,6t - 4,9t^2$. Tìm vận tốc của vật khi nó chạm đất."
+  },
+  {
+    "bbox": [
+      148,
+      1084,
+      928,
+      1569
+    ],
+    "category": "List-item",
+    "text": "9.5. Một kĩ sư thiết kế một đường ray tàu l mutn, mà mặt cắt của nó gồm một cung đường cong có dạng parabol (H.9.6a), đoạn dốc lên $L_1$ và đoạn dốc xuống $L_2$ là những phần đường thẳng có hệ số góc lần lượt là $0,5$ và $-0,75$. Để tàu l mutn chạy êm và không bị đổi hướng đột ngột, $L_1$ và $L_2$ phải là những tiếp tuyến của cung parabol tại các điểm chuyển tiếp $P$ và $Q$ (H.9.6b). Giả sử gốc toạ độ đặt tại $P$ và phương trình của parabol là $y = ax^2 + bx + c$, trong đó $x$ tính bằng mét."
+  },
+  {
+    "bbox": [
+      234,
+      1585,
+      367,
+      1627
+    ],
+    "category": "Formula",
+    "text": "a) Tim $c$."
+  },
+  {
+    "bbox": [
+      234,
+      1645,
+      565,
+      1687
+    ],
+    "category": "Formula",
+    "text": "b) Tính $y'(0)$ và tìm $b$."
+  },
+  {
+    "bbox": [
+      234,
+      1721,
+      925,
+      1806
+    ],
+    "category": "Formula",
+    "text": "c) Giả sử khoảng cách theo phương ngang giữa $P$ và $Q$ là $40 \\text{ m}$. Tim $a$."
+  },
+  {
+    "bbox": [
+      234,
+      1822,
+      925,
+      1909
+    ],
+    "category": "Formula",
+    "text": "d) Tim chênh lệch độ cao giữa hai điểm chuyển tiếp $P$ và $Q$."
+  },
+  {
+    "bbox": [
+      995,
+      1101,
+      1496,
+      1441
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      1178,
+      1456,
+      1311,
+      1489
+    ],
+    "category": "Caption",
+    "text": "Hình 9.6a"
+  },
+  {
+    "bbox": [
+      1023,
+      1578,
+      1523,
+      2007
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      1203,
+      2010,
+      1340,
+      2041
+    ],
+    "category": "Caption",
+    "text": "Hình 9.6b"
+  },
+  {
+    "bbox": [
+      93,
+      2204,
+      135,
+      2238
+    ],
+    "category": "Page-footer",
+    "text": "86"
+  }
+]

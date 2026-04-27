@@ -1,0 +1,231 @@
+[
+  {
+    "bbox": [
+      148,
+      152,
+      1499,
+      239
+    ],
+    "category": "List-item",
+    "text": "2.7. Chị Hương vay trả góp một khoản tiền 100 triệu đồng và đồng ý trả dẫn 2 triệu đồng mỗi tháng với lãi suất 0,8% số tiền còn lại của mỗi tháng."
+  },
+  {
+    "bbox": [
+      192,
+      253,
+      1265,
+      301
+    ],
+    "category": "Text",
+    "text": "Gọi $A_n (n \\in \\mathbb{N})$ là số tiền còn nợ (triệu đồng) của figeing sau $n$ tháng."
+  },
+  {
+    "bbox": [
+      148,
+      318,
+      1497,
+      367
+    ],
+    "category": "List-item",
+    "text": "a) Tìm lần lượt $A_0, A_1, A_2, A_3, A_4, A_5, A_6$ để tính số tiền còn nợ của figeing sau 6 tháng."
+  },
+  {
+    "bbox": [
+      148,
+      380,
+      861,
+      428
+    ],
+    "category": "List-item",
+    "text": "b) Dự đoán hệ thức truy hồi đối với dãy số ($A_n$)."
+  },
+  {
+    "bbox": [
+      231,
+      483,
+      423,
+      522
+    ],
+    "category": "Section-header",
+    "text": "Em có biết?"
+  },
+  {
+    "bbox": [
+      188,
+      541,
+      466,
+      586
+    ],
+    "category": "Section-header",
+    "text": "Dãy số Fibonacci"
+  },
+  {
+    "bbox": [
+      188,
+      592,
+      1079,
+      717
+    ],
+    "category": "Text",
+    "text": "Fibonacci là nhà toán học nổi tiếng người Italia. Trong cuốn sách Liber Abaci (Sách tính) của ông, được viết năm 1202, có bài toán sau:"
+  },
+  {
+    "bbox": [
+      188,
+      727,
+      1081,
+      983
+    ],
+    "category": "Text",
+    "text": "\"Một đối thỏa (gồm một thỏa được và một thỏa cái) cứ mỗi tháng đề được một đối thỏa con (cùng gồm một thỏa được và thỏa cái); một đối thỏa con, khi tròn 2 tháng tuổi, sau mỗi tháng đề ra một đối thỏa con, và quá trình sinh nở cứ thế tiếp diễn. Hỏi sau $n$ tháng có bao nhiêu đối thỏa, nếu đâu năm (tháng Giêng) có một đối thỏa sơ sinh?\""
+  },
+  {
+    "bbox": [
+      188,
+      996,
+      1030,
+      1084
+    ],
+    "category": "Text",
+    "text": "Việc giải quyết bài toán nói trên dẫn đến việc nghiên cứu dãy số ($F_n$) cho bởi hệ thức truy hồi"
+  },
+  {
+    "bbox": [
+      648,
+      1097,
+      1005,
+      1203
+    ],
+    "category": "Formula",
+    "text": "$$ \\begin{cases} F_1 = 1, F_2 = 1 \\\\ F_n = F_{n-1} + F_{n-2} (n \\ge 3). \\end{cases} $$"
+  },
+  {
+    "bbox": [
+      1125,
+      592,
+      1460,
+      1048
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      1199,
+      1083,
+      1384,
+      1153
+    ],
+    "category": "Caption",
+    "text": "Fibonacci (1170 – 1250)"
+  },
+  {
+    "bbox": [
+      188,
+      1217,
+      1464,
+      1297
+    ],
+    "category": "Text",
+    "text": "Dãy số này được gọi là dãy số Fibonacci và các số hạng của nó được gọi là các số Fibonacci."
+  },
+  {
+    "bbox": [
+      188,
+      1314,
+      1343,
+      1359
+    ],
+    "category": "Text",
+    "text": "Người ta chứng minh được rằng số hạng tổng quát của dãy Fibonacci cho bởi"
+  },
+  {
+    "bbox": [
+      580,
+      1375,
+      1068,
+      1504
+    ],
+    "category": "Formula",
+    "text": "$$ F_n = \\frac{1}{\\sqrt{5}} \\left[ \\left( \\frac{1+\\sqrt{5}}{2} \\right)^n - \\left( \\frac{1-\\sqrt{5}}{2} \\right)^n \\right]. $$"
+  },
+  {
+    "bbox": [
+      188,
+      1514,
+      1013,
+      1560
+    ],
+    "category": "Text",
+    "text": "Dãy số Fibonacci có rất nhiều tính chất đẹp, chẳng hạn:"
+  },
+  {
+    "bbox": [
+      188,
+      1578,
+      765,
+      1635
+    ],
+    "category": "Formula",
+    "text": "$$ 1) F_n^2 = F_{n-1}F_{n+1} + (-1)^{n-1} \\text{ với mọi } n \\ge 2; $$"
+  },
+  {
+    "bbox": [
+      188,
+      1655,
+      851,
+      1701
+    ],
+    "category": "Formula",
+    "text": "$$ 2) F_1 + F_3 + F_5 + \\dots + F_{2n-1} = F_{2n} \\text{ với mọi } n \\ge 1; $$"
+  },
+  {
+    "bbox": [
+      188,
+      1720,
+      674,
+      1772
+    ],
+    "category": "Formula",
+    "text": "$$ 3) F_n^2 + F_{n+1}^2 = F_{2n+1} \\text{ với mọi } n \\ge 1. $$"
+  },
+  {
+    "bbox": [
+      188,
+      1780,
+      1458,
+      1861
+    ],
+    "category": "Text",
+    "text": "Dãy số Fibonacci liên quan mật thiết với nhiều vấn đề của Toán học, Vật lí, Hội hoạ, Âm nhạc."
+  },
+  {
+    "bbox": [
+      188,
+      1877,
+      1025,
+      1923
+    ],
+    "category": "Text",
+    "text": "Các số Fibonacci xuất hiện ở khấp nơi trong thiên nhiên."
+  },
+  {
+    "bbox": [
+      188,
+      1937,
+      1460,
+      2107
+    ],
+    "category": "Text",
+    "text": "Hầu hết các bông hoa có số carnh hoa là một trong các số: $F_4, F_5, F_6, F_7, F_8, F_9, F_{10}, F_{11}$. Chẳng hạn, hoa loa kèn có 3 carnh, hoa mao lương vàng có 5 carnh, hoa cải ô rô thường có 8 carnh, hoa cúc vạn thọ có 13 carnh, hoa cúc Tây có 21 carnh, hoa cúc thường có 34, hoặc 55 hoặc 89 carnh."
+  },
+  {
+    "bbox": [
+      1510,
+      2204,
+      1550,
+      2238
+    ],
+    "category": "Page-footer",
+    "text": "47"
+  }
+]

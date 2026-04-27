@@ -1,0 +1,141 @@
+[
+  {
+    "bbox": [
+      66,
+      134,
+      1513,
+      471
+    ],
+    "category": "List-item",
+    "text": "2.8. Mộtchiếcbàn cân đối được đặt trên mặtsàn nằm ngang, mặtbàn song song với mặtsàn và ba chân bàn vuông góc với mặtsàn. Trọng lực tác dụng lên bàn (biểu thị bởi vecto $\\vec{u}$) phân tán đều qua các chân bàn và tạo nên các phản lực từ mặtsàn lên các chân bàn (biểu thị bởi các vecto $\\vec{x}, \\vec{y}, \\vec{z}$). Hãy giải thích vì sao $\\vec{x} = \\vec{y} = \\vec{z} = -\\frac{1}{3}\\vec{u}$."
+  },
+  {
+    "bbox": [
+      296,
+      505,
+      1283,
+      1031
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      80,
+      1064,
+      1501,
+      1184
+    ],
+    "category": "List-item",
+    "text": "2.9. Cho hình hộp $ABCD.A'B'C'D'$. Đặt $\\overline{AA'} = \\vec{x}, \\overline{AB} = \\vec{y}$ và $\\overline{AC} = \\vec{z}$. Hãy biểu diễn các vecto sau qua ba vecto $\\vec{x}, \\vec{y}, \\vec{z}$:"
+  },
+  {
+    "bbox": [
+      132,
+      1211,
+      268,
+      1265
+    ],
+    "category": "List-item",
+    "text": "a) $\\overline{AD}$;"
+  },
+  {
+    "bbox": [
+      132,
+      1289,
+      278,
+      1344
+    ],
+    "category": "List-item",
+    "text": "b) $\\overline{AC'}$;"
+  },
+  {
+    "bbox": [
+      132,
+      1368,
+      270,
+      1423
+    ],
+    "category": "List-item",
+    "text": "c) $\\overline{BD'}$."
+  },
+  {
+    "bbox": [
+      76,
+      1459,
+      1501,
+      1559
+    ],
+    "category": "List-item",
+    "text": "2.10. Trong không gian, cho hai hình bình hành $ABCD$ và $A'B'C'D'$. Chứng minh rằng:"
+  },
+  {
+    "bbox": [
+      127,
+      1579,
+      803,
+      1637
+    ],
+    "category": "Formula",
+    "text": "$$ \\text{a) } \\overline{BB'} \\div \\overline{DD'} = \\overline{AB'} \\div \\overline{AD'} - \\overline{AB} - \\overline{AD}; $$"
+  },
+  {
+    "bbox": [
+      127,
+      1658,
+      489,
+      1716
+    ],
+    "category": "Formula",
+    "text": "$$ \\text{b) } \\overline{BB'} \\div \\overline{DD'} = \\overline{CC'}. $$"
+  },
+  {
+    "bbox": [
+      71,
+      1752,
+      1501,
+      1925
+    ],
+    "category": "List-item",
+    "text": "2.11. Cho hình lăng trụ đứng $ABCD.A'B'C'D'$. Biết rằng $AA' = 2$ và tứ giác $ABCD$ là hình thoi có $AB = 1$ và $\\widehat{ABC} = 60^\\circ$, hãy tính góc giữa các catch vecto sau và từ đó tính tích vô hướng của mỗi catch vecto đó:"
+  },
+  {
+    "bbox": [
+      118,
+      1946,
+      406,
+      2003
+    ],
+    "category": "List-item",
+    "text": "a) $\\overline{AB}$ và $\\overline{A'D'}$;"
+  },
+  {
+    "bbox": [
+      118,
+      2025,
+      389,
+      2082
+    ],
+    "category": "List-item",
+    "text": "b) $\\overline{AA'}$ và $\\overline{BD}$;"
+  },
+  {
+    "bbox": [
+      118,
+      2104,
+      401,
+      2161
+    ],
+    "category": "List-item",
+    "text": "c) $\\overline{AB}$ và $\\overline{A'C'}$."
+  },
+  {
+    "bbox": [
+      1455,
+      2253,
+      1499,
+      2288
+    ],
+    "category": "Page-footer",
+    "text": "45"
+  }
+]

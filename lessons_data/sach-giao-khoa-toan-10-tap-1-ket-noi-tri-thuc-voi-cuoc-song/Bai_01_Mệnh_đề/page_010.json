@@ -1,0 +1,242 @@
+[
+  {
+    "bbox": [
+      204,
+      222,
+      1086,
+      265
+    ],
+    "category": "Text",
+    "text": "Mệnh the $Q \\Rightarrow P$ được gọi là **mệnh the** của **mệnh the $P \\Rightarrow Q$**."
+  },
+  {
+    "bbox": [
+      184,
+      310,
+      1204,
+      353
+    ],
+    "category": "Text",
+    "text": "**Nhận xét.** Mệnh the của một mệnh theđúng không nhất thiết là đúng."
+  },
+  {
+    "bbox": [
+      143,
+      374,
+      1464,
+      459
+    ],
+    "category": "List-item",
+    "text": "Ví dụ 4. Hãy phát biểu mệnh the của mệnh the: “Nếu tam giác $ABC$ là tam giác đều thì tam giác $ABC$ là tam giác cân” và xác định tính đúng sai của mệnh the này."
+  },
+  {
+    "bbox": [
+      184,
+      479,
+      248,
+      513
+    ],
+    "category": "Text",
+    "text": "**Giải**"
+  },
+  {
+    "bbox": [
+      184,
+      535,
+      1400,
+      578
+    ],
+    "category": "Text",
+    "text": "Mệnh the là: “Nếu tam giác $ABC$ là tam giác cân thì tam giác $ABC$ là tam giác đều”."
+  },
+  {
+    "bbox": [
+      184,
+      596,
+      522,
+      637
+    ],
+    "category": "Text",
+    "text": "Mệnh the này là sai."
+  },
+  {
+    "bbox": [
+      143,
+      649,
+      967,
+      690
+    ],
+    "category": "List-item",
+    "text": "Luyên tập 3. Cho các mệnh the $P$: “$a$ và $b$ chia hết cho $c$”;"
+  },
+  {
+    "bbox": [
+      607,
+      701,
+      954,
+      739
+    ],
+    "category": "Text",
+    "text": "$Q$: “$a + b$ chia hết cho $c$”."
+  },
+  {
+    "bbox": [
+      184,
+      753,
+      1462,
+      835
+    ],
+    "category": "List-item",
+    "text": "a) Hãy phát biểu định lí $P \\Rightarrow Q$. Nêu giả thiết, kết luận của định lí và phát biểu định lí này dưới dạng điều kiện cần, điều kiện đủ."
+  },
+  {
+    "bbox": [
+      184,
+      845,
+      1464,
+      930
+    ],
+    "category": "List-item",
+    "text": "b) Hãy phát biểu mệnh the của mệnh the $P \\Rightarrow Q$ rồi xác định tính đúng sai của mệnh the này."
+  },
+  {
+    "bbox": [
+      184,
+      992,
+      706,
+      1048
+    ],
+    "category": "Section-header",
+    "text": "4. MỆNH ĐỀ TƯƠNG ĐƯƠNG"
+  },
+  {
+    "bbox": [
+      143,
+      1084,
+      894,
+      1125
+    ],
+    "category": "List-item",
+    "text": "HĐ6. Hãy xác định tính đúng sai của mệnh theđúng:"
+  },
+  {
+    "bbox": [
+      184,
+      1141,
+      1454,
+      1184
+    ],
+    "category": "Text",
+    "text": "“Một số tự nhiên chia hết cho 5 nếu số đó có chữ số tận cùng bằng 0 hoặc 5 và ngược lại”."
+  },
+  {
+    "bbox": [
+      184,
+      1209,
+      1464,
+      1296
+    ],
+    "category": "Text",
+    "text": "Mệnh the ở HĐ6 có thể phát biểu dưới dạng: “Một số tự nhiên chia hết cho 5 nếu và chỉ nếu số đó có chữ số tận cùng bằng 0 hoặc 5”."
+  },
+  {
+    "bbox": [
+      204,
+      1337,
+      1444,
+      1380
+    ],
+    "category": "Text",
+    "text": "Mệnh the “$P$ nếu và chỉ nếu $Q$” được gọi là một **mệnh the tương đương** và kí hiệu là $P \\Leftrightarrow Q$."
+  },
+  {
+    "bbox": [
+      184,
+      1428,
+      1464,
+      1554
+    ],
+    "category": "Text",
+    "text": "**Nhận xét.** Nếu cả hai mệnh the $P \\Rightarrow Q$ và $Q \\Rightarrow P$ đều đúng thì mệnh the tương đương $P \\Leftrightarrow Q$ đúng. Khi đó ta nói “$P$ tương đương với $Q$” hoặc “$P$ là điều kiện cần và đủ để có $Q$” hoặc “$P$ khi và chỉ khi $Q$”."
+  },
+  {
+    "bbox": [
+      143,
+      1576,
+      543,
+      1617
+    ],
+    "category": "List-item",
+    "text": "Ví dụ 5. Cho hai mệnh the $P$:"
+  },
+  {
+    "bbox": [
+      286,
+      1627,
+      757,
+      1668
+    ],
+    "category": "Text",
+    "text": "$P$: “Tứ giác $ABCD$ là hình vuông”;"
+  },
+  {
+    "bbox": [
+      286,
+      1678,
+      1359,
+      1717
+    ],
+    "category": "Text",
+    "text": "$Q$: “Tứ giác $ABCD$ là hình chữ nhật có hai đường chéo vuông góc với nhau”."
+  },
+  {
+    "bbox": [
+      184,
+      1735,
+      1464,
+      1820
+    ],
+    "category": "Text",
+    "text": "Hãy phát biểu mệnh the tương đương $P \\Leftrightarrow Q$ và xác định tính đúng sai của mệnh the tương đương này."
+  },
+  {
+    "bbox": [
+      184,
+      1841,
+      248,
+      1875
+    ],
+    "category": "Text",
+    "text": "**Giải**"
+  },
+  {
+    "bbox": [
+      184,
+      1897,
+      1464,
+      2026
+    ],
+    "category": "Text",
+    "text": "Mệnh the tương đương $P \\Leftrightarrow Q$: “Tứ giác $ABCD$ là hình vuông khi và chỉ khi tứ giác $ABCD$ là hình chữ nhật có hai đường chéo vuông góc với nhau”. Mệnh the tương đương này đúng vì cả hai mệnh the $P \\Rightarrow Q$ và $Q \\Rightarrow P$ đều đúng."
+  },
+  {
+    "bbox": [
+      143,
+      2053,
+      1222,
+      2094
+    ],
+    "category": "List-item",
+    "text": "Luyên tập 4. Phát biểu điều kiện cần và đủ để số tự nhiên $n$ chia hết cho 2."
+  },
+  {
+    "bbox": [
+      1485,
+      2154,
+      1505,
+      2185
+    ],
+    "category": "Page-footer",
+    "text": "9"
+  }
+]

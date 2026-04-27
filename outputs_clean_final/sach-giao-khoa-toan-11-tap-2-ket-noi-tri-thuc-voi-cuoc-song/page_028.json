@@ -1,0 +1,160 @@
+[
+  {
+    "bbox": [
+      122,
+      210,
+      972,
+      449
+    ],
+    "category": "Section-header",
+    "text": "## CHƯƠNG VII QUAN HỆ VUÔNG GÓC TRONG KHÔNG GIAN"
+  },
+  {
+    "bbox": [
+      0,
+      0,
+      1652,
+      751
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      252,
+      798,
+      1399,
+      887
+    ],
+    "category": "Text",
+    "text": "Chương này, ta sẽ tìm hiểu về quan hệ vuông góc, góc, khoảng cách và thể tích trong Hình học không gian."
+  },
+  {
+    "bbox": [
+      143,
+      967,
+      1276,
+      1071
+    ],
+    "category": "Section-header",
+    "text": "### cul 22 HAI ĐƯỜNG THẢNG VUÔNG GÓC"
+  },
+  {
+    "bbox": [
+      188,
+      1200,
+      404,
+      1249
+    ],
+    "category": "Section-header",
+    "text": "THUẬT NGỮ"
+  },
+  {
+    "bbox": [
+      188,
+      1264,
+      457,
+      1343
+    ],
+    "category": "List-item",
+    "text": "- Góc giữa hai đường thẳng"
+  },
+  {
+    "bbox": [
+      188,
+      1354,
+      463,
+      1434
+    ],
+    "category": "List-item",
+    "text": "- Hai đường thẳng vuông góc"
+  },
+  {
+    "bbox": [
+      617,
+      1195,
+      978,
+      1245
+    ],
+    "category": "Section-header",
+    "text": "KIẾN THỨC, KĨ NĂNG"
+  },
+  {
+    "bbox": [
+      617,
+      1260,
+      1156,
+      1301
+    ],
+    "category": "List-item",
+    "text": "- NHận biết góc giữa hai đường thẳng."
+  },
+  {
+    "bbox": [
+      617,
+      1314,
+      1177,
+      1353
+    ],
+    "category": "List-item",
+    "text": "- NHận biết hai đường thẳng vuông góc."
+  },
+  {
+    "bbox": [
+      617,
+      1364,
+      1458,
+      1438
+    ],
+    "category": "List-item",
+    "text": "- Chứng minh hai đường thẳng vuông góc trong một số tình huống đơn giản."
+  },
+  {
+    "bbox": [
+      617,
+      1451,
+      1458,
+      1525
+    ],
+    "category": "List-item",
+    "text": "- Vận dụng kiến thức về quan hệ vuông góc giữa hai đường thẳng để mô tả một số hình ảnh thực tế."
+  },
+  {
+    "bbox": [
+      147,
+      1619,
+      870,
+      2132
+    ],
+    "category": "Text",
+    "text": "Đối với các nút giao thông cùng mức hay khác mức, để có thể dễ dàng bố trí các nhánh rẻ và để người tham gia giao thông có góc nhìn đảm bảo an toàn, khi thiết kế người ta đều cố hold để các tuyến đường tạo với nhau một góc đủ lớn và tốt nhất là góc vuông. Đối với nút giao thông cùng mức, tức là các đường giao nhau, thì góc giữa chúng là góc giữa hai đường thẳng mà ta đã biết. còn đối với nút giao khác mức, tức là các đường chéo nhau, thì góc giữa chúng được hiểu như thế nào? bài học này sẽ đề cập tới đối tượng toán học tương ứng."
+  },
+  {
+    "bbox": [
+      917,
+      1629,
+      1497,
+      2035
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      960,
+      2061,
+      1452,
+      2169
+    ],
+    "category": "Caption",
+    "text": "Hình 7.1. Nút giao (khác mức) Trạm 2, Thủ Đức, Thành phố Hồ Chí Minh (Ảnh: vnexpress.net)"
+  },
+  {
+    "bbox": [
+      1508,
+      2204,
+      1549,
+      2239
+    ],
+    "category": "Page-footer",
+    "text": "27"
+  }
+]

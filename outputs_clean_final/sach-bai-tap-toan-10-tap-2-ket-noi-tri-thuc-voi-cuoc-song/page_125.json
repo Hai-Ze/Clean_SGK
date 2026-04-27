@@ -1,0 +1,171 @@
+[
+  {
+    "bbox": [
+      228,
+      178,
+      1488,
+      271
+    ],
+    "category": "Text",
+    "text": "Việc bỏ các chữ cái \"N, G, H, I, Ê, N\" vào 6 chiếc hộp có thể thực hiện qua 2 công đoạn."
+  },
+  {
+    "bbox": [
+      228,
+      282,
+      1488,
+      374
+    ],
+    "category": "Text",
+    "text": "- Công đoạn 1: chọn 2 chiếc hộp trong 6 chiếc hộp rồi bỏ 2 chữ cái N, N vào 2 chiếc hộp đó;"
+  },
+  {
+    "bbox": [
+      228,
+      385,
+      1282,
+      436
+    ],
+    "category": "Text",
+    "text": "- Công đoạn 2: bỏ các chữ cái G, H, I, Ê vào 4 chiếc hộp còn lại;"
+  },
+  {
+    "bbox": [
+      228,
+      447,
+      1488,
+      603
+    ],
+    "category": "Text",
+    "text": "Số cách thực hiện công đoạn 1 bằng số các cách chọn 2 hộp từ 6 hộp, do đó bằng $C_6^2$. Số cách thực hiện công đoạn 2 bằng số các hoán vị của 4 chữ cái, do đó bằng $P_4$. Như vậy, theo quy tắc nhân thì số dãy kí tự được tạo thành là:"
+  },
+  {
+    "bbox": [
+      643,
+      629,
+      1072,
+      681
+    ],
+    "category": "Formula",
+    "text": "$$ C_6^2 \\cdot P_4 = 15 \\cdot 24 = 360 \\text{ (từ).} $$"
+  },
+  {
+    "bbox": [
+      228,
+      702,
+      1488,
+      795
+    ],
+    "category": "Text",
+    "text": "c) Tương tự như b). Từ \"NGHIÊNG\" có 7 chữ cái, \"N, G, H, I, Ê, N, G\", trong đó có các chữ cái giống nhau là \"N, N\" và \"G, G\"."
+  },
+  {
+    "bbox": [
+      228,
+      806,
+      1488,
+      940
+    ],
+    "category": "Text",
+    "text": "Việc xếp các chữ cái \"N, G, H, I, Ê, N, G\" của từ \"NGHIÊNG\" thành một dãy kí tự có 7 chữ cái giống như việc bỏ các chữ cái \"N, G, H, I, Ê, N, G\" vào 7 hộp (có thứ tự)."
+  },
+  {
+    "bbox": [
+      485,
+      951,
+      1160,
+      1043
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      228,
+      1056,
+      1488,
+      1149
+    ],
+    "category": "Text",
+    "text": "Việc bỏ các chữ cái \"N, G, H, I, Ê, N, G\" vào 7 cái hộp có thể thực hiện qua 2 công đoạn."
+  },
+  {
+    "bbox": [
+      228,
+      1160,
+      1488,
+      1253
+    ],
+    "category": "Text",
+    "text": "- Công đoạn 1: chọn 2 cái hộp trong 7 cái hộp rồi bỏ các chữ cái N, N vào 2 chiếc hộp đó;"
+  },
+  {
+    "bbox": [
+      228,
+      1264,
+      1488,
+      1357
+    ],
+    "category": "Text",
+    "text": "- Công đoạn 2: chọn 2 cái hộp trong 5 cái hộp còn lại rồi bỏ các chữ cái G, G vào 2 chiếc hộp đó;"
+  },
+  {
+    "bbox": [
+      228,
+      1368,
+      1235,
+      1419
+    ],
+    "category": "Text",
+    "text": "- Công đoạn 3: bỏ các chữ cái G, I, Ê vào 3 chiếc hộp còn lại."
+  },
+  {
+    "bbox": [
+      228,
+      1430,
+      1488,
+      1688
+    ],
+    "category": "Text",
+    "text": "Số cách thực hiện công đoạn 1 bằng số cách chọn 2 hộp từ 7 hộp, nghĩa là bằng $C_7^2$. Số cách thực hiện công đoạn 2 bằng số cách chọn 2 hộp từ 5 hộp, nghĩa là bằng $C_5^2$. Số cách thực hiện công đoạn 3 bằng số các hoán vị của 3, nghĩa là bằng $P_3$. Như vậy, theo quy tắc nhân thì số dãy kí tự được tạo thành là:"
+  },
+  {
+    "bbox": [
+      428,
+      1711,
+      1287,
+      1804
+    ],
+    "category": "Formula",
+    "text": "$$ C_7^2 \\cdot C_5^2 \\cdot P_3 = \\frac{7 \\cdot 6}{2 \\cdot 1} \\cdot \\frac{5 \\cdot 4}{2 \\cdot 1} \\cdot 3 \\cdot 2 \\cdot 1 = 21 \\cdot 10 \\cdot 6 = 1260 \\text{ (từ).} $$"
+  },
+  {
+    "bbox": [
+      163,
+      1839,
+      1488,
+      1953
+    ],
+    "category": "Text",
+    "text": "8.36. Áp dụng công thức khai triển của $(a + b)^5$ lần lượt với $a = \\sqrt{3}$ và $b = \\sqrt{2}$, rồi $a = \\sqrt{3}$ và $b = -\\sqrt{2}$, ta có"
+  },
+  {
+    "bbox": [
+      235,
+      1979,
+      614,
+      2039
+    ],
+    "category": "Formula",
+    "text": "$$ (\\sqrt{3} + \\sqrt{2})^5 - (\\sqrt{3} - \\sqrt{2})^5 $$"
+  },
+  {
+    "bbox": [
+      163,
+      2157,
+      224,
+      2191
+    ],
+    "category": "Page-footer",
+    "text": "124"
+  }
+]

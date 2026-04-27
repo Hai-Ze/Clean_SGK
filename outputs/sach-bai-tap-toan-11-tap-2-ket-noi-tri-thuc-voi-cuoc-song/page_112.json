@@ -1,0 +1,162 @@
+[
+  {
+    "bbox": [
+      409,
+      188,
+      935,
+      249
+    ],
+    "category": "Page-header",
+    "text": "CHƯƠNG IX - ĐẠO HÀM"
+  },
+  {
+    "bbox": [
+      143,
+      377,
+      1231,
+      434
+    ],
+    "category": "Section-header",
+    "text": "Bài 31 ĐỊNH NGHĨA VÀ Ý NGHĨA CỦA ĐẠO HÀM"
+  },
+  {
+    "bbox": [
+      116,
+      475,
+      311,
+      516
+    ],
+    "category": "List-item",
+    "text": "9.1. $y'(1) = 7$."
+  },
+  {
+    "bbox": [
+      116,
+      545,
+      1004,
+      608
+    ],
+    "category": "List-item",
+    "text": "9.2. $f'(0) = \\lim_{x \\to 0} (2x - 1)^2 = (-1)^2 = 1$. Để tính $f'(1)$, ta phân tích:"
+  },
+  {
+    "bbox": [
+      157,
+      627,
+      951,
+      724
+    ],
+    "category": "Formula",
+    "text": "$$\n\\begin{aligned}\nf(x) - f(1) &= x(2x - 1)^2 - 1 = (x - 1)(2x - 1)^2 + (2x - 1)^2 - 1 \\\\\n&= (x - 1)(2x - 1)^2 + 4x(x - 1).\n\\end{aligned}\n$$"
+  },
+  {
+    "bbox": [
+      157,
+      741,
+      905,
+      815
+    ],
+    "category": "Formula",
+    "text": "$$\n\\text{Khi đó, } f'(1) = \\lim_{x \\to 1} \\frac{f(x) - f(1)}{x - 1} = \\lim_{x \\to 1} ((2x - 1)^2 + 4x) = 5.\n$$"
+  },
+  {
+    "bbox": [
+      116,
+      834,
+      1065,
+      875
+    ],
+    "category": "List-item",
+    "text": "9.3. Tìm giới hạn bên phải và bên trái tại điểm $x = 0$. Ta có $f(0) = 1$ và"
+  },
+  {
+    "bbox": [
+      160,
+      887,
+      997,
+      1033
+    ],
+    "category": "Formula",
+    "text": "$$\n\\begin{aligned}\n\\lim_{x \\to 0^+} \\frac{f(x) - f(0)}{x - 0} &= \\lim_{x \\to 0^+} \\frac{(x - 1)^2 - 1}{x} = \\lim_{x \\to 0^+} \\frac{(x - 1 - 1)(x - 1 + 1)}{x} \\\\\n&= \\lim_{x \\to 0^+} (x - 2) = -2;\n\\end{aligned}\n$$"
+  },
+  {
+    "bbox": [
+      160,
+      1050,
+      863,
+      1127
+    ],
+    "category": "Formula",
+    "text": "$$\n\\lim_{x \\to 0^-} \\frac{f(x) - f(0)}{x - 0} = \\lim_{x \\to 0^-} \\frac{(1 - 2x) - 1}{x} = \\lim_{x \\to 0^-} (-2) = -2.\n$$"
+  },
+  {
+    "bbox": [
+      154,
+      1143,
+      366,
+      1181
+    ],
+    "category": "Formula",
+    "text": "$$\n\\text{Vậy } f'(0) = -2.\n$$"
+  },
+  {
+    "bbox": [
+      116,
+      1208,
+      1040,
+      1299
+    ],
+    "category": "List-item",
+    "text": "9.4. a) $y'(x_0) = 2ax_0$; b) $y'(x_0) = -\\frac{1}{(x_0 - 1)^2}, x_0 \\neq 1$."
+  },
+  {
+    "bbox": [
+      116,
+      1329,
+      1229,
+      1431
+    ],
+    "category": "List-item",
+    "text": "9.5. Gọi $M(a; a^3 + 1)$ là toạ độ điểm cần tìm. Hệ số góc của tiếp tuyến của đồ thị hàm số tại $M$ là $k = y'(a) = 3a^2$."
+  },
+  {
+    "bbox": [
+      154,
+      1449,
+      1229,
+      1579
+    ],
+    "category": "Text",
+    "text": "Theo giả thiết: $k = 3a^2 = 3 \\Leftrightarrow a^2 = 1 \\Leftrightarrow \\begin{cases} a = 1 \\\\ a = -1 \\end{cases}$. Vì vậy $M(1,2)$ và $M(-1,0)$ là toạ độ các điểm cần tìm."
+  },
+  {
+    "bbox": [
+      116,
+      1598,
+      342,
+      1636
+    ],
+    "category": "List-item",
+    "text": "9.6. $y = 6x + 3$."
+  },
+  {
+    "bbox": [
+      116,
+      1658,
+      1227,
+      1744
+    ],
+    "category": "List-item",
+    "text": "9.7. Vận tốc của vật tại thời điểm $t = 3$ giây là $v(3) = s'(3) = 7$ m/s. Tương tự, $v(5) = 39$ m/s."
+  },
+  {
+    "bbox": [
+      1182,
+      1803,
+      1227,
+      1831
+    ],
+    "category": "Page-footer",
+    "text": "111"
+  }
+]

@@ -1,0 +1,162 @@
+[
+  {
+    "bbox": [
+      202,
+      93,
+      1564,
+      212
+    ],
+    "category": "List-item",
+    "text": "b) Tìm điều kiện của tham số $m$ để đường thẳng $d: y = -x + m$ cắt đồ thị $(H)$ tại hai điểm phân biệt."
+  },
+  {
+    "bbox": [
+      202,
+      225,
+      1561,
+      387
+    ],
+    "category": "List-item",
+    "text": "c) Chứng minh rằng tiếp tuyến của đồ thị $(H)$ tại mọi điểm $M$ thuộc $(H)$ luôn cắt hai tiệm cận của $(H)$ tại hai điểm $A$ và $B$ và diện tích tam giác $IAB$ không đổi."
+  },
+  {
+    "bbox": [
+      134,
+      424,
+      1432,
+      526
+    ],
+    "category": "List-item",
+    "text": "25. a) Khảo sát sự biến thiên và vẽ đồ thị $(C)$ của hàm số $y = -\\frac{x^2 + x + 1}{x}$."
+  },
+  {
+    "bbox": [
+      206,
+      538,
+      1559,
+      664
+    ],
+    "category": "List-item",
+    "text": "b) Tìm các giá trị của tham số $m$ để đường thẳng $d: y = -2x + m$ cắt đồ thị $(C)$ tại hai điểm $A$ và $B$ thuộc hai nhánh của đồ thị và đoạn $AB$ ngắn nhất."
+  },
+  {
+    "bbox": [
+      138,
+      685,
+      994,
+      785
+    ],
+    "category": "List-item",
+    "text": "26. a) Lập bảng biến thiên của hàm số $y = \\frac{x^2}{x+1}$."
+  },
+  {
+    "bbox": [
+      210,
+      817,
+      1414,
+      918
+    ],
+    "category": "List-item",
+    "text": "b) Tìm giá trị lớn nhất và giá trị nhỏ nhất của biểu thức $M = \\frac{\\cos^2 \\alpha}{\\cos \\alpha + 1}$."
+  },
+  {
+    "bbox": [
+      140,
+      927,
+      1229,
+      984
+    ],
+    "category": "List-item",
+    "text": "27. Một hình chóp� giác đều ngoại tiếp hình cầu bán kính $R$."
+  },
+  {
+    "bbox": [
+      210,
+      1012,
+      1552,
+      1169
+    ],
+    "category": "List-item",
+    "text": "a) Chứng minh rằng thể tích của khối chóp tương ứng là $V = \\frac{4R^2x^2}{3(x-2R)}$, trong đó $x$ là chiều cao của hình chóp."
+  },
+  {
+    "bbox": [
+      210,
+      1181,
+      1144,
+      1279
+    ],
+    "category": "List-item",
+    "text": "b) Với giá trị nào của $x$ để khối chóp tương ứng có thể tích nhỏ nhất?"
+  },
+  {
+    "bbox": [
+      206,
+      1302,
+      1144,
+      1701
+    ],
+    "category": "Text",
+    "text": "Hướng dẫn: a) mặt phẳng đi qua đường cao $SH$ của hình chóp và trung điểm $M$ của một cạnh đáy cắt hình chóp theo tam giác cân $SMN$ và cắt hình cầu theo hình tròn tâm $I$ bán kính $R$ nội tiếp tam giác $SMN$. Có thể tính thể tích khối chóp theo $x$ và $\\alpha = \\widehat{SNH}$. Sau đó sử dụng đằng thức $x = R + IS$ để tìm hệ thức giữa $R$, $x$ và $\\alpha$."
+  },
+  {
+    "bbox": [
+      1156,
+      1202,
+      1550,
+      1683
+    ],
+    "category": "Picture",
+    "text": ""
+  },
+  {
+    "bbox": [
+      134,
+      1723,
+      997,
+      1773
+    ],
+    "category": "List-item",
+    "text": "28. Tìm họ các nguyên hàm của mỗi hàm số sau:"
+  },
+  {
+    "bbox": [
+      202,
+      1797,
+      597,
+      1892
+    ],
+    "category": "Formula",
+    "text": "a) $f(x) = 3x^2 - 2x + \\frac{2}{x}$;"
+  },
+  {
+    "bbox": [
+      202,
+      1923,
+      664,
+      2019
+    ],
+    "category": "Formula",
+    "text": "b) $g(x) = \\sin x - \\frac{3}{\\cos^2 x} + 1$;"
+  },
+  {
+    "bbox": [
+      202,
+      2044,
+      809,
+      2103
+    ],
+    "category": "Formula",
+    "text": "c) $h(x) = (3x - 1)^2 - 2\\sqrt{x} + \\sin x - 1$."
+  },
+  {
+    "bbox": [
+      130,
+      2202,
+      174,
+      2237
+    ],
+    "category": "Page-footer",
+    "text": "52"
+  }
+]

@@ -1,0 +1,212 @@
+[
+  {
+    "bbox": [
+      182,
+      152,
+      310,
+      213
+    ],
+    "category": "Page-header",
+    "text": "BÀI 7"
+  },
+  {
+    "bbox": [
+      408,
+      155,
+      1350,
+      220
+    ],
+    "category": "Page-header",
+    "text": "HỆ TRỤC TOẠ ĐỘ TRONG KHÔNG GIAN"
+  },
+  {
+    "bbox": [
+      140,
+      256,
+      1289,
+      312
+    ],
+    "category": "List-item",
+    "text": "2.16. a) Không, vì điểm A không nằm trong mặt phẳng ($A'B'C'D'$)."
+  },
+  {
+    "bbox": [
+      192,
+      324,
+      1527,
+      379
+    ],
+    "category": "List-item",
+    "text": "b) Không, vì hai mặt phẳng ($ABCD$) và ($ABC'D'$) không vuông góc với nhau."
+  },
+  {
+    "bbox": [
+      192,
+      390,
+      1579,
+      496
+    ],
+    "category": "List-item",
+    "text": "c) Có thể chọn hệ trục $Oxyz$ với gốc $O$ trùng đỉnh $C$, các tia $Ox, Oy, Oz$ lần lượt trùng với các tia $CB, CD, CC'$."
+  },
+  {
+    "bbox": [
+      148,
+      520,
+      442,
+      569
+    ],
+    "category": "List-item",
+    "text": "2.17. a) $(0; 3; 0)$;"
+  },
+  {
+    "bbox": [
+      662,
+      524,
+      880,
+      573
+    ],
+    "category": "List-item",
+    "text": "b) $(0; 0; -5)$;"
+  },
+  {
+    "bbox": [
+      1177,
+      524,
+      1374,
+      573
+    ],
+    "category": "List-item",
+    "text": "c) $(8; 5; 0)$."
+  },
+  {
+    "bbox": [
+      150,
+      599,
+      558,
+      657
+    ],
+    "category": "List-item",
+    "text": "2.18. a) $\\overline{AB} = (0; 0; 0)$;"
+  },
+  {
+    "bbox": [
+      662,
+      599,
+      990,
+      657
+    ],
+    "category": "List-item",
+    "text": "b) $\\overline{AB} = (0; 0; -2)$;"
+  },
+  {
+    "bbox": [
+      1177,
+      599,
+      1507,
+      657
+    ],
+    "category": "List-item",
+    "text": "c) $\\overline{AB} = (3; -5; 1)$."
+  },
+  {
+    "bbox": [
+      150,
+      685,
+      1575,
+      885
+    ],
+    "category": "List-item",
+    "text": "2.19. a) Ta có $\\overline{AB} = (2 - 4; 5 - 5; -1 - (-1)) = (-2; 0; 0) = -2\\vec{i}$, suy ra hai vecto $\\overline{AB}$ và $\\vec{i}$ cùng phương. Do đó đường thẳng $AB$ (là giá của vecto $\\overline{AB}$) song song với trục $Ox$ (là giá của vecto $\\vec{i}$)."
+  },
+  {
+    "bbox": [
+      203,
+      903,
+      1510,
+      1032
+    ],
+    "category": "List-item",
+    "text": "b) Ta có $\\overline{OC} = 0\\vec{i} + 0\\vec{j} + 3\\vec{k} = 3\\vec{k}$, suy ra hai vecto $\\overline{OC}$ và $\\vec{k}$ cùng hướng. Vì vậy điểm $C$ thuộc tia $Oz$."
+  },
+  {
+    "bbox": [
+      150,
+      1062,
+      1179,
+      1127
+    ],
+    "category": "List-item",
+    "text": "2.20. a) Từ giả thiết ta có $\\overline{OO'} = 3\\vec{i}$, suy ra $\\overline{OO'} = (3; 0; 0)$."
+  },
+  {
+    "bbox": [
+      203,
+      1146,
+      1565,
+      1353
+    ],
+    "category": "List-item",
+    "text": "b) Từ câu a suy ra $O'(3; 0; 0)$. Vì tức giác $OAA'O'$ là hình bình hành nên $\\overline{AA'} = \\overline{OO'} = (3; 0; 0)$. Vì toạ độ của $A$ là $(1; 1; 7)$ nên toạ độ của $A'$ là $(3 + 1; 0 + 1; 0 + 7)$, tức là $A'(4; 1; 7)$. Tương tự tính được $B'(5; 4; 7)$."
+  },
+  {
+    "bbox": [
+      150,
+      1384,
+      1557,
+      1515
+    ],
+    "category": "List-item",
+    "text": "2.21. Tương tự Ví dụ 3, ta tính được $S(0; 0; 5)$, $A(0; -2\\sqrt{2}; 0)$, $B(2\\sqrt{2}; 0; 0)$, $C(0; 2\\sqrt{2}; 0)$ và $D(-2\\sqrt{2}; 0; 0)$."
+  },
+  {
+    "bbox": [
+      148,
+      1543,
+      1565,
+      1730
+    ],
+    "category": "List-item",
+    "text": "2.22. Từ giả thiết suy ra các đỉnh $D, B, A'$ lần lượt thuộc các trục $Ox, Oy, Oz$. Ta có $D(3; 0; 0)$ và $B(0; -1; 0)$, suy ra $C(3; -1; 0)$. Lại có $\\overline{CC'} = \\overline{AA'} = (0; 0; -2)$, suy ra $C'(3; -1; -2)$."
+  },
+  {
+    "bbox": [
+      192,
+      1759,
+      1563,
+      1867
+    ],
+    "category": "Text",
+    "text": "Tương tự, từ $\\overline{BB'} = \\overline{DD'} = \\overline{AA'} = (0; 0; -2)$ ta tính được $B'(0; -1; -2)$ và $D'(3; 0; -2)$."
+  },
+  {
+    "bbox": [
+      140,
+      1892,
+      1563,
+      2104
+    ],
+    "category": "List-item",
+    "text": "2.23. a) Vì cột cờ vuông góc với mặt sân nên cột cờ vuông góc với hai vạch kẻ sơn. hơn nữa hai vạch kẻ sơn cũng vuông góc với nhau. Vì vậy có thể thiết lập một hệ trục toạ độ $Oxyz$ với gốc $O$ là chân cột cờ, hai trục $Ox, Oy$ lần lượt trùng với hai vạch kẻ sơn và tia $Oz$ trùng với cột cờ."
+  },
+  {
+    "bbox": [
+      192,
+      2110,
+      955,
+      2169
+    ],
+    "category": "List-item",
+    "text": "b) Toạ độ của điểm đầu cột cờ là $(0; 0; 1,5)$."
+  },
+  {
+    "bbox": [
+      1498,
+      2256,
+      1557,
+      2292
+    ],
+    "category": "Page-footer",
+    "text": "109"
+  }
+]

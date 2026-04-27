@@ -1,0 +1,252 @@
+[
+  {
+    "bbox": [
+      148,
+      148,
+      1435,
+      264
+    ],
+    "category": "Formula",
+    "text": "$$ \\text{Ta có } AA' = \\sqrt{A'M^2 + MA^2} = \\sqrt{H'H^2 + (HA - H'A')^2} = \\sqrt{h^2 + \\left(\\frac{a}{\\sqrt{3}} - \\frac{a'}{\\sqrt{3}}\\right)^2} = \\sqrt{h^2 + \\frac{(a-a')^2}{3}} $$"
+  },
+  {
+    "bbox": [
+      148,
+      278,
+      1082,
+      375
+    ],
+    "category": "Text",
+    "text": "Vậy các cạnh bên của chóp cụt có độ dài bằng $\\sqrt{h^2 + \\frac{(a-a')^2}{3}}$."
+  },
+  {
+    "bbox": [
+      148,
+      400,
+      296,
+      451
+    ],
+    "category": "Section-header",
+    "text": "BÀI TẬP"
+  },
+  {
+    "bbox": [
+      148,
+      466,
+      1321,
+      510
+    ],
+    "category": "List-item",
+    "text": "7.16. Cho hình chóp $S.ABC$ có $SA \\perp (ABC)$. Gọi $H$ là hình chiếu của $A$ trên $BC$."
+  },
+  {
+    "bbox": [
+      234,
+      525,
+      1064,
+      571
+    ],
+    "category": "List-item",
+    "text": "a) Chứng minh rằng $(SAB) \\perp (ABC)$ và $(SAH) \\perp (SBC)$."
+  },
+  {
+    "bbox": [
+      234,
+      561,
+      1499,
+      674
+    ],
+    "category": "List-item",
+    "text": "b) Giả sử tam giác $ABC$ vuông tại $A$, $\\widehat{ABC} = 30^\\circ$, $AC = a$, $SA = \\frac{a\\sqrt{3}}{2}$. Tính số đo của góc nhị diện $[S, BC, A]$."
+  },
+  {
+    "bbox": [
+      148,
+      697,
+      1030,
+      741
+    ],
+    "category": "List-item",
+    "text": "7.17. Cho hình lập phương $ABCD.A'B'C'D'$ có cạnh bằng $a$."
+  },
+  {
+    "bbox": [
+      234,
+      751,
+      958,
+      794
+    ],
+    "category": "List-item",
+    "text": "a) Tính độ dài đường chéo của hình lập phương."
+  },
+  {
+    "bbox": [
+      234,
+      799,
+      857,
+      844
+    ],
+    "category": "List-item",
+    "text": "b) Chứng minh rằng $(ACC'A') \\perp (BDD'B')$."
+  },
+  {
+    "bbox": [
+      234,
+      844,
+      1499,
+      980
+    ],
+    "category": "List-item",
+    "text": "c) Gọi $O$ là tâm của hình vuông $ABCD$. Chứng minh rằng $\\widehat{COC'}$ là một góc phẳng của góc nhị diện $[C, BD, C']$. Tính (gần đúng) số đo của các góc nhị diện $[C, BD, C']$, $[A, BD, C']$."
+  },
+  {
+    "bbox": [
+      148,
+      997,
+      816,
+      1039
+    ],
+    "category": "List-item",
+    "text": "7.18. Cho hình hộp chữ nhật $ABCD.A'B'C'D'$."
+  },
+  {
+    "bbox": [
+      234,
+      1054,
+      839,
+      1099
+    ],
+    "category": "List-item",
+    "text": "a) Chứng minh rằng $(BDD'B') \\perp (ABCD)$."
+  },
+  {
+    "bbox": [
+      234,
+      1104,
+      1059,
+      1150
+    ],
+    "category": "List-item",
+    "text": "b) Xác định hình chiếu của $AC'$ trên mặt phẳng $(ABCD)$."
+  },
+  {
+    "bbox": [
+      234,
+      1159,
+      837,
+      1200
+    ],
+    "category": "List-item",
+    "text": "c) Cho $AB = a, BC = b, CC' = c$. Tính $AC'$."
+  },
+  {
+    "bbox": [
+      148,
+      1215,
+      1209,
+      1260
+    ],
+    "category": "List-item",
+    "text": "7.19. Cho hình chóp đều $S.ABC$, đáy có cạnh bằng $a$, cạnh bên bằng $b$."
+  },
+  {
+    "bbox": [
+      234,
+      1269,
+      958,
+      1312
+    ],
+    "category": "List-item",
+    "text": "a) Tính sin của góc tạo bởi cạnh bên và mặt đáy."
+  },
+  {
+    "bbox": [
+      234,
+      1317,
+      1429,
+      1363
+    ],
+    "category": "List-item",
+    "text": "b) Tính tang của góc giữa mặt phẳng chứa mặt đáy và mặt phẳng chứa mặt bên."
+  },
+  {
+    "bbox": [
+      148,
+      1380,
+      796,
+      1506
+    ],
+    "category": "List-item",
+    "text": "7.20. Hai mái nhà trong Hình 7.72 là hai hình chữ nhật. Giả sử $AB = 4,8 \\text{ m}$; $OA = 2,8 \\text{ m}$; $OB = 4 \\text{ m}$."
+  },
+  {
+    "bbox": [
+      234,
+      1515,
+      796,
+      1645
+    ],
+    "category": "List-item",
+    "text": "a) Tính (gần đúng) số đo của góc nhị diện tạo bởi hai half mặt phẳng tương ứng chứa hai mái nhà."
+  },
+  {
+    "bbox": [
+      234,
+      1650,
+      796,
+      1822
+    ],
+    "category": "List-item",
+    "text": "b) Chứng minh rằng mặt phẳng $(OAB)$ vuông góc với mặt đất phẳng. Lưu ý: Đường giao giữa hai mái (đường nóc) song song với mặt đất."
+  },
+  {
+    "bbox": [
+      234,
+      1827,
+      1494,
+      1918
+    ],
+    "category": "List-item",
+    "text": "c)chiểm $A$ ở độ cao (so với mặt đất) hơn điểm $B$ là $0,5 \\text{ m}$. Tính (gần đúng) góc giữa mái nhà (chứa $OB$) so với mặt đất."
+  },
+  {
+    "bbox": [
+      813,
+      1392,
+      1498,
+      1818
+    ],
+    "category": "Picture",
+    "text": ""
+  },
+  {
+    "bbox": [
+      1093,
+      1831,
+      1230,
+      1862
+    ],
+    "category": "Caption",
+    "text": "Hình 7.72"
+  },
+  {
+    "bbox": [
+      148,
+      1933,
+      1499,
+      2187
+    ],
+    "category": "List-item",
+    "text": "7.21. độ dốc của mái nhà, mặt sân, con đường thẳng là tang của góc tạo bởi mái nhà mặt sân, con đường thẳng đó với mặt phẳng nằm ngang. độ dốc của đường thẳng dành cho người khuyết tật được quy định là không quá $\\frac{1}{12}$. Hỏi theo đó, góc tạo bởi đường dành cho người khuyết tật và mặt phẳng nằm ngang không vượt quá bao nhiêu độ? (Làm tròn kết quả đến chữ số thập phân thứ hai)."
+  },
+  {
+    "bbox": [
+      1508,
+      2204,
+      1550,
+      2238
+    ],
+    "category": "Page-footer",
+    "text": "53"
+  }
+]

@@ -1,0 +1,291 @@
+[
+  {
+    "bbox": [
+      184,
+      203,
+      322,
+      251
+    ],
+    "category": "Section-header",
+    "text": "BÀI TẬP"
+  },
+  {
+    "bbox": [
+      184,
+      277,
+      631,
+      316
+    ],
+    "category": "Text",
+    "text": "6.7. Vẽ các đường parabol sau:"
+  },
+  {
+    "bbox": [
+      224,
+      328,
+      466,
+      369
+    ],
+    "category": "Formula",
+    "text": "a) $y = x^2 - 3x + 2$;"
+  },
+  {
+    "bbox": [
+      224,
+      381,
+      466,
+      421
+    ],
+    "category": "Formula",
+    "text": "c) $y = x^2 + 2x + 1$;"
+  },
+  {
+    "bbox": [
+      874,
+      328,
+      1152,
+      369
+    ],
+    "category": "Formula",
+    "text": "b) $y = -2x^2 + 2x + 3$;"
+  },
+  {
+    "bbox": [
+      874,
+      381,
+      1121,
+      421
+    ],
+    "category": "Formula",
+    "text": "d) $y = -x^2 + x - 1$."
+  },
+  {
+    "bbox": [
+      184,
+      433,
+      1463,
+      514
+    ],
+    "category": "Text",
+    "text": "6.8. Từ các parabol đã vẽ ở Basset 6.7, hãy cho biết khoảng đồng biến và khoảng nghịch biến của mỗi hàm số bậc hai tương ứng."
+  },
+  {
+    "bbox": [
+      184,
+      525,
+      1090,
+      567
+    ],
+    "category": "Text",
+    "text": "6.9. Xác định parabol $y = ax^2 + bx + 1$, trong mỗi trường hợp sau:"
+  },
+  {
+    "bbox": [
+      224,
+      578,
+      742,
+      619
+    ],
+    "category": "List-item",
+    "text": "a) Đi qua hai điểm $A(1; 0)$ và $B(2; 4)$;"
+  },
+  {
+    "bbox": [
+      224,
+      626,
+      896,
+      667
+    ],
+    "category": "List-item",
+    "text": "b) Đi qua điểm $A(1; 0)$ và có trục đối xứng $x = 1$;"
+  },
+  {
+    "bbox": [
+      224,
+      681,
+      469,
+      720
+    ],
+    "category": "List-item",
+    "text": "c) Có định $l(1; 2)$;"
+  },
+  {
+    "bbox": [
+      224,
+      732,
+      917,
+      773
+    ],
+    "category": "List-item",
+    "text": "d) Đi qua điểm $A(-1; 6)$ và có tung độ định $-0,25$."
+  },
+  {
+    "bbox": [
+      184,
+      784,
+      1463,
+      866
+    ],
+    "category": "Text",
+    "text": "6.10. Xác định parabol $y = ax^2 + bx + c$, biết rằng parabol đó đi qua điểm $A(8; 0)$ và có định là $l(6; -12)$."
+  },
+  {
+    "bbox": [
+      184,
+      877,
+      1463,
+      956
+    ],
+    "category": "Text",
+    "text": "6.11. Gọi (P) là đồ thị hàm số bậc hai $y = ax^2 + bx + c$. Hãy xác định dấu của hệ số $a$ và biết thức $\\Delta$, trong mỗi trường hợp sau:"
+  },
+  {
+    "bbox": [
+      224,
+      967,
+      828,
+      1008
+    ],
+    "category": "List-item",
+    "text": "a) (P) nằm hoàn toàn phía trên trục hoành;"
+  },
+  {
+    "bbox": [
+      224,
+      1018,
+      841,
+      1059
+    ],
+    "category": "List-item",
+    "text": "b) (P) nằm hoàn toàn phía dưới trục hoành;"
+  },
+  {
+    "bbox": [
+      224,
+      1071,
+      1362,
+      1112
+    ],
+    "category": "List-item",
+    "text": "c) (P) cắt trục hoành tại hai điểm phân biệt và có định nằm phía dưới trục hoành;"
+  },
+  {
+    "bbox": [
+      224,
+      1124,
+      1048,
+      1165
+    ],
+    "category": "List-item",
+    "text": "d) (P) tiếp xúc với trục hoành và nằm phía trên trục hoành."
+  },
+  {
+    "bbox": [
+      184,
+      1177,
+      789,
+      1216
+    ],
+    "category": "Text",
+    "text": "6.12. Hai bạn An và Bình trao đổi với nhau."
+  },
+  {
+    "bbox": [
+      184,
+      1230,
+      818,
+      1490
+    ],
+    "category": "Text",
+    "text": "An nói: Tớ đọc ở một tài liệu thấy nói rằng cổng Trường Đại học Bách khoa Hà Nội (H.6.14) có dạng một parabol, khoảng cách giữa hai chân cổng là 8 m và chiều cao của cổng tính từ một điểm trên mặt đất cách chân cổng 0,5 m là 2,93 m. Từ đó tớ tính ra được chiều cao của cổng parabol đó là 12 m."
+  },
+  {
+    "bbox": [
+      184,
+      1501,
+      818,
+      1616
+    ],
+    "category": "Text",
+    "text": "Sau một hồi suy nghĩ, Bình nói: Nếu dữ kiện như bạn nói, thì chiều cao của cổng parabol mà bạn tính ra ở trên là không chính xác."
+  },
+  {
+    "bbox": [
+      184,
+      1630,
+      818,
+      1777
+    ],
+    "category": "Text",
+    "text": "Dựa vào thông tin mà An đọc được, em hãy tính chiều cao của cổng Trường Đại học Bách khoa Hà Nội để xem kết quả bạn An tính được có chính xác không"
+  },
+  {
+    "bbox": [
+      853,
+      1228,
+      1463,
+      1667
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      915,
+      1688,
+      1403,
+      1757
+    ],
+    "category": "Caption",
+    "text": "Hình 6.14. Cổng parabol của trường Đại học Bách khoa Hà Nội"
+  },
+  {
+    "bbox": [
+      184,
+      1790,
+      1463,
+      1831
+    ],
+    "category": "Text",
+    "text": "6.13. Bác Hùng dùng 40 m dưới thế phàm rào thành một mảnh vường hình chữ nhật để trồng rau."
+  },
+  {
+    "bbox": [
+      224,
+      1843,
+      1417,
+      1884
+    ],
+    "category": "List-item",
+    "text": "a) Tính diện tích mảnh vường hình chữ nhật rào được theo chiều rộng $x$ (mét) của nó."
+  },
+  {
+    "bbox": [
+      224,
+      1896,
+      1463,
+      1975
+    ],
+    "category": "List-item",
+    "text": "b) Tìm kích thước của mảnh vường hình chữ nhật có diện tích lớn nhất mà bác Hùng có thể rào được."
+  },
+  {
+    "bbox": [
+      184,
+      1988,
+      1463,
+      2107
+    ],
+    "category": "Text",
+    "text": "6.14. Quỹ đạo của một vật được ném lên từ gốc $O$ (được chọn là điểm ném) trong mặt phẳng toạ độ Oxy là một parabol có phương trình $y = \\frac{-3}{1000}x^2 + x$, trong đó $x$ (mét) là khoảng"
+  },
+  {
+    "bbox": [
+      133,
+      2154,
+      169,
+      2185
+    ],
+    "category": "Page-footer",
+    "text": "16"
+  }
+]

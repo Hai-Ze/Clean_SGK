@@ -1,0 +1,220 @@
+[
+  {
+    "bbox": [
+      105,
+      154,
+      692,
+      539
+    ],
+    "category": "List-item",
+    "text": "Vận dụng. Tâm Trái Đất chuyển động quanh Miếng Trời theo quỹ đạo là một đường elip nhận tâm Miếng Trời làm tiêu điểm. Trong quá trình chuyển động, Trái Đất lại quay quanh trục Bắc Nam. Trục này có phương không đổi và luôn tạo với mặt phẳng chứa quỹ đạo một góc khoảng 66,5°. (Theo nationalgeographic.org)."
+  },
+  {
+    "bbox": [
+      148,
+      553,
+      692,
+      683
+    ],
+    "category": "List-item",
+    "text": "a) Giải thích vì sao hình chiếu của trục Trái Đất trên mặt phẳng quỹ đạo (P) cũng có phương không đổi."
+  },
+  {
+    "bbox": [
+      148,
+      697,
+      1028,
+      871
+    ],
+    "category": "List-item",
+    "text": "b) Giải thích vì sao có hai thời điểm trong năm mà tại đó hình chiếu của trục Trái Đất trên mặt phẳng (P) thuộc đường thẳng nối tâm Miếng Trời và tâm Trái Đất."
+  },
+  {
+    "bbox": [
+      725,
+      158,
+      1499,
+      726
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      1034,
+      749,
+      1165,
+      782
+    ],
+    "category": "Caption",
+    "text": "Hình 7.41"
+  },
+  {
+    "bbox": [
+      105,
+      938,
+      1034,
+      1069
+    ],
+    "category": "List-item",
+    "text": "Khám phá. Cho đường thẳng $\\Delta$ vuông góc với mặt phẳng (P). Khi đó, với một đường thẳng $a$ bất kí, góc giữa $a$ và (P) có mối quan hệ gì với góc giữa $a$ và $\\Delta$?"
+  },
+  {
+    "bbox": [
+      1072,
+      880,
+      1481,
+      1152
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      1221,
+      1169,
+      1357,
+      1202
+    ],
+    "category": "Caption",
+    "text": "Hình 7.42"
+  },
+  {
+    "bbox": [
+      105,
+      1239,
+      1498,
+      1329
+    ],
+    "category": "List-item",
+    "text": "Trải nghiệm. Cho góc giữa một sợi dây kéo căng và mặt bàn hoặc sàn lớp học. (Có thể cho một đầu sợi dây thuộc mặt bàn, mặt sàn để thuận tiện hơn cho việc đo.)"
+  },
+  {
+    "bbox": [
+      149,
+      1407,
+      296,
+      1458
+    ],
+    "category": "Section-header",
+    "text": "BÀI TẬP"
+  },
+  {
+    "bbox": [
+      148,
+      1481,
+      1206,
+      1523
+    ],
+    "category": "List-item",
+    "text": "7.10. Cho hình chóp $S.ABC$ có $SA \\perp (ABC)$, tam giác $ABC$ vuông tại $B$."
+  },
+  {
+    "bbox": [
+      234,
+      1539,
+      1116,
+      1588
+    ],
+    "category": "List-item",
+    "text": "a) Xác định hình chiếu của điểm $S$ trên mặt phẳng $(ABC)$."
+  },
+  {
+    "bbox": [
+      234,
+      1601,
+      1200,
+      1650
+    ],
+    "category": "List-item",
+    "text": "b) Xác định hình chiếu của tam giác $SBC$ trên mặt phẳng $(ABC)$."
+  },
+  {
+    "bbox": [
+      234,
+      1663,
+      1195,
+      1710
+    ],
+    "category": "List-item",
+    "text": "c) Xác định hình chiếu của tam giác $SBC$ trên mặt phẳng $(SAB)$."
+  },
+  {
+    "bbox": [
+      148,
+      1723,
+      1492,
+      1770
+    ],
+    "category": "List-item",
+    "text": "7.11. Cho hình chóp $S.ABCD$ có đáy là hình vuông $ABCD$ cạnh $a$, $SA \\perp (ABCD)$ và $SA = a\\sqrt{2}$."
+  },
+  {
+    "bbox": [
+      234,
+      1785,
+      897,
+      1834
+    ],
+    "category": "List-item",
+    "text": "a) Tính góc giữa $SC$ và mặt phẳng $(ABCD)$."
+  },
+  {
+    "bbox": [
+      234,
+      1847,
+      871,
+      1896
+    ],
+    "category": "List-item",
+    "text": "b) Tính góc giữa $BD$ và mặt phẳng $(SAC)$."
+  },
+  {
+    "bbox": [
+      234,
+      1908,
+      968,
+      1957
+    ],
+    "category": "List-item",
+    "text": "c) Tìm hình chiếu của $SB$ trên mặt phẳng $(SAC)$."
+  },
+  {
+    "bbox": [
+      148,
+      1972,
+      1492,
+      2015
+    ],
+    "category": "List-item",
+    "text": "7.12. Cho hình chóp $S.ABC$ có $SA \\perp (ABC)$, tam giác $ABC$ vuông tại $B$, $SA = AB = BC = a$."
+  },
+  {
+    "bbox": [
+      234,
+      2031,
+      1019,
+      2080
+    ],
+    "category": "List-item",
+    "text": "a) Xác định hình chiếu của $A$ trên mặt phẳng $(SBC)$."
+  },
+  {
+    "bbox": [
+      234,
+      2093,
+      866,
+      2142
+    ],
+    "category": "List-item",
+    "text": "b) Tính góc giữa $SC$ và mặt phẳng $(ABC)$."
+  },
+  {
+    "bbox": [
+      94,
+      2205,
+      135,
+      2239
+    ],
+    "category": "Page-footer",
+    "text": "42"
+  }
+]

@@ -1,0 +1,42 @@
+[
+  {
+    "bbox": [
+      715,
+      192,
+      962,
+      248
+    ],
+    "category": "Section-header",
+    "text": "# MỤC LỤC"
+  },
+  {
+    "bbox": [
+      1408,
+      316,
+      1505,
+      360
+    ],
+    "category": "Text",
+    "text": "Trang"
+  },
+  {
+    "bbox": [
+      164,
+      374,
+      1509,
+      2120
+    ],
+    "category": "Table",
+    "text": "<table><tr><td>Chương I. MỆNH ĐỀ VÀ TẬP HỢP</td><td>5</td></tr><tr><td>Bài 1. Mệnh đề</td><td>5</td></tr><tr><td>Bài 2. Tập hợp và các phép toán trên tập hợp</td><td>8</td></tr><tr><td>Bài tập cuối chương I</td><td>12</td></tr><tr><td>Chương II. BẤT PHƯƠNG TRÌNH VÀ HỆ BẤT PHƯƠNG TRÌNH BẬC NHẤT HAI ẤN</td><td>16</td></tr><tr><td>Bài 3. Bất phương trình bậc nhất hai ấn</td><td>16</td></tr><tr><td>Bài 4. Hệ bất phương trình bậc nhất hai ấn</td><td>19</td></tr><tr><td>Bài tập cuối chương II</td><td>24</td></tr><tr><td>Chương III. HỆ THỨC LƯỢNG TRONG TAM GIÁC</td><td>29</td></tr><tr><td>Bài 5. Giá trị lượng giác của một góc từ 0° đến 180°</td><td>29</td></tr><tr><td>Bài 6. Hệ thức lượng trong tam giác</td><td>34</td></tr><tr><td>Bài tập cuối chương III</td><td>40</td></tr><tr><td>Chương IV. VECTƠ</td><td>45</td></tr><tr><td>Bài 7. Các khái niệm mở đầu</td><td>45</td></tr><tr><td>Bài 8. Tổng và hiệu của hai vectơ</td><td>48</td></tr><tr><td>Bài 9. Tích của một vectơ với một số</td><td>51</td></tr><tr><td>Bài 10. Vectơ trong mặt phẳng toạ độ</td><td>55</td></tr><tr><td>Bài 11. Tích vô hướng của hai vectơ</td><td>59</td></tr><tr><td>Bài tập cuối chương IV</td><td>66</td></tr><tr><td>Chương V. CÁC SỐ ĐẠC TRƯNG CỦA MẪU SỐ LIỆU KHÔNG GHÉP NHÓM</td><td>72</td></tr><tr><td>Bài 12. Số gần đúng và sai số</td><td>72</td></tr><tr><td>Bài 13. Các số đặc trưng đo xu thế trung tâm</td><td>74</td></tr><tr><td>Bài 14. Các số đặc trưng đo độ phân tán</td><td>78</td></tr><tr><td>Bài tập cuối chương V</td><td>81</td></tr><tr><td>LỜI GIẢI – HƯỚNG DẤN – ĐÁP SỐ</td><td>85</td></tr><tr><td>Chương I</td><td>85</td></tr><tr><td>Chương II</td><td>88</td></tr><tr><td>Chương III</td><td>94</td></tr><tr><td>Chương IV</td><td>103</td></tr><tr><td>Chương V</td><td>125</td></tr></table>"
+  },
+  {
+    "bbox": [
+      167,
+      2196,
+      190,
+      2228
+    ],
+    "category": "Page-footer",
+    "text": "4"
+  }
+]

@@ -1,0 +1,112 @@
+[
+  {
+    "bbox": [
+      182,
+      204,
+      1451,
+      615
+    ],
+    "category": "Table",
+    "text": "<table><thead><tr><td>STT</td><td>Mức sử dụng nước sinh hoạt của hộ dân cư (m³/tháng/hộ)</td><td>Giá nước (VND/m³)</td></tr></thead><tbody><tr><td>1</td><td>10 m³ đầu tiên</td><td>5 973</td></tr><tr><td>2</td><td>Từ trên 10 m³ đến 20 m³</td><td>7 052</td></tr><tr><td>3</td><td>Từ trên 20 m³ đến 30 m³</td><td>8 669</td></tr><tr><td>4</td><td>Trên 30 m³</td><td>15 929</td></tr></tbody></table>"
+  },
+  {
+    "bbox": [
+      1046,
+      629,
+      1451,
+      672
+    ],
+    "category": "Text",
+    "text": "(Theo hdđt.nshn.com.vn)"
+  },
+  {
+    "bbox": [
+      182,
+      690,
+      1369,
+      739
+    ],
+    "category": "Text",
+    "text": "a) Hãy tính số tiền phải trả ứng với mỗi lượng nước sử dụng ở bảng sau:"
+  },
+  {
+    "bbox": [
+      182,
+      755,
+      1451,
+      900
+    ],
+    "category": "Table",
+    "text": "<table><tr><td>Lượng nước sử dụng (m³)</td><td>10</td><td>20</td><td>30</td><td>40</td></tr><tr><td>Số tiền (VND)</td><td></td><td></td><td></td><td></td></tr></table>"
+  },
+  {
+    "bbox": [
+      182,
+      918,
+      1451,
+      1020
+    ],
+    "category": "Text",
+    "text": "b) Gọi x là lượng nước đã sử dụng (đơn vị m³) và y là số tiền phải trả tương ứng (đơn vị VND). Hãy viết công thức mô tả sự phụ thuộc của y vào x."
+  },
+  {
+    "bbox": [
+      136,
+      1051,
+      1451,
+      1382
+    ],
+    "category": "List-item",
+    "text": "6.10. Có hai địa điểm A, B cùng nằm trên một tuyến quốc lộ thẳng. Khoảng cách giữa A và B là 20 km. Một xe máy xuất phát từ A lúc 6 giờ và chạy với vận tốc 40 km/h theo chiều từ A đến B. Một ô tô xuất phát từ B lúc 8 giờ và chạy với vận tốc 80 km/h theo cùng chiều với xe máy. Coi chuyển động của xe máy và ô tô là thẳng đều. Chọn A làm mốc, chọn thời điểm 6 giờ làm mốc thời gian và chọn chiều từ A đến B làm chiều dương. Khi đó toạ độ của xe máy và ô tô sẽ là những hàm số của biến thời gian."
+  },
+  {
+    "bbox": [
+      182,
+      1391,
+      1451,
+      1485
+    ],
+    "category": "Text",
+    "text": "a) Viết phương trình chuyển động của xe máy và ô tô (tức là công thức của hàm toạ độ theo thời gian)."
+  },
+  {
+    "bbox": [
+      182,
+      1496,
+      1352,
+      1544
+    ],
+    "category": "Text",
+    "text": "b) Vẽ đồ thị hàm toạ độ của xe máy và ô tô trên cùng một hệ trục toạ độ."
+  },
+  {
+    "bbox": [
+      182,
+      1553,
+      1451,
+      1647
+    ],
+    "category": "Text",
+    "text": "c) Căn cứ vào đồ thị vẽ được, hãy xác định vị trí và thời điểm ô tô interpretations"
+  },
+  {
+    "bbox": [
+      182,
+      1658,
+      1451,
+      1752
+    ],
+    "category": "Text",
+    "text": "d) Kiểm tra lại kết quả tìm được ở câu c) bằng cách giải các phương trình chuyển động của xe máy và ô tô."
+  },
+  {
+    "bbox": [
+      1432,
+      2159,
+      1451,
+      2191
+    ],
+    "category": "Page-footer",
+    "text": "9"
+  }
+]

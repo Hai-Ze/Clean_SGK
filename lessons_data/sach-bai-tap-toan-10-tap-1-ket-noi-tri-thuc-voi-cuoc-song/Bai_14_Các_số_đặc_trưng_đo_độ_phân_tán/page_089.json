@@ -1,0 +1,192 @@
+[
+  {
+    "bbox": [
+      194,
+      194,
+      1492,
+      351
+    ],
+    "category": "Page-header",
+    "text": "CHƯƠNG II – BẤT PHƯƠNG TRÌNH VÀ HỆ BẤT PHƯƠNG TRÌNH BẬC NHẤT HAI ẤN"
+  },
+  {
+    "bbox": [
+      210,
+      465,
+      1482,
+      538
+    ],
+    "category": "Section-header",
+    "text": "Bài 3 BẤT PHƯƠNG TRÌNH BẬC NHẤT HAI ẤN"
+  },
+  {
+    "bbox": [
+      167,
+      577,
+      1507,
+      673
+    ],
+    "category": "List-item",
+    "text": "2.1. a) Miền nghiệm là half mặt phẳng bờ $d: -3x + y = 4$ chứa gốc toạ độ và bỏ đi đường thẳng $d$."
+  },
+  {
+    "bbox": [
+      215,
+      679,
+      1409,
+      788
+    ],
+    "category": "List-item",
+    "text": "b) Miền nghiệm của bất phương trình $-3x + y \\le 4$ là half mặt phẳng bờ $d: -3x + y = 4$ chứa gốc toạ độ."
+  },
+  {
+    "bbox": [
+      215,
+      792,
+      1367,
+      901
+    ],
+    "category": "List-item",
+    "text": "Miền nghiệm của bất phương trình $-3x + y \\ge 4$ là half mặt phẳng bờ $d: -3x + y = 4$ không chứa gốc toạ độ."
+  },
+  {
+    "bbox": [
+      167,
+      918,
+      1039,
+      968
+    ],
+    "category": "List-item",
+    "text": "2.2. Xét bất phương trình $2x + 3y + 3 \\le 5x + 2y + 3$."
+  },
+  {
+    "bbox": [
+      215,
+      982,
+      1507,
+      1088
+    ],
+    "category": "List-item",
+    "text": "Chuyển về ta được $3x - y \\ge 0$. Miền nghiệm của bất phương trình là half mặt phẳng bờ $d: 3x - y = 0$ chứa điểm $(1; 0)$."
+  },
+  {
+    "bbox": [
+      167,
+      1098,
+      1502,
+      1203
+    ],
+    "category": "List-item",
+    "text": "2.3. Đường thẳng $d$ đi qua hai điểm $(0; -2)$ và $(4; 0)$ có phương trình $x - 2y = 4$. Vì miền nghiệm chứa gốc toạ độ nên bất phương trình cần tìm là $x - 2y \\le 4$."
+  },
+  {
+    "bbox": [
+      167,
+      1220,
+      1507,
+      1316
+    ],
+    "category": "List-item",
+    "text": "2.4. a) Miền nghiệm của bất phương trình là half mặt phẳng bờ $d: x + 2y = -4$ chứa gốc toạ độ."
+  },
+  {
+    "bbox": [
+      215,
+      1326,
+      974,
+      1376
+    ],
+    "category": "List-item",
+    "text": "b) Các điểm $(x; y)$ cần tìm là $(-1; -1)$, $(-2; -1)$."
+  },
+  {
+    "bbox": [
+      167,
+      1393,
+      592,
+      1441
+    ],
+    "category": "List-item",
+    "text": "2.5. a) Theo đề bài, ta có:"
+  },
+  {
+    "bbox": [
+      226,
+      1456,
+      671,
+      1507
+    ],
+    "category": "Formula",
+    "text": "$$ 140x + 180y \\le 170(x + y). $$"
+  },
+  {
+    "bbox": [
+      215,
+      1521,
+      935,
+      1673
+    ],
+    "category": "List-item",
+    "text": "Bằng cách chuyển về ta được bất phương trình bậc nhất hai ẩn $30x - 10y \\ge 0$ hay $3x - y \\ge 0$."
+  },
+  {
+    "bbox": [
+      215,
+      1686,
+      935,
+      1784
+    ],
+    "category": "List-item",
+    "text": "b) Biểu diễn miền nghiệm của bất phương trình bậc nhất hai ẩn $3x - y \\ge 0$."
+  },
+  {
+    "bbox": [
+      215,
+      1799,
+      935,
+      1895
+    ],
+    "category": "List-item",
+    "text": "Bước 1. Vẽ đường thẳng $d: 3x - y = 0$ trên mặt phẳng toạ độ."
+  },
+  {
+    "bbox": [
+      215,
+      1901,
+      935,
+      1993
+    ],
+    "category": "List-item",
+    "text": "Bước 2. Lấy điểm $M(1; 0)$ không thuộc $d$ và điểm $M$ thoả mãn $3 \\cdot 1 - 0 = 3 > 0$."
+  },
+  {
+    "bbox": [
+      215,
+      2007,
+      935,
+      2102
+    ],
+    "category": "List-item",
+    "text": "Do đó, miền nghiệm của bất phương trình là half mặt phẳng bờ $d$ chứa điểm $M(1; 0)$."
+  },
+  {
+    "bbox": [
+      1036,
+      1481,
+      1479,
+      2077
+    ],
+    "category": "Picture",
+    "text": ""
+  },
+  {
+    "bbox": [
+      167,
+      2197,
+      209,
+      2230
+    ],
+    "category": "Page-footer",
+    "text": "88"
+  }
+]

@@ -1,0 +1,280 @@
+[
+  {
+    "bbox": [
+      106,
+      176,
+      1145,
+      261
+    ],
+    "category": "Text",
+    "text": "Ví dụ 2. Xét dãy số $(u_n)$ với $u_n = \\frac{2n+1}{n}$. Chứng minh rằng $\\lim_{n \\to +\\infty} u_n = 2$."
+  },
+  {
+    "bbox": [
+      149,
+      264,
+      218,
+      299
+    ],
+    "category": "Text",
+    "text": "Giải"
+  },
+  {
+    "bbox": [
+      149,
+      305,
+      1025,
+      393
+    ],
+    "category": "Text",
+    "text": "Ta có $u_n - 2 = \\frac{2n+1}{n} - 2 = \\frac{(2n+1)-2n}{n} = \\frac{1}{n} \\to 0$ khi $n \\to +\\infty$."
+  },
+  {
+    "bbox": [
+      149,
+      405,
+      435,
+      465
+    ],
+    "category": "Text",
+    "text": "Do vậy $\\lim_{n \\to +\\infty} u_n = 2$."
+  },
+  {
+    "bbox": [
+      149,
+      476,
+      854,
+      541
+    ],
+    "category": "Text",
+    "text": "Chú ý. Nếu $u_n = c$ ($c$ là hằng số) thì $\\lim_{n \\to +\\infty} u_n = c$."
+  },
+  {
+    "bbox": [
+      1188,
+      176,
+      1516,
+      294
+    ],
+    "category": "Formula",
+    "text": "$$ \\begin{aligned} \\lim_{n \\to +\\infty} u_n &= a \\text{ khi và chỉ khi} \\\\ \\lim_{n \\to +\\infty} (u_n - a) &= 0. \\end{aligned} $$"
+  },
+  {
+    "bbox": [
+      1207,
+      309,
+      1535,
+      558
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      106,
+      567,
+      1285,
+      656
+    ],
+    "category": "Text",
+    "text": "L winh tập 2. Cho dãy số $(u_n)$ với $u_n = \\frac{3 \\cdot 2^n - 1}{2^n}$. Chứng minh rằng $\\lim_{n \\to +\\infty} u_n = 3$."
+  },
+  {
+    "bbox": [
+      106,
+      654,
+      1500,
+      920
+    ],
+    "category": "Text",
+    "text": "Vận dụng 1. Một quả bóng cao su được thỏa từ độ cao 5 m xuống một mặt sàn. Sau mỗi lần catch sàn, quả bóng này lên độ cao bằng $\\frac{2}{3}$ độ cao trước đó. Giả sử rằng quả bóng luôn chuyển động vuông góc với mặt sàn và quá trình này tiếp diễn vô hạn lần. Giả sử $u_n$ là độ cao (tính bằng mét) của quả bóng sau lần này lên thứ $n$. Chứng minh rằng dãy số $(u_n)$ có giới hạn là 0."
+  },
+  {
+    "bbox": [
+      149,
+      967,
+      1040,
+      1028
+    ],
+    "category": "Section-header",
+    "text": "2. ĐỊNH LÍ VỀ GIỚI HẠN HỮU HẠN CỦA DÃY SỐ"
+  },
+  {
+    "bbox": [
+      106,
+      1047,
+      743,
+      1094
+    ],
+    "category": "Text",
+    "text": "HĐ3. Hình thành quy tắc tính giới hạn"
+  },
+  {
+    "bbox": [
+      149,
+      1094,
+      956,
+      1176
+    ],
+    "category": "Text",
+    "text": "Cho hai dãy số $(u_n)$ và $(v_n)$ với $u_n = 2 + \\frac{1}{n}$, $v_n = 3 - \\frac{2}{n}$."
+  },
+  {
+    "bbox": [
+      149,
+      1184,
+      929,
+      1245
+    ],
+    "category": "Text",
+    "text": "Tính và so sánh: $\\lim_{n \\to +\\infty} (u_n + v_n)$ và $\\lim_{n \\to +\\infty} u_n + \\lim_{n \\to +\\infty} v_n$."
+  },
+  {
+    "bbox": [
+      149,
+      1257,
+      899,
+      1304
+    ],
+    "category": "Text",
+    "text": "Tổng quát, ta có các quy tắc tính giới hạn sau đây:"
+  },
+  {
+    "bbox": [
+      172,
+      1348,
+      711,
+      1411
+    ],
+    "category": "Text",
+    "text": "a) Nếu $\\lim_{n \\to +\\infty} u_n = a$ và $\\lim_{n \\to +\\infty} v_n = b$ thì"
+  },
+  {
+    "bbox": [
+      218,
+      1423,
+      535,
+      1484
+    ],
+    "category": "Formula",
+    "text": "$$ \\lim_{n \\to +\\infty} (u_n + v_n) = a + b; $$"
+  },
+  {
+    "bbox": [
+      799,
+      1423,
+      1116,
+      1484
+    ],
+    "category": "Formula",
+    "text": "$$ \\lim_{n \\to +\\infty} (u_n - v_n) = a - b; $$"
+  },
+  {
+    "bbox": [
+      222,
+      1501,
+      514,
+      1562
+    ],
+    "category": "Formula",
+    "text": "$$ \\lim_{n \\to +\\infty} (u_n \\cdot v_n) = a \\cdot b; $$"
+  },
+  {
+    "bbox": [
+      799,
+      1491,
+      1153,
+      1573
+    ],
+    "category": "Formula",
+    "text": "$$ \\lim_{n \\to +\\infty} \\frac{u_n}{v_n} = \\frac{a}{b} \\text{ (nếu } b \\neq 0\\text{).} $$"
+  },
+  {
+    "bbox": [
+      172,
+      1571,
+      802,
+      1632
+    ],
+    "category": "Text",
+    "text": "b) Nếu $u_n \\ge 0$ với mọi $n$ và $\\lim_{n \\to +\\infty} u_n = a$ thì"
+  },
+  {
+    "bbox": [
+      507,
+      1641,
+      875,
+      1709
+    ],
+    "category": "Formula",
+    "text": "$$ a \\ge 0 \\text{ và } \\lim_{n \\to +\\infty} \\sqrt{u_n} = \\sqrt{a}. $$"
+  },
+  {
+    "bbox": [
+      106,
+      1761,
+      557,
+      1854
+    ],
+    "category": "Text",
+    "text": "Ví dụ 3. Tìm $\\lim_{n \\to +\\infty} \\frac{n^2 + n + 1}{2n^2 - 1}$."
+  },
+  {
+    "bbox": [
+      149,
+      1861,
+      218,
+      1896
+    ],
+    "category": "Text",
+    "text": "Giải"
+  },
+  {
+    "bbox": [
+      149,
+      1914,
+      782,
+      1961
+    ],
+    "category": "Text",
+    "text": "Áp dụng các quy tắc tính giới hạn, ta được"
+  },
+  {
+    "bbox": [
+      154,
+      1978,
+      980,
+      2156
+    ],
+    "category": "Formula",
+    "text": "$$ \\lim_{n \\to +\\infty} \\frac{n^2 + n + 1}{2n^2 - 1} = \\lim_{n \\to +\\infty} \\frac{1 + \\frac{1}{n} + \\frac{1}{n^2}}{2 - \\frac{1}{n^2}} = \\frac{\\lim_{n \\to +\\infty} \\left(1 + \\frac{1}{n} + \\frac{1}{n^2}\\right)}{\\lim_{n \\to +\\infty} \\left(2 - \\frac{1}{n^2}\\right)} = \\frac{1}{2}. $$"
+  },
+  {
+    "bbox": [
+      880,
+      1746,
+      1496,
+      1896
+    ],
+    "category": "Text",
+    "text": "Để tính giới hạn của dãy số dạng phân thức, ta chia cả tử thức và mẫu thức cho luỹ thua cao nhất của $n$, rồi áp dụng các quy tắc tính giới hạn."
+  },
+  {
+    "bbox": [
+      1165,
+      1900,
+      1456,
+      2175
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      86,
+      2203,
+      144,
+      2239
+    ],
+    "category": "Page-footer",
+    "text": "106"
+  }
+]

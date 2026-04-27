@@ -1,0 +1,262 @@
+[
+  {
+    "bbox": [
+      106,
+      153,
+      1500,
+      242
+    ],
+    "category": "Text",
+    "text": "Ví dụ 8. Mất bao lâu để tiếtniêm được 200 triệu đồng nếu mỗi tháng bạn gửi 5 triệu đồng vào một tài khoản tiếtniêm tích luỹ được tính lãi kép hằng tháng, với lãi suất năm là 6%?"
+  },
+  {
+    "bbox": [
+      151,
+      261,
+      218,
+      295
+    ],
+    "category": "Text",
+    "text": "Giải"
+  },
+  {
+    "bbox": [
+      151,
+      299,
+      1173,
+      382
+    ],
+    "category": "Text",
+    "text": "Ta có: $A = 200$ (triệu đồng); $P = 5$ (triệu đồng); $i = \\frac{6\\%}{12} = 0,5\\% = 0,005$."
+  },
+  {
+    "bbox": [
+      151,
+      382,
+      1362,
+      479
+    ],
+    "category": "Text",
+    "text": "Từ công thức $A = P \\cdot \\frac{(1+i)^n - 1}{i}$ suy ra $(1+i)^n = \\frac{A \\cdot i}{P} + 1$, tức là $n = \\log_{1+i} \\left( \\frac{A \\cdot i}{P} + 1 \\right)$."
+  },
+  {
+    "bbox": [
+      151,
+      486,
+      593,
+      531
+    ],
+    "category": "Text",
+    "text": "Do đó số kì gửi cần thiết sẽ là"
+  },
+  {
+    "bbox": [
+      387,
+      544,
+      1303,
+      634
+    ],
+    "category": "Formula",
+    "text": "$$\nn = \\log_{1+i} \\left( \\frac{A \\cdot i}{P} + 1 \\right) = \\log_{1,005} \\left( \\frac{200 \\cdot 0,005}{5} + 1 \\right) = \\log_{1,005} 1,2 \\approx 36,6.\n$$"
+  },
+  {
+    "bbox": [
+      151,
+      649,
+      922,
+      695
+    ],
+    "category": "Text",
+    "text": "Vậy số kì cần gửi là 37 kì, tức là sau 3 năm 1 tháng."
+  },
+  {
+    "bbox": [
+      106,
+      731,
+      1500,
+      947
+    ],
+    "category": "Text",
+    "text": "Ví dụ 9. Một chuyển đi trải nghiệm thực tế trong kì nghỉ hè sẽ tiêu tốn 4,5 triệu đồng và sẽ phải nộp vào ngày 2/7, trước chuyển đi. Để tiếtniêm tiền cho chuyển đi, vào ngày 1/1 cùng năm, bạn Nam gửi 1 triệu đồng vào một tài khoản tiếtniêm được trả lãi 6% mỗi năm và tính lãi hằng tháng. Bắt đầu từ ngày 1/2, vào ngày đầu tiên của mỗi tháng, bạn Nam gửi đều đặn số tiền 500 nghìn đồng vào tài khoản này."
+  },
+  {
+    "bbox": [
+      151,
+      962,
+      1131,
+      1007
+    ],
+    "category": "Text",
+    "text": "a) Tìm hệ thức truy hồi biểu thị số tiền trong tài khoản sau $n$ tháng."
+  },
+  {
+    "bbox": [
+      151,
+      1020,
+      1500,
+      1109
+    ],
+    "category": "Text",
+    "text": "b) Tính lần lượt số tiền có trong tài khoản trong 6 tháng đầu tiên (kết quả tính bằng triệu đồng và làm tròn đến chữ số thập phân thứ ba)."
+  },
+  {
+    "bbox": [
+      151,
+      1122,
+      1500,
+      1211
+    ],
+    "category": "Text",
+    "text": "c) Sau khi khoản tiền gửi vào ngày 1/7 được thực hiện, tài khoản của bạn Nam có đủ tiền để thanh toán cho chuyển đi trải nghiệm thực tế không?"
+  },
+  {
+    "bbox": [
+      151,
+      1224,
+      1500,
+      1313
+    ],
+    "category": "Text",
+    "text": "d) Nếu bạn Nam gửi 600 nghìn đồng mỗi tháng, kể từ ngày 1/2, thì tài khoản của bạn ấy có đủ tiền cho chuyển đi không?"
+  },
+  {
+    "bbox": [
+      151,
+      1332,
+      218,
+      1366
+    ],
+    "category": "Text",
+    "text": "Giải"
+  },
+  {
+    "bbox": [
+      151,
+      1387,
+      1500,
+      1475
+    ],
+    "category": "Text",
+    "text": "a) Gọi $A_n$ là số tiền (triệu đồng) trong tài khoản của bạn Nam sau $n$ tháng, kể từ ngày 1/1. Ta có hệ thức truy hồi:"
+  },
+  {
+    "bbox": [
+      439,
+      1480,
+      1249,
+      1569
+    ],
+    "category": "Formula",
+    "text": "$$\nA_0 = 1; A_n = \\left(1 + \\frac{0,06}{12}\\right) A_{n-1} + 0,5 = 1,005A_{n-1} + 0,5 (n \\ge 1).\n$$"
+  },
+  {
+    "bbox": [
+      151,
+      1562,
+      284,
+      1602
+    ],
+    "category": "Text",
+    "text": "b) Ta có:"
+  },
+  {
+    "bbox": [
+      199,
+      1619,
+      477,
+      1664
+    ],
+    "category": "Formula",
+    "text": "$$\nA_0 = 1 \\text{ (triệu đồng)};\n$$"
+  },
+  {
+    "bbox": [
+      199,
+      1677,
+      981,
+      1725
+    ],
+    "category": "Formula",
+    "text": "$$\nA_1 = 1,005A_0 + 0,5 = 1,005 \\cdot 1 + 0,5 = 1,505 \\text{ (triệu đồng)};\n$$"
+  },
+  {
+    "bbox": [
+      199,
+      1738,
+      1057,
+      1785
+    ],
+    "category": "Formula",
+    "text": "$$\nA_2 = 1,005A_1 + 0,5 = 1,005 \\cdot 1,505 + 0,5 \\approx 2,013 \\text{ (triệu đồng)};\n$$"
+  },
+  {
+    "bbox": [
+      199,
+      1798,
+      1069,
+      1845
+    ],
+    "category": "Formula",
+    "text": "$$\nA_3 = 1,005A_2 + 0,5 = 1,005 \\cdot 2,013 + 0,5 \\approx 2,523 \\text{ (triệu đồng)};\n$$"
+  },
+  {
+    "bbox": [
+      199,
+      1858,
+      1069,
+      1905
+    ],
+    "category": "Formula",
+    "text": "$$\nA_4 = 1,005A_3 + 0,5 = 1,005 \\cdot 2,523 + 0,5 \\approx 3,035 \\text{ (triệu đồng)};\n$$"
+  },
+  {
+    "bbox": [
+      199,
+      1918,
+      1069,
+      1965
+    ],
+    "category": "Formula",
+    "text": "$$\nA_5 = 1,005A_4 + 0,5 = 1,005 \\cdot 3,035 + 0,5 \\approx 3,550 \\text{ (triệu đồng)}.\n$$"
+  },
+  {
+    "bbox": [
+      151,
+      1976,
+      1251,
+      2022
+    ],
+    "category": "Text",
+    "text": "c) Số tiền trong tài khoản của bạn Nam sau khoản tiền gửi vào ngày 1/7 là"
+  },
+  {
+    "bbox": [
+      413,
+      2037,
+      1281,
+      2084
+    ],
+    "category": "Formula",
+    "text": "$$\nA_6 = 1,005A_5 + 0,5 = 1,005 \\cdot 3,550 + 0,5 \\approx 4,068 \\text{ (triệu đồng)}.\n$$"
+  },
+  {
+    "bbox": [
+      194,
+      2097,
+      1500,
+      2184
+    ],
+    "category": "Text",
+    "text": "Như vậy, tài khoản của bạn Nam sẽ không đủ tiền để thanh toán cho chuyển đi trải nghiệm thực tế."
+  },
+  {
+    "bbox": [
+      1509,
+      2208,
+      1549,
+      2240
+    ],
+    "category": "Page-footer",
+    "text": "67"
+  }
+]

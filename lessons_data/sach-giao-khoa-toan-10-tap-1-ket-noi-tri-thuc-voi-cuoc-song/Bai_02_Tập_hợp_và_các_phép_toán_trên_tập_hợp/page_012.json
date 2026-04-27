@@ -1,0 +1,342 @@
+[
+  {
+    "bbox": [
+      182,
+      202,
+      339,
+      254
+    ],
+    "category": "Section-header",
+    "text": "BÀI TẬP"
+  },
+  {
+    "bbox": [
+      182,
+      285,
+      820,
+      327
+    ],
+    "category": "List-item",
+    "text": "1.1. Trong các câu sau, câu nào làoornghed"
+  },
+  {
+    "bbox": [
+      223,
+      337,
+      879,
+      381
+    ],
+    "category": "List-item",
+    "text": "a) Trung Quốc là nước đông dân nhất thế giới;"
+  },
+  {
+    "bbox": [
+      223,
+      393,
+      565,
+      433
+    ],
+    "category": "List-item",
+    "text": "b) Bạn học trường nào?"
+  },
+  {
+    "bbox": [
+      223,
+      446,
+      845,
+      486
+    ],
+    "category": "List-item",
+    "text": "c) Không được làm việc riêng trong giờ học;"
+  },
+  {
+    "bbox": [
+      223,
+      498,
+      705,
+      538
+    ],
+    "category": "List-item",
+    "text": "d) Tôi sẽ sút bóng trúng xà ngang."
+  },
+  {
+    "bbox": [
+      182,
+      552,
+      879,
+      594
+    ],
+    "category": "List-item",
+    "text": "1.2. Xác định tính đúng sai của mỗioorhng"
+  },
+  {
+    "bbox": [
+      223,
+      600,
+      372,
+      678
+    ],
+    "category": "List-item",
+    "text": "a) $\\pi < \\frac{10}{3}$;"
+  },
+  {
+    "bbox": [
+      223,
+      681,
+      762,
+      721
+    ],
+    "category": "List-item",
+    "text": "b) Phương trình $3x + 7 = 0$ có nghiệm;"
+  },
+  {
+    "bbox": [
+      223,
+      730,
+      875,
+      773
+    ],
+    "category": "List-item",
+    "text": "c) Có ít nhất một số cộng với chính nó bằng 0;"
+  },
+  {
+    "bbox": [
+      223,
+      783,
+      491,
+      825
+    ],
+    "category": "List-item",
+    "text": "d) 2 022 là hợp số."
+  },
+  {
+    "bbox": [
+      182,
+      843,
+      483,
+      879
+    ],
+    "category": "List-item",
+    "text": "1.3. Cho hai câu sau:"
+  },
+  {
+    "bbox": [
+      223,
+      899,
+      751,
+      940
+    ],
+    "category": "Text",
+    "text": "P: \"Tam giác ABC là tam giác vuông\";"
+  },
+  {
+    "bbox": [
+      223,
+      953,
+      1021,
+      996
+    ],
+    "category": "Text",
+    "text": "Q: \"Tam giác ABC có một góc bằng tổng hai góc còn lại\"."
+  },
+  {
+    "bbox": [
+      223,
+      1009,
+      1461,
+      1053
+    ],
+    "category": "Text",
+    "text": "Hãy phát biểuoorhng P $\\Leftrightarrow$ Q và xác định tính đúng sai củaoorhng này."
+  },
+  {
+    "bbox": [
+      182,
+      1067,
+      1404,
+      1109
+    ],
+    "category": "List-item",
+    "text": "1.4. Phát biểuoorhng của mỗioorhng sau và xác định tính đúng sai của chúng."
+  },
+  {
+    "bbox": [
+      223,
+      1123,
+      1158,
+      1166
+    ],
+    "category": "Text",
+    "text": "P: \"Nếu số tự nhiên $n$ có chữ số tận cùng là 5 thì $n$ chia hết cho 5\";"
+  },
+  {
+    "bbox": [
+      223,
+      1180,
+      1419,
+      1223
+    ],
+    "category": "Text",
+    "text": "Q: \"Nếu tứ giác ABCD là hình chữ nhật thì tứ giác ABCD có hai đường chéo bằng nhau\"."
+  },
+  {
+    "bbox": [
+      182,
+      1235,
+      1208,
+      1278
+    ],
+    "category": "List-item",
+    "text": "1.5. Với hai số thực $a$ và $b$, xét cácoorhng P: \"$a^2 < b^2$\" và Q: \"$0 < a < b$\"."
+  },
+  {
+    "bbox": [
+      223,
+      1290,
+      696,
+      1332
+    ],
+    "category": "List-item",
+    "text": "a) Hãy phát biểuoorhng P $\\Rightarrow$ Q."
+  },
+  {
+    "bbox": [
+      223,
+      1342,
+      966,
+      1385
+    ],
+    "category": "List-item",
+    "text": "b) Hãy phát biểuoorhng củaoorhng ở câu $a$."
+  },
+  {
+    "bbox": [
+      223,
+      1395,
+      1076,
+      1438
+    ],
+    "category": "List-item",
+    "text": "c) Xác định tính đúng sai củaoorhng ở câu $a$ và câu $b$."
+  },
+  {
+    "bbox": [
+      182,
+      1452,
+      1277,
+      1494
+    ],
+    "category": "List-item",
+    "text": "1.6. Xác định tính đúng sai củaoorhng sau và tìmoorhng phủ định của nó."
+  },
+  {
+    "bbox": [
+      612,
+      1508,
+      1076,
+      1548
+    ],
+    "category": "Text",
+    "text": "Q: \"$\\exists n \\in \\mathbb{N}$, $n$ chia hết cho $n + 1$\"."
+  },
+  {
+    "bbox": [
+      182,
+      1565,
+      845,
+      1607
+    ],
+    "category": "List-item",
+    "text": "1.7. Dùng kí hiệu $\\forall$, $\\exists$ để viết cácoorhng sau:"
+  },
+  {
+    "bbox": [
+      223,
+      1618,
+      1210,
+      1661
+    ],
+    "category": "Text",
+    "text": "P: \"Mại số tự nhiên đều có bình phương lớn hơn hoặc bằng chính nó\";"
+  },
+  {
+    "bbox": [
+      223,
+      1671,
+      875,
+      1714
+    ],
+    "category": "Text",
+    "text": "Q: \"Có một số thực cộng với chính nó bằng 0\"."
+  },
+  {
+    "bbox": [
+      263,
+      1736,
+      445,
+      1772
+    ],
+    "category": "Section-header",
+    "text": "Em có biết?"
+  },
+  {
+    "bbox": [
+      223,
+      1798,
+      956,
+      1998
+    ],
+    "category": "Text",
+    "text": "Lôgicoorhng lần đâu tiên được phát triển một cách có hệ thống bởi nhà triết học Hy Lạp Aristotle hơn 2 300 năm trước và được thảo luận bởi nhà toán học người Anh George Boole vào năm 1854 trong cuốn sách \"The Laws of Think\"."
+  },
+  {
+    "bbox": [
+      987,
+      1782,
+      1212,
+      2029
+    ],
+    "category": "Picture",
+    "text": ""
+  },
+  {
+    "bbox": [
+      1047,
+      2045,
+      1154,
+      2075
+    ],
+    "category": "Caption",
+    "text": "Aristotle"
+  },
+  {
+    "bbox": [
+      1227,
+      1782,
+      1436,
+      2029
+    ],
+    "category": "Picture",
+    "text": ""
+  },
+  {
+    "bbox": [
+      1249,
+      2045,
+      1427,
+      2077
+    ],
+    "category": "Caption",
+    "text": "George Boole"
+  },
+  {
+    "bbox": [
+      1479,
+      2153,
+      1509,
+      2185
+    ],
+    "category": "Page-footer",
+    "text": "11"
+  }
+]

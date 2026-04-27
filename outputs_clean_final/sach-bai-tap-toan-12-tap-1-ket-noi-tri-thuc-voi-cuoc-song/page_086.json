@@ -1,0 +1,121 @@
+[
+  {
+    "bbox": [
+      128,
+      157,
+      1318,
+      265
+    ],
+    "category": "Text",
+    "text": "b) Khảo sát sự biến thiên và vẽ đồ thị của hàm số $y = \\frac{2x^2 + 3x - 5}{x + 1}$."
+  },
+  {
+    "bbox": [
+      130,
+      287,
+      532,
+      345
+    ],
+    "category": "Text",
+    "text": "Tập xác định: $\\mathbb{R} \\setminus \\{-1\\}$."
+  },
+  {
+    "bbox": [
+      133,
+      373,
+      821,
+      471
+    ],
+    "category": "Text",
+    "text": "Sự biến thiên: Ta có $y = 2x + 1 - \\frac{6}{x + 1}$."
+  },
+  {
+    "bbox": [
+      136,
+      496,
+      928,
+      624
+    ],
+    "category": "Formula",
+    "text": "$$ \\bullet y' = \\frac{2x^2 + 4x + 8}{(x + 1)^2}, y' > 0 \\text{ với mọi } x \\neq -1. $$"
+  },
+  {
+    "bbox": [
+      138,
+      651,
+      1174,
+      712
+    ],
+    "category": "List-item",
+    "text": "- Hàm số đồng biến trên từng khoảng $(-\\infty; -1)$ và $(-1; +\\infty)$."
+  },
+  {
+    "bbox": [
+      140,
+      728,
+      624,
+      781
+    ],
+    "category": "List-item",
+    "text": "- Hàm số không có cực trị."
+  },
+  {
+    "bbox": [
+      142,
+      794,
+      1488,
+      903
+    ],
+    "category": "List-item",
+    "text": "- Tiệm cận: Đồ thị của hàm số có tiệm cận đứng là đường thẳng $x = -1$, tiệm cận xiên là đường thẳng $y = 2x + 1$."
+  },
+  {
+    "bbox": [
+      144,
+      921,
+      477,
+      971
+    ],
+    "category": "List-item",
+    "text": "- Bảng biến thiên:"
+  },
+  {
+    "bbox": [
+      203,
+      986,
+      1379,
+      1323
+    ],
+    "category": "Table",
+    "text": "<table><tr><td>$x$</td><td>$-\\infty$</td><td>$-1$</td><td>$+\\infty$</td></tr><tr><td>$y'$</td><td>$+$</td><td>$+$</td><td>$+$</td></tr><tr><td>$y$</td><td>$-\\infty$</td><td>$+\\infty$</td><td>$-\\infty$</td></tr></table>"
+  },
+  {
+    "bbox": [
+      142,
+      1332,
+      1498,
+      1553
+    ],
+    "category": "Text",
+    "text": "Đồ thị: Đồ thị của hàm số cắt trục tung tại điểm $(0; -5)$, cắt trục hoành tại các điểm $\\left(-\\frac{5}{2}; 0\\right)$ và $(1; 0)$, có tâm đối xứng là điểm $(-1; -1)$. Hai trục đối xứng của đồ thị là hai đường phân giác của các góc tạo bởi hai đường tiệm cận."
+  },
+  {
+    "bbox": [
+      467,
+      1572,
+      1118,
+      2197
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      88,
+      2262,
+      130,
+      2297
+    ],
+    "category": "Page-footer",
+    "text": "88"
+  }
+]

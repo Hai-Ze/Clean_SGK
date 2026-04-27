@@ -1,0 +1,141 @@
+[
+  {
+    "bbox": [
+      106,
+      121,
+      1499,
+      254
+    ],
+    "category": "List-item",
+    "text": "Luyên tập 3. Cho elip $\\frac{x^2}{36} + \\frac{y^2}{20} = 1$, điểm $M$ thay đổi trên elip. Hỏi khoảng cách từ $M$ tới một tiêu điểm của elip lớn nhất bằng bao nhiêu, nhỏ nhất bằng bao nhiêu?"
+  },
+  {
+    "bbox": [
+      106,
+      289,
+      1499,
+      378
+    ],
+    "category": "List-item",
+    "text": "Vận dụng 1. Với thông tin được đưa ra trong tình huống mở đầu, lập phương trình chính tắc của elip quỹ đạo của Trái Đất, với 1 đơn vị đo trên mặt phẳng toạ độ ứng với $10^6$ km trên thực tế."
+  },
+  {
+    "bbox": [
+      106,
+      425,
+      1499,
+      696
+    ],
+    "category": "List-item",
+    "text": "HĐ3. Cho elip có phương trình chính tắc $\\frac{x^2}{a^2} + \\frac{y^2}{b^2} = 1$, với các tiêu điểm $F_1(-c; 0)$, $F_2(c; 0)$, ở đây $c = \\sqrt{a^2 - b^2}$ (H.3.6). Xét các đường thẳng $\\Delta_1: x = -\\frac{a^2}{c}$ và $\\Delta_2: x = \\frac{a^2}{c}$. Với điểm $M(x; y)$ thuộc elip, tính các tỉ số $\\frac{MF_1}{d(M, \\Delta_1)}$ và $\\frac{MF_2}{d(M, \\Delta_2)}$ theo $a$ và $c$."
+  },
+  {
+    "bbox": [
+      515,
+      755,
+      1116,
+      1108
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      765,
+      1110,
+      885,
+      1142
+    ],
+    "category": "Caption",
+    "text": "Hình 3.6"
+  },
+  {
+    "bbox": [
+      195,
+      1251,
+      1479,
+      1389
+    ],
+    "category": "Text",
+    "text": "Cho elip có phương trình chính tắc $\\frac{x^2}{a^2} + \\frac{y^2}{b^2} = 1$, với các tiêu điểm $F_1(-c; 0)$, $F_2(c; 0)$ (với $c = \\sqrt{a^2 - b^2}$)."
+  },
+  {
+    "bbox": [
+      195,
+      1397,
+      1479,
+      1491
+    ],
+    "category": "Text",
+    "text": "Khi điểm $M(x; y)$ thay đổi trên elip, ta luôn có $\\frac{MF_1}{d(M, \\Delta_1)} = \\frac{MF_2}{d(M, \\Delta_2)} = e$ không đổi, trong đó"
+  },
+  {
+    "bbox": [
+      213,
+      1479,
+      770,
+      1555
+    ],
+    "category": "List-item",
+    "text": "- $e = \\frac{c}{a}$ được gọi là **tâm sai** của elip."
+  },
+  {
+    "bbox": [
+      213,
+      1587,
+      1479,
+      1710
+    ],
+    "category": "List-item",
+    "text": "- $\\Delta_1: x = -\\frac{a}{e}$ và $\\Delta_2: x = \\frac{a}{e}$ được gọi là các **đường chuẩn** tương ứng với $F_1$ và $F_2$ của elip."
+  },
+  {
+    "bbox": [
+      150,
+      1745,
+      245,
+      1785
+    ],
+    "category": "Section-header",
+    "text": "Chú ý"
+  },
+  {
+    "bbox": [
+      195,
+      1799,
+      927,
+      1845
+    ],
+    "category": "List-item",
+    "text": "- Tâm sai $e$ của elip là một số dương nhỏ hơn 1."
+  },
+  {
+    "bbox": [
+      195,
+      1859,
+      1499,
+      1955
+    ],
+    "category": "List-item",
+    "text": "- Độ dài các bán kính qua tiêu của điểm $M(x; y)$ thuộc elip còn được viết dưới dạng $MF_1 = a + ex$, $MF_2 = a - ex$."
+  },
+  {
+    "bbox": [
+      106,
+      1984,
+      1328,
+      2070
+    ],
+    "category": "List-item",
+    "text": "Ví dụ 4. Cho elip $\\frac{x^2}{64} + \\frac{y^2}{39} = 1$. Tìm tâm sai, tiêu điểm và các đường chuẩn của elip."
+  },
+  {
+    "bbox": [
+      1510,
+      2187,
+      1549,
+      2221
+    ],
+    "category": "Page-footer",
+    "text": "43"
+  }
+]

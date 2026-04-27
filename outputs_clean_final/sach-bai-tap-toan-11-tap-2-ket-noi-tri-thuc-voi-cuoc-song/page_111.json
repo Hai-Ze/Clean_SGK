@@ -1,0 +1,132 @@
+[
+  {
+    "bbox": [
+      138,
+      149,
+      945,
+      192
+    ],
+    "category": "Text",
+    "text": "8.27. a) Do A, B xung khắc nên $P(A \\cup B) = P(A) + P(B)$,"
+  },
+  {
+    "bbox": [
+      179,
+      211,
+      916,
+      253
+    ],
+    "category": "Formula",
+    "text": "suy ra $P(B) = P(A \\cup B) - P(A) = 0,8 - 0,35 = 0,45$."
+  },
+  {
+    "bbox": [
+      179,
+      272,
+      1127,
+      314
+    ],
+    "category": "Formula",
+    "text": "b) Do A, B độc lập nên $P(AB) = P(A) \\cdot P(B) = 0,35 \\cdot 0,45 = 0,1575$."
+  },
+  {
+    "bbox": [
+      179,
+      331,
+      770,
+      375
+    ],
+    "category": "Text",
+    "text": "c) Do $(A, \\bar{B})$ độc lập và $(\\bar{A}, B)$ độc lập nên"
+  },
+  {
+    "bbox": [
+      346,
+      386,
+      962,
+      431
+    ],
+    "category": "Formula",
+    "text": "$$ P(\\bar{A}\\bar{B}) = P(A) \\cdot P(\\bar{B}) = 0,35 \\cdot 0,55 = 0,1925. $$"
+  },
+  {
+    "bbox": [
+      346,
+      449,
+      964,
+      493
+    ],
+    "category": "Formula",
+    "text": "$$ P(\\bar{A}B) = P(\\bar{A}) \\cdot P(B) = 0,65 \\cdot 0,45 = 0,2925. $$"
+  },
+  {
+    "bbox": [
+      186,
+      508,
+      942,
+      549
+    ],
+    "category": "Text",
+    "text": "Xác suất xảy ra đúng một trong hai biến cố A hoặc B là"
+  },
+  {
+    "bbox": [
+      346,
+      560,
+      1166,
+      602
+    ],
+    "category": "Formula",
+    "text": "$$ P(\\bar{A}\\bar{B} \\cup A\\bar{B}) = P(\\bar{A}\\bar{B}) + P(A\\bar{B}) = 0,1925 + 0,2925 = 0,485. $$"
+  },
+  {
+    "bbox": [
+      138,
+      630,
+      1037,
+      710
+    ],
+    "category": "Formula",
+    "text": "$$ 8.28. P(AB) = P(A) + P(B) - P(A \\cup B) = \\frac{1}{4} + \\left(1 - \\frac{1}{5}\\right) - \\frac{7}{8} = \\frac{7}{40}. $$"
+  },
+  {
+    "bbox": [
+      183,
+      730,
+      819,
+      804
+    ],
+    "category": "Formula",
+    "text": "$$ P(A) \\cdot P(B) = \\frac{1}{4} \\cdot \\frac{4}{5} = \\frac{1}{5} = \\frac{8}{40} \\neq \\frac{7}{40} = P(AB). $$"
+  },
+  {
+    "bbox": [
+      179,
+      815,
+      667,
+      856
+    ],
+    "category": "Text",
+    "text": "Vậy hai biến cố A, B không độc lập."
+  },
+  {
+    "bbox": [
+      415,
+      1067,
+      948,
+      1227
+    ],
+    "category": "Text",
+    "text": "KẾT NỐI TRI THỨC VỚI CUỘC SỐNG"
+  },
+  {
+    "bbox": [
+      141,
+      1803,
+      191,
+      1831
+    ],
+    "category": "Page-footer",
+    "text": "110"
+  }
+]

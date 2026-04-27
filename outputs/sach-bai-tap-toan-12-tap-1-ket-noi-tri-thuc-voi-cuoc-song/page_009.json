@@ -1,0 +1,192 @@
+[
+  {
+    "bbox": [
+      162,
+      124,
+      1539,
+      248
+    ],
+    "category": "List-item",
+    "text": "- Số $m$ được ghi là glá tr| nhỏ nhất của hàm số $y = f(x)$ trên tập $D$ nếu $f(x) \\ge m$ với mọi $x \\in D$ và tồn tại $x_0 \\in D$ sao cho $f(x_0) = m$."
+  },
+  {
+    "bbox": [
+      205,
+      271,
+      586,
+      349
+    ],
+    "category": "Formula",
+    "text": "$$\n\\text{Kí hiệu } m = \\min_{x \\in D} f(x).\n$$"
+  },
+  {
+    "bbox": [
+      118,
+      381,
+      1538,
+      506
+    ],
+    "category": "List-item",
+    "text": "2. Để tìm glá tr| lớn nhất và glá tr| nhỏ nhất (nếu có) của hàm số $y = f(x)$ trên tập $D$, ta thường lập bảng biến thên của hàm số trên tập $D$ để kết luận."
+  },
+  {
+    "bbox": [
+      122,
+      532,
+      1538,
+      705
+    ],
+    "category": "List-item",
+    "text": "3. Glá sừ $y = f(x)$ là hàm số liên tọo trên $[a; b]$ và có đạo hàm trên $(a; b)$, có thể trừ ra tại một số hữu hạn điểm. Glá sừ chỉ có hữu hạn điểm trong đoạn $[a; b]$ mà đạo hàm $f'(x)$ bằng 0."
+  },
+  {
+    "bbox": [
+      179,
+      713,
+      1532,
+      769
+    ],
+    "category": "Text",
+    "text": "Các bước tìm glá tr| lớn nhất và glá tr| nhỏ nhất của hàm số $f(x)$ trên đoạn $[a; b]$."
+  },
+  {
+    "bbox": [
+      183,
+      781,
+      1505,
+      843
+    ],
+    "category": "List-item",
+    "text": "1) Tìm các điểm $x_1, x_2, \\dots, x_n \\in (a; b)$, tại đó $f'(x)$ bằng 0 hoặc không tồn tại."
+  },
+  {
+    "bbox": [
+      183,
+      865,
+      945,
+      926
+    ],
+    "category": "List-item",
+    "text": "2) Tinh $f(x_1), f(x_2), \\dots, f(x_n), f(a)$ và $f(b)$."
+  },
+  {
+    "bbox": [
+      183,
+      940,
+      1277,
+      995
+    ],
+    "category": "List-item",
+    "text": "3) Tìm số lớn nhất $M$ và số nhỏ nhất $m$ trong các số trên. Ta có:"
+  },
+  {
+    "bbox": [
+      581,
+      1008,
+      1078,
+      1092
+    ],
+    "category": "Formula",
+    "text": "$$\nM = \\max_{[a; b]} f(x); \\quad m = \\min_{[a; b]} f(x).\n$$"
+  },
+  {
+    "bbox": [
+      136,
+      1142,
+      309,
+      1196
+    ],
+    "category": "Section-header",
+    "text": "## B. Ví dụ"
+  },
+  {
+    "bbox": [
+      136,
+      1219,
+      991,
+      1274
+    ],
+    "category": "Text",
+    "text": "Ví dụ 1. (Tìm GTLN, GTNN bằng bảng biến thên)"
+  },
+  {
+    "bbox": [
+      136,
+      1281,
+      1297,
+      1336
+    ],
+    "category": "Text",
+    "text": "Tìm glá tr| lớn nhất và glá tr| nhỏ nhất (nếu có) của các hàm số sau:"
+  },
+  {
+    "bbox": [
+      136,
+      1354,
+      702,
+      1411
+    ],
+    "category": "Formula",
+    "text": "$$\n\\text{a) } y = x^3 + 6x^2 - 15x + 4, x \\ge 0;\n$$"
+  },
+  {
+    "bbox": [
+      136,
+      1433,
+      500,
+      1538
+    ],
+    "category": "Formula",
+    "text": "$$\n\\text{b) } y = \\frac{x^2 + 3}{1 - x}, x > 1.\n$$"
+  },
+  {
+    "bbox": [
+      136,
+      1566,
+      215,
+      1608
+    ],
+    "category": "Text",
+    "text": "Giải"
+  },
+  {
+    "bbox": [
+      136,
+      1634,
+      1133,
+      1694
+    ],
+    "category": "Formula",
+    "text": "$$\n\\text{a) Ta có: } y' = 3x^2 + 12x - 15; \\ y' = 0 \\Leftrightarrow x = 1 \\ (\\text{vi } x \\ge 0).\n$$"
+  },
+  {
+    "bbox": [
+      186,
+      1709,
+      682,
+      1764
+    ],
+    "category": "Text",
+    "text": "Bảng biến thên của hàm số:"
+  },
+  {
+    "bbox": [
+      291,
+      1780,
+      1390,
+      2170
+    ],
+    "category": "Table",
+    "text": "<table><tr><td>x</td><td>0</td><td>1</td><td>+∞</td></tr><tr><td>y'</td><td>-</td><td>0</td><td>+</td></tr><tr><td>y</td><td>4</td><td>-4</td><td>+∞</td></tr></table>"
+  },
+  {
+    "bbox": [
+      1509,
+      2245,
+      1546,
+      2281
+    ],
+    "category": "Page-footer",
+    "text": "11"
+  }
+]

@@ -1,0 +1,118 @@
+[
+  {
+    "bbox": [
+      223,
+      154,
+      415,
+      192
+    ],
+    "category": "Section-header",
+    "text": "Em có biết?"
+  },
+  {
+    "bbox": [
+      183,
+      207,
+      1464,
+      382
+    ],
+    "category": "Text",
+    "text": "Công nghệ in 3D đã được phát triển và áp dụng vào thực tế từ những năm 1980 bởi Charles Hull. Để in 3D, phần mềm của máy in sẽ phân tách vật thể thành các lớp chồng lên nhau, sau đó tính toán đường chạy cho đâu in để in từng lớp. Hết một lớp in, đâu in sẽ dịch chuyển lên trên để in lớp tiếp theo. Làm thế nào để phần mềm máy in 3D thực hiện được điều đó?"
+  },
+  {
+    "bbox": [
+      482,
+      412,
+      1085,
+      769
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      733,
+      797,
+      859,
+      829
+    ],
+    "category": "Caption",
+    "text": "Máy in 3D"
+  },
+  {
+    "bbox": [
+      302,
+      875,
+      784,
+      1211
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      860,
+      875,
+      1343,
+      1211
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      628,
+      1247,
+      1022,
+      1284
+    ],
+    "category": "Caption",
+    "text": "Quá trình in từng lớp của vật thể"
+  },
+  {
+    "bbox": [
+      183,
+      1316,
+      1464,
+      1830
+    ],
+    "category": "Text",
+    "text": "Bắt đâu từ bản vẽ kĩ thuật của vật thể, các phần mềm đồ hoạ sẽ dụng lên hình ảnh ba chiều của vật thể cần in. Hình ảnh này thường được lưu trữ ở dạng tệp STL (Standard Triangle Language) cho phép mã hoá bề mặt của vật thể dưới dạng một “lưới tam giác”. Phần mềm của máy in 3D khi nhận tệp STL có thể phân tích “lưới tam giác” này để chia vật thể thành các lớp; độ phân giải của “lưới tam giác” càng cao, tức là kích thước của mỗi tam giác trong lưới càng nhỏ, thì mỗi lớp in càng mỏng và do đó sản phẩm sau khi in càng mịn."
+  },
+  {
+    "bbox": [
+      870,
+      1333,
+      1454,
+      1614
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      902,
+      1634,
+      1399,
+      1700
+    ],
+    "category": "Caption",
+    "text": "Bề mặt một vật thể được mã hoá bởi các lưới tam giác có độ phân giải tăng dẫn"
+  },
+  {
+    "bbox": [
+      1077,
+      1849,
+      1462,
+      1889
+    ],
+    "category": "Text",
+    "text": "(Theo www.sculpteo.com)"
+  },
+  {
+    "bbox": [
+      1510,
+      2206,
+      1549,
+      2239
+    ],
+    "category": "Page-footer",
+    "text": "67"
+  }
+]

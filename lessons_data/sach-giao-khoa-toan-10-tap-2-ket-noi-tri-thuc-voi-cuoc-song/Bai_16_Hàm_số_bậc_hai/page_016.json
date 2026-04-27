@@ -1,0 +1,222 @@
+[
+  {
+    "bbox": [
+      142,
+      206,
+      182,
+      247
+    ],
+    "category": "Picture",
+    "text": ""
+  },
+  {
+    "bbox": [
+      182,
+      206,
+      729,
+      247
+    ],
+    "category": "Text",
+    "text": "Ví dụ 2. a) Vẽ parabol $y = -2x^2 - 2x + 4$."
+  },
+  {
+    "bbox": [
+      182,
+      256,
+      1126,
+      339
+    ],
+    "category": "Text",
+    "text": "b) Từ đồ thị, hãy tìm khoảng đồng biến, nghịch biến và giá trị lớn nhất của hàm số $y = -2x^2 - 2x + 4$."
+  },
+  {
+    "bbox": [
+      182,
+      352,
+      247,
+      385
+    ],
+    "category": "Text",
+    "text": "Giải"
+  },
+  {
+    "bbox": [
+      182,
+      401,
+      1126,
+      673
+    ],
+    "category": "Text",
+    "text": "a) Ta có $a = -2 < 0$ nên parabol quay bề lõm xuống dưới. Đình $I\\left(-\\frac{1}{2}; \\frac{9}{2}\\right)$. Trục đối xứng $x = -\\frac{1}{2}$. Giao điểm của đồ thị với trục Oy là $A(0; 4)$. Parabol cắt trục hoành tại hai điểm có hoành độ là nghiệm của phương trình $-2x^2 - 2x + 4 = 0$, tức là $x = 1$ và $x = -2$ (H.6.12)."
+  },
+  {
+    "bbox": [
+      1163,
+      161,
+      1502,
+      556
+    ],
+    "category": "Picture",
+    "text": ""
+  },
+  {
+    "bbox": [
+      1251,
+      571,
+      1378,
+      601
+    ],
+    "category": "Caption",
+    "text": "Hình 6.12"
+  },
+  {
+    "bbox": [
+      223,
+      691,
+      1463,
+      813
+    ],
+    "category": "Text",
+    "text": "Để vẽ đồ thị chính xác hơn, ta có thể lấy thêm điểm đối xứng với $A$ qua trục đối xứng $x = -\\frac{1}{2}$ là $B(-1; 4)$."
+  },
+  {
+    "bbox": [
+      182,
+      824,
+      461,
+      867
+    ],
+    "category": "Text",
+    "text": "b) Từ đồ thị ta thấy:"
+  },
+  {
+    "bbox": [
+      182,
+      865,
+      1327,
+      948
+    ],
+    "category": "List-item",
+    "text": "- Hàm số $y = -2x^2 - 2x + 4$ đồng biến trên $(-\\infty; -\\frac{1}{2})$, nghịch biến trên $(-\\frac{1}{2}; +\\infty)$;"
+  },
+  {
+    "bbox": [
+      182,
+      955,
+      913,
+      1034
+    ],
+    "category": "List-item",
+    "text": "- Giá trị lớn nhất của hàm số là $y = \\frac{9}{2}$, khi $x = -\\frac{1}{2}$."
+  },
+  {
+    "bbox": [
+      142,
+      1044,
+      182,
+      1084
+    ],
+    "category": "Picture",
+    "text": ""
+  },
+  {
+    "bbox": [
+      182,
+      1042,
+      1463,
+      1127
+    ],
+    "category": "Text",
+    "text": "Lpolation 2. Vẽ parabol $y = 3x^2 - 10x + 7$. Từ đó tìm khoảng đồng biến, nghịch biến và giá trị nhỏ nhất của hàm số $y = 3x^2 - 10x + 7$."
+  },
+  {
+    "bbox": [
+      182,
+      1138,
+      1463,
+      1235
+    ],
+    "category": "Text",
+    "text": "Nhận xét. Từ đồ thị hàm số $y = ax^2 + bx + c$ ($a \\neq 0$), ta suy ra tính chất của hàm số $y = ax^2 + bx + c$ ($a \\neq 0$):"
+  },
+  {
+    "bbox": [
+      182,
+      1243,
+      1463,
+      1602
+    ],
+    "category": "Table",
+    "text": "<table><thead><tr><th>Với $a > 0$</th><th>Với $a < 0$</th></tr></thead><tbody><tr><td>Hàm số nghịch biến trên khoảng $(-\\infty; -\\frac{b}{2a})$;</td><td>Hàm số đồng biến trên khoảng $(-\\infty; -\\frac{b}{2a})$;</td></tr><tr><td>Hàm số đồng biến trên khoảng $(-\\frac{b}{2a}; +\\infty)$;</td><td>Hàm số nghịch biến trên khoảng $(-\\frac{b}{2a}; +\\infty)$;</td></tr><tr><td>$-\\frac{\\Delta}{4a}$ là giá trị nhỏ nhất của hàm số.</td><td>$-\\frac{\\Delta}{4a}$ là giá trị lớn nhất của hàm số.</td></tr></tbody></table>"
+  },
+  {
+    "bbox": [
+      142,
+      1627,
+      182,
+      1667
+    ],
+    "category": "Picture",
+    "text": ""
+  },
+  {
+    "bbox": [
+      182,
+      1625,
+      1463,
+      1884
+    ],
+    "category": "Text",
+    "text": "Vận dụng 2. Bạn Nam đứng dưới chân cầu vượt ba tầng ở nút giao ngã ba Huế, thuộc thành phố Đà Nẵng để ngắm cầu vượt (H.6.13). Biết rằng trụ tháp cầu có dạng đường parabol, khoảng cách giữa hai chân trụ tháp khoảng 27 m, height của trụ tháp tính từ điểm trên mặt đất cách chân trụ tháp 2,26 m là 20 m. Hãy giúp bạn Nam ước lượng độ cao của đình trụ tháp cầu (so với mặt đất)."
+  },
+  {
+    "bbox": [
+      182,
+      1903,
+      348,
+      1944
+    ],
+    "category": "Text",
+    "text": "Hướng dẫn"
+  },
+  {
+    "bbox": [
+      182,
+      1950,
+      832,
+      2098
+    ],
+    "category": "Text",
+    "text": "Chọn hệ trục toạ độ Oxy sao cho một chân trụ tháp đặt tại gốc toạ độ, chân còn lại đặt trên tia Ox. Khi đó trụ tháp là một phần của đồ thị hàm số dạng $y = ax^2 + bx$."
+  },
+  {
+    "bbox": [
+      870,
+      1766,
+      1463,
+      2078
+    ],
+    "category": "Picture",
+    "text": ""
+  },
+  {
+    "bbox": [
+      881,
+      2081,
+      1451,
+      2152
+    ],
+    "category": "Caption",
+    "text": "Hình 6.13. Cầu vượt ba tầng ở nút giao ngã ba Huế thuộc thành phố Đà Nẵng."
+  },
+  {
+    "bbox": [
+      1477,
+      2152,
+      1511,
+      2185
+    ],
+    "category": "Page-footer",
+    "text": "15"
+  }
+]

@@ -1,0 +1,246 @@
+[
+  {
+    "bbox": [
+      148,
+      135,
+      1244,
+      252
+    ],
+    "category": "Section-header",
+    "text": "### 3. TÌM NGHIỆM CỦA HỆ PHƯƠNG TRÌNH BẬC NHẤT BA ẦN BĂNG MÁY TÍNH CẦM TAY"
+  },
+  {
+    "bbox": [
+      106,
+      284,
+      148,
+      326
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      148,
+      284,
+      914,
+      329
+    ],
+    "category": "Text",
+    "text": "H04. Dùng máy tính cầm tay để tìm nghiệm của hệ:"
+  },
+  {
+    "bbox": [
+      403,
+      336,
+      669,
+      486
+    ],
+    "category": "Formula",
+    "text": "$$\n\\begin{cases} -2x - 3y + z = 5 \\\\ 2x + y + 2z = -3 \\\\ -x + 2y - 3z = 2. \\end{cases}\n$$"
+  },
+  {
+    "bbox": [
+      887,
+      348,
+      1487,
+      474
+    ],
+    "category": "Text",
+    "text": "Sử dụng máy tính cầm tay để tìm nghiệm của các hệ phương trình bậc nhất ba ẩn một cách dễ dàng và nhanh chóng!"
+  },
+  {
+    "bbox": [
+      148,
+      512,
+      968,
+      558
+    ],
+    "category": "Text",
+    "text": "Ta có thể dùng máy tính cầm tay để tìm nghiệm của hệ."
+  },
+  {
+    "bbox": [
+      148,
+      568,
+      883,
+      613
+    ],
+    "category": "Text",
+    "text": "Sau khi mở máy, ta ấn liên tiếp các phím sau đây."
+  },
+  {
+    "bbox": [
+      318,
+      623,
+      859,
+      826
+    ],
+    "category": "Text",
+    "text": "MODE 5 2 - 2 = - 3 = 1 = 5 =\n2 = 1 = 2 = - 3 =\n- 1 = 2 = - 3 = 2 =\n="
+  },
+  {
+    "bbox": [
+      1183,
+      519,
+      1451,
+      795
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      456,
+      847,
+      722,
+      951
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      148,
+      968,
+      353,
+      1005
+    ],
+    "category": "Text",
+    "text": "Tức là $x = -4$."
+  },
+  {
+    "bbox": [
+      148,
+      1038,
+      861,
+      1086
+    ],
+    "category": "Text",
+    "text": "Án tiếp phím = ta thấy màn hình hiện như sau:"
+  },
+  {
+    "bbox": [
+      447,
+      1110,
+      722,
+      1213
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      1134,
+      999,
+      1496,
+      1077
+    ],
+    "category": "Text",
+    "text": "Bạn sẽ thấy hiện ra trên màn hình."
+  },
+  {
+    "bbox": [
+      1168,
+      1147,
+      1443,
+      1357
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      148,
+      1242,
+      364,
+      1321
+    ],
+    "category": "Text",
+    "text": "Tức là $y = \\frac{11}{7}$."
+  },
+  {
+    "bbox": [
+      148,
+      1331,
+      861,
+      1379
+    ],
+    "category": "Text",
+    "text": "Án tiếp phím = ta thấy màn hình hiện như sau:"
+  },
+  {
+    "bbox": [
+      459,
+      1395,
+      722,
+      1498
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      148,
+      1534,
+      364,
+      1613
+    ],
+    "category": "Text",
+    "text": "Tức là $z = \\frac{12}{7}$."
+  },
+  {
+    "bbox": [
+      148,
+      1602,
+      1028,
+      1691
+    ],
+    "category": "Text",
+    "text": "Vậy nghiệm của hệ phương trình là $(x; y; z) = \\left(-4; \\frac{11}{7}; \\frac{12}{7}\\right)$."
+  },
+  {
+    "bbox": [
+      195,
+      1757,
+      1479,
+      1845
+    ],
+    "category": "Text",
+    "text": "Ta có thể dùng máy tính cầm tay để giải hệ phương trình bậc nhất ba ẩn. Sau khi mở máy, ta lần lượt thực hiện các thao tác sau:"
+  },
+  {
+    "bbox": [
+      195,
+      1874,
+      972,
+      1922
+    ],
+    "category": "Text",
+    "text": "+ Vào chương trình giải phương trình, ấn MODE 5"
+  },
+  {
+    "bbox": [
+      195,
+      1937,
+      772,
+      1981
+    ],
+    "category": "Text",
+    "text": "Màn hình máy tính sẽ hiện thị như sau:"
+  },
+  {
+    "bbox": [
+      675,
+      1998,
+      1006,
+      2111
+    ],
+    "category": "Text",
+    "text": "1: $ax + by = c$\n2: $ax + by + cz = d$\n3: $ax^2 + bx + c = 0$\n4: $ax^3 + bx^2 + cx + d = 0$"
+  },
+  {
+    "bbox": [
+      96,
+      2186,
+      135,
+      2221
+    ],
+    "category": "Page-footer",
+    "text": "12"
+  }
+]

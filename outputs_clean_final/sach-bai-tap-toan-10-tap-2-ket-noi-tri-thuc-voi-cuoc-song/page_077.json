@@ -1,0 +1,121 @@
+[
+  {
+    "bbox": [
+      230,
+      186,
+      1366,
+      276
+    ],
+    "category": "Text",
+    "text": "c) Đồ thị của hàm số $F = F(C) = \\frac{9}{5}C + 32$ trên đoạn $[-10; 40]$ (H.6.20):"
+  },
+  {
+    "bbox": [
+      560,
+      282,
+      1084,
+      1022
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      746,
+      1044,
+      901,
+      1079
+    ],
+    "category": "Caption",
+    "text": "Hình 6.20"
+  },
+  {
+    "bbox": [
+      164,
+      1117,
+      995,
+      1232
+    ],
+    "category": "Formula",
+    "text": "$$ \\text{6.8. a) } T = T(x) = \\begin{cases} 750x & \\text{nếu } 0 \\le x \\le 2 \\\\ 1500 + 500(x-2) & \\text{nếu } x > 2. \\end{cases} $$"
+  },
+  {
+    "bbox": [
+      230,
+      1264,
+      1485,
+      1356
+    ],
+    "category": "Text",
+    "text": "b) $T(2) = 1500$: khách sẽ phải trả 1,5 triệu đồng nếu thuê phòng khách puran 2 ngày;"
+  },
+  {
+    "bbox": [
+      230,
+      1373,
+      1480,
+      1422
+    ],
+    "category": "Text",
+    "text": "$T(3) = 3000$: khách sẽ phải trả 3 triệu đồng nếu thuê phòng khách puran 5 ngày;"
+  },
+  {
+    "bbox": [
+      230,
+      1437,
+      1480,
+      1485
+    ],
+    "category": "Text",
+    "text": "$T(7) = 4000$: khách sẽ phải trả 4 triệu đồng nếu thuê phòng khách puran 5 ngày."
+  },
+  {
+    "bbox": [
+      164,
+      1522,
+      273,
+      1564
+    ],
+    "category": "Text",
+    "text": "6.9. a)"
+  },
+  {
+    "bbox": [
+      235,
+      1585,
+      1485,
+      1746
+    ],
+    "category": "Table",
+    "text": "<table><tr><td>Lượng nước sử dụng (m³)</td><td>10</td><td>20</td><td>30</td><td>40</td></tr><tr><td>Số tiền (VND)</td><td>59 730</td><td>130 250</td><td>216 940</td><td>376 230</td></tr></table>"
+  },
+  {
+    "bbox": [
+      230,
+      1765,
+      1013,
+      1811
+    ],
+    "category": "Text",
+    "text": "b) Công thức mô tả sự phụ thuộc của $y$ vào $x$ là:"
+  },
+  {
+    "bbox": [
+      235,
+      1831,
+      1041,
+      2070
+    ],
+    "category": "Formula",
+    "text": "$$ y = \\begin{cases} 5973x & \\text{với } x \\le 10 \\\\ 59730 + 7052(x-10) & \\text{với } 10 < x \\le 20 \\\\ 130250 + 8669(x-20) & \\text{với } 20 < x \\le 30 \\\\ 216940 + 15929(x-30) & \\text{với } x \\ge 30 \\end{cases} $$"
+  },
+  {
+    "bbox": [
+      164,
+      2157,
+      206,
+      2189
+    ],
+    "category": "Page-footer",
+    "text": "76"
+  }
+]

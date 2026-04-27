@@ -1,0 +1,293 @@
+[
+  {
+    "bbox": [
+      150,
+      157,
+      294,
+      197
+    ],
+    "category": "Section-header",
+    "text": "## NHẬN XÉT"
+  },
+  {
+    "bbox": [
+      150,
+      214,
+      1497,
+      301
+    ],
+    "category": "List-item",
+    "text": "* Khoảng cách giữa hai đường thẳng chéo nhau bằng khoảng cách giữa một trong hai đường thẳng đó đến mặt phẳng song song với nó và chứa đường thẳng còn lại (H.7.85)."
+  },
+  {
+    "bbox": [
+      150,
+      315,
+      1497,
+      403
+    ],
+    "category": "List-item",
+    "text": "* Khoảng cách giữa hai đường thẳng chéo nhau bằng khoảng cách giữa hai mặt phẳng song song, tương ứng chứa hai đường thẳng đó (H.7.86)."
+  },
+  {
+    "bbox": [
+      397,
+      451,
+      765,
+      720
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      522,
+      748,
+      658,
+      780
+    ],
+    "category": "Caption",
+    "text": "Hình 7.85"
+  },
+  {
+    "bbox": [
+      875,
+      451,
+      1243,
+      728
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      995,
+      748,
+      1130,
+      780
+    ],
+    "category": "Caption",
+    "text": "Hình 7.86"
+  },
+  {
+    "bbox": [
+      106,
+      844,
+      146,
+      886
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      150,
+      838,
+      1086,
+      968
+    ],
+    "category": "Text",
+    "text": "Ví dụ 3. Chohình chóp $S.ABC$ có $SA \\perp (ABC)$, $AB = a$, $\\widehat{BC} = 60^\\circ$. Xác định đường vuông góc chung và tính khoảng cách giữa hai đường thẳng $SA$ và $BC$."
+  },
+  {
+    "bbox": [
+      150,
+      986,
+      354,
+      1026
+    ],
+    "category": "Text",
+    "text": "Giải. (H.7.87)"
+  },
+  {
+    "bbox": [
+      150,
+      1047,
+      1086,
+      1176
+    ],
+    "category": "Text",
+    "text": "Gọi $H$ là hình chiếu của $A$ trên $BC$. Tam giác $ABH$ vuông tại $H$ và có $AB = a$, $\\widehat{ABH} = 60^\\circ$ nên $BH = \\frac{a}{2}$."
+  },
+  {
+    "bbox": [
+      150,
+      1192,
+      1086,
+      1311
+    ],
+    "category": "Text",
+    "text": "Do $SA$ vuông góc với mặt phẳng $(ABC)$ nên $AH$ là đường vuông góc chung của $SA$ và $BC$ ($H$ thuộc tia $BC$ và $BH = \\frac{a}{2}$)."
+  },
+  {
+    "bbox": [
+      150,
+      1299,
+      865,
+      1342
+    ],
+    "category": "Text",
+    "text": "Khoảng cách giữa hai đường thẳng $SA$ và $BC$ là"
+  },
+  {
+    "bbox": [
+      446,
+      1338,
+      794,
+      1427
+    ],
+    "category": "Formula",
+    "text": "$$ d(SA, BC) = AH = \\frac{a\\sqrt{3}}{2}. $$"
+  },
+  {
+    "bbox": [
+      1110,
+      875,
+      1536,
+      1211
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      1256,
+      1215,
+      1392,
+      1247
+    ],
+    "category": "Caption",
+    "text": "Hình 7.87"
+  },
+  {
+    "bbox": [
+      106,
+      1462,
+      146,
+      1504
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      150,
+      1458,
+      1086,
+      1630
+    ],
+    "category": "Text",
+    "text": "Khám phá. Cho đường thẳng $a$ vuông góc với mặt phẳng ($P$) và cắt ($P$) tại $O$. Cho đường thẳng $b$ thuộc mặt phẳng ($P$). Hãy tìm mối quan hệ giữa khoảng cách giữa $a$, $b$ và khoảng cách từ $O$ đến $b$ (H.7.88)."
+  },
+  {
+    "bbox": [
+      1132,
+      1330,
+      1486,
+      1579
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      1242,
+      1599,
+      1376,
+      1630
+    ],
+    "category": "Caption",
+    "text": "Hình 7.88"
+  },
+  {
+    "bbox": [
+      106,
+      1664,
+      146,
+      1706
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      150,
+      1660,
+      1086,
+      1757
+    ],
+    "category": "Text",
+    "text": "Lpolation tập 3. Cho hình chóp $S.ABCD$ có đáy là hình vuông cạnh $a$, $SA \\perp (ABCD)$, $SA = a\\sqrt{2}$."
+  },
+  {
+    "bbox": [
+      150,
+      1773,
+      658,
+      1817
+    ],
+    "category": "List-item",
+    "text": "a) Tính khoảng cách từ $A$ đến $SC$."
+  },
+  {
+    "bbox": [
+      150,
+      1833,
+      650,
+      1877
+    ],
+    "category": "List-item",
+    "text": "b) Chứng minh rằng $BD \\perp (SAC)$."
+  },
+  {
+    "bbox": [
+      150,
+      1895,
+      1086,
+      1974
+    ],
+    "category": "List-item",
+    "text": "c) Xác định đường vuông góc chung và tính khoảng cách giữa $BD$ và $SC$."
+  },
+  {
+    "bbox": [
+      1110,
+      1660,
+      1500,
+      1957
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      1242,
+      1963,
+      1376,
+      1994
+    ],
+    "category": "Caption",
+    "text": "Hình 7.89"
+  },
+  {
+    "bbox": [
+      106,
+      2020,
+      146,
+      2062
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      150,
+      2016,
+      1497,
+      2146
+    ],
+    "category": "Text",
+    "text": "Thảo luận. Khoảng cách giữa hai hình được nêu trong bài học (điểm, đường thẳng, mặt phẳng) là khoảng cách nhỏ nhất giữa một điểm thuộc hình này và một điểm thuộc hình kia. Hãy thảo luận để làm rõ nhận xét này."
+  },
+  {
+    "bbox": [
+      93,
+      2204,
+      134,
+      2238
+    ],
+    "category": "Page-footer",
+    "text": "58"
+  }
+]

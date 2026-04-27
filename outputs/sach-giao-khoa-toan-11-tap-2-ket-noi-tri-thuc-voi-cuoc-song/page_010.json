@@ -1,0 +1,242 @@
+[
+  {
+    "bbox": [
+      148,
+      151,
+      296,
+      202
+    ],
+    "category": "Section-header",
+    "text": "BÀI TẬP"
+  },
+  {
+    "bbox": [
+      148,
+      219,
+      314,
+      256
+    ],
+    "category": "List-item",
+    "text": "6.1. Tính:"
+  },
+  {
+    "bbox": [
+      234,
+      276,
+      367,
+      368
+    ],
+    "category": "Formula",
+    "text": "a) $\\left(\\frac{1}{5}\\right)^{-2}$;"
+  },
+  {
+    "bbox": [
+      519,
+      282,
+      605,
+      346
+    ],
+    "category": "Formula",
+    "text": "b) $4^{\\frac{3}{2}}$;"
+  },
+  {
+    "bbox": [
+      760,
+      264,
+      903,
+      368
+    ],
+    "category": "Formula",
+    "text": "c) $\\left(\\frac{1}{8}\\right)^{-\\frac{2}{3}}$;"
+  },
+  {
+    "bbox": [
+      1057,
+      274,
+      1233,
+      368
+    ],
+    "category": "Formula",
+    "text": "d) $\\left(\\frac{1}{16}\\right)^{-0,75}$."
+  },
+  {
+    "bbox": [
+      148,
+      398,
+      544,
+      440
+    ],
+    "category": "List-item",
+    "text": "6.2. Thực hiện phép tính:"
+  },
+  {
+    "bbox": [
+      234,
+      451,
+      561,
+      516
+    ],
+    "category": "Formula",
+    "text": "a) $27^{\\frac{2}{3}} + 81^{-0,75} - 25^{0,5}$;"
+  },
+  {
+    "bbox": [
+      910,
+      466,
+      1120,
+      516
+    ],
+    "category": "Formula",
+    "text": "b) $4^{2-3\\sqrt{7}} \\cdot 8^{2\\sqrt{7}}$."
+  },
+  {
+    "bbox": [
+      148,
+      533,
+      635,
+      576
+    ],
+    "category": "List-item",
+    "text": "6.3. Rút gọn các biểu thức sau:"
+  },
+  {
+    "bbox": [
+      234,
+      588,
+      575,
+      681
+    ],
+    "category": "Formula",
+    "text": "a) $A = \\frac{x^5 y^{-2}}{x^3 y} (x, y \\neq 0)$;"
+  },
+  {
+    "bbox": [
+      910,
+      588,
+      1295,
+      690
+    ],
+    "category": "Formula",
+    "text": "b) $B = \\frac{x^2 y^{-3}}{(x^{-1} y^4)^{-3}} (x, y \\neq 0)$."
+  },
+  {
+    "bbox": [
+      148,
+      713,
+      1099,
+      757
+    ],
+    "category": "List-item",
+    "text": "6.4. Cho $x, y$ là các số thực dương. Rút gọn các biểu thức sau:"
+  },
+  {
+    "bbox": [
+      234,
+      771,
+      549,
+      891
+    ],
+    "category": "Formula",
+    "text": "a) $A = \\frac{x^{\\frac{1}{3}}\\sqrt{y} + y^{\\frac{1}{3}}\\sqrt{x}}{\\sqrt[6]{x} + \\sqrt[6]{y}}$;"
+  },
+  {
+    "bbox": [
+      910,
+      771,
+      1285,
+      891
+    ],
+    "category": "Formula",
+    "text": "b) $B = \\left(\\frac{x^{\\sqrt{3}}}{y^{\\sqrt{3}-1}}\\right)^{\\sqrt{3}+1} \\cdot \\frac{x^{-\\sqrt{3}-1}}{y^{-2}}$."
+  },
+  {
+    "bbox": [
+      148,
+      914,
+      879,
+      973
+    ],
+    "category": "List-item",
+    "text": "6.5. Chứng minh rằng: $\\sqrt{4+2\\sqrt{3}} - \\sqrt{4-2\\sqrt{3}} = 2$."
+  },
+  {
+    "bbox": [
+      148,
+      994,
+      931,
+      1039
+    ],
+    "category": "List-item",
+    "text": "6.6. Không sử dụng máy tính cầm tay, hãy so sánh:"
+  },
+  {
+    "bbox": [
+      234,
+      1090,
+      453,
+      1142
+    ],
+    "category": "Formula",
+    "text": "a) $5^{6\\sqrt{3}}$ và $5^{3\\sqrt{6}}$;"
+  },
+  {
+    "bbox": [
+      910,
+      1055,
+      1202,
+      1160
+    ],
+    "category": "Formula",
+    "text": "b) $\\left(\\frac{1}{2}\\right)^{-\\frac{4}{3}}$ và $\\sqrt{2} \\cdot 2^{\\frac{2}{3}}$."
+  },
+  {
+    "bbox": [
+      148,
+      1165,
+      1499,
+      1296
+    ],
+    "category": "List-item",
+    "text": "6.7. Nếu một khoản tiền gốc $P$ được gửi ngân hàng với lãi suất hằng năm $r$ ($r$ được biểu thị dưới dạng số thập phân), được tính lãi $n$ lần trong một năm, thì tổng số tiền $A$ nhận được (cả vốn lẫn lãi) sau $N$ ki gửi cho bởi công thức sau:"
+  },
+  {
+    "bbox": [
+      737,
+      1302,
+      952,
+      1397
+    ],
+    "category": "Formula",
+    "text": "$$\nA = P \\left(1 + \\frac{r}{n}\\right)^N\n$$"
+  },
+  {
+    "bbox": [
+      234,
+      1403,
+      1499,
+      1529
+    ],
+    "category": "Text",
+    "text": "Hỏi nếu bác An gửi tiết kiểm số tiền 120 triệu đồng theo ki hạn 6 tháng với lãi suất không đổi là 5% một năm, thì số tiền thu được (cả vốn lẫn lãi) của bác An sau 2 năm là bao nhiêu?"
+  },
+  {
+    "bbox": [
+      148,
+      1549,
+      1499,
+      1783
+    ],
+    "category": "List-item",
+    "text": "6.8. Năm 2021, dân số của một quốc gia ở châu Á là 19 triệu người. Người ta ước tính rằng dân số của quốc gia này sẽ tăng cấp đối sau 30 năm nữa. Khi đó dân số $A$ (triệu người) của quốc gia đó sau $t$ năm kể từ năm 2021 được ước tính bằng công thức $A = 19 \\cdot 2^{\\frac{t}{30}}$. Hỏi với tốc độ tăng dân số như vậy thì sau 20 năm nữa dân số của quốc gia này sẽ là bao nhiêu? (Làm tròn kết quả đến chữ số hàng triệu)."
+  },
+  {
+    "bbox": [
+      1518,
+      2205,
+      1540,
+      2237
+    ],
+    "category": "Page-footer",
+    "text": "9"
+  }
+]

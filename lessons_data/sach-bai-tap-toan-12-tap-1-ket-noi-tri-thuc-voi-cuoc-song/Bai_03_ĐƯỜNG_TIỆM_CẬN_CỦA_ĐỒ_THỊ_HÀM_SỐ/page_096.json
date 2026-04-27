@@ -1,0 +1,242 @@
+[
+  {
+    "bbox": [
+      546,
+      126,
+      1131,
+      195
+    ],
+    "category": "Section-header",
+    "text": "# BÀI TẬP CUỐI CHƯƠNG I"
+  },
+  {
+    "bbox": [
+      121,
+      223,
+      436,
+      279
+    ],
+    "category": "Section-header",
+    "text": "## A. Trắc nghiệm"
+  },
+  {
+    "bbox": [
+      121,
+      301,
+      263,
+      343
+    ],
+    "category": "Text",
+    "text": "1.51. D."
+  },
+  {
+    "bbox": [
+      382,
+      301,
+      522,
+      343
+    ],
+    "category": "Text",
+    "text": "1.52. C."
+  },
+  {
+    "bbox": [
+      640,
+      301,
+      778,
+      343
+    ],
+    "category": "Text",
+    "text": "1.53. D."
+  },
+  {
+    "bbox": [
+      898,
+      301,
+      1036,
+      343
+    ],
+    "category": "Text",
+    "text": "1.54. B."
+  },
+  {
+    "bbox": [
+      1156,
+      301,
+      1294,
+      343
+    ],
+    "category": "Text",
+    "text": "1.55. A."
+  },
+  {
+    "bbox": [
+      1413,
+      301,
+      1543,
+      343
+    ],
+    "category": "Text",
+    "text": "1.56. D."
+  },
+  {
+    "bbox": [
+      121,
+      373,
+      263,
+      415
+    ],
+    "category": "Text",
+    "text": "1.57. D."
+  },
+  {
+    "bbox": [
+      382,
+      373,
+      522,
+      415
+    ],
+    "category": "Text",
+    "text": "1.58. D."
+  },
+  {
+    "bbox": [
+      640,
+      373,
+      778,
+      415
+    ],
+    "category": "Text",
+    "text": "1.59. A."
+  },
+  {
+    "bbox": [
+      898,
+      373,
+      1036,
+      415
+    ],
+    "category": "Text",
+    "text": "1.60. A."
+  },
+  {
+    "bbox": [
+      1156,
+      373,
+      1294,
+      415
+    ],
+    "category": "Text",
+    "text": "1.61. D."
+  },
+  {
+    "bbox": [
+      1413,
+      373,
+      1543,
+      415
+    ],
+    "category": "Text",
+    "text": "1.62. D."
+  },
+  {
+    "bbox": [
+      121,
+      452,
+      336,
+      503
+    ],
+    "category": "Section-header",
+    "text": "## B. Tự luận"
+  },
+  {
+    "bbox": [
+      121,
+      537,
+      1524,
+      632
+    ],
+    "category": "Text",
+    "text": "1.63. a) Khi $m = 2$ thì hàm số trở thành $y = \\frac{1}{3}x^3 + x^2 + x + \\frac{2}{3}$. Tập xác định: $\\mathbb{R}$."
+  },
+  {
+    "bbox": [
+      171,
+      650,
+      1116,
+      708
+    ],
+    "category": "Text",
+    "text": "Sự biến thiên: $y' = x^2 + 2x + 1 = (x + 1)^2 \\ge 0, \\forall x \\in \\mathbb{R}$."
+  },
+  {
+    "bbox": [
+      171,
+      718,
+      1148,
+      775
+    ],
+    "category": "Text",
+    "text": "Vậy hàm số đồng biến trên $\\mathbb{R}$. Hàm số không có cực trị."
+  },
+  {
+    "bbox": [
+      171,
+      782,
+      459,
+      832
+    ],
+    "category": "Text",
+    "text": "Bảng biến thiên:"
+  },
+  {
+    "bbox": [
+      313,
+      849,
+      1335,
+      1194
+    ],
+    "category": "Table",
+    "text": "<table><tr><td>$x$</td><td>$-\\infty$</td><td>$+\\infty$</td></tr><tr><td>$y'$</td><td colspan=\"2\">$+$</td></tr><tr><td>$y$</td><td>$-\\infty$</td><td>$+\\infty$</td></tr></table>"
+  },
+  {
+    "bbox": [
+      162,
+      1212,
+      806,
+      1290
+    ],
+    "category": "Text",
+    "text": "Ta có: $\\lim_{x \\to -\\infty} y = -\\infty$ và $\\lim_{x \\to +\\infty} y = +\\infty$."
+  },
+  {
+    "bbox": [
+      154,
+      1310,
+      1524,
+      1465
+    ],
+    "category": "Text",
+    "text": "Đồ thị hàm số nhận điểm $I\\left(-1; \\frac{1}{3}\\right)$ làm tâm đối xứng. Đồ thị hàm số được vẽ trong hình sau:"
+  },
+  {
+    "bbox": [
+      451,
+      1482,
+      1203,
+      2126
+    ],
+    "category": "Picture",
+    "text": ""
+  },
+  {
+    "bbox": [
+      79,
+      2231,
+      121,
+      2265
+    ],
+    "category": "Page-footer",
+    "text": "98"
+  }
+]

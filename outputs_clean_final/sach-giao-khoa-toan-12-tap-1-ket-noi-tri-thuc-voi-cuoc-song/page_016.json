@@ -1,0 +1,181 @@
+[
+  {
+    "bbox": [
+      152,
+      175,
+      1407,
+      221
+    ],
+    "category": "Text",
+    "text": "1.6. Đồ thị của đạo hàm bậc nhất $y = f'(x)$ của hàm số $f(x)$ được cho trong Hình 1.13."
+  },
+  {
+    "bbox": [
+      193,
+      246,
+      1078,
+      292
+    ],
+    "category": "List-item",
+    "text": "a) Hàm số $f(x)$ đồng biến trên những khoảng nào? thích."
+  },
+  {
+    "bbox": [
+      193,
+      319,
+      1178,
+      365
+    ],
+    "category": "List-item",
+    "text": "b) tại giá trị nào của $x$ thì $f(x)$ có cực đại hoặc cực tiểu? thích."
+  },
+  {
+    "bbox": [
+      335,
+      405,
+      1266,
+      871
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      742,
+      885,
+      877,
+      917
+    ],
+    "category": "Caption",
+    "text": "Hình 1.13"
+  },
+  {
+    "bbox": [
+      152,
+      944,
+      690,
+      987
+    ],
+    "category": "Text",
+    "text": "1.7. tìm cực trị của các hàm số sau:"
+  },
+  {
+    "bbox": [
+      193,
+      1013,
+      568,
+      1058
+    ],
+    "category": "Formula",
+    "text": "a) $y = 2x^3 - 9x^2 + 12x - 5$;"
+  },
+  {
+    "bbox": [
+      193,
+      1083,
+      473,
+      1128
+    ],
+    "category": "Formula",
+    "text": "b) $y = x^4 - 4x^2 + 2$;"
+  },
+  {
+    "bbox": [
+      193,
+      1151,
+      462,
+      1234
+    ],
+    "category": "Formula",
+    "text": "c) $y = \\frac{x^2 - 2x + 3}{x - 1}$;"
+  },
+  {
+    "bbox": [
+      193,
+      1257,
+      452,
+      1310
+    ],
+    "category": "Formula",
+    "text": "d) $y = \\sqrt{4x - 2x^2}$."
+  },
+  {
+    "bbox": [
+      152,
+      1335,
+      586,
+      1380
+    ],
+    "category": "Text",
+    "text": "1.8. Cho hàm số $y = f(x) = |x|$."
+  },
+  {
+    "bbox": [
+      193,
+      1403,
+      995,
+      1487
+    ],
+    "category": "List-item",
+    "text": "a) Tính các giới hạn $\\lim_{x \\to 0^+} \\frac{f(x) - f(0)}{x - 0}$ và $\\lim_{x \\to 0^-} \\frac{f(x) - f(0)}{x - 0}$."
+  },
+  {
+    "bbox": [
+      236,
+      1510,
+      961,
+      1554
+    ],
+    "category": "Text",
+    "text": "Từ đó suy ra hàm số không có đạo hàm tại $x = 0$."
+  },
+  {
+    "bbox": [
+      193,
+      1577,
+      1375,
+      1623
+    ],
+    "category": "List-item",
+    "text": "b) sử dụng định nghĩa, chứng minh hàm số có cực tiểu tại $x = 0$ (xem Hình 1.4)."
+  },
+  {
+    "bbox": [
+      152,
+      1646,
+      1499,
+      1743
+    ],
+    "category": "Text",
+    "text": "1.9. Giả sử doanh số (tính bằng số sản phẩm) của một sản phẩm mới (trong vòng một số năm nhất định) tuân theo quy luật logistic được mô hình hoá bằng hàm số"
+  },
+  {
+    "bbox": [
+      678,
+      1760,
+      965,
+      1843
+    ],
+    "category": "Formula",
+    "text": "$$ f(t) = \\frac{5\\,000}{1 + 5e^{-t}}, t \\ge 0, $$"
+  },
+  {
+    "bbox": [
+      193,
+      1870,
+      1499,
+      2018
+    ],
+    "category": "Text",
+    "text": "trong đó thời gian $t$ được tính bằng năm, kể từ khi phát hành sản phẩm mới. Khi đó, đạo hàm $f'(t)$ sẽ biểu thị tốc độ bán hàng. Hỏi sau khi phát hành bao nhiêu năm thì tốc độ bán hàng là lớn nhất?"
+  },
+  {
+    "bbox": [
+      97,
+      2212,
+      134,
+      2243
+    ],
+    "category": "Page-footer",
+    "text": "14"
+  }
+]

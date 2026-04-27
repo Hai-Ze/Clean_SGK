@@ -1,0 +1,212 @@
+[
+  {
+    "bbox": [
+      151,
+      153,
+      1500,
+      289
+    ],
+    "category": "List-item",
+    "text": "- Nếu $C = C(x)$ là hàm chi phí, tức là tổng chi phí khi sản xuất $x$ đơn vị hàng hoá, thì tốc độ thay đổi tức thời $C'(x)$ của chi phí đối với số lượng đơn vị hàng được sản xuất được gọi là chi phí biên."
+  },
+  {
+    "bbox": [
+      151,
+      302,
+      1500,
+      438
+    ],
+    "category": "List-item",
+    "text": "- Về ý nghĩa kinh tế, chi phí biên $C'(x)$ xấp xỉ với chi phí để sản xuất thêm một đơn vị hàng hoá tiếp theo, tức là đơn vị hàng hoá thứ $x + 1$ (xem SGK Toán 11 tập hai, trang 87, bộ sách Kết nối tri thức với cuộc sống)."
+  },
+  {
+    "bbox": [
+      107,
+      452,
+      1500,
+      592
+    ],
+    "category": "Text",
+    "text": "» Ví dụ 1. Khi bỏ qua sức cản của không khí, độ cao (mét) của một vật được phóng thẳng đứng lên trên từ điểm cách mặt đất 2 m với vận tốc ban đâu 24,5 m/s là $h(t) = 2 + 24,5t - 4,9t^2$ (theo Vật lí đại cương, NXB Giáo dục Việt Nam, 2016)."
+  },
+  {
+    "bbox": [
+      151,
+      605,
+      648,
+      648
+    ],
+    "category": "List-item",
+    "text": "a) Tìm vận tốc của vật sau 2 giây."
+  },
+  {
+    "bbox": [
+      151,
+      661,
+      1192,
+      705
+    ],
+    "category": "List-item",
+    "text": "b) Khi nào vật đạt độ cao lớn nhất và độ cao lớn nhất đó là bao nhiêu?"
+  },
+  {
+    "bbox": [
+      151,
+      719,
+      1233,
+      762
+    ],
+    "category": "List-item",
+    "text": "c) Khi nào thì vật scanned và vận tốc của vật lúc scanned là bao nhiêu?"
+  },
+  {
+    "bbox": [
+      151,
+      779,
+      217,
+      815
+    ],
+    "category": "Text",
+    "text": "Giải"
+  },
+  {
+    "bbox": [
+      151,
+      832,
+      1381,
+      876
+    ],
+    "category": "List-item",
+    "text": "a) Theo ý nghĩa cơ học của đạo hàm, vận tốc của vật là $v = h'(t) = 24,5 - 9,8t$ (m/s)."
+  },
+  {
+    "bbox": [
+      194,
+      901,
+      1176,
+      945
+    ],
+    "category": "Text",
+    "text": "Do đó, vận tốc của vật sau 2 giây là $v(2) = 24,5 - 9,8 \\cdot 2 = 4,9$ (m/s)."
+  },
+  {
+    "bbox": [
+      151,
+      962,
+      1421,
+      1008
+    ],
+    "category": "List-item",
+    "text": "b) Vì $h(t)$ là hàm số bậc hai có hệ số $a = -4,9 < 0$ nên $h(t)$ đạt giá trị lớn nhất tại"
+  },
+  {
+    "bbox": [
+      197,
+      1022,
+      1419,
+      1106
+    ],
+    "category": "Formula",
+    "text": "$$ t = -\\frac{b}{2a} = \\frac{24,5}{2 \\cdot 4,9} = 2,5 \\text{ (giây). Khi đó, độ cao lớn nhất của vật là } h(2,5) = 32,625 \\text{ (m).} $$"
+  },
+  {
+    "bbox": [
+      151,
+      1121,
+      1410,
+      1165
+    ],
+    "category": "List-item",
+    "text": "c) Vật scanned khi độ cao bằng 0, tức là $h = 2 + 24,5t - 4,9t^2 = 0$, hay $t \\approx 5,08$ (giây)."
+  },
+  {
+    "bbox": [
+      194,
+      1190,
+      1284,
+      1234
+    ],
+    "category": "Text",
+    "text": "Vận tốc của vật lúc scanned là $v(5,08) = 24,5 - 9,8 \\cdot 5,08 = -25,284$ (m/s)."
+  },
+  {
+    "bbox": [
+      194,
+      1255,
+      1498,
+      1349
+    ],
+    "category": "Text",
+    "text": "Vận tốc âm chứng tỏ chiều chuyển động của vật là ngược chiều dương (hướng lên trên) của trục đã chọn (khi lập phương trình chuyển động của vật)."
+  },
+  {
+    "bbox": [
+      107,
+      1379,
+      1500,
+      1624
+    ],
+    "category": "Text",
+    "text": "» Ví dụ 2. Giả sử số lượng của một quần thể nấm men tại môi trường nuôi cấy trong phòng thí nghiệm được mô hình hoá bằng hàm số $P(t) = \\frac{a}{b + e^{-0,75t}}$, trong đó thời gian $t$ được tính bằng giờ. tại thời điểm ban đâu $t = 0$, quần thể có 20 tế bào và tăng với tốc độ 12 tế bào/giờ. Tìm các giá trị của $a$ và $b$. Theo mô hình này, điều gì xảy ra với quần thể nấm men về lâu dài?"
+  },
+  {
+    "bbox": [
+      151,
+      1641,
+      217,
+      1677
+    ],
+    "category": "Text",
+    "text": "Giải"
+  },
+  {
+    "bbox": [
+      151,
+      1696,
+      624,
+      1795
+    ],
+    "category": "Formula",
+    "text": "$$ \\text{Ta có: } P'(t) = \\frac{0,75ae^{-0,75t}}{(b + e^{-0,75t})^2}, t \\ge 0. $$"
+  },
+  {
+    "bbox": [
+      151,
+      1810,
+      1225,
+      1854
+    ],
+    "category": "Text",
+    "text": "Theo đề bài, ta có: $P(0) = 20$ và $P'(0) = 12$. Do đó, ta có hệ phương trình:"
+  },
+  {
+    "bbox": [
+      597,
+      1871,
+      1048,
+      2065
+    ],
+    "category": "Formula",
+    "text": "$$ \\begin{cases} \\frac{a}{b+1} = 20 \\\\ \\frac{0,75a}{(b+1)^2} = 12 \\end{cases} \\Leftrightarrow \\begin{cases} a = 20(b+1) \\\\ \\frac{15}{b+1} = 12. \\end{cases} $$"
+  },
+  {
+    "bbox": [
+      151,
+      2082,
+      898,
+      2163
+    ],
+    "category": "Text",
+    "text": "Giải hệ phương trình này, ta được $a = 25$ và $b = \\frac{1}{4}$."
+  },
+  {
+    "bbox": [
+      95,
+      2211,
+      134,
+      2243
+    ],
+    "category": "Page-footer",
+    "text": "34"
+  }
+]

@@ -1,0 +1,152 @@
+[
+  {
+    "bbox": [
+      143,
+      134,
+      1455,
+      198
+    ],
+    "category": "Text",
+    "text": "b) Ta có $y' = x^2 + 2(m-1)x + (2m-3)$; $y' = 0 \\Leftrightarrow x = -1$ hoặc $x = 3 - 2m$."
+  },
+  {
+    "bbox": [
+      143,
+      212,
+      1519,
+      341
+    ],
+    "category": "Text",
+    "text": "Để hàm số có hai cực trị thì đạo hàm $y'$ phải có hai nghiộm phân blột $x_1$ và $x_2$, tức là $3 - 2m \\neq -1 \\Leftrightarrow m \\neq 2$."
+  },
+  {
+    "bbox": [
+      148,
+      358,
+      263,
+      402
+    ],
+    "category": "Text",
+    "text": "Ta có:"
+  },
+  {
+    "bbox": [
+      158,
+      410,
+      1394,
+      523
+    ],
+    "category": "Formula",
+    "text": "$$ x_1^2 + x_2^2 = 5 \\Leftrightarrow (-1)^2 + (3 - 2m)^2 = 5 \\Leftrightarrow (3 - 2m)^2 = 4 \\Leftrightarrow m \\in \\left\\{\\frac{1}{2}; \\frac{5}{2}\\right\\}. $$"
+  },
+  {
+    "bbox": [
+      156,
+      546,
+      883,
+      602
+    ],
+    "category": "Text",
+    "text": "c) Hàm số đồng biến trên $\\mathbb{R}$ khi và chỉ khi"
+  },
+  {
+    "bbox": [
+      164,
+      615,
+      1344,
+      792
+    ],
+    "category": "Formula",
+    "text": "$$ y' = x^2 + 2(m-1)x + (2m-3) \\geq 0 \\quad \\forall x \\in \\mathbb{R} \\Leftrightarrow \\begin{cases} a = 1 > 0 \\\\ \\Delta \\leq 0 \\end{cases} \\Leftrightarrow 3 - 2m = -1 \\Leftrightarrow m = 2. $$"
+  },
+  {
+    "bbox": [
+      164,
+      812,
+      1276,
+      928
+    ],
+    "category": "Formula",
+    "text": "$$ d) Ta có: y' = x^2 + 2(m-1)x + (2m-3); y' = 0 \\Leftrightarrow \\begin{bmatrix} x = -1 \\\\ x = 3 - 2m \\end{bmatrix}. $$"
+  },
+  {
+    "bbox": [
+      169,
+      946,
+      1164,
+      1002
+    ],
+    "category": "Text",
+    "text": "Trường hợp 1: $-1 \\leq 3 - 2m \\Leftrightarrow m \\leq 2$. Có bảng biến thiên:"
+  },
+  {
+    "bbox": [
+      166,
+      1013,
+      1520,
+      1363
+    ],
+    "category": "Table",
+    "text": "<table><tr><td>$x$</td><td>$-\\infty$</td><td>$-1$</td><td>$3 - 2m$</td><td>$+\\infty$</td></tr><tr><td>$y'$</td><td></td><td>$+$</td><td>$0$</td><td>$-$</td><td>$0$</td><td>$+$</td></tr><tr><td>$y$</td><td>$-\\infty$</td><td>$y_{CĐ}$</td><td>$y_{CT}$</td><td>$+\\infty$</td></tr></table>"
+  },
+  {
+    "bbox": [
+      166,
+      1382,
+      1523,
+      1499
+    ],
+    "category": "Text",
+    "text": "Để hàm số đồng biến trên khoảng $(1; +\\infty)$ thì $3 - 2m \\leq 1 \\Leftrightarrow m \\geq 1$. Vậy trường hợp này ta được $1 \\leq m \\leq 2$."
+  },
+  {
+    "bbox": [
+      169,
+      1508,
+      1169,
+      1562
+    ],
+    "category": "Text",
+    "text": "Trường hợp 2: $3 - 2m < -1 \\Leftrightarrow m > 2$. Có bảng biến thiên:"
+  },
+  {
+    "bbox": [
+      166,
+      1579,
+      1528,
+      1933
+    ],
+    "category": "Table",
+    "text": "<table><tr><td>$x$</td><td>$-\\infty$</td><td>$3 - 2m$</td><td>$-1$</td><td>$+\\infty$</td></tr><tr><td>$y'$</td><td></td><td>$+$</td><td>$0$</td><td>$-$</td><td>$0$</td><td>$+$</td></tr><tr><td>$y$</td><td>$-\\infty$</td><td>$y_{CĐ}$</td><td>$y_{CT}$</td><td>$+\\infty$</td></tr></table>"
+  },
+  {
+    "bbox": [
+      166,
+      1951,
+      1529,
+      2066
+    ],
+    "category": "Text",
+    "text": "Trường hợp này hàm số đồng biến trên $(-1; +\\infty)$ nên hiện nhiên hàm số cũng đồng biến trên khoảng $(1; +\\infty)$. Vậy trường hợp này ta được $m > 2$."
+  },
+  {
+    "bbox": [
+      166,
+      2083,
+      1271,
+      2139
+    ],
+    "category": "Text",
+    "text": "Vậy hàm số đồng biến trên khoảng $(1; +\\infty)$ khi và chỉ khi $m \\geq 1$."
+  },
+  {
+    "bbox": [
+      1488,
+      2236,
+      1531,
+      2273
+    ],
+    "category": "Page-footer",
+    "text": "99"
+  }
+]

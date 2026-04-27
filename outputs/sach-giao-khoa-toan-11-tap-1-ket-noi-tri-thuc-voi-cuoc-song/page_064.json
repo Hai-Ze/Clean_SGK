@@ -1,0 +1,222 @@
+[
+  {
+    "bbox": [
+      147,
+      152,
+      1500,
+      426
+    ],
+    "category": "Text",
+    "text": "Chú ý. Đối với số liệu rời rạc, người ta thường cho các nhóm dưới dạng $k_1 - k_2$, trong đó $k_1, k_2 \\in \\mathbb{N}$. Nhóm $k_1 - k_2$ được hiểu là nhóm gồm các giá trị $k_1, k_1 + 1, \\dots, k_2$. Khi đó, ta cần hiệu chỉnh mẫu dữ liệu ghép nhóm để đưa về dạng Bảng 3.2 trước khi thực hiện tính toán các số đặc trưng bằng cách hiệu chỉnh nhóm $k_1 - k_2$ với $k_1, k_2 \\in \\mathbb{N}$ thành nhóm $[k_1 - 0,5; k_2 + 0,5)$. Chẳng hạn, với dữ liệu ghép nhóm điểm thi môn Toán trong Bảng 3.3 sau khi hiệu chỉnh ta được Bảng 3.4."
+  },
+  {
+    "bbox": [
+      150,
+      449,
+      736,
+      563
+    ],
+    "category": "Table",
+    "text": "<table><tr><td>Điểm thi</td><td>1-4</td><td>5-7</td><td>8-10</td></tr><tr><td>Số học sinh</td><td>5</td><td>20</td><td>10</td></tr></table>"
+  },
+  {
+    "bbox": [
+      381,
+      584,
+      508,
+      620
+    ],
+    "category": "Caption",
+    "text": "Bảng 3.3"
+  },
+  {
+    "bbox": [
+      782,
+      449,
+      1497,
+      563
+    ],
+    "category": "Table",
+    "text": "<table><tr><td>Điểm thi</td><td>[0,5; 4,5)</td><td>[4,5; 7,5)</td><td>[7,5; 10]</td></tr><tr><td>Số học sinh</td><td>5</td><td>20</td><td>10</td></tr></table>"
+  },
+  {
+    "bbox": [
+      1079,
+      584,
+      1200,
+      620
+    ],
+    "category": "Caption",
+    "text": "Bảng 3.4"
+  },
+  {
+    "bbox": [
+      106,
+      640,
+      1244,
+      683
+    ],
+    "category": "Text",
+    "text": "Ví dụ 1. Tìm cân nặng trung bình của học sinh lớp 11D cho trong Bảng 3.5."
+  },
+  {
+    "bbox": [
+      150,
+      707,
+      1492,
+      821
+    ],
+    "category": "Table",
+    "text": "<table><tr><td>Cân nặng</td><td>[40,5; 45,5)</td><td>[45,5; 50,5)</td><td>[50,5; 55,5)</td><td>[55,5; 60,5)</td><td>[60,5; 65,5)</td><td>[65,5; 70,5)</td></tr><tr><td>Số học sinh</td><td>10</td><td>7</td><td>16</td><td>4</td><td>2</td><td>3</td></tr></table>"
+  },
+  {
+    "bbox": [
+      541,
+      841,
+      1103,
+      878
+    ],
+    "category": "Caption",
+    "text": "Bảng 3.5. Cân nặng của học sinh lớp 11D"
+  },
+  {
+    "bbox": [
+      150,
+      888,
+      216,
+      922
+    ],
+    "category": "Section-header",
+    "text": "Giải"
+  },
+  {
+    "bbox": [
+      150,
+      941,
+      1497,
+      1025
+    ],
+    "category": "Text",
+    "text": "Trong mỗi khoảng cân nặng, giá trị đại diện là trung bình cộng của giá trị hai đầu mút nên ta có bảng sau:"
+  },
+  {
+    "bbox": [
+      150,
+      1050,
+      1495,
+      1155
+    ],
+    "category": "Table",
+    "text": "<table><tr><td>Cân nặng (kg)</td><td>43</td><td>48</td><td>53</td><td>58</td><td>63</td><td>68</td></tr><tr><td>Số học sinh</td><td>10</td><td>7</td><td>16</td><td>4</td><td>2</td><td>3</td></tr></table>"
+  },
+  {
+    "bbox": [
+      150,
+      1174,
+      1219,
+      1218
+    ],
+    "category": "Text",
+    "text": "Tổng số học sinh là $n = 42$. Cân nặng trung bình của học sinh lớp 11D là"
+  },
+  {
+    "bbox": [
+      381,
+      1241,
+      1275,
+      1323
+    ],
+    "category": "Formula",
+    "text": "$$\n\\bar{x} = \\frac{10 \\cdot 43 + 7 \\cdot 48 + 16 \\cdot 53 + 4 \\cdot 58 + 2 \\cdot 63 + 3 \\cdot 68}{42} \\approx 51,81(\\text{kg}).\n$$"
+  },
+  {
+    "bbox": [
+      106,
+      1342,
+      1497,
+      1423
+    ],
+    "category": "Text",
+    "text": "Lpolation tập 1. Tìm hiểu thời gian xem ti vi trong tuần trước (đơn vị: giờ) của một số học sinh thu được kết quả sau:"
+  },
+  {
+    "bbox": [
+      150,
+      1449,
+      1495,
+      1554
+    ],
+    "category": "Table",
+    "text": "<table><tr><td>Thời gian (giờ)</td><td>[0; 5)</td><td>[5; 10)</td><td>[10; 15)</td><td>[15; 20)</td><td>[20; 25)</td></tr><tr><td>Số học sinh</td><td>8</td><td>16</td><td>4</td><td>2</td><td>2</td></tr></table>"
+  },
+  {
+    "bbox": [
+      150,
+      1581,
+      1286,
+      1625
+    ],
+    "category": "Text",
+    "text": "Tính thời gian xem ti vi trung bình trong tuần trước của các bạn học sinh này."
+  },
+  {
+    "bbox": [
+      150,
+      1636,
+      1497,
+      1722
+    ],
+    "category": "Text",
+    "text": "Ý nghĩa. Số trung bình của mẫu số liệu ghép nhóm xấp xỉ cho số trung bình của mẫu số liệu gốc, nó cho biết vị trí trung tâm của mẫu số liệu và có thể dùng để đại diện cho mẫu số liệu."
+  },
+  {
+    "bbox": [
+      150,
+      1770,
+      983,
+      1833
+    ],
+    "category": "Section-header",
+    "text": "2. TRUNG VỊ CỦA MẪU SỐ LIỆU GHÉP NHÓM"
+  },
+  {
+    "bbox": [
+      106,
+      1860,
+      1135,
+      1903
+    ],
+    "category": "Text",
+    "text": "H02. Cho mẫu số liệu ghép nhóm về chiều cao của 21 cây na giống."
+  },
+  {
+    "bbox": [
+      150,
+      1922,
+      1495,
+      2043
+    ],
+    "category": "Table",
+    "text": "<table><tr><td>Chiều cao (cm)</td><td>[0; 5)</td><td>[5; 10)</td><td>[10; 15)</td><td>[15; 20)</td></tr><tr><td>Số cây</td><td>3</td><td>8</td><td>7</td><td>3</td></tr></table>"
+  },
+  {
+    "bbox": [
+      150,
+      2052,
+      1497,
+      2151
+    ],
+    "category": "Text",
+    "text": "Gọi $x_1, x_2, \\dots, x_{21}$ là chiều cao của các cây giống, đã được sắp xếp theo thứ tự tăng dẫn. Khi đó, $x_1, \\dots, x_3$ thuộc $[0; 5)$, $x_4, \\dots, x_{11}$ thuộc $[5; 10)$, ... Hỏi trung vị thuộc nhóm nào?"
+  },
+  {
+    "bbox": [
+      1509,
+      2204,
+      1549,
+      2238
+    ],
+    "category": "Page-footer",
+    "text": "63"
+  }
+]

@@ -1,0 +1,142 @@
+[
+  {
+    "bbox": [
+      774,
+      285,
+      901,
+      342
+    ],
+    "category": "Page-header",
+    "text": "BÀI 9"
+  },
+  {
+    "bbox": [
+      221,
+      384,
+      1448,
+      458
+    ],
+    "category": "Section-header",
+    "text": "# KHOẢNG BIỀN THIÊN VÀ KHOẢNG TỬ PHÂN VỊ"
+  },
+  {
+    "bbox": [
+      92,
+      520,
+      597,
+      577
+    ],
+    "category": "Section-header",
+    "text": "## A. Kiến thức cần nhớ"
+  },
+  {
+    "bbox": [
+      149,
+      595,
+      683,
+      652
+    ],
+    "category": "Text",
+    "text": "Cho mẫu số liệu ghép nhóm:"
+  },
+  {
+    "bbox": [
+      194,
+      666,
+      1483,
+      831
+    ],
+    "category": "Table",
+    "text": "<table><tr><td>Nhóm</td><td>[a<sub>1</sub>; a<sub>2</sub>)</td><td>...</td><td>[a<sub>k</sub>; a<sub>k+1</sub>)</td><td>...</td><td>[a<sub>2k</sub>; a<sub>2k+1</sub>)</td></tr><tr><td>Tần số</td><td>m<sub>1</sub></td><td>...</td><td>m<sub>k</sub></td><td>...</td><td>m<sub>2k</sub></td></tr></table>"
+  },
+  {
+    "bbox": [
+      152,
+      852,
+      1095,
+      909
+    ],
+    "category": "Text",
+    "text": "trong đó $m_k$ là tần số và $n = m_1 + \\dots + m_k$ là cờ mẫu."
+  },
+  {
+    "bbox": [
+      100,
+      925,
+      1376,
+      981
+    ],
+    "category": "List-item",
+    "text": "1. Khoảng biến thiên của mẫu số liệu ghép nhóm trên là $R = a_{k+1} - a_1$."
+  },
+  {
+    "bbox": [
+      154,
+      992,
+      1576,
+      1211
+    ],
+    "category": "Text",
+    "text": "Khoảng biến thiên của mẫu số liệu ghép nhóm xấp xỉ cho khoảng biến thiên của mẫu số liệu gốc. Khoảng biến thiên được dùng để đo mức độ phân tần của mẫu số liệu ghép nhóm. Khoảng biến thiên càng lớn thì mẫu số liệu ghép nhóm càng phân tần."
+  },
+  {
+    "bbox": [
+      100,
+      1214,
+      1576,
+      1414
+    ],
+    "category": "List-item",
+    "text": "2. Khoảng từ phân vị của mẫu số liệu ghép nhóm, ki hiệu là $\\Delta_Q$, là hiệu số giữa từ phân vị thứ ba $Q_3$ và từ phân vị thứ nhất $Q_1$ của mẫu số liệu đó, tức là $\\Delta_Q = Q_3 - Q_1$."
+  },
+  {
+    "bbox": [
+      152,
+      1424,
+      1582,
+      1651
+    ],
+    "category": "Text",
+    "text": "Khoảng từ phân vị của mẫu số liệu ghép nhóm xấp xỉ cho khoảng từ phân vị của mẫu số liệu gốc. Khoảng từ phân vị cũng được dùng để đo độ phân tần của mẫu số liệu ghép nhóm. Khoảng từ phân vị càng lớn thì mẫu số liệu càng phân tần."
+  },
+  {
+    "bbox": [
+      152,
+      1661,
+      1041,
+      1723
+    ],
+    "category": "Text",
+    "text": "Lưu ý rằng các từ phân vị $Q_r$ được tính như sau:"
+  },
+  {
+    "bbox": [
+      415,
+      1737,
+      1273,
+      1891
+    ],
+    "category": "Formula",
+    "text": "$$\nQ_r = a_p + \\frac{r \\cdot n}{4} - \\frac{(m_1 + \\dots + m_{p-1})}{m_p} \\cdot (a_{p+1} - a_p),\n$$"
+  },
+  {
+    "bbox": [
+      150,
+      1914,
+      1287,
+      1992
+    ],
+    "category": "Text",
+    "text": "trong đó $[a_p; a_{p+1})$ là nhóm chứa phân vị thứ $r$ với $r = 1, 2, 3$."
+  },
+  {
+    "bbox": [
+      1539,
+      2060,
+      1585,
+      2097
+    ],
+    "category": "Page-footer",
+    "text": "59"
+  }
+]

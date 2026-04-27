@@ -1,0 +1,270 @@
+[
+  {
+    "bbox": [
+      150,
+      153,
+      1498,
+      241
+    ],
+    "category": "List-item",
+    "text": "19. Hai bạn Sơn và Tùng, mỗi người gieo một con xúc xắc. Xác suất để số chấm xuất hiện trên cả hai con xúc xắc của Sơn và Tùng lớn hơn 1 là"
+  },
+  {
+    "bbox": [
+      234,
+      241,
+      335,
+      320
+    ],
+    "category": "List-item",
+    "text": "A. $\\frac{27}{36}$"
+  },
+  {
+    "bbox": [
+      493,
+      241,
+      588,
+      320
+    ],
+    "category": "List-item",
+    "text": "B. $\\frac{25}{36}$"
+  },
+  {
+    "bbox": [
+      801,
+      241,
+      900,
+      320
+    ],
+    "category": "List-item",
+    "text": "C. $\\frac{26}{35}$"
+  },
+  {
+    "bbox": [
+      1128,
+      241,
+      1227,
+      320
+    ],
+    "category": "List-item",
+    "text": "D. $\\frac{28}{37}$"
+  },
+  {
+    "bbox": [
+      150,
+      325,
+      1498,
+      454
+    ],
+    "category": "List-item",
+    "text": "20. Hai bạn An và Bình tham gia một trò chơi độc lập với nhau. Xác suất để An và Bìnhignede giải thưởng tương ứng là 0,8 và 0,6. Xác suất để có ít nhất một bạnignede giải thưởng là"
+  },
+  {
+    "bbox": [
+      234,
+      472,
+      353,
+      509
+    ],
+    "category": "List-item",
+    "text": "A. 0,94."
+  },
+  {
+    "bbox": [
+      499,
+      472,
+      636,
+      509
+    ],
+    "category": "List-item",
+    "text": "B. 0,924."
+  },
+  {
+    "bbox": [
+      819,
+      472,
+      936,
+      509
+    ],
+    "category": "List-item",
+    "text": "C. 0,92."
+  },
+  {
+    "bbox": [
+      1128,
+      472,
+      1245,
+      509
+    ],
+    "category": "List-item",
+    "text": "D. 0,93."
+  },
+  {
+    "bbox": [
+      150,
+      565,
+      379,
+      615
+    ],
+    "category": "Section-header",
+    "text": "B - TỰ LUẬN"
+  },
+  {
+    "bbox": [
+      150,
+      629,
+      636,
+      673
+    ],
+    "category": "List-item",
+    "text": "21. Rút gọn các biểu thức sau:"
+  },
+  {
+    "bbox": [
+      234,
+      685,
+      645,
+      771
+    ],
+    "category": "Formula",
+    "text": "$$ a) A = \\frac{1 - 2\\sin^2 x}{1 + \\sin 2x} - \\frac{1 - \\tan x}{1 + \\tan x}; $$"
+  },
+  {
+    "bbox": [
+      234,
+      788,
+      856,
+      876
+    ],
+    "category": "Formula",
+    "text": "$$ b) B = \\frac{\\sin 4x}{1 + \\cos 4x} \\cdot \\frac{\\cos 2x}{1 + \\cos 2x} - \\cot\\left(\\frac{3\\pi}{2} - x\\right); $$"
+  },
+  {
+    "bbox": [
+      234,
+      899,
+      681,
+      954
+    ],
+    "category": "Formula",
+    "text": "$$ c) C = 2(\\cos^4 x - \\sin^4 x)\\sin 2x. $$"
+  },
+  {
+    "bbox": [
+      150,
+      987,
+      739,
+      1376
+    ],
+    "category": "List-item",
+    "text": "22. Mùa ở hội Lim (tỉnh Bắc Ninh) thường có trò chơi đủ. Khi người chơi đủ nhún cây đủ sẽ đưa người chơi dao động qua lại quanh vị trí cân bằng. Giả sử khoảng cách $h$ (tính bằng mét) từ người chơi đủ đến vị trí cân bằng được tính theo thời gian $t$ ($t \\ge 0$ và được tính bằng giây) bởi hệ thức $h = |d|$ với"
+  },
+  {
+    "bbox": [
+      234,
+      1376,
+      737,
+      1505
+    ],
+    "category": "Formula",
+    "text": "$$ d = 3 \\cos\\left[\\frac{\\pi}{3}(2t - 1)\\right], \\text{ trong đó ta quy ước rằng } d > 0 \\text{ khi vị trí cân} $$"
+  },
+  {
+    "bbox": [
+      234,
+      1505,
+      1341,
+      1548
+    ],
+    "category": "Text",
+    "text": "bằng ở về phía sau lưng người chơi đủ và $d < 0$ trong trường hợp ngược lại."
+  },
+  {
+    "bbox": [
+      234,
+      1562,
+      1496,
+      1608
+    ],
+    "category": "List-item",
+    "text": "a) Tìm các thời điểm trong vòng 2 giây đâu tiên mà người chơi đủ ở xa vị trí cân bằng nhất."
+  },
+  {
+    "bbox": [
+      234,
+      1622,
+      1496,
+      1711
+    ],
+    "category": "List-item",
+    "text": "b) Tìm các thời điểm trong vòng 2 giây đâu tiên mà người chơi đủ cách vị trí cân bằng 2 m (tính chính xác đến 0,01 giây)."
+  },
+  {
+    "bbox": [
+      150,
+      1725,
+      1498,
+      1855
+    ],
+    "category": "List-item",
+    "text": "23. Cho cấp số nhân $(u_n)$ biết rằng ba số $u_1, u_4$ và $u_7$ lần lượt là các số hạng thứ nhất, thứ hai và thứ mười của một cấp số cộng có công sai $d \\neq 0$. Hãy tìm công bội $q$ của cấp số nhân đó."
+  },
+  {
+    "bbox": [
+      150,
+      1871,
+      1498,
+      1958
+    ],
+    "category": "List-item",
+    "text": "24. Một công ty đề xuất kí hợp đồng với một người lao động theo một trong hai loại hợp đồng sau:"
+  },
+  {
+    "bbox": [
+      234,
+      1972,
+      1498,
+      2060
+    ],
+    "category": "Text",
+    "text": "Hợp đồng A: Lương 200 triệu đồng cho năm đâu tiên và sau mỗi năm tăng thêm 10 triệu đồng."
+  },
+  {
+    "bbox": [
+      234,
+      2074,
+      1488,
+      2119
+    ],
+    "category": "Text",
+    "text": "Hợp đồng B: Lương 180 triệu đồng cho năm đâu tiên và sau mỗi năm tăng thêm 5%."
+  },
+  {
+    "bbox": [
+      757,
+      1013,
+      1064,
+      1423
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      1088,
+      983,
+      1559,
+      1449
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      1504,
+      2203,
+      1557,
+      2239
+    ],
+    "category": "Page-footer",
+    "text": "107"
+  }
+]

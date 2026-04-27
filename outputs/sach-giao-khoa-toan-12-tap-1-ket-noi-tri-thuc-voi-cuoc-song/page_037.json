@@ -1,0 +1,252 @@
+[
+  {
+    "bbox": [
+      150,
+      162,
+      1390,
+      309
+    ],
+    "category": "Text",
+    "text": "Khi đó, $P'(t) = \\frac{18,75e^{-0,75t}}{\\left(\\frac{1}{4} + e^{-0,75t}\\right)^2} > 0, \\forall t \\ge 0$, tức là số lượng quần thể nấm men luôn tăng."
+  },
+  {
+    "bbox": [
+      150,
+      323,
+      1500,
+      494
+    ],
+    "category": "Text",
+    "text": "Tuy nhiên, do $\\lim_{t \\to +\\infty} P(t) = \\lim_{t \\to +\\infty} \\frac{25}{\\frac{1}{4} + e^{-0,75t}} = 100$ nên số lượng quần thể nấm men tăng nhưng không vượt quá 100 tế bào."
+  },
+  {
+    "bbox": [
+      107,
+      515,
+      1500,
+      611
+    ],
+    "category": "Text",
+    "text": "» Ví dụ 3. Giả sử chi phí $C(x)$ (nghìn đồng) để sản xuất $x$ đơn vị của một loại hàng hoá nào đó được cho bởi hàm số $C(x) = 30\\,000 + 300x - 2,5x^2 + 0,125x^3$."
+  },
+  {
+    "bbox": [
+      150,
+      632,
+      511,
+      673
+    ],
+    "category": "List-item",
+    "text": "a) Tìm hàm chi phí biên."
+  },
+  {
+    "bbox": [
+      150,
+      694,
+      680,
+      737
+    ],
+    "category": "List-item",
+    "text": "b) Tìm $C'(200)$ và giải thích ý nghĩa."
+  },
+  {
+    "bbox": [
+      150,
+      756,
+      1105,
+      799
+    ],
+    "category": "List-item",
+    "text": "c) So sánh $C'(200)$ với chi phí sản xuất đơn vị hàng hoá thứ 201."
+  },
+  {
+    "bbox": [
+      150,
+      816,
+      218,
+      851
+    ],
+    "category": "Text",
+    "text": "Giải"
+  },
+  {
+    "bbox": [
+      150,
+      872,
+      879,
+      915
+    ],
+    "category": "List-item",
+    "text": "a) Hàm chi phí biên là $C'(x) = 300 - 5x + 0,375x^2$."
+  },
+  {
+    "bbox": [
+      150,
+      932,
+      977,
+      979
+    ],
+    "category": "List-item",
+    "text": "b) Ta có: $C'(200) = 300 - 5 \\cdot 200 + 0,375 \\cdot 200^2 = 14\\,300$."
+  },
+  {
+    "bbox": [
+      193,
+      989,
+      1500,
+      1082
+    ],
+    "category": "Text",
+    "text": "Chi phí biên tại $x = 200$ là 14 300 nghìn đồng, nghĩa là chi phí để sản xuất thêm một đơn vị hàng hoá tiếp theo (đơn vị hàng hoá thứ 201) là khoảng 14 300 nghìn đồng."
+  },
+  {
+    "bbox": [
+      150,
+      1095,
+      848,
+      1139
+    ],
+    "category": "List-item",
+    "text": "c) Chi phí sản xuất đơn vị hàng hoá thứ 201 là"
+  },
+  {
+    "bbox": [
+      296,
+      1153,
+      1350,
+      1197
+    ],
+    "category": "Formula",
+    "text": "$$\nC(201) - C(200) = 1\\,004\\,372,625 - 990\\,000 = 14\\,372,625 \\text{ (nghìn đồng).}\n$$"
+  },
+  {
+    "bbox": [
+      193,
+      1209,
+      1037,
+      1254
+    ],
+    "category": "Text",
+    "text": "Giá trị này xấp xỉ với chi phí biên $C'(200)$ đã tính ở câu b."
+  },
+  {
+    "bbox": [
+      107,
+      1285,
+      1500,
+      1382
+    ],
+    "category": "Text",
+    "text": "» Ví dụ 4. Để loại bỏ $x\\%$ chất gây ô nhiễm không khí từ khí thải của một nhà máy, người ta ước tính chi phí cần bỏ ra là"
+  },
+  {
+    "bbox": [
+      528,
+      1394,
+      1120,
+      1477
+    ],
+    "category": "Formula",
+    "text": "$$\nC(x) = \\frac{300x}{100 - x} \\text{ (triệu đồng), } 0 \\le x < 100.\n$$"
+  },
+  {
+    "bbox": [
+      150,
+      1494,
+      1300,
+      1541
+    ],
+    "category": "Text",
+    "text": "Khảo sát sự biến thiên và vẽ đồ thị của hàm số $y = C(x)$. Từ đó, hãy cho biết:"
+  },
+  {
+    "bbox": [
+      150,
+      1548,
+      975,
+      1592
+    ],
+    "category": "List-item",
+    "text": "a) Chi phí cần bỏ ra sẽ thay đổi như thế nào khi $x$ tăng?"
+  },
+  {
+    "bbox": [
+      150,
+      1602,
+      1241,
+      1646
+    ],
+    "category": "List-item",
+    "text": "b) Có thể loại bỏ được 100% chất gây ô nhiễm không khí không? Vì sao?"
+  },
+  {
+    "bbox": [
+      150,
+      1668,
+      218,
+      1703
+    ],
+    "category": "Text",
+    "text": "Giải"
+  },
+  {
+    "bbox": [
+      150,
+      1720,
+      800,
+      1803
+    ],
+    "category": "Formula",
+    "text": "$$\n\\text{Xét hàm số } y = C(x) = \\frac{300x}{100 - x}, \\quad 0 \\le x < 100.\n$$"
+  },
+  {
+    "bbox": [
+      150,
+      1813,
+      242,
+      1848
+    ],
+    "category": "Text",
+    "text": "Ta có:"
+  },
+  {
+    "bbox": [
+      150,
+      1861,
+      776,
+      1960
+    ],
+    "category": "Formula",
+    "text": "$$\n\\bullet y' = \\frac{30\\,000}{(100 - x)^2} > 0, \\text{ với mọi } x \\in [0; 100).\n$$"
+  },
+  {
+    "bbox": [
+      193,
+      1982,
+      1013,
+      2035
+    ],
+    "category": "Text",
+    "text": "Do đó hàm số luôn đồng biến trên half khoảng $[0; 100)$."
+  },
+  {
+    "bbox": [
+      150,
+      2044,
+      1373,
+      2125
+    ],
+    "category": "Formula",
+    "text": "$$\n\\bullet \\lim_{x \\to 100^{-}} C(x) = \\lim_{x \\to 100^{-}} \\frac{300x}{100 - x} = +\\infty, \\text{ nên đồ thị hàm số có tiệm cận đứng là } x = 100.\n$$"
+  },
+  {
+    "bbox": [
+      1511,
+      2211,
+      1550,
+      2244
+    ],
+    "category": "Page-footer",
+    "text": "35"
+  }
+]

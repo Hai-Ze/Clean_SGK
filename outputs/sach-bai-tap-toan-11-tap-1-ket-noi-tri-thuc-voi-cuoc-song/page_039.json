@@ -1,0 +1,262 @@
+[
+  {
+    "bbox": [
+      138,
+      148,
+      1044,
+      194
+    ],
+    "category": "List-item",
+    "text": "2. Cấp số nhân $(u_n)$ với công bội $q$ được cho bởi hệ thức truy hồi"
+  },
+  {
+    "bbox": [
+      554,
+      207,
+      876,
+      245
+    ],
+    "category": "Formula",
+    "text": "$$\nu_n = u_{n-1} \\cdot q \\text{ với } n \\ge 2.\n$$"
+  },
+  {
+    "bbox": [
+      138,
+      271,
+      1253,
+      360
+    ],
+    "category": "List-item",
+    "text": "3. Nếu cấp số nhân $(u_n)$ có số hạng đầu $u_1$ và công bội $q$ thì số hạng tổng quát $u_n$ của nó được xác định bởi công thức"
+  },
+  {
+    "bbox": [
+      550,
+      374,
+      880,
+      419
+    ],
+    "category": "Formula",
+    "text": "$$\nu_n = u_1 \\cdot q^{n-1} \\text{ với } n \\ge 2.\n$$"
+  },
+  {
+    "bbox": [
+      138,
+      445,
+      1228,
+      489
+    ],
+    "category": "List-item",
+    "text": "4. Cho cấp số nhân $(u_n)$ với công bội $q \\ne 1$. Đặt $S_n = u_1 + u_2 + ... + u_n$. Khi đó"
+  },
+  {
+    "bbox": [
+      600,
+      503,
+      825,
+      600
+    ],
+    "category": "Formula",
+    "text": "$$\nS_n = \\frac{u_1(1-q^n)}{1-q}.\n$$"
+  },
+  {
+    "bbox": [
+      138,
+      646,
+      266,
+      685
+    ],
+    "category": "Section-header",
+    "text": "## B. VÍ DỤ"
+  },
+  {
+    "bbox": [
+      138,
+      701,
+      587,
+      742
+    ],
+    "category": "Section-header",
+    "text": "### Ví dụ 1. (Nhận biết cấp số nhân)"
+  },
+  {
+    "bbox": [
+      179,
+      751,
+      904,
+      794
+    ],
+    "category": "Text",
+    "text": "Chứng tỏ rằng dãy số sau là cấp số nhân: $u_n = 3 \\cdot 4^n$."
+  },
+  {
+    "bbox": [
+      179,
+      802,
+      681,
+      843
+    ],
+    "category": "Text",
+    "text": "Tìm số hạng đầu và công bội của nó."
+  },
+  {
+    "bbox": [
+      138,
+      862,
+      202,
+      893
+    ],
+    "category": "Text",
+    "text": "**Giải**"
+  },
+  {
+    "bbox": [
+      179,
+      912,
+      740,
+      997
+    ],
+    "category": "Text",
+    "text": "Với mọi $n \\ge 2$, ta có $\\frac{u_n}{u_{n-1}} = \\frac{3 \\cdot 4^n}{3 \\cdot 4^{n-1}} = 4$,"
+  },
+  {
+    "bbox": [
+      179,
+      1011,
+      627,
+      1050
+    ],
+    "category": "Text",
+    "text": "tức là $u_n = 4u_{n-1}$ với mọi $n \\ge 2$."
+  },
+  {
+    "bbox": [
+      179,
+      1063,
+      1151,
+      1106
+    ],
+    "category": "Text",
+    "text": "Vậy $(u_n)$ là một cấp số nhân với số hạng đầu $u_1 = 12$, công bội $q = 4$."
+  },
+  {
+    "bbox": [
+      138,
+      1128,
+      772,
+      1168
+    ],
+    "category": "Section-header",
+    "text": "### Ví dụ 2. (Vận dụng tính chất của cấp số nhân)"
+  },
+  {
+    "bbox": [
+      179,
+      1168,
+      1137,
+      1210
+    ],
+    "category": "Text",
+    "text": "Tìm $x$ để $x-1$, $x$ và $x+2$ là ba số hạng liên tiếp của một cấp số nhân."
+  },
+  {
+    "bbox": [
+      138,
+      1234,
+      202,
+      1265
+    ],
+    "category": "Text",
+    "text": "**Giải**"
+  },
+  {
+    "bbox": [
+      179,
+      1274,
+      1111,
+      1315
+    ],
+    "category": "Text",
+    "text": "Do $x-1$, $x$ và $x+2$ là ba số hạng liên tiếp của một cấp số nhân nên"
+  },
+  {
+    "bbox": [
+      245,
+      1332,
+      436,
+      1404
+    ],
+    "category": "Formula",
+    "text": "$$\n\\frac{x}{x-1} = \\frac{x+2}{x}.\n$$"
+  },
+  {
+    "bbox": [
+      179,
+      1422,
+      732,
+      1466
+    ],
+    "category": "Text",
+    "text": "Do đó $x^2 = (x+2)(x-1)$, tức là $x = 2$."
+  },
+  {
+    "bbox": [
+      179,
+      1477,
+      1113,
+      1516
+    ],
+    "category": "Text",
+    "text": "Thử lại, ta có ba số tìm được là 1, 2, 4 thoả mãn bài toán. vậy $x = 2$."
+  },
+  {
+    "bbox": [
+      138,
+      1532,
+      516,
+      1571
+    ],
+    "category": "Section-header",
+    "text": "### Ví dụ 3. (Vận dụng thực tế)"
+  },
+  {
+    "bbox": [
+      179,
+      1571,
+      1251,
+      1613
+    ],
+    "category": "Text",
+    "text": "Ban đầu, một quả lắc đồng hồ dao động theo một cung tròn dài 46 cm (H. 2.1)."
+  },
+  {
+    "bbox": [
+      179,
+      1611,
+      1251,
+      1688
+    ],
+    "category": "Text",
+    "text": "Sau mỗi lần đều liên tiếp, độ dài của cung tròn bằng 0,98 độ dài cung tròn ở ngay lần trước đó."
+  },
+  {
+    "bbox": [
+      179,
+      1691,
+      870,
+      1731
+    ],
+    "category": "Text",
+    "text": "a) độ dài của cung tròn ở lần thứ 10 là bao nhiêu?"
+  },
+  {
+    "bbox": [
+      138,
+      1803,
+      174,
+      1832
+    ],
+    "category": "Page-footer",
+    "text": "38"
+  }
+]

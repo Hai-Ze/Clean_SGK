@@ -1,0 +1,192 @@
+[
+  {
+    "bbox": [
+      175,
+      115,
+      725,
+      217
+    ],
+    "category": "Formula",
+    "text": "$$ \\text{b) } \\int (x^2 + 2^x) dx = \\frac{x^3}{3} + \\frac{2^x}{\\ln 2} + C. $$"
+  },
+  {
+    "bbox": [
+      124,
+      238,
+      361,
+      286
+    ],
+    "category": "Text",
+    "text": "4.5. a) Ta có:"
+  },
+  {
+    "bbox": [
+      180,
+      313,
+      645,
+      385
+    ],
+    "category": "Formula",
+    "text": "$$ (2^x + 3^x)^2 = 4^x + 2 \\cdot 6^x + 9^x. $$"
+  },
+  {
+    "bbox": [
+      178,
+      416,
+      297,
+      459
+    ],
+    "category": "Text",
+    "text": "Do đó:"
+  },
+  {
+    "bbox": [
+      281,
+      496,
+      1395,
+      598
+    ],
+    "category": "Formula",
+    "text": "$$ \\int (2^x + 3^x)^2 dx = \\int (4^x + 2 \\cdot 6^x + 9^x) dx = \\frac{4^x}{2\\ln 2} + 2 \\cdot \\frac{6^x}{\\ln 6} + \\frac{9^x}{2\\ln 3} + C. $$"
+  },
+  {
+    "bbox": [
+      182,
+      624,
+      1226,
+      725
+    ],
+    "category": "Formula",
+    "text": "$$ \\text{b) } \\int (e^x - e^{-x})^2 dx = \\int (e^{2x} + e^{-2x} - 2) dx = \\frac{e^{2x} - e^{-2x}}{2} - 2x + C. $$"
+  },
+  {
+    "bbox": [
+      132,
+      746,
+      925,
+      855
+    ],
+    "category": "Formula",
+    "text": "$$ \\text{4.6. a) } \\int \\left( 2 \\cos x + \\frac{3}{\\sqrt{x}} \\right) dx = 2 \\sin x + 6 \\sqrt{x} + C. $$"
+  },
+  {
+    "bbox": [
+      186,
+      882,
+      927,
+      970
+    ],
+    "category": "Formula",
+    "text": "$$ \\text{b) } \\int (3\\sqrt{x} - 4 \\sin x) dx = 2x\\sqrt{x} + 4 \\cos x + C. $$"
+  },
+  {
+    "bbox": [
+      135,
+      996,
+      370,
+      1043
+    ],
+    "category": "Text",
+    "text": "4.7. a) Ta có:"
+  },
+  {
+    "bbox": [
+      568,
+      1081,
+      1102,
+      1211
+    ],
+    "category": "Formula",
+    "text": "$$ \\sin^2 \\frac{x}{2} = \\frac{1 - \\cos 2 \\cdot \\frac{x}{2}}{2} = \\frac{1 - \\cos x}{2}. $$"
+  },
+  {
+    "bbox": [
+      186,
+      1231,
+      304,
+      1272
+    ],
+    "category": "Text",
+    "text": "Do đó:"
+  },
+  {
+    "bbox": [
+      324,
+      1301,
+      1348,
+      1404
+    ],
+    "category": "Formula",
+    "text": "$$ \\int \\left( x + \\sin^2 \\frac{x}{2} \\right) dx = \\int \\left( x + \\frac{1}{2} - \\frac{1}{2} \\cos x \\right) dx = \\frac{x^2 + x - \\sin x}{2} + C. $$"
+  },
+  {
+    "bbox": [
+      182,
+      1429,
+      341,
+      1475
+    ],
+    "category": "Text",
+    "text": "b) Ta có:"
+  },
+  {
+    "bbox": [
+      331,
+      1506,
+      1339,
+      1603
+    ],
+    "category": "Formula",
+    "text": "$$ (2 \\tan x + \\cot x)^2 = 4 \\tan^2 x + 4 + \\cot^2 x = \\frac{4}{\\cos^2 x} + \\frac{1}{\\sin^2 x} - 1. $$"
+  },
+  {
+    "bbox": [
+      179,
+      1620,
+      297,
+      1661
+    ],
+    "category": "Text",
+    "text": "Do đó:"
+  },
+  {
+    "bbox": [
+      423,
+      1694,
+      1244,
+      1875
+    ],
+    "category": "Formula",
+    "text": "$$ \\begin{aligned} \\int (2 \\tan x + \\cot x)^2 dx &= \\int \\left( \\frac{4}{\\cos^2 x} + \\frac{1}{\\sin^2 x} - 1 \\right) dx \\\\ &= 4 \\tan x - \\cot x - x + C. \\end{aligned} $$"
+  },
+  {
+    "bbox": [
+      122,
+      1898,
+      949,
+      1954
+    ],
+    "category": "Text",
+    "text": "4.8. Độ cao $h(t)$ của viên đạn tại thời điểm $t$ là"
+  },
+  {
+    "bbox": [
+      310,
+      1988,
+      1353,
+      2091
+    ],
+    "category": "Formula",
+    "text": "$$ h(t) = \\int (150 - 9,8t) dt = 150t - 9,8 \\cdot \\frac{t^2}{2} + C = 150t - 4,9t^2 + C. $$"
+  },
+  {
+    "bbox": [
+      1500,
+      2219,
+      1542,
+      2254
+    ],
+    "category": "Page-footer",
+    "text": "67"
+  }
+]

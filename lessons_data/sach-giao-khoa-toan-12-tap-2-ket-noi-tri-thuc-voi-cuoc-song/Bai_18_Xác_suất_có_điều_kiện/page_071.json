@@ -1,0 +1,192 @@
+[
+  {
+    "bbox": [
+      150,
+      154,
+      1496,
+      199
+    ],
+    "category": "Text",
+    "text": "Nếu A xảy ra tức là bạn Sơn lấy được bút bi đen thì trong có 11 bút bi với 7 bút bi xanh."
+  },
+  {
+    "bbox": [
+      150,
+      207,
+      420,
+      288
+    ],
+    "category": "Formula",
+    "text": "$$ \\text{Vậy } P(B|A) = \\frac{7}{11}. $$"
+  },
+  {
+    "bbox": [
+      150,
+      282,
+      1208,
+      367
+    ],
+    "category": "Formula",
+    "text": "$$ \\text{Theo công thức nhân xác suất: } P(AB) = P(A) \\cdot P(B|A) = \\frac{5}{12} \\cdot \\frac{7}{11} = \\frac{35}{132}. $$"
+  },
+  {
+    "bbox": [
+      150,
+      381,
+      1190,
+      426
+    ],
+    "category": "Text",
+    "text": "Một phương pháp mô tả trực quan lời giải trên là dùng so đồ hình cây."
+  },
+  {
+    "bbox": [
+      497,
+      451,
+      1064,
+      990
+    ],
+    "category": "Picture",
+    "text": ""
+  },
+  {
+    "bbox": [
+      150,
+      1018,
+      1285,
+      1061
+    ],
+    "category": "Text",
+    "text": "Trên nhánh OĐ và OX tương ứng ghi xác suất lấy được bút đen và bút xanh."
+  },
+  {
+    "bbox": [
+      150,
+      1076,
+      1499,
+      1162
+    ],
+    "category": "Text",
+    "text": "Trên nhánh ĐĐ, ĐX tương ứng ghi xác suất lấy được bút đen, bút xanh với điều kiện đã lấy được bút đen."
+  },
+  {
+    "bbox": [
+      150,
+      1178,
+      1499,
+      1264
+    ],
+    "category": "Text",
+    "text": "Trên nhánh XĐ, XX tương ứng ghi xác suất lấy được bút đen, bút xanh với điều kiện đã lấy được bút xanh."
+  },
+  {
+    "bbox": [
+      150,
+      1272,
+      720,
+      1356
+    ],
+    "category": "Formula",
+    "text": "$$ \\text{Vậy xác suất cần tính là: } \\frac{5}{12} \\cdot \\frac{7}{11} = \\frac{35}{132}. $$"
+  },
+  {
+    "bbox": [
+      107,
+      1387,
+      816,
+      1432
+    ],
+    "category": "Section-header",
+    "text": "Luyên tập 4. Trở lại Ví dụ 4. Tính xác suất để:"
+  },
+  {
+    "bbox": [
+      150,
+      1446,
+      1003,
+      1491
+    ],
+    "category": "List-item",
+    "text": "a) Sơn lấy được bút bi xanh và Tùng lấy được bút bi đen;"
+  },
+  {
+    "bbox": [
+      150,
+      1505,
+      687,
+      1550
+    ],
+    "category": "List-item",
+    "text": "b) Hai chiếc bút lấy ra có cùng màu."
+  },
+  {
+    "bbox": [
+      107,
+      1589,
+      1499,
+      1676
+    ],
+    "category": "Section-header",
+    "text": "Vận dụng. Trở lại trò chơi “Ô cửa bí mật” trong tình huống mở đầu. Giả sử người chơi chọn cửa số 1 và người quản trò mở cửa số 3."
+  },
+  {
+    "bbox": [
+      150,
+      1691,
+      1499,
+      1778
+    ],
+    "category": "Text",
+    "text": "Kí hiệu $E_1$; $E_2$; $E_3$ tương ứng là các biến cố: “Sau ô cửa số 1 có ô tô”; “Sau ô cửa số 2 có ô tô”; “Sau ô cửa số 3 có ô tô” và $H$ là biến cố: “Người quản trò mở ô cửa số 3 thấy con lùa”."
+  },
+  {
+    "bbox": [
+      150,
+      1793,
+      1499,
+      1927
+    ],
+    "category": "Text",
+    "text": "Sau khi người quản trò mở cánh cửa số 3 thấy con lùa, tức là khi $H$ xảy ra. Để quyết định thay đổi lựa chọn hay không, người chơi cần so sánh hai xác suất có điều kiện: $P(E_1|H)$ và $P(E_2|H)$."
+  },
+  {
+    "bbox": [
+      150,
+      1938,
+      464,
+      1981
+    ],
+    "category": "List-item",
+    "text": "a) Chứng minh rằng:"
+  },
+  {
+    "bbox": [
+      194,
+      2000,
+      625,
+      2080
+    ],
+    "category": "Formula",
+    "text": "$$ \\cdot P(E_1) = P(E_2) = P(E_3) = \\frac{1}{3}; $$"
+  },
+  {
+    "bbox": [
+      194,
+      2094,
+      655,
+      2177
+    ],
+    "category": "Formula",
+    "text": "$$ \\cdot P(H|E_1) = \\frac{1}{2} \\text{ và } P(H|E_2) = 1. $$"
+  },
+  {
+    "bbox": [
+      1508,
+      2208,
+      1549,
+      2241
+    ],
+    "category": "Page-footer",
+    "text": "69"
+  }
+]

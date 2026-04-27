@@ -1,0 +1,242 @@
+[
+  {
+    "bbox": [
+      148,
+      152,
+      1500,
+      251
+    ],
+    "category": "Text",
+    "text": "Từ đồ thị ở Hình 1.14, hãy cho biết tập giá trị, các khoảng đồng biến, các khoảng nghịch biến của hàm số $y = \\sin x$."
+  },
+  {
+    "bbox": [
+      170,
+      294,
+      427,
+      338
+    ],
+    "category": "Text",
+    "text": "Hàm số $y = \\sin x$:"
+  },
+  {
+    "bbox": [
+      170,
+      348,
+      854,
+      392
+    ],
+    "category": "List-item",
+    "text": "- Có tập xác định là $\\mathbb{R}$ và tập giá trị là $[-1; 1]$;"
+  },
+  {
+    "bbox": [
+      170,
+      407,
+      820,
+      450
+    ],
+    "category": "List-item",
+    "text": "- Là hàm số lẻ và tuần hoàn với chu kì $2\\pi$;"
+  },
+  {
+    "bbox": [
+      170,
+      460,
+      1397,
+      623
+    ],
+    "category": "List-item",
+    "text": "- Đồng biến trên mỗi khoảng $(-\\frac{\\pi}{2} + k2\\pi; \\frac{\\pi}{2} + k2\\pi)$ và nghịch biến trên mỗi khoảng $(\\frac{\\pi}{2} + k2\\pi; \\frac{3\\pi}{2} + k2\\pi)$, $k \\in \\mathbb{Z}$;"
+  },
+  {
+    "bbox": [
+      170,
+      637,
+      1156,
+      682
+    ],
+    "category": "List-item",
+    "text": "- Có đồ thị đối xứng qua gốc toạ độ và gọi là một đường hình sin."
+  },
+  {
+    "bbox": [
+      106,
+      744,
+      1500,
+      844
+    ],
+    "category": "Text",
+    "text": ">> **Ví dụ 4.** Sử dụng đồ thị ở Hình 1.14, hãy xác định các giá trị của $x$ trên đoạn $[-\\frac{\\pi}{2}; \\frac{3\\pi}{2}]$ để hàm số $y = \\sin x$:"
+  },
+  {
+    "bbox": [
+      148,
+      855,
+      481,
+      899
+    ],
+    "category": "List-item",
+    "text": "a) NHận giá trị bằng 0;"
+  },
+  {
+    "bbox": [
+      625,
+      857,
+      955,
+      899
+    ],
+    "category": "List-item",
+    "text": "b) NHận giá trị dương."
+  },
+  {
+    "bbox": [
+      150,
+      914,
+      217,
+      949
+    ],
+    "category": "Text",
+    "text": "**Giải**"
+  },
+  {
+    "bbox": [
+      148,
+      969,
+      1078,
+      1059
+    ],
+    "category": "Text",
+    "text": "a) Từ đồ thị ta suy ra trên đoạn $[-\\frac{\\pi}{2}; \\frac{3\\pi}{2}]$, $y = 0$ khi $x = 0$; $x = \\pi$."
+  },
+  {
+    "bbox": [
+      148,
+      1059,
+      1500,
+      1191
+    ],
+    "category": "Text",
+    "text": "b) Hàm số nhận giá trị dương ứng với phần đồ thị nằm trên trục hoành. Từ đồ thị ta suy ra trên đoạn $[-\\frac{\\pi}{2}; \\frac{3\\pi}{2}]$, thì $y > 0$ khi $x \\in (0; \\pi)$."
+  },
+  {
+    "bbox": [
+      106,
+      1196,
+      891,
+      1241
+    ],
+    "category": "Text",
+    "text": ">> **Lpolation 4.** Tìm tập giá trị của hàm số $y = 2 \\sin x$."
+  },
+  {
+    "bbox": [
+      106,
+      1252,
+      671,
+      1298
+    ],
+    "category": "Text",
+    "text": ">> **Vận dụng 1.** Xét tình huống mở đầu."
+  },
+  {
+    "bbox": [
+      148,
+      1309,
+      707,
+      1353
+    ],
+    "category": "Text",
+    "text": "a) Giải bài toán ở tình huống mở đầu."
+  },
+  {
+    "bbox": [
+      148,
+      1368,
+      1335,
+      1412
+    ],
+    "category": "Text",
+    "text": "b) Biết rằng quá trình hít vào xảy ra khi $v > 0$ và quá trình thở ra xảy ra khi $v < 0$."
+  },
+  {
+    "bbox": [
+      148,
+      1424,
+      1500,
+      1504
+    ],
+    "category": "Text",
+    "text": "Trong khoảng thời gian từ 0 đến 5 giây, khoảng thời điểm nào thì người đó hít vào? người đó thở ra?"
+  },
+  {
+    "bbox": [
+      150,
+      1530,
+      1050,
+      1593
+    ],
+    "category": "Section-header",
+    "text": "## 4. ĐỒ THỊ VÀ TÍNH CHẤT CỦA HÀM SỐ $y = \\cos x$"
+  },
+  {
+    "bbox": [
+      106,
+      1621,
+      558,
+      1666
+    ],
+    "category": "Text",
+    "text": ">> **H05.** Cho hàm số $y = \\cos x$."
+  },
+  {
+    "bbox": [
+      150,
+      1677,
+      622,
+      1721
+    ],
+    "category": "Text",
+    "text": "a) Xét tính chắn, lẻ của hàm số."
+  },
+  {
+    "bbox": [
+      150,
+      1736,
+      1500,
+      1861
+    ],
+    "category": "Text",
+    "text": "b) Hoàn thành bảng giá trị sau của hàm số $y = \\cos x$ trên đoạn $[-\\pi; \\pi]$ bằng cách tính giá trị của $\\cos x$ với những $x$ không âm, sau đó sử dụng kết quả câu a để suy ra giá trị tương ứng của $\\cos x$ với những $x$ âm."
+  },
+  {
+    "bbox": [
+      194,
+      1877,
+      1497,
+      2030
+    ],
+    "category": "Table",
+    "text": "<table><tr><td>$x$</td><td>$-\\pi$</td><td>$-\\frac{3\\pi}{4}$</td><td>$-\\frac{\\pi}{2}$</td><td>$-\\frac{\\pi}{4}$</td><td>$0$</td><td>$\\frac{\\pi}{4}$</td><td>$\\frac{\\pi}{2}$</td><td>$\\frac{3\\pi}{4}$</td><td>$\\pi$</td></tr><tr><td>$\\cos x$</td><td>?</td><td>?</td><td>?</td><td>?</td><td>?</td><td>?</td><td>?</td><td>?</td><td>?</td></tr></table>"
+  },
+  {
+    "bbox": [
+      191,
+      2051,
+      1500,
+      2143
+    ],
+    "category": "Text",
+    "text": "Bằng cách lấy nhiều điểm $M(x; \\cos x)$ với $x \\in [-\\pi; \\pi]$ và nối lại ta được đồ thị hàm số $y = \\cos x$ trên đoạn $[-\\pi; \\pi]$."
+  },
+  {
+    "bbox": [
+      93,
+      2204,
+      135,
+      2239
+    ],
+    "category": "Page-footer",
+    "text": "26"
+  }
+]

@@ -1,0 +1,210 @@
+[
+  {
+    "bbox": [
+      186,
+      181,
+      1488,
+      348
+    ],
+    "category": "Text",
+    "text": "c) Gọi G là trọng tâm $\\triangle ABC$ nên ta có $\\overrightarrow{OA} + \\overrightarrow{OB} + \\overrightarrow{OC} = 3\\overrightarrow{OG}$. Từ đó và (1) suy ra $\\overrightarrow{OH} = 3\\overrightarrow{OG}$. By vậy hai vecto $\\overrightarrow{OH}$ và $\\overrightarrow{OG}$ cùng phương hay $O, G, H$ cùng thuộc một đường thẳng."
+  },
+  {
+    "bbox": [
+      138,
+      360,
+      1480,
+      416
+    ],
+    "category": "Text",
+    "text": "4.16. Do $I$ là trung điểm của $MN$ nên ta có $\\overrightarrow{IM} + \\overrightarrow{IN} = \\vec{0}$. (1)"
+  },
+  {
+    "bbox": [
+      186,
+      429,
+      1480,
+      487
+    ],
+    "category": "Text",
+    "text": "Do $M$ là trung điểm của $AB$ nên $\\overrightarrow{IA} + \\overrightarrow{IB} = 2\\overrightarrow{IM}$. (2)"
+  },
+  {
+    "bbox": [
+      186,
+      499,
+      1480,
+      555
+    ],
+    "category": "Text",
+    "text": "Do $N$ là trung điểm của $CD$ nên $\\overrightarrow{IC} + \\overrightarrow{ID} = 2\\overrightarrow{IN}$. (3)"
+  },
+  {
+    "bbox": [
+      186,
+      562,
+      827,
+      613
+    ],
+    "category": "Text",
+    "text": "Từ (2), (3), theo quy tắc ba điểm, ta có"
+  },
+  {
+    "bbox": [
+      190,
+      627,
+      1290,
+      800
+    ],
+    "category": "Formula",
+    "text": "$$ \\begin{aligned} \\overrightarrow{OA} + \\overrightarrow{OB} + \\overrightarrow{OC} + \\overrightarrow{OD} &= (\\overrightarrow{OI} + \\overrightarrow{IA}) + (\\overrightarrow{OI} + \\overrightarrow{IB}) + (\\overrightarrow{OI} + \\overrightarrow{IC}) + (\\overrightarrow{OI} + \\overrightarrow{ID}) \\\\ &= 4\\overrightarrow{OI} + (\\overrightarrow{IA} + \\overrightarrow{IB}) + (\\overrightarrow{IC} + \\overrightarrow{ID}) \\\\ &= 4\\overrightarrow{OI} + 2\\overrightarrow{IM} + 2\\overrightarrow{IN}. \\end{aligned} $$"
+  },
+  {
+    "bbox": [
+      186,
+      814,
+      972,
+      872
+    ],
+    "category": "Text",
+    "text": "Từ đó và (1) suy ra $\\overrightarrow{OA} + \\overrightarrow{OB} + \\overrightarrow{OC} + \\overrightarrow{OD} = 4\\overrightarrow{OI}$."
+  },
+  {
+    "bbox": [
+      138,
+      889,
+      814,
+      1036
+    ],
+    "category": "Text",
+    "text": "4.17. Do $M$ là trung điểm của $AB$, $N$ là trung điểm của $BC$ nên $MN$ là đường trung bình của tam giác $ABC$ (H.4.30)."
+  },
+  {
+    "bbox": [
+      186,
+      1045,
+      798,
+      1135
+    ],
+    "category": "Text",
+    "text": "Do đó $\\overrightarrow{MN} = \\frac{1}{2}\\overrightarrow{AC}$. (1)"
+  },
+  {
+    "bbox": [
+      186,
+      1150,
+      798,
+      1240
+    ],
+    "category": "Text",
+    "text": "Tương tự cũng có $\\overrightarrow{PQ} = \\frac{1}{2}\\overrightarrow{CE}$. (2)"
+  },
+  {
+    "bbox": [
+      186,
+      1253,
+      798,
+      1346
+    ],
+    "category": "Text",
+    "text": "và $\\overrightarrow{RS} = \\frac{1}{2}\\overrightarrow{EA}$. (3)"
+  },
+  {
+    "bbox": [
+      852,
+      830,
+      1485,
+      1317
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      1151,
+      1317,
+      1304,
+      1351
+    ],
+    "category": "Caption",
+    "text": "Hình 4.30"
+  },
+  {
+    "bbox": [
+      186,
+      1356,
+      1485,
+      1461
+    ],
+    "category": "Text",
+    "text": "Theo quy tắc ba điểm và tính chất kết hợp của phép cộng vecto, ta có $\\overrightarrow{AC} + \\overrightarrow{CE} + \\overrightarrow{EA} = \\overrightarrow{AE} + \\overrightarrow{EA} = \\vec{0}$."
+  },
+  {
+    "bbox": [
+      186,
+      1478,
+      1376,
+      1569
+    ],
+    "category": "Text",
+    "text": "Từ đó và từ (1), (2), (3), suy ra $\\overrightarrow{MN} + \\overrightarrow{PQ} + \\overrightarrow{RS} = \\frac{1}{2}(\\overrightarrow{AC} + \\overrightarrow{CE} + \\overrightarrow{EA}) = \\vec{0}$."
+  },
+  {
+    "bbox": [
+      186,
+      1576,
+      927,
+      1671
+    ],
+    "category": "Text",
+    "text": "Do đó, theo kết quả của Ví dụ 3 thì hai tam giác $MPR$ và $NQS$ có cùng trọng tâm."
+  },
+  {
+    "bbox": [
+      138,
+      1686,
+      929,
+      1921
+    ],
+    "category": "Text",
+    "text": "4.18. Đường thẳng đi qua $M$ và song song với $BC$ cắt $AB, AC$ tại $L, I$; đường thẳng đi qua $M$ song song với $CA$ cắt $BC, AB$ tại $H, K$; đường thẳng đi qua $M$ song song với $AB$ cắt $CA, BC$ tại $J, G$ (H.4.31)."
+  },
+  {
+    "bbox": [
+      186,
+      1928,
+      929,
+      2116
+    ],
+    "category": "Text",
+    "text": "Do tam giác $ABC$ đều và $MG \\parallel AB, MH \\parallel AC$ nên tam giác $MGH$ cũng là một tam giác đều. Từ đó, do $MD \\perp GH$ nên $D$ là trung điểm của $GH$."
+  },
+  {
+    "bbox": [
+      960,
+      1591,
+      1485,
+      2076
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      1147,
+      2101,
+      1294,
+      2135
+    ],
+    "category": "Caption",
+    "text": "Hình 4.31"
+  },
+  {
+    "bbox": [
+      1423,
+      2196,
+      1485,
+      2230
+    ],
+    "category": "Page-footer",
+    "text": "109"
+  }
+]

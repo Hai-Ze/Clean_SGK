@@ -1,0 +1,190 @@
+[
+  {
+    "bbox": [
+      447,
+      218,
+      1298,
+      313
+    ],
+    "category": "Section-header",
+    "text": "BÀI TẬP CUỐI CHUYÊN ĐỀ 3"
+  },
+  {
+    "bbox": [
+      148,
+      388,
+      1442,
+      435
+    ],
+    "category": "List-item",
+    "text": "3.17. Cho hình集合 chữ nhật $ABCD.A'B'C'D'$. Trong cácoorh thought, thought about"
+  },
+  {
+    "bbox": [
+      234,
+      448,
+      1499,
+      537
+    ],
+    "category": "List-item",
+    "text": "a) Nếu mặt phẳng chiếu đứng song song với mặt phẳng ($ABB'A'$) thì các hình chiếu đứng của $A$ và $D$ trùng nhau."
+  },
+  {
+    "bbox": [
+      234,
+      549,
+      1499,
+      639
+    ],
+    "category": "List-item",
+    "text": "b) Nếu mặt phẳng chiếu bằng song song với mặt phẳng ($ABCD$) thì các hình chiếu bằng của $C$ và $C'$ trùng nhau."
+  },
+  {
+    "bbox": [
+      234,
+      651,
+      1499,
+      741
+    ],
+    "category": "List-item",
+    "text": "c) Nếu mặt phẳng chiếu cạnh song song với mặt phẳng ($BCC'B'$) thì các hình chiếu cạnh của $A$ và $C$ trùng nhau."
+  },
+  {
+    "bbox": [
+      148,
+      755,
+      1499,
+      855
+    ],
+    "category": "List-item",
+    "text": "3.18. Bản vẽ trong Hình 3.50 có đáp ứng các nguyên tắc cơ bản của vẽ kĩ thuật hay không?\nGiải thích vì sao."
+  },
+  {
+    "bbox": [
+      394,
+      855,
+      1265,
+      1212
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      762,
+      1220,
+      886,
+      1250
+    ],
+    "category": "Caption",
+    "text": "Hình 3.50"
+  },
+  {
+    "bbox": [
+      148,
+      1271,
+      1499,
+      1448
+    ],
+    "category": "List-item",
+    "text": "3.19. Trong không gian cho điểm $A$ và ba mặt phẳng đối một vuông góc ($P_1$), ($P_2$) và ($P_3$) giao nhau tại $O$. Gọi $A_1, A_2, A_3$ lần lượt là hình chiếu vuông góc của $A$ trên các mặt phẳng ($P_1$), ($P_2$) và ($P_3$). Gọi $M, N, P$ lần lượt là chân đường vuông góc hạ từ $A$ xuống các giao tuyến của ($P_1$) và ($P_2$), ($P_2$) và ($P_3$), ($P_3$) và ($P_1$)."
+  },
+  {
+    "bbox": [
+      234,
+      1458,
+      849,
+      1503
+    ],
+    "category": "List-item",
+    "text": "a) Chứng minh $OA^2 = OM^2 + ON^2 + OP^2$."
+  },
+  {
+    "bbox": [
+      234,
+      1505,
+      1097,
+      1602
+    ],
+    "category": "List-item",
+    "text": "b) Áp dụng ý a để chứng minh $OA = \\sqrt{\\frac{OA_1^2 + OA_2^2 + OA_3^2}{2}}$."
+  },
+  {
+    "bbox": [
+      234,
+      1611,
+      1499,
+      1697
+    ],
+    "category": "Text",
+    "text": "Sử dụng kết quả trên để tính độ dài của một đoạn thẳng mà ba hình chiếu có độ dài lần lượt là 1 cm, 2 cm và 3 cm."
+  },
+  {
+    "bbox": [
+      148,
+      1714,
+      896,
+      1844
+    ],
+    "category": "List-item",
+    "text": "3.20. Bạn Long nói rằng khi vẽ hình chiếu trục đo thì các hệ số biến dạng luôn nhỏ hơn hoặc bằng 1. Bạn Long nói đúng hay sai? Vì sao?"
+  },
+  {
+    "bbox": [
+      148,
+      1857,
+      896,
+      1988
+    ],
+    "category": "List-item",
+    "text": "3.21. Hình 3.51 thể hiện hình chiếu đứng và hình chiếu bằng của một đoạn thẳng $AB$ trong không gian."
+  },
+  {
+    "bbox": [
+      234,
+      2002,
+      896,
+      2090
+    ],
+    "category": "List-item",
+    "text": "a) Xác định hình chiếu cạnh $A_3B_3$ của đoạn thẳng đó."
+  },
+  {
+    "bbox": [
+      234,
+      2098,
+      896,
+      2202
+    ],
+    "category": "List-item",
+    "text": "b) Biết $A_1B_1 = 10$ cm và $A_2B_2 = 6$ cm, tính độ dài của $A_3B_3$."
+  },
+  {
+    "bbox": [
+      930,
+      1656,
+      1499,
+      2115
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      1156,
+      2142,
+      1275,
+      2174
+    ],
+    "category": "Caption",
+    "text": "Hình 3.51"
+  },
+  {
+    "bbox": [
+      93,
+      2205,
+      135,
+      2239
+    ],
+    "category": "Page-footer",
+    "text": "80"
+  }
+]

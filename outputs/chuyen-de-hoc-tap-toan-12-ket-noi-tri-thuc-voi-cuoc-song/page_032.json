@@ -1,0 +1,241 @@
+[
+  {
+    "bbox": [
+      151,
+      159,
+      295,
+      197
+    ],
+    "category": "Section-header",
+    "text": "## NHẬN XÉT"
+  },
+  {
+    "bbox": [
+      151,
+      204,
+      1499,
+      287
+    ],
+    "category": "Text",
+    "text": "Xét bài toán quy hoạch tuyến tính với tập các phương án chấp nhận được $S$. Người ta chứng minh được rằng:"
+  },
+  {
+    "bbox": [
+      151,
+      308,
+      1499,
+      390
+    ],
+    "category": "List-item",
+    "text": "* Nếu bài toán có phương án tối ưu thì phương án tối ưu là một trong các phương án cực biên."
+  },
+  {
+    "bbox": [
+      151,
+      404,
+      1499,
+      527
+    ],
+    "category": "List-item",
+    "text": "* Nếu hàm mục tiêu $F(x; y) = Ax + By$ có $A > 0, B > 0$ và các ràng buộc bao gồm $x \\ge 0, y \\ge 0$ và miền chấp nhận được không là miền đa giác thì $F(x; y)$ có giá trị nhỏ nhất mà không có giá trị lớn nhất."
+  },
+  {
+    "bbox": [
+      107,
+      577,
+      1499,
+      663
+    ],
+    "category": "Text",
+    "text": "### Ví dụ 5. (Bài toán khẩu phần ăn)\nMột chuyên gia dinh dưỡng dự định làm một thực đơn gồm hai loại thực phẩm chính $X$ và $Y$. Biết rằng:"
+  },
+  {
+    "bbox": [
+      151,
+      674,
+      1496,
+      718
+    ],
+    "category": "List-item",
+    "text": "* Cứ 100 gam thực phẩm $X$ chứa 2 đơn vị chất béo, 1 đơn vị carbohydrate và 4 đơn vị protein."
+  },
+  {
+    "bbox": [
+      151,
+      730,
+      1496,
+      775
+    ],
+    "category": "List-item",
+    "text": "* Cứ 100 gam thực phẩm $Y$ chứa 3 đơn vị chất béo, 3 đơn vị carbohydrate và 3 đơn vị protein."
+  },
+  {
+    "bbox": [
+      151,
+      791,
+      1499,
+      962
+    ],
+    "category": "Text",
+    "text": "Vị chuyên gia này muốn thức ăn phải cung cấp ít nhất 18 đơn vị chất béo, 12 đơn vị carbohydrate và 24 đơn vị protein. Chuyên gia này phải làm thực đơn thế nào để chi phí mua nguyên liệu là rẻ nhất và vẫn đảm bảo các yêu cầu ở trên? Biết rằng 100 gam thực phẩm $X$ có giá 20 nghìn đồng và 100 gam thực phẩm $Y$ có giá 25 nghìn đồng."
+  },
+  {
+    "bbox": [
+      151,
+      1005,
+      217,
+      1038
+    ],
+    "category": "Section-header",
+    "text": "## GIẢI"
+  },
+  {
+    "bbox": [
+      151,
+      1059,
+      1288,
+      1103
+    ],
+    "category": "Text",
+    "text": "Bước 1. Gọi $x$ và $y$ lần lượt là số trăm gam thực phẩm $X$ và $Y$ trong thực đơn."
+  },
+  {
+    "bbox": [
+      151,
+      1119,
+      1155,
+      1163
+    ],
+    "category": "Text",
+    "text": "Bước 2. Chi phí mua thực phẩm là $F(x; y) = 20x + 25y$ (nghìn đồng)."
+  },
+  {
+    "bbox": [
+      151,
+      1176,
+      867,
+      1219
+    ],
+    "category": "Text",
+    "text": "Bước 3. Hệ bất phương trình ràng buộc $x$ và $y$ là"
+  },
+  {
+    "bbox": [
+      471,
+      1234,
+      677,
+      1423
+    ],
+    "category": "Formula",
+    "text": "$$\n\\begin{cases} x \\ge 0, y \\ge 0 \\\\ 2x + 3y \\ge 18 \\\\ x + 3y \\ge 12 \\\\ 4x + 3y \\ge 24. \\end{cases}\n$$"
+  },
+  {
+    "bbox": [
+      151,
+      1437,
+      992,
+      1522
+    ],
+    "category": "Text",
+    "text": "Bước 4. Miền nghiệm của hệ bất phương trình này là miền tô màu, không là miền đa giác, trong Hình 2.7."
+  },
+  {
+    "bbox": [
+      151,
+      1537,
+      982,
+      1585
+    ],
+    "category": "Text",
+    "text": "Ở đây $d_1: 2x + 3y = 18$; $d_2: x + 3y = 12$; $d_3: 4x + 3y = 24$."
+  },
+  {
+    "bbox": [
+      151,
+      1598,
+      990,
+      1646
+    ],
+    "category": "Text",
+    "text": "Các điểm cực biên là $A(0; 8)$, $B(3; 4)$, $C(6; 2)$, $D(12; 0)$."
+  },
+  {
+    "bbox": [
+      151,
+      1659,
+      992,
+      1703
+    ],
+    "category": "Text",
+    "text": "Bước 5. Biosán yêu cầu tìm giá trị nhỏ nhất của $F(x; y)$"
+  },
+  {
+    "bbox": [
+      151,
+      1710,
+      1499,
+      1839
+    ],
+    "category": "Text",
+    "text": "trên miền nghiệm của hệ bất phương trình trên. Theo NHẬN XÉT ở trên, $F(x; y)$ có giá trị nhỏ nhất trên $S$ và đạt được tại một trong các điểm cực biên của miền chấp nhận được. Tính giá trị của $F(x; y)$ tại các điểm cực biên ta được:"
+  },
+  {
+    "bbox": [
+      408,
+      1858,
+      1242,
+      1898
+    ],
+    "category": "Formula",
+    "text": "$$\nF(0; 8) = 200; F(3; 4) = 160; F(6; 2) = 170; F(12; 0) = 240.\n$$"
+  },
+  {
+    "bbox": [
+      151,
+      1914,
+      1499,
+      2000
+    ],
+    "category": "Text",
+    "text": "Vậy giá trị nhỏ nhất của $F(x; y)$ trên miền $S$ là 160 đạt được tại $B(3; 4)$. Suy ra phương án tối ưu là $B(3; 4)$ và giá trị tối ưu là 160."
+  },
+  {
+    "bbox": [
+      151,
+      2016,
+      1499,
+      2104
+    ],
+    "category": "Text",
+    "text": "Vậy chuyên gia thực phẩm cần mua 300 gam thực phẩm $X$ và 400 gam thực phẩm $Y$ thì chi phí mua thực phẩm sẽ ít nhất mà vẫn đảm bảo yêu cầu về dinh dưỡng."
+  },
+  {
+    "bbox": [
+      1023,
+      1196,
+      1513,
+      1581
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      1237,
+      1605,
+      1345,
+      1635
+    ],
+    "category": "Caption",
+    "text": "Hình 2.7"
+  },
+  {
+    "bbox": [
+      94,
+      2208,
+      134,
+      2241
+    ],
+    "category": "Page-footer",
+    "text": "30"
+  }
+]

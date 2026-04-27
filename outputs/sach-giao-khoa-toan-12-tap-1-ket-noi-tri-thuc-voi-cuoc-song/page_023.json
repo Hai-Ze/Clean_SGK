@@ -1,0 +1,280 @@
+[
+  {
+    "bbox": [
+      107,
+      158,
+      1089,
+      242
+    ],
+    "category": "Text",
+    "text": "Ví dụ 1. Tìm tiệm cận ngang của đồ thị hàm số $y = f(x) = \\frac{3x-2}{x+1}$."
+  },
+  {
+    "bbox": [
+      150,
+      238,
+      217,
+      272
+    ],
+    "category": "Text",
+    "text": "Giải"
+  },
+  {
+    "bbox": [
+      150,
+      280,
+      1145,
+      441
+    ],
+    "category": "Text",
+    "text": "Ta có: $\\lim_{x \\to +\\infty} f(x) = \\lim_{x \\to +\\infty} \\frac{3x-2}{x+1} = \\lim_{x \\to +\\infty} \\frac{3-\\frac{2}{x}}{1+\\frac{1}{x}} = 3$. Tương tự, $\\lim_{x \\to -\\infty} f(x) = 3$."
+  },
+  {
+    "bbox": [
+      150,
+      441,
+      1089,
+      486
+    ],
+    "category": "Text",
+    "text": "Vậy đồ thị hàm số $f(x)$ có tiệm cận ngang là đường thẳng $y = 3$."
+  },
+  {
+    "bbox": [
+      107,
+      510,
+      1169,
+      607
+    ],
+    "category": "Text",
+    "text": "Ví dụ 2. Tìm các tiệm cận ngang của đồ thị hàm số $y = f(x) = \\frac{\\sqrt{x^2+1}}{x}$."
+  },
+  {
+    "bbox": [
+      150,
+      611,
+      217,
+      646
+    ],
+    "category": "Text",
+    "text": "Giải"
+  },
+  {
+    "bbox": [
+      150,
+      668,
+      242,
+      703
+    ],
+    "category": "Text",
+    "text": "Ta có:"
+  },
+  {
+    "bbox": [
+      150,
+      722,
+      972,
+      824
+    ],
+    "category": "Formula",
+    "text": "$$\n\\lim_{x \\to +\\infty} f(x) = \\lim_{x \\to +\\infty} \\frac{\\sqrt{x^2+1}}{x} = \\lim_{x \\to +\\infty} \\sqrt{\\frac{x^2+1}{x^2}} = \\lim_{x \\to +\\infty} \\sqrt{1+\\frac{1}{x^2}} = 1;\n$$"
+  },
+  {
+    "bbox": [
+      150,
+      855,
+      1104,
+      971
+    ],
+    "category": "Formula",
+    "text": "$$\n\\lim_{x \\to -\\infty} f(x) = \\lim_{x \\to -\\infty} \\frac{\\sqrt{x^2+1}}{x} = \\lim_{x \\to -\\infty} \\left( -\\sqrt{\\frac{x^2+1}{x^2}} \\right) = \\lim_{x \\to -\\infty} \\left( -\\sqrt{1+\\frac{1}{x^2}} \\right) = -1.\n$$"
+  },
+  {
+    "bbox": [
+      150,
+      996,
+      1084,
+      1042
+    ],
+    "category": "Text",
+    "text": "Vậy đồ thị hàm số $f(x)$ có hai tiệm cận ngang là $y = 1$ và $y = -1$."
+  },
+  {
+    "bbox": [
+      150,
+      1053,
+      799,
+      1098
+    ],
+    "category": "Text",
+    "text": "Nhận xét. Đồ thị hàm số $f(x)$ như Hình 1.21."
+  },
+  {
+    "bbox": [
+      1133,
+      663,
+      1512,
+      1026
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      1247,
+      1063,
+      1379,
+      1096
+    ],
+    "category": "Caption",
+    "text": "Hình 1.21"
+  },
+  {
+    "bbox": [
+      107,
+      1131,
+      1151,
+      1214
+    ],
+    "category": "Text",
+    "text": "Lpolation tập 1. Tìm tiệm cận ngang của đồ thị hàm số $y = f(x) = \\frac{2x-1}{x-1}$."
+  },
+  {
+    "bbox": [
+      107,
+      1222,
+      892,
+      1268
+    ],
+    "category": "Text",
+    "text": "Vận dụng 1. Giải bài toán trong tình huống mở đầu."
+  },
+  {
+    "bbox": [
+      150,
+      1338,
+      682,
+      1394
+    ],
+    "category": "Section-header",
+    "text": "## 2. ĐƯỜNG TIỆM CẬN ĐỨNG"
+  },
+  {
+    "bbox": [
+      107,
+      1422,
+      742,
+      1469
+    ],
+    "category": "Text",
+    "text": "HĐ2. NHận biết đường tiệm cận đứng"
+  },
+  {
+    "bbox": [
+      150,
+      1473,
+      1015,
+      1668
+    ],
+    "category": "Text",
+    "text": "Cho hàm số $y = f(x) = \\frac{x}{x-1}$ có đồ thị (C). Với $x > 1$, xét điểm $M(x; f(x))$ thuộc (C). Gọi H là hình chiếu vuông góc của $M$ trên đường thẳng $x = 1$ (H.1.22)."
+  },
+  {
+    "bbox": [
+      150,
+      1692,
+      529,
+      1734
+    ],
+    "category": "List-item",
+    "text": "a) Tính khoảng cách $MH$."
+  },
+  {
+    "bbox": [
+      150,
+      1755,
+      1013,
+      1848
+    ],
+    "category": "List-item",
+    "text": "b) Khi $M$ thay đổi trên (C) sao cho khoảng cách $MH$ dẫn đến 0, có nhận xét gì về tung độ của điểm $M$?"
+  },
+  {
+    "bbox": [
+      1046,
+      1414,
+      1530,
+      1774
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      1215,
+      1802,
+      1349,
+      1835
+    ],
+    "category": "Caption",
+    "text": "Hình 1.22"
+  },
+  {
+    "bbox": [
+      171,
+      1908,
+      1485,
+      2008
+    ],
+    "category": "Text",
+    "text": "Đường thẳng $x = x_0$ gọi là đường tiệm cận đứng (gọi tắt là tiệm cận đứng) của đồ thị hàm số $y = f(x)$ nếu ít nhất một trong các điều kiện sau được thoả mãn:"
+  },
+  {
+    "bbox": [
+      221,
+      2032,
+      421,
+      2090
+    ],
+    "category": "Formula",
+    "text": "$$\n\\lim_{x \\to x_0^+} f(x) = +\\infty;\n$$"
+  },
+  {
+    "bbox": [
+      521,
+      2032,
+      721,
+      2090
+    ],
+    "category": "Formula",
+    "text": "$$\n\\lim_{x \\to x_0^-} f(x) = -\\infty;\n$$"
+  },
+  {
+    "bbox": [
+      821,
+      2032,
+      1022,
+      2090
+    ],
+    "category": "Formula",
+    "text": "$$\n\\lim_{x \\to x_0^+} f(x) = -\\infty;\n$$"
+  },
+  {
+    "bbox": [
+      1120,
+      2032,
+      1318,
+      2090
+    ],
+    "category": "Formula",
+    "text": "$$\n\\lim_{x \\to x_0^-} f(x) = +\\infty.\n$$"
+  },
+  {
+    "bbox": [
+      1510,
+      2211,
+      1547,
+      2244
+    ],
+    "category": "Page-footer",
+    "text": "21"
+  }
+]

@@ -1,0 +1,172 @@
+[
+  {
+    "bbox": [
+      138,
+      176,
+      794,
+      226
+    ],
+    "category": "Text",
+    "text": "2.4. Cho bất phương trình $x + 2y \\geq -4$."
+  },
+  {
+    "bbox": [
+      138,
+      245,
+      1429,
+      296
+    ],
+    "category": "Text",
+    "text": "a) Biểu diễn miền nghiệm của bất phương trình đã cho trên mặt phẳng toạ độ."
+  },
+  {
+    "bbox": [
+      138,
+      307,
+      1404,
+      358
+    ],
+    "category": "Text",
+    "text": "b) Miền nghiệm có chứa bao nhiêu điểm $(x; y)$ với $x, y$ là các số nguyên âm?"
+  },
+  {
+    "bbox": [
+      138,
+      383,
+      1486,
+      576
+    ],
+    "category": "Text",
+    "text": "2.5. Một cửa hàng bán lẻ bán hai loại hạt cà phê. Loại thứ nhất giá 140 nghìn đồng/kg và loại thứ hai giá 180 nghìn đồng/kg. Cửa hàng trộn $x$ kg loại thứ nhất và $y$ kg loại thứ hai sao cho hạt cà phê đã trộn có giá không quá 170 nghìn đồng/kg."
+  },
+  {
+    "bbox": [
+      138,
+      586,
+      1318,
+      638
+    ],
+    "category": "Text",
+    "text": "a) Viết bất phương trình bậc nhất hai ẩn $x, y$ thoả mãn điều kiện đề bài."
+  },
+  {
+    "bbox": [
+      138,
+      648,
+      1486,
+      744
+    ],
+    "category": "Text",
+    "text": "b) Biểu diễn miền nghiệm của bất phương trình tìm được ở câu a trên mặt phẳng toạ độ."
+  },
+  {
+    "bbox": [
+      755,
+      856,
+      864,
+      906
+    ],
+    "category": "Section-header",
+    "text": "BÀI 4"
+  },
+  {
+    "bbox": [
+      242,
+      936,
+      1376,
+      1008
+    ],
+    "category": "Section-header",
+    "text": "HỆ BẤT PHƯƠNG TRÌNH BẬC NHẤT HAI ẤN"
+  },
+  {
+    "bbox": [
+      138,
+      1077,
+      569,
+      1124
+    ],
+    "category": "Section-header",
+    "text": "A – Kiến thức cần nhớ"
+  },
+  {
+    "bbox": [
+      138,
+      1155,
+      1486,
+      1251
+    ],
+    "category": "Text",
+    "text": "1. Hệ bất phương trình bậc nhất hai ẩn là một hệ gồm hai hay nhiều bất phương trình bậc nhất hai ẩn."
+  },
+  {
+    "bbox": [
+      138,
+      1272,
+      1071,
+      1322
+    ],
+    "category": "Text",
+    "text": "2. Miền nghiệm của hệ bất phương trình bậc nhất hai ẩn"
+  },
+  {
+    "bbox": [
+      138,
+      1334,
+      1486,
+      1527
+    ],
+    "category": "List-item",
+    "text": "- Trong mặt phẳng toạ độ, tập hợp các điểm có toạ độ là nghiệm của hệ bất phương trình bậc nhất hai ẩn là miền nghiệm của hệ bất phương trình đó. Như vậy miền nghiệm của hệ là giao các miền nghiệm của các bất phương trình trong hệ."
+  },
+  {
+    "bbox": [
+      138,
+      1538,
+      1486,
+      1758
+    ],
+    "category": "List-item",
+    "text": "- Cách xác định miền nghiệm của một hệ bất phương trình bậc nhất hai ẩn: Bước 1. Trên cùng một mặt phẳng toạ độ, ta xác định miền nghiệm của mỗi bất phương trình bậc nhất hai ẩn trong hệ và gạch bỏ miền còn lại. Bước 2. Miền còn lại không bị gạch là miền nghiệm của hệ bất phương trình đã cho."
+  },
+  {
+    "bbox": [
+      138,
+      1777,
+      1024,
+      1828
+    ],
+    "category": "Text",
+    "text": "3. Ứng dụng của hệ bất phương trình bậc nhất hai ẩn"
+  },
+  {
+    "bbox": [
+      138,
+      1838,
+      1486,
+      1996
+    ],
+    "category": "List-item",
+    "text": "- Giá trị lớn nhất (hay nhỏ nhất) của biểu thức $F(x; y) = ax + by$, với $(x; y)$ là toạ độ các điểm thuộc miền đa giác lồi $A_1A_2...A_n$, đạt được tại một trong các đỉnh của đa giác."
+  },
+  {
+    "bbox": [
+      138,
+      2007,
+      1486,
+      2105
+    ],
+    "category": "List-item",
+    "text": "- Cách tìm giá trị lớn nhất hay nhỏ nhất của biểu thức $F(x; y) = ax + by$ với $(x; y)$ thoả mãn một hệ bất phương trình bậc nhất hai ẩn:"
+  },
+  {
+    "bbox": [
+      1442,
+      2197,
+      1486,
+      2231
+    ],
+    "category": "Page-footer",
+    "text": "19"
+  }
+]

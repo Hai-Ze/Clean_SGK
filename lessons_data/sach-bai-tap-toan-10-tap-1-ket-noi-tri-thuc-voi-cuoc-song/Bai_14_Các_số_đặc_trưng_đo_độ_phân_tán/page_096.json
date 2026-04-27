@@ -1,0 +1,132 @@
+[
+  {
+    "bbox": [
+      139,
+      178,
+      1353,
+      226
+    ],
+    "category": "Text",
+    "text": "3.3. HD. Sử dụng hệ thức cơ bản, chú ý do $\\tan \\alpha > 0$ nên $\\alpha$ là góc nhọn."
+  },
+  {
+    "bbox": [
+      185,
+      239,
+      680,
+      295
+    ],
+    "category": "Text",
+    "text": "Đáp số: a) $G = \\sqrt{5}$; b) $H = 5$."
+  },
+  {
+    "bbox": [
+      139,
+      322,
+      1486,
+      437
+    ],
+    "category": "Text",
+    "text": "3.4. Do $\\tan \\alpha = \\sqrt{2} > 0$ nên $\\alpha$ là góc nhọn và $\\cos \\alpha > 0$. Chia cả tử và mẫu của $K$ cho $\\cos^3 \\alpha \\neq 0$, ta được"
+  },
+  {
+    "bbox": [
+      508,
+      465,
+      1111,
+      808
+    ],
+    "category": "Formula",
+    "text": "$$ \\begin{aligned} K &= \\frac{\\tan^3 \\alpha + \\tan \\alpha + 2\\tan^2 \\alpha - 4}{\\tan \\alpha \\cdot (1 + \\tan^2 \\alpha) - (1 + \\tan^2 \\alpha)} \\\\ &= \\frac{2\\sqrt{2} + \\sqrt{2} + 4 - 4}{\\sqrt{2} \\cdot 3 - 3} \\\\ &= \\frac{3\\sqrt{2}}{3(\\sqrt{2} - 1)} = \\sqrt{2}(\\sqrt{2} + 1). \\end{aligned} $$"
+  },
+  {
+    "bbox": [
+      139,
+      846,
+      1472,
+      906
+    ],
+    "category": "Text",
+    "text": "3.5. a) HD. Sử dụng hằng đẳng thức $(a + b)^2 = a^2 + b^2 + 2ab$ và hệ thức cơ bản."
+  },
+  {
+    "bbox": [
+      185,
+      932,
+      1486,
+      1043
+    ],
+    "category": "Text",
+    "text": "b) HD. Sử dụng hằng đẳng thức $(a + b)^3 = a^3 + b^3 + 3ab(a + b)$ và hệ thức cơ bản."
+  },
+  {
+    "bbox": [
+      185,
+      1066,
+      1105,
+      1120
+    ],
+    "category": "Text",
+    "text": "c) Sử dụng hệ thức cơ bản $\\sin^2 \\alpha + \\cos^2 \\alpha = 1$, ta được"
+  },
+  {
+    "bbox": [
+      339,
+      1141,
+      1278,
+      1428
+    ],
+    "category": "Formula",
+    "text": "$$ \\begin{aligned} & \\sqrt{\\sin^4 \\alpha + 6\\cos^2 \\alpha + 3} + \\sqrt{\\cos^4 \\alpha + 4\\sin^2 \\alpha} \\\\ &= \\sqrt{(1 - \\cos^2 \\alpha)^2 + 6\\cos^2 \\alpha + 3} + \\sqrt{(1 - \\sin^2 \\alpha)^2 + 4\\sin^2 \\alpha} \\\\ &= \\sqrt{4 + 4\\cos^2 \\alpha + \\cos^4 \\alpha} + \\sqrt{1 + 2\\sin^2 \\alpha + \\sin^4 \\alpha} \\\\ &= (2 + \\cos^2 \\alpha) + (1 + \\sin^2 \\alpha) = 4. \\end{aligned} $$"
+  },
+  {
+    "bbox": [
+      139,
+      1457,
+      1486,
+      1564
+    ],
+    "category": "Text",
+    "text": "3.6. a) Ngày 10/10 là ngày thứ 283 của năm không nhuận. Do đó, góc nghiêng của mặt Trời vào ngày này tại vĩ độ $\\phi = 20^\\circ$ bằng"
+  },
+  {
+    "bbox": [
+      358,
+      1587,
+      1258,
+      1827
+    ],
+    "category": "Formula",
+    "text": "$$ \\begin{aligned} \\alpha &= 90^\\circ - 20^\\circ - \\left| \\cos \\left( \\left( \\frac{2(283 + 10)}{365} - 1 \\right) \\cdot 180^\\circ \\right) \\right| \\cdot 23,5^\\circ \\\\ &= 70^\\circ - \\left| \\cos \\frac{221}{365} \\cdot 180^\\circ \\right| \\cdot 23,5^\\circ \\approx 62,35^\\circ. \\end{aligned} $$"
+  },
+  {
+    "bbox": [
+      185,
+      1846,
+      1486,
+      1943
+    ],
+    "category": "Text",
+    "text": "b) Chú ý. Vĩ độ của nơi có góc nghiêng mặt Trời $\\alpha$ vào ngày thứ $N$ trong năm bằng"
+  },
+  {
+    "bbox": [
+      411,
+      1958,
+      1205,
+      2081
+    ],
+    "category": "Formula",
+    "text": "$$ \\phi = 90^\\circ - \\alpha - \\left| \\cos \\left( \\frac{2(N + 10)}{365} - 1 \\right) \\cdot 180^\\circ \\right| \\cdot 23,5^\\circ. $$"
+  },
+  {
+    "bbox": [
+      1440,
+      2196,
+      1486,
+      2230
+    ],
+    "category": "Page-footer",
+    "text": "95"
+  }
+]

@@ -1,0 +1,122 @@
+[
+  {
+    "bbox": [
+      198,
+      144,
+      402,
+      183
+    ],
+    "category": "Section-header",
+    "text": "Em có biết?"
+  },
+  {
+    "bbox": [
+      242,
+      189,
+      1461,
+      502
+    ],
+    "category": "List-item",
+    "text": "* Dựa vào tính chất quang học của elip, người ta đã thiết kế các phòng thì thầm (whispering gallery), với mái vòm elip hoặc cácttức tường elip để hai người đứng ở hai tiêu điểm, dù không gần nhau, vẫn có thể thì thầm được với nhau. Chẳng hạn, trong phòng thì thầm hình elip tại Bảo tàng khoa học và công nghiệp Chicago, Hoa Kỳ, hai người đứng ở hai tiêu điểm của elip (trước các tấm kính elip) cách nhau khoảng 13 m vẫn có thể nói chuyện thì thầm với nhau, vì khi gặp tấm kính và cácttức tường, âm thanh đã phản xạ và hội tụ về vị trí nơi người nghe đứng."
+  },
+  {
+    "bbox": [
+      242,
+      526,
+      1461,
+      764
+    ],
+    "category": "List-item",
+    "text": "*Mac dù các hành tinh trong hệ mặt trời chuyển động theo các quỹ đạo elip (H.3.10a) nhận tâm mặt trời là một tiêu điểm, nhưng với các tâm sai rất nhỏ, nên các quỹ đạo này rất gần với đường tròn. Tâm sai của quỹ đạo tám hành tinh quen thuộc trong hệ mặt trời như sau: Kim tinh: $e \\approx 0,007$; Mộc tinh: $e \\approx 0,049$; Thuỷ tinh: $e \\approx 0,205$; Thổ tinh: $e \\approx 0,055$; Hoả tinh: $e \\approx 0,094$; Trái Đất: $e \\approx 0,017$; Hải Vương tinh: $e \\approx 0,011$; Thên Vương tinh: $e \\approx 0,046$ (Theo: nssdc.gsfc.nasa.gov)."
+  },
+  {
+    "bbox": [
+      226,
+      788,
+      929,
+      1130
+    ],
+    "category": "Picture",
+    "text": ""
+  },
+  {
+    "bbox": [
+      502,
+      1151,
+      652,
+      1182
+    ],
+    "category": "Caption",
+    "text": "Hình 3.10a"
+  },
+  {
+    "bbox": [
+      949,
+      788,
+      1398,
+      1130
+    ],
+    "category": "Picture",
+    "text": ""
+  },
+  {
+    "bbox": [
+      1100,
+      1151,
+      1249,
+      1182
+    ],
+    "category": "Caption",
+    "text": "Hình 3.10b"
+  },
+  {
+    "bbox": [
+      242,
+      1202,
+      1461,
+      1317
+    ],
+    "category": "List-item",
+    "text": "* Ngoài định luật về quỹ đạo elip của các hành tinh trong hệ mặt trời, Kepler còn có các định luật nổi tiếng và quan trọng sau đây về chuyển động của các hành tinh:"
+  },
+  {
+    "bbox": [
+      284,
+      1325,
+      1461,
+      1446
+    ],
+    "category": "List-item",
+    "text": "- Trong quá trình chuyển động quanh mặt trời, bán kính qua tiêu của hành tinh ứng với tiêu điểm tại tâm mặt trời quét nên những hình có diện tích bằng nhau trong những khoảng thời gian bằng nhau (H.3.10b)."
+  },
+  {
+    "bbox": [
+      284,
+      1448,
+      1461,
+      1531
+    ],
+    "category": "List-item",
+    "text": "- Bình phương chu kỉ quỹ đạo (thời gian đi hết một vòng quỹ đạo) của một hành tinh tỉ lệ với lập phương half độ dài trục lớn của elip quỹ đạo."
+  },
+  {
+    "bbox": [
+      284,
+      1533,
+      1461,
+      1654
+    ],
+    "category": "Text",
+    "text": "Sau Kepler khoảng tám thập kỉ, Newton đã chỉ ra rằng, các định luật về chuyển động và định luật vạn vật hấp dẫn của ông kéo theo ba định luật nói trên của Kepler."
+  },
+  {
+    "bbox": [
+      94,
+      2187,
+      135,
+      2220
+    ],
+    "category": "Page-footer",
+    "text": "46"
+  }
+]

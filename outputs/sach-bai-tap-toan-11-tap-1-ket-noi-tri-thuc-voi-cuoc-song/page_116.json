@@ -1,0 +1,152 @@
+[
+  {
+    "bbox": [
+      357,
+      145,
+      953,
+      214
+    ],
+    "category": "Formula",
+    "text": "$$\n\\Leftrightarrow 3x = \\frac{\\pi}{2} - x + k\\pi \\Leftrightarrow x = \\frac{\\pi}{8} + k\\frac{\\pi}{4} \\ (k \\in \\mathbb{Z}).\n$$"
+  },
+  {
+    "bbox": [
+      143,
+      242,
+      700,
+      309
+    ],
+    "category": "Text",
+    "text": "Ta thấy $x = \\frac{\\pi}{8} + k\\frac{\\pi}{4}$ thoả mãn điều kiện."
+  },
+  {
+    "bbox": [
+      143,
+      338,
+      878,
+      406
+    ],
+    "category": "Text",
+    "text": "Vậy nghiệm của phương trình là $x = \\frac{\\pi}{8} + k\\frac{\\pi}{4} \\ (k \\in \\mathbb{Z})$."
+  },
+  {
+    "bbox": [
+      105,
+      440,
+      913,
+      521
+    ],
+    "category": "Formula",
+    "text": "$$\n1.63. \\text{ a) Ta có } \\sin 5x + \\cos 5x = -1 \\Leftrightarrow \\sqrt{2} \\sin \\left( 5x + \\frac{\\pi}{4} \\right) = -1\n$$"
+  },
+  {
+    "bbox": [
+      208,
+      543,
+      891,
+      703
+    ],
+    "category": "Formula",
+    "text": "$$\n\\Leftrightarrow \\sin \\left( 5x + \\frac{\\pi}{4} \\right) = -\\frac{1}{\\sqrt{2}} \\Leftrightarrow \\begin{cases} 5x + \\frac{\\pi}{4} = -\\frac{\\pi}{4} + k2\\pi \\\\ 5x + \\frac{\\pi}{4} = \\pi + \\frac{\\pi}{4} + k2\\pi. \\end{cases}\n$$"
+  },
+  {
+    "bbox": [
+      143,
+      728,
+      706,
+      889
+    ],
+    "category": "Formula",
+    "text": "$$\n\\text{Từ đó ta được } \\begin{cases} x = -\\frac{\\pi}{10} + k\\frac{2\\pi}{5} \\\\ x = \\frac{\\pi}{5} + k\\frac{2\\pi}{5} \\end{cases} \\ (k \\in \\mathbb{Z}).\n$$"
+  },
+  {
+    "bbox": [
+      143,
+      913,
+      1079,
+      987
+    ],
+    "category": "Formula",
+    "text": "$$\n\\text{b) Ta có } \\cos 3x - \\cos 5x = \\sin x \\Leftrightarrow -2\\sin \\frac{3x+5x}{2} \\sin \\frac{3x-5x}{2} = \\sin x\n$$"
+  },
+  {
+    "bbox": [
+      215,
+      1008,
+      744,
+      1132
+    ],
+    "category": "Formula",
+    "text": "$$\n\\Leftrightarrow 2\\sin 4x \\sin x = \\sin x \\Leftrightarrow \\begin{cases} \\sin x = 0 \\\\ \\sin 4x = \\frac{1}{2}. \\end{cases}\n$$"
+  },
+  {
+    "bbox": [
+      143,
+      1153,
+      692,
+      1189
+    ],
+    "category": "Formula",
+    "text": "$$\n- \\text{Với } \\sin x = 0 \\text{ ta được } x = k\\pi \\ (k \\in \\mathbb{Z}).\n$$"
+  },
+  {
+    "bbox": [
+      143,
+      1213,
+      1006,
+      1375
+    ],
+    "category": "Formula",
+    "text": "$$\n- \\text{Với } \\sin 4x = \\frac{1}{2} \\Leftrightarrow \\begin{cases} 4x = \\frac{\\pi}{6} + k2\\pi \\\\ 4x = \\frac{5\\pi}{6} + k2\\pi \\end{cases} \\Leftrightarrow \\begin{cases} x = \\frac{\\pi}{24} + k\\frac{\\pi}{2} \\\\ x = \\frac{5\\pi}{24} + k\\frac{\\pi}{2} \\end{cases} \\ (k \\in \\mathbb{Z}).\n$$"
+  },
+  {
+    "bbox": [
+      143,
+      1397,
+      259,
+      1432
+    ],
+    "category": "Text",
+    "text": "c) Ta có"
+  },
+  {
+    "bbox": [
+      156,
+      1454,
+      845,
+      1508
+    ],
+    "category": "Formula",
+    "text": "$$\n2\\cos^2 x + \\cos 2x = 2 \\Leftrightarrow (2\\cos^2 x - 1) + \\cos 2x = 1\n$$"
+  },
+  {
+    "bbox": [
+      208,
+      1539,
+      927,
+      1608
+    ],
+    "category": "Formula",
+    "text": "$$\n\\Leftrightarrow 2\\cos 2x = 1 \\Leftrightarrow \\cos 2x = \\cos \\frac{\\pi}{3} \\Leftrightarrow 2x = \\pm \\frac{\\pi}{3} + k2\\pi.\n$$"
+  },
+  {
+    "bbox": [
+      143,
+      1636,
+      652,
+      1703
+    ],
+    "category": "Formula",
+    "text": "$$\n\\text{Từ đó ta được } x = \\pm \\frac{\\pi}{6} + k\\pi \\ (k \\in \\mathbb{Z}).\n$$"
+  },
+  {
+    "bbox": [
+      1193,
+      1823,
+      1241,
+      1850
+    ],
+    "category": "Page-footer",
+    "text": "115"
+  }
+]

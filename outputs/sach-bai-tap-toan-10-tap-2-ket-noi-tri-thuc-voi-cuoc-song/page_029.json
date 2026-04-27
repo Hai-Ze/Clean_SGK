@@ -1,0 +1,162 @@
+[
+  {
+    "bbox": [
+      415,
+      188,
+      1232,
+      428
+    ],
+    "category": "Page-header",
+    "text": "CHƯƠNG VII\nPHƯƠNG PHÁP TOẠ ĐỘ\nTRONG MẠT PHỂNG"
+  },
+  {
+    "bbox": [
+      756,
+      493,
+      892,
+      544
+    ],
+    "category": "Page-header",
+    "text": "BÀI 19"
+  },
+  {
+    "bbox": [
+      399,
+      591,
+      1245,
+      658
+    ],
+    "category": "Section-header",
+    "text": "PHƯƠNG TRÌNH ĐƯỜNG THỂNG"
+  },
+  {
+    "bbox": [
+      164,
+      735,
+      587,
+      779
+    ],
+    "category": "Section-header",
+    "text": "A – Kiến thức cần nhớ"
+  },
+  {
+    "bbox": [
+      164,
+      806,
+      1486,
+      908
+    ],
+    "category": "List-item",
+    "text": "- Vecto $\\vec{n}$ khác $\\vec{0}$ được gọi là vecto pháp tuyến của đường thẳng $\\Delta$ nếu giá của nó vuông góc với $\\Delta$."
+  },
+  {
+    "bbox": [
+      164,
+      919,
+      1488,
+      1015
+    ],
+    "category": "List-item",
+    "text": "- Trong mặt phẳng toạ độ, mọi đường thẳng đều có phương trình tổng quát dạng $ax + by + c = 0$, với $a$ và $b$ không đồng thời bằng 0."
+  },
+  {
+    "bbox": [
+      164,
+      1038,
+      1486,
+      1153
+    ],
+    "category": "List-item",
+    "text": "- Phương trình đường thẳng đi qua $M(x_0; y_0)$ và nhận vecto $\\vec{n}(a; b)$ là vecto pháp tuyến có dạng $a(x - x_0) + b(y - y_0) = 0$ hay $ax + by - ax_0 - by_0 = 0$."
+  },
+  {
+    "bbox": [
+      164,
+      1175,
+      1486,
+      1288
+    ],
+    "category": "List-item",
+    "text": "- Mỗi phương trình dạng $ax + by + c = 0$ ($a$ và $b$ không đồng thời bằng 0) đều là phương trình tổng quát của một đường thẳng, nhận $\\vec{n}(a; b)$ là vecto pháp tuyến."
+  },
+  {
+    "bbox": [
+      164,
+      1315,
+      1486,
+      1418
+    ],
+    "category": "List-item",
+    "text": "- Vecto $\\vec{u}$ khác $\\vec{0}$ được gọi là vecto chỉ phương của đường thẳng $\\Delta$ nếu giá của nó song song hoặc trùng với $\\Delta$."
+  },
+  {
+    "bbox": [
+      164,
+      1433,
+      1486,
+      1545
+    ],
+    "category": "List-item",
+    "text": "- Nếu $\\vec{n}(a; b)$ là một vecto pháp tuyến của $\\Delta$ thì $\\vec{u}(-b; a)$ và $\\vec{v}(b; -a)$ là các vecto chỉ phương của $\\Delta$."
+  },
+  {
+    "bbox": [
+      164,
+      1564,
+      1486,
+      1683
+    ],
+    "category": "List-item",
+    "text": "- Nếu $\\vec{u}(a; b)$ là một vecto chỉ phương của $\\Delta$ thì $\\vec{n}_1(-b; a)$ và $\\vec{n}_2(b; -a)$ là các vecto pháp tuyến của $\\Delta$."
+  },
+  {
+    "bbox": [
+      164,
+      1700,
+      1486,
+      1754
+    ],
+    "category": "List-item",
+    "text": "- Đường thẳng $\\Delta$ đi qua điểm $M(x_0; y_0)$ và nhận $\\vec{u}(a; b)$ là vecto chỉ phương."
+  },
+  {
+    "bbox": [
+      212,
+      1766,
+      1248,
+      1874
+    ],
+    "category": "Text",
+    "text": "Khi đó phương trình tham số của đường thẳng $\\Delta$ là $\\begin{cases} x = x_0 + at \\\\ y = y_0 + bt. \\end{cases}$"
+  },
+  {
+    "bbox": [
+      164,
+      1931,
+      338,
+      1980
+    ],
+    "category": "Section-header",
+    "text": "B – Ví dụ"
+  },
+  {
+    "bbox": [
+      164,
+      2011,
+      1433,
+      2063
+    ],
+    "category": "Text",
+    "text": "Ví dụ 1. Trong mặt phẳng $Oxy$, cho điểm $M(-1; 2)$ và hai vecto $\\vec{n}(3; -2)$, $\\vec{u}(2; 1)$."
+  },
+  {
+    "bbox": [
+      164,
+      2159,
+      205,
+      2192
+    ],
+    "category": "Page-footer",
+    "text": "28"
+  }
+]

@@ -1,0 +1,270 @@
+[
+  {
+    "bbox": [
+      182,
+      204,
+      1462,
+      286
+    ],
+    "category": "List-item",
+    "text": "b) Hãy tính một vài số đo độ phân tán để so sánh sự biến động của thời gian sử dụng mạng xã hội trên hai nhóm học sinh."
+  },
+  {
+    "bbox": [
+      303,
+      310,
+      1381,
+      482
+    ],
+    "category": "Table",
+    "text": "<table><thead><tr><th></th><th>Khoảng biến thiên</th><th>Khoảng tức phân vị</th><th>Độ lệch chuẩn</th></tr></thead><tbody><tr><td>Nữ</td><td></td><td></td><td></td></tr><tr><td>Nam</td><td></td><td></td><td></td></tr></tbody></table>"
+  },
+  {
+    "bbox": [
+      766,
+      510,
+      885,
+      545
+    ],
+    "category": "Caption",
+    "text": "Bảng T.4"
+  },
+  {
+    "bbox": [
+      182,
+      628,
+      750,
+      681
+    ],
+    "category": "Section-header",
+    "text": "### 3. GÓC CÔNG NGHỆ THÔNG TIN"
+  },
+  {
+    "bbox": [
+      182,
+      713,
+      1466,
+      798
+    ],
+    "category": "Text",
+    "text": "Ta có thể dùng máy tính cầm tay hoặc phần mềm bảng tính để tính các số đặc trưng của mẫu số liệu."
+  },
+  {
+    "bbox": [
+      182,
+      817,
+      579,
+      860
+    ],
+    "category": "Section-header",
+    "text": "#### Sử dụng máy tính cầm tay"
+  },
+  {
+    "bbox": [
+      182,
+      876,
+      1286,
+      918
+    ],
+    "category": "Text",
+    "text": "Giả sử khảo sát được thời gian sử dụng mạng xã hội của một số bạn như sau:"
+  },
+  {
+    "bbox": [
+      349,
+      940,
+      1298,
+      975
+    ],
+    "category": "Text",
+    "text": "60 90 120 60 15 50 80 30 120 90."
+  },
+  {
+    "bbox": [
+      182,
+      996,
+      1248,
+      1039
+    ],
+    "category": "Text",
+    "text": "Sử dụng máy tính cầm tay để tính những số đặc trưng của mẫu số liệu trên:"
+  },
+  {
+    "bbox": [
+      182,
+      1056,
+      522,
+      1098
+    ],
+    "category": "List-item",
+    "text": "① Vào chế độ thống kê:"
+  },
+  {
+    "bbox": [
+      228,
+      1121,
+      373,
+      1155
+    ],
+    "category": "Text",
+    "text": "MODE 3 1"
+  },
+  {
+    "bbox": [
+      182,
+      1175,
+      534,
+      1217
+    ],
+    "category": "List-item",
+    "text": "② Nhập số liệu vào máy:"
+  },
+  {
+    "bbox": [
+      228,
+      1238,
+      1109,
+      1274
+    ],
+    "category": "Text",
+    "text": "6 0 = 9 0 = 1 2 0 = 6 0 = 1 5 = 5 0 ="
+  },
+  {
+    "bbox": [
+      228,
+      1297,
+      828,
+      1333
+    ],
+    "category": "Text",
+    "text": "8 0 = 3 0 = 1 2 0 = 9 0 ="
+  },
+  {
+    "bbox": [
+      182,
+      1353,
+      486,
+      1395
+    ],
+    "category": "List-item",
+    "text": "③ Tính số trung bình:"
+  },
+  {
+    "bbox": [
+      228,
+      1417,
+      517,
+      1453
+    ],
+    "category": "Text",
+    "text": "AC SHIFT 1 4 2 ="
+  },
+  {
+    "bbox": [
+      182,
+      1472,
+      718,
+      1514
+    ],
+    "category": "Text",
+    "text": "Ta được kết quả số trung bình là 71,5."
+  },
+  {
+    "bbox": [
+      182,
+      1533,
+      499,
+      1573
+    ],
+    "category": "List-item",
+    "text": "④ Tính độ lệch chuẩn:"
+  },
+  {
+    "bbox": [
+      228,
+      1596,
+      517,
+      1632
+    ],
+    "category": "Text",
+    "text": "AC SHIFT 1 4 3 ="
+  },
+  {
+    "bbox": [
+      182,
+      1651,
+      906,
+      1693
+    ],
+    "category": "Text",
+    "text": "Ta được kết quả độ lệch chuẩn là $s = 33,32041416$."
+  },
+  {
+    "bbox": [
+      182,
+      1712,
+      544,
+      1754
+    ],
+    "category": "Text",
+    "text": "Chú ý. Để tính đại lượng:"
+  },
+  {
+    "bbox": [
+      261,
+      1804,
+      815,
+      1902
+    ],
+    "category": "Formula",
+    "text": "$$\n\\hat{s} = \\sqrt{\\frac{(x_1 - \\bar{x})^2 + (x_2 - \\bar{x})^2 + \\dots + (x_n - \\bar{x})^2}{n - 1}}\n$$"
+  },
+  {
+    "bbox": [
+      182,
+      1924,
+      555,
+      1964
+    ],
+    "category": "Text",
+    "text": "ta ấn AC SHIFT 1 4 4 ="
+  },
+  {
+    "bbox": [
+      182,
+      2018,
+      581,
+      2062
+    ],
+    "category": "Text",
+    "text": "Kết quả là $\\hat{s} = 35,12280045$."
+  },
+  {
+    "bbox": [
+      1002,
+      1363,
+      1462,
+      1552
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      1002,
+      1635,
+      1462,
+      1850
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      129,
+      2154,
+      168,
+      2185
+    ],
+    "category": "Page-footer",
+    "text": "98"
+  }
+]

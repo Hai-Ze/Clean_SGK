@@ -1,0 +1,222 @@
+[
+  {
+    "bbox": [
+      117,
+      153,
+      298,
+      193
+    ],
+    "category": "Section-header",
+    "text": "## B - Tự luận"
+  },
+  {
+    "bbox": [
+      117,
+      207,
+      1230,
+      287
+    ],
+    "category": "List-item",
+    "text": "7.51. Cho hình chóp $S.ABCD$ có đáy $ABCD$ là hình vuông cạnh $a$, tam giác $SAB$ đều và $SC = a\\sqrt{2}$. Gọi $H$ là trung điểm của cạnh $AB$."
+  },
+  {
+    "bbox": [
+      155,
+      295,
+      635,
+      335
+    ],
+    "category": "List-item",
+    "text": "a) Chứng minh rằng $SH \\perp (ABCD)$."
+  },
+  {
+    "bbox": [
+      155,
+      339,
+      731,
+      378
+    ],
+    "category": "List-item",
+    "text": "b) Tính theo $a$ thể tích khối chóp $S.ABCD$."
+  },
+  {
+    "bbox": [
+      155,
+      383,
+      985,
+      424
+    ],
+    "category": "List-item",
+    "text": "c) Tính theo $a$ khoảng cách từ điểm $A$ đến mặt phẳng $(SBD)$."
+  },
+  {
+    "bbox": [
+      117,
+      435,
+      1230,
+      516
+    ],
+    "category": "List-item",
+    "text": "7.52. Cho hình chóp $S.ABCD$ có $SA \\perp (ABCD)$, biết $ABCD$ là hình vuông cạnh bằng $a$ và $SA = a\\sqrt{2}$."
+  },
+  {
+    "bbox": [
+      155,
+      523,
+      911,
+      564
+    ],
+    "category": "List-item",
+    "text": "a) Chứng minh rằng $(SAC) \\perp (SBD)$ và $(SAD) \\perp (SCD)$."
+  },
+  {
+    "bbox": [
+      155,
+      572,
+      1230,
+      649
+    ],
+    "category": "List-item",
+    "text": "b) Gọi $BE, DF$ là hai đường cao của tam giác $SBD$. Chứng minh rằng $(ACF) \\perp (SBC)$ và $(AEF) \\perp (SAC)$."
+  },
+  {
+    "bbox": [
+      155,
+      656,
+      985,
+      696
+    ],
+    "category": "List-item",
+    "text": "c) Tính theo $a$ khoảng cách giữa hai đường thẳng $BD$ và $SC$."
+  },
+  {
+    "bbox": [
+      117,
+      702,
+      1230,
+      862
+    ],
+    "category": "List-item",
+    "text": "7.53. Cho hình chóp tư giác đều $S.ABCD$ có đáy $ABCD$ là hình vuông cạnh bằng $a$, cạnh bên $SA = \\frac{a\\sqrt{5}}{2}$. Gọi $SM, SN$ lần lượt là đường cao của tam giác $SAD$ và tam giác $SBC$."
+  },
+  {
+    "bbox": [
+      155,
+      869,
+      683,
+      909
+    ],
+    "category": "List-item",
+    "text": "a) Chứng minh rằng $(SMN) \\perp (ABCD)$."
+  },
+  {
+    "bbox": [
+      155,
+      914,
+      723,
+      954
+    ],
+    "category": "List-item",
+    "text": "b) Tính số đo của góc nhị diện $[S, AD, B]$."
+  },
+  {
+    "bbox": [
+      155,
+      959,
+      727,
+      998
+    ],
+    "category": "List-item",
+    "text": "c) Tính theo $a$ thể tích khối chóp $S.ABCD$."
+  },
+  {
+    "bbox": [
+      117,
+      1010,
+      1230,
+      1095
+    ],
+    "category": "List-item",
+    "text": "7.54. Cho hình lăng trụ đứng $ABC.A'B'C'$ có $\\widehat{BAC} = 60^\\circ$, $AB = 2a$, $AC = 3a$ và số đo của góc nhị diện $[A', BC, A]$ bằng $45^\\circ$."
+  },
+  {
+    "bbox": [
+      155,
+      1102,
+      995,
+      1143
+    ],
+    "category": "List-item",
+    "text": "a) Tính theo $a$ khoảng cách từ điểm $A$ đến mặt phẳng $(A'BC)$."
+  },
+  {
+    "bbox": [
+      155,
+      1151,
+      811,
+      1191
+    ],
+    "category": "List-item",
+    "text": "b) Tính theo $a$ thể tích khối lăng trụ $ABC.A'B'C'$."
+  },
+  {
+    "bbox": [
+      117,
+      1198,
+      1230,
+      1273
+    ],
+    "category": "List-item",
+    "text": "7.55. Cho hình lập phương $ABCD.A'B'C'D'$ có cạnh bằng $a$. Gọi $M, N$ lần lượt là trung điểm của các cạnh $AB, AD$."
+  },
+  {
+    "bbox": [
+      155,
+      1280,
+      828,
+      1320
+    ],
+    "category": "List-item",
+    "text": "a) Tính theo $a$ thể tích khối chóp cụt $AMN.A'B'D'$."
+  },
+  {
+    "bbox": [
+      155,
+      1327,
+      1000,
+      1367
+    ],
+    "category": "List-item",
+    "text": "b) Tính theo $a$ khoảng cách giữa hai đường thẳng $MN$ và $A'B$."
+  },
+  {
+    "bbox": [
+      117,
+      1376,
+      1230,
+      1746
+    ],
+    "category": "List-item",
+    "text": "7.56. Một bể chứa nước hình chữ nhật $ABCD.A'B'C'D'$ được đặt trên một mái nhà nghiêng so với mặt đất nằm ngang góc $10^\\circ$, $AB = 1$ m, $AD = 1,5$ m, $AA' = 1$ m. Đáy bể là hình chữ nhật $ABCD$. Các điểm $A, B$ cùng ở độ cao $5$ m (so với mặt đất), các điểm $C, D$ ở độ cao lớn hơn so với độ cao của các điểm $A, B$. Khi nước trong bể phẳng lăng người ta đo được khoảng cách giữa đường mép nước ở mặt phẳng $(ABB'A')$ và mặt đáy của bể là $80$ cm. Tính thể tích của phần nước trong bể."
+  },
+  {
+    "bbox": [
+      800,
+      1462,
+      1212,
+      1776
+    ],
+    "category": "Picture",
+    "text": ""
+  },
+  {
+    "bbox": [
+      1196,
+      1804,
+      1230,
+      1831
+    ],
+    "category": "Page-footer",
+    "text": "43"
+  }
+]

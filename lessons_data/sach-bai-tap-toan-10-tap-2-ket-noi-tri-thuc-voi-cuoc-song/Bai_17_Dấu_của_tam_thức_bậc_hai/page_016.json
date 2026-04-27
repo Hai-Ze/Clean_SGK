@@ -1,0 +1,152 @@
+[
+  {
+    "bbox": [
+      136,
+      174,
+      1455,
+      316
+    ],
+    "category": "List-item",
+    "text": "6.18. Một quả bóng được ném lên trên theo phương thẳng đứng từ mặt đất với vận tốc ban đâu 14,7 m/s. Khi bỏ qua sức cản của không khí, độ cao của quả bóng so với mặt đất (tính bằng mét) có thể mô tả bởi phương trình"
+  },
+  {
+    "bbox": [
+      649,
+      330,
+      984,
+      381
+    ],
+    "category": "Formula",
+    "text": "$$ h(t) = -4,9t^2 + 14,7t. $$"
+  },
+  {
+    "bbox": [
+      183,
+      399,
+      1237,
+      448
+    ],
+    "category": "List-item",
+    "text": "a) Sau khi ném bao nhiêu giây thì quả bóng đạt độ cao lớn nhất?"
+  },
+  {
+    "bbox": [
+      183,
+      458,
+      797,
+      507
+    ],
+    "category": "List-item",
+    "text": "b) Tìm độ cao lớn nhất của quả bóng."
+  },
+  {
+    "bbox": [
+      183,
+      517,
+      1125,
+      566
+    ],
+    "category": "List-item",
+    "text": "c) Sau khi ném bao nhiêu giây thì quả bóng rơi chạm đất?"
+  },
+  {
+    "bbox": [
+      136,
+      588,
+      1455,
+      683
+    ],
+    "category": "List-item",
+    "text": "6.19. Một hòn đá được ném lên trên theo phương thẳng đứng. Khi bỏ qua sức cản không khí, chuyển động của hòn đá tuân theo phương trình sau:"
+  },
+  {
+    "bbox": [
+      661,
+      699,
+      973,
+      748
+    ],
+    "category": "Formula",
+    "text": "$$ y = -4,9t^2 + mt + n, $$"
+  },
+  {
+    "bbox": [
+      183,
+      764,
+      1455,
+      914
+    ],
+    "category": "Text",
+    "text": "với $m, n$ là các hằng số. Ở đây $t = 0$ là thời điểm hòn đá được ném lên, $y(t)$ là độ cao của hòn đá tại thời điểm $t$ (giây) sau khi ném và $y = 0$ ứng với bóng chạm đất."
+  },
+  {
+    "bbox": [
+      183,
+      926,
+      1455,
+      1020
+    ],
+    "category": "List-item",
+    "text": "a) Tìm phương trình chuyển động của hòn đá, biết rằng điểm ném cách mặt đất 1,5 m và thời gian để hòn đá đạt độ cao lớn nhất là 1,2 giây sau khi ném."
+  },
+  {
+    "bbox": [
+      183,
+      1030,
+      1147,
+      1078
+    ],
+    "category": "List-item",
+    "text": "b) Tìm độ cao của hòn đá sau 2 giây kể từ khi bắt đâu ném."
+  },
+  {
+    "bbox": [
+      183,
+      1088,
+      1455,
+      1182
+    ],
+    "category": "List-item",
+    "text": "c) Sau bao lâu kể từ khi ném, hòn đá rơi xuống mặt đất (Kết quả làm tròn đến chữ số thập phân thứ hai)?"
+  },
+  {
+    "bbox": [
+      136,
+      1204,
+      1455,
+      1391
+    ],
+    "category": "List-item",
+    "text": "6.20. Một rạp chiếu phim có sức chứa 1 000 người. Với giá vé là 40 000 đồng, trung bình sẽ có khoảng 300 người đến rạp xem phim mỗi ngày. Để tăng số lượng vé bán ra, rạp chiếu phim đã khảo sát thị trường và thấy rằng nếu giá vé cứ giảm 10 000 đồng thì sẽ có thêm 100 người đến rạp mỗi ngày."
+  },
+  {
+    "bbox": [
+      183,
+      1399,
+      1455,
+      1503
+    ],
+    "category": "List-item",
+    "text": "a) Tìm công thức của hàm số $R(x)$ mô tả doanh thu từ tiền bán vé mỗi ngày của rạp chiếu phim khi giá vé là $x$ nghìn đồng."
+  },
+  {
+    "bbox": [
+      183,
+      1513,
+      1419,
+      1562
+    ],
+    "category": "List-item",
+    "text": "b) Tìm mức giá vé để doanh thu từ tiền bán vé mỗi ngày của rạp là lớn nhất."
+  },
+  {
+    "bbox": [
+      1415,
+      2158,
+      1455,
+      2193
+    ],
+    "category": "Page-footer",
+    "text": "15"
+  }
+]

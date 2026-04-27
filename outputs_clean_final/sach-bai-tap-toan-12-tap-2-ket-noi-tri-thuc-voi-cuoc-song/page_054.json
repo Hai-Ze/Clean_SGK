@@ -1,0 +1,72 @@
+[
+  {
+    "bbox": [
+      196,
+      115,
+      1556,
+      228
+    ],
+    "category": "List-item",
+    "text": "a) Chọn ngẫu nhiên một.cấp trẻ sinh. Tính xác suất để.cấp trẻ sinh được chọn là .cấp song sinh cùng trứng."
+  },
+  {
+    "bbox": [
+      196,
+      241,
+      1556,
+      358
+    ],
+    "category": "List-item",
+    "text": "b) Chọn ngẫu nhiên một.cấp sinh ta được một.cấp sinh có cùng giới tính. Tính xác suất để.cấp sinh này .cấp song sinh cùng trứng."
+  },
+  {
+    "bbox": [
+      126,
+      365,
+      1556,
+      478
+    ],
+    "category": "List-item",
+    "text": "45. Thống kê cho thấy tỉ lệ người mắc bệnh X trong dân cư là 20%. bệnh X có liên quan tới triệu chứng S."
+  },
+  {
+    "bbox": [
+      200,
+      495,
+      1556,
+      719
+    ],
+    "category": "List-item",
+    "text": "a) Theo bác sĩ M nếu một người mắc bệnh X thì khả năng người đó có triệu chứng S là 90% và nếu người đó không mắc bệnh X thì chỉ có 15% khả năng người đó có triệu chứng S mà thôi. vậy theo bác sĩ M, nếu một người có triệu chứng S thì xác suất để người đó mắc bệnh X là bao nhiêu?"
+  },
+  {
+    "bbox": [
+      200,
+      733,
+      1556,
+      952
+    ],
+    "category": "List-item",
+    "text": "b) Theo bác sĩ N nếu một người mắc bệnh X thì 95% khả năng người đó có triệu chứng S và nếu người đó không mắc bệnh X thì chỉ có 10% khả năng người đó có triệu chứng S mà thôi. vậy theo bác sĩ N, nếu một người có triệu chứng S thì xác suất để người đó mắc bệnh X là bao nhiêu?"
+  },
+  {
+    "bbox": [
+      200,
+      968,
+      1556,
+      1184
+    ],
+    "category": "List-item",
+    "text": "c) Theo bác sĩ P nếu một người mắc bệnh X thì 99% khả năng người đó có triệu chứng S. còn nếu người đó không mắc bệnh X thì chỉ có 1% khả năng người đó có triệu chứng S mà thôi. vậy theo bác sĩ P, nếu một người có triệu chứng S thì xác suất để người đó mắc bệnh X là bao nhiêu?"
+  },
+  {
+    "bbox": [
+      124,
+      2230,
+      169,
+      2265
+    ],
+    "category": "Page-footer",
+    "text": "56"
+  }
+]

@@ -1,0 +1,82 @@
+[
+  {
+    "bbox": [
+      438,
+      135,
+      944,
+      618
+    ],
+    "category": "Picture",
+    "text": ""
+  },
+  {
+    "bbox": [
+      141,
+      626,
+      1092,
+      714
+    ],
+    "category": "Text",
+    "text": "Vậy $\\sin \\frac{31\\pi}{6} = -\\frac{1}{2}$; $\\cos \\frac{31\\pi}{6} = -\\frac{\\sqrt{3}}{2}$; $\\tan \\frac{31\\pi}{6} = \\frac{1}{\\sqrt{3}}$ và $\\cot \\frac{31\\pi}{6} = \\sqrt{3}$."
+  },
+  {
+    "bbox": [
+      141,
+      736,
+      1241,
+      887
+    ],
+    "category": "Text",
+    "text": "c) Ta có $-1\\,380^\\circ = -4 \\cdot 360^\\circ + 60^\\circ$. Góc $-1\\,380^\\circ$ được biểu diễn bởi điểm $M\\left(\\frac{1}{2}; \\frac{\\sqrt{3}}{2}\\right)$ trên đường tròn lượng giác (hình dưới)."
+  },
+  {
+    "bbox": [
+      441,
+      905,
+      941,
+      1387
+    ],
+    "category": "Picture",
+    "text": ""
+  },
+  {
+    "bbox": [
+      141,
+      1396,
+      762,
+      1481
+    ],
+    "category": "Text",
+    "text": "Vậy $\\sin(-1\\,380^\\circ) = \\frac{\\sqrt{3}}{2}$; $\\cos(-1\\,380^\\circ) = \\frac{1}{2}$;"
+  },
+  {
+    "bbox": [
+      208,
+      1498,
+      803,
+      1576
+    ],
+    "category": "Text",
+    "text": "$\\tan(-1\\,380^\\circ) = \\sqrt{3}$ và $\\cot(-1\\,380^\\circ) = \\frac{1}{\\sqrt{3}}$."
+  },
+  {
+    "bbox": [
+      105,
+      1607,
+      1236,
+      1721
+    ],
+    "category": "List-item",
+    "text": "1.52. a) Trong 15 phút thì mũi kim phút vạch nên một cung tròn có độ dài bằng $\\frac{1}{4}$ độ dài đường tròn, do đó độ dài của cung này bằng"
+  },
+  {
+    "bbox": [
+      1193,
+      1823,
+      1241,
+      1850
+    ],
+    "category": "Page-footer",
+    "text": "107"
+  }
+]

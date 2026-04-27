@@ -1,0 +1,372 @@
+[
+  {
+    "bbox": [
+      150,
+      158,
+      218,
+      192
+    ],
+    "category": "Section-header",
+    "text": "Giải"
+  },
+  {
+    "bbox": [
+      150,
+      198,
+      985,
+      281
+    ],
+    "category": "Text",
+    "text": "Dãy số $(u_n)$ bị chặn trên, vì $u_n = \\frac{n-1}{n} = 1 - \\frac{1}{n} < 1, \\forall n \\in \\mathbb{N}^*$."
+  },
+  {
+    "bbox": [
+      150,
+      295,
+      985,
+      377
+    ],
+    "category": "Text",
+    "text": "Dãy số $(u_n)$ cũng bị chặn dưới, vì $u_n = \\frac{n-1}{n} \\ge 0, \\forall n \\in \\mathbb{N}^*$."
+  },
+  {
+    "bbox": [
+      150,
+      383,
+      514,
+      428
+    ],
+    "category": "Text",
+    "text": "Vậy dãy số $(u_n)$ bị chặn."
+  },
+  {
+    "bbox": [
+      106,
+      455,
+      146,
+      498
+    ],
+    "category": "Picture",
+    "text": ""
+  },
+  {
+    "bbox": [
+      150,
+      455,
+      1047,
+      500
+    ],
+    "category": "Text",
+    "text": "L induy tập 4. Xét tính bị chặn của dãy số $(u_n)$, với $u_n = 2n - 1$."
+  },
+  {
+    "bbox": [
+      106,
+      514,
+      146,
+      557
+    ],
+    "category": "Picture",
+    "text": ""
+  },
+  {
+    "bbox": [
+      150,
+      510,
+      1498,
+      595
+    ],
+    "category": "Text",
+    "text": "Vận dụng. Anh Thanh vừa được tuyển dụng vào một công ty công nghệ, được cam kết lương năm đâu sẽ là 200 triệu đồng và lương mỗi năm tiếp theo sẽ được tăng thêm 25 triệu đồng."
+  },
+  {
+    "bbox": [
+      150,
+      605,
+      1498,
+      685
+    ],
+    "category": "Text",
+    "text": "Gọi $s_n$ (triệu đồng) là lương vào năm thứ $n$ mà anh Thanh làm việc cho công ty đó. Khi đó ta có:"
+  },
+  {
+    "bbox": [
+      580,
+      698,
+      1068,
+      742
+    ],
+    "category": "Formula",
+    "text": "$$ s_1 = 200, s_n = s_{n-1} + 25 \\text{ với } n \\ge 2. $$"
+  },
+  {
+    "bbox": [
+      150,
+      745,
+      1125,
+      788
+    ],
+    "category": "Text",
+    "text": "a) Tính lương của anh Thanh vào năm thứ 5 làm việc cho công ty."
+  },
+  {
+    "bbox": [
+      150,
+      796,
+      1296,
+      843
+    ],
+    "category": "Text",
+    "text": "b) Chứng minh $(s_n)$ là dãy số tăng. Giải thích ý nghĩa thực tế của kết quả này."
+  },
+  {
+    "bbox": [
+      150,
+      896,
+      311,
+      951
+    ],
+    "category": "Section-header",
+    "text": "BÀI TẬP"
+  },
+  {
+    "bbox": [
+      150,
+      986,
+      1498,
+      1067
+    ],
+    "category": "Text",
+    "text": "2.1. Viết năm số hàng đâu và số hàng thứ 100 của các dãy số $(u_n)$ có số hàng tổng quát cho bởi:"
+  },
+  {
+    "bbox": [
+      193,
+      1105,
+      402,
+      1147
+    ],
+    "category": "Formula",
+    "text": "a) $u_n = 3n - 2$;"
+  },
+  {
+    "bbox": [
+      492,
+      1105,
+      685,
+      1147
+    ],
+    "category": "Formula",
+    "text": "b) $u_n = 3 \\cdot 2^n$;"
+  },
+  {
+    "bbox": [
+      791,
+      1076,
+      1034,
+      1169
+    ],
+    "category": "Formula",
+    "text": "c) $u_n = \\left(1 + \\frac{1}{n}\\right)^n$."
+  },
+  {
+    "bbox": [
+      150,
+      1184,
+      1166,
+      1233
+    ],
+    "category": "Text",
+    "text": "2.2. Dãy số $(u_n)$ cho bởi hệ thức truy hồi: $u_1 = 1, u_n = n \\cdot u_{n-1}$ với $n \\ge 2$."
+  },
+  {
+    "bbox": [
+      193,
+      1240,
+      735,
+      1285
+    ],
+    "category": "Text",
+    "text": "a) Viết năm số hàng đâu của dãy số."
+  },
+  {
+    "bbox": [
+      193,
+      1296,
+      853,
+      1342
+    ],
+    "category": "Text",
+    "text": "b) Dự đoán công thức số hàng tổng quát $u_n$."
+  },
+  {
+    "bbox": [
+      150,
+      1378,
+      817,
+      1424
+    ],
+    "category": "Text",
+    "text": "2.3. Xét tính tăng, giảm của dãy số $(u_n)$, biết:"
+  },
+  {
+    "bbox": [
+      193,
+      1457,
+      392,
+      1499
+    ],
+    "category": "Formula",
+    "text": "a) $u_n = 2n - 1$;"
+  },
+  {
+    "bbox": [
+      492,
+      1457,
+      717,
+      1499
+    ],
+    "category": "Formula",
+    "text": "b) $u_n = -3n + 2$;"
+  },
+  {
+    "bbox": [
+      791,
+      1424,
+      1016,
+      1520
+    ],
+    "category": "Formula",
+    "text": "c) $u_n = \\frac{(-1)^{n-1}}{2^n}$."
+  },
+  {
+    "bbox": [
+      150,
+      1535,
+      1326,
+      1582
+    ],
+    "category": "Text",
+    "text": "2.4. Trong các dãy số $(u_n)$ sau, dãy số nào bị chặn dưới, bị chặn trên, bị chặn?"
+  },
+  {
+    "bbox": [
+      193,
+      1601,
+      376,
+      1643
+    ],
+    "category": "Formula",
+    "text": "a) $u_n = n - 1$;"
+  },
+  {
+    "bbox": [
+      492,
+      1582,
+      692,
+      1662
+    ],
+    "category": "Formula",
+    "text": "b) $u_n = \\frac{n+1}{n+2}$;"
+  },
+  {
+    "bbox": [
+      791,
+      1601,
+      972,
+      1643
+    ],
+    "category": "Formula",
+    "text": "c) $u_n = \\sin n$;"
+  },
+  {
+    "bbox": [
+      1092,
+      1592,
+      1345,
+      1643
+    ],
+    "category": "Formula",
+    "text": "d) $u_n = (-1)^{n-1} n^2$."
+  },
+  {
+    "bbox": [
+      150,
+      1669,
+      1498,
+      1755
+    ],
+    "category": "Text",
+    "text": "2.5. Viết số hàng tổng quát của dãy số tăng gồm tất cả các số nguyên dương mà mỗi số hàng của nó:"
+  },
+  {
+    "bbox": [
+      193,
+      1768,
+      521,
+      1812
+    ],
+    "category": "Text",
+    "text": "a) Điều chia hết cho 3;"
+  },
+  {
+    "bbox": [
+      791,
+      1772,
+      1127,
+      1812
+    ],
+    "category": "Text",
+    "text": "b) Khi chia cho 4 dư 1."
+  },
+  {
+    "bbox": [
+      150,
+      1826,
+      1498,
+      1952
+    ],
+    "category": "Text",
+    "text": "2.6. Ông An gửi tiết kiêm 100 triệu đồng kí hạn 1 tháng với lãi suất 6% một năm theo hình thức tính lãi kép. Số tiền (triệu đồng) của ông An thu được sau $n$ tháng được cho bởi công thức"
+  },
+  {
+    "bbox": [
+      690,
+      1934,
+      999,
+      2027
+    ],
+    "category": "Formula",
+    "text": "$$ A_n = 100 \\left(1 + \\frac{0,06}{12}\\right)^n. $$"
+  },
+  {
+    "bbox": [
+      193,
+      2042,
+      1252,
+      2085
+    ],
+    "category": "Text",
+    "text": "a) Tìm số tiền ông An nhận được sau tháng thứ nhất, sau tháng thứ hai."
+  },
+  {
+    "bbox": [
+      193,
+      2098,
+      855,
+      2142
+    ],
+    "category": "Text",
+    "text": "b) Tìm số tiền ông An nhận được sau 1 năm."
+  },
+  {
+    "bbox": [
+      94,
+      2204,
+      135,
+      2238
+    ],
+    "category": "Page-footer",
+    "text": "46"
+  }
+]

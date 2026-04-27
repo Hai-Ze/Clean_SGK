@@ -1,0 +1,130 @@
+[
+  {
+    "bbox": [
+      705,
+      277,
+      939,
+      447
+    ],
+    "category": "Formula",
+    "text": "$$ \\begin{cases} x = 21,2 - \\frac{153}{40}t \\\\ y = 105,8 + \\frac{9}{5}t. \\end{cases} $$"
+  },
+  {
+    "bbox": [
+      224,
+      475,
+      1024,
+      519
+    ],
+    "category": "List-item",
+    "text": "a) Hỏi chuyển bay từ Hà Nội đến Đà Nẵng mất may giờ?"
+  },
+  {
+    "bbox": [
+      224,
+      528,
+      1464,
+      572
+    ],
+    "category": "List-item",
+    "text": "b) tại thời điểm 1 giờ kể từ lúc cất cánh, máy bay đã bay qua vĩ tuyến 17 (17° Bắc) chưa?"
+  },
+  {
+    "bbox": [
+      253,
+      650,
+      433,
+      686
+    ],
+    "category": "Section-header",
+    "text": "Em có biết?"
+  },
+  {
+    "bbox": [
+      216,
+      702,
+      1436,
+      972
+    ],
+    "category": "Text",
+    "text": "Hồi quy tuyến tính là một phương pháp được sử dụng trong thống kê để dự báo về mối quan hệ giữa các đại lượng dựa trên kết quả thống kê mẫu. Chẳng hạn, để dự báo về mối quan hệ giữa hai đại lượng $x$ và $y$ ($y$ phụ thuộc vào $x$ như thế nào), từ kết quả thống kê được thể hiện ở Hình 7.4a, phương pháp hồi quy tuyến tính đưa ra đường thẳng $\\Delta$ (H.7.4b) thể hiện gần đúng nhất mối quan hệ giữa các đại lượng $x$ và $y$ đã được thống kê. Về mặt hình ảnh, các chấm xanh trên hình vẽ (có toạ độ là các cặp giá trị $(x; y)$ trong kết quả thống kê, tập trung dọc theo $\\Delta$)."
+  },
+  {
+    "bbox": [
+      216,
+      979,
+      1434,
+      1152
+    ],
+    "category": "Text",
+    "text": "Để xác định $\\Delta$ (phương trình $y = ax + b$), người ta thường dùng tiêu chuẩn gọi là bình phương nhỏ nhất như sau: Với mỗi cặp $(x_0; y_0)$ trong kết quả thống kê, xét bình phương khoảng cách từ $M(x_0; y_0)$ đến $M'(x_0; ax_0 + b)$. Khi đó, $a, b$ được chọn sao cho tổng các bình phương này là nhỏ nhất."
+  },
+  {
+    "bbox": [
+      216,
+      1169,
+      1434,
+      1471
+    ],
+    "category": "Text",
+    "text": "Nhờ đưa ra được đường thẳng biểu thị (gần đúng) sự phụ thuộc giữa đại lượng $y$ theo đại lượng $x$, người ta có thể đưa ra các dự báo nằm ngoài kết quả thống kê. Tất nhiên, không phải mô hình nào cũng phù hợp với phương pháp này, ngay cả khi kết quả thống kê tập trung dọc một đường thẳng. Chẳng hạn, để xác định đường đi của một quả tên lửa, nếu dựa vào một số quan sát ban đâu để dự đoán, ta có thể nghĩ rằng nó chuyển động thẳng, nhưng trên thực tế, nhìn chung nó đi theo đường parabol. Sai lầm trong những dự báo như vậy thật là tai hại!"
+  },
+  {
+    "bbox": [
+      280,
+      1505,
+      645,
+      1733
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      458,
+      1771,
+      485,
+      1801
+    ],
+    "category": "Caption",
+    "text": "a)"
+  },
+  {
+    "bbox": [
+      930,
+      1505,
+      1297,
+      1731
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      1113,
+      1771,
+      1140,
+      1801
+    ],
+    "category": "Caption",
+    "text": "b)"
+  },
+  {
+    "bbox": [
+      744,
+      1811,
+      857,
+      1841
+    ],
+    "category": "Caption",
+    "text": "Hình 7.4"
+  },
+  {
+    "bbox": [
+      1475,
+      2154,
+      1511,
+      2185
+    ],
+    "category": "Page-footer",
+    "text": "35"
+  }
+]

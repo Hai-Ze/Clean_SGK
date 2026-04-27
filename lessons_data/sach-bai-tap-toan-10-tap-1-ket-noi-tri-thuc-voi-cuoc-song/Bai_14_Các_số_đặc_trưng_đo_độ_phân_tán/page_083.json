@@ -1,0 +1,482 @@
+[
+  {
+    "bbox": [
+      167,
+      176,
+      951,
+      226
+    ],
+    "category": "List-item",
+    "text": "5.23. Trung vị của mẫu số liệu trong Barb 5.22 là"
+  },
+  {
+    "bbox": [
+      215,
+      243,
+      293,
+      280
+    ],
+    "category": "List-item",
+    "text": "A. 6."
+  },
+  {
+    "bbox": [
+      655,
+      243,
+      733,
+      280
+    ],
+    "category": "List-item",
+    "text": "B. 7."
+  },
+  {
+    "bbox": [
+      215,
+      305,
+      326,
+      342
+    ],
+    "category": "List-item",
+    "text": "C. 7,5."
+  },
+  {
+    "bbox": [
+      655,
+      305,
+      733,
+      342
+    ],
+    "category": "List-item",
+    "text": "D. 8."
+  },
+  {
+    "bbox": [
+      167,
+      373,
+      1508,
+      467
+    ],
+    "category": "List-item",
+    "text": "5.24. Bổ sung thêm số 9 vào mẫu số liệu trong Barb 5.22 thì trung vị của mẫu số liệu mới là"
+  },
+  {
+    "bbox": [
+      215,
+      488,
+      293,
+      525
+    ],
+    "category": "List-item",
+    "text": "A. 6."
+  },
+  {
+    "bbox": [
+      655,
+      488,
+      733,
+      525
+    ],
+    "category": "List-item",
+    "text": "B. 7."
+  },
+  {
+    "bbox": [
+      215,
+      549,
+      326,
+      586
+    ],
+    "category": "List-item",
+    "text": "C. 7,5."
+  },
+  {
+    "bbox": [
+      655,
+      549,
+      733,
+      586
+    ],
+    "category": "List-item",
+    "text": "D. 8."
+  },
+  {
+    "bbox": [
+      167,
+      619,
+      612,
+      665
+    ],
+    "category": "List-item",
+    "text": "5.25. Cho mẫu số liệu sau:"
+  },
+  {
+    "bbox": [
+      293,
+      685,
+      356,
+      722
+    ],
+    "category": "Text",
+    "text": "156"
+  },
+  {
+    "bbox": [
+      535,
+      685,
+      598,
+      722
+    ],
+    "category": "Text",
+    "text": "158"
+  },
+  {
+    "bbox": [
+      778,
+      685,
+      841,
+      722
+    ],
+    "category": "Text",
+    "text": "160"
+  },
+  {
+    "bbox": [
+      1021,
+      685,
+      1084,
+      722
+    ],
+    "category": "Text",
+    "text": "162"
+  },
+  {
+    "bbox": [
+      1264,
+      685,
+      1337,
+      722
+    ],
+    "category": "Text",
+    "text": "164."
+  },
+  {
+    "bbox": [
+      215,
+      741,
+      1508,
+      832
+    ],
+    "category": "Text",
+    "text": "Nếu bổ sung hai giá trị 154, 167 vào mẫu số liệu này thì so với mẫu số liệu ban đầu:"
+  },
+  {
+    "bbox": [
+      215,
+      851,
+      1008,
+      898
+    ],
+    "category": "List-item",
+    "text": "A. Trung vị và số trung bình đều không thay đổi."
+  },
+  {
+    "bbox": [
+      215,
+      913,
+      1036,
+      960
+    ],
+    "category": "List-item",
+    "text": "B. Trung vị thay đổi, số trung bình không thay đổi."
+  },
+  {
+    "bbox": [
+      215,
+      975,
+      1039,
+      1022
+    ],
+    "category": "List-item",
+    "text": "C. Trung vị không thay đổi, số trung bình thay đổi."
+  },
+  {
+    "bbox": [
+      215,
+      1037,
+      896,
+      1084
+    ],
+    "category": "List-item",
+    "text": "D. Trung vị và số trung bình đều thay đổi."
+  },
+  {
+    "bbox": [
+      167,
+      1109,
+      612,
+      1155
+    ],
+    "category": "List-item",
+    "text": "5.26. Cho mẫu số liệu sau:"
+  },
+  {
+    "bbox": [
+      293,
+      1175,
+      356,
+      1212
+    ],
+    "category": "Text",
+    "text": "156"
+  },
+  {
+    "bbox": [
+      535,
+      1175,
+      598,
+      1212
+    ],
+    "category": "Text",
+    "text": "158"
+  },
+  {
+    "bbox": [
+      778,
+      1175,
+      841,
+      1212
+    ],
+    "category": "Text",
+    "text": "160"
+  },
+  {
+    "bbox": [
+      1021,
+      1175,
+      1084,
+      1212
+    ],
+    "category": "Text",
+    "text": "162"
+  },
+  {
+    "bbox": [
+      1264,
+      1175,
+      1337,
+      1212
+    ],
+    "category": "Text",
+    "text": "164."
+  },
+  {
+    "bbox": [
+      215,
+      1231,
+      927,
+      1279
+    ],
+    "category": "Text",
+    "text": "Tứ phân vị thứ nhất của mẫu số liệu trên là"
+  },
+  {
+    "bbox": [
+      215,
+      1298,
+      334,
+      1335
+    ],
+    "category": "List-item",
+    "text": "A. 156."
+  },
+  {
+    "bbox": [
+      655,
+      1298,
+      772,
+      1335
+    ],
+    "category": "List-item",
+    "text": "B. 157."
+  },
+  {
+    "bbox": [
+      215,
+      1360,
+      334,
+      1397
+    ],
+    "category": "List-item",
+    "text": "C. 158."
+  },
+  {
+    "bbox": [
+      655,
+      1360,
+      772,
+      1397
+    ],
+    "category": "List-item",
+    "text": "D. 159."
+  },
+  {
+    "bbox": [
+      167,
+      1430,
+      1084,
+      1477
+    ],
+    "category": "List-item",
+    "text": "5.27. Mẫu số liệu trong Barb 5.26 có khoảng biến thiên là"
+  },
+  {
+    "bbox": [
+      215,
+      1498,
+      293,
+      1535
+    ],
+    "category": "List-item",
+    "text": "A. 2."
+  },
+  {
+    "bbox": [
+      655,
+      1498,
+      733,
+      1535
+    ],
+    "category": "List-item",
+    "text": "B. 4."
+  },
+  {
+    "bbox": [
+      215,
+      1558,
+      293,
+      1595
+    ],
+    "category": "List-item",
+    "text": "C. 6."
+  },
+  {
+    "bbox": [
+      655,
+      1558,
+      733,
+      1595
+    ],
+    "category": "List-item",
+    "text": "D. 8."
+  },
+  {
+    "bbox": [
+      167,
+      1627,
+      1453,
+      1674
+    ],
+    "category": "List-item",
+    "text": "5.28. Mẫu số liệu mà tất cả các số trong mẫu này bằng nhau có phương sai là"
+  },
+  {
+    "bbox": [
+      215,
+      1695,
+      312,
+      1732
+    ],
+    "category": "List-item",
+    "text": "A. -1."
+  },
+  {
+    "bbox": [
+      655,
+      1695,
+      733,
+      1732
+    ],
+    "category": "List-item",
+    "text": "B. 0."
+  },
+  {
+    "bbox": [
+      215,
+      1757,
+      293,
+      1794
+    ],
+    "category": "List-item",
+    "text": "C. 1."
+  },
+  {
+    "bbox": [
+      655,
+      1757,
+      733,
+      1794
+    ],
+    "category": "List-item",
+    "text": "D. 2."
+  },
+  {
+    "bbox": [
+      167,
+      1833,
+      1411,
+      1881
+    ],
+    "category": "List-item",
+    "text": "5.29. Số giá trị trong mẫu số liệu nhỏ hơn tứ phân vị dưới $Q_1$ chiếm khoảng"
+  },
+  {
+    "bbox": [
+      215,
+      1896,
+      637,
+      1943
+    ],
+    "category": "List-item",
+    "text": "A. 25% số giá trị của dãy."
+  },
+  {
+    "bbox": [
+      215,
+      1958,
+      637,
+      2005
+    ],
+    "category": "List-item",
+    "text": "B. 50% số giá trị của dãy."
+  },
+  {
+    "bbox": [
+      215,
+      2020,
+      637,
+      2067
+    ],
+    "category": "List-item",
+    "text": "C. 75% số giá trị của dãy."
+  },
+  {
+    "bbox": [
+      215,
+      2082,
+      658,
+      2129
+    ],
+    "category": "List-item",
+    "text": "D. 100% số giá trị của dãy."
+  },
+  {
+    "bbox": [
+      167,
+      2197,
+      210,
+      2231
+    ],
+    "category": "Page-footer",
+    "text": "82"
+  }
+]

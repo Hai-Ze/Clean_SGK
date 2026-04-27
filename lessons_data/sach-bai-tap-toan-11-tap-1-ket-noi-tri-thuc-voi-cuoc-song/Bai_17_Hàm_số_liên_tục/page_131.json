@@ -1,0 +1,142 @@
+[
+  {
+    "bbox": [
+      288,
+      250,
+      1084,
+      362
+    ],
+    "category": "Page-header",
+    "text": "CHƯƠNG IV - QUAN HỆ SONG SONG TRONG KHÔNG GIAN"
+  },
+  {
+    "bbox": [
+      189,
+      530,
+      1244,
+      652
+    ],
+    "category": "Section-header",
+    "text": "BÀI 10. ĐƯỜNG THỂNG VÀ MẠT PHẢNG TRONG KHÔNG GIAN"
+  },
+  {
+    "bbox": [
+      127,
+      766,
+      302,
+      802
+    ],
+    "category": "Section-header",
+    "text": "4.1. (H.4.34)"
+  },
+  {
+    "bbox": [
+      166,
+      804,
+      632,
+      844
+    ],
+    "category": "List-item",
+    "text": "a) Giao tuyến là đường thẳng $SC$."
+  },
+  {
+    "bbox": [
+      166,
+      846,
+      637,
+      888
+    ],
+    "category": "List-item",
+    "text": "b) Giao tuyến là đường thẳng $DM$."
+  },
+  {
+    "bbox": [
+      856,
+      755,
+      1197,
+      1123
+    ],
+    "category": "Picture",
+    "text": ""
+  },
+  {
+    "bbox": [
+      960,
+      1137,
+      1096,
+      1169
+    ],
+    "category": "Caption",
+    "text": "Hình 4.34"
+  },
+  {
+    "bbox": [
+      142,
+      1192,
+      317,
+      1228
+    ],
+    "category": "Section-header",
+    "text": "4.2. (H.4.35)"
+  },
+  {
+    "bbox": [
+      181,
+      1230,
+      664,
+      1345
+    ],
+    "category": "List-item",
+    "text": "a) Trong mặt phẳng ($ABCD$), gọi $P$ là giao điểm của $AM$ và $CD$ thì $SP$ là giao tuyến cần tìm."
+  },
+  {
+    "bbox": [
+      181,
+      1348,
+      662,
+      1464
+    ],
+    "category": "List-item",
+    "text": "b) Trong mặt phẳng ($ABCD$), gọi $Q$ là giao điểm của $BN$ và $AD$ thì $SQ$ là giao tuyến cần tìm."
+  },
+  {
+    "bbox": [
+      181,
+      1467,
+      664,
+      1582
+    ],
+    "category": "List-item",
+    "text": "c) Trong mặt phẳng ($ABCD$), gọi $R$ là giao điểm của $AM$ và $BN$ thì $SR$ là giao tuyến cần tìm."
+  },
+  {
+    "bbox": [
+      687,
+      1178,
+      1226,
+      1634
+    ],
+    "category": "Picture",
+    "text": ""
+  },
+  {
+    "bbox": [
+      889,
+      1649,
+      1027,
+      1680
+    ],
+    "category": "Caption",
+    "text": "Hình 4.35"
+  },
+  {
+    "bbox": [
+      130,
+      1823,
+      178,
+      1850
+    ],
+    "category": "Page-footer",
+    "text": "130"
+  }
+]

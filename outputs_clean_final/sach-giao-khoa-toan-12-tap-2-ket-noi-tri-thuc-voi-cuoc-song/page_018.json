@@ -1,0 +1,257 @@
+[
+  {
+    "bbox": [
+      148,
+      179,
+      968,
+      364
+    ],
+    "category": "List-item",
+    "text": "b) Ta có $y = \\sqrt{1-x^2}$ là phương trình halfa phía trên trục hoành của đường tròn tâm tại gốc toạ độ O và bán kính 1. Do đó, tích phân cần tính là diện tích halfa phía trên trục hoành của hình tròn tương ứng (H.4.11)."
+  },
+  {
+    "bbox": [
+      192,
+      374,
+      501,
+      490
+    ],
+    "category": "Formula",
+    "text": "$$ \\text{Vậy } \\int_{-1}^{1} \\sqrt{1-x^2} \\, dx = \\frac{\\pi}{2}. $$"
+  },
+  {
+    "bbox": [
+      1059,
+      167,
+      1496,
+      512
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      1220,
+      521,
+      1348,
+      554
+    ],
+    "category": "Caption",
+    "text": "Hình 4.11"
+  },
+  {
+    "bbox": [
+      109,
+      553,
+      148,
+      594
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      152,
+      553,
+      1009,
+      594
+    ],
+    "category": "Text",
+    "text": "L induy tập 2. Sử dụng ý nghĩa hình học của tích phân, tính:"
+  },
+  {
+    "bbox": [
+      152,
+      596,
+      381,
+      711
+    ],
+    "category": "Formula",
+    "text": "$$ \\text{a) } \\int_{1}^{3} (2x + 1) \\, dx; $$"
+  },
+  {
+    "bbox": [
+      732,
+      596,
+      959,
+      711
+    ],
+    "category": "Formula",
+    "text": "$$ \\text{b) } \\int_{-2}^{2} \\sqrt{4-x^2} \\, dx. $$"
+  },
+  {
+    "bbox": [
+      1095,
+      638,
+      1370,
+      685
+    ],
+    "category": "Text",
+    "text": "Lưu ý $v(t) = s'(t)$."
+  },
+  {
+    "bbox": [
+      109,
+      756,
+      148,
+      797
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      152,
+      754,
+      929,
+      797
+    ],
+    "category": "Text",
+    "text": "Vận dụng 1. Giải quyết bài toán ở tình huống mở đầu."
+  },
+  {
+    "bbox": [
+      1193,
+      724,
+      1379,
+      896
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      152,
+      862,
+      677,
+      912
+    ],
+    "category": "Section-header",
+    "text": "2. TÍNH CHẤT CỦA TÍCH PHÂN"
+  },
+  {
+    "bbox": [
+      109,
+      935,
+      148,
+      976
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      152,
+      932,
+      756,
+      976
+    ],
+    "category": "Text",
+    "text": "H04. NHận biết tính chất của tích phân"
+  },
+  {
+    "bbox": [
+      152,
+      995,
+      399,
+      1031
+    ],
+    "category": "Text",
+    "text": "Tính và so sánh:"
+  },
+  {
+    "bbox": [
+      152,
+      1038,
+      455,
+      1151
+    ],
+    "category": "Formula",
+    "text": "$$ \\text{a) } \\int_{0}^{1} 2x \\, dx \\text{ và } 2 \\int_{0}^{1} x \\, dx; $$"
+  },
+  {
+    "bbox": [
+      152,
+      1157,
+      645,
+      1271
+    ],
+    "category": "Formula",
+    "text": "$$ \\text{b) } \\int_{0}^{1} (x^2 + x) \\, dx \\text{ và } \\int_{0}^{1} x^2 \\, dx + \\int_{0}^{1} x \\, dx; $$"
+  },
+  {
+    "bbox": [
+      152,
+      1277,
+      536,
+      1392
+    ],
+    "category": "Formula",
+    "text": "$$ \\text{c) } \\int_{0}^{3} x \\, dx \\text{ và } \\int_{0}^{1} x \\, dx + \\int_{1}^{3} x \\, dx. $$"
+  },
+  {
+    "bbox": [
+      152,
+      1404,
+      536,
+      1448
+    ],
+    "category": "Text",
+    "text": "Tính chất của tích phân:"
+  },
+  {
+    "bbox": [
+      152,
+      1465,
+      1114,
+      1508
+    ],
+    "category": "Text",
+    "text": "Cho $f(x)$, $g(x)$ là các hàm số liên tục trên đoạn $[a; b]$. Khi đó, ta có"
+  },
+  {
+    "bbox": [
+      566,
+      1567,
+      1204,
+      1681
+    ],
+    "category": "Formula",
+    "text": "$$ 1) \\int_{a}^{b} k f(x) \\, dx = k \\int_{a}^{b} f(x) \\, dx \\quad (k \\text{ là hằng số}); $$"
+  },
+  {
+    "bbox": [
+      564,
+      1693,
+      1214,
+      1807
+    ],
+    "category": "Formula",
+    "text": "$$ 2) \\int_{a}^{b} [f(x) + g(x)] \\, dx = \\int_{a}^{b} f(x) \\, dx + \\int_{a}^{b} g(x) \\, dx; $$"
+  },
+  {
+    "bbox": [
+      564,
+      1820,
+      1214,
+      1934
+    ],
+    "category": "Formula",
+    "text": "$$ 3) \\int_{a}^{b} [f(x) - g(x)] \\, dx = \\int_{a}^{b} f(x) \\, dx - \\int_{a}^{b} g(x) \\, dx; $$"
+  },
+  {
+    "bbox": [
+      564,
+      1947,
+      1259,
+      2061
+    ],
+    "category": "Formula",
+    "text": "$$ 4) \\int_{a}^{b} f(x) \\, dx = \\int_{a}^{c} f(x) \\, dx + \\int_{c}^{b} f(x) \\, dx \\quad (a < c < b). $$"
+  },
+  {
+    "bbox": [
+      97,
+      2208,
+      135,
+      2241
+    ],
+    "category": "Page-footer",
+    "text": "16"
+  }
+]

@@ -1,0 +1,191 @@
+[
+  {
+    "bbox": [
+      164,
+      177,
+      736,
+      417
+    ],
+    "category": "List-item",
+    "text": "6.5. Trong một cuộc thi chạy 100 m, có ba học sinh dự thi. Biểu đồ trên Hình 6.9 mô tả quăng đường chạy được $y$ (m) theo thời gian $t$ (s) của mỗi học sinh."
+  },
+  {
+    "bbox": [
+      210,
+      429,
+      736,
+      618
+    ],
+    "category": "Text",
+    "text": "a) Đường biểu diễn quăng đường chạy được của mỗi học sinh có là đồ thị hàm số hay không?"
+  },
+  {
+    "bbox": [
+      210,
+      626,
+      1146,
+      770
+    ],
+    "category": "Text",
+    "text": "b) Học sinh nào về đích đầu tiên? Hãy cho biết ba học sinh đó có chạy hết quăng đường thi theo quy định hay không."
+  },
+  {
+    "bbox": [
+      758,
+      192,
+      1488,
+      624
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      1068,
+      635,
+      1201,
+      671
+    ],
+    "category": "Caption",
+    "text": "Hình 6.9"
+  },
+  {
+    "bbox": [
+      164,
+      791,
+      1486,
+      888
+    ],
+    "category": "List-item",
+    "text": "6.6. Vẽ đồ thị của các hàm số sau và chỉ ra tập giá trị, các khoảng đồng biến, nghịch biến của chúng."
+  },
+  {
+    "bbox": [
+      210,
+      915,
+      467,
+      1006
+    ],
+    "category": "Formula",
+    "text": "a) $y = -\\frac{1}{2}x + 5$;"
+  },
+  {
+    "bbox": [
+      639,
+      937,
+      810,
+      982
+    ],
+    "category": "Formula",
+    "text": "b) $y = 3x^2$;"
+  },
+  {
+    "bbox": [
+      997,
+      905,
+      1415,
+      1016
+    ],
+    "category": "Formula",
+    "text": "c) $y = \\begin{cases} x^2 & \\text{nếu } x \\ge 0 \\\\ -x - 1 & \\text{nếu } x < 0. \\end{cases}$"
+  },
+  {
+    "bbox": [
+      164,
+      1046,
+      1486,
+      1190
+    ],
+    "category": "List-item",
+    "text": "6.7. Để đổi nhiệt độ từ thang Celsius sang thang Fahrenheit, ta nhân nhiệt độ theo thang Celsius với $\\frac{9}{5}$ sau đó cộng với 32."
+  },
+  {
+    "bbox": [
+      210,
+      1207,
+      1486,
+      1304
+    ],
+    "category": "Text",
+    "text": "a) Viết công thức tính nhiệt độ $F$ ở thang Fahrenheit theo nhiệt độ $C$ ở thang Celsius. Như vậy ta có $F$ là một hàm số của $C$."
+  },
+  {
+    "bbox": [
+      210,
+      1322,
+      616,
+      1368
+    ],
+    "category": "Text",
+    "text": "b) Hoàn thành bảng sau:"
+  },
+  {
+    "bbox": [
+      210,
+      1387,
+      1486,
+      1567
+    ],
+    "category": "Table",
+    "text": "<table><tr><td>C (Celsius)</td><td>-10</td><td>0</td><td>10</td><td>20</td><td>30</td><td>40</td></tr><tr><td>F (Fahrenheit)</td><td></td><td></td><td></td><td></td><td></td><td></td></tr></table>"
+  },
+  {
+    "bbox": [
+      210,
+      1580,
+      1070,
+      1632
+    ],
+    "category": "Text",
+    "text": "c) Vẽ đồ thị của hàm số $F = F(C)$ trên đoạn $[-10; 40]$."
+  },
+  {
+    "bbox": [
+      164,
+      1655,
+      1486,
+      1797
+    ],
+    "category": "List-item",
+    "text": "6.8. Giá phòng của một khách viện là 750 nghìn đồng một ngày cho hai ngày đầu tiên và 500 nghìn đồng cho mỗi ngày tiếp theo. Tổng số tiền $T$ phải trả là một hàm số của số ngày $x$ mà khách ở tại khách viện."
+  },
+  {
+    "bbox": [
+      210,
+      1806,
+      851,
+      1856
+    ],
+    "category": "Text",
+    "text": "a) Viết công thức của hàm số $T = T(x)$."
+  },
+  {
+    "bbox": [
+      210,
+      1875,
+      1226,
+      1925
+    ],
+    "category": "Text",
+    "text": "b) Tính $T(2)$, $T(5)$, $T(7)$ và cho biết ý nghĩa của mỗi giá trị này."
+  },
+  {
+    "bbox": [
+      164,
+      1956,
+      1486,
+      2052
+    ],
+    "category": "List-item",
+    "text": "6.9. Bảng sau đây cho biết giá nước sinh hoạt (chưa tính thuế VAT) của hộ dân cư theo mức sử dụng."
+  },
+  {
+    "bbox": [
+      164,
+      2159,
+      188,
+      2192
+    ],
+    "category": "Page-footer",
+    "text": "8"
+  }
+]

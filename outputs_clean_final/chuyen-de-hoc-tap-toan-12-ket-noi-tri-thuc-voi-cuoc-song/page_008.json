@@ -1,0 +1,269 @@
+[
+  {
+    "bbox": [
+      147,
+      151,
+      864,
+      582
+    ],
+    "category": "Text",
+    "text": "Ở vòng 1, người chơi được chọn một trong hai loại câu hỏi. Sau khi chọn xong loại câu hỏi, người chơi bốc thăm ngẫu nhiên một câu hỏi trong loại đó. Nếu trả lời sai thì phải cuộc chơi. Nếu trả lời đúng, thí sinh sẽ bước vào vòng 2, bốc ngẫu nhiên một câu hỏi trong loại còn lại. Người chơi trả lời đúng hay sai, cuộc chơi cũng kết thúc tại đây. Giả thiết rằng việc trả lời đúng câu hỏi vòng 1 sẽ không ảnh hưởng đến xác suất trả lời đúng hay sai câu hỏi ở vòng 2."
+  },
+  {
+    "bbox": [
+      147,
+      588,
+      864,
+      718
+    ],
+    "category": "Text",
+    "text": "Bạn Minh tham gia cuộc chơi. Giả sử xác suất để Minh trả lời đúng câu hỏi loại I là 0,8; xác suất để Minh trả lời đúng câu hỏi loại II là 0,6."
+  },
+  {
+    "bbox": [
+      147,
+      725,
+      1055,
+      769
+    ],
+    "category": "Text",
+    "text": "Hỏi ở vòng 1 Minh nên chọn câu hỏi loại I hay câu hỏi loại II?"
+  },
+  {
+    "bbox": [
+      895,
+      182,
+      1551,
+      704
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      147,
+      794,
+      1393,
+      853
+    ],
+    "category": "Section-header",
+    "text": "# 1. BIỂN NGẪU NHIÊN RỜ RẠC VÀ BẢNG PHÂN BỔ XÁC SUẤT CỦA NÓ"
+  },
+  {
+    "bbox": [
+      106,
+      866,
+      147,
+      910
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      147,
+      866,
+      944,
+      912
+    ],
+    "category": "Section-header",
+    "text": "## HĐ1. Hình thành khái niệm biến ngẫu nhiên rời rạc"
+  },
+  {
+    "bbox": [
+      147,
+      917,
+      1500,
+      1005
+    ],
+    "category": "Text",
+    "text": "Gieo một xúc xắc cân đối, đồng chất liên tiếp 6 lần. Gọi $X$ là số lần xúc xắc xuất hiện mặt 6 chấm trong 6 lần gieo liên tiếp đó."
+  },
+  {
+    "bbox": [
+      147,
+      1011,
+      629,
+      1057
+    ],
+    "category": "List-item",
+    "text": "a) Các giá trị có thể của $X$ là gì?"
+  },
+  {
+    "bbox": [
+      147,
+      1062,
+      1500,
+      1150
+    ],
+    "category": "List-item",
+    "text": "b) Trước khi thực hiện việc gieo xúc xắc đó, ta có khẳng định trước được $X$ sẽ nhận giá trị nào không?"
+  },
+  {
+    "bbox": [
+      208,
+      1174,
+      1441,
+      1306
+    ],
+    "category": "Text",
+    "text": "Đại lượng $X$ được gọi là một biến ngẫu nhiên rạc nếu nó nhận một số hữu hạn các giá trị có thể. Các giá trị đó là các số và không dự đoán được trước khi phép thử được thực hiện."
+  },
+  {
+    "bbox": [
+      106,
+      1338,
+      147,
+      1382
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      147,
+      1336,
+      1500,
+      1423
+    ],
+    "category": "Section-header",
+    "text": "## Ví dụ 1. Tung một đồng xu cân đối, đồng chất liên tiếp 3 lần. Gọi $X$ là số lần đồng xu xuất hiện mặt ngửa."
+  },
+  {
+    "bbox": [
+      147,
+      1430,
+      890,
+      1476
+    ],
+    "category": "List-item",
+    "text": "a) $X$ có là một biến ngẫu nhiên rạc hay không?"
+  },
+  {
+    "bbox": [
+      147,
+      1481,
+      1305,
+      1527
+    ],
+    "category": "List-item",
+    "text": "b) Liệt kê các giá trị có thể của $X$ và tính các xác suất để $X$ nhận các giá trị đó."
+  },
+  {
+    "bbox": [
+      147,
+      1544,
+      219,
+      1580
+    ],
+    "category": "Section-header",
+    "text": "###"
+  },
+  {
+    "bbox": [
+      147,
+      1591,
+      1500,
+      1679
+    ],
+    "category": "List-item",
+    "text": "a) Vì $X$ chỉ nhận một số hữu hạn giá trị là 0, 1, 2, 3 và không dự đoán trước được khi tung đồng xu nên $X$ là một biến ngẫu nhiên rạc."
+  },
+  {
+    "bbox": [
+      147,
+      1684,
+      1404,
+      1730
+    ],
+    "category": "List-item",
+    "text": "b) Các giá trị có thể của biến ngẫu nhiên rạc $X$ là một số thuộc tập $A = \\{0; 1; 2; 3\\}$."
+  },
+  {
+    "bbox": [
+      192,
+      1737,
+      1262,
+      1783
+    ],
+    "category": "Text",
+    "text": "Ta phải tính các xác suất $P(X = 0)$; $P(X = 1)$; $P(X = 2)$; $P(X = 3)$, trong đó:"
+  },
+  {
+    "bbox": [
+      192,
+      1788,
+      1037,
+      1834
+    ],
+    "category": "Text",
+    "text": "$P(X = 0)$ là xác suất để không có lần xuất hiện mặt ngửa;"
+  },
+  {
+    "bbox": [
+      192,
+      1839,
+      1044,
+      1885
+    ],
+    "category": "Text",
+    "text": "$P(X = 1)$ là xác suất để có đúng 1 lần xuất hiện mặt ngửa;"
+  },
+  {
+    "bbox": [
+      192,
+      1890,
+      1044,
+      1936
+    ],
+    "category": "Text",
+    "text": "$P(X = 2)$ là xác suất để có đúng 2 lần xuất hiện mặt ngửa;"
+  },
+  {
+    "bbox": [
+      192,
+      1941,
+      1044,
+      1987
+    ],
+    "category": "Text",
+    "text": "$P(X = 3)$ là xác suất để cả ba lần đều xuất hiện mặt ngửa."
+  },
+  {
+    "bbox": [
+      192,
+      1992,
+      1362,
+      2038
+    ],
+    "category": "Text",
+    "text": "Không gian mẫu $\\Omega = \\{\\text{SSN}; \\text{SNN}; \\text{NSN}; \\text{NNN}; \\text{SSS}; \\text{SNS}; \\text{NSS}; \\text{NNS}\\}$, $n(\\Omega) = 8$."
+  },
+  {
+    "bbox": [
+      192,
+      2047,
+      1166,
+      2093
+    ],
+    "category": "Text",
+    "text": "Biến cố $\\{X = 0\\}$ là biến cố: “Không có lần nào xuất hiện mặt ngửa”."
+  },
+  {
+    "bbox": [
+      192,
+      2098,
+      969,
+      2178
+    ],
+    "category": "Text",
+    "text": "$\\{X = 0\\}$ là tập $\\{\\text{SSS}\\}$ có 1 phần tử. Vì vậy $P(X = 0) = \\frac{1}{8}$."
+  },
+  {
+    "bbox": [
+      101,
+      2207,
+      126,
+      2241
+    ],
+    "category": "Page-footer",
+    "text": "6"
+  }
+]

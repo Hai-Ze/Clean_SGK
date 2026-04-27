@@ -1,0 +1,212 @@
+[
+  {
+    "bbox": [
+      138,
+      176,
+      1486,
+      272
+    ],
+    "category": "List-item",
+    "text": "- Trung vị (kí hiệu là Me) là giá trị chia-interm so sánh, nghĩa là trong dãy số liệu được sắp xếp theo thứ tự tăng dẫn thì trung vị ở vị trí chính giữa."
+  },
+  {
+    "bbox": [
+      186,
+      280,
+      1185,
+      331
+    ],
+    "category": "List-item",
+    "text": "+ Để tìm trung vị của một mẫu số liệu, ta thực hiện như sau:"
+  },
+  {
+    "bbox": [
+      225,
+      342,
+      1258,
+      393
+    ],
+    "category": "List-item",
+    "text": "• Sắp xếp các giá trị trong mẫu số liệu theo thứ tự không giảm."
+  },
+  {
+    "bbox": [
+      225,
+      405,
+      1486,
+      548
+    ],
+    "category": "List-item",
+    "text": "• Nếu số giá trị của mẫu số liệu là số lẻ thì giá trị chính giữa của dãy là trung vị, còn nếu là số chẫn thì trung vị là trung bình cộng của hai giá trị chính giữa của dãy."
+  },
+  {
+    "bbox": [
+      186,
+      557,
+      1486,
+      654
+    ],
+    "category": "List-item",
+    "text": "+ Ý nghĩa: Trung vị không bị ảnh hưởng bởi giá trị bất thường trong khi số trung bình bị ảnh hưởng bởi giá trị bất thường."
+  },
+  {
+    "bbox": [
+      138,
+      674,
+      1486,
+      772
+    ],
+    "category": "List-item",
+    "text": "- Các điểm $Q_1, Q_2, Q_3$ chia dãy dữ liệu đã sắp xếp theo thứ tự không giảm thành bốn phần, mỗi phần đều chứa 25% giá trị được gọi là các *tứ phân vị*."
+  },
+  {
+    "bbox": [
+      138,
+      781,
+      1272,
+      831
+    ],
+    "category": "List-item",
+    "text": "- Để tìm các tứ phân vị của mẫu số liệu có $n$ giá trị, ta làm như sau:"
+  },
+  {
+    "bbox": [
+      186,
+      838,
+      968,
+      888
+    ],
+    "category": "List-item",
+    "text": "+ Sắp xếp mẫu số liệu theo thứ tự không giảm."
+  },
+  {
+    "bbox": [
+      186,
+      903,
+      716,
+      950
+    ],
+    "category": "List-item",
+    "text": "+ Tìm trung vị. Giá trị này là $Q_2$."
+  },
+  {
+    "bbox": [
+      186,
+      961,
+      1486,
+      1065
+    ],
+    "category": "List-item",
+    "text": "+ Tìm trung vị của half số liệu bên trái $Q_2$ (không bao gồm $Q_2$ nếu $n$ lẻ). Giá trị này là $Q_1$."
+  },
+  {
+    "bbox": [
+      186,
+      1076,
+      1486,
+      1178
+    ],
+    "category": "List-item",
+    "text": "+ Tìm trung vị của half số liệu bên phải $Q_2$ (không bao gồm $Q_2$ nếu $n$ lẻ). Giá trị này là $Q_3$."
+  },
+  {
+    "bbox": [
+      186,
+      1195,
+      1486,
+      1297
+    ],
+    "category": "Text",
+    "text": "$Q_1$ được gọi là *tứ phân vị thứ nhất* hay *tứ phân vị dưới*, $Q_3$ được gọi là *tứ phân vị thứ ba* hay *tứ phân vị trên*, $Q_2$ chính là trung vị."
+  },
+  {
+    "bbox": [
+      138,
+      1320,
+      1486,
+      1464
+    ],
+    "category": "List-item",
+    "text": "- Mốt của mẫu số liệu là giá trị hoặc những giá trị xuất hiện với tần số lớn nhất. Người ta thường dùng mốt để đo xu thế trung tâm của mẫu số liệu khi mẫu số liệu có nhiều giá trị trùng nhau. Mốt có thể không là duy nhất."
+  },
+  {
+    "bbox": [
+      138,
+      1511,
+      314,
+      1561
+    ],
+    "category": "Section-header",
+    "text": "## B - Ví dụ"
+  },
+  {
+    "bbox": [
+      138,
+      1582,
+      1486,
+      1721
+    ],
+    "category": "Text",
+    "text": "Ví dụ 1. Theo báo cáo của WTTC (World Travel and Tourism Council), mức tăng đóng góp của ngành du lịch cho GDP năm 2021 so với năm 2020 tại một số khu vực (đơn vị: %) như sau:"
+  },
+  {
+    "bbox": [
+      259,
+      1738,
+      1438,
+      1778
+    ],
+    "category": "Text",
+    "text": "-42 -58 -41 -52 -50 -56 -37 -53 -45 -54."
+  },
+  {
+    "bbox": [
+      138,
+      1793,
+      972,
+      1844
+    ],
+    "category": "List-item",
+    "text": "a) Tính số trung bình, trung vị của dãy số liệu trên."
+  },
+  {
+    "bbox": [
+      138,
+      1857,
+      817,
+      1904
+    ],
+    "category": "List-item",
+    "text": "b)ý nghĩa các giá trị thu được."
+  },
+  {
+    "bbox": [
+      138,
+      1925,
+      217,
+      1964
+    ],
+    "category": "Section-header",
+    "text": "###"
+  },
+  {
+    "bbox": [
+      138,
+      1985,
+      1364,
+      2079
+    ],
+    "category": "Formula",
+    "text": "$$ \\text{a) Cỡ mẫu } n = 10. \\text{ Số trung bình là: } \\bar{x} = \\frac{-42 + (-58) + \\dots + (-54)}{10} = -48,8. $$"
+  },
+  {
+    "bbox": [
+      1439,
+      2196,
+      1486,
+      2231
+    ],
+    "category": "Page-footer",
+    "text": "75"
+  }
+]

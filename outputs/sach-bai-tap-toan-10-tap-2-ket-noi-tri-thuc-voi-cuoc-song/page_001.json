@@ -1,0 +1,99 @@
+[
+  {
+    "bbox": [
+      122,
+      153,
+      414,
+      313
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      151,
+      318,
+      381,
+      396
+    ],
+    "category": "Text",
+    "text": "KẾT NỐI TRI THÚC\nVỚI GUỘC SƯNG"
+  },
+  {
+    "bbox": [
+      491,
+      149,
+      1538,
+      194
+    ],
+    "category": "Text",
+    "text": "CUNG THẾ ANH – TRẦN VĂN TẤN – ĐĂNG HÙNG THẢNG (đồng Chủ biên)"
+  },
+  {
+    "bbox": [
+      491,
+      196,
+      1083,
+      237
+    ],
+    "category": "Text",
+    "text": "NGUYỄN ĐẠT ĐĂNG – PHẠM HOÀNG HÀ"
+  },
+  {
+    "bbox": [
+      491,
+      243,
+      1181,
+      286
+    ],
+    "category": "Text",
+    "text": "ĐĂNG ĐÌNH HANH – NGUYỄN CHU GIA VƯỢNG"
+  },
+  {
+    "bbox": [
+      225,
+      407,
+      1017,
+      829
+    ],
+    "category": "Title",
+    "text": "Bài tập\nTOÁN"
+  },
+  {
+    "bbox": [
+      1173,
+      612,
+      1444,
+      889
+    ],
+    "category": "Text",
+    "text": "10\nTẬP HAI"
+  },
+  {
+    "bbox": [
+      0,
+      917,
+      1652,
+      2075
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      122,
+      2055,
+      225,
+      2194
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      240,
+      2138,
+      983,
+      2194
+    ],
+    "category": "Text",
+    "text": "NHÀ XUẤT BẢN GIÁO DỤC VIỆT NAM"
+  }
+]

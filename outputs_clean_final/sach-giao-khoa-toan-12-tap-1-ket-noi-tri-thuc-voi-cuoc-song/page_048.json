@@ -1,0 +1,226 @@
+[
+  {
+    "bbox": [
+      148,
+      151,
+      745,
+      203
+    ],
+    "category": "Section-header",
+    "text": "# 1. VECTƠ TRONG KHÔNG GIAN"
+  },
+  {
+    "bbox": [
+      107,
+      247,
+      146,
+      289
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      150,
+      247,
+      763,
+      292
+    ],
+    "category": "Section-header",
+    "text": "## HĐ1. NHận biết vecto trong không gian"
+  },
+  {
+    "bbox": [
+      150,
+      319,
+      1089,
+      413
+    ],
+    "category": "Text",
+    "text": "Trong Hình 2.2, lực căng dây (được tạo ra bởi sức nặng của kiện hàng) được thể hiện bởi các đoạn thẳng có mũi tên màu đỏ."
+  },
+  {
+    "bbox": [
+      150,
+      430,
+      1089,
+      521
+    ],
+    "category": "List-item",
+    "text": "a) Các đoạn thẳng này cho biết gì về hướng và độ lớn của các lực căng dây?"
+  },
+  {
+    "bbox": [
+      150,
+      538,
+      1089,
+      585
+    ],
+    "category": "List-item",
+    "text": "b) Các đoạn thẳng này có cùng nằm trong một mặt phẳng không?"
+  },
+  {
+    "bbox": [
+      1138,
+      160,
+      1486,
+      589
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      1251,
+      611,
+      1374,
+      645
+    ],
+    "category": "Caption",
+    "text": "Hình 2.2"
+  },
+  {
+    "bbox": [
+      170,
+      699,
+      996,
+      744
+    ],
+    "category": "List-item",
+    "text": "- Vecto trong không gian là một đoạn thẳng có hướng."
+  },
+  {
+    "bbox": [
+      170,
+      761,
+      1486,
+      847
+    ],
+    "category": "List-item",
+    "text": "- Độ dài của vecto trong không gian là khoảng cách giữa điểm đâu và điểm cuối của vecto đó."
+  },
+  {
+    "bbox": [
+      107,
+      899,
+      182,
+      974
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      193,
+      916,
+      1497,
+      1012
+    ],
+    "category": "Text",
+    "text": "Hình 2.3 cho ta ví dụ về một số đại lượng có thể được biểu diễn bởi vecto trong không gian. Hãy tìm thêm một số ví dụ tương tự."
+  },
+  {
+    "bbox": [
+      150,
+      1053,
+      763,
+      1506
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      785,
+      1053,
+      1497,
+      1506
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      165,
+      1538,
+      1448,
+      1580
+    ],
+    "category": "Caption",
+    "text": "Hình 2.3. Vận tốc god và vận tốc của máy bay có thể được biểu diễn bởi vecto trong không gian."
+  },
+  {
+    "bbox": [
+      150,
+      1609,
+      1497,
+      1704
+    ],
+    "category": "Text",
+    "text": "Chú ý. Tương tự như vecto trong mặt phẳng, đối với vecto trong không gian ta cũng có các kí hiệu và khái niệm sau:"
+  },
+  {
+    "bbox": [
+      150,
+      1727,
+      1094,
+      1774
+    ],
+    "category": "List-item",
+    "text": "- Vecto có điểm đâu là A và điểm cuối là B được kí hiệu là $\\overline{AB}$."
+  },
+  {
+    "bbox": [
+      150,
+      1791,
+      1033,
+      1890
+    ],
+    "category": "List-item",
+    "text": "- Khi không cần chỉ rõ điểm đâu và điểm cuối của vecto thì vecto còn được kí hiệu là $\\vec{a}, \\vec{b}, \\vec{x}, \\vec{y},...$"
+  },
+  {
+    "bbox": [
+      150,
+      1907,
+      1033,
+      2010
+    ],
+    "category": "List-item",
+    "text": "- Độ dài của vecto $\\overline{AB}$ được kí hiệu là $|\\overline{AB}|$, độ dài của vecto $\\vec{a}$ được kí hiệu là $|\\vec{a}|$."
+  },
+  {
+    "bbox": [
+      150,
+      2031,
+      1033,
+      2131
+    ],
+    "category": "List-item",
+    "text": "- Đường thẳng đi qua điểm đâu và điểm cuối của một vecto được gọi là giá của vecto đó (H.2.4)."
+  },
+  {
+    "bbox": [
+      1103,
+      1787,
+      1491,
+      1986
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      1136,
+      2003,
+      1478,
+      2078
+    ],
+    "category": "Caption",
+    "text": "Hình 2.4. Đường thẳng d là giá của vecto $\\vec{a}$."
+  },
+  {
+    "bbox": [
+      93,
+      2211,
+      135,
+      2244
+    ],
+    "category": "Page-footer",
+    "text": "46"
+  }
+]

@@ -1,0 +1,258 @@
+[
+  {
+    "bbox": [
+      151,
+      128,
+      301,
+      226
+    ],
+    "category": "Page-header",
+    "text": "Bài 2"
+  },
+  {
+    "bbox": [
+      377,
+      128,
+      1234,
+      279
+    ],
+    "category": "Page-header",
+    "text": "GIÁ TRỊ LỚN NHẤT VÀ GIÁ TRỊ NHỎ NHẤT CỦA HÀM SỐ"
+  },
+  {
+    "bbox": [
+      188,
+      371,
+      407,
+      417
+    ],
+    "category": "Section-header",
+    "text": "THUẬT NGỮ"
+  },
+  {
+    "bbox": [
+      188,
+      422,
+      419,
+      460
+    ],
+    "category": "List-item",
+    "text": "- Giá trị lớn nhất"
+  },
+  {
+    "bbox": [
+      188,
+      464,
+      425,
+      503
+    ],
+    "category": "List-item",
+    "text": "- Giá trị nhỏ nhất"
+  },
+  {
+    "bbox": [
+      501,
+      364,
+      862,
+      417
+    ],
+    "category": "Section-header",
+    "text": "KIẾN THỨC, KĨ NĂNG"
+  },
+  {
+    "bbox": [
+      501,
+      422,
+      1423,
+      494
+    ],
+    "category": "List-item",
+    "text": "- NHận biết giá trị lớn nhất, giá trị nhỏ nhất của hàm số trên một tập xác định cho trước."
+  },
+  {
+    "bbox": [
+      501,
+      498,
+      1423,
+      575
+    ],
+    "category": "List-item",
+    "text": "- Xác định giá trị lớn nhất, giá trị nhỏ nhất của hàm số bằng đạo hàm trong những trường hợp đơn giản."
+  },
+  {
+    "bbox": [
+      149,
+      655,
+      694,
+      979
+    ],
+    "category": "Text",
+    "text": "Từ một tấm bìa carton hình vuông có độ dài cạnh bằng 60 cm, người ta cắt bốn hình vuông bằng nhau ở bốn góc rồi gập thành một chiếc có dạng hình chữ nhật không có nắp (H.1.14). Tính cạnh của các hình vuông bị cắt sao cho thể tích củacollective là lớn nhất."
+  },
+  {
+    "bbox": [
+      752,
+      660,
+      1128,
+      971
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      1030,
+      984,
+      1163,
+      1016
+    ],
+    "category": "Caption",
+    "text": "Hình 1.14"
+  },
+  {
+    "bbox": [
+      1158,
+      778,
+      1450,
+      940
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      149,
+      1081,
+      435,
+      1134
+    ],
+    "category": "Section-header",
+    "text": "1. ĐỊNH NGHĨA"
+  },
+  {
+    "bbox": [
+      108,
+      1169,
+      146,
+      1212
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      149,
+      1168,
+      1033,
+      1255
+    ],
+    "category": "Section-header",
+    "text": "H01. NHận biết khái niệm giá trị lớn nhất, giá trị nhỏ nhất của hàm số"
+  },
+  {
+    "bbox": [
+      149,
+      1283,
+      1033,
+      1375
+    ],
+    "category": "Text",
+    "text": "Cho hàm số $y = f(x) = x^2 - 2x$ với $x \\in [0; 3]$, có đồ thị như Hình 1.15."
+  },
+  {
+    "bbox": [
+      149,
+      1403,
+      1033,
+      1505
+    ],
+    "category": "List-item",
+    "text": "a) Giá trị lớn nhất $M$ của hàm số trên đoạn $[0; 3]$ là bao nhiêu? Tìm $x_0$ sao cho $f(x_0) = M$."
+  },
+  {
+    "bbox": [
+      149,
+      1524,
+      1033,
+      1626
+    ],
+    "category": "List-item",
+    "text": "b) Giá trị nhỏ nhất $m$ của hàm số trên đoạn $[0; 3]$ là bao nhiêu? Tìm $x_0$ sao cho $f(x_0) = m$."
+  },
+  {
+    "bbox": [
+      1083,
+      1219,
+      1502,
+      1554
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      1179,
+      1585,
+      1314,
+      1619
+    ],
+    "category": "Caption",
+    "text": "Hình 1.15"
+  },
+  {
+    "bbox": [
+      213,
+      1673,
+      803,
+      1717
+    ],
+    "category": "Text",
+    "text": "Cho hàm số $y = f(x)$ xác định trên tập $D$."
+  },
+  {
+    "bbox": [
+      213,
+      1741,
+      1485,
+      1841
+    ],
+    "category": "List-item",
+    "text": "- Số $M$ được gọi là giá trị lớn nhất của hàm số $y = f(x)$ trên tập $D$ nếu $f(x) \\le M$ với mọi $x \\in D$ và tồn tại $x_0 \\in D$ sao cho $f(x_0) = M$."
+  },
+  {
+    "bbox": [
+      255,
+      1864,
+      854,
+      1919
+    ],
+    "category": "Text",
+    "text": "Kí hiệu $M = \\max_{x \\in D} f(x)$ hoặc $M = \\max_D f(x)$."
+  },
+  {
+    "bbox": [
+      213,
+      1931,
+      1485,
+      2031
+    ],
+    "category": "List-item",
+    "text": "- Số $m$ được gọi là giá trị nhỏ nhất của hàm số $y = f(x)$ trên tập $D$ nếu $f(x) \\ge m$ với mọi $x \\in D$ và tồn tại $x_0 \\in D$ sao cho $f(x_0) = m$."
+  },
+  {
+    "bbox": [
+      255,
+      2054,
+      825,
+      2109
+    ],
+    "category": "Text",
+    "text": "Kí hiệu $m = \\min_{x \\in D} f(x)$ hoặc $m = \\min_D f(x)$."
+  },
+  {
+    "bbox": [
+      1513,
+      2211,
+      1550,
+      2244
+    ],
+    "category": "Page-footer",
+    "text": "15"
+  }
+]

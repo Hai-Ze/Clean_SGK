@@ -1,0 +1,292 @@
+[
+  {
+    "bbox": [
+      144,
+      185,
+      335,
+      268
+    ],
+    "category": "Page-header",
+    "text": "Bài 29"
+  },
+  {
+    "bbox": [
+      477,
+      222,
+      1246,
+      300
+    ],
+    "category": "Page-header",
+    "text": "CÔNG THỨC CỘNG XÁC SUẤT"
+  },
+  {
+    "bbox": [
+      189,
+      438,
+      407,
+      487
+    ],
+    "category": "Section-header",
+    "text": "THUẬT NGỮ"
+  },
+  {
+    "bbox": [
+      189,
+      499,
+      577,
+      573
+    ],
+    "category": "List-item",
+    "text": "- Công thức cộng xác suất cho hai biến cố xung khắc"
+  },
+  {
+    "bbox": [
+      189,
+      586,
+      573,
+      625
+    ],
+    "category": "List-item",
+    "text": "- Công thức cộng xác suất"
+  },
+  {
+    "bbox": [
+      627,
+      432,
+      988,
+      484
+    ],
+    "category": "Section-header",
+    "text": "KIỂN THỨC, KĨ NĂNG"
+  },
+  {
+    "bbox": [
+      627,
+      497,
+      1471,
+      573
+    ],
+    "category": "List-item",
+    "text": "- Tính xác suất của biến cố hợp của hai biến cố xung khắc bằng cách sử dụng công thức cộng xác suất."
+  },
+  {
+    "bbox": [
+      627,
+      586,
+      1471,
+      695
+    ],
+    "category": "List-item",
+    "text": "- Tính xác suất của biến cố hợp của hai biến cố bất kì bằng cách sử dụng công thức cộng xác suất và phương pháp tổ hợp."
+  },
+  {
+    "bbox": [
+      151,
+      773,
+      1499,
+      905
+    ],
+    "category": "Text",
+    "text": "Tại tỉnh X, thống kê cho thấy trong số những người trên 50 tuổi có 8,2% mắc bệnh tim; 12,5% mắc bệnh huyết áp và 5,7% mắc cả bệnh tim và bệnh huyết áp. Từ đó, ta có thể tính được tỉ lệ dân cư trên 50 tuổi của tỉnh X không mắc cả bệnh tim và bệnh huyết áp hay không?"
+  },
+  {
+    "bbox": [
+      151,
+      1004,
+      1242,
+      1060
+    ],
+    "category": "Section-header",
+    "text": "1. CÔNG THỨC CỘNG XÁC SUẤT CHO HAI BIỂN CỐ XUNG KHẮC"
+  },
+  {
+    "bbox": [
+      151,
+      1074,
+      512,
+      1129
+    ],
+    "category": "Section-header",
+    "text": "a) Biến cố xung khắc"
+  },
+  {
+    "bbox": [
+      110,
+      1144,
+      149,
+      1185
+    ],
+    "category": "Picture",
+    "text": ""
+  },
+  {
+    "bbox": [
+      151,
+      1144,
+      1138,
+      1185
+    ],
+    "category": "Text",
+    "text": "H01. Gieo một con xúc xắc cân đối, đồng chất. Xét hai biến cố sau:"
+  },
+  {
+    "bbox": [
+      237,
+      1202,
+      1133,
+      1245
+    ],
+    "category": "Text",
+    "text": "A: “Số chấm xuất hiện trên con xúc xắc là số chia hết cho 3”;"
+  },
+  {
+    "bbox": [
+      237,
+      1262,
+      1133,
+      1305
+    ],
+    "category": "Text",
+    "text": "B: “Số chấm xuất hiện trên con xúc xắc là số chia hết cho 4”."
+  },
+  {
+    "bbox": [
+      151,
+      1322,
+      1026,
+      1367
+    ],
+    "category": "Text",
+    "text": "Hai biến cố A và B có đồng thời xảy ra hay không? Vì sao?"
+  },
+  {
+    "bbox": [
+      172,
+      1433,
+      1010,
+      1520
+    ],
+    "category": "Text",
+    "text": "Biến cố A và biến cố B được gọi là xung khắc nếu A và B không đồng thời xảy ra."
+  },
+  {
+    "bbox": [
+      172,
+      1535,
+      973,
+      1578
+    ],
+    "category": "Text",
+    "text": "Hai biến cố A và B xung khắc khi và chỉ khi $A \\cap B = \\emptyset$."
+  },
+  {
+    "bbox": [
+      1103,
+      1418,
+      1475,
+      1640
+    ],
+    "category": "Picture",
+    "text": ""
+  },
+  {
+    "bbox": [
+      1233,
+      1677,
+      1351,
+      1709
+    ],
+    "category": "Caption",
+    "text": "Hình 8.3"
+  },
+  {
+    "bbox": [
+      115,
+      1686,
+      188,
+      1757
+    ],
+    "category": "Picture",
+    "text": ""
+  },
+  {
+    "bbox": [
+      194,
+      1705,
+      1111,
+      1750
+    ],
+    "category": "Text",
+    "text": "Biến cố A và biến cố đối $\\bar{A}$ có xung khắc hay không? At sao?"
+  },
+  {
+    "bbox": [
+      106,
+      1831,
+      149,
+      1872
+    ],
+    "category": "Picture",
+    "text": ""
+  },
+  {
+    "bbox": [
+      151,
+      1827,
+      1315,
+      1872
+    ],
+    "category": "Text",
+    "text": "Ví dụ 1. Gieo đồng thời hai con xúc xắc cân đối, đồng chất. Xét các biến cố sau:"
+  },
+  {
+    "bbox": [
+      194,
+      1885,
+      1244,
+      1930
+    ],
+    "category": "Text",
+    "text": "A: “Tổng số chấm xuất hiện trên hai con xúc xắc lớn hơn hoặc bằng 7”;"
+  },
+  {
+    "bbox": [
+      194,
+      1945,
+      1249,
+      1990
+    ],
+    "category": "Text",
+    "text": "B: “Tổng số chấm xuất hiện trên hai con xúc xắc nhỏ hơn hoặc bằng 4”;"
+  },
+  {
+    "bbox": [
+      194,
+      2005,
+      1161,
+      2050
+    ],
+    "category": "Text",
+    "text": "C: “Tổng số chấm xuất hiện trên hai con xúc xắc là số nguyên tố”."
+  },
+  {
+    "bbox": [
+      151,
+      2065,
+      1389,
+      2110
+    ],
+    "category": "Text",
+    "text": "Trong các gặp biến cố A và B; A và C; B và C, gặp biến cố nào xung khắc? At sao?"
+  },
+  {
+    "bbox": [
+      93,
+      2204,
+      135,
+      2239
+    ],
+    "category": "Page-footer",
+    "text": "72"
+  }
+]

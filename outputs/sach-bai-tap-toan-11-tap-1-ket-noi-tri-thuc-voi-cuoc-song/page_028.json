@@ -1,0 +1,332 @@
+[
+  {
+    "bbox": [
+      154,
+      148,
+      1082,
+      194
+    ],
+    "category": "List-item",
+    "text": "C. Hàm số $y = \\cos x$ nghịch biến trên các khoảng $(-\\pi; 0)$ và $(0; \\pi)$."
+  },
+  {
+    "bbox": [
+      154,
+      202,
+      1228,
+      297
+    ],
+    "category": "List-item",
+    "text": "D. Hàm số $y = \\cos x$ đồng biến trên khoảng $(-\\pi; 0)$ và nghịch biến trên khoảng $(0; \\pi)$."
+  },
+  {
+    "bbox": [
+      116,
+      319,
+      674,
+      361
+    ],
+    "category": "Text",
+    "text": "**Câu 1.43.** Khẳng định nào sau đây sai?"
+  },
+  {
+    "bbox": [
+      154,
+      361,
+      1067,
+      442
+    ],
+    "category": "List-item",
+    "text": "A. Tập xác định của hàm số $y = \\tan x$ là $D = \\mathbb{R} \\setminus \\left\\{\\frac{\\pi}{2} + k\\pi | k \\in \\mathbb{Z}\\right\\}$."
+  },
+  {
+    "bbox": [
+      154,
+      452,
+      1228,
+      574
+    ],
+    "category": "List-item",
+    "text": "B. Hàm số $y = \\tan x$ đồng biến trên các khoảng $\\left(-\\frac{\\pi}{2} + k\\pi; \\frac{\\pi}{2} + k\\pi\\right)$ với mọi $k \\in \\mathbb{Z}$."
+  },
+  {
+    "bbox": [
+      154,
+      582,
+      816,
+      662
+    ],
+    "category": "List-item",
+    "text": "C. Tập giá trị của hàm số $y = \\tan x$ là $\\left(-\\frac{\\pi}{2}; \\frac{\\pi}{2}\\right)$."
+  },
+  {
+    "bbox": [
+      154,
+      666,
+      911,
+      707
+    ],
+    "category": "List-item",
+    "text": "D. Hàm số $y = \\tan x$ là hàm số tuần hoàn với chu kì $\\pi$."
+  },
+  {
+    "bbox": [
+      116,
+      727,
+      1153,
+      769
+    ],
+    "category": "Text",
+    "text": "**Câu 1.44.** Hàm số nào dưới đây có đồ thị nhận trục tung làm trục đối xứng?"
+  },
+  {
+    "bbox": [
+      154,
+      779,
+      334,
+      818
+    ],
+    "category": "List-item",
+    "text": "A. $y = \\cos x$."
+  },
+  {
+    "bbox": [
+      418,
+      779,
+      602,
+      818
+    ],
+    "category": "List-item",
+    "text": "B. $y = \\sin^3 x$."
+  },
+  {
+    "bbox": [
+      720,
+      779,
+      891,
+      818
+    ],
+    "category": "List-item",
+    "text": "C. $y = \\sin x$."
+  },
+  {
+    "bbox": [
+      1023,
+      779,
+      1195,
+      818
+    ],
+    "category": "List-item",
+    "text": "D. $y = \\tan x$."
+  },
+  {
+    "bbox": [
+      116,
+      841,
+      626,
+      881
+    ],
+    "category": "Text",
+    "text": "**Câu 1.45.** Mindh đề nào sau đây sai?"
+  },
+  {
+    "bbox": [
+      154,
+      881,
+      777,
+      921
+    ],
+    "category": "List-item",
+    "text": "A. Hàm số $y = \\sin x$ tuần hoàn với chu kì $2\\pi$."
+  },
+  {
+    "bbox": [
+      154,
+      931,
+      788,
+      972
+    ],
+    "category": "List-item",
+    "text": "B. Hàm số $y = \\cos x$ tuần hoàn với chu kì $2\\pi$."
+  },
+  {
+    "bbox": [
+      154,
+      982,
+      786,
+      1023
+    ],
+    "category": "List-item",
+    "text": "C. Hàm số $y = \\tan x$ tuần hoàn với chu kì $2\\pi$."
+  },
+  {
+    "bbox": [
+      154,
+      1033,
+      765,
+      1074
+    ],
+    "category": "List-item",
+    "text": "D. Hàm số $y = \\cot x$ tuần hoàn với chu kì $\\pi$."
+  },
+  {
+    "bbox": [
+      116,
+      1098,
+      626,
+      1138
+    ],
+    "category": "Text",
+    "text": "**Câu 1.46.** Mindh đề nào sau đây sai?"
+  },
+  {
+    "bbox": [
+      154,
+      1138,
+      824,
+      1179
+    ],
+    "category": "List-item",
+    "text": "A. Hàm số $y = \\sin x \\cos 2x$ là hàm số tuần hoàn."
+  },
+  {
+    "bbox": [
+      154,
+      1189,
+      711,
+      1230
+    ],
+    "category": "List-item",
+    "text": "B. Hàm số $y = \\sin x \\cos 2x$ là hàm số lẻ."
+  },
+  {
+    "bbox": [
+      154,
+      1238,
+      756,
+      1278
+    ],
+    "category": "List-item",
+    "text": "C. Hàm số $y = x \\sin x$ là hàm số tuần hoàn."
+  },
+  {
+    "bbox": [
+      154,
+      1286,
+      686,
+      1327
+    ],
+    "category": "List-item",
+    "text": "D. Hàm số $y = x \\sin x$ là hàm số chắn."
+  },
+  {
+    "bbox": [
+      116,
+      1349,
+      667,
+      1389
+    ],
+    "category": "Text",
+    "text": "**Câu 1.47.** Mindh đề nào dưới đây đúng?"
+  },
+  {
+    "bbox": [
+      154,
+      1397,
+      667,
+      1438
+    ],
+    "category": "List-item",
+    "text": "A. $\\cos x = -1 \\Leftrightarrow x = \\pi + k2\\pi (k \\in \\mathbb{Z})$."
+  },
+  {
+    "bbox": [
+      711,
+      1397,
+      1147,
+      1438
+    ],
+    "category": "List-item",
+    "text": "B. $\\sin x = 0 \\Leftrightarrow x = k2\\pi (k \\in \\mathbb{Z})$."
+  },
+  {
+    "bbox": [
+      154,
+      1456,
+      597,
+      1507
+    ],
+    "category": "List-item",
+    "text": "C. $\\tan x = 0 \\Leftrightarrow x = k2\\pi (k \\in \\mathbb{Z})$."
+  },
+  {
+    "bbox": [
+      711,
+      1456,
+      1215,
+      1522
+    ],
+    "category": "List-item",
+    "text": "D. $\\cos x = 0 \\Leftrightarrow x = \\frac{\\pi}{2} + k2\\pi (k \\in \\mathbb{Z})$."
+  },
+  {
+    "bbox": [
+      116,
+      1535,
+      1127,
+      1619
+    ],
+    "category": "Text",
+    "text": "**Câu 1.48.** Số nghiệm của phương trình $2\\cos x = \\sqrt{3}$ trên đoạn $\\left[0; \\frac{5\\pi}{2}\\right]$ là"
+  },
+  {
+    "bbox": [
+      154,
+      1627,
+      222,
+      1659
+    ],
+    "category": "List-item",
+    "text": "A. 1."
+  },
+  {
+    "bbox": [
+      418,
+      1627,
+      482,
+      1659
+    ],
+    "category": "List-item",
+    "text": "B. 4."
+  },
+  {
+    "bbox": [
+      720,
+      1627,
+      786,
+      1659
+    ],
+    "category": "List-item",
+    "text": "C. 3."
+  },
+  {
+    "bbox": [
+      1023,
+      1627,
+      1091,
+      1659
+    ],
+    "category": "List-item",
+    "text": "D. 2."
+  },
+  {
+    "bbox": [
+      1195,
+      1803,
+      1228,
+      1832
+    ],
+    "category": "Page-footer",
+    "text": "27"
+  }
+]

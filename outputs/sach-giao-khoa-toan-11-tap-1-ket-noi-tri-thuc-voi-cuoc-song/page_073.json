@@ -1,0 +1,256 @@
+[
+  {
+    "bbox": [
+      152,
+      146,
+      752,
+      206
+    ],
+    "category": "Section-header",
+    "text": "## 2. CÁC TÍNH CHẤT THỬA NHẬN"
+  },
+  {
+    "bbox": [
+      110,
+      225,
+      1036,
+      390
+    ],
+    "category": "List-item",
+    "text": "» **H02.** Chiесc xà ngang đặt tựa lên hai điểm A, B của trụ nhay thể hiện hình ảnh của một đường thẳng đi qua hai điểm đó. Có thể tìm được một đường thẳng khác cũng đi qua hai điểm A, B hay không?"
+  },
+  {
+    "bbox": [
+      168,
+      417,
+      1016,
+      461
+    ],
+    "category": "Text",
+    "text": "Có một và chỉ một đường thẳng đi qua hai điểm phân biệt."
+  },
+  {
+    "bbox": [
+      1106,
+      204,
+      1409,
+      472
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      116,
+      499,
+      191,
+      575
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      195,
+      520,
+      1379,
+      565
+    ],
+    "category": "Text",
+    "text": "Có bao nhiêu đường thẳng đi qua hai điểm trong số ba điểm không thẳng hàng?"
+  },
+  {
+    "bbox": [
+      107,
+      603,
+      1031,
+      688
+    ],
+    "category": "List-item",
+    "text": "» **H03.** Trong Hình 4.4 là một khối rubik có bốn đỉnh và bốn mặt, mỗi mặt là một tam giác."
+  },
+  {
+    "bbox": [
+      149,
+      702,
+      1031,
+      833
+    ],
+    "category": "List-item",
+    "text": "a) Đặt khối rubik sao cho ba đỉnh của mặt màu đỏ đều nằm trên mặt bàn. Khi đó, mặt màu đỏ của khối rubik có nằm trên mặt bàn hay không?"
+  },
+  {
+    "bbox": [
+      149,
+      846,
+      1031,
+      935
+    ],
+    "category": "List-item",
+    "text": "b) Có thể đặt khối rubik sao cho bốn đỉnh của nó đều nằm trên mặt bàn hay không?"
+  },
+  {
+    "bbox": [
+      1086,
+      618,
+      1496,
+      914
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      1242,
+      926,
+      1363,
+      957
+    ],
+    "category": "Caption",
+    "text": "Hình 4.4"
+  },
+  {
+    "bbox": [
+      214,
+      983,
+      1008,
+      1066
+    ],
+    "category": "Text",
+    "text": "Có một và chỉ một mặt phẳng đi qua ba điểm không thẳng hàng."
+  },
+  {
+    "bbox": [
+      214,
+      1127,
+      973,
+      1174
+    ],
+    "category": "Text",
+    "text": "Tồn tại bốn điểm không cùng thuộc một mặt phẳng."
+  },
+  {
+    "bbox": [
+      1086,
+      993,
+      1496,
+      1301
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      1073,
+      1324,
+      1510,
+      1432
+    ],
+    "category": "Text",
+    "text": "Củu đỉnh bằng đồng ở cố đồ Huế là một di sản văn hoá có giá trị to lớn của Việt Nam."
+  },
+  {
+    "bbox": [
+      149,
+      1224,
+      1034,
+      1509
+    ],
+    "category": "Text",
+    "text": "**Nhận xét.** Một mặt phẳng hoàn toàn xác định nếu biết ba điểm không thẳng hàng thuộc mặt phẳng đó. Ta kí hiệu mặt phẳng đi qua ba điểm không thẳng hàng A, B, C là (ABC). Nếu có nhiều điểm cùng thuộc một mặt phẳng thì ta nói những điểm đó đồng phẳng. Nếu không có mặt phẳng nào chứa các điểm đó thì ta nói những điểm đó không đồng phẳng."
+  },
+  {
+    "bbox": [
+      107,
+      1511,
+      182,
+      1584
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      195,
+      1533,
+      978,
+      1577
+    ],
+    "category": "Text",
+    "text": "Có bao nhiêu mặt phẳng đi qua ba điểm thẳng hàng?"
+  },
+  {
+    "bbox": [
+      107,
+      1605,
+      1033,
+      1688
+    ],
+    "category": "List-item",
+    "text": "» **Ví dụ 1.** Cho bốn điểm A, B, C, D không đồng phẳng (H.4.5). Có bao nhiêu mặt phẳng đi qua ba trong số bốn điểm đã cho?"
+  },
+  {
+    "bbox": [
+      149,
+      1704,
+      217,
+      1738
+    ],
+    "category": "Text",
+    "text": "**Giải**"
+  },
+  {
+    "bbox": [
+      149,
+      1757,
+      1033,
+      1841
+    ],
+    "category": "Text",
+    "text": "Có 4 mặt phẳng đi qua ba trong số bốn điểm đã cho, đó là các mặt phẳng (DAB), (DAC), (DBC) và (ABC)."
+  },
+  {
+    "bbox": [
+      107,
+      1856,
+      1033,
+      1939
+    ],
+    "category": "List-item",
+    "text": "» **Lpolation tập 1.** Cho字 t气 ABCD. Có bao nhiêu mặt phẳng đi qua ba trong số bốn đỉnh của字 t气 đó?"
+  },
+  {
+    "bbox": [
+      1133,
+      1603,
+      1440,
+      1910
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      1220,
+      1917,
+      1339,
+      1948
+    ],
+    "category": "Caption",
+    "text": "Hình 4.5"
+  },
+  {
+    "bbox": [
+      107,
+      1993,
+      1499,
+      2074
+    ],
+    "category": "List-item",
+    "text": "» **Vận dụng 1.** Hãy giải thích tại sao trong thực tiễn có nhiều đồ vật được thiết kế gồm ba chân như chân đỡ máy ảnh, giá treo tranh, kiềng ba chân treo nồi,..."
+  },
+  {
+    "bbox": [
+      94,
+      2204,
+      135,
+      2238
+    ],
+    "category": "Page-footer",
+    "text": "72"
+  }
+]

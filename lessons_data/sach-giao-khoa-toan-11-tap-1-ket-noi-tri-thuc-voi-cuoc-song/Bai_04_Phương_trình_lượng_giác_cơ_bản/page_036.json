@@ -1,0 +1,332 @@
+[
+  {
+    "bbox": [
+      173,
+      188,
+      1010,
+      231
+    ],
+    "category": "List-item",
+    "text": "- Phương trình $\\cos x = m$ có nghiệm khi và chỉ khi $|m| \\le 1$."
+  },
+  {
+    "bbox": [
+      173,
+      238,
+      1010,
+      323
+    ],
+    "category": "List-item",
+    "text": "- Khi $|m| \\le 1$, sẽ tồn tại duy nhất $\\alpha \\in [0; \\pi]$ thoả mãn $\\cos \\alpha = m$. Khi đó"
+  },
+  {
+    "bbox": [
+      257,
+      328,
+      1010,
+      423
+    ],
+    "category": "Formula",
+    "text": "$$ \\cos x = m \\Leftrightarrow \\cos x = \\cos \\alpha \\Leftrightarrow \\begin{cases} x = \\alpha + k2\\pi \\\\ x = -\\alpha + k2\\pi \\end{cases} \\quad (k \\in \\mathbb{Z}). $$"
+  },
+  {
+    "bbox": [
+      1087,
+      106,
+      1508,
+      498
+    ],
+    "category": "Picture",
+    "text": ""
+  },
+  {
+    "bbox": [
+      1224,
+      509,
+      1361,
+      538
+    ],
+    "category": "Caption",
+    "text": "Hình 1.22b"
+  },
+  {
+    "bbox": [
+      150,
+      480,
+      245,
+      520
+    ],
+    "category": "Section-header",
+    "text": "## Chú ý"
+  },
+  {
+    "bbox": [
+      150,
+      532,
+      927,
+      577
+    ],
+    "category": "Text",
+    "text": "a) Nếu số đo của góc $\\alpha$ được cho bằng đơn vị độ thì"
+  },
+  {
+    "bbox": [
+      506,
+      594,
+      1139,
+      703
+    ],
+    "category": "Formula",
+    "text": "$$ \\cos x = \\cos \\alpha^\\circ \\Leftrightarrow \\begin{cases} x = \\alpha^\\circ + k360^\\circ \\\\ x = -\\alpha^\\circ + k360^\\circ \\end{cases} \\quad (k \\in \\mathbb{Z}). $$"
+  },
+  {
+    "bbox": [
+      150,
+      715,
+      605,
+      759
+    ],
+    "category": "Text",
+    "text": "b) Một số trường hợp đặc biệt:"
+  },
+  {
+    "bbox": [
+      150,
+      766,
+      622,
+      838
+    ],
+    "category": "Formula",
+    "text": "$$ \\bullet \\cos x = 0 \\Leftrightarrow x = \\frac{\\pi}{2} + k\\pi, k \\in \\mathbb{Z}. $$"
+  },
+  {
+    "bbox": [
+      150,
+      847,
+      575,
+      883
+    ],
+    "category": "Formula",
+    "text": "$$ \\bullet \\cos x = 1 \\Leftrightarrow x = k2\\pi, k \\in \\mathbb{Z}. $$"
+  },
+  {
+    "bbox": [
+      150,
+      897,
+      649,
+      933
+    ],
+    "category": "Formula",
+    "text": "$$ \\bullet \\cos x = -1 \\Leftrightarrow x = \\pi + k2\\pi, k \\in \\mathbb{Z}. $$"
+  },
+  {
+    "bbox": [
+      107,
+      972,
+      146,
+      1013
+    ],
+    "category": "Picture",
+    "text": ""
+  },
+  {
+    "bbox": [
+      150,
+      972,
+      659,
+      1013
+    ],
+    "category": "Text",
+    "text": "### Ví dụ 5."
+  },
+  {
+    "bbox": [
+      150,
+      1026,
+      382,
+      1116
+    ],
+    "category": "Formula",
+    "text": "$$ \\text{a) } \\cos x = -\\frac{\\sqrt{3}}{2}; $$"
+  },
+  {
+    "bbox": [
+      534,
+      1056,
+      736,
+      1095
+    ],
+    "category": "Formula",
+    "text": "$$ \\text{b) } \\cos x = 0,1. $$"
+  },
+  {
+    "bbox": [
+      985,
+      1064,
+      1476,
+      1097
+    ],
+    "category": "Formula",
+    "text": "$$ \\cos u = \\cos v \\Leftrightarrow u = \\pm v + k2\\pi (k \\in \\mathbb{Z}). $$"
+  },
+  {
+    "bbox": [
+      150,
+      1114,
+      216,
+      1148
+    ],
+    "category": "Section-header",
+    "text": "####"
+  },
+  {
+    "bbox": [
+      150,
+      1155,
+      991,
+      1245
+    ],
+    "category": "Formula",
+    "text": "$$ \\text{a) } \\cos x = -\\frac{\\sqrt{3}}{2} \\Leftrightarrow \\cos x = \\cos \\frac{5\\pi}{6} \\Leftrightarrow x = \\pm \\frac{5\\pi}{6} + k2\\pi, k \\in \\mathbb{Z}. $$"
+  },
+  {
+    "bbox": [
+      150,
+      1264,
+      988,
+      1309
+    ],
+    "category": "Text",
+    "text": "b) Gọi $\\alpha \\in [0; \\pi]$ là góc thoả mãn $\\cos \\alpha = 0,1$. Khi đó ta có:"
+  },
+  {
+    "bbox": [
+      198,
+      1318,
+      922,
+      1356
+    ],
+    "category": "Formula",
+    "text": "$$ \\cos x = 0,1 \\Leftrightarrow \\cos x = \\cos \\alpha \\Leftrightarrow x = \\pm \\alpha + k2\\pi, k \\in \\mathbb{Z}. $$"
+  },
+  {
+    "bbox": [
+      1145,
+      1128,
+      1446,
+      1356
+    ],
+    "category": "Picture",
+    "text": ""
+  },
+  {
+    "bbox": [
+      107,
+      1388,
+      146,
+      1429
+    ],
+    "category": "Picture",
+    "text": ""
+  },
+  {
+    "bbox": [
+      150,
+      1385,
+      845,
+      1429
+    ],
+    "category": "Text",
+    "text": "### Ví dụ 6."
+  },
+  {
+    "bbox": [
+      150,
+      1465,
+      216,
+      1499
+    ],
+    "category": "Section-header",
+    "text": "####"
+  },
+  {
+    "bbox": [
+      150,
+      1506,
+      1223,
+      1757
+    ],
+    "category": "Formula",
+    "text": "$$ \\begin{aligned} \\cos 2x = \\cos(45^\\circ - x) &\\Leftrightarrow \\begin{cases} 2x = 45^\\circ - x + k360^\\circ \\\\ 2x = -(45^\\circ - x) + k360^\\circ \\end{cases} \\\\ &\\Leftrightarrow \\begin{cases} 3x = 45^\\circ + k360^\\circ \\\\ x = -45^\\circ + k360^\\circ \\end{cases} \\Leftrightarrow \\begin{cases} x = 15^\\circ + k120^\\circ \\\\ x = -45^\\circ + k360^\\circ \\end{cases} \\quad (k \\in \\mathbb{Z}). \\end{aligned} $$"
+  },
+  {
+    "bbox": [
+      107,
+      1782,
+      146,
+      1823
+    ],
+    "category": "Picture",
+    "text": ""
+  },
+  {
+    "bbox": [
+      150,
+      1776,
+      1374,
+      1823
+    ],
+    "category": "Text",
+    "text": "### Lpolation 3."
+  },
+  {
+    "bbox": [
+      150,
+      1851,
+      288,
+      1891
+    ],
+    "category": "Section-header",
+    "text": "#### Lpolation 3"
+  },
+  {
+    "bbox": [
+      150,
+      1903,
+      1499,
+      2071
+    ],
+    "category": "Text",
+    "text": "a) $2 \\cos x = -\\sqrt{2}$; b) $\\cos 3x - \\sin 5x = 0$."
+  },
+  {
+    "bbox": [
+      700,
+      2075,
+      946,
+      2153
+    ],
+    "category": "Formula",
+    "text": "$$ F = \\frac{1}{2}(1 - \\cos \\alpha). $$"
+  },
+  {
+    "bbox": [
+      1129,
+      2136,
+      1496,
+      2172
+    ],
+    "category": "Text",
+    "text": "(Theo trang usno.navy.mil)."
+  },
+  {
+    "bbox": [
+      1510,
+      2205,
+      1550,
+      2238
+    ],
+    "category": "Page-footer",
+    "text": "35"
+  }
+]

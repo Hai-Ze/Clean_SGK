@@ -1,0 +1,256 @@
+[
+  {
+    "bbox": [
+      184,
+      208,
+      457,
+      247
+    ],
+    "category": "Text",
+    "text": "- Trường hợp $a < 0$"
+  },
+  {
+    "bbox": [
+      184,
+      253,
+      1454,
+      725
+    ],
+    "category": "Table",
+    "text": "<table><thead><tr><th>Δ</th><th>Δ < 0</th><th>Δ = 0</th><th>Δ > 0</th></tr></thead><tbody><tr><td>Dạng đồ thị</td><td></td><td></td><td></td></tr><tr><td>Vị trí của đồ thị so với trục Ox</td><td>?</td><td>?</td><td>?</td></tr></tbody></table>"
+  },
+  {
+    "bbox": [
+      472,
+      320,
+      741,
+      615
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      809,
+      323,
+      1076,
+      611
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      1146,
+      323,
+      1413,
+      604
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      184,
+      733,
+      1463,
+      817
+    ],
+    "category": "Text",
+    "text": "Mối quan hệ giữa dấu của tam thức bậc hai $ax^2 + bx + c$ với dấu của hệ số $a$ trong từng trường hợp của $\\Delta$ được phát biểu trong **Định lí về dấu tam thức bậc hai** sau đây."
+  },
+  {
+    "bbox": [
+      227,
+      873,
+      889,
+      914
+    ],
+    "category": "Text",
+    "text": "Cho tam thức bậc hai $f(x) = ax^2 + bx + c$ ($a \\neq 0$)."
+  },
+  {
+    "bbox": [
+      203,
+      924,
+      966,
+      967
+    ],
+    "category": "List-item",
+    "text": "- Nếu $\\Delta < 0$ thì $f(x)$ cùng dấu với hệ số $a$ với mọi $x \\in \\mathbb{R}$."
+  },
+  {
+    "bbox": [
+      203,
+      982,
+      990,
+      1122
+    ],
+    "category": "List-item",
+    "text": "- Nếu $\\Delta = 0$ thì $f(x)$ cùng dấu với hệ số $a$ với mọi $x \\neq -\\frac{b}{2a}$ và $f\\left(-\\frac{b}{2a}\\right) = 0$."
+  },
+  {
+    "bbox": [
+      203,
+      1122,
+      1001,
+      1288
+    ],
+    "category": "List-item",
+    "text": "- Nếu $\\Delta > 0$ thì tam thức $f(x)$ có hai nghiệm phân biệt $x_1$ và $x_2$ ($x_1 < x_2$). Khi đó, $f(x)$ cùng dấu với hệ số $a$ với mọi $x \\in (-\\infty; x_1) \\cup (x_2; +\\infty)$; $f(x)$ trái dấu với hệ số $a$ với mọi $x \\in (x_1; x_2)$."
+  },
+  {
+    "bbox": [
+      1088,
+      889,
+      1446,
+      961
+    ],
+    "category": "Text",
+    "text": "Khi $\\Delta > 0$, dấu của $f(x)$ và $a$ là: \"Trong trái, ngoài cùng\"."
+  },
+  {
+    "bbox": [
+      1098,
+      966,
+      1448,
+      1061
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      1283,
+      1115,
+      1444,
+      1272
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      184,
+      1360,
+      1049,
+      1402
+    ],
+    "category": "Text",
+    "text": "**Chú ý.** Trong **Định lí về dấu tam thức bậc hai** có thể thay $\\Delta$ bởi $\\Delta'$."
+  },
+  {
+    "bbox": [
+      142,
+      1458,
+      181,
+      1500
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      184,
+      1458,
+      766,
+      1499
+    ],
+    "category": "Text",
+    "text": "### Ví dụ 1. Xét dấu các tam thức bậc hai sau:"
+  },
+  {
+    "bbox": [
+      184,
+      1547,
+      362,
+      1585
+    ],
+    "category": "Formula",
+    "text": "a) $x^2 + x + 1$;"
+  },
+  {
+    "bbox": [
+      548,
+      1530,
+      826,
+      1607
+    ],
+    "category": "Formula",
+    "text": "b) $-\\frac{3}{2}x^2 + 9x - \\frac{27}{2}$;"
+  },
+  {
+    "bbox": [
+      1009,
+      1547,
+      1219,
+      1585
+    ],
+    "category": "Formula",
+    "text": "c) $2x^2 + 6x - 8$."
+  },
+  {
+    "bbox": [
+      184,
+      1603,
+      247,
+      1635
+    ],
+    "category": "Text",
+    "text": "**Giải**"
+  },
+  {
+    "bbox": [
+      184,
+      1652,
+      1162,
+      1693
+    ],
+    "category": "Formula",
+    "text": "a) $f(x) = x^2 + x + 1$ có $\\Delta = -3 < 0$ và $a = 1 > 0$ nên $f(x) > 0$ với mọi $x \\in \\mathbb{R}$."
+  },
+  {
+    "bbox": [
+      184,
+      1703,
+      1461,
+      1808
+    ],
+    "category": "Formula",
+    "text": "b) $g(x) = -\\frac{3}{2}x^2 + 9x - \\frac{27}{2}$ có $\\Delta = 0$ và $a = -\\frac{3}{2} < 0$ nên $g(x)$ có nghiệm kép $x = 3$ và $g(x) < 0$ với mọi $x \\neq 3$."
+  },
+  {
+    "bbox": [
+      184,
+      1823,
+      1461,
+      1906
+    ],
+    "category": "Formula",
+    "text": "c) Dễ thấy $h(x) = 2x^2 + 6x - 8$ có $\\Delta' = 25 > 0$, $a = 2 > 0$ và có hai nghiệm phân biệt $x_1 = -4$; $x_2 = 1$. Do đó ta có bảng xét dấu $h(x)$:"
+  },
+  {
+    "bbox": [
+      399,
+      1913,
+      1246,
+      2016
+    ],
+    "category": "Table",
+    "text": "<table><tr><td>$x$</td><td>$-\\infty$</td><td>$-4$</td><td>$1$</td><td>$+\\infty$</td></tr><tr><td>$h(x)$</td><td>$+$</td><td>$0$</td><td>$-$</td><td>$0$</td><td>$+$</td></tr></table>"
+  },
+  {
+    "bbox": [
+      225,
+      2027,
+      1275,
+      2066
+    ],
+    "category": "Text",
+    "text": "Suy ra $h(x) > 0$ với mọi $x \\in (-\\infty; -4) \\cup (1; +\\infty)$ và $h(x) < 0$ với mọi $x \\in (-4; 1)$."
+  },
+  {
+    "bbox": [
+      1475,
+      2154,
+      1509,
+      2185
+    ],
+    "category": "Page-footer",
+    "text": "21"
+  }
+]

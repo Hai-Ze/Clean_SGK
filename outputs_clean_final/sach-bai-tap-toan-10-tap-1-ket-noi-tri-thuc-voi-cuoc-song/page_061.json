@@ -1,0 +1,232 @@
+[
+  {
+    "bbox": [
+      167,
+      181,
+      1507,
+      303
+    ],
+    "category": "List-item",
+    "text": "2. Tích vô hướng của hai vecto khác vecto-không $\\vec{u}$ và $\\vec{v}$ là một số, kí hiệu $\\vec{u} \\cdot \\vec{v}$, được xác định bởi công thức $\\vec{u} \\cdot \\vec{v} = |\\vec{u}| \\cdot |\\vec{v}| \\cdot \\cos(\\vec{u}, \\vec{v})$."
+  },
+  {
+    "bbox": [
+      167,
+      327,
+      275,
+      373
+    ],
+    "category": "Section-header",
+    "text": "Chú ý"
+  },
+  {
+    "bbox": [
+      214,
+      383,
+      1507,
+      494
+    ],
+    "category": "List-item",
+    "text": "- Hai vecto khác vecto-không $\\vec{u}$ và $\\vec{v}$ có phương vuông góc với nhau khi và chỉ khi $\\vec{u} \\cdot \\vec{v} = 0$."
+  },
+  {
+    "bbox": [
+      214,
+      504,
+      1504,
+      555
+    ],
+    "category": "List-item",
+    "text": "- Bình phương vô hướng của một vecto bằng bình phương độ dài của vecto đó:"
+  },
+  {
+    "bbox": [
+      761,
+      567,
+      919,
+      631
+    ],
+    "category": "Formula",
+    "text": "$$ \\vec{u}^2 = |\\vec{u}|^2. $$"
+  },
+  {
+    "bbox": [
+      167,
+      661,
+      1507,
+      839
+    ],
+    "category": "List-item",
+    "text": "3. Biểu thức toạ độ của tích vô hướng: Trong mặt phẳng toạ độ cho hai vecto $\\vec{u} = (x; y)$ và $\\vec{v} = (x'; y')$. Khi đó tích vô hướng của hai vecto $\\vec{u}, \\vec{v}$ được tính theo công thức $\\vec{u} \\cdot \\vec{v} = xx' + yy'$."
+  },
+  {
+    "bbox": [
+      167,
+      863,
+      1029,
+      920
+    ],
+    "category": "Text",
+    "text": "Nhận xét. Với vecto $\\vec{u} = (x; y)$ và $\\vec{v} = (x'; y')$, ta có:"
+  },
+  {
+    "bbox": [
+      214,
+      937,
+      1344,
+      994
+    ],
+    "category": "List-item",
+    "text": "- Hai vecto $\\vec{u}$ và $\\vec{v}$ vuông góc với nhau khi và chỉ khi $xx' + yy' = 0$."
+  },
+  {
+    "bbox": [
+      214,
+      1008,
+      1137,
+      1074
+    ],
+    "category": "List-item",
+    "text": "- Bình phương vô hướng của vecto $\\vec{u}$ là $\\vec{u}^2 = x^2 + y^2$."
+  },
+  {
+    "bbox": [
+      214,
+      1089,
+      1375,
+      1213
+    ],
+    "category": "List-item",
+    "text": "- Nếu $\\vec{u} \\neq \\vec{0}$ và $\\vec{v} \\neq \\vec{0}$ thì $\\cos(\\vec{u}, \\vec{v}) = \\frac{\\vec{u} \\cdot \\vec{v}}{|\\vec{u}| \\cdot |\\vec{v}|} = \\frac{xx' + yy'}{\\sqrt{x^2 + y^2} \\cdot \\sqrt{x'^2 + y'^2}}$."
+  },
+  {
+    "bbox": [
+      167,
+      1245,
+      378,
+      1289
+    ],
+    "category": "Section-header",
+    "text": "4. Tính chất"
+  },
+  {
+    "bbox": [
+      214,
+      1311,
+      1056,
+      1363
+    ],
+    "category": "Text",
+    "text": "Với ba vecto $\\vec{u}, \\vec{v}, \\vec{w}$ bất kì và mọi số thực $k$, ta có:"
+  },
+  {
+    "bbox": [
+      214,
+      1384,
+      799,
+      1439
+    ],
+    "category": "List-item",
+    "text": "- Tính chất giao hoán: $\\vec{u} \\cdot \\vec{v} = \\vec{v} \\cdot \\vec{u}$."
+  },
+  {
+    "bbox": [
+      214,
+      1461,
+      1420,
+      1518
+    ],
+    "category": "List-item",
+    "text": "- Tính chất phân phối đối với phép cộng vecto: $\\vec{u} \\cdot (\\vec{v} + \\vec{w}) = \\vec{u} \\cdot \\vec{v} + \\vec{u} \\cdot \\vec{w}$."
+  },
+  {
+    "bbox": [
+      214,
+      1531,
+      1448,
+      1589
+    ],
+    "category": "List-item",
+    "text": "- Tính chất kết hợp đối với phép nhân với số: $(k\\vec{u}) \\cdot \\vec{v} = k(\\vec{u} \\cdot \\vec{v}) = \\vec{u} \\cdot (k\\vec{v})$."
+  },
+  {
+    "bbox": [
+      167,
+      1606,
+      862,
+      1662
+    ],
+    "category": "Text",
+    "text": "Nhận xét. Với hai vecto $\\vec{u}, \\vec{v}$ bất kì, ta có:"
+  },
+  {
+    "bbox": [
+      617,
+      1680,
+      1060,
+      1745
+    ],
+    "category": "Formula",
+    "text": "$$ (\\vec{u} + \\vec{v})^2 = \\vec{u}^2 + 2\\vec{u} \\cdot \\vec{v} + \\vec{v}^2; $$"
+  },
+  {
+    "bbox": [
+      617,
+      1752,
+      1060,
+      1817
+    ],
+    "category": "Formula",
+    "text": "$$ (\\vec{u} - \\vec{v})^2 = \\vec{u}^2 - 2\\vec{u} \\cdot \\vec{v} + \\vec{v}^2; $$"
+  },
+  {
+    "bbox": [
+      617,
+      1824,
+      1045,
+      1881
+    ],
+    "category": "Formula",
+    "text": "$$ (\\vec{u} + \\vec{v}) \\cdot (\\vec{u} - \\vec{v}) = \\vec{u}^2 - \\vec{v}^2. $$"
+  },
+  {
+    "bbox": [
+      167,
+      1938,
+      343,
+      1986
+    ],
+    "category": "Section-header",
+    "text": "B - Ví dụ"
+  },
+  {
+    "bbox": [
+      167,
+      2010,
+      1263,
+      2061
+    ],
+    "category": "Text",
+    "text": "Ví dụ 1. Cho tam giác đều $ABC$ tâm $O$, có độ dài các cạnh bằng 1."
+  },
+  {
+    "bbox": [
+      167,
+      2071,
+      1500,
+      2127
+    ],
+    "category": "Text",
+    "text": "a) Xác định góc giữa các cặp vecto $\\overrightarrow{AB}$ và $\\overrightarrow{AC}$, $\\overrightarrow{AB}$ và $\\overrightarrow{BC}$, $\\overrightarrow{OA}$ và $\\overrightarrow{BC}$, $\\overrightarrow{OB}$ và $\\overrightarrow{CB}$."
+  },
+  {
+    "bbox": [
+      167,
+      2197,
+      209,
+      2230
+    ],
+    "category": "Page-footer",
+    "text": "60"
+  }
+]

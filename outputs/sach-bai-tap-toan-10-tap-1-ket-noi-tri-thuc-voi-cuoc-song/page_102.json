@@ -1,0 +1,180 @@
+[
+  {
+    "bbox": [
+      140,
+      176,
+      705,
+      226
+    ],
+    "category": "Text",
+    "text": "3.44. a) HD. Áp dụng định lí côsin."
+  },
+  {
+    "bbox": [
+      186,
+      236,
+      729,
+      289
+    ],
+    "category": "Text",
+    "text": "Đáp số: $b = 7, \\hat{C} \\approx 38^\\circ, \\hat{A} \\approx 82^\\circ$."
+  },
+  {
+    "bbox": [
+      186,
+      306,
+      569,
+      407
+    ],
+    "category": "Formula",
+    "text": "b) Đáp số: $h_b = \\frac{20\\sqrt{3}}{7}$."
+  },
+  {
+    "bbox": [
+      186,
+      420,
+      542,
+      478
+    ],
+    "category": "Formula",
+    "text": "c) Đáp số: $m_a = \\sqrt{21}$."
+  },
+  {
+    "bbox": [
+      140,
+      512,
+      959,
+      567
+    ],
+    "category": "Text",
+    "text": "3.45. a) Đáp số: $\\hat{A} = 135^\\circ, a = 2\\sqrt{2}, b = \\sqrt{6} - \\sqrt{2}$."
+  },
+  {
+    "bbox": [
+      186,
+      586,
+      673,
+      642
+    ],
+    "category": "Formula",
+    "text": "b) Đáp số: $S = \\sqrt{3} - 1, R = 2$."
+  },
+  {
+    "bbox": [
+      186,
+      663,
+      1483,
+      826
+    ],
+    "category": "Text",
+    "text": "c) Do $CD$ là phân giác của $\\widehat{BCA}$ nên $\\widehat{BCD} = \\widehat{DCA} = 15^\\circ = \\widehat{CBD}$. Suy ra tam giác $DBC$ cân tại $D$. Từ đó, nếu gọi $I$ là trung điểm của $BC$ thì $IC = IB = \\sqrt{2}$ và $DI \\perp BC$ (H.3.11)."
+  },
+  {
+    "bbox": [
+      481,
+      832,
+      1185,
+      1042
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      736,
+      1064,
+      884,
+      1098
+    ],
+    "category": "Caption",
+    "text": "Hình 3.11"
+  },
+  {
+    "bbox": [
+      186,
+      1117,
+      747,
+      1214
+    ],
+    "category": "Formula",
+    "text": "Từ đó $CD = \\frac{CI}{\\cos \\angle ICD} = 2(\\sqrt{3} - 1)$."
+  },
+  {
+    "bbox": [
+      140,
+      1251,
+      1473,
+      1361
+    ],
+    "category": "Text",
+    "text": "3.46. a) Do ban đầu tàu chạy theo hướng đông từ $A$ tới $B$, rồi chuyển sang $E30^\\circ S$ chạy tới $C$, nên $\\widehat{ABC} = 180^\\circ - 30^\\circ = 150^\\circ$ (H.3.12)."
+  },
+  {
+    "bbox": [
+      199,
+      1383,
+      1485,
+      1702
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      736,
+      1702,
+      887,
+      1736
+    ],
+    "category": "Caption",
+    "text": "Hình 3.12"
+  },
+  {
+    "bbox": [
+      186,
+      1751,
+      1481,
+      1858
+    ],
+    "category": "Text",
+    "text": "Áp dụng định lí côsin ta được $AC^2 = AB^2 + BC^2 - 2 \\cdot AB \\cdot BC \\cdot \\cos \\widehat{ABC} \\approx 1144,6$ và do đó $AC \\approx 34$ km."
+  },
+  {
+    "bbox": [
+      186,
+      1881,
+      1002,
+      1930
+    ],
+    "category": "Text",
+    "text": "b) Áp dụng định lí sin cho tam giác $ABC$ ta được"
+  },
+  {
+    "bbox": [
+      527,
+      1941,
+      1087,
+      2040
+    ],
+    "category": "Formula",
+    "text": "$$\n\\sin \\widehat{CAB} = \\frac{\\sin \\widehat{ABC}}{AC} \\cdot BC \\approx 0,2941.\n$$"
+  },
+  {
+    "bbox": [
+      186,
+      2063,
+      1041,
+      2116
+    ],
+    "category": "Text",
+    "text": "Suy ra $\\widehat{CAB} \\approx 17^\\circ$. vậy từ $A$ tới $C$ là hướng $E17^\\circ S$."
+  },
+  {
+    "bbox": [
+      1424,
+      2197,
+      1481,
+      2231
+    ],
+    "category": "Page-footer",
+    "text": "101"
+  }
+]

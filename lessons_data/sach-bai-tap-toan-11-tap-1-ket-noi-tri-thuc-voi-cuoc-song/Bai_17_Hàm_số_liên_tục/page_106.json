@@ -1,0 +1,162 @@
+[
+  {
+    "bbox": [
+      254,
+      138,
+      1127,
+      220
+    ],
+    "category": "Formula",
+    "text": "$$ \\sin 2\\pi \\left(x - \\frac{1}{4}\\right) = -1 \\Leftrightarrow 2\\pi \\left(x - \\frac{1}{4}\\right) = -\\frac{\\pi}{2} + k2\\pi \\Leftrightarrow x = k \\ (k \\in \\mathbb{Z}). $$"
+  },
+  {
+    "bbox": [
+      141,
+      229,
+      968,
+      272
+    ],
+    "category": "Text",
+    "text": "Vậy gầu ở vị trí thấp nhất tại các thời điểm 0, 1, 2, 3, ... phút."
+  },
+  {
+    "bbox": [
+      141,
+      287,
+      926,
+      368
+    ],
+    "category": "Formula",
+    "text": "$$ \\text{b) Gầu cách mặt nước 2 m khi } 2 + 2,5 \\sin 2\\pi \\left(x - \\frac{1}{4}\\right) = 2 $$"
+  },
+  {
+    "bbox": [
+      309,
+      383,
+      1177,
+      465
+    ],
+    "category": "Formula",
+    "text": "$$ \\Leftrightarrow \\sin 2\\pi \\left(x - \\frac{1}{4}\\right) = 0 \\Leftrightarrow 2\\pi \\left(x - \\frac{1}{4}\\right) = k\\pi \\Leftrightarrow x = \\frac{1}{4} + \\frac{k}{2} \\ (k \\in \\mathbb{Z}). $$"
+  },
+  {
+    "bbox": [
+      141,
+      481,
+      1133,
+      553
+    ],
+    "category": "Text",
+    "text": "Vậy chiếc gầu cách mặt nước 2 m lần đâu tiên tại thời điểm $x = \\frac{1}{4}$ phút."
+  },
+  {
+    "bbox": [
+      105,
+      579,
+      1171,
+      703
+    ],
+    "category": "Text",
+    "text": "1.30. Vì $-1 \\le \\sin\\left(\\frac{2\\pi}{365}(t-80)\\right) \\le 1$ nên $-2,83 \\le 2,83 \\sin\\left(\\frac{2\\pi}{365}(t-80)\\right) \\le 2,83$, do đó"
+  },
+  {
+    "bbox": [
+      181,
+      718,
+      1198,
+      799
+    ],
+    "category": "Formula",
+    "text": "$$ 9,17 = 12 - 2,83 \\le 12 + 2,83 \\sin\\left(\\frac{2\\pi}{365}(t-80)\\right) \\le 12 + 2,83 = 14,83 \\quad \\forall t \\in \\mathbb{R}. $$"
+  },
+  {
+    "bbox": [
+      141,
+      811,
+      978,
+      852
+    ],
+    "category": "Text",
+    "text": "a) Ngày thành phố A có ít giờ ánh sáng mặt trời nhất ứng với"
+  },
+  {
+    "bbox": [
+      148,
+      861,
+      1225,
+      943
+    ],
+    "category": "Formula",
+    "text": "$$ \\sin\\left[\\frac{2\\pi}{365}(t-80)\\right] = -1 \\Leftrightarrow \\frac{2\\pi}{365}(t-80) = -\\frac{\\pi}{2} + k2\\pi \\Leftrightarrow t = -\\frac{45}{4} + 365k \\ (k \\in \\mathbb{Z}). $$"
+  },
+  {
+    "bbox": [
+      141,
+      957,
+      1242,
+      1113
+    ],
+    "category": "Text",
+    "text": "Vì $0 < t \\le 365$ nên $k = 1$, suy ra $t = -\\frac{45}{4} + 365 = 353,75$. Như vậy, vào ngày thứ 353 của năm, tức là khoảng ngày 20 tháng 12 thì thành phố A sẽ có ít giờ ánh sáng mặt trời nhất."
+  },
+  {
+    "bbox": [
+      141,
+      1115,
+      1037,
+      1157
+    ],
+    "category": "Text",
+    "text": "b) Ngày thành phố A có nhiều giờ ánh sáng mặt trời nhất ứng với"
+  },
+  {
+    "bbox": [
+      148,
+      1166,
+      1210,
+      1247
+    ],
+    "category": "Formula",
+    "text": "$$ \\sin\\left[\\frac{2\\pi}{365}(t-80)\\right] = 1 \\Leftrightarrow \\frac{2\\pi}{365}(t-80) = \\frac{\\pi}{2} + k2\\pi \\Leftrightarrow t = 171,25 + 365k \\ (k \\in \\mathbb{Z}). $$"
+  },
+  {
+    "bbox": [
+      141,
+      1258,
+      1242,
+      1374
+    ],
+    "category": "Text",
+    "text": "Vì $0 < t \\le 365$ nên $k = 0$, suy ra $t = 171,25$. Như vậy, vào ngày thứ 171 của năm, tức là khoảng ngày 20 tháng 6 thì thành phố A sẽ có nhiều giờ ánh sáng mặt trời nhất."
+  },
+  {
+    "bbox": [
+      141,
+      1380,
+      1065,
+      1421
+    ],
+    "category": "Text",
+    "text": "c) Thành phố A có khoảng 10 giờ ánh sáng mặt trời trong ngày nếu"
+  },
+  {
+    "bbox": [
+      148,
+      1428,
+      1015,
+      1686
+    ],
+    "category": "Formula",
+    "text": "$$ \\begin{aligned} 12 + 2,83 \\sin\\left[\\frac{2\\pi}{365}(t-80)\\right] &= 10 \\Leftrightarrow \\sin\\left[\\frac{2\\pi}{365}(t-80)\\right] = -\\frac{200}{283} \\\\ &\\Leftrightarrow \\begin{cases} \\frac{2\\pi}{365}(t-80) \\approx -0,78 + k2\\pi \\\\ \\frac{2\\pi}{365}(t-80) \\approx 3,93 + k2\\pi. \\end{cases} \\end{aligned} $$"
+  },
+  {
+    "bbox": [
+      1193,
+      1823,
+      1242,
+      1850
+    ],
+    "category": "Page-footer",
+    "text": "105"
+  }
+]

@@ -1,0 +1,172 @@
+[
+  {
+    "bbox": [
+      688,
+      193,
+      988,
+      242
+    ],
+    "category": "Page-header",
+    "text": "CHƯƠNG V"
+  },
+  {
+    "bbox": [
+      171,
+      251,
+      1509,
+      425
+    ],
+    "category": "Page-header",
+    "text": "CÁC SỐ ĐẠC TRƯNG CỦA MẪU SỐ LIỆU KHÔNG GHÉP NHÓM"
+  },
+  {
+    "bbox": [
+      771,
+      541,
+      906,
+      592
+    ],
+    "category": "Section-header",
+    "text": "BÀI 12"
+  },
+  {
+    "bbox": [
+      504,
+      623,
+      1172,
+      686
+    ],
+    "category": "Section-header",
+    "text": "SỐ GẦN ĐÚNG VÀ SAI SỐ"
+  },
+  {
+    "bbox": [
+      167,
+      742,
+      594,
+      788
+    ],
+    "category": "Section-header",
+    "text": "A - Kiến thức cần nhớ"
+  },
+  {
+    "bbox": [
+      215,
+      810,
+      1507,
+      952
+    ],
+    "category": "List-item",
+    "text": "- Trong nhiều trường hợp, ta không biết hoặc khó biết số đúng (kí hiệu là $\\bar{a}$) mà chỉ tìm được giá trị khác xấp xỉ nó. Giá trị này được gọi là số gần đúng, kí hiệu là $a$."
+  },
+  {
+    "bbox": [
+      215,
+      965,
+      1507,
+      1074
+    ],
+    "category": "List-item",
+    "text": "- Giá trị $\\Delta_a = |a - \\bar{a}|$ phản ánh mức độ sai lệch giữa số đúng $\\bar{a}$ và số gần đúng $a$, được gọi là sai số tuyệt đối của số gần đúng $a$."
+  },
+  {
+    "bbox": [
+      215,
+      1084,
+      1511,
+      1249
+    ],
+    "category": "List-item",
+    "text": "- Nếu $\\Delta_a \\le d$ thì $a - d \\le \\bar{a} \\le a + d$, khi đó ta viết $\\bar{a} = a \\pm d$ và hiểu là số đúng $\\bar{a}$ nằm trong đoạn $[a - d; a + d]$. Do $d$ càng nhỏ thì $a$ càng gần $\\bar{a}$ nên $d$ được gọi là độ chính xác của số gần đúng."
+  },
+  {
+    "bbox": [
+      215,
+      1256,
+      1507,
+      1414
+    ],
+    "category": "List-item",
+    "text": "- Sai số tương đối của số gần đúng $a$, kí hiệu là $\\delta_a$, là tỉ số giữa sai số tuyệt đối và $|a|$, tức là $\\delta_a = \\frac{\\Delta_a}{|a|}$."
+  },
+  {
+    "bbox": [
+      215,
+      1424,
+      1507,
+      1520
+    ],
+    "category": "List-item",
+    "text": "- Số thu được sau khi thực hiện quy tắc làm tròn số được gọi là số quy tròn. Số quy tròn là một số gần đúng của số ban đầu."
+  },
+  {
+    "bbox": [
+      215,
+      1526,
+      1509,
+      1668
+    ],
+    "category": "List-item",
+    "text": "- Cho số gần đúng $a$ với độ chính xác $d$. Khi được yêu cầu làm tròn số $a$ mà không nói rõ làm tròn đến hàng nào thì ta làm tròn số $a$ đến hàng thấp nhất mà $d$ nhỏ hơn 1 đơn vị của hàng đó."
+  },
+  {
+    "bbox": [
+      167,
+      1717,
+      340,
+      1765
+    ],
+    "category": "Section-header",
+    "text": "B - Ví dụ"
+  },
+  {
+    "bbox": [
+      167,
+      1786,
+      1507,
+      1885
+    ],
+    "category": "Text",
+    "text": "Ví dụ 1. Bình thực hiện thí nghiệm và xác định được khối lượng riêng của nước tinh khiết ở 4 °C là 999,985 kg/m³."
+  },
+  {
+    "bbox": [
+      167,
+      1897,
+      766,
+      1947
+    ],
+    "category": "List-item",
+    "text": "a) Đây là số đúng hay số gần đúng?"
+  },
+  {
+    "bbox": [
+      167,
+      1954,
+      1507,
+      2056
+    ],
+    "category": "List-item",
+    "text": "b) Giả sử số đúng cho khối lượng riêng của nước tinh khiết ở 4 °C là 1 000 kg/m³. Hãy tính sai số tuyệt đối."
+  },
+  {
+    "bbox": [
+      167,
+      2062,
+      1408,
+      2118
+    ],
+    "category": "List-item",
+    "text": "c) Làm tròn 999,985 kg/m³ đến hàng phần trăm, từ đó xác định số quy tròn."
+  },
+  {
+    "bbox": [
+      167,
+      2196,
+      210,
+      2230
+    ],
+    "category": "Page-footer",
+    "text": "72"
+  }
+]

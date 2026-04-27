@@ -1,0 +1,192 @@
+[
+  {
+    "bbox": [
+      116,
+      146,
+      281,
+      180
+    ],
+    "category": "Text",
+    "text": "9.13. Ta có:"
+  },
+  {
+    "bbox": [
+      157,
+      203,
+      1196,
+      379
+    ],
+    "category": "Formula",
+    "text": "$$ \\begin{aligned} f'(x) &= 8 \\sin\\left(2x - \\frac{\\pi}{3}\\right) \\left(\\sin\\left(2x - \\frac{\\pi}{3}\\right)\\right)' = 8 \\sin\\left(2x - \\frac{\\pi}{3}\\right) \\cos\\left(2x - \\frac{\\pi}{3}\\right) \\left(2x - \\frac{\\pi}{3}\\right)' \\\\ &= 16 \\sin\\left(2x - \\frac{\\pi}{3}\\right) \\cos\\left(2x - \\frac{\\pi}{3}\\right) = 8 \\sin\\left(4x - \\frac{2\\pi}{3}\\right). \\end{aligned} $$"
+  },
+  {
+    "bbox": [
+      155,
+      395,
+      858,
+      481
+    ],
+    "category": "Formula",
+    "text": "$$ \\text{Từ đó suy ra: } |f'(x)| = 8 \\left| \\sin\\left(4x - \\frac{2\\pi}{3}\\right) \\right| \\le 8, \\forall x \\in \\mathbb{R}. $$"
+  },
+  {
+    "bbox": [
+      157,
+      496,
+      1206,
+      577
+    ],
+    "category": "Formula",
+    "text": "$$ f'(x) = 8 \\Leftrightarrow \\sin\\left(4x - \\frac{2\\pi}{3}\\right) = 1 \\Leftrightarrow 4x - \\frac{2\\pi}{3} = \\frac{\\pi}{2} + k2\\pi \\Leftrightarrow x = \\frac{7\\pi}{24} + k\\frac{\\pi}{2}, k \\in \\mathbb{Z}. $$"
+  },
+  {
+    "bbox": [
+      116,
+      597,
+      888,
+      638
+    ],
+    "category": "Text",
+    "text": "9.14. Dùng quy tắc tính đạo hàm của hàm số hợp, ta có:"
+  },
+  {
+    "bbox": [
+      220,
+      652,
+      964,
+      739
+    ],
+    "category": "Formula",
+    "text": "$$ y + xy' = (\\ln y)' = \\frac{y'}{y} \\Rightarrow y'\\left(\\frac{1}{y} - x\\right) = y \\Rightarrow y' = \\frac{y^2}{1 - xy}. $$"
+  },
+  {
+    "bbox": [
+      155,
+      756,
+      1118,
+      830
+    ],
+    "category": "Formula",
+    "text": "$$ \\text{Tại } x = 0, \\text{ thay vào phương trình ta được } 1 + \\ln y = 0 \\Leftrightarrow y = e^{-1} = \\frac{1}{e}. $$"
+  },
+  {
+    "bbox": [
+      155,
+      845,
+      383,
+      922
+    ],
+    "category": "Formula",
+    "text": "$$ \\text{Vậy } y'(0) = \\frac{1}{e^2}. $$"
+  },
+  {
+    "bbox": [
+      116,
+      950,
+      955,
+      1024
+    ],
+    "category": "Text",
+    "text": "9.15. At thời điểm vật chạm đất: $h = v_0 t - \\frac{1}{2}gt^2 = 0$ ($t > 0$)."
+  },
+  {
+    "bbox": [
+      155,
+      1035,
+      644,
+      1116
+    ],
+    "category": "Formula",
+    "text": "$$ \\text{Giải phương trình ta được } t = \\frac{2v_0}{g}. $$"
+  },
+  {
+    "bbox": [
+      155,
+      1127,
+      858,
+      1211
+    ],
+    "category": "Formula",
+    "text": "$$ \\text{Vận tốc của vật khi chạm đất là } v = h'\\left(\\frac{2v_0}{g}\\right) = -v_0. $$"
+  },
+  {
+    "bbox": [
+      116,
+      1238,
+      1072,
+      1317
+    ],
+    "category": "Text",
+    "text": "9.16. Vận tốc của hạt sau $t$ giây là: $v(t) = s'(t) = 4\\pi\\sqrt{2} \\cos\\left(4\\pi t + \\frac{\\pi}{6}\\right)$."
+  },
+  {
+    "bbox": [
+      155,
+      1331,
+      1072,
+      1379
+    ],
+    "category": "Formula",
+    "text": "$$ \\text{Vận tốc cực đại của hạt là: } v_{max} = 4\\pi\\sqrt{2} \\approx 17,8 \\text{ m/s, đạt được khi:} $$"
+  },
+  {
+    "bbox": [
+      404,
+      1400,
+      974,
+      1486
+    ],
+    "category": "Formula",
+    "text": "$$ \\left|\\cos\\left(4\\pi t + \\frac{\\pi}{6}\\right)\\right| = 1 \\text{ hay } t = \\frac{5}{24} + \\frac{k}{4}, k \\in \\mathbb{N}. $$"
+  },
+  {
+    "bbox": [
+      144,
+      1575,
+      252,
+      1619
+    ],
+    "category": "Section-header",
+    "text": "Bài 33"
+  },
+  {
+    "bbox": [
+      321,
+      1566,
+      743,
+      1624
+    ],
+    "category": "Section-header",
+    "text": "ĐẠO HÀM CẤP HAI"
+  },
+  {
+    "bbox": [
+      116,
+      1671,
+      414,
+      1713
+    ],
+    "category": "Text",
+    "text": "9.17. a) $y'' = 3x^2 - 4$;"
+  },
+  {
+    "bbox": [
+      619,
+      1657,
+      851,
+      1741
+    ],
+    "category": "Text",
+    "text": "b) $y'' = \\frac{6}{(x-1)^3}$."
+  },
+  {
+    "bbox": [
+      1182,
+      1803,
+      1229,
+      1831
+    ],
+    "category": "Page-footer",
+    "text": "113"
+  }
+]

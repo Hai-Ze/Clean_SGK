@@ -1,0 +1,111 @@
+[
+  {
+    "bbox": [
+      84,
+      139,
+      839,
+      238
+    ],
+    "category": "List-item",
+    "text": "1.26. Cho hàm số $y = \\frac{x+1}{x-1}$ có đồ thị (C)."
+  },
+  {
+    "bbox": [
+      136,
+      256,
+      1535,
+      352
+    ],
+    "category": "Text",
+    "text": "Tính tích khoảng cách từ một điểm tuỳ ý thuộc (C) đến hai đường tiệm cận của nó."
+  },
+  {
+    "bbox": [
+      90,
+      387,
+      1535,
+      545
+    ],
+    "category": "List-item",
+    "text": "1.27. Gọi $l$ là giao điểm giữa tiệm cận đứng và tiệm cận ngang của đồ thị hàm số $y = \\frac{2x+3}{x-2}$. Cho điểm $K(3;5)$, tính hệ số góc của đường thẳng qua $l$ và $K$."
+  },
+  {
+    "bbox": [
+      97,
+      588,
+      1199,
+      706
+    ],
+    "category": "List-item",
+    "text": "1.28. Cho hàm số $y = f(x) = \\frac{\\sqrt{x^2+3}}{x-1}$ có đồ thị như hình sau:"
+  },
+  {
+    "bbox": [
+      342,
+      735,
+      1285,
+      1344
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      159,
+      1363,
+      1417,
+      1412
+    ],
+    "category": "Text",
+    "text": "Hãy tìm các tiệm cận đứng và tiệm cận ngang của đồ thị hàm số đã cho."
+  },
+  {
+    "bbox": [
+      108,
+      1446,
+      1526,
+      1688
+    ],
+    "category": "List-item",
+    "text": "1.29. Cho hàm số $y = f(x) = \\frac{x+2}{x-3}$ có đồ thị (C). Gọi tổng khoảng cách từ một điểm $(x;y) \\in (C)$, với $x > 3$, tới hai đường tiệm cận của (C) là $g(x)$. Tìm các đường tiệm cận của đồ thị hàm số $y = g(x)$."
+  },
+  {
+    "bbox": [
+      108,
+      1721,
+      1245,
+      1775
+    ],
+    "category": "List-item",
+    "text": "1.30. Một bình chứa 200 ml dung dịch muối với nồng độ 5 mg/ml."
+  },
+  {
+    "bbox": [
+      156,
+      1782,
+      1526,
+      1886
+    ],
+    "category": "Text",
+    "text": "a) Tính nồng độ dung dịch muối trong bình sau khi thêm vào $x$ ml dung dịch muối với nồng độ 10 mg/ml."
+  },
+  {
+    "bbox": [
+      156,
+      1899,
+      1526,
+      2003
+    ],
+    "category": "Text",
+    "text": "b) Phải thêm bao nhiêu mililít vào bình để có dung dịch muối với nồng độ 9 mg/ml? Nồng độ muối trong bình có thể đạt đến 10 mg/ml được không?"
+  },
+  {
+    "bbox": [
+      108,
+      2242,
+      151,
+      2276
+    ],
+    "category": "Page-footer",
+    "text": "20"
+  }
+]

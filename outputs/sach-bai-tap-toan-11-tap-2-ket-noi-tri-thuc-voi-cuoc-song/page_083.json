@@ -1,0 +1,192 @@
+[
+  {
+    "bbox": [
+      138,
+      149,
+      1003,
+      229
+    ],
+    "category": "List-item",
+    "text": "6.35. a) $y = \\frac{1}{3^x - 9}$. Hàm số xác định khi $3^x \\neq 9$, tức là $x \\neq 2$."
+  },
+  {
+    "bbox": [
+      178,
+      247,
+      1133,
+      293
+    ],
+    "category": "List-item",
+    "text": "b) $y = \\ln(4 - x^2)$. Hàm số xác định khi $4 - x^2 > 0$, tức là $-2 < x < 2$."
+  },
+  {
+    "bbox": [
+      178,
+      311,
+      1021,
+      386
+    ],
+    "category": "List-item",
+    "text": "c) $y = \\log\\frac{1}{5-x}$. Hàm số xác định khi $\\frac{1}{5-x} > 0$, tức là $x < 5$."
+  },
+  {
+    "bbox": [
+      178,
+      402,
+      1168,
+      490
+    ],
+    "category": "List-item",
+    "text": "d) $y = \\frac{2}{\\log_4(x-1)}$. Hàm số xác định khi $\\begin{cases} x - 1 > 0 \\\\ \\log_4(x-1) \\neq 0 \\end{cases} \\Leftrightarrow x > 1, x \\neq 2$."
+  },
+  {
+    "bbox": [
+      138,
+      520,
+      1127,
+      615
+    ],
+    "category": "List-item",
+    "text": "6.36. a)解方程 $760e^{-0,145h} = 320$, ta tìm được $h \\approx 5,965$ km.\nVậy độ cao của máy bay là khoảng 5,965 km."
+  },
+  {
+    "bbox": [
+      178,
+      627,
+      1057,
+      722
+    ],
+    "category": "List-item",
+    "text": "b) 解方程 $760e^{-0,145h} = 667$, ta tìm được $h \\approx 0,9$ km.\nVậy độ cao của ngọn núi là khoảng 0,9 km."
+  },
+  {
+    "bbox": [
+      138,
+      743,
+      1078,
+      846
+    ],
+    "category": "List-item",
+    "text": "6.37. a) 解方程 $730 \\cdot (0,82)^t = 500$, ta được $t \\approx 1,91$ năm.\nVậy chiếc xe có giá trị 500 triệu đồng sau khoảng 2 năm."
+  },
+  {
+    "bbox": [
+      178,
+      858,
+      1040,
+      962
+    ],
+    "category": "List-item",
+    "text": "b) 解方程 $730 \\cdot (0,82)^t = 200$, ta được $t \\approx 6,52$ năm.\nVậy chiếc xe có giá trị 200 triệu đồng sau khoảng 7 năm."
+  },
+  {
+    "bbox": [
+      138,
+      976,
+      1176,
+      1015
+    ],
+    "category": "List-item",
+    "text": "6.38. Chi phí hoạt động của công ty đó vào năm thứ 10 sau khi thành lập là:"
+  },
+  {
+    "bbox": [
+      445,
+      1028,
+      987,
+      1074
+    ],
+    "category": "Formula",
+    "text": "$$\nC(10) = 90 - 50e^{-10} \\approx 89,998 \\text{ (tỉ đồng).}\n$$"
+  },
+  {
+    "bbox": [
+      138,
+      1102,
+      629,
+      1149
+    ],
+    "category": "List-item",
+    "text": "6.39. Ta có: $7,30 \\le -\\log[H^+] \\le 7,45$"
+  },
+  {
+    "bbox": [
+      318,
+      1168,
+      696,
+      1215
+    ],
+    "category": "Formula",
+    "text": "$$\n\\Leftrightarrow -7,30 \\ge \\log[H^+] \\ge -7,45\n$$"
+  },
+  {
+    "bbox": [
+      318,
+      1224,
+      683,
+      1268
+    ],
+    "category": "Formula",
+    "text": "$$\n\\Leftrightarrow 10^{-7,30} \\ge [H^+] \\ge 10^{-7,45}.\n$$"
+  },
+  {
+    "bbox": [
+      178,
+      1278,
+      1253,
+      1372
+    ],
+    "category": "Text",
+    "text": "Vậy nồng độ ion hydrogen trong 血管中平通常认为值在 $[5,01 \\cdot 10^{-8}; 3,55 \\cdot 10^{-8}]$。"
+  },
+  {
+    "bbox": [
+      138,
+      1400,
+      1074,
+      1478
+    ],
+    "category": "List-item",
+    "text": "6.40. a) 解方程 $100 = 10 \\log \\frac{l}{10^{-12}}$, ta tìm được $l = 0,01$."
+  },
+  {
+    "bbox": [
+      178,
+      1497,
+      632,
+      1576
+    ],
+    "category": "List-item",
+    "text": "b) Ta có: $70 \\le 10 \\log \\frac{l}{10^{-12}} \\le 85$."
+  },
+  {
+    "bbox": [
+      178,
+      1594,
+      899,
+      1640
+    ],
+    "category": "Text",
+    "text": "解不等式 $10^{-5} \\le l \\le 10^{-3,5}$."
+  },
+  {
+    "bbox": [
+      178,
+      1654,
+      904,
+      1702
+    ],
+    "category": "Text",
+    "text": "Vậy độ âm thay đổi trong đoạn $[10^{-5}; 10^{-3,5}]$."
+  },
+  {
+    "bbox": [
+      138,
+      1803,
+      174,
+      1831
+    ],
+    "category": "Page-footer",
+    "text": "82"
+  }
+]

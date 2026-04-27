@@ -1,0 +1,231 @@
+[
+  {
+    "bbox": [
+      138,
+      182,
+      1120,
+      238
+    ],
+    "category": "Text",
+    "text": "Ví dụ 3. Cho tam giác $ABC$ cân tại $A$, có $\\hat{A} = 120^\\circ$, $AB = 3$."
+  },
+  {
+    "bbox": [
+      138,
+      262,
+      717,
+      318
+    ],
+    "category": "Text",
+    "text": "a) Tính $\\overrightarrow{AB} \\cdot \\overrightarrow{AC}$, $\\overrightarrow{AB} \\cdot \\overrightarrow{CB}$, $\\overrightarrow{AC} \\cdot \\overrightarrow{CB}$."
+  },
+  {
+    "bbox": [
+      138,
+      341,
+      534,
+      387
+    ],
+    "category": "Text",
+    "text": "b) Tính độ dài cạnh $BC$."
+  },
+  {
+    "bbox": [
+      138,
+      404,
+      1195,
+      459
+    ],
+    "category": "Text",
+    "text": "c) Lấy điểm $M$ trên cạnh $BC$ sao cho $MB = 2MC$. Tính $\\overrightarrow{MA} \\cdot \\overrightarrow{MB}$."
+  },
+  {
+    "bbox": [
+      138,
+      482,
+      218,
+      522
+    ],
+    "category": "Text",
+    "text": "Giải"
+  },
+  {
+    "bbox": [
+      138,
+      545,
+      1029,
+      600
+    ],
+    "category": "Text",
+    "text": "a) Do tam giác $ABC$ cân tại $A$, $\\hat{A} = 120^\\circ$, $AB = 3$, nên"
+  },
+  {
+    "bbox": [
+      192,
+      623,
+      1161,
+      714
+    ],
+    "category": "Formula",
+    "text": "$$ \\overrightarrow{AB} \\cdot \\overrightarrow{AC} = |\\overrightarrow{AB}| \\cdot |\\overrightarrow{AC}| \\cdot \\cos(\\overrightarrow{AB}; \\overrightarrow{AC}) = 3 \\cdot 3 \\cdot \\cos 120^\\circ = -\\frac{9}{2}. $$"
+  },
+  {
+    "bbox": [
+      186,
+      736,
+      1055,
+      791
+    ],
+    "category": "Text",
+    "text": "Theo quy tắc ba điểm ta có $\\overrightarrow{CB} = \\overrightarrow{AB} - \\overrightarrow{AC}$ và do đó:"
+  },
+  {
+    "bbox": [
+      192,
+      808,
+      1244,
+      907
+    ],
+    "category": "Formula",
+    "text": "$$ \\overrightarrow{AB} \\cdot \\overrightarrow{CB} = \\overrightarrow{AB} \\cdot (\\overrightarrow{AB} - \\overrightarrow{AC}) = \\overrightarrow{AB}^2 - \\overrightarrow{AB} \\cdot \\overrightarrow{AC} = 3^2 - \\left(-\\frac{9}{2}\\right) = \\frac{27}{2}; $$"
+  },
+  {
+    "bbox": [
+      192,
+      919,
+      1276,
+      1018
+    ],
+    "category": "Formula",
+    "text": "$$ \\overrightarrow{AC} \\cdot \\overrightarrow{CB} = \\overrightarrow{AC} \\cdot (\\overrightarrow{AB} - \\overrightarrow{AC}) = \\overrightarrow{AC} \\cdot \\overrightarrow{AB} - \\overrightarrow{AC}^2 = \\left(-\\frac{9}{2}\\right) - 3^2 = -\\frac{27}{2}. $$"
+  },
+  {
+    "bbox": [
+      138,
+      1045,
+      1038,
+      1101
+    ],
+    "category": "Text",
+    "text": "b) Theo quy tắc ba điểm, ta có $\\overrightarrow{BC} = \\overrightarrow{AC} - \\overrightarrow{AB}$. Từ đó"
+  },
+  {
+    "bbox": [
+      192,
+      1119,
+      1475,
+      1219
+    ],
+    "category": "Formula",
+    "text": "$$ BC^2 = \\overrightarrow{BC}^2 = (\\overrightarrow{AC} - \\overrightarrow{AB})^2 = \\overrightarrow{AC}^2 + \\overrightarrow{AB}^2 - 2\\overrightarrow{AC} \\cdot \\overrightarrow{AB} = 3^2 + 3^2 - 2 \\cdot \\left(-\\frac{9}{2}\\right) = 27. $$"
+  },
+  {
+    "bbox": [
+      186,
+      1237,
+      488,
+      1293
+    ],
+    "category": "Formula",
+    "text": "$$ \\text{Suy ra } BC = 3\\sqrt{3}. $$"
+  },
+  {
+    "bbox": [
+      138,
+      1310,
+      1486,
+      1456
+    ],
+    "category": "Text",
+    "text": "c) Gọi $I$ là trung điểm của $BC$ (H.4.16). Do $M$ thuộc cạnh $BC$ và $MB = 2MC$, $I$ là trung điểm của $BC$, nên theo kết quả của Ví dụ 2, Bios 9, ta có $\\overrightarrow{MB} = \\frac{2}{3}\\overrightarrow{CB}$, $\\overrightarrow{IB} = \\frac{1}{2}\\overrightarrow{CB}$."
+  },
+  {
+    "bbox": [
+      186,
+      1463,
+      298,
+      1509
+    ],
+    "category": "Text",
+    "text": "Suy ra"
+  },
+  {
+    "bbox": [
+      192,
+      1524,
+      604,
+      1692
+    ],
+    "category": "Formula",
+    "text": "$$ \\begin{aligned} \\overrightarrow{MI} &= \\overrightarrow{MB} + \\overrightarrow{BI} = \\overrightarrow{MB} - \\overrightarrow{IB} \\\\ &= \\left(\\frac{2}{3} - \\frac{1}{2}\\right)\\overrightarrow{CB} = \\frac{1}{6}\\overrightarrow{CB}. \\end{aligned} $$"
+  },
+  {
+    "bbox": [
+      186,
+      1710,
+      745,
+      1756
+    ],
+    "category": "Text",
+    "text": "Từ đó, theo định lí chiếu, ta được"
+  },
+  {
+    "bbox": [
+      202,
+      1777,
+      813,
+      1868
+    ],
+    "category": "Formula",
+    "text": "$$ \\overrightarrow{MA} \\cdot \\overrightarrow{MB} = \\overrightarrow{MI} \\cdot \\overrightarrow{MB} = \\frac{1}{6} \\cdot \\frac{2}{3} \\cdot \\overrightarrow{CB}^2 = 3. $$"
+  },
+  {
+    "bbox": [
+      783,
+      1480,
+      1481,
+      1748
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      1053,
+      1777,
+      1203,
+      1813
+    ],
+    "category": "Caption",
+    "text": "Hình 4.16"
+  },
+  {
+    "bbox": [
+      138,
+      1888,
+      301,
+      1934
+    ],
+    "category": "Text",
+    "text": "Nhận xét"
+  },
+  {
+    "bbox": [
+      186,
+      1953,
+      1486,
+      2124
+    ],
+    "category": "List-item",
+    "text": "- Để tính độ dài của một đoạn thẳng $XY$, trước hết ta biểu thị vecto $\\overrightarrow{XY}$ theo hai vecto không cùng phương $\\vec{a}$, $\\vec{b}$ đã biết, rồi tính bình phương vô hướng của vecto $\\overrightarrow{XY}$."
+  },
+  {
+    "bbox": [
+      1440,
+      2196,
+      1486,
+      2230
+    ],
+    "category": "Page-footer",
+    "text": "63"
+  }
+]

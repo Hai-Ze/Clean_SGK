@@ -1,0 +1,182 @@
+[
+  {
+    "bbox": [
+      151,
+      153,
+      294,
+      202
+    ],
+    "category": "Section-header",
+    "text": "BÀI TẬP"
+  },
+  {
+    "bbox": [
+      151,
+      218,
+      1499,
+      432
+    ],
+    "category": "List-item",
+    "text": "3.7. Thẻ tín dụng ngân hàng còn cho phép chủ thẻ sử dụng để rút tiền mặt từ máy ATM. Giả sử vào ngày 1/6, chị Hương rút tiền tại máy ATM bằng thẻ tín dụng với số tiền là 5 triệu đồng và chu kì thanh toán là từ ngày 1/6 đến ngày 15/7 với mức lãi suất là 20%/năm và phí rút tiền mặt là 3%. Đến ngày 20/7, chị Hương mới thanh toán khoản rút 5 triệu đó cho ngân hàng."
+  },
+  {
+    "bbox": [
+      236,
+      447,
+      1464,
+      492
+    ],
+    "category": "List-item",
+    "text": "a) Tính tổng chi phí mà chị Hương phải trả khi rút 5 triệu đồng tiền mặt tại thẻ ATM."
+  },
+  {
+    "bbox": [
+      236,
+      508,
+      1497,
+      594
+    ],
+    "category": "List-item",
+    "text": "b) Nếu coi việc rút tiền mặt từ máy ATM là một khoản vay với lãi suất đơn. Hãy tính lãi suất năm của khoản vay này."
+  },
+  {
+    "bbox": [
+      151,
+      610,
+      1499,
+      776
+    ],
+    "category": "List-item",
+    "text": "3.8. Một cửa hàng tiện lợi tính phí 1,25% mỗi tháng trên số dư chưa thanh toán cho khách hàng có tài khoản thanh toán (tiền lãi được tính gộp hằng tháng). Một khách hàng mua hàng hết 5 triệu đồng và không thanh toán hoá đơn trong 6 tháng. Hoá đơn lúc đó sẽ là bao nhiêu tiền?"
+  },
+  {
+    "bbox": [
+      151,
+      796,
+      1499,
+      922
+    ],
+    "category": "List-item",
+    "text": "3.9. Chị Dung vay một tổ chức tín dụng 100 triệu đồng trong thời hạn 6 tháng với lãi suất 9%/ năm. Tính tổng số tiền và số tiền lãi chị Dung phải trả khi việc tính lãi diễn ra theo thể thức:"
+  },
+  {
+    "bbox": [
+      236,
+      946,
+      400,
+      985
+    ],
+    "category": "List-item",
+    "text": "a) Lãi đơn;"
+  },
+  {
+    "bbox": [
+      236,
+      1003,
+      568,
+      1046
+    ],
+    "category": "List-item",
+    "text": "b) Lãi kép hằng tháng."
+  },
+  {
+    "bbox": [
+      151,
+      1061,
+      1499,
+      1232
+    ],
+    "category": "List-item",
+    "text": "3.10. Giả sử anh Hải cần vay ngân hàng 500 triệu đồng ngay bây giờ và có thể trả khoản vay này sau 9 tháng. Để trả lãi ngân hàng ít hơn, anh Hải nên chọn loại khoản vay nào: khoản vay lãi kép kì hạn 3 tháng với lãi suất 8% một năm hay khoản vay lãi đơn 8,5% một năm?"
+  },
+  {
+    "bbox": [
+      151,
+      1250,
+      1499,
+      1421
+    ],
+    "category": "List-item",
+    "text": "3.11. Anh Tùng vừa mua một căn hộ chung cư và còn nợ người bán 800 triệu đồng. Anh Tùng hứa sẽ trả cho người bán số tiền 800 triệu đồng này và tất cả số tiền lãi trong vòng 5 năm kể từ bây giờ. Người bán đưa ra hai sự lựa chọn lãi suất năm đối với khoản vay của anh Tùng như sau:"
+  },
+  {
+    "bbox": [
+      236,
+      1436,
+      803,
+      1481
+    ],
+    "category": "List-item",
+    "text": "a) Lãi suất 6%, tính lãi đơn hằng năm;"
+  },
+  {
+    "bbox": [
+      236,
+      1497,
+      840,
+      1541
+    ],
+    "category": "List-item",
+    "text": "b) Lãi suất 5,5%, tính lãi kép hằng tháng."
+  },
+  {
+    "bbox": [
+      236,
+      1556,
+      1497,
+      1642
+    ],
+    "category": "Text",
+    "text": "Hỏi lựa chọn nào là tốt hơn cho anh Tùng, nghĩa là khoản vay nào dẫn đến số tiền lãi phải trả là ít hơn?"
+  },
+  {
+    "bbox": [
+      151,
+      1658,
+      1499,
+      1788
+    ],
+    "category": "List-item",
+    "text": "3.12. Lãi suất cho vay mua ô tô trả góp trong 72 tháng của một ngân hàng là 6,9% một năm, trả góp hằng tháng. Giả sử集 Dung muốn mua một chiếc ô tô mới với giá 600 triệu đồng theo hình thức trả góp này của ngân hàng."
+  },
+  {
+    "bbox": [
+      236,
+      1804,
+      1127,
+      1848
+    ],
+    "category": "List-item",
+    "text": "a) Khoản thanh toán hằng tháng của集 Dung là bao nhiêu?"
+  },
+  {
+    "bbox": [
+      236,
+      1863,
+      928,
+      1907
+    ],
+    "category": "List-item",
+    "text": "b) Tổng số tiền集 Dung phải trả là bao nhiêu?"
+  },
+  {
+    "bbox": [
+      236,
+      1923,
+      891,
+      1967
+    ],
+    "category": "List-item",
+    "text": "c) Số tiền lãi集 Dung phải trả là bao nhiêu?"
+  },
+  {
+    "bbox": [
+      1510,
+      2208,
+      1549,
+      2241
+    ],
+    "category": "Page-footer",
+    "text": "59"
+  }
+]

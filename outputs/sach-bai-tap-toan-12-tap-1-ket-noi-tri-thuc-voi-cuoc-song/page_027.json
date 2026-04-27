@@ -1,0 +1,192 @@
+[
+  {
+    "bbox": [
+      126,
+      155,
+      206,
+      198
+    ],
+    "category": "Section-header",
+    "text": "Giải"
+  },
+  {
+    "bbox": [
+      175,
+      204,
+      1558,
+      337
+    ],
+    "category": "Text",
+    "text": "Từ đề bài suy ra công thức tính độ bền của dầm gỗ có dạng $S = kwd^2$ với hằng số $k > 0$ cố định nào đó (là hệ số tỉ lệ)."
+  },
+  {
+    "bbox": [
+      178,
+      337,
+      1553,
+      473
+    ],
+    "category": "Text",
+    "text": "Mặt khác, do $d^2 + w^2 = 144$ nên ta có $S = kw(144 - w^2) = k(144w - w^3)$, $0 < w < 12$."
+  },
+  {
+    "bbox": [
+      181,
+      492,
+      1222,
+      562
+    ],
+    "category": "Text",
+    "text": "Ta có: $S' = k(144 - 3w^2)$; $S' = 0 \\Leftrightarrow w = 4\\sqrt{3}$ (do $w > 0$)."
+  },
+  {
+    "bbox": [
+      184,
+      577,
+      756,
+      637
+    ],
+    "category": "Text",
+    "text": "Lập bảng biến thiên của hàm số:"
+  },
+  {
+    "bbox": [
+      305,
+      633,
+      1378,
+      1042
+    ],
+    "category": "Table",
+    "text": "<table><tr><td>w</td><td>0</td><td>4√3</td><td>12</td></tr><tr><td>S'</td><td>+</td><td>0</td><td>-</td></tr><tr><td>S</td><td>0</td><td>k384√3</td><td>0</td></tr></table>"
+  },
+  {
+    "bbox": [
+      186,
+      1048,
+      1549,
+      1185
+    ],
+    "category": "Text",
+    "text": "Vậy dầm gỗ có độ bền lớn nhất khi có chiều rộng $w = 4\\sqrt{3}$ inch và chiều sâu $d = 4\\sqrt{6}$ inch."
+  },
+  {
+    "bbox": [
+      137,
+      1213,
+      709,
+      1272
+    ],
+    "category": "Section-header",
+    "text": "Ví dụ 3. (Vận dụng trong kinh tế)"
+  },
+  {
+    "bbox": [
+      137,
+      1265,
+      1551,
+      1391
+    ],
+    "category": "Text",
+    "text": "Ước tính chi phí hằng năm (tính bằng tỉ đồng) để một nhà máy loại bỏ $p\\%$ chất gây ô nhiễm được cho bởi công thức"
+  },
+  {
+    "bbox": [
+      556,
+      1395,
+      1124,
+      1497
+    ],
+    "category": "Formula",
+    "text": "$$\nC = C(p) = \\frac{528p}{100 - p}, 0 \\le p < 100.\n$$"
+  },
+  {
+    "bbox": [
+      137,
+      1517,
+      1023,
+      1580
+    ],
+    "category": "List-item",
+    "text": "a) Chi phí cần bỏ ra sẽ thay đổi thế nào khi $p$ tăng?"
+  },
+  {
+    "bbox": [
+      137,
+      1580,
+      1229,
+      1646
+    ],
+    "category": "List-item",
+    "text": "b) Có thể loại bỏ được 100% chất gây ô nhiễm không? Vì sao?"
+  },
+  {
+    "bbox": [
+      137,
+      1646,
+      1542,
+      1719
+    ],
+    "category": "List-item",
+    "text": "c) Xét tính đơn điệu của hàm số $C'(p)$.解题说明该题说明了在成本函数中，当产量增加时，成本的变化情况。"
+  },
+  {
+    "bbox": [
+      137,
+      1757,
+      216,
+      1798
+    ],
+    "category": "Section-header",
+    "text": "Giải"
+  },
+  {
+    "bbox": [
+      134,
+      1822,
+      291,
+      1871
+    ],
+    "category": "List-item",
+    "text": "a) Ta có:"
+  },
+  {
+    "bbox": [
+      241,
+      1883,
+      1439,
+      2013
+    ],
+    "category": "Formula",
+    "text": "$$\nC'(p) = \\frac{528(100 - p) + 528p}{(100 - p)^2} = \\frac{52800}{(100 - p)^2} > 0 \\text{ với mọi } 0 \\le p < 100.\n$$"
+  },
+  {
+    "bbox": [
+      183,
+      2034,
+      1190,
+      2098
+    ],
+    "category": "Text",
+    "text": "Suy ra hàm chi phí $C$ đồng biến trên呢a khoảng $[0;100)$."
+  },
+  {
+    "bbox": [
+      183,
+      2110,
+      1529,
+      2179
+    ],
+    "category": "Text",
+    "text": "Do đó, chi phí cần bỏ ra sẽ luôn tăng khi tăng tỉ lệ loại bỏ $p\\%$ chất gây ô nhiễm."
+  },
+  {
+    "bbox": [
+      1505,
+      2250,
+      1547,
+      2285
+    ],
+    "category": "Page-footer",
+    "text": "29"
+  }
+]

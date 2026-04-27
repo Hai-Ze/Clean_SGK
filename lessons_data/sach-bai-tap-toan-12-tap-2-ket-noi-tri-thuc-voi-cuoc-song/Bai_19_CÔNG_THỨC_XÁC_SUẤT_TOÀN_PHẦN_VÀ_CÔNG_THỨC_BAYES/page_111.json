@@ -1,0 +1,202 @@
+[
+  {
+    "bbox": [
+      211,
+      122,
+      755,
+      174
+    ],
+    "category": "Text",
+    "text": "Từ các kết quả vừa tính, ta có:"
+  },
+  {
+    "bbox": [
+      378,
+      188,
+      1327,
+      313
+    ],
+    "category": "Formula",
+    "text": "$$ P(A|B) = \\frac{P(AB)}{P(B)} = \\frac{60}{91}; P(B|A) = \\frac{P(AB)}{P(A)} = \\frac{60}{120} = \\frac{1}{2}. $$"
+  },
+  {
+    "bbox": [
+      140,
+      326,
+      1562,
+      457
+    ],
+    "category": "List-item",
+    "text": "44. a) Gọi A là biến cố: “Cặp sinh double là song sinh cùng trúng” và B là biến cố: “Cặp sinh double có cùng giới tính”. Đặt $P(A) = p$."
+  },
+  {
+    "bbox": [
+      211,
+      490,
+      1471,
+      588
+    ],
+    "category": "Formula",
+    "text": "$$ \\text{Ta có } P(B|A) = 1, P(B|\\bar{A}) = \\frac{1}{2} \\text{ và } P(B) = 0,34 + 0,3 = 0,64. \\quad (*) $$"
+  },
+  {
+    "bbox": [
+      211,
+      608,
+      946,
+      665
+    ],
+    "category": "Text",
+    "text": "Theo công thức xác suất toàn phần, ta có:"
+  },
+  {
+    "bbox": [
+      218,
+      681,
+      865,
+      744
+    ],
+    "category": "Formula",
+    "text": "$$ P(B) = P(A) \\cdot P(B|A) + P(\\bar{A}) \\cdot P(B|\\bar{A}). $$"
+  },
+  {
+    "bbox": [
+      211,
+      772,
+      586,
+      820
+    ],
+    "category": "Text",
+    "text": "Thay (*) vào ta được:"
+  },
+  {
+    "bbox": [
+      218,
+      842,
+      1084,
+      936
+    ],
+    "category": "Formula",
+    "text": "$$ 0,64 = p + (1-p) \\cdot \\frac{1}{2} \\Leftrightarrow 1,28 = 2p + 1 - p \\Leftrightarrow p = 0,28. $$"
+  },
+  {
+    "bbox": [
+      211,
+      949,
+      1544,
+      1061
+    ],
+    "category": "Text",
+    "text": "Vậy xác suất để cặp trẻ sinh double được chọn là cặp song sinh cùng trúng bằng 0,28."
+  },
+  {
+    "bbox": [
+      211,
+      1076,
+      1152,
+      1187
+    ],
+    "category": "Formula",
+    "text": "$$ \\text{b) Ta phải tính } P(A|B). \\text{ Ta có } P(A|B) = \\frac{P(AB)}{P(B)}. \\quad (1) $$"
+  },
+  {
+    "bbox": [
+      211,
+      1217,
+      1245,
+      1276
+    ],
+    "category": "Text",
+    "text": "Theo công thức nhân xác suất ta có $P(AB) = P(A)P(B|A)$."
+  },
+  {
+    "bbox": [
+      211,
+      1303,
+      1199,
+      1364
+    ],
+    "category": "Text",
+    "text": "Theo câu a ta có $P(A) = 0,28$. Theo giả thiết $P(B|A) = 1$."
+  },
+  {
+    "bbox": [
+      204,
+      1388,
+      1333,
+      1448
+    ],
+    "category": "Text",
+    "text": "Từ công thức nhân xác suất ta có $P(AB) = P(A)P(B|A) = 0,28$."
+  },
+  {
+    "bbox": [
+      204,
+      1478,
+      1127,
+      1537
+    ],
+    "category": "Text",
+    "text": "Lại có $P(B) = 0,34 + 0,3 = 0,64$. Thay vào (1) ta được"
+  },
+  {
+    "bbox": [
+      204,
+      1565,
+      814,
+      1678
+    ],
+    "category": "Formula",
+    "text": "$$ P(A|B) = \\frac{P(AB)}{P(B)} = \\frac{0,28}{0,64} = 0,4375. $$"
+  },
+  {
+    "bbox": [
+      125,
+      1698,
+      1529,
+      1811
+    ],
+    "category": "List-item",
+    "text": "45. Kí hiệu A là biến cố: “Người đó mắc bệnh X”, B là biến cố: “Người đó có triệu chứng S”."
+  },
+  {
+    "bbox": [
+      192,
+      1827,
+      1311,
+      1885
+    ],
+    "category": "Text",
+    "text": "Xác suất để một người có triệu chứng S mắc bệnh X là $P(A|B)$."
+  },
+  {
+    "bbox": [
+      192,
+      1917,
+      569,
+      1974
+    ],
+    "category": "Text",
+    "text": "Ta phải tính $P(A|B)$."
+  },
+  {
+    "bbox": [
+      188,
+      1994,
+      1522,
+      2110
+    ],
+    "category": "Text",
+    "text": "a) Theo đánh giá của bác sĩ M, nếu một người mắc bệnh X thì 90% khả năng người đó có triệu chứng S tức là $P(B|A) = 0,9$; nếu người đó không"
+  },
+  {
+    "bbox": [
+      119,
+      2218,
+      179,
+      2254
+    ],
+    "category": "Page-footer",
+    "text": "114"
+  }
+]

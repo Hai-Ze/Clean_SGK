@@ -1,0 +1,247 @@
+[
+  {
+    "bbox": [
+      141,
+      133,
+      1235,
+      219
+    ],
+    "category": "Text",
+    "text": "- Nếu $d$ và $(\\alpha)$ không có điểm chung thì ta nói $d$ song song với $(\\alpha)$ hoặc $(\\alpha)$ song song với $d$ (H.4.14a)."
+  },
+  {
+    "bbox": [
+      141,
+      221,
+      1243,
+      306
+    ],
+    "category": "Text",
+    "text": "- Nếu $d$ và $(\\alpha)$ có một điểm chung duy nhất $M$ thì ta nói $d$ và $(\\alpha)$ cắt nhau tại $M$ (H.4.14b)."
+  },
+  {
+    "bbox": [
+      141,
+      309,
+      1228,
+      351
+    ],
+    "category": "Text",
+    "text": "- Nếu $d$ và $(\\alpha)$ có nhiều hơn một điểm chung thì ta nói $d$ nằm trong $(\\alpha)$ (H.4.14c)."
+  },
+  {
+    "bbox": [
+      121,
+      371,
+      476,
+      606
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      289,
+      628,
+      318,
+      663
+    ],
+    "category": "Text",
+    "text": "a)"
+  },
+  {
+    "bbox": [
+      503,
+      373,
+      857,
+      606
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      677,
+      628,
+      706,
+      663
+    ],
+    "category": "Text",
+    "text": "b)"
+  },
+  {
+    "bbox": [
+      884,
+      427,
+      1239,
+      606
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      1065,
+      628,
+      1094,
+      663
+    ],
+    "category": "Text",
+    "text": "c)"
+  },
+  {
+    "bbox": [
+      623,
+      670,
+      761,
+      701
+    ],
+    "category": "Caption",
+    "text": "Hình 4.14"
+  },
+  {
+    "bbox": [
+      104,
+      721,
+      336,
+      756
+    ],
+    "category": "Section-header",
+    "text": "## 2. Các tính chất"
+  },
+  {
+    "bbox": [
+      141,
+      769,
+      741,
+      923
+    ],
+    "category": "Text",
+    "text": "- Nếu đường thẳng $a$ không nằm trong mặt phẳng $(P)$ và $a$ song song với một đường thẳng nằm trong mặt phẳng $(P)$ thì $a$ song song với $(P)$ (H.4.15)."
+  },
+  {
+    "bbox": [
+      141,
+      926,
+      741,
+      1079
+    ],
+    "category": "Text",
+    "text": "- Cho đường thẳng $a$ song song với mặt phẳng $(P)$. Nếu mặt phẳng $(Q)$ chứa $a$ và cắt $(P)$ theo giao tuyến $b$ thì $a$ song song với $b$ (H.4.15)."
+  },
+  {
+    "bbox": [
+      141,
+      1083,
+      1241,
+      1162
+    ],
+    "category": "Text",
+    "text": "- Cho hai đường thẳng chéo nhau. Có duy nhất một mặt phẳng chứa đường thẳng này và song song với đường thẳng kia."
+  },
+  {
+    "bbox": [
+      774,
+      774,
+      1233,
+      969
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      955,
+      988,
+      1092,
+      1019
+    ],
+    "category": "Caption",
+    "text": "Hình 4.15"
+  },
+  {
+    "bbox": [
+      104,
+      1207,
+      231,
+      1246
+    ],
+    "category": "Section-header",
+    "text": "## B. VÍ DỤ"
+  },
+  {
+    "bbox": [
+      104,
+      1273,
+      788,
+      1383
+    ],
+    "category": "Text",
+    "text": "Ví dụ 1. Cho tức diện $ABCD$. Gọi $M, N, P$ lần lượt là trung điểm của các cạnh $AB, BC, CD$ (H.4.16). Chứng minh rằng:"
+  },
+  {
+    "bbox": [
+      141,
+      1387,
+      355,
+      1422
+    ],
+    "category": "List-item",
+    "text": "a) $AC \\parallel (MNP)$;"
+  },
+  {
+    "bbox": [
+      141,
+      1430,
+      355,
+      1465
+    ],
+    "category": "List-item",
+    "text": "b) $BD \\parallel (MNP)$."
+  },
+  {
+    "bbox": [
+      104,
+      1485,
+      166,
+      1516
+    ],
+    "category": "Section-header",
+    "text": "Giải"
+  },
+  {
+    "bbox": [
+      141,
+      1526,
+      788,
+      1715
+    ],
+    "category": "Text",
+    "text": "a) Vì $MN$ là đường trung bình của tam giác $ABC$ nên $MN \\parallel AC$. Đường thẳng $AC$ không nằm trong mặt phẳng $(MNP)$ và đường thẳng $AC$ song song với đường thẳng $MN$ nằm trong mặt phẳng $(MNP)$ nên $AC \\parallel (MNP)$."
+  },
+  {
+    "bbox": [
+      815,
+      1263,
+      1212,
+      1701
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      966,
+      1717,
+      1103,
+      1748
+    ],
+    "category": "Caption",
+    "text": "Hình 4.16"
+  },
+  {
+    "bbox": [
+      1207,
+      1823,
+      1238,
+      1850
+    ],
+    "category": "Page-footer",
+    "text": "61"
+  }
+]

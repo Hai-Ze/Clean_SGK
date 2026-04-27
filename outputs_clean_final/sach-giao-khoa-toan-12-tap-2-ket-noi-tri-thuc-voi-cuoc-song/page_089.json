@@ -1,0 +1,129 @@
+[
+  {
+    "bbox": [
+      148,
+      153,
+      1497,
+      241
+    ],
+    "category": "List-item",
+    "text": "- Bước 3. Di chuyển con trở vào khoảng trắng trong khung Hiển thị danh sách đối tượng, sau đó nháy chuột phải, lựa chọn mục Các đối tượng phụ."
+  },
+  {
+    "bbox": [
+      629,
+      260,
+      1060,
+      886
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      148,
+      922,
+      1497,
+      1011
+    ],
+    "category": "List-item",
+    "text": "- Bước 4. Di chuyển con trở vào mục Hình đa giác trong khung Hiển thị danh sách đối tượng, sau đó nháy chuột phải và lựa chọn mục Hiển thị đối tượng để ẩn 3 hình vuông đã dụng."
+  },
+  {
+    "bbox": [
+      545,
+      1025,
+      1060,
+      1240
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      193,
+      1267,
+      1497,
+      1355
+    ],
+    "category": "Text",
+    "text": "Làm tương tự Bước 4 cho đối tượng Doạn thẳng và đối tượng Hình� giác để ẩn tất cả các đoạn thẳng và� giác."
+  },
+  {
+    "bbox": [
+      148,
+      1369,
+      1497,
+      1457
+    ],
+    "category": "List-item",
+    "text": "- Bước 5. Trong khung Hiển thị danh sách đối tượng, di chuyển con trở đến ô tròn màu trắng của mục Mat4, sau đó nháy chuột để Hiển thị Mat4."
+  },
+  {
+    "bbox": [
+      193,
+      1471,
+      1497,
+      1601
+    ],
+    "category": "Text",
+    "text": "Tiếp tục nháy chuột chọn Mat4, di chuyển con trở đến biểu tượng thiết lập màu và sự trong suốt để tô màu cho� giác (ở đây ta tô màu đỏ và kéo thanh trượt để ở độ đâm lớn nhất)."
+  },
+  {
+    "bbox": [
+      321,
+      1608,
+      1458,
+      1940
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      193,
+      1965,
+      807,
+      2008
+    ],
+    "category": "Text",
+    "text": "Làm tương tự Bước 5 cho các đối tượng:"
+  },
+  {
+    "bbox": [
+      193,
+      2018,
+      606,
+      2059
+    ],
+    "category": "Text",
+    "text": "Mat12 (ở đây ta tô màu đỏ);"
+  },
+  {
+    "bbox": [
+      193,
+      2069,
+      1018,
+      2110
+    ],
+    "category": "Text",
+    "text": "Mat7, Mat11 (ở đây ta tô hai mặt này màu xanh da trời);"
+  },
+  {
+    "bbox": [
+      193,
+      2120,
+      954,
+      2161
+    ],
+    "category": "Text",
+    "text": "Mat2, q1 (ở đây ta tô hai mặt này màu xanh lá cây)."
+  },
+  {
+    "bbox": [
+      1509,
+      2207,
+      1549,
+      2241
+    ],
+    "category": "Page-footer",
+    "text": "87"
+  }
+]

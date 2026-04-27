@@ -1,0 +1,252 @@
+[
+  {
+    "bbox": [
+      581,
+      235,
+      1089,
+      370
+    ],
+    "category": "Page-header",
+    "text": "ƯỚC TÍNH SỐ CÁ THỂ TRONG MỘT QUẦN THỂ"
+  },
+  {
+    "bbox": [
+      183,
+      458,
+      801,
+      631
+    ],
+    "category": "Text",
+    "text": "Trong nghiên cứu về những quần thể động vật, một vấn đề quan trọng là ước tính số cá thể trong quần thể. Một phương pháp được sử dụng là đánh dấu và bắt lại."
+  },
+  {
+    "bbox": [
+      183,
+      645,
+      768,
+      688
+    ],
+    "category": "Text",
+    "text": "Phương pháp này gồm hai bước như sau:"
+  },
+  {
+    "bbox": [
+      183,
+      703,
+      801,
+      786
+    ],
+    "category": "Text",
+    "text": "Bước 1. Chọn $M$ cá thể từ quần thể, đánh dấu và thỏa chúng trở lại quần thể."
+  },
+  {
+    "bbox": [
+      183,
+      801,
+      801,
+      924
+    ],
+    "category": "Text",
+    "text": "Bước 2. Sau một thời gian, chọn ngẫu nhiên $n$ cá thể trong quần thể. Gọi $k$ là số cá thể được đánh dấu trong $n$ cá thể đó."
+  },
+  {
+    "bbox": [
+      183,
+      949,
+      801,
+      1219
+    ],
+    "category": "Text",
+    "text": "Ở bước 2, xét phép thử: chọn ngẫu nhiên một cá thể từ quần thể và xét biến cố $A$: “Cá thể có được đánh dấu”. Gọi $N$ là số cá thể trong quần thể. Xác suất của $A$ là $P(A) = \\frac{M}{N}$."
+  },
+  {
+    "bbox": [
+      183,
+      1211,
+      1457,
+      1322
+    ],
+    "category": "Text",
+    "text": "Trong $n$ cá thể được chọn số cá thể được đánh dấu là $k$ xấp xỉ với $n \\cdot P(A) = n \\cdot \\frac{M}{N}$ (xem mục Vận dụnginedi 26). Do vậy $N$ được ước tính bởi công thức"
+  },
+  {
+    "bbox": [
+      754,
+      1329,
+      897,
+      1400
+    ],
+    "category": "Formula",
+    "text": "$$ N \\approx M \\cdot \\frac{n}{k} $$"
+  },
+  {
+    "bbox": [
+      145,
+      1405,
+      183,
+      1449
+    ],
+    "category": "Picture",
+    "text": ""
+  },
+  {
+    "bbox": [
+      183,
+      1405,
+      1466,
+      1568
+    ],
+    "category": "Text",
+    "text": "Ví dụ. Để ước tính số cá chưa biết trong một hồ nuôi cá, người ta đánh bắt 1 200 con, đánh dấu chúng rồi thỏa lại xuống hồ. Đánh bắt lần thứ hai được 1 300 con, thấy trong đó có 110 con có đánh dấu. Từ đó, ước tính số cá trong hồ là $1200 \\cdot \\frac{1300}{110} \\approx 14182$ (con)."
+  },
+  {
+    "bbox": [
+      183,
+      1603,
+      1125,
+      1644
+    ],
+    "category": "Text",
+    "text": "Chúng ta áp dụng phương pháp trên thông qua hoạt động sau đây."
+  },
+  {
+    "bbox": [
+      183,
+      1675,
+      924,
+      1720
+    ],
+    "category": "Section-header",
+    "text": "HOẠT ĐỘNG 1. Ước tính số hạt lạc trong một hội"
+  },
+  {
+    "bbox": [
+      183,
+      1729,
+      333,
+      1770
+    ],
+    "category": "Text",
+    "text": "Chuẩn bị:"
+  },
+  {
+    "bbox": [
+      183,
+      1779,
+      279,
+      1818
+    ],
+    "category": "List-item",
+    "text": "- Cốc;"
+  },
+  {
+    "bbox": [
+      428,
+      1779,
+      589,
+      1820
+    ],
+    "category": "List-item",
+    "text": "- Giấy, bút;"
+  },
+  {
+    "bbox": [
+      713,
+      1779,
+      894,
+      1820
+    ],
+    "category": "List-item",
+    "text": "- Một Puti lạc."
+  },
+  {
+    "bbox": [
+      183,
+      1873,
+      337,
+      1910
+    ],
+    "category": "Section-header",
+    "text": "Tiến hành"
+  },
+  {
+    "bbox": [
+      183,
+      1924,
+      1272,
+      1967
+    ],
+    "category": "Text",
+    "text": "Bước 1. Lấy ra 1 cốc lạc từ trong Puti, đấm số lượng và đánh dấu từng hạt lạc."
+  },
+  {
+    "bbox": [
+      183,
+      1976,
+      1125,
+      2018
+    ],
+    "category": "Text",
+    "text": "Bước 2. Đổ lạc đã được đánh dấu vào lại trong Puti và xáo trộn đều."
+  },
+  {
+    "bbox": [
+      183,
+      2027,
+      1376,
+      2069
+    ],
+    "category": "Text",
+    "text": "Bước 3. Lấy ra half cốc lạc, đấm tổng số hạt lạc và số hạt lạc có đánh dấu trong cốc."
+  },
+  {
+    "bbox": [
+      183,
+      2078,
+      1462,
+      2120
+    ],
+    "category": "Text",
+    "text": "Gọi $N$ là tổng số hạt lạc trong Puti ban đầu. Hãy dùng kết quả đấm được ở bước 3 để ước tính $N$."
+  },
+  {
+    "bbox": [
+      866,
+      465,
+      1462,
+      864
+    ],
+    "category": "Picture",
+    "text": ""
+  },
+  {
+    "bbox": [
+      826,
+      913,
+      1487,
+      1192
+    ],
+    "category": "Picture",
+    "text": ""
+  },
+  {
+    "bbox": [
+      996,
+      1683,
+      1489,
+      1827
+    ],
+    "category": "Picture",
+    "text": ""
+  },
+  {
+    "bbox": [
+      1475,
+      2154,
+      1511,
+      2185
+    ],
+    "category": "Page-footer",
+    "text": "93"
+  }
+]

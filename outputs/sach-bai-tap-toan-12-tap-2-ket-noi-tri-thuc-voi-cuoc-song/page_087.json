@@ -1,0 +1,92 @@
+[
+  {
+    "bbox": [
+      147,
+      123,
+      1471,
+      194
+    ],
+    "category": "Text",
+    "text": "5.48. mặt phẳng nằm ngang (Oxy) có một vecto pháp tuyến là $\\vec{k} = (0; 0; 1)$."
+  },
+  {
+    "bbox": [
+      219,
+      226,
+      1189,
+      291
+    ],
+    "category": "Text",
+    "text": "Mặt phẳng $(\\alpha)$ có một vecto pháp tuyến là $\\vec{n} = (1; 1; 1)$."
+  },
+  {
+    "bbox": [
+      219,
+      328,
+      1491,
+      491
+    ],
+    "category": "Formula",
+    "text": "$$\n\\text{Ta có: } \\cos((Oxy), (\\alpha)) = |\\cos(\\vec{k}, \\vec{n})| = \\frac{|\\vec{k} \\cdot \\vec{n}|}{|\\vec{k}| \\cdot |\\vec{n}|} = \\frac{1}{\\sqrt{3}} \\Rightarrow ((Oxy), (\\alpha)) \\approx 54,7^{\\circ}.\n$$"
+  },
+  {
+    "bbox": [
+      149,
+      530,
+      1307,
+      787
+    ],
+    "category": "Formula",
+    "text": "$$\n\\begin{aligned} \\text{5.49. Ta có: } & \\left(\\frac{1}{\\sqrt{2}} \\sin t\\right)^2 + \\left(\\sqrt{2} \\sin t \\cos t\\right)^2 + \\left(\\frac{1}{\\sqrt{2}} \\sin t - \\cos t\\right)^2 - 1 \\\\ & = \\frac{1}{2} \\sin^2 t + \\sqrt{2} \\sin t \\cos t + \\frac{1}{2} \\sin^2 t - \\sqrt{2} \\sin t \\cos t + \\cos^2 t - 1 = 0 \\end{aligned}\n$$"
+  },
+  {
+    "bbox": [
+      223,
+      818,
+      1398,
+      871
+    ],
+    "category": "Text",
+    "text": "Do đó trong quá trình chuyển động, vật thể luôn thuộc mặt cầu (S)."
+  },
+  {
+    "bbox": [
+      149,
+      901,
+      1573,
+      1047
+    ],
+    "category": "Text",
+    "text": "5.50. Ta có: $\\overline{AB} = (0;1;-1)$, mặt phẳng nằm ngang (Oxy) có một vecto pháp tuyến là $\\vec{k} = (0; 0; 1)$."
+  },
+  {
+    "bbox": [
+      219,
+      1086,
+      1499,
+      1243
+    ],
+    "category": "Formula",
+    "text": "$$\n\\text{Ta có: } \\sin(AB, (Oxy)) = |\\cos(\\overline{AB}, \\vec{k})| = \\frac{|\\overline{AB} \\cdot \\vec{k}|}{|\\overline{AB}| \\cdot |\\vec{k}|} = \\frac{1}{\\sqrt{2}} \\Rightarrow (AB, (Oxy)) = 45^{\\circ}.\n$$"
+  },
+  {
+    "bbox": [
+      217,
+      1277,
+      1229,
+      1331
+    ],
+    "category": "Text",
+    "text": "Vậy ống nước nghiêng $45^{\\circ}$ so với mặt phẳng nằm ngang."
+  },
+  {
+    "bbox": [
+      133,
+      2222,
+      178,
+      2257
+    ],
+    "category": "Page-footer",
+    "text": "90"
+  }
+]

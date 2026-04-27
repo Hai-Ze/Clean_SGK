@@ -1,0 +1,239 @@
+[
+  {
+    "bbox": [
+      144,
+      186,
+      334,
+      267
+    ],
+    "category": "Page-header",
+    "text": "Bài 24"
+  },
+  {
+    "bbox": [
+      330,
+      192,
+      1361,
+      342
+    ],
+    "category": "Page-header",
+    "text": "PHÉP CHIẾU VUÔNG GÓC. GÓC GIỮA ĐƯỜNG THẢNG VÀ MẠT PHẢNG"
+  },
+  {
+    "bbox": [
+      188,
+      399,
+      412,
+      448
+    ],
+    "category": "Section-header",
+    "text": "THUẬT NGỮ"
+  },
+  {
+    "bbox": [
+      188,
+      460,
+      534,
+      499
+    ],
+    "category": "List-item",
+    "text": "- Phép chiếu vuông góc"
+  },
+  {
+    "bbox": [
+      188,
+      511,
+      527,
+      549
+    ],
+    "category": "List-item",
+    "text": "- Hình chiếu vuông góc"
+  },
+  {
+    "bbox": [
+      188,
+      566,
+      462,
+      637
+    ],
+    "category": "List-item",
+    "text": "- Định lí ba đường vuông góc"
+  },
+  {
+    "bbox": [
+      617,
+      393,
+      996,
+      444
+    ],
+    "category": "Section-header",
+    "text": "KIẾN THỨC, KĨ NĂNG"
+  },
+  {
+    "bbox": [
+      617,
+      459,
+      1102,
+      498
+    ],
+    "category": "List-item",
+    "text": "- NHận biết phép chiếu vuông góc."
+  },
+  {
+    "bbox": [
+      617,
+      506,
+      1433,
+      580
+    ],
+    "category": "List-item",
+    "text": "- Xác định hình chiếu vuông góc của một điểm, một đường thẳng, một tam giác."
+  },
+  {
+    "bbox": [
+      617,
+      592,
+      1171,
+      628
+    ],
+    "category": "List-item",
+    "text": "- Giải thích định lí ba đường vuông góc."
+  },
+  {
+    "bbox": [
+      617,
+      637,
+      1456,
+      711
+    ],
+    "category": "List-item",
+    "text": "- NHận biết và tính góc giữa đường thẳng và mặt phẳng trong một số trường hợp đơn giản."
+  },
+  {
+    "bbox": [
+      617,
+      720,
+      1456,
+      793
+    ],
+    "category": "List-item",
+    "text": "- Vận dụng kiến thức về góc giữa đường thẳng và mặt phẳng để mô tả một số hình ảnh thực tế."
+  },
+  {
+    "bbox": [
+      147,
+      849,
+      927,
+      1064
+    ],
+    "category": "Text",
+    "text": "Vào khoảng thời gian giữa hè, ở phía bắc của vòng Bắc Cực (như một số vùng phía bắc của Na Uy, Phần Lan, Nga,...), Mặt Trời có thể được nhìn thấy trong suốt 24 giờ của ngày. Hình học giải thích hiện tượng này như thế nào?"
+  },
+  {
+    "bbox": [
+      1028,
+      856,
+      1436,
+      1099
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      1011,
+      1108,
+      1448,
+      1181
+    ],
+    "category": "Caption",
+    "text": "Hình 7.32. Mặt Trời lúc half tại Nordkapp, Na Uy."
+  },
+  {
+    "bbox": [
+      149,
+      1148,
+      629,
+      1198
+    ],
+    "category": "Section-header",
+    "text": "1. PHÉP CHIẾU VUÔNG GÓC"
+  },
+  {
+    "bbox": [
+      107,
+      1218,
+      147,
+      1260
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      149,
+      1218,
+      1129,
+      1262
+    ],
+    "category": "Text",
+    "text": "H01. Trên sân phẳng có một cây cột thẳng vuông góc với mặt sân."
+  },
+  {
+    "bbox": [
+      149,
+      1277,
+      1497,
+      1365
+    ],
+    "category": "List-item",
+    "text": "a) Dưới ánh sáng mặt trời, bóng của cây cột trên sân có thể được nhìn như là hình chiếu của cây cột qua một phép chiếu song song hay không?"
+  },
+  {
+    "bbox": [
+      149,
+      1379,
+      1497,
+      1466
+    ],
+    "category": "List-item",
+    "text": "b) Khi tia sáng mặt trời vuông góc với mặt sân, liệu ta có thể quan sát được bóng của cây cột trên sân hay không?"
+  },
+  {
+    "bbox": [
+      371,
+      1476,
+      1263,
+      1936
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      752,
+      1954,
+      888,
+      1986
+    ],
+    "category": "Caption",
+    "text": "Hình 7.33"
+  },
+  {
+    "bbox": [
+      169,
+      2033,
+      1478,
+      2121
+    ],
+    "category": "Text",
+    "text": "Phép chiếu song song lên mặt phẳng (P) theo phương vuông góc với (P) được gọi là phép chiếu vuông góc lên mặt phẳng (P)."
+  },
+  {
+    "bbox": [
+      94,
+      2205,
+      134,
+      2237
+    ],
+    "category": "Page-footer",
+    "text": "38"
+  }
+]

@@ -1,0 +1,162 @@
+[
+  {
+    "bbox": [
+      151,
+      159,
+      1501,
+      248
+    ],
+    "category": "List-item",
+    "text": "1.10. Trong một lớp học có 6 bóng đen hoạt động độc lập với nhau. Mỗi bóng có xác suất bị hỏng là 0,25. Gọi X là số bóng sáng."
+  },
+  {
+    "bbox": [
+      235,
+      254,
+      931,
+      299
+    ],
+    "category": "List-item",
+    "text": "a) Gọi tên phân bố xác suất biến ngẫu nhiên X."
+  },
+  {
+    "bbox": [
+      235,
+      312,
+      1501,
+      401
+    ],
+    "category": "List-item",
+    "text": "b) Biết rằng lớp học có đủ ánh sáng nếu có ít nhất 4 bóng sáng. Tính xác suất để lớp học đủ ánh sáng."
+  },
+  {
+    "bbox": [
+      235,
+      415,
+      1011,
+      461
+    ],
+    "category": "List-item",
+    "text": "c) Tính kì vọng, phương sai và độ lệch chuẩn của X."
+  },
+  {
+    "bbox": [
+      151,
+      475,
+      1501,
+      648
+    ],
+    "category": "List-item",
+    "text": "1.11. Sơn và Tùng thi đấu bóng bàn với nhau. Trận đấu gồm 5 ván độc lập. Xác suất thẳng của Sơn trong mỗi ván là $\\frac{1}{4}$. Biết rằng mỗi ván không có kết quả hoà. Người thẳng trận đấu nếu thẳng ít nhất 3 ván đấu."
+  },
+  {
+    "bbox": [
+      235,
+      662,
+      1485,
+      708
+    ],
+    "category": "List-item",
+    "text": "a) Gọi X là số trận thẳng của Sơn. Hỏi X là biến ngẫu nhiên có phân bố xác suất gì?"
+  },
+  {
+    "bbox": [
+      235,
+      722,
+      1001,
+      768
+    ],
+    "category": "List-item",
+    "text": "b) Tính xác suất để Sơn thẳng Tùng trong trận đấu."
+  },
+  {
+    "bbox": [
+      151,
+      782,
+      1501,
+      997
+    ],
+    "category": "List-item",
+    "text": "1.12. Cam xuất khẩu được đóng thành từng thùng. Xác suất để một quả cam không đạt chất lượng là 0,03. Vì số lượng cam trong mỗi thùng rất lớn nên không thể kiểm tra toàn bộ số cam trong thùng, người ta lấy ngẫu nhiên từ thùng cam 20 lần một cách độc lập, mỗi lần lấy 1 quả để kiểm tra rồi trả lại nó vào thùng. Gọi X là số quả cam không đạt chất lượng."
+  },
+  {
+    "bbox": [
+      235,
+      1011,
+      931,
+      1057
+    ],
+    "category": "List-item",
+    "text": "a) Gọi tên phân bố xác suất biến ngẫu nhiên X."
+  },
+  {
+    "bbox": [
+      235,
+      1074,
+      1095,
+      1118
+    ],
+    "category": "List-item",
+    "text": "b) Các thùng cam được phân thành ba loại theo cách sau:"
+  },
+  {
+    "bbox": [
+      235,
+      1132,
+      531,
+      1176
+    ],
+    "category": "Text",
+    "text": "Trong 20 lần lấy đó:"
+  },
+  {
+    "bbox": [
+      235,
+      1190,
+      1374,
+      1236
+    ],
+    "category": "List-item",
+    "text": "- Nếu tất cả các quả cam lấy ra đều đạt chất lượng thì thùng được xếp loại I;"
+  },
+  {
+    "bbox": [
+      235,
+      1250,
+      1357,
+      1296
+    ],
+    "category": "List-item",
+    "text": "- Nếu có 1 hoặc 2 quả cam không đạt chất lượng thì thùng được xếp loại II;"
+  },
+  {
+    "bbox": [
+      235,
+      1310,
+      1357,
+      1356
+    ],
+    "category": "List-item",
+    "text": "- Nếu có ít nhất 3 quả cam không đạt chất lượng thì thùng được xếp loại III."
+  },
+  {
+    "bbox": [
+      235,
+      1370,
+      915,
+      1416
+    ],
+    "category": "Text",
+    "text": "Tính tỉ lệ các thùng cam được xếp loại I, II, III."
+  },
+  {
+    "bbox": [
+      1509,
+      2207,
+      1547,
+      2242
+    ],
+    "category": "Page-footer",
+    "text": "21"
+  }
+]

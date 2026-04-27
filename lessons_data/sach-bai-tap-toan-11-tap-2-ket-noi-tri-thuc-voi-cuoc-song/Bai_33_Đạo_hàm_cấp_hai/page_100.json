@@ -1,0 +1,282 @@
+[
+  {
+    "bbox": [
+      115,
+      143,
+      1231,
+      263
+    ],
+    "category": "List-item",
+    "text": "7.40. (H.7.59) Gọi $x$ (m) là chiều dài cạnh hình vuông nhỏ tại mỗi góc của tấm tôn được cắt bỏ đi (với $0 < x < \\frac{1}{2}$). Thế tích hình hộp chữ nhật nhận được là"
+  },
+  {
+    "bbox": [
+      158,
+      275,
+      1222,
+      362
+    ],
+    "category": "Formula",
+    "text": "$$ V = (1-2x)^2 \\cdot x = \\frac{1}{4} \\cdot (1-2x) \\cdot (1-2x) \\cdot 4x \\le \\frac{1}{4} \\cdot \\left( \\frac{1-2x+1-2x+4x}{3} \\right)^3 = \\frac{2}{27}. $$"
+  },
+  {
+    "bbox": [
+      156,
+      378,
+      717,
+      450
+    ],
+    "category": "Text",
+    "text": "Dấu “=” xảy ra khi $1-2x = 4x \\Leftrightarrow x = \\frac{1}{6}$."
+  },
+  {
+    "bbox": [
+      153,
+      455,
+      1231,
+      574
+    ],
+    "category": "Text",
+    "text": "Vậy để thể tích chiếc thùng là lớn nhất thì các cạnh của hình vuông được cắt bỏ đi là $\\frac{1}{6}$ m."
+  },
+  {
+    "bbox": [
+      466,
+      585,
+      921,
+      925
+    ],
+    "category": "Picture",
+    "text": ""
+  },
+  {
+    "bbox": [
+      621,
+      925,
+      743,
+      951
+    ],
+    "category": "Caption",
+    "text": "Hình 7.59"
+  },
+  {
+    "bbox": [
+      378,
+      1035,
+      967,
+      1092
+    ],
+    "category": "Section-header",
+    "text": "BÀI TẬP CUỐI CHƯƠNG VII"
+  },
+  {
+    "bbox": [
+      115,
+      1142,
+      381,
+      1184
+    ],
+    "category": "Section-header",
+    "text": "A - Trắc nghiệm"
+  },
+  {
+    "bbox": [
+      115,
+      1204,
+      223,
+      1235
+    ],
+    "category": "List-item",
+    "text": "7.41. B."
+  },
+  {
+    "bbox": [
+      318,
+      1204,
+      426,
+      1235
+    ],
+    "category": "List-item",
+    "text": "7.42. D."
+  },
+  {
+    "bbox": [
+      519,
+      1204,
+      628,
+      1235
+    ],
+    "category": "List-item",
+    "text": "7.43. D."
+  },
+  {
+    "bbox": [
+      721,
+      1204,
+      827,
+      1235
+    ],
+    "category": "List-item",
+    "text": "7.44. B."
+  },
+  {
+    "bbox": [
+      922,
+      1204,
+      1032,
+      1235
+    ],
+    "category": "List-item",
+    "text": "7.45. D."
+  },
+  {
+    "bbox": [
+      115,
+      1258,
+      223,
+      1289
+    ],
+    "category": "List-item",
+    "text": "7.46. A."
+  },
+  {
+    "bbox": [
+      318,
+      1258,
+      426,
+      1289
+    ],
+    "category": "List-item",
+    "text": "7.47. C."
+  },
+  {
+    "bbox": [
+      519,
+      1258,
+      628,
+      1289
+    ],
+    "category": "List-item",
+    "text": "7.48. B."
+  },
+  {
+    "bbox": [
+      721,
+      1258,
+      827,
+      1289
+    ],
+    "category": "List-item",
+    "text": "7.49. A."
+  },
+  {
+    "bbox": [
+      922,
+      1258,
+      1032,
+      1289
+    ],
+    "category": "List-item",
+    "text": "7.50. C."
+  },
+  {
+    "bbox": [
+      115,
+      1335,
+      297,
+      1376
+    ],
+    "category": "Section-header",
+    "text": "B - Tự luận"
+  },
+  {
+    "bbox": [
+      115,
+      1395,
+      307,
+      1432
+    ],
+    "category": "List-item",
+    "text": "7.51. (H.7.60)"
+  },
+  {
+    "bbox": [
+      153,
+      1437,
+      614,
+      1522
+    ],
+    "category": "Text",
+    "text": "a) Ta có: $SH = \\frac{a\\sqrt{3}}{2}$, $HC = \\frac{a\\sqrt{5}}{2}$,"
+  },
+  {
+    "bbox": [
+      153,
+      1537,
+      523,
+      1580
+    ],
+    "category": "Text",
+    "text": "suy ra $SH^2 + HC^2 = SC^2$,"
+  },
+  {
+    "bbox": [
+      153,
+      1590,
+      512,
+      1627
+    ],
+    "category": "Text",
+    "text": "do đó $\\triangle SHC$ vuông tại $H$,"
+  },
+  {
+    "bbox": [
+      153,
+      1637,
+      596,
+      1674
+    ],
+    "category": "Text",
+    "text": "hay $SH \\perp HC$. Lại có $SH \\perp AB$"
+  },
+  {
+    "bbox": [
+      153,
+      1685,
+      424,
+      1721
+    ],
+    "category": "Text",
+    "text": "nên $SH \\perp (ABCD)$."
+  },
+  {
+    "bbox": [
+      714,
+      1363,
+      1233,
+      1721
+    ],
+    "category": "Picture",
+    "text": ""
+  },
+  {
+    "bbox": [
+      909,
+      1724,
+      1032,
+      1752
+    ],
+    "category": "Caption",
+    "text": "Hình 7.60"
+  },
+  {
+    "bbox": [
+      1195,
+      1804,
+      1231,
+      1831
+    ],
+    "category": "Page-footer",
+    "text": "99"
+  }
+]

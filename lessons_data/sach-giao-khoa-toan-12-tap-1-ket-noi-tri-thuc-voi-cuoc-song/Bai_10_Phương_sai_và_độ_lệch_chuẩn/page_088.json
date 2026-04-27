@@ -1,0 +1,162 @@
+[
+  {
+    "bbox": [
+      151,
+      152,
+      400,
+      206
+    ],
+    "category": "Section-header",
+    "text": "B - TỰ LUẬN"
+  },
+  {
+    "bbox": [
+      151,
+      246,
+      1499,
+      343
+    ],
+    "category": "List-item",
+    "text": "3.14. Để đánh giá chất lượng một loại pin điện thoại mới, người ta ghi lại thời gian nghe nhạc liên tục của điện thoại được sạc đầy pin cho đến khi hết pin cho kết quả như sau:"
+  },
+  {
+    "bbox": [
+      193,
+      368,
+      1494,
+      530
+    ],
+    "category": "Table",
+    "text": "<table><tr><td>Thời gian (giờ)</td><td>[5; 5,5)</td><td>[5,5; 6)</td><td>[6; 6,5)</td><td>[6,5; 7)</td><td>[7; 7,5)</td></tr><tr><td>Số chiếc điện thoại (tần số)</td><td>2</td><td>8</td><td>15</td><td>10</td><td>5</td></tr></table>"
+  },
+  {
+    "bbox": [
+      193,
+      570,
+      1499,
+      661
+    ],
+    "category": "Text",
+    "text": "Tính khoảng biến thiên, khoảng tử phân vị và độ lệch chuẩn của mẫu số liệu ghép nhóm trên."
+  },
+  {
+    "bbox": [
+      151,
+      689,
+      1499,
+      786
+    ],
+    "category": "List-item",
+    "text": "3.15. Người ta ghi lại tiền lãi (đơn vị: triệu đồng) của một số nhà đâu tư (với số tiền đâu tư như nhau), khi đâu tư vào hai lĩnh vực A, B cho kết quả như sau:"
+  },
+  {
+    "bbox": [
+      193,
+      811,
+      1494,
+      992
+    ],
+    "category": "Table",
+    "text": "<table><tr><td>Tiền lãi</td><td>[5; 10)</td><td>[10; 15)</td><td>[15; 20)</td><td>[20; 25)</td><td>[25; 30)</td></tr><tr><td>Số nhà đâu tư vào lĩnh vực A</td><td>2</td><td>5</td><td>8</td><td>6</td><td>4</td></tr><tr><td>Số nhà đâu tư vào lĩnh vực B</td><td>8</td><td>4</td><td>2</td><td>5</td><td>6</td></tr></table>"
+  },
+  {
+    "bbox": [
+      193,
+      1032,
+      1171,
+      1076
+    ],
+    "category": "List-item",
+    "text": "a) Về trung bình, đâu tư vào lĩnh vực nào lại tiền lãi cao hơn?"
+  },
+  {
+    "bbox": [
+      193,
+      1100,
+      1499,
+      1197
+    ],
+    "category": "List-item",
+    "text": "b) Tính độ lệch chuẩn cho các mẫu số liệu về tiền lãi của các nhà đâu tư ở hai lĩnh vực này và giải thích ý nghĩa của các số thu được."
+  },
+  {
+    "bbox": [
+      151,
+      1223,
+      1499,
+      1317
+    ],
+    "category": "List-item",
+    "text": "3.16. Thành tích môn nhây cao của các vận động viên tại một giải điền kinh dành cho học sinh trung học phổ thông như sau:"
+  },
+  {
+    "bbox": [
+      193,
+      1342,
+      1499,
+      1464
+    ],
+    "category": "Table",
+    "text": "<table><tr><td>Mức xà (cm)</td><td>[170; 172)</td><td>[172; 174)</td><td>[174; 176)</td><td>[176; 180)</td></tr><tr><td>Số vận động viên</td><td>3</td><td>10</td><td>6</td><td>1</td></tr></table>"
+  },
+  {
+    "bbox": [
+      193,
+      1504,
+      1354,
+      1548
+    ],
+    "category": "List-item",
+    "text": "a) Tính các số đặc trưng đo mức độ phân tán của mẫu số liệu ghép nhóm trên."
+  },
+  {
+    "bbox": [
+      193,
+      1572,
+      912,
+      1616
+    ],
+    "category": "List-item",
+    "text": "b) Độ phân tán của mẫu số liệu cho biết điều gì?"
+  },
+  {
+    "bbox": [
+      151,
+      1642,
+      1499,
+      1737
+    ],
+    "category": "List-item",
+    "text": "3.17. Trong bài thực hành đo hiệu điện thế của mạch điện, An và Bình đã dùng hai vôn kế khác nhau để đo, mỗi bạn tiến hành đo 10 lần cho kết quả như sau:"
+  },
+  {
+    "bbox": [
+      193,
+      1754,
+      1499,
+      1986
+    ],
+    "category": "Table",
+    "text": "<table><tr><td>Hiệu điện thế đo được (Vôn)</td><td>[3,85; 3,90)</td><td>[3,90; 3,95)</td><td>[3,95; 4,00)</td><td>[4,00; 4,05)</td></tr><tr><td>Số lần An đo</td><td>1</td><td>6</td><td>2</td><td>1</td></tr><tr><td>Số lần Bình đo</td><td>1</td><td>3</td><td>4</td><td>2</td></tr></table>"
+  },
+  {
+    "bbox": [
+      193,
+      2010,
+      1499,
+      2104
+    ],
+    "category": "Text",
+    "text": "Tính độ lệch chuẩn của các mẫu số liệu ghép nhóm cho kết quả đo của An và Bình. Từ đó kết luận xem vôn kế của bạn nào cho kết quả đo ổn định hơn."
+  },
+  {
+    "bbox": [
+      94,
+      2211,
+      133,
+      2242
+    ],
+    "category": "Page-footer",
+    "text": "86"
+  }
+]

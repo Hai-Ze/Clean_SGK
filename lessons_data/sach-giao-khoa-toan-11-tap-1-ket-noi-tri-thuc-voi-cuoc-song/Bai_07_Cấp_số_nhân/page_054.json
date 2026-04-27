@@ -1,0 +1,282 @@
+[
+  {
+    "bbox": [
+      148,
+      157,
+      219,
+      193
+    ],
+    "category": "Section-header",
+    "text": "###"
+  },
+  {
+    "bbox": [
+      148,
+      205,
+      438,
+      245
+    ],
+    "category": "Text",
+    "text": "Với mọi $n \\ge 2$, ta có"
+  },
+  {
+    "bbox": [
+      429,
+      245,
+      751,
+      344
+    ],
+    "category": "Formula",
+    "text": "$$ \\frac{u_n}{u_{n-1}} = \\frac{1}{3^{n-1}} \\cdot \\frac{3^{n-2}}{1} = \\frac{1}{3}, $$"
+  },
+  {
+    "bbox": [
+      148,
+      356,
+      627,
+      440
+    ],
+    "category": "Text",
+    "text": "tức là $u_n = \\frac{1}{3} \\cdot u_{n-1}$ với mọi $n \\ge 2$."
+  },
+  {
+    "bbox": [
+      148,
+      438,
+      1035,
+      582
+    ],
+    "category": "Text",
+    "text": "Vậy $(u_n)$ là một cấp số nhân với số hạng đâu $u_1 = \\frac{1}{3^0} = 1$ và công bội $q = \\frac{1}{3}$."
+  },
+  {
+    "bbox": [
+      978,
+      157,
+      1485,
+      326
+    ],
+    "category": "Text",
+    "text": "Để chứng minh dãy số $(u_n)$ gồm các số khác 0 là một cấp số nhân, hãy chứng minh tỉ số $\\frac{u_n}{u_{n-1}}$ không đổi."
+  },
+  {
+    "bbox": [
+      1112,
+      340,
+      1407,
+      563
+    ],
+    "category": "Picture",
+    "text": ""
+  },
+  {
+    "bbox": [
+      106,
+      591,
+      1497,
+      684
+    ],
+    "category": "List-item",
+    "text": ">> L indun tập 1. Cho dãy số $(u_n)$ với $u_n = 2 \\cdot 5^n$. Chứng minh rằng dãy số này là một cấp số nhân. Xác định số hạng đâu và công bội của nó."
+  },
+  {
+    "bbox": [
+      148,
+      724,
+      618,
+      787
+    ],
+    "category": "Section-header",
+    "text": "2. SỐ HẠNG TỔNG QUÁT"
+  },
+  {
+    "bbox": [
+      106,
+      813,
+      969,
+      859
+    ],
+    "category": "List-item",
+    "text": ">> H02. Công thức số hạng tổng quát của cấp số nhân"
+  },
+  {
+    "bbox": [
+      148,
+      873,
+      976,
+      922
+    ],
+    "category": "Text",
+    "text": "Cho cấp số nhân $(u_n)$ với số hạng đâu $u_1$ và công bội $q$."
+  },
+  {
+    "bbox": [
+      148,
+      933,
+      838,
+      981
+    ],
+    "category": "List-item",
+    "text": "a) Tính các số hạng $u_2, u_3, u_4, u_5$ theo $u_1$ và $q$."
+  },
+  {
+    "bbox": [
+      148,
+      988,
+      962,
+      1036
+    ],
+    "category": "List-item",
+    "text": "b) Dự đoán công thức tính số hạng thứ $n$ theo $u_1$ và $q$."
+  },
+  {
+    "bbox": [
+      169,
+      1079,
+      1479,
+      1165
+    ],
+    "category": "Text",
+    "text": "Nếu một cấp số nhân có số hạng đâu $u_1$ và công bội $q$ thì số hạng tổng quát $u_n$ của nó được xác định bởi công thức"
+  },
+  {
+    "bbox": [
+      657,
+      1158,
+      987,
+      1207
+    ],
+    "category": "Formula",
+    "text": "$$ u_n = u_1 \\cdot q^{n-1} \\text{ với } n \\ge 2. $$"
+  },
+  {
+    "bbox": [
+      106,
+      1248,
+      1281,
+      1294
+    ],
+    "category": "List-item",
+    "text": ">> Ví dụ 3. Tìm năm số hạng đâu và số hạng thứ 100 của cấp số nhân: 8, -4, ..."
+  },
+  {
+    "bbox": [
+      148,
+      1309,
+      217,
+      1345
+    ],
+    "category": "Section-header",
+    "text": "###"
+  },
+  {
+    "bbox": [
+      148,
+      1350,
+      1115,
+      1434
+    ],
+    "category": "Text",
+    "text": "Cấp số nhân này có số hạng đâu $u_1 = 8$ và công bội $q = \\frac{-4}{8} = -\\frac{1}{2}$."
+  },
+  {
+    "bbox": [
+      148,
+      1432,
+      783,
+      1512
+    ],
+    "category": "Text",
+    "text": "Do đó năm số hạng đâu là: 8, -4, 2, -1, $\\frac{1}{2}$."
+  },
+  {
+    "bbox": [
+      148,
+      1524,
+      952,
+      1625
+    ],
+    "category": "Formula",
+    "text": "$$ \\text{Số hạng thứ 100 là: } u_{100} = u_1 \\cdot q^{99} = 8 \\cdot \\left(-\\frac{1}{2}\\right)^{99} = -\\frac{1}{2^{96}}. $$"
+  },
+  {
+    "bbox": [
+      106,
+      1651,
+      1499,
+      1738
+    ],
+    "category": "List-item",
+    "text": ">> Ví dụ 4. Cho một cấp số nhân gồm các số hạng dương. Biết số hạng thứ 10 bằng 1 536 và số hạng thứ 12 bằng 6 144. Tìm số hạng thứ 20 của cấp số nhân đó."
+  },
+  {
+    "bbox": [
+      148,
+      1753,
+      217,
+      1789
+    ],
+    "category": "Section-header",
+    "text": "###"
+  },
+  {
+    "bbox": [
+      148,
+      1813,
+      1228,
+      1861
+    ],
+    "category": "Text",
+    "text": "Giả sử $u_1$ là số hạng đâu và $q$ là công bội của cấp số nhân đã cho. Ta có:"
+  },
+  {
+    "bbox": [
+      662,
+      1859,
+      982,
+      1970
+    ],
+    "category": "Formula",
+    "text": "$$ \\begin{cases} u_{10} = u_1 \\cdot q^9 = 1\\,536 \\\\ u_{12} = u_1 \\cdot q^{11} = 6\\,144. \\end{cases} $$"
+  },
+  {
+    "bbox": [
+      148,
+      1985,
+      829,
+      2034
+    ],
+    "category": "Text",
+    "text": "Từ đây suy ra $q^2 = 4$, tức là $q = 2$ hoặc $q = -2$."
+  },
+  {
+    "bbox": [
+      148,
+      2045,
+      590,
+      2088
+    ],
+    "category": "Text",
+    "text": "Với $q = 2$, ta tính được $u_1 = 3$."
+  },
+  {
+    "bbox": [
+      148,
+      2098,
+      1270,
+      2145
+    ],
+    "category": "Text",
+    "text": "Với $q = -2$ ta tính được $u_1 = -3$ (trường hợp này loại vì $u_1 > 0$ theo giả thiết)."
+  },
+  {
+    "bbox": [
+      1508,
+      2203,
+      1550,
+      2239
+    ],
+    "category": "Page-footer",
+    "text": "53"
+  }
+]

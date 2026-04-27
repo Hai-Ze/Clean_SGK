@@ -1,0 +1,222 @@
+[
+  {
+    "bbox": [
+      106,
+      203,
+      147,
+      247
+    ],
+    "category": "Picture",
+    "text": ""
+  },
+  {
+    "bbox": [
+      149,
+      185,
+      790,
+      271
+    ],
+    "category": "Text",
+    "text": "L cruc 5. Tinh lim $\\frac{2x-1}{x-2}$ và lim $\\frac{2x-1}{x-2}$."
+  },
+  {
+    "bbox": [
+      149,
+      348,
+      312,
+      405
+    ],
+    "category": "Section-header",
+    "text": "BÀI TẬP"
+  },
+  {
+    "bbox": [
+      149,
+      420,
+      1392,
+      509
+    ],
+    "category": "Text",
+    "text": "5.7. Cho hai hàm số $f(x) = \\frac{x^2 - 1}{x - 1}$ và $g(x) = x + 1$. Khẳng định nào sau đây là đúng?"
+  },
+  {
+    "bbox": [
+      192,
+      517,
+      415,
+      563
+    ],
+    "category": "Formula",
+    "text": "a) $f(x) = g(x)$;"
+  },
+  {
+    "bbox": [
+      698,
+      517,
+      1025,
+      578
+    ],
+    "category": "Formula",
+    "text": "b) $\\lim_{x \\to 1} f(x) = \\lim_{x \\to 1} g(x)$."
+  },
+  {
+    "bbox": [
+      149,
+      592,
+      545,
+      634
+    ],
+    "category": "Text",
+    "text": "5.8. Tinh các giới hạn sau:"
+  },
+  {
+    "bbox": [
+      192,
+      643,
+      470,
+      738
+    ],
+    "category": "Formula",
+    "text": "a) $\\lim_{x \\to 0} \\frac{(x+2)^2 - 4}{x}$;"
+  },
+  {
+    "bbox": [
+      704,
+      643,
+      978,
+      743
+    ],
+    "category": "Formula",
+    "text": "b) $\\lim_{x \\to 0} \\frac{\\sqrt{x^2 + 9} - 3}{x^2}$."
+  },
+  {
+    "bbox": [
+      149,
+      736,
+      1499,
+      891
+    ],
+    "category": "Text",
+    "text": "5.9. Cho hàm số $H(t) = \\begin{cases} 0 & \\text{nếu } t < 0 \\\\ 1 & \\text{nếu } t \\ge 0 \\end{cases}$ (hàm Heaviside, thường được dùng để mô tả việc chuyển trạng thái tắt/mở của dòng điện tại thời điểm $t = 0$)."
+  },
+  {
+    "bbox": [
+      192,
+      907,
+      600,
+      974
+    ],
+    "category": "Formula",
+    "text": "Tinh $\\lim_{t \\to 0^+} H(t)$ và $\\lim_{t \\to 0^-} H(t)$."
+  },
+  {
+    "bbox": [
+      149,
+      988,
+      631,
+      1030
+    ],
+    "category": "Text",
+    "text": "5.10. Tinh các giới hạn một bên:"
+  },
+  {
+    "bbox": [
+      192,
+      1057,
+      386,
+      1142
+    ],
+    "category": "Formula",
+    "text": "a) $\\lim_{x \\to 1^+} \\frac{x-2}{x-1}$;"
+  },
+  {
+    "bbox": [
+      704,
+      1051,
+      967,
+      1142
+    ],
+    "category": "Formula",
+    "text": "b) $\\lim_{x \\to 4^-} \\frac{x^2 - x + 1}{4-x}$."
+  },
+  {
+    "bbox": [
+      149,
+      1175,
+      702,
+      1265
+    ],
+    "category": "Text",
+    "text": "5.11. Cho hàm số $g(x) = \\frac{x^2 - 5x + 6}{|x-2|}$."
+  },
+  {
+    "bbox": [
+      192,
+      1282,
+      607,
+      1349
+    ],
+    "category": "Formula",
+    "text": "Tìm $\\lim_{x \\to 2^+} g(x)$ và $\\lim_{x \\to 2^-} g(x)$."
+  },
+  {
+    "bbox": [
+      149,
+      1366,
+      563,
+      1408
+    ],
+    "category": "Text",
+    "text": "5.12. Tinh các giới hạn sau:"
+  },
+  {
+    "bbox": [
+      192,
+      1417,
+      427,
+      1512
+    ],
+    "category": "Formula",
+    "text": "a) $\\lim_{x \\to +\\infty} \\frac{1-2x}{\\sqrt{x^2+1}}$;"
+  },
+  {
+    "bbox": [
+      704,
+      1417,
+      1075,
+      1497
+    ],
+    "category": "Formula",
+    "text": "b) $\\lim_{x \\to +\\infty} (\\sqrt{x^2 + x + 2} - x)$."
+  },
+  {
+    "bbox": [
+      149,
+      1512,
+      724,
+      1604
+    ],
+    "category": "Text",
+    "text": "5.13. Cho hàm số $f(x) = \\frac{2}{(x-1)(x-2)}$."
+  },
+  {
+    "bbox": [
+      192,
+      1621,
+      590,
+      1688
+    ],
+    "category": "Formula",
+    "text": "Tìm $\\lim_{x \\to 2^+} f(x)$ và $\\lim_{x \\to 2^-} f(x)$."
+  },
+  {
+    "bbox": [
+      87,
+      2204,
+      141,
+      2239
+    ],
+    "category": "Page-footer",
+    "text": "118"
+  }
+]

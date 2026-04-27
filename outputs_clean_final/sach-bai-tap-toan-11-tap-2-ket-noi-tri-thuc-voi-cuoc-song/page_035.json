@@ -1,0 +1,211 @@
+[
+  {
+    "bbox": [
+      140,
+      147,
+      331,
+      184
+    ],
+    "category": "Text",
+    "text": "Giải. (H.7.13)"
+  },
+  {
+    "bbox": [
+      177,
+      192,
+      1254,
+      327
+    ],
+    "category": "Text",
+    "text": "Xét tam giác $ADN$ có: $AN^2 + AD^2 = 3^2 + 4^2 = 5^2 = DN^2$ nên tam giác $AND$ vuông tại $A$. Miền khác, góc giữa hai mặt phẳng ($ABCD$) và ($ABMN$) bằng góc $DAN$. Vậy góc giữa hai mặt phẳng chứa hai mái nhà bằng $90^\\circ$."
+  },
+  {
+    "bbox": [
+      461,
+      338,
+      968,
+      588
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      624,
+      607,
+      745,
+      635
+    ],
+    "category": "Caption",
+    "text": "Hình 7.13"
+  },
+  {
+    "bbox": [
+      140,
+      679,
+      315,
+      720
+    ],
+    "category": "Section-header",
+    "text": "## C –Board"
+  },
+  {
+    "bbox": [
+      140,
+      741,
+      1252,
+      821
+    ],
+    "category": "List-item",
+    "text": "7.19. Cho tức diện đều $ABCD$ có độ dài các cạnh bằng $a$. Gọi $M$ là trung điểm của $CD$, kẻ $AH$ vuông góc với $BM$ tại $H$."
+  },
+  {
+    "bbox": [
+      177,
+      830,
+      639,
+      871
+    ],
+    "category": "List-item",
+    "text": "a) Chứng minh rằng $AH \\perp (BCD)$."
+  },
+  {
+    "bbox": [
+      177,
+      880,
+      1088,
+      921
+    ],
+    "category": "List-item",
+    "text": "b) Tính côsin của góc giữa mặt phẳng ($BCD$) và mặt phẳng ($ACD$)."
+  },
+  {
+    "bbox": [
+      140,
+      937,
+      1252,
+      1019
+    ],
+    "category": "List-item",
+    "text": "7.20. Cho tức diện $ABCD$ có $AC = BC$, $AD = BD$. Gọi $M$ là trung điểm của $AB$. Chứng minh rằng $(CDM) \\perp (ABC)$ và $(CDM) \\perp (ABD)$."
+  },
+  {
+    "bbox": [
+      140,
+      1036,
+      1254,
+      1203
+    ],
+    "category": "List-item",
+    "text": "7.21. Cho hình chóp $S.ABCD$ có đáy $ABCD$ là hình thoi tâm $O$, cạnh bằng $a$, góc $BAD$ bằng $60^\\circ$. Kẻ $OH$ vuông góc với $SC$ tại $H$. Biết $SA \\perp (ABCD)$ và $SA = \\frac{a\\sqrt{6}}{2}$. Chứng minh rằng:"
+  },
+  {
+    "bbox": [
+      177,
+      1216,
+      429,
+      1254
+    ],
+    "category": "List-item",
+    "text": "a) $(SBD) \\perp (SAC)$;"
+  },
+  {
+    "bbox": [
+      551,
+      1216,
+      805,
+      1254
+    ],
+    "category": "List-item",
+    "text": "b) $(SBC) \\perp (BDH)$;"
+  },
+  {
+    "bbox": [
+      946,
+      1216,
+      1195,
+      1254
+    ],
+    "category": "List-item",
+    "text": "c) $(SBC) \\perp (SCD)$."
+  },
+  {
+    "bbox": [
+      140,
+      1270,
+      1254,
+      1349
+    ],
+    "category": "List-item",
+    "text": "7.22. Cho hình chóp đều $S.ABCD$ có tất cả các cạnh bằng $a$. Tính côsin góc giữa hai mặt phẳng sau:"
+  },
+  {
+    "bbox": [
+      177,
+      1357,
+      770,
+      1398
+    ],
+    "category": "List-item",
+    "text": "a) Miền phẳng ($SAB$) và mặt phẳng ($ABCD$);"
+  },
+  {
+    "bbox": [
+      177,
+      1406,
+      747,
+      1447
+    ],
+    "category": "List-item",
+    "text": "b) Miền phẳng ($SAB$) và mặt phẳng ($SBC$)."
+  },
+  {
+    "bbox": [
+      140,
+      1466,
+      956,
+      1507
+    ],
+    "category": "List-item",
+    "text": "7.23. Cho hình lập phương $ABCD.A'B'C'D'$ có cạnh bằng $a$."
+  },
+  {
+    "bbox": [
+      177,
+      1516,
+      1013,
+      1557
+    ],
+    "category": "List-item",
+    "text": "a) Tính côsin của góc giữa hai mặt phẳng ($A'BD$) và ($ABCD$)."
+  },
+  {
+    "bbox": [
+      177,
+      1566,
+      845,
+      1607
+    ],
+    "category": "List-item",
+    "text": "b) Tính côsin của số đo góc nhị diện $[A', BD, C']$."
+  },
+  {
+    "bbox": [
+      140,
+      1628,
+      1254,
+      1748
+    ],
+    "category": "List-item",
+    "text": "7.24. Cho hình chóp $S.ABCD$ có đáy $ABCD$ là hình vuông cạnh $a$, biết $(SAB) \\perp (ABCD)$, $(SAD) \\perp (ABCD)$ và $SA = a$. Tính côsin của số đo góc nhị diện $[S, BD, C]$ và góc nhị diện $[B, SC, D]$."
+  },
+  {
+    "bbox": [
+      140,
+      1803,
+      174,
+      1831
+    ],
+    "category": "Page-footer",
+    "text": "34"
+  }
+]

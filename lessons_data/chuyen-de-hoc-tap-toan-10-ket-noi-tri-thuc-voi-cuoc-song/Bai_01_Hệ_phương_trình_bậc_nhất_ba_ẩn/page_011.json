@@ -1,0 +1,222 @@
+[
+  {
+    "bbox": [
+      700,
+      225,
+      945,
+      374
+    ],
+    "category": "Formula",
+    "text": "$$ \\begin{cases} x + y + z = 3 \\\\ -y - 3z = -1 \\\\ -y - 3z = -5. \\end{cases} $$"
+  },
+  {
+    "bbox": [
+      148,
+      395,
+      980,
+      441
+    ],
+    "category": "Text",
+    "text": "Từ hai phương trình cuối, suy ra $-1 = -5$, điều này vô lí."
+  },
+  {
+    "bbox": [
+      148,
+      450,
+      557,
+      496
+    ],
+    "category": "Text",
+    "text": "Vậy hệ ban đâu vô nghiệm."
+  },
+  {
+    "bbox": [
+      1181,
+      237,
+      1378,
+      273
+    ],
+    "category": "Text",
+    "text": "Hệ vô nghiệm."
+  },
+  {
+    "bbox": [
+      1251,
+      321,
+      1452,
+      509
+    ],
+    "category": "Picture",
+    "text": ""
+  },
+  {
+    "bbox": [
+      107,
+      556,
+      146,
+      596
+    ],
+    "category": "Picture",
+    "text": ""
+  },
+  {
+    "bbox": [
+      148,
+      556,
+      622,
+      596
+    ],
+    "category": "Section-header",
+    "text": "Ví dụ 5."
+  },
+  {
+    "bbox": [
+      676,
+      594,
+      954,
+      743
+    ],
+    "category": "Formula",
+    "text": "$$ \\begin{cases} 5x + y - 4z = 2 \\\\ x - y - z = -1 \\\\ 3x + 3y - 2z = 4. \\end{cases} $$"
+  },
+  {
+    "bbox": [
+      150,
+      756,
+      217,
+      790
+    ],
+    "category": "Section-header",
+    "text": ""
+  },
+  {
+    "bbox": [
+      150,
+      811,
+      1156,
+      855
+    ],
+    "category": "Text",
+    "text": "Trước hết ta đổi chỗ phương trình thứ nhất và phương trình thứ hai:"
+  },
+  {
+    "bbox": [
+      666,
+      866,
+      952,
+      1015
+    ],
+    "category": "Formula",
+    "text": "$$ \\begin{cases} x - y - z = -1 \\\\ 5x + y - 4z = 2 \\\\ 3x + 3y - 2z = 4. \\end{cases} $$"
+  },
+  {
+    "bbox": [
+      150,
+      1021,
+      1497,
+      1104
+    ],
+    "category": "Text",
+    "text": "Nhân hai vế của phương trình thứ nhất của hệ với $(-5)$ rồi cộng với phương trình thứ hai theo từng vế tương ứng ta được hệ phương trình (đã khử ẩn $x$ ở phương trình thứ hai)"
+  },
+  {
+    "bbox": [
+      680,
+      1112,
+      967,
+      1261
+    ],
+    "category": "Formula",
+    "text": "$$ \\begin{cases} x - y - z = -1 \\\\ 6y + z = 7 \\\\ 3x + 3y - 2z = 4. \\end{cases} $$"
+  },
+  {
+    "bbox": [
+      150,
+      1269,
+      1497,
+      1354
+    ],
+    "category": "Text",
+    "text": "Nhân hai vế của phương trình thứ nhất của hệ với $(-3)$ rồi cộng với phương trình thứ ba theo từng vế tương ứng ta được hệ phương trình (đã khử ẩn $x$ ở phương trình cuối)"
+  },
+  {
+    "bbox": [
+      717,
+      1362,
+      930,
+      1511
+    ],
+    "category": "Formula",
+    "text": "$$ \\begin{cases} x - y - z = -1 \\\\ 6y + z = 7 \\\\ 6y + z = 7. \\end{cases} $$"
+  },
+  {
+    "bbox": [
+      150,
+      1532,
+      1497,
+      1615
+    ],
+    "category": "Text",
+    "text": "Nhận thấy phương trình thứ hai và thứ ba của hệ giống nhau. Như vậy, ta được hệ tương đương dạng hình thang"
+  },
+  {
+    "bbox": [
+      717,
+      1611,
+      930,
+      1706
+    ],
+    "category": "Formula",
+    "text": "$$ \\begin{cases} x - y - z = -1 \\\\ 6y + z = 7. \\end{cases} $$"
+  },
+  {
+    "bbox": [
+      1160,
+      1633,
+      1440,
+      1671
+    ],
+    "category": "Text",
+    "text": "Hệ có vô số nghiệm."
+  },
+  {
+    "bbox": [
+      1186,
+      1716,
+      1369,
+      1858
+    ],
+    "category": "Picture",
+    "text": ""
+  },
+  {
+    "bbox": [
+      150,
+      1878,
+      1497,
+      2011
+    ],
+    "category": "Text",
+    "text": "Rút $z$ theo $y$ từ phương trình thứ hai của hệ ta được $z = 7 - 6y$. Thế vào phương trình thứ nhất ta được $x - y - 7 + 6y = -1$ hay $x = -5y + 6$. vậy hệ đã cho có vô số nghiệm và tập nghiệm của hệ là $S = \\{(-5y + 6; y; 7 - 6y) | y \\in \\mathbb{R}\\}$."
+  },
+  {
+    "bbox": [
+      150,
+      2045,
+      1497,
+      2131
+    ],
+    "category": "Text",
+    "text": "Nhận xét. Hệ phương trình bậc nhất ba ẩn có thể có nghiệm duy nhất, vô nghiệm hoặc có vô số nghiệm."
+  },
+  {
+    "bbox": [
+      96,
+      2187,
+      135,
+      2221
+    ],
+    "category": "Page-footer",
+    "text": "10"
+  }
+]

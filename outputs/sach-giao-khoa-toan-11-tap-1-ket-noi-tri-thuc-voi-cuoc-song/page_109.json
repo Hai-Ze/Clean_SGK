@@ -1,0 +1,222 @@
+[
+  {
+    "bbox": [
+      106,
+      153,
+      1302,
+      200
+    ],
+    "category": "Section-header",
+    "text": "### Ví dụ 5. Biểu diễn số thập phân vô hạn tuần hoàn 2,222.... dưới dạng phân số."
+  },
+  {
+    "bbox": [
+      150,
+      223,
+      218,
+      258
+    ],
+    "category": "Text",
+    "text": "Giải"
+  },
+  {
+    "bbox": [
+      150,
+      278,
+      1271,
+      319
+    ],
+    "category": "Formula",
+    "text": "$$\n\\text{Ta có } 2,222... = 2 + 0,2 + 0,02 + 0,002 + ... = 2 + 2 \\cdot 10^{-1} + 2 \\cdot 10^{-2} + 2 \\cdot 10^{-3} + ...\n$$"
+  },
+  {
+    "bbox": [
+      150,
+      353,
+      1068,
+      401
+    ],
+    "category": "Text",
+    "text": "Đây là tổng của cấp số nhân lùi vô hạn với $u_1 = 2, q = 10^{-1}$ nên"
+  },
+  {
+    "bbox": [
+      620,
+      417,
+      1052,
+      541
+    ],
+    "category": "Formula",
+    "text": "$$\n2,222... = \\frac{u_1}{1-q} = \\frac{2}{1-\\frac{1}{10}} = \\frac{20}{9}.\n$$"
+  },
+  {
+    "bbox": [
+      106,
+      556,
+      913,
+      641
+    ],
+    "category": "Section-header",
+    "text": "### Luyên tập 4. Tính tổng $S = 2 + \\frac{2}{7} + \\frac{2}{49} + ... + \\frac{2}{7^{n-1}} + ...$"
+  },
+  {
+    "bbox": [
+      106,
+      666,
+      737,
+      712
+    ],
+    "category": "Section-header",
+    "text": "### Vận dụng 2. (Giải thích nghịch lí Zeno)"
+  },
+  {
+    "bbox": [
+      150,
+      722,
+      1497,
+      812
+    ],
+    "category": "Text",
+    "text": "Để đơn giản, ta giả sử Achilles chạy với vận tốc 100 km/h, vận tốc của rùa là 1 km/h và khoảng cách ban đầu $a = 100$ (km)."
+  },
+  {
+    "bbox": [
+      150,
+      825,
+      1497,
+      921
+    ],
+    "category": "List-item",
+    "text": "a) Tính thời gian $t_1, t_2, ..., t_n, ...$ tương ứng để Achilles đi từ $A_1$ đến $A_2$, từ $A_2$ đến $A_3, ...,$ từ $A_n$ đến $A_{n+1}, ...$"
+  },
+  {
+    "bbox": [
+      150,
+      928,
+      1497,
+      1019
+    ],
+    "category": "List-item",
+    "text": "b) Tính tổng thời gian cần thiết để Achilles chạy hết các quăng đường $A_1A_2, A_2A_3, ..., A_nA_{n+1}, ...,$ tức là thời gian cần thiết để Achilles đổi kịp rùa."
+  },
+  {
+    "bbox": [
+      150,
+      1032,
+      815,
+      1077
+    ],
+    "category": "List-item",
+    "text": "c) Sai lầm trong lập luận của Zeno là ở哪?"
+  },
+  {
+    "bbox": [
+      150,
+      1138,
+      795,
+      1199
+    ],
+    "category": "Section-header",
+    "text": "## 4. GIỚI HẠN VÔ CỰC CỦA DÃY SỐ"
+  },
+  {
+    "bbox": [
+      106,
+      1227,
+      641,
+      1273
+    ],
+    "category": "Section-header",
+    "text": "### HĐ5. NHận biết giới hạn vô cực"
+  },
+  {
+    "bbox": [
+      150,
+      1293,
+      1497,
+      1383
+    ],
+    "category": "Text",
+    "text": "Một loại vi�uẩn được nuôi cấy với số lượng ban đầu là 50. Sau mỗi chu kì 4 giờ, số lượng của chúng sẽ tăng cấp đối."
+  },
+  {
+    "bbox": [
+      150,
+      1394,
+      1016,
+      1442
+    ],
+    "category": "List-item",
+    "text": "a) Dự đoán công thức tính số vi�uẩn $u_n$ sau chu kì thứ $n$."
+  },
+  {
+    "bbox": [
+      150,
+      1453,
+      1016,
+      1499
+    ],
+    "category": "List-item",
+    "text": "b) Sau bao lâu, số lượng vi�uẩn sẽ vượt con số 10 000?"
+  },
+  {
+    "bbox": [
+      173,
+      1563,
+      1479,
+      1686
+    ],
+    "category": "List-item",
+    "text": "- Dãy số $(u_n)$ được gọi là có giới hạn $+\\infty$ khi $n \\to +\\infty$ nếu $u_n$ có thể lớn hơn một số dương bất kì, kể từ một số hạng nào đó trở đi, kí hiệu $\\lim_{n \\to +\\infty} u_n = +\\infty$ hay $u_n \\to +\\infty$ khi $n \\to +\\infty$."
+  },
+  {
+    "bbox": [
+      173,
+      1697,
+      1479,
+      1821
+    ],
+    "category": "List-item",
+    "text": "- Dãy số $(u_n)$ được gọi là có giới hạn $-\\infty$ khi $n \\to +\\infty$ nếu $\\lim_{n \\to +\\infty} (-u_n) = +\\infty$, kí hiệu $\\lim_{n \\to +\\infty} u_n = -\\infty$ hay $u_n \\to -\\infty$ khi $n \\to +\\infty$."
+  },
+  {
+    "bbox": [
+      150,
+      1901,
+      558,
+      1942
+    ],
+    "category": "Text",
+    "text": "Theo định nghĩa trên, ta có:"
+  },
+  {
+    "bbox": [
+      150,
+      1955,
+      782,
+      2015
+    ],
+    "category": "List-item",
+    "text": "- $\\lim_{n \\to +\\infty} n^k = +\\infty$, với $k$ là số nguyên dương;"
+  },
+  {
+    "bbox": [
+      150,
+      2022,
+      533,
+      2080
+    ],
+    "category": "List-item",
+    "text": "- $\\lim_{n \\to +\\infty} q^n = +\\infty$, với $q > 1$."
+  },
+  {
+    "bbox": [
+      87,
+      2204,
+      143,
+      2239
+    ],
+    "category": "Page-footer",
+    "text": "108"
+  }
+]

@@ -1,0 +1,171 @@
+[
+  {
+    "bbox": [
+      138,
+      179,
+      1408,
+      348
+    ],
+    "category": "List-item",
+    "text": "2.15. Cặp số nào dưới đây là nghiệm của hệ bất phương trình $\\begin{cases} x + y \\le 2 \\\\ x - 2y \\ge 4 \\\\ x > 0 \\end{cases}$"
+  },
+  {
+    "bbox": [
+      185,
+      372,
+      351,
+      416
+    ],
+    "category": "List-item",
+    "text": "A. $(-1; 2)$."
+  },
+  {
+    "bbox": [
+      869,
+      372,
+      1051,
+      416
+    ],
+    "category": "List-item",
+    "text": "B. $(-2; -4)$."
+  },
+  {
+    "bbox": [
+      185,
+      435,
+      333,
+      479
+    ],
+    "category": "List-item",
+    "text": "C. $(0; 1)$."
+  },
+  {
+    "bbox": [
+      869,
+      435,
+      1035,
+      479
+    ],
+    "category": "List-item",
+    "text": "D. $(2; -4)$."
+  },
+  {
+    "bbox": [
+      138,
+      507,
+      1475,
+      675
+    ],
+    "category": "List-item",
+    "text": "2.16. Điều nào dưới đây thuộc�miền nghiệm của hệ bất phương trình $\\begin{cases} -x + y \\le 2 \\\\ x - 2y \\ge 1 \\\\ y \\le 0 \\end{cases}$"
+  },
+  {
+    "bbox": [
+      185,
+      699,
+      351,
+      743
+    ],
+    "category": "List-item",
+    "text": "A. $(-3; 2)$."
+  },
+  {
+    "bbox": [
+      869,
+      699,
+      1011,
+      743
+    ],
+    "category": "List-item",
+    "text": "B. $(0; 1)$."
+  },
+  {
+    "bbox": [
+      185,
+      762,
+      351,
+      806
+    ],
+    "category": "List-item",
+    "text": "C. $(4; -1)$."
+  },
+  {
+    "bbox": [
+      869,
+      762,
+      1035,
+      806
+    ],
+    "category": "List-item",
+    "text": "D. $(-2; 2)$."
+  },
+  {
+    "bbox": [
+      138,
+      829,
+      1487,
+      928
+    ],
+    "category": "List-item",
+    "text": "2.17. Miền nghiệm của hệ bất phương trình nào dưới đây là�miền tam giác $ABC$ (miền không bị gạch)?"
+  },
+  {
+    "bbox": [
+      240,
+      944,
+      1379,
+      1742
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      185,
+      1766,
+      411,
+      1929
+    ],
+    "category": "List-item",
+    "text": "A. $\\begin{cases} x + y \\le 1 \\\\ x - y \\ge 1 \\\\ x \\ge 0. \\end{cases}$"
+  },
+  {
+    "bbox": [
+      869,
+      1766,
+      1087,
+      1929
+    ],
+    "category": "List-item",
+    "text": "B. $\\begin{cases} x + y \\le 1 \\\\ x - y \\le 1 \\\\ x \\ge 0. \\end{cases}$"
+  },
+  {
+    "bbox": [
+      185,
+      1951,
+      435,
+      2114
+    ],
+    "category": "List-item",
+    "text": "C. $\\begin{cases} x - y \\ge -1 \\\\ x + y \\ge -1 \\\\ x \\ge 0. \\end{cases}$"
+  },
+  {
+    "bbox": [
+      869,
+      1951,
+      1117,
+      2114
+    ],
+    "category": "List-item",
+    "text": "D. $\\begin{cases} x - y \\ge -1 \\\\ x + y \\ge -1 \\\\ y \\ge 0. \\end{cases}$"
+  },
+  {
+    "bbox": [
+      1439,
+      2196,
+      1485,
+      2232
+    ],
+    "category": "Page-footer",
+    "text": "25"
+  }
+]

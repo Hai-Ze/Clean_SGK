@@ -1,0 +1,162 @@
+[
+  {
+    "bbox": [
+      138,
+      154,
+      1528,
+      415
+    ],
+    "category": "Text",
+    "text": "Do đó, vật chuyển động sang phải trong khoảng thời điểm từ 0 giây đến 1 giây và từ $\\frac{11}{3}$ giây đến 5 giây; vật chuyển động sang trái trong khoảng thời gian từ 1 giây đến $\\frac{11}{3}$ giây."
+  },
+  {
+    "bbox": [
+      144,
+      445,
+      1491,
+      520
+    ],
+    "category": "Text",
+    "text": "b) Tốc độ của vật là độ lớn của vận tốc, tức là $|v(t)| = |3t^2 - 14t + 11|, t \\in [0; 5]$."
+  },
+  {
+    "bbox": [
+      147,
+      537,
+      1521,
+      735
+    ],
+    "category": "Text",
+    "text": "Ta có: $|v(t)| = 0 \\Leftrightarrow t = 1$ hoặc $t = \\frac{11}{3}$. Vậy vật đứng lại tại các thời điểm $t = 1$ giây hoặc $t = \\frac{11}{3}$ giây."
+  },
+  {
+    "bbox": [
+      153,
+      753,
+      1526,
+      903
+    ],
+    "category": "Text",
+    "text": "Trên đoạn $[1; 4]$, ta có: $v(1) = 0; v(4) = -5; v(\\frac{7}{3}) = -\\frac{16}{3}$ là tung độ đính của parabol $y = 3t^2 - 14t + 11$."
+  },
+  {
+    "bbox": [
+      158,
+      917,
+      1528,
+      1133
+    ],
+    "category": "Text",
+    "text": "Do đó $\\max_{t \\in [1;4]} |v(t)| = |v(\\frac{7}{3})| = \\frac{16}{3}$. Vậy tốc độ cực đại của vật trong khoảng thời gian từ $t = 1$ giây đến $t = 4$ giây là $\\frac{16}{3}$ (m/s)."
+  },
+  {
+    "bbox": [
+      160,
+      1145,
+      888,
+      1200
+    ],
+    "category": "Text",
+    "text": "c) Gia tốc của vật là $a(t) = v'(t) = 6t - 14$."
+  },
+  {
+    "bbox": [
+      160,
+      1222,
+      1413,
+      1324
+    ],
+    "category": "Text",
+    "text": "Ta có: $a(t) = 0 \\Leftrightarrow t = \\frac{7}{3}$; $a(t) > 0$ khi $t \\in (\\frac{7}{3}; 5)$; $a(t) < 0$ khi $t \\in (0; \\frac{7}{3})$."
+  },
+  {
+    "bbox": [
+      156,
+      1335,
+      1528,
+      1585
+    ],
+    "category": "Text",
+    "text": "Vật tăng tốc khi $a(t) > 0$ và vật giảm tốc khi $a(t) < 0$. Vậy vật tăng tốc trong khoảng thời gian từ $\\frac{7}{3}$ giây đến 5 giây và vật giảm tốc trong khoảng thời gian từ 0 giây đến $\\frac{7}{3}$ giây."
+  },
+  {
+    "bbox": [
+      144,
+      1663,
+      1530,
+      1733
+    ],
+    "category": "Section-header",
+    "text": "## BÀI 2 GIÁ TRỊ LỚN NHẤT VÀ GIÁ TRỊ NHỎ NHẤT CỦA HÀM SỐ"
+  },
+  {
+    "bbox": [
+      103,
+      1773,
+      881,
+      1829
+    ],
+    "category": "Text",
+    "text": "1.11. Hàm số đạt giá trị lớn nhất tại điểm $x_8$."
+  },
+  {
+    "bbox": [
+      153,
+      1846,
+      844,
+      1903
+    ],
+    "category": "Text",
+    "text": "Hàm số đạt giá trị nhỏ nhất tại điểm $x_7$."
+  },
+  {
+    "bbox": [
+      153,
+      1922,
+      710,
+      1977
+    ],
+    "category": "Text",
+    "text": "Hàm số đạt cực đại tại điểm $x_6$."
+  },
+  {
+    "bbox": [
+      153,
+      1996,
+      894,
+      2051
+    ],
+    "category": "Text",
+    "text": "Hàm số đạt cực tiểu tại các điểm $x_4$ và $x_7$."
+  },
+  {
+    "bbox": [
+      103,
+      2072,
+      796,
+      2126
+    ],
+    "category": "Text",
+    "text": "1.12. a) Tập xác định của hàm số là $\\mathbb{R}$."
+  },
+  {
+    "bbox": [
+      153,
+      2139,
+      1338,
+      2198
+    ],
+    "category": "Text",
+    "text": "Ta có: $y' = 12x^3 - 12x^2 = 12x^2(x - 1)$; $y' = 0 \\Leftrightarrow x = 1$ hoặc $x = 0$."
+  },
+  {
+    "bbox": [
+      103,
+      2270,
+      146,
+      2308
+    ],
+    "category": "Page-footer",
+    "text": "76"
+  }
+]

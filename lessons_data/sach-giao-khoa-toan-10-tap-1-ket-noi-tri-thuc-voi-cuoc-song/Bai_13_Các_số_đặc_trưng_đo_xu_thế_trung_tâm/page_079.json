@@ -1,0 +1,342 @@
+[
+  {
+    "bbox": [
+      191,
+      192,
+      371,
+      285
+    ],
+    "category": "Page-header",
+    "text": "Bài 13"
+  },
+  {
+    "bbox": [
+      535,
+      192,
+      1111,
+      326
+    ],
+    "category": "Page-header",
+    "text": "CÁC SỐ ĐẠC TRƯNG ĐO XU THẾ TRUNG TÂM"
+  },
+  {
+    "bbox": [
+      220,
+      415,
+      425,
+      460
+    ],
+    "category": "Section-header",
+    "text": "## THUẬT NGỮ"
+  },
+  {
+    "bbox": [
+      220,
+      466,
+      435,
+      506
+    ],
+    "category": "List-item",
+    "text": "- Số trung bình"
+  },
+  {
+    "bbox": [
+      220,
+      514,
+      360,
+      552
+    ],
+    "category": "List-item",
+    "text": "- Trung vị"
+  },
+  {
+    "bbox": [
+      220,
+      560,
+      400,
+      598
+    ],
+    "category": "List-item",
+    "text": "- Tứ phân vị"
+  },
+  {
+    "bbox": [
+      220,
+      604,
+      301,
+      638
+    ],
+    "category": "List-item",
+    "text": "- Mốt"
+  },
+  {
+    "bbox": [
+      474,
+      410,
+      818,
+      458
+    ],
+    "category": "Section-header",
+    "text": "## KIẾN THỨC, KĨ NĂNG"
+  },
+  {
+    "bbox": [
+      474,
+      466,
+      1455,
+      545
+    ],
+    "category": "List-item",
+    "text": "- Lựa chọn và tính các số đặc trưng đo xu thế trung tâm của một mẫu số liệu: số trung bình, trung vị, tứ phân vị, mốt."
+  },
+  {
+    "bbox": [
+      474,
+      548,
+      1455,
+      624
+    ],
+    "category": "List-item",
+    "text": "- Giải thích ý nghĩa, vai trò của các số đặc trưng trong mẫu số liệu thực tiễn."
+  },
+  {
+    "bbox": [
+      474,
+      631,
+      1447,
+      673
+    ],
+    "category": "List-item",
+    "text": "- Rút ra kết luận từ ý nghĩa của các số đặc trưng đo xu thế trung tâm."
+  },
+  {
+    "bbox": [
+      182,
+      732,
+      759,
+      984
+    ],
+    "category": "Text",
+    "text": "Hai phương pháp học tiếng Anh khác nhau được áp dụng cho hai lớp A và B có trình độ tiếng Anh tương đương nhau. Sau hai tháng, điểm khảo sát tiếng Anh (thang điểm 10) của hai lớp được cho như hình bên."
+  },
+  {
+    "bbox": [
+      822,
+      738,
+      1071,
+      973
+    ],
+    "category": "Picture",
+    "text": ""
+  },
+  {
+    "bbox": [
+      911,
+      980,
+      999,
+      1017
+    ],
+    "category": "Caption",
+    "text": "Lớp A"
+  },
+  {
+    "bbox": [
+      1211,
+      735,
+      1456,
+      970
+    ],
+    "category": "Picture",
+    "text": ""
+  },
+  {
+    "bbox": [
+      1284,
+      980,
+      1372,
+      1017
+    ],
+    "category": "Caption",
+    "text": "Lớp B"
+  },
+  {
+    "bbox": [
+      182,
+      1023,
+      1462,
+      1155
+    ],
+    "category": "Text",
+    "text": "Quan sát hai mẫu số liệu trên, có thể đánh giá được phương pháp học tập nào hiệu quả hơn không? Để làm được điều đó, người ta thường tính toán các số đặc trưng cho mỗi mẫu số liệu rồi so sánh."
+  },
+  {
+    "bbox": [
+      182,
+      1169,
+      1464,
+      1254
+    ],
+    "category": "Text",
+    "text": "Bài học này sẽ giới thiệu về các số đặc trưng đo xu thế trung tâm, tức là các số cho ta biết thông tin về vị trí trung tâm của mẫu số liệu và được dùng làm đại diện cho mẫu số liệu."
+  },
+  {
+    "bbox": [
+      182,
+      1256,
+      763,
+      1313
+    ],
+    "category": "Section-header",
+    "text": "## 1. SỐ TRUNG BÌNH VÀ TRUNG VỊ"
+  },
+  {
+    "bbox": [
+      182,
+      1344,
+      442,
+      1393
+    ],
+    "category": "Section-header",
+    "text": "### a. Số trung bình"
+  },
+  {
+    "bbox": [
+      182,
+      1400,
+      978,
+      1443
+    ],
+    "category": "Text",
+    "text": "Từ mẫu số liệu về điểm số của hai lớp A, B trên, em hãy:"
+  },
+  {
+    "bbox": [
+      142,
+      1450,
+      182,
+      1489
+    ],
+    "category": "Picture",
+    "text": ""
+  },
+  {
+    "bbox": [
+      182,
+      1453,
+      1171,
+      1494
+    ],
+    "category": "Text",
+    "text": "HĐ1. Tính trung bình cộng điểm khảo sát tiếng Anh của mỗi lớp A và B."
+  },
+  {
+    "bbox": [
+      142,
+      1501,
+      182,
+      1540
+    ],
+    "category": "Picture",
+    "text": ""
+  },
+  {
+    "bbox": [
+      182,
+      1504,
+      1376,
+      1545
+    ],
+    "category": "Text",
+    "text": "HĐ2. Dựa trên điểm trung bình, hãy cho biết phương pháp học tập nào hiệu quả hơn."
+  },
+  {
+    "bbox": [
+      243,
+      1573,
+      1443,
+      1656
+    ],
+    "category": "Text",
+    "text": "Số trung bình (số trung bình cộng) của mẫu số liệu $x_1, x_2, \\dots, x_n$, kí hiệu là $\\bar{x}$, được tính bằng công thức:"
+  },
+  {
+    "bbox": [
+      700,
+      1642,
+      979,
+      1714
+    ],
+    "category": "Formula",
+    "text": "$$ \\bar{x} = \\frac{x_1 + x_2 + \\dots + x_n}{n} $$"
+  },
+  {
+    "bbox": [
+      182,
+      1739,
+      1461,
+      1822
+    ],
+    "category": "Text",
+    "text": "Chú ý. Trong trường hợp mẫu số liệu cho dưới dạng bảng tần số thì số trung bình được tính theo công thức:"
+  },
+  {
+    "bbox": [
+      627,
+      1803,
+      1018,
+      1878
+    ],
+    "category": "Formula",
+    "text": "$$ \\bar{x} = \\frac{m_1x_1 + m_2x_2 + \\dots + m_kx_k}{n} $$"
+  },
+  {
+    "bbox": [
+      182,
+      1883,
+      1001,
+      1927
+    ],
+    "category": "Text",
+    "text": "trong đó $m_k$ là tần số của giá trị $x_k$ và $n = m_1 + m_2 + \\dots + m_k$."
+  },
+  {
+    "bbox": [
+      142,
+      1943,
+      182,
+      1982
+    ],
+    "category": "Picture",
+    "text": ""
+  },
+  {
+    "bbox": [
+      182,
+      1942,
+      799,
+      2123
+    ],
+    "category": "Text",
+    "text": "Ví dụ 1. Thống kê số cuốn sách mỗi bạn trong lớp đã đọc trong năm 2021, An thu được kết quả như bảng bên. Hỏi trong năm 2021, trung bình mỗi bạn trong lớp đọc bao nhiêu cuốn sách?"
+  },
+  {
+    "bbox": [
+      834,
+      1963,
+      1443,
+      2077
+    ],
+    "category": "Table",
+    "text": "<table><tr><td>Số cuốn sách</td><td>1</td><td>2</td><td>3</td><td>4</td><td>5</td></tr><tr><td>Số bạn</td><td>3</td><td>5</td><td>15</td><td>10</td><td>7</td></tr></table>"
+  },
+  {
+    "bbox": [
+      130,
+      2153,
+      168,
+      2185
+    ],
+    "category": "Page-footer",
+    "text": "78"
+  }
+]

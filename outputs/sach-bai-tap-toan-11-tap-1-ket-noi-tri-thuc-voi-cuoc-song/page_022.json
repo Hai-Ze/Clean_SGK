@@ -1,0 +1,192 @@
+[
+  {
+    "bbox": [
+      116,
+      150,
+      244,
+      189
+    ],
+    "category": "Section-header",
+    "text": "## B. VÍ DỤ"
+  },
+  {
+    "bbox": [
+      116,
+      210,
+      600,
+      247
+    ],
+    "category": "Text",
+    "text": "Ví dụ 1.解 các phương trình sau:"
+  },
+  {
+    "bbox": [
+      155,
+      258,
+      355,
+      334
+    ],
+    "category": "Formula",
+    "text": "a) $\\sin x = -\\frac{1}{2}$;"
+  },
+  {
+    "bbox": [
+      719,
+      250,
+      1057,
+      334
+    ],
+    "category": "Formula",
+    "text": "b) $\\cos(x - 10^\\circ) = -\\frac{\\sqrt{3}}{2}$;"
+  },
+  {
+    "bbox": [
+      155,
+      348,
+      404,
+      422
+    ],
+    "category": "Formula",
+    "text": "c) $\\tan 2x = \\frac{2023}{2022}$;"
+  },
+  {
+    "bbox": [
+      719,
+      365,
+      994,
+      405
+    ],
+    "category": "Formula",
+    "text": "d) $\\cot(3x + 1) = -1$."
+  },
+  {
+    "bbox": [
+      116,
+      445,
+      179,
+      475
+    ],
+    "category": "Text",
+    "text": "Giải"
+  },
+  {
+    "bbox": [
+      155,
+      489,
+      1074,
+      651
+    ],
+    "category": "Formula",
+    "text": "a) Ta có $\\sin x = -\\frac{1}{2} \\Leftrightarrow \\sin x = \\sin\\left(-\\frac{\\pi}{6}\\right) \\Leftrightarrow \\begin{cases} x = -\\frac{\\pi}{6} + k2\\pi \\\\ x = \\frac{7\\pi}{6} + k2\\pi \\end{cases} (k \\in \\mathbb{Z})$."
+  },
+  {
+    "bbox": [
+      155,
+      664,
+      1018,
+      863
+    ],
+    "category": "Formula",
+    "text": "b) Ta có $\\cos(x - 10^\\circ) = -\\frac{\\sqrt{3}}{2} \\Leftrightarrow \\cos(x - 10^\\circ) = \\cos 150^\\circ \\Leftrightarrow \\begin{cases} x - 10^\\circ = 150^\\circ + k360^\\circ \\\\ x - 10^\\circ = -150^\\circ + k360^\\circ \\end{cases} \\Leftrightarrow \\begin{cases} x = 160^\\circ + k360^\\circ \\\\ x = -140^\\circ + k360^\\circ \\end{cases} (k \\in \\mathbb{Z})$."
+  },
+  {
+    "bbox": [
+      155,
+      878,
+      1210,
+      1042
+    ],
+    "category": "Formula",
+    "text": "c) Giả sử $\\alpha$ là góc thoả mãn $\\tan \\alpha = \\frac{2023}{2022}$. Khi đó ta có $\\tan 2x = \\frac{2023}{2022} \\Leftrightarrow \\tan 2x = \\tan \\alpha \\Leftrightarrow 2x = \\alpha + k\\pi \\Leftrightarrow x = \\frac{\\alpha}{2} + k\\frac{\\pi}{2} (k \\in \\mathbb{Z})$."
+  },
+  {
+    "bbox": [
+      155,
+      1056,
+      1196,
+      1227
+    ],
+    "category": "Formula",
+    "text": "d) Ta có $\\cot(3x + 1) = -1 \\Leftrightarrow \\cot(3x + 1) = \\cot\\left(-\\frac{\\pi}{4}\\right) \\Leftrightarrow 3x + 1 = -\\frac{\\pi}{4} + k\\pi \\Leftrightarrow x = -\\frac{1}{3} - \\frac{\\pi}{12} + k\\frac{\\pi}{3} (k \\in \\mathbb{Z})$."
+  },
+  {
+    "bbox": [
+      116,
+      1249,
+      600,
+      1286
+    ],
+    "category": "Text",
+    "text": "Ví dụ 2.解 các phương trình sau:"
+  },
+  {
+    "bbox": [
+      155,
+      1292,
+      422,
+      1325
+    ],
+    "category": "Formula",
+    "text": "a) $\\sin x - \\sin 4x = 0$;"
+  },
+  {
+    "bbox": [
+      719,
+      1292,
+      1012,
+      1325
+    ],
+    "category": "Formula",
+    "text": "b) $\\sin 2x - \\cos 3x = 0$;"
+  },
+  {
+    "bbox": [
+      155,
+      1340,
+      428,
+      1373
+    ],
+    "category": "Formula",
+    "text": "c) $\\sin x + \\cos 2x = 0$;"
+  },
+  {
+    "bbox": [
+      719,
+      1340,
+      976,
+      1373
+    ],
+    "category": "Formula",
+    "text": "d) $\\tan x - \\cot x = 0$."
+  },
+  {
+    "bbox": [
+      116,
+      1398,
+      179,
+      1428
+    ],
+    "category": "Text",
+    "text": "Giải"
+  },
+  {
+    "bbox": [
+      155,
+      1442,
+      1161,
+      1652
+    ],
+    "category": "Formula",
+    "text": "a) Ta có $\\sin x - \\sin 4x = 0 \\Leftrightarrow \\sin 4x = \\sin x \\Leftrightarrow \\begin{cases} 4x = x + k2\\pi \\\\ 4x = \\pi - x + k2\\pi \\end{cases} \\Leftrightarrow \\begin{cases} x = k\\frac{2\\pi}{3} \\\\ x = \\frac{\\pi}{5} + k\\frac{2\\pi}{5} \\end{cases} (k \\in \\mathbb{Z})$."
+  },
+  {
+    "bbox": [
+      1196,
+      1803,
+      1225,
+      1832
+    ],
+    "category": "Page-footer",
+    "text": "21"
+  }
+]

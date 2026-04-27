@@ -1,0 +1,152 @@
+[
+  {
+    "bbox": [
+      182,
+      211,
+      1466,
+      429
+    ],
+    "category": "Text",
+    "text": "qua hai tiêu điểm và đường thẳng trung trực của đoạn thẳng nối hai tiêu điểm; mỗi parabol có một trục đối xứng, đó là đường thẳng đi qua tiêu điểm và vuông góc với đường chuẩn. Bằng cách gấp giấy, em có thể xác định được các trục đối xứng của một đường conic đã được vẽ trên giấy (em có thể dùng kim châm thùng giấy, hoặc dùng bút tô đâm đường conic, để có thể quan sát nó từ cả mặt sau của giấy)."
+  },
+  {
+    "bbox": [
+      182,
+      433,
+      356,
+      474
+    ],
+    "category": "Text",
+    "text": "Hướng dẫn:"
+  },
+  {
+    "bbox": [
+      182,
+      479,
+      1048,
+      521
+    ],
+    "category": "Text",
+    "text": "Bước 1: Gấp giấy để xác định trục đối xứng của đường conic."
+  },
+  {
+    "bbox": [
+      182,
+      526,
+      1464,
+      606
+    ],
+    "category": "Text",
+    "text": "Bước 2: Chọn hệ trục toạ độ để với hệ trục đó, đường conic đang xét có phương trình chính tắc (chọn đơn vị đo, chẳng hạn, cm)."
+  },
+  {
+    "bbox": [
+      182,
+      612,
+      1289,
+      653
+    ],
+    "category": "Text",
+    "text": "Bước 3: Gọi phương trình chính tắc của đường conic (theo đơn vị đo đã chọn)."
+  },
+  {
+    "bbox": [
+      182,
+      657,
+      1466,
+      776
+    ],
+    "category": "Text",
+    "text": "Bước 4: Lấy các điểm thuộc đường conic và đo khoảng cách từ điểm đó tới các trục toạ độ (đối với elip, hyperbol cần lấy 2 điểm, đối với parabol chỉ cần lấy 1 điểm). Từ đó xác định toạ độ của các điểm vừa lấy."
+  },
+  {
+    "bbox": [
+      182,
+      780,
+      1466,
+      861
+    ],
+    "category": "Text",
+    "text": "Bước 5: Thay toạ độ của các điểm vừa lấy vào phương trình của đường conic để tính $a, b$ (đối với elip, hyperbol) và $p$ (đối với parabol)."
+  },
+  {
+    "bbox": [
+      182,
+      865,
+      1464,
+      946
+    ],
+    "category": "Text",
+    "text": "Bước 6: Xác định phương trình chính tắc của đường conic, từ đó xác định vị trí các tiêu điểm, tiêu cự (đối với elip, hyperbol), tiêu điểm, đường chuẩn (đối với parabol)."
+  },
+  {
+    "bbox": [
+      182,
+      999,
+      992,
+      1048
+    ],
+    "category": "Section-header",
+    "text": "## 4. THỰC HÀNH TRẢI NGHIỆM TRONG PHÒNG MÁY"
+  },
+  {
+    "bbox": [
+      182,
+      1056,
+      1071,
+      1099
+    ],
+    "category": "Text",
+    "text": "Em thực hiện hoạt động này với phần mềm vẽ hình GeoGebra."
+  },
+  {
+    "bbox": [
+      182,
+      1115,
+      1466,
+      1246
+    ],
+    "category": "List-item",
+    "text": "- Vẽ đường tròn $(A; R)$ và điểm $B$ nằm ngoài đường tròn đó. Lấy một điểm $C$ trên đường tròn $(A; R)$ và vẽ $M$ là giao điểm của $AC$ và đường trung trực của đoạn thẳng $BC$. Cho điểm $C$ thay đổi và dùng lệch tìm quỹ tích để thấy rằng $M$ thay đổi trên một nhánh hyperbol."
+  },
+  {
+    "bbox": [
+      182,
+      1261,
+      1466,
+      1392
+    ],
+    "category": "List-item",
+    "text": "- Vẽ đường tròn $(A; R)$ và điểm $B$ nằm trong đường tròn đó. Lấy một điểm $C$ trên đường tròn $(A; R)$ và vẽ $M$ là giao điểm của $AC$ và đường trung trực của đoạn thẳng $BC$. Cho điểm $C$ thay đổi và dùng lệch tìm quỹ tích để thấy rằng $M$ thay đổi trên một elip."
+  },
+  {
+    "bbox": [
+      182,
+      1409,
+      1466,
+      1731
+    ],
+    "category": "List-item",
+    "text": "- Vẽ một số đường tròn $(\\omega_1), (\\omega_2), (\\omega_3),...$ có cùng tâm $O_1$ tương ứng có bán kính $R_1, R_1 + a, R_1 + 2a, ...$ và một số đường tròn $(\\Omega_1), (\\Omega_2), (\\Omega_3),...$ có cùng tâm $O_2$, tương ứng có bán kính $R_2, R_2 + a, R_2 + 2a, ...$ ($R_1 \\neq R_2$). Khi đó, em sẽ quan sát thấy các catch giao điểm $A_1, B_1; A_2, B_2; A_3, B_3;...$ tương ứng của $(\\omega_1)$ và $(\\Omega_1)$; $(\\omega_2)$ và $(\\Omega_2)$; $(\\omega_3)$ và $(\\Omega_3);...$ là cùng thuộc một nhánh của một hyperbol. Kết quả này tương ứng với một hiện tượng vật lí mà em có thể quan sát được: Ném hai hòn sỏi (bằng nhau) xuống mặt hồ轻响，thì em sẽ thấy hai họ đường tròn轻响 nước và nói chung giao của chúng tạo nên một đường hyperbol."
+  },
+  {
+    "bbox": [
+      182,
+      1747,
+      1264,
+      1790
+    ],
+    "category": "Text",
+    "text": "Chú ý. Em hoàn toàn có thể chứng minh được các kết quả quan sát nói trên."
+  },
+  {
+    "bbox": [
+      129,
+      2153,
+      170,
+      2186
+    ],
+    "category": "Page-footer",
+    "text": "92"
+  }
+]

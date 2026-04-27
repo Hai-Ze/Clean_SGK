@@ -1,0 +1,219 @@
+[
+  {
+    "bbox": [
+      146,
+      150,
+      876,
+      411
+    ],
+    "category": "Section-header",
+    "text": "## CHƯƠNG VIII\n# CÁC QUY TẮC TÍNH XÁC SUẤT"
+  },
+  {
+    "bbox": [
+      146,
+      621,
+      624,
+      876
+    ],
+    "category": "Text",
+    "text": "Nếu biết xác suất xảy ra của biến cố A, xác suất xảy ra của biến cố B, làm thế nào để tính xác suất xảy ra biến cố A hoặc biến cố B, xác suất xảy ra biến cố A và biến cố B?"
+  },
+  {
+    "bbox": [
+      146,
+      895,
+      624,
+      1026
+    ],
+    "category": "Text",
+    "text": "Chương này đưa ra các quy tắc tính xác suất nhằm mục đích giúp ta trả lời các câu hỏi trên."
+  },
+  {
+    "bbox": [
+      923,
+      282,
+      1540,
+      748
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      663,
+      738,
+      1057,
+      1001
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      1118,
+      738,
+      1508,
+      1024
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      126,
+      1078,
+      1236,
+      1230
+    ],
+    "category": "Section-header",
+    "text": "### cul 28 BIẾN CỐ HỢP, BIẾN CỐ GIAO, BIẾN CỐ ĐỘC LẬP"
+  },
+  {
+    "bbox": [
+      186,
+      1325,
+      402,
+      1374
+    ],
+    "category": "Section-header",
+    "text": "THUẬT NGỮ"
+  },
+  {
+    "bbox": [
+      186,
+      1385,
+      395,
+      1423
+    ],
+    "category": "List-item",
+    "text": "- Biến cố hợp"
+  },
+  {
+    "bbox": [
+      186,
+      1437,
+      399,
+      1476
+    ],
+    "category": "List-item",
+    "text": "- Biến cố giao"
+  },
+  {
+    "bbox": [
+      186,
+      1490,
+      437,
+      1528
+    ],
+    "category": "List-item",
+    "text": "- Biến cố độc lập"
+  },
+  {
+    "bbox": [
+      605,
+      1325,
+      969,
+      1374
+    ],
+    "category": "Section-header",
+    "text": "KIẾN THỨC, KĨ NĂNG"
+  },
+  {
+    "bbox": [
+      605,
+      1392,
+      1453,
+      1474
+    ],
+    "category": "Text",
+    "text": "Nhận biết các khái niệm biến cố hợp, biến cố giao, biến cố độc lập."
+  },
+  {
+    "bbox": [
+      146,
+      1598,
+      1496,
+      1686
+    ],
+    "category": "Text",
+    "text": "Trong một cuộc khảo sát về mức sống của người Hà Nội, người khảo sát chọn ngẫu nhiên một gia đình ở Hà Nội. Xét các biến cố sau:"
+  },
+  {
+    "bbox": [
+      193,
+      1704,
+      548,
+      1742
+    ],
+    "category": "Text",
+    "text": "M: “Gia đình đó có ti vi”;"
+  },
+  {
+    "bbox": [
+      193,
+      1764,
+      653,
+      1802
+    ],
+    "category": "Text",
+    "text": "N: “Gia đình đó có máy vi tính”;"
+  },
+  {
+    "bbox": [
+      193,
+      1824,
+      795,
+      1862
+    ],
+    "category": "Text",
+    "text": "E: “Gia đình đó có ti vi hoặc máy vi tính”;"
+  },
+  {
+    "bbox": [
+      193,
+      1884,
+      800,
+      1922
+    ],
+    "category": "Text",
+    "text": "F: “Gia đình đó có cả ti vi và máy vi tính”;"
+  },
+  {
+    "bbox": [
+      193,
+      1942,
+      1372,
+      1982
+    ],
+    "category": "Text",
+    "text": "G: “Gia đình đó có ti vi hoặc máy vi tính nhưng không có cả hai thiết bị nói trên”;"
+  },
+  {
+    "bbox": [
+      193,
+      2002,
+      900,
+      2042
+    ],
+    "category": "Text",
+    "text": "H: “Gia đình đó không có cả ti vi và máy vi tính”."
+  },
+  {
+    "bbox": [
+      146,
+      2060,
+      1496,
+      2147
+    ],
+    "category": "Text",
+    "text": "Các biến cố trên rõ ràng có mối liên hệ với nhau. chúng ta có thể mô tả các mối liên hệ đó một cách cô đọng, súc tích bằng các khái niệm và kí hiệu toán học được không?"
+  },
+  {
+    "bbox": [
+      93,
+      2204,
+      135,
+      2238
+    ],
+    "category": "Page-footer",
+    "text": "66"
+  }
+]

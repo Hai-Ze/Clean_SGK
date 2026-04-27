@@ -1,0 +1,281 @@
+[
+  {
+    "bbox": [
+      106,
+      165,
+      969,
+      301
+    ],
+    "category": "List-item",
+    "text": "Ví dụ 2. Cho dãy số $(u_n)$ với $u_n = 5n - 1$. Chứng minh rằng $(u_n)$ là một cấp số cộng. Tìm số hạng đâu $u_1$ và công sai $d$ của nó."
+  },
+  {
+    "bbox": [
+      149,
+      316,
+      218,
+      352
+    ],
+    "category": "Text",
+    "text": "Giải"
+  },
+  {
+    "bbox": [
+      149,
+      372,
+      968,
+      426
+    ],
+    "category": "Text",
+    "text": "Ta có $u_n - u_{n-1} = (5n-1) - [5(n-1)-1] = 5$, với mọi $n \\ge 2$."
+  },
+  {
+    "bbox": [
+      149,
+      435,
+      969,
+      529
+    ],
+    "category": "Text",
+    "text": "Do đó $(u_n)$ là cấp số cộng có số hạng đâu $u_1 = 5 \\cdot 1 - 1 = 4$ và công sai $d = 5$."
+  },
+  {
+    "bbox": [
+      1016,
+      181,
+      1486,
+      298
+    ],
+    "category": "Text",
+    "text": "Để chứng minh $(u_n)$ là một cấp số cộng, hãy chứng minh hiệu hai số hạng liên tiếp $u_n - u_{n-1}$ không đổi."
+  },
+  {
+    "bbox": [
+      1132,
+      319,
+      1363,
+      512
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      106,
+      553,
+      1452,
+      651
+    ],
+    "category": "List-item",
+    "text": "L induy tập 1. Cho dãy số $(u_n)$ với $u_n = -2n + 3$. Chứng minh rằng $(u_n)$ là một cấp số cộng. Xác định số hạng đâu và công sai của cấp số cộng này."
+  },
+  {
+    "bbox": [
+      149,
+      718,
+      619,
+      781
+    ],
+    "category": "Section-header",
+    "text": "2. SỐ HẠNG TỔNG QUÁT"
+  },
+  {
+    "bbox": [
+      106,
+      807,
+      968,
+      852
+    ],
+    "category": "List-item",
+    "text": "H02. Công thức số hạng tổng quát của cấp số cộng"
+  },
+  {
+    "bbox": [
+      149,
+      868,
+      971,
+      919
+    ],
+    "category": "Text",
+    "text": "Cho cấp số cộng $(u_n)$ với số hạng đâu $u_1$ và công sai $d$."
+  },
+  {
+    "bbox": [
+      149,
+      929,
+      833,
+      978
+    ],
+    "category": "List-item",
+    "text": "a) Tính các số hạng $u_2, u_3, u_4, u_5$ theo $u_1$ và $d$."
+  },
+  {
+    "bbox": [
+      149,
+      988,
+      1055,
+      1037
+    ],
+    "category": "List-item",
+    "text": "b) Dự đoán công thức tính số hạng tổng quát $u_n$ theo $u_1$ và $d$."
+  },
+  {
+    "bbox": [
+      245,
+      1092,
+      1429,
+      1183
+    ],
+    "category": "Text",
+    "text": "Nếu cấp số cộng $(u_n)$ có số hạng đâu $u_1$ và công sai $d$ thì số hạng tổng quát $u_n$ của nó được xác định theo công thức"
+  },
+  {
+    "bbox": [
+      711,
+      1194,
+      968,
+      1239
+    ],
+    "category": "Formula",
+    "text": "$$ u_n = u_1 + (n-1)d. $$"
+  },
+  {
+    "bbox": [
+      106,
+      1292,
+      1347,
+      1338
+    ],
+    "category": "List-item",
+    "text": "Ví dụ 3. Tìm năm số hạng đâu và số hạng thứ 100 của cấp số cộng $(u_n)$: 10, 5, ..."
+  },
+  {
+    "bbox": [
+      149,
+      1336,
+      218,
+      1369
+    ],
+    "category": "Text",
+    "text": "Giải"
+  },
+  {
+    "bbox": [
+      149,
+      1383,
+      1036,
+      1428
+    ],
+    "category": "Text",
+    "text": "Cấp số cộng này có số hạng đâu $u_1 = 10$ và công sai $d = -5$."
+  },
+  {
+    "bbox": [
+      149,
+      1431,
+      811,
+      1475
+    ],
+    "category": "Text",
+    "text": "Do đó năm số hạng đâu là: 10, 5, 0, -5, -10."
+  },
+  {
+    "bbox": [
+      149,
+      1481,
+      1078,
+      1529
+    ],
+    "category": "Text",
+    "text": "Số hạng thứ 100 là $u_{100} = u_1 + (100-1)d = 10 + 99 \\cdot (-5) = -485$."
+  },
+  {
+    "bbox": [
+      106,
+      1560,
+      1496,
+      1652
+    ],
+    "category": "List-item",
+    "text": "Ví dụ 4. Số hạng thứ 10 của một cấp số cộng $(u_n)$ bằng 48 và số hạng thứ 18 bằng 88. Tìm số hạng thứ 100 của cấp số cộng đó."
+  },
+  {
+    "bbox": [
+      149,
+      1666,
+      218,
+      1700
+    ],
+    "category": "Text",
+    "text": "Giải"
+  },
+  {
+    "bbox": [
+      149,
+      1706,
+      1161,
+      1753
+    ],
+    "category": "Text",
+    "text": "Giả sử $u_1$ là số hạng đâu và $d$ là công sai của cấp số cộng đó. Ta có:"
+  },
+  {
+    "bbox": [
+      683,
+      1753,
+      937,
+      1793
+    ],
+    "category": "Formula",
+    "text": "$$ u_{10} = u_1 + 9d = 48 $$"
+  },
+  {
+    "bbox": [
+      683,
+      1803,
+      963,
+      1845
+    ],
+    "category": "Formula",
+    "text": "$$ u_{18} = u_1 + 17d = 88. $$"
+  },
+  {
+    "bbox": [
+      149,
+      1868,
+      685,
+      1912
+    ],
+    "category": "Text",
+    "text": "Giải hệ này ta được $u_1 = 3$ và $d = 5$."
+  },
+  {
+    "bbox": [
+      149,
+      1921,
+      1285,
+      1968
+    ],
+    "category": "Text",
+    "text": "Vậy số hạng thứ 100 của cấp số cộng này là $u_{100} = u_1 + 99d = 3 + 99 \\cdot 5 = 498$."
+  },
+  {
+    "bbox": [
+      106,
+      1985,
+      1478,
+      2130
+    ],
+    "category": "List-item",
+    "text": "L induy tập 2. Cho dãy số $(u_n)$ với $u_n = 4n - 3$. Chứng minh rằng $(u_n)$ là một cấp số cộng. Xác định số hạng đâu $u_1$ và công sai $d$ của cấp số cộng này. Từ đó viết số hạng tổng quát $u_n$ dưới dạng $u_n = u_1 + (n-1)d$."
+  },
+  {
+    "bbox": [
+      1510,
+      2205,
+      1550,
+      2238
+    ],
+    "category": "Page-footer",
+    "text": "49"
+  }
+]

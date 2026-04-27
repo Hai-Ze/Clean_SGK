@@ -1,0 +1,192 @@
+[
+  {
+    "bbox": [
+      211,
+      157,
+      1134,
+      352
+    ],
+    "category": "Page-header",
+    "text": "CHƯƠNG II DÃY SỐ. CẤP SỐ CỘNG VÀ CẤP SỐ NHÂN"
+  },
+  {
+    "bbox": [
+      527,
+      451,
+      855,
+      515
+    ],
+    "category": "Picture",
+    "text": ""
+  },
+  {
+    "bbox": [
+      588,
+      542,
+      757,
+      593
+    ],
+    "category": "Section-header",
+    "text": "BÀI 5 DÃY SỐ"
+  },
+  {
+    "bbox": [
+      115,
+      652,
+      481,
+      692
+    ],
+    "category": "Section-header",
+    "text": "A. KIẾN THỨC CẦN NHỚ"
+  },
+  {
+    "bbox": [
+      115,
+      721,
+      1231,
+      807
+    ],
+    "category": "List-item",
+    "text": "1. Mỗi hàm số $u$ xác định trên tập các số nguyên dương $\\mathbb{N}^*$ được gọi là một dãy số vô hạn (gọi tắt là dãy số), kí hiệu là $u = u(n)$."
+  },
+  {
+    "bbox": [
+      153,
+      818,
+      1231,
+      969
+    ],
+    "category": "Text",
+    "text": "Ta thường viết $u_n$ thay cho $u(n)$ và kí hiệu dãy số $u = u(n)$ bởi $(u_n)$, do đó dãy số $(u_n)$ được viết dưới dạng khai triển $u_1, u_2, \\dots, u_n, \\dots$. Số $u_1$ gọi là số hạng đầu, $u_n$ là số hạng thứ $n$ và gọi là số hạng tổng quát của dãy số."
+  },
+  {
+    "bbox": [
+      115,
+      999,
+      1231,
+      1087
+    ],
+    "category": "List-item",
+    "text": "2. Mỗi hàm số $u$ xác định trên tập $M = \\{1; 2; 3; \\dots; m\\}$ với $m \\in \\mathbb{N}^*$ được gọi là một dãy số hữu hạn."
+  },
+  {
+    "bbox": [
+      153,
+      1087,
+      1231,
+      1180
+    ],
+    "category": "Text",
+    "text": "Dạng khai triển của dãy số hữu hạn là $u_1, u_2, \\dots, u_m$. Số $u_1$ gọi là số hạng đầu, $u_m$ là số hạng cuối."
+  },
+  {
+    "bbox": [
+      115,
+      1203,
+      538,
+      1245
+    ],
+    "category": "List-item",
+    "text": "3. Một dãy số có thể cho bằng:"
+  },
+  {
+    "bbox": [
+      206,
+      1245,
+      1197,
+      1287
+    ],
+    "category": "List-item",
+    "text": "- Liệt kê các số hạng (chỉ dùng cho các dãy hữu hạn và có ít số hạng);"
+  },
+  {
+    "bbox": [
+      206,
+      1291,
+      723,
+      1333
+    ],
+    "category": "List-item",
+    "text": "- Công thức của số hạng tổng quát;"
+  },
+  {
+    "bbox": [
+      206,
+      1339,
+      541,
+      1378
+    ],
+    "category": "List-item",
+    "text": "- Phương pháp mô tả;"
+  },
+  {
+    "bbox": [
+      206,
+      1382,
+      564,
+      1423
+    ],
+    "category": "List-item",
+    "text": "- Phương pháp truy hồi."
+  },
+  {
+    "bbox": [
+      115,
+      1445,
+      1153,
+      1491
+    ],
+    "category": "List-item",
+    "text": "4. Dãy số $(u_n)$ được gọi là dãy số tăng nếu ta có $u_{n+1} > u_n$ với mọi $n \\in \\mathbb{N}^*$."
+  },
+  {
+    "bbox": [
+      153,
+      1504,
+      1163,
+      1552
+    ],
+    "category": "Text",
+    "text": "Dãy số $(u_n)$ được gọi là dãy số giảm nếu ta có $u_{n+1} < u_n$ với mọi $n \\in \\mathbb{N}^*$."
+  },
+  {
+    "bbox": [
+      115,
+      1575,
+      1075,
+      1621
+    ],
+    "category": "List-item",
+    "text": "5. Dãy số $(u_n)$ được gọi là bị chặn trên nếu tồn tại một số $M$ sao cho"
+  },
+  {
+    "bbox": [
+      527,
+      1635,
+      855,
+      1681
+    ],
+    "category": "Formula",
+    "text": "$$ u_n \\le M \\text{ với mọi } n \\in \\mathbb{N}^*. $$"
+  },
+  {
+    "bbox": [
+      153,
+      1692,
+      1087,
+      1737
+    ],
+    "category": "Text",
+    "text": "Dãy số $(u_n)$ được gọi là bị chặn dưới nếu tồn tại một số $m$ sao cho"
+  },
+  {
+    "bbox": [
+      1195,
+      1803,
+      1225,
+      1831
+    ],
+    "category": "Page-footer",
+    "text": "31"
+  }
+]

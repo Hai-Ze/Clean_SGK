@@ -1,0 +1,412 @@
+[
+  {
+    "bbox": [
+      98,
+      138,
+      1523,
+      261
+    ],
+    "category": "List-item",
+    "text": "1.54. Cho hàm số $y = f(x)$ có đạo hàm $f'(x) = x(x-1)^2(x+2)^4$ với mọi $x \\in \\mathbb{R}$. Số điểm cực trị của hàm số đã cho là"
+  },
+  {
+    "bbox": [
+      147,
+      268,
+      234,
+      310
+    ],
+    "category": "List-item",
+    "text": "A. 0."
+  },
+  {
+    "bbox": [
+      485,
+      275,
+      569,
+      318
+    ],
+    "category": "List-item",
+    "text": "B. 1."
+  },
+  {
+    "bbox": [
+      871,
+      284,
+      957,
+      327
+    ],
+    "category": "List-item",
+    "text": "C. 2."
+  },
+  {
+    "bbox": [
+      1257,
+      293,
+      1343,
+      336
+    ],
+    "category": "List-item",
+    "text": "D. 3."
+  },
+  {
+    "bbox": [
+      98,
+      358,
+      1310,
+      469
+    ],
+    "category": "List-item",
+    "text": "1.55. Cho hàm số $y = \\frac{x^2 + mx + 1}{x + m}$. Hàm số đạt cực đại tại $x = 2$ khi"
+  },
+  {
+    "bbox": [
+      147,
+      485,
+      347,
+      528
+    ],
+    "category": "List-item",
+    "text": "A. $m = -1$."
+  },
+  {
+    "bbox": [
+      485,
+      494,
+      686,
+      537
+    ],
+    "category": "List-item",
+    "text": "B. $m = -3$."
+  },
+  {
+    "bbox": [
+      868,
+      501,
+      1146,
+      560
+    ],
+    "category": "List-item",
+    "text": "C. $m \\in \\{-3; -1\\}$."
+  },
+  {
+    "bbox": [
+      1252,
+      509,
+      1442,
+      552
+    ],
+    "category": "List-item",
+    "text": "D. $m \\in \\emptyset$."
+  },
+  {
+    "bbox": [
+      98,
+      589,
+      1206,
+      694
+    ],
+    "category": "List-item",
+    "text": "1.56. Cho hàm số $y = e^{-\\frac{x^2}{2}}$ có đồ thị (C). Xét cácoorh thought"
+  },
+  {
+    "bbox": [
+      147,
+      696,
+      838,
+      762
+    ],
+    "category": "List-item",
+    "text": "(I): Điều cực đại của đồ thị (C) là (0; 1)."
+  },
+  {
+    "bbox": [
+      147,
+      762,
+      987,
+      827
+    ],
+    "category": "List-item",
+    "text": "(II): Trục hoành là tiệm cận ngang của đồ thị (C)."
+  },
+  {
+    "bbox": [
+      147,
+      825,
+      784,
+      881
+    ],
+    "category": "List-item",
+    "text": "(III): Giá trị lớn nhất của hàm số là 1."
+  },
+  {
+    "bbox": [
+      147,
+      885,
+      857,
+      947
+    ],
+    "category": "List-item",
+    "text": "(IV): Điều cực đại của đồ thị (C) là $x = 0$."
+  },
+  {
+    "bbox": [
+      147,
+      947,
+      910,
+      1008
+    ],
+    "category": "Text",
+    "text": "Sốoorh thought"
+  },
+  {
+    "bbox": [
+      147,
+      1013,
+      231,
+      1054
+    ],
+    "category": "List-item",
+    "text": "A. 4."
+  },
+  {
+    "bbox": [
+      481,
+      1021,
+      563,
+      1062
+    ],
+    "category": "List-item",
+    "text": "B. 1."
+  },
+  {
+    "bbox": [
+      860,
+      1029,
+      944,
+      1070
+    ],
+    "category": "List-item",
+    "text": "C. 2."
+  },
+  {
+    "bbox": [
+      1244,
+      1037,
+      1330,
+      1078
+    ],
+    "category": "List-item",
+    "text": "D. 3."
+  },
+  {
+    "bbox": [
+      94,
+      1100,
+      958,
+      1197
+    ],
+    "category": "List-item",
+    "text": "1.57. Cho hàm số $y = \\frac{1}{\\sqrt{x}}$. Xét các thought"
+  },
+  {
+    "bbox": [
+      141,
+      1212,
+      971,
+      1273
+    ],
+    "category": "List-item",
+    "text": "(I) Hàm số nghịch biến trên tập xác định của nó."
+  },
+  {
+    "bbox": [
+      141,
+      1277,
+      1044,
+      1336
+    ],
+    "category": "List-item",
+    "text": "(II) Trục hoành là tiệm cận ngang của đồ thị hàm số."
+  },
+  {
+    "bbox": [
+      141,
+      1340,
+      1007,
+      1398
+    ],
+    "category": "List-item",
+    "text": "(III) Trục tung là tiệm cận đứng của đồ thị hàm số."
+  },
+  {
+    "bbox": [
+      141,
+      1400,
+      649,
+      1456
+    ],
+    "category": "List-item",
+    "text": "(IV) Hàm số không có cực trị."
+  },
+  {
+    "bbox": [
+      134,
+      1462,
+      903,
+      1521
+    ],
+    "category": "Text",
+    "text": "Sốoorh thought"
+  },
+  {
+    "bbox": [
+      130,
+      1531,
+      216,
+      1572
+    ],
+    "category": "List-item",
+    "text": "A. 3."
+  },
+  {
+    "bbox": [
+      470,
+      1535,
+      554,
+      1576
+    ],
+    "category": "List-item",
+    "text": "B. 1."
+  },
+  {
+    "bbox": [
+      853,
+      1542,
+      935,
+      1583
+    ],
+    "category": "List-item",
+    "text": "C. 2."
+  },
+  {
+    "bbox": [
+      1241,
+      1553,
+      1325,
+      1594
+    ],
+    "category": "List-item",
+    "text": "D. 4."
+  },
+  {
+    "bbox": [
+      78,
+      1618,
+      1280,
+      1731
+    ],
+    "category": "List-item",
+    "text": "1.58. Cho hàm số $y = \\frac{2x^2 - 4x + 2}{x^2 - 6x + 5}$. Mệnh đề nào sau đây là đúng?"
+  },
+  {
+    "bbox": [
+      124,
+      1746,
+      1144,
+      1811
+    ],
+    "category": "List-item",
+    "text": "A. Đường thẳng $x = 1$ là tiệm cận đứng của đồ thị hàm số."
+  },
+  {
+    "bbox": [
+      124,
+      1811,
+      811,
+      1871
+    ],
+    "category": "List-item",
+    "text": "B. Đồ thị hàm số có hai tiệm cận đứng."
+  },
+  {
+    "bbox": [
+      124,
+      1873,
+      883,
+      1938
+    ],
+    "category": "List-item",
+    "text": "C. Đồ thị hàm số không có tiệm cận ngang."
+  },
+  {
+    "bbox": [
+      124,
+      1940,
+      1144,
+      2005
+    ],
+    "category": "List-item",
+    "text": "D. Đường thẳng $x = 5$ là tiệm cận đứng của đồ thị hàm số."
+  },
+  {
+    "bbox": [
+      76,
+      2029,
+      1238,
+      2101
+    ],
+    "category": "List-item",
+    "text": "1.59. Giá trị lớn nhất của hàm số $y = x^2 - 8\\ln x$ trên đoạn $[1; e]$ là"
+  },
+  {
+    "bbox": [
+      118,
+      2117,
+      204,
+      2158
+    ],
+    "category": "List-item",
+    "text": "A. 1."
+  },
+  {
+    "bbox": [
+      457,
+      2126,
+      563,
+      2167
+    ],
+    "category": "List-item",
+    "text": "B. 10."
+  },
+  {
+    "bbox": [
+      845,
+      2134,
+      1071,
+      2175
+    ],
+    "category": "List-item",
+    "text": "C. $4 - 8\\ln 2$."
+  },
+  {
+    "bbox": [
+      1233,
+      2132,
+      1417,
+      2183
+    ],
+    "category": "List-item",
+    "text": "D. $e^2 - 8$."
+  },
+  {
+    "bbox": [
+      76,
+      2236,
+      110,
+      2271
+    ],
+    "category": "Page-footer",
+    "text": "34"
+  }
+]

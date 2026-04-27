@@ -1,0 +1,252 @@
+[
+  {
+    "bbox": [
+      141,
+      150,
+      202,
+      179
+    ],
+    "category": "Section-header",
+    "text": "Giải"
+  },
+  {
+    "bbox": [
+      180,
+      194,
+      985,
+      241
+    ],
+    "category": "Text",
+    "text": "Ta có $u_n - u_{n-1} = 4 - n - [4 - (n - 1)] = -1$, với mọi $n \\ge 2$."
+  },
+  {
+    "bbox": [
+      180,
+      253,
+      1143,
+      295
+    ],
+    "category": "Text",
+    "text": "Do đó $(u_n)$ là cấp số cộng có số hàng đầu $u_1 = 3$ và công sai $d = -1$."
+  },
+  {
+    "bbox": [
+      138,
+      318,
+      771,
+      358
+    ],
+    "category": "Section-header",
+    "text": "Ví dụ 2. (Vận dụng tính chất của cấp số cộng)"
+  },
+  {
+    "bbox": [
+      180,
+      358,
+      1240,
+      399
+    ],
+    "category": "Text",
+    "text": "Tìm $x$ sao cho $x + 3, 2x + 1$ và $5x + 2$ là ba số hàng liên tiếp của một cấp số cộng."
+  },
+  {
+    "bbox": [
+      141,
+      424,
+      202,
+      453
+    ],
+    "category": "Section-header",
+    "text": "Giải"
+  },
+  {
+    "bbox": [
+      180,
+      464,
+      1251,
+      589
+    ],
+    "category": "Text",
+    "text": "Từ $x + 3, 2x + 1$ và $5x + 2$ là ba số hàng liên tiếp của một cấp số cộng, ta suy ra $(x + 3) + (5x + 2) = 2(2x + 1) \\Leftrightarrow x = -\\frac{3}{2}$."
+  },
+  {
+    "bbox": [
+      180,
+      603,
+      1233,
+      677
+    ],
+    "category": "Text",
+    "text": "Thử lại, ta có ba số tìm được là $\\frac{3}{2}, -2, -\\frac{11}{2}$ thoả mãn bài toán. Vì vậy $x = -\\frac{3}{2}$."
+  },
+  {
+    "bbox": [
+      138,
+      691,
+      539,
+      731
+    ],
+    "category": "Section-header",
+    "text": "Ví dụ 3. (Vận dụng thực tiễn)"
+  },
+  {
+    "bbox": [
+      180,
+      731,
+      1253,
+      847
+    ],
+    "category": "Text",
+    "text": "Một hội trường lớn có 35 ghế ở hàng đầu tiên, 37 ghế ở hàng thứ hai, 39 ghế ở hàng thứ ba và cứ tiếp tục theo quy luật như vậy. Có tất cả 27 hàng ghế. Hỏi hội trường đó có bao nhiêu ghế?"
+  },
+  {
+    "bbox": [
+      141,
+      867,
+      202,
+      896
+    ],
+    "category": "Section-header",
+    "text": "Giải"
+  },
+  {
+    "bbox": [
+      180,
+      907,
+      1251,
+      1093
+    ],
+    "category": "Text",
+    "text": "Gọi $u_n$ là số ghế ở hàng thứ $n$. Vì hội trường lớn có 35 ghế ở hàng đầu tiên, 37 ghế ở hàng thứ hai, 39 ghế ở hàng thứ ba, ... nên dãy số $(u_n)$ lập thành cấp số cộng có $u_1 = 35$ và công sai $d = 2$. Suy ra tổng số ghế của hội trường với 27 hàng ghế là"
+  },
+  {
+    "bbox": [
+      461,
+      1101,
+      972,
+      1179
+    ],
+    "category": "Formula",
+    "text": "$$\nS_{27} = \\frac{(2u_1 + 26d) \\cdot 27}{2} = 1647 \\text{ (ghế).}\n$$"
+  },
+  {
+    "bbox": [
+      138,
+      1223,
+      302,
+      1261
+    ],
+    "category": "Section-header",
+    "text": "C. BÀI TẬP"
+  },
+  {
+    "bbox": [
+      138,
+      1283,
+      1251,
+      1369
+    ],
+    "category": "List-item",
+    "text": "2.11. Mỗi dãy số $(u_n)$ sau có phải là một cấp số cộng hay không? Nếu có, hãy tìm số hàng đầu và công sai của nó:"
+  },
+  {
+    "bbox": [
+      180,
+      1383,
+      386,
+      1420
+    ],
+    "category": "List-item",
+    "text": "a) $u_n = 4 - 3n$;"
+  },
+  {
+    "bbox": [
+      744,
+      1379,
+      943,
+      1420
+    ],
+    "category": "List-item",
+    "text": "b) $u_n = n^2 + 1$;"
+  },
+  {
+    "bbox": [
+      180,
+      1437,
+      383,
+      1473
+    ],
+    "category": "List-item",
+    "text": "c) $u_n = 2n + 5$;"
+  },
+  {
+    "bbox": [
+      744,
+      1437,
+      1065,
+      1473
+    ],
+    "category": "List-item",
+    "text": "d) $u_1 = 3, u_{n+1} = u_n + n$."
+  },
+  {
+    "bbox": [
+      138,
+      1494,
+      1243,
+      1534
+    ],
+    "category": "List-item",
+    "text": "2.12. Số hàng thứ tám của một cấp số cộng là 75 và số hàng thứ hai mương là 39."
+  },
+  {
+    "bbox": [
+      180,
+      1536,
+      852,
+      1575
+    ],
+    "category": "List-item",
+    "text": "a) Tìm số hàng đầu và công sai của cấp số cộng."
+  },
+  {
+    "bbox": [
+      180,
+      1577,
+      732,
+      1617
+    ],
+    "category": "List-item",
+    "text": "b) Tìm hệ thức truy hồi cho cấp số cộng."
+  },
+  {
+    "bbox": [
+      180,
+      1621,
+      852,
+      1662
+    ],
+    "category": "List-item",
+    "text": "c) Tìm công thức số hàng thứ $n$ của cấp số cộng."
+  },
+  {
+    "bbox": [
+      138,
+      1676,
+      1251,
+      1751
+    ],
+    "category": "List-item",
+    "text": "2.13. Tổng 20 số hàng đầu của một cấp số cộng với công sai bằng 3 là 650. Tìm số hàng đầu của cấp số cộng này."
+  },
+  {
+    "bbox": [
+      138,
+      1804,
+      174,
+      1831
+    ],
+    "category": "Page-footer",
+    "text": "36"
+  }
+]

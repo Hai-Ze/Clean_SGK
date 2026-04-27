@@ -1,0 +1,262 @@
+[
+  {
+    "bbox": [
+      106,
+      202,
+      147,
+      244
+    ],
+    "category": "Picture",
+    "text": ""
+  },
+  {
+    "bbox": [
+      147,
+      165,
+      611,
+      266
+    ],
+    "category": "Text",
+    "text": "Luyên tập 3. Tìm $\\lim_{n \\to +\\infty} \\frac{\\sqrt{2n^2 + 1}}{n + 1}$."
+  },
+  {
+    "bbox": [
+      147,
+      360,
+      917,
+      426
+    ],
+    "category": "Section-header",
+    "text": "### 3. TỔNG CỦA CẤP SỐ NHÂN LÙI VÔ HẠN"
+  },
+  {
+    "bbox": [
+      106,
+      456,
+      147,
+      497
+    ],
+    "category": "Picture",
+    "text": ""
+  },
+  {
+    "bbox": [
+      147,
+      454,
+      797,
+      499
+    ],
+    "category": "Text",
+    "text": "HĐ4. Làm quen với việc tính tổng vô hạn"
+  },
+  {
+    "bbox": [
+      147,
+      514,
+      1036,
+      772
+    ],
+    "category": "Text",
+    "text": "Cho hình vuông cạnh 1 (đơn vị độ dài). Chia hình vuông đó thành bốn hình vuông nhỏ bằng nhau, sau đó tô màu hình vuông nhỏ góc dưới bên trái (H.5.2). Lặp lại các thao tác này với hình vuông nhỏ góc trên bên phải. Giả sử quá trình trên tiếp diễn vô hạn lần. Gọi $u_1, u_2, \\dots, u_n, \\dots$ lần lượt là độ dài cạnh của các hình vuông được tô màu."
+  },
+  {
+    "bbox": [
+      1101,
+      480,
+      1482,
+      859
+    ],
+    "category": "Picture",
+    "text": ""
+  },
+  {
+    "bbox": [
+      1224,
+      891,
+      1344,
+      923
+    ],
+    "category": "Caption",
+    "text": "Hình 5.2"
+  },
+  {
+    "bbox": [
+      147,
+      799,
+      654,
+      847
+    ],
+    "category": "Text",
+    "text": "a) Tính tổng $S_n = u_1 + u_2 + \\dots + u_n$."
+  },
+  {
+    "bbox": [
+      147,
+      889,
+      437,
+      949
+    ],
+    "category": "Text",
+    "text": "b) Tìm $S = \\lim_{n \\to +\\infty} S_n$."
+  },
+  {
+    "bbox": [
+      147,
+      969,
+      1405,
+      1020
+    ],
+    "category": "Text",
+    "text": "Cấp số nhân vô hạn ($u_n$) có công bội $q$ với $|q| < 1$ được gọi là cấp số nhân lùi vô hạn."
+  },
+  {
+    "bbox": [
+      147,
+      1031,
+      958,
+      1081
+    ],
+    "category": "Text",
+    "text": "Cho cấp số nhân lùi vô hạn ($u_n$) với công bội $q$. Khi đó"
+  },
+  {
+    "bbox": [
+      576,
+      1095,
+      1073,
+      1202
+    ],
+    "category": "Formula",
+    "text": "$$ S_n = u_1 + u_2 + \\dots + u_n = \\frac{u_1(1-q^n)}{1-q}. $$"
+  },
+  {
+    "bbox": [
+      147,
+      1218,
+      837,
+      1263
+    ],
+    "category": "Text",
+    "text": "Vì $|q| < 1$ nên $q^n \\to 0$ khi $n \\to +\\infty$. Do đó, ta có"
+  },
+  {
+    "bbox": [
+      539,
+      1278,
+      1150,
+      1381
+    ],
+    "category": "Formula",
+    "text": "$$ \\lim_{n \\to +\\infty} S_n = \\lim_{n \\to +\\infty} \\left[ \\frac{u_1}{1-q} - \\left( \\frac{u_1}{1-q} \\right) q^n \\right] = \\frac{u_1}{1-q}. $$"
+  },
+  {
+    "bbox": [
+      147,
+      1410,
+      1266,
+      1458
+    ],
+    "category": "Text",
+    "text": "Giới hạn này được gọi là tổng của cấp số nhân lùi vô hạn ($u_n$), và kí hiệu là"
+  },
+  {
+    "bbox": [
+      651,
+      1471,
+      994,
+      1514
+    ],
+    "category": "Formula",
+    "text": "$$ S = u_1 + u_2 + \\dots + u_n + \\dots $$"
+  },
+  {
+    "bbox": [
+      147,
+      1527,
+      280,
+      1569
+    ],
+    "category": "Text",
+    "text": "Như vậy"
+  },
+  {
+    "bbox": [
+      655,
+      1585,
+      927,
+      1668
+    ],
+    "category": "Formula",
+    "text": "$$ S = \\frac{u_1}{1-q} \\quad (|q| < 1). $$"
+  },
+  {
+    "bbox": [
+      106,
+      1784,
+      147,
+      1826
+    ],
+    "category": "Picture",
+    "text": ""
+  },
+  {
+    "bbox": [
+      147,
+      1752,
+      932,
+      1851
+    ],
+    "category": "Text",
+    "text": "Ví dụ 4. Tính tổng $S = 1 - \\frac{1}{2} + \\frac{1}{4} - \\frac{1}{8} + \\dots + \\left(-\\frac{1}{2}\\right)^{n-1} + \\dots$"
+  },
+  {
+    "bbox": [
+      147,
+      1860,
+      217,
+      1895
+    ],
+    "category": "Text",
+    "text": "Giải"
+  },
+  {
+    "bbox": [
+      147,
+      1909,
+      1038,
+      1992
+    ],
+    "category": "Text",
+    "text": "Đây là tổng của cấp số nhân lùi vô hạn với $u_1 = 1$ và $q = -\\frac{1}{2}$."
+  },
+  {
+    "bbox": [
+      147,
+      1985,
+      244,
+      2021
+    ],
+    "category": "Text",
+    "text": "Do đó"
+  },
+  {
+    "bbox": [
+      642,
+      2043,
+      1005,
+      2176
+    ],
+    "category": "Formula",
+    "text": "$$ S = \\frac{u_1}{1-q} = \\frac{1}{1-\\left(-\\frac{1}{2}\\right)} = \\frac{2}{3}. $$"
+  },
+  {
+    "bbox": [
+      1503,
+      2204,
+      1558,
+      2239
+    ],
+    "category": "Page-footer",
+    "text": "107"
+  }
+]

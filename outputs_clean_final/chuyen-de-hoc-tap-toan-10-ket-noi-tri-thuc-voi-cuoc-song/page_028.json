@@ -1,0 +1,281 @@
+[
+  {
+    "bbox": [
+      194,
+      179,
+      1478,
+      269
+    ],
+    "category": "Text",
+    "text": "Chứng minh một m fisn đề toán học phụ thuộc $n \\in \\mathbb{N}^*$, đúng với mọi $n \\in \\mathbb{N}^*$, bằng phương pháp quy nạp toán học, gồm hai bước sau:"
+  },
+  {
+    "bbox": [
+      194,
+      281,
+      928,
+      327
+    ],
+    "category": "Text",
+    "text": "Bước 1. Kiểm tra rằng m fisn đề là đúng với $n = 1$."
+  },
+  {
+    "bbox": [
+      194,
+      341,
+      1478,
+      429
+    ],
+    "category": "Text",
+    "text": "Bước 2. Giả thiết m fisn đề đúng với số tự nhiên $n = k \\ge 1$ (gọi là giả thiết quy nạp), chứng minh rằng m fisn đề đúng với $n = k + 1$. Kết luận."
+  },
+  {
+    "bbox": [
+      106,
+      497,
+      986,
+      543
+    ],
+    "category": "Text",
+    "text": "Ví dụ 1. Chứng minh rằng với mọi số tự nhiên $n \\ge 1$, ta có"
+  },
+  {
+    "bbox": [
+      368,
+      556,
+      1033,
+      605
+    ],
+    "category": "Formula",
+    "text": "$$ 1+3+5+7+\\cdots+(2n-1)=n^2. \\quad (1) $$"
+  },
+  {
+    "bbox": [
+      1118,
+      518,
+      1484,
+      678
+    ],
+    "category": "Text",
+    "text": "Dùng phương pháp quy nạp để chứng minh công thức thu được sau dự đoán ở HĐ1."
+  },
+  {
+    "bbox": [
+      1184,
+      728,
+      1402,
+      931
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      150,
+      673,
+      217,
+      707
+    ],
+    "category": "Section-header",
+    "text": "Giải"
+  },
+  {
+    "bbox": [
+      150,
+      728,
+      693,
+      772
+    ],
+    "category": "Text",
+    "text": "Ta chứng minh bằng quy nạp theo $n$."
+  },
+  {
+    "bbox": [
+      150,
+      788,
+      594,
+      827
+    ],
+    "category": "Text",
+    "text": "Bước 1. Với $n = 1$ ta có $1 = 1^2$."
+  },
+  {
+    "bbox": [
+      150,
+      849,
+      744,
+      891
+    ],
+    "category": "Text",
+    "text": "Như vậy (1) đúng cho trường hợp $n = 1$."
+  },
+  {
+    "bbox": [
+      150,
+      907,
+      831,
+      950
+    ],
+    "category": "Text",
+    "text": "Bước 2. Giả sử (1) đúng với $n = k$, tức là ta có"
+  },
+  {
+    "bbox": [
+      602,
+      966,
+      1395,
+      1012
+    ],
+    "category": "Formula",
+    "text": "$$ 1+3+5+7+\\cdots+(2k-1)=k^2. \\quad \\rightarrow \\text{Giả thiết quy nạp} $$"
+  },
+  {
+    "bbox": [
+      150,
+      1023,
+      1301,
+      1068
+    ],
+    "category": "Text",
+    "text": "Ta sẽ chứng minh rằng (1) cũng đúng với $n = k + 1$, nghĩa là ta sẽ chứng minh"
+  },
+  {
+    "bbox": [
+      470,
+      1083,
+      1170,
+      1125
+    ],
+    "category": "Formula",
+    "text": "$$ 1+3+5+7+\\cdots+(2k-1)+[2(k+1)-1]=(k+1)^2. $$"
+  },
+  {
+    "bbox": [
+      150,
+      1144,
+      369,
+      1184
+    ],
+    "category": "Text",
+    "text": "Thật vậy, ta có"
+  },
+  {
+    "bbox": [
+      197,
+      1201,
+      1497,
+      1356
+    ],
+    "category": "Formula",
+    "text": "$$ \\begin{aligned} 1+3+5+7+\\cdots+(2k-1)+[2(k+1)-1] &= [1+3+5+7+\\cdots+(2k-1)] + (2k+1) \\\\ &= k^2 + (2k+1) \\\\ &= k^2 + 2k + 1 = (k+1)^2. \\end{aligned} \\quad \\rightarrow \\text{Theo giả thiết quy nạp} $$"
+  },
+  {
+    "bbox": [
+      150,
+      1356,
+      724,
+      1400
+    ],
+    "category": "Text",
+    "text": "Vậy (1) đúng với mọi số tự nhiên $n \\ge 1$."
+  },
+  {
+    "bbox": [
+      106,
+      1422,
+      1051,
+      1467
+    ],
+    "category": "Text",
+    "text": "Lpolation tập 1. Chứng minh rằng với mọi số tự nhiên $n \\ge 1$, ta có"
+  },
+  {
+    "bbox": [
+      629,
+      1477,
+      1017,
+      1559
+    ],
+    "category": "Formula",
+    "text": "$$ 1+2+3+\\cdots+n = \\frac{n(n+1)}{2}. $$"
+  },
+  {
+    "bbox": [
+      150,
+      1565,
+      1497,
+      1663
+    ],
+    "category": "Text",
+    "text": "Chú ý. Nếu phải chứng minh một m fisn đề đúng với mọi số tự nhiên $n \\ge p$ ($p$ là một số tự nhiên nào đó) thì:"
+  },
+  {
+    "bbox": [
+      194,
+      1679,
+      892,
+      1724
+    ],
+    "category": "List-item",
+    "text": "- Bước 1. Kiểm tra m fisn đề là đúng với $n = p$."
+  },
+  {
+    "bbox": [
+      194,
+      1739,
+      1497,
+      1824
+    ],
+    "category": "List-item",
+    "text": "- Bước 2. Giả thiết m fisn đề đúng với số tự nhiên $n = k \\ge p$ và chứng minh m fisn đề đúng với $n = k + 1$. Kết luận."
+  },
+  {
+    "bbox": [
+      106,
+      1848,
+      1147,
+      1894
+    ],
+    "category": "Text",
+    "text": "Ví dụ 2. Chứng minh rằng với mọi số tự nhiên $n \\ge 2$, ta có đằng thức"
+  },
+  {
+    "bbox": [
+      570,
+      1908,
+      1497,
+      1997
+    ],
+    "category": "Formula",
+    "text": "$$ \\left(1-\\frac{1}{2^2}\\right)\\left(1-\\frac{1}{3^2}\\right)\\cdots\\left(1-\\frac{1}{n^2}\\right) = \\frac{n+1}{2n}. \\quad (2) $$"
+  },
+  {
+    "bbox": [
+      150,
+      2032,
+      823,
+      2075
+    ],
+    "category": "Text",
+    "text": "Giải. Ta chứng minh (2) bằng quy nạp theo $n$."
+  },
+  {
+    "bbox": [
+      194,
+      2075,
+      1144,
+      2154
+    ],
+    "category": "List-item",
+    "text": "- Với $n = 2$, ta có $1-\\frac{1}{2^2} = \\frac{3}{4} = \\frac{2+1}{2 \\cdot 2}$. Như vậy (2) đúng với $n = 2$."
+  },
+  {
+    "bbox": [
+      1509,
+      2186,
+      1548,
+      2221
+    ],
+    "category": "Page-footer",
+    "text": "27"
+  }
+]

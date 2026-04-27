@@ -1,0 +1,191 @@
+[
+  {
+    "bbox": [
+      107,
+      154,
+      1500,
+      251
+    ],
+    "category": "List-item",
+    "text": "Luyên tập 5. Với các giả thiết như trong Ví dụ 5, hãy xác định toạ độ của chiếc máy bay sau 10 phút tiếp theo (tính từ thời điểm máy bay ở điểm B)."
+  },
+  {
+    "bbox": [
+      107,
+      271,
+      924,
+      317
+    ],
+    "category": "List-item",
+    "text": "Ví dụ 6. Hãy trả lời câu hỏi trong tình huống mở đầu."
+  },
+  {
+    "bbox": [
+      149,
+      339,
+      1502,
+      497
+    ],
+    "category": "Text",
+    "text": "Giải. Vì điểm $A'$ có toạ độ là (240; 450; 0) nên khoảng cách từ $A'$ đến các trục $Ox, Oy$ lần lượt là 450 cm và 240 cm. Suy ra $A'A = 450$ cm và $A'O' = 240$ cm. Từ giả thiết suy ra $\\overline{A'B'} = (-120; 0; 300)$, do đó $A'B' = |\\overline{A'B'}| = \\sqrt{(-120)^2 + 0^2 + 300^2} = 60\\sqrt{29} \\approx 323$ (cm)."
+  },
+  {
+    "bbox": [
+      149,
+      517,
+      1381,
+      563
+    ],
+    "category": "Text",
+    "text": "Vì $O'O = A'A = 450$ cm và $O'$ nằm trên trục $Oy$ nên toạ độ của điểm $O'$ là (0; 450; 0)."
+  },
+  {
+    "bbox": [
+      149,
+      588,
+      1356,
+      645
+    ],
+    "category": "Text",
+    "text": "Do đó $\\overline{O'B'} = (120; 0; 300)$ và $O'B' = |\\overline{O'B'}| = \\sqrt{120^2 + 0^2 + 300^2} = 60\\sqrt{29} \\approx 323$ (cm)."
+  },
+  {
+    "bbox": [
+      149,
+      670,
+      1500,
+      764
+    ],
+    "category": "Text",
+    "text": "Vậy mỗi căn nhà gỗ có chiều dài là 450 cm, chiều rộng là 240 cm, mỗi cạnh bên của mặt tiền có độ dài là 323 cm."
+  },
+  {
+    "bbox": [
+      1103,
+      758,
+      1487,
+      869
+    ],
+    "category": "Text",
+    "text": "Góc $\\alpha$ chính là góc giữa mặt bên của căn nhà gỗ và mặt đất."
+  },
+  {
+    "bbox": [
+      107,
+      789,
+      1033,
+      885
+    ],
+    "category": "List-item",
+    "text": "Luyên tập 6. Trong tình huống mở đầu, hãy tính độ lớn của góc $\\alpha$."
+  },
+  {
+    "bbox": [
+      107,
+      905,
+      1502,
+      1096
+    ],
+    "category": "List-item",
+    "text": "Ví dụ 7. Hai chiếc khinh khí cầu bay lên từ cùng một địa điểm. Chiếc thứ nhất nằm cách điểm xuất phát 2 km về phía nam và 1 km về phía đông, đồng thời cách mặt đất 0,5 km. Chiếc thứ hai nằm cách điểm xuất phát 1 km về phía bắc và 1,5 km về phía Tây, đồng thời cách mặt đất 0,8 km."
+  },
+  {
+    "bbox": [
+      149,
+      1117,
+      1500,
+      1263
+    ],
+    "category": "Text",
+    "text": "Chọn hệ trục toạ độ $Oxyz$ với gốc $O$ đặt tại điểm xuất phát của hai khinh khí cầu, mặt phẳng ($Oxy$) trùng với mặt đất với trục $Ox$ hướng về phía nam, trục $Oy$ hướng về phía đông và trục $Oz$ hướng thẳng đứng lên trời (H.2.50), đơn vị đo lấy theo kilômét."
+  },
+  {
+    "bbox": [
+      149,
+      1284,
+      1163,
+      1329
+    ],
+    "category": "List-item",
+    "text": "a) Tìm toạ độ của mỗi chiếc khinh khí cầu đối với hệ toạ độ đã chọn."
+  },
+  {
+    "bbox": [
+      149,
+      1341,
+      1500,
+      1434
+    ],
+    "category": "List-item",
+    "text": "b) Xác định khoảng cách giữa hai khinh khí cầu (làm tròn kết quả đến chữ số thập phân thứ hai)."
+  },
+  {
+    "bbox": [
+      198,
+      1457,
+      1483,
+      1858
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      798,
+      1892,
+      933,
+      1925
+    ],
+    "category": "Caption",
+    "text": "Hình 2.50"
+  },
+  {
+    "bbox": [
+      149,
+      1913,
+      218,
+      1949
+    ],
+    "category": "Text",
+    "text": "Giải"
+  },
+  {
+    "bbox": [
+      149,
+      1966,
+      1500,
+      2012
+    ],
+    "category": "List-item",
+    "text": "a) Chiếc khinh khí cầu thứ nhất và thứ hai có toạ độ lần lượt là (2; 1; 0,5) và (-1; -1,5; 0,8)."
+  },
+  {
+    "bbox": [
+      149,
+      2024,
+      851,
+      2070
+    ],
+    "category": "List-item",
+    "text": "b) Khoảng cách giữa hai chiếc khinh khí cầu là"
+  },
+  {
+    "bbox": [
+      401,
+      2087,
+      1247,
+      2154
+    ],
+    "category": "Formula",
+    "text": "$$\n\\sqrt{(-1-2)^2 + (-1,5-1)^2 + (0,8-0,5)^2} = \\sqrt{15,34} \\approx 3,92 \\text{ (km).}\n$$"
+  },
+  {
+    "bbox": [
+      1510,
+      2210,
+      1548,
+      2245
+    ],
+    "category": "Page-footer",
+    "text": "71"
+  }
+]

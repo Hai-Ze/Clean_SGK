@@ -1,0 +1,142 @@
+[
+  {
+    "bbox": [
+      218,
+      130,
+      1591,
+      362
+    ],
+    "category": "Text",
+    "text": "b) Ta có $B(1;2;5)$ thuộc đường thẳng $d'$, suy ra: $\\overline{AB} = (0;4;1)$. Vì mặt phẳng ($P$) chứa hai đường thẳng $d$ và $d'$ nên $\\vec{n_p} = [\\vec{u_d}, \\overline{AB}] = (13;-2;8)$ là một vecto pháp tuyến của mặt phẳng ($P$). Phương trình mặt phẳng ($P$) là:"
+  },
+  {
+    "bbox": [
+      227,
+      367,
+      1259,
+      430
+    ],
+    "category": "Formula",
+    "text": "$$\n13(x-1)-2(y+2)+8(z-4)=0 \\Leftrightarrow 13x-2y+8z-49=0.\n$$"
+  },
+  {
+    "bbox": [
+      152,
+      449,
+      1584,
+      579
+    ],
+    "category": "Text",
+    "text": "5.12. Ta có $\\vec{u_d} = (-1;1;2)$ là một vecto chỉ phương của $d$ và $\\vec{u_{d'}} = (3;2;-1)$ là một vecto chỉ phương của $d'$."
+  },
+  {
+    "bbox": [
+      224,
+      592,
+      1430,
+      657
+    ],
+    "category": "Text",
+    "text": "Đường thẳng $d$ đi qua $A(1;2;-3)$, đường thẳng $d'$ đi qua $B(-2;-1;0)$."
+  },
+  {
+    "bbox": [
+      224,
+      670,
+      1584,
+      809
+    ],
+    "category": "Text",
+    "text": "Vì $[\\vec{u_d}, \\vec{u_{d'}}] \\cdot \\overline{AB} = (-5;5;-5) \\cdot (-3;-3;3) = -15 \\neq 0$ nên hai đường thẳng $d$ và $d'$ chéo nhau."
+  },
+  {
+    "bbox": [
+      155,
+      829,
+      1576,
+      1002
+    ],
+    "category": "Text",
+    "text": "5.13. Đường thẳng $\\Delta$ đi qua điểm $A(1;-1;2)$ và đường thẳng song song với mặt phẳng ($Oxy$). Khoảng cách giữa đường thẳng $\\Delta$ và mặt phẳng ($Oxy$) bằng khoảng cách từ điểm $A$ đến mặt phẳng ($Oxy$)."
+  },
+  {
+    "bbox": [
+      224,
+      1005,
+      1572,
+      1125
+    ],
+    "category": "Text",
+    "text": "Ta có: $d(A,(Oxy)) = 2 > 1$, do đó xe tải có chiều cao bằng 1 thì chui qua được gầm cầu."
+  },
+  {
+    "bbox": [
+      155,
+      1132,
+      1568,
+      1238
+    ],
+    "category": "Text",
+    "text": "5.14. Gọi $N$ là giao điểm của đường thẳng $AM$ với mặt phẳng ($Oyz$), toạ độ điểm $N$ có dạng $N(0;b;c)$."
+  },
+  {
+    "bbox": [
+      224,
+      1253,
+      1568,
+      1419
+    ],
+    "category": "Text",
+    "text": "Ta có: $\\overline{AN} = (-1;b-2;c-3)$ và $\\overline{AM} = (-3;-1;-2)$ là hai vecto cùng phương nên $\\frac{b-2}{-1} = \\frac{c-3}{-2} = \\frac{-3}{-1} = 3 \\Leftrightarrow b = -1;c = -3 \\Rightarrow N(0;-1;-3)$."
+  },
+  {
+    "bbox": [
+      220,
+      1426,
+      1568,
+      1599
+    ],
+    "category": "Text",
+    "text": "Như vậy $ON = \\sqrt{0+1+9} = \\sqrt{10} > 2$ nên mắt người đặt ở vị trí $A$ không thể nhìn thấy bông hoa đặt ở vị trí $M$ qua một đường tròn có tâm $O$ bán kính bằng 2 nằm trên mặt phẳng ($Oyz$)."
+  },
+  {
+    "bbox": [
+      189,
+      1711,
+      1503,
+      1790
+    ],
+    "category": "Section-header",
+    "text": "##�Bài 16 CÔNG THỨC TÍNH GÓC TRONG KHÔNG GIAN"
+  },
+  {
+    "bbox": [
+      143,
+      1838,
+      1490,
+      1903
+    ],
+    "category": "Text",
+    "text": "5.15. Ta có: $\\vec{u_\\Delta} = (1;-1;2)$, $\\vec{u_{\\Delta'}} = (2;1;1)$ lần lượt là vecto chỉ phương của $\\Delta, \\Delta'$."
+  },
+  {
+    "bbox": [
+      213,
+      1930,
+      1288,
+      2102
+    ],
+    "category": "Formula",
+    "text": "$$\n\\text{Do đó: } \\cos(\\Delta, \\Delta') = |\\cos(\\vec{u_\\Delta}, \\vec{u_{\\Delta'}})| = \\frac{|\\vec{u_\\Delta} \\cdot \\vec{u_{\\Delta'}}|}{|\\vec{u_\\Delta}| \\cdot |\\vec{u_{\\Delta'}}|} = \\frac{1}{2} \\Rightarrow (\\Delta, \\Delta') = 60^{\\circ}.\n$$"
+  },
+  {
+    "bbox": [
+      139,
+      2232,
+      184,
+      2266
+    ],
+    "category": "Page-footer",
+    "text": "82"
+  }
+]

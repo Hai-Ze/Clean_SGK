@@ -1,0 +1,289 @@
+[
+  {
+    "bbox": [
+      150,
+      146,
+      331,
+      182
+    ],
+    "category": "Text",
+    "text": "Khi đó ta có"
+  },
+  {
+    "bbox": [
+      323,
+      204,
+      1376,
+      295
+    ],
+    "category": "Formula",
+    "text": "$$\n\\begin{aligned}\n(k+1)(k+2)(k+3) &= (k+3)(k+1)(k+2) = k(k+1)(k+2) + 3(k+1)(k+2) \\\\\n&= 3m + 3(k+1)(k+2) = 3[m + (k+1)(k+2)] \\div 3.\n\\end{aligned}\n$$"
+  },
+  {
+    "bbox": [
+      150,
+      304,
+      673,
+      349
+    ],
+    "category": "Text",
+    "text": "Vậy (3) đúng với mọi số tự nhiên $n$."
+  },
+  {
+    "bbox": [
+      150,
+      381,
+      1499,
+      486
+    ],
+    "category": "Text",
+    "text": "**Nhận xét.** Vì trong hai số tự nhiên liên tiếp luôn có một số chData nên từ kết quả của Ví dụ 3 suy ra: Tích của ba số tự nhiên liên tiếp luôn chia hết cho 6."
+  },
+  {
+    "bbox": [
+      107,
+      510,
+      146,
+      552
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      150,
+      508,
+      989,
+      552
+    ],
+    "category": "Text",
+    "text": "**Ví dụ 4.** Chứng minh rằng với mọi số tự nhiên $n \\ge 3$, ta có"
+  },
+  {
+    "bbox": [
+      739,
+      565,
+      1499,
+      606
+    ],
+    "category": "Formula",
+    "text": "$$\n2^n > 2n + 1. \\tag{4}\n$$"
+  },
+  {
+    "bbox": [
+      150,
+      616,
+      217,
+      651
+    ],
+    "category": "Text",
+    "text": "**Giải**"
+  },
+  {
+    "bbox": [
+      150,
+      672,
+      1112,
+      716
+    ],
+    "category": "Text",
+    "text": "Ta chứng minh bất leftovers thức (4) bằng quy nạp theo $n$, với $n \\ge 3$."
+  },
+  {
+    "bbox": [
+      193,
+      733,
+      700,
+      772
+    ],
+    "category": "List-item",
+    "text": "- Với $n = 3$ ta có $2^3 > 7 = 2 \\cdot 3 + 1$."
+  },
+  {
+    "bbox": [
+      150,
+      794,
+      487,
+      835
+    ],
+    "category": "Text",
+    "text": "Vậy (4) đúng với $n = 3$."
+  },
+  {
+    "bbox": [
+      193,
+      852,
+      1023,
+      894
+    ],
+    "category": "List-item",
+    "text": "- Giả sử (4) đúng với $n = k \\ge 3$, tức là ta có $2^k > 2k + 1$."
+  },
+  {
+    "bbox": [
+      150,
+      924,
+      1427,
+      969
+    ],
+    "category": "Text",
+    "text": "Ta cần chứng minh (4) đúng với $n = k + 1$, tức là chứng minh $2^{k+1} > 2(k+1) + 1 = 2k + 3$."
+  },
+  {
+    "bbox": [
+      150,
+      985,
+      705,
+      1028
+    ],
+    "category": "Text",
+    "text": "Thật vậy, theo giả thiết quy nạp, ta có"
+  },
+  {
+    "bbox": [
+      358,
+      1044,
+      1292,
+      1086
+    ],
+    "category": "Formula",
+    "text": "$$\n2^{k+1} = 2 \\cdot 2^k > 2 \\cdot (2k + 1) = 4k + 2 = 2k + 2(k + 1) > 2k + 3 \\text{ do } k \\ge 3.\n$$"
+  },
+  {
+    "bbox": [
+      150,
+      1102,
+      938,
+      1146
+    ],
+    "category": "Text",
+    "text": "Vậy bất leftovers thức (4) đúng với mọi số tự nhiên $n \\ge 3$."
+  },
+  {
+    "bbox": [
+      107,
+      1178,
+      146,
+      1220
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      150,
+      1176,
+      1499,
+      1262
+    ],
+    "category": "Text",
+    "text": "**Ví dụ 5.** Sử dụng phương pháp quy nạp toán học, chứng minh rằng tổng các góc trong của một đa giác $n$ cạnh ($n \\ge 3$) là $(n - 2) \\cdot 180^\\circ$."
+  },
+  {
+    "bbox": [
+      150,
+      1278,
+      1157,
+      1322
+    ],
+    "category": "Text",
+    "text": "**Giải.** Ta chứng minh khẳng định trên bằng quy nạp theo $n$, với $n \\ge 3$."
+  },
+  {
+    "bbox": [
+      193,
+      1338,
+      1289,
+      1381
+    ],
+    "category": "List-item",
+    "text": "- Với $n = 3$, ta có tổng ba góc của một tam giác bằng $180^\\circ = (3 - 2) \\cdot 180^\\circ$."
+  },
+  {
+    "bbox": [
+      193,
+      1383,
+      652,
+      1426
+    ],
+    "category": "Text",
+    "text": "Vậy khẳng định đúng với $n = 3$."
+  },
+  {
+    "bbox": [
+      193,
+      1442,
+      796,
+      1528
+    ],
+    "category": "List-item",
+    "text": "- Giả sử khẳng định đúng với $n = k \\ge 3$, ta sẽ chứng minh nó đúng với $n = k + 1$."
+  },
+  {
+    "bbox": [
+      150,
+      1558,
+      801,
+      1793
+    ],
+    "category": "Text",
+    "text": "Thật vậy, xét đa giác $k+1$ cạnh $A_1A_2...A_kA_{k+1}$, nối hai định $A_1$ và $A_k$ ta được đa giác $k$ cạnh $A_1A_2...A_k$. Theo giả thiết quy nạp, tổng các góc của đa giác $k$ cạnh này bằng $(k - 2) \\cdot 180^\\circ$."
+  },
+  {
+    "bbox": [
+      150,
+      1809,
+      801,
+      1909
+    ],
+    "category": "Text",
+    "text": "Dễ thấy tổng các góc của đa giác $A_1A_2...A_kA_{k+1}$ bằng tổng các góc của đa giác"
+  },
+  {
+    "bbox": [
+      150,
+      1944,
+      1146,
+      1989
+    ],
+    "category": "Text",
+    "text": "$A_1A_2...A_k$ cộng với tổng các góc của tam giác $A_{k+1}A_kA_1$, tức là bằng"
+  },
+  {
+    "bbox": [
+      460,
+      2007,
+      1232,
+      2048
+    ],
+    "category": "Formula",
+    "text": "$$\n(k - 2) \\cdot 180^\\circ + 180^\\circ = (k - 1) \\cdot 180^\\circ = [(k + 1) - 2] \\cdot 180^\\circ.\n$$"
+  },
+  {
+    "bbox": [
+      150,
+      2064,
+      905,
+      2108
+    ],
+    "category": "Text",
+    "text": "Vậy khẳng định đúng với mọi đa giác $n$ cạnh, $n \\ge 3$."
+  },
+  {
+    "bbox": [
+      906,
+      1435,
+      1469,
+      1880
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      1509,
+      2187,
+      1549,
+      2222
+    ],
+    "category": "Page-footer",
+    "text": "29"
+  }
+]

@@ -1,0 +1,192 @@
+[
+  {
+    "bbox": [
+      136,
+      182,
+      1453,
+      271
+    ],
+    "category": "List-item",
+    "text": "9.4. $\\Omega = \\{(N, 1); (N, 2); (N, 3); (N, 4); (N, 5); (N, 6); (S, 1); (S, 2); (S, 3); (S, 4); (S, 5); (S, 6)\\}$, $n(\\Omega) = 12$."
+  },
+  {
+    "bbox": [
+      200,
+      301,
+      1213,
+      349
+    ],
+    "category": "Formula",
+    "text": "$$ A = \\{(S, 1); (S, 2); (S, 3); (S, 4); (S, 5); (S, 6); (N, 5)\\}, n(A) = 7. $$"
+  },
+  {
+    "bbox": [
+      200,
+      367,
+      592,
+      458
+    ],
+    "category": "Formula",
+    "text": "$$ \\text{Vậy } P(A) = \\frac{7}{12} \\approx 0,583. $$"
+  },
+  {
+    "bbox": [
+      136,
+      492,
+      1040,
+      540
+    ],
+    "category": "List-item",
+    "text": "9.5. $\\Omega = \\{(a; b), 1 \\le a \\le 12, 1 \\le b \\le 6\\}$, $n(\\Omega) = 12 \\cdot 6 = 72$."
+  },
+  {
+    "bbox": [
+      200,
+      575,
+      770,
+      666
+    ],
+    "category": "Formula",
+    "text": "$$ \\text{a) } A = \\{(5; 5)\\}, n(A) = 1, P(A) = \\frac{1}{72}. $$"
+  },
+  {
+    "bbox": [
+      200,
+      688,
+      1191,
+      781
+    ],
+    "category": "Formula",
+    "text": "$$ \\text{b) } B = \\{(1, 5); (2, 4); (3, 3); (4, 2); (5, 1)\\}, n(B) = 5, P(B) = \\frac{5}{72}. $$"
+  },
+  {
+    "bbox": [
+      136,
+      814,
+      1261,
+      862
+    ],
+    "category": "List-item",
+    "text": "9.6. $\\Omega = \\{(a, b, c), 1 \\le a \\le 5; 1 \\le b \\le 6; 1 \\le c \\le 7\\}$, $n(\\Omega) = 5 \\cdot 6 \\cdot 7 = 210$."
+  },
+  {
+    "bbox": [
+      200,
+      892,
+      1451,
+      981
+    ],
+    "category": "Formula",
+    "text": "$$ A = \\{(2, 6, 7); (3, 6, 6); (3, 5, 7); (4, 6, 5); (4, 5, 6); (4, 4, 7); (5, 3, 7); (5, 4, 6); (5, 5, 5); (5, 6, 4)\\}, n(A) = 10. $$"
+  },
+  {
+    "bbox": [
+      200,
+      1001,
+      598,
+      1092
+    ],
+    "category": "Formula",
+    "text": "$$ \\text{Từ đó } P(A) = \\frac{10}{210} = \\frac{1}{21}. $$"
+  },
+  {
+    "bbox": [
+      177,
+      1162,
+      1305,
+      1319
+    ],
+    "category": "Section-header",
+    "text": "BÀI 27. THỰC HÀNH TÍNH XÁC SUẤT THEO ĐỊNH NGHĨA CỔ ĐIỂN"
+  },
+  {
+    "bbox": [
+      136,
+      1379,
+      748,
+      1427
+    ],
+    "category": "List-item",
+    "text": "9.7. Ta có $2x + y = 50 \\Rightarrow y = 50 - 2x$."
+  },
+  {
+    "bbox": [
+      200,
+      1446,
+      1453,
+      1538
+    ],
+    "category": "Text",
+    "text": "Sau một tiếng, trong quán có $50 - (y - 6) + 2x - 5 = 51 + 2x - y$ người, trong đó có $2x - 5 + y$ là nữ. vậy ta có"
+  },
+  {
+    "bbox": [
+      396,
+      1558,
+      1258,
+      1655
+    ],
+    "category": "Formula",
+    "text": "$$ \\frac{2x - 5 + y}{51 + 2x - y} = \\frac{9}{13} \\Leftrightarrow 8x + 22y = 524 \\Leftrightarrow 4x + 11y = 262. $$"
+  },
+  {
+    "bbox": [
+      200,
+      1675,
+      1215,
+      1723
+    ],
+    "category": "Formula",
+    "text": "$$ \\text{Suy ra } 4x + 11(50 - 2x) = 262 \\Leftrightarrow 18x = 288 \\Leftrightarrow x = 16 \\Rightarrow y = 18. $$"
+  },
+  {
+    "bbox": [
+      136,
+      1762,
+      934,
+      1816
+    ],
+    "category": "List-item",
+    "text": "9.8. $n(\\Omega) = C_{40}^2 = 780$. Gọi A là biến cố đang xét."
+  },
+  {
+    "bbox": [
+      200,
+      1846,
+      1380,
+      1894
+    ],
+    "category": "Text",
+    "text": "Lớp có $40 - 16 = 24$ nữ, trong đó có $24 - 2 = 22$ em không thuận tay trái."
+  },
+  {
+    "bbox": [
+      200,
+      1908,
+      1215,
+      1956
+    ],
+    "category": "Text",
+    "text": "Trong lớp có 3 em nam thuận tay trái. Do đó $n(A) = 22 \\cdot 3 = 66$."
+  },
+  {
+    "bbox": [
+      200,
+      1982,
+      602,
+      2075
+    ],
+    "category": "Formula",
+    "text": "$$ \\text{Vậy } P(A) = \\frac{66}{780} = \\frac{11}{130}. $$"
+  },
+  {
+    "bbox": [
+      1397,
+      2156,
+      1451,
+      2190
+    ],
+    "category": "Page-footer",
+    "text": "127"
+  }
+]

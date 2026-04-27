@@ -1,0 +1,282 @@
+[
+  {
+    "bbox": [
+      138,
+      176,
+      1486,
+      273
+    ],
+    "category": "List-item",
+    "text": "3. Các phép toán trên tập hợp bao gồm: phép hợp, phép giao và hiệu của hai tập hợp."
+  },
+  {
+    "bbox": [
+      186,
+      286,
+      1486,
+      381
+    ],
+    "category": "List-item",
+    "text": "* Giao của hai tập hợp $A$ và $B$, kí hiệu là $A \\cap B$, là một tập hợp chứa các phần tử thuộc cả tập hợp $A$ và tập hợp $B$."
+  },
+  {
+    "bbox": [
+      508,
+      396,
+      979,
+      444
+    ],
+    "category": "Formula",
+    "text": "$$ A \\cap B = \\{x \\mid x \\in A \\text{ và } x \\in B\\}. $$"
+  },
+  {
+    "bbox": [
+      186,
+      457,
+      1486,
+      552
+    ],
+    "category": "List-item",
+    "text": "* Hợp của hai tập hợp $A$ và $B$, kí hiệu là $A \\cup B$, là một tập hợp chứa các phần tử hoặc thuộc tập hợp $A$ hoặc thuộc tập hợp $B$."
+  },
+  {
+    "bbox": [
+      508,
+      567,
+      1026,
+      614
+    ],
+    "category": "Formula",
+    "text": "$$ A \\cup B = \\{x \\mid x \\in A \\text{ hoặc } x \\in B\\}. $$"
+  },
+  {
+    "bbox": [
+      186,
+      626,
+      1486,
+      722
+    ],
+    "category": "List-item",
+    "text": "* Tập hợp gồm các phần tử thuộc $A$ nhưng không thuộc $B$ gọi là hiệu của hai tập hợp $A$ và $B$. Kí hiệu là $A \\setminus B$."
+  },
+  {
+    "bbox": [
+      502,
+      739,
+      965,
+      786
+    ],
+    "category": "Formula",
+    "text": "$$ A \\setminus B = \\{x \\mid x \\in A \\text{ và } x \\notin B\\}. $$"
+  },
+  {
+    "bbox": [
+      186,
+      800,
+      1298,
+      851
+    ],
+    "category": "List-item",
+    "text": "* Khi $B \\subset A$ thì $A \\setminus B$ gọi là phần bù của $B$ trong $A$, kí hiệu là $C_A B$."
+  },
+  {
+    "bbox": [
+      138,
+      907,
+      315,
+      957
+    ],
+    "category": "Section-header",
+    "text": "## B - Ví dụ"
+  },
+  {
+    "bbox": [
+      138,
+      981,
+      1026,
+      1031
+    ],
+    "category": "Text",
+    "text": "Ví dụ 1. Xác định tính đúng sai của các m emh đề sau:"
+  },
+  {
+    "bbox": [
+      186,
+      1054,
+      346,
+      1100
+    ],
+    "category": "List-item",
+    "text": "a) $6 \\in \\mathbb{Z}$;"
+  },
+  {
+    "bbox": [
+      502,
+      1046,
+      685,
+      1100
+    ],
+    "category": "List-item",
+    "text": "b) $\\sqrt{2} \\in \\mathbb{Q}$;"
+  },
+  {
+    "bbox": [
+      867,
+      1054,
+      1092,
+      1100
+    ],
+    "category": "List-item",
+    "text": "c) $0,368 \\in \\mathbb{R}$;"
+  },
+  {
+    "bbox": [
+      1232,
+      1054,
+      1412,
+      1104
+    ],
+    "category": "List-item",
+    "text": "d) $\\{3\\} \\in \\mathbb{N}$."
+  },
+  {
+    "bbox": [
+      138,
+      1132,
+      217,
+      1172
+    ],
+    "category": "Text",
+    "text": "Giải"
+  },
+  {
+    "bbox": [
+      186,
+      1189,
+      630,
+      1238
+    ],
+    "category": "List-item",
+    "text": "a) $6 \\in \\mathbb{Z}$ là m emh đề đúng."
+  },
+  {
+    "bbox": [
+      186,
+      1255,
+      630,
+      1309
+    ],
+    "category": "List-item",
+    "text": "b) $\\sqrt{2} \\in \\mathbb{Q}$ là m emh đề sai."
+  },
+  {
+    "bbox": [
+      186,
+      1324,
+      704,
+      1375
+    ],
+    "category": "List-item",
+    "text": "c) $0,368 \\in \\mathbb{R}$ là m emh đề đúng."
+  },
+  {
+    "bbox": [
+      186,
+      1394,
+      1486,
+      1516
+    ],
+    "category": "List-item",
+    "text": "d) $\\{3\\} \\in \\mathbb{N}$ là m emh đề sai, vì kí hiệu $\\{3\\}$ là tập hợp chứa phần tử là 3, đây là tập con của $\\mathbb{N}$, chứa không phải là một phần tử của $\\mathbb{N}$ (cách viết đúng là $\\{3\\} \\subset \\mathbb{N}$)."
+  },
+  {
+    "bbox": [
+      138,
+      1548,
+      1486,
+      1651
+    ],
+    "category": "Text",
+    "text": "Ví dụ 2. Cho $G$ là tập hợp các số nguyên dương nhỏ hơn 10 là bội của 3 và $H$ là tập hợp các nghiệm của phương trình $x^2 - 7x + 10 = 0$."
+  },
+  {
+    "bbox": [
+      186,
+      1662,
+      1015,
+      1711
+    ],
+    "category": "List-item",
+    "text": "a) Hãy liệt kê các phần tử của hai tập hợp $G$ và $H$."
+  },
+  {
+    "bbox": [
+      186,
+      1724,
+      388,
+      1770
+    ],
+    "category": "List-item",
+    "text": "b) Tìm $n(H)$."
+  },
+  {
+    "bbox": [
+      186,
+      1781,
+      1019,
+      1831
+    ],
+    "category": "List-item",
+    "text": "c) Biểu diễn hai tập hợp $G$ và $H$ bằng biểu đồ Ven."
+  },
+  {
+    "bbox": [
+      138,
+      1850,
+      217,
+      1890
+    ],
+    "category": "Text",
+    "text": "Giải"
+  },
+  {
+    "bbox": [
+      186,
+      1907,
+      1486,
+      2002
+    ],
+    "category": "List-item",
+    "text": "a) Vì $G$ là tập hợp các số nguyên dương là bội của 3 và nhỏ hơn 10 nên $G = \\{3; 6; 9\\}$."
+  },
+  {
+    "bbox": [
+      186,
+      2013,
+      1451,
+      2067
+    ],
+    "category": "Text",
+    "text": "Phương trình $x^2 - 7x + 10 = 0$ có hai nghiệm là $x = 2$ và $x = 5$. Vì vậy $H = \\{2; 5\\}$."
+  },
+  {
+    "bbox": [
+      186,
+      2078,
+      1134,
+      2128
+    ],
+    "category": "List-item",
+    "text": "b) Từ câu a ta thấy tập hợp $H$ có 2 phần tử. Vì vậy $n(H) = 2$."
+  },
+  {
+    "bbox": [
+      1459,
+      2197,
+      1486,
+      2230
+    ],
+    "category": "Page-footer",
+    "text": "9"
+  }
+]

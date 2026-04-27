@@ -1,0 +1,192 @@
+[
+  {
+    "bbox": [
+      164,
+      179,
+      1116,
+      229
+    ],
+    "category": "Text",
+    "text": "**Ví dụ 3.** Tìm parabol $y = ax^2 + bx + 3$, biết rằng parabol đó"
+  },
+  {
+    "bbox": [
+      212,
+      250,
+      841,
+      298
+    ],
+    "category": "List-item",
+    "text": "a) đi qua hai điểm $A(2; 15)$ và $B(-1; 0)$;"
+  },
+  {
+    "bbox": [
+      212,
+      311,
+      1031,
+      360
+    ],
+    "category": "List-item",
+    "text": "b) đi qua điểm $P(-3; 9)$ và có trục đối xứng $x = -1$;"
+  },
+  {
+    "bbox": [
+      212,
+      384,
+      528,
+      430
+    ],
+    "category": "List-item",
+    "text": "c) có định $l(-2; 19)$."
+  },
+  {
+    "bbox": [
+      164,
+      455,
+      239,
+      492
+    ],
+    "category": "Text",
+    "text": "**Giải**"
+  },
+  {
+    "bbox": [
+      212,
+      512,
+      1353,
+      561
+    ],
+    "category": "Text",
+    "text": "a) Theo giả thiết, hai điểm $A(2; 15)$ và $B(-1; 0)$ thuộc parabol nên ta có"
+  },
+  {
+    "bbox": [
+      218,
+      582,
+      655,
+      691
+    ],
+    "category": "Formula",
+    "text": "$$ \\begin{cases} 4a + 2b + 3 = 15 \\\\ a - b + 3 = 0 \\end{cases} \\Leftrightarrow \\begin{cases} a = 1 \\\\ b = 4. \\end{cases} $$"
+  },
+  {
+    "bbox": [
+      212,
+      717,
+      836,
+      766
+    ],
+    "category": "Text",
+    "text": "Vậy parabol cần tìm là $y = x^2 + 4x + 3$."
+  },
+  {
+    "bbox": [
+      212,
+      797,
+      1294,
+      886
+    ],
+    "category": "Text",
+    "text": "b) Parabol nhận $x = -1$ làm trục đối xứng nên $-\\frac{b}{2a} = -1 \\Leftrightarrow b = 2a$."
+  },
+  {
+    "bbox": [
+      212,
+      907,
+      1226,
+      955
+    ],
+    "category": "Text",
+    "text": "Điểm $P(-3; 9)$ thuộc parabol nên $9a - 3b + 3 = 9 \\Leftrightarrow 3a - b = 2$."
+  },
+  {
+    "bbox": [
+      212,
+      977,
+      754,
+      1086
+    ],
+    "category": "Formula",
+    "text": "$$ \\text{Do đó ta có } \\begin{cases} b = 2a \\\\ 3a - b = 2 \\end{cases} \\Leftrightarrow \\begin{cases} a = 2 \\\\ b = 4. \\end{cases} $$"
+  },
+  {
+    "bbox": [
+      212,
+      1114,
+      853,
+      1163
+    ],
+    "category": "Text",
+    "text": "Vậy parabol cần tìm là $y = 2x^2 + 4x + 3$."
+  },
+  {
+    "bbox": [
+      212,
+      1187,
+      855,
+      1233
+    ],
+    "category": "Text",
+    "text": "c) Parabol có định là $l(-2; 19)$ nên ta có"
+  },
+  {
+    "bbox": [
+      218,
+      1254,
+      953,
+      1401
+    ],
+    "category": "Formula",
+    "text": "$$ \\begin{cases} -\\frac{b}{2a} = -2 \\\\ 4a - 2b + 3 = 19 \\end{cases} \\Leftrightarrow \\begin{cases} b = 4a \\\\ 2a - b = 8 \\end{cases} \\Leftrightarrow \\begin{cases} a = -4 \\\\ b = -16. \\end{cases} $$"
+  },
+  {
+    "bbox": [
+      212,
+      1428,
+      887,
+      1477
+    ],
+    "category": "Text",
+    "text": "Vậy parabol cần tìm là $y = -4x^2 - 16x + 3$."
+  },
+  {
+    "bbox": [
+      164,
+      1514,
+      1485,
+      1755
+    ],
+    "category": "Text",
+    "text": "**Ví dụ 4.** Một cây cầu treo có trọng lượng phân bố đều dọc theo chiều dài của nó. Cây cầu có trụ tháp đối cao 75 m so với mặt của cây cầu và cách nhau 400 m. Các dây cáp có hình dạng đường parabol và được treo trên các định tháp. Các dây cáp chạm mặt cầu ở tâm của cây cầu. Tìm chiều cao của dây cáp tại điểm cách tâm của cây cầu 100 m (giả sử mặt của cây cầu là bằng phẳng)."
+  },
+  {
+    "bbox": [
+      164,
+      1780,
+      239,
+      1817
+    ],
+    "category": "Text",
+    "text": "**Giải**"
+  },
+  {
+    "bbox": [
+      212,
+      1837,
+      1487,
+      2036
+    ],
+    "category": "Text",
+    "text": "Chọn hệ trục toạ độ Oxy như Hình 6.13: Trục Ox dọc theo mặt của cây cầu, trục Oy vuông góc với trục Ox tại tâm của cây cầu. Khi đó các dây cáp có hình dạng đường parabol có bề lõm hướng lên trên và định của parabol là gốc $O(0; 0)$. Vì thế ta giả sử công thức của parabol là $y = ax^2$, $a > 0$."
+  },
+  {
+    "bbox": [
+      164,
+      2159,
+      206,
+      2192
+    ],
+    "category": "Page-footer",
+    "text": "12"
+  }
+]

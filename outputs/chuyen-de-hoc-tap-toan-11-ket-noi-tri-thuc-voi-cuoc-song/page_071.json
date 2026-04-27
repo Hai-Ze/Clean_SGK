@@ -1,0 +1,101 @@
+[
+  {
+    "bbox": [
+      150,
+      157,
+      217,
+      191
+    ],
+    "category": "Section-header",
+    "text": "Giải"
+  },
+  {
+    "bbox": [
+      150,
+      212,
+      1496,
+      298
+    ],
+    "category": "Text",
+    "text": "Khổ giấy A3 có chiều dài là 420 mm và chiều rộng là 297 mm. Do đó chiều dài của khung bản vẽ là $420 - 20 - 10 = 390$ mm và chiều rộng là $297 - 10 - 10 = 277$ mm."
+  },
+  {
+    "bbox": [
+      106,
+      346,
+      1496,
+      433
+    ],
+    "category": "List-item",
+    "text": "L induy tập 1. Hình 3.34b thể hiện một bản vẽ kĩ thuật có kích thước khung bản vẽ là 564mm x 400 mm. Hỏi bản vẽ đó được vẽ trên khối giấy nào?"
+  },
+  {
+    "bbox": [
+      106,
+      480,
+      1496,
+      568
+    ],
+    "category": "List-item",
+    "text": "H02. Quan sát bản vẽ kĩ thuật trong Hình 3.32 và cho biết trên bản vẽ đó có những loại nét vẽ nào? Chiều rộng (hay độ dày) của các nét vẽ đó có giống nhau không?"
+  },
+  {
+    "bbox": [
+      150,
+      586,
+      1363,
+      627
+    ],
+    "category": "Text",
+    "text": "Các loại nét vẽ thường dùng được cho trong bảng sau và minh hoạ bởi Hình 3.35."
+  },
+  {
+    "bbox": [
+      150,
+      643,
+      1496,
+      1242
+    ],
+    "category": "Table",
+    "text": "<table><thead><tr><td>Tên gọi</td><td>Hình dạng</td><td>Ứng dụng</td></tr></thead><tbody><tr><td>Nét liền đâm</td><td></td><td>Đường bao thấy, cạnh thấy (G), (H)</td></tr><tr><td>Nét liền mảnh</td><td></td><td>Đường kích thước (A), đường đóng (B), đường gạch gạch trên mặt cắt (C)</td></tr><tr><td>Nét đứt mảnh</td><td></td><td>Đường bao khuất, cạnh khuất (F)</td></tr><tr><td>Nét l reln s ong</td><td></td><td>Đường giới hạn hình cắt (D)</td></tr><tr><td>Nét gạch dài chấm mảnh</td><td></td><td>Đường tâm, đường trục đối xứng (E), (I)</td></tr></tbody></table>"
+  },
+  {
+    "bbox": [
+      150,
+      1273,
+      1496,
+      1358
+    ],
+    "category": "Text",
+    "text": "Trong bảng trên, d là chiều rộng của nét vẽ và thường được chọn trong dấy kích thước: 0,13; 0,18; 0,25; 0,35; 0,5; 0,7; 1,4; 2 (mm)."
+  },
+  {
+    "bbox": [
+      465,
+      1394,
+      1232,
+      2068
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      777,
+      2135,
+      899,
+      2164
+    ],
+    "category": "Caption",
+    "text": "Hình 3.35"
+  },
+  {
+    "bbox": [
+      93,
+      2205,
+      134,
+      2239
+    ],
+    "category": "Page-footer",
+    "text": "70"
+  }
+]

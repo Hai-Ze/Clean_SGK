@@ -1,0 +1,102 @@
+[
+  {
+    "bbox": [
+      166,
+      139,
+      1266,
+      313
+    ],
+    "category": "Text",
+    "text": "được đồ thị hàm số $y = \\cos\\left(x + \\frac{\\pi}{2}\\right)$. Trong hình vẽ dưới đây đồ thị hàm số $y = \\cos\\left(x + \\frac{\\pi}{2}\\right)$ là đường nét liền."
+  },
+  {
+    "bbox": [
+      166,
+      320,
+      1242,
+      571
+    ],
+    "category": "Picture",
+    "text": ""
+  },
+  {
+    "bbox": [
+      166,
+      579,
+      1266,
+      705
+    ],
+    "category": "Text",
+    "text": "Chú ý rằng $\\cos\\left(x + \\frac{\\pi}{2}\\right) = -\\sin x$ nên đồ thị hàm số $y = \\cos\\left(x + \\frac{\\pi}{2}\\right)$ cũng có thể có được bằng cách lấy đối xứng đồ thị hàm số $y = \\sin x$ qua trục Ox."
+  },
+  {
+    "bbox": [
+      130,
+      723,
+      197,
+      754
+    ],
+    "category": "Text",
+    "text": "1.22."
+  },
+  {
+    "bbox": [
+      166,
+      758,
+      1245,
+      1008
+    ],
+    "category": "Picture",
+    "text": ""
+  },
+  {
+    "bbox": [
+      166,
+      1017,
+      1266,
+      1235
+    ],
+    "category": "Text",
+    "text": "a) Trên đoạn $\\left[-\\frac{3\\pi}{2}; \\frac{5\\pi}{2}\\right]$ đồ thị hàm số $y = \\sin x$ cắt trục Ox tại bốn điểm $x = -\\pi, x = 0, x = \\pi$ và $x = 2\\pi$. Suy ra phương trình $\\sin x = 0$ có bốn nghiệm trên đoạn $\\left[-\\frac{3\\pi}{2}; \\frac{5\\pi}{2}\\right]$ là $x = -\\pi, x = 0, x = \\pi$ và $x = 2\\pi$."
+  },
+  {
+    "bbox": [
+      166,
+      1243,
+      1266,
+      1411
+    ],
+    "category": "Text",
+    "text": "b) $\\sin x > 0$ $x$ $y = \\sin x$ 0 $\\sin x > 0$ $\\left[-\\frac{3\\pi}{2}; \\frac{5\\pi}{2}\\right]$"
+  },
+  {
+    "bbox": [
+      481,
+      1424,
+      952,
+      1505
+    ],
+    "category": "Formula",
+    "text": "$$ S = \\left(-\\frac{3\\pi}{2}; -\\pi\\right) \\cup (0; \\pi) \\cup \\left(2\\pi; \\frac{5\\pi}{2}\\right). $$"
+  },
+  {
+    "bbox": [
+      130,
+      1532,
+      1266,
+      1722
+    ],
+    "category": "Text",
+    "text": "1.23. a) Hàm số $y = 25 \\sin 4\\pi t$ tuần hoàn với chu kì $T = \\frac{2\\pi}{4\\pi} = \\frac{1}{2}$. Suy ra chu kì dao động của con lắc lò xo (tức là khoảng thời gian để con lắc thực hiện được một dao động toàn phần) là $T = \\frac{1}{2}$ giây."
+  },
+  {
+    "bbox": [
+      130,
+      1823,
+      178,
+      1850
+    ],
+    "category": "Page-footer",
+    "text": "100"
+  }
+]

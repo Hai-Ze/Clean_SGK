@@ -1,0 +1,192 @@
+[
+  {
+    "bbox": [
+      150,
+      153,
+      1499,
+      242
+    ],
+    "category": "List-item",
+    "text": "a) Chứng minh rằng các điểm biểu diễn tương ứng với các thí sinh có tổng số điểm ba môn thi bằng 27 (nếu có) cùng thuộc mặt phẳng có phương trình $x + y + z - 27 = 0$."
+  },
+  {
+    "bbox": [
+      150,
+      255,
+      1499,
+      386
+    ],
+    "category": "List-item",
+    "text": "b) Chứng minh rằng tồn tại một số mặt phẳng đối một song song với nhau sao cho hai điểm biểu diễn ứng với hai thí sinh có tổng số điểm thi bằng nhau thì cùng thuộc một mặt phẳng trong số các mặt phẳng đó."
+  },
+  {
+    "bbox": [
+      186,
+      405,
+      1465,
+      727
+    ],
+    "category": "Picture",
+    "text": ""
+  },
+  {
+    "bbox": [
+      688,
+      754,
+      824,
+      786
+    ],
+    "category": "Caption",
+    "text": "Hình 5.12"
+  },
+  {
+    "bbox": [
+      150,
+      845,
+      1099,
+      902
+    ],
+    "category": "Section-header",
+    "text": "## 6. KHOẢNG CÁCH TỪ MỘT ĐIỂM ĐẾN MỘT MẠT PHẢNG"
+  },
+  {
+    "bbox": [
+      150,
+      926,
+      1089,
+      1015
+    ],
+    "category": "Text",
+    "text": "### HĐ10. thiết lập công thức tính khoảng cách từ một điểm đến một mặt phẳng"
+  },
+  {
+    "bbox": [
+      150,
+      1041,
+      1089,
+      1196
+    ],
+    "category": "Text",
+    "text": "Trong không gian $Oxyz$, cho điểm $M(x_0; y_0; z_0)$ và mặt phẳng $(P): Ax + By + Cz + D = 0$ có vecto pháp tuyến $\\vec{n} = (A; B; C)$. Gọi $N$ là hình chiếu vuông góc của $M$ trên $(P)$ (H.5.13)."
+  },
+  {
+    "bbox": [
+      1140,
+      947,
+      1491,
+      1177
+    ],
+    "category": "Picture",
+    "text": ""
+  },
+  {
+    "bbox": [
+      1260,
+      1201,
+      1395,
+      1233
+    ],
+    "category": "Caption",
+    "text": "Hình 5.13"
+  },
+  {
+    "bbox": [
+      150,
+      1208,
+      1089,
+      1297
+    ],
+    "category": "List-item",
+    "text": "a) $M$ $(x_0, y_0, z_0)$ $MN$ $\\vec{n} = (A, B, C)$ $N$ $MN$ $\\vec{MN}$ $\\vec{n}$ $|\\vec{MN}|$"
+  },
+  {
+    "bbox": [
+      150,
+      1302,
+      1499,
+      1389
+    ],
+    "category": "List-item",
+    "text": "b) $N$ $MN$ $k$ $M$ $MN$"
+  },
+  {
+    "bbox": [
+      150,
+      1399,
+      1499,
+      1492
+    ],
+    "category": "List-item",
+    "text": "c) $|\\vec{MN}| = |k| |\\vec{n}|$ $N$ $MN$ $M$ $MN$ $|k|$ $N$ $MN$ $d(M, (P))$ $M$ $MN$ $d(M, (P))$ $|k|$"
+  },
+  {
+    "bbox": [
+      256,
+      1569,
+      1361,
+      1669
+    ],
+    "category": "Text",
+    "text": "Trong không gian $Oxyz$ $M(x_0; y_0; z_0)$ $MN$ $(P): Ax + By + Cz + D = 0$"
+  },
+  {
+    "bbox": [
+      582,
+      1673,
+      1065,
+      1773
+    ],
+    "category": "Formula",
+    "text": "$$ d(M, (P)) = \\frac{|Ax_0 + By_0 + Cz_0 + D|}{\\sqrt{A^2 + B^2 + C^2}} $$"
+  },
+  {
+    "bbox": [
+      150,
+      1852,
+      1499,
+      1939
+    ],
+    "category": "Text",
+    "text": "### Ví dụ 12. Trong không gian $Oxyz$tính khoảng cách từ điểm $M(1; 2; -1)$ đến mặt phẳng $(P): x + 2y - 2z + 5 = 0$"
+  },
+  {
+    "bbox": [
+      150,
+      1958,
+      217,
+      1993
+    ],
+    "category": "Text",
+    "text": ""
+  },
+  {
+    "bbox": [
+      150,
+      2014,
+      1252,
+      2059
+    ],
+    "category": "Text",
+    "text": "$M(1; 2; -1)$ $MN$ $(P): x + 2y - 2z + 5 = 0$"
+  },
+  {
+    "bbox": [
+      561,
+      2076,
+      1081,
+      2179
+    ],
+    "category": "Formula",
+    "text": "$$ d(M, (P)) = \\frac{|1 + 2 \\cdot 2 - 2 \\cdot (-1) + 5|}{\\sqrt{1^2 + 2^2 + (-2)^2}} = 4. $$"
+  },
+  {
+    "bbox": [
+      94,
+      2208,
+      134,
+      2240
+    ],
+    "category": "Page-footer",
+    "text": "38"
+  }
+]

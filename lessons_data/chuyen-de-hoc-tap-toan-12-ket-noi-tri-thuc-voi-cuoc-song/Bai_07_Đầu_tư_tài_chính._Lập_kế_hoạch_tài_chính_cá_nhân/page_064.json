@@ -1,0 +1,242 @@
+[
+  {
+    "bbox": [
+      106,
+      153,
+      1500,
+      242
+    ],
+    "category": "Text",
+    "text": "Ví dụ 2. Sẽ mất bao lâu để một khoản đâu tư tăng cấp đối giá trị nếu nó được tính theo thể thức lãi kép theo định kì và tính lãi hằng năm, với lãi suất 10% mỗi năm?"
+  },
+  {
+    "bbox": [
+      151,
+      261,
+      218,
+      295
+    ],
+    "category": "Text",
+    "text": "Giải"
+  },
+  {
+    "bbox": [
+      151,
+      316,
+      1099,
+      359
+    ],
+    "category": "Text",
+    "text": "Gọi $P$ là số tiền vốn ban đầu. Ta có: $A = 2P$; $n = 1$; $r = 10\\% = 0,1$."
+  },
+  {
+    "bbox": [
+      151,
+      375,
+      1497,
+      463
+    ],
+    "category": "Text",
+    "text": "Khi đâu tư theo thể thức lãi kép theo định kì và tính lãi hằng năm với lãi suất 10% mỗi năm, thì thời gian đâu tư cần thiết là:"
+  },
+  {
+    "bbox": [
+      640,
+      481,
+      1046,
+      569
+    ],
+    "category": "Formula",
+    "text": "$$ N = \\log_{1+\\frac{r}{n}} \\frac{A}{P} = \\log_{1,1} 2 \\approx 7,27. $$"
+  },
+  {
+    "bbox": [
+      151,
+      577,
+      1497,
+      664
+    ],
+    "category": "Text",
+    "text": "Vì $N$ phải là số tự nhiên nên ta chọn $N = 8$. vậy sau 8 năm thì khoản đâu tư đó sẽ tăng cấp đối giá trị."
+  },
+  {
+    "bbox": [
+      106,
+      711,
+      1500,
+      798
+    ],
+    "category": "Text",
+    "text": "Lpolation 2. Thực hiện yêu cầu như trong Ví dụ 2, nếu đâu tư theo thể thức lãi kép theo định kì và tính lãi hằng tháng, với lãi suất 10% mỗi năm."
+  },
+  {
+    "bbox": [
+      106,
+      856,
+      1500,
+      943
+    ],
+    "category": "Text",
+    "text": "Ví dụ 3. Bác An gửi tiết kiệm 100 triệu đồng theo thể thức lãi kép kì hạn 6 tháng với lãi suất không đổi 8% một năm. Hỏi:"
+  },
+  {
+    "bbox": [
+      151,
+      958,
+      1157,
+      1002
+    ],
+    "category": "Text",
+    "text": "a) Lãi suất đơn hằng năm của khoản gửi tiết kiệm này là bao nhiêu?"
+  },
+  {
+    "bbox": [
+      151,
+      1018,
+      1336,
+      1063
+    ],
+    "category": "Text",
+    "text": "b) Sau bao lâu gửi tiết kiệm, bác An nhận được số tiền ít nhất là 150 triệu đồng?"
+  },
+  {
+    "bbox": [
+      151,
+      1082,
+      218,
+      1116
+    ],
+    "category": "Text",
+    "text": "Giải"
+  },
+  {
+    "bbox": [
+      151,
+      1137,
+      972,
+      1181
+    ],
+    "category": "Text",
+    "text": "a) Số tiền bác An nhận được sau 1 năm gửi tiết kiệm là:"
+  },
+  {
+    "bbox": [
+      425,
+      1187,
+      1225,
+      1283
+    ],
+    "category": "Formula",
+    "text": "$$ A = P \\left(1 + \\frac{r}{2}\\right)^2 = 100 \\cdot \\left(1 + \\frac{0,08}{2}\\right)^2 = 108,16 \\text{ (triệu đồng).} $$"
+  },
+  {
+    "bbox": [
+      194,
+      1291,
+      1027,
+      1335
+    ],
+    "category": "Formula",
+    "text": "$$ \\text{Số tiền lãi là } I = A - P = 108,16 - 100 = 8,16 \\text{ (triệu đồng).} $$"
+  },
+  {
+    "bbox": [
+      194,
+      1351,
+      1043,
+      1395
+    ],
+    "category": "Text",
+    "text": "Vậy lãi suất đơn hằng năm của khoản gửi tiết kiệm này là"
+  },
+  {
+    "bbox": [
+      674,
+      1413,
+      1015,
+      1493
+    ],
+    "category": "Formula",
+    "text": "$$ \\frac{8,16}{100} = 0,0816 = 8,16\\%. $$"
+  },
+  {
+    "bbox": [
+      151,
+      1505,
+      880,
+      1549
+    ],
+    "category": "Text",
+    "text": "b) Gọi $N$ là số kì hạn gửi tiết kiệm cần thiết, ta có:"
+  },
+  {
+    "bbox": [
+      364,
+      1565,
+      1325,
+      1659
+    ],
+    "category": "Formula",
+    "text": "$$ A = 100 \\left(1 + \\frac{0,08}{2}\\right)^N = 100 \\cdot (1,04)^N \\geq 150 \\Leftrightarrow N \\geq \\log_{1,04} \\frac{150}{100} \\approx 10,34. $$"
+  },
+  {
+    "bbox": [
+      151,
+      1677,
+      757,
+      1720
+    ],
+    "category": "Text",
+    "text": "Vì $N$ phải số tự nhiên nên ta có $N = 11$."
+  },
+  {
+    "bbox": [
+      151,
+      1736,
+      1500,
+      1824
+    ],
+    "category": "Text",
+    "text": "Vậy sau 11 kì gửi tiết kiệm, tức là sau 5 năm 6 tháng, bác An sẽ nhận được số tiền ít nhất là 150 triệu đồng."
+  },
+  {
+    "bbox": [
+      106,
+      1873,
+      1500,
+      1959
+    ],
+    "category": "Text",
+    "text": "Lpolation 3. Vào ngày 1 tháng 1 năm 2020, bác An gửi 200 triệu đồng vào một Tài khoản Hưu trí cá nhân được trả lãi kép kì hạn 12 tháng với lãi suất 5% mỗi năm."
+  },
+  {
+    "bbox": [
+      151,
+      1975,
+      1283,
+      2019
+    ],
+    "category": "Text",
+    "text": "a) Tài khoản này sẽ có giá trị bằng bao nhiêu vào ngày 1 tháng 1 năm 2030?"
+  },
+  {
+    "bbox": [
+      151,
+      2035,
+      1027,
+      2079
+    ],
+    "category": "Text",
+    "text": "b) Lãi suất đơn hằng năm của khoản gửi này là bao nhiêu?"
+  },
+  {
+    "bbox": [
+      93,
+      2208,
+      133,
+      2240
+    ],
+    "category": "Page-footer",
+    "text": "62"
+  }
+]

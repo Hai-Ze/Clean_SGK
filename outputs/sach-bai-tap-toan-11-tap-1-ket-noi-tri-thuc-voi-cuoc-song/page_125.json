@@ -1,0 +1,182 @@
+[
+  {
+    "bbox": [
+      165,
+      132,
+      1267,
+      304
+    ],
+    "category": "Text",
+    "text": "Vào thời điểm gửi khoản tiền thứ 180, cô ấy sẽ tích luỹ được $u_{180} = a \\frac{(1+r)^{180} - 1}{r} = 145,41$ (triệu đồng). Khi đó, tuổi của con女 cô Hoa là $3 + 180 : 12 = 18$ tuổi."
+  },
+  {
+    "bbox": [
+      127,
+      325,
+      1267,
+      409
+    ],
+    "category": "Text",
+    "text": "2.29. Gọi $u_n$ là diện tích hai tam giác được tô màu ở lần thực hiện thứ $n$. Gọi $a$ là độ dài cạnh của hình vuông ban đầu."
+  },
+  {
+    "bbox": [
+      165,
+      417,
+      1267,
+      589
+    ],
+    "category": "Text",
+    "text": "Ở lần 1 thì độ dài cạnh tam giác vuông cân là $\\frac{a}{2}$ nên $u_1 = 2 \\cdot \\frac{1}{2} \\cdot \\frac{a}{2} \\cdot \\frac{a}{2} = \\frac{a^2}{2^2}$ và độ dài cạnh hình vuông sau đó là $\\frac{a\\sqrt{2}}{2}$."
+  },
+  {
+    "bbox": [
+      165,
+      602,
+      1091,
+      690
+    ],
+    "category": "Text",
+    "text": "Ở lần 2 thì độ dài cạnh tam giác vuông cân là $\\frac{a}{2} \\cdot \\frac{\\sqrt{2}}{2}$ nên $u_2 = \\frac{a^2}{2^3}$."
+  },
+  {
+    "bbox": [
+      165,
+      701,
+      1164,
+      789
+    ],
+    "category": "Text",
+    "text": "Ở lần 3 thì độ dài cạnh tam giác vuông cân là $\\frac{a}{2} \\cdot \\frac{\\sqrt{2}}{2} \\cdot \\frac{\\sqrt{2}}{2}$ nên $u_3 = \\frac{a^2}{2^4}$."
+  },
+  {
+    "bbox": [
+      165,
+      804,
+      1120,
+      885
+    ],
+    "category": "Text",
+    "text": "Như vậy, dãy số $(u_n)$ là cấp số nhân với $u_1 = \\frac{a^2}{4}$ và công bội $q = \\frac{1}{2}$."
+  },
+  {
+    "bbox": [
+      165,
+      901,
+      1142,
+      987
+    ],
+    "category": "Text",
+    "text": "Vậy tổng diện tích sau năm lần thực hiện là $S_5 = u_1 \\frac{1-q^5}{1-q} = 124$ ($cm^2$)."
+  },
+  {
+    "bbox": [
+      127,
+      1005,
+      1264,
+      1083
+    ],
+    "category": "Text",
+    "text": "Chú ý. Diện tích cần tính bằng diện tích hình vuông ngoài cùng trừ đi diện tích hình vuông trong cùng rồi chia 2."
+  },
+  {
+    "bbox": [
+      127,
+      1093,
+      1264,
+      1165
+    ],
+    "category": "Text",
+    "text": "2.30. a) Theo định nghĩa, chèn hai trung bình nhân vào giữa 3 và 24 ta được cấp số nhân có"
+  },
+  {
+    "bbox": [
+      536,
+      1174,
+      893,
+      1213
+    ],
+    "category": "Formula",
+    "text": "$$\nu_1 = 3 \\text{ và } u_{2+2} = u_4 = 24.\n$$"
+  },
+  {
+    "bbox": [
+      165,
+      1229,
+      905,
+      1274
+    ],
+    "category": "Text",
+    "text": "Do tính chất của cấp số nhân nên $u_4 = u_1q^3 \\Rightarrow q = 2$."
+  },
+  {
+    "bbox": [
+      165,
+      1282,
+      1264,
+      1358
+    ],
+    "category": "Text",
+    "text": "Vậy chèn hai trung bình nhân vào giữa 3 và 24 ta được cấp số nhân là: 3, 6, 12, 24."
+  },
+  {
+    "bbox": [
+      165,
+      1370,
+      1264,
+      1448
+    ],
+    "category": "Text",
+    "text": "b) Theo định nghĩa, chèn ba trung bình nhân vào giữa 2,25 và 576 ta được cấp số nhân có"
+  },
+  {
+    "bbox": [
+      505,
+      1461,
+      924,
+      1501
+    ],
+    "category": "Formula",
+    "text": "$$\nu_1 = 2,25 \\text{ và } u_{2+3} = u_5 = 576.\n$$"
+  },
+  {
+    "bbox": [
+      165,
+      1519,
+      924,
+      1564
+    ],
+    "category": "Text",
+    "text": "Do tính chất của cấp số nhân nên $u_5 = u_1q^4 \\Rightarrow q = \\pm 4$."
+  },
+  {
+    "bbox": [
+      165,
+      1574,
+      1257,
+      1664
+    ],
+    "category": "Text",
+    "text": "Với $q = 4$, chèn ba trung bình nhân vào giữa 2,25 và 576 ta được cấp số nhân: 2,25; 9; 36; 144; 576."
+  },
+  {
+    "bbox": [
+      165,
+      1676,
+      1264,
+      1757
+    ],
+    "category": "Text",
+    "text": "Với $q = -4$, chèn ba trung bình nhân vào giữa 2,25 và 576 ta được cấp số nhân: 2,25; -9; 36; -144; 576."
+  },
+  {
+    "bbox": [
+      127,
+      1822,
+      178,
+      1850
+    ],
+    "category": "Page-footer",
+    "text": "124"
+  }
+]

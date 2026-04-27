@@ -1,0 +1,71 @@
+[
+  {
+    "bbox": [
+      184,
+      184,
+      1467,
+      573
+    ],
+    "category": "Text",
+    "text": "gạch bằng nhau, ta có thể nhìn mỗi viên gạch là ảnh của viên gạch khác qua một phép dời hình (vì các viên gạch bằng nhau). Rõ ràng, người thợ sẽ có thể yên tâm tuần tự lát các viên gạch mà không sợ đến một lúc nào đó buộc phải cắt gạch nếu anh ta được cung cấp một “túi” các phép dời hình để sau khi đặt viên gạch thứ nhất, anh ta chỉ việc lần lượt đặt các viên tiếp theo là ảnh của viên đâu tiên qua các phép dời hình thuộc “túi” đó. Năm 1891, Fedorov đã chứng minh được rằng có tất cả 17 loại “túi” cho phép lát kín mặt phẳng mà không cần cắt gạch. Một điều khá thú vị là cả 17 cách lát mà toán học chứng minh được đều đã được con người thực hiện trước đó rải rác ở nhiều nơi trên thế giới (Theo A.B.Sossinsky, GEOMETRIES)."
+  },
+  {
+    "bbox": [
+      184,
+      586,
+      1467,
+      718
+    ],
+    "category": "Text",
+    "text": "Để có thể thực hiện thành công việc lát mặt phẳng, rõ ràng người thợ đã “hành động địa phương” nhưng “tư duy toàn cực” (Khấu hiệu “Think globally, act locally” được dùng trong nhiều lĩnh vực như môi trường, quy hoạch, giáo dục,...)."
+  },
+  {
+    "bbox": [
+      184,
+      731,
+      1467,
+      820
+    ],
+    "category": "Text",
+    "text": "Các phép dời hình trong mỗi việc lát còn mang đến cho người ngắm cảm hưng khám phá và tạo nên sự chuyển động cho hình ảnh tổng thể."
+  },
+  {
+    "bbox": [
+      184,
+      833,
+      1467,
+      922
+    ],
+    "category": "Text",
+    "text": "Nếu yêu cầu “túi” chỉ gồm phép tịnh tiến và phép quay thì có đúng 5 loại “túi” đảm bảo cho việc lát, ứng với 5 cách lát bên."
+  },
+  {
+    "bbox": [
+      387,
+      958,
+      1275,
+      1477
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      762,
+      1501,
+      886,
+      1531
+    ],
+    "category": "Caption",
+    "text": "Hình 1.40"
+  },
+  {
+    "bbox": [
+      1509,
+      2205,
+      1550,
+      2240
+    ],
+    "category": "Page-footer",
+    "text": "25"
+  }
+]

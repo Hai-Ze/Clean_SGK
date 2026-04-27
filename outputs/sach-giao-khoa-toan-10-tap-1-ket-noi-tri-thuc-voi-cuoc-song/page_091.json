@@ -1,0 +1,202 @@
+[
+  {
+    "bbox": [
+      182,
+      203,
+      1464,
+      288
+    ],
+    "category": "List-item",
+    "text": "5.24. Bảng sau cho biết dân số của các tỉnh/thành phố Đồng bằng Bắc Bộ năm 2018 (đơn vị triệu người)."
+  },
+  {
+    "bbox": [
+      327,
+      327,
+      857,
+      665
+    ],
+    "category": "Table",
+    "text": "<table><thead><tr><td>Tỉnh/thành phố</td><td>Dân số</td></tr></thead><tbody><tr><td>Hà Nội</td><td>7,52</td></tr><tr><td>V物Phúc</td><td>1,09</td></tr><tr><td>Bắc Ninh</td><td>1,25</td></tr><tr><td>Quảng Ninh</td><td>1,27</td></tr><tr><td>Hải Dương</td><td>1,81</td></tr><tr><td>Hải Phòng</td><td>2,01</td></tr></tbody></table>"
+  },
+  {
+    "bbox": [
+      927,
+      327,
+      1453,
+      618
+    ],
+    "category": "Table",
+    "text": "<table><thead><tr><td>Tỉnh/thành phố</td><td>Dân số</td></tr></thead><tbody><tr><td>Hưng Yên</td><td>1,19</td></tr><tr><td>Thái Bình</td><td>1,79</td></tr><tr><td>Hà Nam</td><td>0,81</td></tr><tr><td>Nam Định</td><td>1,85</td></tr><tr><td>Ninh Bình</td><td>0,97</td></tr></tbody></table>"
+  },
+  {
+    "bbox": [
+      1123,
+      693,
+      1462,
+      732
+    ],
+    "category": "Text",
+    "text": "(Theo Tổng cực Thống kê)"
+  },
+  {
+    "bbox": [
+      223,
+      747,
+      964,
+      789
+    ],
+    "category": "List-item",
+    "text": "a) Tìm số trung bình và trung vị của mẫu số liệu trên."
+  },
+  {
+    "bbox": [
+      223,
+      803,
+      1191,
+      846
+    ],
+    "category": "List-item",
+    "text": "b)解题 thích tại sao số trung bình và trung vị lại có sự sai khác nhiều."
+  },
+  {
+    "bbox": [
+      223,
+      860,
+      1462,
+      945
+    ],
+    "category": "List-item",
+    "text": "c) Nên sử dụng số trung bình hay trung vị để đại diện cho dân số của các tỉnh thuộc Đồng bằng Bắc Bộ?"
+  },
+  {
+    "bbox": [
+      182,
+      958,
+      1466,
+      1042
+    ],
+    "category": "List-item",
+    "text": "5.25. Hai mẫu số liệu sau đây cho biết số lượng trường Trung học phổ thông ở mỗi tỉnh/ thành phố thuộc Đồng bằng sông Hồng và Đồng bằng水流Cửu Long năm 2017:"
+  },
+  {
+    "bbox": [
+      223,
+      1055,
+      1235,
+      1098
+    ],
+    "category": "Text",
+    "text": "Đồng bằng水流Hồng: 187 34 35 46 54 57 37 39 23 57 27."
+  },
+  {
+    "bbox": [
+      223,
+      1112,
+      1403,
+      1155
+    ],
+    "category": "Text",
+    "text": "Đồng bằng水流Cửu Long: 33 34 33 29 24 39 42 24 23 19 24 15 26."
+  },
+  {
+    "bbox": [
+      1123,
+      1172,
+      1462,
+      1211
+    ],
+    "category": "Text",
+    "text": "(Theo Tổng cực Thống kê)"
+  },
+  {
+    "bbox": [
+      223,
+      1226,
+      1462,
+      1309
+    ],
+    "category": "List-item",
+    "text": "a) Tính số trung bình, trung vị, các tức phân vị, mốt, khoảng biến thiên, khoảng tức phân vị, độ lệch chuẩn cho mỗi mẫu số liệu trên."
+  },
+  {
+    "bbox": [
+      223,
+      1323,
+      1462,
+      1407
+    ],
+    "category": "List-item",
+    "text": "b) tại sao số trung bình của hai mẫu số liệu có sự sai khác nhiều trong khi trung vị thì không?"
+  },
+  {
+    "bbox": [
+      223,
+      1421,
+      1462,
+      1505
+    ],
+    "category": "List-item",
+    "text": "c) tại sao khoảng biến thiên và độ lệch chuẩn của hai mẫu số liệu khác nhau nhiều trong khi khoảng tức phân vị thì không?"
+  },
+  {
+    "bbox": [
+      182,
+      1519,
+      1464,
+      1602
+    ],
+    "category": "List-item",
+    "text": "5.26. Tỉ lệ trẻ em suy dinh dưỡng (tính theo cân nặng ứng với độ tuổi) của 10 tỉnh thuộc Đồng bằng水流Hồng được cho như sau:"
+  },
+  {
+    "bbox": [
+      304,
+      1617,
+      1283,
+      1656
+    ],
+    "category": "Text",
+    "text": "5,5 13,8 10,2 12,2 11,0 7,4 11,4 13,1 12,5 13,4."
+  },
+  {
+    "bbox": [
+      1123,
+      1675,
+      1462,
+      1714
+    ],
+    "category": "Text",
+    "text": "(Theo Tổng cực Thống kê)"
+  },
+  {
+    "bbox": [
+      223,
+      1729,
+      1453,
+      1772
+    ],
+    "category": "List-item",
+    "text": "a) Tính số trung bình, trung vị, khoảng biến thiên và độ lệch chuẩn của mẫu số liệu trên."
+  },
+  {
+    "bbox": [
+      223,
+      1786,
+      1462,
+      1870
+    ],
+    "category": "List-item",
+    "text": "b) Thực hiện làm tròn đến hàng đơn vị cho các giá trị trong mẫu số liệu. Sai số tuyệt đối của phép làm tròn này không vượt quá bao nhiêu?"
+  },
+  {
+    "bbox": [
+      129,
+      2153,
+      168,
+      2185
+    ],
+    "category": "Page-footer",
+    "text": "90"
+  }
+]

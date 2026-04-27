@@ -1,0 +1,262 @@
+[
+  {
+    "bbox": [
+      103,
+      134,
+      767,
+      314
+    ],
+    "category": "List-item",
+    "text": "Ví dụ 3. Cho mặt phẳng (P) và ba điểm A, B, C phân biệt nằm ngoài mặt phẳng (P). Giả sử các đường thẳng BC, CA, AB lần lượt cắt mặt phẳng (P) tại D, E, F (H.4.4). Chứng minh rằng ba điểm D, E, F thẳng hàng."
+  },
+  {
+    "bbox": [
+      103,
+      328,
+      168,
+      360
+    ],
+    "category": "Text",
+    "text": "Giải"
+  },
+  {
+    "bbox": [
+      141,
+      365,
+      767,
+      512
+    ],
+    "category": "Text",
+    "text": "Các điểm D, E, F đều thuộc cả hai mặt phẳng (ABC) và (P), vì vậy chúng cùng thuộc giao tuyến của hai mặt phẳng đó. Từ đây suy ra ba điểm D, E, F thẳng hàng."
+  },
+  {
+    "bbox": [
+      790,
+      141,
+      1241,
+      515
+    ],
+    "category": "Picture",
+    "text": ""
+  },
+  {
+    "bbox": [
+      974,
+      520,
+      1095,
+      551
+    ],
+    "category": "Caption",
+    "text": "Hình 4.4"
+  },
+  {
+    "bbox": [
+      103,
+      567,
+      1241,
+      644
+    ],
+    "category": "List-item",
+    "text": "Chú ý. Để chứng minh ba điểm trong không gian thẳng hàng, ta có thể chứng minh ba điểm đó cùng thuộc hai mặt phẳng phân biệt."
+  },
+  {
+    "bbox": [
+      103,
+      669,
+      267,
+      710
+    ],
+    "category": "Section-header",
+    "text": "C. BÀI TẬP"
+  },
+  {
+    "bbox": [
+      103,
+      724,
+      1241,
+      796
+    ],
+    "category": "List-item",
+    "text": "4.1. Cho hình chóp S.ABCD. Gọi O là giao điểm của AC và BD và gọi M là một điểm bất kì thuộc cạnh SC."
+  },
+  {
+    "bbox": [
+      141,
+      799,
+      955,
+      840
+    ],
+    "category": "List-item",
+    "text": "a) Xác định giao tuyến của hai mặt phẳng (AMO) và (SCD)."
+  },
+  {
+    "bbox": [
+      141,
+      841,
+      955,
+      881
+    ],
+    "category": "List-item",
+    "text": "b) Xác định giao tuyến của hai mặt phẳng (BMO) và (SCD)."
+  },
+  {
+    "bbox": [
+      103,
+      892,
+      1241,
+      966
+    ],
+    "category": "List-item",
+    "text": "4.2. Cho hình chóp S.ABCD có đáy ABCD là hình bình hành. Gọi M, N lần lượt là trung điểm của các cạnh BC, CD."
+  },
+  {
+    "bbox": [
+      141,
+      967,
+      951,
+      1007
+    ],
+    "category": "List-item",
+    "text": "a) Xác định giao tuyến của hai mặt phẳng (SAM) và (SCD)."
+  },
+  {
+    "bbox": [
+      141,
+      1008,
+      946,
+      1048
+    ],
+    "category": "List-item",
+    "text": "b) Xác định giao tuyến của hai mặt phẳng (SBN) và (SAD)."
+  },
+  {
+    "bbox": [
+      141,
+      1049,
+      948,
+      1089
+    ],
+    "category": "List-item",
+    "text": "c) Xác định giao tuyến của hai mặt phẳng (SAM) và (SBN)."
+  },
+  {
+    "bbox": [
+      103,
+      1100,
+      1241,
+      1211
+    ],
+    "category": "List-item",
+    "text": "4.3. Cho diện ABCD. Gọi M, N lần lượt là trung điểm của các cạnh AB, AC. Gọi P là điểm thuộc cạnh AD sao cho $AP = 2DP$. Xác định giao tuyến của hai mặt phẳng (MNP) và (BCD)."
+  },
+  {
+    "bbox": [
+      103,
+      1222,
+      1241,
+      1294
+    ],
+    "category": "List-item",
+    "text": "4.4. Cho diện ABCD. Gọi M, N lần lượt là trung điểm của các cạnh AB, CD. Gọi P là một điểm thuộc cạnh BC sao cho $PC = 2PB$."
+  },
+  {
+    "bbox": [
+      141,
+      1297,
+      1038,
+      1337
+    ],
+    "category": "List-item",
+    "text": "a) Xác định giao điểm của đường thẳng BD và mặt phẳng (MNP)."
+  },
+  {
+    "bbox": [
+      141,
+      1338,
+      1038,
+      1378
+    ],
+    "category": "List-item",
+    "text": "b) Xác định giao điểm của đường thẳng AC và mặt phẳng (MNP)."
+  },
+  {
+    "bbox": [
+      141,
+      1379,
+      1038,
+      1419
+    ],
+    "category": "List-item",
+    "text": "c) Xác định giao điểm của đường thẳng AD và mặt phẳng (MNP)."
+  },
+  {
+    "bbox": [
+      103,
+      1430,
+      1106,
+      1470
+    ],
+    "category": "List-item",
+    "text": "4.5. Cho hình chóp S.ABCD. Gọi O là một điểm nằm trong tam giác SCD."
+  },
+  {
+    "bbox": [
+      141,
+      1471,
+      948,
+      1511
+    ],
+    "category": "List-item",
+    "text": "a) Xác định giao tuyến của hai mặt phẳng (SBO) và (SAC)."
+  },
+  {
+    "bbox": [
+      141,
+      1512,
+      1035,
+      1552
+    ],
+    "category": "List-item",
+    "text": "b) Xác định giao điểm của đường thẳng BO và mặt phẳng (SAC)."
+  },
+  {
+    "bbox": [
+      103,
+      1563,
+      1241,
+      1678
+    ],
+    "category": "List-item",
+    "text": "4.6. Cho diện ABCD. Gọi E, F là các điểm lần lượt thuộc các cạnh AB, AC sao cho $AE = \\frac{1}{2}BE$ và $AF = 2CF$. Gọi O là một điểm nằm trong tam giác BCD."
+  },
+  {
+    "bbox": [
+      141,
+      1681,
+      946,
+      1721
+    ],
+    "category": "List-item",
+    "text": "a) Xác định giao tuyến của hai mặt phẳng (OEF) và (ABD)."
+  },
+  {
+    "bbox": [
+      141,
+      1722,
+      1155,
+      1762
+    ],
+    "category": "List-item",
+    "text": "b) Xác định giao điểm (nếu có) của đường thẳng AD và mặt phẳng (OEF)."
+  },
+  {
+    "bbox": [
+      1206,
+      1823,
+      1241,
+      1850
+    ],
+    "category": "Page-footer",
+    "text": "55"
+  }
+]

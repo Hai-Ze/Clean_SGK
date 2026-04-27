@@ -1,0 +1,372 @@
+[
+  {
+    "bbox": [
+      185,
+      208,
+      249,
+      242
+    ],
+    "category": "Section-header",
+    "text": "Giải"
+  },
+  {
+    "bbox": [
+      185,
+      267,
+      578,
+      307
+    ],
+    "category": "Text",
+    "text": "Ta có: $C = \\{0; 6; 12; 18; 24\\}$;"
+  },
+  {
+    "bbox": [
+      281,
+      327,
+      581,
+      366
+    ],
+    "category": "Text",
+    "text": "$D = \\{0; 6; 12; 18; 24\\}$."
+  },
+  {
+    "bbox": [
+      185,
+      387,
+      340,
+      425
+    ],
+    "category": "Text",
+    "text": "Vậy $C = D$."
+  },
+  {
+    "bbox": [
+      144,
+      445,
+      1458,
+      528
+    ],
+    "category": "Text",
+    "text": "Luyên tập 2. Giả sử $C$ là tập hợp các hình bình hành có hai đường chéo vuông góc; $D$ là tập hợp các hình vuông."
+  },
+  {
+    "bbox": [
+      185,
+      546,
+      641,
+      587
+    ],
+    "category": "Text",
+    "text": "Cácoorhneh thê sau đúng hay sai?"
+  },
+  {
+    "bbox": [
+      226,
+      598,
+      360,
+      635
+    ],
+    "category": "List-item",
+    "text": "a) $C \\subset D$;"
+  },
+  {
+    "bbox": [
+      597,
+      598,
+      733,
+      635
+    ],
+    "category": "List-item",
+    "text": "b) $C \\supset D$;"
+  },
+  {
+    "bbox": [
+      1011,
+      598,
+      1137,
+      635
+    ],
+    "category": "List-item",
+    "text": "c) $C = D$."
+  },
+  {
+    "bbox": [
+      185,
+      672,
+      544,
+      729
+    ],
+    "category": "Section-header",
+    "text": "2. CÁC TẬP HỢP SỐ"
+  },
+  {
+    "bbox": [
+      185,
+      743,
+      756,
+      793
+    ],
+    "category": "Section-header",
+    "text": "a. Mối quan hệ giữa các tập hợp số"
+  },
+  {
+    "bbox": [
+      185,
+      814,
+      859,
+      856
+    ],
+    "category": "List-item",
+    "text": "- Tập hợp các số tự nhiên $\\mathbb{N} = \\{0; 1; 2; 3; 4;...\\}$."
+  },
+  {
+    "bbox": [
+      185,
+      862,
+      1192,
+      905
+    ],
+    "category": "List-item",
+    "text": "- Tập hợp các số nguyên $\\mathbb{Z}$ gồm các số tự nhiên và các số nguyên âm:"
+  },
+  {
+    "bbox": [
+      594,
+      931,
+      1048,
+      969
+    ],
+    "category": "Formula",
+    "text": "$$ \\mathbb{Z} = \\{...; -3; -2; -1; 0; 1; 2; 3;...\\}. $$"
+  },
+  {
+    "bbox": [
+      185,
+      981,
+      1428,
+      1052
+    ],
+    "category": "List-item",
+    "text": "- Tập hợp các số hữu tỉ $\\mathbb{Q}$ gồm các số viết được dưới dạng phân số $\\frac{a}{b}$, với $a, b \\in \\mathbb{Z}, b \\neq 0$."
+  },
+  {
+    "bbox": [
+      226,
+      1062,
+      1420,
+      1105
+    ],
+    "category": "Text",
+    "text": "Số hữu tỉ còn được biểu diễn dưới dạng số thập phân hữu hạn hoặc vô hạn tuần hoàn."
+  },
+  {
+    "bbox": [
+      185,
+      1111,
+      1461,
+      1194
+    ],
+    "category": "List-item",
+    "text": "- Tập hợp các số thực $\\mathbb{R}$ gồm các số hữu tỉ và các số vô tỉ. Số vô tỉ là các số thập phân vô hạn không tuần hoàn."
+  },
+  {
+    "bbox": [
+      144,
+      1219,
+      713,
+      1260
+    ],
+    "category": "Text",
+    "text": "H05. Cácoorhneh thê sau đúng hay sai?"
+  },
+  {
+    "bbox": [
+      185,
+      1271,
+      916,
+      1313
+    ],
+    "category": "List-item",
+    "text": "a) Multi số nguyên đều viết được dưới dạng phân số;"
+  },
+  {
+    "bbox": [
+      185,
+      1323,
+      908,
+      1365
+    ],
+    "category": "List-item",
+    "text": "b) Set hợp các số thực chứa tập hợp các số hữu tỉ;"
+  },
+  {
+    "bbox": [
+      185,
+      1375,
+      758,
+      1418
+    ],
+    "category": "List-item",
+    "text": "c) Tồn tại một số thực không là số hữu tỉ."
+  },
+  {
+    "bbox": [
+      203,
+      1482,
+      895,
+      1525
+    ],
+    "category": "Text",
+    "text": "Mối quan hệ giữa các tập hợp số: $\\mathbb{N} \\subset \\mathbb{Z} \\subset \\mathbb{Q} \\subset \\mathbb{R}$."
+  },
+  {
+    "bbox": [
+      1024,
+      1260,
+      1425,
+      1585
+    ],
+    "category": "Picture",
+    "text": ""
+  },
+  {
+    "bbox": [
+      1169,
+      1612,
+      1282,
+      1641
+    ],
+    "category": "Caption",
+    "text": "Hình 1.5"
+  },
+  {
+    "bbox": [
+      144,
+      1588,
+      982,
+      1631
+    ],
+    "category": "Text",
+    "text": "Ví dụ 4. Hãy xác định tính đúng sai của cácoorhneh thê sau:"
+  },
+  {
+    "bbox": [
+      185,
+      1651,
+      371,
+      1689
+    ],
+    "category": "List-item",
+    "text": "a) $3,274 \\in \\mathbb{Q}$;"
+  },
+  {
+    "bbox": [
+      508,
+      1643,
+      657,
+      1689
+    ],
+    "category": "List-item",
+    "text": "b) $\\sqrt{2} \\in \\mathbb{R}$;"
+  },
+  {
+    "bbox": [
+      794,
+      1635,
+      918,
+      1709
+    ],
+    "category": "List-item",
+    "text": "c) $\\frac{3}{4} \\in \\mathbb{Z}$."
+  },
+  {
+    "bbox": [
+      185,
+      1711,
+      247,
+      1744
+    ],
+    "category": "Section-header",
+    "text": "Giải"
+  },
+  {
+    "bbox": [
+      185,
+      1761,
+      609,
+      1801
+    ],
+    "category": "List-item",
+    "text": "a) $3,274 \\in \\mathbb{Q}$ làoorhneh thê đúng."
+  },
+  {
+    "bbox": [
+      185,
+      1807,
+      574,
+      1859
+    ],
+    "category": "List-item",
+    "text": "b) $\\sqrt{2} \\in \\mathbb{R}$ làoorhneh thê đúng."
+  },
+  {
+    "bbox": [
+      185,
+      1872,
+      519,
+      1946
+    ],
+    "category": "List-item",
+    "text": "c) $\\frac{3}{4} \\in \\mathbb{Z}$ làoorhneh thê sai."
+  },
+  {
+    "bbox": [
+      144,
+      1972,
+      1229,
+      2015
+    ],
+    "category": "Text",
+    "text": "Luyên tập 3. Cho tập hợp $C = \\{-4; 0; 1; 2\\}$. Cácoorhneh thê sau đúng hay sai?"
+  },
+  {
+    "bbox": [
+      185,
+      2026,
+      486,
+      2064
+    ],
+    "category": "List-item",
+    "text": "a) $C$ là tập con của $\\mathbb{Z}$;"
+  },
+  {
+    "bbox": [
+      597,
+      2026,
+      902,
+      2064
+    ],
+    "category": "List-item",
+    "text": "b) $C$ là tập con của $\\mathbb{N}$;"
+  },
+  {
+    "bbox": [
+      1011,
+      2026,
+      1313,
+      2064
+    ],
+    "category": "List-item",
+    "text": "c) $C$ là tập con của $\\mathbb{R}$."
+  },
+  {
+    "bbox": [
+      1478,
+      2154,
+      1512,
+      2185
+    ],
+    "category": "Page-footer",
+    "text": "15"
+  }
+]

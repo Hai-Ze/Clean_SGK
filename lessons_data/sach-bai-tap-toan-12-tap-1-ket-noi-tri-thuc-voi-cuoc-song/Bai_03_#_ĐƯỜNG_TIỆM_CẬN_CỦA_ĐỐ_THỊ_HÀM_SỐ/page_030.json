@@ -1,0 +1,202 @@
+[
+  {
+    "bbox": [
+      122,
+      145,
+      1569,
+      304
+    ],
+    "category": "List-item",
+    "text": "1.45. Chứng tỏ rằng một thùng hình trụ có thể tích $V$ cố định cần ít vật liệu sản xuất nhất (tức là có diện tích bề mặt nhỏ nhất) khi chiều cao của thùng cấp đổi bán kinh đáy."
+  },
+  {
+    "bbox": [
+      122,
+      335,
+      1564,
+      504
+    ],
+    "category": "List-item",
+    "text": "1.46. Ở $0^{\\circ}\\text{C}$, sự mất nhiệt $H$ (tính bằng Kcal/m$^2$h, ở đây Kcal là kilocalories và $1 \\text{ Kcal} = 1\\,000 \\text{ calo}$) từ cơ thể của một người có thể được mô hình hoá bằng công thức"
+  },
+  {
+    "bbox": [
+      606,
+      515,
+      1083,
+      577
+    ],
+    "category": "Formula",
+    "text": "$$ H = 33(10\\sqrt{v} - v + 10,45), $$"
+  },
+  {
+    "bbox": [
+      174,
+      596,
+      1561,
+      701
+    ],
+    "category": "Text",
+    "text": "trong đó $v$ là tốc độ gló (tính bằng m/s) (Theo sách *Brief Calculus: An Applied Approach*, 8th edition, Cengage Learning, 2009)."
+  },
+  {
+    "bbox": [
+      174,
+      706,
+      1555,
+      811
+    ],
+    "category": "Text",
+    "text": "a) Xét tính đơn điệu của hàm số $H$ và giải thích ý nghĩa thực tiễn của kết quả nhận được."
+  },
+  {
+    "bbox": [
+      174,
+      817,
+      1555,
+      925
+    ],
+    "category": "Text",
+    "text": "b) Tìm tốc độ thay đổi của $H$ khi $v = 2 \\text{ m/s}$. Giải thích ý nghĩa thực tiễn của kết quả này."
+  },
+  {
+    "bbox": [
+      122,
+      945,
+      1548,
+      1051
+    ],
+    "category": "List-item",
+    "text": "1.47. Doanh thu $R$ (USD) từ việc cho thuê $x$ căn hộ có thể được mô hình hoá bằng hàm số"
+  },
+  {
+    "bbox": [
+      619,
+      1059,
+      1055,
+      1115
+    ],
+    "category": "Formula",
+    "text": "$$ R = 2x(900 + 32x - x^2). $$"
+  },
+  {
+    "bbox": [
+      174,
+      1140,
+      662,
+      1189
+    ],
+    "category": "Text",
+    "text": "a) Tìm hàm doanh thu biên."
+  },
+  {
+    "bbox": [
+      174,
+      1194,
+      1402,
+      1252
+    ],
+    "category": "Text",
+    "text": "b) Tìm doanh thu biên khi $x = 14$ và giải thích ý nghĩa thực tiễn của nó."
+  },
+  {
+    "bbox": [
+      174,
+      1257,
+      1495,
+      1316
+    ],
+    "category": "Text",
+    "text": "c) Tìm lượng doanh thu tăng thêm khi số căn hộ cho thuê tăng từ 14 lên 15."
+  },
+  {
+    "bbox": [
+      122,
+      1330,
+      1539,
+      1439
+    ],
+    "category": "List-item",
+    "text": "1.48. Một công ty ước tính rằng chi phí $C$ (USD) để sản xuất $x$ đơn vị sản phẩm có thể được mô hình hoá bằng công thức"
+  },
+  {
+    "bbox": [
+      578,
+      1446,
+      1080,
+      1502
+    ],
+    "category": "Formula",
+    "text": "$$ C = 800 + 0,04x + 0,0002x^2. $$"
+  },
+  {
+    "bbox": [
+      162,
+      1523,
+      1538,
+      1689
+    ],
+    "category": "Text",
+    "text": "Tìm mức sản xuất sao cho chi phí trung bình $\\bar{C}(x) = \\frac{C(x)}{x}$ cho mỗi đơn vị hàng hoá là nhỏ nhất."
+  },
+  {
+    "bbox": [
+      108,
+      1702,
+      1535,
+      1924
+    ],
+    "category": "List-item",
+    "text": "1.49. a) Nếu $C(x)$ (USD) là chi phí sản xuất $x$ đơn vị hàng hoá, thì chi phí trung bình cho mỗi đơn vị là $\\bar{C}(x) = \\frac{C(x)}{x}$. Chứng minh rằng nếu chi phí trung bình là nhỏ nhất thì chi phí biên bằng chi phí trung bình."
+  },
+  {
+    "bbox": [
+      152,
+      1931,
+      982,
+      2001
+    ],
+    "category": "Text",
+    "text": "b) Nếu $C(x) = 16\\,000 + 200x + 4x^{3/2}$, hãy tìm:"
+  },
+  {
+    "bbox": [
+      204,
+      2001,
+      1515,
+      2072
+    ],
+    "category": "List-item",
+    "text": "(i) Chi phí, chi phí trung bình và chi phí biên khi sản xuất 100 đơn vị hàng hoá;"
+  },
+  {
+    "bbox": [
+      204,
+      2069,
+      1255,
+      2135
+    ],
+    "category": "List-item",
+    "text": "(ii) Mức sản xuất mà khi đó sẽ giảm chi phí trung bình;"
+  },
+  {
+    "bbox": [
+      204,
+      2137,
+      760,
+      2197
+    ],
+    "category": "List-item",
+    "text": "(iii) Chi phí trung bình nhỏ nhất."
+  },
+  {
+    "bbox": [
+      100,
+      2277,
+      144,
+      2312
+    ],
+    "category": "Page-footer",
+    "text": "32"
+  }
+]

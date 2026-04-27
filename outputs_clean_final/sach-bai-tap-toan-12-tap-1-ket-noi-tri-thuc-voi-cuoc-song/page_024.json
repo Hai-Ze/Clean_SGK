@@ -1,0 +1,171 @@
+[
+  {
+    "bbox": [
+      135,
+      132,
+      1389,
+      196
+    ],
+    "category": "Text",
+    "text": "a) Lập bảng biến thiên của hàm vận tốc $y = v(t)$ của vật, với $t \\in [1;5]$."
+  },
+  {
+    "bbox": [
+      135,
+      218,
+      1186,
+      280
+    ],
+    "category": "Text",
+    "text": "b) Tại thời điểm nào vật chuyển động với vận tốc lớn nhất?"
+  },
+  {
+    "bbox": [
+      88,
+      297,
+      1523,
+      481
+    ],
+    "category": "List-item",
+    "text": "1.36. Một mẫu giấy in hình chữ nhật được thiết kế với vùng in có diện tích $300 \\text{ cm}^2$, lề trái và lề phải là $2 \\text{ cm}$, lề trên và lề dưới là $3 \\text{ cm}$. Gọi $x$ (cm) là chiều rộng của tờ giấy."
+  },
+  {
+    "bbox": [
+      142,
+      494,
+      768,
+      549
+    ],
+    "category": "Text",
+    "text": "a) Tính diện tích của tờ giấy theo $x$."
+  },
+  {
+    "bbox": [
+      142,
+      555,
+      1523,
+      701
+    ],
+    "category": "Text",
+    "text": "b) Kí hiệu diện tích tờ giấy là $S(x)$. Khảo sát sự biến thiên của hàm số $y = S(x)$."
+  },
+  {
+    "bbox": [
+      142,
+      708,
+      1511,
+      777
+    ],
+    "category": "Text",
+    "text": "c) Tìm kích thước của tờ giấy sao cho nguyên liệu giấy được sử dụng là ít nhất."
+  },
+  {
+    "bbox": [
+      100,
+      794,
+      1519,
+      1041
+    ],
+    "category": "List-item",
+    "text": "1.37. Giả sử chi phí để sản xuất $x$ sản phẩm của một nhà máy được cho bởi $C(x) = 0,2x^2 + 10x + 5$ (triệu đồng). Khi đó chi phí trung bình để sản xuất một đơn vị sản phẩm là $f(x) = \\frac{C(x)}{x}$."
+  },
+  {
+    "bbox": [
+      152,
+      1065,
+      978,
+      1124
+    ],
+    "category": "Text",
+    "text": "a) Khảo sát sự biến thiên của hàm số $y = f(x)$."
+  },
+  {
+    "bbox": [
+      152,
+      1139,
+      1513,
+      1255
+    ],
+    "category": "Text",
+    "text": "b) Số lượng sản phẩm cần sản xuất là bao nhiêu để chi phí trung bình là thấp nhất?"
+  },
+  {
+    "bbox": [
+      100,
+      1275,
+      1519,
+      1461
+    ],
+    "category": "List-item",
+    "text": "1.38. Cho điểm $A(3;2)$ trên mặt phẳng toạ độ. Một đường thẳng đi qua $A$ cắt trục hoành tại $B$, cắt trục tung tại $C$ tạo thành một tam giác $OBC$ nằm trong góc phần tư thứ nhất, với $O$ là gốc toạ độ."
+  },
+  {
+    "bbox": [
+      148,
+      1467,
+      899,
+      1644
+    ],
+    "category": "Text",
+    "text": "a) Biết hoành độ điểm $B$ là $x = t$ với $t > 3$. Tính diện tích tam giác $OBC$ theo $t$. Kí hiệu diện tích này là $S(t)$."
+  },
+  {
+    "bbox": [
+      148,
+      1658,
+      899,
+      1788
+    ],
+    "category": "Text",
+    "text": "b) Khảo sát sự biến thiên của hàm số $y = S(t)$."
+  },
+  {
+    "bbox": [
+      148,
+      1803,
+      899,
+      1912
+    ],
+    "category": "Text",
+    "text": "c) Tìm vị trí điểm $B$ để diện tích tam giác $OBC$ là nhỏ nhất."
+  },
+  {
+    "bbox": [
+      990,
+      1473,
+      1494,
+      1894
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      94,
+      1934,
+      1519,
+      2052
+    ],
+    "category": "List-item",
+    "text": "1.39. Một quần thể cá được nuôi trong một hồ nhân tạo lúc ban đâu có $80\\,000$ con. Sau $t$ năm, số lượng quần thể cá nói trên được xác định bởi"
+  },
+  {
+    "bbox": [
+      537,
+      2069,
+      1079,
+      2172
+    ],
+    "category": "Formula",
+    "text": "$$ N(t) = \\frac{20(4 + 3t)}{1 + 0,05t} \\text{ (nghìn con).} $$"
+  },
+  {
+    "bbox": [
+      94,
+      2265,
+      138,
+      2302
+    ],
+    "category": "Page-footer",
+    "text": "26"
+  }
+]

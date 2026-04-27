@@ -1,0 +1,380 @@
+[
+  {
+    "bbox": [
+      144,
+      185,
+      333,
+      268
+    ],
+    "category": "Page-header",
+    "text": "Bài 19"
+  },
+  {
+    "bbox": [
+      720,
+      225,
+      952,
+      286
+    ],
+    "category": "Page-header",
+    "text": "LÔGARIT"
+  },
+  {
+    "bbox": [
+      188,
+      403,
+      404,
+      452
+    ],
+    "category": "Section-header",
+    "text": "## THUẬT NGỮ"
+  },
+  {
+    "bbox": [
+      188,
+      467,
+      327,
+      502
+    ],
+    "category": "List-item",
+    "text": "- Lôgarit"
+  },
+  {
+    "bbox": [
+      188,
+      518,
+      469,
+      554
+    ],
+    "category": "List-item",
+    "text": "- Lôgarit thập phân"
+  },
+  {
+    "bbox": [
+      188,
+      571,
+      446,
+      606
+    ],
+    "category": "List-item",
+    "text": "- Lôgarit tự nhiên"
+  },
+  {
+    "bbox": [
+      188,
+      620,
+      465,
+      657
+    ],
+    "category": "List-item",
+    "text": "- Cơ số của lôgarit"
+  },
+  {
+    "bbox": [
+      188,
+      673,
+      295,
+      706
+    ],
+    "category": "List-item",
+    "text": "- Số e"
+  },
+  {
+    "bbox": [
+      617,
+      397,
+      978,
+      448
+    ],
+    "category": "Section-header",
+    "text": "## KIỂN THỨC, KĨ NĂNG"
+  },
+  {
+    "bbox": [
+      617,
+      456,
+      1455,
+      496
+    ],
+    "category": "List-item",
+    "text": "- NHận biết khái niệm lôgarit cơ số $a$ của một số thực dương."
+  },
+  {
+    "bbox": [
+      617,
+      502,
+      1455,
+      577
+    ],
+    "category": "List-item",
+    "text": "- Giải thích các tính chất của phép tính lôgarit nhờ sử dụng định nghĩa hoặc các tính chất đã biết trước đó."
+  },
+  {
+    "bbox": [
+      617,
+      583,
+      1455,
+      657
+    ],
+    "category": "List-item",
+    "text": "- Sử dụng tính chất của phép tính lôgarit trong tính toán các biểu thức số và rút gọn các biểu thức chứa biến."
+  },
+  {
+    "bbox": [
+      617,
+      663,
+      1455,
+      739
+    ],
+    "category": "List-item",
+    "text": "- Tính giá trị (đúng hoặc gần đúng) của lôgarit bằng cách sử dụng máy tính cầm tay."
+  },
+  {
+    "bbox": [
+      617,
+      745,
+      1455,
+      821
+    ],
+    "category": "List-item",
+    "text": "- Giải quyết một số vấn đề có liên quan đến môn học khác hoặc thực tiễn gắn với phép tính lôgarit."
+  },
+  {
+    "bbox": [
+      148,
+      878,
+      1497,
+      1008
+    ],
+    "category": "Text",
+    "text": "Bác An gửi tiết niêm ngân hàng 100 triệu đồng kì hạn 12 tháng, với lãi suất không đổi là 6% một năm. Khi đó sau $n$ năm gửi thì tổng số tiền bác An thu được (cả vốn lẫn lãi) cho bởi công thức sau:"
+  },
+  {
+    "bbox": [
+      587,
+      1021,
+      1063,
+      1071
+    ],
+    "category": "Formula",
+    "text": "$$ A = 100 \\cdot (1 + 0,06)^n \\text{ (triệu đồng).} $$"
+  },
+  {
+    "bbox": [
+      148,
+      1082,
+      1494,
+      1128
+    ],
+    "category": "Text",
+    "text": "Hỏi sau ít nhất bao nhiêu năm, tổng số tiền bác An thu được là không dưới 150 triệu đồng?"
+  },
+  {
+    "bbox": [
+      148,
+      1164,
+      556,
+      1214
+    ],
+    "category": "Section-header",
+    "text": "## 1. KHÁI NIỆM LÔGARIT"
+  },
+  {
+    "bbox": [
+      107,
+      1230,
+      146,
+      1271
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      148,
+      1230,
+      652,
+      1273
+    ],
+    "category": "Section-header",
+    "text": "### HĐ1. NHận biết khái niệm lôgarit"
+  },
+  {
+    "bbox": [
+      148,
+      1289,
+      315,
+      1329
+    ],
+    "category": "Text",
+    "text": "Tìm $x$, biết:"
+  },
+  {
+    "bbox": [
+      449,
+      1273,
+      587,
+      1332
+    ],
+    "category": "Formula",
+    "text": "a) $2^x = 8$;"
+  },
+  {
+    "bbox": [
+      691,
+      1273,
+      841,
+      1351
+    ],
+    "category": "Formula",
+    "text": "b) $2^x = \\frac{1}{4}$;"
+  },
+  {
+    "bbox": [
+      944,
+      1283,
+      1104,
+      1332
+    ],
+    "category": "Formula",
+    "text": "c) $2^x = \\sqrt{2}$."
+  },
+  {
+    "bbox": [
+      169,
+      1394,
+      1478,
+      1489
+    ],
+    "category": "Text",
+    "text": "Cho $a$ là một số thực dương khác 1 và $M$ là một số thực dương. Số thực $\\alpha$ để $a^\\alpha = M$ được gọi là **lôgarit cơ số $a$ của $M$** và kí hiệu là $\\log_a M$."
+  },
+  {
+    "bbox": [
+      674,
+      1506,
+      976,
+      1548
+    ],
+    "category": "Formula",
+    "text": "$$ \\alpha = \\log_a M \\Leftrightarrow a^{\\alpha} = M. $$"
+  },
+  {
+    "bbox": [
+      148,
+      1601,
+      1375,
+      1646
+    ],
+    "category": "Text",
+    "text": "**Chú ý.** Không có lôgarit của số âm và số 0. Cơ số của lôgarit phải dương và khác 1."
+  },
+  {
+    "bbox": [
+      148,
+      1661,
+      818,
+      1704
+    ],
+    "category": "Text",
+    "text": "Từ định nghĩa lôgarit, ta có các tính chất sau:"
+  },
+  {
+    "bbox": [
+      397,
+      1760,
+      1093,
+      1803
+    ],
+    "category": "Text",
+    "text": "Với $0 < a \\neq 1$, $M > 0$ và $\\alpha$ là số thực tuỳ ý, ta có:"
+  },
+  {
+    "bbox": [
+      674,
+      1821,
+      956,
+      1861
+    ],
+    "category": "Formula",
+    "text": "$$ \\log_a 1 = 0; \\log_a a = 1; $$"
+  },
+  {
+    "bbox": [
+      666,
+      1896,
+      976,
+      1940
+    ],
+    "category": "Formula",
+    "text": "$$ a^{\\log_a M} = M; \\log_a a^{\\alpha} = \\alpha. $$"
+  },
+  {
+    "bbox": [
+      107,
+      2005,
+      146,
+      2046
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      148,
+      1984,
+      486,
+      2064
+    ],
+    "category": "Text",
+    "text": "Ví dụ 1. Tính: a) $\\log_2 \\frac{1}{8}$;"
+  },
+  {
+    "bbox": [
+      148,
+      2064,
+      216,
+      2098
+    ],
+    "category": "Text",
+    "text": "Giải"
+  },
+  {
+    "bbox": [
+      148,
+      2104,
+      500,
+      2184
+    ],
+    "category": "Formula",
+    "text": "a) $\\log_2 \\frac{1}{8} = \\log_2 2^{-3} = -3$."
+  },
+  {
+    "bbox": [
+      800,
+      2003,
+      946,
+      2051
+    ],
+    "category": "Formula",
+    "text": "b) $\\log_{\\sqrt{3}} 9$."
+  },
+  {
+    "bbox": [
+      800,
+      2108,
+      1196,
+      2172
+    ],
+    "category": "Formula",
+    "text": "b) $\\log_{\\sqrt{3}} 9 = \\log_{\\sqrt{3}} (\\sqrt{3})^4 = 4$."
+  },
+  {
+    "bbox": [
+      96,
+      2205,
+      135,
+      2239
+    ],
+    "category": "Page-footer",
+    "text": "10"
+  }
+]

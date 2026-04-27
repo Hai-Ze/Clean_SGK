@@ -1,0 +1,342 @@
+[
+  {
+    "bbox": [
+      151,
+      151,
+      1500,
+      281
+    ],
+    "category": "List-item",
+    "text": "14. Trong một nhóm 25 người, có 15 người thích uống trà, 17 người thích uống cà phê, 9 người thích uống cả cà phê và trà. Chọn ngẫu nhiên một người trong nhóm. Biết rằng người đó thích uống cà phê. Xác suất để người đó thích uống trà là"
+  },
+  {
+    "bbox": [
+      235,
+      296,
+      337,
+      376
+    ],
+    "category": "List-item",
+    "text": "A. $\\frac{9}{17}$."
+  },
+  {
+    "bbox": [
+      495,
+      296,
+      595,
+      376
+    ],
+    "category": "List-item",
+    "text": "B. $\\frac{8}{17}$."
+  },
+  {
+    "bbox": [
+      803,
+      296,
+      903,
+      376
+    ],
+    "category": "List-item",
+    "text": "C. $\\frac{9}{19}$."
+  },
+  {
+    "bbox": [
+      1061,
+      296,
+      1159,
+      376
+    ],
+    "category": "List-item",
+    "text": "D. $\\frac{10}{19}$."
+  },
+  {
+    "bbox": [
+      151,
+      389,
+      1500,
+      519
+    ],
+    "category": "List-item",
+    "text": "15. Trong số 40 học sinh lớp 12A, có 22 em đăng kí thi ngành Kinh tế, 25 em đăng kí thi ngành Luật, 3 em không đăng kí thi cả hai ngành này. Chọn ngẫu nhiên một học sinh, biết rằng em đó đăng kí thi ngành luật. Xác suất để em đó đăng kí thi ngành kinh tế là"
+  },
+  {
+    "bbox": [
+      235,
+      552,
+      322,
+      632
+    ],
+    "category": "List-item",
+    "text": "A. $\\frac{3}{5}$."
+  },
+  {
+    "bbox": [
+      491,
+      552,
+      571,
+      632
+    ],
+    "category": "List-item",
+    "text": "B. $\\frac{2}{5}$."
+  },
+  {
+    "bbox": [
+      803,
+      552,
+      888,
+      632
+    ],
+    "category": "List-item",
+    "text": "C. $\\frac{3}{7}$."
+  },
+  {
+    "bbox": [
+      1076,
+      552,
+      1161,
+      632
+    ],
+    "category": "List-item",
+    "text": "D. $\\frac{4}{7}$."
+  },
+  {
+    "bbox": [
+      151,
+      708,
+      379,
+      758
+    ],
+    "category": "Section-header",
+    "text": "B - TỰ LUẬN"
+  },
+  {
+    "bbox": [
+      151,
+      790,
+      1065,
+      832
+    ],
+    "category": "List-item",
+    "text": "16. Khảo sát sự biến thiên và vẽ đồ thị của các hàm số sau:"
+  },
+  {
+    "bbox": [
+      235,
+      837,
+      467,
+      900
+    ],
+    "category": "Formula",
+    "text": "a) $y = x^3 - 3x^2$;"
+  },
+  {
+    "bbox": [
+      577,
+      837,
+      778,
+      920
+    ],
+    "category": "Formula",
+    "text": "b) $y = \\frac{2x + 1}{x + 2}$;"
+  },
+  {
+    "bbox": [
+      911,
+      837,
+      1183,
+      920
+    ],
+    "category": "Formula",
+    "text": "c) $y = \\frac{2x^2 + x - 2}{x - 1}$."
+  },
+  {
+    "bbox": [
+      151,
+      944,
+      1102,
+      986
+    ],
+    "category": "List-item",
+    "text": "17. Tìm giá trị lớn nhất và giá trị nhỏ nhất của các hàm số sau:"
+  },
+  {
+    "bbox": [
+      235,
+      997,
+      712,
+      1084
+    ],
+    "category": "Formula",
+    "text": "a) $y = \\frac{x + 1}{\\sqrt{x^2 + 1}}$ trên đoạn $[-1; 2]$;"
+  },
+  {
+    "bbox": [
+      911,
+      1002,
+      1173,
+      1056
+    ],
+    "category": "Formula",
+    "text": "b) $y = x + \\sqrt{1 - x^2}$."
+  },
+  {
+    "bbox": [
+      151,
+      1097,
+      1341,
+      1141
+    ],
+    "category": "List-item",
+    "text": "18. Khi đạp phanh thì một ô tô chuyển động chậm dần đều với gia tốc $10 \\text{ m/s}^2$."
+  },
+  {
+    "bbox": [
+      235,
+      1156,
+      1500,
+      1243
+    ],
+    "category": "List-item",
+    "text": "a) Nếu khi bắt đâu đạp phanh ô tô đang chạy với vận tốc $54 \\text{ km/h}$ thì sau bao lâu kể từ khi đạp phanh, ô tô sẽ anh hàn?"
+  },
+  {
+    "bbox": [
+      235,
+      1258,
+      1500,
+      1345
+    ],
+    "category": "List-item",
+    "text": "b) Nếu ô tô anh hàn trong vòng $20 \\text{ m}$ sau khi đạp phanh thì vận tốc lớn nhất của ô tô ngay trước lúc đạp phanh (tính bằng km/h) có thể là bao nhiêu?"
+  },
+  {
+    "bbox": [
+      151,
+      1356,
+      1077,
+      1435
+    ],
+    "category": "List-item",
+    "text": "19. Tìm hàm số $f(x)$ biết rằng $f'(x) = x - \\frac{1}{x^2} + 2$ và $f(1) = 2$."
+  },
+  {
+    "bbox": [
+      151,
+      1441,
+      583,
+      1483
+    ],
+    "category": "List-item",
+    "text": "20. Tính các tích phân sau:"
+  },
+  {
+    "bbox": [
+      235,
+      1494,
+      507,
+      1607
+    ],
+    "category": "Formula",
+    "text": "a) $I = \\int_{0}^{2} |x^2 - x| dx$;"
+  },
+  {
+    "bbox": [
+      911,
+      1494,
+      1195,
+      1607
+    ],
+    "category": "Formula",
+    "text": "b) $I = \\int_{0}^{1} (2x - 1)^3 dx$;"
+  },
+  {
+    "bbox": [
+      235,
+      1618,
+      656,
+      1753
+    ],
+    "category": "Formula",
+    "text": "c) $I = \\int_{0}^{\\frac{\\pi}{4}} \\left( 3 \\sin x - \\frac{2}{\\cos^2 x} \\right) dx$;"
+  },
+  {
+    "bbox": [
+      911,
+      1638,
+      1214,
+      1753
+    ],
+    "category": "Formula",
+    "text": "d) $I = \\int_{1}^{2} \\left( 2e^x - \\frac{1}{x} \\right) dx$."
+  },
+  {
+    "bbox": [
+      151,
+      1764,
+      969,
+      1808
+    ],
+    "category": "List-item",
+    "text": "21. Tính diện tích hình phẳng giới hạn bởi các đường"
+  },
+  {
+    "bbox": [
+      579,
+      1833,
+      1067,
+      1875
+    ],
+    "category": "Formula",
+    "text": "$y = x^2 - 1, y = x + 5, x = -2, x = 3$."
+  },
+  {
+    "bbox": [
+      151,
+      1896,
+      1500,
+      1988
+    ],
+    "category": "List-item",
+    "text": "22. Gọi $(H)$ là hình phẳng giới hạn bởi các đường $y = -x^2 + 2x, y = 0, x = 0$ và $x = 2$. Tính thể tích của khối tròn xoay thu được khi quay hình phẳng $(H)$ xung quanh trục $Ox$."
+  },
+  {
+    "bbox": [
+      151,
+      2005,
+      793,
+      2047
+    ],
+    "category": "List-item",
+    "text": "23. Cho tử diện $ABCD$, chứng minh rằng:"
+  },
+  {
+    "bbox": [
+      235,
+      2066,
+      752,
+      2116
+    ],
+    "category": "Formula",
+    "text": "a) $\\overline{AB} \\cdot \\overline{CD} + \\overline{AC} \\cdot \\overline{DB} + \\overline{AD} \\cdot \\overline{BC} = 0$;"
+  },
+  {
+    "bbox": [
+      235,
+      2137,
+      888,
+      2181
+    ],
+    "category": "Formula",
+    "text": "b) Nếu $AB \\perp CD$ và $AC \\perp BD$ thì $AD \\perp BC$."
+  },
+  {
+    "bbox": [
+      94,
+      2208,
+      133,
+      2242
+    ],
+    "category": "Page-footer",
+    "text": "92"
+  }
+]

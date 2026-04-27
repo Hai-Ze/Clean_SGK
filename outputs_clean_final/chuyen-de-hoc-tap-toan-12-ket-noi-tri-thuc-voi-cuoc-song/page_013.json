@@ -1,0 +1,271 @@
+[
+  {
+    "bbox": [
+      194,
+      157,
+      640,
+      201
+    ],
+    "category": "Text",
+    "text": "Bảng phân bố xác suất của $X$:"
+  },
+  {
+    "bbox": [
+      498,
+      218,
+      1189,
+      344
+    ],
+    "category": "Table",
+    "text": "<table><tr><td>$X$</td><td>0</td><td>20</td><td>100</td></tr><tr><td>$P$</td><td>0,2</td><td>0,32</td><td>0,48</td></tr></table>"
+  },
+  {
+    "bbox": [
+      194,
+      359,
+      946,
+      400
+    ],
+    "category": "Formula",
+    "text": "$$ \\text{Từ đó } E(X) = 0 \\cdot 0,2 + 20 \\cdot 0,32 + 100 \\cdot 0,48 = 54,4. $$"
+  },
+  {
+    "bbox": [
+      194,
+      416,
+      745,
+      460
+    ],
+    "category": "Text",
+    "text": "Vậy trung bình Minh được 54,4 điểm."
+  },
+  {
+    "bbox": [
+      107,
+      500,
+      1408,
+      544
+    ],
+    "category": "Text",
+    "text": ">> Vận dụng 2.Tiếp tục xét tình huống mở đầu, giả sử ở vòng 1 Minh chọn câu hỏi loại II."
+  },
+  {
+    "bbox": [
+      151,
+      558,
+      908,
+      602
+    ],
+    "category": "Text",
+    "text": "a) Hỏi trung bình Minh nhận được bao nhiêu điểm?"
+  },
+  {
+    "bbox": [
+      151,
+      616,
+      821,
+      662
+    ],
+    "category": "Text",
+    "text": "b) Ở vòng 1 Minh nên chọn loại câu hỏi nào?"
+  },
+  {
+    "bbox": [
+      151,
+      678,
+      333,
+      721
+    ],
+    "category": "Text",
+    "text": "Hướng dẫn"
+  },
+  {
+    "bbox": [
+      151,
+      738,
+      1498,
+      825
+    ],
+    "category": "Text",
+    "text": "Gọi $Y$ là số điểm Minh nhận được. Số điểm trung bình Minh nhận được là $E(Y)$. Tương tự như Ví dụ 6, ta lập bảng phân bố xác suất của $Y$ từ đó tính được $E(Y)$."
+  },
+  {
+    "bbox": [
+      151,
+      841,
+      1011,
+      885
+    ],
+    "category": "Text",
+    "text": "Nếu $E(Y) < E(X)$ thì ở vòng 1 Minh nên chọn câu hỏi loại I."
+  },
+  {
+    "bbox": [
+      151,
+      901,
+      1019,
+      945
+    ],
+    "category": "Text",
+    "text": "Nếu $E(Y) > E(X)$ thì ở vòng 1 Minh nên chọn câu hỏi loại II."
+  },
+  {
+    "bbox": [
+      151,
+      983,
+      690,
+      1037
+    ],
+    "category": "Section-header",
+    "text": "b) Phương sai và độ lệch chuẩn"
+  },
+  {
+    "bbox": [
+      107,
+      1061,
+      762,
+      1103
+    ],
+    "category": "Text",
+    "text": ">> HĐ4. Hình thành khái niệm phương sai"
+  },
+  {
+    "bbox": [
+      151,
+      1111,
+      1498,
+      1282
+    ],
+    "category": "Text",
+    "text": "Một nhà đâu tư xem xét hai phương án đâu tư. Với phương án 1 thì doanh thu một năm sẽ là 8 tỉ đồng hoặc 2 tỉ đồng với xác suất tương ứng là $\\frac{1}{3}$ và $\\frac{2}{3}$. Với phương án 2 thì doanh thu một năm sẽ là 5 tỉ đồng hoặc 3 tỉ đồng với hai xác suất bằng nhau."
+  },
+  {
+    "bbox": [
+      151,
+      1292,
+      1211,
+      1334
+    ],
+    "category": "Text",
+    "text": "a) Hãy so sánh doanh thu trung bình của phương án 1 và phương án 2."
+  },
+  {
+    "bbox": [
+      151,
+      1342,
+      759,
+      1385
+    ],
+    "category": "Text",
+    "text": "b) Nhà đâu tư nên chọn phương án nào?"
+  },
+  {
+    "bbox": [
+      151,
+      1400,
+      1498,
+      1487
+    ],
+    "category": "Text",
+    "text": "Cho $X$ là một biến ngẫu nhiên rời rạc. Để có một ý niệm về mức độ phân tán các giá trị của $X$ xung quanh kì vọng $E(X)$, ta có khái niệm phương sai và độ lệch chuẩn sau đây:"
+  },
+  {
+    "bbox": [
+      170,
+      1530,
+      1253,
+      1573
+    ],
+    "category": "Text",
+    "text": "Cho $X$ là một biến ngẫu nhiên rời rạc với bảng phân bố xác suất như sau:"
+  },
+  {
+    "bbox": [
+      308,
+      1590,
+      1339,
+      1715
+    ],
+    "category": "Table",
+    "text": "<table><tr><td>$X$</td><td>$x_1$</td><td>$x_2$</td><td>...</td><td>$x_{n-1}$</td><td>$x_n$</td></tr><tr><td>$P$</td><td>$p_1$</td><td>$p_2$</td><td>...</td><td>$p_{n-1}$</td><td>$p_n$</td></tr></table>"
+  },
+  {
+    "bbox": [
+      170,
+      1730,
+      1311,
+      1773
+    ],
+    "category": "Text",
+    "text": "1) Phương sai của $X$, kí hiệu là $V(X)$, là một số được tính theo công thức sau:"
+  },
+  {
+    "bbox": [
+      283,
+      1792,
+      1369,
+      1846
+    ],
+    "category": "Formula",
+    "text": "$$ V(X) = (x_1 - \\mu)^2 \\cdot p_1 + (x_2 - \\mu)^2 \\cdot p_2 + \\dots + (x_{n-1} - \\mu)^2 \\cdot p_{n-1} + (x_n - \\mu)^2 \\cdot p_n \\quad (1) $$"
+  },
+  {
+    "bbox": [
+      213,
+      1859,
+      494,
+      1903
+    ],
+    "category": "Text",
+    "text": "trong đó $\\mu = E(X)$."
+  },
+  {
+    "bbox": [
+      170,
+      1915,
+      1351,
+      1962
+    ],
+    "category": "Text",
+    "text": "2) độ lệch chuẩn của $X$, kí hiệu là $\\sigma(X)$, là căn bậc hai số học của phương sai:"
+  },
+  {
+    "bbox": [
+      706,
+      1978,
+      936,
+      2036
+    ],
+    "category": "Formula",
+    "text": "$$ \\sigma(X) = \\sqrt{V(X)}. $$"
+  },
+  {
+    "bbox": [
+      114,
+      2070,
+      185,
+      2140
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      194,
+      2093,
+      1498,
+      2170
+    ],
+    "category": "Text",
+    "text": "Trở lại HĐ4. Gọi $X$ và $Y$ tương ứng là doanh thu theo phương án 1 và phương án 2. Tính độ lệch chuẩn của $X$ và $Y$."
+  },
+  {
+    "bbox": [
+      1513,
+      2208,
+      1546,
+      2241
+    ],
+    "category": "Page-footer",
+    "text": "11"
+  }
+]

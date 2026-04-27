@@ -1,0 +1,170 @@
+[
+  {
+    "bbox": [
+      106,
+      156,
+      832,
+      286
+    ],
+    "category": "Text",
+    "text": ">> **Ví dụ 2.** Trong Hình 1.51, Hình c) có kích thước gắn đối các Hình a), b). Bằng quan sát, hãy chỉ ra phép đồng dạng biến Hình b) thành Hình c)."
+  },
+  {
+    "bbox": [
+      612,
+      83,
+      1496,
+      724
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      150,
+      673,
+      217,
+      707
+    ],
+    "category": "Section-header",
+    "text": "Giải"
+  },
+  {
+    "bbox": [
+      150,
+      742,
+      1497,
+      891
+    ],
+    "category": "Text",
+    "text": "Phép đối xứng qua trục $d$ biến Hình b) thành Hình a). Phép vị tự tâm $O$, tỉ số $-2$ biến Hình a) thành Hình c). Như vậy, phép đồng dạng có được bằng cách thực hiện liên tiếp phép đối xứng trục $d$ và phép vị tự $V_{(O; -2)}$ biến Hình b) thành Hình c)."
+  },
+  {
+    "bbox": [
+      150,
+      899,
+      1497,
+      988
+    ],
+    "category": "Text",
+    "text": "**Chú ý.** Với hai hình $H$ và $H'$, nếu có phép đồng dạng biến $H$ thành $H'$ thì cũng có phép đồng dạng biến $H'$ thành $H$ và ta nói $H$ và $H'$ đồng dạng với nhau."
+  },
+  {
+    "bbox": [
+      106,
+      1012,
+      1497,
+      1143
+    ],
+    "category": "Text",
+    "text": ">> **Lpolation tập 2.** Cho đường thẳng $d$ và hai điểm phân biệt $A, B$.úp $M$ thay đổi thay đổi trên đường thẳng $d$. Gọi $N$ là điểm đối xứng của $M$ qua đường thẳng $AB$ và $P$ là trung điểm của đoạn thẳng $BN$. Chứng minh rằng $P$ thuộc một đường thẳng cố định."
+  },
+  {
+    "bbox": [
+      106,
+      1157,
+      1497,
+      1234
+    ],
+    "category": "Text",
+    "text": ">> **Vận dụng.** Trong hai hình Dinh Thống nhất ở Hình 1.50, hãy chỉ ra phép đồng dạng biến hình nhỏ thành hình lớn."
+  },
+  {
+    "bbox": [
+      150,
+      1284,
+      295,
+      1334
+    ],
+    "category": "Section-header",
+    "text": "BÀI TẬP"
+  },
+  {
+    "bbox": [
+      150,
+      1349,
+      1497,
+      1437
+    ],
+    "category": "List-item",
+    "text": "1.24. Một phép đồng dạng biến ba định $A, B, C$ của tam giác $ABC$ tương ứng thành $A', B', C'$. Chứng minh rằng"
+  },
+  {
+    "bbox": [
+      688,
+      1415,
+      996,
+      1499
+    ],
+    "category": "Formula",
+    "text": "$$\n\\frac{BC}{B'C'} = \\frac{CA}{C'A'} = \\frac{AB}{A'B'}\n$$"
+  },
+  {
+    "bbox": [
+      150,
+      1510,
+      1497,
+      1598
+    ],
+    "category": "List-item",
+    "text": "1.25. Trong mặt phẳng toạ độ $Oxy$, cho phép biến hình $f$ biến mỗi điểm $M(x; y)$ thành điểm $M'(3x; -3y)$."
+  },
+  {
+    "bbox": [
+      235,
+      1605,
+      844,
+      1649
+    ],
+    "category": "List-item",
+    "text": "a) Tìm ảnh của các điểm $O(0; 0), N(2; 1)$."
+  },
+  {
+    "bbox": [
+      235,
+      1655,
+      1222,
+      1700
+    ],
+    "category": "List-item",
+    "text": "b) Chứng minh rằng $f$ là một phép đồng dạng. Tìm tỉ số đồng dạng."
+  },
+  {
+    "bbox": [
+      150,
+      1718,
+      803,
+      2054
+    ],
+    "category": "List-item",
+    "text": "1.26. Hai hình $H$ và $H''$ trong Hình 1.52 được vẽ trên mặt phẳng toạ độ $Oxy$. Bằng quan sát, hãy chỉ ra một phép đối xứng trục $f$ và một phép vị tự $g$ sao cho phép đồng dạng có được bằng cách thực hiện liên tiếp hai phép $f$ và $g$ (thực hiện $f$ trước, $g$ sau) biến hình $H$ thành hình $H''$."
+  },
+  {
+    "bbox": [
+      872,
+      1709,
+      1464,
+      2151
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      1114,
+      2176,
+      1235,
+      2204
+    ],
+    "category": "Caption",
+    "text": "Hình 1.52"
+  },
+  {
+    "bbox": [
+      1509,
+      2206,
+      1547,
+      2239
+    ],
+    "category": "Page-footer",
+    "text": "31"
+  }
+]

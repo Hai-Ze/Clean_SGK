@@ -1,0 +1,212 @@
+[
+  {
+    "bbox": [
+      151,
+      138,
+      1451,
+      297
+    ],
+    "category": "Section-header",
+    "text": "Bài 5 ỨNG DỤNG ĐẠO HÀM ĐỂ GIẢI QUYẾT MỘT SỐ VẤN ĐỀ LIÊN QUAN ĐẾN THỰC TIỀN"
+  },
+  {
+    "bbox": [
+      188,
+      394,
+      407,
+      442
+    ],
+    "category": "Section-header",
+    "text": "THUẬT NGỮ"
+  },
+  {
+    "bbox": [
+      188,
+      445,
+      539,
+      485
+    ],
+    "category": "List-item",
+    "text": "- Tốc độ thay đổi tức thời"
+  },
+  {
+    "bbox": [
+      188,
+      489,
+      475,
+      525
+    ],
+    "category": "List-item",
+    "text": "-Boarding time"
+  },
+  {
+    "bbox": [
+      601,
+      388,
+      963,
+      440
+    ],
+    "category": "Section-header",
+    "text": "KIẾN THỨC, KĨ NĂNG"
+  },
+  {
+    "bbox": [
+      601,
+      445,
+      1463,
+      523
+    ],
+    "category": "Text",
+    "text": "Vận dụng đạo hàm và khảo sát hàm số để giải quyết một số vấn đề liên quan đến thực tiễn."
+  },
+  {
+    "bbox": [
+      148,
+      604,
+      1035,
+      888
+    ],
+    "category": "Text",
+    "text": "Một đội bóng đá thi đấu trong một sân vận động có sức chứa 55 000 khán giả. Với giá mỗi vé là 100 nghìn đồng, số khán giả trung bình là 27 000 người. Qua tham dò dư luận, người ta thấy rằng mỗi khi giá vé giảm thêm 10 nghìn đồng, sẽ có thêm khoảng 3 000 khán giả. Hỏi ban tổ chức nên đặt giá vé là bao nhiêu để doanh thu từ tiền bán vé là lớn nhất?"
+  },
+  {
+    "bbox": [
+      1086,
+      611,
+      1497,
+      888
+    ],
+    "category": "Picture",
+    "text": ""
+  },
+  {
+    "bbox": [
+      151,
+      948,
+      961,
+      1012
+    ],
+    "category": "Section-header",
+    "text": "1. TỐC ĐỘ THAY ĐỔI CỦA MỘT ĐẠI LƯỢNG"
+  },
+  {
+    "bbox": [
+      151,
+      1050,
+      1499,
+      1143
+    ],
+    "category": "Text",
+    "text": "Giả sử $y$ là một hàm số của $x$ và ta viết $y = f(x)$. Nếu $x$ thay đổi từ $x_1$ đến $x_2$, thì sự thay đổi của $x$ là"
+  },
+  {
+    "bbox": [
+      735,
+      1166,
+      918,
+      1205
+    ],
+    "category": "Formula",
+    "text": "$$ \\Delta x = x_2 - x_1, $$"
+  },
+  {
+    "bbox": [
+      151,
+      1216,
+      654,
+      1261
+    ],
+    "category": "Text",
+    "text": "và sự thay đổi tương ứng của $y$ là"
+  },
+  {
+    "bbox": [
+      690,
+      1278,
+      958,
+      1324
+    ],
+    "category": "Formula",
+    "text": "$$ \\Delta y = f(x_2) - f(x_1). $$"
+  },
+  {
+    "bbox": [
+      151,
+      1341,
+      1499,
+      1437
+    ],
+    "category": "Text",
+    "text": "Tỉ số $\\frac{\\Delta y}{\\Delta x} = \\frac{f(x_2) - f(x_1)}{x_2 - x_1}$ được gọi là tốc độ thay đổi trung bình của $y$ đối với $x$ trên đoạn $[x_1; x_2]$."
+  },
+  {
+    "bbox": [
+      151,
+      1451,
+      1499,
+      1589
+    ],
+    "category": "Text",
+    "text": "Giới hạn $\\lim_{\\Delta x \\to 0} \\frac{\\Delta y}{\\Delta x} = \\lim_{x_2 \\to x_1} \\frac{f(x_2) - f(x_1)}{x_2 - x_1}$ được gọi là tốc độ thay đổi tức thời của $y$ đối với $x$ tại điểm $x = x_1$."
+  },
+  {
+    "bbox": [
+      151,
+      1606,
+      1499,
+      1748
+    ],
+    "category": "Text",
+    "text": "Như vậy, đạo hàm $f'(a)$ là tốc độ thay đổi tức thời của đại lượng $y = f(x)$ đối với $x$ tại điểm $x = a$. Dưới đây, chúng ta xem xét một số ứng dụng của ý tưởng này đối với vật lí, hoá học, sinh học và kinh tế:"
+  },
+  {
+    "bbox": [
+      151,
+      1754,
+      1499,
+      1877
+    ],
+    "category": "List-item",
+    "text": "- Nếu $s = s(t)$ là hàm vị trí của một vật chuyển động trên một đường thẳng thì $v = s'(t)$ biểu thị vận tốc tức thời của vật (tốc độ thay đổi của độ dịch chuyển theo thời gian). Tốc độ thay đổi tức thời của vận tốc theo thời gian là gia tốc tức thời của vật:"
+  },
+  {
+    "bbox": [
+      698,
+      1902,
+      948,
+      1942
+    ],
+    "category": "Formula",
+    "text": "$$ a(t) = v'(t) = s''(t). $$"
+  },
+  {
+    "bbox": [
+      151,
+      1959,
+      1499,
+      2053
+    ],
+    "category": "List-item",
+    "text": "- Nếu $C = C(t)$ là nồng độ của một chất tham gia phản ứng hoá học tại thời điểm $t$, thì $C'(t)$ là tốc độ phản ứng tức thời (tức là độ thay đổi nồng độ) của chất đó tại thời điểm $t$."
+  },
+  {
+    "bbox": [
+      151,
+      2068,
+      1499,
+      2164
+    ],
+    "category": "List-item",
+    "text": "- Nếu $P = P(t)$ là số lượng cá thể trong một quần thể động vật hoặc thực vật tại thời điểm $t$, thì $P'(t)$ biểu thị tốc độ tăng trưởng tức thời của quần thể tại thời điểm $t$."
+  },
+  {
+    "bbox": [
+      1511,
+      2211,
+      1550,
+      2244
+    ],
+    "category": "Page-footer",
+    "text": "33"
+  }
+]

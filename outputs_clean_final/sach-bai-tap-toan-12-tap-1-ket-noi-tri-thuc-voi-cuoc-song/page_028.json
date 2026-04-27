@@ -1,0 +1,122 @@
+[
+  {
+    "bbox": [
+      131,
+      146,
+      1559,
+      367
+    ],
+    "category": "List-item",
+    "text": "b) Ta có $\\lim_{p \\to 100^{-}} C = \\lim_{p \\to 100^{-}} \\frac{528p}{100 - p} = +\\infty$. Do đó, để loại bỏ 100% chất gây ô nhiễm thì cần chi phí vô hạn, nên nhà máy không thể loại bỏ được hoàn toàn chất gây ô nhiễm."
+  },
+  {
+    "bbox": [
+      131,
+      386,
+      1555,
+      748
+    ],
+    "category": "List-item",
+    "text": "c) Ta có: $C''(p) = \\frac{105\\,600}{(100 - p)^3} > 0$ với mọi $0 \\le p < 100$ nên hàm số $C'(p)$ đồng biến trên $[0;100)$. Điều này cho thấy khi tỉ lệ phần trăm loại bỏ chất gây ô nhiễm $p$ tăng thì chi phí cho việc loại bỏ 1 đơn vị phần trăm tiếp theo (từ mức $p\\%$ lên mức $(p + 1)\\%$) cũng tăng, nghĩa là chi phí loại bỏ chất gây ô nhiễm càng ngày càng đất đỏ."
+  },
+  {
+    "bbox": [
+      139,
+      776,
+      707,
+      827
+    ],
+    "category": "Section-header",
+    "text": "### Ví dụ 4. (Vận dụng trong kinh tế)"
+  },
+  {
+    "bbox": [
+      139,
+      834,
+      1543,
+      1185
+    ],
+    "category": "Text",
+    "text": "Một xưởng mộc dùng gỗ gụ để sản xuất 5 chiếc bàn mỗi ngày. Chi phí cho mỗi lần vận chuyển nguyên liệu là 5 000 USD, chi phí để lưu trữ một đơn vị nguyên liệu là 10 USD mỗi ngày, trong đó một đơn vị là lượng nguyên liệu cần thiết để sản xuất 1 chiếc bàn. Hỏi mỗi lần xưởng mộc nên đặt mua bao nhiêu đơn vị nguyên liệu và bao lâu đặt giao nguyên liệu một lần để chi phí trung bình hằng ngày (bao gồm chi phí vận chuyển và chi phí lưu trữ) trong chu kì sản xuất giữa các lần giao hàng là ít nhất?"
+  },
+  {
+    "bbox": [
+      139,
+      1208,
+      222,
+      1248
+    ],
+    "category": "Section-header",
+    "text": "####"
+  },
+  {
+    "bbox": [
+      186,
+      1265,
+      1537,
+      1425
+    ],
+    "category": "Text",
+    "text": "Giả sử nguyên liệu được giao sau mỗi $x$ ngày ($x > 0$). Để đảm bảo đủ nguyên liệu cho mỗi chu kì sản xuất, xưởng mộc phải đặt $5x$ đơn vị nguyên liệu cho mỗi lần giao hàng."
+  },
+  {
+    "bbox": [
+      181,
+      1436,
+      1537,
+      1697
+    ],
+    "category": "Text",
+    "text": "Trong mỗi ngày của chu kì sản xuất, lượng nguyên liệu cần được lưu trữ trung bình là $\\frac{5x}{2}$ đơn vị nguyên liệu. Do đó, chi phí để lưu trữ nguyên liệu trong $x$ ngày của chu kì sản xuất là $10 \\cdot \\frac{5x}{2} \\cdot x = 25x^2$ (USD)."
+  },
+  {
+    "bbox": [
+      177,
+      1728,
+      1535,
+      1843
+    ],
+    "category": "Text",
+    "text": "Từ đây, chi phí cần bỏ ra cho mỗi chu kì sản xuất là $C(x) = 5\\,000 + 25x^2$. Do đó, ta có hàm chi phí trung bình hằng ngày trong một chu kì sản xuất là"
+  },
+  {
+    "bbox": [
+      591,
+      1857,
+      1062,
+      1955
+    ],
+    "category": "Formula",
+    "text": "$$ c(x) = \\frac{C(x)}{x} = \\frac{5000}{x} + 25x. $$"
+  },
+  {
+    "bbox": [
+      174,
+      1982,
+      661,
+      2083
+    ],
+    "category": "Formula",
+    "text": "$$ \\text{Ta có: } c'(x) = -\\frac{5\\,000}{x^2} + 25; $$"
+  },
+  {
+    "bbox": [
+      297,
+      2105,
+      842,
+      2165
+    ],
+    "category": "Formula",
+    "text": "$$ c'(x) = 0 \\Leftrightarrow x = 10\\sqrt{2} \\approx 14,14. $$"
+  },
+  {
+    "bbox": [
+      122,
+      2250,
+      166,
+      2286
+    ],
+    "category": "Page-footer",
+    "text": "30"
+  }
+]

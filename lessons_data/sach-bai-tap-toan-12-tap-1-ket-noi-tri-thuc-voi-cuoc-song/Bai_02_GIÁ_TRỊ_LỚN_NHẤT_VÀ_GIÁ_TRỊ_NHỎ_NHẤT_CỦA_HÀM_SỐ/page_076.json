@@ -1,0 +1,152 @@
+[
+  {
+    "bbox": [
+      165,
+      118,
+      769,
+      171
+    ],
+    "category": "Text",
+    "text": "b) Tập xác định của hàm số là $\\mathbb{R}$."
+  },
+  {
+    "bbox": [
+      165,
+      194,
+      1456,
+      326
+    ],
+    "category": "Text",
+    "text": "Ta có: $y' = \\frac{x^2 + 2 - 2x^2}{(x^2 + 2)^2} = \\frac{2 - x^2}{(x^2 + 2)^2}$; $y' = 0 \\Leftrightarrow x = -\\sqrt{2}$ hoặc $x = \\sqrt{2}$."
+  },
+  {
+    "bbox": [
+      165,
+      344,
+      756,
+      398
+    ],
+    "category": "Text",
+    "text": "Lập bảng biến thiên của hàm số:"
+  },
+  {
+    "bbox": [
+      165,
+      413,
+      1562,
+      888
+    ],
+    "category": "Table",
+    "text": "<table><tr><td>$x$</td><td>$-\\infty$</td><td>$-\\sqrt{2}$</td><td>$\\sqrt{2}$</td><td>$+\\infty$</td></tr><tr><td>$y'$</td><td>$-$</td><td>$0$</td><td>$+$</td><td>$0$</td><td>$-$</td></tr><tr><td>$y$</td><td>$0$</td><td>$\\frac{-\\sqrt{2}}{4}$</td><td>$\\frac{\\sqrt{2}}{4}$</td><td>$0$</td></tr></table>"
+  },
+  {
+    "bbox": [
+      175,
+      896,
+      686,
+      948
+    ],
+    "category": "Text",
+    "text": "Từ bảng biến thiên, ta được:"
+  },
+  {
+    "bbox": [
+      424,
+      963,
+      1249,
+      1068
+    ],
+    "category": "Formula",
+    "text": "$$ \\min_{\\mathbb{R}} y = y(-\\sqrt{2}) = \\frac{-\\sqrt{2}}{4}; \\max_{\\mathbb{R}} y = y(\\sqrt{2}) = \\frac{\\sqrt{2}}{4}. $$"
+  },
+  {
+    "bbox": [
+      123,
+      1102,
+      1073,
+      1220
+    ],
+    "category": "Formula",
+    "text": "$$ 1.14. \\text{ a) Ta có: } f'(x) = \\sqrt{4 - x^2} + \\frac{-x^2}{\\sqrt{4 - x^2}} = \\frac{4 - 2x^2}{\\sqrt{4 - x^2}}; $$"
+  },
+  {
+    "bbox": [
+      400,
+      1242,
+      1027,
+      1306
+    ],
+    "category": "Formula",
+    "text": "$$ f'(x) = 0 \\Leftrightarrow x = \\sqrt{2} \\text{ hoặc } x = -\\sqrt{2}. $$"
+  },
+  {
+    "bbox": [
+      398,
+      1330,
+      1140,
+      1395
+    ],
+    "category": "Formula",
+    "text": "$$ f(-2) = f(2) = 0; f(\\sqrt{2}) = 2; f(-\\sqrt{2}) = -2. $$"
+  },
+  {
+    "bbox": [
+      169,
+      1418,
+      1147,
+      1512
+    ],
+    "category": "Formula",
+    "text": "$$ \\text{Do đó, } \\min_{[-2;2]} f(x) = f(-\\sqrt{2}) = -2; \\max_{[-2;2]} f(x) = f(\\sqrt{2}) = 2. $$"
+  },
+  {
+    "bbox": [
+      165,
+      1536,
+      1539,
+      1706
+    ],
+    "category": "Text",
+    "text": "b) Ta có: $f'(x) = 1 + \\sin x$; trong khoảng $(-\\frac{\\pi}{2}; \\frac{\\pi}{2})$, phương trình $f'(x) = 0$ vô nghiệm;"
+  },
+  {
+    "bbox": [
+      357,
+      1722,
+      802,
+      1828
+    ],
+    "category": "Formula",
+    "text": "$$ f(\\frac{\\pi}{2}) = \\frac{\\pi}{2}; f(-\\frac{\\pi}{2}) = -\\frac{\\pi}{2}. $$"
+  },
+  {
+    "bbox": [
+      159,
+      1854,
+      1136,
+      2000
+    ],
+    "category": "Formula",
+    "text": "$$ \\text{Vậy } \\min_{[-\\frac{\\pi}{2};\\frac{\\pi}{2}]} f(x) = f(-\\frac{\\pi}{2}) = -\\frac{\\pi}{2}; \\max_{[-\\frac{\\pi}{2};\\frac{\\pi}{2}]} f(x) = f(\\frac{\\pi}{2}) = \\frac{\\pi}{2}. $$"
+  },
+  {
+    "bbox": [
+      105,
+      2028,
+      1537,
+      2160
+    ],
+    "category": "Text",
+    "text": "1.15. Xét $x \\in (0;2)$, ta có: $f(x) = 2x - 1$ suy ra $f'(x) = 2 \\neq 0$ với mọi $x \\in (0;2)$. Mặt khác, $f(0) = -1$; $f(2) = 3$."
+  },
+  {
+    "bbox": [
+      103,
+      2243,
+      148,
+      2277
+    ],
+    "category": "Page-footer",
+    "text": "78"
+  }
+]

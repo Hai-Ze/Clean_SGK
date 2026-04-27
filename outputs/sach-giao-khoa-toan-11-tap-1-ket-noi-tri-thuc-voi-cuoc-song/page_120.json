@@ -1,0 +1,259 @@
+[
+  {
+    "bbox": [
+      124,
+      147,
+      322,
+      245
+    ],
+    "category": "Page-header",
+    "text": "Bài 17"
+  },
+  {
+    "bbox": [
+      594,
+      179,
+      1055,
+      258
+    ],
+    "category": "Page-header",
+    "text": "HÀM SỐ LIÊN TỤC"
+  },
+  {
+    "bbox": [
+      188,
+      393,
+      406,
+      440
+    ],
+    "category": "Section-header",
+    "text": "## THUẬT NGỮ"
+  },
+  {
+    "bbox": [
+      188,
+      445,
+      466,
+      517
+    ],
+    "category": "List-item",
+    "text": "- Hàm số liên tục tại một điểm"
+  },
+  {
+    "bbox": [
+      188,
+      523,
+      463,
+      562
+    ],
+    "category": "List-item",
+    "text": "- Hàm số gián đoạn"
+  },
+  {
+    "bbox": [
+      188,
+      567,
+      485,
+      641
+    ],
+    "category": "List-item",
+    "text": "- Hàm số liên tục trên một khoảng"
+  },
+  {
+    "bbox": [
+      188,
+      646,
+      485,
+      718
+    ],
+    "category": "List-item",
+    "text": "- Hàm số liên tục trên một đoạn"
+  },
+  {
+    "bbox": [
+      572,
+      387,
+      934,
+      438
+    ],
+    "category": "Section-header",
+    "text": "## KIẾN THỨC, KĨ NĂNG"
+  },
+  {
+    "bbox": [
+      572,
+      445,
+      1452,
+      517
+    ],
+    "category": "List-item",
+    "text": "- nhận dạng hàm số liên tục tại một điểm, hoặc trên một khoảng, trên một đoạn."
+  },
+  {
+    "bbox": [
+      572,
+      523,
+      1452,
+      595
+    ],
+    "category": "List-item",
+    "text": "- nhận dạng tính liên tục của tổng, hiệu, tích, thương của hai hàm số liên tục."
+  },
+  {
+    "bbox": [
+      572,
+      601,
+      1452,
+      676
+    ],
+    "category": "List-item",
+    "text": "- nhận biết tính liên tục của một số hàm sơ cấp cơ bản trên tập xác định của chúng."
+  },
+  {
+    "bbox": [
+      148,
+      777,
+      841,
+      999
+    ],
+    "category": "Text",
+    "text": "Một người lái xe từ địa điểm A đến địa điểm B trong thời gian 3 giờ. Biết quăng đường từ A đến B dài 180 km. Chứng tỏ rằng có ít nhất một thời điểm trên hành trình, xe chạy với vận tốc 60 km/h."
+  },
+  {
+    "bbox": [
+      877,
+      777,
+      1498,
+      1156
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      148,
+      1204,
+      815,
+      1267
+    ],
+    "category": "Section-header",
+    "text": "## 1. HÀM SỐ LIÊN TỤC TẠI MỘT ĐIỂM"
+  },
+  {
+    "bbox": [
+      107,
+      1295,
+      148,
+      1337
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      148,
+      1295,
+      971,
+      1337
+    ],
+    "category": "Text",
+    "text": "### HĐ1. nhận biết tính liên tục của hàm số tại một điểm"
+  },
+  {
+    "bbox": [
+      148,
+      1355,
+      689,
+      1500
+    ],
+    "category": "Formula",
+    "text": "$$\n\\text{Cho hàm số } f(x) = \\begin{cases} \\frac{x^2 - 1}{x - 1} & \\text{nếu } x \\neq 1 \\\\ 2 & \\text{nếu } x = 1. \\end{cases}\n$$"
+  },
+  {
+    "bbox": [
+      148,
+      1512,
+      925,
+      1573
+    ],
+    "category": "Text",
+    "text": "Tính giới hạn $\\lim_{x \\to 1} f(x)$ và so sánh giá trị này với $f(1)$."
+  },
+  {
+    "bbox": [
+      172,
+      1627,
+      1483,
+      1749
+    ],
+    "category": "Text",
+    "text": "Cho hàm số $y = f(x)$ xác định trên khoảng $(a; b)$ chứa điểm $x_0$. Hàm số $f(x)$ được gọi là liên tục tại điểm $x_0$ nếu $\\lim_{x \\to x_0} f(x) = f(x_0)$."
+  },
+  {
+    "bbox": [
+      148,
+      1808,
+      1147,
+      1859
+    ],
+    "category": "Text",
+    "text": "Hàm số $f(x)$ không liên tục tại $x_0$ được gọi là gián đoạn tại điểm đó."
+  },
+  {
+    "bbox": [
+      107,
+      1907,
+      148,
+      1949
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      148,
+      1888,
+      1084,
+      1972
+    ],
+    "category": "Text",
+    "text": "### Ví dụ 1. Xét tính liên tục của hàm số $f(x) = \\frac{x+1}{x-1}$ tại điểm $x_0 = 2$."
+  },
+  {
+    "bbox": [
+      148,
+      1949,
+      217,
+      1983
+    ],
+    "category": "Text",
+    "text": "Giải"
+  },
+  {
+    "bbox": [
+      148,
+      2005,
+      1429,
+      2057
+    ],
+    "category": "Text",
+    "text": "Rõ ràng hàm số $f(x)$ xác định trên $\\mathbb{R} \\setminus \\{1\\}$, do đó $x_0 = 2$ thuộc tập xác định của hàm số."
+  },
+  {
+    "bbox": [
+      148,
+      2070,
+      1208,
+      2150
+    ],
+    "category": "Formula",
+    "text": "$$\n\\text{Ta có } \\lim_{x \\to 2} f(x) = \\lim_{x \\to 2} \\frac{x+1}{x-1} = 3 = f(2). \\text{ vậy hàm số } f(x) \\text{ liên tục tại } x_0 = 2.\n$$"
+  },
+  {
+    "bbox": [
+      1505,
+      2204,
+      1558,
+      2239
+    ],
+    "category": "Page-footer",
+    "text": "119"
+  }
+]

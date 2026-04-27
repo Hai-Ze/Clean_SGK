@@ -1,0 +1,162 @@
+[
+  {
+    "bbox": [
+      133,
+      119,
+      1554,
+      237
+    ],
+    "category": "List-item",
+    "text": "5.9. Trong không gian Oxyz, cho mặt phẳng $(P): 2x - 3y - z + 2 = 0$ và điểm $A(1; -1; -2)$."
+  },
+  {
+    "bbox": [
+      204,
+      249,
+      1554,
+      359
+    ],
+    "category": "List-item",
+    "text": "a) Viết phương trình tham số của đường thẳng $d$ đi qua $A$ và vuông góc với mặt phẳng $(P)$."
+  },
+  {
+    "bbox": [
+      204,
+      379,
+      1317,
+      438
+    ],
+    "category": "List-item",
+    "text": "b) Tìm toạ độ giao điểm của đường thẳng $d$ và mặt phẳng $(P)$."
+  },
+  {
+    "bbox": [
+      133,
+      455,
+      1554,
+      686
+    ],
+    "category": "List-item",
+    "text": "5.10. Trong không gian Oxyz, cho đường thẳng $d: \\begin{cases} x = 2 + 3t \\\\ y = -1 - t \\\\ z = -3 + 2t \\end{cases}$ và mặt phẳng $(P): x - y - z = 0$."
+  },
+  {
+    "bbox": [
+      204,
+      708,
+      1338,
+      767
+    ],
+    "category": "List-item",
+    "text": "a) Tìm toạ độ giao điểm $l$ của đường thẳng $d$ và mặt phẳng $(P)$."
+  },
+  {
+    "bbox": [
+      204,
+      781,
+      1546,
+      890
+    ],
+    "category": "List-item",
+    "text": "b) Viết phương trình đường thẳng $d'$ nằm trên mặt phẳng $(P)$ sao cho $d'$ cắt và vuông góc với $d$."
+  },
+  {
+    "bbox": [
+      133,
+      896,
+      1035,
+      951
+    ],
+    "category": "List-item",
+    "text": "5.11. Trong không gian Oxyz, cho hai đường thẳng:"
+  },
+  {
+    "bbox": [
+      558,
+      957,
+      1118,
+      1125
+    ],
+    "category": "Formula",
+    "text": "$$ d: \\begin{cases} x = 1 + 2t \\\\ y = -2 + t \\\\ z = 4 - 3t \\end{cases} \\text{ và } d': \\begin{cases} x = 1 - 2s \\\\ y = 2 - s \\\\ z = 5 + 3s. \\end{cases} $$"
+  },
+  {
+    "bbox": [
+      204,
+      1135,
+      688,
+      1186
+    ],
+    "category": "List-item",
+    "text": "a) Chứng minh rằng $d \\parallel d'$."
+  },
+  {
+    "bbox": [
+      204,
+      1198,
+      1087,
+      1255
+    ],
+    "category": "List-item",
+    "text": "b) Viết phương trình mặt phẳng $(P)$ chứa $d$ và $d'$."
+  },
+  {
+    "bbox": [
+      133,
+      1265,
+      1035,
+      1320
+    ],
+    "category": "List-item",
+    "text": "5.12. Trong không gian Oxyz, cho hai đường thẳng:"
+  },
+  {
+    "bbox": [
+      490,
+      1324,
+      1187,
+      1493
+    ],
+    "category": "Formula",
+    "text": "$$ d: \\begin{cases} x = 1 - t \\\\ y = 2 + t \\\\ z = -3 + 2t \\end{cases} \\text{ và } d': \\frac{x+2}{3} = \\frac{y+1}{2} = \\frac{z}{-1}. $$"
+  },
+  {
+    "bbox": [
+      204,
+      1507,
+      1068,
+      1562
+    ],
+    "category": "Text",
+    "text": "Xét vị trí tương đối giữa hai đường thẳng $d$ và $d'$."
+  },
+  {
+    "bbox": [
+      127,
+      1568,
+      1554,
+      1888
+    ],
+    "category": "List-item",
+    "text": "5.13. Trong không gian Oxyz, một xe tải có chiều cao bằng 1, di chuyển trên mặt phẳng (Oxy) và cần chui qua gầm của một cây cầu. Cây cầu đó thuộc đường thẳng $\\Delta: \\begin{cases} x = 1 + t \\\\ y = -1 + 2t. \\end{cases}$ Hỏi chiều cao của gầm cầu có đủ để xe tải chui qua hay không?"
+  },
+  {
+    "bbox": [
+      123,
+      1894,
+      1554,
+      2142
+    ],
+    "category": "List-item",
+    "text": "5.14. Trong không gian Oxyz, một người ở trong một căn phòng, mắt người đặt tại vị trí $A(1; 2; 3)$, nhìn ra ngoài khu vường qua một khung cửa sổ có dạng hình tròn tâm $O(0;0;0)$, bán kính 2 và thuộc mặt phẳng (Oyz). Hỏi qua khung cửa sổ, người đó có nhìn thấy bông hoa ở vị trí $M(-2; 1; 1)$ hay không?"
+  },
+  {
+    "bbox": [
+      1507,
+      2235,
+      1551,
+      2272
+    ],
+    "category": "Page-footer",
+    "text": "29"
+  }
+]

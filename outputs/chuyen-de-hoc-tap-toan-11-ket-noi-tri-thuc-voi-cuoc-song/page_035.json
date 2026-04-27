@@ -1,0 +1,170 @@
+[
+  {
+    "bbox": [
+      147,
+      133,
+      869,
+      563
+    ],
+    "category": "Section-header",
+    "text": "## CHUYÊN ĐỀ 2\nLÀM QUEN VỚI MỘT VÀI KHÁI NIỆM CỦA LÍ THUYẾT ĐỒ THỊ"
+  },
+  {
+    "bbox": [
+      872,
+      561,
+      1083,
+      773
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      1166,
+      551,
+      1384,
+      768
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      851,
+      781,
+      1413,
+      849
+    ],
+    "category": "Caption",
+    "text": "Đường đi Hamilton trên khối thập nhị diện đều (khối 12 mặt đều)"
+  },
+  {
+    "bbox": [
+      187,
+      952,
+      1459,
+      1084
+    ],
+    "category": "Text",
+    "text": "Chuyên đề này giới thiệu một vài khái niệm cơ bản và kết quả ban đầu của lí thuyết đồ thị, một nhánh của toán học rời rạc có nhiều ứng dụng trong thực tế, và áp dụng giải quyết bài toán tìm đường đi tối ưu trong một vài trường hợp đơn giản."
+  },
+  {
+    "bbox": [
+      143,
+      1182,
+      304,
+      1263
+    ],
+    "category": "Section-header",
+    "text": "### Bass 8"
+  },
+  {
+    "bbox": [
+      459,
+      1217,
+      1206,
+      1293
+    ],
+    "category": "Section-header",
+    "text": "### MỘT VÀI KHÁI NIỆM CƠ BẢN"
+  },
+  {
+    "bbox": [
+      187,
+      1433,
+      413,
+      1483
+    ],
+    "category": "Section-header",
+    "text": "#### THUẬT NGỮ"
+  },
+  {
+    "bbox": [
+      187,
+      1494,
+      314,
+      1532
+    ],
+    "category": "List-item",
+    "text": "- Đồ thị"
+  },
+  {
+    "bbox": [
+      187,
+      1550,
+      378,
+      1584
+    ],
+    "category": "List-item",
+    "text": "- Đỉnh, cạnh"
+  },
+  {
+    "bbox": [
+      187,
+      1603,
+      495,
+      1638
+    ],
+    "category": "List-item",
+    "text": "- Đường đi, chu trình"
+  },
+  {
+    "bbox": [
+      187,
+      1655,
+      409,
+      1690
+    ],
+    "category": "List-item",
+    "text": "- Bạc của đỉnh"
+  },
+  {
+    "bbox": [
+      617,
+      1433,
+      993,
+      1480
+    ],
+    "category": "Section-header",
+    "text": "#### KIẾN THỨC, KĨ NĂNG"
+  },
+  {
+    "bbox": [
+      617,
+      1501,
+      1456,
+      1584
+    ],
+    "category": "Text",
+    "text": "Nhận biết một số khái niệm cơ bản: đồ thị, đỉnh, cạnh, đường đi, chu trình, bậc của đỉnh."
+  },
+  {
+    "bbox": [
+      147,
+      1773,
+      1500,
+      1945
+    ],
+    "category": "Text",
+    "text": "Trước khi vào một hội nghị, các đại biểu bắt tay nhau (hai người bắt tay nhau nhiều nhất 1 lần). Có một đại biểu không bắt tay ai hết và thấy rằng có 4 người bắt tay 4 lần, 5 người bắt tay 5 lần và 6 người bắt tay 6 lần. Nếu hội nghị có đúng 16 đại biểu thì ông ta đã đتم nhầm. Vì sao có thể kết luận như vậy?"
+  },
+  {
+    "bbox": [
+      147,
+      1985,
+      1500,
+      2075
+    ],
+    "category": "Text",
+    "text": "Những kiến thức ban đầu về lí thuyết đồ thị trong bài học này sẽ giúp chúng ta tìm được câu trả lời cho tình huống trên."
+  },
+  {
+    "bbox": [
+      93,
+      2205,
+      135,
+      2239
+    ],
+    "category": "Page-footer",
+    "text": "34"
+  }
+]

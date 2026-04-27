@@ -1,0 +1,309 @@
+[
+  {
+    "bbox": [
+      136,
+      136,
+      289,
+      232
+    ],
+    "category": "Page-header",
+    "text": "Bài 4"
+  },
+  {
+    "bbox": [
+      440,
+      146,
+      1206,
+      281
+    ],
+    "category": "Page-header",
+    "text": "PHƯƠNG TRÌNH LƯỢNG GIÁC CƠ BẢN"
+  },
+  {
+    "bbox": [
+      188,
+      383,
+      406,
+      430
+    ],
+    "category": "Section-header",
+    "text": "THUẬT NGỮ"
+  },
+  {
+    "bbox": [
+      188,
+      438,
+      549,
+      473
+    ],
+    "category": "List-item",
+    "text": "- Phương trình lượng giác"
+  },
+  {
+    "bbox": [
+      188,
+      482,
+      555,
+      548
+    ],
+    "category": "List-item",
+    "text": "- Phương trình lượng giác cơ bản"
+  },
+  {
+    "bbox": [
+      188,
+      561,
+      465,
+      596
+    ],
+    "category": "List-item",
+    "text": "- Công thức nghiệm"
+  },
+  {
+    "bbox": [
+      594,
+      365,
+      957,
+      416
+    ],
+    "category": "Section-header",
+    "text": "KIẾN THỨC, KĨ NĂNG"
+  },
+  {
+    "bbox": [
+      594,
+      424,
+      1458,
+      497
+    ],
+    "category": "List-item",
+    "text": "- NHận biết công thức nghiệm của phương trình lượng giác cơ bản bằng cách vận dụng đồ thị hàm số lượng giác tương ứng."
+  },
+  {
+    "bbox": [
+      594,
+      501,
+      1458,
+      574
+    ],
+    "category": "List-item",
+    "text": "- Tính nghiệm gần đúng của phương trình lượng giác cơ bản bằng máy tính cầm tay."
+  },
+  {
+    "bbox": [
+      594,
+      579,
+      1458,
+      653
+    ],
+    "category": "List-item",
+    "text": "- Giải phương trình lượng giác ở dạng vận dụng trực tiếp phương trình lượng giác cơ bản."
+  },
+  {
+    "bbox": [
+      594,
+      657,
+      1458,
+      731
+    ],
+    "category": "List-item",
+    "text": "- Giải quyết một số vấn đề thực tiễn gắn với phương trình lượng giác."
+  },
+  {
+    "bbox": [
+      148,
+      791,
+      1033,
+      954
+    ],
+    "category": "Text",
+    "text": "Một quả đạn pháo được bắn ra khỏi nòng pháo với vận tốc ban đâu có độ lớn $v_0$ không đổi. Tìm góc bắn $\\alpha$ để quả đạn pháo bay xa nhất, bỏ qua sức cản của không khí và coi quả đạn pháo được bắn ra từ mặt đất."
+  },
+  {
+    "bbox": [
+      1086,
+      797,
+      1496,
+      1066
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      1153,
+      1087,
+      1434,
+      1123
+    ],
+    "category": "Caption",
+    "text": "Hình 1.18. Dàn pháo"
+  },
+  {
+    "bbox": [
+      148,
+      1132,
+      1045,
+      1186
+    ],
+    "category": "Section-header",
+    "text": "1. KHÁI NIỆM PHƯƠNG TRÌNH TƯƠNG ĐƯƠNG"
+  },
+  {
+    "bbox": [
+      107,
+      1216,
+      146,
+      1257
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      148,
+      1216,
+      1048,
+      1261
+    ],
+    "category": "Section-header",
+    "text": "HĐ1. NHận biết khái niệm hai phương trình tương đương"
+  },
+  {
+    "bbox": [
+      148,
+      1305,
+      944,
+      1365
+    ],
+    "category": "Text",
+    "text": "Cho hai phương trình $2x - 4 = 0$ và $(x - 2)(x^2 + 1) = 0$."
+  },
+  {
+    "bbox": [
+      148,
+      1371,
+      947,
+      1411
+    ],
+    "category": "Text",
+    "text": "Tìm và so sánh tập nghiệm của hai phương trình trên."
+  },
+  {
+    "bbox": [
+      170,
+      1466,
+      1305,
+      1507
+    ],
+    "category": "List-item",
+    "text": "- Hai phương trình được gọi là tương đương khi chúng có cùng tập nghiệm."
+  },
+  {
+    "bbox": [
+      170,
+      1515,
+      1355,
+      1560
+    ],
+    "category": "List-item",
+    "text": "- Nếu phương trình $f(x) = 0$ tương đương với phương trình $g(x) = 0$ thì ta viết"
+  },
+  {
+    "bbox": [
+      677,
+      1579,
+      965,
+      1618
+    ],
+    "category": "Formula",
+    "text": "$$ f(x) = 0 \\Leftrightarrow g(x) = 0. $$"
+  },
+  {
+    "bbox": [
+      148,
+      1678,
+      928,
+      1720
+    ],
+    "category": "Text",
+    "text": "Chú ý. Hai phương trình vô nghiệm là tương đương."
+  },
+  {
+    "bbox": [
+      107,
+      1735,
+      146,
+      1776
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      148,
+      1735,
+      951,
+      1778
+    ],
+    "category": "Section-header",
+    "text": "Ví dụ 1. Hai phương trình sau có tương đương không?"
+  },
+  {
+    "bbox": [
+      613,
+      1803,
+      1033,
+      1844
+    ],
+    "category": "Formula",
+    "text": "$$ 2x + 6 = 0 \\text{ và } x^2 + 6x + 9 = 0. $$"
+  },
+  {
+    "bbox": [
+      148,
+      1866,
+      216,
+      1900
+    ],
+    "category": "Section-header",
+    "text": "Giải"
+  },
+  {
+    "bbox": [
+      148,
+      1925,
+      926,
+      1970
+    ],
+    "category": "Text",
+    "text": "Tập nghiệm của phương trình $2x + 6 = 0$ là $S_1 = \\{-3\\}$."
+  },
+  {
+    "bbox": [
+      148,
+      1988,
+      1498,
+      2103
+    ],
+    "category": "Text",
+    "text": "Phương trình $x^2 + 6x + 9 = 0$ được viết lại thành $(x + 3)^2 = 0$, do đó tập nghiệm của nó là $S_2 = \\{-3\\}$."
+  },
+  {
+    "bbox": [
+      148,
+      2116,
+      781,
+      2157
+    ],
+    "category": "Text",
+    "text": "Vậy hai phương trình trên là tương đương."
+  },
+  {
+    "bbox": [
+      1509,
+      2204,
+      1548,
+      2238
+    ],
+    "category": "Page-footer",
+    "text": "31"
+  }
+]

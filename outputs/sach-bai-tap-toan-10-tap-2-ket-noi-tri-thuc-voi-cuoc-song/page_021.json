@@ -1,0 +1,202 @@
+[
+  {
+    "bbox": [
+      166,
+      179,
+      240,
+      217
+    ],
+    "category": "Section-header",
+    "text": "Giải"
+  },
+  {
+    "bbox": [
+      211,
+      239,
+      1486,
+      330
+    ],
+    "category": "Text",
+    "text": "a) Bình phương hai vế của (3) và thu gọn ta được $x^2 - 3x - 10 = 0$. Từ đó $x = -2$ và $x = 5$."
+  },
+  {
+    "bbox": [
+      211,
+      350,
+      869,
+      396
+    ],
+    "category": "Text",
+    "text": "- Thay $x = -2$ vào phương trình đã cho:"
+  },
+  {
+    "bbox": [
+      216,
+      410,
+      1227,
+      472
+    ],
+    "category": "Formula",
+    "text": "$$\n\\sqrt{2(-2)^2 + 7(-2) + 1} = \\sqrt{3(-2)^2 + 4(-2) - 9} \\text{ hay } \\sqrt{-5} = \\sqrt{-5}, \\text{ vô lí.}\n$$"
+  },
+  {
+    "bbox": [
+      211,
+      498,
+      1479,
+      615
+    ],
+    "category": "Text",
+    "text": "- Thay $x = 5$ vào phương trình đã cho: $\\sqrt{2 \\cdot 5^2 + 7 \\cdot 5 + 1} = \\sqrt{3 \\cdot 5^2 + 4 \\cdot 5 - 9}$ hay $\\sqrt{86} = \\sqrt{86}$, thoả mãn."
+  },
+  {
+    "bbox": [
+      211,
+      630,
+      985,
+      680
+    ],
+    "category": "Text",
+    "text": "Vậy phương trình (3) có nghiệm duy nhất $x = 5$."
+  },
+  {
+    "bbox": [
+      211,
+      697,
+      1361,
+      747
+    ],
+    "category": "Text",
+    "text": "b) Bình phương hai vế của (4) và thu gọn ta được $x^2 - x - 1 = 0$. Từ đó"
+  },
+  {
+    "bbox": [
+      643,
+      763,
+      1056,
+      864
+    ],
+    "category": "Formula",
+    "text": "$$\nx = \\frac{1-\\sqrt{5}}{2} \\text{ và } x = \\frac{1+\\sqrt{5}}{2}.\n$$"
+  },
+  {
+    "bbox": [
+      211,
+      886,
+      1196,
+      988
+    ],
+    "category": "Text",
+    "text": "- Thay $x = \\frac{1-\\sqrt{5}}{2}$ vào vế phải của phương trình (4) ta được:"
+  },
+  {
+    "bbox": [
+      662,
+      1006,
+      1030,
+      1106
+    ],
+    "category": "Formula",
+    "text": "$$\n2 \\cdot \\frac{1-\\sqrt{5}}{2} - 1 = -\\sqrt{5} < 0.\n$$"
+  },
+  {
+    "bbox": [
+      211,
+      1128,
+      1199,
+      1230
+    ],
+    "category": "Text",
+    "text": "- Thay $x = \\frac{1+\\sqrt{5}}{2}$ vào vế phải của phương trình (4) ta được:"
+  },
+  {
+    "bbox": [
+      673,
+      1248,
+      1019,
+      1347
+    ],
+    "category": "Formula",
+    "text": "$$\n2 \\cdot \\frac{1+\\sqrt{5}}{2} - 1 = \\sqrt{5} > 0.\n$$"
+  },
+  {
+    "bbox": [
+      211,
+      1371,
+      1075,
+      1473
+    ],
+    "category": "Text",
+    "text": "Vậy phương trình (4) có nghiệm duy nhất $x = \\frac{1+\\sqrt{5}}{2}$."
+  },
+  {
+    "bbox": [
+      166,
+      1499,
+      1315,
+      1549
+    ],
+    "category": "Text",
+    "text": "Ví dụ 2. Tìm điều kiện của tham số $m$ để phương trình sau có nghiệm:"
+  },
+  {
+    "bbox": [
+      517,
+      1575,
+      1486,
+      1635
+    ],
+    "category": "Formula",
+    "text": "$$\n\\sqrt{x^2 + x + 1} = \\sqrt{2x^2 + mx + m + 1}. \\quad (5)\n$$"
+  },
+  {
+    "bbox": [
+      166,
+      1661,
+      240,
+      1698
+    ],
+    "category": "Section-header",
+    "text": "Giải"
+  },
+  {
+    "bbox": [
+      211,
+      1714,
+      1199,
+      1762
+    ],
+    "category": "Text",
+    "text": "Bình phương hai vế của phương trình (5) và thu gọn ta được"
+  },
+  {
+    "bbox": [
+      218,
+      1778,
+      609,
+      1828
+    ],
+    "category": "Formula",
+    "text": "$$\nx^2 + (m-1)x + m = 0. (*)\n$$"
+  },
+  {
+    "bbox": [
+      211,
+      1850,
+      1486,
+      2018
+    ],
+    "category": "Text",
+    "text": "Nhận thấy rằng tam thức bậc hai $x^2 + x + 1$ có $a = 1 > 0$ và $\\Delta = -3 < 0$. Suy ra $x^2 + x + 1 > 0$ với mọi $x$. Như vậy nếu phương trình (*) có nghiệm $x_0$ thì khi thử lại ta thấy $x_0^2 + x_0 + 1 > 0$, tức là $x_0$ thoả mãn phương trình (5)."
+  },
+  {
+    "bbox": [
+      166,
+      2159,
+      206,
+      2193
+    ],
+    "category": "Page-footer",
+    "text": "20"
+  }
+]

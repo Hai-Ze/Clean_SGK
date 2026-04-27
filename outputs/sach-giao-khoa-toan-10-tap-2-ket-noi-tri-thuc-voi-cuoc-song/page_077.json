@@ -1,0 +1,402 @@
+[
+  {
+    "bbox": [
+      492,
+      266,
+      1174,
+      341
+    ],
+    "category": "Page-header",
+    "text": "BÀI TẬP CUỐI CHƯƠNG VIII"
+  },
+  {
+    "bbox": [
+      183,
+      445,
+      461,
+      492
+    ],
+    "category": "Section-header",
+    "text": "A - TRẮC NGHIỆM"
+  },
+  {
+    "bbox": [
+      183,
+      500,
+      1463,
+      577
+    ],
+    "category": "List-item",
+    "text": "8.17. Số cách cắm 4 bông hoa khác nhau vào 4 bình hoa khác nhau (mối bông hoa cắm vào một bình) là"
+  },
+  {
+    "bbox": [
+      224,
+      591,
+      311,
+      623
+    ],
+    "category": "List-item",
+    "text": "A. 16."
+  },
+  {
+    "bbox": [
+      592,
+      591,
+      676,
+      623
+    ],
+    "category": "List-item",
+    "text": "B. 24."
+  },
+  {
+    "bbox": [
+      875,
+      591,
+      942,
+      623
+    ],
+    "category": "List-item",
+    "text": "C. 8."
+  },
+  {
+    "bbox": [
+      1200,
+      591,
+      1268,
+      623
+    ],
+    "category": "List-item",
+    "text": "D. 4."
+  },
+  {
+    "bbox": [
+      183,
+      631,
+      1463,
+      708
+    ],
+    "category": "List-item",
+    "text": "8.18. Số các số có ba chữ số khác nhau, trong đó các chữ số đều lớn hơn 0 và nhỏ hơn hoặc bằng 5 là"
+  },
+  {
+    "bbox": [
+      224,
+      722,
+      327,
+      754
+    ],
+    "category": "List-item",
+    "text": "A. 120."
+  },
+  {
+    "bbox": [
+      592,
+      722,
+      676,
+      754
+    ],
+    "category": "List-item",
+    "text": "B. 60."
+  },
+  {
+    "bbox": [
+      875,
+      722,
+      975,
+      754
+    ],
+    "category": "List-item",
+    "text": "C. 720."
+  },
+  {
+    "bbox": [
+      1200,
+      722,
+      1268,
+      754
+    ],
+    "category": "List-item",
+    "text": "D. 2."
+  },
+  {
+    "bbox": [
+      183,
+      768,
+      1272,
+      808
+    ],
+    "category": "List-item",
+    "text": "8.19. Số cách chọn 3 bạn học sinh đi học bơi từ một nhóm 10 bạn học sinh là"
+  },
+  {
+    "bbox": [
+      224,
+      823,
+      415,
+      855
+    ],
+    "category": "List-item",
+    "text": "A. 3 628 800."
+  },
+  {
+    "bbox": [
+      592,
+      823,
+      754,
+      855
+    ],
+    "category": "List-item",
+    "text": "B. 604 800."
+  },
+  {
+    "bbox": [
+      875,
+      823,
+      975,
+      855
+    ],
+    "category": "List-item",
+    "text": "C. 120."
+  },
+  {
+    "bbox": [
+      1200,
+      823,
+      1303,
+      855
+    ],
+    "category": "List-item",
+    "text": "D. 720."
+  },
+  {
+    "bbox": [
+      183,
+      869,
+      1463,
+      946
+    ],
+    "category": "List-item",
+    "text": "8.20. Bạn An gieo một con xúc xắc hai lần. Số các trường hợp để tổng số chấm xuất hiện trên con xúc xắc bằng 8 qua hai lần gieo là"
+  },
+  {
+    "bbox": [
+      224,
+      960,
+      311,
+      992
+    ],
+    "category": "List-item",
+    "text": "A. 36."
+  },
+  {
+    "bbox": [
+      592,
+      960,
+      658,
+      992
+    ],
+    "category": "List-item",
+    "text": "B. 6."
+  },
+  {
+    "bbox": [
+      875,
+      960,
+      942,
+      992
+    ],
+    "category": "List-item",
+    "text": "C. 5."
+  },
+  {
+    "bbox": [
+      1200,
+      960,
+      1268,
+      992
+    ],
+    "category": "List-item",
+    "text": "D. 4."
+  },
+  {
+    "bbox": [
+      183,
+      1008,
+      951,
+      1050
+    ],
+    "category": "List-item",
+    "text": "8.21. Hệ số của $x^4$ trong khai triển nhị thức $(3x - 4)^5$ là"
+  },
+  {
+    "bbox": [
+      224,
+      1064,
+      352,
+      1096
+    ],
+    "category": "List-item",
+    "text": "A. 1 620."
+  },
+  {
+    "bbox": [
+      592,
+      1064,
+      676,
+      1096
+    ],
+    "category": "List-item",
+    "text": "B. 60."
+  },
+  {
+    "bbox": [
+      875,
+      1064,
+      975,
+      1096
+    ],
+    "category": "List-item",
+    "text": "C. -60."
+  },
+  {
+    "bbox": [
+      1200,
+      1064,
+      1346,
+      1096
+    ],
+    "category": "List-item",
+    "text": "D. -1 620."
+  },
+  {
+    "bbox": [
+      183,
+      1135,
+      383,
+      1177
+    ],
+    "category": "Section-header",
+    "text": "B - TỰ LUẬN"
+  },
+  {
+    "bbox": [
+      183,
+      1191,
+      1463,
+      1272
+    ],
+    "category": "List-item",
+    "text": "8.22. a) Có bao nhiêu cách viết một dãy 5 chữ cái in hoa từ bảng chữ cái tiếng Anh (gồm 26 chữ cái)?"
+  },
+  {
+    "bbox": [
+      224,
+      1286,
+      1463,
+      1370
+    ],
+    "category": "Text",
+    "text": "b) Có bao nhiêu cách viết một dãy 5 chữ cái in hoa khác nhau từ bảng chữ cái tiếng Anh (gồm 26 chữ cái)?"
+  },
+  {
+    "bbox": [
+      183,
+      1384,
+      687,
+      1424
+    ],
+    "category": "List-item",
+    "text": "8.23. Từ các chữ số: 1; 2; 3; 4; 5; 6."
+  },
+  {
+    "bbox": [
+      224,
+      1440,
+      1042,
+      1482
+    ],
+    "category": "Text",
+    "text": "a) Có thể lập được bao nhiêu số có ba chữ số khác nhau?"
+  },
+  {
+    "bbox": [
+      224,
+      1496,
+      1291,
+      1538
+    ],
+    "category": "Text",
+    "text": "b) Có thể lập được bao nhiêu số có ba chữ số khác nhau và chia hết cho 3?"
+  },
+  {
+    "bbox": [
+      183,
+      1552,
+      1463,
+      1678
+    ],
+    "category": "List-item",
+    "text": "8.24. Tế bào A có $2n = 8$ nhiễm sắc thể (NST), và nguyên phân 5 lần liên tiếp. Tế bào B có $2n = 14$ NST và nguyên phân 4 lần liên tiếp. Tính và so sánh tổng số NST trong tế bào A và trong tế bào B được tạo ra."
+  },
+  {
+    "bbox": [
+      183,
+      1692,
+      1463,
+      1776
+    ],
+    "category": "List-item",
+    "text": "8.25. Lớp 10B có 40 học sinh gồm 25 nam và 15 nữ. Hỏi có bao nhiêu cách chọn 3 bạn tham gia vào đội thiện nguyên của trường trong mỗi trường hợp sau?"
+  },
+  {
+    "bbox": [
+      224,
+      1790,
+      715,
+      1832
+    ],
+    "category": "Text",
+    "text": "a) Ba học sinh được chọn là bất kì."
+  },
+  {
+    "bbox": [
+      224,
+      1846,
+      878,
+      1888
+    ],
+    "category": "Text",
+    "text": "b) Ba học sinh được chọn gồm 1 nam và 2 nữ."
+  },
+  {
+    "bbox": [
+      224,
+      1902,
+      949,
+      1944
+    ],
+    "category": "Text",
+    "text": "c) Có ít nhất một nam trong ba học sinh được chọn."
+  },
+  {
+    "bbox": [
+      183,
+      1958,
+      1463,
+      2000
+    ],
+    "category": "List-item",
+    "text": "8.26. Trong khai triển nhị thức Newton của $(2x + 3)^5$, hệ số của $x^4$ hay hệ số của $x^3$ lớn hơn?"
+  },
+  {
+    "bbox": [
+      130,
+      2153,
+      169,
+      2185
+    ],
+    "category": "Page-footer",
+    "text": "76"
+  }
+]

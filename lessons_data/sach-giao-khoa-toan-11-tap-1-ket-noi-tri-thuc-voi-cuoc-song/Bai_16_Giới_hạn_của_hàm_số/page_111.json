@@ -1,0 +1,132 @@
+[
+  {
+    "bbox": [
+      234,
+      155,
+      425,
+      194
+    ],
+    "category": "Page-header",
+    "text": "Em có biết?"
+  },
+  {
+    "bbox": [
+      191,
+      211,
+      665,
+      256
+    ],
+    "category": "Section-header",
+    "text": "## Dãy số Fibonacci và tỉ lệ vàng"
+  },
+  {
+    "bbox": [
+      189,
+      267,
+      790,
+      353
+    ],
+    "category": "Text",
+    "text": "Ta đã biết dãy Fibonacci cho bởi hệ thức truy hồi:"
+  },
+  {
+    "bbox": [
+      297,
+      369,
+      684,
+      463
+    ],
+    "category": "Formula",
+    "text": "$$ \\begin{gathered} u_1 = u_2 = 1, u_n = u_{n-1} + u_{n-2} \\\\ \\text{với } n > 2. \\end{gathered} $$"
+  },
+  {
+    "bbox": [
+      189,
+      515,
+      787,
+      638
+    ],
+    "category": "Text",
+    "text": "Chia hai vế cho $u_{n-1}$ và đặt $v_n = \\frac{u_n}{u_{n-1}}$, ta có công thức"
+  },
+  {
+    "bbox": [
+      393,
+      674,
+      583,
+      763
+    ],
+    "category": "Formula",
+    "text": "$$ v_n = 1 + \\frac{1}{v_{n-1}}. $$"
+  },
+  {
+    "bbox": [
+      189,
+      792,
+      1456,
+      974
+    ],
+    "category": "Text",
+    "text": "Dãy $(v_n)$ có giới hạn là một số dương $r$ thoả mãn phương trình $r = 1 + \\frac{1}{r}$, hay tương đương $r^2 - r - 1 = 0$. phương trình này ta được $r = \\frac{1+\\sqrt{5}}{2}$."
+  },
+  {
+    "bbox": [
+      189,
+      984,
+      1456,
+      1077
+    ],
+    "category": "Text",
+    "text": "Đây chính là tỉ lệ vàng (golden ratio) được sử dụng trong kiến trúc, hội hoạ, tôn giáo, ... Dãy Fibonacci và tỉ lệ vàng cũng xuất hiện nhiều trong thế giới tự nhiên."
+  },
+  {
+    "bbox": [
+      189,
+      1107,
+      427,
+      1152
+    ],
+    "category": "Section-header",
+    "text": "## Dãy số logistic"
+  },
+  {
+    "bbox": [
+      189,
+      1168,
+      1456,
+      1511
+    ],
+    "category": "Text",
+    "text": "Trong sinh thái học, người ta sử dụng dãy $(p_n)$ cho bởi công thức truy hồi $p_{n+1} = kp_n(1-p_n)$ để mô phỏng hệ sinh thái của một loài (động vật hoặc thực vật), trong đó $p_n$ là tỉ lệ giữa số lượng cá thể theo thời gian và sức chứa của môi trường, $k$ là hệ số phụ thuộc đặc điểm của loài và điều kiện môi trường. Dãy số này được gọi là dãy logistic, do nhà sinh học Robert May đưa ra năm 1976. Tuỳ thuộc hệ số $k$ và giá trị ban đâu $p_0$, ta có thể dự đoán sự thay đổi của hệ trong tương lai. đặc biệt, trong trường hợp dãy $(p_n)$ có giới hạn là một số dương, ta nói hệ sinh thái của loài là ổn định."
+  },
+  {
+    "bbox": [
+      669,
+      1522,
+      1456,
+      1561
+    ],
+    "category": "Text",
+    "text": "(Theo Stewart, Calculus, Nhà xuất bản Cengage Learning)"
+  },
+  {
+    "bbox": [
+      825,
+      272,
+      1469,
+      673
+    ],
+    "category": "Picture",
+    "text": ""
+  },
+  {
+    "bbox": [
+      88,
+      2204,
+      142,
+      2238
+    ],
+    "category": "Page-footer",
+    "text": "110"
+  }
+]

@@ -1,0 +1,152 @@
+[
+  {
+    "bbox": [
+      750,
+      156,
+      898,
+      210
+    ],
+    "category": "Page-header",
+    "text": "BÀI 10"
+  },
+  {
+    "bbox": [
+      398,
+      246,
+      1249,
+      325
+    ],
+    "category": "Section-header",
+    "text": "# PHƯƠNG SAI VÀ ĐỘ LỆCH CHUẤN"
+  },
+  {
+    "bbox": [
+      117,
+      386,
+      590,
+      441
+    ],
+    "category": "Section-header",
+    "text": "## A. Kiến thức cần nhớ"
+  },
+  {
+    "bbox": [
+      168,
+      458,
+      667,
+      510
+    ],
+    "category": "Text",
+    "text": "Cho mẫu số liệu ghép nhóm:"
+  },
+  {
+    "bbox": [
+      236,
+      522,
+      1405,
+      685
+    ],
+    "category": "Table",
+    "text": "<table><tr><td>Nhóm</td><td>[a<sub>1</sub>; a<sub>2</sub>)</td><td>...</td><td>[a<sub>i</sub>; a<sub>i+1</sub>)</td><td>...</td><td>[a<sub>k</sub>; a<sub>k+1</sub>)</td></tr><tr><td>Tần số</td><td>m<sub>1</sub></td><td>...</td><td>m<sub>i</sub></td><td>...</td><td>m<sub>k</sub></td></tr></table>"
+  },
+  {
+    "bbox": [
+      166,
+      710,
+      1061,
+      764
+    ],
+    "category": "Text",
+    "text": "trong đó $m_i$ là tần số và $n = m_1 + \\dots + m_k$ là cỡ mẫu."
+  },
+  {
+    "bbox": [
+      166,
+      783,
+      1520,
+      896
+    ],
+    "category": "Text",
+    "text": "- Phương sai của mẫu số liệu ghép nhóm, kí hiệu là $s^2$, là một số được tính theo công thức sau:"
+  },
+  {
+    "bbox": [
+      489,
+      911,
+      1135,
+      1025
+    ],
+    "category": "Formula",
+    "text": "$$ s^2 = \\frac{m_1(x_1 - \\bar{x})^2 + \\dots + m_k(x_k - \\bar{x})^2}{n}, $$"
+  },
+  {
+    "bbox": [
+      162,
+      1056,
+      1514,
+      1309
+    ],
+    "category": "Text",
+    "text": "trong đó $n = m_1 + \\dots + m_k$, $x_i = \\frac{a_i + a_{i+1}}{2}$ với $i = 1, 2, \\dots, k$ là giá trị đại diện cho nhóm $[a_i; a_{i+1})$ và $\\bar{x} = \\frac{m_1x_1 + \\dots + m_kx_k}{n}$ là số trung bình của mẫu số liệu ghép nhóm."
+  },
+  {
+    "bbox": [
+      158,
+      1314,
+      1511,
+      1439
+    ],
+    "category": "Text",
+    "text": "- Độ lệch chuẩn của mẫu số liệu ghép nhóm, kí hiệu $s$, là căn bậc hai số học của phương sai, tức là $s = \\sqrt{s^2}$."
+  },
+  {
+    "bbox": [
+      155,
+      1456,
+      984,
+      1507
+    ],
+    "category": "Text",
+    "text": "- Ta có thể tính phương sai theo công thức sau:"
+  },
+  {
+    "bbox": [
+      515,
+      1524,
+      1095,
+      1617
+    ],
+    "category": "Formula",
+    "text": "$$ s^2 = \\frac{1}{n}(m_1x_1^2 + \\dots + m_kx_k^2) - (\\bar{x})^2. $$"
+  },
+  {
+    "bbox": [
+      148,
+      1634,
+      1508,
+      1891
+    ],
+    "category": "Text",
+    "text": "- Phương sai, độ lệch chuẩn của mẫu số liệu ghép nhóm là các xấp xỉ cho phương sai, độ lệch chuẩn của mẫu số liệu gốc. chúng được dùng để đo mức độ phân tán của mẫu số liệu ghép nhóm. Phương sai, độ lệch chuẩn càng lớn thì mẫu số liệu càng phân tán. Người ta hay dùng độ lệch chuẩn để đo độ phân tán vì nó có cùng đơn vị với đơn vị của mẫu số liệu."
+  },
+  {
+    "bbox": [
+      140,
+      1900,
+      1508,
+      2159
+    ],
+    "category": "Text",
+    "text": "- Trong tài chính, người ta có thể dùng độ lệch chuẩn của lợi nhuận thu được để đo độ rủi ro của một phương án đâu tư. Giá trị này càng lớn thì phương án đâu tư càng rủi ro. Tuy nhiên, đối với hai phương án đâu tư có lợi nhuận trung bình khác nhau nhiều thì việc đo “độ rủi ro” bằng độ lệch chuẩn của lợi nhuận không phù hợp. Khi đó người ta có thể dùng hệ số biến thiên CV."
+  },
+  {
+    "bbox": [
+      1461,
+      2252,
+      1502,
+      2287
+    ],
+    "category": "Page-footer",
+    "text": "63"
+  }
+]

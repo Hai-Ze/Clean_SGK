@@ -1,0 +1,230 @@
+[
+  {
+    "bbox": [
+      182,
+      198,
+      1038,
+      247
+    ],
+    "category": "Section-header",
+    "text": "# 1. PHƯƠNG TRÌNH TỔNG QUÁT CỦA ĐƯỜNG THỂNG"
+  },
+  {
+    "bbox": [
+      141,
+      290,
+      1019,
+      384
+    ],
+    "category": "List-item",
+    "text": "HĐ1. Cho vecto $\\vec{n} \\neq \\vec{0}$ và điểm A. Tìm tập hợp những điểm M sao cho $\\overline{AM}$ vuông góc với $\\vec{n}$."
+  },
+  {
+    "bbox": [
+      1115,
+      213,
+      1406,
+      377
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      1215,
+      396,
+      1344,
+      425
+    ],
+    "category": "Caption",
+    "text": "Hình 7.1a"
+  },
+  {
+    "bbox": [
+      225,
+      586,
+      1000,
+      672
+    ],
+    "category": "Text",
+    "text": "Vecto $\\vec{n}$ khác $\\vec{0}$ được gọi là **vecto pháp tuyến** của đường thẳng $\\Delta$ nếu giá của nó vuông góc với $\\Delta$."
+  },
+  {
+    "bbox": [
+      1098,
+      451,
+      1422,
+      766
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      1206,
+      782,
+      1335,
+      812
+    ],
+    "category": "Caption",
+    "text": "Hình 7.1b"
+  },
+  {
+    "bbox": [
+      184,
+      792,
+      320,
+      828
+    ],
+    "category": "Section-header",
+    "text": "## NHẬN XÉT"
+  },
+  {
+    "bbox": [
+      184,
+      842,
+      1463,
+      922
+    ],
+    "category": "List-item",
+    "text": "* Nếu $\\vec{n}$ là vecto pháp tuyến của đường thẳng $\\Delta$ thì $k\\vec{n} (k \\neq 0)$ cũng là vecto pháp tuyến của $\\Delta$."
+  },
+  {
+    "bbox": [
+      184,
+      932,
+      1391,
+      976
+    ],
+    "category": "List-item",
+    "text": "* Đường thẳng hoàn toàn xác định nếu biết một điểm và một vecto pháp tuyến của nó."
+  },
+  {
+    "bbox": [
+      141,
+      1007,
+      1465,
+      1128
+    ],
+    "category": "List-item",
+    "text": "Ví dụ 1. Trong mặt phẳng toạ độ, cho tam giác có ba định là $A(3; 1)$, $B(4; 0)$, $C(5; 3)$. Hãy chỉ ra một vecto pháp tuyến của đường trung trực của đoạn thẳng $AB$ và một vecto pháp tuyến của đường cao kẻ từ $A$ của tam giác $ABC$."
+  },
+  {
+    "bbox": [
+      184,
+      1141,
+      247,
+      1173
+    ],
+    "category": "Section-header",
+    "text": "###解"
+  },
+  {
+    "bbox": [
+      184,
+      1179,
+      1458,
+      1224
+    ],
+    "category": "Text",
+    "text": "Đường trung trực của đoạn thẳng $AB$ vuông góc với $AB$ nên có vecto pháp tuyến $\\overline{AB}(1; -1)$."
+  },
+  {
+    "bbox": [
+      184,
+      1236,
+      1458,
+      1282
+    ],
+    "category": "Text",
+    "text": "Đường cao kẻ từ $A$ của tam giác $ABC$ vuông góc với $BC$ nên có vecto pháp tuyến $\\overline{BC}(1; 3)$."
+  },
+  {
+    "bbox": [
+      141,
+      1314,
+      1463,
+      1413
+    ],
+    "category": "List-item",
+    "text": "HĐ2. Trong mặt phẳng toạ độ, cho đường thẳng $\\Delta$ đi qua điểm $A(x_0; y_0)$ và có vecto pháp tuyến $\\vec{n}(a; b)$. Chứng minh rằng điểm $M(x; y)$ thuộc $\\Delta$ khi và chỉ khi"
+  },
+  {
+    "bbox": [
+      655,
+      1426,
+      1465,
+      1466
+    ],
+    "category": "Formula",
+    "text": "$$\na(x - x_0) + b(y - y_0) = 0. \\quad (1)\n$$"
+  },
+  {
+    "bbox": [
+      184,
+      1499,
+      320,
+      1535
+    ],
+    "category": "Section-header",
+    "text": "## NHẬN XÉT"
+  },
+  {
+    "bbox": [
+      184,
+      1546,
+      1465,
+      1675
+    ],
+    "category": "Text",
+    "text": "Trong HĐ2, nếu đặt $c = -ax_0 - by_0$ thì (1) còn được viết dưới dạng $ax + by + c = 0$ và được gọi là phương trình tổng quát của $\\Delta$. Như vậy, điểm $M(x; y)$ thuộc đường thẳng $\\Delta$ khi và chỉ khi toạ độ của nó thoả mãn phương trình tổng quát của $\\Delta$."
+  },
+  {
+    "bbox": [
+      225,
+      1704,
+      1444,
+      1868
+    ],
+    "category": "Text",
+    "text": "Trong mặt phẳng toạ độ, mọi đường thẳng đều có **phương trình tổng quát** dạng $ax + by + c = 0$, với $a$ và $b$ không đồng thời bằng 0. Ngược lại, mỗi phương trình dạng $ax + by + c = 0$, với $a$ và $b$ không đồng thời bằng 0, đều là phương trình của một đường thẳng, nhận $\\vec{n}(a; b)$ là một vecto pháp tuyến."
+  },
+  {
+    "bbox": [
+      141,
+      1919,
+      1463,
+      2019
+    ],
+    "category": "List-item",
+    "text": "Ví dụ 2. Trong mặt phẳng toạ độ, lập phương trình tổng quát của đường thẳng $\\Delta$ đi qua điểm $A(2; 1)$ và nhận $\\vec{n}(3; 4)$ là một vecto pháp tuyến."
+  },
+  {
+    "bbox": [
+      184,
+      2032,
+      247,
+      2064
+    ],
+    "category": "Section-header",
+    "text": "###解"
+  },
+  {
+    "bbox": [
+      184,
+      2076,
+      1282,
+      2118
+    ],
+    "category": "Text",
+    "text": "Đường thẳng $\\Delta$ có phương trình là $3(x - 2) + 4(y - 1) = 0$ hay $3x + 4y - 10 = 0$."
+  },
+  {
+    "bbox": [
+      1475,
+      2154,
+      1510,
+      2185
+    ],
+    "category": "Page-footer",
+    "text": "31"
+  }
+]

@@ -1,0 +1,218 @@
+[
+  {
+    "bbox": [
+      144,
+      185,
+      304,
+      266
+    ],
+    "category": "Page-header",
+    "text": "Bài 3"
+  },
+  {
+    "bbox": [
+      583,
+      223,
+      1134,
+      302
+    ],
+    "category": "Page-header",
+    "text": "PHÉP ĐỐI XỨNG TRỤC"
+  },
+  {
+    "bbox": [
+      188,
+      416,
+      404,
+      466
+    ],
+    "category": "Section-header",
+    "text": "THUẬT NGỮ"
+  },
+  {
+    "bbox": [
+      188,
+      477,
+      489,
+      515
+    ],
+    "category": "List-item",
+    "text": "- Phép đối xứng trục"
+  },
+  {
+    "bbox": [
+      541,
+      411,
+      903,
+      462
+    ],
+    "category": "Section-header",
+    "text": "KIẾN THỨC, KĨ NĂNG"
+  },
+  {
+    "bbox": [
+      541,
+      475,
+      1456,
+      515
+    ],
+    "category": "List-item",
+    "text": "- NHận biết phép đối xứng trục và các tính chất của phép đối xứng trục."
+  },
+  {
+    "bbox": [
+      541,
+      528,
+      1456,
+      602
+    ],
+    "category": "List-item",
+    "text": "- Xác định ảnh của điểm, đoạn thẳng, tam giác, đường tròn qua phép đối xứng trục."
+  },
+  {
+    "bbox": [
+      541,
+      615,
+      1456,
+      689
+    ],
+    "category": "List-item",
+    "text": "- Vận dụng phép đối xứng trục trong đồ hoạ và trong một số vấn đề thực tiễn."
+  },
+  {
+    "bbox": [
+      148,
+      831,
+      885,
+      1106
+    ],
+    "category": "Text",
+    "text": "Trong tự nhiên, cuộc sống, Toán học, Kiến trục và Hội hoạ, ta bắt gặp nhiều hình ảnh cân đối. sự cân đối có thể mang lại vẻ đẹp, làm nên sự vững chắc và nhiều điều ý nghĩa khác. Ở lớp 6, ta đã biết nhận ra các hình ảnh hai chiều có trục đối xứng.�Bài học này cho phép ta diễn đạt chính xác và rõ ràng hơn về chúng."
+  },
+  {
+    "bbox": [
+      930,
+      840,
+      1495,
+      1223
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      1066,
+      1251,
+      1363,
+      1323
+    ],
+    "category": "Caption",
+    "text": "Nhà Rông Tây Nguyên\n(Ảnh: dantocmiennui.vn)"
+  },
+  {
+    "bbox": [
+      148,
+      1343,
+      583,
+      1398
+    ],
+    "category": "Section-header",
+    "text": "1. PHÉP ĐỐI XỨNG TRỤC"
+  },
+  {
+    "bbox": [
+      107,
+      1413,
+      148,
+      1455
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      148,
+      1413,
+      887,
+      1500
+    ],
+    "category": "Text",
+    "text": "HĐ 1. Cầu Ponte Sisto in hình dưới dòng物流 Tiber, tạo nên một hình ảnh có tính đối xứng trục."
+  },
+  {
+    "bbox": [
+      148,
+      1515,
+      806,
+      1559
+    ],
+    "category": "List-item",
+    "text": "a) Hãy chỉ ra trục đối xứng của hình ảnh đó."
+  },
+  {
+    "bbox": [
+      148,
+      1574,
+      887,
+      1703
+    ],
+    "category": "List-item",
+    "text": "b) Có thể đum được bao nhiêu hình bóng điện dưới dòng物流? Mối hình đó là ảnh dưới物流 của bóng điện nào trên cầu?"
+  },
+  {
+    "bbox": [
+      930,
+      1425,
+      1495,
+      1747
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      942,
+      1769,
+      1488,
+      1801
+    ],
+    "category": "Caption",
+    "text": "Cầu Ponte Sisto ở Thủ đô Rome của nước Ý"
+  },
+  {
+    "bbox": [
+      167,
+      1903,
+      1015,
+      2078
+    ],
+    "category": "Text",
+    "text": "Cho đường thẳng $d$. Phép biến hình biến mỗi điểm $M$ thuộc $d$ thành chính nó và biến mỗi điểm $M$ không thuộc $d$ thành điểm $M'$ sao cho $d$ là đường trung trực của đoạn thẳng $MM'$ được gọi là phép đối xứng trục $d$, kí hiệu $Đ_d$."
+  },
+  {
+    "bbox": [
+      1165,
+      1881,
+      1395,
+      2048
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      1218,
+      2083,
+      1341,
+      2112
+    ],
+    "category": "Caption",
+    "text": "Hình 1.12"
+  },
+  {
+    "bbox": [
+      96,
+      2206,
+      136,
+      2240
+    ],
+    "category": "Page-footer",
+    "text": "12"
+  }
+]

@@ -1,0 +1,142 @@
+[
+  {
+    "bbox": [
+      171,
+      156,
+      647,
+      214
+    ],
+    "category": "Section-header",
+    "text": "BÀI 7. CẤP SỐ NHÂN"
+  },
+  {
+    "bbox": [
+      127,
+      264,
+      855,
+      352
+    ],
+    "category": "Text",
+    "text": "2.21. a) Từ $u_n = -3 \\cdot \\left(\\frac{1}{2}\\right)^n$ suy ra $u_{n+1} = -3 \\cdot \\left(\\frac{1}{2}\\right)^{n+1}$."
+  },
+  {
+    "bbox": [
+      167,
+      365,
+      669,
+      546
+    ],
+    "category": "Formula",
+    "text": "$$\n\\text{Như vậy } \\frac{u_{n+1}}{u_n} = \\frac{-3 \\cdot \\left(\\frac{1}{2}\\right)^{n+1}}{-3 \\cdot \\left(\\frac{1}{2}\\right)^n} = \\frac{1}{2} \\quad \\forall n.\n$$"
+  },
+  {
+    "bbox": [
+      175,
+      561,
+      982,
+      636
+    ],
+    "category": "Text",
+    "text": "Vậy dãy số là cấp số nhân có $u_1 = -\\frac{3}{2}$ và công bội $q = \\frac{1}{2}$."
+  },
+  {
+    "bbox": [
+      165,
+      651,
+      1093,
+      820
+    ],
+    "category": "Text",
+    "text": "b) Từ $u_n = \\frac{2^n}{3^{n-1}}$ suy ra $u_{n+1} = \\frac{2^{n+1}}{3^n}$. Như vậy $\\frac{u_{n+1}}{u_n} = \\frac{\\frac{2^{n+1}}{3^n}}{\\frac{2^n}{3^{n-1}}} = \\frac{2}{3} \\quad \\forall n$."
+  },
+  {
+    "bbox": [
+      165,
+      836,
+      948,
+      909
+    ],
+    "category": "Text",
+    "text": "Vậy dãy số là cấp số nhân có $u_1 = 2$ và công bội $q = \\frac{2}{3}$."
+  },
+  {
+    "bbox": [
+      127,
+      934,
+      965,
+      1094
+    ],
+    "category": "Text",
+    "text": "2.22. Do cấp số nhân có $u_1 = 64$ và công bội $q = \\frac{-32}{64} = -\\frac{1}{2}$ nên số hạng thứ 10 của cấp số nhân là $u_{10} = u_1 q^9 = -\\frac{1}{8}$."
+  },
+  {
+    "bbox": [
+      127,
+      1112,
+      1020,
+      1155
+    ],
+    "category": "Text",
+    "text": "2.23. Giả sử rằng các số hạng của cấp số nhân đều là số dương."
+  },
+  {
+    "bbox": [
+      167,
+      1161,
+      827,
+      1293
+    ],
+    "category": "Formula",
+    "text": "$$\n\\text{Theo giả thiết ta có } \\begin{cases} u_4 = 125 \\\\ u_{10} = \\frac{125}{64} \\end{cases} \\Leftrightarrow \\begin{cases} u_1 q^3 = 125 \\\\ u_1 q^9 = \\frac{125}{64} \\end{cases}.\n$$"
+  },
+  {
+    "bbox": [
+      167,
+      1311,
+      1043,
+      1385
+    ],
+    "category": "Formula",
+    "text": "$$\n\\text{Chia vế theo vế của hai phương trình ta có } q^6 = \\frac{1}{64} \\Leftrightarrow q = \\pm \\frac{1}{2}.\n$$"
+  },
+  {
+    "bbox": [
+      165,
+      1398,
+      825,
+      1474
+    ],
+    "category": "Formula",
+    "text": "$$\n\\text{Với } q = \\frac{1}{2} \\Rightarrow u_1 = 1000 \\Rightarrow u_{14} = u_1 q^{13} = \\frac{125}{1024}.\n$$"
+  },
+  {
+    "bbox": [
+      165,
+      1496,
+      630,
+      1571
+    ],
+    "category": "Formula",
+    "text": "$$\n\\text{Với } q = -\\frac{1}{2} \\Rightarrow u_1 = -1000 \\text{ (loại).}\n$$"
+  },
+  {
+    "bbox": [
+      165,
+      1584,
+      404,
+      1658
+    ],
+    "category": "Formula",
+    "text": "$$\n\\text{Vậy } u_{14} = \\frac{125}{1024}.\n$$"
+  },
+  {
+    "bbox": [
+      130,
+      1824,
+      178,
+      1850
+    ],
+    "category": "Page-footer",
+    "text": "122"
+  }
+]

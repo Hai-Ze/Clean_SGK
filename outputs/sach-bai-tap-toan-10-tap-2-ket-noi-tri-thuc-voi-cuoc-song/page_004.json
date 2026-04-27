@@ -1,0 +1,191 @@
+[
+  {
+    "bbox": [
+      242,
+      188,
+      1349,
+      344
+    ],
+    "category": "Page-header",
+    "text": "CHƯƠNG VI\nHÀM SỐ, ĐỒ THỊ VÀ ỨNG DỤNG"
+  },
+  {
+    "bbox": [
+      601,
+      498,
+      985,
+      573
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      688,
+      604,
+      904,
+      664
+    ],
+    "category": "Section-header",
+    "text": "BÀI 15\nHÀM SỐ"
+  },
+  {
+    "bbox": [
+      138,
+      743,
+      560,
+      788
+    ],
+    "category": "Section-header",
+    "text": "A – Kiến thức cần nhớ"
+  },
+  {
+    "bbox": [
+      138,
+      821,
+      1452,
+      925
+    ],
+    "category": "List-item",
+    "text": "1. Nếu với mỗi giá trị của $x$ thuộc tập hợp số $D$ có một và chỉ một giá trị tương ứng của $y$ thuộc tập số thực $\\mathbb{R}$ thì ta có một hàm số."
+  },
+  {
+    "bbox": [
+      182,
+      947,
+      1454,
+      1052
+    ],
+    "category": "Text",
+    "text": "Ta gọi $x$ là biến số và $y$ là hàm số của $x$. Tập hợp $D$ là tập xác định của hàm số. Tập tất cả các giá trị $y$ nhận được là tập giá trị của hàm số."
+  },
+  {
+    "bbox": [
+      138,
+      1086,
+      1381,
+      1212
+    ],
+    "category": "List-item",
+    "text": "2. Đồ thị của hàm số $y = f(x)$ xác định trên tập $D$ là tập hợp tất cả các điểm $M(x; f(x))$ trên mặt phẳng toạ độ với mọi $x$ thuộc $D$."
+  },
+  {
+    "bbox": [
+      138,
+      1244,
+      1187,
+      1295
+    ],
+    "category": "List-item",
+    "text": "3. Hàm số $y = f(x)$ gọi là đồng biến (tăng) trên khoảng $(a; b)$ nếu"
+  },
+  {
+    "bbox": [
+      526,
+      1312,
+      1110,
+      1358
+    ],
+    "category": "Formula",
+    "text": "$$\n\\forall x_1, x_2 \\in (a, b); x_1 < x_2 \\Rightarrow f(x_1) < f(x_2).\n$$"
+  },
+  {
+    "bbox": [
+      182,
+      1375,
+      1208,
+      1425
+    ],
+    "category": "Text",
+    "text": "Hàm số $y = f(x)$ gọi là nghịch biến (giảm) trên khoảng $(a; b)$ nếu"
+  },
+  {
+    "bbox": [
+      526,
+      1442,
+      1110,
+      1489
+    ],
+    "category": "Formula",
+    "text": "$$\n\\forall x_1, x_2 \\in (a, b); x_1 < x_2 \\Rightarrow f(x_1) > f(x_2).\n$$"
+  },
+  {
+    "bbox": [
+      182,
+      1510,
+      287,
+      1554
+    ],
+    "category": "Text",
+    "text": "Chú ý"
+  },
+  {
+    "bbox": [
+      182,
+      1565,
+      1452,
+      1668
+    ],
+    "category": "Text",
+    "text": "+ Đồ thị của một hàm số đồng biến trên khoảng $(a; b)$ là đường “đi lên” từ trái sang phải."
+  },
+  {
+    "bbox": [
+      182,
+      1678,
+      1454,
+      1783
+    ],
+    "category": "Text",
+    "text": "+ Đồ thị của một hàm số nghịch biến trên khoảng $(a; b)$ là đường “đi xuống” từ trái sang phải."
+  },
+  {
+    "bbox": [
+      138,
+      1832,
+      311,
+      1881
+    ],
+    "category": "Section-header",
+    "text": "B – Ví dụ"
+  },
+  {
+    "bbox": [
+      138,
+      1906,
+      891,
+      1954
+    ],
+    "category": "Text",
+    "text": "Ví dụ 1. Tìm tập xác định của các hàm số sau:"
+  },
+  {
+    "bbox": [
+      182,
+      1984,
+      448,
+      2040
+    ],
+    "category": "Formula",
+    "text": "a) $f(x) = \\sqrt{x - 5}$;"
+  },
+  {
+    "bbox": [
+      851,
+      1978,
+      1191,
+      2064
+    ],
+    "category": "Formula",
+    "text": "b) $f(x) = \\frac{x}{x^2 + 5x - 6}$."
+  },
+  {
+    "bbox": [
+      1433,
+      2160,
+      1454,
+      2192
+    ],
+    "category": "Page-footer",
+    "text": "3"
+  }
+]

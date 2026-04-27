@@ -1,0 +1,290 @@
+[
+  {
+    "bbox": [
+      150,
+      141,
+      296,
+      191
+    ],
+    "category": "Section-header",
+    "text": "BÀI TẬP"
+  },
+  {
+    "bbox": [
+      193,
+      200,
+      855,
+      244
+    ],
+    "category": "Text",
+    "text": "2.9. Sử dụng tam giác Pascal, viết khai triển:"
+  },
+  {
+    "bbox": [
+      193,
+      274,
+      348,
+      317
+    ],
+    "category": "Formula",
+    "text": "a) $(x - 1)^5$;"
+  },
+  {
+    "bbox": [
+      493,
+      274,
+      693,
+      317
+    ],
+    "category": "Formula",
+    "text": "b) $(2x - 3y)^4$."
+  },
+  {
+    "bbox": [
+      193,
+      349,
+      814,
+      391
+    ],
+    "category": "Text",
+    "text": "2.10. Viết khai triển theo nhị thức Newton:"
+  },
+  {
+    "bbox": [
+      193,
+      422,
+      357,
+      465
+    ],
+    "category": "Formula",
+    "text": "a) $(x + y)^6$;"
+  },
+  {
+    "bbox": [
+      493,
+      422,
+      663,
+      465
+    ],
+    "category": "Formula",
+    "text": "b) $(1 - 2x)^5$."
+  },
+  {
+    "bbox": [
+      193,
+      493,
+      965,
+      537
+    ],
+    "category": "Text",
+    "text": "2.11. Tìm hệ số của $x^8$ trong khai triển của $(2x + 3)^{10}$."
+  },
+  {
+    "bbox": [
+      193,
+      553,
+      1138,
+      597
+    ],
+    "category": "Text",
+    "text": "2.12. Biết hệ số của $x^2$ trong khai triển của $(1 - 3x)^n$ là 90. Tìm $n$."
+  },
+  {
+    "bbox": [
+      193,
+      613,
+      1498,
+      697
+    ],
+    "category": "Text",
+    "text": "2.13. Từ khai triển biểu thức $(3x - 5)^4$ thành đa thức, hãy tính tổng các hệ số của đa thức nhận được."
+  },
+  {
+    "bbox": [
+      193,
+      708,
+      1179,
+      752
+    ],
+    "category": "Text",
+    "text": "2.14. Tìm hệ số của $x^5$ trong khai triển thành đa thức của biểu thức"
+  },
+  {
+    "bbox": [
+      652,
+      774,
+      992,
+      818
+    ],
+    "category": "Formula",
+    "text": "$$\nx(1 - 2x)^5 + x^2(1 + 3x)^{10}.\n$$"
+  },
+  {
+    "bbox": [
+      193,
+      834,
+      554,
+      877
+    ],
+    "category": "Text",
+    "text": "2.15. Tính tổng sau đây:"
+  },
+  {
+    "bbox": [
+      460,
+      895,
+      1188,
+      948
+    ],
+    "category": "Formula",
+    "text": "$$\nC_{2021}^{0} - 2C_{2021}^{1} + 2^{2}C_{2021}^{2} - 2^{3}C_{2021}^{3} + \\dots - 2^{2021}C_{2021}^{2021}.\n$$"
+  },
+  {
+    "bbox": [
+      193,
+      958,
+      688,
+      1000
+    ],
+    "category": "Text",
+    "text": "2.16. Tìm số tự nhiên $n$ thoả mãn"
+  },
+  {
+    "bbox": [
+      578,
+      1019,
+      1068,
+      1071
+    ],
+    "category": "Formula",
+    "text": "$$\nC_{2n}^{0} + C_{2n}^{2} + C_{2n}^{4} + \\dots + C_{2n}^{2n} = 2^{2021}.\n$$"
+  },
+  {
+    "bbox": [
+      193,
+      1082,
+      760,
+      1126
+    ],
+    "category": "Text",
+    "text": "2.17. Tìm số nguyên dương $n$ sao cho"
+  },
+  {
+    "bbox": [
+      581,
+      1140,
+      1065,
+      1186
+    ],
+    "category": "Formula",
+    "text": "$$\nC_{n}^{0} + 2C_{n}^{1} + 4C_{n}^{2} + \\dots + 2^{n}C_{n}^{n} = 243.\n$$"
+  },
+  {
+    "bbox": [
+      193,
+      1215,
+      1492,
+      1308
+    ],
+    "category": "Text",
+    "text": "2.18. Biết rằng $(2 + x)^{100} = a_0 + a_1x + a_2x^2 + \\dots + a_{100}x^{100}$. Với giá trị nào của $k$ ($0 \\le k \\le 100$) thì $a_k$ lớn nhất?"
+  },
+  {
+    "bbox": [
+      203,
+      1324,
+      403,
+      1362
+    ],
+    "category": "Section-header",
+    "text": "Em có biết?"
+  },
+  {
+    "bbox": [
+      244,
+      1373,
+      1032,
+      1527
+    ],
+    "category": "List-item",
+    "text": "- Tam giác Pascal được đặt tên theo nhà toán học người 法国 Blaise Pascal. Ông là người có công lớn trong việc mở ra hai lĩnh vực mới trong toán học là Hình học xạ ảnh và Lí thuyết xác suất."
+  },
+  {
+    "bbox": [
+      287,
+      1534,
+      1032,
+      1651
+    ],
+    "category": "Text",
+    "text": "Thật ra tam giác Pascal đã được nghiên cứu từ nhiều thế kỉ trước đó bởi các nhà toán học ấn độ, Ba Tư, Trung Hoa, Đức, Ý."
+  },
+  {
+    "bbox": [
+      1155,
+      1371,
+      1413,
+      1670
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      1103,
+      1691,
+      1466,
+      1726
+    ],
+    "category": "Caption",
+    "text": "Blaise Pascal (1623 – 1662)"
+  },
+  {
+    "bbox": [
+      244,
+      1752,
+      1032,
+      1945
+    ],
+    "category": "List-item",
+    "text": "- Nhị thức Newton được đặt tên theo nhà bác học người Anh Isaac Newton. Ông được biết đến như một trong những nhà toán học vĩ đại nhất của mọi thời đại, đồng thời là một trong những nhà khoa học có ảnh hưởng nhất trong lịch sử khoa học."
+  },
+  {
+    "bbox": [
+      287,
+      1950,
+      1032,
+      2068
+    ],
+    "category": "Text",
+    "text": "Thật ra công thức nói tới được biết đến từ trước. Newton là người có công mở rộng công thức cho trường hợp $n$ là số thực!"
+  },
+  {
+    "bbox": [
+      1155,
+      1756,
+      1413,
+      2070
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      1103,
+      2098,
+      1466,
+      2133
+    ],
+    "category": "Caption",
+    "text": "Isaac Newton (1643 – 1727)"
+  },
+  {
+    "bbox": [
+      1510,
+      2187,
+      1548,
+      2220
+    ],
+    "category": "Page-footer",
+    "text": "37"
+  }
+]

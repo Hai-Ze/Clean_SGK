@@ -1,0 +1,202 @@
+[
+  {
+    "bbox": [
+      133,
+      133,
+      1495,
+      260
+    ],
+    "category": "Text",
+    "text": "Đặc biệt: Miếng cầu có tâm là gốc toạ độ $O(0;0;0)$, bán kính bằng $R$ có phương trình: $x^2 + y^2 + z^2 = R^2$."
+  },
+  {
+    "bbox": [
+      133,
+      288,
+      985,
+      340
+    ],
+    "category": "Text",
+    "text": "- Trong không gian $Oxyz$, phương trình có dạng:"
+  },
+  {
+    "bbox": [
+      501,
+      360,
+      1135,
+      414
+    ],
+    "category": "Formula",
+    "text": "$$ x^2 + y^2 + z^2 - 2ax - 2by - 2cz + d = 0 $$"
+  },
+  {
+    "bbox": [
+      146,
+      444,
+      1300,
+      495
+    ],
+    "category": "Text",
+    "text": "là phương trình của một mặt cầu khi và chỉ khi $a^2 + b^2 + c^2 - d > 0$."
+  },
+  {
+    "bbox": [
+      136,
+      523,
+      1399,
+      586
+    ],
+    "category": "Text",
+    "text": "Khi đó, mặt cầu đó có tâm là $I(a;b;c)$ và bán kính $R = \\sqrt{a^2 + b^2 + c^2 - d}$."
+  },
+  {
+    "bbox": [
+      86,
+      643,
+      306,
+      700
+    ],
+    "category": "Section-header",
+    "text": "## B – Ví dụ"
+  },
+  {
+    "bbox": [
+      86,
+      743,
+      1495,
+      860
+    ],
+    "category": "Text",
+    "text": "**Ví dụ 1.** Trong không gian $Oxyz$, cho mặt cầu $(S)$ có tâm $I(-2;1;3)$ và bán kính $R = 4$. Viết phương trình mặt cầu $(S)$."
+  },
+  {
+    "bbox": [
+      86,
+      886,
+      168,
+      926
+    ],
+    "category": "Text",
+    "text": "**Giải**"
+  },
+  {
+    "bbox": [
+      136,
+      957,
+      1198,
+      1017
+    ],
+    "category": "Text",
+    "text": "Phương trình mặt cầu $(S)$ là: $(x+2)^2 + (y-1)^2 + (z-3)^2 = 16$."
+  },
+  {
+    "bbox": [
+      86,
+      1061,
+      1497,
+      1192
+    ],
+    "category": "Text",
+    "text": "**Ví dụ 2.** Trong không gian $Oxyz$, cho mặt cầu $(S)$ có tâm $I(2;-1;0)$ và mặt cầu $(S)$ đi qua điểm $A(1;1;2)$. Viết phương trình mặt cầu $(S)$."
+  },
+  {
+    "bbox": [
+      86,
+      1231,
+      164,
+      1271
+    ],
+    "category": "Text",
+    "text": "**Giải**"
+  },
+  {
+    "bbox": [
+      133,
+      1297,
+      1249,
+      1373
+    ],
+    "category": "Text",
+    "text": "Bán kính mặt cầu $(S)$ là $R = IA = \\sqrt{(1-2)^2 + (1+1)^2 + (2-0)^2} = 3$."
+  },
+  {
+    "bbox": [
+      133,
+      1404,
+      1084,
+      1467
+    ],
+    "category": "Text",
+    "text": "Phương trình mặt cầu $(S)$ là $(x-2)^2 + (y+1)^2 + z^2 = 9$."
+  },
+  {
+    "bbox": [
+      75,
+      1512,
+      1503,
+      1658
+    ],
+    "category": "Text",
+    "text": "**Ví dụ 3.** Trong không gian $Oxyz$, cho mặt cầu $(S)$ có phương trình: $x^2 + (y+2)^2 + (z-3)^2 = 8$. Xác định tâm và bán kính của mặt cầu $(S)$."
+  },
+  {
+    "bbox": [
+      75,
+      1699,
+      157,
+      1739
+    ],
+    "category": "Text",
+    "text": "**Giải**"
+  },
+  {
+    "bbox": [
+      124,
+      1755,
+      1082,
+      1827
+    ],
+    "category": "Text",
+    "text": "Miếng cầu $(S)$ có tâm $I(0;-2;3)$, bán kính $R = \\sqrt{8} = 2\\sqrt{2}$."
+  },
+  {
+    "bbox": [
+      69,
+      1868,
+      979,
+      1925
+    ],
+    "category": "Text",
+    "text": "**Ví dụ 4.** Trong không gian $Oxyz$, cho phương trình:"
+  },
+  {
+    "bbox": [
+      526,
+      1943,
+      1115,
+      1997
+    ],
+    "category": "Formula",
+    "text": "$$ x^2 + y^2 + z^2 - 4x + 6y - 2z + 1 = 0. $$"
+  },
+  {
+    "bbox": [
+      118,
+      2018,
+      1510,
+      2139
+    ],
+    "category": "Text",
+    "text": "Hỏi phương trình đã cho có phải là phương trình mặt cầu không? Nếu có hãy xác định tâm và bán kính của mặt cầu có phương trình đó."
+  },
+  {
+    "bbox": [
+      1470,
+      2227,
+      1510,
+      2262
+    ],
+    "category": "Page-footer",
+    "text": "33"
+  }
+]

@@ -1,0 +1,392 @@
+[
+  {
+    "bbox": [
+      393,
+      151,
+      951,
+      208
+    ],
+    "category": "Section-header",
+    "text": "BÀI TẬP CUỐI CHƯƠNG V"
+  },
+  {
+    "bbox": [
+      115,
+      260,
+      375,
+      303
+    ],
+    "category": "Section-header",
+    "text": "A. TRẮC NGHIỆM"
+  },
+  {
+    "bbox": [
+      115,
+      325,
+      1224,
+      424
+    ],
+    "category": "List-item",
+    "text": "5.26. Cho hai dãy số $(u_n)$ và $(v_n)$ thoả mãn $\\lim_{n \\to +\\infty} u_n = 1$ và $\\lim_{n \\to +\\infty} v_n = b \\in \\mathbb{R}$. Xét các khẳng định sau:"
+  },
+  {
+    "bbox": [
+      154,
+      436,
+      513,
+      502
+    ],
+    "category": "Formula",
+    "text": "$$ (1) \\lim_{n \\to +\\infty} (u_n + v_n) = 1 + b; $$"
+  },
+  {
+    "bbox": [
+      619,
+      436,
+      845,
+      511
+    ],
+    "category": "Formula",
+    "text": "$$ (2) \\lim_{n \\to +\\infty} \\frac{v_n}{u_n} = b; $$"
+  },
+  {
+    "bbox": [
+      154,
+      529,
+      465,
+      600
+    ],
+    "category": "Formula",
+    "text": "$$ (3) \\lim_{n \\to +\\infty} (u_n + v_n) = b; $$"
+  },
+  {
+    "bbox": [
+      619,
+      529,
+      853,
+      608
+    ],
+    "category": "Formula",
+    "text": "$$ (4) \\lim_{n \\to +\\infty} \\frac{u_n}{v_n} = \\frac{1}{b}. $$"
+  },
+  {
+    "bbox": [
+      154,
+      617,
+      465,
+      657
+    ],
+    "category": "Text",
+    "text": "Số khẳng định đúng là"
+  },
+  {
+    "bbox": [
+      154,
+      666,
+      219,
+      696
+    ],
+    "category": "List-item",
+    "text": "A. 2."
+  },
+  {
+    "bbox": [
+      419,
+      666,
+      482,
+      696
+    ],
+    "category": "List-item",
+    "text": "B. 1."
+  },
+  {
+    "bbox": [
+      720,
+      666,
+      785,
+      696
+    ],
+    "category": "List-item",
+    "text": "C. 3."
+  },
+  {
+    "bbox": [
+      1023,
+      666,
+      1086,
+      696
+    ],
+    "category": "List-item",
+    "text": "D. 4."
+  },
+  {
+    "bbox": [
+      115,
+      724,
+      802,
+      786
+    ],
+    "category": "List-item",
+    "text": "5.27. Cho $L = \\lim_{n \\to +\\infty} (n^3 - 2n^2 + 1)$. Giá trị của $L$ là"
+  },
+  {
+    "bbox": [
+      154,
+      797,
+      279,
+      827
+    ],
+    "category": "List-item",
+    "text": "A. $L = 0$."
+  },
+  {
+    "bbox": [
+      419,
+      797,
+      563,
+      827
+    ],
+    "category": "List-item",
+    "text": "B. $L = -\\infty$."
+  },
+  {
+    "bbox": [
+      720,
+      797,
+      864,
+      827
+    ],
+    "category": "List-item",
+    "text": "C. $L = +\\infty$."
+  },
+  {
+    "bbox": [
+      1023,
+      797,
+      1144,
+      827
+    ],
+    "category": "List-item",
+    "text": "D. $L = 1$."
+  },
+  {
+    "bbox": [
+      115,
+      858,
+      1088,
+      942
+    ],
+    "category": "List-item",
+    "text": "5.28. Biết $\\lim_{n \\to +\\infty} \\frac{2n^2 + n - 1}{an^2 + 1} = 1$ với $a$ là tham số. Giá trị của $a^2 - 2a$ là"
+  },
+  {
+    "bbox": [
+      154,
+      954,
+      236,
+      984
+    ],
+    "category": "List-item",
+    "text": "A. $-1$."
+  },
+  {
+    "bbox": [
+      720,
+      954,
+      785,
+      984
+    ],
+    "category": "List-item",
+    "text": "B. 0."
+  },
+  {
+    "bbox": [
+      154,
+      996,
+      219,
+      1026
+    ],
+    "category": "List-item",
+    "text": "C. 2."
+  },
+  {
+    "bbox": [
+      720,
+      996,
+      969,
+      1032
+    ],
+    "category": "List-item",
+    "text": "D. Không xác định."
+  },
+  {
+    "bbox": [
+      115,
+      1053,
+      925,
+      1115
+    ],
+    "category": "List-item",
+    "text": "5.29. Cho $u_n = \\sqrt{n}(\\sqrt{n+2} - \\sqrt{n+1})$. Khi đó $\\lim_{n \\to +\\infty} u_n$ bằng"
+  },
+  {
+    "bbox": [
+      154,
+      1128,
+      245,
+      1179
+    ],
+    "category": "List-item",
+    "text": "A. $+\\infty$."
+  },
+  {
+    "bbox": [
+      419,
+      1128,
+      482,
+      1179
+    ],
+    "category": "List-item",
+    "text": "B. 0."
+  },
+  {
+    "bbox": [
+      720,
+      1128,
+      797,
+      1203
+    ],
+    "category": "List-item",
+    "text": "C. $\\frac{1}{2}$."
+  },
+  {
+    "bbox": [
+      1023,
+      1128,
+      1086,
+      1179
+    ],
+    "category": "List-item",
+    "text": "D. 1."
+  },
+  {
+    "bbox": [
+      115,
+      1228,
+      840,
+      1306
+    ],
+    "category": "List-item",
+    "text": "5.30. Tính tổng $S = -\\frac{2}{3} + \\frac{2}{9} - \\frac{2}{27} + \\dots + (-1)^n \\frac{2}{3^n} + \\dots$"
+  },
+  {
+    "bbox": [
+      154,
+      1319,
+      289,
+      1393
+    ],
+    "category": "List-item",
+    "text": "A. $S = \\frac{1}{2}$."
+  },
+  {
+    "bbox": [
+      419,
+      1319,
+      573,
+      1393
+    ],
+    "category": "List-item",
+    "text": "B. $S = -\\frac{1}{2}$."
+  },
+  {
+    "bbox": [
+      720,
+      1319,
+      864,
+      1370
+    ],
+    "category": "List-item",
+    "text": "C. $S = -3$."
+  },
+  {
+    "bbox": [
+      1023,
+      1319,
+      1149,
+      1370
+    ],
+    "category": "List-item",
+    "text": "D. $S = 3$."
+  },
+  {
+    "bbox": [
+      115,
+      1417,
+      1033,
+      1479
+    ],
+    "category": "List-item",
+    "text": "5.31. Cho hàm số $f(x)$ thoả mãn $\\lim_{x \\to 1^+} f(x) = 3$ và $\\lim_{x \\to 1^-} f(x) = -3$."
+  },
+  {
+    "bbox": [
+      154,
+      1485,
+      422,
+      1524
+    ],
+    "category": "Text",
+    "text": "Khẳng định đúng là"
+  },
+  {
+    "bbox": [
+      154,
+      1536,
+      372,
+      1590
+    ],
+    "category": "List-item",
+    "text": "A. $\\lim_{x \\to 1} f(x) = 3$."
+  },
+  {
+    "bbox": [
+      720,
+      1536,
+      934,
+      1590
+    ],
+    "category": "List-item",
+    "text": "B. $\\lim_{x \\to 1} f(x) = 0$."
+  },
+  {
+    "bbox": [
+      154,
+      1606,
+      513,
+      1661
+    ],
+    "category": "List-item",
+    "text": "C. Không tồn tại $\\lim_{x \\to 1} f(x)$."
+  },
+  {
+    "bbox": [
+      720,
+      1606,
+      955,
+      1661
+    ],
+    "category": "List-item",
+    "text": "D. $\\lim_{x \\to 1} f(x) = -3$."
+  },
+  {
+    "bbox": [
+      1196,
+      1803,
+      1228,
+      1831
+    ],
+    "category": "Page-footer",
+    "text": "87"
+  }
+]

@@ -1,0 +1,132 @@
+[
+  {
+    "bbox": [
+      202,
+      182,
+      1448,
+      299
+    ],
+    "category": "Text",
+    "text": "c) Gọi $\\beta$ là góc giữa hai đường thẳng $m$ và $n$. Từ giả thiết ta có $\\vec{u}_m = (1;\\sqrt{3})$, $\\vec{u}_n = (-1;\\sqrt{3})$. Do đó theo công thức tính góc giữa hai đường thẳng thì"
+  },
+  {
+    "bbox": [
+      317,
+      325,
+      1339,
+      466
+    ],
+    "category": "Formula",
+    "text": "$$ \\cos\\beta = |\\cos(\\vec{u}_m, \\vec{u}_n)| = \\frac{|\\vec{u}_m \\cdot \\vec{u}_n|}{|\\vec{u}_m| \\cdot |\\vec{u}_n|} = \\frac{|1 \\cdot (-1) + \\sqrt{3} \\cdot \\sqrt{3}|}{2 \\cdot 2} = \\frac{1}{2} \\Rightarrow \\beta = 60^{\\circ}. $$"
+  },
+  {
+    "bbox": [
+      202,
+      493,
+      988,
+      543
+    ],
+    "category": "Text",
+    "text": "Vậy góc giữa hai đường thẳng $m$ và $n$ là $\\beta = 60^{\\circ}$."
+  },
+  {
+    "bbox": [
+      137,
+      583,
+      1451,
+      724
+    ],
+    "category": "List-item",
+    "text": "7.12. a) Do $\\frac{2}{2} \\neq \\frac{1}{5}$ nên hai đường thẳng này cắt nhau. Gọi $l$ là toạ độ giao điểm của hai đường thẳng. Khi đó toạ độ $l$ là nghiệm của hệ"
+  },
+  {
+    "bbox": [
+      475,
+      756,
+      1120,
+      863
+    ],
+    "category": "Formula",
+    "text": "$$ \\begin{cases} 2x + y + 1 = 0 \\\\ 2x + 5y - 3 = 0 \\end{cases} \\Leftrightarrow \\begin{cases} x = -1 \\\\ y = 1 \\end{cases} \\quad \\text{Vậy } l(-1;1). $$"
+  },
+  {
+    "bbox": [
+      202,
+      891,
+      1453,
+      1003
+    ],
+    "category": "Text",
+    "text": "b) Gọi $\\varphi$ là góc giữa hai đường thẳng $d$ và $k$. Từ giả thiết ta có $\\vec{n}_d = (2;1)$, $\\vec{n}_k = (2;5)$. Do đó, theo công thức tính góc của hai đường thẳng thì"
+  },
+  {
+    "bbox": [
+      411,
+      1023,
+      1243,
+      1162
+    ],
+    "category": "Formula",
+    "text": "$$ \\cos\\varphi = |\\cos(\\vec{n}_d, \\vec{n}_k)| = \\frac{|\\vec{n}_d \\cdot \\vec{n}_k|}{|\\vec{n}_d| \\cdot |\\vec{n}_k|} = \\frac{|2 \\cdot 2 + 1 \\cdot 5|}{\\sqrt{5}\\sqrt{29}} = \\frac{9}{\\sqrt{145}}. $$"
+  },
+  {
+    "bbox": [
+      202,
+      1188,
+      1051,
+      1284
+    ],
+    "category": "Formula",
+    "text": "$$ \\text{Do đó, } \\tan^2 \\varphi = \\frac{1}{\\cos^2 \\varphi} - 1 = \\frac{145}{81} - 1 = \\frac{64}{81} \\Rightarrow \\tan \\varphi = \\frac{8}{9}. $$"
+  },
+  {
+    "bbox": [
+      137,
+      1319,
+      1453,
+      1485
+    ],
+    "category": "List-item",
+    "text": "7.13. Do $M$ thuộc $Ox$ nên toạ độ của $M$ có dạng $M(m;0)$. Từ giả thiết ta có $d(M, \\Delta) = \\frac{|3m+0-3|}{\\sqrt{3^2+1^2}} = \\sqrt{10}$. ta được $m_1 = \\frac{13}{3}$; $m_2 = -\\frac{7}{3}$."
+  },
+  {
+    "bbox": [
+      202,
+      1496,
+      1039,
+      1592
+    ],
+    "category": "Text",
+    "text": "Vậy có hai điểm thoả mãn là $M_1\\left(\\frac{13}{3};0\\right)$; $M_2\\left(-\\frac{7}{3};0\\right)$."
+  },
+  {
+    "bbox": [
+      137,
+      1637,
+      1453,
+      1811
+    ],
+    "category": "List-item",
+    "text": "7.14. a) $\\Delta$ có một vecto pháp tuyến là $\\vec{n}(2;1)$. Do $d$ song song với $\\Delta$ nên $d$ nhận $\\vec{n}(2;1)$ là một vecto pháp tuyến. Đường thẳng $d$ đi qua $A(3;1)$ và có vecto pháp tuyến $\\vec{n}(2;1)$ nên có phương trình tổng quát là $2x + y - 7 = 0$."
+  },
+  {
+    "bbox": [
+      202,
+      1843,
+      1453,
+      2066
+    ],
+    "category": "Text",
+    "text": "b) $\\Delta$ có một vecto chỉ phương là $\\vec{u}_{\\Delta} = (1;-2)$. Do $k$ vuông góc với $\\Delta$ nên $k$ nhận vecto $\\vec{u}_{\\Delta} = (1;-2)$ là một vecto pháp tuyến. Đường thẳng $k$ đi qua $B(-1;0)$ và có vecto pháp tuyến là $\\vec{n}_k = (1;-2)$ nên có phương trình tổng quát là $x - 2y + 1 = 0$."
+  },
+  {
+    "bbox": [
+      1414,
+      2157,
+      1453,
+      2189
+    ],
+    "category": "Page-footer",
+    "text": "95"
+  }
+]

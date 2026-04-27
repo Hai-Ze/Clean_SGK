@@ -1,0 +1,242 @@
+[
+  {
+    "bbox": [
+      151,
+      159,
+      295,
+      198
+    ],
+    "category": "Section-header",
+    "text": "## Nhận xét"
+  },
+  {
+    "bbox": [
+      151,
+      214,
+      793,
+      258
+    ],
+    "category": "List-item",
+    "text": "- $V(X)$ còn có thể tính theo công thức sau:"
+  },
+  {
+    "bbox": [
+      466,
+      274,
+      1185,
+      322
+    ],
+    "category": "Formula",
+    "text": "$$ V(X) = x_1^2 p_1 + x_2^2 p_2 + \\cdots + x_{n-1}^2 p_{n-1} + x_n^2 p_n - \\mu^2. \\quad (2) $$"
+  },
+  {
+    "bbox": [
+      194,
+      337,
+      1442,
+      378
+    ],
+    "category": "Text",
+    "text": "Công thức trên giúp ta tính $V(X)$ nhanh hơn công thức (1) vì bớt đi được $n$ phép trừ."
+  },
+  {
+    "bbox": [
+      151,
+      394,
+      1498,
+      481
+    ],
+    "category": "List-item",
+    "text": "- Phương sai $V(X)$ là một số không âm. Nó cho ta một ý niệm về mức độ phân tán các giá trị của $X$ xung quanh kì vọng $E(X)$. Phương sai càng lớn thì độ phân tán càng lớn."
+  },
+  {
+    "bbox": [
+      151,
+      495,
+      1498,
+      582
+    ],
+    "category": "List-item",
+    "text": "- cũng như phương sai, độ lệch chuẩn $\\sigma(X)$ cho ta một ý niệm về mức độ phân tán các giá trị của $X$ xung quanh kì vọng $E(X)$."
+  },
+  {
+    "bbox": [
+      151,
+      597,
+      1486,
+      642
+    ],
+    "category": "List-item",
+    "text": "- Phương sai không có cùng đơn vị đo với $X$, còn độ lệch chuẩn có cùng đơn vị đo với $X$."
+  },
+  {
+    "bbox": [
+      107,
+      702,
+      1115,
+      747
+    ],
+    "category": "Section-header",
+    "text": "## Ví dụ 7. Cho biến ngẫu nhiên rời rạc $X$ với bảng phân bố xác suất:"
+  },
+  {
+    "bbox": [
+      223,
+      763,
+      1423,
+      921
+    ],
+    "category": "Table",
+    "text": "<table><tr><td>X</td><td>0</td><td>1</td><td>2</td><td>3</td><td>4</td><td>5</td></tr><tr><td>P</td><td>0,1</td><td>0,2</td><td>0,3</td><td>0,2</td><td>0,1</td><td>0,1</td></tr></table>"
+  },
+  {
+    "bbox": [
+      151,
+      946,
+      725,
+      990
+    ],
+    "category": "List-item",
+    "text": "a) Tính $V(X)$ và $\\sigma(X)$ theo định nghĩa."
+  },
+  {
+    "bbox": [
+      151,
+      1007,
+      622,
+      1047
+    ],
+    "category": "List-item",
+    "text": "b) Tính $V(X)$ theo công thức (2)."
+  },
+  {
+    "bbox": [
+      151,
+      1076,
+      217,
+      1110
+    ],
+    "category": "Section-header",
+    "text": "###"
+  },
+  {
+    "bbox": [
+      151,
+      1135,
+      277,
+      1173
+    ],
+    "category": "List-item",
+    "text": "a) Ta có"
+  },
+  {
+    "bbox": [
+      198,
+      1193,
+      1044,
+      1238
+    ],
+    "category": "Formula",
+    "text": "$$ E(X) = 0 \\cdot 0,1 + 1 \\cdot 0,2 + 2 \\cdot 0,3 + 3 \\cdot 0,2 + 4 \\cdot 0,1 + 5 \\cdot 0,1 = 2,3. $$"
+  },
+  {
+    "bbox": [
+      194,
+      1264,
+      712,
+      1304
+    ],
+    "category": "Text",
+    "text": "Theo định nghĩa phương sai, ta có:"
+  },
+  {
+    "bbox": [
+      198,
+      1319,
+      1211,
+      1486
+    ],
+    "category": "Formula",
+    "text": "$$ \\begin{aligned} V(X) &= (0-2,3)^2 \\cdot 0,1 + (1-2,3)^2 \\cdot 0,2 + (2-2,3)^2 \\cdot 0,3 + (3-2,3)^2 \\cdot 0,2 \\\\ &\\quad + (4-2,3)^2 \\cdot 0,1 + (5-2,3)^2 \\cdot 0,1 \\\\ &= 2,01. \\end{aligned} $$"
+  },
+  {
+    "bbox": [
+      198,
+      1511,
+      511,
+      1563
+    ],
+    "category": "Formula",
+    "text": "$$ \\sigma(X) = \\sqrt{2,3} \\approx 1,418. $$"
+  },
+  {
+    "bbox": [
+      151,
+      1580,
+      576,
+      1620
+    ],
+    "category": "List-item",
+    "text": "b) Theo công thức (2), ta có:"
+  },
+  {
+    "bbox": [
+      298,
+      1645,
+      1348,
+      1692
+    ],
+    "category": "Formula",
+    "text": "$$ V(X) = 0^2 \\cdot 0,1 + 1^2 \\cdot 0,2 + 2^2 \\cdot 0,3 + 3^2 \\cdot 0,2 + 4^2 \\cdot 0,1 + 5^2 \\cdot 0,1 - 2,3^2 = 2,01. $$"
+  },
+  {
+    "bbox": [
+      107,
+      1753,
+      1308,
+      1797
+    ],
+    "category": "Section-header",
+    "text": "## Lpolation tập 3. Cho biến ngẫu nhiên rời rạc $X$ với bảng phân bố xác suất như sau:"
+  },
+  {
+    "bbox": [
+      308,
+      1813,
+      1338,
+      1982
+    ],
+    "category": "Table",
+    "text": "<table><tr><td>X</td><td>0</td><td>1</td><td>2</td><td>3</td><td>4</td></tr><tr><td>P</td><td>0,16</td><td>0,18</td><td>0,25</td><td>0,28</td><td>0,13</td></tr></table>"
+  },
+  {
+    "bbox": [
+      151,
+      2016,
+      725,
+      2060
+    ],
+    "category": "List-item",
+    "text": "a) Tính $V(X)$ và $\\sigma(X)$ theo định nghĩa."
+  },
+  {
+    "bbox": [
+      151,
+      2077,
+      622,
+      2117
+    ],
+    "category": "List-item",
+    "text": "b) Tính $V(X)$ theo công thức (2)."
+  },
+  {
+    "bbox": [
+      97,
+      2208,
+      133,
+      2241
+    ],
+    "category": "Page-footer",
+    "text": "12"
+  }
+]

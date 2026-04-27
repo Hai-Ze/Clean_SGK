@@ -1,0 +1,312 @@
+[
+  {
+    "bbox": [
+      140,
+      185,
+      344,
+      232
+    ],
+    "category": "Section-header",
+    "text": "## B – Tự luận"
+  },
+  {
+    "bbox": [
+      140,
+      249,
+      1488,
+      403
+    ],
+    "category": "List-item",
+    "text": "1.33. a) Có thể viếtoornghon dò vi dò: “$\\forall n \\in \\mathbb{N}$, nếu $n$ có tận cùng là 0 thì $n$ chia hết cho 10”. Mindh đề này là mindh đề đúng vì với bất cứ số tự nhiên nào có tận cùng bằng 0, số đó đều chia hết cho 10."
+  },
+  {
+    "bbox": [
+      185,
+      419,
+      1486,
+      525
+    ],
+    "category": "Text",
+    "text": "b) Có thể viết mindh đề dưới dạng: “$\\forall x \\in \\mathbb{R}, x^2 > 0$”. MIndh đề này sai vì với $x = 0$ thì $x^2 = 0$."
+  },
+  {
+    "bbox": [
+      185,
+      540,
+      478,
+      591
+    ],
+    "category": "Text",
+    "text": "c) MIndh đề đúng."
+  },
+  {
+    "bbox": [
+      140,
+      608,
+      527,
+      659
+    ],
+    "category": "List-item",
+    "text": "1.34. a) MIndh đề đúng;"
+  },
+  {
+    "bbox": [
+      718,
+      608,
+      1013,
+      659
+    ],
+    "category": "Text",
+    "text": "b) MIndh đề đúng."
+  },
+  {
+    "bbox": [
+      140,
+      680,
+      316,
+      725
+    ],
+    "category": "List-item",
+    "text": "1.35. a) Đ;"
+  },
+  {
+    "bbox": [
+      477,
+      680,
+      562,
+      725
+    ],
+    "category": "Text",
+    "text": "b) Đ;"
+  },
+  {
+    "bbox": [
+      722,
+      680,
+      806,
+      725
+    ],
+    "category": "Text",
+    "text": "c) Đ;"
+  },
+  {
+    "bbox": [
+      986,
+      680,
+      1068,
+      725
+    ],
+    "category": "Text",
+    "text": "d) S."
+  },
+  {
+    "bbox": [
+      140,
+      752,
+      488,
+      847
+    ],
+    "category": "Formula",
+    "text": "$$\n1.36. A = \\left\\{ -\\frac{1}{2}; \\frac{1}{2}; 1 \\right\\};\n$$"
+  },
+  {
+    "bbox": [
+      625,
+      777,
+      793,
+      824
+    ],
+    "category": "Formula",
+    "text": "$$\nB = \\{2; 3\\}.\n$$"
+  },
+  {
+    "bbox": [
+      140,
+      880,
+      460,
+      927
+    ],
+    "category": "List-item",
+    "text": "1.37. a) $A = [-4; 4]$;"
+  },
+  {
+    "bbox": [
+      625,
+      880,
+      812,
+      927
+    ],
+    "category": "Formula",
+    "text": "$$\nB = (-3; 8];\n$$"
+  },
+  {
+    "bbox": [
+      185,
+      942,
+      489,
+      989
+    ],
+    "category": "Formula",
+    "text": "b) $A \\cap B = (-3; 4]$;"
+  },
+  {
+    "bbox": [
+      625,
+      942,
+      882,
+      989
+    ],
+    "category": "Formula",
+    "text": "$$\nA \\setminus B = [-4; -3];\n$$"
+  },
+  {
+    "bbox": [
+      989,
+      942,
+      1206,
+      989
+    ],
+    "category": "Formula",
+    "text": "$$\nB \\setminus A = (4; 8].\n$$"
+  },
+  {
+    "bbox": [
+      140,
+      1012,
+      412,
+      1057
+    ],
+    "category": "List-item",
+    "text": "1.38. $3 < a < 5$."
+  },
+  {
+    "bbox": [
+      140,
+      1084,
+      316,
+      1131
+    ],
+    "category": "List-item",
+    "text": "1.39. a) S;"
+  },
+  {
+    "bbox": [
+      505,
+      1084,
+      587,
+      1131
+    ],
+    "category": "Text",
+    "text": "b) S;"
+  },
+  {
+    "bbox": [
+      750,
+      1084,
+      829,
+      1131
+    ],
+    "category": "Text",
+    "text": "c) Đ."
+  },
+  {
+    "bbox": [
+      140,
+      1152,
+      1486,
+      1295
+    ],
+    "category": "List-item",
+    "text": "1.40. Ta có: $20 + 18 - 4 = 34$ học sinh hoặc thích môn Toán hoặc thích môn Ngữ văn. Do đó có $40 - 34 = 6$ học sinh không thích môn nào trong hai môn Toán và Ngữ văn."
+  },
+  {
+    "bbox": [
+      140,
+      1312,
+      1013,
+      1363
+    ],
+    "category": "List-item",
+    "text": "1.41. Sử dụng biểu đồ Ven để biểu diễn các tập hợp."
+  },
+  {
+    "bbox": [
+      185,
+      1372,
+      976,
+      1423
+    ],
+    "category": "Text",
+    "text": "a) Gọi $x$ là số cửa hàng bán cả quần áo và giày."
+  },
+  {
+    "bbox": [
+      185,
+      1436,
+      926,
+      1483
+    ],
+    "category": "Formula",
+    "text": "$$\n\\text{Ta có: } (26 - x) + x + (16 - x) = 34 \\Rightarrow x = 8.\n$$"
+  },
+  {
+    "bbox": [
+      185,
+      1494,
+      1111,
+      1545
+    ],
+    "category": "Text",
+    "text": "Vậy số cửa hàng bán cả quần áo và giày là 8 cửa hàng."
+  },
+  {
+    "bbox": [
+      185,
+      1554,
+      1222,
+      1605
+    ],
+    "category": "Text",
+    "text": "b) Số cửa hàng chỉ bán một trong hai loại quần áo hoặc giày là"
+  },
+  {
+    "bbox": [
+      617,
+      1614,
+      1005,
+      1661
+    ],
+    "category": "Formula",
+    "text": "$$\n18 + 8 = 26 \\text{ (cửa hàng).}\n$$"
+  },
+  {
+    "bbox": [
+      185,
+      1668,
+      1068,
+      1719
+    ],
+    "category": "Text",
+    "text": "c) Số cửa hàng không bán cả hai loại hàng hoá trên là"
+  },
+  {
+    "bbox": [
+      572,
+      1728,
+      1044,
+      1775
+    ],
+    "category": "Formula",
+    "text": "$$\n46 - 8 - 26 = 12 \\text{ (cửa hàng).}\n$$"
+  },
+  {
+    "bbox": [
+      1440,
+      2196,
+      1486,
+      2231
+    ],
+    "category": "Page-footer",
+    "text": "87"
+  }
+]

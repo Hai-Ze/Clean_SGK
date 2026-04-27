@@ -1,0 +1,304 @@
+[
+  {
+    "bbox": [
+      106,
+      167,
+      147,
+      213
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      147,
+      133,
+      543,
+      231
+    ],
+    "category": "Text",
+    "text": "Ví dụ 6. Tính $\\lim_{x \\to -\\infty} \\frac{\\sqrt{x^2 + 1}}{x}$."
+  },
+  {
+    "bbox": [
+      147,
+      235,
+      219,
+      272
+    ],
+    "category": "Text",
+    "text": "Giải"
+  },
+  {
+    "bbox": [
+      147,
+      277,
+      942,
+      507
+    ],
+    "category": "Formula",
+    "text": "$$\n\\begin{aligned}\n\\text{Ta có } \\lim_{x \\to -\\infty} \\frac{\\sqrt{x^2 + 1}}{x} &= \\lim_{x \\to -\\infty} \\left( -\\sqrt{\\frac{x^2 + 1}{x^2}} \\right) = -\\lim_{x \\to -\\infty} \\sqrt{1 + \\frac{1}{x^2}} \\\\\n&= -\\sqrt{\\lim_{x \\to -\\infty} \\left( 1 + \\frac{1}{x^2} \\right)} = -\\sqrt{1 + \\lim_{x \\to -\\infty} \\frac{1}{x^2}} = -\\sqrt{1 + 0} = -1.\n\\end{aligned}\n$$"
+  },
+  {
+    "bbox": [
+      106,
+      548,
+      147,
+      593
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      147,
+      514,
+      600,
+      610
+    ],
+    "category": "Text",
+    "text": "Lpolation 3. Tính $\\lim_{x \\to +\\infty} \\frac{\\sqrt{x^2 + 2}}{x + 1}$."
+  },
+  {
+    "bbox": [
+      106,
+      637,
+      147,
+      682
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      147,
+      635,
+      1042,
+      725
+    ],
+    "category": "Text",
+    "text": "Vận dụng. Cho tam giác vuông OAB với $A = (a; 0)$ và $B = (0; 1)$ như Hình 5.5. Đường cao OH có độ dài là $h$."
+  },
+  {
+    "bbox": [
+      147,
+      739,
+      402,
+      781
+    ],
+    "category": "List-item",
+    "text": "a) Tính $h$ theo $a$."
+  },
+  {
+    "bbox": [
+      147,
+      792,
+      1042,
+      877
+    ],
+    "category": "List-item",
+    "text": "b) Khi điểm $A$ dịch chuyển về $O$, điểm $H$ thay đổi thế nào?\nTại sao?"
+  },
+  {
+    "bbox": [
+      147,
+      890,
+      1042,
+      977
+    ],
+    "category": "List-item",
+    "text": "c) Khi $A$ dịch chuyển ra vô cực theo chiều dương của trục $Ox$, điểm $H$ thay đổi thế nào?\nTại sao?"
+  },
+  {
+    "bbox": [
+      1098,
+      167,
+      1422,
+      286
+    ],
+    "category": "Formula",
+    "text": "$$\na\\sqrt{b} = \\begin{cases} \\sqrt{a^2b} & a \\ge 0 \\\\ -\\sqrt{a^2b} & a < 0. \\end{cases}\n$$"
+  },
+  {
+    "bbox": [
+      1111,
+      298,
+      1381,
+      551
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      1087,
+      574,
+      1499,
+      896
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      1213,
+      909,
+      1335,
+      942
+    ],
+    "category": "Caption",
+    "text": "Hình 5.5"
+  },
+  {
+    "bbox": [
+      147,
+      1011,
+      1079,
+      1074
+    ],
+    "category": "Section-header",
+    "text": "3. GIỚI HẠN VÔ CỰC CỦA HÀM SỐ TẠI MỘT ĐIỂM"
+  },
+  {
+    "bbox": [
+      147,
+      1100,
+      464,
+      1151
+    ],
+    "category": "Section-header",
+    "text": "a) Goi hàn vô cực"
+  },
+  {
+    "bbox": [
+      106,
+      1164,
+      147,
+      1208
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      147,
+      1162,
+      808,
+      1208
+    ],
+    "category": "Text",
+    "text": "H04. NHận biết khái niệm giới hạn vô cực"
+  },
+  {
+    "bbox": [
+      147,
+      1223,
+      826,
+      1310
+    ],
+    "category": "Text",
+    "text": "Xét hàm số $f(x) = \\frac{1}{x^2}$ có đồ thị như Hình 5.6."
+  },
+  {
+    "bbox": [
+      147,
+      1317,
+      746,
+      1401
+    ],
+    "category": "Text",
+    "text": "Cho $x_n = \\frac{1}{n}$, chứng tỏ rằng $f(x_n) \\to +\\infty$."
+  },
+  {
+    "bbox": [
+      988,
+      979,
+      1489,
+      1314
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      1177,
+      1333,
+      1297,
+      1366
+    ],
+    "category": "Caption",
+    "text": "Hình 5.6"
+  },
+  {
+    "bbox": [
+      171,
+      1472,
+      1481,
+      1645
+    ],
+    "category": "Text",
+    "text": "Giả sử khoảng $(a; b)$ chứa $x_0$ và hàm số $y = f(x)$ xác định trên $(a; b) \\setminus \\{x_0\\}$. Ta nói hàm số $f(x)$ có giới hạn $+\\infty$ khi $x \\to x_0$ nếu với dãy số $(x_n)$ bất kì, $x_n \\in (a; b) \\setminus \\{x_0\\}$, $x_n \\to x_0$, ta có $f(x_n) \\to +\\infty$, kí hiệu $\\lim_{x \\to x_0} f(x) = +\\infty$."
+  },
+  {
+    "bbox": [
+      171,
+      1647,
+      1481,
+      1719
+    ],
+    "category": "Text",
+    "text": "Ta nói hàm số $f(x)$ có giới hạn $-\\infty$ khi $x \\to x_0$, kí hiệu $\\lim_{x \\to x_0} f(x) = -\\infty$, nếu $\\lim_{x \\to x_0} [-f(x)] = +\\infty$."
+  },
+  {
+    "bbox": [
+      110,
+      1807,
+      151,
+      1852
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      151,
+      1786,
+      487,
+      1872
+    ],
+    "category": "Text",
+    "text": "Ví dụ 7. Tính $\\lim_{x \\to 1} \\frac{1}{|x - 1|}$."
+  },
+  {
+    "bbox": [
+      151,
+      1888,
+      221,
+      1925
+    ],
+    "category": "Text",
+    "text": "Giải"
+  },
+  {
+    "bbox": [
+      151,
+      1932,
+      1497,
+      2018
+    ],
+    "category": "Text",
+    "text": "Xét hàm số $f(x) = \\frac{1}{|x-1|}$. Lấy dãy số $(x_n)$ bất kì sao cho $x_n \\neq 1$, $x_n \\to 1$. Khi đó, $|x_n - 1| \\to 0$."
+  },
+  {
+    "bbox": [
+      151,
+      2037,
+      862,
+      2132
+    ],
+    "category": "Text",
+    "text": "Do đó $f(x_n) = \\frac{1}{|x_n - 1|} \\to +\\infty$.因此 $\\lim_{x \\to 1} \\frac{1}{|x - 1|} = +\\infty$."
+  },
+  {
+    "bbox": [
+      1504,
+      2203,
+      1558,
+      2239
+    ],
+    "category": "Page-footer",
+    "text": "115"
+  }
+]

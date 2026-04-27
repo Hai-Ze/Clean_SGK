@@ -1,0 +1,242 @@
+[
+  {
+    "bbox": [
+      117,
+      148,
+      180,
+      179
+    ],
+    "category": "Section-header",
+    "text": "Giải"
+  },
+  {
+    "bbox": [
+      117,
+      204,
+      1221,
+      282
+    ],
+    "category": "Formula",
+    "text": "$$ \\text{a) Ta có: } 2^{2x-1} + 4^{x+1} = 3 \\Leftrightarrow \\frac{4^x}{2} + 4 \\cdot 4^x = 3 \\Leftrightarrow \\frac{9}{2} \\cdot 4^x = 3 \\Leftrightarrow 4^x = \\frac{2}{3} \\Leftrightarrow x = \\log_4 \\frac{2}{3}. $$"
+  },
+  {
+    "bbox": [
+      154,
+      302,
+      859,
+      374
+    ],
+    "category": "Text",
+    "text": "Vậy nghiệm của phương trình đã cho là $x = \\log_4 \\frac{2}{3}$."
+  },
+  {
+    "bbox": [
+      117,
+      388,
+      878,
+      429
+    ],
+    "category": "Formula",
+    "text": "$$ \\text{b) Điều kiện: } x + 6 > 0 \\text{ và } x + 2 > 0, \\text{ tức là } x > -2. \\text{ Ta có:} $$"
+  },
+  {
+    "bbox": [
+      210,
+      444,
+      604,
+      486
+    ],
+    "category": "Formula",
+    "text": "$$ \\log_5 (x + 6) + \\log_5 (x + 2) = 1 $$"
+  },
+  {
+    "bbox": [
+      160,
+      508,
+      536,
+      556
+    ],
+    "category": "Formula",
+    "text": "$$ \\Leftrightarrow \\log_5 [(x + 6)(x + 2)] = 1 $$"
+  },
+  {
+    "bbox": [
+      160,
+      581,
+      433,
+      618
+    ],
+    "category": "Formula",
+    "text": "$$ \\Leftrightarrow x^2 + 8x + 12 = 5 $$"
+  },
+  {
+    "bbox": [
+      160,
+      640,
+      424,
+      678
+    ],
+    "category": "Formula",
+    "text": "$$ \\Leftrightarrow x^2 + 8x + 7 = 0. $$"
+  },
+  {
+    "bbox": [
+      154,
+      696,
+      1231,
+      778
+    ],
+    "category": "Text",
+    "text": "Giải phương trình bậc hai này ta được hai nghiệm $x = -1, x = -7$. Chỉ có nghiệm $x = -1$ thoả mãn điều kiện."
+  },
+  {
+    "bbox": [
+      154,
+      790,
+      803,
+      828
+    ],
+    "category": "Text",
+    "text": "Vậy nghiệm của phương trình đã cho là $x = -1$."
+  },
+  {
+    "bbox": [
+      117,
+      847,
+      1125,
+      888
+    ],
+    "category": "Text",
+    "text": "Ví dụ 2. (Giải bất phương trình mũ, lôgarit) các bất phương trình sau:"
+  },
+  {
+    "bbox": [
+      117,
+      906,
+      388,
+      992
+    ],
+    "category": "Formula",
+    "text": "$$ \\text{a) } 3^{x^2-x} \\le 9 \\cdot \\left(\\frac{1}{3}\\right)^x; $$"
+  },
+  {
+    "bbox": [
+      117,
+      1013,
+      611,
+      1056
+    ],
+    "category": "Formula",
+    "text": "$$ \\text{b) } \\log_{0,5} (x - 3) + \\log_{0,5} (x - 2) \\ge -1. $$"
+  },
+  {
+    "bbox": [
+      117,
+      1083,
+      180,
+      1114
+    ],
+    "category": "Section-header",
+    "text": "Giải"
+  },
+  {
+    "bbox": [
+      117,
+      1139,
+      388,
+      1223
+    ],
+    "category": "Formula",
+    "text": "$$ \\text{a) } 3^{x^2-x} \\le 9 \\cdot \\left(\\frac{1}{3}\\right)^x. $$"
+  },
+  {
+    "bbox": [
+      154,
+      1246,
+      951,
+      1295
+    ],
+    "category": "Text",
+    "text": "Bất phương trình đã cho có thể viết ở dạng: $3^{x^2-x} \\le 3^{2-x}$."
+  },
+  {
+    "bbox": [
+      154,
+      1314,
+      1159,
+      1356
+    ],
+    "category": "Text",
+    "text": "Vì cơ số $3 > 1$ nên bất phương trình trở thành $x^2 - x \\le 2 - x$, hay $x^2 \\le 2$."
+  },
+  {
+    "bbox": [
+      154,
+      1372,
+      846,
+      1417
+    ],
+    "category": "Text",
+    "text": "Giải bất phương trình này, ta được $-\\sqrt{2} \\le x \\le \\sqrt{2}$."
+  },
+  {
+    "bbox": [
+      154,
+      1432,
+      970,
+      1489
+    ],
+    "category": "Text",
+    "text": "Vậy tập nghiệm của bất phương trình đã cho là $[-\\sqrt{2}; \\sqrt{2}]$."
+  },
+  {
+    "bbox": [
+      117,
+      1512,
+      611,
+      1554
+    ],
+    "category": "Formula",
+    "text": "$$ \\text{b) } \\log_{0,5} (x - 3) + \\log_{0,5} (x - 2) \\ge -1. $$"
+  },
+  {
+    "bbox": [
+      154,
+      1572,
+      377,
+      1610
+    ],
+    "category": "Text",
+    "text": "Điều kiện: $x > 3$."
+  },
+  {
+    "bbox": [
+      154,
+      1621,
+      836,
+      1661
+    ],
+    "category": "Text",
+    "text": "Khi đó, bất phương trình đã cho tương đương với"
+  },
+  {
+    "bbox": [
+      453,
+      1676,
+      889,
+      1724
+    ],
+    "category": "Formula",
+    "text": "$$ \\log_{0,5} [(x - 3)(x - 2)] \\ge \\log_{0,5} 2. $$"
+  },
+  {
+    "bbox": [
+      1197,
+      1803,
+      1231,
+      1831
+    ],
+    "category": "Page-footer",
+    "text": "17"
+  }
+]

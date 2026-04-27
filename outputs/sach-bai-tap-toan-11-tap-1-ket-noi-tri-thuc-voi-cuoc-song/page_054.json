@@ -1,0 +1,191 @@
+[
+  {
+    "bbox": [
+      345,
+      145,
+      1000,
+      332
+    ],
+    "category": "Page-header",
+    "text": "CHƯƠNG IV\nQUAN HỆ SONG SONG\nTRONG KHÔNG GIAN"
+  },
+  {
+    "bbox": [
+      507,
+      409,
+      835,
+      471
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      314,
+      489,
+      1029,
+      609
+    ],
+    "category": "Section-header",
+    "text": "BÀI 10\nĐƯỜNG THỂNG VÀ MẠT PHẢNG\nTRONG KHÔNG GIAN"
+  },
+  {
+    "bbox": [
+      103,
+      668,
+      469,
+      707
+    ],
+    "category": "Section-header",
+    "text": "A. KIẾN THỨC CẦN NHỚ"
+  },
+  {
+    "bbox": [
+      103,
+      729,
+      494,
+      768
+    ],
+    "category": "Section-header",
+    "text": "1. Các tính chất thua nhận"
+  },
+  {
+    "bbox": [
+      141,
+      772,
+      965,
+      812
+    ],
+    "category": "Text",
+    "text": "- Có một và chỉ một đường thẳng đi qua hai điểm phân biệt."
+  },
+  {
+    "bbox": [
+      141,
+      815,
+      1044,
+      855
+    ],
+    "category": "Text",
+    "text": "- Có một và chỉ một mặt phẳng đi qua ba điểm không thẳng hàng."
+  },
+  {
+    "bbox": [
+      141,
+      857,
+      873,
+      898
+    ],
+    "category": "Text",
+    "text": "- Tồn tại bốn điểm không cùng thuộc một mặt phẳng."
+  },
+  {
+    "bbox": [
+      141,
+      901,
+      1241,
+      980
+    ],
+    "category": "Text",
+    "text": "- Nếu một đường thẳng có hai điểm phân biệt cùng thuộc một mặt phẳng thì tất cả các điểm của đường thẳng đều thuộc mặt phẳng đó."
+  },
+  {
+    "bbox": [
+      141,
+      982,
+      1241,
+      1099
+    ],
+    "category": "Text",
+    "text": "- Nếu hai mặt phẳng có một điểm chung thì các điểm chung của hai mặt phẳng là một đường thẳng đi qua hai điểm chung đó. Đường thẳng này được gọi là giao tuyến của hai mặt phẳng."
+  },
+  {
+    "bbox": [
+      141,
+      1102,
+      1209,
+      1143
+    ],
+    "category": "Text",
+    "text": "- Trên mỗi mặt phẳng, tất cả các kết quả đã biết trong Hình học phẳng đều đúng."
+  },
+  {
+    "bbox": [
+      103,
+      1157,
+      621,
+      1197
+    ],
+    "category": "Section-header",
+    "text": "2. Ba cách xác định một mặt phẳng"
+  },
+  {
+    "bbox": [
+      141,
+      1199,
+      1241,
+      1278
+    ],
+    "category": "Text",
+    "text": "- Một mặt phẳng được hoàn toàn xác định khi biết nó đi qua ba điểm không thẳng hàng."
+  },
+  {
+    "bbox": [
+      141,
+      1281,
+      1241,
+      1359
+    ],
+    "category": "Text",
+    "text": "- Một mặt phẳng được hoàn toàn xác định khi biết nó đi qua một điểm và chứa một đường thẳng không đi qua điểm đó."
+  },
+  {
+    "bbox": [
+      141,
+      1362,
+      1241,
+      1435
+    ],
+    "category": "Text",
+    "text": "- Một mặt phẳng được hoàn toàn xác định khi biết nó chứa hai đường thẳng cắt nhau."
+  },
+  {
+    "bbox": [
+      103,
+      1457,
+      522,
+      1495
+    ],
+    "category": "Section-header",
+    "text": "3. Hình chóp và hình tức diện"
+  },
+  {
+    "bbox": [
+      141,
+      1497,
+      1241,
+      1656
+    ],
+    "category": "Text",
+    "text": "- Cho đa giác lồi $A_1A_2...A_n$ và một điểm $S$ nằm ngoài mặt phẳng chứa đa giác đó. Nối $S$ với các định $A_1, A_2, ..., A_n$. Hình gồm $n$ tam giác $SA_1A_2, SA_2A_3, ..., SA_nA_1$ và đa giác $A_1A_2...A_n$ được gọi là hình chóp và kí hiệu là $S.A_1A_2...A_n$.\nHình 4.1a là ví dụ về một hình chóp tức giác."
+  },
+  {
+    "bbox": [
+      141,
+      1659,
+      1241,
+      1738
+    ],
+    "category": "Text",
+    "text": "- Cho bốn điểm $A, B, C, D$ không đồng phẳng. Hình gồm bốn tam giác $ABC, ACD, ABD, BCD$ được gọi là hình tức diện và kí hiệu là $ABCD$ (H.4.1b)."
+  },
+  {
+    "bbox": [
+      1206,
+      1823,
+      1241,
+      1850
+    ],
+    "category": "Page-footer",
+    "text": "53"
+  }
+]

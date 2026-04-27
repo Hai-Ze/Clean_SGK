@@ -1,0 +1,132 @@
+[
+  {
+    "bbox": [
+      115,
+      144,
+      1231,
+      261
+    ],
+    "category": "List-item",
+    "text": "8.24. Một nhóm 50 học sinh đi cắm trại, trong đó có 23 em mang theo bánh ngọt, 22 em mang theo nước uống và 5 em mang theo cả bánh ngọt lẫn nước uống. Chọn ngẫu nhiên một học sinh trong nhóm. Tính xác suất để học sinh đó:"
+  },
+  {
+    "bbox": [
+      154,
+      269,
+      803,
+      310
+    ],
+    "category": "List-item",
+    "text": "a) Mang theo hoặc bánh ngọt hoặc nước uống."
+  },
+  {
+    "bbox": [
+      154,
+      317,
+      831,
+      358
+    ],
+    "category": "List-item",
+    "text": "b) Không mang theo cả bánh ngọt và nước uống."
+  },
+  {
+    "bbox": [
+      115,
+      379,
+      1231,
+      493
+    ],
+    "category": "List-item",
+    "text": "8.25. Một lớp 40 học sinh, trong đó có 22 em học khá môn Toán, 25 em học khá môn Ngữ văn và 3 em không học khá cả hai môn này. Chọn ngẫu nhiên một học sinh trong lớp. Tính xác suất để em đó:"
+  },
+  {
+    "bbox": [
+      154,
+      502,
+      945,
+      543
+    ],
+    "category": "List-item",
+    "text": "a) Học khá ít nhất một trong hai môn Toán hoặc Ngữ văn."
+  },
+  {
+    "bbox": [
+      154,
+      553,
+      739,
+      592
+    ],
+    "category": "List-item",
+    "text": "b) Học khá cả môn Toán và môn Ngữ văn."
+  },
+  {
+    "bbox": [
+      115,
+      612,
+      1231,
+      728
+    ],
+    "category": "List-item",
+    "text": "8.26. Chọn ngẫu nhiên hai người từ một nhóm 9 nhà toán học tham dự hội thảo, trong nhóm có 5 nhà toán học nam và 4 nhà toán học nữ. Tính xác suất để hai người được chọn có cùng giới tính."
+  },
+  {
+    "bbox": [
+      115,
+      747,
+      1224,
+      827
+    ],
+    "category": "List-item",
+    "text": "8.27. Cho $A, B$ là hai biến cố độc lập và xung khắc với $P(A) = 0,35; P(A \\cup B) = 0,8$. Tính xác suất để:"
+  },
+  {
+    "bbox": [
+      154,
+      843,
+      319,
+      881
+    ],
+    "category": "List-item",
+    "text": "a) Xây ra $B$."
+  },
+  {
+    "bbox": [
+      154,
+      892,
+      430,
+      931
+    ],
+    "category": "List-item",
+    "text": "b) Xây ra cả $A$ và $B$."
+  },
+  {
+    "bbox": [
+      154,
+      940,
+      796,
+      980
+    ],
+    "category": "List-item",
+    "text": "c) Xây ra đúng một trong hai biến cố $A$ hoặc $B$."
+  },
+  {
+    "bbox": [
+      115,
+      1004,
+      1036,
+      1135
+    ],
+    "category": "List-item",
+    "text": "8.28. Cho hai biến cố $A, B$ với $P(A) = \\frac{1}{4}, P(\\bar{B}) = \\frac{1}{5}, P(A \\cup B) = \\frac{7}{8}$. Hỏi $A$ và $B$ có độc lập hay không?"
+  },
+  {
+    "bbox": [
+      1195,
+      1803,
+      1231,
+      1831
+    ],
+    "category": "Page-footer",
+    "text": "53"
+  }
+]

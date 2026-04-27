@@ -1,0 +1,332 @@
+[
+  {
+    "bbox": [
+      243,
+      237,
+      1172,
+      281
+    ],
+    "category": "Text",
+    "text": "Quy tắc ba điểm: Với ba điểm bất kí A, B, C, ta có $\\overline{AB} + \\overline{BC} = \\overline{AC}$."
+  },
+  {
+    "bbox": [
+      243,
+      281,
+      1348,
+      324
+    ],
+    "category": "Text",
+    "text": "Quy tắc hình bình hành: Nếu $ABCD$ là một hình bình hành thì $\\overline{AB} + \\overline{AD} = \\overline{AC}$."
+  },
+  {
+    "bbox": [
+      143,
+      368,
+      181,
+      408
+    ],
+    "category": "Picture",
+    "text": ""
+  },
+  {
+    "bbox": [
+      181,
+      364,
+      893,
+      450
+    ],
+    "category": "Text",
+    "text": "HĐ3. a) Trong Hình 4.14a, hãy chỉ ra vecto $\\vec{a} + \\vec{b}$ và vecto $\\vec{b} + \\vec{a}$."
+  },
+  {
+    "bbox": [
+      181,
+      458,
+      893,
+      546
+    ],
+    "category": "Text",
+    "text": "b) Trong Hình 4.14b, hãy chỉ ra vecto $(\\vec{a} + \\vec{b}) + \\vec{c}$ và vecto $\\vec{a} + (\\vec{b} + \\vec{c})$."
+  },
+  {
+    "bbox": [
+      201,
+      583,
+      560,
+      631
+    ],
+    "category": "Text",
+    "text": "Với ba vecto $\\vec{a}, \\vec{b}, \\vec{c}$ tuỳ ý:"
+  },
+  {
+    "bbox": [
+      201,
+      631,
+      706,
+      675
+    ],
+    "category": "List-item",
+    "text": "- Tính chất giao hoán: $\\vec{a} + \\vec{b} = \\vec{b} + \\vec{a}$;"
+  },
+  {
+    "bbox": [
+      201,
+      675,
+      808,
+      722
+    ],
+    "category": "List-item",
+    "text": "- Tính chất kết hợp: $(\\vec{a} + \\vec{b}) + \\vec{c} = \\vec{a} + (\\vec{b} + \\vec{c})$;"
+  },
+  {
+    "bbox": [
+      201,
+      722,
+      850,
+      767
+    ],
+    "category": "List-item",
+    "text": "- Tính chất của vecto-không: $\\vec{a} + \\vec{0} = \\vec{0} + \\vec{a} = \\vec{a}$."
+  },
+  {
+    "bbox": [
+      1041,
+      353,
+      1458,
+      567
+    ],
+    "category": "Picture",
+    "text": ""
+  },
+  {
+    "bbox": [
+      988,
+      578,
+      1446,
+      777
+    ],
+    "category": "Picture",
+    "text": ""
+  },
+  {
+    "bbox": [
+      1183,
+      779,
+      1310,
+      808
+    ],
+    "category": "Caption",
+    "text": "Hình 4.14"
+  },
+  {
+    "bbox": [
+      181,
+      811,
+      1465,
+      961
+    ],
+    "category": "Text",
+    "text": "Chú ý. Do các vecto $(\\vec{a} + \\vec{b}) + \\vec{c}$ và $\\vec{a} + (\\vec{b} + \\vec{c})$ bằng nhau, nên ta còn viết chúng dưới dạng $\\vec{a} + \\vec{b} + \\vec{c}$ và gọi là tổng của ba vecto $\\vec{a}, \\vec{b}, \\vec{c}$. Tương tự, ta cũng có thể viết tổng của một số vecto mà không cần dùng các dấu ngoặc."
+  },
+  {
+    "bbox": [
+      143,
+      966,
+      181,
+      1005
+    ],
+    "category": "Picture",
+    "text": ""
+  },
+  {
+    "bbox": [
+      181,
+      964,
+      1076,
+      1046
+    ],
+    "category": "Text",
+    "text": "Ví dụ 1. Cho hình vuông $ABCD$ với cạnh có độ dài bằng 1. Tính độ dài của các vecto $\\overline{AB} + \\overline{CB}, \\overline{AB} + \\overline{DC} + \\overline{BD}$."
+  },
+  {
+    "bbox": [
+      181,
+      1068,
+      247,
+      1101
+    ],
+    "category": "Text",
+    "text": "Giải"
+  },
+  {
+    "bbox": [
+      181,
+      1111,
+      803,
+      1155
+    ],
+    "category": "Text",
+    "text": "Do $\\overline{AB} = \\overline{DC}$ nên $\\overline{AB} + \\overline{CB} = \\overline{DC} + \\overline{CB} = \\overline{DB}$."
+  },
+  {
+    "bbox": [
+      181,
+      1161,
+      641,
+      1209
+    ],
+    "category": "Text",
+    "text": "Vậy $|\\overline{AB} + \\overline{CB}| = |\\overline{DB}| = DB = \\sqrt{2}$."
+  },
+  {
+    "bbox": [
+      181,
+      1211,
+      967,
+      1259
+    ],
+    "category": "Text",
+    "text": "Ta có $\\overline{AB} + \\overline{DC} + \\overline{BD} = (\\overline{AB} + \\overline{BD}) + \\overline{DC} = \\overline{AD} + \\overline{DC} = \\overline{AC}$."
+  },
+  {
+    "bbox": [
+      181,
+      1265,
+      654,
+      1313
+    ],
+    "category": "Text",
+    "text": "Do đó $|\\overline{AB} + \\overline{DC} + \\overline{BD}| = AC = \\sqrt{2}$."
+  },
+  {
+    "bbox": [
+      1164,
+      947,
+      1419,
+      1167
+    ],
+    "category": "Picture",
+    "text": ""
+  },
+  {
+    "bbox": [
+      1100,
+      1221,
+      1446,
+      1420
+    ],
+    "category": "Picture",
+    "text": ""
+  },
+  {
+    "bbox": [
+      143,
+      1334,
+      181,
+      1373
+    ],
+    "category": "Picture",
+    "text": ""
+  },
+  {
+    "bbox": [
+      181,
+      1332,
+      1070,
+      1420
+    ],
+    "category": "Text",
+    "text": "Lpolation tập 1. Cho hình thoi $ABCD$ với cạnh có độ dài bằng 1 và $\\overline{BAD} = 120^\\circ$. Tính độ dài của các vecto $\\overline{CB} + \\overline{CD}, \\overline{DB} + \\overline{CD} + \\overline{BA}$."
+  },
+  {
+    "bbox": [
+      181,
+      1465,
+      628,
+      1520
+    ],
+    "category": "Section-header",
+    "text": "2. HIỆU CỦA HAI VECTƠ"
+  },
+  {
+    "bbox": [
+      375,
+      1540,
+      1201,
+      1735
+    ],
+    "category": "Picture",
+    "text": ""
+  },
+  {
+    "bbox": [
+      615,
+      1743,
+      1055,
+      1779
+    ],
+    "category": "Text",
+    "text": "Hai đội kéo co bất phân thẳng bại!"
+  },
+  {
+    "bbox": [
+      143,
+      1788,
+      181,
+      1827
+    ],
+    "category": "Picture",
+    "text": ""
+  },
+  {
+    "bbox": [
+      181,
+      1786,
+      1462,
+      1874
+    ],
+    "category": "Text",
+    "text": "HĐ4. Thế nào là hai lực cân bằng? Nếu dùng hai vecto để biểu diễn hai lực cân bằng thì hai vecto này có mối quan hệ gì với nhau?"
+  },
+  {
+    "bbox": [
+      201,
+      1911,
+      1443,
+      1990
+    ],
+    "category": "List-item",
+    "text": "- Vecto có cùng độ dài và ngược hướng với vecto $\\vec{a}$ được gọi là vecto đối của vecto $\\vec{a}$. Vecto đối của $\\vec{a}$ được kí hiệu là $-\\vec{a}$."
+  },
+  {
+    "bbox": [
+      201,
+      1994,
+      840,
+      2037
+    ],
+    "category": "List-item",
+    "text": "- Vecto $\\vec{0}$ được coi là vecto đối của chính nó."
+  },
+  {
+    "bbox": [
+      181,
+      2068,
+      1079,
+      2113
+    ],
+    "category": "Text",
+    "text": "Chú ý. Hai vecto đối nhau khi và chỉ khi tổng của chúng bằng $\\vec{0}$."
+  },
+  {
+    "bbox": [
+      130,
+      2153,
+      169,
+      2186
+    ],
+    "category": "Page-footer",
+    "text": "52"
+  }
+]

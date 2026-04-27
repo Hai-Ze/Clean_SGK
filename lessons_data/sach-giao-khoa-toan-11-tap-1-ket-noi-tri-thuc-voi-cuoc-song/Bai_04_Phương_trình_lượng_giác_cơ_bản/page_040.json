@@ -1,0 +1,202 @@
+[
+  {
+    "bbox": [
+      148,
+      151,
+      313,
+      206
+    ],
+    "category": "Section-header",
+    "text": "BÀI TẬP"
+  },
+  {
+    "bbox": [
+      151,
+      229,
+      632,
+      272
+    ],
+    "category": "Text",
+    "text": "1.20."
+  },
+  {
+    "bbox": [
+      192,
+      277,
+      396,
+      369
+    ],
+    "category": "Formula",
+    "text": "a) $\\sin x = \\frac{\\sqrt{3}}{2}$;"
+  },
+  {
+    "bbox": [
+      748,
+      297,
+      1005,
+      348
+    ],
+    "category": "Formula",
+    "text": "b) $2\\cos x = -\\sqrt{2}$;"
+  },
+  {
+    "bbox": [
+      192,
+      382,
+      526,
+      471
+    ],
+    "category": "Formula",
+    "text": "c) $\\sqrt{3} \\tan\\left(\\frac{x}{2} + 15^{\\circ}\\right) = 1$;"
+  },
+  {
+    "bbox": [
+      748,
+      393,
+      1070,
+      468
+    ],
+    "category": "Formula",
+    "text": "d) $\\cot(2x - 1) = \\cot \\frac{\\pi}{5}$."
+  },
+  {
+    "bbox": [
+      151,
+      499,
+      1400,
+      543
+    ],
+    "category": "Text",
+    "text": "1.21. a) $\\sin 2x + \\cos 4x = 0$; b) $\\cos 3x = -\\cos 7x$."
+  },
+  {
+    "bbox": [
+      151,
+      559,
+      1500,
+      789
+    ],
+    "category": "Text",
+    "text": "1.22. $v_0 = 500$ m/s $\\alpha$ $v_0$ $\\alpha$"
+  },
+  {
+    "bbox": [
+      192,
+      798,
+      1500,
+      883
+    ],
+    "category": "Text",
+    "text": "a) $y = \\frac{-g}{2v_0^2 \\cos^2 \\alpha} x^2 + x \\tan \\alpha$ $g = 9.8$ m/s²"
+  },
+  {
+    "bbox": [
+      192,
+      888,
+      1329,
+      933
+    ],
+    "category": "Text",
+    "text": "b) $\\alpha$ $\\tan \\alpha$ 22 000"
+  },
+  {
+    "bbox": [
+      192,
+      936,
+      931,
+      981
+    ],
+    "category": "Text",
+    "text": "c) $\\alpha$ $\\tan \\alpha$ 22 000"
+  },
+  {
+    "bbox": [
+      151,
+      992,
+      1416,
+      1038
+    ],
+    "category": "Text",
+    "text": "1.23."
+  },
+  {
+    "bbox": [
+      691,
+      1053,
+      954,
+      1141
+    ],
+    "category": "Formula",
+    "text": "$$ x = 2\\cos\\left(5t - \\frac{\\pi}{6}\\right). $$"
+  },
+  {
+    "bbox": [
+      192,
+      1145,
+      1500,
+      1232
+    ],
+    "category": "Text",
+    "text": "$t$ $x$ $y$ $2\\cos\\left(5t - \\frac{\\pi}{6}\\right)$ $t$ $y$"
+  },
+  {
+    "bbox": [
+      248,
+      1265,
+      439,
+      1306
+    ],
+    "category": "Section-header",
+    "text": "Em có biết?"
+  },
+  {
+    "bbox": [
+      203,
+      1313,
+      1448,
+      1600
+    ],
+    "category": "Text",
+    "text": "Lượng giác được phát triển bởi các nhà1500"
+  },
+  {
+    "bbox": [
+      203,
+      1605,
+      1448,
+      1928
+    ],
+    "category": "Text",
+    "text": "Regiomontanus (1436 – 1476) Regiomontanus"
+  },
+  {
+    "bbox": [
+      203,
+      1933,
+      1448,
+      2098
+    ],
+    "category": "Text",
+    "text": "Lượng giác"
+  },
+  {
+    "bbox": [
+      268,
+      2107,
+      1448,
+      2146
+    ],
+    "category": "Text",
+    "text": "(Theo C.B. Boyer, U.C. Merzbach, A History of Mathematics, Third Edition, Wiley, 2011)."
+  },
+  {
+    "bbox": [
+      1509,
+      2204,
+      1551,
+      2238
+    ],
+    "category": "Page-footer",
+    "text": "39"
+  }
+]

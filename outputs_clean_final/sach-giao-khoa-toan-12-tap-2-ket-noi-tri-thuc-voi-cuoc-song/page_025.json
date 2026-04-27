@@ -1,0 +1,219 @@
+[
+  {
+    "bbox": [
+      107,
+      156,
+      1087,
+      243
+    ],
+    "category": "Section-header",
+    "text": "### Ví dụ 5. Tính thể tích của khối lăng trụ có diện tích đáy bằng $S$ và chiều cao bằng $h$."
+  },
+  {
+    "bbox": [
+      151,
+      262,
+      346,
+      301
+    ],
+    "category": "Text",
+    "text": "Giải (H.4.22)"
+  },
+  {
+    "bbox": [
+      151,
+      319,
+      1087,
+      405
+    ],
+    "category": "Text",
+    "text": "Chọn trục $Ox$ song song với đường cao của khối lăng trụ và hai đáy nằm trên hai mặt phẳng vuông góc với $Ox$ tại $x = 0$ và $x = h$."
+  },
+  {
+    "bbox": [
+      151,
+      420,
+      1087,
+      549
+    ],
+    "category": "Text",
+    "text": "Mối mặt phẳng vuông góc với trục $Ox$ tại điểm có hoành độ bằng $x$ ($0 \\le x \\le h$) cắt khối lăng trụ theo mặt cắt có diện tích không đổi là $S(x) = S$."
+  },
+  {
+    "bbox": [
+      151,
+      565,
+      657,
+      609
+    ],
+    "category": "Text",
+    "text": "Do đó, thể tích của khối lăng trụ là"
+  },
+  {
+    "bbox": [
+      392,
+      619,
+      887,
+      733
+    ],
+    "category": "Formula",
+    "text": "$$ V = \\int_{0}^{h} S(x) dx = \\int_{0}^{h} Sdx = Sx \\Big|_{0}^{h} = Sh. $$"
+  },
+  {
+    "bbox": [
+      1214,
+      636,
+      1345,
+      668
+    ],
+    "category": "Caption",
+    "text": "Hình 4.22"
+  },
+  {
+    "bbox": [
+      1097,
+      160,
+      1535,
+      535
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      107,
+      744,
+      1425,
+      789
+    ],
+    "category": "Section-header",
+    "text": "### Ví dụ 6. Tính thể tích của khối chóp đều có đáy là hình vuông cạnh $L$ và chiều cao là $h$."
+  },
+  {
+    "bbox": [
+      151,
+      807,
+      346,
+      847
+    ],
+    "category": "Text",
+    "text": "Giải (H.4.23)"
+  },
+  {
+    "bbox": [
+      302,
+      845,
+      1312,
+      1162
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      760,
+      1173,
+      889,
+      1205
+    ],
+    "category": "Caption",
+    "text": "Hình 4.23"
+  },
+  {
+    "bbox": [
+      151,
+      1227,
+      1497,
+      1313
+    ],
+    "category": "Text",
+    "text": "Chọn trục $Ox$ sao cho gốc $O$ trùng với định của khối chóp và trục đi qua tâm của đáy. Khi đó, đáy của khối chóp nằm trên mặt phẳng vuông góc với $Ox$ tại $x = h$."
+  },
+  {
+    "bbox": [
+      151,
+      1319,
+      1497,
+      1405
+    ],
+    "category": "Text",
+    "text": "Mối mặt phẳng vuông góc với trục $Ox$ tại điểm có hoành độ bằng $x$ ($0 \\le x \\le h$), cắt khối chóp theo mặt cắt là hình vuông có cạnh là $a$."
+  },
+  {
+    "bbox": [
+      151,
+      1408,
+      863,
+      1563
+    ],
+    "category": "Text",
+    "text": "Theo định lí Thalès, ta có $\\frac{x}{h} = \\frac{a}{L}$, suy ra $a = \\frac{L}{h}x$."
+  },
+  {
+    "bbox": [
+      151,
+      1550,
+      883,
+      1635
+    ],
+    "category": "Text",
+    "text": "Do đó, diện tích của mặt cắt này là $S(x) = \\frac{L^2}{h^2}x^2$."
+  },
+  {
+    "bbox": [
+      151,
+      1633,
+      1278,
+      1747
+    ],
+    "category": "Text",
+    "text": "Vậy thể tích của khối chóp này là $V = \\int_{0}^{h} S(x) dx = \\int_{0}^{h} \\frac{L^2}{h^2}x^2 dx = \\frac{L^2}{h^2} \\frac{x^3}{3} \\Big|_{0}^{h} = \\frac{1}{3}L^2h$."
+  },
+  {
+    "bbox": [
+      151,
+      1753,
+      1497,
+      1881
+    ],
+    "category": "Text",
+    "text": "Chú ý. Bằng ứng dụng của tích phân, người ta chứng minh được thể tích của khối chóp bất kì bằng $\\frac{1}{3}$ diện tích mặt đáy nhân với chiều cao của nó."
+  },
+  {
+    "bbox": [
+      107,
+      1913,
+      759,
+      2127
+    ],
+    "category": "Section-header",
+    "text": "### Vận dụng 2. Tính thể tích của khối chóp cut đều có diện tích hai đáy là $S_0$, $S_1$ và chiều cao bằng $h$ (H.4.24). Từ đó suy ra công thức tính thể tích khối chóp đều có diện tích đáy bằng $S$ và chiều cao bằng $h$."
+  },
+  {
+    "bbox": [
+      825,
+      1863,
+      1436,
+      2190
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      1087,
+      2193,
+      1216,
+      2223
+    ],
+    "category": "Caption",
+    "text": "Hình 4.24"
+  },
+  {
+    "bbox": [
+      1509,
+      2208,
+      1548,
+      2241
+    ],
+    "category": "Page-footer",
+    "text": "23"
+  }
+]

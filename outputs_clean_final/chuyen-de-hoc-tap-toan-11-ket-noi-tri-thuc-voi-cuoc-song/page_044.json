@@ -1,0 +1,296 @@
+[
+  {
+    "bbox": [
+      148,
+      151,
+      567,
+      196
+    ],
+    "category": "Section-header",
+    "text": "## 2. ĐƯỜNG ĐI HAMILTON"
+  },
+  {
+    "bbox": [
+      108,
+      216,
+      146,
+      258
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      148,
+      216,
+      693,
+      261
+    ],
+    "category": "Section-header",
+    "text": "### HĐ2. Nhận biết đường đi Hamilton"
+  },
+  {
+    "bbox": [
+      148,
+      274,
+      1035,
+      449
+    ],
+    "category": "Text",
+    "text": "Có 5 thành phố du lịch $A, B, C, D, E$ và các con đường nối các thành phố này như Hình 2.20. Hãy chỉ ra một cách để đi tham quan cả 5 thành phố đó, mà không cần đến địa điểm nào quá một lần."
+  },
+  {
+    "bbox": [
+      1128,
+      182,
+      1462,
+      414
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      1142,
+      400,
+      1267,
+      430
+    ],
+    "category": "Caption",
+    "text": "Hình 2.20"
+  },
+  {
+    "bbox": [
+      169,
+      503,
+      1482,
+      593
+    ],
+    "category": "Text",
+    "text": "Một đường đi sơ cấp từ đỉnh $A$ đến đỉnh $B$ và qua mọi đỉnh của đồ thị $G$ được gọi là một đường đi Hamilton từ $A$ đến $B$."
+  },
+  {
+    "bbox": [
+      169,
+      608,
+      1423,
+      652
+    ],
+    "category": "Text",
+    "text": "Một chu trình sơ cấp chứa mọi đỉnh của $G$ được gọi là một chu trình Hamilton của $G$."
+  },
+  {
+    "bbox": [
+      108,
+      700,
+      146,
+      742
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      148,
+      700,
+      1048,
+      742
+    ],
+    "category": "Section-header",
+    "text": "### Ví dụ 4. Find one Hamiltonian path of the graph on Figure 2.21."
+  },
+  {
+    "bbox": [
+      148,
+      762,
+      218,
+      797
+    ],
+    "category": "Text",
+    "text": "**Giải**"
+  },
+  {
+    "bbox": [
+      148,
+      818,
+      829,
+      861
+    ],
+    "category": "Text",
+    "text": "Một chu trình Hamilton của đồ thị là $ABECDA$."
+  },
+  {
+    "bbox": [
+      148,
+      880,
+      1223,
+      925
+    ],
+    "category": "Text",
+    "text": "Định lí sau đây cho ta một điều kiện đủ cho sự tồn tại chu trình Hamilton."
+  },
+  {
+    "bbox": [
+      148,
+      935,
+      373,
+      977
+    ],
+    "category": "Text",
+    "text": "**Định lí 3 (Ore)**"
+  },
+  {
+    "bbox": [
+      1247,
+      695,
+      1504,
+      939
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      1319,
+      941,
+      1441,
+      971
+    ],
+    "category": "Caption",
+    "text": "Hình 2.21"
+  },
+  {
+    "bbox": [
+      169,
+      1009,
+      1482,
+      1099
+    ],
+    "category": "Text",
+    "text": "Nếu $G$ là đơn đồ thị có $n$ đỉnh ($n \\ge 3$) và mỗi gặp đỉnh không kề nhau đều có tổng bậc không nhỏ hơn $n$ thì $G$ có một chu trình Hamilton."
+  },
+  {
+    "bbox": [
+      148,
+      1131,
+      1499,
+      1253
+    ],
+    "category": "Text",
+    "text": "**Hệ quả (Định lí Dirac).** Nếu $G$ là đơn đồ thị có $n$ đỉnh ($n \\ge 3$) và mỗi đỉnh có bậc không nhỏ hơn $\\frac{n}{2}$ thì $G$ có một chu trình Hamilton."
+  },
+  {
+    "bbox": [
+      148,
+      1274,
+      713,
+      1316
+    ],
+    "category": "Text",
+    "text": "Từ Định lí Dirac ta chứng minh được :"
+  },
+  {
+    "bbox": [
+      148,
+      1335,
+      284,
+      1375
+    ],
+    "category": "Text",
+    "text": "**Định lí 4**"
+  },
+  {
+    "bbox": [
+      185,
+      1409,
+      1486,
+      1509
+    ],
+    "category": "Text",
+    "text": "Nếu đơn đồ thị $G$ có $n$ đỉnh ($n \\ge 3$) và mỗi đỉnh có bậc không nhỏ hơn $\\frac{n-1}{2}$ thì $G$ có một đường đi Hamilton."
+  },
+  {
+    "bbox": [
+      108,
+      1563,
+      146,
+      1605
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      148,
+      1561,
+      1033,
+      1643
+    ],
+    "category": "Section-header",
+    "text": "### Ví dụ 5. Is the graph in Figure 2.22 a Hamiltonian graph? If so, tìm one Hamiltonian path."
+  },
+  {
+    "bbox": [
+      148,
+      1722,
+      218,
+      1757
+    ],
+    "category": "Text",
+    "text": "**Giải**"
+  },
+  {
+    "bbox": [
+      148,
+      1778,
+      1033,
+      1863
+    ],
+    "category": "Text",
+    "text": "Đồ thị có 8 đỉnh, mỗi đỉnh đều có bậc là 4. Do đó, theo Định lí Dirac, đồ thị có một chu trình Hamilton."
+  },
+  {
+    "bbox": [
+      148,
+      1880,
+      1033,
+      1962
+    ],
+    "category": "Text",
+    "text": "Có thể thấy một chu trình Hamilton xuất phát từ đỉnh $A$ là: $AGCKDHBEA$."
+  },
+  {
+    "bbox": [
+      966,
+      1545,
+      1535,
+      1927
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      1231,
+      1928,
+      1353,
+      1958
+    ],
+    "category": "Caption",
+    "text": "Hình 2.22"
+  },
+  {
+    "bbox": [
+      148,
+      2042,
+      1499,
+      2172
+    ],
+    "category": "Text",
+    "text": "**Chú ý.** Trong một số trường hợp đơn giản, ta có thể tìm đường đi (chu trình Hamilton) của $G$ hoặc chứng minh $G$ không có đường đi (chu trình Hamilton) dựa vào nhận xét sau: Đường đi (chu trình) Hamilton phải đi qua các cạnh có đâu mút tại những đỉnh có bậc 2."
+  },
+  {
+    "bbox": [
+      1509,
+      2205,
+      1550,
+      2240
+    ],
+    "category": "Page-footer",
+    "text": "43"
+  }
+]

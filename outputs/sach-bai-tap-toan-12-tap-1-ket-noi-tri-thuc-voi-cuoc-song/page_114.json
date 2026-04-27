@@ -1,0 +1,182 @@
+[
+  {
+    "bbox": [
+      172,
+      122,
+      1582,
+      337
+    ],
+    "category": "Text",
+    "text": "b) Độ lệch chuẩn của mẫu số liệu ghép nhóm về kết quả 20 lần đo khoảng cách từ Trái Đất đến một ngõi sao (đơn vị là năm ánh sáng) khi dùng một thiết bị đo mới được chế tạo cho biết độ chính xác của thiết bị này. Độ lệch chuẩn càng nhỏ thì thiết bị đo càng chính xác."
+  },
+  {
+    "bbox": [
+      123,
+      355,
+      1244,
+      417
+    ],
+    "category": "Text",
+    "text": "3.8. Chọn giá trị đại diện cho mỗi nhóm ta có bảng số liệu sau:"
+  },
+  {
+    "bbox": [
+      176,
+      422,
+      1573,
+      690
+    ],
+    "category": "Table",
+    "text": "<table><tr><td>Giá trị đại diện</td><td>17,5</td><td>22,5</td><td>27,5</td><td>32,5</td></tr><tr><td>Số tháng năm 2022</td><td>1</td><td>5</td><td>4</td><td>2</td></tr><tr><td>Số tháng năm 2023</td><td>3</td><td>4</td><td>3</td><td>2</td></tr></table>"
+  },
+  {
+    "bbox": [
+      182,
+      703,
+      1345,
+      761
+    ],
+    "category": "Text",
+    "text": "Doanh thu trung bình một tháng của cửa hàng trong năm 2022 là:"
+  },
+  {
+    "bbox": [
+      529,
+      778,
+      1167,
+      872
+    ],
+    "category": "Formula",
+    "text": "$$\n\\bar{x} = \\frac{1}{12}(17,5 + \\dots + 2 \\cdot 32,5) \\approx 25,42.\n$$"
+  },
+  {
+    "bbox": [
+      182,
+      890,
+      1341,
+      945
+    ],
+    "category": "Text",
+    "text": "Doanh thu trung bình một tháng của cửa hàng trong năm 2023 là:"
+  },
+  {
+    "bbox": [
+      506,
+      962,
+      1191,
+      1055
+    ],
+    "category": "Formula",
+    "text": "$$\n\\bar{x} = \\frac{1}{12}(3 \\cdot 17,5 + \\dots + 2 \\cdot 32,5) \\approx 24,17.\n$$"
+  },
+  {
+    "bbox": [
+      182,
+      1071,
+      1122,
+      1124
+    ],
+    "category": "Text",
+    "text": "Độ lệch chuẩn cho doanh thu các tháng năm 2022 là:"
+  },
+  {
+    "bbox": [
+      386,
+      1140,
+      1302,
+      1243
+    ],
+    "category": "Formula",
+    "text": "$$\ns_{2022} = \\sqrt{\\frac{1}{12}(17,5^2 + \\dots + 2 \\cdot 32,5^2) - 25,42^2} \\approx 4,29.\n$$"
+  },
+  {
+    "bbox": [
+      182,
+      1265,
+      1558,
+      1324
+    ],
+    "category": "Text",
+    "text": "Tương tự, độ lệch chuẩn cho doanh thu các tháng năm 2023 là $s_{2023} \\approx 5,12$."
+  },
+  {
+    "bbox": [
+      182,
+      1329,
+      1510,
+      1381
+    ],
+    "category": "Text",
+    "text": "Như vậy, doanh thu hằng tháng của cửa hàng trong năm 2022 ổn định hơn."
+  },
+  {
+    "bbox": [
+      123,
+      1398,
+      1384,
+      1451
+    ],
+    "category": "Text",
+    "text": "3.9. Chọn giá trị đại diện cho các nhóm số liệu ta có bảng thống kê sau:"
+  },
+  {
+    "bbox": [
+      171,
+      1464,
+      1558,
+      1782
+    ],
+    "category": "Table",
+    "text": "<table><tr><td>Giá trị đại diện</td><td>-0,75</td><td>-0,25</td><td>0,25</td><td>0,75</td><td>1,25</td></tr><tr><td>Số nhà đầu tư vào lĩnh vực A</td><td>2</td><td>3</td><td>7</td><td>5</td><td>3</td></tr><tr><td>Số nhà đầu tư vào lĩnh vực B</td><td>1</td><td>3</td><td>10</td><td>4</td><td>2</td></tr></table>"
+  },
+  {
+    "bbox": [
+      172,
+      1795,
+      1212,
+      1849
+    ],
+    "category": "Text",
+    "text": "Lợi nhuận trung bình của các nhà đầu tư vào lĩnh vực A là:"
+  },
+  {
+    "bbox": [
+      479,
+      1868,
+      1197,
+      1964
+    ],
+    "category": "Formula",
+    "text": "$$\n\\bar{x} = \\frac{1}{20}(2 \\cdot (-0,75) + \\dots + 3 \\cdot 1,25) = 0,35.\n$$"
+  },
+  {
+    "bbox": [
+      167,
+      1978,
+      1212,
+      2032
+    ],
+    "category": "Text",
+    "text": "Lợi nhuận trung bình của các nhà đầu tư vào lĩnh vực B là:"
+  },
+  {
+    "bbox": [
+      469,
+      2054,
+      1202,
+      2149
+    ],
+    "category": "Formula",
+    "text": "$$\n\\bar{x} = \\frac{1}{20}(1 \\cdot (-0,75) + \\dots + 2 \\cdot 1,25) = 0,325.\n$$"
+  },
+  {
+    "bbox": [
+      115,
+      2237,
+      176,
+      2271
+    ],
+    "category": "Page-footer",
+    "text": "116"
+  }
+]

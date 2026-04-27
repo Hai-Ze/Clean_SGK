@@ -1,0 +1,152 @@
+[
+  {
+    "bbox": [
+      127,
+      136,
+      715,
+      224
+    ],
+    "category": "Formula",
+    "text": "$$\n5.15. \\text{a) } \\lim_{x \\to +\\infty} f(x) = \\lim_{x \\to +\\infty} \\sqrt{1 - \\frac{1}{x} + \\frac{2}{x^2}} = 1.\n$$"
+  },
+  {
+    "bbox": [
+      165,
+      233,
+      719,
+      322
+    ],
+    "category": "Formula",
+    "text": "$$\n\\text{b) } \\lim_{x \\to -\\infty} f(x) = -\\lim_{x \\to -\\infty} \\sqrt{1 - \\frac{1}{x} + \\frac{2}{x^2}} = -1.\n$$"
+  },
+  {
+    "bbox": [
+      127,
+      346,
+      1151,
+      430
+    ],
+    "category": "Formula",
+    "text": "$$\n5.16. \\lim_{x \\to +\\infty} (1-x)(1-x^2)(1-x^3) = \\lim_{x \\to +\\infty} x^6 \\left(\\frac{1}{x} - 1\\right) \\left(\\frac{1}{x^2} - 1\\right) \\left(\\frac{1}{x^3} - 1\\right) = -\\infty.\n$$"
+  },
+  {
+    "bbox": [
+      127,
+      454,
+      1108,
+      613
+    ],
+    "category": "Formula",
+    "text": "$$\n5.17. \\text{Ta có } g(x) = \\frac{2x + 1}{\\sqrt{x^2 + 2x} + \\sqrt{x^2 - 1}} - 2m = \\frac{2 + \\frac{1}{x}}{\\sqrt{1 + \\frac{2}{x}} + \\sqrt{1 - \\frac{1}{x^2}}} - 2m.\n$$"
+  },
+  {
+    "bbox": [
+      167,
+      627,
+      765,
+      700
+    ],
+    "category": "Formula",
+    "text": "$$\n\\text{Do đó } \\lim_{x \\to +\\infty} g(x) = 1 - 2m = 0. \\text{ Vậy } m = \\frac{1}{2}.\n$$"
+  },
+  {
+    "bbox": [
+      127,
+      725,
+      1072,
+      807
+    ],
+    "category": "Formula",
+    "text": "$$\n5.18. \\text{Ta có } \\lim_{x \\to -\\infty} [(m-x)(mx+1)] = \\lim_{x \\to -\\infty} x^2 \\left(\\frac{m}{x} - 1\\right) \\left(m + \\frac{1}{x}\\right) = -\\infty.\n$$"
+  },
+  {
+    "bbox": [
+      167,
+      820,
+      910,
+      901
+    ],
+    "category": "Formula",
+    "text": "$$\n\\text{Do } \\lim_{x \\to -\\infty} \\left(\\frac{m}{x} - 1\\right) \\left(m + \\frac{1}{x}\\right) = -m \\text{ nên ta phải có } m > 0.\n$$"
+  },
+  {
+    "bbox": [
+      127,
+      925,
+      880,
+      971
+    ],
+    "category": "Formula",
+    "text": "$$\n5.19. \\text{Lấy dãy số } (x_n) \\text{ bất kì sao cho } x_n \\to +\\infty. \\text{ Khi đó}\n$$"
+  },
+  {
+    "bbox": [
+      439,
+      985,
+      985,
+      1077
+    ],
+    "category": "Formula",
+    "text": "$$\n|f(x_n)| = \\frac{\\sin^2 x_n}{x_n^2} \\le \\frac{1}{x_n^2} \\to 0 \\text{ khi } n \\to +\\infty.\n$$"
+  },
+  {
+    "bbox": [
+      165,
+      1091,
+      747,
+      1146
+    ],
+    "category": "Formula",
+    "text": "$$\n\\text{Vậy } \\lim_{n \\to +\\infty} f(x_n) = 0. \\text{ Từ đó } \\lim_{x \\to +\\infty} f(x) = 0.\n$$"
+  },
+  {
+    "bbox": [
+      127,
+      1175,
+      573,
+      1254
+    ],
+    "category": "Formula",
+    "text": "$$\n5.20. \\text{a) } f(x) = \\frac{C(x)}{x} = \\frac{2x + 55}{x}.\n$$"
+  },
+  {
+    "bbox": [
+      165,
+      1263,
+      1265,
+      1368
+    ],
+    "category": "Formula",
+    "text": "$$\n\\text{b) } \\lim_{x \\to +\\infty} f(x) = 2. \\text{ Khi số lượng sản phẩm sản xuất được càng lớn thì chi phí trung bình để sản xuất một đơn vị sản phẩm càng gần với 2 (triệu đồng).}\n$$"
+  },
+  {
+    "bbox": [
+      171,
+      1454,
+      736,
+      1518
+    ],
+    "category": "Section-header",
+    "text": "BÀI 17. HÀM SỐ LIÊN TỤC"
+  },
+  {
+    "bbox": [
+      127,
+      1574,
+      1265,
+      1691
+    ],
+    "category": "Formula",
+    "text": "$$\n5.21. \\text{Do hàm số } g(x) \\text{ liên tục tại } x = 1 \\text{ nên hàm số } f(x) = \\frac{g(x)}{x} \\text{ cũng liên tục tại } x = 1.\n$$"
+  },
+  {
+    "bbox": [
+      130,
+      1823,
+      178,
+      1850
+    ],
+    "category": "Page-footer",
+    "text": "148"
+  }
+]

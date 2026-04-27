@@ -1,0 +1,141 @@
+[
+  {
+    "bbox": [
+      530,
+      120,
+      1171,
+      257
+    ],
+    "category": "Formula",
+    "text": "$$\nV_1 = \\pi \\int_{0}^{2} (4x)^2 dx = \\pi \\int_{0}^{2} 16x^2 dx = \\frac{128\\pi}{3}.\n$$"
+  },
+  {
+    "bbox": [
+      181,
+      276,
+      1564,
+      390
+    ],
+    "category": "Text",
+    "text": "Thể tích khối tròn xoay sinh ra khi quay hình phẳng giới hạn bởi các đường $y = x^3$, $y = 0$, $x = 0$, $x = 2$ quanh trục Ox là"
+  },
+  {
+    "bbox": [
+      550,
+      424,
+      1146,
+      559
+    ],
+    "category": "Formula",
+    "text": "$$\nV_2 = \\pi \\int_{0}^{2} (x^3)^2 dx = \\pi \\int_{0}^{2} x^6 dx = \\frac{128\\pi}{7}.\n$$"
+  },
+  {
+    "bbox": [
+      181,
+      580,
+      526,
+      627
+    ],
+    "category": "Text",
+    "text": "Thể tích cần tính là"
+  },
+  {
+    "bbox": [
+      683,
+      659,
+      1013,
+      755
+    ],
+    "category": "Formula",
+    "text": "$$\nV = V_1 - V_2 = \\frac{512\\pi}{21}.\n$$"
+  },
+  {
+    "bbox": [
+      127,
+      778,
+      423,
+      826
+    ],
+    "category": "Section-header",
+    "text": "4.25. a) (H.4.11)"
+  },
+  {
+    "bbox": [
+      178,
+      848,
+      1559,
+      1024
+    ],
+    "category": "Text",
+    "text": "Nhận xét: Đồ thị hàm số $y = \\sqrt{x}$ nằm phía trên đồ thị hàm số $y = \\frac{x^2}{8}$ so với trục hoành, với $x \\in [0; 4]$."
+  },
+  {
+    "bbox": [
+      502,
+      1055,
+      1173,
+      1459
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      767,
+      1474,
+      909,
+      1508
+    ],
+    "category": "Caption",
+    "text": "Hình 4.11"
+  },
+  {
+    "bbox": [
+      173,
+      1525,
+      531,
+      1575
+    ],
+    "category": "Text",
+    "text": "Diện tích cần tính là"
+  },
+  {
+    "bbox": [
+      358,
+      1600,
+      1310,
+      1733
+    ],
+    "category": "Formula",
+    "text": "$$\nS = \\int_{0}^{4} \\left| \\sqrt{x} - \\frac{x^2}{8} \\right| dx = \\int_{0}^{4} \\left( \\sqrt{x} - \\frac{x^2}{8} \\right) dx = \\left( \\frac{2}{3} x^{\\frac{3}{2}} - \\frac{x^3}{24} \\right) \\Big|_{0}^{4} = \\frac{8}{3}.\n$$"
+  },
+  {
+    "bbox": [
+      165,
+      1753,
+      1553,
+      1876
+    ],
+    "category": "Text",
+    "text": "b) Thể tích khối tròn xoay sinh ra khi quay hình phẳng giới hạn bởi các đường $y = \\sqrt{x}$, $y = 0$, $x = 0$, $x = 4$ quanh trục Ox là"
+  },
+  {
+    "bbox": [
+      566,
+      1903,
+      1096,
+      2038
+    ],
+    "category": "Formula",
+    "text": "$$\nV_1 = \\pi \\int_{0}^{4} (\\sqrt{x})^2 dx = \\pi \\int_{0}^{4} x dx = 8\\pi.\n$$"
+  },
+  {
+    "bbox": [
+      105,
+      2235,
+      149,
+      2269
+    ],
+    "category": "Page-footer",
+    "text": "74"
+  }
+]

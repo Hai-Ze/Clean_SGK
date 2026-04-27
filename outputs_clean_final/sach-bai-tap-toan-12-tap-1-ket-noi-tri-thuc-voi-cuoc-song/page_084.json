@@ -1,0 +1,121 @@
+[
+  {
+    "bbox": [
+      152,
+      156,
+      1241,
+      254
+    ],
+    "category": "Text",
+    "text": "b) Khảo sát sự biến thiên và vẽ đồ thị của hàm số $y = \\frac{2x - 1}{x - 1}$."
+  },
+  {
+    "bbox": [
+      152,
+      286,
+      534,
+      345
+    ],
+    "category": "Text",
+    "text": "Tập xác định: $\\mathbb{R} \\setminus \\{1\\}$."
+  },
+  {
+    "bbox": [
+      152,
+      367,
+      405,
+      419
+    ],
+    "category": "Text",
+    "text": "Sự biến thiên:"
+  },
+  {
+    "bbox": [
+      152,
+      439,
+      771,
+      558
+    ],
+    "category": "List-item",
+    "text": "- $y' = \\frac{-1}{(x - 1)^2} < 0$ với mọi $x \\neq 1$."
+  },
+  {
+    "bbox": [
+      152,
+      578,
+      1189,
+      641
+    ],
+    "category": "List-item",
+    "text": "- Hàm số nghịch biến trên từng khoảng $(-\\infty; 1)$ và $(1; +\\infty)$."
+  },
+  {
+    "bbox": [
+      152,
+      664,
+      647,
+      717
+    ],
+    "category": "List-item",
+    "text": "- Hàm số không có cực trị."
+  },
+  {
+    "bbox": [
+      152,
+      717,
+      1526,
+      839
+    ],
+    "category": "List-item",
+    "text": "- Tiệm cận: Đồ thị của hàm số có tiệm cận đứng là đường thẳng $x = 1$, tiệm cận ngang là đường thẳng $y = 2$."
+  },
+  {
+    "bbox": [
+      152,
+      859,
+      498,
+      912
+    ],
+    "category": "List-item",
+    "text": "- Bảng biến thiên:"
+  },
+  {
+    "bbox": [
+      222,
+      912,
+      1409,
+      1258
+    ],
+    "category": "Table",
+    "text": "<table><tr><td>$x$</td><td>$-\\infty$</td><td>1</td><td>$+\\infty$</td></tr><tr><td>$y'$</td><td colspan=\"2\">$-$</td><td>$-$</td></tr><tr><td>$y$</td><td>2</td><td>$-\\infty$</td><td>$+\\infty$</td><td>2</td></tr></table>"
+  },
+  {
+    "bbox": [
+      152,
+      1263,
+      1526,
+      1491
+    ],
+    "category": "Text",
+    "text": "Đồ thị: Đồ thị của hàm số cắt trục tung tại điểm $(0; 1)$, cắt trục hoành tại điểm $(\\frac{1}{2}; 0)$, có tâm đối xứng là điểm $(1; 2)$. Hai trục đối xứng của đồ thị hàm số là hai đường phân giác của các góc tạo bởi hai đường tiệm cận."
+  },
+  {
+    "bbox": [
+      375,
+      1506,
+      1245,
+      2188
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      96,
+      2277,
+      141,
+      2313
+    ],
+    "category": "Page-footer",
+    "text": "86"
+  }
+]

@@ -1,0 +1,312 @@
+[
+  {
+    "bbox": [
+      482,
+      196,
+      1165,
+      273
+    ],
+    "category": "Page-header",
+    "text": "BÀI TẬP CUỐI CHƯƠNG III"
+  },
+  {
+    "bbox": [
+      149,
+      405,
+      496,
+      466
+    ],
+    "category": "Section-header",
+    "text": "A - TRẮC NGHIỆM"
+  },
+  {
+    "bbox": [
+      149,
+      490,
+      1212,
+      535
+    ],
+    "category": "Text",
+    "text": "Sử dụng dữ kiện sau để trả lời câu hỏi trong các bài tập từ 3.9 đến 3.13."
+  },
+  {
+    "bbox": [
+      149,
+      558,
+      1438,
+      604
+    ],
+    "category": "Text",
+    "text": "Một vường thú ghi lại tuổi thọ (đơn vị: năm) của 20 con hổ và thu được kết quả như sau:"
+  },
+  {
+    "bbox": [
+      193,
+      629,
+      1494,
+      750
+    ],
+    "category": "Table",
+    "text": "<table><tr><td>Tuổi thọ</td><td>[14; 15)</td><td>[15; 16)</td><td>[16; 17)</td><td>[17; 18)</td><td>[18; 19)</td></tr><tr><td>Số con hổ</td><td>1</td><td>3</td><td>8</td><td>6</td><td>2</td></tr></table>"
+  },
+  {
+    "bbox": [
+      149,
+      790,
+      1003,
+      835
+    ],
+    "category": "List-item",
+    "text": "3.9. Khoảng biến thiên của mẫu số liệu ghép nhóm này là"
+  },
+  {
+    "bbox": [
+      193,
+      864,
+      265,
+      898
+    ],
+    "category": "List-item",
+    "text": "A. 3."
+  },
+  {
+    "bbox": [
+      793,
+      864,
+      862,
+      898
+    ],
+    "category": "List-item",
+    "text": "B. 4."
+  },
+  {
+    "bbox": [
+      193,
+      932,
+      265,
+      966
+    ],
+    "category": "List-item",
+    "text": "C. 5."
+  },
+  {
+    "bbox": [
+      793,
+      932,
+      862,
+      966
+    ],
+    "category": "List-item",
+    "text": "D. 6."
+  },
+  {
+    "bbox": [
+      149,
+      999,
+      738,
+      1042
+    ],
+    "category": "List-item",
+    "text": "3.10. Nhóm chứa tức phân vị thứ nhất là"
+  },
+  {
+    "bbox": [
+      193,
+      1070,
+      358,
+      1108
+    ],
+    "category": "List-item",
+    "text": "A. [14; 15)."
+  },
+  {
+    "bbox": [
+      793,
+      1070,
+      957,
+      1108
+    ],
+    "category": "List-item",
+    "text": "B. [15; 16)."
+  },
+  {
+    "bbox": [
+      193,
+      1138,
+      358,
+      1176
+    ],
+    "category": "List-item",
+    "text": "C. [16; 17)."
+  },
+  {
+    "bbox": [
+      793,
+      1138,
+      957,
+      1176
+    ],
+    "category": "List-item",
+    "text": "D. [17; 18)."
+  },
+  {
+    "bbox": [
+      149,
+      1207,
+      708,
+      1247
+    ],
+    "category": "List-item",
+    "text": "3.11. Nhóm chứa tức phân vị thứ ba là"
+  },
+  {
+    "bbox": [
+      193,
+      1276,
+      358,
+      1314
+    ],
+    "category": "List-item",
+    "text": "A. [15; 16)."
+  },
+  {
+    "bbox": [
+      793,
+      1276,
+      957,
+      1314
+    ],
+    "category": "List-item",
+    "text": "B. [16; 17)."
+  },
+  {
+    "bbox": [
+      193,
+      1344,
+      358,
+      1382
+    ],
+    "category": "List-item",
+    "text": "C. [17; 18)."
+  },
+  {
+    "bbox": [
+      793,
+      1344,
+      957,
+      1382
+    ],
+    "category": "List-item",
+    "text": "D. [18; 19)."
+  },
+  {
+    "bbox": [
+      149,
+      1409,
+      1498,
+      1506
+    ],
+    "category": "List-item",
+    "text": "3.12. Số đặc trưng nào không sử dụng thông tin của nhóm số liệu đâu tiên và nhóm số liệu cuối cùng?"
+  },
+  {
+    "bbox": [
+      193,
+      1525,
+      516,
+      1565
+    ],
+    "category": "List-item",
+    "text": "A. Khoảng biến thiên."
+  },
+  {
+    "bbox": [
+      193,
+      1592,
+      519,
+      1632
+    ],
+    "category": "List-item",
+    "text": "B. Khoảng tức phân vị."
+  },
+  {
+    "bbox": [
+      193,
+      1654,
+      418,
+      1694
+    ],
+    "category": "List-item",
+    "text": "C. Phương sai."
+  },
+  {
+    "bbox": [
+      193,
+      1714,
+      459,
+      1754
+    ],
+    "category": "List-item",
+    "text": "D. Độ lệch chuẩn."
+  },
+  {
+    "bbox": [
+      149,
+      1781,
+      1498,
+      1878
+    ],
+    "category": "List-item",
+    "text": "3.13. Nếu thay tất cả các tần số trong mẫu số liệu ghép nhóm trên bằng 4 thì số đặc trưng nào sau đây không thay đổi?"
+  },
+  {
+    "bbox": [
+      193,
+      1897,
+      516,
+      1937
+    ],
+    "category": "List-item",
+    "text": "A. Khoảng biến thiên."
+  },
+  {
+    "bbox": [
+      193,
+      1963,
+      519,
+      2003
+    ],
+    "category": "List-item",
+    "text": "B. Khoảng tức phân vị."
+  },
+  {
+    "bbox": [
+      193,
+      2025,
+      418,
+      2065
+    ],
+    "category": "List-item",
+    "text": "C. Phương sai."
+  },
+  {
+    "bbox": [
+      193,
+      2085,
+      459,
+      2125
+    ],
+    "category": "List-item",
+    "text": "D. Độ lệch chuẩn."
+  },
+  {
+    "bbox": [
+      1510,
+      2211,
+      1549,
+      2243
+    ],
+    "category": "Page-footer",
+    "text": "85"
+  }
+]

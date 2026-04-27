@@ -1,0 +1,162 @@
+[
+  {
+    "bbox": [
+      615,
+      195,
+      728,
+      239
+    ],
+    "category": "Page-header",
+    "text": "BÀI 16"
+  },
+  {
+    "bbox": [
+      414,
+      274,
+      930,
+      331
+    ],
+    "category": "Section-header",
+    "text": "GIỚI HẠN CỦA HÀM SỐ"
+  },
+  {
+    "bbox": [
+      115,
+      384,
+      481,
+      423
+    ],
+    "category": "Section-header",
+    "text": "A. KIẾN THỨC CẦN NHỚ"
+  },
+  {
+    "bbox": [
+      115,
+      444,
+      777,
+      484
+    ],
+    "category": "Section-header",
+    "text": "1. hạn hữu hạn của hàm số tại một điểm"
+  },
+  {
+    "bbox": [
+      153,
+      492,
+      1230,
+      766
+    ],
+    "category": "Text",
+    "text": "a) hạn của hàm số tại một điểm: Giả sử $(a; b)$ là một khoảng chứa điểm $x_0$ và hàm số $y = f(x)$ xác định trên tập $(a; b)$ có thể trừ điểm $x_0$. Ta nói hàm số $f(x)$ có hạn là số $L$ khi $x$ dần tới $x_0$ nếu với dãy số $(x_n)$ bất kì, $x_n \\in (a; b)$, $x_n \\neq x_0$ và $x_n \\to x_0$, ta có $f(x_n) \\to L$, kí hiệu $\\lim_{x \\to x_0} f(x) = L$ hay $f(x) \\to L$ khi $x \\to x_0$."
+  },
+  {
+    "bbox": [
+      153,
+      775,
+      777,
+      816
+    ],
+    "category": "Text",
+    "text": "b) Quy tắc tính hạn hữu hạn của hàm số:"
+  },
+  {
+    "bbox": [
+      168,
+      823,
+      755,
+      886
+    ],
+    "category": "List-item",
+    "text": "- Nếu $\\lim_{x \\to x_0} f(x) = L$ và $\\lim_{x \\to x_0} g(x) = M$ thì"
+  },
+  {
+    "bbox": [
+      246,
+      903,
+      628,
+      966
+    ],
+    "category": "Formula",
+    "text": "$$ \\lim_{x \\to x_0} [f(x) + g(x)] = L + M; $$"
+  },
+  {
+    "bbox": [
+      246,
+      984,
+      628,
+      1048
+    ],
+    "category": "Formula",
+    "text": "$$ \\lim_{x \\to x_0} [f(x) - g(x)] = L - M; $$"
+  },
+  {
+    "bbox": [
+      246,
+      1064,
+      602,
+      1127
+    ],
+    "category": "Formula",
+    "text": "$$ \\lim_{x \\to x_0} [f(x) \\cdot g(x)] = L \\cdot M; $$"
+  },
+  {
+    "bbox": [
+      246,
+      1139,
+      634,
+      1226
+    ],
+    "category": "Formula",
+    "text": "$$ \\lim_{x \\to x_0} \\frac{f(x)}{g(x)} = \\frac{L}{M}, \\text{ nếu } M \\neq 0. $$"
+  },
+  {
+    "bbox": [
+      160,
+      1241,
+      1136,
+      1311
+    ],
+    "category": "List-item",
+    "text": "- Nếu $f(x) \\ge 0$ với mọi $x \\in (a; b) \\setminus \\{x_0\\}$ thì $L \\ge 0$ và $\\lim_{x \\to x_0} \\sqrt{f(x)} = \\sqrt{L}$."
+  },
+  {
+    "bbox": [
+      153,
+      1326,
+      1230,
+      1497
+    ],
+    "category": "Text",
+    "text": "c) hạn một bên: Cho hàm số $y = f(x)$ xác định trên khoảng $(x_0; b)$. Ta nói số $L$ là hạn bên phải của $f(x)$ khi $x \\to x_0$ nếu với dãy số $(x_n)$ bất kì thoả mãn $x_0 < x_n < b$ và $x_n \\to x_0$, ta có $f(x_n) \\to L$, kí hiệu $\\lim_{x \\to x_0^+} f(x) = L$."
+  },
+  {
+    "bbox": [
+      153,
+      1510,
+      1230,
+      1681
+    ],
+    "category": "Text",
+    "text": "Tương tự, với hàm số $y = f(x)$ xác định trên khoảng $(a; x_0)$, ta nói số $L$ là hạn bên trái của $f(x)$ khi $x \\to x_0$ nếu với dãy số $(x_n)$ bất kì thoả mãn $a < x_n < x_0$ và $x_n \\to x_0$, ta có $f(x_n) \\to L$, kí hiệu $\\lim_{x \\to x_0^-} f(x) = L$."
+  },
+  {
+    "bbox": [
+      153,
+      1691,
+      1114,
+      1733
+    ],
+    "category": "Text",
+    "text": "d) Các quy tắc tính hạn nêu trên cũng đúng cho hạn một bên."
+  },
+  {
+    "bbox": [
+      1195,
+      1803,
+      1228,
+      1831
+    ],
+    "category": "Page-footer",
+    "text": "79"
+  }
+]

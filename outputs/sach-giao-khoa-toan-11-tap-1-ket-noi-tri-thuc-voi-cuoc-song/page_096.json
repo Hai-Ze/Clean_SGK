@@ -1,0 +1,249 @@
+[
+  {
+    "bbox": [
+      124,
+      135,
+      324,
+      234
+    ],
+    "category": "Page-header",
+    "text": "Bài 14"
+  },
+  {
+    "bbox": [
+      497,
+      168,
+      1153,
+      238
+    ],
+    "category": "Page-header",
+    "text": "PHÉP CHIẾU SONG SONG"
+  },
+  {
+    "bbox": [
+      188,
+      371,
+      406,
+      418
+    ],
+    "category": "Section-header",
+    "text": "THUẬT NGỮ"
+  },
+  {
+    "bbox": [
+      188,
+      424,
+      517,
+      462
+    ],
+    "category": "List-item",
+    "text": "- Phép chiếu song song"
+  },
+  {
+    "bbox": [
+      188,
+      467,
+      361,
+      501
+    ],
+    "category": "List-item",
+    "text": "- Hình chiếu"
+  },
+  {
+    "bbox": [
+      188,
+      508,
+      409,
+      547
+    ],
+    "category": "List-item",
+    "text": "- Phương chiếu"
+  },
+  {
+    "bbox": [
+      188,
+      553,
+      412,
+      587
+    ],
+    "category": "List-item",
+    "text": "- Hình biểu diễn"
+  },
+  {
+    "bbox": [
+      572,
+      365,
+      934,
+      416
+    ],
+    "category": "Section-header",
+    "text": "KIẾN THỨC, KĨ NĂNG"
+  },
+  {
+    "bbox": [
+      572,
+      422,
+      1451,
+      462
+    ],
+    "category": "List-item",
+    "text": "- NHận biết khái niệm và tính chất cơ bản về phép chiếu song song."
+  },
+  {
+    "bbox": [
+      572,
+      467,
+      1453,
+      541
+    ],
+    "category": "List-item",
+    "text": "- Xác định ảnh của một điểm, một đoạn thẳng, một tam giác, một đường tròn qua phép chiếu song song."
+  },
+  {
+    "bbox": [
+      572,
+      544,
+      1257,
+      583
+    ],
+    "category": "List-item",
+    "text": "- Vẽ hình biểu diễn của một số hình khối đơn giản."
+  },
+  {
+    "bbox": [
+      572,
+      587,
+      1451,
+      662
+    ],
+    "category": "List-item",
+    "text": "- Mô tả một số hình ảnh trong thực tiễn có liên quan đến phép chiếu song song."
+  },
+  {
+    "bbox": [
+      147,
+      716,
+      762,
+      1013
+    ],
+    "category": "Text",
+    "text": "Trong bóng đá, công nghệ Goal-line được sử dụng để xác định xem bóng đã hoàn toàn vượt qua vạch vôi hay chưa, từ đó giúp trọng tài đưa ra quyết định về một bàn thẳng có được ghi hay không. Yếu tố hình học nào cho ta biết quả bóng đã vượt qua vạch vôi hay chưa?"
+  },
+  {
+    "bbox": [
+      833,
+      719,
+      1494,
+      1098
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      998,
+      1120,
+      1330,
+      1159
+    ],
+    "category": "Caption",
+    "text": "Một bàn thẳng được ghi."
+  },
+  {
+    "bbox": [
+      151,
+      1158,
+      681,
+      1212
+    ],
+    "category": "Section-header",
+    "text": "1. PHÉP CHIẾU SONG SONG"
+  },
+  {
+    "bbox": [
+      107,
+      1246,
+      1499,
+      1372
+    ],
+    "category": "List-item",
+    "text": "» H01. Một khung cửa sổ có dạng hình tròn với các chấn song tạo thành hình vuông ABCD, hai đường chéo của hình vuông cắt nhau tại O. Dưới ánh mặt trời, khung cửa và các chấn song đổ bóng lên sàn nhà (H.4.56a). Quan sát hình vẽ và trả lời các câu hỏi sau:"
+  },
+  {
+    "bbox": [
+      151,
+      1384,
+      1498,
+      1428
+    ],
+    "category": "List-item",
+    "text": "a) Các đường thẳng nối mỗi điểm A, B, C với bóng A', B', C' có đối một song song hay không?"
+  },
+  {
+    "bbox": [
+      151,
+      1441,
+      1472,
+      1487
+    ],
+    "category": "List-item",
+    "text": "b) Làm thế nào để xác định được bóng đổ trên sàn nhà của mỗi điểm trên khung cửa sổ?"
+  },
+  {
+    "bbox": [
+      313,
+      1523,
+      873,
+      2079
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      541,
+      2096,
+      572,
+      2130
+    ],
+    "category": "Caption",
+    "text": "a)"
+  },
+  {
+    "bbox": [
+      727,
+      2132,
+      861,
+      2164
+    ],
+    "category": "Text",
+    "text": "Hình 4.56"
+  },
+  {
+    "bbox": [
+      925,
+      1724,
+      1402,
+      2080
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      1123,
+      2096,
+      1153,
+      2130
+    ],
+    "category": "Caption",
+    "text": "b)"
+  },
+  {
+    "bbox": [
+      1509,
+      2205,
+      1550,
+      2238
+    ],
+    "category": "Page-footer",
+    "text": "95"
+  }
+]

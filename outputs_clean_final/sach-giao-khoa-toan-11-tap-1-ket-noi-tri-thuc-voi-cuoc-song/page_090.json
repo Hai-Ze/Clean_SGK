@@ -1,0 +1,276 @@
+[
+  {
+    "bbox": [
+      147,
+      142,
+      1346,
+      207
+    ],
+    "category": "Section-header",
+    "text": "## 2. ĐIỀU KIỆN VÀ TÍNH CHẤT CỦA HAI MẠT PHẢNG SONG SONG"
+  },
+  {
+    "bbox": [
+      107,
+      245,
+      1036,
+      332
+    ],
+    "category": "List-item",
+    "text": "H02. Cho mặt phẳng ($\\alpha$) chứa hai đường thẳng cắt nhau $a, b$ và $a, b$ cùng song song với mặt phẳng ($\\beta$) (H.4.41)."
+  },
+  {
+    "bbox": [
+      147,
+      342,
+      1036,
+      469
+    ],
+    "category": "Text",
+    "text": "Nếu ($\\alpha$) và ($\\beta$) cắt nhau theo giao tuyến $c$ thì hai đường thẳng $a$ và $c$ có song song với nhau hay không, hai đường thẳng $b$ và $c$ có song song với nhau hay không?"
+  },
+  {
+    "bbox": [
+      147,
+      488,
+      886,
+      533
+    ],
+    "category": "Text",
+    "text": "Hãy rút ra kết luận sau khi trả lời các câu hỏi trên."
+  },
+  {
+    "bbox": [
+      168,
+      563,
+      1013,
+      690
+    ],
+    "category": "Text",
+    "text": "Nếu mặt phẳng ($\\alpha$) chứa hai đường thẳng cắt nhau và hai đường thẳng này song song với mặt phẳng ($\\beta$) thì ($\\alpha$) và ($\\beta$) song song với nhau."
+  },
+  {
+    "bbox": [
+      114,
+      711,
+      188,
+      787
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      192,
+      741,
+      1034,
+      828
+    ],
+    "category": "Text",
+    "text": "Nếu không có điều kiện “hai đường thẳng cắt nhau” thì thẳng định trên còn đúng không?"
+  },
+  {
+    "bbox": [
+      107,
+      852,
+      1034,
+      976
+    ],
+    "category": "List-item",
+    "text": "Ví dụ 1. Cho hai hình bình hành $ABCD$ và $ABEF$ không cùng nằm trong một mặt phẳng. Chứng minh rằng mặt phẳng ($BCE$) song song với mặt phẳng ($ADF$) (H.4.42)."
+  },
+  {
+    "bbox": [
+      147,
+      993,
+      218,
+      1029
+    ],
+    "category": "Text",
+    "text": "Giải"
+  },
+  {
+    "bbox": [
+      147,
+      1050,
+      1034,
+      1135
+    ],
+    "category": "Text",
+    "text": "Vì tử giác $ABCD$ là hình bình hành nên $BC \\parallel AD$, suy ra $BC \\parallel (ADF)$."
+  },
+  {
+    "bbox": [
+      147,
+      1152,
+      1034,
+      1235
+    ],
+    "category": "Text",
+    "text": "Vì tử giác $ABEF$ là hình bình hành nên $BE \\parallel AF$, suy ra $BE \\parallel (ADF)$."
+  },
+  {
+    "bbox": [
+      147,
+      1250,
+      1034,
+      1380
+    ],
+    "category": "Text",
+    "text": "Mặt phẳng ($BCE$) chứa hai đường thẳng cắt nhau $BC$ và $BE$ cùng song song với mặt phẳng ($ADF$) nên mặt phẳng ($BCE$) song song với mặt phẳng ($ADF$)."
+  },
+  {
+    "bbox": [
+      107,
+      1393,
+      1034,
+      1558
+    ],
+    "category": "List-item",
+    "text": "Lpolation 1. Trong không gian, cho bốn điểm $A, B, C, D$ không đồng phẳng. Qua điểm $A$ vẽ hai đường thẳng $m, n$ lần lượt song song với hai đường thẳng $BC, BD$. Chứng minh rằng $mp(m, n)$ song song với mặt phẳng ($BCD$)."
+  },
+  {
+    "bbox": [
+      107,
+      1571,
+      1034,
+      1742
+    ],
+    "category": "List-item",
+    "text": "Vận dụng 1. Một chiếc bàn có phần chân là hai khung sắt hình chữ nhật có thể xoay quanh một trục như trong Hình 4.43. Khi mặt bàn được đặt lên phần chân bàn thì mặt bàn luôn song song với mặt đất. Hãy giải thích tại sao."
+  },
+  {
+    "bbox": [
+      107,
+      1751,
+      1034,
+      1877
+    ],
+    "category": "List-item",
+    "text": "H03. Đặt một tấm bìa lên một góc của mặt bàn nằm ngang (H.4.44) sao cho mặt bìa song song với mặt đất. Khi đó mặt bìa có với mặt bàn hay không?"
+  },
+  {
+    "bbox": [
+      168,
+      1896,
+      1013,
+      2013
+    ],
+    "category": "Text",
+    "text": "Qua một điểm nằm ngoài một mặt phẳng cho trước có một và chỉ một mặt phẳng song song với mặt phẳng đã cho."
+  },
+  {
+    "bbox": [
+      114,
+      2030,
+      188,
+      2106
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      192,
+      2059,
+      1034,
+      2184
+    ],
+    "category": "Text",
+    "text": "Nếu hai mặt phẳng phân biệt cùng song song với mặt phẳng thứ ba thì hai mặt phẳng đó có song song với nhau hay không? Vì sao?"
+  },
+  {
+    "bbox": [
+      1076,
+      251,
+      1533,
+      493
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      1218,
+      514,
+      1352,
+      547
+    ],
+    "category": "Caption",
+    "text": "Hình 4.41"
+  },
+  {
+    "bbox": [
+      1101,
+      581,
+      1485,
+      726
+    ],
+    "category": "Text",
+    "text": "Hãy nhắc lại các tính chất của đường thẳng song song với mặt phẳng đã được học ở.Bài 12."
+  },
+  {
+    "bbox": [
+      1082,
+      833,
+      1513,
+      1148
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      1225,
+      1195,
+      1360,
+      1228
+    ],
+    "category": "Caption",
+    "text": "Hình 4.42"
+  },
+  {
+    "bbox": [
+      1082,
+      1437,
+      1507,
+      1676
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      1225,
+      1690,
+      1360,
+      1723
+    ],
+    "category": "Caption",
+    "text": "Hình 4.43"
+  },
+  {
+    "bbox": [
+      1091,
+      1761,
+      1500,
+      2109
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      1199,
+      2132,
+      1336,
+      2165
+    ],
+    "category": "Caption",
+    "text": "Hình 4.44"
+  },
+  {
+    "bbox": [
+      1508,
+      2204,
+      1551,
+      2237
+    ],
+    "category": "Page-footer",
+    "text": "89"
+  }
+]

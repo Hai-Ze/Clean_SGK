@@ -1,0 +1,42 @@
+[
+  {
+    "bbox": [
+      251,
+      151,
+      1135,
+      305
+    ],
+    "category": "Text",
+    "text": "CUNG THẾ ANH – TRẦN VĂN TẤN – ĐẠNG HÙNG THẮNG (đồng Chủ biên)\nTRẦN MẠNH CƯỜNG – LÊ VĂN CƯỜNG – NGUYỄN ĐẠT ĐĂNG\nLÊ VĂN HIỆN – TRẦN ĐÌNH KẾ – PHẠM ANH MINH – NGUYỄN THỊ KIM SƠN"
+  },
+  {
+    "bbox": [
+      251,
+      605,
+      1137,
+      1021
+    ],
+    "category": "Title",
+    "text": "Bài tập\nTOÁN 11"
+  },
+  {
+    "bbox": [
+      601,
+      1074,
+      785,
+      1132
+    ],
+    "category": "Text",
+    "text": "TẬP MỘT"
+  },
+  {
+    "bbox": [
+      391,
+      1671,
+      993,
+      1721
+    ],
+    "category": "Text",
+    "text": "NHÀ XUẤT BẢN GIÁO DỤC VIỆT NAM"
+  }
+]

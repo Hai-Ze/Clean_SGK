@@ -1,0 +1,352 @@
+[
+  {
+    "bbox": [
+      139,
+      151,
+      786,
+      201
+    ],
+    "category": "List-item",
+    "text": "11. Đạo hàm của hàm số $y = \\sin^2 2x + e^{x^2-1}$ là"
+  },
+  {
+    "bbox": [
+      178,
+      216,
+      512,
+      267
+    ],
+    "category": "List-item",
+    "text": "A. $y' = \\sin 4x + 2xe^{x^2-1}$."
+  },
+  {
+    "bbox": [
+      744,
+      216,
+      1094,
+      267
+    ],
+    "category": "List-item",
+    "text": "B. $y' = 2\\sin 2x + 2xe^{x^2-1}$."
+  },
+  {
+    "bbox": [
+      178,
+      283,
+      534,
+      334
+    ],
+    "category": "List-item",
+    "text": "C. $y' = 2\\sin 4x + 2xe^{x^2-1}$."
+  },
+  {
+    "bbox": [
+      744,
+      283,
+      1155,
+      334
+    ],
+    "category": "List-item",
+    "text": "D. $y' = 4\\sin 2x \\cos 2x + e^{x^2-1}$."
+  },
+  {
+    "bbox": [
+      139,
+      363,
+      1253,
+      446
+    ],
+    "category": "List-item",
+    "text": "12. Cho chuyển động thẳng xác định bởi phương trình $s = t^3 - 3t^2$ ($s$ tính bằng mét, $t$ tính bằng giây). Trong các khẳng định sau, khẳng định đúng là"
+  },
+  {
+    "bbox": [
+      178,
+      453,
+      1061,
+      500
+    ],
+    "category": "List-item",
+    "text": "A. Gia tốc của chuyển động tại thời điểm $t = 2$ giây là $a = 0 \\text{ m/s}^2$."
+  },
+  {
+    "bbox": [
+      178,
+      509,
+      1069,
+      551
+    ],
+    "category": "List-item",
+    "text": "B. Vận tốc của chuyển động tại thời điểm $t = 2$ giây là $v = -4 \\text{ m/s}$."
+  },
+  {
+    "bbox": [
+      178,
+      558,
+      1078,
+      604
+    ],
+    "category": "List-item",
+    "text": "C. Gia tốc của chuyển động tại thời điểm $t = 3$ giây là $a = 12 \\text{ m/s}^2$."
+  },
+  {
+    "bbox": [
+      178,
+      613,
+      1055,
+      655
+    ],
+    "category": "List-item",
+    "text": "D. Vận tốc của chuyển động tại thời điểm $t = 3$ giây là $v = 0 \\text{ m/s}$."
+  },
+  {
+    "bbox": [
+      139,
+      677,
+      699,
+      715
+    ],
+    "category": "Text",
+    "text": "Dữ liệu sau dùng cho các câu hỏi 13, 14."
+  },
+  {
+    "bbox": [
+      178,
+      723,
+      1253,
+      802
+    ],
+    "category": "Text",
+    "text": "Cho mẫu số liệu ghép nhóm sau về thời gian sử dụng mạng xã hội của một nhóm học sinh trong ngày."
+  },
+  {
+    "bbox": [
+      178,
+      813,
+      1253,
+      923
+    ],
+    "category": "Table",
+    "text": "<table><tr><td>Thời gian (giờ)</td><td>[0; 0,5)</td><td>[0,5; 1)</td><td>[1; 1,5)</td><td>[1,5; 2)</td><td>[2; 2,5)</td></tr><tr><td>Số học sinh</td><td>2</td><td>5</td><td>8</td><td>6</td><td>4</td></tr></table>"
+  },
+  {
+    "bbox": [
+      139,
+      944,
+      1253,
+      1015
+    ],
+    "category": "List-item",
+    "text": "13. Thời gian (giờ) sử dụng mạng xã hội trung bình trong ngày của nhóm học sinh là"
+  },
+  {
+    "bbox": [
+      178,
+      1030,
+      269,
+      1064
+    ],
+    "category": "List-item",
+    "text": "A. 1,0."
+  },
+  {
+    "bbox": [
+      442,
+      1030,
+      548,
+      1064
+    ],
+    "category": "List-item",
+    "text": "B. 1,25."
+  },
+  {
+    "bbox": [
+      744,
+      1030,
+      853,
+      1064
+    ],
+    "category": "List-item",
+    "text": "C. 1,35."
+  },
+  {
+    "bbox": [
+      1047,
+      1030,
+      1136,
+      1064
+    ],
+    "category": "List-item",
+    "text": "D. 1,5."
+  },
+  {
+    "bbox": [
+      139,
+      1085,
+      713,
+      1122
+    ],
+    "category": "List-item",
+    "text": "14. Nhóm chứa tử phân vị thứ ba là nhóm"
+  },
+  {
+    "bbox": [
+      178,
+      1133,
+      321,
+      1168
+    ],
+    "category": "List-item",
+    "text": "A. [0,5; 1)."
+  },
+  {
+    "bbox": [
+      442,
+      1133,
+      583,
+      1168
+    ],
+    "category": "List-item",
+    "text": "B. [1; 1,5)."
+  },
+  {
+    "bbox": [
+      744,
+      1133,
+      887,
+      1168
+    ],
+    "category": "List-item",
+    "text": "C. [1,5; 2)."
+  },
+  {
+    "bbox": [
+      1047,
+      1133,
+      1189,
+      1168
+    ],
+    "category": "List-item",
+    "text": "D. [2; 2,5)."
+  },
+  {
+    "bbox": [
+      139,
+      1187,
+      1253,
+      1297
+    ],
+    "category": "List-item",
+    "text": "15. Trong tỉnh X, tỉ lệ học sinh học giải môn Ngữ văn là 9%, học giải môn Toán là 12% và học giải cả hai môn là 7%. Tỉ lệ học sinh tỉnh X học giải môn Ngữ văn hoặc học giải môn Toán là"
+  },
+  {
+    "bbox": [
+      178,
+      1308,
+      287,
+      1341
+    ],
+    "category": "List-item",
+    "text": "A. 14%."
+  },
+  {
+    "bbox": [
+      442,
+      1308,
+      551,
+      1341
+    ],
+    "category": "List-item",
+    "text": "B. 15%."
+  },
+  {
+    "bbox": [
+      744,
+      1308,
+      853,
+      1341
+    ],
+    "category": "List-item",
+    "text": "C. 13%."
+  },
+  {
+    "bbox": [
+      1047,
+      1308,
+      1181,
+      1341
+    ],
+    "category": "List-item",
+    "text": "D. 14,5%."
+  },
+  {
+    "bbox": [
+      139,
+      1362,
+      1253,
+      1506
+    ],
+    "category": "List-item",
+    "text": "16. Có hai bi. Hộp I có 3 viên bi xanh và 2 viên bi đỏ. Hộp II có 5 viên bi xanh và 1 viên bi đỏ. Bạn An lấy ngẫu nhiên một viên bi từ I và bạn Bình lấy ngẫu nhiên một viên bi từ II. Xác suất để hai viên bi lấy ra có màu khác nhau là"
+  },
+  {
+    "bbox": [
+      178,
+      1519,
+      269,
+      1593
+    ],
+    "category": "List-item",
+    "text": "A. $\\frac{14}{29}$."
+  },
+  {
+    "bbox": [
+      442,
+      1519,
+      534,
+      1593
+    ],
+    "category": "List-item",
+    "text": "B. $\\frac{13}{30}$."
+  },
+  {
+    "bbox": [
+      744,
+      1519,
+      836,
+      1593
+    ],
+    "category": "List-item",
+    "text": "C. $\\frac{15}{28}$."
+  },
+  {
+    "bbox": [
+      1047,
+      1519,
+      1136,
+      1593
+    ],
+    "category": "List-item",
+    "text": "D. $\\frac{13}{31}$."
+  },
+  {
+    "bbox": [
+      139,
+      1618,
+      1253,
+      1738
+    ],
+    "category": "List-item",
+    "text": "17. Có bốn đồng xu I, II, III và IV. Xác suất xuất hiện mặt ngửa khi gieo đồng xu I và II là $\\frac{1}{2}$. Xác suất xuất hiện mặt ngửa khi gieo đồng xu III và IV là $\\frac{2}{3}$."
+  },
+  {
+    "bbox": [
+      139,
+      1803,
+      173,
+      1831
+    ],
+    "category": "Page-footer",
+    "text": "68"
+  }
+]

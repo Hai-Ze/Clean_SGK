@@ -1,0 +1,91 @@
+[
+  {
+    "bbox": [
+      126,
+      134,
+      1264,
+      206
+    ],
+    "category": "List-item",
+    "text": "4.61. Cho hình lăng trụ giác $ABCD.A'B'C'D'$. Gọi $M, N, M', N'$ lần lượt là trung điểm của các cạnh $AB, CD, A'B', C'D'$."
+  },
+  {
+    "bbox": [
+      165,
+      208,
+      1264,
+      282
+    ],
+    "category": "List-item",
+    "text": "a) Chứng minh rằng bốn điểm $M, N, M', N'$ đồng phẳng và giác $MNN'M'$ là hình bình hành."
+  },
+  {
+    "bbox": [
+      165,
+      288,
+      1264,
+      368
+    ],
+    "category": "List-item",
+    "text": "b) Giả sử $MN$ không song song với $BC$. Xác định giao tuyến của hai mặt phẳng ($MNN'M'$) và ($BCC'B'$)."
+  },
+  {
+    "bbox": [
+      126,
+      381,
+      1266,
+      489
+    ],
+    "category": "List-item",
+    "text": "4.62. Cho hình hộp $ABCD.A'B'C'D'$. Gọi $M, N, P, Q$ lần lượt là trung điểm của các cạnh $AA', BB', CC', DD'$. Chứng minh rằng bốn điểm $M, N, P, Q$ đồng phẳng và $MNPQ$ là hình bình hành."
+  },
+  {
+    "bbox": [
+      126,
+      504,
+      842,
+      755
+    ],
+    "category": "List-item",
+    "text": "4.63. Một người thợ đang cố hold đặt tấm kính $ABCD$ (mép $AB$ không song song với $CD$) dựa vào tường sao cho mép kính $CD$ song song với đường chân tường, còn mép kính $AB$ nằm hoàn toàn trên tường. Sau một hồi loay hoay, người thợ vấn không thể đặt được tấm kính như mong muốn. Hãy giải thích tại sao."
+  },
+  {
+    "bbox": [
+      165,
+      755,
+      842,
+      871
+    ],
+    "category": "Text",
+    "text": "Có cách nào đặt tấm kính để một mép kính song song với đường chân tường, một mép kính khác nằm hoàn toàn trên tường không?"
+  },
+  {
+    "bbox": [
+      931,
+      539,
+      1228,
+      782
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      1011,
+      797,
+      1148,
+      829
+    ],
+    "category": "Caption",
+    "text": "Hình 4.33"
+  },
+  {
+    "bbox": [
+      126,
+      1823,
+      163,
+      1850
+    ],
+    "category": "Page-footer",
+    "text": "74"
+  }
+]

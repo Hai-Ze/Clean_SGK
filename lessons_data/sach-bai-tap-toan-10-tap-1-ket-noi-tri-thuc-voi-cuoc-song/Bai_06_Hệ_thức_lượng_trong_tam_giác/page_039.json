@@ -1,0 +1,172 @@
+[
+  {
+    "bbox": [
+      168,
+      176,
+      850,
+      226
+    ],
+    "category": "Text",
+    "text": "Từ đó suy ra chiều cao của toà nhà bằng"
+  },
+  {
+    "bbox": [
+      440,
+      242,
+      1236,
+      401
+    ],
+    "category": "Formula",
+    "text": "$$ h = CD = BD \\cdot \\sin \\widehat{CBD} = \\frac{15}{\\sin 5^\\circ} \\cdot \\sin 35^\\circ \\cdot \\sin 40^\\circ \\\\ \\approx 63,45 (\\text{m}). $$"
+  },
+  {
+    "bbox": [
+      397,
+      418,
+      1280,
+      1046
+    ],
+    "category": "Picture",
+    "text": ""
+  },
+  {
+    "bbox": [
+      773,
+      1064,
+      906,
+      1098
+    ],
+    "category": "Caption",
+    "text": "Hình 3.3"
+  },
+  {
+    "bbox": [
+      168,
+      1121,
+      1508,
+      1316
+    ],
+    "category": "Text",
+    "text": "**Nhận xét.** Việc sử dụng các hệ thức lượng trong tam giác giúp ta có thể giải được những bài toán về đo đạc trong thực tế, như đo chiều cao của một vật thể, đo khoảng cách giữa hai điểm mà không thể đo trực tiếp được (xem bài tập 3.10, 3.11, 3.12)."
+  },
+  {
+    "bbox": [
+      168,
+      1388,
+      377,
+      1437
+    ],
+    "category": "Section-header",
+    "text": "## C – Bios tập"
+  },
+  {
+    "bbox": [
+      168,
+      1456,
+      1079,
+      1511
+    ],
+    "category": "Text",
+    "text": "3.7. Cho tam giác $ABC$ có $\\hat{A} = 45^\\circ$, $\\hat{C} = 30^\\circ$ và $c = 12$."
+  },
+  {
+    "bbox": [
+      216,
+      1537,
+      952,
+      1582
+    ],
+    "category": "List-item",
+    "text": "a) Tính độ dài các cạnh còn lại của tam giác."
+  },
+  {
+    "bbox": [
+      216,
+      1598,
+      1193,
+      1646
+    ],
+    "category": "List-item",
+    "text": "b) Tính độ dài bán kính đường tròn ngoại tiếp của tam giác."
+  },
+  {
+    "bbox": [
+      216,
+      1663,
+      713,
+      1709
+    ],
+    "category": "List-item",
+    "text": "c) Tính diện tích của tam giác."
+  },
+  {
+    "bbox": [
+      216,
+      1725,
+      933,
+      1771
+    ],
+    "category": "List-item",
+    "text": "d) Tính độ dài các đường cao của tam giác."
+  },
+  {
+    "bbox": [
+      168,
+      1800,
+      947,
+      1846
+    ],
+    "category": "Text",
+    "text": "3.8. Tam giác $ABC$ có $a = 19$, $b = 6$ và $c = 15$."
+  },
+  {
+    "bbox": [
+      216,
+      1875,
+      448,
+      1918
+    ],
+    "category": "List-item",
+    "text": "a) Tính $\\cos A$."
+  },
+  {
+    "bbox": [
+      216,
+      1938,
+      646,
+      1982
+    ],
+    "category": "List-item",
+    "text": "b) Tính diện tích tam giác."
+  },
+  {
+    "bbox": [
+      216,
+      2002,
+      696,
+      2047
+    ],
+    "category": "List-item",
+    "text": "c) Tính độ dài đường cao $h_c$."
+  },
+  {
+    "bbox": [
+      216,
+      2073,
+      1151,
+      2120
+    ],
+    "category": "List-item",
+    "text": "d) Tính độ dài bán kính đường tròn nội tiếp của tam giác."
+  },
+  {
+    "bbox": [
+      168,
+      2197,
+      208,
+      2230
+    ],
+    "category": "Page-footer",
+    "text": "38"
+  }
+]

@@ -1,0 +1,222 @@
+[
+  {
+    "bbox": [
+      181,
+      211,
+      1464,
+      325
+    ],
+    "category": "Text",
+    "text": "Đường thẳng trung trực $\\Delta_2$ của đoạn thẳng $AC$ đi qua $N\\left(-\\frac{5}{2}; \\frac{3}{2}\\right)$ và có vecto pháp tuyến $\\overline{AC}(-9; 3)$."
+  },
+  {
+    "bbox": [
+      181,
+      325,
+      1464,
+      419
+    ],
+    "category": "Text",
+    "text": "Vì $\\overline{AC}(-9; 3)$ cùng phương với $\\vec{n}_2(3; -1)$ nên $\\Delta_2$ cũng nhận $\\vec{n}_2(3; -1)$ là vecto pháp tuyến. Do đó, phương trình của $\\Delta_2$ là"
+  },
+  {
+    "bbox": [
+      527,
+      419,
+      1121,
+      508
+    ],
+    "category": "Formula",
+    "text": "$$ 3\\left(x + \\frac{5}{2}\\right) - 1\\left(y - \\frac{3}{2}\\right) = 0 \\text{ hay } 3x - y + 9 = 0. $$"
+  },
+  {
+    "bbox": [
+      181,
+      516,
+      1386,
+      564
+    ],
+    "category": "Text",
+    "text": "Tâm $I$ của đường tròn $(C)$ cách đều ba điểm $A, B, C$ nên $I$ là giao điểm của $\\Delta_1$ và $\\Delta_2$."
+  },
+  {
+    "bbox": [
+      181,
+      570,
+      1079,
+      664
+    ],
+    "category": "Text",
+    "text": "Vậy toạ độ của $I$ là nghiệm của hệ phương trình $\\begin{cases} x - 2y + 3 = 0 \\\\ 3x - y + 9 = 0. \\end{cases}$"
+  },
+  {
+    "bbox": [
+      181,
+      669,
+      1372,
+      715
+    ],
+    "category": "Text",
+    "text": "Suy ra $I(-3; 0)$. Đường tròn $(C)$ có bán kính là $IA = 5$. vậy phương trình của $(C)$ là"
+  },
+  {
+    "bbox": [
+      697,
+      729,
+      947,
+      771
+    ],
+    "category": "Formula",
+    "text": "$$ (x + 3)^2 + y^2 = 25. $$"
+  },
+  {
+    "bbox": [
+      141,
+      833,
+      1429,
+      877
+    ],
+    "category": "Text",
+    "text": "Lpolation. Viết phương trình đường tròn $(C)$ đi qua ba điểm $M(4; -5), N(2; -1), P(3; -8)$."
+  },
+  {
+    "bbox": [
+      141,
+      963,
+      1023,
+      1268
+    ],
+    "category": "Text",
+    "text": "Vận dụng. Bên trong một hồ bơi, người ta dự định thiết kế hai bể sục half hình tròn bằng nhau và một bể sục hình tròn (H.7.14) để người bơi có thể ngồi tựa lung vào thành các bể sục thư giãn. Hãy tìm bán kính của các bể sục để tổng chu vi của ba bể là 32 m mà tổng diện tích (chiểm hồ bơi) là nhỏ nhất. Trong tính toán, lấy $\\pi = 3,14$, độ dài tính theo mét và làm tròn tới chữ số thập phân thứ hai."
+  },
+  {
+    "bbox": [
+      181,
+      1276,
+      347,
+      1318
+    ],
+    "category": "Text",
+    "text": "Hướng dẫn"
+  },
+  {
+    "bbox": [
+      181,
+      1328,
+      1021,
+      1412
+    ],
+    "category": "List-item",
+    "text": "- Gọi bán kính bể hình tròn và bể half hình tròn tương ứng là $x, y$ (m). Khi đó, tổng chu vi ba bể là 32 m khi và chỉ khi"
+  },
+  {
+    "bbox": [
+      452,
+      1433,
+      754,
+      1472
+    ],
+    "category": "Formula",
+    "text": "$$ 1,57x + 2,57y - 8 = 0. $$"
+  },
+  {
+    "bbox": [
+      181,
+      1481,
+      923,
+      1525
+    ],
+    "category": "List-item",
+    "text": "- Gọi tổng diện tích của ba bể sục là $S$ (m$^2$). Khi đó"
+  },
+  {
+    "bbox": [
+      497,
+      1548,
+      707,
+      1627
+    ],
+    "category": "Formula",
+    "text": "$$ x^2 + y^2 = \\frac{S}{3,14}. $$"
+  },
+  {
+    "bbox": [
+      181,
+      1638,
+      1021,
+      1682
+    ],
+    "category": "List-item",
+    "text": "- Trong mặt phẳng toạ độ $Oxy$, xét đường tròn $(C)$:"
+  },
+  {
+    "bbox": [
+      228,
+      1684,
+      1021,
+      1775
+    ],
+    "category": "Formula",
+    "text": "$$ x^2 + y^2 = \\frac{S}{3,14} \\text{ có tâm } O(0; 0), \\text{ bán kính } R = \\sqrt{\\frac{S}{3,14}} \\text{ và} $$"
+  },
+  {
+    "bbox": [
+      222,
+      1788,
+      1021,
+      1953
+    ],
+    "category": "Text",
+    "text": "đường thẳng $\\Delta$: $1,57x + 2,57y - 8 = 0$. Khi đó bài toán được chuyển thành: Tìm $R$ nhỏ nhất để $(C)$ và $\\Delta$ có ít nhất một điểm chung, với hoành độ và tung độ đều là các số dương (H.7.15)."
+  },
+  {
+    "bbox": [
+      1067,
+      942,
+      1475,
+      1296
+    ],
+    "category": "Picture",
+    "text": ""
+  },
+  {
+    "bbox": [
+      1205,
+      1318,
+      1337,
+      1350
+    ],
+    "category": "Caption",
+    "text": "Hình 7.14"
+  },
+  {
+    "bbox": [
+      1089,
+      1513,
+      1458,
+      1811
+    ],
+    "category": "Picture",
+    "text": ""
+  },
+  {
+    "bbox": [
+      1205,
+      1847,
+      1337,
+      1879
+    ],
+    "category": "Caption",
+    "text": "Hình 7.15"
+  },
+  {
+    "bbox": [
+      1475,
+      2153,
+      1512,
+      2185
+    ],
+    "category": "Page-footer",
+    "text": "45"
+  }
+]

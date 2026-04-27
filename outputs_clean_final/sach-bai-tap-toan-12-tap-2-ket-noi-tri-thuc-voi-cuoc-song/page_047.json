@@ -1,0 +1,262 @@
+[
+  {
+    "bbox": [
+      74,
+      114,
+      1504,
+      330
+    ],
+    "category": "List-item",
+    "text": "6. Cho $f(x)$ là một hàm số liên tục trên đoạn $[a; b]$ và $F(x)$ là một nguyên hàm của $f(x)$ trên $[a; b]$. Khi đó $\\int_a^b f(x)dx$ có giá trị bằng"
+  },
+  {
+    "bbox": [
+      147,
+      362,
+      412,
+      412
+    ],
+    "category": "List-item",
+    "text": "A. $F(b) - F(a)$."
+  },
+  {
+    "bbox": [
+      761,
+      349,
+      1327,
+      406
+    ],
+    "category": "List-item",
+    "text": "B. $F(b) - F(a) + C$; $C$ là hằng số."
+  },
+  {
+    "bbox": [
+      150,
+      444,
+      414,
+      493
+    ],
+    "category": "List-item",
+    "text": "C. $F(a) - F(b)$."
+  },
+  {
+    "bbox": [
+      761,
+      428,
+      1330,
+      487
+    ],
+    "category": "List-item",
+    "text": "D. $F(a) - F(b) + C$; $C$ là hằng số."
+  },
+  {
+    "bbox": [
+      80,
+      518,
+      679,
+      571
+    ],
+    "category": "List-item",
+    "text": "7. Phát biểu nào sau đây là sai?"
+  },
+  {
+    "bbox": [
+      153,
+      607,
+      431,
+      696
+    ],
+    "category": "List-item",
+    "text": "A. $\\int dx = x + C$."
+  },
+  {
+    "bbox": [
+      761,
+      590,
+      1096,
+      691
+    ],
+    "category": "List-item",
+    "text": "B. $\\int x^3 dx = \\frac{x^4}{4} + C$."
+  },
+  {
+    "bbox": [
+      156,
+      731,
+      498,
+      824
+    ],
+    "category": "List-item",
+    "text": "C. $\\int \\frac{1}{x} dx = \\ln x + C$."
+  },
+  {
+    "bbox": [
+      761,
+      729,
+      1087,
+      817
+    ],
+    "category": "List-item",
+    "text": "D. $\\int e^x dx = e^x + C$."
+  },
+  {
+    "bbox": [
+      86,
+      842,
+      1417,
+      908
+    ],
+    "category": "List-item",
+    "text": "8. Nguyên hàm $F(x)$ của hàm số $f(x) = 4x^3 + 2x - 1$ thoả mãn $F(1) = 10$ là"
+  },
+  {
+    "bbox": [
+      158,
+      940,
+      531,
+      997
+    ],
+    "category": "List-item",
+    "text": "A. $F(x) = x^4 + x^2 - 1$."
+  },
+  {
+    "bbox": [
+      761,
+      932,
+      1146,
+      988
+    ],
+    "category": "List-item",
+    "text": "B. $F(x) = x^4 - x^2 + 10$."
+  },
+  {
+    "bbox": [
+      160,
+      1025,
+      595,
+      1083
+    ],
+    "category": "List-item",
+    "text": "C. $F(x) = x^4 + x^2 - x + 9$."
+  },
+  {
+    "bbox": [
+      761,
+      1018,
+      1208,
+      1075
+    ],
+    "category": "List-item",
+    "text": "D. $F(x) = x^4 + x^2 - x + 10$."
+  },
+  {
+    "bbox": [
+      88,
+      1107,
+      1332,
+      1247
+    ],
+    "category": "List-item",
+    "text": "9. Cho $\\int_0^4 f(x)dx = 5$ và $\\int_0^4 g(x)dx = 6$. Giá trị của $\\int_0^4 [f(x) + 2g(x)]dx$ là"
+  },
+  {
+    "bbox": [
+      158,
+      1274,
+      270,
+      1315
+    ],
+    "category": "List-item",
+    "text": "A. 17."
+  },
+  {
+    "bbox": [
+      462,
+      1270,
+      569,
+      1311
+    ],
+    "category": "List-item",
+    "text": "B. 16."
+  },
+  {
+    "bbox": [
+      759,
+      1264,
+      865,
+      1305
+    ],
+    "category": "List-item",
+    "text": "C. 11."
+  },
+  {
+    "bbox": [
+      1065,
+      1260,
+      1174,
+      1301
+    ],
+    "category": "List-item",
+    "text": "D. 22."
+  },
+  {
+    "bbox": [
+      90,
+      1344,
+      1491,
+      1538
+    ],
+    "category": "List-item",
+    "text": "10. Tích phân $\\pi \\int_1^3 (x-1)^2 dx$ dùng để tính một trong các đại lượng sau, đó là đại lượng nào?"
+  },
+  {
+    "bbox": [
+      156,
+      1544,
+      1491,
+      1678
+    ],
+    "category": "List-item",
+    "text": "A. Diện tích hình phẳng giới hạn bởi các đường: $y = (x-1)^2$, $y = 0$, $x = 1$, $x = 3$."
+  },
+  {
+    "bbox": [
+      156,
+      1684,
+      1491,
+      1808
+    ],
+    "category": "List-item",
+    "text": "B. Thể tích khối tròn xoay hình thành khi quay hình phẳng giới hạn bởi các đường: $y = x-1$, $y = 0$, $x = 1$, $x = 3$ quanh trục Ox."
+  },
+  {
+    "bbox": [
+      156,
+      1822,
+      1486,
+      1960
+    ],
+    "category": "List-item",
+    "text": "C. Diện tích hình phẳng giới hạn bởi các đường: $y = (x-1)^2$, $y = 0$, $x = 2$, $x = 3$."
+  },
+  {
+    "bbox": [
+      156,
+      1966,
+      1491,
+      2090
+    ],
+    "category": "List-item",
+    "text": "D. Thể tích khối tròn xoay hình thành khi quay hình phẳng giới hạn bởi các đường: $y = x-1$, $y = 0$, $x = 2$, $x = 3$ quanh trục Ox."
+  },
+  {
+    "bbox": [
+      1446,
+      2215,
+      1491,
+      2250
+    ],
+    "category": "Page-footer",
+    "text": "49"
+  }
+]

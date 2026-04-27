@@ -1,0 +1,152 @@
+[
+  {
+    "bbox": [
+      211,
+      174,
+      1488,
+      353
+    ],
+    "category": "Text",
+    "text": "c) Gọi $\\beta$ là góc giữa hai đường thẳng $p$ và $q$. Từ giả thiết ta có $\\vec{u}_p = (-5;4) \\Rightarrow \\vec{n}_p = (4;5)$. Mặt khác $\\vec{n}_q = (5;-4)$. Do đó theo công thức tính góc của hai đường thẳng thì"
+  },
+  {
+    "bbox": [
+      495,
+      372,
+      1196,
+      511
+    ],
+    "category": "Formula",
+    "text": "$$\n\\cos\\beta = |\\cos(\\vec{n}_p, \\vec{n}_q)| = \\frac{|\\vec{n}_p \\cdot \\vec{n}_q|}{|\\vec{n}_p| \\cdot |\\vec{n}_q|} = 0 \\Rightarrow \\beta = 90^{\\circ}.\n$$"
+  },
+  {
+    "bbox": [
+      220,
+      536,
+      1000,
+      586
+    ],
+    "category": "Text",
+    "text": "Vậy góc giữa hai đường thẳng $p$ và $q$ là $\\beta = 90^{\\circ}$."
+  },
+  {
+    "bbox": [
+      165,
+      621,
+      273,
+      662
+    ],
+    "category": "Section-header",
+    "text": "### Lưu ý"
+  },
+  {
+    "bbox": [
+      165,
+      678,
+      1488,
+      919
+    ],
+    "category": "List-item",
+    "text": "* Khi tính góc giữa hai đường thẳng chúng ta cần phải dựa vào công thức góc giữa hai vecto chỉ phương hoặc hai vecto pháp tuyến của hai đường thẳng đó. nhiều em hay mắc sai lầm khi dùng công thức tính góc giữa hai đường thẳng bằng vecto chỉ phương của đường thẳng này và vecto pháp tuyến của đường thẳng kia."
+  },
+  {
+    "bbox": [
+      165,
+      935,
+      1488,
+      1082
+    ],
+    "category": "List-item",
+    "text": "* nhiều em thường mắc lối khi tính góc giữa hai đường thẳng bằng cách đưa về góc giữa hai vecto pháp tuyến (hoặc hai vecto chỉ phương). Khi góc giữa hai vecto là góc tù thì góc giữa hai đường thẳng sẽ bù với góc giữa hai vecto."
+  },
+  {
+    "bbox": [
+      165,
+      1097,
+      1488,
+      1253
+    ],
+    "category": "List-item",
+    "text": "* Gọi góc giữa hai đường thẳng là $\\alpha$. Khi đề bài cần tính $\\sin\\alpha, \\tan\\alpha, \\cot\\alpha$ thì các em phải dùng công thức tính $\\cos\\alpha$ rồi áp dụng các tính chất giá trị lượng giác của một góc để tính $\\sin\\alpha, \\tan\\alpha, \\cot\\alpha$."
+  },
+  {
+    "bbox": [
+      165,
+      1287,
+      1334,
+      1337
+    ],
+    "category": "Text",
+    "text": "**Ví dụ 3.** Cho đường thẳng $d: 2x - y + 1 = 0$ và hai điểm $A(-1;2), B(4;0)$."
+  },
+  {
+    "bbox": [
+      211,
+      1357,
+      956,
+      1406
+    ],
+    "category": "Text",
+    "text": "a) Tính khoảng cách từ $A$ đến đường thẳng $d$."
+  },
+  {
+    "bbox": [
+      211,
+      1419,
+      1207,
+      1469
+    ],
+    "category": "Text",
+    "text": "b) Tìm toạ độ hình chiếu vuông góc của $A$ lên đường thẳng $d$."
+  },
+  {
+    "bbox": [
+      211,
+      1482,
+      1488,
+      1578
+    ],
+    "category": "Text",
+    "text": "c) Tìm điểm $C$ trên trục $Oy$ sao cho trọng tâm của tam giác $ABC$ thuộc đường thẳng $d$. Khi đó tính diện tích tam giác $ABC$."
+  },
+  {
+    "bbox": [
+      165,
+      1604,
+      239,
+      1641
+    ],
+    "category": "Section-header",
+    "text": "###解"
+  },
+  {
+    "bbox": [
+      211,
+      1664,
+      1453,
+      1797
+    ],
+    "category": "Text",
+    "text": "a) Khoảng cách từ điểm $A$ đến đường thẳng $d$ là $\\frac{|2 \\cdot (-1) - 2 + 1|}{\\sqrt{2^2 + (-1)^2}} = \\frac{3}{\\sqrt{5}} = \\frac{3\\sqrt{5}}{5}$."
+  },
+  {
+    "bbox": [
+      211,
+      1818,
+      1488,
+      2043
+    ],
+    "category": "Text",
+    "text": "b) Gọi $\\Delta$ là đường thẳng đi qua $A$ và vuông góc với đường thẳng $d$. Khi đó $\\Delta$ nhận vecto chỉ phương $\\vec{u}_d = (1;2)$ của đường thẳng $d$ là một vecto pháp tuyến nên phương trình của $\\Delta$ là $1(x+1)+2(y-2)=0 \\Leftrightarrow x+2y-3=0$. Hình chiếu vuông góc $H$ của điểm $A$ trên đường thẳng $d$ là giao điểm của đường thẳng $d$"
+  },
+  {
+    "bbox": [
+      165,
+      2159,
+      206,
+      2192
+    ],
+    "category": "Page-footer",
+    "text": "36"
+  }
+]

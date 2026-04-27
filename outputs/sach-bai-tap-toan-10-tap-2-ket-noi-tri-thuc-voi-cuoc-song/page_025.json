@@ -1,0 +1,250 @@
+[
+  {
+    "bbox": [
+      164,
+      174,
+      1263,
+      224
+    ],
+    "category": "Text",
+    "text": "6.42. Đường parabol trong hình dưới đây là đồ thị của hàm số nào?"
+  },
+  {
+    "bbox": [
+      639,
+      230,
+      1049,
+      619
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      211,
+      648,
+      507,
+      695
+    ],
+    "category": "List-item",
+    "text": "A. $y = x^2 + 2x - 3$."
+  },
+  {
+    "bbox": [
+      880,
+      648,
+      1193,
+      695
+    ],
+    "category": "List-item",
+    "text": "B. $y = -x^2 - 2x + 3$."
+  },
+  {
+    "bbox": [
+      211,
+      718,
+      529,
+      764
+    ],
+    "category": "List-item",
+    "text": "C. $y = -x^2 + 2x - 3$."
+  },
+  {
+    "bbox": [
+      880,
+      718,
+      1171,
+      764
+    ],
+    "category": "List-item",
+    "text": "D. $y = x^2 - 2x - 3$."
+  },
+  {
+    "bbox": [
+      164,
+      799,
+      1485,
+      898
+    ],
+    "category": "Text",
+    "text": "6.43. Cho hàm số bậc hai $y = ax^2 + bx + c$ có đồ thị là đường parabol dưới đây. Khẳng định nào dưới đây là đúng?"
+  },
+  {
+    "bbox": [
+      651,
+      907,
+      1041,
+      1275
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      211,
+      1301,
+      552,
+      1341
+    ],
+    "category": "List-item",
+    "text": "A. $a < 0, b < 0, c < 0$."
+  },
+  {
+    "bbox": [
+      880,
+      1301,
+      1219,
+      1341
+    ],
+    "category": "List-item",
+    "text": "B. $a < 0, b < 0, c > 0$."
+  },
+  {
+    "bbox": [
+      211,
+      1356,
+      552,
+      1396
+    ],
+    "category": "List-item",
+    "text": "C. $a < 0, b > 0, c < 0$."
+  },
+  {
+    "bbox": [
+      880,
+      1356,
+      1219,
+      1396
+    ],
+    "category": "List-item",
+    "text": "D. $a < 0, b > 0, c > 0$."
+  },
+  {
+    "bbox": [
+      164,
+      1426,
+      1487,
+      1528
+    ],
+    "category": "Text",
+    "text": "6.44. Điều kiện cần và đủ của tham số $m$ để parabol ($P$): $y = x^2 - 2x + m - 1$ cắt trục Ox tại hai điểm phân biệt nằm về hai phía của trục tung là"
+  },
+  {
+    "bbox": [
+      211,
+      1542,
+      360,
+      1582
+    ],
+    "category": "List-item",
+    "text": "A. $m < 1$."
+  },
+  {
+    "bbox": [
+      522,
+      1542,
+      673,
+      1582
+    ],
+    "category": "List-item",
+    "text": "B. $m < 2$."
+  },
+  {
+    "bbox": [
+      880,
+      1542,
+      1033,
+      1582
+    ],
+    "category": "List-item",
+    "text": "C. $m > 2$."
+  },
+  {
+    "bbox": [
+      1237,
+      1542,
+      1386,
+      1582
+    ],
+    "category": "List-item",
+    "text": "D. $m > 1$."
+  },
+  {
+    "bbox": [
+      164,
+      1607,
+      1109,
+      1654
+    ],
+    "category": "Text",
+    "text": "6.45. Bảng xét dấu dưới đây là của tam thức bậc hai nào?"
+  },
+  {
+    "bbox": [
+      425,
+      1662,
+      1220,
+      1791
+    ],
+    "category": "Table",
+    "text": "<table><tr><td>$x$</td><td>$-\\infty$</td><td>$-2$</td><td>$3$</td><td>$+\\infty$</td></tr><tr><td>$f(x)$</td><td>$-$</td><td>$0$</td><td>$+$</td><td>$0$</td><td>$-$</td></tr></table>"
+  },
+  {
+    "bbox": [
+      211,
+      1808,
+      547,
+      1854
+    ],
+    "category": "List-item",
+    "text": "A. $f(x) = -x^2 + x + 6$."
+  },
+  {
+    "bbox": [
+      880,
+      1808,
+      1193,
+      1854
+    ],
+    "category": "List-item",
+    "text": "B. $f(x) = x^2 - x - 6$."
+  },
+  {
+    "bbox": [
+      211,
+      1879,
+      567,
+      1925
+    ],
+    "category": "List-item",
+    "text": "C. $f(x) = -x^2 + 5x - 6$."
+  },
+  {
+    "bbox": [
+      880,
+      1879,
+      1212,
+      1925
+    ],
+    "category": "List-item",
+    "text": "D. $f(x) = x^2 - 5x + 6$."
+  },
+  {
+    "bbox": [
+      164,
+      1952,
+      1487,
+      2053
+    ],
+    "category": "Text",
+    "text": "6.46. Bảng xét dấu nào sau đây là bảng xét dấu của tam thức $f(x) = x^2 + 12x + 36$?"
+  },
+  {
+    "bbox": [
+      164,
+      2158,
+      206,
+      2192
+    ],
+    "category": "Page-footer",
+    "text": "24"
+  }
+]

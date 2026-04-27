@@ -1,0 +1,102 @@
+[
+  {
+    "bbox": [
+      553,
+      190,
+      1085,
+      721
+    ],
+    "category": "Picture",
+    "text": ""
+  },
+  {
+    "bbox": [
+      746,
+      745,
+      902,
+      780
+    ],
+    "category": "Caption",
+    "text": "Hình 6.27"
+  },
+  {
+    "bbox": [
+      229,
+      812,
+      1485,
+      921
+    ],
+    "category": "Text",
+    "text": "b) Đồ thị hàm số $y = 2x - 5$ và $y = x^2 - 4x - 1$ được vẽ trong Hình 6.28. Hai đồ thị này cắt nhau tại hai điểm $M$ và $N$."
+  },
+  {
+    "bbox": [
+      619,
+      942,
+      1081,
+      1605
+    ],
+    "category": "Picture",
+    "text": ""
+  },
+  {
+    "bbox": [
+      746,
+      1624,
+      902,
+      1659
+    ],
+    "category": "Caption",
+    "text": "Hình 6.28"
+  },
+  {
+    "bbox": [
+      229,
+      1700,
+      1076,
+      1749
+    ],
+    "category": "Text",
+    "text": "Xét phương trình hoành độ giao điểm của hai đồ thị:"
+  },
+  {
+    "bbox": [
+      236,
+      1767,
+      1055,
+      1818
+    ],
+    "category": "Formula",
+    "text": "$$ x^2 - 4x - 1 = 2x - 5 \\Leftrightarrow x^2 - 6x + 4 = 0 \\Leftrightarrow x = 3 \\pm \\sqrt{5}. $$"
+  },
+  {
+    "bbox": [
+      229,
+      1846,
+      1470,
+      1913
+    ],
+    "category": "Text",
+    "text": "Với $x = 3 - \\sqrt{5}$ ta được $y = 2(3 - \\sqrt{5}) - 5 = 1 - 2\\sqrt{5}$. Vì $M(3 - \\sqrt{5}; 1 - 2\\sqrt{5})$."
+  },
+  {
+    "bbox": [
+      229,
+      1943,
+      1464,
+      2010
+    ],
+    "category": "Text",
+    "text": "Với $x = 3 + \\sqrt{5}$ ta được $y = 2(3 + \\sqrt{5}) - 5 = 1 + 2\\sqrt{5}$. Vì $N(3 + \\sqrt{5}; 1 + 2\\sqrt{5})$."
+  },
+  {
+    "bbox": [
+      164,
+      2158,
+      206,
+      2189
+    ],
+    "category": "Page-footer",
+    "text": "88"
+  }
+]

@@ -1,0 +1,268 @@
+[
+  {
+    "bbox": [
+      144,
+      185,
+      308,
+      265
+    ],
+    "category": "Page-header",
+    "text": "Bài 4"
+  },
+  {
+    "bbox": [
+      404,
+      223,
+      1311,
+      293
+    ],
+    "category": "Page-header",
+    "text": "PHÉP QUAY VÀ PHÉP ĐỐI XỨNG TÂM"
+  },
+  {
+    "bbox": [
+      188,
+      416,
+      404,
+      465
+    ],
+    "category": "Section-header",
+    "text": "## THUẬT NGỮ"
+  },
+  {
+    "bbox": [
+      188,
+      479,
+      379,
+      515
+    ],
+    "category": "List-item",
+    "text": "- Phép quay"
+  },
+  {
+    "bbox": [
+      188,
+      532,
+      508,
+      568
+    ],
+    "category": "List-item",
+    "text": "- Góc quay, tâm quay"
+  },
+  {
+    "bbox": [
+      188,
+      582,
+      487,
+      620
+    ],
+    "category": "List-item",
+    "text": "- Phép đối xứng tâm"
+  },
+  {
+    "bbox": [
+      188,
+      634,
+      420,
+      672
+    ],
+    "category": "List-item",
+    "text": "- Mệnh mapping"
+  },
+  {
+    "bbox": [
+      618,
+      411,
+      977,
+      462
+    ],
+    "category": "Section-header",
+    "text": "## KIẾN THỨC, KĨ NĂNG"
+  },
+  {
+    "bbox": [
+      618,
+      475,
+      1457,
+      550
+    ],
+    "category": "List-item",
+    "text": "- NHận biết phép quay, phép đối xứng tâm và các tính chất của chúng."
+  },
+  {
+    "bbox": [
+      618,
+      564,
+      1457,
+      638
+    ],
+    "category": "List-item",
+    "text": "- Xác định ảnh của điểm, đoạn thẳng, tam giác, đường tròn qua phép quay, phép đối xứng tâm."
+  },
+  {
+    "bbox": [
+      618,
+      652,
+      1457,
+      726
+    ],
+    "category": "List-item",
+    "text": "- Vận dụng phép quay, phép đối xứng tâm trong đồ hoạ và trong một số vấn đề thực tiễn."
+  },
+  {
+    "bbox": [
+      148,
+      791,
+      941,
+      987
+    ],
+    "category": "Text",
+    "text": "Bàn ăn tròn đông người thường được thiết kế sao cho mặt bàn tròn nơi đặt đồ ăn có thể quay quanh tâm của nó. Nhờ đó, đồ ăn trên bàn có thể đi tới được gần từng người, mà vị trí đặt mặt bàn không bị dịch chuyển. Cơ sở toán học nào cho phép thực hiện điều đó?"
+  },
+  {
+    "bbox": [
+      973,
+      799,
+      1445,
+      1118
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      913,
+      1141,
+      1502,
+      1208
+    ],
+    "category": "Caption",
+    "text": "Mặt bàn tròn nơi đặt đồ ăn (hình tròn nhỏ) có thể quay quanh tâm của nó."
+  },
+  {
+    "bbox": [
+      148,
+      1195,
+      398,
+      1239
+    ],
+    "category": "Section-header",
+    "text": "## 1. PHÉP QUAY"
+  },
+  {
+    "bbox": [
+      107,
+      1258,
+      1499,
+      1389
+    ],
+    "category": "List-item",
+    "text": "HĐ1. Ở mặt bàn ăn quay nói trên, trong một lần quay, nếu một đĩa thức ăn trên bàn được quay một phần tư vòng tới vị trí mới, thì mỗi đĩa không đặt ở chính giữa bàn có được quay một phần tư vòng tới vị trí mới hay không?"
+  },
+  {
+    "bbox": [
+      167,
+      1446,
+      1074,
+      1681
+    ],
+    "category": "Text",
+    "text": "Cho điểm O và góc lượng giác $\\alpha$. Phép biến hình biến điểm O thành điểm O và biến mỗi điểm M khác O thành điểm M' sao cho $OM' = OM$ và các góc lượng giác $(OM, OM') = \\alpha$ gọi là phép quay tâm O, góc quay $\\alpha$, kí hiệu $Q_{(O, \\alpha)}$. Điểm O gọi là tâm quay, $\\alpha$ gọi là góc quay của phép quay đó."
+  },
+  {
+    "bbox": [
+      1120,
+      1446,
+      1499,
+      1711
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      1248,
+      1751,
+      1381,
+      1780
+    ],
+    "category": "Caption",
+    "text": "Hình 1.20a"
+  },
+  {
+    "bbox": [
+      124,
+      1709,
+      195,
+      1781
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      202,
+      1732,
+      898,
+      1774
+    ],
+    "category": "Text",
+    "text": "Phép quay với góc quay bằng 0 có gì đặc biệt?"
+  },
+  {
+    "bbox": [
+      150,
+      1831,
+      245,
+      1869
+    ],
+    "category": "Section-header",
+    "text": "### Chú ý"
+  },
+  {
+    "bbox": [
+      150,
+      1882,
+      1085,
+      2001
+    ],
+    "category": "List-item",
+    "text": "- Chiều dương, chiều âm của đường tròn lượng giác được quy ước tương ứng là ngược chiều, cùng chiều quay của kim đồng hồ (H. 1.20b)."
+  },
+  {
+    "bbox": [
+      150,
+      2018,
+      1085,
+      2101
+    ],
+    "category": "List-item",
+    "text": "- Hai phép quay có cùng tâm và có hai góc quay sai khác nhau bội của $2\\pi$ (hay $360^\\circ$) thì trùng nhau."
+  },
+  {
+    "bbox": [
+      1170,
+      1891,
+      1491,
+      2006
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      1256,
+      2020,
+      1394,
+      2048
+    ],
+    "category": "Caption",
+    "text": "Hình 1.20b"
+  },
+  {
+    "bbox": [
+      96,
+      2206,
+      135,
+      2239
+    ],
+    "category": "Page-footer",
+    "text": "16"
+  }
+]

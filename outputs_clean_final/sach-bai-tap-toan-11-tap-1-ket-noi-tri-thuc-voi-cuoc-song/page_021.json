@@ -1,0 +1,262 @@
+[
+  {
+    "bbox": [
+      179,
+      147,
+      748,
+      186
+    ],
+    "category": "Text",
+    "text": "Khi đó phương trình (2) tương đương với"
+  },
+  {
+    "bbox": [
+      362,
+      196,
+      1068,
+      285
+    ],
+    "category": "Formula",
+    "text": "$$ \\cos x = m \\Leftrightarrow \\cos x = \\cos \\alpha \\Leftrightarrow \\begin{cases} x = \\alpha + k2\\pi \\\\ x = -\\alpha + k2\\pi \\end{cases} (k \\in \\mathbb{Z}). $$"
+  },
+  {
+    "bbox": [
+      138,
+      310,
+      226,
+      347
+    ],
+    "category": "Section-header",
+    "text": "### Chú ý"
+  },
+  {
+    "bbox": [
+      181,
+      358,
+      1187,
+      399
+    ],
+    "category": "Text",
+    "text": "1) Nếu góc $\\alpha$ được cho bằng đơn vị độ thì công thức nghiệm trên trở thành:"
+  },
+  {
+    "bbox": [
+      418,
+      406,
+      1012,
+      507
+    ],
+    "category": "Formula",
+    "text": "$$ \\cos x = \\cos \\alpha^\\circ \\Leftrightarrow \\begin{cases} x = \\alpha^\\circ + k360^\\circ \\\\ x = -\\alpha^\\circ + k360^\\circ \\end{cases} (k \\in \\mathbb{Z}). $$"
+  },
+  {
+    "bbox": [
+      179,
+      530,
+      687,
+      570
+    ],
+    "category": "Text",
+    "text": "2) Nếu $u, v$ là các biểu thức của $x$ thì"
+  },
+  {
+    "bbox": [
+      451,
+      584,
+      978,
+      671
+    ],
+    "category": "Formula",
+    "text": "$$ \\cos u = \\cos v \\Leftrightarrow \\begin{cases} u = v + k2\\pi \\\\ u = -v + k2\\pi \\end{cases} (k \\in \\mathbb{Z}). $$"
+  },
+  {
+    "bbox": [
+      138,
+      697,
+      590,
+      734
+    ],
+    "category": "Section-header",
+    "text": "### 3. Phương trình $\\tan x = m$ (3)"
+  },
+  {
+    "bbox": [
+      179,
+      737,
+      1039,
+      777
+    ],
+    "category": "Text",
+    "text": "Phương trình (3) luôn có nghiệm với mọi giá trị của tham số $m$."
+  },
+  {
+    "bbox": [
+      179,
+      788,
+      969,
+      871
+    ],
+    "category": "Text",
+    "text": "Luôn tồn tại duy nhất số $\\alpha \\in (-\\frac{\\pi}{2}; \\frac{\\pi}{2})$ thoả mãn $\\tan \\alpha = m$."
+  },
+  {
+    "bbox": [
+      179,
+      885,
+      755,
+      923
+    ],
+    "category": "Text",
+    "text": "Khi đó, phương trình (3) tương đương với"
+  },
+  {
+    "bbox": [
+      394,
+      935,
+      1036,
+      977
+    ],
+    "category": "Formula",
+    "text": "$$ \\tan x = m \\Leftrightarrow \\tan x = \\tan \\alpha \\Leftrightarrow x = \\alpha + k\\pi \\ (k \\in \\mathbb{Z}). $$"
+  },
+  {
+    "bbox": [
+      138,
+      994,
+      226,
+      1031
+    ],
+    "category": "Section-header",
+    "text": "### Chú ý"
+  },
+  {
+    "bbox": [
+      181,
+      1042,
+      1187,
+      1082
+    ],
+    "category": "Text",
+    "text": "1) Nếu góc $\\alpha$ được cho bằng đơn vị độ thì công thức nghiệm trên trở thành:"
+  },
+  {
+    "bbox": [
+      439,
+      1092,
+      988,
+      1134
+    ],
+    "category": "Formula",
+    "text": "$$ \\tan x = \\tan \\alpha^\\circ \\Leftrightarrow x = \\alpha^\\circ + k180^\\circ \\ (k \\in \\mathbb{Z}). $$"
+  },
+  {
+    "bbox": [
+      179,
+      1162,
+      1164,
+      1205
+    ],
+    "category": "Text",
+    "text": "2) Nếu $u, v$ là các biểu thức của $x$ thì $\\tan u = \\tan v \\Leftrightarrow u = v + k\\pi \\ (k \\in \\mathbb{Z})$."
+  },
+  {
+    "bbox": [
+      138,
+      1227,
+      590,
+      1264
+    ],
+    "category": "Section-header",
+    "text": "### 4. Phương trình $\\cot x = m$ (4)"
+  },
+  {
+    "bbox": [
+      179,
+      1267,
+      1039,
+      1308
+    ],
+    "category": "Text",
+    "text": "Phương trình (4) luôn có nghiệm với mọi giá trị của tham số $m$."
+  },
+  {
+    "bbox": [
+      179,
+      1315,
+      934,
+      1358
+    ],
+    "category": "Text",
+    "text": "Luôn tồn tại duy nhất số $\\alpha \\in (0; \\pi)$ thoả mãn $\\cot \\alpha = m$."
+  },
+  {
+    "bbox": [
+      179,
+      1372,
+      755,
+      1410
+    ],
+    "category": "Text",
+    "text": "Khi đó, phương trình (4) tương đương với"
+  },
+  {
+    "bbox": [
+      399,
+      1419,
+      1033,
+      1461
+    ],
+    "category": "Formula",
+    "text": "$$ \\cot x = m \\Leftrightarrow \\cot x = \\cot \\alpha \\Leftrightarrow x = \\alpha + k\\pi \\ (k \\in \\mathbb{Z}). $$"
+  },
+  {
+    "bbox": [
+      138,
+      1486,
+      226,
+      1523
+    ],
+    "category": "Section-header",
+    "text": "### Chú ý"
+  },
+  {
+    "bbox": [
+      181,
+      1534,
+      1187,
+      1574
+    ],
+    "category": "Text",
+    "text": "1) Nếu góc $\\alpha$ được cho bằng đơn vị độ thì công thức nghiệm trên trở thành:"
+  },
+  {
+    "bbox": [
+      439,
+      1584,
+      991,
+      1626
+    ],
+    "category": "Formula",
+    "text": "$$ \\cot x = \\cot \\alpha^\\circ \\Leftrightarrow x = \\alpha^\\circ + k180^\\circ \\ (k \\in \\mathbb{Z}). $$"
+  },
+  {
+    "bbox": [
+      179,
+      1641,
+      1160,
+      1683
+    ],
+    "category": "Text",
+    "text": "2) Nếu $u, v$ là các biểu thức của $x$ thì $\\cot u = \\cot v \\Leftrightarrow u = v + k\\pi \\ (k \\in \\mathbb{Z})$."
+  },
+  {
+    "bbox": [
+      138,
+      1803,
+      174,
+      1832
+    ],
+    "category": "Page-footer",
+    "text": "20"
+  }
+]

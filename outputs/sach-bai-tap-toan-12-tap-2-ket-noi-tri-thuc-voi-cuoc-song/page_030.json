@@ -1,0 +1,171 @@
+[
+  {
+    "bbox": [
+      107,
+      117,
+      1517,
+      268
+    ],
+    "category": "List-item",
+    "text": "5.16. Trong không gian Oxyz, tính góc giữa đường thẳng $\\Delta: \\frac{x+3}{-2} = \\frac{y+1}{1} = \\frac{z-1}{2}$ và mặt phẳng $(P): x+2y-2z+3=0$."
+  },
+  {
+    "bbox": [
+      107,
+      284,
+      1524,
+      399
+    ],
+    "category": "List-item",
+    "text": "5.17. Trong không gian Oxyz, tính góc giữa hai mặt phẳng $(P): 2x-y+2z-1=0$ và $(Q): x+y-z=0$."
+  },
+  {
+    "bbox": [
+      107,
+      425,
+      1217,
+      615
+    ],
+    "category": "List-item",
+    "text": "5.18. Trong không gian Oxyz, cho đường thẳng $\\Delta: \\begin{cases} x=1 \\\\ y=2+\\sqrt{3}t \\\\ z=-3+t. \\end{cases}$"
+  },
+  {
+    "bbox": [
+      183,
+      630,
+      1122,
+      691
+    ],
+    "category": "List-item",
+    "text": "a) Tính góc giữa đường thẳng $\\Delta$ và mặt phẳng $(Oxy)$."
+  },
+  {
+    "bbox": [
+      183,
+      705,
+      949,
+      760
+    ],
+    "category": "List-item",
+    "text": "b) Tính góc giữa đường thẳng $\\Delta$ và trục $Oy$."
+  },
+  {
+    "bbox": [
+      111,
+      772,
+      1529,
+      1064
+    ],
+    "category": "List-item",
+    "text": "5.19. Trong không gian Oxyz, đường băng của một sân bay thuộc trục $Oy$. Một máy bay sau khi chạy đà trên đường băng đó đã cất[cánh] tại điểm $A(0;2;0)$ với vận tốc không đổi trong khoảng thời gian ngắn ban đầu, vecto vận tốc $\\vec{v} = (1; 4; 1)$. Hỏi trong khoảng thời gian ngắn nói trên, máy bay chuyển động trên đường thẳng nào và góc cất[cánh] của máy bay bằng bao nhiêu?"
+  },
+  {
+    "bbox": [
+      111,
+      1068,
+      1529,
+      1165
+    ],
+    "category": "List-item",
+    "text": "5.20. Trong không gian Oxyz, hai con đường tại một nút giao thông tương ứng thuộc hai đường thẳng:"
+  },
+  {
+    "bbox": [
+      435,
+      1181,
+      1274,
+      1279
+    ],
+    "category": "Formula",
+    "text": "$$\n\\Delta_1: \\frac{x-2}{1} = \\frac{y+1}{2} = \\frac{z}{1} \\text{ và } \\Delta_2: \\frac{x+1}{3} = \\frac{y-2}{1} = \\frac{z+1}{4}.\n$$"
+  },
+  {
+    "bbox": [
+      178,
+      1291,
+      1400,
+      1346
+    ],
+    "category": "List-item",
+    "text": "a) Nút giao thông trên có phải là nút giao thông khác mức hay không?"
+  },
+  {
+    "bbox": [
+      178,
+      1350,
+      1533,
+      1445
+    ],
+    "category": "List-item",
+    "text": "b) Ati nút giao thông nói trên, hai con đường tạo với nhau một góc bằng bao nhiêu độ?"
+  },
+  {
+    "bbox": [
+      746,
+      1552,
+      894,
+      1606
+    ],
+    "category": "Section-header",
+    "text": "BÀI 17"
+  },
+  {
+    "bbox": [
+      612,
+      1594,
+      1028,
+      1639
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      509,
+      1673,
+      1130,
+      1742
+    ],
+    "category": "Section-header",
+    "text": "PHƯƠNG TRÌNH MẠT CẦU"
+  },
+  {
+    "bbox": [
+      94,
+      1804,
+      650,
+      1864
+    ],
+    "category": "Section-header",
+    "text": "A – Kiến thức cần nhớ"
+  },
+  {
+    "bbox": [
+      145,
+      1892,
+      1541,
+      2005
+    ],
+    "category": "Text",
+    "text": "- Trong không gian Oxyz, phương trình mặt cầu $(S)$ có tâm $I(a;b;c)$ và bán kính $R$ là:"
+  },
+  {
+    "bbox": [
+      482,
+      2036,
+      1069,
+      2101
+    ],
+    "category": "Formula",
+    "text": "$$\n(x-a)^2 + (y-b)^2 + (z-c)^2 = R^2.\n$$"
+  },
+  {
+    "bbox": [
+      94,
+      2205,
+      140,
+      2242
+    ],
+    "category": "Page-footer",
+    "text": "32"
+  }
+]

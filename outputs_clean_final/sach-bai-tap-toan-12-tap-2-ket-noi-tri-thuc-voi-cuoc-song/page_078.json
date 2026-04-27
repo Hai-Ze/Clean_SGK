@@ -1,0 +1,122 @@
+[
+  {
+    "bbox": [
+      174,
+      130,
+      1537,
+      261
+    ],
+    "category": "Text",
+    "text": "b) Vì đường thẳng $d$ song song với đường thẳng $AB$ nên $\\overline{AB} = (1;2;-1)$ là một vecto chỉ phương của đường thẳng $d$ và đường thẳng $d$ đi qua"
+  },
+  {
+    "bbox": [
+      182,
+      261,
+      1120,
+      439
+    ],
+    "category": "Formula",
+    "text": "$$ C(2;3;4) \\text{ nên có phương trình tham số là: } \\begin{cases} x = 2 + t \\\\ y = 3 + 2t \\\\ z = 4 - t. \\end{cases} $$"
+  },
+  {
+    "bbox": [
+      110,
+      466,
+      1531,
+      597
+    ],
+    "category": "Text",
+    "text": "5.9. a) Vì đường thẳng $d$ vuông góc với mặt phẳng ($P$) nên $\\overline{n_p} = (2;-3;-1)$ là một vecto chỉ phương của đường thẳng $d$, phương trình tham số của đường"
+  },
+  {
+    "bbox": [
+      182,
+      591,
+      582,
+      762
+    ],
+    "category": "Formula",
+    "text": "$$ \\text{thẳng } d \\text{ là: } \\begin{cases} x = 1 + 2t \\\\ y = -1 - 3t \\\\ z = -2 - t. \\end{cases} $$"
+  },
+  {
+    "bbox": [
+      185,
+      784,
+      1525,
+      960
+    ],
+    "category": "Text",
+    "text": "b) Gọi $I$ là giao điểm của đường thẳng $d$ và mặt phẳng ($P$), vì điểm $I$ thuộc đường thẳng $d$ nên toạ độ điểm $I$ có dạng $I(1+2t;-1-3t;-2-t)$, mà điểm $I$ thuộc mặt phẳng ($P$) nên ta có:"
+  },
+  {
+    "bbox": [
+      194,
+      990,
+      1473,
+      1096
+    ],
+    "category": "Formula",
+    "text": "$$ 2(1+2t)-3(-1-3t)-(-2-t)+2=0 \\Leftrightarrow t = -\\frac{9}{14}. \\text{ Do đó } I = \\left(-\\frac{2}{7};\\frac{13}{14};-\\frac{19}{14}\\right). $$"
+  },
+  {
+    "bbox": [
+      118,
+      1105,
+      1517,
+      1316
+    ],
+    "category": "Text",
+    "text": "5.10. a) Vì điểm $I$ thuộc đường thẳng $d$ nên $I(2+3t;-1-t;-3+2t)$.úp $I$ thuộc mặt phẳng ($P$) nên $(2+3t)-(-1-t)-(-3+2t)=0 \\Leftrightarrow t = -3$, suy ra $I = (-7;2;-9)$."
+  },
+  {
+    "bbox": [
+      182,
+      1341,
+      1514,
+      1616
+    ],
+    "category": "Text",
+    "text": "b) Ta có $\\overline{n_p} = (1;-1;-1)$ là một vecto của mặt phẳng ($P$) và $\\overline{u_d} = (3;-1;2)$ là một vecto chỉ phương của đường thẳng $d$, vì $d'$ nằm trên ($P$), cắt đường thẳng $d$ và vuông góc với $d$ nên đường thẳng $d'$ đi qua điểm $I(-7;2;-9)$ và nhận $[\\overline{n_p},\\overline{u_d}] = (-1;-5;2)$ làm vecto chỉ phương."
+  },
+  {
+    "bbox": [
+      182,
+      1652,
+      1183,
+      1826
+    ],
+    "category": "Formula",
+    "text": "$$ \\text{Phương trình tham số của đường thẳng } d' \\text{ là: } \\begin{cases} x = -7 - t \\\\ y = 2 - 5t \\\\ z = -9 + 2t. \\end{cases} $$"
+  },
+  {
+    "bbox": [
+      110,
+      1843,
+      1512,
+      1925
+    ],
+    "category": "Text",
+    "text": "5.11. a) Ta có $\\overline{u_d} = (2;1;-3)$ và $\\overline{u_{d'}} = (-2;-1;3)$ là hai vecto cùng phương và điểm"
+  },
+  {
+    "bbox": [
+      174,
+      1929,
+      1510,
+      2157
+    ],
+    "category": "Formula",
+    "text": "$$ A(1;-2;4) \\text{ thuộc đường thẳng } d \\text{ nhưng hệ } \\begin{cases} 1-2s = 1 \\\\ 2-s = -2 \\\\ 5+3s = 4 \\end{cases} \\text{ vô nghiệm nên điểm } A \\text{ không thuộc đường thẳng } d'. \\text{ Do đó } d \\parallel d'. $$"
+  },
+  {
+    "bbox": [
+      1464,
+      2239,
+      1503,
+      2272
+    ],
+    "category": "Page-footer",
+    "text": "81"
+  }
+]

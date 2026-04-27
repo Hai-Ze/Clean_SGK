@@ -1,0 +1,262 @@
+[
+  {
+    "bbox": [
+      183,
+      205,
+      275,
+      243
+    ],
+    "category": "Text",
+    "text": "Chú ý"
+  },
+  {
+    "bbox": [
+      392,
+      228,
+      719,
+      441
+    ],
+    "category": "Picture",
+    "text": ""
+  },
+  {
+    "bbox": [
+      916,
+      228,
+      1252,
+      441
+    ],
+    "category": "Picture",
+    "text": ""
+  },
+  {
+    "bbox": [
+      743,
+      443,
+      857,
+      472
+    ],
+    "category": "Caption",
+    "text": "Hình 7.5"
+  },
+  {
+    "bbox": [
+      183,
+      494,
+      1430,
+      541
+    ],
+    "category": "Text",
+    "text": "Dựa vào các vecto chỉ phương $\\vec{u}_1, \\vec{u}_2$ hoặc các vecto pháp tuyến $\\vec{n}_1, \\vec{n}_2$ của $\\Delta_1, \\Delta_2$, ta có:"
+  },
+  {
+    "bbox": [
+      183,
+      567,
+      1397,
+      616
+    ],
+    "category": "List-item",
+    "text": "- $\\Delta_1$ và $\\Delta_2$ song song hoặc trùng nhau $\\Leftrightarrow \\vec{u}_1$ và $\\vec{u}_2$ cùng phương $\\Leftrightarrow \\vec{n}_1$ và $\\vec{n}_2$ cùng phương."
+  },
+  {
+    "bbox": [
+      183,
+      640,
+      1386,
+      688
+    ],
+    "category": "List-item",
+    "text": "- $\\Delta_1$ và $\\Delta_2$ cắt nhau $\\Leftrightarrow \\vec{u}_1$ và $\\vec{u}_2$ không cùng phương $\\Leftrightarrow \\vec{n}_1$ và $\\vec{n}_2$ không cùng phương."
+  },
+  {
+    "bbox": [
+      142,
+      734,
+      1462,
+      782
+    ],
+    "category": "Text",
+    "text": "Ví dụ 1. Xét vị trí tương đối giữa đường thẳng $\\Delta: x - \\sqrt{2}y + 4\\sqrt{3} = 0$ và mỗi đường thẳng sau:"
+  },
+  {
+    "bbox": [
+      656,
+      793,
+      987,
+      841
+    ],
+    "category": "Formula",
+    "text": "$$ \\Delta_1: \\sqrt{3}x - \\sqrt{6}y + 12 = 0; $$"
+  },
+  {
+    "bbox": [
+      656,
+      849,
+      911,
+      897
+    ],
+    "category": "Formula",
+    "text": "$$ \\Delta_2: \\sqrt{2}x - 2y = 0. $$"
+  },
+  {
+    "bbox": [
+      183,
+      907,
+      247,
+      939
+    ],
+    "category": "Text",
+    "text": "Giải"
+  },
+  {
+    "bbox": [
+      183,
+      952,
+      837,
+      1062
+    ],
+    "category": "Formula",
+    "text": "$$ \\begin{aligned} \\text{Vì } x - \\sqrt{2}y + 4\\sqrt{3} = 0 &\\Leftrightarrow \\sqrt{3}(x - \\sqrt{2}y + 4\\sqrt{3}) = 0 \\\\ &\\Leftrightarrow \\sqrt{3}x - \\sqrt{6}y + 12 = 0. \\end{aligned} $$"
+  },
+  {
+    "bbox": [
+      183,
+      1081,
+      809,
+      1122
+    ],
+    "category": "Text",
+    "text": "Vậy $\\Delta$ và $\\Delta_1$ là một, tức là chúng trùng nhau."
+  },
+  {
+    "bbox": [
+      183,
+      1122,
+      1466,
+      1255
+    ],
+    "category": "Text",
+    "text": "Hai đường thẳng $\\Delta$ và $\\Delta_2$ có hai vecto pháp tuyến $\\vec{n}(1; -\\sqrt{2})$ và $\\vec{n}_2(\\sqrt{2}; -2)$ cùng phương. Do đó, chúng song song hoặc trùng nhau. ặt khác, điểm $O(0; 0)$ thuộc đường thẳng $\\Delta_2$ nhưng không thuộc đường thẳng $\\Delta$, nên hai đường thẳng này không trùng nhau."
+  },
+  {
+    "bbox": [
+      183,
+      1261,
+      644,
+      1305
+    ],
+    "category": "Text",
+    "text": "Vậy $\\Delta$ và $\\Delta_2$ song song với nhau."
+  },
+  {
+    "bbox": [
+      183,
+      1314,
+      1462,
+      1406
+    ],
+    "category": "Text",
+    "text": "Nhận xét. Giả sử hai đường thẳng $\\Delta_1, \\Delta_2$ có hai vecto chỉ phương $\\vec{u}_1, \\vec{u}_2$ (hay hai vecto pháp tuyến $\\vec{n}_1, \\vec{n}_2$) cùng phương. Khi đó:"
+  },
+  {
+    "bbox": [
+      183,
+      1422,
+      873,
+      1468
+    ],
+    "category": "List-item",
+    "text": "- Nếu $\\Delta_1$ và $\\Delta_2$ có điểm chung thì $\\Delta_1$ trùng $\\Delta_2$."
+  },
+  {
+    "bbox": [
+      183,
+      1484,
+      1281,
+      1528
+    ],
+    "category": "List-item",
+    "text": "- Nếu tồn tại điểm thuộc $\\Delta_1$ nhưng không thuộc $\\Delta_2$ thì $\\Delta_1$ song song với $\\Delta_2$."
+  },
+  {
+    "bbox": [
+      142,
+      1553,
+      1061,
+      1595
+    ],
+    "category": "Text",
+    "text": "Lpolation 1. Xét vị trí tương đối giữa các cấp đường thẳng sau:"
+  },
+  {
+    "bbox": [
+      183,
+      1608,
+      775,
+      1648
+    ],
+    "category": "Formula",
+    "text": "$$ \\text{a) } \\Delta_1: x + 4y - 3 = 0 \\text{ và } \\Delta_2: x - 4y - 3 = 0; $$"
+  },
+  {
+    "bbox": [
+      183,
+      1652,
+      879,
+      1701
+    ],
+    "category": "Formula",
+    "text": "$$ \\text{b) } \\Delta_1: x + 2y - \\sqrt{5} = 0 \\text{ và } \\Delta_2: 2x + 4y - 3\\sqrt{5} = 0. $$"
+  },
+  {
+    "bbox": [
+      183,
+      1776,
+      724,
+      1823
+    ],
+    "category": "Section-header",
+    "text": "2. GÓC GIỮA HAI ĐƯỜNG THỂNG"
+  },
+  {
+    "bbox": [
+      142,
+      1852,
+      939,
+      1982
+    ],
+    "category": "Text",
+    "text": "HĐ2. Hai đường thẳng $\\Delta_1$ và $\\Delta_2$ cắt nhau tạo thành bốn góc (H.7.6). Các số đo của bốn góc đó có mối quan hệ gì với nhau?"
+  },
+  {
+    "bbox": [
+      994,
+      1788,
+      1445,
+      2088
+    ],
+    "category": "Picture",
+    "text": ""
+  },
+  {
+    "bbox": [
+      1164,
+      2084,
+      1277,
+      2115
+    ],
+    "category": "Caption",
+    "text": "Hình 7.6"
+  },
+  {
+    "bbox": [
+      1475,
+      2154,
+      1511,
+      2185
+    ],
+    "category": "Page-footer",
+    "text": "37"
+  }
+]

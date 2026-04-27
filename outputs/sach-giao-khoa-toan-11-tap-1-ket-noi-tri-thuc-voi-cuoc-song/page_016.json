@@ -1,0 +1,309 @@
+[
+  {
+    "bbox": [
+      148,
+      156,
+      1496,
+      235
+    ],
+    "category": "Text",
+    "text": "Tương tự HĐ6, ta cũng có liên hệ giữa giá trị lượng giác của các góc bù nhau, phụ nhau và hơn kém $\\pi$, như sau:"
+  },
+  {
+    "bbox": [
+      148,
+      262,
+      577,
+      304
+    ],
+    "category": "List-item",
+    "text": "- Góc bù nhau ($\\alpha$ và $\\pi - \\alpha$)"
+  },
+  {
+    "bbox": [
+      217,
+      353,
+      463,
+      394
+    ],
+    "category": "Formula",
+    "text": "$$\n\\sin(\\pi - \\alpha) = \\sin \\alpha\n$$"
+  },
+  {
+    "bbox": [
+      217,
+      414,
+      504,
+      453
+    ],
+    "category": "Formula",
+    "text": "$$\n\\cos(\\pi - \\alpha) = -\\cos \\alpha\n$$"
+  },
+  {
+    "bbox": [
+      217,
+      473,
+      491,
+      512
+    ],
+    "category": "Formula",
+    "text": "$$\n\\tan(\\pi - \\alpha) = -\\tan \\alpha\n$$"
+  },
+  {
+    "bbox": [
+      217,
+      532,
+      496,
+      571
+    ],
+    "category": "Formula",
+    "text": "$$\n\\cot(\\pi - \\alpha) = -\\cot \\alpha.\n$$"
+  },
+  {
+    "bbox": [
+      848,
+      251,
+      1227,
+      607
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      932,
+      620,
+      1083,
+      652
+    ],
+    "category": "Caption",
+    "text": "Hình 1.12b"
+  },
+  {
+    "bbox": [
+      148,
+      646,
+      591,
+      721
+    ],
+    "category": "List-item",
+    "text": "- Góc phụ nhau ($\\alpha$ và $\\frac{\\pi}{2} - \\alpha$)"
+  },
+  {
+    "bbox": [
+      217,
+      754,
+      488,
+      842
+    ],
+    "category": "Formula",
+    "text": "$$\n\\sin\\left(\\frac{\\pi}{2} - \\alpha\\right) = \\cos \\alpha\n$$"
+  },
+  {
+    "bbox": [
+      217,
+      847,
+      488,
+      935
+    ],
+    "category": "Formula",
+    "text": "$$\n\\cos\\left(\\frac{\\pi}{2} - \\alpha\\right) = \\sin \\alpha\n$$"
+  },
+  {
+    "bbox": [
+      217,
+      938,
+      488,
+      1026
+    ],
+    "category": "Formula",
+    "text": "$$\n\\tan\\left(\\frac{\\pi}{2} - \\alpha\\right) = \\cot \\alpha\n$$"
+  },
+  {
+    "bbox": [
+      217,
+      1031,
+      493,
+      1118
+    ],
+    "category": "Formula",
+    "text": "$$\n\\cot\\left(\\frac{\\pi}{2} - \\alpha\\right) = \\tan \\alpha.\n$$"
+  },
+  {
+    "bbox": [
+      848,
+      693,
+      1233,
+      1057
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      940,
+      1076,
+      1087,
+      1108
+    ],
+    "category": "Caption",
+    "text": "Hình 1.12c"
+  },
+  {
+    "bbox": [
+      148,
+      1182,
+      615,
+      1224
+    ],
+    "category": "List-item",
+    "text": "- Góc hơn kém $\\pi$ ($\\alpha$ và $\\pi + \\alpha$)"
+  },
+  {
+    "bbox": [
+      217,
+      1272,
+      483,
+      1311
+    ],
+    "category": "Formula",
+    "text": "$$\n\\sin(\\pi + \\alpha) = -\\sin \\alpha\n$$"
+  },
+  {
+    "bbox": [
+      217,
+      1331,
+      504,
+      1370
+    ],
+    "category": "Formula",
+    "text": "$$\n\\cos(\\pi + \\alpha) = -\\cos \\alpha\n$$"
+  },
+  {
+    "bbox": [
+      217,
+      1390,
+      472,
+      1429
+    ],
+    "category": "Formula",
+    "text": "$$\n\\tan(\\pi + \\alpha) = \\tan \\alpha\n$$"
+  },
+  {
+    "bbox": [
+      217,
+      1449,
+      472,
+      1488
+    ],
+    "category": "Formula",
+    "text": "$$\n\\cot(\\pi + \\alpha) = \\cot \\alpha.\n$$"
+  },
+  {
+    "bbox": [
+      848,
+      1127,
+      1233,
+      1497
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      940,
+      1514,
+      1087,
+      1546
+    ],
+    "category": "Caption",
+    "text": "Hình 1.12d"
+  },
+  {
+    "bbox": [
+      148,
+      1566,
+      1496,
+      1692
+    ],
+    "category": "Text",
+    "text": "**Chú ý.** Nhờ các công thức trên, ta có thể đưa việc tính giá trị lượng giác của một góc lượng giác bất kì về việc tính giá trị lượng giác của góc $\\alpha$ với $0 \\le \\alpha \\le \\frac{\\pi}{2}$."
+  },
+  {
+    "bbox": [
+      106,
+      1708,
+      589,
+      1797
+    ],
+    "category": "Text",
+    "text": ">> **Ví dụ 9.** Tính: a) $\\cos\\left(-\\frac{11\\pi}{4}\\right)$;"
+  },
+  {
+    "bbox": [
+      771,
+      1722,
+      993,
+      1783
+    ],
+    "category": "Text",
+    "text": "b) $\\cot(-675^\\circ)$."
+  },
+  {
+    "bbox": [
+      148,
+      1804,
+      322,
+      1842
+    ],
+    "category": "Text",
+    "text": "**Giải.** Ta có:"
+  },
+  {
+    "bbox": [
+      148,
+      1858,
+      1372,
+      1954
+    ],
+    "category": "Formula",
+    "text": "$$\n\\text{a) } \\cos\\left(-\\frac{11\\pi}{4}\\right) = \\cos\\frac{11\\pi}{4} = \\cos\\left(\\frac{3\\pi}{4} + 2\\pi\\right) = \\cos\\frac{3\\pi}{4} = -\\cos\\left(\\pi - \\frac{3\\pi}{4}\\right) = -\\cos\\frac{\\pi}{4} = -\\frac{\\sqrt{2}}{2}.\n$$"
+  },
+  {
+    "bbox": [
+      148,
+      1978,
+      863,
+      2041
+    ],
+    "category": "Formula",
+    "text": "$$\n\\text{b) } \\cot(-675^\\circ) = \\cot(45^\\circ - 2 \\cdot 360^\\circ) = \\cot 45^\\circ = 1.\n$$"
+  },
+  {
+    "bbox": [
+      106,
+      2075,
+      644,
+      2154
+    ],
+    "category": "Text",
+    "text": ">> **Lpolation tập 7.** Tính: a) $\\sin(-675^\\circ)$;"
+  },
+  {
+    "bbox": [
+      771,
+      2075,
+      935,
+      2154
+    ],
+    "category": "Text",
+    "text": "b) $\\tan\\frac{15\\pi}{4}$."
+  },
+  {
+    "bbox": [
+      1512,
+      2204,
+      1550,
+      2239
+    ],
+    "category": "Page-footer",
+    "text": "15"
+  }
+]

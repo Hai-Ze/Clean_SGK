@@ -1,0 +1,242 @@
+[
+  {
+    "bbox": [
+      139,
+      153,
+      323,
+      194
+    ],
+    "category": "Section-header",
+    "text": "B - Tự luận"
+  },
+  {
+    "bbox": [
+      139,
+      221,
+      941,
+      302
+    ],
+    "category": "List-item",
+    "text": "25. Cho $\\sin x = -\\frac{1}{3}$, $x \\in (\\pi, \\frac{3\\pi}{2})$. Tính giá trị $\\cos(2x - \\frac{\\pi}{3})$."
+  },
+  {
+    "bbox": [
+      139,
+      329,
+      441,
+      370
+    ],
+    "category": "List-item",
+    "text": "26. Chứng minh rằng:"
+  },
+  {
+    "bbox": [
+      179,
+      381,
+      758,
+      419
+    ],
+    "category": "Formula",
+    "text": "a) $\\sin 3x = 4 \\sin x \\sin(60^\\circ - x) \\sin(60^\\circ + x)$;"
+  },
+  {
+    "bbox": [
+      179,
+      439,
+      666,
+      515
+    ],
+    "category": "Formula",
+    "text": "b) $\\frac{\\sin x - \\sin 2x + \\sin 3x}{\\cos x - \\cos 2x + \\cos 3x} = \\tan 2x$."
+  },
+  {
+    "bbox": [
+      139,
+      538,
+      1253,
+      617
+    ],
+    "category": "List-item",
+    "text": "27. Xét xem các dãy số với công thức tổng quát sau có phải là cấp số cộng/cấp số nhân hay không. Tìm số hạng đâu tiên và công sai/công bội nếu có."
+  },
+  {
+    "bbox": [
+      179,
+      637,
+      386,
+      677
+    ],
+    "category": "Formula",
+    "text": "a) $u_n = 5n - 7$;"
+  },
+  {
+    "bbox": [
+      541,
+      637,
+      737,
+      677
+    ],
+    "category": "Formula",
+    "text": "b) $u_n = 9 \\cdot 2^n$;"
+  },
+  {
+    "bbox": [
+      844,
+      637,
+      1100,
+      677
+    ],
+    "category": "Formula",
+    "text": "c) $u_n = n^2 - n + 1$."
+  },
+  {
+    "bbox": [
+      139,
+      704,
+      1253,
+      782
+    ],
+    "category": "List-item",
+    "text": "28. Một công ty kĩ thuật đưa ra hai phương án về lương cho kĩ sư làm việc tại công ty như sau:"
+  },
+  {
+    "bbox": [
+      179,
+      790,
+      1253,
+      869
+    ],
+    "category": "Text",
+    "text": "Phương án 1: Mức lương của quý làm việc đâu tiên là 64,5 triệu đồng/quý, và kể từ quý làm việc thứ hai, mức lương sẽ được tăng thêm 10 triệu đồng mỗi quý."
+  },
+  {
+    "bbox": [
+      179,
+      877,
+      1253,
+      956
+    ],
+    "category": "Text",
+    "text": "Phương án 2: Mức lương của quý làm việc đâu tiên là 24 triệu đồng/quý, và kể từ quý làm việc thứ hai, mức lương sẽ được tăng thêm 1,2 lần mỗi quý."
+  },
+  {
+    "bbox": [
+      179,
+      964,
+      1253,
+      1043
+    ],
+    "category": "Text",
+    "text": "Hãy tính tổng số tiền lương một kĩ sư nhận được sau 5 năm làm việc cho công ty này theo mỗi phương án trên. Kĩ sư nên chọn phương án nhận lương nào?"
+  },
+  {
+    "bbox": [
+      139,
+      1065,
+      1236,
+      1159
+    ],
+    "category": "List-item",
+    "text": "29. Giả sử $u_n$ là số hạng thứ $n$ của dãy số $(u_n)$ và $u_n = \\frac{(1 + \\sqrt{5})^n - (1 - \\sqrt{5})^n}{2^n \\sqrt{5}}$."
+  },
+  {
+    "bbox": [
+      179,
+      1181,
+      1111,
+      1225
+    ],
+    "category": "Text",
+    "text": "a) Chứng tỏ rằng $u_1 = 1$, $u_2 = 1$ và $u_{n+2} = u_{n+1} + u_n$ với mọi $n \\in \\mathbb{N}^*$."
+  },
+  {
+    "bbox": [
+      179,
+      1237,
+      711,
+      1280
+    ],
+    "category": "Text",
+    "text": "Từ đó suy ra $(u_n)$ là dãy số Fibonacci."
+  },
+  {
+    "bbox": [
+      179,
+      1305,
+      1161,
+      1381
+    ],
+    "category": "Text",
+    "text": "b) Viết 11 số hạng đâu tiên của dãy Fibonacci và 10 tỉ số $\\frac{u_{n+1}}{u_n}$ đâu tiên."
+  },
+  {
+    "bbox": [
+      179,
+      1395,
+      400,
+      1472
+    ],
+    "category": "Text",
+    "text": "Tính $\\lim_{n \\to +\\infty} \\frac{u_{n+1}}{u_n}$."
+  },
+  {
+    "bbox": [
+      139,
+      1502,
+      497,
+      1539
+    ],
+    "category": "List-item",
+    "text": "30. Tính các giới hạn sau:"
+  },
+  {
+    "bbox": [
+      179,
+      1556,
+      475,
+      1637
+    ],
+    "category": "Formula",
+    "text": "a) $\\lim_{x \\to -2} \\frac{2x^2 - x - 10}{x + 2}$;"
+  },
+  {
+    "bbox": [
+      179,
+      1651,
+      534,
+      1739
+    ],
+    "category": "Formula",
+    "text": "c) $\\lim_{x \\to 2} \\left( \\frac{1}{x-2} - \\frac{2}{(x-2)^2} \\right)$;"
+  },
+  {
+    "bbox": [
+      743,
+      1548,
+      1100,
+      1637
+    ],
+    "category": "Formula",
+    "text": "b) $\\lim_{x \\to -\\infty} \\frac{\\sqrt{4x^2 + x + 1} - x}{2x + 1}$;"
+  },
+  {
+    "bbox": [
+      743,
+      1651,
+      952,
+      1730
+    ],
+    "category": "Formula",
+    "text": "d) $\\lim_{x \\to -5^{-}} \\frac{2x}{x + 5}$."
+  },
+  {
+    "bbox": [
+      139,
+      1803,
+      174,
+      1832
+    ],
+    "category": "Page-footer",
+    "text": "70"
+  }
+]

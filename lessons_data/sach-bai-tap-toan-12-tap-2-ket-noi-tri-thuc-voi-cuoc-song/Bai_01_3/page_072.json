@@ -1,0 +1,162 @@
+[
+  {
+    "bbox": [
+      176,
+      120,
+      1565,
+      284
+    ],
+    "category": "Text",
+    "text": "Thể tích khối tròn xoay sinh ra khi quay hình phẳng giới hạn bởi các đường $y = \\frac{x^2}{8}$, $y = 0$, $x = 0$, $x = 2$ quanh trục Ox là"
+  },
+  {
+    "bbox": [
+      463,
+      315,
+      1241,
+      453
+    ],
+    "category": "Formula",
+    "text": "$$ V_2 = \\pi \\int_{0}^{4} \\left(\\frac{x^2}{8}\\right)^2 dx = \\pi \\int_{0}^{4} \\frac{x^4}{64} dx = \\pi \\frac{x^6}{320} \\Big|_{0}^{4} = \\frac{16\\pi}{5}. $$"
+  },
+  {
+    "bbox": [
+      188,
+      474,
+      533,
+      523
+    ],
+    "category": "Text",
+    "text": "Thể tích cần tính là"
+  },
+  {
+    "bbox": [
+      702,
+      552,
+      1012,
+      648
+    ],
+    "category": "Formula",
+    "text": "$$ V = V_1 - V_2 = \\frac{24\\pi}{5}. $$"
+  },
+  {
+    "bbox": [
+      142,
+      675,
+      391,
+      722
+    ],
+    "category": "Text",
+    "text": "4.26. (H.4.12)"
+  },
+  {
+    "bbox": [
+      662,
+      748,
+      1061,
+      1123
+    ],
+    "category": "Picture",
+    "text": ""
+  },
+  {
+    "bbox": [
+      795,
+      1140,
+      934,
+      1173
+    ],
+    "category": "Caption",
+    "text": "Hình 4.12"
+  },
+  {
+    "bbox": [
+      207,
+      1183,
+      1576,
+      1376
+    ],
+    "category": "Text",
+    "text": "Mã mặt phẳng ($P$) vuông góc với trục hoành tại điểm có hoành độ bằng $x$ ($-2 \\le x \\le 2$) cắt vật thể theo mặt cắt là hình vuông có độ dài cạnh là $AB = 2\\sqrt{4 - x^2}$. Khi đó diện tích mặt cắt là $4(4 - x^2)$."
+  },
+  {
+    "bbox": [
+      209,
+      1406,
+      593,
+      1459
+    ],
+    "category": "Text",
+    "text": "Vậy thể tích vật thể là"
+  },
+  {
+    "bbox": [
+      655,
+      1479,
+      1083,
+      1611
+    ],
+    "category": "Formula",
+    "text": "$$ V = \\int_{-2}^{2} 4(4 - x^2) dx = \\frac{128}{3}. $$"
+  },
+  {
+    "bbox": [
+      160,
+      1633,
+      1569,
+      1689
+    ],
+    "category": "Text",
+    "text": "4.27. Xét phương trình $-0,2x + 8 = 0,1x + 2 \\Leftrightarrow x = 20$, khi đó $p = -0,2 \\cdot 20 + 8 = 4$."
+  },
+  {
+    "bbox": [
+      213,
+      1717,
+      604,
+      1765
+    ],
+    "category": "Text",
+    "text": "Thặng dư tiêu dùng là"
+  },
+  {
+    "bbox": [
+      400,
+      1789,
+      1354,
+      1923
+    ],
+    "category": "Formula",
+    "text": "$$ \\int_{0}^{20} (-0,2x + 8 - 4) dx = (-0,1x^2 + 4x) \\Big|_{0}^{20} = 40 \\text{ (triệu đồng).} $$"
+  },
+  {
+    "bbox": [
+      215,
+      1945,
+      593,
+      1999
+    ],
+    "category": "Text",
+    "text": "Thặng dư sản xuất là"
+  },
+  {
+    "bbox": [
+      393,
+      2023,
+      1369,
+      2158
+    ],
+    "category": "Formula",
+    "text": "$$ \\int_{0}^{20} [4 - (0,1x + 2)] dx = \\left(2x - 0,1 \\cdot \\frac{x^2}{2}\\right) \\Big|_{0}^{20} = 20 \\text{ (triệu đồng).} $$"
+  },
+  {
+    "bbox": [
+      1545,
+      2212,
+      1590,
+      2247
+    ],
+    "category": "Page-footer",
+    "text": "75"
+  }
+]

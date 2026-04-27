@@ -1,0 +1,332 @@
+[
+  {
+    "bbox": [
+      177,
+      235,
+      345,
+      313
+    ],
+    "category": "Page-header",
+    "text": "Bài 21"
+  },
+  {
+    "bbox": [
+      477,
+      235,
+      1192,
+      375
+    ],
+    "category": "Page-header",
+    "text": "ĐƯỜNG TRÒN TRONG MẠT PHẢNG TOẠ ĐỘ"
+  },
+  {
+    "bbox": [
+      260,
+      457,
+      466,
+      503
+    ],
+    "category": "Section-header",
+    "text": "THUẬT NGỮ"
+  },
+  {
+    "bbox": [
+      260,
+      513,
+      455,
+      546
+    ],
+    "category": "List-item",
+    "text": "- Đường tròn"
+  },
+  {
+    "bbox": [
+      260,
+      559,
+      362,
+      588
+    ],
+    "category": "List-item",
+    "text": "- Tâm"
+  },
+  {
+    "bbox": [
+      260,
+      605,
+      418,
+      634
+    ],
+    "category": "List-item",
+    "text": "- Bán kính"
+  },
+  {
+    "bbox": [
+      260,
+      651,
+      484,
+      721
+    ],
+    "category": "List-item",
+    "text": "- Phương trình đường tròn"
+  },
+  {
+    "bbox": [
+      260,
+      731,
+      541,
+      804
+    ],
+    "category": "List-item",
+    "text": "- Phương trình tiếp tuyến"
+  },
+  {
+    "bbox": [
+      652,
+      451,
+      996,
+      499
+    ],
+    "category": "Section-header",
+    "text": "KIẾN THỨC, KĨ NĂNG"
+  },
+  {
+    "bbox": [
+      652,
+      510,
+      1426,
+      580
+    ],
+    "category": "List-item",
+    "text": "- Lập phương trình đường tròn khi biết toạ độ tâm và bán kính hoặc biết toạ độ ba điểm thuộc đường tròn."
+  },
+  {
+    "bbox": [
+      652,
+      589,
+      1426,
+      655
+    ],
+    "category": "List-item",
+    "text": "- Xác định tâm và bán kính của đường tròn khi biết phương trình của nó."
+  },
+  {
+    "bbox": [
+      652,
+      668,
+      1426,
+      738
+    ],
+    "category": "List-item",
+    "text": "- Lập phương trình tiếp tuyến của đường tròn khi biết toạ độ của tiếp điểm."
+  },
+  {
+    "bbox": [
+      652,
+      746,
+      1426,
+      816
+    ],
+    "category": "List-item",
+    "text": "- Vận dụng kiến thức về phương trình đường tròn để giải một số bài toán liên quan đến thực tiễn."
+  },
+  {
+    "bbox": [
+      193,
+      880,
+      1237,
+      922
+    ],
+    "category": "Text",
+    "text": "Cùng như đối với đường thẳng, việc đại số hoá đường tròn gồm hai bước:"
+  },
+  {
+    "bbox": [
+      184,
+      933,
+      1428,
+      975
+    ],
+    "category": "List-item",
+    "text": "- thiết lập đối tượng đại số tương ứng với đường tròn, gọi là phương trình của đường tròn."
+  },
+  {
+    "bbox": [
+      184,
+      985,
+      1160,
+      1027
+    ],
+    "category": "List-item",
+    "text": "- Chuyển các yếu tố liên quan tới đường tròn từ hình học sang đại số."
+  },
+  {
+    "bbox": [
+      184,
+      1073,
+      745,
+      1116
+    ],
+    "category": "Section-header",
+    "text": "1. PHƯƠNG TRÌNH ĐƯỜNG TRÒN"
+  },
+  {
+    "bbox": [
+      184,
+      1132,
+      1021,
+      1301
+    ],
+    "category": "Text",
+    "text": "Đường tròn tâm $I$, bán kính $R$ là tập hợp những điểm $M$ thoả mãn điều kiện $IM = R$. Do đó, để lập phương trình đường tròn đó, ta cần chuyển điều kiện hình học $IM = R$ thành một điều kiện đại số."
+  },
+  {
+    "bbox": [
+      143,
+      1319,
+      184,
+      1358
+    ],
+    "category": "Picture",
+    "text": ""
+  },
+  {
+    "bbox": [
+      184,
+      1321,
+      1021,
+      1488
+    ],
+    "category": "Text",
+    "text": "HĐ1. Trong mặt phẳng toạ độ $Oxy$, cho đường tròn ($C$), tâm $I(a; b)$, bán kính $R$ (H.7.13). Khi đó, một điểm $M(x; y)$ thuộc đường tròn ($C$) khi và chỉ khi toạ độ của nó thoả mãn điều kiện đại số nào?"
+  },
+  {
+    "bbox": [
+      1074,
+      1075,
+      1439,
+      1424
+    ],
+    "category": "Picture",
+    "text": ""
+  },
+  {
+    "bbox": [
+      1205,
+      1433,
+      1334,
+      1462
+    ],
+    "category": "Caption",
+    "text": "Hình 7.13"
+  },
+  {
+    "bbox": [
+      226,
+      1520,
+      1235,
+      1562
+    ],
+    "category": "Text",
+    "text": "Điểm $M(x; y)$ thuộc đường tròn ($C$), tâm $I(a; b)$, bán kính $R$ khi và chỉ khi"
+  },
+  {
+    "bbox": [
+      664,
+      1575,
+      1448,
+      1617
+    ],
+    "category": "Formula",
+    "text": "$$ (x - a)^2 + (y - b)^2 = R^2. \\quad (1) $$"
+  },
+  {
+    "bbox": [
+      226,
+      1630,
+      873,
+      1671
+    ],
+    "category": "Text",
+    "text": "Ta gọi (1) là phương trình của đường tròn ($C$)."
+  },
+  {
+    "bbox": [
+      145,
+      1741,
+      184,
+      1780
+    ],
+    "category": "Picture",
+    "text": ""
+  },
+  {
+    "bbox": [
+      184,
+      1734,
+      1465,
+      1877
+    ],
+    "category": "Text",
+    "text": "Ví dụ 1. Tìm tâm và bán kính của đường tròn ($C$) có phương trình: $(x - 2)^2 + (y + 3)^2 = 16$. Viết phương trình đường tròn ($C'$) có tâm $J(2; -1)$ và có bán kính gấp đối bán kính đường tròn ($C$)."
+  },
+  {
+    "bbox": [
+      184,
+      1881,
+      249,
+      1914
+    ],
+    "category": "Text",
+    "text": "Giải"
+  },
+  {
+    "bbox": [
+      184,
+      1924,
+      1058,
+      1975
+    ],
+    "category": "Text",
+    "text": "Ta viết phương trình của ($C$) ở dạng $(x - 2)^2 + (y - (-3))^2 = 4^2$."
+  },
+  {
+    "bbox": [
+      184,
+      1999,
+      812,
+      2041
+    ],
+    "category": "Text",
+    "text": "Vậy ($C$) có tâm $I = (2; -3)$ và bán kính $R = 4$."
+  },
+  {
+    "bbox": [
+      184,
+      2049,
+      1347,
+      2091
+    ],
+    "category": "Text",
+    "text": "Đường tròn ($C'$) có tâm $J(2; -1)$ và có bán kính $R' = 2R = 8$, nên có phương trình"
+  },
+  {
+    "bbox": [
+      667,
+      2095,
+      977,
+      2144
+    ],
+    "category": "Formula",
+    "text": "$$ (x - 2)^2 + (y + 1)^2 = 64. $$"
+  },
+  {
+    "bbox": [
+      1476,
+      2154,
+      1511,
+      2185
+    ],
+    "category": "Page-footer",
+    "text": "43"
+  }
+]

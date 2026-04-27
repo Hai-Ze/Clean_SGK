@@ -1,0 +1,192 @@
+[
+  {
+    "bbox": [
+      138,
+      148,
+      1015,
+      193
+    ],
+    "category": "Text",
+    "text": "8.5. Có 6 số lẻ là $\\{1;3;5;7;9;11\\}$ và 6 số ch� là $\\{2;4;6;8;10;12\\}$."
+  },
+  {
+    "bbox": [
+      179,
+      204,
+      1253,
+      283
+    ],
+    "category": "Text",
+    "text": "Nếu $M$ xảy ra, tức là bạn Hoà rút được tấm thẻ ghi số lẻ thì sau đó trong túi còn 11 tấm thẻ với 5 tấm thẻ ghi số lẻ và 6 tấm thẻ ghi số ch�."
+  },
+  {
+    "bbox": [
+      179,
+      295,
+      403,
+      369
+    ],
+    "category": "Formula",
+    "text": "$$\nVậy P(N) = \\frac{6}{11}.\n$$"
+  },
+  {
+    "bbox": [
+      179,
+      380,
+      1253,
+      458
+    ],
+    "category": "Text",
+    "text": "Nếu $M$ không xảy ra, tức là bạn Hoà rút được tấm thẻ ghi số ch� thì sau đó trong túi còn 11 tấm thẻ với 6 tấm thẻ ghi số lẻ và 5 tấm thẻ ghi số ch�."
+  },
+  {
+    "bbox": [
+      179,
+      470,
+      403,
+      544
+    ],
+    "category": "Formula",
+    "text": "$$\nVậy P(N) = \\frac{5}{11}.\n$$"
+  },
+  {
+    "bbox": [
+      179,
+      556,
+      1253,
+      635
+    ],
+    "category": "Text",
+    "text": "Như vậy xác suất của $N$ thay đổi tuỳ theo $M$ xảy ra hay $M$ không xảy ra. Do đó $M$ và $N$ không độc lập."
+  },
+  {
+    "bbox": [
+      167,
+      705,
+      981,
+      763
+    ],
+    "category": "Section-header",
+    "text": "##�Bài 29 CÔNG THỨC CỘNG XÁC SUẤT"
+  },
+  {
+    "bbox": [
+      138,
+      799,
+      478,
+      835
+    ],
+    "category": "Text",
+    "text": "8.6. Xét các biến cố sau:"
+  },
+  {
+    "bbox": [
+      179,
+      846,
+      1253,
+      922
+    ],
+    "category": "Text",
+    "text": "A: “Cả hai người được chọn đều họ Nguyễn”; B: “Cả hai người được chọn đều họ Trần”."
+  },
+  {
+    "bbox": [
+      179,
+      930,
+      1253,
+      1010
+    ],
+    "category": "Text",
+    "text": "C: “Cả hai người được chọn có cùng họ”. C là biến cố hợp của A và B. Do A và B xung khắc nên $P(C) = P(A \\cup B) = P(A) + P(B)$."
+  },
+  {
+    "bbox": [
+      179,
+      1027,
+      541,
+      1074
+    ],
+    "category": "Formula",
+    "text": "$$\nTa có: n(\\Omega) = C_{36}^{2} = 630;\n$$"
+  },
+  {
+    "bbox": [
+      278,
+      1091,
+      774,
+      1138
+    ],
+    "category": "Formula",
+    "text": "$$\nn(A) = C_{25}^{2} = 300; n(B) = C_{11}^{2} = 55.\n$$"
+  },
+  {
+    "bbox": [
+      179,
+      1153,
+      650,
+      1228
+    ],
+    "category": "Formula",
+    "text": "$$\nSuy ra P(A) = \\frac{300}{630}; P(B) = \\frac{55}{630}.\n$$"
+  },
+  {
+    "bbox": [
+      179,
+      1241,
+      923,
+      1317
+    ],
+    "category": "Formula",
+    "text": "$$\nVậy P(C) = P(A) + P(B) = \\frac{300}{630} + \\frac{55}{630} = \\frac{355}{630} = \\frac{71}{126}.\n$$"
+  },
+  {
+    "bbox": [
+      138,
+      1335,
+      1253,
+      1414
+    ],
+    "category": "Text",
+    "text": "8.7. Gọi A là biến cố: “Người đó thích chơi bóng bàn”; B là biến cố: “Người đó thích chơi cầu lông”."
+  },
+  {
+    "bbox": [
+      179,
+      1420,
+      1253,
+      1552
+    ],
+    "category": "Text",
+    "text": "a) Ta cần tính $P(A \\cup B)$. Biến cố đối của biến cố $A \\cup B$: “Người đó thích chơi ít nhất một trong hai môn” là biến cố $\\overline{AB}$: “Người đó không thích chơi cả cầu lông và bóng bàn”."
+  },
+  {
+    "bbox": [
+      179,
+      1563,
+      800,
+      1637
+    ],
+    "category": "Formula",
+    "text": "$$\nTa có: P(A) = \\frac{19}{40}; P(B) = \\frac{20}{40}; P(\\overline{AB}) = \\frac{8}{40}.\n$$"
+  },
+  {
+    "bbox": [
+      179,
+      1654,
+      827,
+      1730
+    ],
+    "category": "Formula",
+    "text": "$$\nVậy P(A \\cup B) = 1 - P(\\overline{AB}) = 1 - \\frac{8}{40} = \\frac{32}{40} = \\frac{4}{5}.\n$$"
+  },
+  {
+    "bbox": [
+      138,
+      1803,
+      191,
+      1832
+    ],
+    "category": "Page-footer",
+    "text": "104"
+  }
+]

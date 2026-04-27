@@ -1,0 +1,120 @@
+[
+  {
+    "bbox": [
+      555,
+      177,
+      1117,
+      312
+    ],
+    "category": "Page-header",
+    "text": "VỀ ĐỒ HOẠ 3D VỚI PHẦN MỀM GEOGEBRA"
+  },
+  {
+    "bbox": [
+      148,
+      402,
+      1500,
+      617
+    ],
+    "category": "Text",
+    "text": "AutoCAD và GeoGebra là các phần mềm hỗ trợ vẽ hình 2D, 3D trên máy tính. AutoCAD được sử dụng nhiều trong vẽ thiết kế kiến trúc, kĩ thuật, GeoGebra được dùng nhiều trong giáo dục. Nền tảng toán học cho các phần mềm này là hình học trong mặt phẳng toạ độ (hình 2D) và hình học trong không gian toạ độ (hình 3D). Em hãy trải nghiệm với việc dùng phần mềm GeoGebra cho một số thiết kế 3D."
+  },
+  {
+    "bbox": [
+      150,
+      669,
+      593,
+      715
+    ],
+    "category": "Section-header",
+    "text": "## 1. VỀ TAM GIÁC PENROSE"
+  },
+  {
+    "bbox": [
+      337,
+      738,
+      811,
+      1283
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      400,
+      1307,
+      649,
+      1347
+    ],
+    "category": "Caption",
+    "text": "Cầu thang bất khả"
+  },
+  {
+    "bbox": [
+      965,
+      910,
+      1395,
+      1288
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      1061,
+      1311,
+      1304,
+      1347
+    ],
+    "category": "Caption",
+    "text": "Tam giác Penrose"
+  },
+  {
+    "bbox": [
+      150,
+      1387,
+      1500,
+      1516
+    ],
+    "category": "Text",
+    "text": "Tranh “Cầu thang bất khả” cho ta cảm giác rằng có mô hình cầu thang mà từng bước đưa ta lên cao, nhưng cuối cùng thì ta vẫn ở sàn nằm ngang đồng mức nơi xuất phát, đó là một điều không thể."
+  },
+  {
+    "bbox": [
+      150,
+      1531,
+      1500,
+      1661
+    ],
+    "category": "Text",
+    "text": "Hình ảnh “Tam giác Penrose” thể hiện một mô hình trong không gian mà có thể nhìn nó như được ghép từ ba hình集合 chữ nhật cùng kích thước (ứng với ba cạnh) đối một vuông góc với nhau. đó cũng là một mô hình không thể thực hiện được trong thực tế."
+  },
+  {
+    "bbox": [
+      150,
+      1676,
+      1500,
+      1806
+    ],
+    "category": "Text",
+    "text": "Nếu tìm trên mạng Internet từ khoá “impossible models”, ta có thể bắt gặp nhiều hình ảnh cho các mô hình mà cũng như Cầu thang bất khả và Tam giác Penrose, chúng khả dĩ, hợp lí ở từng bộ phận, phạm vi-hep, nhưng tổng thể thì không."
+  },
+  {
+    "bbox": [
+      150,
+      1821,
+      1500,
+      2121
+    ],
+    "category": "Text",
+    "text": "Cấu trúc Cầu thang bất khả (Impossible Straircse) là sáng tạo nghệ thuật của hoạ sĩ Thụy Biển Oscar Reutersvard từ half đầu thế kỉ XX. Sau này, nhà Vật lí – Toán học lớn Sir Roger Penrose cũng đưa ra ý tưởng này mà điển hình là “Tam giác Penrose” để nói lên nguyên lí bất khả trong nhận thức cái toàn bộ, rằng nhận thức, mặc dù mỗi ngày một tiến hoá, nhưng không bao giờ đạt đến chỗ biết hết, biết đầy đủ, biết tận cùng. (Theo: F. David Peat (2002), From Certainty to Uncertainty: The Story of Science and Ideas in the Twentieth Century, Joseph Henry Press)"
+  },
+  {
+    "bbox": [
+      1510,
+      2208,
+      1549,
+      2241
+    ],
+    "category": "Page-footer",
+    "text": "85"
+  }
+]

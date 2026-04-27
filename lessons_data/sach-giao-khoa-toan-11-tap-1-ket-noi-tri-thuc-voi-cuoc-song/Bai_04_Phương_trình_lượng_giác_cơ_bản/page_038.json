@@ -1,0 +1,242 @@
+[
+  {
+    "bbox": [
+      148,
+      152,
+      688,
+      202
+    ],
+    "category": "Section-header",
+    "text": "## 5. PHƯƠNG TRÌNH $\\cot x = m$"
+  },
+  {
+    "bbox": [
+      107,
+      242,
+      148,
+      284
+    ],
+    "category": "Picture",
+    "text": ""
+  },
+  {
+    "bbox": [
+      148,
+      242,
+      1130,
+      286
+    ],
+    "category": "Section-header",
+    "text": "### HĐ5. Nhận biết công thức nghiệm của phương trình $\\cot x = -1$"
+  },
+  {
+    "bbox": [
+      148,
+      310,
+      1500,
+      402
+    ],
+    "category": "List-item",
+    "text": "a) Quan sát Hình 1.25, hãy cho biết đường thẳng $y = -1$ cắt đồ thị hàm số $y = \\cot x$ tại mây điểm trên khoảng $(0; \\pi)$?"
+  },
+  {
+    "bbox": [
+      232,
+      451,
+      1438,
+      936
+    ],
+    "category": "Picture",
+    "text": ""
+  },
+  {
+    "bbox": [
+      452,
+      981,
+      1223,
+      1022
+    ],
+    "category": "Caption",
+    "text": "Hình 1.25. Đường thẳng $y = -1$ và đồ thị hàm số $y = \\cot x$"
+  },
+  {
+    "bbox": [
+      148,
+      1093,
+      1500,
+      1174
+    ],
+    "category": "List-item",
+    "text": "b) Dựa vào tính tuần hoàn của hàm côtang, hãy viết công thức nghiệm của phương trình đã cho."
+  },
+  {
+    "bbox": [
+      261,
+      1235,
+      969,
+      1277
+    ],
+    "category": "List-item",
+    "text": "- Phương trình $\\cot x = m$ có nghiệm với mọi $m$."
+  },
+  {
+    "bbox": [
+      261,
+      1297,
+      1331,
+      1404
+    ],
+    "category": "List-item",
+    "text": "- Với mọi $m \\in \\mathbb{R}$, tồn tại duy nhất $\\alpha \\in (0; \\pi)$ thoả mãn $\\cot \\alpha = m$. Khi đó $$ \\cot x = m \\Leftrightarrow \\cot x = \\cot \\alpha \\Leftrightarrow x = \\alpha + k\\pi \\ (k \\in \\mathbb{Z}). $$"
+  },
+  {
+    "bbox": [
+      148,
+      1467,
+      935,
+      1513
+    ],
+    "category": "Text",
+    "text": "**Chú ý.** Nếu số đo góc $\\alpha$ được cho bằng đơn vị độ thì"
+  },
+  {
+    "bbox": [
+      529,
+      1531,
+      1118,
+      1573
+    ],
+    "category": "Formula",
+    "text": "$$ \\cot x = \\cot \\alpha^\\circ \\Leftrightarrow x = \\alpha^\\circ + k180^\\circ \\ (k \\in \\mathbb{Z}). $$"
+  },
+  {
+    "bbox": [
+      107,
+      1618,
+      148,
+      1660
+    ],
+    "category": "Picture",
+    "text": ""
+  },
+  {
+    "bbox": [
+      148,
+      1618,
+      665,
+      1660
+    ],
+    "category": "Section-header",
+    "text": "### Ví dụ 8."
+  },
+  {
+    "bbox": [
+      148,
+      1686,
+      382,
+      1735
+    ],
+    "category": "Formula",
+    "text": "a) $\\cot x = -\\sqrt{3}$;"
+  },
+  {
+    "bbox": [
+      578,
+      1695,
+      762,
+      1735
+    ],
+    "category": "Formula",
+    "text": "b) $\\cot x = 5$."
+  },
+  {
+    "bbox": [
+      148,
+      1768,
+      220,
+      1804
+    ],
+    "category": "Text",
+    "text": "Giải"
+  },
+  {
+    "bbox": [
+      148,
+      1828,
+      965,
+      1916
+    ],
+    "category": "Formula",
+    "text": "a) $\\cot x = -\\sqrt{3} \\Leftrightarrow \\cot x = \\cot\\left(-\\frac{\\pi}{6}\\right) \\Leftrightarrow x = -\\frac{\\pi}{6} + k\\pi, k \\in \\mathbb{Z}.$"
+  },
+  {
+    "bbox": [
+      148,
+      1928,
+      974,
+      2040
+    ],
+    "category": "Formula",
+    "text": "b) Gọi $\\alpha \\in (0; \\pi)$ là góc thoả mãn $\\cot \\alpha = 5$. Khi đó ta có: $$ \\cot x = 5 \\Leftrightarrow \\cot x = \\cot \\alpha \\Leftrightarrow x = \\alpha + k\\pi, k \\in \\mathbb{Z}. $$"
+  },
+  {
+    "bbox": [
+      1028,
+      1640,
+      1482,
+      1676
+    ],
+    "category": "Formula",
+    "text": "$$ \\cot u = \\cot v \\Leftrightarrow u = v + k\\pi \\ (k \\in \\mathbb{Z}). $$"
+  },
+  {
+    "bbox": [
+      1105,
+      1721,
+      1395,
+      1990
+    ],
+    "category": "Picture",
+    "text": ""
+  },
+  {
+    "bbox": [
+      107,
+      2075,
+      148,
+      2117
+    ],
+    "category": "Picture",
+    "text": ""
+  },
+  {
+    "bbox": [
+      148,
+      2075,
+      1275,
+      2117
+    ],
+    "category": "Section-header",
+    "text": "### Lpolation 5."
+  },
+  {
+    "bbox": [
+      148,
+      2075,
+      1275,
+      2117
+    ],
+    "category": "Text",
+    "text": "a) $\\cot x = 1$;"
+  },
+  {
+    "bbox": [
+      1508,
+      2203,
+      1550,
+      2239
+    ],
+    "category": "Page-footer",
+    "text": "37"
+  }
+]

@@ -1,0 +1,302 @@
+[
+  {
+    "bbox": [
+      154,
+      147,
+      856,
+      187
+    ],
+    "category": "Text",
+    "text": "b) Giá trị lượng giác của các góc liên quan đặc biệt"
+  },
+  {
+    "bbox": [
+      189,
+      206,
+      552,
+      245
+    ],
+    "category": "Text",
+    "text": "Góc đối nhau ($\\alpha$ và $-\\alpha$):"
+  },
+  {
+    "bbox": [
+      193,
+      253,
+      414,
+      287
+    ],
+    "category": "Formula",
+    "text": "$$\n\\cos(-\\alpha) = \\cos \\alpha\n$$"
+  },
+  {
+    "bbox": [
+      664,
+      253,
+      889,
+      287
+    ],
+    "category": "Formula",
+    "text": "$$\n\\sin(-\\alpha) = -\\sin \\alpha\n$$"
+  },
+  {
+    "bbox": [
+      193,
+      301,
+      427,
+      336
+    ],
+    "category": "Formula",
+    "text": "$$\n\\tan(-\\alpha) = -\\tan \\alpha\n$$"
+  },
+  {
+    "bbox": [
+      664,
+      301,
+      894,
+      336
+    ],
+    "category": "Formula",
+    "text": "$$\n\\cot(-\\alpha) = -\\cot \\alpha\n$$"
+  },
+  {
+    "bbox": [
+      189,
+      351,
+      576,
+      388
+    ],
+    "category": "Text",
+    "text": "Góc bù nhau ($\\alpha$ và $\\pi - \\alpha$):"
+  },
+  {
+    "bbox": [
+      193,
+      395,
+      429,
+      429
+    ],
+    "category": "Formula",
+    "text": "$$\n\\sin(\\pi - \\alpha) = \\sin \\alpha\n$$"
+  },
+  {
+    "bbox": [
+      651,
+      395,
+      925,
+      429
+    ],
+    "category": "Formula",
+    "text": "$$\n\\cos(\\pi - \\alpha) = -\\cos \\alpha\n$$"
+  },
+  {
+    "bbox": [
+      193,
+      443,
+      461,
+      478
+    ],
+    "category": "Formula",
+    "text": "$$\n\\tan(\\pi - \\alpha) = -\\tan \\alpha\n$$"
+  },
+  {
+    "bbox": [
+      651,
+      443,
+      913,
+      478
+    ],
+    "category": "Formula",
+    "text": "$$\n\\cot(\\pi - \\alpha) = -\\cot \\alpha\n$$"
+  },
+  {
+    "bbox": [
+      189,
+      510,
+      600,
+      578
+    ],
+    "category": "Text",
+    "text": "Góc phụ nhau ($\\alpha$ và $\\frac{\\pi}{2} - \\alpha$):"
+  },
+  {
+    "bbox": [
+      193,
+      593,
+      456,
+      671
+    ],
+    "category": "Formula",
+    "text": "$$\n\\sin\\left(\\frac{\\pi}{2} - \\alpha\\right) = \\cos \\alpha\n$$"
+  },
+  {
+    "bbox": [
+      664,
+      593,
+      925,
+      671
+    ],
+    "category": "Formula",
+    "text": "$$\n\\cos\\left(\\frac{\\pi}{2} - \\alpha\\right) = \\sin \\alpha\n$$"
+  },
+  {
+    "bbox": [
+      193,
+      688,
+      456,
+      767
+    ],
+    "category": "Formula",
+    "text": "$$\n\\tan\\left(\\frac{\\pi}{2} - \\alpha\\right) = \\cot \\alpha\n$$"
+  },
+  {
+    "bbox": [
+      659,
+      688,
+      921,
+      767
+    ],
+    "category": "Formula",
+    "text": "$$\n\\cot\\left(\\frac{\\pi}{2} - \\alpha\\right) = \\tan \\alpha\n$$"
+  },
+  {
+    "bbox": [
+      189,
+      785,
+      705,
+      822
+    ],
+    "category": "Text",
+    "text": "Góc hơn kém nhau $\\pi$ ($\\alpha$ và $\\pi + \\alpha$):"
+  },
+  {
+    "bbox": [
+      193,
+      841,
+      453,
+      876
+    ],
+    "category": "Formula",
+    "text": "$$\n\\sin(\\pi + \\alpha) = -\\sin \\alpha\n$$"
+  },
+  {
+    "bbox": [
+      647,
+      841,
+      892,
+      876
+    ],
+    "category": "Formula",
+    "text": "$$\n\\tan(\\pi + \\alpha) = \\tan \\alpha\n$$"
+  },
+  {
+    "bbox": [
+      193,
+      891,
+      472,
+      926
+    ],
+    "category": "Formula",
+    "text": "$$\n\\cos(\\pi + \\alpha) = -\\cos \\alpha\n$$"
+  },
+  {
+    "bbox": [
+      651,
+      891,
+      892,
+      926
+    ],
+    "category": "Formula",
+    "text": "$$\n\\cot(\\pi + \\alpha) = \\cot \\alpha\n$$"
+  },
+  {
+    "bbox": [
+      116,
+      956,
+      243,
+      995
+    ],
+    "category": "Section-header",
+    "text": "## B. VÍ DỤ"
+  },
+  {
+    "bbox": [
+      116,
+      1014,
+      956,
+      1055
+    ],
+    "category": "Text",
+    "text": "Ví dụ 1. a) Đổi từ độ sang radian các số đo sau: $30^\\circ$; $80^\\circ 30'$."
+  },
+  {
+    "bbox": [
+      154,
+      1070,
+      856,
+      1142
+    ],
+    "category": "Text",
+    "text": "b) Đổi từ radian sang độ các số đo sau: $\\frac{5\\pi}{8}$; $3,75$."
+  },
+  {
+    "bbox": [
+      116,
+      1150,
+      178,
+      1181
+    ],
+    "category": "Text",
+    "text": "Giải"
+  },
+  {
+    "bbox": [
+      154,
+      1191,
+      1191,
+      1268
+    ],
+    "category": "Formula",
+    "text": "$$\n\\text{a) Ta có: } 30^\\circ = 30 \\cdot \\frac{\\pi}{180} = \\frac{\\pi}{6}; \\qquad 80^\\circ 30' = \\left(80 + \\frac{30}{60}\\right) \\cdot \\frac{\\pi}{180} = \\frac{161\\pi}{360}.\n$$"
+  },
+  {
+    "bbox": [
+      154,
+      1291,
+      849,
+      1479
+    ],
+    "category": "Formula",
+    "text": "$$\n\\text{b) Ta có: } \\frac{5\\pi}{8} = \\frac{5\\pi}{8} \\cdot \\left(\\frac{180}{\\pi}\\right)^\\circ = 112,5^\\circ; \\\\ 3,75 = 3,75 \\cdot \\left(\\frac{180}{\\pi}\\right)^\\circ = \\left(\\frac{675}{\\pi}\\right)^\\circ \\approx 214,9^\\circ.\n$$"
+  },
+  {
+    "bbox": [
+      116,
+      1498,
+      1228,
+      1614
+    ],
+    "category": "Text",
+    "text": "Ví dụ 2. a) Xác định điểm $M$ trên đường tròn lượng giác biểu diễn góc lượng giác có số đo bằng $\\frac{\\pi}{6}$."
+  },
+  {
+    "bbox": [
+      154,
+      1619,
+      1228,
+      1738
+    ],
+    "category": "Text",
+    "text": "b) Xác định điểm $B$ trên đường tròn lượng giác biểu diễn góc lượng giác có số đo bằng $\\frac{\\pi}{2}$."
+  },
+  {
+    "bbox": [
+      1211,
+      1803,
+      1228,
+      1830
+    ],
+    "category": "Page-footer",
+    "text": "5"
+  }
+]

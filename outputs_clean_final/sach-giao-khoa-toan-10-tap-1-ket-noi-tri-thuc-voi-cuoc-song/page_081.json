@@ -1,0 +1,308 @@
+[
+  {
+    "bbox": [
+      182,
+      202,
+      450,
+      256
+    ],
+    "category": "Section-header",
+    "text": "## 2. TỨ PHÂN VỊ"
+  },
+  {
+    "bbox": [
+      141,
+      276,
+      182,
+      317
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      182,
+      279,
+      1401,
+      322
+    ],
+    "category": "Text",
+    "text": "H04. Điều (thang điểm 100) của 12 thí sinh cao điểm nhất trong một cuộc thi như sau:"
+  },
+  {
+    "bbox": [
+      304,
+      334,
+      1246,
+      368
+    ],
+    "category": "Text",
+    "text": "58 74 92 81 97 88 75 69 87 69 75 77."
+  },
+  {
+    "bbox": [
+      182,
+      378,
+      1463,
+      462
+    ],
+    "category": "Text",
+    "text": "Ban tổ chức muốn trao các giải Nhất, Nhì, Ba, Tour cho các thí sinh này, mỗi giải trao cho 25% số thí sinh (3 thí sinh)."
+  },
+  {
+    "bbox": [
+      182,
+      471,
+      1218,
+      515
+    ],
+    "category": "Text",
+    "text": "Em hãy giúp ban tổ chức xác định các ngưỡng điểm để phân loại thí sinh."
+  },
+  {
+    "bbox": [
+      201,
+      558,
+      893,
+      640
+    ],
+    "category": "Text",
+    "text": "Để tìm các tử phân vị của mẫu số liệu có $n$ giá trị, ta làm như sau:"
+  },
+  {
+    "bbox": [
+      201,
+      652,
+      859,
+      696
+    ],
+    "category": "List-item",
+    "text": "* Sắp xếp mẫu số liệu theo thứ tự không giảm."
+  },
+  {
+    "bbox": [
+      201,
+      707,
+      643,
+      750
+    ],
+    "category": "List-item",
+    "text": "* Tìm trung vị. Giá trị này là $Q_2$."
+  },
+  {
+    "bbox": [
+      201,
+      756,
+      893,
+      845
+    ],
+    "category": "List-item",
+    "text": "* Tìm trung vị của half số liệu bên trái $Q_2$ (không bao gồm $Q_2$ nếu $n$ lẻ). Giá trị này là $Q_1$."
+  },
+  {
+    "bbox": [
+      201,
+      851,
+      893,
+      941
+    ],
+    "category": "List-item",
+    "text": "* Tìm trung vị của half số liệu bên phải $Q_2$ (không bao gồm $Q_2$ nếu $n$ lẻ). Giá trị này là $Q_3$."
+  },
+  {
+    "bbox": [
+      201,
+      946,
+      893,
+      991
+    ],
+    "category": "Text",
+    "text": "$Q_1, Q_2, Q_3$ được gọi là các tử phân vị của mẫu số liệu."
+  },
+  {
+    "bbox": [
+      938,
+      642,
+      1469,
+      807
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      1147,
+      827,
+      1277,
+      858
+    ],
+    "category": "Caption",
+    "text": "Hình 5.3b"
+  },
+  {
+    "bbox": [
+      182,
+      1026,
+      1463,
+      1111
+    ],
+    "category": "Text",
+    "text": "Chú ý. $Q_1$ được gọi là tử phân vị thứ nhất hay tử phân vị dưới, $Q_3$ được gọi là tử phân vị thứ ba hay tử phân vị trên."
+  },
+  {
+    "bbox": [
+      182,
+      1139,
+      726,
+      1304
+    ],
+    "category": "Text",
+    "text": "Ý nghĩa. Các điểm $Q_1, Q_2, Q_3$ chia mẫu số liệu đã sắp xếp theo thứ tự từ nhỏ đến lớn thành bốn phần, mỗi phần đều chứa 25% giá trị (H.5.3a)."
+  },
+  {
+    "bbox": [
+      769,
+      1155,
+      1488,
+      1268
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      929,
+      1291,
+      1261,
+      1325
+    ],
+    "category": "Caption",
+    "text": "Hình 5.3a. Các tử phân vị"
+  },
+  {
+    "bbox": [
+      141,
+      1353,
+      182,
+      1394
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      182,
+      1351,
+      1463,
+      1434
+    ],
+    "category": "Text",
+    "text": "Ví dụ 3. Hàm lượng Natri (đơn vị miligram, 1 mg = 0,001 g) trong 100 g một số loại ngữ cốc được cho như sau:"
+  },
+  {
+    "bbox": [
+      348,
+      1441,
+      1312,
+      1532
+    ],
+    "category": "Text",
+    "text": "0 340 70 140 200 180 210 150 100 130 140 180 190 160 290 50 220 180 200 210."
+  },
+  {
+    "bbox": [
+      182,
+      1571,
+      1064,
+      1612
+    ],
+    "category": "Text",
+    "text": "Hãy tìm các tử phân vị. Các tử phân vị này cho ta thông tin gì?"
+  },
+  {
+    "bbox": [
+      182,
+      1632,
+      247,
+      1664
+    ],
+    "category": "Text",
+    "text": "Giải"
+  },
+  {
+    "bbox": [
+      182,
+      1672,
+      891,
+      1715
+    ],
+    "category": "List-item",
+    "text": "* Sắp xếp các giá trị này theo thứ tự không giảm:"
+  },
+  {
+    "bbox": [
+      189,
+      1727,
+      1438,
+      1829
+    ],
+    "category": "Text",
+    "text": "0 50 70 100 130 140 140 150 160 180 180 180 190 200 200 210 210 220 290 340. Hai giá trị chính giữa"
+  },
+  {
+    "bbox": [
+      182,
+      1855,
+      1232,
+      1899
+    ],
+    "category": "List-item",
+    "text": "* Vì $n = 20$ là số chẫn nên $Q_2$ là trung bình cộng của hai giá trị chính giữa:"
+  },
+  {
+    "bbox": [
+      634,
+      1918,
+      1010,
+      1959
+    ],
+    "category": "Formula",
+    "text": "$$ Q_2 = (180 + 180) : 2 = 180. $$"
+  },
+  {
+    "bbox": [
+      182,
+      1966,
+      893,
+      2011
+    ],
+    "category": "List-item",
+    "text": "* Ta tìm $Q_1$ là trung vị của half số liệu bên trái $Q_2$:"
+  },
+  {
+    "bbox": [
+      466,
+      2016,
+      1185,
+      2049
+    ],
+    "category": "Text",
+    "text": "0 50 70 100 130 140 140 150 160 180"
+  },
+  {
+    "bbox": [
+      223,
+      2066,
+      773,
+      2108
+    ],
+    "category": "Text",
+    "text": "và tìm được $Q_1 = (130 + 140) : 2 = 135$."
+  },
+  {
+    "bbox": [
+      130,
+      2154,
+      169,
+      2185
+    ],
+    "category": "Page-footer",
+    "text": "80"
+  }
+]

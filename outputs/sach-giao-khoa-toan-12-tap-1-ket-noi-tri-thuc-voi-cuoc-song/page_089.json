@@ -1,0 +1,151 @@
+[
+  {
+    "bbox": [
+      148,
+      140,
+      1102,
+      351
+    ],
+    "category": "Page-header",
+    "text": "HOẠT ĐỘNG\nTHỰC HÀNH TRẢI NGHIỆM"
+  },
+  {
+    "bbox": [
+      430,
+      530,
+      1274,
+      676
+    ],
+    "category": "Section-header",
+    "text": "KHẢO SÁT VÀ VỀ ĐỒ THỊ HÀM SỐ\nVỚI PHẦN MỀM GEOGEBRA"
+  },
+  {
+    "bbox": [
+      177,
+      747,
+      351,
+      796
+    ],
+    "category": "Section-header",
+    "text": "MỤC TIÊU"
+  },
+  {
+    "bbox": [
+      177,
+      802,
+      1475,
+      884
+    ],
+    "category": "Text",
+    "text": "Sử dụng phần mềm GeoGebra để khảo sát và vẽ đồ thị hàm số, đặc biệt đối với những hàm số phức tap."
+  },
+  {
+    "bbox": [
+      150,
+      962,
+      1499,
+      1089
+    ],
+    "category": "Text",
+    "text": "Khởi động phần mềm GeoGebra, chọn Complex Adaptive System (CAS) để thực hiện tính toán đạo hàm, tìm cực trị, tìm giá trị lớn nhất (GTLN), giá trị nhỏ nhất (GTNN) của hàm số và tìm các đường tiệm cận của đồ thị hàm số; chọn Graphics 2 để vẽ đồ thị của hàm số."
+  },
+  {
+    "bbox": [
+      646,
+      931,
+      712,
+      1000
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      150,
+      1127,
+      743,
+      1188
+    ],
+    "category": "Section-header",
+    "text": "1. TÍNH ĐẠO HÀM CỦA HÀM SỐ"
+  },
+  {
+    "bbox": [
+      150,
+      1213,
+      921,
+      1268
+    ],
+    "category": "Section-header",
+    "text": "a) Tính đạo hàm của hàm số trên một khoảng"
+  },
+  {
+    "bbox": [
+      150,
+      1276,
+      1499,
+      1362
+    ],
+    "category": "Text",
+    "text": "Để tính đạo hàm của hàm số trên một khoảng, ta dùng lệch Derivative (<hàm số>), kết quả sẽ được intelecti ngay bên dưới."
+  },
+  {
+    "bbox": [
+      150,
+      1374,
+      781,
+      1548
+    ],
+    "category": "Formula",
+    "text": "$$\n\\begin{array}{l} 1 \\quad \\text{Derivative}(x^5 - 4x^3 + 2x - 3) \\\\ \\rightarrow \\quad 5x^4 - 12x^2 + 2 \\end{array}\n$$"
+  },
+  {
+    "bbox": [
+      150,
+      1565,
+      851,
+      1620
+    ],
+    "category": "Section-header",
+    "text": "b) Tính đạo hàm của hàm số tại một điểm"
+  },
+  {
+    "bbox": [
+      150,
+      1630,
+      1499,
+      1713
+    ],
+    "category": "Text",
+    "text": "Trước tiên, ta dùng lệch Derivative (<hàm số>) để tính đạo hàm của hàm số trên tập xác định của hàm số đó."
+  },
+  {
+    "bbox": [
+      150,
+      1735,
+      1499,
+      1860
+    ],
+    "category": "Text",
+    "text": "Nhấn nút ở đầu lệch, lúc này tên của hàm số được phần mềm đặt tự động. Sau đó, để tính đạo hàm của hàm số tại một điểm xác định, ta thay giá trị của biến vào hàm đạo hàm của hàm số đó, kết quả sẽ được intelecti ngay bên dưới."
+  },
+  {
+    "bbox": [
+      150,
+      1872,
+      831,
+      2161
+    ],
+    "category": "Formula",
+    "text": "$$\n\\begin{array}{l} 1 \\quad f(x) := \\text{Derivative}(x^5 - 4x^3 + 2x - 3) \\\\ \\rightarrow \\quad f(x) := 5x^4 - 12x^2 + 2 \\\\ 2 \\quad f(2) \\\\ \\rightarrow \\quad 34 \\end{array}\n$$"
+  },
+  {
+    "bbox": [
+      1511,
+      2211,
+      1549,
+      2244
+    ],
+    "category": "Page-footer",
+    "text": "87"
+  }
+]

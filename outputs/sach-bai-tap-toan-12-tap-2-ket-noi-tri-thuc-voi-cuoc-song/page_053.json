@@ -1,0 +1,182 @@
+[
+  {
+    "bbox": [
+      121,
+      117,
+      1493,
+      221
+    ],
+    "category": "List-item",
+    "text": "và có vĩ độ và kinh độ tương ứng là 30°N, 60°W. Trong không gian Oxyz, tính toạ độ của vị trí vệ tinh tại thời điểm đó."
+  },
+  {
+    "bbox": [
+      50,
+      238,
+      1495,
+      345
+    ],
+    "category": "List-item",
+    "text": "41. Một nhóm học sinh áp dụng hai thiết bị để đo công suất của một chi� quạt điện và thu được bảng tần số ghép nhóm sau:"
+  },
+  {
+    "bbox": [
+      52,
+      345,
+      1495,
+      565
+    ],
+    "category": "Table",
+    "text": "<table><thead><tr><th>Công suất (W)</th><th>[72; 73)</th><th>[73; 74)</th><th>[74; 75)</th><th>[75; 76)</th><th>[76; 77)</th></tr></thead><tbody><tr><td>Số lần đo dùng thiết bị 1</td><td>1</td><td>3</td><td>8</td><td>5</td><td>3</td></tr><tr><td>Số lần đo dùng thiết bị 2</td><td>3</td><td>4</td><td>6</td><td>5</td><td>2</td></tr></tbody></table>"
+  },
+  {
+    "bbox": [
+      134,
+      574,
+      1497,
+      683
+    ],
+    "category": "List-item",
+    "text": "a) Tìm độ lệch chuẩn cho hai mẫu số liệu ghép nhóm về công suất của chi� quạt điện khi đo theo hai phương pháp trên."
+  },
+  {
+    "bbox": [
+      137,
+      695,
+      1480,
+      750
+    ],
+    "category": "List-item",
+    "text": "b) Từ kết quả tính được hãy cho biết thiết bị nào cho kết quả đo ổn định hơn?"
+  },
+  {
+    "bbox": [
+      66,
+      765,
+      1497,
+      874
+    ],
+    "category": "List-item",
+    "text": "42. Nghiên cứu hiệu quả của hai loại thuốc hạ huyết áp A và B trên 4 000 người, ta thu được bảng thống kê 2 × 2 sau đây:"
+  },
+  {
+    "bbox": [
+      149,
+      884,
+      1374,
+      1118
+    ],
+    "category": "Table",
+    "text": "<table><thead><tr><th>Thuốc sử dụng</th><th>A</th><th>B</th></tr></thead><tbody><tr><td>Hạ huyết áp</td><td>1 600</td><td>1 200</td></tr><tr><td>Không hạ huyết áp</td><td>800</td><td>400</td></tr></tbody></table>"
+  },
+  {
+    "bbox": [
+      148,
+      1133,
+      968,
+      1186
+    ],
+    "category": "Text",
+    "text": "Chọn ngẫu nhiên một người. Tính xác suất để:"
+  },
+  {
+    "bbox": [
+      148,
+      1197,
+      1166,
+      1254
+    ],
+    "category": "List-item",
+    "text": "a) Người đó hạ huyết áp biết rằng người đó dùng thuốc A;"
+  },
+  {
+    "bbox": [
+      148,
+      1263,
+      1166,
+      1321
+    ],
+    "category": "List-item",
+    "text": "b) Người đó dùng thuốc A biết rằng người đó hạ huyết áp;"
+  },
+  {
+    "bbox": [
+      148,
+      1328,
+      1288,
+      1388
+    ],
+    "category": "List-item",
+    "text": "c) Người đó dùng thuốc B biết rằng người đó không hạ huyết áp;"
+  },
+  {
+    "bbox": [
+      148,
+      1395,
+      1288,
+      1456
+    ],
+    "category": "List-item",
+    "text": "d) Người đó không hạ huyết áp biết rằng người đó dùng thuốc B."
+  },
+  {
+    "bbox": [
+      75,
+      1461,
+      1266,
+      1519
+    ],
+    "category": "List-item",
+    "text": "43. Gieo ba con xúc xắc cân đối và đồng chất. Xét các biến cố sau:"
+  },
+  {
+    "bbox": [
+      148,
+      1529,
+      1266,
+      1588
+    ],
+    "category": "List-item",
+    "text": "A: “Số chấm trên mặt xuất hiện của ba con xúc xắc khác nhau”;"
+  },
+  {
+    "bbox": [
+      148,
+      1595,
+      1095,
+      1656
+    ],
+    "category": "List-item",
+    "text": "B: “Có ít nhất một con xúc xắc xuất hiện mặt 6 chấm”."
+  },
+  {
+    "bbox": [
+      148,
+      1679,
+      635,
+      1737
+    ],
+    "category": "Text",
+    "text": "Tính $P(A|B)$ và $P(B|A)$."
+  },
+  {
+    "bbox": [
+      73,
+      1752,
+      1517,
+      2097
+    ],
+    "category": "List-item",
+    "text": "44. Một cặp trẻ sinh pair có thể do cùng một trứng sinh ra (gọi đó là cặp song sinh cùng trứng) hay do hai trứng khác nhau sinh ra (gọi đó là cặp song sinh khác trứng). Cặp song sinh cùng trứng luôn có cùng giới tính. Cặp song sinh khác trứng có xác suất $\\frac{1}{2}$ là cùng giới tính. Thống kê cho thấy 34% cặp song sinh cùng là trai và 30% cặp song sinh cùng là女."
+  },
+  {
+    "bbox": [
+      1480,
+      2211,
+      1522,
+      2247
+    ],
+    "category": "Page-footer",
+    "text": "55"
+  }
+]

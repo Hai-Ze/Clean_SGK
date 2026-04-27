@@ -1,0 +1,162 @@
+[
+  {
+    "bbox": [
+      432,
+      196,
+      1216,
+      273
+    ],
+    "category": "Section-header",
+    "text": "BẢNG TRA CỨU THUẬT NGỮ"
+  },
+  {
+    "bbox": [
+      211,
+      345,
+      779,
+      569
+    ],
+    "category": "List-item",
+    "text": "B Bất phương trình bậc hai một ẩn 22\nBiến cố (là tập con của không gian mẫu) 78\nBiến cố đối 79\nBiến số 6"
+  },
+  {
+    "bbox": [
+      211,
+      580,
+      776,
+      796
+    ],
+    "category": "List-item",
+    "text": "C Chỉnh hợp 67\nCông thức tính khoảng cách từ một điểm đến một đường thẳng 40\nCông thức tính góc giữa hai đường thẳng 38"
+  },
+  {
+    "bbox": [
+      211,
+      801,
+      772,
+      985
+    ],
+    "category": "List-item",
+    "text": "Đ Định nghĩa cổ điển của xác suất 80\nĐồ thị của hàm số 7\nĐường chuẩn của parabol 52\nĐường conic 48"
+  },
+  {
+    "bbox": [
+      211,
+      992,
+      376,
+      1030
+    ],
+    "category": "List-item",
+    "text": "E Elip 49"
+  },
+  {
+    "bbox": [
+      211,
+      1041,
+      696,
+      1080
+    ],
+    "category": "List-item",
+    "text": "G Góc giữa hai đường thẳng 37"
+  },
+  {
+    "bbox": [
+      211,
+      1089,
+      783,
+      1549
+    ],
+    "category": "List-item",
+    "text": "H Hàm số 6\nHàm số bậc hai 11\nHàm số bậc nhất trên từng khoảng 7\nHàm số cho bằng bảng 6\nHàm số cho bằng biểu đồ 6\nHàm số cho bằng công thức 6\nHàm số đồng biến 8\nHàm số nghịch biến 8\nHoán vị 66\nHypebol 50"
+  },
+  {
+    "bbox": [
+      211,
+      1554,
+      626,
+      1644
+    ],
+    "category": "List-item",
+    "text": "N Nguyên lí xác suất bé 81\nNhị thức Newton 72"
+  },
+  {
+    "bbox": [
+      211,
+      1650,
+      746,
+      1741
+    ],
+    "category": "List-item",
+    "text": "P Phương pháp tổ hợp 83\nPhương trình chính tắc của elip 49"
+  },
+  {
+    "bbox": [
+      942,
+      347,
+      1437,
+      734
+    ],
+    "category": "List-item",
+    "text": "Phương trình chính tắc của hypebol 51\nPhương trình chính tắc của parabol 53\nPhương trình đường tròn 43\nPhương trình tham số của đường thẳng 34\nPhương trình tổng quát của đường thẳng 32"
+  },
+  {
+    "bbox": [
+      878,
+      741,
+      1171,
+      830
+    ],
+    "category": "List-item",
+    "text": "Q Quy tắc cộng 61\nQuy tắc nhân 63"
+  },
+  {
+    "bbox": [
+      878,
+      837,
+      1198,
+      876
+    ],
+    "category": "List-item",
+    "text": "S Sơ đồ hình cây 61"
+  },
+  {
+    "bbox": [
+      878,
+      887,
+      1421,
+      1385
+    ],
+    "category": "List-item",
+    "text": "T Tam thức bậc hai 19\nTập giá trị (của hàm số) 6\nTập xác định (của hàm số) 6\nTham số tiêu của parabol 52\nTiêu điểm của parabol 52\nTiêu điểm, tiêu cự của elip 49\nTiêu điểm, tiêu cự của hypebol 50\nTính chất cơ bản của xác suất 80\nTính chất quang học của các đường conic 54\nTổ hợp 68"
+  },
+  {
+    "bbox": [
+      878,
+      1392,
+      1361,
+      1646
+    ],
+    "category": "List-item",
+    "text": "V Vecto chỉ phương của đường thẳng 32\nVecto pháp tuyến của đường thẳng 31\nVị trí tương đối giữa hai đường thẳng 36"
+  },
+  {
+    "bbox": [
+      878,
+      1650,
+      1335,
+      1689
+    ],
+    "category": "List-item",
+    "text": "X Xác suất của biến cố đối 85"
+  },
+  {
+    "bbox": [
+      129,
+      2153,
+      168,
+      2185
+    ],
+    "category": "Page-footer",
+    "text": "98"
+  }
+]

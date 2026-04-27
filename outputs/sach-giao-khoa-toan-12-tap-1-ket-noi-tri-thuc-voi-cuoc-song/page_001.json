@@ -1,0 +1,81 @@
+[
+  {
+    "bbox": [
+      107,
+      143,
+      365,
+      362
+    ],
+    "category": "Page-header",
+    "text": "KẾT NỐI TRI THỨC\nVỚI CUỘC SỐNG"
+  },
+  {
+    "bbox": [
+      498,
+      156,
+      1514,
+      321
+    ],
+    "category": "Page-header",
+    "text": "HÀ HUY KHOÁI (Tổng Chủ biên)\nCUNG THẾ ANH – TRẦN VĂN TẤN – ĐĂNG HÙNG THẢNG (đồng Chủ biên)\nTRẦN MẠNH CƯỜNG – LÊ VĂN CƯỜNG – NGUYỂN ĐẠT ĐĂNG – LÊ VĂN HIỆN\nPHAN THANH HỒNG – TRẦN ĐÌNH KẾ – PHẠM ANH MINH – NGUYỂN THỊ KIM SƠN"
+  },
+  {
+    "bbox": [
+      186,
+      457,
+      975,
+      743
+    ],
+    "category": "Title",
+    "text": "TOÁN"
+  },
+  {
+    "bbox": [
+      1121,
+      548,
+      1345,
+      797
+    ],
+    "category": "Text",
+    "text": "12\nTẬP MỘT"
+  },
+  {
+    "bbox": [
+      0,
+      832,
+      1646,
+      2046
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      107,
+      2066,
+      200,
+      2192
+    ],
+    "category": "Page-footer",
+    "text": "GD"
+  },
+  {
+    "bbox": [
+      213,
+      2141,
+      872,
+      2192
+    ],
+    "category": "Page-footer",
+    "text": "NHÀ XUẤT BẢN GIÁO DỤC VIỆT NAM"
+  },
+  {
+    "bbox": [
+      1279,
+      1946,
+      1529,
+      2200
+    ],
+    "category": "Page-footer",
+    "text": "NHÀ XUẤT BẢN GIÁO DỤC VIỆT NAM\nBẢN MẪU\nTháng 1 - 2024"
+  }
+]

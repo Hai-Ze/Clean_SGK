@@ -1,0 +1,209 @@
+[
+  {
+    "bbox": [
+      147,
+      157,
+      974,
+      419
+    ],
+    "category": "Section-header",
+    "text": "## CHƯƠNG IV # QUAN HỆ SONG SONG TRONG KHÔNG GIAN"
+  },
+  {
+    "bbox": [
+      147,
+      530,
+      1501,
+      858
+    ],
+    "category": "Text",
+    "text": "Ở các lớp dưới, ta đã học về Hình học phẳng, môn học nghiên cứu tính chất của các hình trong mặt phẳng như hình tam giác, hình tử giác, hình tròn... Tuy nhiên, các vật thể thường gặp trong thực tế đời sống như phấn, cực tây, chặn giấy là các hình trong không gian. Một số tính chất của những hình này đã được giới thiệu và thua nhận trong phần Hình học trực quan. Trong chương này, ta sẽ tiếp tục học về Hình học không gian, môn học nghiên cứu tính chất của các hình trong không gian dựa trên các lập luận toán học logic và chặt chẽ. Nội dung chính của chương liên quan đến đường thẳng, mặt phẳng trong không gian và vị trí tương đối giữa chúng."
+  },
+  {
+    "bbox": [
+      151,
+      885,
+      551,
+      1149
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      594,
+      918,
+      982,
+      1117
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      1033,
+      885,
+      1498,
+      1148
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      196,
+      1186,
+      1449,
+      1259
+    ],
+    "category": "Text",
+    "text": "Hình học không gian đóng vai trò quan trọng trong xây dựng và đồ hoạ như vẽ kĩ thuật, in 3D, thiết kế với sự hỗ trợ của máy tính CAD (Computer Aided Design)."
+  },
+  {
+    "bbox": [
+      123,
+      1333,
+      1244,
+      1479
+    ],
+    "category": "Section-header",
+    "text": "##�Bài 10 ĐƯỜNG THẢNG VÀ MẠT PHẢNG TRONG KHÔNG GIAN"
+  },
+  {
+    "bbox": [
+      188,
+      1572,
+      406,
+      1618
+    ],
+    "category": "Section-header",
+    "text": "### THUẬT NGỮ"
+  },
+  {
+    "bbox": [
+      188,
+      1622,
+      361,
+      1661
+    ],
+    "category": "List-item",
+    "text": "- mặt phẳng"
+  },
+  {
+    "bbox": [
+      188,
+      1666,
+      522,
+      1705
+    ],
+    "category": "List-item",
+    "text": "- điểm thuộc mặt phẳng"
+  },
+  {
+    "bbox": [
+      188,
+      1710,
+      514,
+      1749
+    ],
+    "category": "List-item",
+    "text": "- các điểm đồng phẳng"
+  },
+  {
+    "bbox": [
+      188,
+      1754,
+      616,
+      1793
+    ],
+    "category": "List-item",
+    "text": "- giao tuyến của hai mặt phẳng"
+  },
+  {
+    "bbox": [
+      188,
+      1798,
+      565,
+      1837
+    ],
+    "category": "List-item",
+    "text": "- hình chóp và hình tử diện"
+  },
+  {
+    "bbox": [
+      657,
+      1566,
+      1019,
+      1618
+    ],
+    "category": "Section-header",
+    "text": "### KIẾN THỨC, KĨ NĂNG"
+  },
+  {
+    "bbox": [
+      657,
+      1622,
+      1376,
+      1697
+    ],
+    "category": "List-item",
+    "text": "- nhận biết các quan hệ liên thuộc cơ bản giữa điểm, đường thẳng, mặt phẳng trong không gian."
+  },
+  {
+    "bbox": [
+      657,
+      1702,
+      1154,
+      1741
+    ],
+    "category": "List-item",
+    "text": "- mô tả ba cách xác định mặt phẳng."
+  },
+  {
+    "bbox": [
+      657,
+      1746,
+      1458,
+      1819
+    ],
+    "category": "List-item",
+    "text": "- xác định giao tuyến của hai mặt phẳng, giao điểm của đường thẳng và mặt phẳng."
+  },
+  {
+    "bbox": [
+      657,
+      1824,
+      1169,
+      1863
+    ],
+    "category": "List-item",
+    "text": "- nhận biết hình chóp và hình tử diện."
+  },
+  {
+    "bbox": [
+      657,
+      1868,
+      1458,
+      1941
+    ],
+    "category": "List-item",
+    "text": "- mô tả một số hình ảnh trong thực tiễn có liên quan đến đường thẳng, mặt phẳng trong không gian."
+  },
+  {
+    "bbox": [
+      147,
+      1990,
+      1501,
+      2164
+    ],
+    "category": "Text",
+    "text": "Điểm, đường thẳng và mối quan hệ liên thuộc giữa hai đối tượng hình học này đã được giới thiệu trong Hình học phẳng.�Bài này tiếp tục trình bày một đối tượng hình học khác là mặt phẳng, đồng thời nghiên cứu mối quan hệ liên thuộc giữa điểm, đường thẳng với mặt phẳng."
+  },
+  {
+    "bbox": [
+      93,
+      2203,
+      135,
+      2239
+    ],
+    "category": "Page-footer",
+    "text": "70"
+  }
+]

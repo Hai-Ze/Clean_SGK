@@ -1,0 +1,300 @@
+[
+  {
+    "bbox": [
+      191,
+      192,
+      374,
+      285
+    ],
+    "category": "Page-header",
+    "text": "Bài 14"
+  },
+  {
+    "bbox": [
+      563,
+      192,
+      1082,
+      334
+    ],
+    "category": "Page-header",
+    "text": "CÁC SỐ ĐẠC TRƯNG\nĐO ĐỘ PHÂN TÁN"
+  },
+  {
+    "bbox": [
+      220,
+      412,
+      425,
+      456
+    ],
+    "category": "Section-header",
+    "text": "THUẬT NGỮ"
+  },
+  {
+    "bbox": [
+      220,
+      463,
+      501,
+      503
+    ],
+    "category": "List-item",
+    "text": "- Khoảng biến thiên"
+  },
+  {
+    "bbox": [
+      220,
+      510,
+      506,
+      549
+    ],
+    "category": "List-item",
+    "text": "- Khoảng tử phân vị"
+  },
+  {
+    "bbox": [
+      220,
+      557,
+      412,
+      595
+    ],
+    "category": "List-item",
+    "text": "- Phương sai"
+  },
+  {
+    "bbox": [
+      220,
+      600,
+      448,
+      639
+    ],
+    "category": "List-item",
+    "text": "- Độ lệch chuẩn"
+  },
+  {
+    "bbox": [
+      585,
+      406,
+      928,
+      454
+    ],
+    "category": "Section-header",
+    "text": "KIẾN THỨC, KĨ NĂNG"
+  },
+  {
+    "bbox": [
+      585,
+      463,
+      1144,
+      503
+    ],
+    "category": "List-item",
+    "text": "- Tính các số đặc trưng đo độ phân tán."
+  },
+  {
+    "bbox": [
+      585,
+      508,
+      1306,
+      549
+    ],
+    "category": "List-item",
+    "text": "- Biết ý nghĩa của các số đặc trưng đo độ phân tán."
+  },
+  {
+    "bbox": [
+      585,
+      557,
+      1426,
+      630
+    ],
+    "category": "List-item",
+    "text": "- Phát hiện các giá trị bất thường sử dụng các công cụ toán học."
+  },
+  {
+    "bbox": [
+      183,
+      708,
+      1098,
+      749
+    ],
+    "category": "Text",
+    "text": "Dưới đây là điểm trung bình môn học kì I của hai bạn An và Bình:"
+  },
+  {
+    "bbox": [
+      223,
+      772,
+      1421,
+      946
+    ],
+    "category": "Table",
+    "text": "<table><thead><tr><th></th><th>Toán</th><th>Vật lí</th><th>Hoá học</th><th>Ngữ văn</th><th>Lịch sử</th><th>Địa lí</th><th>Tin học</th><th>Tiếng Anh</th></tr></thead><tbody><tr><td>An</td><td>9,2</td><td>8,7</td><td>9,5</td><td>6,8</td><td>8,0</td><td>8,0</td><td>7,3</td><td>6,5</td></tr><tr><td>Bình</td><td>8,2</td><td>8,1</td><td>8,0</td><td>7,8</td><td>8,3</td><td>7,9</td><td>7,6</td><td>8,1</td></tr></tbody></table>"
+  },
+  {
+    "bbox": [
+      183,
+      967,
+      1459,
+      1008
+    ],
+    "category": "Text",
+    "text": "Điểm trung bình môn học kì của An và Bình đều là 8,0 nhưng rõ ràng Bình “học đều” hơn An."
+  },
+  {
+    "bbox": [
+      183,
+      1015,
+      1069,
+      1056
+    ],
+    "category": "Text",
+    "text": "Có thể dùng những số đặc trưng nào để đo mức độ “học đều”?"
+  },
+  {
+    "bbox": [
+      183,
+      1065,
+      895,
+      1106
+    ],
+    "category": "Text",
+    "text": "Bài này sẽ giới thiệu một vài số đặc trưng như vậy."
+  },
+  {
+    "bbox": [
+      183,
+      1138,
+      1065,
+      1195
+    ],
+    "category": "Section-header",
+    "text": "1. KHOẢNG BIẾN THIÊN VÀ KHOẢNG TỨ PHÂN VỊ"
+  },
+  {
+    "bbox": [
+      142,
+      1218,
+      183,
+      1256
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      183,
+      1221,
+      1462,
+      1349
+    ],
+    "category": "Text",
+    "text": "H01. Một cổ động viên của câu lạc bộ Everton, Anh đã thống kê điểm số mà hai câu lạc bộ Leicester City và Everton đạt được trong nămaller giải ngoại hạng Anh gần đây, từermùa giải 2014 – 2015 đếnermùa giải 2018 – 2019 như sau:"
+  },
+  {
+    "bbox": [
+      224,
+      1362,
+      801,
+      1400
+    ],
+    "category": "Text",
+    "text": "Leicester City: 41 81 44 47 52."
+  },
+  {
+    "bbox": [
+      224,
+      1413,
+      801,
+      1448
+    ],
+    "category": "Text",
+    "text": "Everton: 47 47 61 49 54."
+  },
+  {
+    "bbox": [
+      183,
+      1461,
+      1462,
+      1546
+    ],
+    "category": "Text",
+    "text": "Cổ động viên đó cho rằng, Everton thi đấu ổn định hơn Leicester City. Em có đồng ý với nhận định này không? Vì sao?"
+  },
+  {
+    "bbox": [
+      183,
+      1553,
+      1462,
+      1716
+    ],
+    "category": "Text",
+    "text": "Trong 5aller giải, điểm thấp nhất, cao nhất của Leicester City lần lượt là 41; 81 trong khi của Everton là 47; 61. Về trực quan, thành tích của Everton ổn định hơn Leicester City. Người ta có nhiều cách để đo sự ổn định này.法cách đơn giản nhất là dùng hiệu số (Điểm cao nhất –\nĐiểm thấp nhất). Giá trị này được gọi là khoảng biến thiên."
+  },
+  {
+    "bbox": [
+      202,
+      1733,
+      1442,
+      1816
+    ],
+    "category": "Text",
+    "text": "Khoảng biến thiên, kí hiệu là R, là hiệu số giữa giá trị lớn nhất và giá trị nhỏ nhất trong mẫu số liệu."
+  },
+  {
+    "bbox": [
+      183,
+      1847,
+      1462,
+      1926
+    ],
+    "category": "Text",
+    "text": "Ý nghĩa. Khoảng biến thiên dùng để đo độ phân tán của mẫu số liệu. Khoảng biến thiên càng lớn thì mẫu số liệu càng phân tán."
+  },
+  {
+    "bbox": [
+      142,
+      1946,
+      183,
+      1984
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      183,
+      1946,
+      1446,
+      1986
+    ],
+    "category": "Text",
+    "text": "Ví dụ 1. Điều kiểm tra học kì môn Toán của các bạn Tổ 1, Tổ 2 lớp 10A được cho như sau:"
+  },
+  {
+    "bbox": [
+      305,
+      2005,
+      943,
+      2042
+    ],
+    "category": "Text",
+    "text": "Tổ 1: 7 8 8 9 8 8 8."
+  },
+  {
+    "bbox": [
+      305,
+      2057,
+      1104,
+      2094
+    ],
+    "category": "Text",
+    "text": "Tổ 2: 10 6 8 9 9 7 8 7 8."
+  },
+  {
+    "bbox": [
+      130,
+      2154,
+      168,
+      2184
+    ],
+    "category": "Page-footer",
+    "text": "84"
+  }
+]

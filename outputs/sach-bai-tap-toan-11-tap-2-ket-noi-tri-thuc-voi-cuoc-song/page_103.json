@@ -1,0 +1,200 @@
+[
+  {
+    "bbox": [
+      138,
+      147,
+      332,
+      184
+    ],
+    "category": "Text",
+    "text": "7.55. (H.7.64)"
+  },
+  {
+    "bbox": [
+      179,
+      194,
+      303,
+      230
+    ],
+    "category": "Text",
+    "text": "a) Ta có:"
+  },
+  {
+    "bbox": [
+      184,
+      239,
+      815,
+      319
+    ],
+    "category": "Formula",
+    "text": "$$\nS_{A'B'D'} = \\frac{a^2}{2}; S_{AMN} = \\frac{a^2}{8}; S_{ABCD} = a^2; AA' = a,\n$$"
+  },
+  {
+    "bbox": [
+      179,
+      323,
+      788,
+      364
+    ],
+    "category": "Text",
+    "text": "suy ra thể tích khối chóp cụt $AMN.A'B'D'$ là:"
+  },
+  {
+    "bbox": [
+      184,
+      376,
+      822,
+      551
+    ],
+    "category": "Formula",
+    "text": "$$\n\\begin{aligned}\nV &= \\frac{1}{3} \\cdot AA' \\cdot (S_{AMN} + S_{A'B'D'} + \\sqrt{S_{AMN} \\cdot S_{A'B'D'}}) \\\\\n&= \\frac{1}{3} \\cdot a \\cdot \\left( \\frac{a^2}{8} + \\frac{a^2}{2} + \\sqrt{\\frac{a^2}{8} \\cdot \\frac{a^2}{2}} \\right) = \\frac{7a^3}{24}.\n\\end{aligned}\n$$"
+  },
+  {
+    "bbox": [
+      866,
+      194,
+      1245,
+      500
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      969,
+      504,
+      1089,
+      532
+    ],
+    "category": "Caption",
+    "text": "Hình 7.64"
+  },
+  {
+    "bbox": [
+      179,
+      573,
+      724,
+      609
+    ],
+    "category": "Text",
+    "text": "b) Vì $MN // BD$ nên $MN // (A'BD)$, do đó:"
+  },
+  {
+    "bbox": [
+      345,
+      617,
+      978,
+      657
+    ],
+    "category": "Formula",
+    "text": "$$\nd(MN, A'B) = d(MN, (A'BD)) = d(M, (A'BD)).\n$$"
+  },
+  {
+    "bbox": [
+      179,
+      673,
+      1042,
+      746
+    ],
+    "category": "Text",
+    "text": "Vì $M$ là trung điểm của $AB$ nên $d(M, (A'BD)) = \\frac{1}{2}d(A, (A'BD))$."
+  },
+  {
+    "bbox": [
+      179,
+      755,
+      1201,
+      842
+    ],
+    "category": "Formula",
+    "text": "$$\n\\text{Đặt } h = d(A, (A'BD)) \\text{ thì } \\frac{1}{h^2} = \\frac{1}{AB^2} + \\frac{1}{AD^2} + \\frac{1}{AA'^2} = \\frac{3}{a^2}, \\text{ suy ra } h = \\frac{a\\sqrt{3}}{3}.\n$$"
+  },
+  {
+    "bbox": [
+      179,
+      852,
+      722,
+      934
+    ],
+    "category": "Formula",
+    "text": "$$\n\\text{Vậy } d(MN, A'B) = d(M, (A'BD)) = \\frac{a\\sqrt{3}}{6}.\n$$"
+  },
+  {
+    "bbox": [
+      138,
+      958,
+      1254,
+      1077
+    ],
+    "category": "Text",
+    "text": "7.56. (H.7.65) Gọi $MN$ là đường mép nước ở trên mặt $(ABB'A')$, $EF$ là đường mép nước trên mặt $(CDD'C')$. Khi đó $ABNM.DCEF$ là một hình chóp cụt. Kẻ $MH$ vuông góc với $DD'$ tại $H$ thì $HF = MH \\cdot \\tan 10^\\circ = \\tan 10^\\circ$ (m)."
+  },
+  {
+    "bbox": [
+      179,
+      1087,
+      1021,
+      1124
+    ],
+    "category": "Formula",
+    "text": "$$\n\\text{Suy ra } DF = DH - HF = AM - HF = 0,8 - \\tan 10^\\circ \\approx 0,62 \\text{ (m).}\n$$"
+  },
+  {
+    "bbox": [
+      179,
+      1135,
+      1247,
+      1184
+    ],
+    "category": "Formula",
+    "text": "$$\n\\text{Ta có: } S_1 = S_{DCEF} = DF \\cdot CD \\approx 0,62 \\, (\\text{m}^2); S_2 = S_{ABNM} = AB \\cdot AM = 0,8 \\, (\\text{m}^2).\n$$"
+  },
+  {
+    "bbox": [
+      179,
+      1201,
+      656,
+      1242
+    ],
+    "category": "Text",
+    "text": "Vậy thể tích phần nước trong bể là"
+  },
+  {
+    "bbox": [
+      184,
+      1252,
+      1201,
+      1326
+    ],
+    "category": "Formula",
+    "text": "$$\nV = \\frac{1}{3} \\cdot (S_1 + S_2 + \\sqrt{S_1 S_2}) \\cdot AD = \\frac{1}{3} \\cdot (0,62 + 0,8 + \\sqrt{0,62 \\cdot 0,8}) \\approx 0,71 \\, (\\text{m}^3).\n$$"
+  },
+  {
+    "bbox": [
+      423,
+      1335,
+      968,
+      1737
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      642,
+      1733,
+      762,
+      1760
+    ],
+    "category": "Caption",
+    "text": "Hình 7.65"
+  },
+  {
+    "bbox": [
+      138,
+      1803,
+      191,
+      1831
+    ],
+    "category": "Page-footer",
+    "text": "102"
+  }
+]

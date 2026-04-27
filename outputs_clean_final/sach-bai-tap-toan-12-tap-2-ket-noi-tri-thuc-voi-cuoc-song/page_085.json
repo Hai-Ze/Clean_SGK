@@ -1,0 +1,162 @@
+[
+  {
+    "bbox": [
+      264,
+      138,
+      1458,
+      202
+    ],
+    "category": "Text",
+    "text": "c) Đường thẳng $d$ nhận vecto $\\vec{n}_p = (1; -2; -2)$ làm vecto chỉ phương."
+  },
+  {
+    "bbox": [
+      264,
+      249,
+      1198,
+      349
+    ],
+    "category": "Text",
+    "text": "Phương trình đường thẳng $d$ là: $\\frac{x-3}{1} = \\frac{y+2}{-2} = \\frac{z+1}{-2}$."
+  },
+  {
+    "bbox": [
+      192,
+      395,
+      972,
+      455
+    ],
+    "category": "Text",
+    "text": "5.41. a) Ta có: $I = (1+t; 2t; -1-2t) \\in (P)$ nên"
+  },
+  {
+    "bbox": [
+      268,
+      501,
+      1160,
+      560
+    ],
+    "category": "Formula",
+    "text": "$$ 2(1+t) + 2t - 1 - 2t + 5 = 0 \\Leftrightarrow t = -3 \\Rightarrow I = (-2; -6; 5). $$"
+  },
+  {
+    "bbox": [
+      260,
+      604,
+      1605,
+      765
+    ],
+    "category": "Text",
+    "text": "b) Ta có: $\\vec{u}_{\\Delta} = (1; 2; -2)$, $\\vec{n}_p = (2; 1; 1) \\Rightarrow \\vec{u}_{\\Delta'} = [\\vec{u}_{\\Delta}, \\vec{n}_p] = (4; -5; -3)$ là một vecto chỉ phương của đường thẳng $\\Delta'$. Đường thẳng $\\Delta'$ lại đi qua điểm $I$ nên"
+  },
+  {
+    "bbox": [
+      260,
+      781,
+      821,
+      952
+    ],
+    "category": "Text",
+    "text": "phương trình $\\Delta'$ là: $\\begin{cases} x = -2 + 4t \\\\ y = -6 - 5t \\\\ z = 5 - 3t. \\end{cases}$"
+  },
+  {
+    "bbox": [
+      257,
+      994,
+      1442,
+      1150
+    ],
+    "category": "Formula",
+    "text": "$$ \\text{c) Ta có: } \\sin(\\Delta, (P)) = |\\cos(\\vec{u}_{\\Delta}, \\vec{n}_p)| = \\frac{|\\vec{u}_{\\Delta} \\cdot \\vec{n}_p|}{|\\vec{u}_{\\Delta}| \\cdot |\\vec{n}_p|} = \\frac{\\sqrt{6}}{9} \\Rightarrow (\\Delta, (P)) \\approx 15,8^{\\circ}. $$"
+  },
+  {
+    "bbox": [
+      185,
+      1194,
+      1272,
+      1272
+    ],
+    "category": "Text",
+    "text": "5.42. a) Ta có: $\\vec{u}_{\\Delta} = (2; 1; 3)$, $\\vec{u}_{\\Delta'} = (3; 2; -2) \\Rightarrow [\\vec{u}_{\\Delta}, \\vec{u}_{\\Delta'}] = (-8; 14; 1)$."
+  },
+  {
+    "bbox": [
+      257,
+      1317,
+      1245,
+      1379
+    ],
+    "category": "Text",
+    "text": "$A(3; -2; 1)$, $B(-2; 3; 1)$ lần lượt thuộc hai đường thẳng $\\Delta, \\Delta'$"
+  },
+  {
+    "bbox": [
+      253,
+      1421,
+      972,
+      1500
+    ],
+    "category": "Formula",
+    "text": "$$ \\Rightarrow \\vec{AB} = (-5; 5; 0) \\Rightarrow [\\vec{u}_{\\Delta}, \\vec{u}_{\\Delta'}] \\cdot \\vec{AB} = 110 \\neq 0. $$"
+  },
+  {
+    "bbox": [
+      247,
+      1547,
+      720,
+      1591
+    ],
+    "category": "Text",
+    "text": "Do đó: $\\Delta$ và $\\Delta'$ chéo nhau."
+  },
+  {
+    "bbox": [
+      241,
+      1627,
+      1574,
+      1792
+    ],
+    "category": "Text",
+    "text": "b) Mặt phẳng $(P)$ nhận $[\\vec{u}_{\\Delta}, \\vec{u}_{\\Delta'}] = (-8; 14; 1)$ làm vecto pháp tuyến và mặt phẳng $(P)$ đi qua $A(3; -2; 1)$. Phương trình mặt phẳng $(P)$ là:"
+  },
+  {
+    "bbox": [
+      244,
+      1835,
+      1232,
+      1895
+    ],
+    "category": "Formula",
+    "text": "$$ -8(x-3) + 14(y+2) + 1(z-1) = 0 \\Leftrightarrow 8x - 14y - z - 51 = 0. $$"
+  },
+  {
+    "bbox": [
+      167,
+      1937,
+      1148,
+      1994
+    ],
+    "category": "Text",
+    "text": "5.43. a) Ta có:� 2; -1; 3), bán kính $R = 3$."
+  },
+  {
+    "bbox": [
+      233,
+      2036,
+      1386,
+      2098
+    ],
+    "category": "Text",
+    "text": "b) Ta có: $IA = \\sqrt{0+0+4} = 2 < 3$ nên điểm $A$ nằm trong mặt cầu $(S)$."
+  },
+  {
+    "bbox": [
+      161,
+      2231,
+      202,
+      2264
+    ],
+    "category": "Page-footer",
+    "text": "88"
+  }
+]

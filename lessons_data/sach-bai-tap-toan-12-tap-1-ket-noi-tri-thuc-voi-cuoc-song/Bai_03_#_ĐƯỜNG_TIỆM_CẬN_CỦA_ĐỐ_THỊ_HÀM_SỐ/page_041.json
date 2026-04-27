@@ -1,0 +1,252 @@
+[
+  {
+    "bbox": [
+      170,
+      148,
+      970,
+      215
+    ],
+    "category": "Text",
+    "text": "Suy ra $(\\overline{BA}, \\overline{B'C'}) = (\\overline{BA}, \\overline{BC}) = \\widehat{ABC} = 120^\\circ$."
+  },
+  {
+    "bbox": [
+      170,
+      236,
+      1343,
+      333
+    ],
+    "category": "Text",
+    "text": "Ta có $\\overline{BA} \\cdot \\overline{B'C'} = |\\overline{BA}| \\cdot |\\overline{B'C'}| \\cdot \\cos(\\overline{BA}, \\overline{B'C'}) = 1 \\cdot 1 \\cdot \\cos 120^\\circ = -\\frac{1}{2}$."
+  },
+  {
+    "bbox": [
+      120,
+      363,
+      1158,
+      422
+    ],
+    "category": "Text",
+    "text": "b) Tứ giác $ABB'A'$ là hình bình hành nên $\\overline{AB} = \\overline{A'B'}$, suy ra"
+  },
+  {
+    "bbox": [
+      535,
+      435,
+      1130,
+      501
+    ],
+    "category": "Formula",
+    "text": "$$ (\\overline{AB}, \\overline{A'D'}) = (\\overline{A'B'}, \\overline{A'D'}) = \\widehat{B'A'D'}. $$"
+  },
+  {
+    "bbox": [
+      174,
+      526,
+      1174,
+      578
+    ],
+    "category": "Text",
+    "text": "Vì $A'B'C'D'E'F'$ là hình lục giác đều nên $A'D' // B'C'$, suy ra"
+  },
+  {
+    "bbox": [
+      181,
+      590,
+      1337,
+      654
+    ],
+    "category": "Formula",
+    "text": "$$ \\widehat{B'A'D'} = 180^\\circ - \\widehat{A'B'C'} = 180^\\circ - 120^\\circ = 60^\\circ. \\text{ Vậy } (\\overline{AB}, \\overline{A'D'}) = 60^\\circ. $$"
+  },
+  {
+    "bbox": [
+      174,
+      680,
+      1143,
+      732
+    ],
+    "category": "Text",
+    "text": "Vì $A'B'C'D'E'F'$ là hình lục giác đều nên $A'D' = 2B'C' = 2$."
+  },
+  {
+    "bbox": [
+      177,
+      752,
+      1285,
+      815
+    ],
+    "category": "Formula",
+    "text": "$$ \\text{Ta có } \\overline{AB} \\cdot \\overline{A'D'} = |\\overline{AB}| \\cdot |\\overline{A'D'}| \\cdot \\cos(\\overline{AB}, \\overline{A'D'}) = 1 \\cdot 2 \\cdot \\cos 60^\\circ = 1. $$"
+  },
+  {
+    "bbox": [
+      128,
+      860,
+      1484,
+      917
+    ],
+    "category": "Text",
+    "text": "**Ví dụ 5.** Cho tức diện $ABCD$ có $AC = AD$ và $\\widehat{BAC} = \\widehat{BAD}$. Chứng minh rằng:"
+  },
+  {
+    "bbox": [
+      128,
+      940,
+      520,
+      995
+    ],
+    "category": "Formula",
+    "text": "$$ \\text{a) } \\overline{AB} \\cdot \\overline{AC} = \\overline{AB} \\cdot \\overline{AD}; $$"
+  },
+  {
+    "bbox": [
+      128,
+      1018,
+      365,
+      1064
+    ],
+    "category": "Formula",
+    "text": "$$ \\text{b) } AB \\perp CD. $$"
+  },
+  {
+    "bbox": [
+      128,
+      1092,
+      209,
+      1132
+    ],
+    "category": "Text",
+    "text": "**Giải**"
+  },
+  {
+    "bbox": [
+      128,
+      1157,
+      1199,
+      1217
+    ],
+    "category": "Formula",
+    "text": "$$ \\text{a) Ta có: } \\overline{AB} \\cdot \\overline{AC} = |\\overline{AB}| \\cdot |\\overline{AC}| \\cdot \\cos \\widehat{BAC} = AB \\cdot AC \\cdot \\cos \\widehat{BAC}, $$"
+  },
+  {
+    "bbox": [
+      291,
+      1243,
+      1190,
+      1302
+    ],
+    "category": "Formula",
+    "text": "$$ \\overline{AB} \\cdot \\overline{AD} = |\\overline{AB}| \\cdot |\\overline{AD}| \\cdot \\cos \\widehat{BAD} = AB \\cdot AD \\cdot \\cos \\widehat{BAD}. $$"
+  },
+  {
+    "bbox": [
+      174,
+      1326,
+      1109,
+      1380
+    ],
+    "category": "Formula",
+    "text": "$$ \\text{Vì } AC = AD \\text{ và } \\widehat{BAC} = \\widehat{BAD} \\text{ nên } \\overline{AB} \\cdot \\overline{AC} = \\overline{AB} \\cdot \\overline{AD}. $$"
+  },
+  {
+    "bbox": [
+      120,
+      1406,
+      1107,
+      1468
+    ],
+    "category": "Formula",
+    "text": "$$ \\text{b) Ta có } \\overline{AB} \\cdot \\overline{CD} = \\overline{AB} \\cdot (\\overline{AD} - \\overline{AC}) = \\overline{AB} \\cdot \\overline{AD} - \\overline{AB} \\cdot \\overline{AC}. $$"
+  },
+  {
+    "bbox": [
+      168,
+      1490,
+      1176,
+      1548
+    ],
+    "category": "Formula",
+    "text": "$$ \\text{Từ câu a, suy ra } \\overline{AB} \\cdot \\overline{AD} - \\overline{AB} \\cdot \\overline{AC} = 0, \\text{ hay } \\overline{AB} \\cdot \\overline{CD} = 0. $$"
+  },
+  {
+    "bbox": [
+      168,
+      1572,
+      425,
+      1619
+    ],
+    "category": "Formula",
+    "text": "$$ \\text{Vậy } AB \\perp CD. $$"
+  },
+  {
+    "bbox": [
+      114,
+      1634,
+      1535,
+      1740
+    ],
+    "category": "Text",
+    "text": "**Nhận xét.** Ta có thể sử dụng tích vô hướng để chứng minh hai đường thẳng vuông góc với nhau."
+  },
+  {
+    "bbox": [
+      114,
+      1788,
+      329,
+      1842
+    ],
+    "category": "Section-header",
+    "text": "## C. Bios"
+  },
+  {
+    "bbox": [
+      108,
+      1874,
+      1535,
+      1978
+    ],
+    "category": "Text",
+    "text": "2.1. Cho hình chóp tứ giác $S.ABCD$. Trong các vecto có điểm đâu và điểm cuối phân biệt thuộc tập $\\{S, A, B, C, D\\}$:"
+  },
+  {
+    "bbox": [
+      157,
+      1990,
+      838,
+      2044
+    ],
+    "category": "Text",
+    "text": "a) Những vecto nào có điểm đâu là $S$?"
+  },
+  {
+    "bbox": [
+      157,
+      2058,
+      1152,
+      2113
+    ],
+    "category": "Text",
+    "text": "b) Những vecto nào có giá nằm trong mặt phẳng ($SAB$)?"
+  },
+  {
+    "bbox": [
+      157,
+      2135,
+      882,
+      2189
+    ],
+    "category": "Text",
+    "text": "c) Vecto nào là vecto đối của vecto $\\overline{BC}$?"
+  },
+  {
+    "bbox": [
+      1487,
+      2258,
+      1529,
+      2295
+    ],
+    "category": "Page-footer",
+    "text": "43"
+  }
+]

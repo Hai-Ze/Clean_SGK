@@ -1,0 +1,171 @@
+[
+  {
+    "bbox": [
+      138,
+      256,
+      972,
+      512
+    ],
+    "category": "Section-header",
+    "text": "## CHƯƠNG VII\nPHƯƠNG PHÁP TOẠ ĐỘ\nTRONG MẠT PHẢNG"
+  },
+  {
+    "bbox": [
+      38,
+      65,
+      1607,
+      869
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      181,
+      912,
+      1466,
+      1073
+    ],
+    "category": "Text",
+    "text": "Sau điểm và vecto, những đối tượng khác của hình học phẳng như đường thẳng, đường tròn, ... sẽ lần lượt được đại số hoá ở chương này. Đối với mỗi đối tượng hình học đó, trước hết ta đưa ra đối tượng đại số tương ứng, được gọi là phương trình của nó. Các mối quan hệ, công thức tính toán hình học sẽ được thể hiện theo các yếu tố của phương trình tương ứng."
+  },
+  {
+    "bbox": [
+      181,
+      1082,
+      1466,
+      1282
+    ],
+    "category": "Text",
+    "text": "Nhờ đại số hoá hình học, ta có thể dùng ngôn ngữ và phương pháp của đại số để diễn đạt và học tập hình học. Ngoài ra, đại số hoá hình học là bước quan trọng cho phép ta dùng ngôn ngữ của máy tính để diễn đạt hình học. Nhờ đó, ta có thể sử dụng công nghệ thông tin trong học tập và áp dụng hình học, chẳng hạn, các phần mềm vẽ hình như GeoGebra (dùng trong học tập), Autocad (dùng trong vẽ thiết kế) đều sử dụng các kiến thức hình học."
+  },
+  {
+    "bbox": [
+      171,
+      1336,
+      1223,
+      1421
+    ],
+    "category": "Section-header",
+    "text": "###�Bài 19 PHƯƠNG TRÌNH ĐƯỜNG THẢNG"
+  },
+  {
+    "bbox": [
+      255,
+      1546,
+      462,
+      1592
+    ],
+    "category": "Section-header",
+    "text": "#### THUẬT NGỮ"
+  },
+  {
+    "bbox": [
+      255,
+      1603,
+      529,
+      1638
+    ],
+    "category": "List-item",
+    "text": "- Vecto chỉ phương"
+  },
+  {
+    "bbox": [
+      255,
+      1648,
+      525,
+      1685
+    ],
+    "category": "List-item",
+    "text": "- Vecto pháp tuyến"
+  },
+  {
+    "bbox": [
+      255,
+      1695,
+      570,
+      1732
+    ],
+    "category": "List-item",
+    "text": "- Phương trình tổng quát"
+  },
+  {
+    "bbox": [
+      255,
+      1740,
+      558,
+      1777
+    ],
+    "category": "List-item",
+    "text": "- Phương trình tham số"
+  },
+  {
+    "bbox": [
+      676,
+      1541,
+      1023,
+      1589
+    ],
+    "category": "Section-header",
+    "text": "#### KIẾN THỨC, KĨ NĂNG"
+  },
+  {
+    "bbox": [
+      676,
+      1599,
+      1423,
+      1671
+    ],
+    "category": "List-item",
+    "text": "- Mô tả phương trình tổng quát và phương trình tham số của đường thẳng."
+  },
+  {
+    "bbox": [
+      676,
+      1679,
+      1423,
+      1783
+    ],
+    "category": "List-item",
+    "text": "- Lập phương trình của đường thẳng khi biết một điểm và một vecto pháp tuyến hoặc một điểm và một vecto chỉ phương hoặc hai điểm."
+  },
+  {
+    "bbox": [
+      676,
+      1791,
+      1423,
+      1866
+    ],
+    "category": "List-item",
+    "text": "- Giải thích mối liên hệ giữa đồ thị hàm bậc nhất và đường thẳng."
+  },
+  {
+    "bbox": [
+      676,
+      1874,
+      1423,
+      1945
+    ],
+    "category": "List-item",
+    "text": "- Vận dụng kiến thức về phương trình đường thẳng để giải một số bài toán có liên quan đến thực tiễn."
+  },
+  {
+    "bbox": [
+      181,
+      1989,
+      1466,
+      2118
+    ],
+    "category": "Text",
+    "text": "Đường thẳng là một tập hợp điểm, được xác định bởi tính chất đặc trưng của các điểm thuộc đường thẳng đó. Do vậy, ta có thể đại số hoá đường thẳng bằng cách thể hiện tính chất đặc trưng đó bởi điều kiện đại số đối với toạ độ của các điểm tương ứng."
+  },
+  {
+    "bbox": [
+      130,
+      2153,
+      169,
+      2185
+    ],
+    "category": "Page-footer",
+    "text": "30"
+  }
+]

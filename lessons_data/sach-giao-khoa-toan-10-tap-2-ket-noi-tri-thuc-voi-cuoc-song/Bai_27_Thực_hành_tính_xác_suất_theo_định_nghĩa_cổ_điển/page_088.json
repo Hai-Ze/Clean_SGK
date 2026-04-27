@@ -1,0 +1,152 @@
+[
+  {
+    "bbox": [
+      182,
+      204,
+      1465,
+      284
+    ],
+    "category": "List-item",
+    "text": "9.10. Trên một phố có hai quán ăn X, Y. Ba bạn Sơn, Hải, Văn mỗi người chọn ngẫu nhiên một quán ăn."
+  },
+  {
+    "bbox": [
+      223,
+      292,
+      1082,
+      336
+    ],
+    "category": "List-item",
+    "text": "a) Vẽ sơ đồ hình cây mô tả các phần tử của không gian mẫu."
+  },
+  {
+    "bbox": [
+      223,
+      345,
+      1276,
+      388
+    ],
+    "category": "List-item",
+    "text": "b) Tính xác suất của biến cố “Hai bạn vào quán X, bạn còn lại vào quán Y”."
+  },
+  {
+    "bbox": [
+      182,
+      397,
+      1465,
+      477
+    ],
+    "category": "List-item",
+    "text": "9.11. Gieo lần lượt hai con xúc xắc cân đối. Tính xác suất để ít nhất một con xúc xắc xuất hiện mặt 6 chấm."
+  },
+  {
+    "bbox": [
+      182,
+      492,
+      1465,
+      656
+    ],
+    "category": "List-item",
+    "text": "9.12. Màu hạt của dot Hà Lan có hai hình là màu vàng và màu xanh tương ứng với hai loại gen là gen trội A và gen lặn a. Hình dạng hạt của dot Hà Lan có hai hình là hạt trơn và hạt nhăn tương ứng với hai loại gen là gen trội B và gen lặn b. Biết rằng, cây con lấy ngẫu nhiên một gen từ cây bố và một gen từ cây mẹ."
+  },
+  {
+    "bbox": [
+      223,
+      665,
+      1465,
+      782
+    ],
+    "category": "Text",
+    "text": "Phép thử là cho lai hai loại dot Hà Lan, trong đó cả cây bố và cây mẹ đều có gen là (Aa, Bb) và hình là hạt màu vàng và trơn. Giả sử các kết quả có thể là đồng khả năng. Tính xác suất để cây con cũng có hình là hạt màu vàng và trơn."
+  },
+  {
+    "bbox": [
+      253,
+      835,
+      433,
+      871
+    ],
+    "category": "Section-header",
+    "text": "Em có biết?"
+  },
+  {
+    "bbox": [
+      217,
+      884,
+      1433,
+      966
+    ],
+    "category": "Text",
+    "text": "Năm 1652, nhà toán học Pascal nhận được mộtttức thư từ một nhà quý tộc nhờ ông giải đáp câu hỏi sau:"
+  },
+  {
+    "bbox": [
+      223,
+      981,
+      1342,
+      1021
+    ],
+    "category": "Text",
+    "text": "“Khi tham gia một trò chơi, người chơi được chọn một trong ba phương án sau:"
+  },
+  {
+    "bbox": [
+      217,
+      1032,
+      1433,
+      1109
+    ],
+    "category": "List-item",
+    "text": "- Phương án 1: Được gieo con xúc xắc cân đối liên tiếp 6 lần. Người chơi thắng nếu có ít nhất một lần xuất hiện mặt 6 chấm."
+  },
+  {
+    "bbox": [
+      217,
+      1120,
+      1433,
+      1198
+    ],
+    "category": "List-item",
+    "text": "- Phương án 2: Được gieo con xúc xắc cân đối liên tiếp 12 lần. Người chơi thắng nếu có ít nhất hai lần xuất hiện mặt 6 chấm."
+  },
+  {
+    "bbox": [
+      217,
+      1210,
+      1433,
+      1288
+    ],
+    "category": "List-item",
+    "text": "- Phương án 3: Được gieo con xúc xắc cân đối liên tiếp 18 lần. Người chơi thắng nếu có ít nhất ba lần xuất hiện mặt 6 chấm."
+  },
+  {
+    "bbox": [
+      217,
+      1306,
+      771,
+      1347
+    ],
+    "category": "Text",
+    "text": "Người chơi nên chọn phương án nào?”"
+  },
+  {
+    "bbox": [
+      217,
+      1361,
+      1433,
+      1444
+    ],
+    "category": "Text",
+    "text": "Pascal đã tính ra xác suất thắng của Phương án 1 là 0,665; của Phương án 2 là 0,619 và của Phương án 3 là 0,597. Do đó, ông khuyến nhà quý tộc nên chọn Phương án 1."
+  },
+  {
+    "bbox": [
+      1475,
+      2153,
+      1511,
+      2185
+    ],
+    "category": "Page-footer",
+    "text": "87"
+  }
+]

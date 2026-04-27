@@ -1,0 +1,232 @@
+[
+  {
+    "bbox": [
+      166,
+      176,
+      1259,
+      226
+    ],
+    "category": "List-item",
+    "text": "4.36. Trong mặt phẳng toạ độ Oxy cho hai điểm $A(1; 1)$ và $B(7; 5)$."
+  },
+  {
+    "bbox": [
+      215,
+      237,
+      1389,
+      286
+    ],
+    "category": "List-item",
+    "text": "a) Tìm toạ độ của điểm $C$ thuộc trục hoành sao cho $C$ cách đều $A$ và $B$."
+  },
+  {
+    "bbox": [
+      215,
+      307,
+      1507,
+      412
+    ],
+    "category": "List-item",
+    "text": "b) Tìm toạ độ của điểm $D$ thuộc trục tung sao cho vecto $\\overrightarrow{DA} + \\overrightarrow{DB}$ có độ dài ngắn nhất."
+  },
+  {
+    "bbox": [
+      166,
+      438,
+      1425,
+      489
+    ],
+    "category": "List-item",
+    "text": "4.37. Trong mặt phẳng toạ độ Oxy cho ba điểm $A(-3; 2)$, $B(1; 5)$ và $C(3; -1)$."
+  },
+  {
+    "bbox": [
+      215,
+      502,
+      1507,
+      600
+    ],
+    "category": "List-item",
+    "text": "a) Chứng minh rằng $A, B, C$ là ba度量 của một tam giác. Tìm toạ độ trọng tâm $G$ của tam giác ấy."
+  },
+  {
+    "bbox": [
+      215,
+      616,
+      941,
+      663
+    ],
+    "category": "List-item",
+    "text": "b) Tìm toạ độ trực tâm $H$ của tam giác $ABC$."
+  },
+  {
+    "bbox": [
+      215,
+      676,
+      1351,
+      725
+    ],
+    "category": "List-item",
+    "text": "c) Gọi $I$ là tâm đường tròn ngoại tiếp tam giác $ABC$. Tìm toạ độ của $I$."
+  },
+  {
+    "bbox": [
+      166,
+      758,
+      1507,
+      924
+    ],
+    "category": "List-item",
+    "text": "4.38. Cho ba điểm $M, N, P$. Nếu một lực $\\vec{F}$ không đổi tác động lên một chất điểm trong suốt quá trình chuyển động của chất điểm, thì các công sinh bởi lực $\\vec{F}$ trong hai trường hợp sau có mối quan hệ gì với nhau?"
+  },
+  {
+    "bbox": [
+      215,
+      936,
+      1507,
+      1030
+    ],
+    "category": "List-item",
+    "text": "a) Chất điểm chuyển động theo đường gấp khúc từ $M$ đến $N$ rồi tiếp tục từ $N$ đến $P$."
+  },
+  {
+    "bbox": [
+      215,
+      1047,
+      960,
+      1099
+    ],
+    "category": "List-item",
+    "text": "b) Chất điểm chuyển động thẳng từ $M$ đến $P$."
+  },
+  {
+    "bbox": [
+      494,
+      1197,
+      1183,
+      1265
+    ],
+    "category": "Section-header",
+    "text": "BÀI TẬP CUỐI CHƯƠNG IV"
+  },
+  {
+    "bbox": [
+      166,
+      1337,
+      488,
+      1391
+    ],
+    "category": "Section-header",
+    "text": "A - Trắc nghiệm"
+  },
+  {
+    "bbox": [
+      166,
+      1415,
+      1507,
+      1568
+    ],
+    "category": "List-item",
+    "text": "4.39. Cho hình bình hành $ABCD$ tâm $O$. Xét các vecto có hai điểm mút lấy từ các điểm $A, B, C, D$ và $O$. Số các vecto khác vecto - không và cùng phương với $\\overrightarrow{AC}$ là"
+  },
+  {
+    "bbox": [
+      215,
+      1591,
+      293,
+      1630
+    ],
+    "category": "List-item",
+    "text": "A. 6."
+  },
+  {
+    "bbox": [
+      775,
+      1591,
+      854,
+      1630
+    ],
+    "category": "List-item",
+    "text": "B. 3."
+  },
+  {
+    "bbox": [
+      215,
+      1653,
+      293,
+      1692
+    ],
+    "category": "List-item",
+    "text": "C. 4."
+  },
+  {
+    "bbox": [
+      775,
+      1653,
+      854,
+      1692
+    ],
+    "category": "List-item",
+    "text": "D. 2."
+  },
+  {
+    "bbox": [
+      166,
+      1716,
+      1507,
+      1815
+    ],
+    "category": "List-item",
+    "text": "4.40. Cho đoạn thẳng $AC$ và $B$ là một điểm nằm giữa $A, C$. Trong các khẳng định sau, khẳng định nào là một khẳng định đúng?"
+  },
+  {
+    "bbox": [
+      215,
+      1834,
+      841,
+      1888
+    ],
+    "category": "List-item",
+    "text": "A. Hai vecto $\\overrightarrow{AB}$ và $\\overrightarrow{CB}$ cùng hướng."
+  },
+  {
+    "bbox": [
+      215,
+      1910,
+      837,
+      1964
+    ],
+    "category": "List-item",
+    "text": "B. Hai vecto $\\overrightarrow{CA}$ và $\\overrightarrow{BC}$ cùng hướng."
+  },
+  {
+    "bbox": [
+      215,
+      1986,
+      849,
+      2040
+    ],
+    "category": "List-item",
+    "text": "C. Hai vecto $\\overrightarrow{AB}$ và $\\overrightarrow{AC}$ cùng hướng."
+  },
+  {
+    "bbox": [
+      215,
+      2062,
+      845,
+      2116
+    ],
+    "category": "List-item",
+    "text": "D. Hai vecto $\\overrightarrow{AC}$ và $\\overrightarrow{BA}$ cùng hướng."
+  },
+  {
+    "bbox": [
+      166,
+      2196,
+      210,
+      2231
+    ],
+    "category": "Page-footer",
+    "text": "66"
+  }
+]

@@ -1,0 +1,272 @@
+[
+  {
+    "bbox": [
+      164,
+      179,
+      972,
+      487
+    ],
+    "category": "Formula",
+    "text": "$$ 6.55. \\text{Cho hàm số } y = \\begin{cases} 2x+3 & \\text{khi } -2 \\le x < -1 \\\\ \\frac{1}{2}x + \\frac{3}{2} & \\text{khi } -1 \\le x < 1 \\\\ -\\frac{1}{2}x + \\frac{9}{2} & \\text{khi } 1 \\le x \\le 3. \\end{cases} $$"
+  },
+  {
+    "bbox": [
+      212,
+      499,
+      736,
+      548
+    ],
+    "category": "List-item",
+    "text": "a) Tìm tập xác định của hàm số."
+  },
+  {
+    "bbox": [
+      212,
+      553,
+      540,
+      601
+    ],
+    "category": "List-item",
+    "text": "b) Vẽ đồ thị hàm số."
+  },
+  {
+    "bbox": [
+      212,
+      608,
+      1486,
+      694
+    ],
+    "category": "List-item",
+    "text": "c) Từ đồ thị vẽ ở ý b) hãy chỉ ra các khoảng đồng biến, khoảng nghịch biến của hàm số."
+  },
+  {
+    "bbox": [
+      212,
+      706,
+      689,
+      755
+    ],
+    "category": "List-item",
+    "text": "d) Tìm tập giá trị của hàm số."
+  },
+  {
+    "bbox": [
+      164,
+      774,
+      1486,
+      867
+    ],
+    "category": "Text",
+    "text": "6.56. Với mỗi hàm số dưới đây, hãy vẽ đồ thị, tìm tập xác định, tập giá trị, khoảng đồng biến và khoảng nghịch biến của chúng."
+  },
+  {
+    "bbox": [
+      212,
+      872,
+      1290,
+      985
+    ],
+    "category": "Formula",
+    "text": "$$ \\text{a) } y = |x - 1| + |x + 1|; \\quad \\text{b) } y = \\begin{cases} x + 1 & \\text{khi } x < -1 \\\\ x^2 - 1 & \\text{khi } x \\ge -1. \\end{cases} $$"
+  },
+  {
+    "bbox": [
+      164,
+      1018,
+      1486,
+      1121
+    ],
+    "category": "Text",
+    "text": "6.57. Dựa vào đồ thị của hàm số $y = ax^2 + bx + c$, hãy xác định dấu của các hệ số $a, b, c$ trong mỗi trường hợp dưới đây."
+  },
+  {
+    "bbox": [
+      223,
+      1131,
+      428,
+      1326
+    ],
+    "category": "Picture",
+    "text": ""
+  },
+  {
+    "bbox": [
+      288,
+      1332,
+      318,
+      1365
+    ],
+    "category": "Caption",
+    "text": "a)"
+  },
+  {
+    "bbox": [
+      586,
+      1131,
+      796,
+      1326
+    ],
+    "category": "Picture",
+    "text": ""
+  },
+  {
+    "bbox": [
+      666,
+      1332,
+      696,
+      1365
+    ],
+    "category": "Caption",
+    "text": "b)"
+  },
+  {
+    "bbox": [
+      924,
+      1131,
+      1130,
+      1326
+    ],
+    "category": "Picture",
+    "text": ""
+  },
+  {
+    "bbox": [
+      1005,
+      1332,
+      1035,
+      1365
+    ],
+    "category": "Caption",
+    "text": "c)"
+  },
+  {
+    "bbox": [
+      1262,
+      1131,
+      1469,
+      1326
+    ],
+    "category": "Picture",
+    "text": ""
+  },
+  {
+    "bbox": [
+      1341,
+      1332,
+      1371,
+      1365
+    ],
+    "category": "Caption",
+    "text": "d)"
+  },
+  {
+    "bbox": [
+      164,
+      1385,
+      1486,
+      1478
+    ],
+    "category": "Text",
+    "text": "6.58. Trong mỗi trường hợp dưới đây, hãy vẽ đồ thị của các hàm số trên cùng một mặt phẳng toạ độ rồi xác định toạ độ giao điểm của chúng:"
+  },
+  {
+    "bbox": [
+      212,
+      1490,
+      755,
+      1538
+    ],
+    "category": "Formula",
+    "text": "$$ \\text{a) } y = -x + 3 \\text{ và } y = -x^2 - 4x + 1. $$"
+  },
+  {
+    "bbox": [
+      878,
+      1490,
+      1401,
+      1538
+    ],
+    "category": "Formula",
+    "text": "$$ \\text{b) } y = 2x - 5 \\text{ và } y = x^2 - 4x - 1. $$"
+  },
+  {
+    "bbox": [
+      164,
+      1565,
+      1486,
+      1658
+    ],
+    "category": "Text",
+    "text": "6.59. Vẽ đồ thị mỗi hàm số sau, từ đó suy ra tập nghiệm của bất phương trình tương ứng"
+  },
+  {
+    "bbox": [
+      212,
+      1663,
+      1092,
+      1711
+    ],
+    "category": "Formula",
+    "text": "$$ \\text{a) } y = x^2 - 3x + 2 \\text{ và bất phương trình: } x^2 - 3x + 2 \\ge 0; $$"
+  },
+  {
+    "bbox": [
+      212,
+      1724,
+      1058,
+      1774
+    ],
+    "category": "Formula",
+    "text": "$$ \\text{b) } y = x^2 - x - 6 \\text{ và bất phương trình: } x^2 - x - 6 < 0. $$"
+  },
+  {
+    "bbox": [
+      164,
+      1801,
+      811,
+      1851
+    ],
+    "category": "Text",
+    "text": "6.60. Tìm các giá trị của tham số $m$ để:"
+  },
+  {
+    "bbox": [
+      212,
+      1854,
+      1037,
+      1951
+    ],
+    "category": "Formula",
+    "text": "$$ \\text{a) Hàm số } y = \\frac{1}{\\sqrt{mx^2 - 2mx + 5}} \\text{ có tập xác định } \\mathbb{R}; $$"
+  },
+  {
+    "bbox": [
+      212,
+      1958,
+      1324,
+      2009
+    ],
+    "category": "Formula",
+    "text": "$$ \\text{b) Tam thức bậc hai } y = -x^2 + mx - 1 \\text{ có dấu không phụ thuộc vào } x; $$"
+  },
+  {
+    "bbox": [
+      212,
+      2016,
+      1384,
+      2075
+    ],
+    "category": "Formula",
+    "text": "$$ \\text{c) Hàm số } y = \\sqrt{-2x^2 + mx - m - 6} \\text{ có tập xác định chỉ gồm một phần tử.} $$"
+  },
+  {
+    "bbox": [
+      164,
+      2159,
+      206,
+      2192
+    ],
+    "category": "Page-footer",
+    "text": "26"
+  }
+]

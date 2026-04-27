@@ -1,0 +1,422 @@
+[
+  {
+    "bbox": [
+      481,
+      144,
+      1165,
+      222
+    ],
+    "category": "Page-header",
+    "text": "BÀI TẬP CUỐI CHƯƠNG III"
+  },
+  {
+    "bbox": [
+      148,
+      308,
+      495,
+      370
+    ],
+    "category": "Section-header",
+    "text": "## A - TRẮC NGHIỆM"
+  },
+  {
+    "bbox": [
+      148,
+      390,
+      1496,
+      475
+    ],
+    "category": "Text",
+    "text": "Khảo sát thời gian tập thể dục trong ngày của một số học sinh khối 11 thu được mẫu số liệu ghép nhóm sau:"
+  },
+  {
+    "bbox": [
+      148,
+      491,
+      1496,
+      596
+    ],
+    "category": "Table",
+    "text": "<table><tr><td>Thời gian (phút)</td><td>[0; 20)</td><td>[20; 40)</td><td>[40; 60)</td><td>[60; 80)</td><td>[80; 100)</td></tr><tr><td>Số học sinh</td><td>5</td><td>9</td><td>12</td><td>10</td><td>6</td></tr></table>"
+  },
+  {
+    "bbox": [
+      760,
+      617,
+      887,
+      654
+    ],
+    "category": "Caption",
+    "text": "Bảng 3.6"
+  },
+  {
+    "bbox": [
+      148,
+      661,
+      744,
+      702
+    ],
+    "category": "List-item",
+    "text": "3.8. Giá trị đại diện của nhóm [20; 40) là"
+  },
+  {
+    "bbox": [
+      190,
+      712,
+      282,
+      747
+    ],
+    "category": "List-item",
+    "text": "A. 10."
+  },
+  {
+    "bbox": [
+      492,
+      712,
+      579,
+      747
+    ],
+    "category": "List-item",
+    "text": "B. 20."
+  },
+  {
+    "bbox": [
+      791,
+      712,
+      881,
+      747
+    ],
+    "category": "List-item",
+    "text": "C. 30."
+  },
+  {
+    "bbox": [
+      1091,
+      712,
+      1179,
+      747
+    ],
+    "category": "List-item",
+    "text": "D. 40."
+  },
+  {
+    "bbox": [
+      148,
+      765,
+      813,
+      809
+    ],
+    "category": "List-item",
+    "text": "3.9. Mẫu số liệu ghép nhóm này có số mốt là"
+  },
+  {
+    "bbox": [
+      190,
+      817,
+      263,
+      852
+    ],
+    "category": "List-item",
+    "text": "A. 0."
+  },
+  {
+    "bbox": [
+      492,
+      817,
+      562,
+      852
+    ],
+    "category": "List-item",
+    "text": "B. 1."
+  },
+  {
+    "bbox": [
+      791,
+      817,
+      861,
+      852
+    ],
+    "category": "List-item",
+    "text": "C. 2."
+  },
+  {
+    "bbox": [
+      1091,
+      817,
+      1159,
+      852
+    ],
+    "category": "List-item",
+    "text": "D. 3."
+  },
+  {
+    "bbox": [
+      148,
+      872,
+      813,
+      914
+    ],
+    "category": "List-item",
+    "text": "3.10. Nhóm chứa mốt của mẫu số liệu này là"
+  },
+  {
+    "bbox": [
+      190,
+      924,
+      355,
+      962
+    ],
+    "category": "List-item",
+    "text": "A. [20; 40)."
+  },
+  {
+    "bbox": [
+      492,
+      924,
+      654,
+      962
+    ],
+    "category": "List-item",
+    "text": "B. [40; 60)."
+  },
+  {
+    "bbox": [
+      791,
+      924,
+      956,
+      962
+    ],
+    "category": "List-item",
+    "text": "C. [60; 80)."
+  },
+  {
+    "bbox": [
+      1091,
+      924,
+      1273,
+      962
+    ],
+    "category": "List-item",
+    "text": "D. [80; 100)."
+  },
+  {
+    "bbox": [
+      148,
+      977,
+      732,
+      1019
+    ],
+    "category": "List-item",
+    "text": "3.11. Nhóm chứa tử phân vị thứ nhất là"
+  },
+  {
+    "bbox": [
+      190,
+      1029,
+      339,
+      1068
+    ],
+    "category": "List-item",
+    "text": "A. [0; 20)."
+  },
+  {
+    "bbox": [
+      492,
+      1029,
+      654,
+      1068
+    ],
+    "category": "List-item",
+    "text": "B. [20; 40)."
+  },
+  {
+    "bbox": [
+      791,
+      1029,
+      956,
+      1068
+    ],
+    "category": "List-item",
+    "text": "C. [40; 60)."
+  },
+  {
+    "bbox": [
+      1091,
+      1029,
+      1252,
+      1068
+    ],
+    "category": "List-item",
+    "text": "D. [60; 80)."
+  },
+  {
+    "bbox": [
+      148,
+      1087,
+      562,
+      1126
+    ],
+    "category": "List-item",
+    "text": "3.12. Nhóm chứa trung vị là"
+  },
+  {
+    "bbox": [
+      190,
+      1136,
+      355,
+      1174
+    ],
+    "category": "List-item",
+    "text": "A. [0; 200)."
+  },
+  {
+    "bbox": [
+      492,
+      1136,
+      654,
+      1174
+    ],
+    "category": "List-item",
+    "text": "B. [20; 40)."
+  },
+  {
+    "bbox": [
+      791,
+      1136,
+      956,
+      1174
+    ],
+    "category": "List-item",
+    "text": "C. [40; 60)."
+  },
+  {
+    "bbox": [
+      1091,
+      1136,
+      1252,
+      1174
+    ],
+    "category": "List-item",
+    "text": "D. [60; 80)."
+  },
+  {
+    "bbox": [
+      148,
+      1207,
+      394,
+      1260
+    ],
+    "category": "Section-header",
+    "text": "## B - TỰ LUẬN"
+  },
+  {
+    "bbox": [
+      148,
+      1281,
+      1329,
+      1324
+    ],
+    "category": "List-item",
+    "text": "3.13. Cơ cấu dân số Việt Nam năm 2020 theo độ tuổi được cho trong bảng sau:"
+  },
+  {
+    "bbox": [
+      190,
+      1341,
+      1496,
+      1446
+    ],
+    "category": "Table",
+    "text": "<table><tr><td>Độ tuổi</td><td>Dưới 5 tuổi</td><td>5 - 14</td><td>15 - 24</td><td>25 - 64</td><td>Trên 65</td></tr><tr><td>Số người (triệu)</td><td>7,89</td><td>14,68</td><td>13,32</td><td>53,78</td><td>7,66</td></tr></table>"
+  },
+  {
+    "bbox": [
+      1063,
+      1466,
+      1496,
+      1503
+    ],
+    "category": "Text",
+    "text": "(Theo: http://ourworldindata.org)"
+  },
+  {
+    "bbox": [
+      190,
+      1511,
+      1496,
+      1587
+    ],
+    "category": "Text",
+    "text": "Chọn 80 là giá trị đại diện cho nhóm trên 65 tuổi. Tính tuổi trung bình của người Việt Nam năm 2020."
+  },
+  {
+    "bbox": [
+      148,
+      1606,
+      1196,
+      1650
+    ],
+    "category": "List-item",
+    "text": "3.14. Người ta ghi lại tuổi thọ của một số con ong cho kết quả như sau:"
+  },
+  {
+    "bbox": [
+      190,
+      1675,
+      1496,
+      1781
+    ],
+    "category": "Table",
+    "text": "<table><tr><td>Tuổi thọ (ngày)</td><td>[0; 20)</td><td>[20; 40)</td><td>[40; 60)</td><td>[60; 80)</td><td>[80; 100)</td></tr><tr><td>Số lượng</td><td>5</td><td>12</td><td>23</td><td>31</td><td>29</td></tr></table>"
+  },
+  {
+    "bbox": [
+      190,
+      1799,
+      1165,
+      1843
+    ],
+    "category": "Text",
+    "text": "Tìm mốt của mẫu số liệu.解法 thích ý nghĩa của giá trị nhận được."
+  },
+  {
+    "bbox": [
+      148,
+      1856,
+      1496,
+      1941
+    ],
+    "category": "List-item",
+    "text": "3.15. Một bảng xếp hạng đã tính điểm chuẩn hoá cho chỉ số nghiên cứu của một số trường đại học ở Việt Nam và thu được kết quả sau:"
+  },
+  {
+    "bbox": [
+      190,
+      1966,
+      1496,
+      2071
+    ],
+    "category": "Table",
+    "text": "<table><tr><td>Điểm</td><td>Dưới 20</td><td>[20; 30)</td><td>[30; 40)</td><td>[40; 60)</td><td>[60; 80)</td><td>[80; 100)</td></tr><tr><td>Số trường</td><td>4</td><td>19</td><td>6</td><td>2</td><td>3</td><td>1</td></tr></table>"
+  },
+  {
+    "bbox": [
+      190,
+      2091,
+      1496,
+      2173
+    ],
+    "category": "Text",
+    "text": "Xác định điểm ngưỡng để đưa ra danh sách 25% trường đại học có chỉ số nghiên cứu tốt nhất Việt Nam."
+  },
+  {
+    "bbox": [
+      1508,
+      2204,
+      1549,
+      2237
+    ],
+    "category": "Page-footer",
+    "text": "69"
+  }
+]

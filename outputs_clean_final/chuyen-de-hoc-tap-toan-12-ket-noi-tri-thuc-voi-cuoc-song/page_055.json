@@ -1,0 +1,212 @@
+[
+  {
+    "bbox": [
+      148,
+      154,
+      1500,
+      285
+    ],
+    "category": "Text",
+    "text": "Chú ý. Trong trường hợp mà tỉ lệ lạm phát thấp ($g$ nhỏ, ví dụ không quá 5%), người ta coi $1 + g$ xấp xỉ bằng 1 và thường dùng công thức gần đúng sau $r_{thực} = r - g$, tức là lãi suất thực xấp xỉ bằng lãi suất danh nghĩa trừ đi tỉ lệ lạm phát."
+  },
+  {
+    "bbox": [
+      107,
+      303,
+      1498,
+      385
+    ],
+    "category": "Text",
+    "text": "Lpolation tập 5. Thực hiện các yêu cầu như trong Ví dụ 5, nếu tỉ lệ lạm phát của nền kinh tế năm đó là 7%."
+  },
+  {
+    "bbox": [
+      151,
+      426,
+      307,
+      475
+    ],
+    "category": "Section-header",
+    "text": "BÀI TẬP"
+  },
+  {
+    "bbox": [
+      151,
+      490,
+      1498,
+      578
+    ],
+    "category": "List-item",
+    "text": "3.1. Tìm lãi suất đơn (tính theo năm), biết số tiền vốn ban đâu là 900 triệu đồng và số tiền lãi thu được trong thời hạn 6 tháng là 54 triệu đồng."
+  },
+  {
+    "bbox": [
+      151,
+      588,
+      1498,
+      676
+    ],
+    "category": "List-item",
+    "text": "3.2. Tìm thời gian gửi $t$ (tính theo ngày), để 100 triệu đồng tích luỹ được thành 105 triệu đồng với lãi suất đơn là 11% một năm. Ở đây một năm tài chính được lấy là 365 ngày."
+  },
+  {
+    "bbox": [
+      151,
+      687,
+      1498,
+      816
+    ],
+    "category": "List-item",
+    "text": "3.3. Ngân hàng A đấu giá lô trái phiếu Chính phủ có giá 100 tỉ đồng, thời hạn 9 tháng với mức giá sẵn lòng trả là 96 tỉ đồng. Giả sử cuộc đấu giá thành công như mong muốn thì ngân hàng A sẽ được hưởng lãi suất bao nhiêu, nếu tính theo hình thức lãi suất đơn."
+  },
+  {
+    "bbox": [
+      151,
+      827,
+      1498,
+      914
+    ],
+    "category": "List-item",
+    "text": "3.4. Tính số tiền A thu được sau 5 năm nếu số tiền 200 triệu đồng được gửi ngân hàng với lãi suất 9% một năm theo thể thức:"
+  },
+  {
+    "bbox": [
+      236,
+      926,
+      620,
+      969
+    ],
+    "category": "List-item",
+    "text": "a) Tính lãi kép hằng năm;"
+  },
+  {
+    "bbox": [
+      236,
+      981,
+      606,
+      1025
+    ],
+    "category": "List-item",
+    "text": "b) Tính lãi kép hằng quý."
+  },
+  {
+    "bbox": [
+      236,
+      1037,
+      956,
+      1080
+    ],
+    "category": "Text",
+    "text": "Tính số tiền lãi tương ứng trong mỗi trường hợp."
+  },
+  {
+    "bbox": [
+      151,
+      1092,
+      969,
+      1135
+    ],
+    "category": "List-item",
+    "text": "3.5. Giả sử tỉ lệ lạm phát của nền kinh tế là 3,5%/năm."
+  },
+  {
+    "bbox": [
+      236,
+      1147,
+      1498,
+      1191
+    ],
+    "category": "List-item",
+    "text": "a) Với tỉ lệ lạm phát này, sức mua của 10 triệu đồng ở hiện tại là bao nhiêu sau 1 năm nữa?"
+  },
+  {
+    "bbox": [
+      236,
+      1203,
+      1498,
+      1332
+    ],
+    "category": "List-item",
+    "text": "b) Một người gửi tiết kiêm 600 triệu đồng kì hạn 12 tháng với lãi suất năm là 8%. Hỏi thu nhập thực của người đó khi rút số tiết kiêm sau 1 năm nữa, tức là tiền lãi gửi tiết kiêm sau khi tính theo lãi suất thực đã tính đến yếu tố lạm phát, là bao nhiêu?"
+  },
+  {
+    "bbox": [
+      151,
+      1343,
+      1498,
+      1685
+    ],
+    "category": "List-item",
+    "text": "3.6. Chỉ số giá tiêu dùng (CPI) cho biết sự thay đổi tương đối về giá theo thời gian của một giỏ hàng hoá và dịch vụ cố định. Nó là một chỉ số giá sinh hoạt giúp đo lường ảnh hưởng của lạm phát đến chi phí hàng hoá và dịch vụ. Nếu lấy chỉ số CPI của kì gốc 2014 để so sánh (coi CPI cho năm này là 100) thì chỉ số CPI tháng 1 năm 2020 là 118,09 (Theo Tổng cực thống kê). Điều này có nghĩa là 100 nghìn đồng trong năm 2014 có sức mua tương đương với 118,09 nghìn đồng vào tháng 1 năm 2020. Nói chung, nếu tỉ lệ lạm phát trung bình là $g$ mỗi năm ($g$ cho dưới dạng số thập phân) trong $n$ năm, thì chỉ số CPI sau $n$ năm là"
+  },
+  {
+    "bbox": [
+      703,
+      1698,
+      984,
+      1749
+    ],
+    "category": "Formula",
+    "text": "$$ CPI = CPI_0 (1+g)^n, $$"
+  },
+  {
+    "bbox": [
+      236,
+      1761,
+      867,
+      1804
+    ],
+    "category": "Text",
+    "text": "ở đó $CPI_0$ là CPI tại đâu của chu kì $n$ năm."
+  },
+  {
+    "bbox": [
+      236,
+      1819,
+      1498,
+      1950
+    ],
+    "category": "List-item",
+    "text": "a) Chỉ số CPI là 100 vào tháng 1 năm 2014 và 118,09 vào tháng 1 năm 2020. Giả sử rằng tỉ lệ lạm phát hằng năm không đổi trong khoảng thời gian này, hãy xác định tỉ lệ lạm phát trung bình hằng năm trong giai đoạn này."
+  },
+  {
+    "bbox": [
+      236,
+      1967,
+      1422,
+      2010
+    ],
+    "category": "List-item",
+    "text": "b) Sử dụng tỉ lệ lạm phát tính được từ câu a, CPI sẽ đạt mức 115 vào năm nào?"
+  },
+  {
+    "bbox": [
+      236,
+      2025,
+      1498,
+      2112
+    ],
+    "category": "List-item",
+    "text": "c) Nếu CPI tháng 1 năm 2020 là 118,09 và tỉ lệ lạm phát trung bình hằng năm là 3,21% thì CPI vào tháng 1 năm 2030 sẽ là bao nhiêu?"
+  },
+  {
+    "bbox": [
+      236,
+      2127,
+      1498,
+      2214
+    ],
+    "category": "List-item",
+    "text": "d) Nếu tỉ lệ lạm phát trung bình hằng năm là 3%, thì sẽ mất bao lâu để chỉ số giá tiêu dùng tăng gấp đổi?"
+  },
+  {
+    "bbox": [
+      1510,
+      2207,
+      1549,
+      2241
+    ],
+    "category": "Page-footer",
+    "text": "53"
+  }
+]

@@ -1,0 +1,92 @@
+[
+  {
+    "bbox": [
+      688,
+      155,
+      958,
+      224
+    ],
+    "category": "Section-header",
+    "text": "# MỤC LỤC"
+  },
+  {
+    "bbox": [
+      505,
+      290,
+      1138,
+      377
+    ],
+    "category": "Section-header",
+    "text": "## CHUYÊN ĐỀ 1 PHÉP BIẾN HÌNH TRONG MẠT PHẢNG"
+  },
+  {
+    "bbox": [
+      185,
+      409,
+      1451,
+      776
+    ],
+    "category": "Table",
+    "text": "<table><tr><td>Bài 1. Phép biến hình</td><td>5</td></tr><tr><td>Bài 2. Phép tịnh tiến</td><td>9</td></tr><tr><td>Bài 3. Phép đối xứng trục</td><td>12</td></tr><tr><td>Bài 4. Phép quay và phép đối xứng tâm</td><td>16</td></tr><tr><td>Bài 5. Phép dời hình</td><td>21</td></tr><tr><td>Bài 6. Phép vị tự</td><td>26</td></tr><tr><td>Bài 7. Phép đồng dạng</td><td>30</td></tr><tr><td>Bài tập cuối chuyên đề 1</td><td>33</td></tr></table>"
+  },
+  {
+    "bbox": [
+      322,
+      894,
+      1323,
+      983
+    ],
+    "category": "Section-header",
+    "text": "## CHUYÊN ĐỀ 2 LÀM QUEN VỚI MỘT VÀI KHÁI NIỆM CỦA LÍ THUYẾT ĐỒ THỊ"
+  },
+  {
+    "bbox": [
+      185,
+      1012,
+      1451,
+      1195
+    ],
+    "category": "Table",
+    "text": "<table><tr><td>Bài 8. Một số khái niệm cơ bản</td><td>34</td></tr><tr><td>Bài 9. Đường đi Euler và đường đi Hamilton</td><td>41</td></tr><tr><td>Bài 10.ài toán tìm đường đi tối ưu trong một vài trường hợp đơn giản</td><td>46</td></tr><tr><td>Bài tập cuối chuyên đề 2</td><td>50</td></tr></table>"
+  },
+  {
+    "bbox": [
+      574,
+      1316,
+      1072,
+      1402
+    ],
+    "category": "Section-header",
+    "text": "## CHUYÊN ĐỀ 3 MỘT SỐ YẾU TỐ VỀ KĨ THUẬT"
+  },
+  {
+    "bbox": [
+      185,
+      1433,
+      1451,
+      1569
+    ],
+    "category": "Table",
+    "text": "<table><tr><td>Bài 11. Hình chiếu vuông góc và hình chiếu trục đo</td><td>52</td></tr><tr><td>Bài 12. Bản vẽ kĩ thuật</td><td>68</td></tr><tr><td>Bài tập cuối chuyên đề 3</td><td>80</td></tr></table>"
+  },
+  {
+    "bbox": [
+      196,
+      1744,
+      1458,
+      1830
+    ],
+    "category": "Table",
+    "text": "<table><tr><td>Bảng tra cứu thuật ngữ</td><td>82</td></tr><tr><td>Bảng giải thích thuật ngữ</td><td>83</td></tr></table>"
+  },
+  {
+    "bbox": [
+      102,
+      2206,
+      124,
+      2237
+    ],
+    "category": "Page-footer",
+    "text": "4"
+  }
+]

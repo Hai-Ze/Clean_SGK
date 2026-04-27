@@ -1,0 +1,210 @@
+[
+  {
+    "bbox": [
+      148,
+      158,
+      1364,
+      432
+    ],
+    "category": "Section-header",
+    "text": "# CHƯƠNG I ## HÀM SỐ LƯỢNG GIÁC VÀ PHƯƠNG TRÌNH LƯỢNG GIÁC"
+  },
+  {
+    "bbox": [
+      148,
+      543,
+      1500,
+      671
+    ],
+    "category": "Text",
+    "text": "Chương này giới thiệu khái niệm góc lượng giác, giá trị lượng giác của góc lượng giác, các công thức lượng giác cơ bản, hàm số lượng giác, cách giải phương trình lượng giác cơ bản và một số ứng dụng của lượng giác trong thực tiễn."
+  },
+  {
+    "bbox": [
+      274,
+      703,
+      1346,
+      938
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      136,
+      998,
+      272,
+      1094
+    ],
+    "category": "Section-header",
+    "text": "### Bài 1"
+  },
+  {
+    "bbox": [
+      475,
+      1003,
+      1103,
+      1150
+    ],
+    "category": "Section-header",
+    "text": "#### GIÁ TRỊ LƯỢNG GIÁC CỦA GÓC LƯỢNG GIÁC"
+  },
+  {
+    "bbox": [
+      188,
+      1239,
+      406,
+      1286
+    ],
+    "category": "Section-header",
+    "text": "##### THUẬT NGỮ"
+  },
+  {
+    "bbox": [
+      188,
+      1295,
+      425,
+      1330
+    ],
+    "category": "List-item",
+    "text": "- Góc lượng giác"
+  },
+  {
+    "bbox": [
+      188,
+      1335,
+      563,
+      1372
+    ],
+    "category": "List-item",
+    "text": "- Số đo của góc lượng giác"
+  },
+  {
+    "bbox": [
+      188,
+      1381,
+      527,
+      1416
+    ],
+    "category": "List-item",
+    "text": "- Đường tròn lượng giác"
+  },
+  {
+    "bbox": [
+      188,
+      1424,
+      563,
+      1495
+    ],
+    "category": "List-item",
+    "text": "- Giá trị lượng giác của góc lượng giác"
+  },
+  {
+    "bbox": [
+      188,
+      1503,
+      563,
+      1574
+    ],
+    "category": "List-item",
+    "text": "- Hệ thức cơ bản giữa các giá trị lượng giác"
+  },
+  {
+    "bbox": [
+      601,
+      1233,
+      965,
+      1284
+    ],
+    "category": "Section-header",
+    "text": "##### KIẾN THỨC, KĨ NĂNG"
+  },
+  {
+    "bbox": [
+      601,
+      1292,
+      1309,
+      1330
+    ],
+    "category": "List-item",
+    "text": "- nhận biết các khái niệm cơ bản về góc lượng giác."
+  },
+  {
+    "bbox": [
+      601,
+      1335,
+      1450,
+      1372
+    ],
+    "category": "List-item",
+    "text": "- nhận biết khái niệm giá trị lượng giác của một góc lượng giác."
+  },
+  {
+    "bbox": [
+      601,
+      1379,
+      1450,
+      1556
+    ],
+    "category": "List-item",
+    "text": "- Mô tả bảng giá trị lượng giác của một số góc lượng giác thường gặp; hệ thức cơ bản giữa các giá trị lượng giác của một góc lượng giác; quan hệ giữa các giá trị lượng giác của các góc lượng giác có liên quan đặc biệt: bù nhau, phụ nhau, đối nhau, hơn kém nhau $\\pi$."
+  },
+  {
+    "bbox": [
+      601,
+      1563,
+      1450,
+      1638
+    ],
+    "category": "List-item",
+    "text": "- sử dụng máy tính cấm tay để tính giá trị lượng giác của một góc lượng giác khi biết số đo của góc đó."
+  },
+  {
+    "bbox": [
+      601,
+      1643,
+      1450,
+      1716
+    ],
+    "category": "List-item",
+    "text": "- giải quyết một số vấn đề thực tiễn gắn với giá trị lượng giác của góc lượng giác."
+  },
+  {
+    "bbox": [
+      148,
+      1774,
+      1029,
+      2117
+    ],
+    "category": "Text",
+    "text": "Trạm vũ trụ Quốc tế ISS (tên Tiếng Anh: International Space Station) nằm trong quỹ đạo tròn cách bề mặt Trái Đất khoảng 400 km (H.1.1). Nếu trạm mặt đất theo dõi được trạm vũ trụ ISS khi nó nằm trong góc $45^\\circ$ ở tâm của quỹ đạo tròn này phía trên ăng-ten theo dõi, thì trạm vũ trụ ISS đã di chuyển được bao nhiêu kilômét trong khi nó đang được trạm mặt đất theo dõi? Giả sử rằng bán kính của Trái Đất là 6 400 km. Làm tròn kết quả đến hàng đơn vị."
+  },
+  {
+    "bbox": [
+      1101,
+      1772,
+      1443,
+      2115
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      1205,
+      2132,
+      1321,
+      2164
+    ],
+    "category": "Caption",
+    "text": "Hình 1.1"
+  },
+  {
+    "bbox": [
+      1519,
+      2204,
+      1540,
+      2237
+    ],
+    "category": "Page-footer",
+    "text": "5"
+  }
+]

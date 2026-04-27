@@ -1,0 +1,182 @@
+[
+  {
+    "bbox": [
+      177,
+      192,
+      1502,
+      436
+    ],
+    "category": "Section-header",
+    "text": "## CHƯƠNG II BẤT PHƯƠNG TRÌNH VÀ HỆ BẤT PHƯƠNG TRÌNH BẬC NHẤT HAI ẤN"
+  },
+  {
+    "bbox": [
+      638,
+      540,
+      1032,
+      613
+    ],
+    "category": "Picture",
+    "text": ""
+  },
+  {
+    "bbox": [
+      316,
+      634,
+      1362,
+      707
+    ],
+    "category": "Section-header",
+    "text": "### BÀI 3 BẤT PHƯƠNG TRÌNH BẬC NHẤT HAI ẤN"
+  },
+  {
+    "bbox": [
+      167,
+      776,
+      597,
+      822
+    ],
+    "category": "Section-header",
+    "text": "#### A – Kiến thức cần nhớ"
+  },
+  {
+    "bbox": [
+      167,
+      855,
+      1189,
+      906
+    ],
+    "category": "List-item",
+    "text": "1. Bất phương trình bậc nhất hai ẩn $x, y$ có dạng tổng quát là:"
+  },
+  {
+    "bbox": [
+      397,
+      920,
+      1279,
+      965
+    ],
+    "category": "Formula",
+    "text": "$$ ax + by \\leq c \\quad (ax + by \\geq c, ax + by < c, ax + by > c), $$"
+  },
+  {
+    "bbox": [
+      214,
+      982,
+      1507,
+      1077
+    ],
+    "category": "Text",
+    "text": "trong đó $a, b, c$ là những số thực đã cho, $a$ và $b$ không đồng thời bằng 0, $x$ và $y$ là các ẩn số."
+  },
+  {
+    "bbox": [
+      167,
+      1103,
+      1507,
+      1195
+    ],
+    "category": "List-item",
+    "text": "2. Biểu diễn miền nghiệm của bất phương trình bậc nhất hai ẩn $ax + by \\leq c$ như sau:"
+  },
+  {
+    "bbox": [
+      214,
+      1213,
+      1228,
+      1263
+    ],
+    "category": "List-item",
+    "text": "- Vẽ đường thẳng $d: ax + by = c$ trên mặt phẳng toạ độ Oxy."
+  },
+  {
+    "bbox": [
+      214,
+      1279,
+      941,
+      1331
+    ],
+    "category": "List-item",
+    "text": "- Lấy một điểm $M_0 (x_0; y_0)$ không thuộc $d$."
+  },
+  {
+    "bbox": [
+      214,
+      1357,
+      811,
+      1405
+    ],
+    "category": "List-item",
+    "text": "- Tính $ax_0 + by_0$ và so sánh với $c$."
+  },
+  {
+    "bbox": [
+      214,
+      1427,
+      1509,
+      1601
+    ],
+    "category": "List-item",
+    "text": "- Nếu $ax_0 + by_0 < c$ thì half mặt phẳng bờ $d$ chứa $M_0$ là miền nghiệm của bất phương trình. Ngược lại nếu $ax_0 + by_0 > c$ thì half mặt phẳng bờ $d$ không chứa $M_0$ là miền nghiệm của bất phương trình."
+  },
+  {
+    "bbox": [
+      167,
+      1623,
+      1507,
+      1737
+    ],
+    "category": "Text",
+    "text": "Chú ý. Trong quy tắc trên, khi $c \\neq 0$ người ta thường chọn $M_0$ là gốc toạ độ. Khi $c = 0$, ta chọn $M_0$ khác gốc toạ độ (chẳng hạn điểm (1; 0) hoặc (0; 1))."
+  },
+  {
+    "bbox": [
+      167,
+      1794,
+      343,
+      1844
+    ],
+    "category": "Section-header",
+    "text": "#### B – Ví dụ"
+  },
+  {
+    "bbox": [
+      167,
+      1870,
+      1132,
+      1920
+    ],
+    "category": "Text",
+    "text": "Ví dụ 1. Cho bất phương trình bậc nhất hai ẩn $x + 2y \\leq 3$."
+  },
+  {
+    "bbox": [
+      167,
+      1938,
+      1456,
+      1988
+    ],
+    "category": "List-item",
+    "text": "a) Biểu diễn miền nghiệm của bất phương trình đã cho trên mặt phẳng toạ độ."
+  },
+  {
+    "bbox": [
+      167,
+      1998,
+      1507,
+      2104
+    ],
+    "category": "List-item",
+    "text": "b) Từ đó xác định miền nghiệm của bất phương trình $x + 2y < 3$ và miền nghiệm của bất phương trình $x + 2y > 3$."
+  },
+  {
+    "bbox": [
+      167,
+      2196,
+      210,
+      2230
+    ],
+    "category": "Page-footer",
+    "text": "16"
+  }
+]

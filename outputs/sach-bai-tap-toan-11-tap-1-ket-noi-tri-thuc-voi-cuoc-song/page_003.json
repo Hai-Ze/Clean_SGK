@@ -1,0 +1,111 @@
+[
+  {
+    "bbox": [
+      567,
+      192,
+      824,
+      240
+    ],
+    "category": "Section-header",
+    "text": "LỜI NÓI ĐẦU"
+  },
+  {
+    "bbox": [
+      532,
+      245,
+      859,
+      281
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      179,
+      346,
+      536,
+      385
+    ],
+    "category": "Text",
+    "text": "Các em học sinh yêu quý!"
+  },
+  {
+    "bbox": [
+      138,
+      392,
+      1253,
+      521
+    ],
+    "category": "Text",
+    "text": "Sách BÀI TẬP TOÁN 11 (Kết nối tri thức với cuộc sống) gồm hai tập, là tài liệu bổ trợ cho sách giáo khoa TOÁN 11 bộ Kết nối tri thức với cuộc sống và được viết bởi cùng một đội ngũ tác giả."
+  },
+  {
+    "bbox": [
+      138,
+      527,
+      1255,
+      871
+    ],
+    "category": "Text",
+    "text": "BÀI TẬP TOÁN 11 được biên soạn theo đúng cấu trúc chương, bài như trong sách giáo khoa nhằm cung cấp cho các em một hệ thống bài tập phongpurple, bổ trợ cho sách giáo khoa. Mỗi bài học đều có phần tóm tắt các kiến thức cần nhớ, các kĩ năng giải toán cần thiết thông qua những ví dụ minh hoạ tiêu biểu và phần đề bài tập gồm những bài tập được chọn lọc cẩn thận, theo đúng yêu cầu của Chương trình. Cuối mỗi chương có các bài tập trắc nghiệm và bài tập tự luận tổng hợp nhằm ôn tập và hệ thống hoá kiến thức, kĩ năng của cả chương. Cuối sách là phần lời giải, hướng dẫn, đáp số cho các bài tập."
+  },
+  {
+    "bbox": [
+      138,
+      877,
+      1253,
+      1178
+    ],
+    "category": "Text",
+    "text": "BÀI TẬP TOÁN 11 bám sát các yêu cầu cần đạt của Chương trình mới môn Toán, đồng thời bổ sung làm đa dạng thêm các loại bài tập thích hợp với mỗi nội dung trong sách giáo khoa, đặc biệt là những bài tập định hướng ứng dụng, trong thực tiễn hoặc trong các môn học liên quan, nhằm phát triển năng lực mô hình hoá toán học và năng lực giải quyết vấn đề toán học. BÀI TẬP TOÁN 11 giúp các em củng cố, phát triển và nâng cao các kiến thức, kĩ năng đã học, cũng như hình thành và phát triển năng lực toán học tương ứng."
+  },
+  {
+    "bbox": [
+      138,
+      1185,
+      1253,
+      1356
+    ],
+    "category": "Text",
+    "text": "Với cấu trúc và định hướng như vậy, BÀI TẬP TOÁN 11 sẽ là một tài liệu không thể thiếu cho tất cả các em học sinh sử dụng sách giáo khoa TOÁN 11 thuộc bộ sách Kết nối tri thức với cuộc sống. Chắc chắn BÀI TẬP TOÁN 11 cũng rất hữu ích cho tất cả học sinh lớp 11, dù học theo bất cứ bộ sách giáo khoa nào."
+  },
+  {
+    "bbox": [
+      138,
+      1363,
+      1253,
+      1492
+    ],
+    "category": "Text",
+    "text": "Nhà xuất bản Giáo dục Việt Nam và tập thể tác giả chân thành cảmony giáo viên, học sinh, phụ huynh học sinh đã sử dụng cuốn sách này và mong nhận được những ý kiến góp ý để sách ngày càng hoàn thiện hơn."
+  },
+  {
+    "bbox": [
+      138,
+      1499,
+      1253,
+      1582
+    ],
+    "category": "Text",
+    "text": "Mẹi góp ý xin gửi về Nhà xuất bản Giáo dục Việt Nam, 81 Trần Hưng Đạo, Hoàn Kiểm, Hà Nội."
+  },
+  {
+    "bbox": [
+      946,
+      1642,
+      1105,
+      1681
+    ],
+    "category": "Text",
+    "text": "Các tác giả"
+  },
+  {
+    "bbox": [
+      138,
+      1804,
+      158,
+      1831
+    ],
+    "category": "Page-footer",
+    "text": "2"
+  }
+]

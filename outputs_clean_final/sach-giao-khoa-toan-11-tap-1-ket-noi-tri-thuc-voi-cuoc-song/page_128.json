@@ -1,0 +1,171 @@
+[
+  {
+    "bbox": [
+      147,
+      153,
+      1497,
+      238
+    ],
+    "category": "Text",
+    "text": "b) Giả sử sau 5 năm người đó nhận được số tiền 100 triệu đồng cả vốn lẫn lãi. Tính giá trị hiện tại của số tiền 100 triệu đồng đó."
+  },
+  {
+    "bbox": [
+      147,
+      252,
+      1497,
+      352
+    ],
+    "category": "Text",
+    "text": "Tương tự, nếu số tiền $A_f$ được trả dẫn trong $n$ khoảng thời gian kể từ bây giờ và lãi suất trong mỗi khoảng thời gian là $i$, thì giá trị hiện tại $A_p$ của nó được cho bởi"
+  },
+  {
+    "bbox": [
+      451,
+      360,
+      1192,
+      446
+    ],
+    "category": "Formula",
+    "text": "$$ A_p = A_f(1+i)^{-n} = R \\frac{(1+i)^n - 1}{i} (1+i)^{-n} = \\frac{1-(1+i)^{-n}}{i}. $$"
+  },
+  {
+    "bbox": [
+      168,
+      513,
+      672,
+      553
+    ],
+    "category": "Section-header",
+    "text": "### Giá trị hiện tại của một niên kim"
+  },
+  {
+    "bbox": [
+      168,
+      565,
+      1476,
+      650
+    ],
+    "category": "Text",
+    "text": "Giá trị hiện tại của một niên kim bao gồm $n$ khoản thanh toán đều đặn bằng nhau và bằng $R$ với lãi suất $i$ trong mỗi khoảng thời gian được cho bởi"
+  },
+  {
+    "bbox": [
+      682,
+      654,
+      957,
+      738
+    ],
+    "category": "Formula",
+    "text": "$$ A_p = R \\frac{1-(1+i)^{-n}}{i}. $$"
+  },
+  {
+    "bbox": [
+      100,
+      787,
+      1493,
+      951
+    ],
+    "category": "Text",
+    "text": ">> **Vận dụng 2.** Một người trúng xổ số giải đặc biệt với trị giá 5 tỉ đồng và số tiền trúng thưởng sẽ được trả dẫn hằng năm, mỗi năm là 500 triệu đồng trong vòng 10 năm. Giá trị hiện tại của giải đặc biệt này là bao nhiêu? Giả sử rằng người đó có thể tìm được hình thức đâu tư với lãi suất 8% mỗi năm, tính lãi kép hằng năm."
+  },
+  {
+    "bbox": [
+      150,
+      1074,
+      471,
+      1124
+    ],
+    "category": "Section-header",
+    "text": "## 3. MUA TRẢ GÓP"
+  },
+  {
+    "bbox": [
+      147,
+      1160,
+      1034,
+      1284
+    ],
+    "category": "Text",
+    "text": "Khi bạn mua một căn nhà hoặc một chiếc xe ô tô theo hình thức trả góp, các khoản thanh toán mà bạn thực hiện là một khoản niên kim có giá trị hiện tại là số tiền của khoản vay."
+  },
+  {
+    "bbox": [
+      108,
+      1298,
+      1034,
+      1541
+    ],
+    "category": "Text",
+    "text": ">> **HĐ3.** Anh Hưng muốn mua một chiếc xe ô tô theo hình thức trả góp để chạy xe dịch vụ. Anh ấy có thể trả dẫn 10 triệu đồng mỗi tháng nhưng không có tiền trả trước. Nếu anh Hưng có thể thực hiện các khoản thanh toán này trong vòng 5 năm và lãi suất là 10% một năm, thì hiện tại anh ấy có thể mua được chiếc xe ô tô với mức giá nào?"
+  },
+  {
+    "bbox": [
+      1086,
+      1009,
+      1497,
+      1409
+    ],
+    "category": "Text",
+    "text": "Trả góp là phương thức cho vay tiền mà các kì trả nợ gốc và lãi trúng nhau. Số tiền trả nợ của mỗi kì là bằng nhau theo thoả thuận và số lãi được tính dựa trên số dư nợ gốc và thời hạn thực tế của kì hạn trả nợ. Trả góp còn áp dụng trong việc cho vay tiêu dùng, mua tài sản giá trị lớn như nhà đất, ô tô, ..."
+  },
+  {
+    "bbox": [
+      1136,
+      1442,
+      1379,
+      1680
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      170,
+      1738,
+      361,
+      1778
+    ],
+    "category": "Section-header",
+    "text": "### Mua trả góp"
+  },
+  {
+    "bbox": [
+      170,
+      1794,
+      1479,
+      1880
+    ],
+    "category": "Text",
+    "text": "Nếu một khoản vay $A_p$ phải được hoàn trả trong $n$ lần thanh toán đều đặn bằng nhau với lãi suất $i$ trong mỗi khoảng thời gian thì số tiền $R$ của mỗi khoản thanh toán là"
+  },
+  {
+    "bbox": [
+      705,
+      1898,
+      934,
+      1992
+    ],
+    "category": "Formula",
+    "text": "$$ R = \\frac{iA_p}{1-(1+i)^{-n}}. $$"
+  },
+  {
+    "bbox": [
+      106,
+      2041,
+      1497,
+      2164
+    ],
+    "category": "Text",
+    "text": ">> **Vận dụng 3.** Một(cup) vợ chồng trẻ vay ngân hàng 1 tỉ đồng với lãi suất 9% một năm để mua nhà. He dự định sẽ trả góp hằng tháng trong vòng 10 năm để hoàn trả khoản vay này. Hỏi mỗi tháng họ sẽ phải trả cho ngân hàng bao nhiêu tiền?"
+  },
+  {
+    "bbox": [
+      1504,
+      2204,
+      1558,
+      2239
+    ],
+    "category": "Page-footer",
+    "text": "127"
+  }
+]

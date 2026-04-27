@@ -1,0 +1,52 @@
+[
+  {
+    "bbox": [
+      88,
+      102,
+      1511,
+      324
+    ],
+    "category": "List-item",
+    "text": "5.47. Trong không gian Oxyz, cho hai điểm $A(2; -1; -3)$; $B(3; 0; -1)$ và mặt phẳng ($P$): $x - 3y - z - 5 = 0$. Viết phương trình mặt phẳng ($Q$) chứa hai điểm $A, B$ đồng thời vuông góc với mặt phẳng ($P$)."
+  },
+  {
+    "bbox": [
+      88,
+      334,
+      1511,
+      530
+    ],
+    "category": "List-item",
+    "text": "5.48. Trong không gian Oxyz, mặt sàn nằm ngang của một卧i nhà thuộc mặt phẳng (Oxy), một mái của卧i nhà thuộc mặt phẳng ($\\alpha$): $x + y + z - 1 = 0$. Hỏi mái nhà có độ dốc bằng bao nhiêu độ?"
+  },
+  {
+    "bbox": [
+      88,
+      524,
+      1511,
+      861
+    ],
+    "category": "List-item",
+    "text": "5.49. Trong không gian Oxyz, trong khoảng thời gian từ 0 đến 1, một vật thể chuyển động sao cho tại mỗi thời điểm $t \\in [0; 1]$, vật thể đó ở vị trí $M\\left(\\frac{1}{\\sqrt{2}}\\sin t; \\sqrt{2}\\sin t\\cos t; \\frac{1}{\\sqrt{2}}\\sin t - \\cos t\\right)$. Hỏi trong quá trình chuyển động nói trên, vật thể có luôn thuộc mặt cầu ($S$): $x^2 + y^2 + z^2 - 1 = 0$ hay không?"
+  },
+  {
+    "bbox": [
+      97,
+      866,
+      1511,
+      1065
+    ],
+    "category": "List-item",
+    "text": "5.50. Trong không gian Oxyz, tại một phạm vi-hep, (Oxy) là mặt phẳng nằm ngang. Một đường ống nước thẳng đi qua hai điểm $A(1; 1; 2)$ và $B(1; 2; 1)$. Hỏi đường ống nước nói trên nghiêng bao nhiêu độ (so với mặt phẳng nằm ngang)?"
+  },
+  {
+    "bbox": [
+      1463,
+      2202,
+      1506,
+      2241
+    ],
+    "category": "Page-footer",
+    "text": "39"
+  }
+]

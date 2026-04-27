@@ -1,0 +1,191 @@
+[
+  {
+    "bbox": [
+      247,
+      157,
+      1096,
+      282
+    ],
+    "category": "Page-header",
+    "text": "CHƯƠNG V GIỚI HẠN. HÀM SỐ LIÊN TỤC"
+  },
+  {
+    "bbox": [
+      508,
+      436,
+      835,
+      498
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      420,
+      436,
+      925,
+      579
+    ],
+    "category": "Section-header",
+    "text": "BÀI 15 GIỚI HẠN CỦA DÃY SỐ"
+  },
+  {
+    "bbox": [
+      115,
+      631,
+      481,
+      671
+    ],
+    "category": "Section-header",
+    "text": "A. KIẾN THỨC CẦN NHỚ"
+  },
+  {
+    "bbox": [
+      115,
+      695,
+      411,
+      731
+    ],
+    "category": "Section-header",
+    "text": "1. giới hạn hữu hạn"
+  },
+  {
+    "bbox": [
+      153,
+      739,
+      1230,
+      884
+    ],
+    "category": "Text",
+    "text": "a) Ta nói dãy số $(u_n)$ có giới hạn là 0 khi $n$ dẫn tới dương vô cực, nếu $|u_n|$ có thể nhỏ hơn một số dương bé tuỳ ý, kể từ một số hạng nào đó trở đi, kí hiệu $\\lim_{n \\to +\\infty} u_n = 0$ hay $u_n \\to 0$ khi $n \\to +\\infty$."
+  },
+  {
+    "bbox": [
+      153,
+      897,
+      244,
+      929
+    ],
+    "category": "Text",
+    "text": "Ta có:"
+  },
+  {
+    "bbox": [
+      193,
+      945,
+      812,
+      1022
+    ],
+    "category": "List-item",
+    "text": "- $\\lim_{n \\to +\\infty} \\frac{1}{n^k} = 0$ với $k$ là một số nguyên dương;"
+  },
+  {
+    "bbox": [
+      193,
+      1038,
+      538,
+      1096
+    ],
+    "category": "List-item",
+    "text": "- $\\lim_{n \\to +\\infty} q^n = 0$ nếu $|q| < 1$;"
+  },
+  {
+    "bbox": [
+      193,
+      1111,
+      1041,
+      1168
+    ],
+    "category": "List-item",
+    "text": "- Nếu $|u_n| \\le v_n$ với mọi $n \\ge 1$ và $\\lim_{n \\to +\\infty} v_n = 0$ thì $\\lim_{n \\to +\\infty} u_n = 0$."
+  },
+  {
+    "bbox": [
+      153,
+      1183,
+      1230,
+      1294
+    ],
+    "category": "Text",
+    "text": "b) Ta nói dãy số $(u_n)$ có giới hạn là số thực $a$ khi $n$ dẫn tới dương vô cực nếu $\\lim_{n \\to +\\infty} (u_n - a) = 0$, kí hiệu $\\lim_{n \\to +\\infty} u_n = a$ hay $u_n \\to a$ khi $n \\to +\\infty$."
+  },
+  {
+    "bbox": [
+      153,
+      1303,
+      723,
+      1345
+    ],
+    "category": "Text",
+    "text": "c) Định lí về giới hạn hữu hạn của dãy số"
+  },
+  {
+    "bbox": [
+      193,
+      1349,
+      725,
+      1406
+    ],
+    "category": "List-item",
+    "text": "- Nếu $\\lim_{n \\to +\\infty} u_n = a$ và $\\lim_{n \\to +\\infty} v_n = b$ thì"
+  },
+  {
+    "bbox": [
+      288,
+      1423,
+      595,
+      1478
+    ],
+    "category": "Formula",
+    "text": "$$ \\lim_{n \\to +\\infty} (u_n + v_n) = a + b; $$"
+  },
+  {
+    "bbox": [
+      829,
+      1423,
+      1135,
+      1478
+    ],
+    "category": "Formula",
+    "text": "$$ \\lim_{n \\to +\\infty} (u_n - v_n) = a - b; $$"
+  },
+  {
+    "bbox": [
+      288,
+      1512,
+      576,
+      1567
+    ],
+    "category": "Formula",
+    "text": "$$ \\lim_{n \\to +\\infty} (u_n \\cdot v_n) = a \\cdot b; $$"
+  },
+  {
+    "bbox": [
+      829,
+      1498,
+      1193,
+      1573
+    ],
+    "category": "Formula",
+    "text": "$$ \\lim_{n \\to +\\infty} \\frac{u_n}{v_n} = \\frac{a}{b} \\text{ (nếu } b \\neq 0 \\text{).} $$"
+  },
+  {
+    "bbox": [
+      153,
+      1587,
+      1115,
+      1651
+    ],
+    "category": "List-item",
+    "text": "- Nếu $u_n \\ge 0$ với mọi $n$ và $\\lim_{n \\to +\\infty} u_n = a$ thì $a \\ge 0$ và $\\lim_{n \\to +\\infty} \\sqrt{u_n} = \\sqrt{a}$."
+  },
+  {
+    "bbox": [
+      1195,
+      1803,
+      1228,
+      1832
+    ],
+    "category": "Page-footer",
+    "text": "75"
+  }
+]

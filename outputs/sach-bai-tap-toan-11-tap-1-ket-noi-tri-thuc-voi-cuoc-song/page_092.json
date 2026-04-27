@@ -1,0 +1,142 @@
+[
+  {
+    "bbox": [
+      128,
+      137,
+      1216,
+      222
+    ],
+    "category": "Page-header",
+    "text": "LỜI GIẢI – HƯỚNG DÃN – ĐÁP SỐ"
+  },
+  {
+    "bbox": [
+      283,
+      441,
+      1032,
+      563
+    ],
+    "category": "Section-header",
+    "text": "## CHƯƠNG I. HÀM SỐ LƯỢNG GIÁC VÀ PHƯƠNG TRÌNH LƯỢNG GIÁC"
+  },
+  {
+    "bbox": [
+      146,
+      651,
+      1104,
+      712
+    ],
+    "category": "Section-header",
+    "text": "### BÀI 1. GIÁ TRỊ LƯỢNG GIÁC CỦA GÓC LƯỢNG GIÁC"
+  },
+  {
+    "bbox": [
+      105,
+      766,
+      487,
+      803
+    ],
+    "category": "Text",
+    "text": "1.1. Hoàn thành bảng sau:"
+  },
+  {
+    "bbox": [
+      137,
+      808,
+      1204,
+      1011
+    ],
+    "category": "Table",
+    "text": "<table><tr><td>Số đo độ</td><td>20°</td><td>990°</td><td>150°</td><td>500°</td><td>-150°</td><td>84°</td></tr><tr><td>Số đo radian</td><td>π/9</td><td>11π/2</td><td>5π/6</td><td>25π/9</td><td>-5π/6</td><td>7π/15</td></tr></table>"
+  },
+  {
+    "bbox": [
+      105,
+      1041,
+      1239,
+      1119
+    ],
+    "category": "Text",
+    "text": "1.2. HD. Vẽ đường tròn lượng giác và tìm điểm biểu diễn trên đường tròn lượng giác."
+  },
+  {
+    "bbox": [
+      105,
+      1139,
+      679,
+      1212
+    ],
+    "category": "Formula",
+    "text": "$$\n1.3. \\text{a) Ta có } l = R\\alpha = 20 \\cdot \\frac{2\\pi}{7} = \\frac{40\\pi}{7} \\text{ (m).}\n$$"
+  },
+  {
+    "bbox": [
+      158,
+      1239,
+      728,
+      1313
+    ],
+    "category": "Formula",
+    "text": "$$\n\\text{b) Ta có } l = R \\cdot \\frac{\\pi a}{180} = 20 \\cdot \\frac{\\pi 36}{180} = 4\\pi \\text{ (m).}\n$$"
+  },
+  {
+    "bbox": [
+      105,
+      1338,
+      719,
+      1381
+    ],
+    "category": "Text",
+    "text": "1.4. TừStreet, $\\sin^2 x + \\cos^2 x = 1$, suy ra"
+  },
+  {
+    "bbox": [
+      451,
+      1388,
+      933,
+      1463
+    ],
+    "category": "Formula",
+    "text": "$$\n\\sin^2 x = 1 - \\cos^2 x = 1 - \\frac{25}{169} = \\frac{144}{169}.\n$$"
+  },
+  {
+    "bbox": [
+      143,
+      1482,
+      789,
+      1518
+    ],
+    "category": "Text",
+    "text": "Mặt khác $90° < x < 180°$ nên $\\sin x > 0$. Do đó"
+  },
+  {
+    "bbox": [
+      558,
+      1529,
+      827,
+      1614
+    ],
+    "category": "Formula",
+    "text": "$$\n\\sin x = \\sqrt{\\frac{144}{169}} = \\frac{12}{13}.\n$$"
+  },
+  {
+    "bbox": [
+      143,
+      1627,
+      924,
+      1707
+    ],
+    "category": "Formula",
+    "text": "$$\n\\text{Từ đó tính được } \\tan x = \\frac{12}{13} : \\left(-\\frac{5}{13}\\right) = -\\frac{12}{5}; \\cot x = -\\frac{5}{12}.\n$$"
+  },
+  {
+    "bbox": [
+      1206,
+      1823,
+      1237,
+      1849
+    ],
+    "category": "Page-footer",
+    "text": "91"
+  }
+]

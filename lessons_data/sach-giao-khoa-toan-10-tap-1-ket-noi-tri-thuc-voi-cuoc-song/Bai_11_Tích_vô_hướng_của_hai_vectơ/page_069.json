@@ -1,0 +1,302 @@
+[
+  {
+    "bbox": [
+      182,
+      195,
+      1301,
+      256
+    ],
+    "category": "Section-header",
+    "text": "### 3. BIỂU THỨC TOẠ ĐỘ VÀ TÍNH CHẤT CỦA TÍCH VÔ HƯỚNG"
+  },
+  {
+    "bbox": [
+      151,
+      282,
+      1341,
+      374
+    ],
+    "category": "List-item",
+    "text": "H02. Cho hai vecto cùng phương $\\vec{u} = (x; y)$ và $\\vec{v} = (kx; ky)$. Hãy kiểm tra công thức $\\vec{u} \\cdot \\vec{v} = k(x^2 + y^2)$ theo từng trường hợp sau:"
+  },
+  {
+    "bbox": [
+      182,
+      379,
+      304,
+      426
+    ],
+    "category": "List-item",
+    "text": "a) $\\vec{u} = \\vec{0}$;"
+  },
+  {
+    "bbox": [
+      182,
+      430,
+      422,
+      478
+    ],
+    "category": "List-item",
+    "text": "b) $\\vec{u} \\neq \\vec{0}$ và $k \\ge 0$;"
+  },
+  {
+    "bbox": [
+      182,
+      482,
+      420,
+      530
+    ],
+    "category": "List-item",
+    "text": "c) $\\vec{u} \\neq \\vec{0}$ và $k < 0$."
+  },
+  {
+    "bbox": [
+      151,
+      544,
+      1462,
+      592
+    ],
+    "category": "List-item",
+    "text": "H03. Trong mặt phẳng toạ độ Oxy, cho hai vecto không cùng phương $\\vec{u} = (x; y)$ và $\\vec{v} = (x'; y')$."
+  },
+  {
+    "bbox": [
+      182,
+      607,
+      894,
+      689
+    ],
+    "category": "List-item",
+    "text": "a) Xác định toạ độ của các điểm A và B sao cho $\\overrightarrow{OA} = \\vec{u}$, $\\overrightarrow{OB} = \\vec{v}$."
+  },
+  {
+    "bbox": [
+      182,
+      701,
+      843,
+      744
+    ],
+    "category": "List-item",
+    "text": "b) Tính $AB^2, OA^2, OB^2$ theo toạ độ của A và B."
+  },
+  {
+    "bbox": [
+      182,
+      751,
+      712,
+      795
+    ],
+    "category": "List-item",
+    "text": "c) Tính $\\overrightarrow{OA} \\cdot \\overrightarrow{OB}$ theo toạ độ của A, B."
+  },
+  {
+    "bbox": [
+      1019,
+      636,
+      1408,
+      706
+    ],
+    "category": "Text",
+    "text": "Để ý rằng, theo Định lí côsin, ta có:"
+  },
+  {
+    "bbox": [
+      1024,
+      696,
+      1405,
+      779
+    ],
+    "category": "Formula",
+    "text": "$$ \\overrightarrow{OA} \\cdot \\overrightarrow{OB} = \\frac{OA^2 + OB^2 - AB^2}{2} $$"
+  },
+  {
+    "bbox": [
+      1171,
+      823,
+      1335,
+      1105
+    ],
+    "category": "Picture",
+    "text": ""
+  },
+  {
+    "bbox": [
+      202,
+      846,
+      914,
+      944
+    ],
+    "category": "Text",
+    "text": "Tích vô hướng của hai vecto $\\vec{u} = (x; y)$ và $\\vec{v} = (x'; y')$ được tính theo công thức:"
+  },
+  {
+    "bbox": [
+      451,
+      965,
+      662,
+      1012
+    ],
+    "category": "Formula",
+    "text": "$$ \\vec{u} \\cdot \\vec{v} = xx' + yy'. $$"
+  },
+  {
+    "bbox": [
+      182,
+      1107,
+      320,
+      1144
+    ],
+    "category": "Section-header",
+    "text": "#### NHận xét"
+  },
+  {
+    "bbox": [
+      182,
+      1159,
+      1100,
+      1206
+    ],
+    "category": "List-item",
+    "text": "- Hai vecto $\\vec{u}$ và $\\vec{v}$ vuông góc với nhau khi và chỉ khi $xx' + yy' = 0$."
+  },
+  {
+    "bbox": [
+      182,
+      1214,
+      916,
+      1265
+    ],
+    "category": "List-item",
+    "text": "- Bình phương vô hướng của $\\vec{u}(x; y)$ là $\\vec{u}^2 = x^2 + y^2$."
+  },
+  {
+    "bbox": [
+      182,
+      1263,
+      1066,
+      1368
+    ],
+    "category": "List-item",
+    "text": "- Nếu $\\vec{u} \\neq \\vec{0}$ và $\\vec{v} \\neq \\vec{0}$ thì $\\cos(\\vec{u}, \\vec{v}) = \\frac{\\vec{u} \\cdot \\vec{v}}{|\\vec{u}| \\cdot |\\vec{v}|} = \\frac{xx' + yy'}{\\sqrt{x^2 + y^2} \\cdot \\sqrt{x'^2 + y'^2}}$."
+  },
+  {
+    "bbox": [
+      146,
+      1376,
+      1301,
+      1419
+    ],
+    "category": "List-item",
+    "text": "Ví dụ 3. Trong mặt phẳng toạ độ Oxy, tính tích vô hướng của các.cập vecto sau:"
+  },
+  {
+    "bbox": [
+      182,
+      1425,
+      531,
+      1471
+    ],
+    "category": "List-item",
+    "text": "a) $\\vec{u} = (2; -3)$ và $\\vec{v} = (5; 3)$;"
+  },
+  {
+    "bbox": [
+      182,
+      1478,
+      1019,
+      1524
+    ],
+    "category": "List-item",
+    "text": "b) Hai vecto đơn vị $\\vec{i}$ và $\\vec{j}$ tương ứng của các trục Ox, Oy."
+  },
+  {
+    "bbox": [
+      182,
+      1544,
+      247,
+      1577
+    ],
+    "category": "Section-header",
+    "text": "####"
+  },
+  {
+    "bbox": [
+      182,
+      1598,
+      745,
+      1643
+    ],
+    "category": "List-item",
+    "text": "a) Ta có: $\\vec{u} \\cdot \\vec{v} = 2 \\cdot 5 + (-3) \\cdot 3 = 10 - 9 = 1$."
+  },
+  {
+    "bbox": [
+      182,
+      1657,
+      868,
+      1703
+    ],
+    "category": "List-item",
+    "text": "b) Vì $\\vec{i} = (1; 0)$ và $\\vec{j} = (0; 1)$ nên $\\vec{i} \\cdot \\vec{j} = 1 \\cdot 0 + 0 \\cdot 1 = 0$."
+  },
+  {
+    "bbox": [
+      146,
+      1742,
+      1226,
+      1789
+    ],
+    "category": "List-item",
+    "text": "Lpolation tập 3. Tính tích vô hướng và góc giữa hai vecto $\\vec{u} = (0; -5)$, $\\vec{v} = (\\sqrt{3}; 1)$."
+  },
+  {
+    "bbox": [
+      151,
+      1827,
+      953,
+      1876
+    ],
+    "category": "List-item",
+    "text": "H04. Cho ba vecto $\\vec{u} = (x_1; y_1)$, $\\vec{v} = (x_2; y_2)$, $\\vec{w} = (x_3; y_3)$."
+  },
+  {
+    "bbox": [
+      182,
+      1884,
+      1108,
+      1934
+    ],
+    "category": "List-item",
+    "text": "a) Tính $\\vec{u} \\cdot (\\vec{v} + \\vec{w}), \\vec{u} \\cdot \\vec{v} + \\vec{u} \\cdot \\vec{w}$ theo toạ độ của các vecto $\\vec{u}, \\vec{v}, \\vec{w}$."
+  },
+  {
+    "bbox": [
+      182,
+      1942,
+      712,
+      1992
+    ],
+    "category": "List-item",
+    "text": "b) So sánh $\\vec{u} \\cdot (\\vec{v} + \\vec{w})$ và $\\vec{u} \\cdot \\vec{v} + \\vec{u} \\cdot \\vec{w}$."
+  },
+  {
+    "bbox": [
+      182,
+      2004,
+      546,
+      2050
+    ],
+    "category": "List-item",
+    "text": "c) So sánh $\\vec{u} \\cdot \\vec{v}$ và $\\vec{v} \\cdot \\vec{u}$."
+  },
+  {
+    "bbox": [
+      130,
+      2154,
+      168,
+      2185
+    ],
+    "category": "Page-footer",
+    "text": "68"
+  }
+]

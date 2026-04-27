@@ -1,0 +1,132 @@
+[
+  {
+    "bbox": [
+      116,
+      144,
+      1231,
+      226
+    ],
+    "category": "List-item",
+    "text": "6.59. Công thức tính khối lượng còn lại của một chất phóng xạ từ khối lượng ban đâu $m_0$ được cho bởi công thức:"
+  },
+  {
+    "bbox": [
+      556,
+      244,
+      792,
+      347
+    ],
+    "category": "Formula",
+    "text": "$$ m(t) = m_0 \\left(\\frac{1}{2}\\right)^{\\frac{t}{T}}, $$"
+  },
+  {
+    "bbox": [
+      154,
+      362,
+      1231,
+      479
+    ],
+    "category": "Text",
+    "text": "trong đó $t$ là thời gian tính từ thời điểm ban đâu và $T$ là chu kì bán rã của chất đó. Biết rằng chất phóng xạ polonium-210 có chu kì bán rã là 138 ngày. Từ khối lượng polonium-210 ban đâu 100 g, sau bao lâu khối lượng còn lại là:"
+  },
+  {
+    "bbox": [
+      154,
+      491,
+      273,
+      528
+    ],
+    "category": "List-item",
+    "text": "a) 50 g?"
+  },
+  {
+    "bbox": [
+      619,
+      491,
+      736,
+      528
+    ],
+    "category": "List-item",
+    "text": "b) 10 g?"
+  },
+  {
+    "bbox": [
+      154,
+      535,
+      1068,
+      576
+    ],
+    "category": "Text",
+    "text": "*(Kết quả tính theo ngày và làm tròn đến chữ số thập phân thứ hai).*"
+  },
+  {
+    "bbox": [
+      116,
+      597,
+      1231,
+      712
+    ],
+    "category": "List-item",
+    "text": "6.60. Cent âm nhạc là một đơn vị trong thang lôgarit của cao độ hoặc khoảng tương đối. Một quăng tám bằng 1 200 cent. Công thức xác định chênh lệch khoảng thời gian (tính bằng cent) giữa hai nốt nhạc có tần số $a$ và $b$ là"
+  },
+  {
+    "bbox": [
+      550,
+      732,
+      796,
+      800
+    ],
+    "category": "Formula",
+    "text": "$$ n = 1200 \\cdot \\log_2 \\frac{a}{b}. $$"
+  },
+  {
+    "bbox": [
+      717,
+      816,
+      1231,
+      850
+    ],
+    "category": "Text",
+    "text": "*(Theo Algebra 2, NXB MacGraw-Hill, 2008)*"
+  },
+  {
+    "bbox": [
+      154,
+      858,
+      1198,
+      899
+    ],
+    "category": "List-item",
+    "text": "a) Tim khoảng thời gian tính bằng cent khi tần số thay đổi từ 443 Hz về 415 Hz."
+  },
+  {
+    "bbox": [
+      154,
+      906,
+      1231,
+      986
+    ],
+    "category": "List-item",
+    "text": "b) Giả sử khoảng thời gian là 55 cent và tần số đâu là 225 Hz, hãy tìm tần số cuối cùng."
+  },
+  {
+    "bbox": [
+      415,
+      1068,
+      949,
+      1227
+    ],
+    "category": "Text",
+    "text": "KẾT NỐI TRI THỨC VỚI CUỘC SỐNG"
+  },
+  {
+    "bbox": [
+      1195,
+      1804,
+      1231,
+      1831
+    ],
+    "category": "Page-footer",
+    "text": "23"
+  }
+]

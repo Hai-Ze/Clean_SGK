@@ -1,0 +1,112 @@
+[
+  {
+    "bbox": [
+      192,
+      102,
+      1546,
+      254
+    ],
+    "category": "Text",
+    "text": "mắc bệnh X thì xác suất người đó có triệu chứng S là 15% tức là $P(B|\\bar{A}) = 0,15$."
+  },
+  {
+    "bbox": [
+      192,
+      283,
+      599,
+      331
+    ],
+    "category": "Text",
+    "text": "Theo công thức Bayes:"
+  },
+  {
+    "bbox": [
+      198,
+      344,
+      1503,
+      479
+    ],
+    "category": "Formula",
+    "text": "$$\nP(A|B) = \\frac{P(A)P(B|A)}{P(A)P(B|A) + P(\\bar{A})P(B|\\bar{A})} = \\frac{0,2 \\cdot 0,9}{0,2 \\cdot 0,9 + 0,8 \\cdot 0,15} = \\frac{0,18}{0,3} = 0,6.\n$$"
+  },
+  {
+    "bbox": [
+      192,
+      488,
+      1538,
+      616
+    ],
+    "category": "Text",
+    "text": "Vậy bác sĩ M kết luận: Nếu một người có triệu chứng S thì người đó mắc bệnh X với xác suất 0,6."
+  },
+  {
+    "bbox": [
+      192,
+      629,
+      1536,
+      775
+    ],
+    "category": "Text",
+    "text": "b) Theo bác sĩ N thì $P(B|A) = 0,95$ và $P(B|\\bar{A}) = 0,1$. Thay vào công thức Bayes ta có:"
+  },
+  {
+    "bbox": [
+      192,
+      787,
+      1526,
+      918
+    ],
+    "category": "Formula",
+    "text": "$$\nP(A|B) = \\frac{P(A)P(B|A)}{P(A)P(B|A) + P(\\bar{A})P(B|\\bar{A})} = \\frac{0,2 \\cdot 0,95}{0,2 \\cdot 0,95 + 0,8 \\cdot 0,1} = \\frac{0,19}{0,27} \\approx 0,704.\n$$"
+  },
+  {
+    "bbox": [
+      192,
+      927,
+      1530,
+      1049
+    ],
+    "category": "Text",
+    "text": "Vậy bác sĩ N kết luận: Nếu một người có triệu chứng S thì người đó mắc bệnh X với xác suất khoảng 0,704."
+  },
+  {
+    "bbox": [
+      192,
+      1062,
+      1526,
+      1205
+    ],
+    "category": "Text",
+    "text": "c) Theo bác sĩ P thì $P(B|A) = 0,99$ và $P(B|\\bar{A}) = 0,01$. Thay vào công thức Bayes ta có:"
+  },
+  {
+    "bbox": [
+      414,
+      1218,
+      1226,
+      1455
+    ],
+    "category": "Formula",
+    "text": "$$\n\\begin{aligned} P(A|B) &= \\frac{P(A)P(B|A)}{P(A)P(B|A) + P(\\bar{A})P(B|\\bar{A})} \\\\ &= \\frac{0,2 \\cdot 0,99}{0,2 \\cdot 0,99 + 0,8 \\cdot 0,01} = \\frac{0,198}{0,206} \\approx 0,961. \\end{aligned}\n$$"
+  },
+  {
+    "bbox": [
+      192,
+      1472,
+      1524,
+      1583
+    ],
+    "category": "Text",
+    "text": "Bác sĩ P kết luận: Nếu một người có triệu chứng S thì người đó mắc bệnh X với xác suất khoảng 0,961."
+  },
+  {
+    "bbox": [
+      1453,
+      2210,
+      1513,
+      2247
+    ],
+    "category": "Page-footer",
+    "text": "115"
+  }
+]

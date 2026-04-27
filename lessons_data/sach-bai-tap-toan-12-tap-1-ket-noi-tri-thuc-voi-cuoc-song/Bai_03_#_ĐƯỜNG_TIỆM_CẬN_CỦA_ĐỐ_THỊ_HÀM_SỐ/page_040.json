@@ -1,0 +1,192 @@
+[
+  {
+    "bbox": [
+      135,
+      145,
+      1584,
+      352
+    ],
+    "category": "List-item",
+    "text": "b) Ở câu a, ta đã chứng minh được $\\overline{GA} + \\overline{GB} = 2\\overline{GM}$. Tương tự, ta có $\\overline{GC} + \\overline{GD} = 2\\overline{GN}$. Do đó $\\overline{GA} + \\overline{GB} + \\overline{GC} + \\overline{GD} = 2\\overline{GM} + 2\\overline{GN} = 2(\\overline{GM} + \\overline{GN})$. Vì G là trung điểm của MN nên $\\overline{GM} + \\overline{GN} = \\vec{0}$, suy ra $\\overline{GA} + \\overline{GB} + \\overline{GC} + \\overline{GD} = \\vec{0}$."
+  },
+  {
+    "bbox": [
+      135,
+      380,
+      949,
+      570
+    ],
+    "category": "Text",
+    "text": "**Ví dụ 3.** Cho hình ABCD.A'B'C'D'. Đặt $\\overline{AA'} = \\vec{x}$, $\\overline{AB} = \\vec{y}$ và $\\overline{AD} = \\vec{z}$. Hãy biểu diễn các vecto sau qua ba vecto $\\vec{x}$, $\\vec{y}$, $\\vec{z}$:"
+  },
+  {
+    "bbox": [
+      135,
+      586,
+      289,
+      645
+    ],
+    "category": "List-item",
+    "text": "a) $\\overline{AC'}$;"
+  },
+  {
+    "bbox": [
+      402,
+      590,
+      547,
+      647
+    ],
+    "category": "List-item",
+    "text": "b) $\\overline{A'C}$."
+  },
+  {
+    "bbox": [
+      142,
+      669,
+      355,
+      719
+    ],
+    "category": "Text",
+    "text": "**Giải** (H.2.3)"
+  },
+  {
+    "bbox": [
+      142,
+      728,
+      761,
+      786
+    ],
+    "category": "Text",
+    "text": "a) Áp dụng quy tắc hình, ta có:"
+  },
+  {
+    "bbox": [
+      199,
+      802,
+      806,
+      863
+    ],
+    "category": "Formula",
+    "text": "$$ \\overline{AC'} = \\overline{AA'} + \\overline{AB} + \\overline{AD} = \\vec{x} + \\vec{y} + \\vec{z}. $$"
+  },
+  {
+    "bbox": [
+      1066,
+      370,
+      1534,
+      815
+    ],
+    "category": "Picture",
+    "text": ""
+  },
+  {
+    "bbox": [
+      1202,
+      832,
+      1339,
+      868
+    ],
+    "category": "Caption",
+    "text": "Hình 2.3"
+  },
+  {
+    "bbox": [
+      142,
+      892,
+      1566,
+      1082
+    ],
+    "category": "Text",
+    "text": "b) Áp dụng quy tắc hình, ta có $\\overline{A'C} = \\overline{A'A} + \\overline{A'B'} + \\overline{A'D'}$. Vì tứ giác ABB'A' là hình bình hành nên $\\overline{A'B'} = \\overline{AB} = \\vec{y}$. Vì tứ giác ADD'A' là hình bình hành nên $\\overline{A'D'} = \\overline{AD} = \\vec{z}$. Vì vậy $\\overline{A'C} = -\\vec{x} + \\vec{y} + \\vec{z}$."
+  },
+  {
+    "bbox": [
+      135,
+      1117,
+      1563,
+      1265
+    ],
+    "category": "Text",
+    "text": "**Ví dụ 4.** Cho hình lăng trụ ABCDEF.A'B'C'D'E'F' có hai đáy là các hình lục giác đều với độ dài cạnh bằng 1. Tính góc giữa các cặp vecto sau rồi tính tích vô hướng của chúng:"
+  },
+  {
+    "bbox": [
+      135,
+      1283,
+      414,
+      1342
+    ],
+    "category": "List-item",
+    "text": "a) $\\overline{BA}$ và $\\overline{B'C'}$;"
+  },
+  {
+    "bbox": [
+      910,
+      1283,
+      1190,
+      1342
+    ],
+    "category": "List-item",
+    "text": "b) $\\overline{AB}$ và $\\overline{A'D'}$."
+  },
+  {
+    "bbox": [
+      280,
+      1355,
+      744,
+      1905
+    ],
+    "category": "Picture",
+    "text": ""
+  },
+  {
+    "bbox": [
+      774,
+      1915,
+      910,
+      1951
+    ],
+    "category": "Caption",
+    "text": "Hình 2.4"
+  },
+  {
+    "bbox": [
+      1066,
+      1473,
+      1423,
+      1789
+    ],
+    "category": "Picture",
+    "text": ""
+  },
+  {
+    "bbox": [
+      119,
+      1981,
+      330,
+      2030
+    ],
+    "category": "Text",
+    "text": "**Giải** (H.2.4)"
+  },
+  {
+    "bbox": [
+      117,
+      2050,
+      1109,
+      2187
+    ],
+    "category": "List-item",
+    "text": "a) Vì ABCDEF là lục giác đều nên $\\overline{ABC} = 120^\\circ$. Vì tứ giác BCC'B' là hình bình hành nên $\\overline{B'C'} = \\overline{BC}$."
+  },
+  {
+    "bbox": [
+      117,
+      2257,
+      161,
+      2293
+    ],
+    "category": "Page-footer",
+    "text": "42"
+  }
+]

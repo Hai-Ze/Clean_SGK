@@ -1,0 +1,372 @@
+[
+  {
+    "bbox": [
+      201,
+      219,
+      1057,
+      349
+    ],
+    "category": "Text",
+    "text": "Nếu mọi phần tử của tập hợp $T$ đều là phần tử của tập hợp $S$ thì ta nói $T$ là một tập hợp con (tập con) của $S$ và viết là $T \\subset S$ (đọc là $T$ chứa trong $S$ hoặc $T$ là tập con của $S$)."
+  },
+  {
+    "bbox": [
+      1107,
+      219,
+      1453,
+      292
+    ],
+    "category": "List-item",
+    "text": "- Thay cho $T \\subset S$, ta còn viết $S \\supset T$ (đọc là $S$ chứa $T$)."
+  },
+  {
+    "bbox": [
+      1107,
+      296,
+      1444,
+      370
+    ],
+    "category": "List-item",
+    "text": "- Kí hiệu $T \\notin S$ để chỉ $T$ không là tập con của $S$."
+  },
+  {
+    "bbox": [
+      184,
+      392,
+      321,
+      429
+    ],
+    "category": "Section-header",
+    "text": "## NHận xét"
+  },
+  {
+    "bbox": [
+      184,
+      435,
+      1081,
+      477
+    ],
+    "category": "List-item",
+    "text": "- Từ định nghĩa trên, $T$ là tập con của $S$ nếu mệnh đề sau đúng:"
+  },
+  {
+    "bbox": [
+      427,
+      491,
+      693,
+      526
+    ],
+    "category": "Formula",
+    "text": "$$ \\forall x, x \\in T \\Rightarrow x \\in S. $$"
+  },
+  {
+    "bbox": [
+      184,
+      534,
+      852,
+      576
+    ],
+    "category": "List-item",
+    "text": "- Quy ước tập rỗng là tập con của mọi tập hợp."
+  },
+  {
+    "bbox": [
+      242,
+      612,
+      985,
+      733
+    ],
+    "category": "Text",
+    "text": "Người ta thường minh hoạ một tập hợp bằng một hình phẳng được bao quanh bởi một đường kín, gọi là biểu đồ Ven (H.1.2)."
+  },
+  {
+    "bbox": [
+      1174,
+      509,
+      1395,
+      632
+    ],
+    "category": "Picture",
+    "text": ""
+  },
+  {
+    "bbox": [
+      1230,
+      654,
+      1344,
+      683
+    ],
+    "category": "Caption",
+    "text": "Hình 1.2"
+  },
+  {
+    "bbox": [
+      1132,
+      704,
+      1438,
+      936
+    ],
+    "category": "Picture",
+    "text": ""
+  },
+  {
+    "bbox": [
+      1240,
+      958,
+      1353,
+      987
+    ],
+    "category": "Caption",
+    "text": "Hình 1.3"
+  },
+  {
+    "bbox": [
+      184,
+      778,
+      827,
+      816
+    ],
+    "category": "Text",
+    "text": "Minh hoạ $T$ là một tập con của $S$ như Hình 1.3."
+  },
+  {
+    "bbox": [
+      143,
+      842,
+      181,
+      880
+    ],
+    "category": "Picture",
+    "text": ""
+  },
+  {
+    "bbox": [
+      184,
+      842,
+      1036,
+      925
+    ],
+    "category": "Text",
+    "text": "Ví dụ 2. Cho tập hợp $S = \\{2; 3; 5\\}$. Những tập hợp nào sau đây là tập con của $S$?"
+  },
+  {
+    "bbox": [
+      307,
+      947,
+      422,
+      987
+    ],
+    "category": "Formula",
+    "text": "$$ S_1 = \\{3\\}; $$"
+  },
+  {
+    "bbox": [
+      551,
+      947,
+      700,
+      987
+    ],
+    "category": "Formula",
+    "text": "$$ S_2 = \\{0; 2\\}; $$"
+  },
+  {
+    "bbox": [
+      836,
+      947,
+      982,
+      987
+    ],
+    "category": "Formula",
+    "text": "$$ S_3 = \\{3; 5\\}. $$"
+  },
+  {
+    "bbox": [
+      184,
+      1005,
+      247,
+      1037
+    ],
+    "category": "Section-header",
+    "text": "##"
+  },
+  {
+    "bbox": [
+      184,
+      1063,
+      1079,
+      1105
+    ],
+    "category": "Text",
+    "text": "Các tập hợp $S_1 = \\{3\\}$, $S_3 = \\{3; 5\\}$ là những tập con của $S$ (H.1.4)."
+  },
+  {
+    "bbox": [
+      352,
+      1132,
+      1286,
+      1406
+    ],
+    "category": "Picture",
+    "text": ""
+  },
+  {
+    "bbox": [
+      768,
+      1430,
+      882,
+      1459
+    ],
+    "category": "Caption",
+    "text": "Hình 1.4"
+  },
+  {
+    "bbox": [
+      184,
+      1471,
+      592,
+      1521
+    ],
+    "category": "Section-header",
+    "text": "## c. Hai tập hợp bằng nhau"
+  },
+  {
+    "bbox": [
+      143,
+      1538,
+      181,
+      1576
+    ],
+    "category": "Picture",
+    "text": ""
+  },
+  {
+    "bbox": [
+      184,
+      1538,
+      1231,
+      1578
+    ],
+    "category": "Text",
+    "text": "H04. Sơn và Thu viết tập hợp các số chính phương nhỏ hơn 100 như sau:"
+  },
+  {
+    "bbox": [
+      184,
+      1592,
+      789,
+      1630
+    ],
+    "category": "Text",
+    "text": "Sơn: $S = \\{0; 1; 4; 9; 16; 25; 36; 49; 64; 81\\}$;"
+  },
+  {
+    "bbox": [
+      184,
+      1640,
+      863,
+      1682
+    ],
+    "category": "Text",
+    "text": "Thu: $T = \\{n \\in \\mathbb{N} | n$ là số chính phương; $n < 100\\}$."
+  },
+  {
+    "bbox": [
+      184,
+      1691,
+      512,
+      1733
+    ],
+    "category": "Text",
+    "text": "Hỏi bạn nào viết đúng?"
+  },
+  {
+    "bbox": [
+      201,
+      1772,
+      1073,
+      1898
+    ],
+    "category": "Text",
+    "text": "Hai tập hợp $S$ và $T$ được gọi là hai tập hợp bằng nhau nếu mỗi phần tử của $T$ cũng là phần tử của tập hợp $S$ và ngược lại. Kí hiệu là $S = T$."
+  },
+  {
+    "bbox": [
+      1170,
+      1772,
+      1433,
+      1850
+    ],
+    "category": "Text",
+    "text": "Nếu $S \\subset T$ và $T \\subset S$ thì $S = T$."
+  },
+  {
+    "bbox": [
+      1184,
+      1880,
+      1379,
+      2073
+    ],
+    "category": "Picture",
+    "text": ""
+  },
+  {
+    "bbox": [
+      143,
+      1933,
+      181,
+      1971
+    ],
+    "category": "Picture",
+    "text": ""
+  },
+  {
+    "bbox": [
+      184,
+      1933,
+      529,
+      1971
+    ],
+    "category": "Text",
+    "text": "Ví dụ 3. Cho hai tập hợp:"
+  },
+  {
+    "bbox": [
+      184,
+      1985,
+      833,
+      2023
+    ],
+    "category": "Text",
+    "text": "$C = \\{n \\in \\mathbb{N} | n$ là bội chung của 2 và 3; $n < 30\\}$;"
+  },
+  {
+    "bbox": [
+      184,
+      2035,
+      670,
+      2075
+    ],
+    "category": "Text",
+    "text": "$D = \\{n \\in \\mathbb{N} | n$ là bội của 6; $n < 30\\}$."
+  },
+  {
+    "bbox": [
+      184,
+      2089,
+      459,
+      2127
+    ],
+    "category": "Text",
+    "text": "Chứng minh $C = D$."
+  },
+  {
+    "bbox": [
+      133,
+      2154,
+      169,
+      2185
+    ],
+    "category": "Page-footer",
+    "text": "14"
+  }
+]

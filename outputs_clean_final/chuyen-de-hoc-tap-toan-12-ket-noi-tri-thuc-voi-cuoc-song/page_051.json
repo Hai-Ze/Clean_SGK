@@ -1,0 +1,271 @@
+[
+  {
+    "bbox": [
+      150,
+      156,
+      323,
+      203
+    ],
+    "category": "Section-header",
+    "text": "### a) Lãi đơn"
+  },
+  {
+    "bbox": [
+      150,
+      219,
+      1499,
+      306
+    ],
+    "category": "Text",
+    "text": "Lãi đơn là phương thức tính lãi mà tiền lãi sau mỗi kì không được nhập vào vốn để tính lãi cho kì sau. Tiền lãi của mỗi kì đều được tính theo vốn gốc ban đâu và đều bằng nhau."
+  },
+  {
+    "bbox": [
+      107,
+      337,
+      674,
+      379
+    ],
+    "category": "Section-header",
+    "text": "#### H01. Xây dựng công thức lãi đơn"
+  },
+  {
+    "bbox": [
+      150,
+      395,
+      940,
+      524
+    ],
+    "category": "Text",
+    "text": "Giả sử gửi một khoản tiền vốn $P$ vào ngân hàng theo thể thức lãi đơn với lãi suất năm là $r$ ($r$ được cho dưới dạng số thập phân)."
+  },
+  {
+    "bbox": [
+      150,
+      540,
+      759,
+      583
+    ],
+    "category": "Text",
+    "text": "a) Tính số tiền lãi $I$ nhận được sau $t$ năm."
+  },
+  {
+    "bbox": [
+      150,
+      599,
+      940,
+      727
+    ],
+    "category": "Text",
+    "text": "b) Số tiền nhận được sau $t$ năm bao gồm số tiền vốn $P$ ban đâu và số tiền lãi $I$. Hãy tính tổng số tiền $A$ nhận được sau $t$ năm."
+  },
+  {
+    "bbox": [
+      1014,
+      354,
+      1482,
+      462
+    ],
+    "category": "Text",
+    "text": "Ngân hàng thường công bố lãi suất năm dưới dạng phần trăm. Lãi suất $r = 5\\%$ nghĩa là"
+  },
+  {
+    "bbox": [
+      1109,
+      474,
+      1390,
+      548
+    ],
+    "category": "Formula",
+    "text": "$$ r = 5\\% = \\frac{5}{100} = 0,05. $$"
+  },
+  {
+    "bbox": [
+      1108,
+      583,
+      1296,
+      754
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      150,
+      761,
+      441,
+      800
+    ],
+    "category": "Section-header",
+    "text": "#### Công thức lãi đơn"
+  },
+  {
+    "bbox": [
+      171,
+      844,
+      1478,
+      925
+    ],
+    "category": "List-item",
+    "text": "- Nếu gửi một khoản tiền vốn $P$ với lãi suất đơn là $r$ mỗi năm trong thời hạn $t$ năm, thì số tiền lãi $I$ được nhận là"
+  },
+  {
+    "bbox": [
+      772,
+      948,
+      871,
+      980
+    ],
+    "category": "Formula",
+    "text": "$$ I = Prt. $$"
+  },
+  {
+    "bbox": [
+      171,
+      997,
+      1476,
+      1080
+    ],
+    "category": "List-item",
+    "text": "- Số tiền $A$ được nhận sau $t$ năm là tổng số tiền vốn $P$ ban đâu và số tiền lãi được nhận, và bằng"
+  },
+  {
+    "bbox": [
+      691,
+      1088,
+      991,
+      1126
+    ],
+    "category": "Formula",
+    "text": "$$ A = P + I = P(1 + rt). $$"
+  },
+  {
+    "bbox": [
+      150,
+      1166,
+      1499,
+      1295
+    ],
+    "category": "Text",
+    "text": "Chú ý. Lãi đơn chủ yếu được dùng cho các khoản gửi hoặc đâu tư ngắn hạn (thường là dưới 1 năm). Trong một số trường hợp, thời gian gửi hoặc đâu tư $t$ được tính chính xác theo ngày và người ta thường quy ước một năm tài chính có 365 ngày. Khi đó công thức tính lãi đơn là:"
+  },
+  {
+    "bbox": [
+      764,
+      1311,
+      887,
+      1392
+    ],
+    "category": "Formula",
+    "text": "$$ I = \\frac{Prt}{365}, $$"
+  },
+  {
+    "bbox": [
+      150,
+      1414,
+      1052,
+      1457
+    ],
+    "category": "Text",
+    "text": "ở đó $t$ là số ngày gửi (hoặc đâu tư) thực tế của khoản gửi đó."
+  },
+  {
+    "bbox": [
+      107,
+      1505,
+      1499,
+      1590
+    ],
+    "category": "Section-header",
+    "text": "#### Ví dụ 1. Bác An cho một tổ chức tín dụng vay 100 triệu đồng trong thời hạn 9 tháng với lãi suất đơn là 10% mỗi năm. Tính số tiền lãi và tổng số tiền bác An nhận được sau 9 tháng."
+  },
+  {
+    "bbox": [
+      150,
+      1611,
+      217,
+      1644
+    ],
+    "category": "Section-header",
+    "text": "#####"
+  },
+  {
+    "bbox": [
+      150,
+      1664,
+      335,
+      1708
+    ],
+    "category": "Text",
+    "text": "Ở đây ta có:"
+  },
+  {
+    "bbox": [
+      436,
+      1710,
+      1206,
+      1790
+    ],
+    "category": "Formula",
+    "text": "$$ P = 100 \\text{ (triệu đồng); } r = 10\\% = 0,1; t = \\frac{9}{12} = \\frac{3}{4} \\text{ (năm).} $$"
+  },
+  {
+    "bbox": [
+      150,
+      1786,
+      625,
+      1827
+    ],
+    "category": "Text",
+    "text": "Số tiền lãi bác An nhận được là:"
+  },
+  {
+    "bbox": [
+      539,
+      1831,
+      1111,
+      1912
+    ],
+    "category": "Formula",
+    "text": "$$ I = Prt = 100 \\cdot 0,1 \\cdot \\frac{3}{4} = 7,5 \\text{ (triệu đồng).} $$"
+  },
+  {
+    "bbox": [
+      150,
+      1904,
+      661,
+      1947
+    ],
+    "category": "Text",
+    "text": "Tổng số tiền bác An nhận được là:"
+  },
+  {
+    "bbox": [
+      524,
+      1965,
+      1128,
+      2008
+    ],
+    "category": "Formula",
+    "text": "$$ A = P + I = 100 + 7,5 = 107,5 \\text{ (triệu đồng).} $$"
+  },
+  {
+    "bbox": [
+      107,
+      2045,
+      1499,
+      2172
+    ],
+    "category": "Section-header",
+    "text": "#### Lociy tập 1. Anh Hưng cho một tổ chức tín dụng vay 50 triệu đồng trong thời hạn 6 tháng theo thể thức lãi đơn. Lãi suất năm của khoản cho vay này là bao nhiêu nếu số tiền anh Hưng nhận được sau 6 tháng là 52 triệu đồng?"
+  },
+  {
+    "bbox": [
+      1509,
+      2208,
+      1549,
+      2241
+    ],
+    "category": "Page-footer",
+    "text": "49"
+  }
+]

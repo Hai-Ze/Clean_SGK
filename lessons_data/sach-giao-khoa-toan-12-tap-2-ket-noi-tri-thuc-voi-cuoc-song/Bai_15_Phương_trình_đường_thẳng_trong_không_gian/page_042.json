@@ -1,0 +1,312 @@
+[
+  {
+    "bbox": [
+      155,
+      164,
+      1044,
+      502
+    ],
+    "category": "Text",
+    "text": "5.10. Xét một cối xay lúa trong không gian Oxyz, với đơn vị đo là mét. Nếu tác động vào tai cối xay lúa (ở vị trí P) một lực $\\vec{F}$ thì moment lực $\\vec{M}$ được tính bởi công thức $\\vec{M} = [\\vec{OP}, \\vec{F}]$ (H.5.16). Trong quá trình xay, các thanh gỗ AB và PQ luôn có phương nằm ngang. Vecto lực $\\vec{F}$ có giá song song với AB. Giải thích vì sao giá của vecto moment lực $\\vec{M}$ có phương thẳng đứng?"
+  },
+  {
+    "bbox": [
+      1135,
+      146,
+      1460,
+      533
+    ],
+    "category": "Picture",
+    "text": ""
+  },
+  {
+    "bbox": [
+      1231,
+      548,
+      1370,
+      580
+    ],
+    "category": "Caption",
+    "text": "Hình 5.16"
+  },
+  {
+    "bbox": [
+      234,
+      576,
+      425,
+      616
+    ],
+    "category": "Section-header",
+    "text": "Em có biết?"
+  },
+  {
+    "bbox": [
+      181,
+      635,
+      1462,
+      886
+    ],
+    "category": "Text",
+    "text": "Hình học giải tích hay còn gọi là hình học toạ độ là lĩnh vực toán học dùng ngôn ngữ và phương pháp đại số để nghiên cứu hình học. Trong hình học giải tích, mỗi đối tượng hình học được cho tương ứng với một đối tượng đại số: điểm cho tương ứng với toạ độ của điểm, đường cho tương ứng với phương trình của đường, mặt cho tương ứng với phương trình của mặt. Ngoài phương trình mặt phẳng đã được trình bày ở bài học trên và phương trình mặt cầu sẽ được học trong� 17, sau đây là phương trình của một số mặt xuất hiện nhiều trong cuộc sống:"
+  },
+  {
+    "bbox": [
+      214,
+      908,
+      687,
+      989
+    ],
+    "category": "Text",
+    "text": "Mặt ellipsoid hay còn gọi là mặt trái xoan (H.5.17) có phương trình:"
+  },
+  {
+    "bbox": [
+      338,
+      989,
+      567,
+      1069
+    ],
+    "category": "Formula",
+    "text": "$$ \\frac{x^2}{a^2} + \\frac{y^2}{b^2} + \\frac{z^2}{c^2} = 1. $$"
+  },
+  {
+    "bbox": [
+      279,
+      1083,
+      519,
+      1358
+    ],
+    "category": "Picture",
+    "text": ""
+  },
+  {
+    "bbox": [
+      326,
+      1374,
+      463,
+      1405
+    ],
+    "category": "Caption",
+    "text": "Hình 5.17"
+  },
+  {
+    "bbox": [
+      727,
+      908,
+      1073,
+      989
+    ],
+    "category": "Text",
+    "text": "Mặt hyperboloid một tầng (H.5.18) có phương trình:"
+  },
+  {
+    "bbox": [
+      791,
+      989,
+      1014,
+      1069
+    ],
+    "category": "Formula",
+    "text": "$$ \\frac{x^2}{a^2} + \\frac{y^2}{b^2} - \\frac{z^2}{c^2} = 1. $$"
+  },
+  {
+    "bbox": [
+      770,
+      1099,
+      960,
+      1352
+    ],
+    "category": "Picture",
+    "text": ""
+  },
+  {
+    "bbox": [
+      800,
+      1369,
+      933,
+      1400
+    ],
+    "category": "Caption",
+    "text": "Hình 5.18"
+  },
+  {
+    "bbox": [
+      1120,
+      908,
+      1464,
+      989
+    ],
+    "category": "Text",
+    "text": "Mặt hyperboloid hai tầng (H.5.19) có phương trình:"
+  },
+  {
+    "bbox": [
+      1173,
+      989,
+      1416,
+      1069
+    ],
+    "category": "Formula",
+    "text": "$$ \\frac{x^2}{a^2} + \\frac{y^2}{b^2} - \\frac{z^2}{c^2} = -1. $$"
+  },
+  {
+    "bbox": [
+      1188,
+      1099,
+      1374,
+      1343
+    ],
+    "category": "Picture",
+    "text": ""
+  },
+  {
+    "bbox": [
+      1222,
+      1366,
+      1355,
+      1397
+    ],
+    "category": "Caption",
+    "text": "Hình 5.19"
+  },
+  {
+    "bbox": [
+      295,
+      1463,
+      617,
+      1543
+    ],
+    "category": "Text",
+    "text": "Mặt nón elliptic (H.5.20) có phương trình:"
+  },
+  {
+    "bbox": [
+      344,
+      1551,
+      573,
+      1631
+    ],
+    "category": "Formula",
+    "text": "$$ \\frac{x^2}{a^2} + \\frac{y^2}{b^2} - \\frac{z^2}{c^2} = 0. $$"
+  },
+  {
+    "bbox": [
+      298,
+      1684,
+      535,
+      1967
+    ],
+    "category": "Picture",
+    "text": ""
+  },
+  {
+    "bbox": [
+      351,
+      1982,
+      486,
+      2013
+    ],
+    "category": "Caption",
+    "text": "Hình 5.20"
+  },
+  {
+    "bbox": [
+      729,
+      1463,
+      1068,
+      1543
+    ],
+    "category": "Text",
+    "text": "Mặt paraboloid elliptic (H.5.21) có phương trình:"
+  },
+  {
+    "bbox": [
+      815,
+      1559,
+      980,
+      1641
+    ],
+    "category": "Formula",
+    "text": "$$ z = \\frac{x^2}{a^2} + \\frac{y^2}{b^2}. $$"
+  },
+  {
+    "bbox": [
+      760,
+      1710,
+      950,
+      1950
+    ],
+    "category": "Picture",
+    "text": ""
+  },
+  {
+    "bbox": [
+      792,
+      1982,
+      925,
+      2013
+    ],
+    "category": "Caption",
+    "text": "Hình 5.21"
+  },
+  {
+    "bbox": [
+      1101,
+      1463,
+      1480,
+      1585
+    ],
+    "category": "Text",
+    "text": "Mặt paraboloid hyperbolic hay còn gọi là mặt yên ngựa (H.5.22) có phương trình:"
+  },
+  {
+    "bbox": [
+      1206,
+      1595,
+      1373,
+      1675
+    ],
+    "category": "Formula",
+    "text": "$$ z = \\frac{x^2}{a^2} - \\frac{y^2}{b^2}. $$"
+  },
+  {
+    "bbox": [
+      1168,
+      1694,
+      1425,
+      1963
+    ],
+    "category": "Picture",
+    "text": ""
+  },
+  {
+    "bbox": [
+      1261,
+      1982,
+      1396,
+      2013
+    ],
+    "category": "Caption",
+    "text": "Hình 5.22"
+  },
+  {
+    "bbox": [
+      622,
+      2054,
+      1068,
+      2094
+    ],
+    "category": "Text",
+    "text": "($a, b, c > 0$ và không bằng nhau.)"
+  },
+  {
+    "bbox": [
+      93,
+      2208,
+      134,
+      2240
+    ],
+    "category": "Page-footer",
+    "text": "40"
+  }
+]

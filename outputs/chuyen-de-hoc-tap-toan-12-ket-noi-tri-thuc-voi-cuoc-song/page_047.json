@@ -1,0 +1,80 @@
+[
+  {
+    "bbox": [
+      151,
+      155,
+      1500,
+      284
+    ],
+    "category": "List-item",
+    "text": "2.15. Mộttt tranh cao 4 m được treo trên tường có mép dưới cao hơn tầm mắt người quan sát 3 m (như hình vẽ). Người quan sát phải đứng cách tường bao nhiêu mét để có được tầm nhìn thuận lợi nhất (tức là, có góc nhìn $\\theta$ lớn nhất)?"
+  },
+  {
+    "bbox": [
+      327,
+      313,
+      1317,
+      1084
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      151,
+      1111,
+      1500,
+      1364
+    ],
+    "category": "List-item",
+    "text": "2.16. Một khu vực hình tròn có bán kính 20 m được bao quanh bởi một lối đi bộ (như hình vẽ). Một bóng de n được lắp ở trên đỉnh cột nằm ở tâm của khu vực. Hỏi độ cao của cột de n là bao nhiêu thì sẽ chiếu sáng mạnh nhất cho lối đi bộ? Biết rằng cường độ chiếu sáng được cho bởi công thức $l = \\frac{\\sin \\theta}{s}$, trong đó $s$ là khoảng cách từ nguồn sáng và $\\theta$ là góc mà ánh sáng chiếu vào bề mặt."
+  },
+  {
+    "bbox": [
+      432,
+      1384,
+      1204,
+      1893
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      151,
+      1928,
+      1500,
+      2057
+    ],
+    "category": "List-item",
+    "text": "2.17. Giả sử một loại hàng hoá có hàm cầu được mô hình hoá bởi $p = 100 - 0,5x$ và hàm chi phí được mô hình hoá bởi $C = 40x + 37,5$, trong đó $p$ (nghìn đồng) là giá của một đơn vị hàng hoá đó."
+  },
+  {
+    "bbox": [
+      236,
+      2073,
+      936,
+      2117
+    ],
+    "category": "List-item",
+    "text": "a) Mức giá nào sẽ mang lại lợi nhuận lớn nhất?"
+  },
+  {
+    "bbox": [
+      236,
+      2133,
+      1349,
+      2177
+    ],
+    "category": "List-item",
+    "text": "b) Khi lợi nhuận là lớn nhất, chi phí trung bình cho mỗi đơn vị là bao nhiêu?"
+  },
+  {
+    "bbox": [
+      1510,
+      2208,
+      1549,
+      2241
+    ],
+    "category": "Page-footer",
+    "text": "45"
+  }
+]

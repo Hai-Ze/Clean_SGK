@@ -1,0 +1,130 @@
+[
+  {
+    "bbox": [
+      696,
+      95,
+      844,
+      149
+    ],
+    "category": "Page-header",
+    "text": "BÀI 13"
+  },
+  {
+    "bbox": [
+      566,
+      137,
+      972,
+      182
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      324,
+      213,
+      1229,
+      280
+    ],
+    "category": "Section-header",
+    "text": "# ỨNG DỤNG HÌNH HỌC CỦA TÍCH PHÂN"
+  },
+  {
+    "bbox": [
+      88,
+      344,
+      613,
+      402
+    ],
+    "category": "Section-header",
+    "text": "## A – Kiến thức cần nhớ"
+  },
+  {
+    "bbox": [
+      91,
+      419,
+      1487,
+      518
+    ],
+    "category": "List-item",
+    "text": "1. Diện tích của hình phẳng $S$ giới hạn bởi đồ thị của hai hàm số $f(x)$, $g(x)$ liên tục trên đoạn $[a; b]$ và hai đường thẳng $x = a$, $x = b$, được tính bằng công thức"
+  },
+  {
+    "bbox": [
+      631,
+      535,
+      987,
+      668
+    ],
+    "category": "Formula",
+    "text": "$$ S = \\int_{a}^{b} |f(x) - g(x)| dx. $$"
+  },
+  {
+    "bbox": [
+      101,
+      692,
+      1496,
+      982
+    ],
+    "category": "List-item",
+    "text": "2. Cho một vật thể trong không gian $Oxyz$. Gọi $\\mathcal{B}$ là phần vật thể giới hạn bởi hai mặt phẳng vuông góc với trục $Ox$ tại các điểm có hoành độ $x = a$, $x = b$. Một mặt phẳng vuông góc với trục $Ox$ tại điểm có hoành độ là $x$ cắt vật thể theo thiết diện có diện tích là $S(x)$. Giả sử $S(x)$ là hàm số liên tục trên đoạn $[a; b]$. Khi đó, thể tích $V$ của phần vật thể $\\mathcal{B}$ được tính bởi công thức"
+  },
+  {
+    "bbox": [
+      705,
+      1000,
+      941,
+      1128
+    ],
+    "category": "Formula",
+    "text": "$$ V = \\int_{a}^{b} S(x) dx. $$"
+  },
+  {
+    "bbox": [
+      371,
+      1158,
+      1291,
+      1659
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      129,
+      1697,
+      1054,
+      1759
+    ],
+    "category": "List-item",
+    "text": "3. Cho hàm số $f(x)$ liên tục, không âm trên đoạn $[a; b]$."
+  },
+  {
+    "bbox": [
+      180,
+      1767,
+      1532,
+      1946
+    ],
+    "category": "Text",
+    "text": "Khi quay hình phẳng giới hạn bởi các đường $y = f(x)$, trục hoành và hai đường thẳng $x = a$, $x = b$ xung quanh trục hoành, ta được một khối tròn xoay. Thế tích của khối tròn xoay này là"
+  },
+  {
+    "bbox": [
+      717,
+      1970,
+      985,
+      2104
+    ],
+    "category": "Formula",
+    "text": "$$ V = \\pi \\int_{a}^{b} f^2(x) dx. $$"
+  },
+  {
+    "bbox": [
+      140,
+      2185,
+      181,
+      2220
+    ],
+    "category": "Page-footer",
+    "text": "14"
+  }
+]

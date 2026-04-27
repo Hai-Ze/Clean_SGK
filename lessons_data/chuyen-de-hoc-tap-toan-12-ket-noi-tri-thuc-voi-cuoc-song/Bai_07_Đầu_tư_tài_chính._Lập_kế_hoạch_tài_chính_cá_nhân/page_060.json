@@ -1,0 +1,222 @@
+[
+  {
+    "bbox": [
+      148,
+      154,
+      1500,
+      413
+    ],
+    "category": "Text",
+    "text": "Khi một khoản vay $V$ được phân bổ với lãi suất $i$ trên mỗi kì thanh toán và thực hiện trong $n$ kì thanh toán, câu hỏi thông thường là “Khoản thanh toán $P$ là bao nhiêu?”. Nói cách khác, trong bài toán trả góp, chúng ta muốn tìm khoản thanh toán $P$ mỗi kì để sao cho $n$ kì thanh toán, với lãi suất $i$ trong mỗi kì, sẽ cho chúng ta giá trị hiện tại bằng số tiền của khoản vay. Từ công thức mua trả góp ở trang 127 SGK Toán 11, tập 1 (bộ sách Kết nối tri thức với cuộc sống), ta có:"
+  },
+  {
+    "bbox": [
+      148,
+      426,
+      1500,
+      513
+    ],
+    "category": "Text",
+    "text": "Khoản thanh toán $P$ cần thiết trong mỗi kì để trả khoản vay $V$, sau $n$ kì thanh toán với lãi suất $i$ trong mỗi kì thanh toán là"
+  },
+  {
+    "bbox": [
+      705,
+      521,
+      977,
+      618
+    ],
+    "category": "Formula",
+    "text": "$$ P = V \\cdot \\frac{i}{1 - (1 + i)^{-n}} $$"
+  },
+  {
+    "bbox": [
+      107,
+      670,
+      1500,
+      752
+    ],
+    "category": "Text",
+    "text": "### Ví dụ 4. Tìm khoản thanh toán hằng tháng để trả khoản vay 100 triệu đồng ở mức lãi suất 9% mỗi năm:"
+  },
+  {
+    "bbox": [
+      151,
+      775,
+      387,
+      815
+    ],
+    "category": "List-item",
+    "text": "a) Trong 2 năm;"
+  },
+  {
+    "bbox": [
+      151,
+      835,
+      387,
+      875
+    ],
+    "category": "List-item",
+    "text": "b) Trong 3 năm."
+  },
+  {
+    "bbox": [
+      151,
+      890,
+      1015,
+      935
+    ],
+    "category": "Text",
+    "text": "Tổng số tiền phải trả cho mỗi khoản vay này là bao nhiêu?"
+  },
+  {
+    "bbox": [
+      151,
+      954,
+      217,
+      989
+    ],
+    "category": "Text",
+    "text": "**Giải**"
+  },
+  {
+    "bbox": [
+      151,
+      993,
+      936,
+      1075
+    ],
+    "category": "Text",
+    "text": "Ta có: $V = 100$ (triệu đồng); $i = \\frac{9\\%}{12} = 0,75\\% = 0,0075$."
+  },
+  {
+    "bbox": [
+      151,
+      1073,
+      1500,
+      1157
+    ],
+    "category": "List-item",
+    "text": "a) Thời gian 2 năm ứng với $n = 24$ kì thanh toán. Do đó khoản thanh toán hằng tháng cho khoản vay này là:"
+  },
+  {
+    "bbox": [
+      355,
+      1163,
+      1294,
+      1261
+    ],
+    "category": "Formula",
+    "text": "$$ P = V \\cdot \\frac{i}{1 - (1 + i)^{-n}} = 100 \\cdot \\frac{0,0075}{1 - (1 + 0,0075)^{-24}} \\approx 4,569 \\text{ (triệu đồng).} $$"
+  },
+  {
+    "bbox": [
+      194,
+      1274,
+      1249,
+      1319
+    ],
+    "category": "Text",
+    "text": "Số tiền phải trả cho khoản vay này là: $4,569 \\cdot 24 = 109,656$ (triệu đồng)."
+  },
+  {
+    "bbox": [
+      151,
+      1336,
+      1500,
+      1422
+    ],
+    "category": "List-item",
+    "text": "b) Thời gian 3 năm ứng với $n = 36$ kì thanh toán. Do đó khoản thanh toán hằng tháng cho khoản vay này là:"
+  },
+  {
+    "bbox": [
+      358,
+      1427,
+      1292,
+      1525
+    ],
+    "category": "Formula",
+    "text": "$$ P = V \\cdot \\frac{i}{1 - (1 + i)^{-n}} = 100 \\cdot \\frac{0,0075}{1 - (1 + 0,0075)^{-36}} \\approx 3,180 \\text{ (triệu đồng).} $$"
+  },
+  {
+    "bbox": [
+      194,
+      1539,
+      1246,
+      1584
+    ],
+    "category": "Text",
+    "text": "Số tiền phải trả cho khoản vay này là: $3,180 \\cdot 36 = 114,480$ (triệu đồng)."
+  },
+  {
+    "bbox": [
+      151,
+      1616,
+      1500,
+      1702
+    ],
+    "category": "Text",
+    "text": "**Chú ý.** Trong các tính toán gần đúng ở trên, ta làm tròn lên (như cách thực tế mà các ngân hàng thường sử dụng) không làm tròn theo các quy tắc toán học."
+  },
+  {
+    "bbox": [
+      107,
+      1735,
+      1500,
+      1857
+    ],
+    "category": "Text",
+    "text": "### Lpolation tập 5. Vợ chồng anh Tùng mua một căn chung cư trị giá 3 tỉ đồng và đã trả trước 600 triệu đồng. He có thể khẩu hao số dư $3 - 0,6 = 2,4$ (tỉ đồng), ở mức lãi suất 6% trong vòng 30 năm."
+  },
+  {
+    "bbox": [
+      151,
+      1880,
+      711,
+      1922
+    ],
+    "category": "List-item",
+    "text": "a) Tính khoản thanh toán hằng tháng."
+  },
+  {
+    "bbox": [
+      151,
+      1938,
+      788,
+      1981
+    ],
+    "category": "List-item",
+    "text": "b) Tổng số tiền trả lãi của họ là bao nhiêu?"
+  },
+  {
+    "bbox": [
+      151,
+      1998,
+      1500,
+      2084
+    ],
+    "category": "List-item",
+    "text": "c) Sau 20 năm, vốn chủ sở hữu căn nhà của họ (nghĩa là tổng số tiền trả trước và số tiền trả cho khoản vay) là bao nhiêu?"
+  },
+  {
+    "bbox": [
+      107,
+      2100,
+      969,
+      2143
+    ],
+    "category": "Text",
+    "text": "### Vận dụng.** Giải quyết bài toán trong *Tình huống mở đầu*."
+  },
+  {
+    "bbox": [
+      94,
+      2207,
+      134,
+      2240
+    ],
+    "category": "Page-footer",
+    "text": "58"
+  }
+]

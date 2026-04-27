@@ -1,0 +1,142 @@
+[
+  {
+    "bbox": [
+      151,
+      166,
+      1479,
+      213
+    ],
+    "category": "List-item",
+    "text": "1.27. Giả sử chi phí (tính bằng trăm nghìn đồng) để sản xuất $x$ đơn vị hàng hoá nào đó là:"
+  },
+  {
+    "bbox": [
+      519,
+      227,
+      1129,
+      271
+    ],
+    "category": "Formula",
+    "text": "$$ C(x) = 23\\,000 + 50x - 0,5x^2 + 0,00175x^3. $$"
+  },
+  {
+    "bbox": [
+      193,
+      299,
+      554,
+      340
+    ],
+    "category": "List-item",
+    "text": "a) Tìm hàm chi phí biên."
+  },
+  {
+    "bbox": [
+      193,
+      368,
+      831,
+      411
+    ],
+    "category": "List-item",
+    "text": "b) Tìm $C'(100)$ và giải thích ý nghĩa của nó."
+  },
+  {
+    "bbox": [
+      193,
+      434,
+      1148,
+      479
+    ],
+    "category": "List-item",
+    "text": "c) So sánh $C'(100)$ với chi phí sản xuất đơn vị hàng hoá thứ 101."
+  },
+  {
+    "bbox": [
+      151,
+      503,
+      1501,
+      751
+    ],
+    "category": "List-item",
+    "text": "1.28. Người quản lí của một khu chung cư có 100 căn hộ cho thuê nhận thấy rằng tất cả các căn hộ sẽ có người thuê nếu giá thuê một căn hộ là 8 triệu đồng một tháng. Một cuộc khảo sát thị trường cho thấy rằng, trung bình cứ mỗi lần tăng giá thuê căn hộ thêm 100 nghìn đồng thì sẽ có thêm một căn hộ bị bỏ trống. Người quản lí nên đặt giá thuê mỗi căn hộ là bao nhiêu để doanh thu là lớn nhất?"
+  },
+  {
+    "bbox": [
+      151,
+      783,
+      1223,
+      828
+    ],
+    "category": "List-item",
+    "text": "1.29. Giả sử hàm cầu đối với một loại hàng hoá được cho bởi công thức"
+  },
+  {
+    "bbox": [
+      676,
+      838,
+      969,
+      925
+    ],
+    "category": "Formula",
+    "text": "$$ p = \\frac{354}{1+0,01x}, x \\ge 0, $$"
+  },
+  {
+    "bbox": [
+      193,
+      950,
+      1499,
+      1047
+    ],
+    "category": "Text",
+    "text": "trong đó $p$ là giá bán (nghìn đồng) của mỗi đơn vị sản phẩm và $x$ là số lượng đơn vị sản phẩm đã bán."
+  },
+  {
+    "bbox": [
+      193,
+      1071,
+      1499,
+      1168
+    ],
+    "category": "List-item",
+    "text": "a) Tìm công thức tính $x$ như là hàm số của $p$. Tìm tập xác định của hàm số này. Tính số đơn vị sản phẩm đã bán khi giá bán của mỗi đơn vị sản phẩm là 240 nghìn đồng."
+  },
+  {
+    "bbox": [
+      193,
+      1173,
+      1499,
+      1224
+    ],
+    "category": "List-item",
+    "text": "b) Khảo sát sự biến thiên và vẽ đồ thị của hàm số $x = x(p)$. Từ đồ thị đã vẽ, hãy cho biết:"
+  },
+  {
+    "bbox": [
+      234,
+      1238,
+      1387,
+      1285
+    ],
+    "category": "List-item",
+    "text": "- Số lượng đơn vị sản phẩm bán được sẽ thay đổi thế nào khi giá bán $p$ tăng;"
+  },
+  {
+    "bbox": [
+      234,
+      1303,
+      866,
+      1370
+    ],
+    "category": "List-item",
+    "text": "- Ý nghĩa thực tiễn của giới hạn $\\lim_{p \\to 0^+} x(p)$."
+  },
+  {
+    "bbox": [
+      1510,
+      2211,
+      1548,
+      2245
+    ],
+    "category": "Page-footer",
+    "text": "41"
+  }
+]

@@ -1,0 +1,246 @@
+[
+  {
+    "bbox": [
+      184,
+      193,
+      322,
+      285
+    ],
+    "category": "Page-header",
+    "text": "Bài 8"
+  },
+  {
+    "bbox": [
+      433,
+      219,
+      1212,
+      300
+    ],
+    "category": "Page-header",
+    "text": "TỔNG VÀ HIỆU CỦA HAI VECTƠ"
+  },
+  {
+    "bbox": [
+      224,
+      406,
+      428,
+      452
+    ],
+    "category": "Section-header",
+    "text": "THUẬT NGỮ"
+  },
+  {
+    "bbox": [
+      224,
+      456,
+      524,
+      497
+    ],
+    "category": "List-item",
+    "text": "- Tổng của hai vecto"
+  },
+  {
+    "bbox": [
+      224,
+      504,
+      517,
+      541
+    ],
+    "category": "List-item",
+    "text": "- Hiệu của hai vecto"
+  },
+  {
+    "bbox": [
+      224,
+      548,
+      384,
+      583
+    ],
+    "category": "List-item",
+    "text": "- Vecto đối"
+  },
+  {
+    "bbox": [
+      561,
+      400,
+      906,
+      449
+    ],
+    "category": "Section-header",
+    "text": "KIẾN THỨC, KĨ NĂNG"
+  },
+  {
+    "bbox": [
+      561,
+      459,
+      1154,
+      497
+    ],
+    "category": "List-item",
+    "text": "- Thực hiện các phép toán cộng, trừ vecto."
+  },
+  {
+    "bbox": [
+      561,
+      504,
+      1423,
+      581
+    ],
+    "category": "List-item",
+    "text": "- Mô tả trung điểm của đoạn thẳng, trọng tâm của tam giác bằng vecto."
+  },
+  {
+    "bbox": [
+      561,
+      586,
+      1421,
+      627
+    ],
+    "category": "List-item",
+    "text": "- Vận dụng vecto trong bài toán tổng hợp lực, tổng hợp vận tốc."
+  },
+  {
+    "bbox": [
+      182,
+      701,
+      943,
+      985
+    ],
+    "category": "Text",
+    "text": "Một con tàu chuyển động từ bờ bên này sang bờ bên kia của một dòng水流 với vận tốc riêng không đổi. Giả sử vận tốc dòng nước là không đổi và đáng kể, các yếu tố bên ngoài khác không ảnh hưởng đến vận tốc thực tế của tàu. Nếu không quan tâm đến điểm đến thì cần giữ lái cho tàu tạo với bờ水流 một góc bao nhiêu để tàu sang bờ bên kia được nhanh nhất?"
+  },
+  {
+    "bbox": [
+      968,
+      707,
+      1464,
+      1034
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      182,
+      1050,
+      1464,
+      1214
+    ],
+    "category": "Text",
+    "text": "Vận tốc thực tế của con tàu trên水流 đối với bờ phụ thuộc vào vận tốc riêng của tàu (đối với dòng nước) và vận tốc của dòng nước (đối với bờ). Tương tự, một vật thường chịu tác động của nhiều lực. Ta đã biết dùng vecto để biểu diễn các đại lượng đó; bài học này xây dựng các phép toán vecto, tương thích với việc tổng hợp vận tốc, tổng hợp và phân tích lực."
+  },
+  {
+    "bbox": [
+      182,
+      1254,
+      637,
+      1308
+    ],
+    "category": "Section-header",
+    "text": "1. TỔNG CỦA HAI VECTƠ"
+  },
+  {
+    "bbox": [
+      142,
+      1345,
+      182,
+      1387
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      182,
+      1345,
+      844,
+      1545
+    ],
+    "category": "Text",
+    "text": "H01. Với hai vecto $\\vec{a}, \\vec{b}$ cho trước, lấy một điểm A và vẽ các vecto $\\overline{AB} = \\vec{a}, \\overline{BC} = \\vec{b}$. Lấy điểm $A'$ khác A và cũng vẽ các vecto $\\overline{A'B'} = \\vec{a}, \\overline{B'C'} = \\vec{b}$. Hỏi hai vecto $\\overline{AC}$ và $\\overline{A'C'}$ có mối quan hệ gì?"
+  },
+  {
+    "bbox": [
+      201,
+      1600,
+      804,
+      1773
+    ],
+    "category": "Text",
+    "text": "Cho hai vecto $\\vec{a}, \\vec{b}$. Lấy một điểm A tuỳ ý và vẽ $\\overline{AB} = \\vec{a}, \\overline{BC} = \\vec{b}$ (H.4.13). Khi đó vecto $\\overline{AC}$ được gọi là tổng của hai vecto $\\vec{a}$ và $\\vec{b}$ và được kí hiệu là $\\vec{a} + \\vec{b}$."
+  },
+  {
+    "bbox": [
+      201,
+      1791,
+      804,
+      1878
+    ],
+    "category": "Text",
+    "text": "Phép lấy tổng của hai vecto được gọi là phép cộng vecto."
+  },
+  {
+    "bbox": [
+      878,
+      1259,
+      1461,
+      1602
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      955,
+      1638,
+      1391,
+      1861
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      1088,
+      1896,
+      1215,
+      1927
+    ],
+    "category": "Caption",
+    "text": "Hình 4.13"
+  },
+  {
+    "bbox": [
+      142,
+      1967,
+      182,
+      2008
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      182,
+      1967,
+      903,
+      2061
+    ],
+    "category": "Text",
+    "text": "H02. Cho hình bình hành $ABCD$. Tìm mối quan hệ giữa hai vecto $\\overline{AB} + \\overline{AD}$ và $\\overline{AC}$."
+  },
+  {
+    "bbox": [
+      863,
+      1950,
+      1337,
+      2131
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      1475,
+      2153,
+      1509,
+      2185
+    ],
+    "category": "Page-footer",
+    "text": "51"
+  }
+]

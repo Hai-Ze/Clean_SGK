@@ -1,0 +1,152 @@
+[
+  {
+    "bbox": [
+      141,
+      149,
+      752,
+      291
+    ],
+    "category": "List-item",
+    "text": "4.61. (H.4.73) a) Vì $M, M'$ lần lượt là trung điểm của hai cạnh $AB, A'B'$ của hình bình hành $ABB'A'$ nên $MM' // AA'$ và $MM' = AA'$."
+  },
+  {
+    "bbox": [
+      181,
+      298,
+      654,
+      336
+    ],
+    "category": "Text",
+    "text": "Tương tự $NN' // DD'$ và $NN' = DD'$."
+  },
+  {
+    "bbox": [
+      181,
+      341,
+      752,
+      526
+    ],
+    "category": "Text",
+    "text": "Tứ giác $ADD'A'$ là hình bình hành nên $AA' // DD'$ và $AA' = DD'$. Vì vậy $MM' // NN'$ và $MM' = NN'$, suy ra bốn điểm $M, N, M', N'$ đồng phẳng và tứ giác $MNN'M'$ là hình bình hành."
+  },
+  {
+    "bbox": [
+      181,
+      534,
+      752,
+      726
+    ],
+    "category": "Text",
+    "text": "b) Trong mặt phẳng ($ABCD$) gọi $P$ là giao điểm của hai đường thẳng $MN$ và $BC$. Khi đó giao tuyến của hai mặt phẳng ($MNN'M'$) và ($BCC'B'$) là đường thẳng $d$ đi qua $P$ và song song với $BB'$."
+  },
+  {
+    "bbox": [
+      789,
+      140,
+      1251,
+      512
+    ],
+    "category": "Picture",
+    "text": ""
+  },
+  {
+    "bbox": [
+      972,
+      526,
+      1111,
+      558
+    ],
+    "category": "Caption",
+    "text": "Hình 4.73"
+  },
+  {
+    "bbox": [
+      150,
+      739,
+      752,
+      884
+    ],
+    "category": "List-item",
+    "text": "4.62. (H.4.74) Vì $M, N$ lần lượt là trung điểm của hai cạnh $AA', BB'$ của hình bình hành $ABB'A'$ nên $MN // AB$, suy ra $MN // (ABCD)$."
+  },
+  {
+    "bbox": [
+      189,
+      888,
+      611,
+      963
+    ],
+    "category": "Text",
+    "text": "Tương tự $NP // (ABCD)$, do đó $(MNP) // (ABCD)$."
+  },
+  {
+    "bbox": [
+      189,
+      969,
+      534,
+      1044
+    ],
+    "category": "Text",
+    "text": "Lập luận tương tự suy ra $(NPQ) // (ABCD)$."
+  },
+  {
+    "bbox": [
+      189,
+      1047,
+      752,
+      1239
+    ],
+    "category": "Text",
+    "text": "Qua $N$ có hai mặt phẳng ($MNP$) và ($NPQ$) cùng song song với mặt phẳng ($ABCD$) nên hai mặt phẳng ($MNP$) và ($NPQ$) trùng nhau, tức là bốn điểm $M, N, P, Q$ đồng phẳng."
+  },
+  {
+    "bbox": [
+      805,
+      730,
+      1198,
+      1129
+    ],
+    "category": "Picture",
+    "text": ""
+  },
+  {
+    "bbox": [
+      954,
+      1144,
+      1091,
+      1176
+    ],
+    "category": "Caption",
+    "text": "Hình 4.74"
+  },
+  {
+    "bbox": [
+      126,
+      1251,
+      1267,
+      1398
+    ],
+    "category": "List-item",
+    "text": "4.63. Áp dụng định lí ba đường giao tuyến cho ba mặt phẳng gồm: mặt đất, mặt tường và mặt kính. Khi đó ba giao tuyến là mép chân tường và hai mép kính $AB, CD$. Vì $AB$ không song song với $CD$ nên ba giao tuyến đồng quy, vì vậy không thể đặt tấm kính sao cho mép $CD$ song song với đường chân tường."
+  },
+  {
+    "bbox": [
+      165,
+      1398,
+      1264,
+      1477
+    ],
+    "category": "Text",
+    "text": "Có thể đặt tấm kính sao cho mép kính $BC$ nằm trên tường và mép kính $AD$ nằm trên mặt đất. Khi đó cả hai mép kính đều song song với đường chân tường."
+  },
+  {
+    "bbox": [
+      130,
+      1823,
+      178,
+      1850
+    ],
+    "category": "Page-footer",
+    "text": "144"
+  }
+]

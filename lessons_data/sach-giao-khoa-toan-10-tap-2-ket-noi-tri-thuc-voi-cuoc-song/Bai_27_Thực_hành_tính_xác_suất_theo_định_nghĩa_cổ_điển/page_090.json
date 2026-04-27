@@ -1,0 +1,182 @@
+[
+  {
+    "bbox": [
+      185,
+      207,
+      1468,
+      292
+    ],
+    "category": "List-item",
+    "text": "9.20. Dự báo thời tiết trong ba ngày thứ Hai, thứ Ba, thứ Tư của tuần sau cho biết, trong mỗi ngày này, khả năng có mưa và không mưa như nhau."
+  },
+  {
+    "bbox": [
+      225,
+      299,
+      825,
+      343
+    ],
+    "category": "Text",
+    "text": "a) Vẽ sơ đồ hình cây mô tả không gian mẫu."
+  },
+  {
+    "bbox": [
+      225,
+      355,
+      693,
+      397
+    ],
+    "category": "Text",
+    "text": "b) Tính xác suất của các biến cố:"
+  },
+  {
+    "bbox": [
+      225,
+      412,
+      825,
+      453
+    ],
+    "category": "Text",
+    "text": "F: \"Trong ba ngày, có đúng một ngày có mưa\";"
+  },
+  {
+    "bbox": [
+      225,
+      466,
+      943,
+      509
+    ],
+    "category": "Text",
+    "text": "G: \"Trong ba ngày, có ít nhất hai ngày không mưa\"."
+  },
+  {
+    "bbox": [
+      185,
+      522,
+      863,
+      566
+    ],
+    "category": "List-item",
+    "text": "9.21. Gieo một đồng xu cân đối liên tiếp bốn lần."
+  },
+  {
+    "bbox": [
+      225,
+      579,
+      825,
+      622
+    ],
+    "category": "Text",
+    "text": "a) Vẽ sơ đồ hình cây mô tả không gian mẫu."
+  },
+  {
+    "bbox": [
+      225,
+      635,
+      1466,
+      719
+    ],
+    "category": "Text",
+    "text": "b) Tính xác suất để trong bốn lần gieo đó có hai lần xuất hiện mặt sấp và hai lần xuất hiện mặt ngửa."
+  },
+  {
+    "bbox": [
+      185,
+      734,
+      1469,
+      856
+    ],
+    "category": "List-item",
+    "text": "9.22. Chọn ngẫu nhiên 4 viên bi từ một túi 4 viên bi đỏ và 6 viên bi xanh đối một khác nhau. Gọi A là biến cố: \"Trong bốn viên bi đó có cả bi đỏ và cả bi xanh\". Tính $P(A)$ và $P(\\bar{A})$."
+  },
+  {
+    "bbox": [
+      254,
+      908,
+      435,
+      944
+    ],
+    "category": "Section-header",
+    "text": "Em có biết?"
+  },
+  {
+    "bbox": [
+      508,
+      942,
+      1149,
+      982
+    ],
+    "category": "Text",
+    "text": "Về một số thành tựu của nhà toán học Pascal"
+  },
+  {
+    "bbox": [
+      217,
+      997,
+      1129,
+      1243
+    ],
+    "category": "Text",
+    "text": "Năm 16 tuổi, Pascal công bố một công trình toán học có nhan đề \"Về thiết diện của đường conic\", trong đó ông đã chứng minh một định lí, sau này được gọi là \"Định lí Pascal về lục giác thần kỉ\". Từ định lí này, người ta đã rút ra 400 hệ quả thú vị về hình học. Năm 17 tuổi Pascal đã chế tạo ra chiếc máy tính đâu tiên trong lịch sử nhân loại làm được bốn phép tính cộng, trừ, nhân, chia."
+  },
+  {
+    "bbox": [
+      217,
+      1256,
+      1129,
+      1420
+    ],
+    "category": "Text",
+    "text": "Năm 28 tuổi, Pascal đã toán học hoá các trò chơi may rủi để khai sinh ra lí thuyết Xác suất. Không chỉ là một nhà toán học lớn, Pascal còn là một nhà triết học, nhà vật lí và nhà văn lớn. Một số câu nói nổi tiếng của Pascal:"
+  },
+  {
+    "bbox": [
+      217,
+      1435,
+      1436,
+      1519
+    ],
+    "category": "Text",
+    "text": "\"Con người chỉ là một cây sây, một vật rất yếu cuối của tự nhiên nhưng là một cây sây biết suy nghĩ\"; \"Trái tim có những lí lẽ mà lí trí không giải thích được\"."
+  },
+  {
+    "bbox": [
+      217,
+      1538,
+      1137,
+      1574
+    ],
+    "category": "Text",
+    "text": "(Theo review.siu.edu.vn/nhan-vat-su-kien/ và www.tudiendanhngon.vn/)."
+  },
+  {
+    "bbox": [
+      1164,
+      1008,
+      1431,
+      1347
+    ],
+    "category": "Picture",
+    "text": ""
+  },
+  {
+    "bbox": [
+      1208,
+      1366,
+      1386,
+      1433
+    ],
+    "category": "Caption",
+    "text": "Blaise Pascal (1623 – 1662)"
+  },
+  {
+    "bbox": [
+      1475,
+      2154,
+      1512,
+      2185
+    ],
+    "category": "Page-footer",
+    "text": "89"
+  }
+]

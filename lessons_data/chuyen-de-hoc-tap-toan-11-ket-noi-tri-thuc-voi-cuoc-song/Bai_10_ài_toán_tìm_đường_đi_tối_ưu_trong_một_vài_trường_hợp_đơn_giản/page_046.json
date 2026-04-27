@@ -1,0 +1,162 @@
+[
+  {
+    "bbox": [
+      148,
+      151,
+      1500,
+      363
+    ],
+    "category": "List-item",
+    "text": "2.11. Hãy chỉ ra một ví dụ chứng tỏ rằng điều kiện bậc của mỗi level của đồ thị G không nhỏ hơn $\\frac{n}{2}$ trong Định lí Dirac, không thể thay bằng điều kiện “bạc của mỗi level không nhỏ hơn $\\frac{n-1}{2}$”."
+  },
+  {
+    "bbox": [
+      148,
+      344,
+      1500,
+      472
+    ],
+    "category": "List-item",
+    "text": "2.12. a) Giả sử G là một đồ thị với $n$ level và $\\frac{(n-1)(n-2)}{2} + 2$ cạnh. Sử dụng Định lí Ore, hãy chứng minh G có một chu trình Hamilton."
+  },
+  {
+    "bbox": [
+      233,
+      481,
+      1500,
+      571
+    ],
+    "category": "List-item",
+    "text": "b) Tìm một đồ thị với $n$ level và $\\frac{(n-1)(n-2)}{2} + 1$ cạnh mà không có chu trình Hamilton."
+  },
+  {
+    "bbox": [
+      148,
+      573,
+      1500,
+      621
+    ],
+    "category": "List-item",
+    "text": "2.13. Với giá trị nào của $n$ thì đồ thị đầy đủ $K_n$ có một chu trình Euler? Có một đường đi Euler?"
+  },
+  {
+    "bbox": [
+      148,
+      633,
+      1500,
+      717
+    ],
+    "category": "List-item",
+    "text": "2.14. Với giá trị nào của $n$ thì đồ thị đầy đủ $K_n$ có một chu trình Hamilton? Có một đường đi Hamilton?"
+  },
+  {
+    "bbox": [
+      221,
+      773,
+      414,
+      813
+    ],
+    "category": "Section-header",
+    "text": "Em có biết?"
+  },
+  {
+    "bbox": [
+      638,
+      827,
+      1010,
+      873
+    ],
+    "category": "Section-header",
+    "text": "Euler và lí thuyết đồ thị"
+  },
+  {
+    "bbox": [
+      181,
+      901,
+      1058,
+      1325
+    ],
+    "category": "Text",
+    "text": "Leonhard Euler (1707 – 1783) là một trong những nhà toán học vĩ đại nhất trong lịch sử. Ông đã có những khám phá quan trọng và đóng góp tiên phong trong nhiều chuyên ngành toán học. Ông cũng giới thiệu nhiều thuật ngữ và kí hiệu toán hiện đại, được dùng phổ biến ngày nay như kí hiệu số e dùng làm cơ số cho logarit tự nhiên, kí hiệu $f(x)$ cho hàm số, kí hiệu các hàm lượng giác, kí hiệu $\\Sigma$ để chỉ tổng, ... Một nhận xét của nhà toán học người Laplace đã thể hiện ảnh hưởng của Euler đối với toán học: “Hãy đọc Euler, đọc Euler đi, ông ấy là bậc thây của tất cả chúng ta.”"
+  },
+  {
+    "bbox": [
+      1105,
+      876,
+      1446,
+      1221
+    ],
+    "category": "Picture",
+    "text": ""
+  },
+  {
+    "bbox": [
+      1086,
+      1236,
+      1457,
+      1310
+    ],
+    "category": "Caption",
+    "text": "Leonhard Euler (1707 – 1783), nhà toán học người Thụy Sĩ"
+  },
+  {
+    "bbox": [
+      181,
+      1339,
+      1461,
+      1427
+    ],
+    "category": "Text",
+    "text": "Bài báo của Euler về lời giải bài toán Bây cây cầu ở Königsberg, xuất bản năm 1736, được coi là công trình đâu tiên về lí thuyết đồ thị."
+  },
+  {
+    "bbox": [
+      181,
+      1442,
+      1461,
+      1743
+    ],
+    "category": "Text",
+    "text": "Một trong những bài toán nổi tiếng và thú vị nhất của lí thuyết đồ thị là bài toán bốn màu: “Liệu rằng chỉ với bốn màu có thể tô màu một bản đồ bất kì sao cho không có hai nước nào cùng biên giới được tô cùng màu hay không?” Bassim này được đề xuất bởi Francis Guthrine năm 1852, và chỉ được giải sau gần một thế kỉ vào năm 1976 bởi Kenneth Appel và Wolfgang Haken, với lời giải dựa vào sự hỗ trợ của máy tính. Trong khi cố hold giải quyết bài toán này, các nhà toán học đã phát minh ra nhiều thuật ngữ và khái niệm nền tảng cho lí thuyết đồ thị."
+  },
+  {
+    "bbox": [
+      181,
+      1756,
+      1461,
+      1889
+    ],
+    "category": "Text",
+    "text": "Đồ thị biểu diễn được rất nhiều cấu trúc, nhiều mối quan hệ và quá trình trong các hệ vật lí, sinh học, quan hệ xã hội, hệ thống thông tin, mạngHands on giao thông, ... và do đó ngày nay lí thuyết đồ thị được nghiên cứu rất mạnh mẻ và có nhiều ứng dụng thực tế quan trọng."
+  },
+  {
+    "bbox": [
+      181,
+      1902,
+      1461,
+      2031
+    ],
+    "category": "Text",
+    "text": "Một vài bài toán về tìm đường đi trong thực tế như bài toán tìm đường đi tối ưu (ngắn nhất, nhanh nhất, có chi phí rẻ nhất,...) trong những tình huống đơn giản sẽ được nghiên cứu ở bài học sau."
+  },
+  {
+    "bbox": [
+      981,
+      2051,
+      1461,
+      2093
+    ],
+    "category": "Text",
+    "text": "(Theo scienceworld.wolfram.com)"
+  },
+  {
+    "bbox": [
+      1509,
+      2205,
+      1550,
+      2239
+    ],
+    "category": "Page-footer",
+    "text": "45"
+  }
+]

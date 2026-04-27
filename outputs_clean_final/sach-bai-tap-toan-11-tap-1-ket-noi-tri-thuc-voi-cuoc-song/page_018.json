@@ -1,0 +1,272 @@
+[
+  {
+    "bbox": [
+      154,
+      154,
+      1228,
+      238
+    ],
+    "category": "Text",
+    "text": "c) Tập xác định của hàm số là $\\mathbb{R}$. Nếu kí hiệu $f(x) = x^3 \\cos 2x$ thì với mọi $x \\in D$, ta có:"
+  },
+  {
+    "bbox": [
+      301,
+      256,
+      1078,
+      305
+    ],
+    "category": "Formula",
+    "text": "$$ -x \\in D \\text{ và } f(-x) = (-x)^3 \\cos 2(-x) = -x^3 \\cos 2x = -f(x). $$"
+  },
+  {
+    "bbox": [
+      154,
+      314,
+      601,
+      354
+    ],
+    "category": "Text",
+    "text": "Vậy hàm số đã cho là hàm số lẻ."
+  },
+  {
+    "bbox": [
+      154,
+      361,
+      618,
+      400
+    ],
+    "category": "Text",
+    "text": "d) Nếu kí hiệu $f(x) = \\sin x - \\cos x$"
+  },
+  {
+    "bbox": [
+      189,
+      418,
+      1111,
+      458
+    ],
+    "category": "Formula",
+    "text": "$$ \\text{thì } f(-1) = \\sin(-1) - \\cos(-1) = -\\sin 1 - \\cos 1 \\neq f(1) \\text{ và } f(-1) \\neq -f(1). $$"
+  },
+  {
+    "bbox": [
+      154,
+      468,
+      1122,
+      509
+    ],
+    "category": "Text",
+    "text": "Vậy hàm số đã cho không là hàm số chData và cũng không là hàm số lẻ."
+  },
+  {
+    "bbox": [
+      117,
+      522,
+      1228,
+      668
+    ],
+    "category": "Text",
+    "text": "Nhận xét. Tổng và hiệu của hai hàm số chData (tương ứng, lẻ) vẫn là một hàm số chData (lẻ). Tích của hai hàm số chData (lẻ) luôn là một hàm số chData, tích của một hàm số chData với một hàm số lẻ là một hàm số lẻ. Tổng của một hàm số chData và một hàm số lẻ, nói chung là một hàm số không chData cũng không lẻ."
+  },
+  {
+    "bbox": [
+      117,
+      679,
+      776,
+      719
+    ],
+    "category": "Text",
+    "text": "Ví dụ 4. Xét tính tuần hoàn của các hàm số sau:"
+  },
+  {
+    "bbox": [
+      154,
+      734,
+      342,
+      771
+    ],
+    "category": "Formula",
+    "text": "a) $y = \\sin 3x$;"
+  },
+  {
+    "bbox": [
+      720,
+      731,
+      859,
+      771
+    ],
+    "category": "Formula",
+    "text": "b) $y = x^2$."
+  },
+  {
+    "bbox": [
+      117,
+      797,
+      179,
+      827
+    ],
+    "category": "Text",
+    "text": "Giải"
+  },
+  {
+    "bbox": [
+      154,
+      838,
+      1228,
+      878
+    ],
+    "category": "Text",
+    "text": "a) Tập xác định của hàm số là $D = \\mathbb{R}$. Nếu kí hiệu $f(x) = \\sin 3x$ thì với mọi"
+  },
+  {
+    "bbox": [
+      161,
+      891,
+      722,
+      963
+    ],
+    "category": "Formula",
+    "text": "$$ x \\in D, \\text{ ta có } x + \\frac{2\\pi}{3} \\in D, x - \\frac{2\\pi}{3} \\in D \\text{ và} $$"
+  },
+  {
+    "bbox": [
+      157,
+      979,
+      949,
+      1059
+    ],
+    "category": "Formula",
+    "text": "$$ f\\left(x + \\frac{2\\pi}{3}\\right) = \\sin 3\\left(x + \\frac{2\\pi}{3}\\right) = \\sin\\left(3x + 2\\pi\\right) = \\sin 3x = f(x). $$"
+  },
+  {
+    "bbox": [
+      154,
+      1068,
+      1228,
+      1187
+    ],
+    "category": "Text",
+    "text": "Vậy hàm số đã cho là hàm số tuần hoàn. Chú ý rằng, chu kì của hàm số này là $\\frac{2\\pi}{3}$."
+  },
+  {
+    "bbox": [
+      154,
+      1203,
+      1228,
+      1251
+    ],
+    "category": "Text",
+    "text": "b) Kí hiệu $f(x) = x^2$. Nếu $f(x + T) = f(x)$ với mọi $x$ thì $(x + T)^2 = x^2$ với mọi $x$."
+  },
+  {
+    "bbox": [
+      154,
+      1264,
+      1194,
+      1307
+    ],
+    "category": "Text",
+    "text": "Chọn $x = 0$ ta được $T^2 = 0$, hay $T = 0$. vậy hàm số $y = x^2$ không tuần hoàn."
+  },
+  {
+    "bbox": [
+      117,
+      1366,
+      278,
+      1405
+    ],
+    "category": "Section-header",
+    "text": "C. BÀI TẬP"
+  },
+  {
+    "bbox": [
+      117,
+      1424,
+      711,
+      1463
+    ],
+    "category": "Text",
+    "text": "1.16. Tìm tập xác định của các hàm số sau:"
+  },
+  {
+    "bbox": [
+      154,
+      1478,
+      344,
+      1515
+    ],
+    "category": "Formula",
+    "text": "a) $y = \\cot 3x$;"
+  },
+  {
+    "bbox": [
+      720,
+      1471,
+      981,
+      1515
+    ],
+    "category": "Formula",
+    "text": "b) $y = \\sqrt{1 - \\cos 4x}$;"
+  },
+  {
+    "bbox": [
+      154,
+      1538,
+      466,
+      1615
+    ],
+    "category": "Formula",
+    "text": "c) $y = \\frac{\\cos 2x}{\\sin^2 x - \\cos^2 x}$;"
+  },
+  {
+    "bbox": [
+      720,
+      1530,
+      984,
+      1613
+    ],
+    "category": "Formula",
+    "text": "d) $y = \\sqrt{\\frac{1 + \\cos 2x}{1 - \\sin 2x}}$."
+  },
+  {
+    "bbox": [
+      117,
+      1634,
+      995,
+      1675
+    ],
+    "category": "Text",
+    "text": "1.17. Tìm giá trị lớn nhất và giá trị nhỏ nhất của các hàm số sau:"
+  },
+  {
+    "bbox": [
+      154,
+      1685,
+      418,
+      1732
+    ],
+    "category": "Formula",
+    "text": "a) $y = 2 + 3|\\cos x|$;"
+  },
+  {
+    "bbox": [
+      720,
+      1683,
+      972,
+      1727
+    ],
+    "category": "Formula",
+    "text": "b) $y = 2\\sqrt{\\sin x} + 1$;"
+  },
+  {
+    "bbox": [
+      1197,
+      1803,
+      1228,
+      1831
+    ],
+    "category": "Page-footer",
+    "text": "17"
+  }
+]

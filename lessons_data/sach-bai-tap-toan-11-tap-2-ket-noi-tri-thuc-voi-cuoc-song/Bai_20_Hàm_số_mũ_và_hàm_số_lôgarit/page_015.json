@@ -1,0 +1,262 @@
+[
+  {
+    "bbox": [
+      137,
+      147,
+      1234,
+      188
+    ],
+    "category": "Text",
+    "text": "b) Do 1 ngày = 24 giờ nên thay $t = 24, T = 9, m_0 = 100$ vào công thức, ta được:"
+  },
+  {
+    "bbox": [
+      412,
+      212,
+      982,
+      316
+    ],
+    "category": "Formula",
+    "text": "$$ m(t) = m_0 \\left(\\frac{1}{2}\\right)^{\\frac{t}{T}} = 100 \\cdot \\left(\\frac{1}{2}\\right)^{\\frac{24}{9}} \\approx 15,75 (\\text{g}). $$"
+  },
+  {
+    "bbox": [
+      137,
+      360,
+      315,
+      401
+    ],
+    "category": "Section-header",
+    "text": "## C - Biosap"
+  },
+  {
+    "bbox": [
+      137,
+      422,
+      684,
+      462
+    ],
+    "category": "Text",
+    "text": "6.21. Vẽ đồ thị của các hàm số mũ sau:"
+  },
+  {
+    "bbox": [
+      178,
+      495,
+      372,
+      546
+    ],
+    "category": "Formula",
+    "text": "a) $y = (\\sqrt{3})^x$;"
+  },
+  {
+    "bbox": [
+      643,
+      482,
+      824,
+      568
+    ],
+    "category": "Formula",
+    "text": "b) $y = \\left(\\frac{1}{4}\\right)^x$."
+  },
+  {
+    "bbox": [
+      137,
+      587,
+      723,
+      628
+    ],
+    "category": "Text",
+    "text": "6.22. Vẽ đồ thị của các hàm số lôgarit sau:"
+  },
+  {
+    "bbox": [
+      178,
+      643,
+      322,
+      688
+    ],
+    "category": "Formula",
+    "text": "a) $\\log_{\\sqrt{3}} x$;"
+  },
+  {
+    "bbox": [
+      643,
+      643,
+      831,
+      713
+    ],
+    "category": "Formula",
+    "text": "b) $y = \\log_{\\frac{2}{3}} x$."
+  },
+  {
+    "bbox": [
+      137,
+      744,
+      953,
+      787
+    ],
+    "category": "Text",
+    "text": "6.23. Cho hàm số mũ $f(x) = a^x$ ($a > 0$). Chứng minh rằng:"
+  },
+  {
+    "bbox": [
+      178,
+      806,
+      387,
+      886
+    ],
+    "category": "Formula",
+    "text": "a) $\\frac{f(x + 1)}{f(x)} = a$;"
+  },
+  {
+    "bbox": [
+      178,
+      904,
+      398,
+      983
+    ],
+    "category": "Formula",
+    "text": "b) $f(-x) = \\frac{1}{f(x)}$;"
+  },
+  {
+    "bbox": [
+      178,
+      1001,
+      564,
+      1044
+    ],
+    "category": "Formula",
+    "text": "c) $f(x_1 + x_2) = f(x_1) \\cdot f(x_2)$."
+  },
+  {
+    "bbox": [
+      137,
+      1064,
+      737,
+      1105
+    ],
+    "category": "Text",
+    "text": "6.24. Tìm tập xác định của các hàm số sau:"
+  },
+  {
+    "bbox": [
+      178,
+      1119,
+      436,
+      1162
+    ],
+    "category": "Formula",
+    "text": "a) $y = \\log_3 (x + 1)$;"
+  },
+  {
+    "bbox": [
+      643,
+      1119,
+      889,
+      1192
+    ],
+    "category": "Formula",
+    "text": "b) $y = \\log_{\\frac{1}{2}} |x - 1|$."
+  },
+  {
+    "bbox": [
+      137,
+      1223,
+      1087,
+      1266
+    ],
+    "category": "Text",
+    "text": "6.25. Cho hàm số lôgarit $f(x) = \\log_a x$ ($0 < a \\neq 1$). Chứng minh rằng:"
+  },
+  {
+    "bbox": [
+      178,
+      1288,
+      418,
+      1366
+    ],
+    "category": "Formula",
+    "text": "a) $f(\\frac{1}{x}) = -f(x)$;"
+  },
+  {
+    "bbox": [
+      643,
+      1303,
+      883,
+      1348
+    ],
+    "category": "Formula",
+    "text": "b) $f(x^{\\alpha}) = \\alpha f(x)$."
+  },
+  {
+    "bbox": [
+      137,
+      1390,
+      1196,
+      1429
+    ],
+    "category": "Text",
+    "text": "6.26. Ta định nghĩa các hàm sin hyperbolic và hàm côsin hyperbolic như sau:"
+  },
+  {
+    "bbox": [
+      388,
+      1443,
+      1003,
+      1517
+    ],
+    "category": "Formula",
+    "text": "$$ \\sinh x = \\frac{1}{2}(e^x - e^{-x}); \\quad \\cosh x = \\frac{1}{2}(e^x + e^{-x}). $$"
+  },
+  {
+    "bbox": [
+      178,
+      1531,
+      427,
+      1572
+    ],
+    "category": "Text",
+    "text": "Chứng minh rằng:"
+  },
+  {
+    "bbox": [
+      178,
+      1579,
+      488,
+      1620
+    ],
+    "category": "Formula",
+    "text": "a) $\\sinh x$ là hàm số lẻ;"
+  },
+  {
+    "bbox": [
+      178,
+      1630,
+      541,
+      1671
+    ],
+    "category": "Formula",
+    "text": "b) $\\cosh x$ là hàm số chData;"
+  },
+  {
+    "bbox": [
+      178,
+      1685,
+      695,
+      1735
+    ],
+    "category": "Formula",
+    "text": "c) $(\\cosh x)^2 - (\\sinh x)^2 = 1$ với mọi $x$."
+  },
+  {
+    "bbox": [
+      137,
+      1803,
+      175,
+      1832
+    ],
+    "category": "Page-footer",
+    "text": "14"
+  }
+]

@@ -1,0 +1,210 @@
+[
+  {
+    "bbox": [
+      117,
+      147,
+      306,
+      184
+    ],
+    "category": "Text",
+    "text": "Giải. (H.7.15)"
+  },
+  {
+    "bbox": [
+      117,
+      194,
+      784,
+      574
+    ],
+    "category": "List-item",
+    "text": "a) Gọi O là giao điểm của AC và BD, kẻ AH vuông góc với A'O tại H. Ta có ABCD là hình vuông cạnh a, có tâm O nên $AO = \\frac{a\\sqrt{2}}{2}$, tam giác AOA' vuông tại A, đường cao AH nên ta tính được $AH = \\frac{a\\sqrt{3}}{3}$. Do đó khoảng cách từ A đến mặt phẳng (A'BD) bằng $\\frac{a\\sqrt{3}}{3}$."
+  },
+  {
+    "bbox": [
+      806,
+      174,
+      1228,
+      531
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      950,
+      534,
+      1072,
+      562
+    ],
+    "category": "Caption",
+    "text": "Hình 7.15"
+  },
+  {
+    "bbox": [
+      117,
+      593,
+      827,
+      691
+    ],
+    "category": "List-item",
+    "text": "b) Ta có $A'D' // BC$ và $BC \\perp (ABB'A')$ nên $BC \\perp A'B$.\nDo đó $A'B = d(A', BC) = d(A'D', BC) = a\\sqrt{2}$."
+  },
+  {
+    "bbox": [
+      117,
+      716,
+      1228,
+      913
+    ],
+    "category": "List-item",
+    "text": "c) Vì $B'C // A'D$ và $A'D \\subset (A'BD)$, $B'C \\not\\subset (A'BD)$ nên $B'C // (A'BD)$.\nDo đó $d(A'B, B'C) = d(B'C, (A'BD)) = d(C, (A'BD))$. Vì AC cắt mặt phẳng (A'BD) tại O là trung điểm của AC nên $d(C, (A'BD)) = d(A, (A'BD)) = \\frac{a\\sqrt{3}}{3}$."
+  },
+  {
+    "bbox": [
+      117,
+      938,
+      1228,
+      1094
+    ],
+    "category": "Text",
+    "text": "Ví dụ 3. Một chiếc máy bay cắt cânh từ một điểm thuộc mặt đất phẳng nằm ngang. Trong 3 phút đầu máy bay bay với vận tốc 500 km/h và theo đường thẳng tạo với mặt đất một góc 15°. Hỏi sau 2 phút, máy bay ở độ cao bao nhiêu kilômét (làm tròn kết quả đến chữ số thập phân thứ nhất)?"
+  },
+  {
+    "bbox": [
+      117,
+      1112,
+      306,
+      1148
+    ],
+    "category": "Text",
+    "text": "Giải. (H.7.16)"
+  },
+  {
+    "bbox": [
+      156,
+      1161,
+      781,
+      1198
+    ],
+    "category": "Text",
+    "text": "Sau 2 phút, máy bay đi được quăng đường là"
+  },
+  {
+    "bbox": [
+      262,
+      1212,
+      597,
+      1286
+    ],
+    "category": "Formula",
+    "text": "$$\nAB = \\frac{500}{60} \\cdot 2 = \\frac{50}{3} \\text{ (km).}\n$$"
+  },
+  {
+    "bbox": [
+      156,
+      1304,
+      603,
+      1341
+    ],
+    "category": "Text",
+    "text": "Sau 2 phút, máy bay ở độ cao là"
+  },
+  {
+    "bbox": [
+      262,
+      1352,
+      631,
+      1389
+    ],
+    "category": "Formula",
+    "text": "$$\nh = AB \\cdot \\sin 15^{\\circ} \\approx 4,3 \\text{ (km).}\n$$"
+  },
+  {
+    "bbox": [
+      824,
+      1118,
+      1226,
+      1372
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      972,
+      1376,
+      1092,
+      1403
+    ],
+    "category": "Caption",
+    "text": "Hình 7.16"
+  },
+  {
+    "bbox": [
+      117,
+      1431,
+      289,
+      1471
+    ],
+    "category": "Section-header",
+    "text": "C –Board"
+  },
+  {
+    "bbox": [
+      117,
+      1497,
+      1221,
+      1536
+    ],
+    "category": "Text",
+    "text": "7.27. Cho hình lập phương $ABCD.A'B'C'D'$ có cạnh bằng a. Tính theo a khoảng cách:"
+  },
+  {
+    "bbox": [
+      156,
+      1551,
+      664,
+      1589
+    ],
+    "category": "List-item",
+    "text": "a) Giữa hai đường thẳng $AB$ và $C'D'$."
+  },
+  {
+    "bbox": [
+      156,
+      1603,
+      848,
+      1642
+    ],
+    "category": "List-item",
+    "text": "b) Giữa đường thẳng $AC$ và mặt phẳng $(A'B'C'D')$."
+  },
+  {
+    "bbox": [
+      156,
+      1652,
+      655,
+      1692
+    ],
+    "category": "List-item",
+    "text": "c) Từ điểm A đến đường thẳng $B'D'$."
+  },
+  {
+    "bbox": [
+      156,
+      1705,
+      664,
+      1744
+    ],
+    "category": "List-item",
+    "text": "d) Giữa hai đường thẳng $AC$ và $B'D'$."
+  },
+  {
+    "bbox": [
+      1196,
+      1804,
+      1228,
+      1831
+    ],
+    "category": "Page-footer",
+    "text": "37"
+  }
+]

@@ -1,0 +1,282 @@
+[
+  {
+    "bbox": [
+      202,
+      226,
+      958,
+      306
+    ],
+    "category": "List-item",
+    "text": "* Đường thẳng đi qua điểm đâu và điểm cuối của một vecto được gọi là **giá** của vecto đó."
+  },
+  {
+    "bbox": [
+      202,
+      310,
+      956,
+      390
+    ],
+    "category": "List-item",
+    "text": "* Hai vecto được gọi là **cùng phương** nếu chúng có giá song song hoặc trùng nhau."
+  },
+  {
+    "bbox": [
+      182,
+      425,
+      967,
+      561
+    ],
+    "category": "Text",
+    "text": "Trong Hình 4.7, mỗi catch vecto trong các vecto $\\overline{AB}$, $\\vec{a}$, $\\vec{x}$, $\\vec{y}$, $\\vec{z}$ đều cùng phương, nhưng vecto $\\vec{b}$ không cùng phương với mỗi vecto trên."
+  },
+  {
+    "bbox": [
+      142,
+      579,
+      967,
+      789
+    ],
+    "category": "List-item",
+    "text": "HĐ3. Xét các vecto cùng phương trong Hình 4.7. Hai vecto $\\vec{a}$ và $\\overline{AB}$ được gọi là cùng hướng, còn hai vecto $\\vec{a}$ và $\\vec{x}$ được gọi là against hướng. Hãy chỉ ra các vecto cùng hướng với vecto $\\vec{a}$ và các vecto against hướng với vecto $\\vec{a}$."
+  },
+  {
+    "bbox": [
+      202,
+      838,
+      946,
+      924
+    ],
+    "category": "Text",
+    "text": "Đối với hai vecto cùng phương thì chúng **cùng hướng** hoặc **against hướng**."
+  },
+  {
+    "bbox": [
+      244,
+      1002,
+      946,
+      1092
+    ],
+    "category": "Text",
+    "text": "Hai vecto $\\vec{a}$ và $\\vec{b}$ được gọi là **bằng nhau**, kí hiệu $\\vec{a} = \\vec{b}$, nếu chúng có cùng độ dài và cùng hướng."
+  },
+  {
+    "bbox": [
+      182,
+      1142,
+      274,
+      1180
+    ],
+    "category": "Section-header",
+    "text": "Chú ý"
+  },
+  {
+    "bbox": [
+      182,
+      1188,
+      972,
+      1277
+    ],
+    "category": "List-item",
+    "text": "* Ta cũng xét các vecto có điểm đâu và điểm cuối trùng nhau (chẳng hạn $\\overline{AA}$, $\\overline{BB}$, $\\overline{MM}$), gọi là các **vector-không**."
+  },
+  {
+    "bbox": [
+      182,
+      1285,
+      972,
+      1370
+    ],
+    "category": "List-item",
+    "text": "* Ta quy ước vector-không có độ dài bằng 0, cùng hướng (do đó cùng phương) với mọi vector."
+  },
+  {
+    "bbox": [
+      182,
+      1382,
+      972,
+      1465
+    ],
+    "category": "List-item",
+    "text": "* Các vector-không có cùng độ dài và cùng hướng nên bằng nhau và được kí hiệu chung là $\\vec{0}$."
+  },
+  {
+    "bbox": [
+      182,
+      1469,
+      974,
+      1559
+    ],
+    "category": "List-item",
+    "text": "* Với mỗi điểm $\\vec{0}$ và vector $\\vec{a}$ cho trước, có duy nhất điểm $A$ sao cho $\\overline{OA} = \\vec{a}$ (H.4.8)."
+  },
+  {
+    "bbox": [
+      142,
+      1585,
+      1464,
+      1714
+    ],
+    "category": "List-item",
+    "text": "Ví dụ 2. Cho hình chữ nhật $ABCD$. Hãy chỉ ra mối quan hệ về độ dài, phương, hướng giữa các catch vector: $\\overline{AD}$ và $\\overline{BC}$, $\\overline{AB}$ và $\\overline{CD}$, $\\overline{AC}$ và $\\overline{BD}$. Những catch vector nào trong các catch vector trên là bằng nhau?"
+  },
+  {
+    "bbox": [
+      182,
+      1735,
+      352,
+      1773
+    ],
+    "category": "Section-header",
+    "text": "Giải (H.4.9)"
+  },
+  {
+    "bbox": [
+      182,
+      1775,
+      972,
+      1857
+    ],
+    "category": "List-item",
+    "text": "* Hai vector $\\overline{AD}$ và $\\overline{BC}$ có cùng độ dài và cùng hướng. Do đó, hai vector $\\overline{AD}$ và $\\overline{BC}$ bằng nhau."
+  },
+  {
+    "bbox": [
+      182,
+      1859,
+      972,
+      1940
+    ],
+    "category": "List-item",
+    "text": "* Hai vector $\\overline{AB}$ và $\\overline{CD}$ có cùng độ dài và against hướng. Do đó, hai vector $\\overline{AB}$ và $\\overline{CD}$ không bằng nhau."
+  },
+  {
+    "bbox": [
+      182,
+      1942,
+      972,
+      2072
+    ],
+    "category": "List-item",
+    "text": "* Hai vector $\\overline{AC}$ và $\\overline{BD}$ có cùng độ dài nhưng không cùng phương nên không cùng hướng. Do đó, hai vector $\\overline{AC}$ và $\\overline{BD}$ không bằng nhau."
+  },
+  {
+    "bbox": [
+      182,
+      2084,
+      1415,
+      2132
+    ],
+    "category": "Text",
+    "text": "Vậy trong các catch vector đang xét, chỉ có catch vector $\\overline{AD}$ và $\\overline{BC}$ là bằng nhau ($\\overline{AD} = \\overline{BC}$)."
+  },
+  {
+    "bbox": [
+      1078,
+      185,
+      1448,
+      373
+    ],
+    "category": "Picture",
+    "text": ""
+  },
+  {
+    "bbox": [
+      1221,
+      371,
+      1334,
+      401
+    ],
+    "category": "Caption",
+    "text": "Hình 4.6"
+  },
+  {
+    "bbox": [
+      1080,
+      434,
+      1445,
+      792
+    ],
+    "category": "Picture",
+    "text": ""
+  },
+  {
+    "bbox": [
+      1215,
+      805,
+      1331,
+      835
+    ],
+    "category": "Caption",
+    "text": "Hình 4.7"
+  },
+  {
+    "bbox": [
+      1058,
+      865,
+      1470,
+      970
+    ],
+    "category": "Text",
+    "text": "Chỉ khi hai vector cùng phương, ta mới nói tới chúng cùng hướng hay against hướng."
+  },
+  {
+    "bbox": [
+      1192,
+      981,
+      1378,
+      1156
+    ],
+    "category": "Picture",
+    "text": ""
+  },
+  {
+    "bbox": [
+      1102,
+      1224,
+      1445,
+      1441
+    ],
+    "category": "Picture",
+    "text": ""
+  },
+  {
+    "bbox": [
+      1215,
+      1460,
+      1331,
+      1490
+    ],
+    "category": "Caption",
+    "text": "Hình 4.8"
+  },
+  {
+    "bbox": [
+      1119,
+      1786,
+      1422,
+      1969
+    ],
+    "category": "Picture",
+    "text": ""
+  },
+  {
+    "bbox": [
+      1221,
+      1975,
+      1334,
+      2005
+    ],
+    "category": "Caption",
+    "text": "Hình 4.9"
+  },
+  {
+    "bbox": [
+      131,
+      2154,
+      169,
+      2184
+    ],
+    "category": "Page-footer",
+    "text": "48"
+  }
+]

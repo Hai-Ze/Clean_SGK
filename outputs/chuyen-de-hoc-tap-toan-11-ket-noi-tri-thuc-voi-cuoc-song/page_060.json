@@ -1,0 +1,175 @@
+[
+  {
+    "bbox": [
+      106,
+      153,
+      147,
+      197
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      147,
+      153,
+      811,
+      313
+    ],
+    "category": "Text",
+    "text": "Luyên tập 5. Hình 3.16 thể hiện hình chiếu đứng và hình chiếu cạnh của một đoạn thẳng AB trong không gian. Xác định hình chiếu bằng của đoạn thẳng đó."
+  },
+  {
+    "bbox": [
+      826,
+      128,
+      1528,
+      693
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      1135,
+      718,
+      1256,
+      747
+    ],
+    "category": "Caption",
+    "text": "Hình 3.16"
+  },
+  {
+    "bbox": [
+      106,
+      802,
+      147,
+      845
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      147,
+      798,
+      811,
+      998
+    ],
+    "category": "Text",
+    "text": "Vận dụng 2. Dựa vào mối liên hệ giữa ba hình chiếu, giải thích cách bố trí các hình chiếu trên bản vẽ kĩ thuật. Vì sao đối với một số vật thể đơn giản, bản vẽ kĩ thuật chỉ thể hiện hai thay vì ba hình chiếu?"
+  },
+  {
+    "bbox": [
+      855,
+      788,
+      1471,
+      984
+    ],
+    "category": "Text",
+    "text": "Ngày nay khi sử dụng các phần mềm đồ hoạ như AutoCAD, SketchUP, Photoshop... ta chỉ cần vẽ hai hình chiếu bất kì của vật thể, phần mềm sẽ phân tích, xử lí và cho ra hình chiếu còn lại."
+  },
+  {
+    "bbox": [
+      966,
+      1017,
+      1332,
+      1300
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      147,
+      1300,
+      570,
+      1356
+    ],
+    "category": "Section-header",
+    "text": "## 4. HÌNH CHIẾU TRỤC ĐO"
+  },
+  {
+    "bbox": [
+      106,
+      1373,
+      147,
+      1416
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      147,
+      1371,
+      1034,
+      1500
+    ],
+    "category": "Text",
+    "text": "HĐ5. Cho hình集合 chữ nhật $H$. Quan sát hình chiếu song song $H'$ của hình $H$ lên mặt phẳng ($P$) theo phương $l$ (H.3.16) và trả lời các câu hỏi sau:"
+  },
+  {
+    "bbox": [
+      147,
+      1514,
+      1034,
+      1603
+    ],
+    "category": "List-item",
+    "text": "a) Hình $H'$ có phải là hình chiếu đứng, hình chiếu bằng hay hình chiếu cạnh của hình $H$ hay không?"
+  },
+  {
+    "bbox": [
+      147,
+      1617,
+      1034,
+      1705
+    ],
+    "category": "List-item",
+    "text": "b) Phương chiếu $l$ có song song với mặt nào của hình集合 chữ nhật $H$ hay không?"
+  },
+  {
+    "bbox": [
+      1102,
+      1391,
+      1482,
+      1509
+    ],
+    "category": "Text",
+    "text": "Nhắc lại khái niệm hình chiếu đứng, hình chiếu bằng và hình chiếu cạnh."
+  },
+  {
+    "bbox": [
+      1231,
+      1542,
+      1471,
+      1963
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      492,
+      1676,
+      1114,
+      2181
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      739,
+      2194,
+      861,
+      2223
+    ],
+    "category": "Caption",
+    "text": "Hình 3.17"
+  },
+  {
+    "bbox": [
+      1508,
+      2205,
+      1550,
+      2239
+    ],
+    "category": "Page-footer",
+    "text": "59"
+  }
+]

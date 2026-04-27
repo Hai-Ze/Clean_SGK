@@ -1,0 +1,202 @@
+[
+  {
+    "bbox": [
+      194,
+      128,
+      1116,
+      227
+    ],
+    "category": "Text",
+    "text": "- Nếu $A'B'C'D' \\neq 0$ thì $(\\alpha) // (\\beta) \\Leftrightarrow \\frac{A}{A'} = \\frac{B}{B'} = \\frac{C}{C'} \\neq \\frac{D}{D'}$."
+  },
+  {
+    "bbox": [
+      194,
+      262,
+      1226,
+      323
+    ],
+    "category": "Text",
+    "text": "- $(\\alpha) \\perp (\\beta) \\Leftrightarrow \\vec{n} \\perp \\vec{n}' \\Leftrightarrow \\vec{n} \\cdot \\vec{n}' = 0 \\Leftrightarrow A \\cdot A' + B \\cdot B' + C \\cdot C' = 0$."
+  },
+  {
+    "bbox": [
+      147,
+      357,
+      1044,
+      413
+    ],
+    "category": "Section-header",
+    "text": "### 3. Khoảng cách từ một điểm đến một mặt phẳng"
+  },
+  {
+    "bbox": [
+      194,
+      442,
+      1559,
+      569
+    ],
+    "category": "Text",
+    "text": "Trong không gian Oxyz, cho mặt phẳng $(\\alpha): Ax + By + Cz + D = 0$ và điểm $M(x_0; y_0; z_0)$. Khoảng cách từ điểm $M$ đến mặt phẳng $(\\alpha)$ là:"
+  },
+  {
+    "bbox": [
+      567,
+      608,
+      1131,
+      725
+    ],
+    "category": "Formula",
+    "text": "$$ d(M, (\\alpha)) = \\frac{|Ax_0 + By_0 + Cz_0 + D|}{\\sqrt{A^2 + B^2 + C^2}} $$"
+  },
+  {
+    "bbox": [
+      152,
+      772,
+      366,
+      829
+    ],
+    "category": "Section-header",
+    "text": "## B – Ví dụ"
+  },
+  {
+    "bbox": [
+      152,
+      864,
+      1557,
+      985
+    ],
+    "category": "Text",
+    "text": "**Ví dụ 1.** Trong không gian Oxyz, cho $A(-1; 2; 1)$, $B(1; 3; 0)$, $C(0; -1; 2)$. Viết phương trình mặt phẳng $(ABC)$."
+  },
+  {
+    "bbox": [
+      152,
+      1004,
+      233,
+      1045
+    ],
+    "category": "Text",
+    "text": "**Giải**"
+  },
+  {
+    "bbox": [
+      202,
+      1076,
+      783,
+      1141
+    ],
+    "category": "Text",
+    "text": "Ta có: $\\overrightarrow{AB} = (2; 1; -1)$; $\\overrightarrow{AC} = (1; -3; 1)$"
+  },
+  {
+    "bbox": [
+      202,
+      1165,
+      1475,
+      1244
+    ],
+    "category": "Text",
+    "text": "$\\Rightarrow [\\overrightarrow{AB}, \\overrightarrow{AC}] = (-2; -3; -7)$ là một vecto pháp tuyến của mặt phẳng $(ABC)$."
+  },
+  {
+    "bbox": [
+      202,
+      1277,
+      815,
+      1333
+    ],
+    "category": "Text",
+    "text": "Phương trình mặt phẳng $(ABC)$ là:"
+  },
+  {
+    "bbox": [
+      202,
+      1362,
+      1169,
+      1420
+    ],
+    "category": "Formula",
+    "text": "$$ -2(x + 1) - 3(y - 2) - 7(z - 1) = 0 \\Leftrightarrow 2x + 3y + 7z - 11 = 0. $$"
+  },
+  {
+    "bbox": [
+      147,
+      1451,
+      1557,
+      1574
+    ],
+    "category": "Text",
+    "text": "**Ví dụ 2.** Trong không gian Oxyz, cho mặt phẳng $(\\alpha): 2x - 2y + z - 3 = 0$ và điểm $A(1; -3; 1)$."
+  },
+  {
+    "bbox": [
+      194,
+      1607,
+      1513,
+      1682
+    ],
+    "category": "Text",
+    "text": "a) Viết phương trình mặt phẳng $(\\beta)$ đi qua $A$ và song song với mặt phẳng $(\\alpha)$."
+  },
+  {
+    "bbox": [
+      194,
+      1695,
+      1082,
+      1761
+    ],
+    "category": "Text",
+    "text": "b) Tính khoảng cách từ điểm $A$ đến mặt phẳng $(\\alpha)$."
+  },
+  {
+    "bbox": [
+      147,
+      1784,
+      224,
+      1825
+    ],
+    "category": "Text",
+    "text": "**Giải**"
+  },
+  {
+    "bbox": [
+      194,
+      1852,
+      1537,
+      1929
+    ],
+    "category": "Text",
+    "text": "a) Vì $(\\beta) // (\\alpha)$ và $(\\beta)$ đi qua $A(1; -3; 1)$ nên phương trình của mặt phẳng $(\\beta)$ là:"
+  },
+  {
+    "bbox": [
+      194,
+      1940,
+      1087,
+      2001
+    ],
+    "category": "Formula",
+    "text": "$$ 2(x - 1) - 2(y + 3) + (z - 1) = 0 \\Leftrightarrow 2x - 2y + z - 9 = 0. $$"
+  },
+  {
+    "bbox": [
+      194,
+      2039,
+      1240,
+      2154
+    ],
+    "category": "Text",
+    "text": "b) Khoảng cách từ $A$ đến $(\\alpha)$ là $d(A, (\\alpha)) = \\frac{|2 + 6 + 1 - 3|}{\\sqrt{4 + 4 + 1}} = 2$."
+  },
+  {
+    "bbox": [
+      1510,
+      2241,
+      1554,
+      2276
+    ],
+    "category": "Page-footer",
+    "text": "23"
+  }
+]

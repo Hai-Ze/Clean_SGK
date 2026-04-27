@@ -1,0 +1,182 @@
+[
+  {
+    "bbox": [
+      151,
+      146,
+      900,
+      204
+    ],
+    "category": "Section-header",
+    "text": "## 2. GIẢI QUYẾT MỘT SỐ VẦN ĐỀ VỀ ĐẦU TƯ"
+  },
+  {
+    "bbox": [
+      151,
+      235,
+      1500,
+      406
+    ],
+    "category": "Text",
+    "text": "Hình thức lãi kép thường được áp dụng cho các khoản đầu tư trong khoảng thời gian trung hoặc dài hạn. Những vấn đề cần chú ý khi đầu tư là: xác định lãi suất đầu tư, xác định thời gian đầu tư và xác định số tiền hiện tại cần đầu tư để nhận được số tiền mong muốn sau một khoảng thời gian đầu tư nhất định."
+  },
+  {
+    "bbox": [
+      151,
+      439,
+      860,
+      492
+    ],
+    "category": "Section-header",
+    "text": "### a) Xác định lãi suất của một khoản đầu tư"
+  },
+  {
+    "bbox": [
+      151,
+      505,
+      1500,
+      630
+    ],
+    "category": "Text",
+    "text": "Để tìm lãi suất hằng năm $r$ cần thiết để từ khoản tiền vốn ban đầu $P$ ta nhận được số tiền $A$ theo hình thức lãi kép theo định kì với $n$ kì trong một năm, sau $N$ kì hạn, ta cần tìm $r$ từ hệ thức sau"
+  },
+  {
+    "bbox": [
+      151,
+      624,
+      956,
+      777
+    ],
+    "category": "Formula",
+    "text": "$$A = P \\left(1 + \\frac{r}{n}\\right)^N$$\nTừ hệ thức này ta suy ra $1 + \\frac{r}{n} = \\sqrt[N]{\\frac{A}{P}}$ hay"
+  },
+  {
+    "bbox": [
+      713,
+      802,
+      931,
+      906
+    ],
+    "category": "Formula",
+    "text": "$$\nr = n \\left( \\sqrt[N]{\\frac{A}{P}} - 1 \\right).\n$$"
+  },
+  {
+    "bbox": [
+      107,
+      970,
+      1498,
+      1057
+    ],
+    "category": "Text",
+    "text": "» Ví dụ 1. Lãi suất năm của khoản đầu tư theo thể thức lãi kép và được tính lãi hằng năm phải là bao nhiêu, nếu bạn muốn tăng cấp pair khoản đầu tư của mình trong vòng 5 năm?"
+  },
+  {
+    "bbox": [
+      151,
+      1075,
+      217,
+      1110
+    ],
+    "category": "Text",
+    "text": "Giải"
+  },
+  {
+    "bbox": [
+      151,
+      1131,
+      980,
+      1174
+    ],
+    "category": "Text",
+    "text": "Gọi $P$ là số tiền vốn ban đầu. Ta có: $A = 2P$; $n = 1$; $N = 5$."
+  },
+  {
+    "bbox": [
+      151,
+      1191,
+      1500,
+      1278
+    ],
+    "category": "Text",
+    "text": "Do đó để tăng cấp pair khoản đầu tư trong vòng 5 năm thì lãi suất năm của khoản đầu tư phải là"
+  },
+  {
+    "bbox": [
+      447,
+      1283,
+      1242,
+      1388
+    ],
+    "category": "Formula",
+    "text": "$$\nr = n \\left( \\sqrt[N]{\\frac{A}{P}} - 1 \\right) = 1 \\cdot \\left( \\sqrt[5]{\\frac{2P}{P}} - 1 \\right) = \\sqrt[5]{2} - 1 \\approx 0,149 = 14,9\\%.\n$$"
+  },
+  {
+    "bbox": [
+      107,
+      1429,
+      1500,
+      1515
+    ],
+    "category": "Text",
+    "text": "» Lpolation 1. Lãi suất năm của khoản đầu tư theo thể thức lãi kép và được tính lãi hằng quý phải là bao nhiêu, nếu bạn muốn tăng cấp pair khoản đầu tư của mình trong vòng 5 năm?"
+  },
+  {
+    "bbox": [
+      151,
+      1560,
+      889,
+      1613
+    ],
+    "category": "Section-header",
+    "text": "### b) Xác định thời gian cho một khoản đầu tư"
+  },
+  {
+    "bbox": [
+      151,
+      1625,
+      1500,
+      1754
+    ],
+    "category": "Text",
+    "text": "Để tính số kì gửi $N$ cần thiết cho một khoản đầu tư theo thể thức lãi kép theo định kì với số tiền vốn $P$, lãi suất năm $r$, $n$ kì tính lãi trong một năm để đạt được số tiền mong muốn $A$, ta cần tìm $N$ từ hệ thức sau"
+  },
+  {
+    "bbox": [
+      151,
+      1761,
+      1066,
+      1935
+    ],
+    "category": "Formula",
+    "text": "$$A = P \\left(1 + \\frac{r}{n}\\right)^N \\text{ hay } \\left(1 + \\frac{r}{n}\\right)^N = \\frac{A}{P}$$\nLấy lôgarit cơ số $\\left(1 + \\frac{r}{n}\\right)$ cả hai vế, ta được"
+  },
+  {
+    "bbox": [
+      728,
+      1935,
+      919,
+      2022
+    ],
+    "category": "Formula",
+    "text": "$$\nN = \\log_{1+\\frac{r}{n}} \\frac{A}{P}.\n$$"
+  },
+  {
+    "bbox": [
+      151,
+      2055,
+      1500,
+      2142
+    ],
+    "category": "Text",
+    "text": "Vì vế phải có thể không nguyên, nên thực tế ta sẽ phải chọn $N$ là số tự nhiên nhỏ nhất lớn hơn hay bằng vế phải."
+  },
+  {
+    "bbox": [
+      1509,
+      2208,
+      1546,
+      2241
+    ],
+    "category": "Page-footer",
+    "text": "61"
+  }
+]

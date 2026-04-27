@@ -1,0 +1,242 @@
+[
+  {
+    "bbox": [
+      127,
+      134,
+      1167,
+      177
+    ],
+    "category": "Text",
+    "text": "2.46. Gọi $T_n$ là số phút mà bác Hưng bơi vào ngày thứ $n$ của chương trình."
+  },
+  {
+    "bbox": [
+      166,
+      187,
+      1266,
+      273
+    ],
+    "category": "Text",
+    "text": "a) Do bác bắt đâu bằng cách bơi 10 phút vào ngày đâu tiên, sau đó thêm 2 phút mỗi ngày sau đó nên ta có hệ thức truy hồi sau $T_1 = 10, T_{n+1} = T_n + 2 \\forall n \\ge 1$."
+  },
+  {
+    "bbox": [
+      166,
+      282,
+      630,
+      324
+    ],
+    "category": "Text",
+    "text": "b) Sáu số hạng đâu của dãy số là"
+  },
+  {
+    "bbox": [
+      365,
+      334,
+      1064,
+      373
+    ],
+    "category": "Formula",
+    "text": "$$ T_1 = 10; T_2 = 12; T_3 = 14; T_4 = 16; T_5 = 18; T_6 = 20. $$"
+  },
+  {
+    "bbox": [
+      166,
+      389,
+      1257,
+      432
+    ],
+    "category": "Text",
+    "text": "c) Theo định nghĩa dãy số $T_n$ là cấp số cộng có $T_1 = 10$ và công sai $d = 2$."
+  },
+  {
+    "bbox": [
+      166,
+      442,
+      1233,
+      484
+    ],
+    "category": "Text",
+    "text": "Suy ra, công thức tổng quát của dãy số là $T_n = T_1 + (n-1)d = 8 + 2n \\forall n \\ge 1$."
+  },
+  {
+    "bbox": [
+      166,
+      501,
+      763,
+      541
+    ],
+    "category": "Text",
+    "text": "d) Ta có $T_n \\ge 60 \\Leftrightarrow 8 + 2n \\ge 60 \\Leftrightarrow n \\ge 26$."
+  },
+  {
+    "bbox": [
+      166,
+      551,
+      1264,
+      633
+    ],
+    "category": "Text",
+    "text": "Vậy bác Hưng đạt được mục tiêu bơi ít nhất 60 phút mỗi ngày vào ngày thứ 26 của chương trình."
+  },
+  {
+    "bbox": [
+      166,
+      638,
+      1142,
+      679
+    ],
+    "category": "Text",
+    "text": "e) Tổng thời gian bác Hưng bơi trong 30 ngày đâu của chương trình là"
+  },
+  {
+    "bbox": [
+      431,
+      691,
+      1003,
+      775
+    ],
+    "category": "Formula",
+    "text": "$$ S_{30} = \\frac{[2T_1 + (30-1)d]30}{2} = 1170 \\text{ (phút).} $$"
+  },
+  {
+    "bbox": [
+      127,
+      806,
+      1249,
+      849
+    ],
+    "category": "Text",
+    "text": "2.47. a) Công thức số hạng thứ $n$ của dãy các số chính phương đã cho là $n^2 \\forall n \\ge 1$."
+  },
+  {
+    "bbox": [
+      166,
+      861,
+      1162,
+      902
+    ],
+    "category": "Text",
+    "text": "Tám số hạng đâu của cấp số cộng được mô tả là 3; 5; 7; 9; 11; 13; 15; 17."
+  },
+  {
+    "bbox": [
+      166,
+      914,
+      971,
+      955
+    ],
+    "category": "Text",
+    "text": "Theo giả thiết chúng ta xét hiệu của hai số hạng liên tiếp là"
+  },
+  {
+    "bbox": [
+      478,
+      967,
+      951,
+      1016
+    ],
+    "category": "Formula",
+    "text": "$$ u_n = (n + 1)^2 - n^2 = 2n + 1 \\forall n \\ge 1. $$"
+  },
+  {
+    "bbox": [
+      166,
+      1034,
+      1012,
+      1076
+    ],
+    "category": "Text",
+    "text": "Ta chứng minh được $(u_n)$ là cấp số cộng với công sai $d = 2$."
+  },
+  {
+    "bbox": [
+      166,
+      1089,
+      1264,
+      1171
+    ],
+    "category": "Text",
+    "text": "b) Xét dãy các số lập phương, với ba số hạng liên tiếp ta lấy số đâu cộng với số thứ ba trừ đi 2 lần số thứ hai ta thu được một cấp số cộng."
+  },
+  {
+    "bbox": [
+      166,
+      1176,
+      1241,
+      1217
+    ],
+    "category": "Text",
+    "text": "c) Blcy số hạng đâu của cấp số cộng ở trong câu b là 12; 18; 24; 30; 36; 42; 48."
+  },
+  {
+    "bbox": [
+      166,
+      1236,
+      1135,
+      1285
+    ],
+    "category": "Text",
+    "text": "Công thức tổng quát là $u_n = n^3 + (n+2)^3 - 2(n+1)^3 = 6n + 6 \\forall n \\ge 1$."
+  },
+  {
+    "bbox": [
+      127,
+      1309,
+      1014,
+      1351
+    ],
+    "category": "Text",
+    "text": "2.48. Gọi $x, y$ lần lượt là số thứ nhất và số thứ ba trong ba số đó."
+  },
+  {
+    "bbox": [
+      166,
+      1365,
+      1262,
+      1521
+    ],
+    "category": "Text",
+    "text": "Vì ba số theo thứ tự đó lập thành một cấp số cộng nên số thứ hai là $\\frac{x+y}{2}$. Khi đó, ba số cần tìm có dạng: $x, \\frac{x+y}{2}, y$."
+  },
+  {
+    "bbox": [
+      166,
+      1530,
+      849,
+      1572
+    ],
+    "category": "Text",
+    "text": "Vì ba số này lập thành một cấp số nhân nên ta có"
+  },
+  {
+    "bbox": [
+      393,
+      1584,
+      1037,
+      1673
+    ],
+    "category": "Formula",
+    "text": "$$ xy = \\left(\\frac{x+y}{2}\\right)^2, \\text{hay } (x-y)^2 = 0, \\text{ tức là } x = y. $$"
+  },
+  {
+    "bbox": [
+      166,
+      1685,
+      545,
+      1726
+    ],
+    "category": "Text",
+    "text": "Suy ra ba số đó bằng nhau."
+  },
+  {
+    "bbox": [
+      130,
+      1823,
+      178,
+      1850
+    ],
+    "category": "Page-footer",
+    "text": "126"
+  }
+]

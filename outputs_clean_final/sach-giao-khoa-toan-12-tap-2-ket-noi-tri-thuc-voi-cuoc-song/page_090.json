@@ -1,0 +1,147 @@
+[
+  {
+    "bbox": [
+      148,
+      153,
+      990,
+      315
+    ],
+    "category": "List-item",
+    "text": "- Bước 6. Di chuyển con trở vào khoảng trắng trong khung Vùng làm việc, chọn công cụ để chèn nút tạo góc nhìn thích hợp."
+  },
+  {
+    "bbox": [
+      192,
+      329,
+      990,
+      502
+    ],
+    "category": "Text",
+    "text": "Sau đó nháy chuột vào khoảng trắng trong khung Vùng làm việc, cửa sổ mới được bật ra, điền tên tiêu đề, chẳng hạn “TamgiacPenrose” và GeoGebra Scrip, chẳng hạn “setview direction [(-1, -1, -1)]”."
+  },
+  {
+    "bbox": [
+      192,
+      519,
+      990,
+      603
+    ],
+    "category": "Text",
+    "text": "Sau khi tạo nút xong, nháy chuột vào nút Tam giác Penrose vừa tạo sẽ thu được hình vẽ sau."
+  },
+  {
+    "bbox": [
+      1010,
+      176,
+      1496,
+      579
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      294,
+      629,
+      1351,
+      1242
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      152,
+      1285,
+      483,
+      1335
+    ],
+    "category": "Section-header",
+    "text": "## 2. VỀ MẠT MOBIUS"
+  },
+  {
+    "bbox": [
+      240,
+      1356,
+      489,
+      1609
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      312,
+      1659,
+      431,
+      1701
+    ],
+    "category": "Caption",
+    "text": "Mặt cầu"
+  },
+  {
+    "bbox": [
+      692,
+      1362,
+      913,
+      1608
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      748,
+      1659,
+      855,
+      1697
+    ],
+    "category": "Caption",
+    "text": "Mặt trụ"
+  },
+  {
+    "bbox": [
+      1085,
+      1366,
+      1426,
+      1605
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      1173,
+      1657,
+      1347,
+      1695
+    ],
+    "category": "Caption",
+    "text": "Mặt Mobius"
+  },
+  {
+    "bbox": [
+      152,
+      1730,
+      1501,
+      1988
+    ],
+    "category": "Text",
+    "text": "Từ một mảnh giấy hình chữ nhật $ABCD$, nếu dán hai mép $AB$ và $DC$ trùng nhau mà điểm $A$ trùng điểm $D$, điểm $B$ trùng điểm $C$ thì ta được một hình có dạng mặt trụ, nhưng nếu dán hai mép $AB$ và $CD$ trùng nhau mà điểm $A$ trùng điểm $C$, điểm $B$ trùng điểm $D$ thì ta sẽ được một hình có dạng gọi là mặt Mobius. Đối với mỗi mô hình có dạng mặt cầu, mặt trụ (hay nhiều mặt khác), ta có thể hình dung rõ rằng mỗi chúng có hai phía: trong và ngoài. Nhưng mô hình có dạng mặt Mobius không phân thành hai phía trong, ngoài như vậy."
+  },
+  {
+    "bbox": [
+      152,
+      2004,
+      1501,
+      2176
+    ],
+    "category": "Text",
+    "text": "Giả sử mảnh giấy hình chữ nhật nói trên có một mặt màu xanh và một mặt màu đỏ.�Mặt trụ được tạo từ mảnh giấy đó có hai phía ứng với hai màu. Giả sử một con kiến đang bám ở phía này của mặt trụ, nếu không được phép leo qua mép mặt trụ, thì nó không thể bò sang phía còn lại của mặt trụ. Trong khi đó, đối với mặt Mobius tạo từ mảnh giấy đó, con kiến có thể"
+  },
+  {
+    "bbox": [
+      94,
+      2208,
+      134,
+      2240
+    ],
+    "category": "Page-footer",
+    "text": "88"
+  }
+]

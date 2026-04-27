@@ -1,0 +1,242 @@
+[
+  {
+    "bbox": [
+      106,
+      175,
+      1089,
+      305
+    ],
+    "category": "Text",
+    "text": "L cruc 1. Cho hình lăng trụ ABC.A'B'C' (H.5.25). Trong các vecto có điểm đâu và điểm cuối đều là đỉnh của hình lăng trụ, những vecto nào là vecto chỉ phương của đường thẳng AB?"
+  },
+  {
+    "bbox": [
+      148,
+      325,
+      876,
+      383
+    ],
+    "category": "Section-header",
+    "text": "b) Phương trình tham số của đường thẳng"
+  },
+  {
+    "bbox": [
+      106,
+      404,
+      1086,
+      491
+    ],
+    "category": "Text",
+    "text": "H 02. Hình thành khái niệm phương trình tham số của đường thẳng"
+  },
+  {
+    "bbox": [
+      148,
+      497,
+      1082,
+      628
+    ],
+    "category": "Text",
+    "text": "Trong không gian Oxyz, một vật thể chuyển động với vecto vận tốc không đổi $\\vec{u} = (a; b; c) \\neq \\vec{0}$ và xuất phát từ điểm $A(x_0; y_0; z_0)$ (H.5.26)."
+  },
+  {
+    "bbox": [
+      148,
+      634,
+      1082,
+      722
+    ],
+    "category": "List-item",
+    "text": "a) Hỏi vật thể chuyển động trên đường thẳng nào (chỉ ra điểm mà nó đi qua và vecto chỉ phương của đường thẳng đó)?"
+  },
+  {
+    "bbox": [
+      148,
+      727,
+      1082,
+      817
+    ],
+    "category": "List-item",
+    "text": "b) Giả sử tại thời điểm $t$ ($t > 0$) tính từ khi xuất phát, vật thể ở vị trí $M(x; y; z)$. Tính $x, y, z$ theo $a, b, c, x_0, y_0, z_0$ và $t$."
+  },
+  {
+    "bbox": [
+      1152,
+      110,
+      1499,
+      435
+    ],
+    "category": "Picture",
+    "text": ""
+  },
+  {
+    "bbox": [
+      1276,
+      446,
+      1413,
+      479
+    ],
+    "category": "Caption",
+    "text": "Hình 5.25"
+  },
+  {
+    "bbox": [
+      1127,
+      487,
+      1488,
+      794
+    ],
+    "category": "Picture",
+    "text": ""
+  },
+  {
+    "bbox": [
+      1243,
+      791,
+      1378,
+      822
+    ],
+    "category": "Caption",
+    "text": "Hình 5.26"
+  },
+  {
+    "bbox": [
+      167,
+      845,
+      1485,
+      937
+    ],
+    "category": "Text",
+    "text": "Trong không gian Oxyz, cho đường thẳng $\\Delta$ đi qua điểm $A(x_0; y_0; z_0)$ và có vecto chỉ phương $\\vec{u} = (a; b; c)$. Hệ phương trình:"
+  },
+  {
+    "bbox": [
+      734,
+      935,
+      912,
+      1084
+    ],
+    "category": "Formula",
+    "text": "$$ \\begin{cases} x = x_0 + at \\\\ y = y_0 + bt \\\\ z = z_0 + ct \\end{cases} $$"
+  },
+  {
+    "bbox": [
+      167,
+      1100,
+      1263,
+      1146
+    ],
+    "category": "Text",
+    "text": "được gọi là phương trình tham số của đường thẳng $\\Delta$ ($t$ là tham số, $t \\in \\mathbb{R}$)."
+  },
+  {
+    "bbox": [
+      151,
+      1174,
+      244,
+      1215
+    ],
+    "category": "Section-header",
+    "text": "Chú ý"
+  },
+  {
+    "bbox": [
+      151,
+      1195,
+      1499,
+      1406
+    ],
+    "category": "List-item",
+    "text": "- Với các số $a, b, c$ không đồng thời bằng 0, hệ phương trình $\\begin{cases} x = x_0 + at \\\\ y = y_0 + bt \\\\ z = z_0 + ct \\end{cases}$ ($t \\in \\mathbb{R}$) xác định một đường thẳng đi qua $M(x_0; y_0; z_0)$ và có vecto chỉ phương $\\vec{u} = (a; b; c)$."
+  },
+  {
+    "bbox": [
+      151,
+      1433,
+      1499,
+      1516
+    ],
+    "category": "List-item",
+    "text": "- Từ phương trình tham số của đường thẳng, mỗi giá trị của tham số tương ứng với một điểm thuộc đường thẳng đó và ngược lại."
+  },
+  {
+    "bbox": [
+      106,
+      1528,
+      1101,
+      1674
+    ],
+    "category": "Text",
+    "text": "Ví dụ 2. Trong không gian Oxyz, cho đường thẳng $\\Delta$: $\\begin{cases} x = -1 + 3t \\\\ y = 1 \\\\ z = 2t. \\end{cases}$"
+  },
+  {
+    "bbox": [
+      151,
+      1674,
+      1087,
+      1719
+    ],
+    "category": "List-item",
+    "text": "a) Hãy chỉ ra một điểm thuộc $\\Delta$ và một vecto chỉ phương của $\\Delta$."
+  },
+  {
+    "bbox": [
+      151,
+      1725,
+      1499,
+      1817
+    ],
+    "category": "List-item",
+    "text": "b) Viết phương trình tham số của đường thẳng $\\Delta'$ đi qua $A(2; 1; 0)$ và có vecto chỉ phương $\\vec{v} = (3; 0; 2)$."
+  },
+  {
+    "bbox": [
+      151,
+      1832,
+      217,
+      1868
+    ],
+    "category": "Section-header",
+    "text": "Giải"
+  },
+  {
+    "bbox": [
+      151,
+      1830,
+      699,
+      1976
+    ],
+    "category": "Formula",
+    "text": "$$ \\text{a) Do } \\Delta \\text{ có phương trình } \\begin{cases} x = -1 + 3t \\\\ y = 1 + 0t \\\\ z = 0 + 2t \\end{cases} $$"
+  },
+  {
+    "bbox": [
+      193,
+      1981,
+      1296,
+      2029
+    ],
+    "category": "Text",
+    "text": "nên điểm $M(-1; 1; 0)$ thuộc $\\Delta$ và $\\vec{u}(3; 0; 2)$ là một vecto chỉ phương của $\\Delta$."
+  },
+  {
+    "bbox": [
+      151,
+      2027,
+      1009,
+      2175
+    ],
+    "category": "Formula",
+    "text": "$$ \\text{b) Đường thẳng } \\Delta' \\text{ có phương trình tham số là } \\begin{cases} x = 2 + 3s \\\\ y = 1 \\\\ z = 2s. \\end{cases} $$"
+  },
+  {
+    "bbox": [
+      93,
+      2208,
+      134,
+      2241
+    ],
+    "category": "Page-footer",
+    "text": "42"
+  }
+]

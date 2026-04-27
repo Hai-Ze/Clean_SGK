@@ -1,0 +1,322 @@
+[
+  {
+    "bbox": [
+      115,
+      146,
+      517,
+      186
+    ],
+    "category": "Section-header",
+    "text": "### Ví dụ 3. (Vận dụng thực tiễn)"
+  },
+  {
+    "bbox": [
+      154,
+      186,
+      1229,
+      302
+    ],
+    "category": "Text",
+    "text": "Bác Hưng để 10 triệu đồng trong tài khoản ngân hàng. Vào cuối mỗi năm, ngân hàng trả lãi 3% vào tài khoản của bác ấy, nhưng sau đó sẽ tính phí duy trì tài khoản hằng năm là 120 nghìn đồng."
+  },
+  {
+    "bbox": [
+      154,
+      306,
+      1229,
+      445
+    ],
+    "category": "Text",
+    "text": "a) Gọi $A_0$ là số tiền bác Hưng đã gửi. Viết công thức tính lần lượt $A_1, A_2, A_3$. Từ đó dự đoán hệ thức truy hồi cho số dư $A_n$ (tính theo đơn vị đồng) trong tài khoản của bác Hưng vào cuối năm thứ $n$."
+  },
+  {
+    "bbox": [
+      154,
+      447,
+      906,
+      488
+    ],
+    "category": "Text",
+    "text": "b) Tìm số dư trong tài khoản của bác Hưng sau 4 năm."
+  },
+  {
+    "bbox": [
+      115,
+      505,
+      179,
+      537
+    ],
+    "category": "Section-header",
+    "text": "####"
+  },
+  {
+    "bbox": [
+      154,
+      545,
+      1063,
+      586
+    ],
+    "category": "Text",
+    "text": "a) Vào cuối năm thứ nhất, số tiền trong tài khoản của bác Hưng là"
+  },
+  {
+    "bbox": [
+      320,
+      593,
+      1066,
+      636
+    ],
+    "category": "Formula",
+    "text": "$$ A_1 = A_0(1 + 3\\%) - 120\\,000 = 1,03A_0 - 120\\,000 \\text{ (đồng).} $$"
+  },
+  {
+    "bbox": [
+      154,
+      646,
+      1005,
+      687
+    ],
+    "category": "Text",
+    "text": "Vào cuối năm thứ hai, số tiền trong tài khoản của bác Hưng là"
+  },
+  {
+    "bbox": [
+      323,
+      695,
+      1063,
+      738
+    ],
+    "category": "Formula",
+    "text": "$$ A_2 = A_1(1 + 3\\%) - 120\\,000 = 1,03A_1 - 120\\,000 \\text{ (đồng).} $$"
+  },
+  {
+    "bbox": [
+      154,
+      748,
+      997,
+      788
+    ],
+    "category": "Text",
+    "text": "Vào cuối năm thứ ba, số tiền trong tài khoản của bác Hưng là"
+  },
+  {
+    "bbox": [
+      320,
+      797,
+      1066,
+      839
+    ],
+    "category": "Formula",
+    "text": "$$ A_3 = A_2(1 + 3\\%) - 120\\,000 = 1,03A_2 - 120\\,000 \\text{ (đồng).} $$"
+  },
+  {
+    "bbox": [
+      154,
+      854,
+      1226,
+      896
+    ],
+    "category": "Text",
+    "text": "Tương tự, vào cuối năm thứ $n$ ($n \\ge 1$), số tiền trong tài khoản của bác Hưng là"
+  },
+  {
+    "bbox": [
+      293,
+      913,
+      1092,
+      955
+    ],
+    "category": "Formula",
+    "text": "$$ A_n = A_{n-1}(1 + 3\\%) - 120\\,000 = 1,03A_{n-1} - 120\\,000 \\text{ (đồng).} $$"
+  },
+  {
+    "bbox": [
+      154,
+      968,
+      617,
+      1009
+    ],
+    "category": "Text",
+    "text": "b) Ta tính lần lượt $A_1, A_2, A_3, A_4$:"
+  },
+  {
+    "bbox": [
+      323,
+      1027,
+      545,
+      1065
+    ],
+    "category": "Formula",
+    "text": "$$ A_1 = 10\\,180\\,000; $$"
+  },
+  {
+    "bbox": [
+      624,
+      1027,
+      855,
+      1065
+    ],
+    "category": "Formula",
+    "text": "$$ A_2 = 10\\,365\\,400; $$"
+  },
+  {
+    "bbox": [
+      323,
+      1080,
+      552,
+      1117
+    ],
+    "category": "Formula",
+    "text": "$$ A_3 = 10\\,556\\,362; $$"
+  },
+  {
+    "bbox": [
+      624,
+      1080,
+      855,
+      1117
+    ],
+    "category": "Formula",
+    "text": "$$ A_4 = 10\\,753\\,053. $$"
+  },
+  {
+    "bbox": [
+      154,
+      1129,
+      1214,
+      1170
+    ],
+    "category": "Text",
+    "text": "Như vậy, số dư trong tài khoản của bác Hưng sau 4 năm là 10 753 053 đồng."
+  },
+  {
+    "bbox": [
+      115,
+      1204,
+      278,
+      1245
+    ],
+    "category": "Section-header",
+    "text": "## C. BÀI TẬP"
+  },
+  {
+    "bbox": [
+      115,
+      1267,
+      892,
+      1310
+    ],
+    "category": "Text",
+    "text": "2.1. Viết năm số hạng đâu tiên của mỗi dãy số $(u_n)$ sau:"
+  },
+  {
+    "bbox": [
+      154,
+      1328,
+      462,
+      1399
+    ],
+    "category": "Formula",
+    "text": "a) $u_n = (-1)^{n-1} \\frac{n}{2n-1}$;"
+  },
+  {
+    "bbox": [
+      719,
+      1342,
+      1139,
+      1383
+    ],
+    "category": "Formula",
+    "text": "b) $u_1 = 1, u_n = n - u_{n-1} \\ (n \\ge 2)$."
+  },
+  {
+    "bbox": [
+      115,
+      1418,
+      717,
+      1458
+    ],
+    "category": "Text",
+    "text": "2.2. Xét tính tăng, giảm của mỗi dãy số sau:"
+  },
+  {
+    "bbox": [
+      154,
+      1476,
+      408,
+      1535
+    ],
+    "category": "Formula",
+    "text": "a) $u_n = n^2 + n + 1$;"
+  },
+  {
+    "bbox": [
+      518,
+      1476,
+      735,
+      1553
+    ],
+    "category": "Formula",
+    "text": "b) $u_n = \\frac{2n + 5}{n + 2}$;"
+  },
+  {
+    "bbox": [
+      921,
+      1466,
+      1139,
+      1557
+    ],
+    "category": "Formula",
+    "text": "c) $u_n = \\frac{(-1)^{n-1}}{n^2 + 1}$."
+  },
+  {
+    "bbox": [
+      115,
+      1575,
+      671,
+      1615
+    ],
+    "category": "Text",
+    "text": "2.3. Xét tính bị quotes của các dãy số sau:"
+  },
+  {
+    "bbox": [
+      154,
+      1625,
+      363,
+      1696
+    ],
+    "category": "Formula",
+    "text": "a) $u_n = \\frac{n}{2n + 1}$;"
+  },
+  {
+    "bbox": [
+      518,
+      1635,
+      769,
+      1678
+    ],
+    "category": "Formula",
+    "text": "b) $u_n = n^2 + n - 1$;"
+  },
+  {
+    "bbox": [
+      921,
+      1635,
+      1139,
+      1678
+    ],
+    "category": "Formula",
+    "text": "c) $u_n = -n^2 + 1$."
+  },
+  {
+    "bbox": [
+      1195,
+      1803,
+      1226,
+      1831
+    ],
+    "category": "Page-footer",
+    "text": "33"
+  }
+]

@@ -1,0 +1,231 @@
+[
+  {
+    "bbox": [
+      194,
+      143,
+      967,
+      188
+    ],
+    "category": "Text",
+    "text": "1.22. Cân bằng phương trình phản ứng hoá học sau"
+  },
+  {
+    "bbox": [
+      645,
+      206,
+      1042,
+      254
+    ],
+    "category": "Formula",
+    "text": "$$ \\mathrm{FeS}_{2}+\\mathrm{O}_{2} \\rightarrow \\mathrm{Fe}_{2} \\mathrm{O}_{3}+\\mathrm{SO}_{2}. $$"
+  },
+  {
+    "bbox": [
+      194,
+      265,
+      1499,
+      433
+    ],
+    "category": "Text",
+    "text": "1.23. Bạn Mai có ba lọ dung dịch chứa một loại acid. Dung dịch A chứa 10%, dung dịch B chứa 30% và dung dịch C chứa 50% acid. Bạn Mai lấy từ mỗi lọ một lượng dung dịch và hoà với nhau để có 50 g hỗn hợp chứa 32% acid này, và lượng dung dịch loại C lấy nhiều cấp đối dung dịch loại A. Tính lượng dung dịch mỗi loại bạn Mai đã lấy."
+  },
+  {
+    "bbox": [
+      194,
+      448,
+      1499,
+      585
+    ],
+    "category": "Text",
+    "text": "1.24. Cho đoạn mạch như Hình 1.3. Biết $R_1 = 36 \\Omega$, $R_2 = 45 \\Omega$, $I_3 = 1,5 \\text{ A}$ là cường độ dòng điện trong mạch chính và hiệu điện thế giữa hai đâu đoạn mạch $U = 60 \\text{ V}$. Gọi $I_1$ và $I_2$ là cường độ dòng điện mạch rẻ. Tính $I_1$, $I_2$ và $R_3$."
+  },
+  {
+    "bbox": [
+      429,
+      611,
+      1156,
+      1032
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      766,
+      1046,
+      885,
+      1078
+    ],
+    "category": "Caption",
+    "text": "Hình 1.3"
+  },
+  {
+    "bbox": [
+      194,
+      1092,
+      673,
+      1132
+    ],
+    "category": "Text",
+    "text": "1.25."
+  },
+  {
+    "bbox": [
+      681,
+      1152,
+      925,
+      1192
+    ],
+    "category": "Text",
+    "text": "Em đi con đường"
+  },
+  {
+    "bbox": [
+      681,
+      1209,
+      927,
+      1251
+    ],
+    "category": "Text",
+    "text": "Anh gửi một tiền"
+  },
+  {
+    "bbox": [
+      681,
+      1271,
+      1001,
+      1311
+    ],
+    "category": "Text",
+    "text": "Cam, thanh yên, quýt"
+  },
+  {
+    "bbox": [
+      681,
+      1328,
+      945,
+      1369
+    ],
+    "category": "Text",
+    "text": "Không nhiều thì ít"
+  },
+  {
+    "bbox": [
+      681,
+      1389,
+      931,
+      1428
+    ],
+    "category": "Text",
+    "text": "Mua đủ một trăm"
+  },
+  {
+    "bbox": [
+      681,
+      1447,
+      949,
+      1489
+    ],
+    "category": "Text",
+    "text": "Cam ba đồng một"
+  },
+  {
+    "bbox": [
+      681,
+      1506,
+      972,
+      1549
+    ],
+    "category": "Text",
+    "text": "Quýt một đồng năm"
+  },
+  {
+    "bbox": [
+      681,
+      1567,
+      957,
+      1609
+    ],
+    "category": "Text",
+    "text": "Thanh yên tơi tốt"
+  },
+  {
+    "bbox": [
+      681,
+      1626,
+      964,
+      1668
+    ],
+    "category": "Text",
+    "text": "Năm đồng một trái."
+  },
+  {
+    "bbox": [
+      194,
+      1684,
+      1079,
+      1728
+    ],
+    "category": "Text",
+    "text": "Hỏi mỗi thứ mua bao nhiêu trái, biết một tiền bằng 60 đồng?"
+  },
+  {
+    "bbox": [
+      194,
+      1743,
+      1497,
+      1830
+    ],
+    "category": "Text",
+    "text": "1.26. Một con ngựa giá 204 đồng (đơn vị tiền cổ). Có ba người muốn mua nhưng mỗi người không đủ tiền mua."
+  },
+  {
+    "bbox": [
+      194,
+      1845,
+      1497,
+      1932
+    ],
+    "category": "Text",
+    "text": "Người thứ nhất nói với hai người kia: “Mối anh cho tôi vay một half số tiền của mình thì tôi đủ tiền mua ngựa”;"
+  },
+  {
+    "bbox": [
+      194,
+      1947,
+      1497,
+      1991
+    ],
+    "category": "Text",
+    "text": "Người thứ hai nói: “Mối anh cho tôi vay một phần ba số tiền của mình, tôi sẽ mua được ngựa”;"
+  },
+  {
+    "bbox": [
+      194,
+      2007,
+      1497,
+      2093
+    ],
+    "category": "Text",
+    "text": "Người thứ ba lại nói: “Chỉ cần mỗi anh cho tôi vay một phần tư số tiền của mình thì con ngựa sẽ là của tôi”."
+  },
+  {
+    "bbox": [
+      194,
+      2109,
+      688,
+      2152
+    ],
+    "category": "Text",
+    "text": "Hỏi mỗi người có bao nhiêu tiền?"
+  },
+  {
+    "bbox": [
+      94,
+      2187,
+      135,
+      2221
+    ],
+    "category": "Page-footer",
+    "text": "24"
+  }
+]

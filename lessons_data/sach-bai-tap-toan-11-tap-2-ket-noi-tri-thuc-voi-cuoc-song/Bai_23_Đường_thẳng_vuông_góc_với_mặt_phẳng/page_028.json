@@ -1,0 +1,232 @@
+[
+  {
+    "bbox": [
+      117,
+      153,
+      262,
+      193
+    ],
+    "category": "Section-header",
+    "text": "## B - Ví dụ"
+  },
+  {
+    "bbox": [
+      117,
+      222,
+      1223,
+      309
+    ],
+    "category": "Text",
+    "text": "Ví dụ 1. Cho hình chóp $S.ABCD$ có đáy $ABCD$ là một hình vuông và $SA \\perp (ABCD)$. Chứng minh rằng:"
+  },
+  {
+    "bbox": [
+      117,
+      323,
+      345,
+      364
+    ],
+    "category": "Formula",
+    "text": "a) $BC \\perp (SAB)$;"
+  },
+  {
+    "bbox": [
+      519,
+      323,
+      744,
+      364
+    ],
+    "category": "Formula",
+    "text": "b) $BD \\perp (SAC)$."
+  },
+  {
+    "bbox": [
+      117,
+      389,
+      288,
+      426
+    ],
+    "category": "Text",
+    "text": "Giải. (H.7.4)"
+  },
+  {
+    "bbox": [
+      117,
+      441,
+      875,
+      577
+    ],
+    "category": "List-item",
+    "text": "a) Vì $SA \\perp (ABCD)$ và $BC \\subset (ABCD)$ nên $SA \\perp BC$, mà $BC \\perp AB$ và đường thẳng $SA$ cắt đường thẳng $AB$ nên $BC \\perp (SAB)$."
+  },
+  {
+    "bbox": [
+      117,
+      599,
+      875,
+      734
+    ],
+    "category": "List-item",
+    "text": "b) Vì $SA \\perp (ABCD)$ và $BD \\subset (ABCD)$ nên $SA \\perp BD$, mà $BD \\perp AC$ và đường thẳng $SA$ cắt đường thẳng $AC$ nên $BD \\perp (SAC)$."
+  },
+  {
+    "bbox": [
+      898,
+      405,
+      1220,
+      678
+    ],
+    "category": "Picture",
+    "text": ""
+  },
+  {
+    "bbox": [
+      977,
+      687,
+      1083,
+      714
+    ],
+    "category": "Caption",
+    "text": "Hình 7.4"
+  },
+  {
+    "bbox": [
+      117,
+      766,
+      872,
+      843
+    ],
+    "category": "Text",
+    "text": "Ví dụ 2. Cho hình hộp $ABCD.A'B'C'D'$ có $AA' \\perp (ABCD)$. Chứng minh rằng:"
+  },
+  {
+    "bbox": [
+      117,
+      857,
+      399,
+      898
+    ],
+    "category": "Formula",
+    "text": "a) $AA' \\perp (A'B'C'D')$;"
+  },
+  {
+    "bbox": [
+      519,
+      857,
+      771,
+      898
+    ],
+    "category": "Formula",
+    "text": "b) $BB' \\perp (ABCD)$."
+  },
+  {
+    "bbox": [
+      117,
+      924,
+      288,
+      961
+    ],
+    "category": "Text",
+    "text": "Giải. (H.7.5)"
+  },
+  {
+    "bbox": [
+      117,
+      975,
+      805,
+      1070
+    ],
+    "category": "List-item",
+    "text": "a) Vì $AA' \\perp (ABCD)$ và $(ABCD) \\parallel (A'B'C'D')$ nên $AA' \\perp (A'B'C'D')$."
+  },
+  {
+    "bbox": [
+      117,
+      1092,
+      868,
+      1133
+    ],
+    "category": "List-item",
+    "text": "b) Vì $AA' \\perp (ABCD)$ và $AA' \\parallel BB'$ nên $BB' \\perp (ABCD)$."
+  },
+  {
+    "bbox": [
+      895,
+      783,
+      1238,
+      1051
+    ],
+    "category": "Picture",
+    "text": ""
+  },
+  {
+    "bbox": [
+      972,
+      1051,
+      1078,
+      1078
+    ],
+    "category": "Caption",
+    "text": "Hình 7.5"
+  },
+  {
+    "bbox": [
+      117,
+      1160,
+      1231,
+      1352
+    ],
+    "category": "Text",
+    "text": "Ví dụ 3. Một chiếc cột được dụng trên nền sân phẳng. Gọi $O$ là điểm đặt chân cột trên mặt sân và $M$ là điểm trên cột cách chân cột 40 cm. Trên mặt sân, người ta lấy hai điểm $A$ và $B$ đều cách $O$ là 30 cm ($A, B, O$ không thẳng hàng). Người ta đo độ dài $MA$ và $MB$ đều bằng 50 cm. Hỏi theo các số liệu trên, chiếc cột có vuông góc với mặt sân hay không?"
+  },
+  {
+    "bbox": [
+      117,
+      1369,
+      288,
+      1406
+    ],
+    "category": "Text",
+    "text": "Giải. (H.7.6)"
+  },
+  {
+    "bbox": [
+      154,
+      1419,
+      817,
+      1648
+    ],
+    "category": "Text",
+    "text": "Ta có: $50^2 = 40^2 + 30^2$ nên $MA^2 = MO^2 + OA^2$ và $MB^2 = MO^2 + OB^2$. Do đó, tam giác $MOA$ và tam giác $MOB$ vuông tại $O$, hay $MO \\perp OA$, $MO \\perp OB$. Suy ra $MO \\perp (OAB)$. vậychiếccột vuông góc với mặt sân."
+  },
+  {
+    "bbox": [
+      837,
+      1401,
+      1220,
+      1705
+    ],
+    "category": "Picture",
+    "text": ""
+  },
+  {
+    "bbox": [
+      972,
+      1711,
+      1078,
+      1738
+    ],
+    "category": "Caption",
+    "text": "Hình 7.6"
+  },
+  {
+    "bbox": [
+      1195,
+      1803,
+      1231,
+      1831
+    ],
+    "category": "Page-footer",
+    "text": "27"
+  }
+]

@@ -1,0 +1,131 @@
+[
+  {
+    "bbox": [
+      274,
+      183,
+      1071,
+      355
+    ],
+    "category": "Table",
+    "text": "<table><tr><td>x</td><td>1/4</td><td>1/2</td><td>1</td><td>2</td><td>4</td></tr><tr><td>y = log<sub>√2</sub> x</td><td>-4</td><td>-2</td><td>0</td><td>2</td><td>4</td></tr></table>"
+  },
+  {
+    "bbox": [
+      155,
+      379,
+      1107,
+      428
+    ],
+    "category": "Text",
+    "text": "Từ đó, ta thể hiện đồ thị của hàm số $y = \\log_{\\sqrt{2}} x$ như hình dưới đây."
+  },
+  {
+    "bbox": [
+      449,
+      443,
+      935,
+      964
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      115,
+      984,
+      1230,
+      1062
+    ],
+    "category": "Text",
+    "text": "**Ví dụ 3.** (Vận dụng thực tiễn) Trong Vật lí, sự phân rã của các chất phóng xạ được biểu diễn bằng công thức:"
+  },
+  {
+    "bbox": [
+      555,
+      1072,
+      788,
+      1175
+    ],
+    "category": "Formula",
+    "text": "$$ m(t) = m_0 \\left(\\frac{1}{2}\\right)^{\\frac{t}{T}}, $$"
+  },
+  {
+    "bbox": [
+      115,
+      1192,
+      1230,
+      1395
+    ],
+    "category": "Text",
+    "text": "trong đó $m_0$ là khối lượng của chất phóng xạ tại thời điểm ban đâu $t = 0$, $m(t)$ là khối lượng của chất phóng xạ tại thời điểm $t$, $T$ là chu kì bán rã (là thời gian để một half số nguyên tử của chất phóng xạ bị biến thành chất khác). Biết rằng đồng vị plutonium-234 có chu kì bán rã khoảng 9 giờ. Từ khối lượng plutonium-234 ban đâu là 100 g, hãy tính khối lượng plutonium-234 còn lại sau:"
+  },
+  {
+    "bbox": [
+      115,
+      1407,
+      232,
+      1444
+    ],
+    "category": "List-item",
+    "text": "a) 9 giờ;"
+  },
+  {
+    "bbox": [
+      720,
+      1407,
+      857,
+      1444
+    ],
+    "category": "List-item",
+    "text": "b) 1 ngày."
+  },
+  {
+    "bbox": [
+      115,
+      1452,
+      1021,
+      1492
+    ],
+    "category": "Text",
+    "text": "(Kết quả tính theo gam và làm tròn đến chữ số thập phân thứ hai)."
+  },
+  {
+    "bbox": [
+      115,
+      1510,
+      179,
+      1541
+    ],
+    "category": "Text",
+    "text": "**Giải**"
+  },
+  {
+    "bbox": [
+      115,
+      1560,
+      876,
+      1598
+    ],
+    "category": "Text",
+    "text": "a) Thay $t = 9$, $T = 9$, $m_0 = 100$ vào công thức, ta được:"
+  },
+  {
+    "bbox": [
+      342,
+      1622,
+      1001,
+      1726
+    ],
+    "category": "Formula",
+    "text": "$$ m(t) = m_0 \\left(\\frac{1}{2}\\right)^{\\frac{t}{T}} = 100 \\cdot \\left(\\frac{1}{2}\\right)^{\\frac{9}{9}} = 100 \\cdot \\frac{1}{2} = 50 \\text{ (g).} $$"
+  },
+  {
+    "bbox": [
+      1197,
+      1803,
+      1229,
+      1831
+    ],
+    "category": "Page-footer",
+    "text": "13"
+  }
+]

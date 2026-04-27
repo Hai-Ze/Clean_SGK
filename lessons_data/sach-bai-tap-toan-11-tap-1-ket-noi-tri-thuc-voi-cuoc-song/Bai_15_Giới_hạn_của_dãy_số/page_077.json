@@ -1,0 +1,202 @@
+[
+  {
+    "bbox": [
+      138,
+      145,
+      581,
+      186
+    ],
+    "category": "Section-header",
+    "text": "## 2. giới hạn vô cực của dãy số"
+  },
+  {
+    "bbox": [
+      177,
+      192,
+      1253,
+      338
+    ],
+    "category": "Text",
+    "text": "a) Dãy số $(u_n)$ được gọi là có giới hạn $+\\infty$ khi $n \\to +\\infty$ nếu $u_n$ có thể lớn hơn một số dương bất kì, kể từ một số hạng nào đó trở đi, kí hiệu $\\lim_{n \\to +\\infty} u_n = +\\infty$ hay $u_n \\to +\\infty$ khi $n \\to +\\infty$."
+  },
+  {
+    "bbox": [
+      177,
+      351,
+      1245,
+      474
+    ],
+    "category": "Text",
+    "text": "Dãy số $(u_n)$ được gọi là có giới hạn $-\\infty$ khi $n \\to +\\infty$ nếu $\\lim_{n \\to +\\infty} (-u_n) = +\\infty$, kí hiệu $\\lim_{n \\to +\\infty} u_n = -\\infty$ hay $u_n \\to -\\infty$ khi $n \\to +\\infty$."
+  },
+  {
+    "bbox": [
+      187,
+      486,
+      395,
+      520
+    ],
+    "category": "Text",
+    "text": "Theo đó, ta có:"
+  },
+  {
+    "bbox": [
+      217,
+      535,
+      815,
+      594
+    ],
+    "category": "List-item",
+    "text": "- $\\lim_{n \\to +\\infty} n^k = +\\infty$, với $k$ là số nguyên dương;"
+  },
+  {
+    "bbox": [
+      217,
+      616,
+      591,
+      671
+    ],
+    "category": "List-item",
+    "text": "- $\\lim_{n \\to +\\infty} q^n = +\\infty$, với $q > 1$."
+  },
+  {
+    "bbox": [
+      177,
+      680,
+      988,
+      723
+    ],
+    "category": "Text",
+    "text": "b) Một số quy tắc liên quan đến giới hạn vô cực của dãy số"
+  },
+  {
+    "bbox": [
+      214,
+      736,
+      1233,
+      812
+    ],
+    "category": "List-item",
+    "text": "- Nếu $\\lim_{n \\to +\\infty} u_n = a$ và $\\lim_{n \\to +\\infty} v_n = +\\infty$ (hoặc $\\lim_{n \\to +\\infty} v_n = -\\infty$) thì $\\lim_{n \\to +\\infty} \\frac{u_n}{v_n} = 0$."
+  },
+  {
+    "bbox": [
+      214,
+      832,
+      1238,
+      910
+    ],
+    "category": "List-item",
+    "text": "- Nếu $\\lim_{n \\to +\\infty} u_n = a > 0$, $\\lim_{n \\to +\\infty} v_n = 0$ và $v_n > 0$ với mọi $n$ thì $\\lim_{n \\to +\\infty} \\frac{u_n}{v_n} = +\\infty$."
+  },
+  {
+    "bbox": [
+      217,
+      921,
+      1049,
+      979
+    ],
+    "category": "List-item",
+    "text": "- Nếu $\\lim_{n \\to +\\infty} u_n = +\\infty$ và $\\lim_{n \\to +\\infty} v_n = a > 0$ thì $\\lim_{n \\to +\\infty} u_n v_n = +\\infty$."
+  },
+  {
+    "bbox": [
+      138,
+      998,
+      654,
+      1040
+    ],
+    "category": "Section-header",
+    "text": "## 3. Tổng của cấp số nhân lùi vô hạn"
+  },
+  {
+    "bbox": [
+      177,
+      1046,
+      1253,
+      1143
+    ],
+    "category": "Text",
+    "text": "Cấp số nhân vô hạn $(u_n)$ có công bội $q$ với $|q| < 1$ được gọi là cấp số nhân lùi vô hạn. Tổng của cấp số nhân lùi vô hạn $(u_n)$ kí hiệu là"
+  },
+  {
+    "bbox": [
+      542,
+      1160,
+      889,
+      1199
+    ],
+    "category": "Formula",
+    "text": "$$ S = u_1 + u_2 + \\dots + u_n + \\dots $$"
+  },
+  {
+    "bbox": [
+      177,
+      1217,
+      527,
+      1293
+    ],
+    "category": "Text",
+    "text": "Ta có $S = \\frac{u_1}{1-q}$ ($|q| < 1$)."
+  },
+  {
+    "bbox": [
+      138,
+      1333,
+      266,
+      1373
+    ],
+    "category": "Section-header",
+    "text": "## B. VÍ DỤ"
+  },
+  {
+    "bbox": [
+      138,
+      1395,
+      1051,
+      1475
+    ],
+    "category": "Text",
+    "text": "Ví dụ 1. Cho dãy số $(u_n)$ có tính chất $|u_n - 2| \\le \\frac{1}{3^n}$. Tính $\\lim_{n \\to +\\infty} u_n$."
+  },
+  {
+    "bbox": [
+      138,
+      1496,
+      203,
+      1527
+    ],
+    "category": "Text",
+    "text": "Giải"
+  },
+  {
+    "bbox": [
+      177,
+      1542,
+      968,
+      1618
+    ],
+    "category": "Text",
+    "text": "Do $\\lim_{n \\to +\\infty} \\frac{1}{3^n} = 0$ nên $\\lim_{n \\to +\\infty} (u_n - 2) = 0$. Vì vậy $\\lim_{n \\to +\\infty} u_n = 2$."
+  },
+  {
+    "bbox": [
+      138,
+      1649,
+      527,
+      1735
+    ],
+    "category": "Text",
+    "text": "Ví dụ 2. Tính $\\lim_{n \\to +\\infty} \\frac{2n^2 + 1}{3n^2 + n}$."
+  },
+  {
+    "bbox": [
+      138,
+      1803,
+      174,
+      1831
+    ],
+    "category": "Page-footer",
+    "text": "76"
+  }
+]

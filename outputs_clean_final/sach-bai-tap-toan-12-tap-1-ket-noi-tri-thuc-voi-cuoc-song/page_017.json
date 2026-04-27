@@ -1,0 +1,182 @@
+[
+  {
+    "bbox": [
+      78,
+      140,
+      157,
+      181
+    ],
+    "category": "Section-header",
+    "text": "Giải"
+  },
+  {
+    "bbox": [
+      126,
+      195,
+      1283,
+      271
+    ],
+    "category": "Text",
+    "text": "Ta có $y = 1$ là tiệm cận ngang của đồ thị hàm số vì $\\lim_{x \\to +\\infty} f(x) = 1$."
+  },
+  {
+    "bbox": [
+      129,
+      289,
+      1493,
+      436
+    ],
+    "category": "Text",
+    "text": "Mặt khác, đồ thị hàm số có hai tiệm cận đứng là các đường thẳng $x = -2$ và $x = 2$ do $\\lim_{x \\to -2^+} f(x) = -\\infty$ và $\\lim_{x \\to 2^-} f(x) = -\\infty$."
+  },
+  {
+    "bbox": [
+      85,
+      492,
+      301,
+      546
+    ],
+    "category": "Section-header",
+    "text": "C. Bass tập"
+  },
+  {
+    "bbox": [
+      88,
+      566,
+      1492,
+      730
+    ],
+    "category": "List-item",
+    "text": "1.21. Cho hàm số $y = f(x) = \\frac{x^2 + 3x - 10}{x - 2}$. Đồ thị hàm số $f(x)$ có tiệm cận đứng không?"
+  },
+  {
+    "bbox": [
+      92,
+      743,
+      1080,
+      800
+    ],
+    "category": "List-item",
+    "text": "1.22. Tìm các đường tiệm cận của đồ thị các hàm số sau:"
+  },
+  {
+    "bbox": [
+      143,
+      810,
+      401,
+      905
+    ],
+    "category": "Formula",
+    "text": "a) $y = \\frac{x + 1}{2x - 3}$;"
+  },
+  {
+    "bbox": [
+      851,
+      804,
+      1093,
+      899
+    ],
+    "category": "Formula",
+    "text": "b) $y = \\frac{3x - 1}{x + 2}$."
+  },
+  {
+    "bbox": [
+      95,
+      921,
+      1275,
+      981
+    ],
+    "category": "List-item",
+    "text": "1.23. Tìm tiệm cận đứng và tiệm cận xiên của đồ thị các hàm số sau:"
+  },
+  {
+    "bbox": [
+      145,
+      990,
+      467,
+      1095
+    ],
+    "category": "Formula",
+    "text": "a) $y = \\frac{x^2 - x - 5}{x - 2}$;"
+  },
+  {
+    "bbox": [
+      851,
+      986,
+      1209,
+      1087
+    ],
+    "category": "Formula",
+    "text": "b) $y = \\frac{3x^2 + 8x - 2}{x + 3}$."
+  },
+  {
+    "bbox": [
+      95,
+      1123,
+      1021,
+      1177
+    ],
+    "category": "List-item",
+    "text": "1.24. Cho hàm số $y = f(x)$ có bảng biến thiên như sau:"
+  },
+  {
+    "bbox": [
+      145,
+      1181,
+      1495,
+      1549
+    ],
+    "category": "Table",
+    "text": "<table><tr><td>x</td><td>0</td><td>2</td><td>+∞</td></tr><tr><td>y'</td><td>+</td><td>+</td><td></td></tr><tr><td>y</td><td>3</td><td>+∞</td><td>3</td></tr></table>"
+  },
+  {
+    "bbox": [
+      145,
+      1555,
+      1391,
+      1620
+    ],
+    "category": "Text",
+    "text": "Hãy tìm các tiệm cận đứng và tiệm cận ngang của đồ thị hàm số đã cho."
+  },
+  {
+    "bbox": [
+      95,
+      1638,
+      1026,
+      1697
+    ],
+    "category": "List-item",
+    "text": "1.25. Cho hàm số $y = f(x)$ có bảng biến thiên như sau:"
+  },
+  {
+    "bbox": [
+      141,
+      1701,
+      1500,
+      2064
+    ],
+    "category": "Table",
+    "text": "<table><tr><td>x</td><td>-∞</td><td>1</td><td>+∞</td></tr><tr><td>y'</td><td>+</td><td>+</td><td></td></tr><tr><td>y</td><td>-1</td><td>+∞</td><td>1</td></tr></table>"
+  },
+  {
+    "bbox": [
+      141,
+      2064,
+      1244,
+      2167
+    ],
+    "category": "Text",
+    "text": "Tìm các tiệm cận ngang của đồ thị hàm số $y = g(x) = \\frac{1}{2 + f(x)}$."
+  },
+  {
+    "bbox": [
+      1462,
+      2237,
+      1500,
+      2271
+    ],
+    "category": "Page-footer",
+    "text": "19"
+  }
+]

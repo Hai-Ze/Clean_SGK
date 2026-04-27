@@ -1,0 +1,230 @@
+[
+  {
+    "bbox": [
+      141,
+      230,
+      182,
+      275
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      182,
+      226,
+      1222,
+      275
+    ],
+    "category": "Text",
+    "text": "Ví dụ 3. Cho tam giác $ABC$. Hãy xác định điểm $M$ để $\\overline{MA} + 3\\overline{MB} + 2\\overline{MC} = \\vec{0}$."
+  },
+  {
+    "bbox": [
+      182,
+      297,
+      370,
+      336
+    ],
+    "category": "Text",
+    "text": "Giải (H.4.29)"
+  },
+  {
+    "bbox": [
+      550,
+      332,
+      1094,
+      590
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      738,
+      606,
+      865,
+      636
+    ],
+    "category": "Caption",
+    "text": "Hình 4.29"
+  },
+  {
+    "bbox": [
+      182,
+      656,
+      1465,
+      748
+    ],
+    "category": "Text",
+    "text": "Để xác định vị trí của $M$, trước hết ta biểu thị $\\overline{AM}$ (với gốc $A$ đã biết) theo hai vecto đã biết $\\overline{AB}$, $\\overline{AC}$."
+  },
+  {
+    "bbox": [
+      182,
+      772,
+      1297,
+      912
+    ],
+    "category": "Text",
+    "text": "Đẳng thức vecto đã cho tương đương với: $\\overline{MA} + 3(\\overline{MA} + \\overline{AB}) + 2(\\overline{MA} + \\overline{AC}) = \\vec{0}$\n$\\Leftrightarrow 6\\overline{MA} + 3\\overline{AB} + 2\\overline{AC} = \\vec{0} \\Leftrightarrow \\overline{AM} = \\frac{1}{2}\\overline{AB} + \\frac{1}{3}\\overline{AC}$."
+  },
+  {
+    "bbox": [
+      182,
+      914,
+      1297,
+      991
+    ],
+    "category": "Text",
+    "text": "Lấy điểm $E$ là trung điểm của $AB$ và điểm $F$ thuộc cạnh $AC$ sao cho $AF = \\frac{1}{3}AC$."
+  },
+  {
+    "bbox": [
+      182,
+      988,
+      1002,
+      1065
+    ],
+    "category": "Text",
+    "text": "Khi đó $\\overline{AE} = \\frac{1}{2}\\overline{AB}$ và $\\overline{AF} = \\frac{1}{3}\\overline{AC}$. Vì vậy $\\overline{AM} = \\overline{AE} + \\overline{AF}$."
+  },
+  {
+    "bbox": [
+      182,
+      1065,
+      892,
+      1104
+    ],
+    "category": "Text",
+    "text": "Suy ra $M$ là định thứ tư của hình bình hành $EAFM$."
+  },
+  {
+    "bbox": [
+      182,
+      1127,
+      1448,
+      1257
+    ],
+    "category": "Text",
+    "text": "Ta trở lại vấn đề đã được nêu trong phần đầu bài học.chiểm khối tâm $M$ của hệ các chất điểm $A_1, A_2, \\dots, A_n$ với các khối lượng tương ứng $m_1, m_2, \\dots, m_n$ được xác định bởi đẳng thức vecto"
+  },
+  {
+    "bbox": [
+      583,
+      1253,
+      1046,
+      1303
+    ],
+    "category": "Formula",
+    "text": "$$\nm_1\\overline{MA}_1 + m_2\\overline{MA}_2 + \\dots + m_n\\overline{MA}_n = \\vec{0}.\n$$"
+  },
+  {
+    "bbox": [
+      182,
+      1317,
+      1448,
+      1403
+    ],
+    "category": "Text",
+    "text": "Vì vậy, việc xác định điểm khối tâm được quy về việc xác định điểm thoả mãn đẳng thức vecto tương ứng."
+  },
+  {
+    "bbox": [
+      182,
+      1439,
+      338,
+      1492
+    ],
+    "category": "Section-header",
+    "text": "BÀI TẬP"
+  },
+  {
+    "bbox": [
+      182,
+      1504,
+      1465,
+      1592
+    ],
+    "category": "List-item",
+    "text": "4.11. Cho hình bình hành $ABCD$. Gọi $M$ là trung điểm của cạnh $BC$. Hãy biểu thị $\\overline{AM}$ theo hai vecto $\\overline{AB}$ và $\\overline{AD}$."
+  },
+  {
+    "bbox": [
+      182,
+      1613,
+      1465,
+      1700
+    ],
+    "category": "List-item",
+    "text": "4.12. Cho tử giác $ABCD$. Gọi $M, N$ tương ứng là trung điểm của các cạnh $AB, CD$. Chứng minh rằng $\\overline{BC} + \\overline{AD} = 2\\overline{MN} = \\overline{AC} + \\overline{BD}$."
+  },
+  {
+    "bbox": [
+      182,
+      1719,
+      698,
+      1761
+    ],
+    "category": "List-item",
+    "text": "4.13. Cho hai điểm phân biệt $A$ và $B$."
+  },
+  {
+    "bbox": [
+      224,
+      1773,
+      875,
+      1821
+    ],
+    "category": "List-item",
+    "text": "a) Hãy xác định điểm $K$ sao cho $\\overline{KA} + 2\\overline{KB} = \\vec{0}$."
+  },
+  {
+    "bbox": [
+      224,
+      1837,
+      1086,
+      1914
+    ],
+    "category": "List-item",
+    "text": "b) Chứng minh rằng với mọi điểm $O$, ta có $\\overline{OK} = \\frac{1}{3}\\overline{OA} + \\frac{2}{3}\\overline{OB}$."
+  },
+  {
+    "bbox": [
+      182,
+      1914,
+      533,
+      1954
+    ],
+    "category": "List-item",
+    "text": "4.14. Cho tam giác $ABC$."
+  },
+  {
+    "bbox": [
+      224,
+      1968,
+      896,
+      2014
+    ],
+    "category": "List-item",
+    "text": "a) Hãy xác định điểm $M$ để $\\overline{MA} + \\overline{MB} + 2\\overline{MC} = \\vec{0}$."
+  },
+  {
+    "bbox": [
+      224,
+      2026,
+      1149,
+      2074
+    ],
+    "category": "List-item",
+    "text": "b) Chứng minh rằng với mọi điểm $O$, ta có $\\overline{OA} + \\overline{OB} + 2\\overline{OC} = 4\\overline{OM}$."
+  },
+  {
+    "bbox": [
+      130,
+      2153,
+      168,
+      2185
+    ],
+    "category": "Page-footer",
+    "text": "58"
+  }
+]

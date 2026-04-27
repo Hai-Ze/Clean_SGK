@@ -1,0 +1,102 @@
+[
+  {
+    "bbox": [
+      139,
+      152,
+      1086,
+      195
+    ],
+    "category": "List-item",
+    "text": "1.7. Rút gọn biểu thức $A = 2 \\cos^4 x - \\sin^4 x + \\sin^2 x \\cos^2 x + 3 \\sin^2 x$."
+  },
+  {
+    "bbox": [
+      139,
+      210,
+      1047,
+      248
+    ],
+    "category": "List-item",
+    "text": "1.8. Bánh xe của người đi xe đạp quay được 12 vòng trong 6 giây."
+  },
+  {
+    "bbox": [
+      178,
+      252,
+      1105,
+      290
+    ],
+    "category": "List-item",
+    "text": "a) Tính góc (theo độ và radian) mà bánh xe quay được trong 1 giây."
+  },
+  {
+    "bbox": [
+      178,
+      292,
+      1251,
+      371
+    ],
+    "category": "List-item",
+    "text": "b) Tính quăng đường mà người đi xe đã đi được trong 1 phút, biết rằng đường kính bánh xe đạp là 860 mm."
+  },
+  {
+    "bbox": [
+      139,
+      384,
+      1251,
+      496
+    ],
+    "category": "List-item",
+    "text": "1.9. Kim giờ dài 6 cm và kim phút dài 11 cm của đồng hồ chỉ 4 giờ. Hỏi thời gian ít nhất để 2 kim vuông góc với nhau là bao nhiêu? Lúc đó tổng quăng đường hai đâu mút kim giờ và kim phút đi được là bao nhiêu?"
+  },
+  {
+    "bbox": [
+      651,
+      546,
+      741,
+      587
+    ],
+    "category": "Section-header",
+    "text": "BÀI 2"
+  },
+  {
+    "bbox": [
+      408,
+      635,
+      981,
+      688
+    ],
+    "category": "Section-header",
+    "text": "CÔNG THỨC LƯỢNG GIÁC"
+  },
+  {
+    "bbox": [
+      139,
+      742,
+      504,
+      780
+    ],
+    "category": "Section-header",
+    "text": "A. KIẾN THỨC CẦN NHỚ"
+  },
+  {
+    "bbox": [
+      139,
+      803,
+      1251,
+      1707
+    ],
+    "category": "Table",
+    "text": "<table><tr><td>Công thức cộng</td><td>$$\\cos(a - b) = \\cos a \\cos b + \\sin a \\sin b$$<br>$$\\cos(a + b) = \\cos a \\cos b - \\sin a \\sin b$$<br>$$\\sin(a - b) = \\sin a \\cos b - \\cos a \\sin b$$<br>$$\\sin(a + b) = \\sin a \\cos b + \\cos a \\sin b$$<br>$$\\tan(a - b) = \\frac{\\tan a - \\tan b}{1 + \\tan a \\tan b}$$<br>$$\\tan(a + b) = \\frac{\\tan a + \\tan b}{1 - \\tan a \\tan b}$$<br>(giả thiết các biểu thức đều có nghĩa).</td></tr><tr><td>Công thức nhân đối</td><td>$$\\sin 2a = 2 \\sin a \\cos a$$<br>$$\\cos 2a = \\cos^2 a - \\sin^2 a$$<br>$$= 2 \\cos^2 a - 1 = 1 - 2 \\sin^2 a$$<br>$$\\tan 2a = \\frac{2 \\tan a}{1 - \\tan^2 a}.$$</td></tr><tr><td>Công thức biến đổi tích thành tổng</td><td>$$\\cos a \\cos b = \\frac{1}{2}[\\cos(a - b) + \\cos(a + b)]$$<br>$$\\sin a \\sin b = \\frac{1}{2}[\\cos(a - b) - \\cos(a + b)]$$<br>$$\\sin a \\cos b = \\frac{1}{2}[\\sin(a - b) + \\sin(a + b)].$$</td></tr></table>"
+  },
+  {
+    "bbox": [
+      139,
+      1804,
+      157,
+      1830
+    ],
+    "category": "Page-footer",
+    "text": "8"
+  }
+]

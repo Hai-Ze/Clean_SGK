@@ -1,0 +1,322 @@
+[
+  {
+    "bbox": [
+      103,
+      133,
+      1003,
+      174
+    ],
+    "category": "List-item",
+    "text": "3.9. ĐS. Trung bình trong học kí mỗi học sinh đi muộn 3,325 buổi."
+  },
+  {
+    "bbox": [
+      103,
+      183,
+      1225,
+      225
+    ],
+    "category": "List-item",
+    "text": "3.10. HD. Hiệu chỉnh mẫu số liệu ghép nhóm và tính các字 phân vị theo định nghĩa."
+  },
+  {
+    "bbox": [
+      385,
+      269,
+      958,
+      326
+    ],
+    "category": "Section-header",
+    "text": "BÀI TẬP CUỐI CHƯƠNG III"
+  },
+  {
+    "bbox": [
+      103,
+      361,
+      363,
+      404
+    ],
+    "category": "Section-header",
+    "text": "A. TRẮC NGHIỆM"
+  },
+  {
+    "bbox": [
+      142,
+      417,
+      252,
+      448
+    ],
+    "category": "List-item",
+    "text": "3.11. D."
+  },
+  {
+    "bbox": [
+      305,
+      417,
+      414,
+      448
+    ],
+    "category": "List-item",
+    "text": "3.12. D."
+  },
+  {
+    "bbox": [
+      506,
+      417,
+      615,
+      448
+    ],
+    "category": "List-item",
+    "text": "3.13. C."
+  },
+  {
+    "bbox": [
+      707,
+      417,
+      816,
+      448
+    ],
+    "category": "List-item",
+    "text": "3.14. D."
+  },
+  {
+    "bbox": [
+      908,
+      417,
+      1017,
+      448
+    ],
+    "category": "List-item",
+    "text": "3.15. A."
+  },
+  {
+    "bbox": [
+      1110,
+      417,
+      1216,
+      448
+    ],
+    "category": "List-item",
+    "text": "3.16. B."
+  },
+  {
+    "bbox": [
+      142,
+      472,
+      252,
+      503
+    ],
+    "category": "List-item",
+    "text": "3.17. C."
+  },
+  {
+    "bbox": [
+      305,
+      472,
+      414,
+      503
+    ],
+    "category": "List-item",
+    "text": "3.18. B."
+  },
+  {
+    "bbox": [
+      506,
+      472,
+      615,
+      503
+    ],
+    "category": "List-item",
+    "text": "3.19. C."
+  },
+  {
+    "bbox": [
+      707,
+      472,
+      816,
+      503
+    ],
+    "category": "List-item",
+    "text": "3.20. C."
+  },
+  {
+    "bbox": [
+      908,
+      472,
+      1017,
+      503
+    ],
+    "category": "List-item",
+    "text": "3.21. B."
+  },
+  {
+    "bbox": [
+      103,
+      527,
+      281,
+      566
+    ],
+    "category": "Section-header",
+    "text": "B. TỰ LUẬN"
+  },
+  {
+    "bbox": [
+      103,
+      584,
+      424,
+      624
+    ],
+    "category": "List-item",
+    "text": "3.22. a) Bảng thống kê:"
+  },
+  {
+    "bbox": [
+      159,
+      631,
+      1182,
+      735
+    ],
+    "category": "Table",
+    "text": "<table><tr><td>Số tiền phạm (triệu đồng)</td><td>6-8</td><td>16-18</td><td>30-40</td></tr><tr><td>Số người vi phạm</td><td>8</td><td>4</td><td>8</td></tr></table>"
+  },
+  {
+    "bbox": [
+      142,
+      743,
+      931,
+      783
+    ],
+    "category": "List-item",
+    "text": "b) Cỡ mẫu $n = 20$. Số tiền trung bình một người bị phạm là"
+  },
+  {
+    "bbox": [
+      401,
+      791,
+      979,
+      865
+    ],
+    "category": "Formula",
+    "text": "$$\n\\bar{x} = \\frac{8 \\cdot 7 + 4 \\cdot 17 + 8 \\cdot 35}{20} = 20,2 \\text{ (triệu đồng).}\n$$"
+  },
+  {
+    "bbox": [
+      142,
+      874,
+      958,
+      915
+    ],
+    "category": "Text",
+    "text": "Tổng số tiền 20 lái xe bị phạm là $20,2 \\cdot 20 = 404$ (triệu đồng)."
+  },
+  {
+    "bbox": [
+      103,
+      929,
+      1241,
+      1004
+    ],
+    "category": "List-item",
+    "text": "3.23. a) Có 20 loại điện thoại mức giá dưới 2 triệu đồng, ..., 21 loại điện thoại mức giá từ 13 đến 20 triệu đồng."
+  },
+  {
+    "bbox": [
+      142,
+      1004,
+      636,
+      1045
+    ],
+    "category": "List-item",
+    "text": "b) HD. Tìm trung vị của mẫu số liệu."
+  },
+  {
+    "bbox": [
+      103,
+      1059,
+      660,
+      1099
+    ],
+    "category": "List-item",
+    "text": "3.24. a) Số trung bình của mẫu số liệu là"
+  },
+  {
+    "bbox": [
+      457,
+      1105,
+      923,
+      1179
+    ],
+    "category": "Formula",
+    "text": "$$\n\\bar{x} = \\frac{5.2 + 18.5 + 13.8 + 7.11}{43} \\approx 6,53.\n$$"
+  },
+  {
+    "bbox": [
+      142,
+      1189,
+      937,
+      1229
+    ],
+    "category": "List-item",
+    "text": "b) HD. Hiệu chỉnh mẫu số liệu ta được bảng thống kê sau:"
+  },
+  {
+    "bbox": [
+      159,
+      1239,
+      1182,
+      1343
+    ],
+    "category": "Table",
+    "text": "<table><tr><td>Số nguyên vọng</td><td>[0,5; 3,5)</td><td>[3,5; 6,5)</td><td>[6,5; 9,5)</td><td>[9,5; 12,5)</td></tr><tr><td>Số học sinh</td><td>5</td><td>18</td><td>13</td><td>7</td></tr></table>"
+  },
+  {
+    "bbox": [
+      142,
+      1355,
+      636,
+      1393
+    ],
+    "category": "Text",
+    "text": "Tính các字 phân vị theo định nghĩa."
+  },
+  {
+    "bbox": [
+      103,
+      1411,
+      1241,
+      1522
+    ],
+    "category": "List-item",
+    "text": "3.25. Các nhóm số liệu trong bài tập 3.23 không có độ dài bằng nhau nên người ta không định nghĩa mốt. Hiệu chỉnh mẫu số liệu trong bài 3.24 như trên ta thấy nhóm chứa mốt là nhóm [3,5; 6,5), do đó mốt là"
+  },
+  {
+    "bbox": [
+      422,
+      1534,
+      958,
+      1622
+    ],
+    "category": "Formula",
+    "text": "$$\nM_o = 3,5 + \\frac{(18 - 5)}{(18 - 5) + (18 - 13)} \\cdot 3 \\approx 5,67.\n$$"
+  },
+  {
+    "bbox": [
+      142,
+      1633,
+      968,
+      1674
+    ],
+    "category": "Text",
+    "text": "Số học sinh đăng kí khoảng 5,67 nguyên vọng là nhiều nhất."
+  },
+  {
+    "bbox": [
+      1193,
+      1823,
+      1241,
+      1850
+    ],
+    "category": "Page-footer",
+    "text": "129"
+  }
+]

@@ -1,0 +1,291 @@
+[
+  {
+    "bbox": [
+      148,
+      153,
+      1019,
+      205
+    ],
+    "category": "List-item",
+    "text": "a) Tìm các tập xác định $D_f, D_g$ của các hàm số $f(x)$ và $g(x)$."
+  },
+  {
+    "bbox": [
+      148,
+      224,
+      1500,
+      316
+    ],
+    "category": "List-item",
+    "text": "b) Chứng tỏ rằng $f(-x) = f(x), \\forall x \\in D_f$. Có nhận xét gì về tính đối xứng của đồ thị hàm số $y = f(x)$ đối với hệ trục toạ độ Oxy?"
+  },
+  {
+    "bbox": [
+      148,
+      332,
+      1500,
+      432
+    ],
+    "category": "List-item",
+    "text": "c) Chứng tỏ rằng $g(-x) = -g(x), \\forall x \\in D_g$. Có nhận xét gì về tính đối xứng của đồ thị hàm số $y = g(x)$ đối với hệ trục toạ độ Oxy?"
+  },
+  {
+    "bbox": [
+      171,
+      495,
+      795,
+      544
+    ],
+    "category": "Text",
+    "text": "Cho hàm số $y = f(x)$ có tập xác định là $D$."
+  },
+  {
+    "bbox": [
+      171,
+      548,
+      1368,
+      595
+    ],
+    "category": "List-item",
+    "text": "- Hàm số $f(x)$ được gọi là **hàm số chẫn** nếu $\\forall x \\in D$ thì $-x \\in D$ và $f(-x) = f(x)$."
+  },
+  {
+    "bbox": [
+      171,
+      606,
+      1056,
+      652
+    ],
+    "category": "Text",
+    "text": "Đồ thị của một hàm số chẫn nhận trục tung là trục đối xứng."
+  },
+  {
+    "bbox": [
+      171,
+      656,
+      1313,
+      704
+    ],
+    "category": "List-item",
+    "text": "- Hàm số $f(x)$ được gọi là **hàm số lẻ** nếu $\\forall x \\in D$ thì $-x \\in D$ và $f(-x) = -f(x)$."
+  },
+  {
+    "bbox": [
+      171,
+      715,
+      1037,
+      761
+    ],
+    "category": "Text",
+    "text": "Đồ thị của một hàm số lẻ nhận gốc toạ độ là tâm đối xứng."
+  },
+  {
+    "bbox": [
+      150,
+      804,
+      1498,
+      931
+    ],
+    "category": "Text",
+    "text": "**Nhận xét.** Để vẽ đồ thị của một hàm số chẫn (tương ứng, lẻ), ta chỉ cần vẽ phần đồ thị của hàm số với những $x$ dương, sau đó lấy đối xứng phần đồ thị đã vẽ qua trục tung (tương ứng, qua gốc toạ độ), ta sẽ được đồ thị của hàm số đã cho."
+  },
+  {
+    "bbox": [
+      106,
+      958,
+      892,
+      1003
+    ],
+    "category": "Section-header",
+    "text": "### Ví dụ 2. Xét tính chẫn, lẻ của hàm số $f(x) = x \\sin x$."
+  },
+  {
+    "bbox": [
+      150,
+      1019,
+      217,
+      1054
+    ],
+    "category": "Text",
+    "text": "**Giải**"
+  },
+  {
+    "bbox": [
+      150,
+      1072,
+      661,
+      1116
+    ],
+    "category": "Text",
+    "text": "Tập xác định của hàm số là $D = \\mathbb{R}$."
+  },
+  {
+    "bbox": [
+      150,
+      1128,
+      1143,
+      1174
+    ],
+    "category": "Text",
+    "text": "Do đó, nếu $x$ thuộc tập xác định $D$ thì $-x$ cũng thuộc tập xác định $D$."
+  },
+  {
+    "bbox": [
+      150,
+      1204,
+      881,
+      1246
+    ],
+    "category": "Text",
+    "text": "Ta có: $f(-x) = (-x)\\sin(-x) = x \\sin x = f(x), \\forall x \\in D$."
+  },
+  {
+    "bbox": [
+      150,
+      1272,
+      643,
+      1317
+    ],
+    "category": "Text",
+    "text": "Vậy $f(x) = x \\sin x$ là hàm số chẫn."
+  },
+  {
+    "bbox": [
+      106,
+      1335,
+      908,
+      1417
+    ],
+    "category": "Section-header",
+    "text": "### Lpolation tập 2. Xét tính chẫn, lẻ của hàm số $g(x) = \\frac{1}{x}$."
+  },
+  {
+    "bbox": [
+      150,
+      1437,
+      502,
+      1489
+    ],
+    "category": "Section-header",
+    "text": "## b) Hàm số tuần hoàn"
+  },
+  {
+    "bbox": [
+      106,
+      1504,
+      364,
+      1546
+    ],
+    "category": "Section-header",
+    "text": "### HĐ3. So sánh:"
+  },
+  {
+    "bbox": [
+      150,
+      1574,
+      485,
+      1619
+    ],
+    "category": "List-item",
+    "text": "a) $\\sin(x + 2\\pi)$ và $\\sin x$;"
+  },
+  {
+    "bbox": [
+      577,
+      1574,
+      928,
+      1619
+    ],
+    "category": "List-item",
+    "text": "b) $\\cos(x + 2\\pi)$ và $\\cos x$;"
+  },
+  {
+    "bbox": [
+      150,
+      1645,
+      469,
+      1690
+    ],
+    "category": "List-item",
+    "text": "c) $\\tan(x + \\pi)$ và $\\tan x$;"
+  },
+  {
+    "bbox": [
+      577,
+      1645,
+      902,
+      1690
+    ],
+    "category": "List-item",
+    "text": "d) $\\cot(x + \\pi)$ và $\\cot x$."
+  },
+  {
+    "bbox": [
+      171,
+      1743,
+      1479,
+      1829
+    ],
+    "category": "Text",
+    "text": "Hàm số $y = f(x)$ có tập xác định $D$ được gọi là **hàm số tuần hoàn** nếu tồn tại số $T \\neq 0$ sao cho với mọi $x \\in D$ ta có:"
+  },
+  {
+    "bbox": [
+      211,
+      1840,
+      574,
+      1881
+    ],
+    "category": "Formula",
+    "text": "$$ \\text{i) } x + T \\in D \\text{ và } x - T \\in D; $$"
+  },
+  {
+    "bbox": [
+      211,
+      1893,
+      470,
+      1936
+    ],
+    "category": "Formula",
+    "text": "$$ \\text{ii) } f(x + T) = f(x). $$"
+  },
+  {
+    "bbox": [
+      171,
+      1948,
+      1477,
+      2028
+    ],
+    "category": "Text",
+    "text": "Số $T$ dương nhỏ nhất thoả mãn các điều kiện trên (nếu có) được gọi là **chu kì** của hàm số tuần hoàn đó."
+  },
+  {
+    "bbox": [
+      106,
+      2051,
+      182,
+      2127
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      192,
+      2079,
+      1500,
+      2164
+    ],
+    "category": "Text",
+    "text": "Hàm số hằng $f(x) = c$ ($c$ là hằng số) có phải là hàm số tuần hoàn không? Nếu hàm số tuần hoàn thì nó có chu kì không?"
+  },
+  {
+    "bbox": [
+      93,
+      2204,
+      135,
+      2239
+    ],
+    "category": "Page-footer",
+    "text": "24"
+  }
+]

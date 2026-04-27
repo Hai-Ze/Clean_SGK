@@ -1,0 +1,90 @@
+[
+  {
+    "bbox": [
+      184,
+      204,
+      789,
+      248
+    ],
+    "category": "List-item",
+    "text": "* Tính số trung bình, trung vị, mốt (H.T.5)."
+  },
+  {
+    "bbox": [
+      184,
+      262,
+      1463,
+      917
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      1028,
+      949,
+      1138,
+      980
+    ],
+    "category": "Caption",
+    "text": "Hình T.5"
+  },
+  {
+    "bbox": [
+      184,
+      999,
+      1463,
+      1082
+    ],
+    "category": "Text",
+    "text": "**Chú ý.** Hàm MODE sẽ trả về giá trị #N/A nếu mẫu số liệu không có giá trị lặp lại. Trong trường hợp mẫu số liệu có nhiều mốt thì phần mềm bảng tínhhello thị giá trị mốt nhỏ nhất."
+  },
+  {
+    "bbox": [
+      184,
+      1086,
+      552,
+      1126
+    ],
+    "category": "List-item",
+    "text": "* Tính tử phân vị (H.T.6)."
+  },
+  {
+    "bbox": [
+      184,
+      1142,
+      1463,
+      1807
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      1028,
+      1838,
+      1138,
+      1869
+    ],
+    "category": "Caption",
+    "text": "Hình T.6"
+  },
+  {
+    "bbox": [
+      184,
+      1890,
+      1463,
+      1978
+    ],
+    "category": "Text",
+    "text": "**Chú ý.** Kết quả tính tử phân vị bằng phần mềm bảng tính có sự sai khác nhỏ so với cách tính được giới thiệu ở Barb 13 (do dùng công thức khác nhau)."
+  },
+  {
+    "bbox": [
+      123,
+      2153,
+      177,
+      2186
+    ],
+    "category": "Page-footer",
+    "text": "100"
+  }
+]

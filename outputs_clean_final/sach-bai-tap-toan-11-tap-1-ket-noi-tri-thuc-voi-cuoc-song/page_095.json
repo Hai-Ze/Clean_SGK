@@ -1,0 +1,142 @@
+[
+  {
+    "bbox": [
+      170,
+      135,
+      1256,
+      223
+    ],
+    "category": "Formula",
+    "text": "$$ \\cos\\left(2x - \\frac{\\pi}{4}\\right) = \\cos 2x \\cos \\frac{\\pi}{4} + \\sin \\frac{\\pi}{4} \\sin 2x = -\\frac{4}{5} \\cdot \\frac{\\sqrt{2}}{2} + \\frac{\\sqrt{2}}{2} \\cdot 2 \\cdot \\frac{3}{\\sqrt{10}} \\cdot \\frac{1}{\\sqrt{10}} = -\\frac{\\sqrt{2}}{10}. $$"
+  },
+  {
+    "bbox": [
+      129,
+      251,
+      1189,
+      412
+    ],
+    "category": "Formula",
+    "text": "$$ \\begin{aligned} 1.12. \\sin^4 a + \\cos^4 a &= (\\sin^2 a + \\cos^2 a)^2 - 2\\sin^2 a \\cos^2 a = 1 - 2 \\cdot (\\sin a \\cos a)^2 \\\\ &= 1 - \\frac{1}{2}\\sin^2 2a = 1 - \\frac{1}{2}\\left(\\frac{1 - \\cos 4a}{2}\\right) = 1 - \\frac{1}{4} + \\frac{1}{4}\\cos 4a = \\frac{3}{4} + \\frac{1}{4}\\cos 4a. \\end{aligned} $$"
+  },
+  {
+    "bbox": [
+      129,
+      440,
+      954,
+      611
+    ],
+    "category": "Formula",
+    "text": "$$ \\begin{aligned} 1.13. \\text{a) } A &= \\sin \\frac{\\pi}{9} - \\sin \\frac{5\\pi}{9} + \\sin \\frac{7\\pi}{9} = \\left(\\sin \\frac{\\pi}{9} + \\sin \\frac{7\\pi}{9}\\right) - \\sin \\frac{5\\pi}{9} \\\\ &= 2\\sin \\frac{4\\pi}{9} \\cdot \\cos \\frac{\\pi}{3} - \\sin \\frac{5\\pi}{9} = \\sin \\frac{4\\pi}{9} - \\sin \\frac{5\\pi}{9} = 0. \\end{aligned} $$"
+  },
+  {
+    "bbox": [
+      166,
+      630,
+      1039,
+      727
+    ],
+    "category": "Formula",
+    "text": "$$ \\text{b) Vì } \\sin 78^\\circ = \\cos 12^\\circ; \\sin 66^\\circ = \\cos 24^\\circ; \\sin 42^\\circ = \\cos 48^\\circ \\text{ nên} \\\\ B = \\sin 6^\\circ \\cos 12^\\circ \\cos 24^\\circ \\cos 48^\\circ. $$"
+  },
+  {
+    "bbox": [
+      166,
+      746,
+      1108,
+      787
+    ],
+    "category": "Text",
+    "text": "Nhân hai vế với $\\cos 6^\\circ$ và áp dụng công thức góc nhân đối, ta được:"
+  },
+  {
+    "bbox": [
+      170,
+      797,
+      988,
+      954
+    ],
+    "category": "Formula",
+    "text": "$$ \\begin{aligned} \\cos 6^\\circ \\cdot B &= \\cos 6^\\circ \\sin 6^\\circ \\cos 12^\\circ \\cos 24^\\circ \\cos 48^\\circ = \\frac{1}{16} \\sin 96^\\circ \\\\ &= \\frac{1}{16} \\sin(90^\\circ + 6^\\circ) = \\frac{1}{16} \\cos 6^\\circ. \\end{aligned} $$"
+  },
+  {
+    "bbox": [
+      166,
+      970,
+      342,
+      1043
+    ],
+    "category": "Formula",
+    "text": "$$ \\text{Vậy } B = \\frac{1}{16}. $$"
+  },
+  {
+    "bbox": [
+      129,
+      1054,
+      321,
+      1091
+    ],
+    "category": "Text",
+    "text": "1.14. a) Ta có"
+  },
+  {
+    "bbox": [
+      170,
+      1098,
+      1171,
+      1291
+    ],
+    "category": "Formula",
+    "text": "$$ \\begin{aligned} \\sqrt{2} \\cos\\left(a + \\frac{\\pi}{4}\\right) &= \\sqrt{2} \\left(\\cos a \\cos \\frac{\\pi}{4} - \\sin a \\sin \\frac{\\pi}{4}\\right) = \\sqrt{2} \\left(\\frac{\\sqrt{2}}{2} \\cos a - \\frac{\\sqrt{2}}{2} \\sin a\\right) \\\\ &= \\sqrt{2} \\cdot \\frac{\\sqrt{2}}{2} \\cdot (\\cos a - \\sin a) = \\cos a - \\sin a. \\end{aligned} $$"
+  },
+  {
+    "bbox": [
+      166,
+      1302,
+      1191,
+      1454
+    ],
+    "category": "Formula",
+    "text": "$$ \\begin{aligned} \\text{b) Ta có } 2\\sin\\left(a + \\frac{\\pi}{3}\\right) &= 2\\left(\\sin a \\cos \\frac{\\pi}{3} + \\cos a \\sin \\frac{\\pi}{3}\\right) = 2\\left(\\frac{1}{2}\\sin a + \\frac{\\sqrt{3}}{2}\\cos a\\right) \\\\ &= \\sin a + \\sqrt{3} \\cos a. \\end{aligned} $$"
+  },
+  {
+    "bbox": [
+      129,
+      1480,
+      794,
+      1555
+    ],
+    "category": "Formula",
+    "text": "$$ 1.15. VT = 2\\sin\\frac{A+B}{2}\\cos\\frac{A-B}{2} + 2\\sin\\frac{C}{2}\\cos\\frac{C}{2}. $$"
+  },
+  {
+    "bbox": [
+      166,
+      1568,
+      1177,
+      1645
+    ],
+    "category": "Formula",
+    "text": "$$ \\text{Mặt khác, trong tam giác } ABC, \\text{ ta có } A + B + C = \\pi \\text{ nên } \\frac{A+B}{2} = \\frac{\\pi}{2} - \\frac{C}{2}. $$"
+  },
+  {
+    "bbox": [
+      166,
+      1657,
+      883,
+      1732
+    ],
+    "category": "Formula",
+    "text": "$$ \\text{Từ đó suy ra: } \\sin \\frac{A+B}{2} = \\cos \\frac{C}{2}, \\sin \\frac{C}{2} = \\cos \\frac{A+B}{2}. $$"
+  },
+  {
+    "bbox": [
+      129,
+      1823,
+      162,
+      1850
+    ],
+    "category": "Page-footer",
+    "text": "94"
+  }
+]

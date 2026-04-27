@@ -1,0 +1,349 @@
+[
+  {
+    "bbox": [
+      142,
+      206,
+      182,
+      249
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      182,
+      206,
+      1159,
+      249
+    ],
+    "category": "Text",
+    "text": "L induy tập 3. Vẽ đồ thị của hàm số $y = 3x + 1$ và $y = -2x^2$. Hãy cho biết:"
+  },
+  {
+    "bbox": [
+      182,
+      254,
+      956,
+      297
+    ],
+    "category": "List-item",
+    "text": "a) Hàm số $y = 3x + 1$ đồng biến hay nghịch biến trên $\\mathbb{R}$."
+  },
+  {
+    "bbox": [
+      182,
+      310,
+      1335,
+      354
+    ],
+    "category": "List-item",
+    "text": "b) Hàm số $y = -2x^2$ đồng biến hay nghịch biến trên mỗi khoảng: $(-\\infty; 0)$ và $(0; +\\infty)$."
+  },
+  {
+    "bbox": [
+      142,
+      406,
+      182,
+      447
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      182,
+      406,
+      1088,
+      447
+    ],
+    "category": "Text",
+    "text": "Vận dụng 2. Quan sát bảng giá cước taxi bốn chỗ trong Hình 6.7."
+  },
+  {
+    "bbox": [
+      182,
+      467,
+      798,
+      510
+    ],
+    "category": "List-item",
+    "text": "a) Tính số tiền phải trả khi di chuyển 25 km."
+  },
+  {
+    "bbox": [
+      182,
+      523,
+      855,
+      608
+    ],
+    "category": "List-item",
+    "text": "b) Lập công thức tính số tiền cước taxi phải trả theo số kilômét di chuyển."
+  },
+  {
+    "bbox": [
+      182,
+      621,
+      855,
+      707
+    ],
+    "category": "List-item",
+    "text": "c) Vẽ đồ thị và cho biết hàm số đồng biến trên khoảng nào, nghịch biến trên khoảng nào."
+  },
+  {
+    "bbox": [
+      881,
+      454,
+      1463,
+      710
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      1116,
+      724,
+      1230,
+      753
+    ],
+    "category": "Caption",
+    "text": "Hình 6.7"
+  },
+  {
+    "bbox": [
+      182,
+      761,
+      321,
+      808
+    ],
+    "category": "Section-header",
+    "text": "BÀI TẬP"
+  },
+  {
+    "bbox": [
+      182,
+      845,
+      1461,
+      921
+    ],
+    "category": "List-item",
+    "text": "6.1. Xét hai đại lượng $x, y$ phụ thuộc vào nhau theo các hệ thức dưới đây. Những trường hợp nào thì $y$ là hàm số của $x$?"
+  },
+  {
+    "bbox": [
+      224,
+      940,
+      393,
+      978
+    ],
+    "category": "List-item",
+    "text": "a) $x + y = 1$;"
+  },
+  {
+    "bbox": [
+      489,
+      940,
+      629,
+      978
+    ],
+    "category": "List-item",
+    "text": "b) $y = x^2$;"
+  },
+  {
+    "bbox": [
+      727,
+      940,
+      893,
+      978
+    ],
+    "category": "List-item",
+    "text": "c) $y^2 = x$;"
+  },
+  {
+    "bbox": [
+      992,
+      940,
+      1193,
+      978
+    ],
+    "category": "List-item",
+    "text": "d) $x^2 - y^2 = 0$."
+  },
+  {
+    "bbox": [
+      182,
+      989,
+      1463,
+      1083
+    ],
+    "category": "List-item",
+    "text": "6.2. Hãy cho một ví dụ về hàm số được cho bằng bảng hoặc biểu đồ. Hãy chỉ ra tập xác định và tập giá trị của hàm số đó."
+  },
+  {
+    "bbox": [
+      182,
+      1094,
+      764,
+      1135
+    ],
+    "category": "List-item",
+    "text": "6.3. Tìm tập xác định của các hàm số sau:"
+  },
+  {
+    "bbox": [
+      224,
+      1166,
+      488,
+      1221
+    ],
+    "category": "Formula",
+    "text": "a) $y = 2x^3 + 3x + 1$;"
+  },
+  {
+    "bbox": [
+      629,
+      1166,
+      891,
+      1242
+    ],
+    "category": "Formula",
+    "text": "b) $y = \\frac{x-1}{x^2-3x+2}$;"
+  },
+  {
+    "bbox": [
+      988,
+      1177,
+      1288,
+      1221
+    ],
+    "category": "Formula",
+    "text": "c) $y = \\sqrt{x+1} + \\sqrt{1-x}$."
+  },
+  {
+    "bbox": [
+      182,
+      1249,
+      960,
+      1291
+    ],
+    "category": "List-item",
+    "text": "6.4. Tìm tập xác định và tập giá trị của mỗi hàm số sau:"
+  },
+  {
+    "bbox": [
+      224,
+      1310,
+      408,
+      1348
+    ],
+    "category": "Formula",
+    "text": "a) $y = 2x + 3$;"
+  },
+  {
+    "bbox": [
+      629,
+      1310,
+      773,
+      1348
+    ],
+    "category": "Formula",
+    "text": "b) $y = 2x^2$."
+  },
+  {
+    "bbox": [
+      182,
+      1378,
+      1392,
+      1421
+    ],
+    "category": "List-item",
+    "text": "6.5. Vẽ đồ thị các hàm số sau và chỉ ra các khoảng đồng biến, nghịch biến của chúng."
+  },
+  {
+    "bbox": [
+      224,
+      1424,
+      424,
+      1480
+    ],
+    "category": "Formula",
+    "text": "a) $y = -2x + 1$;"
+  },
+  {
+    "bbox": [
+      629,
+      1424,
+      816,
+      1499
+    ],
+    "category": "Formula",
+    "text": "b) $y = -\\frac{1}{2}x^2$."
+  },
+  {
+    "bbox": [
+      182,
+      1515,
+      1463,
+      1632
+    ],
+    "category": "List-item",
+    "text": "6.6. Giá thuê xe ô tô tự lái là 1,2 triệu đồng một ngày cho hai ngày đâu tiên và 900 nghìn đồng cho mỗi ngày tiếp theo. Tổng số tiền $T$ phải trả là một hàm số của số ngày $x$ mà khách thuê xe."
+  },
+  {
+    "bbox": [
+      224,
+      1643,
+      764,
+      1685
+    ],
+    "category": "List-item",
+    "text": "a) Viết công thức của hàm số $T = T(x)$."
+  },
+  {
+    "bbox": [
+      224,
+      1692,
+      1084,
+      1734
+    ],
+    "category": "List-item",
+    "text": "b) Tính $T(2), T(3), T(5)$ và cho biết ý nghĩa của mỗi giá trị này."
+  },
+  {
+    "bbox": [
+      251,
+      1776,
+      431,
+      1812
+    ],
+    "category": "Section-header",
+    "text": "Em có biết?"
+  },
+  {
+    "bbox": [
+      638,
+      1819,
+      1010,
+      1853
+    ],
+    "category": "Section-header",
+    "text": "HÀM SỐ VÀ MÔ HÌNH HOÁ"
+  },
+  {
+    "bbox": [
+      214,
+      1856,
+      1432,
+      2081
+    ],
+    "category": "Text",
+    "text": "Nhiều tình huống trong thực tiễn đời sống hoặc trong khoa học liên quan đến việc tìm hiểu một đại lượng thay đổi phụ thuộc vào một đại lượng khác như thế nào. Việc tìm hàm số mô tả sự phụ thuộc của đại lượng này vào đại lượng kia được gọi là mô hình hoá. Ta thường sử dụng những tính chất hình học hoặc tính chất đại số của đối tượng cần nghiên cứu để thiết lập mô hình. Dựa vào mô hình đã được thiết lập, ta có thể phân tích và dự đoán các tính chất của đối tượng hoặc của tình huống cần nghiên cứu."
+  },
+  {
+    "bbox": [
+      1484,
+      2154,
+      1505,
+      2185
+    ],
+    "category": "Page-footer",
+    "text": "9"
+  }
+]

@@ -1,0 +1,192 @@
+[
+  {
+    "bbox": [
+      78,
+      127,
+      1478,
+      248
+    ],
+    "category": "Text",
+    "text": "b) mặt phẳng (Oxy) trùng với mặt phẳng (ABCD) và mặt phẳng (Oyz) trùng với mặt phẳng (ABC'D')."
+  },
+  {
+    "bbox": [
+      83,
+      253,
+      1478,
+      371
+    ],
+    "category": "Text",
+    "text": "c) mặt phẳng (Oxy) trùng với mặt phẳng (ABCD), trục Oz trùng với đường thẳng CC'."
+  },
+  {
+    "bbox": [
+      38,
+      386,
+      1475,
+      453
+    ],
+    "category": "Text",
+    "text": "2.17. Trong không gian Oxyz, xác định toạ độ của điểm A trong mỗi trường hợp sau:"
+  },
+  {
+    "bbox": [
+      93,
+      467,
+      654,
+      522
+    ],
+    "category": "Text",
+    "text": "a) A nằm trên tia Oy và $OA = 3$;"
+  },
+  {
+    "bbox": [
+      96,
+      534,
+      849,
+      591
+    ],
+    "category": "Text",
+    "text": "b) A nằm trên tia đối của tia Oz và $OA = 5$;"
+  },
+  {
+    "bbox": [
+      100,
+      591,
+      1483,
+      711
+    ],
+    "category": "Text",
+    "text": "c) A nằm trong góc phần tư thứ nhất của mặt phẳng (Oxy), khoảng cách từ A đến Ox và Oy lần lượt là 5 và 8."
+  },
+  {
+    "bbox": [
+      54,
+      735,
+      1483,
+      861
+    ],
+    "category": "Text",
+    "text": "2.18. Trong không gian Oxyz, xác định toạ độ của vecto $\\overrightarrow{AB}$ trong mỗi trường hợp sau:"
+  },
+  {
+    "bbox": [
+      111,
+      881,
+      313,
+      940
+    ],
+    "category": "Formula",
+    "text": "a) $\\overrightarrow{AB} = \\vec{0}$;"
+  },
+  {
+    "bbox": [
+      113,
+      962,
+      363,
+      1021
+    ],
+    "category": "Formula",
+    "text": "b) $\\overrightarrow{AB} = -2\\vec{k}$;"
+  },
+  {
+    "bbox": [
+      113,
+      1040,
+      489,
+      1100
+    ],
+    "category": "Formula",
+    "text": "c) $\\overrightarrow{AB} = 3\\vec{i} - 5\\vec{j} + \\vec{k}$."
+  },
+  {
+    "bbox": [
+      64,
+      1121,
+      1399,
+      1188
+    ],
+    "category": "Text",
+    "text": "2.19. Trong không gian Oxyz, cho ba điểm $A(4; 5; -1)$, $B(2; 5; -1)$, $C(0; 0; 3)$."
+  },
+  {
+    "bbox": [
+      117,
+      1199,
+      1486,
+      1318
+    ],
+    "category": "Text",
+    "text": "a) Tìm toạ độ của vecto $\\overrightarrow{AB}$, từ đó suy ra đường thẳng AB song song với trục Ox."
+  },
+  {
+    "bbox": [
+      117,
+      1327,
+      1489,
+      1454
+    ],
+    "category": "Text",
+    "text": "b) Biểu thị vecto $\\overrightarrow{OC}$ qua các vecto đơn vị $\\vec{i}$, $\\vec{j}$, $\\vec{k}$, từ đó suy ra điểm C thuộc tia Oz."
+  },
+  {
+    "bbox": [
+      68,
+      1469,
+      1489,
+      1595
+    ],
+    "category": "Text",
+    "text": "2.20. Trong không gian Oxyz, cho hình lăng trụ tam giác $OAB.O'A'B'$ có $A(1; 1; 7)$, $B(2; 4; 7)$ và điểm $O'$ thuộc tia Ox sao cho $OO' = 3$."
+  },
+  {
+    "bbox": [
+      122,
+      1605,
+      647,
+      1672
+    ],
+    "category": "Text",
+    "text": "a) Tìm toạ độ của vecto $\\overrightarrow{OO'}$."
+  },
+  {
+    "bbox": [
+      122,
+      1672,
+      816,
+      1738
+    ],
+    "category": "Text",
+    "text": "b) Tìm toạ độ của các điểm $O'$, $A'$ và $B'$."
+  },
+  {
+    "bbox": [
+      72,
+      1745,
+      1501,
+      1972
+    ],
+    "category": "Text",
+    "text": "2.21. Cho hình chóp tư giác đều $S.ABCD$ có chiều cao bằng 5 và độ dài cạnh đáy bằng 4. Hãy xác định toạ độ của các điểm $S, A, B, C, D$ đối với hệ toạ độ Oxyz có gốc O trùng với tâm của hình vuông ABCD, tia Ox chứa $B$, tia Oy chứa $C$ và tia Oz chứa $S$."
+  },
+  {
+    "bbox": [
+      74,
+      1986,
+      1501,
+      2165
+    ],
+    "category": "Text",
+    "text": "2.22. Trong không gian Oxyz, cho hình chữ nhật $ABCD.A'B'C'D'$ có định $A$ trùng với gốc $O$ và các định $D, B, A'$ có toạ độ lần lượt là $(3; 0; 0)$, $(0; -1; 0)$, $(0; 0; -2)$. Xác định toạ độ của các định còn lại của hình chữ nhật."
+  },
+  {
+    "bbox": [
+      1458,
+      2235,
+      1501,
+      2269
+    ],
+    "category": "Page-footer",
+    "text": "49"
+  }
+]

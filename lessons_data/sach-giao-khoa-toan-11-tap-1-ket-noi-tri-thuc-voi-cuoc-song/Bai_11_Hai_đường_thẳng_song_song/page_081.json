@@ -1,0 +1,262 @@
+[
+  {
+    "bbox": [
+      106,
+      154,
+      1035,
+      279
+    ],
+    "category": "List-item",
+    "text": "Ví dụ 2. Cho hình ABCD (H.4.18). Hai đường thẳng AB và CD có chéo nhau hay không? Chỉ ra các catch đường thẳng chéo nhau có trong hình đó."
+  },
+  {
+    "bbox": [
+      150,
+      295,
+      217,
+      329
+    ],
+    "category": "Text",
+    "text": "Giải"
+  },
+  {
+    "bbox": [
+      150,
+      348,
+      1035,
+      513
+    ],
+    "category": "Text",
+    "text": "Nếu hai đường thẳng AB và CD không chéo nhau thì chúng cùng thuộc một mặt phẳng. Khi đó bốn điểm A, B, C, D đồng phẳng, trái với giả thiết ABCD là hình. Do đó, hai đường thẳng AB và CD chéo nhau."
+  },
+  {
+    "bbox": [
+      150,
+      526,
+      1035,
+      609
+    ],
+    "category": "Text",
+    "text": "Lập luận tương tự, ta thấy trong ABCD còn có các catch đường thẳng chéo nhau là AC và BD, AD và BC."
+  },
+  {
+    "bbox": [
+      1125,
+      150,
+      1446,
+      476
+    ],
+    "category": "Picture",
+    "text": ""
+  },
+  {
+    "bbox": [
+      1220,
+      496,
+      1353,
+      527
+    ],
+    "category": "Caption",
+    "text": "Hình 4.18"
+  },
+  {
+    "bbox": [
+      106,
+      688,
+      1035,
+      771
+    ],
+    "category": "List-item",
+    "text": "Luyên tập 2. Trong hình chóp S.ABCD (H.4.19), chỉ ra những đường thẳng:"
+  },
+  {
+    "bbox": [
+      150,
+      784,
+      588,
+      827
+    ],
+    "category": "List-item",
+    "text": "a) Chéo với đường thẳng SA;"
+  },
+  {
+    "bbox": [
+      150,
+      840,
+      590,
+      884
+    ],
+    "category": "List-item",
+    "text": "b) Chéo với đường thẳng BC."
+  },
+  {
+    "bbox": [
+      1120,
+      561,
+      1452,
+      888
+    ],
+    "category": "Picture",
+    "text": ""
+  },
+  {
+    "bbox": [
+      1220,
+      902,
+      1353,
+      933
+    ],
+    "category": "Caption",
+    "text": "Hình 4.19"
+  },
+  {
+    "bbox": [
+      106,
+      954,
+      1035,
+      1077
+    ],
+    "category": "List-item",
+    "text": "Vận dụng 1. Một chiếc gây được đặt một đâu dựa vào tường và đâu kia trên mặt sàn (H.4.20). Hỏi có thể đặt chiếc gây đó song song với một trong các mép tường hay không?"
+  },
+  {
+    "bbox": [
+      1085,
+      969,
+      1496,
+      1213
+    ],
+    "category": "Picture",
+    "text": ""
+  },
+  {
+    "bbox": [
+      1230,
+      1233,
+      1367,
+      1264
+    ],
+    "category": "Caption",
+    "text": "Hình 4.20"
+  },
+  {
+    "bbox": [
+      150,
+      1254,
+      1096,
+      1312
+    ],
+    "category": "Section-header",
+    "text": "2. TÍNH CHẤT CỦA HAI ĐƯỜNG THỂNG SONG SONG"
+  },
+  {
+    "bbox": [
+      106,
+      1346,
+      1035,
+      1465
+    ],
+    "category": "List-item",
+    "text": "HĐ2. Trong không gian, cho một đường thẳng $d$ và một điểm $M$ không nằm trên $d$ (H.4.21). Gọi ($P$) là mặt phẳng chứa $M$ và $d$."
+  },
+  {
+    "bbox": [
+      150,
+      1486,
+      1035,
+      1573
+    ],
+    "category": "List-item",
+    "text": "a) Trên mặt phẳng ($P$) có bao nhiêu đường thẳng đi qua $M$ và song song với $d$?"
+  },
+  {
+    "bbox": [
+      150,
+      1586,
+      1035,
+      1676
+    ],
+    "category": "List-item",
+    "text": "b) Nếu một đường thẳng đi qua $M$ và song song với $d$ thì đường thẳng đó có thuộc mặt phẳng ($P$) hay không?"
+  },
+  {
+    "bbox": [
+      1093,
+      1392,
+      1498,
+      1545
+    ],
+    "category": "Picture",
+    "text": ""
+  },
+  {
+    "bbox": [
+      1217,
+      1571,
+      1350,
+      1602
+    ],
+    "category": "Caption",
+    "text": "Hình 4.21"
+  },
+  {
+    "bbox": [
+      170,
+      1726,
+      1484,
+      1808
+    ],
+    "category": "Text",
+    "text": "Trong không gian, qua một điểm không nằm trên đường thẳng cho trước, có đúng một đường thẳng song song với đường thẳng đã cho."
+  },
+  {
+    "bbox": [
+      106,
+      1855,
+      1499,
+      1940
+    ],
+    "category": "List-item",
+    "text": "HĐ3. Quan sát lớp học và tìm hai đường thẳng song song với mép trên của bảng. Hai đường thẳng đó có song song với nhau hay không?"
+  },
+  {
+    "bbox": [
+      170,
+      2003,
+      722,
+      2120
+    ],
+    "category": "Text",
+    "text": "Trong không gian, hai đường thẳng phân biệt cùng song song với đường thẳng thứ ba thì song song với nhau."
+  },
+  {
+    "bbox": [
+      827,
+      1988,
+      1219,
+      2132
+    ],
+    "category": "Text",
+    "text": "Các tia sáng Mặt Trời ở gần Trái Đất được coi như các đường thẳng đối một song song với nhau."
+  },
+  {
+    "bbox": [
+      1251,
+      1953,
+      1484,
+      2144
+    ],
+    "category": "Picture",
+    "text": ""
+  },
+  {
+    "bbox": [
+      94,
+      2205,
+      134,
+      2237
+    ],
+    "category": "Page-footer",
+    "text": "80"
+  }
+]

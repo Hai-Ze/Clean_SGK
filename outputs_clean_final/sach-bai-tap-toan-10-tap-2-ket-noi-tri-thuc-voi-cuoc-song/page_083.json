@@ -1,0 +1,142 @@
+[
+  {
+    "bbox": [
+      207,
+      194,
+      375,
+      255
+    ],
+    "category": "Page-header",
+    "text": "BÀI 17."
+  },
+  {
+    "bbox": [
+      494,
+      186,
+      1373,
+      262
+    ],
+    "category": "Page-header",
+    "text": "DẤU CỦA TAM THỨC BẬC HAI"
+  },
+  {
+    "bbox": [
+      164,
+      320,
+      1481,
+      431
+    ],
+    "category": "List-item",
+    "text": "6.21. a) $f(x)$ có hệ số $a = -1 < 0$ và có hai nghiệm $x_1 = -1, x_2 = 7$ nên $f(x) < 0$ với mọi $x \\in (-\\infty; -1) \\cup (7; +\\infty)$ và $f(x) > 0$ với mọi $x \\in (-1; 7)$."
+  },
+  {
+    "bbox": [
+      229,
+      461,
+      1486,
+      559
+    ],
+    "category": "List-item",
+    "text": "b) $g(x)$ có hệ số $a = 3 > 0$ và biệt thức thu forces $\\Delta' = -5 < 0$ nên $g(x) > 0$ với mọi $x \\in \\mathbb{R}$."
+  },
+  {
+    "bbox": [
+      229,
+      577,
+      1486,
+      734
+    ],
+    "category": "List-item",
+    "text": "c) $h(x)$ có hệ số $a = -16 < 0$ và có biệt thức thu forces $\\Delta' = 0$ nên $h(x) < 0$ với mọi $x \\in \\mathbb{R} \\setminus \\{\\frac{3}{4}\\}$ và $h(\\frac{3}{4}) = 0$ (hay $h(x) = -(4x-3)^2 \\le 0, \\forall x \\in \\mathbb{R}$)."
+  },
+  {
+    "bbox": [
+      229,
+      739,
+      1486,
+      1086
+    ],
+    "category": "List-item",
+    "text": "d) $k(x)$ có hệ số $a = 2 > 0$ và có hai nghiệm $x_1 = \\frac{3-\\sqrt{7}}{2}, x_2 = \\frac{3+\\sqrt{7}}{2}$. Suy ra $k(x) > 0$ với mọi $x \\in (-\\infty; \\frac{3-\\sqrt{7}}{2}) \\cup (\\frac{3+\\sqrt{7}}{2}; +\\infty)$ và $k(x) < 0$ với mọi $x \\in (\\frac{3-\\sqrt{7}}{2}; \\frac{3+\\sqrt{7}}{2})$."
+  },
+  {
+    "bbox": [
+      164,
+      1128,
+      1486,
+      1281
+    ],
+    "category": "List-item",
+    "text": "6.22. a) Tam thức $3x^2 - 36x + 108$ có hệ số $a = 3 > 0$ và $\\Delta' = 0$ nên $3x^2 - 36x + 108 > 0$ với mọi $x \\ne 6$ và bằng 0 tại $x = 6$. Suy ra tập nghiệm của bất phương trình là $\\mathbb{R} \\setminus \\{6\\}$."
+  },
+  {
+    "bbox": [
+      229,
+      1308,
+      1486,
+      1406
+    ],
+    "category": "List-item",
+    "text": "b) Tam thức $-x^2 + 2x - 2$ có hệ số $a = -1 < 0$ và biệt thức thu forces $\\Delta' = -1 < 0$ nên $-x^2 + 2x - 2 < 0$ với mọi $x$. Suy ra bất phương trình vô nghiệm."
+  },
+  {
+    "bbox": [
+      229,
+      1426,
+      1486,
+      1525
+    ],
+    "category": "List-item",
+    "text": "c) Đây là bất phương trình trùng phương nên nếu đặt $t = x^2 \\ge 0$ thì ta được $t^2 - 3t + 2 \\le 0$. Từ đó $1 \\le t \\le 2$ hay $1 \\le x^2 \\le 2$."
+  },
+  {
+    "bbox": [
+      229,
+      1542,
+      1124,
+      1591
+    ],
+    "category": "Text",
+    "text": "Giải bất phương trình $1 \\le x^2$ ta được $x \\le -1$ hoặc $x \\ge 1$."
+  },
+  {
+    "bbox": [
+      229,
+      1600,
+      1056,
+      1654
+    ],
+    "category": "Text",
+    "text": "Giải bất phương trình $x^2 \\le 2$ ta được $-\\sqrt{2} \\le x \\le \\sqrt{2}$."
+  },
+  {
+    "bbox": [
+      229,
+      1667,
+      1475,
+      1739
+    ],
+    "category": "Text",
+    "text": "Kết hợp nghiệm ta được tập nghiệm của bất phương trình là $[-\\sqrt{2}; -1] \\cup [1; \\sqrt{2}]$."
+  },
+  {
+    "bbox": [
+      229,
+      1765,
+      1486,
+      2066
+    ],
+    "category": "List-item",
+    "text": "d) Dễ thấy $x^2 - x + 1 > 0$ với mọi $x$ (vì $a = 1 > 0$ và biệt thức $\\Delta$ âm); $2x^2 + x + 2 > 0$ với mọi $x$ (vì $a = 2 > 0$ và biệt thức $\\Delta$ âm). Do đó ta có thể nhân chéo để được bất phương trình $2x^2 + x + 2 \\le x^2 - x + 1$ hay $x^2 + 2x + 1 \\le 0$. Tam thức $x^2 + 2x + 1$ có hệ số $a = 1 > 0$ và biệt thức $\\Delta = 0$ nên $x^2 + 2x + 1 > 0$ với mọi $x \\ne -1$ và bằng 0 tại $x = -1$. Suy ra tập nghiệm của bất phương trình đã cho là $\\{-1\\}$."
+  },
+  {
+    "bbox": [
+      164,
+      2158,
+      205,
+      2189
+    ],
+    "category": "Page-footer",
+    "text": "82"
+  }
+]

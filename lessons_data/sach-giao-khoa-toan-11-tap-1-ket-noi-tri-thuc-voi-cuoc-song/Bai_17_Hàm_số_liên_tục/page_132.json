@@ -1,0 +1,32 @@
+[
+  {
+    "bbox": [
+      405,
+      142,
+      1242,
+      225
+    ],
+    "category": "Section-header",
+    "text": "BẢNG GIẢI THÍCH THUẬT NGỮ"
+  },
+  {
+    "bbox": [
+      149,
+      260,
+      1513,
+      1942
+    ],
+    "category": "Table",
+    "text": "<table><thead><tr><td>Thuật ngữ</td><td>Giải thích</td></tr></thead><tbody><tr><td>Biểu diễn một góc lượng giác trên đường tròn lượng giác</td><td>Phép biểu diễn giao điểm của tia cuối của một góc lượng giác với đường tròn lượng giác</td></tr><tr><td>Cấp số nhân lùi vô hạn</td><td>Cấp số nhân vô hạn có công bội q với |q| &lt; 1</td></tr><tr><td>Dãy số hữu hạn</td><td>Dãy số chỉ gồm có hữu hạn số hạng</td></tr><tr><td>Đường hình sin</td><td>Đồ thị của các hàm số y = sinx và y = cosx</td></tr><tr><td>Đường tròn lượng giác</td><td>Đường tròn có tâm tại gốc toạ độ, bán kính bằng 1, được định hướng và lấy điểm A(1; 0) làm điểm gốc của đường tròn</td></tr><tr><td>Giá trị lượng giác của một góc lượng giác</td><td>Các giá trị sin, côsin và tang, côtang (khi chúng xác định) của một góc lượng giác</td></tr><tr><td>Giới hạn một bên của hàm số tại một điểm</td><td>Giới hạn bên phải hoặc giới hạn bên trái của hàm số tại một điểm</td></tr><tr><td>Hàm số gián đoạn tại một điểm</td><td>Hàm số không liên tục tại điểm đó</td></tr><tr><td>Hàm số liên tục trên đoạn [a; b]</td><td>Hàm số liên tục tại mọi điểm của khoảng (a; b), liên tục phải tại điểm a và liên tục trái tại điểm b</td></tr><tr><td>Hệ thức lượng giác cơ bản</td><td>Các hệ thức lượng giác liên hệ giữa các giá trị lượng giác sin , cos , tan , cot của góc </td></tr><tr><td>Hình biểu diễn của một hình không gian</td><td>Hình chiếu song song của hình không gian trên một mặt phẳng hoặc hình đồng dạng với hình chiếu đó</td></tr><tr><td>Hình học không gian</td><td>Môn học nghiên cứu tính chất của các hình có thể không cùng nằm trong một mặt phẳng</td></tr><tr><td>Phép chiếu song song</td><td>Phép đặt tương ứng mỗi điểm M trong không gian với điểm M' là giao của đường thẳng qua M và song song (hoặc trùng) với đường thẳng l cho trước và mặt phẳng (P) cho trước</td></tr><tr><td>Phương trình lượng giác</td><td>Phương trình có chứa ẩn số dưới dấu hàm số lượng giác</td></tr><tr><td>Rađian</td><td>Đơn vị đo góc lượng giác</td></tr></tbody></table>"
+  },
+  {
+    "bbox": [
+      1502,
+      2202,
+      1556,
+      2238
+    ],
+    "category": "Page-footer",
+    "text": "131"
+  }
+]

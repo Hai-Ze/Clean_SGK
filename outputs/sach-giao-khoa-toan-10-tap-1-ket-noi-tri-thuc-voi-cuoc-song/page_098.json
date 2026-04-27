@@ -1,0 +1,202 @@
+[
+  {
+    "bbox": [
+      141,
+      205,
+      1462,
+      290
+    ],
+    "category": "List-item",
+    "text": "»**HĐ1.** Hãy dùng phiếu khảo sát theo mẫu trên, tiến hành thu thập dữ liệu với ít nhất 30 phiếu và ghi lại dữ liệu theo mẫu sau:"
+  },
+  {
+    "bbox": [
+      312,
+      355,
+      1369,
+      568
+    ],
+    "category": "Table",
+    "text": "<table><thead><tr><td>STT</td><td>Giới tính</td><td>Thời gian dùng mạng xã hội</td><td>Lợi ích</td><td>Bất lợi</td></tr></thead><tbody><tr><td>1</td><td>Nam</td><td>60</td><td>3</td><td>2</td></tr><tr><td></td><td></td><td></td><td></td><td></td></tr><tr><td></td><td></td><td></td><td></td><td></td></tr></tbody></table>"
+  },
+  {
+    "bbox": [
+      780,
+      634,
+      892,
+      664
+    ],
+    "category": "Caption",
+    "text": "Hình T.3"
+  },
+  {
+    "bbox": [
+      182,
+      687,
+      755,
+      744
+    ],
+    "category": "Section-header",
+    "text": "## 2. XỬ LÍ VÀ PHÂN TÍCH SỐ LIỆU"
+  },
+  {
+    "bbox": [
+      141,
+      774,
+      771,
+      819
+    ],
+    "category": "List-item",
+    "text": "»**HĐ2.** Lợi ích và bất lợi của mạng xã hội"
+  },
+  {
+    "bbox": [
+      182,
+      833,
+      1460,
+      917
+    ],
+    "category": "Text",
+    "text": "Để biết các bạn học sinh tham gia khảo sát đánh giá thế nào về lợi ích và bất lợi của mạng xã hội, hãy thực hiện các yêu cầu sau:"
+  },
+  {
+    "bbox": [
+      182,
+      928,
+      1382,
+      971
+    ],
+    "category": "List-item",
+    "text": "a) Lập bảng tần số của dữ liệu ý kiến về lợi ích/bất lợi của mạng xã hội theo mẫu sau:"
+  },
+  {
+    "bbox": [
+      224,
+      986,
+      1346,
+      1141
+    ],
+    "category": "Table",
+    "text": "<table><tr><td>Ý kiến</td><td>Kết nối với bạn bè</td><td>Giải trí</td><td>Thu thập thông tin</td><td>Tìm hiểu thế giới xung quanh</td></tr><tr><td>Số học sinh</td><td></td><td></td><td></td><td></td></tr></table>"
+  },
+  {
+    "bbox": [
+      765,
+      1170,
+      881,
+      1204
+    ],
+    "category": "Caption",
+    "text": "Bảng T.1"
+  },
+  {
+    "bbox": [
+      182,
+      1224,
+      796,
+      1265
+    ],
+    "category": "List-item",
+    "text": "b) Rút ra nhận xét từ bảng tần số thu được."
+  },
+  {
+    "bbox": [
+      141,
+      1280,
+      735,
+      1325
+    ],
+    "category": "List-item",
+    "text": "»**HĐ3.** Thời gian sử dụng mạng xã hội"
+  },
+  {
+    "bbox": [
+      182,
+      1339,
+      1460,
+      1422
+    ],
+    "category": "Text",
+    "text": "Hãy tính một số số đo thống kê mô tả được liệt kê trong Bảng T.2 của mẫu số liệu về thời gian sử dụng mạng xã hội:"
+  },
+  {
+    "bbox": [
+      184,
+      1439,
+      1450,
+      1553
+    ],
+    "category": "Table",
+    "text": "<table><tr><td>Giá trị nhỏ nhất</td><td>Q<sub>1</sub></td><td>Số trung bình</td><td>Trung vị</td><td>Q<sub>3</sub></td><td>Mốt</td><td>Giá trị lớn nhất</td></tr><tr><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr></table>"
+  },
+  {
+    "bbox": [
+      765,
+      1580,
+      883,
+      1616
+    ],
+    "category": "Caption",
+    "text": "Bảng T.2"
+  },
+  {
+    "bbox": [
+      182,
+      1632,
+      1460,
+      1711
+    ],
+    "category": "Text",
+    "text": "Dựa trên những số đặc trưng tính được, hãy nêu nhận xét về thời gian sử dụng mạng xã hội của các học sinh được khảo sát."
+  },
+  {
+    "bbox": [
+      141,
+      1728,
+      1245,
+      1773
+    ],
+    "category": "List-item",
+    "text": "»**HĐ4.** Thời gian sử dụng mạng xã hội của học sinh nam và học sinh nữ"
+  },
+  {
+    "bbox": [
+      182,
+      1785,
+      1460,
+      1866
+    ],
+    "category": "List-item",
+    "text": "a) Hãy tính số trung bình, trung vị, tử phân vị của thời gian sử dụng mạng xã hội trên hai nhóm học sinh nữ và học sinh nam để so sánh thời gian sử dụng mạng xã hội của hai nhóm."
+  },
+  {
+    "bbox": [
+      309,
+      1899,
+      1375,
+      2071
+    ],
+    "category": "Table",
+    "text": "<table><tr><td></td><td>Số trung bình</td><td>Q<sub>1</sub></td><td>Trung vị (Q<sub>2</sub>)</td><td>Q<sub>3</sub></td></tr><tr><td>Nữ</td><td></td><td></td><td></td><td></td></tr><tr><td>Nam</td><td></td><td></td><td></td><td></td></tr></table>"
+  },
+  {
+    "bbox": [
+      765,
+      2091,
+      883,
+      2125
+    ],
+    "category": "Caption",
+    "text": "Bảng T.3"
+  },
+  {
+    "bbox": [
+      1474,
+      2153,
+      1509,
+      2184
+    ],
+    "category": "Page-footer",
+    "text": "97"
+  }
+]

@@ -1,0 +1,292 @@
+[
+  {
+    "bbox": [
+      641,
+      153,
+      753,
+      195
+    ],
+    "category": "Page-header",
+    "text": "BÀI 32"
+  },
+  {
+    "bbox": [
+      366,
+      229,
+      1029,
+      290
+    ],
+    "category": "Section-header",
+    "text": "CÁC QUY TẮC TÍNH ĐẠO HÀM"
+  },
+  {
+    "bbox": [
+      139,
+      331,
+      497,
+      369
+    ],
+    "category": "Section-header",
+    "text": "A - Kiến thức cần nhớ"
+  },
+  {
+    "bbox": [
+      139,
+      400,
+      326,
+      437
+    ],
+    "category": "Section-header",
+    "text": "1. Phép toán"
+  },
+  {
+    "bbox": [
+      182,
+      456,
+      417,
+      504
+    ],
+    "category": "Formula",
+    "text": "$$\n(u + v)' = u' + v';\n$$"
+  },
+  {
+    "bbox": [
+      748,
+      456,
+      1119,
+      504
+    ],
+    "category": "Formula",
+    "text": "$$\n(ku)' = k u' \\ (k \\text{ là hằng số});\n$$"
+  },
+  {
+    "bbox": [
+      182,
+      550,
+      417,
+      598
+    ],
+    "category": "Formula",
+    "text": "$$\n(u - v)' = u' - v';\n$$"
+  },
+  {
+    "bbox": [
+      748,
+      531,
+      1092,
+      618
+    ],
+    "category": "Formula",
+    "text": "$$\n\\left(\\frac{u}{v}\\right)' = \\frac{u'v - uv'}{v^2} \\ (v \\neq 0);\n$$"
+  },
+  {
+    "bbox": [
+      182,
+      665,
+      417,
+      713
+    ],
+    "category": "Formula",
+    "text": "$$\n(uv)' = u'v + uv';\n$$"
+  },
+  {
+    "bbox": [
+      748,
+      645,
+      1044,
+      732
+    ],
+    "category": "Formula",
+    "text": "$$\n\\left(\\frac{1}{v}\\right)' = -\\frac{v'}{v^2} \\ (v \\neq 0).\n$$"
+  },
+  {
+    "bbox": [
+      139,
+      758,
+      553,
+      798
+    ],
+    "category": "Section-header",
+    "text": "2. Đạo hàm của hàm số hợp"
+  },
+  {
+    "bbox": [
+      178,
+      808,
+      1246,
+      905
+    ],
+    "category": "Text",
+    "text": "Nếu hàm số $u = g(x)$ có đạo hàm $u'_x$ tại $x$ và hàm số $y = f(u)$ có đạo hàm $y'_u$ tại $u$ thì hàm số hợp $y = f(g(x))$ có đạo hàm $y'_x$ tại $x$ và ta có $y'_x = y'_u \\cdot u'_x$."
+  },
+  {
+    "bbox": [
+      139,
+      936,
+      466,
+      973
+    ],
+    "category": "Section-header",
+    "text": "3. Công thức đạo hàm"
+  },
+  {
+    "bbox": [
+      182,
+      991,
+      498,
+      1041
+    ],
+    "category": "Formula",
+    "text": "$$\n(x^n)' = nx^{n-1} \\ (n \\in \\mathbb{N});\n$$"
+  },
+  {
+    "bbox": [
+      748,
+      991,
+      1230,
+      1041
+    ],
+    "category": "Formula",
+    "text": "$$\n(x^{\\alpha})' = \\alpha x^{\\alpha-1} \\ (\\text{nếu } x^{\\alpha-1} \\text{ có nghĩa});\n$$"
+  },
+  {
+    "bbox": [
+      182,
+      1061,
+      470,
+      1137
+    ],
+    "category": "Formula",
+    "text": "$$\n(\\sqrt{x})' = \\frac{1}{2\\sqrt{x}}, \\ x > 0;\n$$"
+  },
+  {
+    "bbox": [
+      748,
+      1071,
+      959,
+      1119
+    ],
+    "category": "Formula",
+    "text": "$$\n(\\sin x)' = \\cos x;\n$$"
+  },
+  {
+    "bbox": [
+      182,
+      1172,
+      417,
+      1221
+    ],
+    "category": "Formula",
+    "text": "$$\n(\\cos x)' = -\\sin x;\n$$"
+  },
+  {
+    "bbox": [
+      748,
+      1166,
+      945,
+      1216
+    ],
+    "category": "Formula",
+    "text": "$$\n(a^x)' = a^x \\ln a;\n$$"
+  },
+  {
+    "bbox": [
+      182,
+      1245,
+      595,
+      1321
+    ],
+    "category": "Formula",
+    "text": "$$\n(\\tan x)' = \\frac{1}{\\cos^2 x}, \\ x \\neq \\frac{\\pi}{2} + k\\pi;\n$$"
+  },
+  {
+    "bbox": [
+      748,
+      1245,
+      997,
+      1318
+    ],
+    "category": "Formula",
+    "text": "$$\n(\\ln|x|)' = \\frac{1}{x}, \\ x \\neq 0;\n$$"
+  },
+  {
+    "bbox": [
+      182,
+      1345,
+      551,
+      1421
+    ],
+    "category": "Formula",
+    "text": "$$\n(\\cot x)' = -\\frac{1}{\\sin^2 x}, \\ x \\neq k\\pi;\n$$"
+  },
+  {
+    "bbox": [
+      748,
+      1345,
+      1227,
+      1418
+    ],
+    "category": "Formula",
+    "text": "$$\n(\\log_a x)' = \\frac{1}{x \\ln a}, \\ x > 0 \\ (0 < a \\neq 1);\n$$"
+  },
+  {
+    "bbox": [
+      182,
+      1450,
+      333,
+      1498
+    ],
+    "category": "Formula",
+    "text": "$$\n(e^x)' = e^x.\n$$"
+  },
+  {
+    "bbox": [
+      139,
+      1546,
+      284,
+      1585
+    ],
+    "category": "Section-header",
+    "text": "B - Ví dụ"
+  },
+  {
+    "bbox": [
+      139,
+      1603,
+      741,
+      1641
+    ],
+    "category": "Text",
+    "text": "Ví dụ 1. Tính đạo hàm của các hàm số sau:"
+  },
+  {
+    "bbox": [
+      139,
+      1665,
+      481,
+      1713
+    ],
+    "category": "Formula",
+    "text": "$$\n\\text{a) } y = (\\sqrt{x} + 2)(x^2 + 1);\n$$"
+  },
+  {
+    "bbox": [
+      743,
+      1658,
+      943,
+      1735
+    ],
+    "category": "Formula",
+    "text": "$$\n\\text{b) } y = \\frac{x - 1}{x^2 + 1}.\n$$"
+  },
+  {
+    "bbox": [
+      139,
+      1803,
+      174,
+      1831
+    ],
+    "category": "Page-footer",
+    "text": "58"
+  }
+]

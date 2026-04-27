@@ -1,0 +1,90 @@
+[
+  {
+    "bbox": [
+      103,
+      158,
+      1535,
+      462
+    ],
+    "category": "List-item",
+    "text": "1.19. Một vật được phóng lên trời theo một góc xiên $\\theta$ ($45^{\\circ} < \\theta < 90^{\\circ}$) so với phương ngang với vận tốc ban đâu là $v_0$ (feet/giây) tính từ chân mặt phẳng nghiêng tạo một góc $45^{\\circ}$ so với phương ngang (xem hình vẽ). Nếu bỏ qua sức cản của không khí thì quăng đường $R$ (tính bằng feet, $1 \\text{ feet} = 0,3048 \\text{ m}$) mà vật di chuyển lên mặt phẳng nghiêng được cho bởi hàm số"
+  },
+  {
+    "bbox": [
+      549,
+      476,
+      1129,
+      589
+    ],
+    "category": "Formula",
+    "text": "$$ R(\\theta) = \\frac{v_0^2 \\sqrt{2}}{16} \\cos \\theta (\\sin \\theta - \\cos \\theta). $$"
+  },
+  {
+    "bbox": [
+      163,
+      608,
+      1527,
+      706
+    ],
+    "category": "Text",
+    "text": "Góc ném $\\theta$ nào làm cho quăng đường $R$ lớn nhất? Giá trị lớn nhất của $R$ là bao nhiêu?"
+  },
+  {
+    "bbox": [
+      340,
+      730,
+      1290,
+      1301
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      126,
+      1317,
+      1516,
+      1516
+    ],
+    "category": "List-item",
+    "text": "1.20. Một chiếc xe nhỏ chuyển động không có ma sát, gắn vào tường bằng một lò xo (xem hình vẽ), được kéo ra khỏi vị trí đứng yên 10 cm rồi thỏa ra tại thời điểm ban đâu $t = 0$ giây để chuyển động trong 4 giây. Vị trí $s$ (cm) tại thời điểm $t$ giây là $s = 10 \\cos \\pi t$."
+  },
+  {
+    "bbox": [
+      275,
+      1540,
+      1365,
+      1830
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      172,
+      1872,
+      1513,
+      1987
+    ],
+    "category": "List-item",
+    "text": "a) Tốc độ lớn nhất của xe là bao nhiêu? Khi nào xe chuyển động với tốc độ như vậy, khi đó xe đang ở vị trí nào và gia tốc lúc đó có độ lớn là bao nhiêu?"
+  },
+  {
+    "bbox": [
+      172,
+      1987,
+      1489,
+      2051
+    ],
+    "category": "List-item",
+    "text": "b) Xe ở đâu khi độ lớn gia tốc là lớn nhất? Khi đó vận tốc của xe là bao nhiêu?"
+  },
+  {
+    "bbox": [
+      130,
+      2244,
+      170,
+      2277
+    ],
+    "category": "Page-footer",
+    "text": "16"
+  }
+]

@@ -1,0 +1,91 @@
+[
+  {
+    "bbox": [
+      148,
+      151,
+      1497,
+      241
+    ],
+    "category": "Text",
+    "text": "Bước 3. Lần lượt vẽ hình chiếu vuông góc của hình集合 chữ nhật bao bên ngoài vật thể (H.3.43c), của khối chữ L (H.3.43d) và của rãnh集合 chữ nhật (H.3.43e)."
+  },
+  {
+    "bbox": [
+      148,
+      263,
+      1497,
+      351
+    ],
+    "category": "Text",
+    "text": "Bước 4. Xoá các nét thua, chỉnh sửa các nét vẽ theo quy tắc: các đường thấy vẽ bằng nét liền; các đường khuất vẽ bằng nét đứt. Ghi các kích thước của vật thể trên các hình chiếu."
+  },
+  {
+    "bbox": [
+      148,
+      373,
+      996,
+      419
+    ],
+    "category": "Text",
+    "text": "Bước 5: Vẽ hình chiếu trục đo vuông góc đều của vật thể."
+  },
+  {
+    "bbox": [
+      148,
+      441,
+      1497,
+      565
+    ],
+    "category": "List-item",
+    "text": "- Vẽ ba trục đo $O'x'$, $O'y'$, $O'z'$ đối một tạo với nhau một góc 120°. Vẽ hình集合 chữ nhật bao bên ngoài của vật thể với các chiếu nằm dọc theo các trục đo, các kích thước lần lượt là 60 (chiều dài), 30 (chiều rộng) và 60 (chiều cao) (H3.44a)."
+  },
+  {
+    "bbox": [
+      148,
+      582,
+      1497,
+      748
+    ],
+    "category": "List-item",
+    "text": "- Trên mặt nằm trong $mp(O'x', O'z')$ và mặt song song với $mp(O'x', O'z')$ của hình集合 chữ nhật, vẽ hình chiếu đứng theo đúng các kích thước của vật thể; trên mặt nằm trong $mp(O'y', O'z')$ của hình集合 chữ nhật, vẽ hình chiếu cạnh theo đúng các kích thước của vật thể (H3.44b)."
+  },
+  {
+    "bbox": [
+      148,
+      766,
+      1497,
+      892
+    ],
+    "category": "List-item",
+    "text": "- Dựa vào hình chiếu bằng để xác định được mặt còn lại của vật thể (H.3.44c). Hoàn thành các nét còn thiếu, xoá các nét thua, chỉnh sửa các nét vẽ theo tiêu chuẩn của nét vẽ (H.3.44d)."
+  },
+  {
+    "bbox": [
+      192,
+      872,
+      1462,
+      2042
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      855,
+      2086,
+      976,
+      2118
+    ],
+    "category": "Caption",
+    "text": "Hình 3.44"
+  },
+  {
+    "bbox": [
+      1508,
+      2205,
+      1549,
+      2239
+    ],
+    "category": "Page-footer",
+    "text": "77"
+  }
+]

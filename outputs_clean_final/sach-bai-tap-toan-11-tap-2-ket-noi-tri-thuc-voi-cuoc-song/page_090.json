@@ -1,0 +1,199 @@
+[
+  {
+    "bbox": [
+      143,
+      151,
+      1229,
+      264
+    ],
+    "category": "Section-header",
+    "text": "Bài 24 PHÉP CHIẾU VUÔNG GÓC. GÓC GIỮA ĐƯỜNG THỂNG VÀ MẠT PHẢNG"
+  },
+  {
+    "bbox": [
+      115,
+      291,
+      902,
+      456
+    ],
+    "category": "List-item",
+    "text": "7.13. (H.7.32) Kẻ $AH \\perp (BCD)$ tại $H$, ta có $BH$ là hình chiếu vuông góc của $AB$ trên mặt phẳng $(BCD)$ nên góc giữa đường thẳng $AB$ và mặt phẳng $(BCD)$ bằng góc giữa hai đường thẳng $AB$ và $BH$, mà $(AB, BH) = \\overline{ABH}$."
+  },
+  {
+    "bbox": [
+      153,
+      471,
+      902,
+      593
+    ],
+    "category": "Text",
+    "text": "Vì $AB = AC = AD$ nên $HD = HB = HC$, hay $H$ là tâm của tam giác $BCD$, suy ra $BH = \\frac{a\\sqrt{3}}{3}$."
+  },
+  {
+    "bbox": [
+      153,
+      602,
+      738,
+      685
+    ],
+    "category": "Text",
+    "text": "Từ đó ta tính được: $\\cos \\overline{ABH} = \\frac{BH}{AB} = \\frac{\\sqrt{3}}{3}$."
+  },
+  {
+    "bbox": [
+      153,
+      694,
+      1147,
+      776
+    ],
+    "category": "Text",
+    "text": "Vậy côsin của góc giữa đường thẳng $AB$ và mặt phẳng $(BCD)$ bằng $\\frac{\\sqrt{3}}{3}$."
+  },
+  {
+    "bbox": [
+      922,
+      301,
+      1239,
+      595
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      1029,
+      605,
+      1149,
+      633
+    ],
+    "category": "Caption",
+    "text": "Hình 7.32"
+  },
+  {
+    "bbox": [
+      115,
+      797,
+      307,
+      834
+    ],
+    "category": "List-item",
+    "text": "7.14. (H.7.33)"
+  },
+  {
+    "bbox": [
+      153,
+      843,
+      905,
+      1104
+    ],
+    "category": "Text",
+    "text": "a) Vì $SA \\perp (ABCD)$ nên $AC$ là hình chiếu vuông góc của $SC$ trên mặt phẳng $(ABCD)$, do đó góc giữa đường thẳng $SC$ và mặt phẳng $(ABCD)$ bằng góc giữa hai đường thẳng $SC$ và $AC$, mà $(SC, AC) = \\overline{SCA}$. Vì tam giác $SAC$ vuông cân tại $A$ nên $\\overline{SCA} = 45^\\circ$. vậy góc giữa đường thẳng $SC$ và mặt phẳng $(ABCD)$ bằng $45^\\circ$."
+  },
+  {
+    "bbox": [
+      153,
+      1113,
+      1230,
+      1231
+    ],
+    "category": "Text",
+    "text": "b) Ta có: $BC \\perp AB$, $BC \\perp SA$ nên $BC \\perp (SAB)$, suy ra $SB$ là hình chiếu vuông góc của $SC$ trên mặt phẳng $(SAB)$, góc giữa đường thẳng $SC$ và mặt phẳng $(SAB)$ bằng góc giữa hai đường thẳng $SC$ và $SB$."
+  },
+  {
+    "bbox": [
+      153,
+      1242,
+      955,
+      1286
+    ],
+    "category": "Text",
+    "text": "Ta có: $(SB, SC) = \\overline{BSC}$. Xét tam giác $SBC$ vuông tại $B$, có:"
+  },
+  {
+    "bbox": [
+      424,
+      1297,
+      891,
+      1347
+    ],
+    "category": "Formula",
+    "text": "$$ SB = \\sqrt{SA^2 + AB^2} = a\\sqrt{3}, BC = a. $$"
+  },
+  {
+    "bbox": [
+      153,
+      1365,
+      902,
+      1537
+    ],
+    "category": "Text",
+    "text": "Do đó, $\\tan \\overline{BSC} = \\frac{BC}{SB} = \\frac{\\sqrt{3}}{3}$. vậy tang của góc giữa đường thẳng $SC$ và mặt phẳng $(SAB)$ bằng $\\frac{\\sqrt{3}}{3}$."
+  },
+  {
+    "bbox": [
+      924,
+      797,
+      1230,
+      1063
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      989,
+      1071,
+      1109,
+      1098
+    ],
+    "category": "Caption",
+    "text": "Hình 7.33"
+  },
+  {
+    "bbox": [
+      115,
+      1560,
+      307,
+      1596
+    ],
+    "category": "List-item",
+    "text": "7.15. (H.7.34)"
+  },
+  {
+    "bbox": [
+      153,
+      1606,
+      902,
+      1724
+    ],
+    "category": "Text",
+    "text": "a) Kẻ $BH \\perp AC$ tại $H$, mà $SA \\perp (ABC)$ nên $SA \\perp BH$, suy ra $BH \\perp (SAC)$. Do đó, $SH$ là hình chiếu vuông góc của $SB$ trên mặt phẳng $(SAC)$ nên góc giữa"
+  },
+  {
+    "bbox": [
+      942,
+      1419,
+      1202,
+      1707
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      1012,
+      1715,
+      1132,
+      1742
+    ],
+    "category": "Caption",
+    "text": "Hình 7.34"
+  },
+  {
+    "bbox": [
+      1195,
+      1804,
+      1230,
+      1831
+    ],
+    "category": "Page-footer",
+    "text": "89"
+  }
+]

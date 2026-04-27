@@ -1,0 +1,232 @@
+[
+  {
+    "bbox": [
+      182,
+      203,
+      1466,
+      289
+    ],
+    "category": "Text",
+    "text": "c) Nêu nhận xét về tổng $x + y$ của điểm $(x; y)$ nằm trong miền tam giác $OAB$. Từ đó suy ra giá trị lớn nhất của $F(x; y)$ trên miền tam giác $OAB$."
+  },
+  {
+    "bbox": [
+      182,
+      308,
+      1466,
+      473
+    ],
+    "category": "Text",
+    "text": "**Nhận xét.** Tổng quát, người ta chứng minh được rằng giá trị lớn nhất (hay nhỏ nhất) của biểu thức $F(x; y) = ax + by$, với $(x; y)$ là toạ độ các điểm thuộc miền đa giác $A_1A_2...A_n$, tức là các điểm nằm bên trong hay nằm trên các cạnh của đa giác, đạt được tại một trong các đỉnh của đa giác đó."
+  },
+  {
+    "bbox": [
+      153,
+      478,
+      191,
+      520
+    ],
+    "category": "Picture",
+    "text": ""
+  },
+  {
+    "bbox": [
+      193,
+      478,
+      793,
+      520
+    ],
+    "category": "Section-header",
+    "text": "Ví dụ 3."
+  },
+  {
+    "bbox": [
+      193,
+      540,
+      259,
+      574
+    ],
+    "category": "Section-header",
+    "text": ""
+  },
+  {
+    "bbox": [
+      193,
+      596,
+      1476,
+      684
+    ],
+    "category": "Text",
+    "text": "Giả sử cửa hàng cần nhập số máy điều hoà hai chiều là $x$ và số máy điều hoà một chiều là $y$. Khi đó ta có $x \\ge 0, y \\ge 0$."
+  },
+  {
+    "bbox": [
+      193,
+      696,
+      1072,
+      739
+    ],
+    "category": "Text",
+    "text": "Vì nhu cầu của thị trường không quá 100 máy nên $x + y \\le 100$."
+  },
+  {
+    "bbox": [
+      193,
+      751,
+      1406,
+      795
+    ],
+    "category": "Text",
+    "text": "Số tiền để nhập hai loại máy điều hoà với số lượng như trên là: $20x + 10y$ (triệu đồng)."
+  },
+  {
+    "bbox": [
+      193,
+      807,
+      1479,
+      893
+    ],
+    "category": "Text",
+    "text": "Số tiền tối đa để đâu tư cho hai loại máy là 1,2 tỉ đồng, nên ta có $20x+10y \\le 1200$ hay $2x + y \\le 120$."
+  },
+  {
+    "bbox": [
+      182,
+      950,
+      749,
+      1030
+    ],
+    "category": "Text",
+    "text": "Từ đó ta thu được hệ bất phương trình bậc nhất hai ẩn sau:"
+  },
+  {
+    "bbox": [
+      367,
+      1044,
+      566,
+      1231
+    ],
+    "category": "Formula",
+    "text": "$$ \\begin{cases} x \\ge 0 \\\\ y \\ge 0 \\\\ x + y \\le 100 \\\\ 2x + y \\le 120. \\end{cases} $$"
+  },
+  {
+    "bbox": [
+      182,
+      1250,
+      751,
+      1376
+    ],
+    "category": "Text",
+    "text": "Lợi nhuận thu được khi bán $x$ máy điều hoà hai chiều và $y$ máy điều hoà một chiều là $F(x; y) = 3,5x + 2y$."
+  },
+  {
+    "bbox": [
+      182,
+      1395,
+      749,
+      1480
+    ],
+    "category": "Text",
+    "text": "Ta cần tìm giá trị lớn nhất của $F(x; y)$ khi $(x; y)$ thoả mãn hệ bất phương trình trên."
+  },
+  {
+    "bbox": [
+      777,
+      864,
+      1481,
+      1534
+    ],
+    "category": "Picture",
+    "text": ""
+  },
+  {
+    "bbox": [
+      1058,
+      1534,
+      1171,
+      1563
+    ],
+    "category": "Caption",
+    "text": "Hình 2.7"
+  },
+  {
+    "bbox": [
+      182,
+      1584,
+      1047,
+      1721
+    ],
+    "category": "Text",
+    "text": "Bước 1. Xác định miền nghiệm của hệ bất phương trình trên. Miền nghiệm là miền tử giác $OABC$ với toạ độ các đỉnh $O(0;0), A(0;100), B(20;80)$ và $C(60;0)$ (H.2.7)."
+  },
+  {
+    "bbox": [
+      1113,
+      1605,
+      1439,
+      1747
+    ],
+    "category": "Text",
+    "text": "Giá trị lớn nhất (hoặc nhỏ nhất) của $F(x; y)$ đạt tại một trong các đỉnh của tử giác $OABC$."
+  },
+  {
+    "bbox": [
+      182,
+      1731,
+      1047,
+      1774
+    ],
+    "category": "Text",
+    "text": "Bước 2. Tính giá trị của biểu thức $F$ tại các đỉnh của tử giác này:"
+  },
+  {
+    "bbox": [
+      193,
+      1797,
+      1022,
+      1843
+    ],
+    "category": "Formula",
+    "text": "$$ F(0;0) = 0, F(0;100) = 200, F(20;80) = 230, F(60;0) = 210. $$"
+  },
+  {
+    "bbox": [
+      182,
+      1851,
+      1047,
+      1938
+    ],
+    "category": "Text",
+    "text": "Bước 3. So sánh các giá trị thu được của $F$ ở Bước 2, ta được giá trị lớn nhất cần tìm là $F(20;80) = 230$."
+  },
+  {
+    "bbox": [
+      182,
+      1952,
+      1047,
+      2077
+    ],
+    "category": "Text",
+    "text": "Vậy cửa hàng cần đâu tư kinh doanh 20 máy điều hoà hai chiều và 80 máy điều hoà một chiều để lợi nhuận thu được là lớn nhất."
+  },
+  {
+    "bbox": [
+      1124,
+      1802,
+      1302,
+      1968
+    ],
+    "category": "Picture",
+    "text": ""
+  },
+  {
+    "bbox": [
+      1475,
+      2154,
+      1512,
+      2186
+    ],
+    "category": "Page-footer",
+    "text": "29"
+  }
+]

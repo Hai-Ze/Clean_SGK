@@ -1,0 +1,258 @@
+[
+  {
+    "bbox": [
+      106,
+      155,
+      1040,
+      326
+    ],
+    "category": "List-item",
+    "text": "Ví dụ 4. Cho tử diện OABC có các cạnh OA, OB, OC tương ứng vuông góc với nhau. Gọi M, N tương ứng là trọng tâm của các tam giác ABC, OBC. Chứng minh rằng đường thẳng MN vuông góc với mặt phẳng (OBC)."
+  },
+  {
+    "bbox": [
+      149,
+      343,
+      355,
+      384
+    ],
+    "category": "Text",
+    "text": "Giải. (H.7.22)"
+  },
+  {
+    "bbox": [
+      147,
+      401,
+      1040,
+      529
+    ],
+    "category": "Text",
+    "text": "Vì AO vuông góc với các đường thẳng OB, OC nên $AO \\perp (OBC)$. Kẻ các đường trung tuyến AD, OD tương ứng của các tam giác ABC, OBC."
+  },
+  {
+    "bbox": [
+      149,
+      536,
+      916,
+      619
+    ],
+    "category": "Text",
+    "text": "Ta có $\\frac{MA}{MD} = 2 = \\frac{NO}{ND}$. Do đó, MN song song với AO."
+  },
+  {
+    "bbox": [
+      149,
+      633,
+      749,
+      675
+    ],
+    "category": "Text",
+    "text": "Mặt khác, $AO \\perp (OBC)$ nên $MN \\perp (OBC)$."
+  },
+  {
+    "bbox": [
+      1076,
+      128,
+      1482,
+      528
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      1186,
+      521,
+      1323,
+      551
+    ],
+    "category": "Caption",
+    "text": "Hình 7.22"
+  },
+  {
+    "bbox": [
+      106,
+      714,
+      1040,
+      913
+    ],
+    "category": "List-item",
+    "text": "H07. Cho hai mặt phẳng (P) và (Q) song song với nhau và đường thẳng $\\Delta$ vuông góc với (P). Gọi $b$ là một đường thẳng bất kì thuộc (Q). Lấy một đường thẳng $a$ thuộc (P) sao cho $a$ song song với $b$ (H.7.23). So sánh $(\\Delta, b)$ và $(\\Delta, a)$. Từ đó rút ra mối quan hệ giữa $\\Delta$ và (Q)."
+  },
+  {
+    "bbox": [
+      1114,
+      541,
+      1525,
+      1027
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      1217,
+      1020,
+      1352,
+      1050
+    ],
+    "category": "Caption",
+    "text": "Hình 7.23"
+  },
+  {
+    "bbox": [
+      106,
+      950,
+      1040,
+      1121
+    ],
+    "category": "List-item",
+    "text": "H08. Cho hai mặt phẳng phân biệt (P) và (Q) cùng vuông góc với đường thẳng $\\Delta$. Xét O là một điểm thuộc mặt phẳng (P) nhưng không thuộc mặt phẳng (Q). Gọi (R) là mặt phẳng đi qua O và song song với (Q) (H.7.24)."
+  },
+  {
+    "bbox": [
+      149,
+      1128,
+      1040,
+      1216
+    ],
+    "category": "List-item",
+    "text": "a) Hỏi (R) có vuông góc với $\\Delta$ hay không? Nêu nhận xét về vị trí tương đối giữa (P) và (R)."
+  },
+  {
+    "bbox": [
+      149,
+      1223,
+      704,
+      1267
+    ],
+    "category": "List-item",
+    "text": "b) Nêu vị trí tương đối giữa (P) và (Q)."
+  },
+  {
+    "bbox": [
+      1043,
+      1074,
+      1504,
+      1497
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      1217,
+      1499,
+      1352,
+      1529
+    ],
+    "category": "Caption",
+    "text": "Hình 7.24"
+  },
+  {
+    "bbox": [
+      169,
+      1311,
+      1019,
+      1395
+    ],
+    "category": "List-item",
+    "text": "- Nếu đường thẳng $\\Delta$ vuông góc với mặt phẳng (P) thì $\\Delta$ cũng vuông góc với các mặt phẳng song song với (P)."
+  },
+  {
+    "bbox": [
+      169,
+      1406,
+      1019,
+      1488
+    ],
+    "category": "List-item",
+    "text": "- Hai mặt phẳng phân biệt cùng vuông góc với một đường thẳng thì song song với nhau."
+  },
+  {
+    "bbox": [
+      106,
+      1570,
+      1040,
+      1742
+    ],
+    "category": "List-item",
+    "text": "Ví dụ 5. Cho hình chóp S.ABC. Các điểm M, N, P tương ứng là trung điểm của SA, SB, SC. Đường thẳng qua S vuông góc với mặt phẳng (ABC) và cắt mặt phẳng đó tại H. Chứng minh rằng $SH \\perp (MNP)$."
+  },
+  {
+    "bbox": [
+      149,
+      1760,
+      355,
+      1800
+    ],
+    "category": "Text",
+    "text": "Giải. (H.7.25)"
+  },
+  {
+    "bbox": [
+      149,
+      1803,
+      796,
+      1843
+    ],
+    "category": "Text",
+    "text": "Do $MN \\parallel AB$, $MP \\parallel AC$ nên $(MNP) \\parallel (ABC)$."
+  },
+  {
+    "bbox": [
+      149,
+      1845,
+      798,
+      1886
+    ],
+    "category": "Text",
+    "text": "Mặt khác, $SH \\perp (ABC)$. Do đó $SH \\perp (MNP)$."
+  },
+  {
+    "bbox": [
+      106,
+      1932,
+      1040,
+      2060
+    ],
+    "category": "List-item",
+    "text": "Lpolation 2. Một chiếc bàn có các chân cùng vuông góc với mặt phẳng chứa mặt bàn và mặt phẳng chứa mặt sàn. Hỏi hai mặt phẳng đó có song song với nhau hay không? Vì sao?"
+  },
+  {
+    "bbox": [
+      1114,
+      1563,
+      1448,
+      1960
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      1217,
+      1971,
+      1352,
+      2001
+    ],
+    "category": "Caption",
+    "text": "Hình 7.25"
+  },
+  {
+    "bbox": [
+      106,
+      2083,
+      1500,
+      2171
+    ],
+    "category": "List-item",
+    "text": "H09. Cho đường thẳng $a$ song song với mặt phẳng (P) và đường thẳng $\\Delta$ vuông góc với mặt phẳng (P). Tính $(\\Delta, a)$."
+  },
+  {
+    "bbox": [
+      1509,
+      2204,
+      1550,
+      2238
+    ],
+    "category": "Page-footer",
+    "text": "35"
+  }
+]

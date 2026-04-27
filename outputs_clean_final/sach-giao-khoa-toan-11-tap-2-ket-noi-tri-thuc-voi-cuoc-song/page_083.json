@@ -1,0 +1,252 @@
+[
+  {
+    "bbox": [
+      148,
+      155,
+      517,
+      206
+    ],
+    "category": "Section-header",
+    "text": "b) Cường độ tức thời"
+  },
+  {
+    "bbox": [
+      108,
+      219,
+      1467,
+      265
+    ],
+    "category": "Text",
+    "text": "» **HĐ2.** Điện lượng Q truyền trong dây dẫn là một hàm số của thời gian t, có dạng $Q = Q(t)$."
+  },
+  {
+    "bbox": [
+      148,
+      279,
+      1298,
+      326
+    ],
+    "category": "Text",
+    "text": "a) Tính cường độ trung bình của dòng điện trong khoảng thời gian từ $t_0$ đến $t$."
+  },
+  {
+    "bbox": [
+      148,
+      336,
+      860,
+      427
+    ],
+    "category": "Text",
+    "text": "b) $\\lim_{t \\to t_0} \\frac{Q(t) - Q(t_0)}{t - t_0}$ cho ta biết điều gì?"
+  },
+  {
+    "bbox": [
+      148,
+      468,
+      1497,
+      514
+    ],
+    "category": "Text",
+    "text": "Nhận xét. nhiều bài toán trong Vật lí, Hoá học, Sinh học,... đưa đến việc tìm giới hạn dạng"
+  },
+  {
+    "bbox": [
+      757,
+      523,
+      997,
+      613
+    ],
+    "category": "Formula",
+    "text": "$$ \\lim_{x \\to x_0} \\frac{f(x) - f(x_0)}{x - x_0}, $$"
+  },
+  {
+    "bbox": [
+      148,
+      618,
+      694,
+      667
+    ],
+    "category": "Text",
+    "text": "ở đó $y = f(x)$ là một hàm số đã cho."
+  },
+  {
+    "bbox": [
+      148,
+      696,
+      1479,
+      741
+    ],
+    "category": "Text",
+    "text": "Giới hạn trên dẫn đến một khái niệm quan trọng trong Toán học, đó là khái niệm đạo hàm."
+  },
+  {
+    "bbox": [
+      148,
+      812,
+      859,
+      870
+    ],
+    "category": "Section-header",
+    "text": "2. ĐẠO HÀM CỦA HÀM SỐ TẠI MỘT ĐIỂM"
+  },
+  {
+    "bbox": [
+      168,
+      903,
+      1163,
+      951
+    ],
+    "category": "Text",
+    "text": "Cho hàm số $y = f(x)$ xác định trên khoảng $(a; b)$ và điểm $x_0 \\in (a; b)$."
+  },
+  {
+    "bbox": [
+      168,
+      972,
+      592,
+      1017
+    ],
+    "category": "Text",
+    "text": "Nếu tồn tại giới hạn hữu hạn"
+  },
+  {
+    "bbox": [
+      726,
+      1023,
+      959,
+      1114
+    ],
+    "category": "Formula",
+    "text": "$$ \\lim_{x \\to x_0} \\frac{f(x) - f(x_0)}{x - x_0} $$"
+  },
+  {
+    "bbox": [
+      168,
+      1127,
+      1482,
+      1216
+    ],
+    "category": "Text",
+    "text": "thì giới hạn đó được gọi là đạo hàm của hàm số $y = f(x)$ tại điểm $x_0$, kí hiệu bởi $f'(x_0)$ (hoặc $y'(x_0)$), tức là"
+  },
+  {
+    "bbox": [
+      663,
+      1221,
+      1021,
+      1309
+    ],
+    "category": "Formula",
+    "text": "$$ f'(x_0) = \\lim_{x \\to x_0} \\frac{f(x) - f(x_0)}{x - x_0}. $$"
+  },
+  {
+    "bbox": [
+      148,
+      1365,
+      1499,
+      1448
+    ],
+    "category": "Text",
+    "text": "Chú ý. Để tính đạo hàm của hàm số $y = f(x)$ tại điểm $x_0 \\in (a; b)$, ta thực hiện theo các bước sau:"
+  },
+  {
+    "bbox": [
+      195,
+      1471,
+      476,
+      1513
+    ],
+    "category": "Text",
+    "text": "1. Tính $f(x) - f(x_0)$."
+  },
+  {
+    "bbox": [
+      193,
+      1527,
+      1010,
+      1617
+    ],
+    "category": "Text",
+    "text": "2. Lập và rút near tỉ số $\\frac{f(x) - f(x_0)}{x - x_0}$ với $x \\in (a; b)$, $x \\neq x_0$."
+  },
+  {
+    "bbox": [
+      193,
+      1629,
+      662,
+      1719
+    ],
+    "category": "Text",
+    "text": "3. tìm giới hạn $\\lim_{x \\to x_0} \\frac{f(x) - f(x_0)}{x - x_0}$."
+  },
+  {
+    "bbox": [
+      108,
+      1737,
+      1154,
+      1783
+    ],
+    "category": "Text",
+    "text": "» **Ví dụ 1.** Tính đạo hàm của hàm số $y = f(x) = x^2 + 2x$ tại điểm $x_0 = 1$."
+  },
+  {
+    "bbox": [
+      148,
+      1799,
+      217,
+      1835
+    ],
+    "category": "Text",
+    "text": "Giải"
+  },
+  {
+    "bbox": [
+      148,
+      1855,
+      1056,
+      1904
+    ],
+    "category": "Text",
+    "text": "Ta có: $f(x) - f(1) = x^2 + 2x - 3 = x^2 - 1 + 2x - 2 = (x - 1)(x + 3)$."
+  },
+  {
+    "bbox": [
+      148,
+      1917,
+      801,
+      2006
+    ],
+    "category": "Text",
+    "text": "Với $x \\neq 1$, $\\frac{f(x) - f(1)}{x - 1} = \\frac{(x - 1)(x + 3)}{x - 1} = x + 3$."
+  },
+  {
+    "bbox": [
+      148,
+      2026,
+      801,
+      2108
+    ],
+    "category": "Text",
+    "text": "Tính giới hạn: $\\lim_{x \\to 1} \\frac{f(x) - f(1)}{x - 1} = \\lim_{x \\to 1} (x + 3) = 4$."
+  },
+  {
+    "bbox": [
+      148,
+      2108,
+      342,
+      2148
+    ],
+    "category": "Text",
+    "text": "Vậy $f'(1) = 4$."
+  },
+  {
+    "bbox": [
+      93,
+      2205,
+      135,
+      2239
+    ],
+    "category": "Page-footer",
+    "text": "82"
+  }
+]

@@ -1,0 +1,301 @@
+[
+  {
+    "bbox": [
+      202,
+      233,
+      1058,
+      320
+    ],
+    "category": "Text",
+    "text": "Nếu với mỗi giá trị của $x$ thuộc tập hợp số $D$ có một và chỉ một giá trị tương ứng của $y$ thuộc tập số thực $\\mathbb{R}$ thì ta có một hàm số."
+  },
+  {
+    "bbox": [
+      202,
+      328,
+      762,
+      372
+    ],
+    "category": "Text",
+    "text": "Ta gọi $x$ là biến số và $y$ là hàm số của $x$."
+  },
+  {
+    "bbox": [
+      202,
+      380,
+      801,
+      423
+    ],
+    "category": "Text",
+    "text": "Tập hợp $D$ gọi là tập xác định của hàm số."
+  },
+  {
+    "bbox": [
+      202,
+      431,
+      1029,
+      474
+    ],
+    "category": "Text",
+    "text": "Tập tất cả các giá trị $y$ nhận được, gọi là tập giá trị của hàm số."
+  },
+  {
+    "bbox": [
+      1124,
+      213,
+      1444,
+      330
+    ],
+    "category": "Text",
+    "text": "Khi $y$ là hàm số của $x$, ta có thể viết $y = f(x), y = g(x), \\dots$"
+  },
+  {
+    "bbox": [
+      1262,
+      357,
+      1422,
+      505
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      142,
+      521,
+      1462,
+      606
+    ],
+    "category": "List-item",
+    "text": "» Ví dụ 1. Trong HĐ1, nếu gọi $x$ là thời điểm, $y$ là nồng độ buli PM 2.5 thì $x$ là biến số và $y$ là hàm số của $x$. Ðó là hàm số được cho bằng bảng."
+  },
+  {
+    "bbox": [
+      183,
+      614,
+      858,
+      657
+    ],
+    "category": "Text",
+    "text": "Tập xác định của hàm số là $D = \\{0; 4; 8; 12; 16\\}$."
+  },
+  {
+    "bbox": [
+      183,
+      667,
+      1017,
+      710
+    ],
+    "category": "Text",
+    "text": "Tập giá trị của hàm số là $\\{74,27; 64,58; 57,9; 69,07; 81,78\\}$."
+  },
+  {
+    "bbox": [
+      142,
+      735,
+      1465,
+      865
+    ],
+    "category": "List-item",
+    "text": "» Ví dụ 2. Viết hàm số mô tả sự phụ thuộc của quăng đường đi được vào thời gian của một vật chuyển động thẳng đều với vận tốc 2 m/s. Tìm tập xác định của hàm số đó. Tính quăng đường vật đi được sau 5 s, 10 s."
+  },
+  {
+    "bbox": [
+      183,
+      880,
+      246,
+      912
+    ],
+    "category": "Text",
+    "text": "Giải"
+  },
+  {
+    "bbox": [
+      183,
+      922,
+      1464,
+      1050
+    ],
+    "category": "Text",
+    "text": "Một vật chuyển động thẳng đều với vận tốc $v = 2$ m/s thì quăng đường đi được $S$ (mét) phụ thuộc vào thời gian $t$ (giây) theo công thức $S = 2t$, trong đó $t$ là biến số, $S = S(t)$ là hàm số của $t$. Tập xác định của hàm số là $D = [0; +\\infty)$."
+  },
+  {
+    "bbox": [
+      183,
+      1056,
+      1048,
+      1098
+    ],
+    "category": "Text",
+    "text": "Quăng đường vật đi được sau 5 s là: $S_1 = S(5) = 2 \\cdot 5 = 10$ (m)."
+  },
+  {
+    "bbox": [
+      183,
+      1102,
+      1102,
+      1145
+    ],
+    "category": "Text",
+    "text": "Quăng đường vật đi được sau 10 s là: $S_2 = S(10) = 2 \\cdot 10 = 20$ (m)."
+  },
+  {
+    "bbox": [
+      183,
+      1151,
+      1464,
+      1237
+    ],
+    "category": "Text",
+    "text": "Chú ý. Khi cho hàm số bằng công thức $y = f(x)$ mà không chỉ rõ tập xác định của nó thì ta quy ước tập xác định của hàm số là tập hợp tất cả các số thực $x$ sao cho biểu thức $f(x)$ có nghĩa."
+  },
+  {
+    "bbox": [
+      142,
+      1259,
+      824,
+      1304
+    ],
+    "category": "List-item",
+    "text": "» Ví dụ 3. Tìm tập xác định của các hàm số sau:"
+  },
+  {
+    "bbox": [
+      183,
+      1306,
+      398,
+      1356
+    ],
+    "category": "Formula",
+    "text": "a) $y = \\sqrt{2x - 4}$;"
+  },
+  {
+    "bbox": [
+      838,
+      1298,
+      1010,
+      1375
+    ],
+    "category": "Formula",
+    "text": "b) $y = \\frac{1}{x - 1}$."
+  },
+  {
+    "bbox": [
+      183,
+      1369,
+      246,
+      1401
+    ],
+    "category": "Text",
+    "text": "Giải"
+  },
+  {
+    "bbox": [
+      183,
+      1411,
+      1048,
+      1457
+    ],
+    "category": "Text",
+    "text": "a) Biểu thức $\\sqrt{2x - 4}$ có nghĩa khi $2x - 4 \\ge 0$, tức là khi $x \\ge 2$."
+  },
+  {
+    "bbox": [
+      183,
+      1465,
+      895,
+      1512
+    ],
+    "category": "Text",
+    "text": "Vậy tập xác định của hàm số đã cho là $D = [2; +\\infty)$."
+  },
+  {
+    "bbox": [
+      183,
+      1506,
+      972,
+      1580
+    ],
+    "category": "Text",
+    "text": "b) Biểu thức $\\frac{1}{x - 1}$ có nghĩa khi $x - 1 \\ne 0$, tức là khi $x \\ne 1$."
+  },
+  {
+    "bbox": [
+      183,
+      1586,
+      893,
+      1634
+    ],
+    "category": "Text",
+    "text": "Vậy tập xác định của hàm số đã cho là $D = \\mathbb{R} \\setminus \\{1\\}$."
+  },
+  {
+    "bbox": [
+      142,
+      1644,
+      1464,
+      1729
+    ],
+    "category": "List-item",
+    "text": "» L indun tập 1. a) Hãy cho biết Bảng 6.4 có cho ta một hàm số hay không. Nếu có, tìm tập xác định và tập giá trị của hàm số đó."
+  },
+  {
+    "bbox": [
+      188,
+      1737,
+      1456,
+      1838
+    ],
+    "category": "Table",
+    "text": "<table><tr><td>Thời điểm (năm)</td><td>2013</td><td>2014</td><td>2015</td><td>2016</td><td>2017</td><td>2018</td></tr><tr><td>Tuổi thọ trung bình của người Việt Nam (tuổi)</td><td>73,1</td><td>73,2</td><td>73,3</td><td>73,4</td><td>73,5</td><td>73,5</td></tr></table>"
+  },
+  {
+    "bbox": [
+      592,
+      1842,
+      1055,
+      1879
+    ],
+    "category": "Caption",
+    "text": "Bảng 6.4 (Theo Tổng cực Thống kê)"
+  },
+  {
+    "bbox": [
+      183,
+      1891,
+      1462,
+      1975
+    ],
+    "category": "Text",
+    "text": "b) Trở lại HĐ2, ta có hàm số cho bằng biểu đồ. Hãy cho biết giá trị của hàm số tại $x = 2018$. Tìm tập xác định, tập giá trị của hàm số đó."
+  },
+  {
+    "bbox": [
+      183,
+      1983,
+      1454,
+      2028
+    ],
+    "category": "Text",
+    "text": "c) Cho hàm số $y = f(x) = -2x^2$. Tính $f(1)$; $f(2)$ và tìm tập xác định, tập giá trị của hàm số này."
+  },
+  {
+    "bbox": [
+      183,
+      2044,
+      1462,
+      2126
+    ],
+    "category": "Text",
+    "text": "Nhận xét. Một hàm số có thể được cho bằng bảng, bằng biểu đồ, bằng công thức hoặc bằng mô tả."
+  },
+  {
+    "bbox": [
+      137,
+      2154,
+      159,
+      2184
+    ],
+    "category": "Page-footer",
+    "text": "6"
+  }
+]

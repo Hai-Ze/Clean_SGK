@@ -1,0 +1,211 @@
+[
+  {
+    "bbox": [
+      106,
+      145,
+      638,
+      189
+    ],
+    "category": "Section-header",
+    "text": "Luyên tập 2.解�系phương trình"
+  },
+  {
+    "bbox": [
+      690,
+      184,
+      955,
+      331
+    ],
+    "category": "Formula",
+    "text": "$$\n\\begin{cases} 2x = 3 \\\\ x + y = 2 \\\\ 2x - 2y + z = -1. \\end{cases}\n$$"
+  },
+  {
+    "bbox": [
+      106,
+      383,
+      1232,
+      427
+    ],
+    "category": "Section-header",
+    "text": "H03. 解�系phương trình bậc nhất ba ẩn bằng phương pháp Gauss"
+  },
+  {
+    "bbox": [
+      150,
+      445,
+      464,
+      485
+    ],
+    "category": "Text",
+    "text": "Cho hệ phương trình"
+  },
+  {
+    "bbox": [
+      690,
+      501,
+      955,
+      649
+    ],
+    "category": "Formula",
+    "text": "$$\n\\begin{cases} x + y - 2z = 3 \\\\ -x + y + 6z = 13 \\\\ 2x + y - 9z = -5. \\end{cases}\n$$"
+  },
+  {
+    "bbox": [
+      192,
+      673,
+      1040,
+      872
+    ],
+    "category": "List-item",
+    "text": "a) Khử ẩn x của phương trình thứ hai bằng cách cộng phương trình này với phương trình thứ nhất. Viết phương trình nhận được (phương trình này không còn chứa ẩn x và là phương trình thứ hai của hệ mới, tương đương với hệ ban đầu)."
+  },
+  {
+    "bbox": [
+      192,
+      886,
+      1040,
+      1100
+    ],
+    "category": "List-item",
+    "text": "b) Khử ẩn x của phương trình thứ ba bằng cách nhân phương trình thứ nhất với -2 và cộng với phương trình thứ ba. Viết phương trình thứ ba mới nhận được. Từ đó viết hệ mới nhận được sau hai bước trên (đã khử x ở hai phương trình cuối)."
+  },
+  {
+    "bbox": [
+      192,
+      1115,
+      1040,
+      1245
+    ],
+    "category": "List-item",
+    "text": "c) Làm tương tự đối với hệ mới nhận được ở câu b), từ phương trình thứ hai và thứ ba khử ẩn y ở phương trình thứ ba. Viết hệ dạng tam giác nhận được."
+  },
+  {
+    "bbox": [
+      192,
+      1261,
+      1040,
+      1346
+    ],
+    "category": "List-item",
+    "text": "d)解�系phương trình dạng tam giác nhận được ở câu c). Từ đó suy ra nghiệm của hệ đã cho."
+  },
+  {
+    "bbox": [
+      1110,
+      681,
+      1454,
+      1124
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      1086,
+      1136,
+      1487,
+      1310
+    ],
+    "category": "Caption",
+    "text": "Johann Carl Friedrich Gauss (1777 – 1855), nhà toán học và vật lí người Đức, là một trong những nhà toán học vĩ đại nhất trong lịch sử."
+  },
+  {
+    "bbox": [
+      192,
+      1374,
+      1481,
+      1463
+    ],
+    "category": "Text",
+    "text": "Để giải một hệ phương trình bậc nhất ba ẩn, ta đưa hệ đó về một hệ đơn giản hơn (thường có dạng tam giác), bằng cách sử dụng các phép biến đổi sau đây:"
+  },
+  {
+    "bbox": [
+      212,
+      1476,
+      1154,
+      1521
+    ],
+    "category": "List-item",
+    "text": "- Nhân hai vế của một phương trình của hệ với một số khác 0;"
+  },
+  {
+    "bbox": [
+      212,
+      1536,
+      754,
+      1581
+    ],
+    "category": "List-item",
+    "text": "- Đổi vị trí hai phương trình của hệ;"
+  },
+  {
+    "bbox": [
+      212,
+      1594,
+      1481,
+      1683
+    ],
+    "category": "List-item",
+    "text": "- Cộng mỗi vế của một phương trình (sau khi đã nhân với một số khác 0) với vế tương ứng của phương trình khác để được phương trình mới có số ẩn ít hơn."
+  },
+  {
+    "bbox": [
+      192,
+      1697,
+      1388,
+      1743
+    ],
+    "category": "Text",
+    "text": "Từ đó có thể giải hệ đã cho. Phương pháp này được gọi là phương pháp Gauss."
+  },
+  {
+    "bbox": [
+      106,
+      1798,
+      1007,
+      1845
+    ],
+    "category": "Section-header",
+    "text": "Ví dụ 3. 解�系phương trình sau bằng phương pháp Gauss"
+  },
+  {
+    "bbox": [
+      682,
+      1852,
+      965,
+      2000
+    ],
+    "category": "Formula",
+    "text": "$$\n\\begin{cases} x + y + z = 2 \\\\ 7x + 3y + z = 4 \\\\ -5x + 7y - 2z = 5. \\end{cases}\n$$"
+  },
+  {
+    "bbox": [
+      150,
+      2011,
+      217,
+      2045
+    ],
+    "category": "Section-header",
+    "text": "Giải"
+  },
+  {
+    "bbox": [
+      150,
+      2066,
+      1497,
+      2154
+    ],
+    "category": "Text",
+    "text": "Nhân hai vế của phương trình thứ nhất của hệ với (-7) rồi cộng với phương trình thứ hai theo từng vế tương ứng ta được hệ phương trình (đã khử ẩn x ở phương trình thứ hai)"
+  },
+  {
+    "bbox": [
+      102,
+      2187,
+      125,
+      2220
+    ],
+    "category": "Page-footer",
+    "text": "8"
+  }
+]

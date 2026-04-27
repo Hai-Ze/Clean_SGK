@@ -1,0 +1,192 @@
+[
+  {
+    "bbox": [
+      151,
+      157,
+      394,
+      201
+    ],
+    "category": "Text",
+    "text": "Bảng biến thiên:"
+  },
+  {
+    "bbox": [
+      332,
+      218,
+      1248,
+      513
+    ],
+    "category": "Table",
+    "text": "<table><tr><td>p</td><td>0</td><td>95</td><td>+∞</td></tr><tr><td>R'(p)</td><td>+</td><td>0</td><td>-</td></tr><tr><td>R(p)</td><td>0</td><td>2 707 500</td><td>-∞</td></tr></table>"
+  },
+  {
+    "bbox": [
+      151,
+      546,
+      1215,
+      591
+    ],
+    "category": "Text",
+    "text": "Vậy với giá vé là 95 nghìn đồng một vé thì doanh thu bán vé là lớn nhất."
+  },
+  {
+    "bbox": [
+      108,
+      616,
+      1501,
+      763
+    ],
+    "category": "Text",
+    "text": "» Ví dụ 7. Một nhà phân tích thị trường làm việc cho một công ty sản xuất thiết bị gia dụng nhận thấy rằng nếu công ty sản xuất và bán $x$ chiếc máy xay sinh tố hằng tháng thì lợi nhuận thu được (nghìn đồng) là"
+  },
+  {
+    "bbox": [
+      527,
+      783,
+      1123,
+      831
+    ],
+    "category": "Formula",
+    "text": "$$ P(x) = -0,3x^3 + 36x^2 + 1800x - 48\\,000. $$"
+  },
+  {
+    "bbox": [
+      151,
+      852,
+      1501,
+      945
+    ],
+    "category": "Text",
+    "text": "Khảo sát sự biến thiên và vẽ đồ thị hàm số $y = P(x)$, $x \\ge 0$. Sử dụng đồ thị đã vẽ để trả lời các câu hỏi sau:"
+  },
+  {
+    "bbox": [
+      151,
+      973,
+      1501,
+      1069
+    ],
+    "category": "List-item",
+    "text": "a) Khi chỉ sản xuất một vài máy xay sinh tố, công ty sẽ bị lỗ (vì lúc này lợi nhuận âm). Hỏi hằng tháng công ty phải sản xuất ít nhất bao nhiêu chiếc máy xay sinh tố để hoà vốn?"
+  },
+  {
+    "bbox": [
+      151,
+      1093,
+      1501,
+      1190
+    ],
+    "category": "List-item",
+    "text": "b) Lợi nhuận lớn nhất mà công ty có thể đạt được là bao nhiêu? Công ty có nên sản xuất 200 chiếc máy xay sinh tố hằng tháng hay không?"
+  },
+  {
+    "bbox": [
+      151,
+      1219,
+      217,
+      1253
+    ],
+    "category": "Section-header",
+    "text": "Giải"
+  },
+  {
+    "bbox": [
+      151,
+      1265,
+      1073,
+      1313
+    ],
+    "category": "Text",
+    "text": "Xét hàm số $y = P(x) = -0,3x^3 + 36x^2 + 1800x - 48\\,000, x \\ge 0$."
+  },
+  {
+    "bbox": [
+      151,
+      1338,
+      241,
+      1374
+    ],
+    "category": "Text",
+    "text": "Ta có:"
+  },
+  {
+    "bbox": [
+      151,
+      1402,
+      1081,
+      1451
+    ],
+    "category": "Formula",
+    "text": "$$ y' = P'(x) = -0,9x^2 + 72x + 1800; y' = 0 \\Leftrightarrow x = 100 \\text{ (vì } x \\ge 0\\text{).} $$"
+  },
+  {
+    "bbox": [
+      192,
+      1467,
+      1098,
+      1517
+    ],
+    "category": "Text",
+    "text": "$P'(x) > 0$ với mọi $x \\in [0;100)$, $P'(x) < 0$ với mọi $x \\in (100; +\\infty)$."
+  },
+  {
+    "bbox": [
+      192,
+      1531,
+      1498,
+      1580
+    ],
+    "category": "Text",
+    "text": "Do đó hàm số đồng biến trên half khoảng $[0; 100)$ và nghịch biến trên khoảng $(100; +\\infty)$."
+  },
+  {
+    "bbox": [
+      192,
+      1596,
+      1071,
+      1644
+    ],
+    "category": "Text",
+    "text": "Tại $x = 100$, hàm số đạt cực đại và $y_{CD} = y(100) = 192\\,000$."
+  },
+  {
+    "bbox": [
+      151,
+      1670,
+      422,
+      1729
+    ],
+    "category": "Formula",
+    "text": "$$ \\lim_{x \\to +\\infty} P(x) = -\\infty. $$"
+  },
+  {
+    "bbox": [
+      151,
+      1762,
+      394,
+      1804
+    ],
+    "category": "Text",
+    "text": "Bảng biến thiên:"
+  },
+  {
+    "bbox": [
+      332,
+      1842,
+      1316,
+      2135
+    ],
+    "category": "Table",
+    "text": "<table><tr><td>x</td><td>0</td><td>100</td><td>+∞</td></tr><tr><td>P'(x)</td><td>+</td><td>0</td><td>-</td></tr><tr><td>P(x)</td><td>-48 000</td><td>192 000</td><td>-∞</td></tr></table>"
+  },
+  {
+    "bbox": [
+      1511,
+      2211,
+      1550,
+      2243
+    ],
+    "category": "Page-footer",
+    "text": "39"
+  }
+]

@@ -1,0 +1,218 @@
+[
+  {
+    "bbox": [
+      151,
+      158,
+      259,
+      198
+    ],
+    "category": "Text",
+    "text": "Suy ra:"
+  },
+  {
+    "bbox": [
+      151,
+      202,
+      1404,
+      301
+    ],
+    "category": "Formula",
+    "text": "$$ P(B) = 1 - P(\\bar{B}) = 1 - \\left(\\frac{5}{6}\\right)^{12} - 12 \\cdot \\frac{1}{6} \\cdot \\left(\\frac{5}{6}\\right)^{11} = 1 - \\frac{5^{12}}{6^{12}} - \\frac{12 \\cdot 5^{11}}{6^{12}} = \\frac{6^{12} - 17 \\cdot 5^{11}}{6^{12}} \\approx 0,618667. $$"
+  },
+  {
+    "bbox": [
+      151,
+      316,
+      1320,
+      362
+    ],
+    "category": "Text",
+    "text": "Vậy xác suất thẳng của người chơi khi chơi theo phương án 1 xấp xỉ 0,618667."
+  },
+  {
+    "bbox": [
+      107,
+      413,
+      146,
+      456
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      151,
+      413,
+      718,
+      456
+    ],
+    "category": "Section-header",
+    "text": "L induy tập 2. Trở lại tình huống mở đầu."
+  },
+  {
+    "bbox": [
+      151,
+      473,
+      1129,
+      516
+    ],
+    "category": "List-item",
+    "text": "a) Tính xác suất thẳng của người chơi khi chơi theo phương án 2."
+  },
+  {
+    "bbox": [
+      151,
+      532,
+      1497,
+      618
+    ],
+    "category": "List-item",
+    "text": "b) Qua các kết quả đã tính được, hãy cho biết người chơi nên chọn chơi theo phương án nào để xác suất thẳng cao hơn."
+  },
+  {
+    "bbox": [
+      151,
+      706,
+      1197,
+      763
+    ],
+    "category": "Section-header",
+    "text": "2. BIẾN NGẪU NHIÊN CÓ PHÂN BỐ NHỊ THỨC VÀ ÁP DỤNG"
+  },
+  {
+    "bbox": [
+      151,
+      778,
+      992,
+      1034
+    ],
+    "category": "Text",
+    "text": "Một bài thi trắc nghiệm có 10 câu hỏi, mỗi câu có 4 phương án trả lời, trong đó chỉ có một phương án đúng. Mỗi câu trả lời đúng được 1 điểm, mỗi câu trả lời sai không được điểm (0 điểm). Thí sinh vượt qua bài thi đó nếu đạt ít nhất 5 điểm. Bạn An làm hết 10 câu trong bài thi bằng cách mỗi câu đều chọn ngẫu nhiên một phương án. Hỏi:"
+  },
+  {
+    "bbox": [
+      151,
+      1042,
+      743,
+      1084
+    ],
+    "category": "List-item",
+    "text": "a) Trung bình An được bao nhiêu điểm?"
+  },
+  {
+    "bbox": [
+      151,
+      1092,
+      913,
+      1135
+    ],
+    "category": "List-item",
+    "text": "b) Xác suất để An vượt qua bài thi đó là bao nhiêu?"
+  },
+  {
+    "bbox": [
+      1086,
+      842,
+      1502,
+      1084
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      107,
+      1185,
+      146,
+      1226
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      151,
+      1183,
+      1158,
+      1226
+    ],
+    "category": "Section-header",
+    "text": "H02. Hình thành khái niệm biến ngẫu nhiên có phân bốhi thức"
+  },
+  {
+    "bbox": [
+      151,
+      1243,
+      1499,
+      1418
+    ],
+    "category": "Text",
+    "text": "Cho T là một phép thử và E là một biến cố liên quan tới phép thử T. Ta thực hiện phép thử T lặp lại n lần một cách độc lập. Ở mỗi lần thực hiện phép thử T, biến cố E có xác suất xuất hiện bằng p, tức là $P(E) = p, 0 < p < 1$. Gọi X là số lần xuất hiện biến cố E trong n lần thực hiện lặp lại phép thử T. Tính $P(X = k)$ với mỗi $k \\in \\{0; 1; \\dots; n\\}$."
+  },
+  {
+    "bbox": [
+      170,
+      1481,
+      1484,
+      1563
+    ],
+    "category": "Text",
+    "text": "Biến ngẫu nhiên rời rạc X với tập các giá trị có thể là $\\{0; 1; 2; \\dots; n\\}$ và có bảng phân bố xác suất như sau:"
+  },
+  {
+    "bbox": [
+      206,
+      1584,
+      1443,
+      1760
+    ],
+    "category": "Table",
+    "text": "<table><tr><td>X</td><td>0</td><td>1</td><td>...</td><td>k</td><td>...</td><td>n</td></tr><tr><td>P</td><td>(1-p)<sup>n</sup></td><td>C<sub>n</sub><sup>1</sup> · p(1-p)<sup>n-1</sup></td><td>...</td><td>C<sub>n</sub><sup>k</sup> · p<sup>k</sup>(1-p)<sup>n-k</sup></td><td>...</td><td>p<sup>n</sup></td></tr></table>"
+  },
+  {
+    "bbox": [
+      170,
+      1774,
+      1484,
+      1861
+    ],
+    "category": "Text",
+    "text": "Biến ngẫu nhiên X như trên được gọi là biến ngẫu nhiên có phân bốhi thức với tham số $(n, p)$, kí hiệu là $X \\sim B(n, p)$."
+  },
+  {
+    "bbox": [
+      170,
+      1872,
+      1484,
+      1955
+    ],
+    "category": "Text",
+    "text": "Biến ngẫu nhiên X có phân bốhi thức với tham số $(1, p)$ được gọi là biến ngẫu nhiên có phân bố Bernoulli, kí hiệu là $X \\sim Ber(p)$."
+  },
+  {
+    "bbox": [
+      115,
+      2037,
+      187,
+      2109
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      194,
+      2066,
+      1225,
+      2109
+    ],
+    "category": "Text",
+    "text": "Viết bảng phân bố xác suất của biến ngẫu nhiên có phân bố Bernoulli."
+  },
+  {
+    "bbox": [
+      1512,
+      2207,
+      1548,
+      2240
+    ],
+    "category": "Page-footer",
+    "text": "17"
+  }
+]

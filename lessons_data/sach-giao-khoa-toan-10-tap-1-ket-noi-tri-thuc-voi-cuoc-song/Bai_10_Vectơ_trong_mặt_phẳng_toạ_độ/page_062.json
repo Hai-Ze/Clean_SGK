@@ -1,0 +1,322 @@
+[
+  {
+    "bbox": [
+      142,
+      205,
+      181,
+      246
+    ],
+    "category": "Picture",
+    "text": ""
+  },
+  {
+    "bbox": [
+      183,
+      208,
+      498,
+      246
+    ],
+    "category": "Text",
+    "text": "HĐ2. Trong Hình 4.33:"
+  },
+  {
+    "bbox": [
+      183,
+      258,
+      717,
+      346
+    ],
+    "category": "List-item",
+    "text": "a) Hãy biểu thị mỗi vecto $\\overline{OM}, \\overline{ON}$ theo các vecto $\\vec{i}, \\vec{j}$."
+  },
+  {
+    "bbox": [
+      183,
+      356,
+      719,
+      487
+    ],
+    "category": "List-item",
+    "text": "b) Hãy biểu thị vecto $\\overline{MN}$ theo các vecto $\\overline{OM}, \\overline{ON}$, từ đó biểu thị vecto $\\overline{MN}$ theo các vecto $\\vec{i}, \\vec{j}$."
+  },
+  {
+    "bbox": [
+      788,
+      329,
+      1015,
+      540
+    ],
+    "category": "Picture",
+    "text": ""
+  },
+  {
+    "bbox": [
+      797,
+      214,
+      1042,
+      319
+    ],
+    "category": "Text",
+    "text": "Hãy nhớ lại quy tắc hình bình hành và quy tắc hiệu."
+  },
+  {
+    "bbox": [
+      1042,
+      186,
+      1468,
+      537
+    ],
+    "category": "Picture",
+    "text": ""
+  },
+  {
+    "bbox": [
+      1193,
+      549,
+      1322,
+      579
+    ],
+    "category": "Caption",
+    "text": "Hình 4.33"
+  },
+  {
+    "bbox": [
+      183,
+      564,
+      1078,
+      810
+    ],
+    "category": "Text",
+    "text": "Trên mặt phẳng, xét hai trục Ox, Oy có chung gốc O và vuông góc với nhau. Vecto đơn vị của trục Ox là $\\vec{i}$, vecto đơn vị của trục Oy là $\\vec{j}$. Hệ gồm hai trục Ox, Oy như vậy được gọi là hệ trục toạ độ Oxy. Điều O gọi là gốc toạ độ, trục Ox gọi là trục hoành, trục Oy gọi là trục tung. ặt phẳng chứa hệ trục toạ độ Oxy gọi là mặt phẳng toạ độ Oxy hay mặt phẳng Oxy (H.4.34)."
+  },
+  {
+    "bbox": [
+      1128,
+      624,
+      1439,
+      992
+    ],
+    "category": "Picture",
+    "text": ""
+  },
+  {
+    "bbox": [
+      1208,
+      1015,
+      1339,
+      1045
+    ],
+    "category": "Caption",
+    "text": "Hình 4.34"
+  },
+  {
+    "bbox": [
+      202,
+      859,
+      1059,
+      1061
+    ],
+    "category": "Text",
+    "text": "Với mỗi vecto $\\vec{u}$ trên mặt phẳng Oxy, có duy nhất catch số $(x_0; y_0)$ sao cho $\\vec{u} = x_0\\vec{i} + y_0\\vec{j}$. Ta nói vecto $\\vec{u}$ có toạ độ $(x_0; y_0)$ và viết $\\vec{u} = (x_0; y_0)$ hay $\\vec{u}(x_0; y_0)$. Các số $x_0, y_0$ tương ứng được gọi là hoành độ, tung độ của $\\vec{u}$."
+  },
+  {
+    "bbox": [
+      183,
+      1107,
+      1136,
+      1148
+    ],
+    "category": "Text",
+    "text": "Nhận xét. Hai vecto bằng nhau khi và chỉ khi chúng có cùng toạ độ."
+  },
+  {
+    "bbox": [
+      613,
+      1199,
+      1019,
+      1290
+    ],
+    "category": "Formula",
+    "text": "$$ \\vec{u}(x; y) = \\vec{v}(x'; y') \\Leftrightarrow \\begin{cases} x = x' \\\\ y = y' \\end{cases}. $$"
+  },
+  {
+    "bbox": [
+      142,
+      1348,
+      181,
+      1389
+    ],
+    "category": "Picture",
+    "text": ""
+  },
+  {
+    "bbox": [
+      183,
+      1344,
+      1261,
+      1390
+    ],
+    "category": "Text",
+    "text": "Ví dụ 1. Tìm toạ độ của các vecto đơn vị $\\vec{i}, \\vec{j}$ tương ứng của các trục Ox, Oy."
+  },
+  {
+    "bbox": [
+      183,
+      1410,
+      247,
+      1443
+    ],
+    "category": "Text",
+    "text": "Giải"
+  },
+  {
+    "bbox": [
+      183,
+      1461,
+      714,
+      1508
+    ],
+    "category": "Formula",
+    "text": "$$ \\text{Vì } \\vec{i} = 1\\vec{i} + 0\\vec{j} \\text{ nên } \\vec{i} \\text{ có toạ độ là } (1; 0). $$"
+  },
+  {
+    "bbox": [
+      183,
+      1520,
+      717,
+      1568
+    ],
+    "category": "Formula",
+    "text": "$$ \\text{Vì } \\vec{j} = 0\\vec{i} + 1\\vec{j} \\text{ nên } \\vec{j} \\text{ có toạ độ là } (0; 1). $$"
+  },
+  {
+    "bbox": [
+      142,
+      1586,
+      181,
+      1627
+    ],
+    "category": "Picture",
+    "text": ""
+  },
+  {
+    "bbox": [
+      183,
+      1580,
+      601,
+      1627
+    ],
+    "category": "Text",
+    "text": "Lpolation tập 1. Tìm toạ độ của $\\vec{0}$."
+  },
+  {
+    "bbox": [
+      183,
+      1662,
+      1131,
+      1721
+    ],
+    "category": "Section-header",
+    "text": "2. BIỂU THỨC TOẠ ĐỘ CỦA CÁC PHÉP TOÁN VECTƠ"
+  },
+  {
+    "bbox": [
+      142,
+      1754,
+      181,
+      1795
+    ],
+    "category": "Picture",
+    "text": ""
+  },
+  {
+    "bbox": [
+      183,
+      1747,
+      1174,
+      1795
+    ],
+    "category": "Text",
+    "text": "HĐ3. Trong mặt phẳng toạ độ Oxy, cho $\\vec{u} = (2; -3), \\vec{v} = (4; 1), \\vec{a} = (8; -12)$."
+  },
+  {
+    "bbox": [
+      183,
+      1801,
+      907,
+      1848
+    ],
+    "category": "List-item",
+    "text": "a) Hãy biểu thị mỗi vecto $\\vec{u}, \\vec{v}, \\vec{a}$ theo các vecto $\\vec{i}, \\vec{j}$."
+  },
+  {
+    "bbox": [
+      183,
+      1854,
+      717,
+      1900
+    ],
+    "category": "List-item",
+    "text": "b) Tìm toạ độ của các vecto $\\vec{u} + \\vec{v}, 4\\vec{u}$."
+  },
+  {
+    "bbox": [
+      183,
+      1906,
+      714,
+      1953
+    ],
+    "category": "List-item",
+    "text": "c) Tìm mối liên hệ giữa hai vecto $\\vec{u}, \\vec{a}$."
+  },
+  {
+    "bbox": [
+      202,
+      2004,
+      855,
+      2048
+    ],
+    "category": "Text",
+    "text": "Cho hai vecto $\\vec{u} = (x; y)$ và $\\vec{v} = (x'; y')$. Khi đó:"
+  },
+  {
+    "bbox": [
+      202,
+      2052,
+      539,
+      2098
+    ],
+    "category": "Formula",
+    "text": "$$ \\vec{u} + \\vec{v} = (x + x'; y + y'); $$"
+  },
+  {
+    "bbox": [
+      615,
+      2052,
+      948,
+      2098
+    ],
+    "category": "Formula",
+    "text": "$$ \\vec{u} - \\vec{v} = (x - x'; y - y'); $$"
+  },
+  {
+    "bbox": [
+      1028,
+      2052,
+      1379,
+      2098
+    ],
+    "category": "Formula",
+    "text": "$$ \\vec{ku} = (kx; ky), \\text{ với } k \\in \\mathbb{R}. $$"
+  },
+  {
+    "bbox": [
+      1475,
+      2154,
+      1509,
+      2185
+    ],
+    "category": "Page-footer",
+    "text": "61"
+  }
+]

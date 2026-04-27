@@ -1,0 +1,102 @@
+[
+  {
+    "bbox": [
+      231,
+      178,
+      1405,
+      229
+    ],
+    "category": "Text",
+    "text": "Nếu bán hết thì lợi nhuận lớp Việt có được là: $T = 5x + 3y$ (nghìn đồng)."
+  },
+  {
+    "bbox": [
+      231,
+      248,
+      1485,
+      340
+    ],
+    "category": "Text",
+    "text": "Để tìm lợi nhuận lớn nhất ta cần tìm giá trị lớn nhất của biểu thức: $d = 5x + 3y$."
+  },
+  {
+    "bbox": [
+      231,
+      360,
+      1195,
+      411
+    ],
+    "category": "Text",
+    "text": "Trước hết, ta biểu diễn tập nghiệm của hệ bất phương trình"
+  },
+  {
+    "bbox": [
+      231,
+      428,
+      1174,
+      644
+    ],
+    "category": "Formula",
+    "text": "$$ \\begin{cases} x \\ge 0 \\\\ y \\ge 0 \\\\ x + y \\le 200 \\\\ 3x + y \\le 400 \\end{cases} \\text{ trên mặt phẳng Oxy, là miền tứ giác OABC.} $$"
+  },
+  {
+    "bbox": [
+      231,
+      664,
+      1485,
+      756
+    ],
+    "category": "Text",
+    "text": "Khi đó cácMeet (x; y) thoả mãn đề bài là các Meet số tự nhiên sao cho điểm $M(x; y)$ nằm trong miền tứ giác OABC."
+  },
+  {
+    "bbox": [
+      231,
+      775,
+      1485,
+      935
+    ],
+    "category": "Text",
+    "text": "Ta có $d = 5x + 3y = \\sqrt{34} \\cdot \\frac{|5x + 3y|}{\\sqrt{5^2 + 3^2}} = \\sqrt{34} \\cdot d(M, \\Delta)$, với $\\Delta$ là đường thẳng có phương trình $5x + 3y = 0$."
+  },
+  {
+    "bbox": [
+      231,
+      956,
+      1485,
+      1215
+    ],
+    "category": "Text",
+    "text": "Gọi $k$ là đường thẳng qua $M$ và song song với $\\Delta$. Khi đó ta có $d(M, \\Delta) = d(k, \\Delta)$. Do đó $d$ lớn nhất tương ứng với khoảng cách giữa $k$ và $\\Delta$ lớn nhất. Từ hình vẽ ta có khoảng cách giữa $k$ và $\\Delta$ lớn nhất khi $M$ trùng B. Do đó giá trị lớn nhất của $d$ là $\\sqrt{34} \\cdot \\frac{|5 \\cdot 100 + 3 \\cdot 100|}{\\sqrt{5^2 + 3^2}} = 800$."
+  },
+  {
+    "bbox": [
+      231,
+      1234,
+      1485,
+      1325
+    ],
+    "category": "Text",
+    "text": "Vậy lợi nhuận tối đa mà lớp Việt có thể đạt được là 800 nghìn đồng khi các bạn mua và bán được 100 chiếcbánh mì và 100 chai nước."
+  },
+  {
+    "bbox": [
+      231,
+      1338,
+      1485,
+      1598
+    ],
+    "category": "Text",
+    "text": "Lưu ý. Dạng toán này các em đã được gặp ở phần hệ bất phương trình bậc nhất hai ẩn. Tuy nhiên khi đó các em thường công nhận kết quả là giá trị lớn nhất hoặc nhỏ nhất đạt được tại định của miền đa giác là miền nghiệm của hệ bất phương trình bậc nhất hai ẩn mà không có giải thích rõ ràng. import of the text"
+  },
+  {
+    "bbox": [
+      164,
+      2158,
+      204,
+      2189
+    ],
+    "category": "Page-footer",
+    "text": "98"
+  }
+]

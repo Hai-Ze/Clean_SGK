@@ -1,0 +1,192 @@
+[
+  {
+    "bbox": [
+      70,
+      142,
+      149,
+      182
+    ],
+    "category": "Section-header",
+    "text": "Giải"
+  },
+  {
+    "bbox": [
+      120,
+      206,
+      1061,
+      260
+    ],
+    "category": "Text",
+    "text": "Lượng nước ch洗 ra khỏi bể trong 10 phút đầu tiên là"
+  },
+  {
+    "bbox": [
+      310,
+      284,
+      1308,
+      422
+    ],
+    "category": "Formula",
+    "text": "$$\nV = \\int_{0}^{10} r(t) dt = \\int_{0}^{10} (200 - 4t) dt = (200t - 2t^2) \\Big|_{0}^{10} = 1800 \\text{ (lít).}\n$$"
+  },
+  {
+    "bbox": [
+      77,
+      462,
+      585,
+      514
+    ],
+    "category": "Section-header",
+    "text": "Ví dụ 4. (Vận dụng thực tiễn)"
+  },
+  {
+    "bbox": [
+      131,
+      531,
+      1499,
+      769
+    ],
+    "category": "Text",
+    "text": "Mật độ khối lượng của một thanh kim loại có chiều dài 4 mét được cho bởi công thức $\\rho(x) = 1000 + x - \\sqrt{x}$ (kg/m³), trong đó $x$ là khoảng cách bằng mét tính từ một đầu của thanh. Mật độ khối lượng trung bình trên toàn bộ chiều dài của thanh là bao nhiêu?"
+  },
+  {
+    "bbox": [
+      91,
+      800,
+      169,
+      840
+    ],
+    "category": "Section-header",
+    "text": "Giải"
+  },
+  {
+    "bbox": [
+      141,
+      866,
+      1249,
+      920
+    ],
+    "category": "Text",
+    "text": "Mật độ khối lượng trung bình trên toàn bộ chiều dài của thanh là"
+  },
+  {
+    "bbox": [
+      240,
+      944,
+      1400,
+      1207
+    ],
+    "category": "Formula",
+    "text": "$$\n\\begin{aligned} \\frac{1}{4} \\int_{0}^{4} \\rho(x) dx &= \\frac{1}{4} \\int_{0}^{4} (1000 + x - \\sqrt{x}) dx \\\\ &= \\frac{1}{4} \\left( 1000x + \\frac{x^2}{2} - \\frac{2x\\sqrt{x}}{3} \\right) \\Big|_{0}^{4} = \\frac{3002}{3} \\approx 1000,67 \\text{ (kg/m}^3\\text{).} \\end{aligned}\n$$"
+  },
+  {
+    "bbox": [
+      96,
+      1263,
+      357,
+      1319
+    ],
+    "category": "Section-header",
+    "text": "C – Bioscience"
+  },
+  {
+    "bbox": [
+      96,
+      1349,
+      979,
+      1397
+    ],
+    "category": "Text",
+    "text": "4.11. Sử dụng ý nghĩa hình học của tích phân, tính:"
+  },
+  {
+    "bbox": [
+      148,
+      1416,
+      414,
+      1547
+    ],
+    "category": "Formula",
+    "text": "$$\n\\text{a) } \\int_{0}^{3} (2x + 1) dx;\n$$"
+  },
+  {
+    "bbox": [
+      847,
+      1420,
+      1125,
+      1550
+    ],
+    "category": "Formula",
+    "text": "$$\n\\text{b) } \\int_{0}^{4} \\sqrt{16 - x^2} dx.\n$$"
+  },
+  {
+    "bbox": [
+      96,
+      1588,
+      975,
+      1722
+    ],
+    "category": "Text",
+    "text": "4.12. Cho $\\int_{0}^{5} f(x) dx = 6$ và $\\int_{0}^{5} g(x) dx = 2$. Hãy tính:"
+  },
+  {
+    "bbox": [
+      148,
+      1750,
+      568,
+      1883
+    ],
+    "category": "Formula",
+    "text": "$$\n\\text{a) } \\int_{0}^{5} [2f(x) + 3g(x)] dx;\n$$"
+  },
+  {
+    "bbox": [
+      852,
+      1754,
+      1274,
+      1887
+    ],
+    "category": "Formula",
+    "text": "$$\n\\text{b) } \\int_{0}^{5} [2f(x) - 3g(x)] dx.\n$$"
+  },
+  {
+    "bbox": [
+      96,
+      1921,
+      604,
+      1969
+    ],
+    "category": "Text",
+    "text": "4.13. Tính các tích phân sau:"
+  },
+  {
+    "bbox": [
+      148,
+      1989,
+      433,
+      2122
+    ],
+    "category": "Formula",
+    "text": "$$\n\\text{a) } \\int_{0}^{1} (1 - 2x)^2 dx;\n$$"
+  },
+  {
+    "bbox": [
+      856,
+      1997,
+      1085,
+      2131
+    ],
+    "category": "Formula",
+    "text": "$$\n\\text{b) } \\int_{1}^{4} \\frac{x - 2}{\\sqrt{x}} dx.\n$$"
+  },
+  {
+    "bbox": [
+      100,
+      2241,
+      142,
+      2276
+    ],
+    "category": "Page-footer",
+    "text": "12"
+  }
+]

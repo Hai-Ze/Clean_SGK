@@ -1,0 +1,192 @@
+[
+  {
+    "bbox": [
+      148,
+      146,
+      1501,
+      277
+    ],
+    "category": "Text",
+    "text": "Chú ý. Ta biết rằng nếu đường thẳng $y = ax + b$ ($a \\neq 0$) là tiệm cận xiên của đồ thị hàm số $y = f(x)$ thì $\\lim_{x \\to +\\infty} [f(x) - (ax + b)] = 0$ hoặc $\\lim_{x \\to -\\infty} [f(x) - (ax + b)] = 0$."
+  },
+  {
+    "bbox": [
+      150,
+      314,
+      1114,
+      396
+    ],
+    "category": "Text",
+    "text": "Do đó $\\lim_{x \\to +\\infty} [f(x) - (ax + b)] \\cdot \\frac{1}{x} = 0$ hoặc $\\lim_{x \\to -\\infty} [f(x) - (ax + b)] \\cdot \\frac{1}{x} = 0$."
+  },
+  {
+    "bbox": [
+      150,
+      426,
+      824,
+      508
+    ],
+    "category": "Text",
+    "text": "Từ đây suy ra $a = \\lim_{x \\to +\\infty} \\frac{f(x)}{x}$ hoặc $a = \\lim_{x \\to -\\infty} \\frac{f(x)}{x}$."
+  },
+  {
+    "bbox": [
+      150,
+      547,
+      970,
+      606
+    ],
+    "category": "Text",
+    "text": "Khi đó, ta có $b = \\lim_{x \\to +\\infty} [f(x) - ax]$ hoặc $b = \\lim_{x \\to -\\infty} [f(x) - ax]$."
+  },
+  {
+    "bbox": [
+      150,
+      634,
+      1501,
+      738
+    ],
+    "category": "Text",
+    "text": "Ngược lại, với $a$ và $b$ xác định như trên, đường thẳng $y = ax + b$ ($a \\neq 0$) là một tiệm cận xiên của đồ thị hàm số $y = f(x)$. đặc biệt, nếu $a = 0$ thì đồ thị hàm số có tiệm cận ngang."
+  },
+  {
+    "bbox": [
+      106,
+      771,
+      1114,
+      857
+    ],
+    "category": "Text",
+    "text": "Ví dụ 6. Tìm tiệm cận xiên của đồ thị hàm số $y = f(x) = \\frac{x^2 - x + 2}{x + 1}$."
+  },
+  {
+    "bbox": [
+      150,
+      869,
+      218,
+      905
+    ],
+    "category": "Text",
+    "text": "Giải"
+  },
+  {
+    "bbox": [
+      150,
+      926,
+      242,
+      962
+    ],
+    "category": "Text",
+    "text": "Ta có:"
+  },
+  {
+    "bbox": [
+      328,
+      985,
+      806,
+      1071
+    ],
+    "category": "Formula",
+    "text": "$$ a = \\lim_{x \\to +\\infty} \\frac{f(x)}{x} = \\lim_{x \\to +\\infty} \\frac{x^2 - x + 2}{x^2 + x} = 1; $$"
+  },
+  {
+    "bbox": [
+      326,
+      1108,
+      864,
+      1191
+    ],
+    "category": "Formula",
+    "text": "$$ b = \\lim_{x \\to +\\infty} [f(x) - x] = \\lim_{x \\to +\\infty} \\frac{-2x + 2}{x + 1} = -2. $$"
+  },
+  {
+    "bbox": [
+      150,
+      1224,
+      806,
+      1305
+    ],
+    "category": "Text",
+    "text": "(Tương tự, $\\lim_{x \\to -\\infty} \\frac{f(x)}{x} = 1$, $\\lim_{x \\to -\\infty} [f(x) - x] = -2$.)"
+  },
+  {
+    "bbox": [
+      150,
+      1330,
+      1114,
+      1376
+    ],
+    "category": "Text",
+    "text": "Vậy đồ thị hàm số $f(x)$ có tiệm cận xiên là đường thẳng $y = x - 2$."
+  },
+  {
+    "bbox": [
+      150,
+      1415,
+      1486,
+      1462
+    ],
+    "category": "Text",
+    "text": "Nhận xét. Trong thực hành, để tìm tiệm cận xiên của hàm phân thức trong Ví dụ 6, ta viết:"
+  },
+  {
+    "bbox": [
+      566,
+      1488,
+      1078,
+      1575
+    ],
+    "category": "Formula",
+    "text": "$$ y = f(x) = \\frac{x^2 - x + 2}{x + 1} = x - 2 + \\frac{4}{x + 1}. $$"
+  },
+  {
+    "bbox": [
+      150,
+      1604,
+      743,
+      1684
+    ],
+    "category": "Text",
+    "text": "Ta có: $\\lim_{x \\to +\\infty} [f(x) - (x - 2)] = \\lim_{x \\to +\\infty} \\frac{4}{x + 1} = 0$;"
+  },
+  {
+    "bbox": [
+      250,
+      1733,
+      758,
+      1817
+    ],
+    "category": "Formula",
+    "text": "$$ \\lim_{x \\to -\\infty} [f(x) - (x - 2)] = \\lim_{x \\to -\\infty} \\frac{4}{x + 1} = 0. $$"
+  },
+  {
+    "bbox": [
+      150,
+      1840,
+      1143,
+      1886
+    ],
+    "category": "Text",
+    "text": "Do đó, đồ thị hàm số $f(x)$ có tiệm cận xiên là đường thẳng $y = x - 2$."
+  },
+  {
+    "bbox": [
+      106,
+      1901,
+      1496,
+      1988
+    ],
+    "category": "Text",
+    "text": "Lpolation tập 3. Tìm các tiệm cận đứng và tiệm cận xiên của đồ thị hàm số $y = f(x) = \\frac{x^2 - 4x + 2}{1 - x}$."
+  },
+  {
+    "bbox": [
+      93,
+      2211,
+      135,
+      2245
+    ],
+    "category": "Page-footer",
+    "text": "24"
+  }
+]

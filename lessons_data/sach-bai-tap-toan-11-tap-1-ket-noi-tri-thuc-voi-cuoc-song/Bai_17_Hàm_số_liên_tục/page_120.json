@@ -1,0 +1,272 @@
+[
+  {
+    "bbox": [
+      105,
+      133,
+      1023,
+      175
+    ],
+    "category": "Text",
+    "text": "Chú ý. Tổng quát, giá trị của máy photocopy sau $n$ năm sử dụng là"
+  },
+  {
+    "bbox": [
+      457,
+      192,
+      886,
+      241
+    ],
+    "category": "Formula",
+    "text": "$$ T_n = T_1 \\cdot (0,75)^{n-1} \\text{ (triệu đồng).} $$"
+  },
+  {
+    "bbox": [
+      105,
+      262,
+      963,
+      300
+    ],
+    "category": "Text",
+    "text": "2.7. Giá trung bình của một căn hộ chung cư mới sau 5 năm là"
+  },
+  {
+    "bbox": [
+      434,
+      307,
+      952,
+      356
+    ],
+    "category": "Formula",
+    "text": "$$ A_5 = 2,5 \\cdot (1,035)^5 = 2,9692 \\text{ (tỉ đồng).} $$"
+  },
+  {
+    "bbox": [
+      105,
+      379,
+      1229,
+      422
+    ],
+    "category": "Text",
+    "text": "2.8. a) Ba số hạng đâu của dãy số là $A_1 = 201,5$; $A_2 = 203,0113$; $A_3 = 204,5338$."
+  },
+  {
+    "bbox": [
+      142,
+      429,
+      1241,
+      512
+    ],
+    "category": "Text",
+    "text": "b) Chú ý rằng 2 năm bằng 8 quý, tức là $n = 8$. Do đó, sau 2 năm số tiền bác An nhận được là $A_8 = 212,3198$ triệu đồng."
+  },
+  {
+    "bbox": [
+      105,
+      534,
+      675,
+      571
+    ],
+    "category": "Text",
+    "text": "2.9. Giả sử ban đâu có 1 vi�uẩn E. Coli."
+  },
+  {
+    "bbox": [
+      142,
+      575,
+      756,
+      614
+    ],
+    "category": "Text",
+    "text": "Sau 20 phút lần một, số vi�uẩn là $1 \\cdot 2 = 2$."
+  },
+  {
+    "bbox": [
+      142,
+      626,
+      765,
+      668
+    ],
+    "category": "Text",
+    "text": "Sau 20 phút lần hai, số vijuẩn là $2 \\cdot 2 = 2^2$."
+  },
+  {
+    "bbox": [
+      142,
+      679,
+      775,
+      722
+    ],
+    "category": "Text",
+    "text": "Sau 20 phút lần ba, số vijuẩn là $2^2 \\cdot 2 = 2^3$."
+  },
+  {
+    "bbox": [
+      142,
+      733,
+      786,
+      775
+    ],
+    "category": "Text",
+    "text": "Sau 20 phút lần bốn, số vijuẩn là $2^3 \\cdot 2 = 2^4$."
+  },
+  {
+    "bbox": [
+      142,
+      796,
+      185,
+      815
+    ],
+    "category": "Text",
+    "text": "...."
+  },
+  {
+    "bbox": [
+      142,
+      821,
+      1138,
+      862
+    ],
+    "category": "Text",
+    "text": "Tương tự như vậy sau 12 giờ (bằng $3 \\cdot 12$ lần 20 phút) thì số vijuẩn là"
+  },
+  {
+    "bbox": [
+      485,
+      874,
+      901,
+      917
+    ],
+    "category": "Formula",
+    "text": "$$ 2^{3 \\cdot 12} = 2^{36} \\approx 6,87 \\cdot 10^{10} \\text{ (con).} $$"
+  },
+  {
+    "bbox": [
+      142,
+      924,
+      971,
+      966
+    ],
+    "category": "Text",
+    "text": "Sau 48 giờ (bằng $3 \\cdot 48 = 144$ lần 20 phút) thì số vijuẩn là"
+  },
+  {
+    "bbox": [
+      528,
+      978,
+      857,
+      1020
+    ],
+    "category": "Formula",
+    "text": "$$ 2^{144} \\approx 2,23 \\cdot 10^{43} \\text{ (con).} $$"
+  },
+  {
+    "bbox": [
+      105,
+      1048,
+      1241,
+      1135
+    ],
+    "category": "Text",
+    "text": "2.10. a) Gọi $u_0 = 1,0 \\cdot 10^9$ là số vijuẩn tại thời điểm ban đâu và $u_n$ là số vijuẩn trước lần dùng thuốc thứ $n$."
+  },
+  {
+    "bbox": [
+      142,
+      1144,
+      1241,
+      1231
+    ],
+    "category": "Text",
+    "text": "Do mỗi liều thuốc được sử dụng sau bốn giờ có thể tiêu diệt $4,0 \\cdot 10^8$ vijuẩn và giữa các liều thuốc, số lượng vijuẩn tăng lên 25% nên ta có"
+  },
+  {
+    "bbox": [
+      331,
+      1243,
+      1052,
+      1301
+    ],
+    "category": "Formula",
+    "text": "$$ u_{n+1} = (u_n - 4,0 \\cdot 10^8) + 25\\% \\cdot u_n = 1,25u_n - 4,0 \\cdot 10^8. $$"
+  },
+  {
+    "bbox": [
+      142,
+      1315,
+      455,
+      1354
+    ],
+    "category": "Text",
+    "text": "b) Ta tính $u_5$ như sau:"
+  },
+  {
+    "bbox": [
+      148,
+      1375,
+      322,
+      1417
+    ],
+    "category": "Formula",
+    "text": "$$ u_1 = 1,0 \\cdot 10^9; $$"
+  },
+  {
+    "bbox": [
+      148,
+      1435,
+      598,
+      1478
+    ],
+    "category": "Formula",
+    "text": "$$ u_2 = 1,25u_1 - 4,0 \\cdot 10^8 = 8,5 \\cdot 10^8; $$"
+  },
+  {
+    "bbox": [
+      148,
+      1496,
+      640,
+      1539
+    ],
+    "category": "Formula",
+    "text": "$$ u_3 = 1,25u_2 - 4,0 \\cdot 10^8 = 6,625 \\cdot 10^8; $$"
+  },
+  {
+    "bbox": [
+      148,
+      1560,
+      677,
+      1603
+    ],
+    "category": "Formula",
+    "text": "$$ u_4 = 1,25u_3 - 4,0 \\cdot 10^8 = 4,28125 \\cdot 10^8; $$"
+  },
+  {
+    "bbox": [
+      148,
+      1623,
+      699,
+      1666
+    ],
+    "category": "Formula",
+    "text": "$$ u_5 = 1,25u_4 - 4,0 \\cdot 10^8 = 1,3515625 \\cdot 10^8. $$"
+  },
+  {
+    "bbox": [
+      142,
+      1677,
+      1208,
+      1719
+    ],
+    "category": "Text",
+    "text": "Vậy số vijuẩn còn sống trước lần sử dụng thuốc thứ năm là 135 156 250 con."
+  },
+  {
+    "bbox": [
+      1193,
+      1823,
+      1241,
+      1850
+    ],
+    "category": "Page-footer",
+    "text": "119"
+  }
+]

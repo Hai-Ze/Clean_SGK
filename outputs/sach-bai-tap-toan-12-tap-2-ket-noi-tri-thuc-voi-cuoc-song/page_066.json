@@ -1,0 +1,150 @@
+[
+  {
+    "bbox": [
+      147,
+      132,
+      776,
+      184
+    ],
+    "category": "Text",
+    "text": "b) Ta có: $2\\sin^2 x = 1 - \\cos 2x$. Do đó"
+  },
+  {
+    "bbox": [
+      482,
+      206,
+      1212,
+      452
+    ],
+    "category": "Formula",
+    "text": "$$\n\\begin{aligned}\n\\int (3 + 2 \\sin^2 x) dx &= \\int 4 dx - \\int \\cos 2x dx \\\\\n&= 4x - \\int \\cos 2x \\cdot \\frac{(2x)'}{2} dx = 4x - \\frac{\\sin 2x}{2} + C.\n\\end{aligned}\n$$"
+  },
+  {
+    "bbox": [
+      154,
+      561,
+      662,
+      647
+    ],
+    "category": "Section-header",
+    "text": "BÀI 12 TÍCH PHÂN"
+  },
+  {
+    "bbox": [
+      112,
+      691,
+      1138,
+      861
+    ],
+    "category": "List-item",
+    "text": "4.11. a) Tích phân cần tính là diện tích của hình thang vuông OABC, có đáy lớn $AB = 7$, đáy nhỏ $CO = 1$, đường cao $OA = 3$ (H.4.8)."
+  },
+  {
+    "bbox": [
+      170,
+      880,
+      278,
+      920
+    ],
+    "category": "Text",
+    "text": "Do đó"
+  },
+  {
+    "bbox": [
+      178,
+      950,
+      1144,
+      1082
+    ],
+    "category": "Formula",
+    "text": "$$\n\\int_{0}^{3} (2x + 1) dx = S_{OABC} = \\frac{1}{2} (AB + CO) OA = \\frac{1}{2} \\cdot (7 + 1) \\cdot 3 = 12.\n$$"
+  },
+  {
+    "bbox": [
+      1127,
+      606,
+      1541,
+      1173
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      1256,
+      1179,
+      1381,
+      1212
+    ],
+    "category": "Caption",
+    "text": "Hình 4.8"
+  },
+  {
+    "bbox": [
+      175,
+      1250,
+      1048,
+      1502
+    ],
+    "category": "Text",
+    "text": "b) Tích phân cần tính là diện tích của $\\frac{1}{4}$ hình tròn có tâm tại gốc toạ độ O và bán kính $R = 4$ (phần nằm ở góc phần tư thứ nhất của mặt phẳng toạ độ) như Hình 4.9."
+  },
+  {
+    "bbox": [
+      178,
+      1525,
+      748,
+      1657
+    ],
+    "category": "Formula",
+    "text": "$$\n\\text{Vậy } \\int_{0}^{4} \\sqrt{16 - x^2} dx = \\frac{1}{4} \\cdot \\pi \\cdot 4^2 = 4\\pi.\n$$"
+  },
+  {
+    "bbox": [
+      1094,
+      1281,
+      1516,
+      1646
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      1266,
+      1646,
+      1392,
+      1679
+    ],
+    "category": "Caption",
+    "text": "Hình 4.9"
+  },
+  {
+    "bbox": [
+      127,
+      1688,
+      1062,
+      1895
+    ],
+    "category": "Formula",
+    "text": "$$\n\\begin{aligned}\n\\text{4.12. a) } \\int_{0}^{5} [2f(x) + 3g(x)] dx &= 2\\int_{0}^{5} f(x) dx + 3\\int_{0}^{5} g(x) dx \\\\\n&= 2 \\cdot 6 + 3 \\cdot 2 = 18.\n\\end{aligned}\n$$"
+  },
+  {
+    "bbox": [
+      179,
+      1924,
+      1017,
+      2134
+    ],
+    "category": "Formula",
+    "text": "$$\n\\begin{aligned}\n\\text{b) } \\int_{0}^{5} [2f(x) - 3g(x)] dx &= 2\\int_{0}^{5} f(x) dx - 3\\int_{0}^{5} g(x) dx \\\\\n&= 2 \\cdot 6 - 3 \\cdot 2 = 6.\n\\end{aligned}\n$$"
+  },
+  {
+    "bbox": [
+      1503,
+      2242,
+      1546,
+      2276
+    ],
+    "category": "Page-footer",
+    "text": "69"
+  }
+]

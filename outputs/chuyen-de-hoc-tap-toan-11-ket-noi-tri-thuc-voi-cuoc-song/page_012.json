@@ -1,0 +1,199 @@
+[
+  {
+    "bbox": [
+      106,
+      153,
+      1034,
+      234
+    ],
+    "category": "Text",
+    "text": "Ví dụ 2. Cho tam giác $ABC$ và $M, N, P$ tương ứng là trung điểm của các cạnh $BC, CA, AB$."
+  },
+  {
+    "bbox": [
+      148,
+      251,
+      1027,
+      304
+    ],
+    "category": "Text",
+    "text": "Tìm ảnh của tam giác $BMP$ qua các phép tịnh tiến $T_{\\overline{BM}}$ và $T_{\\overline{BP}}$."
+  },
+  {
+    "bbox": [
+      148,
+      313,
+      329,
+      355
+    ],
+    "category": "Text",
+    "text": "Giải (H.1.9)"
+  },
+  {
+    "bbox": [
+      148,
+      368,
+      1034,
+      519
+    ],
+    "category": "Text",
+    "text": "Vì $\\overline{MC} = \\overline{PN} = \\overline{BM}$ nên phép tịnh tiến $T_{\\overline{BM}}$ biến các điểm $B, M, P$ tương ứng thành $M, C, N$. Do đó, $T_{\\overline{BM}}$ biến tam giác $BMP$ thành tam giác $MCN$."
+  },
+  {
+    "bbox": [
+      148,
+      548,
+      1034,
+      700
+    ],
+    "category": "Text",
+    "text": "Vì $\\overline{MN} = \\overline{PA} = \\overline{BP}$ nên phép tịnh tiến $T_{\\overline{BP}}$ biến các điểm $B, M, P$ tương ứng thành $P, N, A$. Do đó, $T_{\\overline{BP}}$ biến tam giác $BMP$ thành tam giác $PNA$."
+  },
+  {
+    "bbox": [
+      1068,
+      171,
+      1503,
+      455
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      1240,
+      478,
+      1349,
+      509
+    ],
+    "category": "Caption",
+    "text": "Hình 1.9"
+  },
+  {
+    "bbox": [
+      106,
+      745,
+      1500,
+      875
+    ],
+    "category": "Text",
+    "text": "Lpolation 2. Cho đường tròn $(O; R)$ và điểm $O'$ khác điểm $O$. Với mỗi điểm $M$ thuộc $(O; R)$ sao cho $O, O', M$ không thẳng hàng, vẽ hình bình hành $MOO'M'$. Hỏi khi $M$ thay đổi trên $(O; R)$ thì $M'$ thay đổi trên đường nào?"
+  },
+  {
+    "bbox": [
+      106,
+      922,
+      1034,
+      1138
+    ],
+    "category": "Text",
+    "text": "Vận dụng 2. Trong việc lát mặt phẳng bởi các tam giác đều bằng nhau như được thể hiện trong Hình 1.10, phép tịnh tiến theo vecto $\\vec{u}$ có biến mỗi viên gạch màu xanh thành một viên gạch màu xanh, mỗi viên gạch màu đỏ thành một viên gạch màu đỏ hay không?"
+  },
+  {
+    "bbox": [
+      1084,
+      885,
+      1492,
+      1173
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      1243,
+      1188,
+      1368,
+      1218
+    ],
+    "category": "Caption",
+    "text": "Hình 1.10"
+  },
+  {
+    "bbox": [
+      148,
+      1236,
+      296,
+      1287
+    ],
+    "category": "Section-header",
+    "text": "BÀI TẬP"
+  },
+  {
+    "bbox": [
+      148,
+      1298,
+      1500,
+      1389
+    ],
+    "category": "List-item",
+    "text": "1.3. Cho $\\vec{u}$ là một vecto chỉ phương của đường thẳng $\\Delta$. Hỏi phép tịnh tiến $T_{\\vec{u}}$ biến $\\Delta$ thành đường thẳng nào?"
+  },
+  {
+    "bbox": [
+      148,
+      1399,
+      1500,
+      1492
+    ],
+    "category": "List-item",
+    "text": "1.4. Trong mặt phẳng toạ độ $Oxy$, cho đường tròn $(C): (x - 1)^2 + (y + 2)^2 = 25$ và vecto $\\vec{u} = (3; 4)$."
+  },
+  {
+    "bbox": [
+      234,
+      1506,
+      1161,
+      1558
+    ],
+    "category": "List-item",
+    "text": "a) Xác định ảnh của tâm đường tròn $(C)$ qua phép tịnh tiến $T_{\\vec{u}}$."
+  },
+  {
+    "bbox": [
+      234,
+      1565,
+      1121,
+      1617
+    ],
+    "category": "List-item",
+    "text": "b) Viết phương trình đường tròn $(C')$ là ảnh của $(C)$ qua $T_{\\vec{u}}$."
+  },
+  {
+    "bbox": [
+      148,
+      1644,
+      691,
+      2028
+    ],
+    "category": "List-item",
+    "text": "1.5. Trong việc lát sàn nhà như Hình 1.11, viên gạch ở hàng dọc thứ 4 từ trái sang và hàng ngang thứ 2 từ dưới lên là ảnh của viên gạch ở góc dưới bên trái qua phép tịnh tiến theo vecto nào? (Gợi ý: Tính vecto tịnh tiến đó theo hai vecto $\\vec{u}, \\vec{v}$ trên hình vẽ)."
+  },
+  {
+    "bbox": [
+      791,
+      1653,
+      1485,
+      2110
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      1075,
+      2128,
+      1194,
+      2158
+    ],
+    "category": "Caption",
+    "text": "Hình 1.11"
+  },
+  {
+    "bbox": [
+      1513,
+      2205,
+      1546,
+      2239
+    ],
+    "category": "Page-footer",
+    "text": "11"
+  }
+]

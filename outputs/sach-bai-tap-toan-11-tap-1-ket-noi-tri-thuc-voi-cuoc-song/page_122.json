@@ -1,0 +1,222 @@
+[
+  {
+    "bbox": [
+      141,
+      135,
+      1243,
+      211
+    ],
+    "category": "Text",
+    "text": "Vì mỗi hàng ở phía trên chứa ít hơn một viên so với hàng ở ngay phía dưới nó nên ta thu được cấp số cộng có công sai $d = -1$."
+  },
+  {
+    "bbox": [
+      141,
+      223,
+      768,
+      265
+    ],
+    "category": "Text",
+    "text": "Như vậy $u_n = 12 = u_1 + (n-1)(-1) \\Rightarrow n = 13$."
+  },
+  {
+    "bbox": [
+      141,
+      273,
+      1035,
+      315
+    ],
+    "category": "Text",
+    "text": "Vậy số viên gạch hình vuông cần thiết để ốp hết bước tường đó là"
+  },
+  {
+    "bbox": [
+      432,
+      324,
+      954,
+      403
+    ],
+    "category": "Formula",
+    "text": "$$\nS_{13} = \\frac{(u_1 + u_{13})13}{2} = 234 \\text{ (viên gạch).}\n$$"
+  },
+  {
+    "bbox": [
+      104,
+      423,
+      1238,
+      464
+    ],
+    "category": "Text",
+    "text": "2.17. Công thức của cấp số cộng biểu thị số viên gạch cho mỗi bậc cầu thang như sau:"
+  },
+  {
+    "bbox": [
+      438,
+      471,
+      944,
+      512
+    ],
+    "category": "Formula",
+    "text": "$$\nu_1 = 100, u_{n+1} = u_n + (-2) \\text{ với } n \\ge 2.\n$$"
+  },
+  {
+    "bbox": [
+      141,
+      528,
+      681,
+      570
+    ],
+    "category": "Formula",
+    "text": "$$\n\\text{a) Ta tính } u_{30} = u_1 + (30-1)(-2) = 42.\n$$"
+  },
+  {
+    "bbox": [
+      141,
+      585,
+      1129,
+      660
+    ],
+    "category": "Formula",
+    "text": "$$\n\\text{b) Ta tính } S_{30} = u_1 + u_2 + \\dots + u_{30} = \\frac{30}{2}[2 \\cdot 100 + (30-1)(-2)] = 2130.\n$$"
+  },
+  {
+    "bbox": [
+      141,
+      667,
+      837,
+      708
+    ],
+    "category": "Text",
+    "text": "Như vậy, ta cần 2130 viên gạch để xây cầu thang."
+  },
+  {
+    "bbox": [
+      104,
+      724,
+      1235,
+      811
+    ],
+    "category": "Text",
+    "text": "2.18. Áp dụng công thức tính tổng $n$ số hàng đầu của cấp số cộng với $S_n = 2040$, $u_1 = 10$, $d = 4$ để tìm $n$, ta được"
+  },
+  {
+    "bbox": [
+      459,
+      827,
+      924,
+      898
+    ],
+    "category": "Formula",
+    "text": "$$\n2040 = S_n = \\frac{n}{2}[2 \\cdot 10 + (n-1)4].\n$$"
+  },
+  {
+    "bbox": [
+      141,
+      904,
+      889,
+      945
+    ],
+    "category": "Text",
+    "text": "Suy ra $n = 30$, tức là góc khán đài đó có 30 hàng ghế."
+  },
+  {
+    "bbox": [
+      104,
+      963,
+      1058,
+      1005
+    ],
+    "category": "Text",
+    "text": "2.19. Áp dụng công thức tính tổng $n$ số hàng đầu của cấp số cộng với"
+  },
+  {
+    "bbox": [
+      391,
+      1010,
+      997,
+      1048
+    ],
+    "category": "Formula",
+    "text": "$$\nS_n = 319200, u_1 = 35000, d = 1400, \\text{ ta có}\n$$"
+  },
+  {
+    "bbox": [
+      368,
+      1067,
+      1013,
+      1137
+    ],
+    "category": "Formula",
+    "text": "$$\n319200 = S_n = \\frac{n}{2}[2 \\cdot 35000 + (n-1) \\cdot 1400].\n$$"
+  },
+  {
+    "bbox": [
+      141,
+      1149,
+      328,
+      1184
+    ],
+    "category": "Text",
+    "text": "Suy ra $n = 8$."
+  },
+  {
+    "bbox": [
+      141,
+      1191,
+      1208,
+      1231
+    ],
+    "category": "Text",
+    "text": "Vậy sau 8 năm làm việc thì tổng lương mà anh Nam nhận được là 319200 đô la."
+  },
+  {
+    "bbox": [
+      104,
+      1244,
+      1241,
+      1369
+    ],
+    "category": "Text",
+    "text": "2.20. a) Theo định nghĩa, chèn ba trung bình cộng vào giữa 4 và 12 ta được cấp số cộng có $u_1 = 4$ và $u_{2+3} = u_5 = 12$. Do tính chất của cấp số cộng nên $u_5 = u_1 + 4d \\Rightarrow d = 2$."
+  },
+  {
+    "bbox": [
+      141,
+      1379,
+      1241,
+      1454
+    ],
+    "category": "Text",
+    "text": "Vậy chèn ba trung bình cộng vào giữa 4 và 12 ta được cấp số cộng là: 4, 6, 8, 10, 12."
+  },
+  {
+    "bbox": [
+      141,
+      1466,
+      1241,
+      1598
+    ],
+    "category": "Text",
+    "text": "b) Theo định nghĩa, chèn bốn trung bình cộng vào giữa 16 và 91 ta được cấp số cộng có $u_1 = 6$ và $u_{2+4} = u_6 = 91$. Do tính chất của cấp số cộng nên $u_6 = u_1 + 5d \\Rightarrow d = 15$."
+  },
+  {
+    "bbox": [
+      141,
+      1610,
+      1241,
+      1685
+    ],
+    "category": "Text",
+    "text": "Vậy chèn bốn trung bình cộng vào giữa 16 và 91 ta được cấp số cộng là: 16, 31, 46, 61, 76, 91."
+  },
+  {
+    "bbox": [
+      1193,
+      1823,
+      1238,
+      1850
+    ],
+    "category": "Page-footer",
+    "text": "121"
+  }
+]

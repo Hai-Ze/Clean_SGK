@@ -1,0 +1,289 @@
+[
+  {
+    "bbox": [
+      106,
+      214,
+      1033,
+      311
+    ],
+    "category": "List-item",
+    "text": "Ví dụ 9. Cho hình lập phương $ABCD.A'B'C'D'$ (H.2.24). Tính góc giữa các cặp vecto sau:"
+  },
+  {
+    "bbox": [
+      150,
+      331,
+      388,
+      378
+    ],
+    "category": "List-item",
+    "text": "a) $\\overline{AD}$ và $\\overline{B'C'}$;"
+  },
+  {
+    "bbox": [
+      534,
+      331,
+      770,
+      378
+    ],
+    "category": "List-item",
+    "text": "b) $\\overline{AC}$ và $\\overline{A'D'}$."
+  },
+  {
+    "bbox": [
+      150,
+      406,
+      218,
+      442
+    ],
+    "category": "Text",
+    "text": "Giải"
+  },
+  {
+    "bbox": [
+      150,
+      468,
+      1006,
+      517
+    ],
+    "category": "List-item",
+    "text": "a) Hai vecto $\\overline{AD}$ và $\\overline{B'C'}$ cùng hướng nên $(\\overline{AD}, \\overline{B'C'}) = 0^\\circ$."
+  },
+  {
+    "bbox": [
+      150,
+      538,
+      1033,
+      690
+    ],
+    "category": "List-item",
+    "text": "b) Vì tứ giác $ADD'A'$ là hình bình hành nên $\\overline{AD} = \\overline{A'D'}$. Do đó $(\\overline{AC}, \\overline{A'D'}) = (\\overline{AC}, \\overline{AD}) = \\widehat{CAD}$. Tam giác $ADC$ vuông cân tại $D$ nên $\\widehat{CAD} = 45^\\circ$, vì vậy $(\\overline{AC}, \\overline{A'D'}) = 45^\\circ$."
+  },
+  {
+    "bbox": [
+      106,
+      714,
+      1036,
+      811
+    ],
+    "category": "List-item",
+    "text": "L induy tập 9. Cho hình lăng trụ tam giác đều $ABC.A'B'C'$ (H.2.25). Tính các góc $(\\overline{AA'}, \\overline{BC})$ và $(\\overline{AB}, \\overline{A'C'})$."
+  },
+  {
+    "bbox": [
+      1133,
+      163,
+      1470,
+      455
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      1217,
+      466,
+      1352,
+      498
+    ],
+    "category": "Caption",
+    "text": "Hình 2.24"
+  },
+  {
+    "bbox": [
+      1142,
+      508,
+      1446,
+      830
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      1217,
+      842,
+      1352,
+      874
+    ],
+    "category": "Caption",
+    "text": "Hình 2.25"
+  },
+  {
+    "bbox": [
+      150,
+      895,
+      981,
+      948
+    ],
+    "category": "Section-header",
+    "text": "b) Tích vô hướng của hai vecto trong không gian"
+  },
+  {
+    "bbox": [
+      106,
+      968,
+      1286,
+      1015
+    ],
+    "category": "List-item",
+    "text": "H08. NHận biết khái niệm tích vô hướng của hai vecto trong không gian"
+  },
+  {
+    "bbox": [
+      150,
+      1038,
+      1307,
+      1083
+    ],
+    "category": "Text",
+    "text": "Hãy nhớ lại công thức xác định tích vô hướng của hai vecto trong mặt phẳng."
+  },
+  {
+    "bbox": [
+      172,
+      1156,
+      1485,
+      1249
+    ],
+    "category": "Text",
+    "text": "Trong không gian, cho hai vecto $\\vec{a}$, $\\vec{b}$ đều khác $\\vec{0}$. Tích vô hướng của hai vecto $\\vec{a}$ và $\\vec{b}$ là một số, kí hiệu là $\\vec{a} \\cdot \\vec{b}$, được xác định bởi công thức:"
+  },
+  {
+    "bbox": [
+      654,
+      1257,
+      993,
+      1309
+    ],
+    "category": "Formula",
+    "text": "$$ \\vec{a} \\cdot \\vec{b} = |\\vec{a}| \\cdot |\\vec{b}| \\cdot \\cos(\\vec{a}, \\vec{b}). $$"
+  },
+  {
+    "bbox": [
+      150,
+      1364,
+      247,
+      1402
+    ],
+    "category": "Text",
+    "text": "Chú ý"
+  },
+  {
+    "bbox": [
+      150,
+      1418,
+      816,
+      1464
+    ],
+    "category": "List-item",
+    "text": "- Quy ước nếu $\\vec{a} = \\vec{0}$ hoặc $\\vec{b} = \\vec{0}$ thì $\\vec{a} \\cdot \\vec{b} = 0$."
+  },
+  {
+    "bbox": [
+      150,
+      1478,
+      1018,
+      1523
+    ],
+    "category": "List-item",
+    "text": "- Cho hai vecto $\\vec{a}$, $\\vec{b}$ đều khác $\\vec{0}$. Khi đó: $\\vec{a} \\perp \\vec{b} \\Leftrightarrow \\vec{a} \\cdot \\vec{b} = 0$."
+  },
+  {
+    "bbox": [
+      150,
+      1537,
+      646,
+      1584
+    ],
+    "category": "List-item",
+    "text": "- Với mọi vecto $\\vec{a}$, ta có $\\vec{a}^2 = |\\vec{a}|^2$."
+  },
+  {
+    "bbox": [
+      150,
+      1586,
+      936,
+      1682
+    ],
+    "category": "List-item",
+    "text": "- Nếu $\\vec{a}$, $\\vec{b}$ là hai vecto khác $\\vec{0}$ thì $\\cos(\\vec{a}, \\vec{b}) = \\frac{\\vec{a} \\cdot \\vec{b}}{|\\vec{a}| \\cdot |\\vec{b}|}$."
+  },
+  {
+    "bbox": [
+      106,
+      1714,
+      1062,
+      1808
+    ],
+    "category": "List-item",
+    "text": "Ví dụ 10. Cho hình chóp tứ giác đều $S.ABCD$ có độ dài tất cả các cạnh bằng $a$ (H.2.26). Tính các tích vô hướng sau:"
+  },
+  {
+    "bbox": [
+      150,
+      1831,
+      318,
+      1876
+    ],
+    "category": "List-item",
+    "text": "a) $\\overline{AS} \\cdot \\overline{BC}$;"
+  },
+  {
+    "bbox": [
+      449,
+      1831,
+      616,
+      1876
+    ],
+    "category": "List-item",
+    "text": "b) $\\overline{AS} \\cdot \\overline{AC}$."
+  },
+  {
+    "bbox": [
+      150,
+      1901,
+      218,
+      1937
+    ],
+    "category": "Text",
+    "text": "Giải"
+  },
+  {
+    "bbox": [
+      150,
+      1951,
+      1499,
+      2143
+    ],
+    "category": "List-item",
+    "text": "a) Tam giác $SAD$ có ba cạnh bằng nhau nên là tam giác đều, suy ra $\\widehat{SAD} = 60^\\circ$. Tứ giác $ABCD$ là hình vuông nên $\\overline{AD} = \\overline{BC}$, suy ra $(\\overline{AS}, \\overline{BC}) = (\\overline{AS}, \\overline{AD}) = \\widehat{SAD} = 60^\\circ$. Do đó $\\overline{AS} \\cdot \\overline{BC} = |\\overline{AS}| \\cdot |\\overline{BC}| \\cdot \\cos 60^\\circ = a \\cdot a \\cdot \\frac{1}{2} = \\frac{a^2}{2}$."
+  },
+  {
+    "bbox": [
+      1092,
+      1426,
+      1490,
+      1820
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      1217,
+      1831,
+      1352,
+      1863
+    ],
+    "category": "Caption",
+    "text": "Hình 2.26"
+  },
+  {
+    "bbox": [
+      94,
+      2211,
+      133,
+      2243
+    ],
+    "category": "Page-footer",
+    "text": "56"
+  }
+]

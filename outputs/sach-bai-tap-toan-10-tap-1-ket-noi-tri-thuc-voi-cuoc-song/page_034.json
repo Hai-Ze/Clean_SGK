@@ -1,0 +1,172 @@
+[
+  {
+    "bbox": [
+      139,
+      181,
+      1467,
+      235
+    ],
+    "category": "Text",
+    "text": "3.3. Cho góc $\\alpha$ thoả mãn $0^{\\circ} < \\alpha < 180^{\\circ}$, $\\tan\\alpha = 2$. Tính giá trị của các biểu thức sau:"
+  },
+  {
+    "bbox": [
+      186,
+      255,
+      550,
+      298
+    ],
+    "category": "Formula",
+    "text": "a) $G = 2\\sin\\alpha + \\cos\\alpha$;"
+  },
+  {
+    "bbox": [
+      186,
+      322,
+      562,
+      414
+    ],
+    "category": "Formula",
+    "text": "b) $H = \\frac{2\\sin\\alpha + \\cos\\alpha}{\\sin\\alpha - \\cos\\alpha}$."
+  },
+  {
+    "bbox": [
+      139,
+      450,
+      1453,
+      506
+    ],
+    "category": "Text",
+    "text": "3.4*. Cho góc $\\alpha$ thoả mãn $0^{\\circ} < \\alpha < 180^{\\circ}$, $\\tan\\alpha = \\sqrt{2}$. Tính giá trị của biểu thức"
+  },
+  {
+    "bbox": [
+      364,
+      526,
+      1249,
+      626
+    ],
+    "category": "Formula",
+    "text": "$$\nK = \\frac{\\sin^3 \\alpha + \\sin \\alpha \\cdot \\cos^2 \\alpha + 2\\sin^2 \\alpha \\cdot \\cos \\alpha - 4\\cos^3 \\alpha}{\\sin \\alpha - \\cos \\alpha}.\n$$"
+  },
+  {
+    "bbox": [
+      139,
+      657,
+      513,
+      705
+    ],
+    "category": "Text",
+    "text": "3.5. Chứng minh rằng:"
+  },
+  {
+    "bbox": [
+      186,
+      726,
+      843,
+      776
+    ],
+    "category": "Formula",
+    "text": "a) $\\sin^4 \\alpha + \\cos^4 \\alpha = 1 - 2\\sin^2 \\alpha \\cdot \\cos^2 \\alpha$;"
+  },
+  {
+    "bbox": [
+      186,
+      804,
+      853,
+      854
+    ],
+    "category": "Formula",
+    "text": "b) $\\sin^6 \\alpha + \\cos^6 \\alpha = 1 - 3\\sin^2 \\alpha \\cdot \\cos^2 \\alpha$;"
+  },
+  {
+    "bbox": [
+      186,
+      873,
+      1028,
+      935
+    ],
+    "category": "Formula",
+    "text": "c*) $\\sqrt{\\sin^4 \\alpha + 6\\cos^2 \\alpha + 3} + \\sqrt{\\cos^4 \\alpha + 4\\sin^2 \\alpha} = 4$."
+  },
+  {
+    "bbox": [
+      139,
+      966,
+      1487,
+      1395
+    ],
+    "category": "Text",
+    "text": "3.6. Góc nghiêng của Mặt Trời tại một vị trí trên Trái Đất là góc nghiêng giữa tia nắng lúc giữa trưa với mặt đất. Trong thực tế, để đo trực tiếp góc này, vào giữa trưa (khoảng 12 giờ), em có thể dụng một thước thẳng vuông góc với mặt đất, đo độ dài của bóng thước trên mặt đất. Khi đó, tang của góc nghiêng Mặt Trời tại vị trí đặt thước bằng tỉ số giữa độ dài của thước và độ dài của bóng thước. Góc nghiêng của Mặt Trời phụ thuộc vào vĩ độ của vị trí đo và phụ thuộc vào thời gian đo trong năm (ngày thứ may trong năm). tại vị trí có vĩ độ $\\phi$ và ngày thứ $N$ trong năm, góc nghiêng của Mặt Trời $\\alpha$ còn được tính theo công thức sau:"
+  },
+  {
+    "bbox": [
+      402,
+      1409,
+      1214,
+      1518
+    ],
+    "category": "Formula",
+    "text": "$$\n\\alpha = 90^{\\circ} - \\phi - \\left| \\cos \\left( \\left( \\frac{2(N + 10)}{365} - m \\right) 180^{\\circ} \\right) \\right| \\cdot 23,5^{\\circ}\n$$"
+  },
+  {
+    "bbox": [
+      186,
+      1539,
+      1467,
+      1588
+    ],
+    "category": "Text",
+    "text": "trong đó $m = 0$ nếu $1 \\le N \\le 172$, $m = 1$ nếu $173 \\le N \\le 355$, $m = 2$ nếu $356 \\le N \\le 365$."
+  },
+  {
+    "bbox": [
+      186,
+      1601,
+      1487,
+      1708
+    ],
+    "category": "Text",
+    "text": "a) Hãy áp dụng công thức trên để tính góc nghiêng của Mặt Trời vào ngày 10/10 trong năm không nhuận (năm mà tháng 2 có 28 ngày) tại vị trí có vĩ độ $\\phi = 20^{\\circ}$."
+  },
+  {
+    "bbox": [
+      186,
+      1727,
+      1487,
+      1868
+    ],
+    "category": "Text",
+    "text": "b) Hãy xác định vĩ độ tại nơi em sinh sống và tính góc nghiêng của Mặt Trời tại đó theo hai cách đã được đề cập trong bài toán (đo trực tiếp và tính theo công thức) và so sánh hai kết quả thu được."
+  },
+  {
+    "bbox": [
+      186,
+      1894,
+      1119,
+      1941
+    ],
+    "category": "Text",
+    "text": "Chú ý. Công thức tính toán nói trên chính xác tới $\\pm 0,5^{\\circ}$."
+  },
+  {
+    "bbox": [
+      186,
+      1957,
+      1487,
+      2098
+    ],
+    "category": "Text",
+    "text": "Góc nghiêng của�ặt Trời có ảnh hưởng tới sự hấp thu nhiệt từ�ặt Trời của Trái Đất, tạo nên các夏季 trong năm trên Trái Đất, chẳng hạn, vào夏季 hè, góc nghiêng lớn nên nhiệt độ cao."
+  },
+  {
+    "bbox": [
+      1440,
+      2197,
+      1487,
+      2230
+    ],
+    "category": "Page-footer",
+    "text": "33"
+  }
+]

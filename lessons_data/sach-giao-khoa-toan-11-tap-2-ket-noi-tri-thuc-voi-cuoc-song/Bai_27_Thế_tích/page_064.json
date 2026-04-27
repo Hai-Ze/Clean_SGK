@@ -1,0 +1,282 @@
+[
+  {
+    "bbox": [
+      105,
+      156,
+      1501,
+      251
+    ],
+    "category": "List-item",
+    "text": "Ví dụ 3. Cho khối hợp $ABCD.A'B'C'D'$ có $AB = 8$ cm, $AD = 5$ cm, $AA' = 6$ cm, $\\widehat{BAD} = 30^\\circ$, góc giữa $AA'$ và $(ABCD)$ bằng $45^\\circ$. Tính thể tích của khối hợp."
+  },
+  {
+    "bbox": [
+      148,
+      266,
+      356,
+      308
+    ],
+    "category": "Text",
+    "text": "Giải. (H.7.97)"
+  },
+  {
+    "bbox": [
+      148,
+      313,
+      698,
+      353
+    ],
+    "category": "Text",
+    "text": "Hình bình hành $ABCD$ có diện tích là"
+  },
+  {
+    "bbox": [
+      197,
+      353,
+      926,
+      441
+    ],
+    "category": "Formula",
+    "text": "$$ S_{ABCD} = 2S_{ABD} = 2\\left(\\frac{1}{2}AB \\cdot AD \\sin \\widehat{BAD}\\right) = 20 \\, (\\text{cm}^2). $$"
+  },
+  {
+    "bbox": [
+      148,
+      437,
+      1034,
+      644
+    ],
+    "category": "Text",
+    "text": "Gọi $H$ là hình chiếu của $A'$ trên $(ABCD)$. Khi đó, $\\widehat{A'AH}$ bằng góc giữa $AA'$ và $(ABCD)$ nên $\\widehat{A'AH} = 45^\\circ$. Trong tam giác vuông $A'AH$, ta có $A'H = A'A \\cdot \\sin \\widehat{A'AH} = \\frac{6\\sqrt{2}}{2} = 3\\sqrt{2}$ (cm)."
+  },
+  {
+    "bbox": [
+      148,
+      648,
+      1435,
+      701
+    ],
+    "category": "Text",
+    "text": "Khối hợp $ABCD.A'B'C'D'$ có diagonal cao tương ứng với mặt $ABCD$ bằng $A'H = 3\\sqrt{2}$ (cm)."
+  },
+  {
+    "bbox": [
+      148,
+      710,
+      1041,
+      764
+    ],
+    "category": "Text",
+    "text": "Do đó, thể tích của khối hợp là $V = A'A \\cdot S_{ABCD} = 60\\sqrt{2}$ (cm$^3$)."
+  },
+  {
+    "bbox": [
+      1062,
+      246,
+      1539,
+      578
+    ],
+    "category": "Picture",
+    "text": ""
+  },
+  {
+    "bbox": [
+      1225,
+      583,
+      1362,
+      616
+    ],
+    "category": "Caption",
+    "text": "Hình 7.97"
+  },
+  {
+    "bbox": [
+      105,
+      802,
+      1087,
+      932
+    ],
+    "category": "List-item",
+    "text": "Vận dụng. Một sọt đứng đồ có dạng hình chóp cụt đều (H.7.98). Đáy và miếng sọt là các hình vuông tương ứng có cạnh bằng 60 cm, 30 cm, cạnh bên của sọt dài 50 cm. Tính thể tích của sọt."
+  },
+  {
+    "bbox": [
+      1194,
+      748,
+      1437,
+      952
+    ],
+    "category": "Picture",
+    "text": ""
+  },
+  {
+    "bbox": [
+      1249,
+      971,
+      1382,
+      1004
+    ],
+    "category": "Caption",
+    "text": "Hình 7.98"
+  },
+  {
+    "bbox": [
+      148,
+      969,
+      296,
+      1020
+    ],
+    "category": "Section-header",
+    "text": "BÀI TẬP"
+  },
+  {
+    "bbox": [
+      148,
+      1028,
+      1499,
+      1117
+    ],
+    "category": "List-item",
+    "text": "7.28. Cho khối chóp đều $S.ABC$, đáy có cạnh bằng $a$, cạnh bên bằng $b$. Tính thể tích của khối chóp đó. Từ đó suy ra thể tích của khối tư diện đều có cạnh bằng $a$."
+  },
+  {
+    "bbox": [
+      148,
+      1126,
+      1494,
+      1220
+    ],
+    "category": "List-item",
+    "text": "7.29. Cho khối lăng trụ đứng $ABC.A'B'C'$ có $AA' = 5$ cm, $AB = 6$ cm, $BC = 2$ cm, $\\widehat{ABC} = 150^\\circ$. Tính thể tích của khối lăng trụ."
+  },
+  {
+    "bbox": [
+      148,
+      1233,
+      1499,
+      1323
+    ],
+    "category": "List-item",
+    "text": "7.30. Cho khối chóp đều $S.ABCD$, đáy có cạnh 6 cm. Tính thể tích của khối chóp đó trong các trường hợp sau:"
+  },
+  {
+    "bbox": [
+      234,
+      1327,
+      944,
+      1374
+    ],
+    "category": "List-item",
+    "text": "a) Cạnh bên tạo với mặt đáy một góc bằng $60^\\circ$."
+  },
+  {
+    "bbox": [
+      234,
+      1379,
+      923,
+      1425
+    ],
+    "category": "List-item",
+    "text": "b) ặt bên tạo với mặt đáy một góc bằng $45^\\circ$."
+  },
+  {
+    "bbox": [
+      148,
+      1438,
+      1492,
+      1526
+    ],
+    "category": "List-item",
+    "text": "7.31. Cho khối lăng trụ $ABC.A'B'C'$ có đáy là các tam giác đều cạnh $a$, $A'A = A'B = A'C = b$. Tính thể tích của khối lăng trụ."
+  },
+  {
+    "bbox": [
+      148,
+      1539,
+      1499,
+      1666
+    ],
+    "category": "List-item",
+    "text": "7.32. Từ một tấm tôn hình vuông có cạnh 8 dm, bác Hùng cắt bỏ bốn phần như nhau ở bốn góc, sau đó bác hàn các mép lại để được một chiếc thùng (không có nắp) như Hình 7.99."
+  },
+  {
+    "bbox": [
+      234,
+      1675,
+      1043,
+      1722
+    ],
+    "category": "List-item",
+    "text": "a) Giải thích vì sao chiếc thùng có dạng hình chóp cụt."
+  },
+  {
+    "bbox": [
+      234,
+      1729,
+      655,
+      1773
+    ],
+    "category": "List-item",
+    "text": "b) Tính cạnh bên của thùng."
+  },
+  {
+    "bbox": [
+      234,
+      1778,
+      1161,
+      1824
+    ],
+    "category": "List-item",
+    "text": "c) Hỏi thùng có thể chứa được nhiều nhất bao nhiêu lít nước?"
+  },
+  {
+    "bbox": [
+      270,
+      1831,
+      703,
+      2185
+    ],
+    "category": "Picture",
+    "text": ""
+  },
+  {
+    "bbox": [
+      705,
+      1835,
+      990,
+      2183
+    ],
+    "category": "Picture",
+    "text": ""
+  },
+  {
+    "bbox": [
+      756,
+      2192,
+      891,
+      2225
+    ],
+    "category": "Caption",
+    "text": "Hình 7.99"
+  },
+  {
+    "bbox": [
+      1133,
+      1893,
+      1370,
+      2132
+    ],
+    "category": "Picture",
+    "text": ""
+  },
+  {
+    "bbox": [
+      1508,
+      2204,
+      1550,
+      2239
+    ],
+    "category": "Page-footer",
+    "text": "63"
+  }
+]

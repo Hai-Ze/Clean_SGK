@@ -1,0 +1,132 @@
+[
+  {
+    "bbox": [
+      181,
+      175,
+      1454,
+      334
+    ],
+    "category": "Text",
+    "text": "và $\\Delta$. Do đó toạ độ của điểm $H$ là nghiệm của hệ phương trình $\\begin{cases} 2x - y + 1 = 0 \\\\ x + 2y - 3 = 0 \\end{cases}$. hệ phương trình ta được $x = \\frac{1}{5}, y = \\frac{7}{5}$. Vậy $H(\\frac{1}{5}; \\frac{7}{5})$."
+  },
+  {
+    "bbox": [
+      181,
+      355,
+      1454,
+      636
+    ],
+    "category": "Text",
+    "text": "c) điểm $C$ thuộc trục $Oy$ nên toạ độ của $C$ có dạng $C(0;c)$. Trọng tâm $G$ của tam giác $ABC$ có toạ độ là $G = (\\frac{-1+4+0}{3}; \\frac{2+0+c}{3}) = (1; \\frac{2+c}{3})$. Do $G$ thuộc đường thẳng $d$ nên ta có $2 \\cdot 1 - \\frac{2+c}{3} + 1 = 0 \\Rightarrow c = 7$. vậy $C(0;7)$."
+  },
+  {
+    "bbox": [
+      181,
+      665,
+      1454,
+      843
+    ],
+    "category": "Text",
+    "text": "Đường thẳng $AB$ nhận vecto $\\overline{AB} = (5;-2)$ là một vecto chỉ phương nên $AB$ nhận vecto $\\vec{n}(2;5)$ là một vecto pháp tuyến. Phương trình của $AB$ là $2x + 5y - 8 = 0$. Khi đó diện tích tam giác $ABC$ là"
+  },
+  {
+    "bbox": [
+      321,
+      869,
+      1312,
+      978
+    ],
+    "category": "Formula",
+    "text": "$$ S_{ABC} = \\frac{1}{2} \\cdot d(C, AB) \\cdot AB = \\frac{1}{2} \\cdot \\frac{|2 \\cdot 0 + 5 \\cdot 7 - 8|}{\\sqrt{2^2 + 5^2}} \\cdot \\sqrt{5^2 + (-2)^2} = \\frac{27}{2}. $$"
+  },
+  {
+    "bbox": [
+      137,
+      1013,
+      245,
+      1056
+    ],
+    "category": "Section-header",
+    "text": "Lưu ý"
+  },
+  {
+    "bbox": [
+      137,
+      1070,
+      1454,
+      1283
+    ],
+    "category": "List-item",
+    "text": "- Khi tìm hình chiếu vuông góc $H$ của $A$ lên đường thẳng $d$ ta có thể viết phương trình tham số của $d$ và biểu diễn toạ độ của $H$ tính theo một tham số. Sau đó dùng điều kiện $AH \\perp d \\Leftrightarrow \\overline{AH} \\cdot \\vec{u}_d = 0$ để tính ra tham số. Từ đó các em tìm được toạ độ của điểm $H$."
+  },
+  {
+    "bbox": [
+      137,
+      1306,
+      1454,
+      1547
+    ],
+    "category": "List-item",
+    "text": "- Diện tích tam giác $ABC$ có thể tính theo công thức $S_{ABC} = \\frac{1}{2} \\cdot AB \\cdot AC \\cdot \\sin A$. Từ đó áp dụng các công thức tính diện tích tam giác để suy ra góc, độ dài các đường cao, bán kính đường tròn nội tiếp và bán kính đường tròn ngoại tiếp tam giác $ABC$."
+  },
+  {
+    "bbox": [
+      137,
+      1596,
+      344,
+      1646
+    ],
+    "category": "Section-header",
+    "text": "C -Board"
+  },
+  {
+    "bbox": [
+      137,
+      1675,
+      1036,
+      1724
+    ],
+    "category": "Text",
+    "text": "7.10. Xét vị trí tương đối của các gặp đường thẳng sau:"
+  },
+  {
+    "bbox": [
+      181,
+      1741,
+      832,
+      1786
+    ],
+    "category": "Formula",
+    "text": "a) $m: x + y - 2 = 0$ và $k: 2x + 2y - 4 = 0$."
+  },
+  {
+    "bbox": [
+      181,
+      1813,
+      710,
+      1919
+    ],
+    "category": "Formula",
+    "text": "b) $a: \\begin{cases} x = 1 + 2t \\\\ y = 4 \\end{cases}$ và $b: \\begin{cases} x = 3t' \\\\ y = 1 + t' \\end{cases}$."
+  },
+  {
+    "bbox": [
+      181,
+      1946,
+      789,
+      2052
+    ],
+    "category": "Formula",
+    "text": "c) $d_1: x - 2y - 1 = 0$ và $d_2: \\begin{cases} x = 1 - 2t \\\\ y = 2 - t \\end{cases}$."
+  },
+  {
+    "bbox": [
+      1413,
+      2158,
+      1454,
+      2193
+    ],
+    "category": "Page-footer",
+    "text": "37"
+  }
+]

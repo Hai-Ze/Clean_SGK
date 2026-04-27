@@ -1,0 +1,309 @@
+[
+  {
+    "bbox": [
+      183,
+      205,
+      1153,
+      249
+    ],
+    "category": "Text",
+    "text": "Mẫu số liệu gồm 9 giá trị nên trung vị là số ở vị trí chính giữa $Q_2 = 15$."
+  },
+  {
+    "bbox": [
+      183,
+      255,
+      1294,
+      298
+    ],
+    "category": "Text",
+    "text": "Nửa số liệu bên trái là 7, 8, 11, 13 gồm 4 giá trị, hai phần tử chính giữa là 8, 11."
+  },
+  {
+    "bbox": [
+      183,
+      310,
+      592,
+      352
+    ],
+    "category": "Text",
+    "text": "Do đó, $Q_1 = (8 + 11) : 2 = 9,5$."
+  },
+  {
+    "bbox": [
+      183,
+      358,
+      1368,
+      401
+    ],
+    "category": "Text",
+    "text": "Nửa số liệu bên phải là 18, 19, 20, 22 gồm 4 giá trị, hai phần tử chính giữa là 19, 20."
+  },
+  {
+    "bbox": [
+      183,
+      412,
+      632,
+      454
+    ],
+    "category": "Text",
+    "text": "Do đó, $Q_3 = (19 + 20) : 2 = 19,5$."
+  },
+  {
+    "bbox": [
+      183,
+      462,
+      1056,
+      505
+    ],
+    "category": "Text",
+    "text": "Vậy khoảng tức phân vị cho mẫu số liệu là $\\Delta_Q = 19,5 - 9,5 = 10$."
+  },
+  {
+    "bbox": [
+      142,
+      515,
+      183,
+      556
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      183,
+      515,
+      1437,
+      556
+    ],
+    "category": "Text",
+    "text": "Luyên tập 2. Mẫu số liệu sau đây cho biết số bài hát ở mỗi album trong bộ sưu tập của An:"
+  },
+  {
+    "bbox": [
+      475,
+      568,
+      1168,
+      602
+    ],
+    "category": "Text",
+    "text": "12 7 10 9 12 9 10 11 10 14."
+  },
+  {
+    "bbox": [
+      183,
+      616,
+      853,
+      658
+    ],
+    "category": "Text",
+    "text": "Hãy tìm khoảng tức phân vị cho mẫu số liệu này."
+  },
+  {
+    "bbox": [
+      183,
+      671,
+      850,
+      728
+    ],
+    "category": "Section-header",
+    "text": "## 2. PHƯƠNG SAI VÀ ĐỘ LỆCH CHUẢN"
+  },
+  {
+    "bbox": [
+      183,
+      743,
+      1462,
+      906
+    ],
+    "category": "Text",
+    "text": "Khoảng biến thiên chỉ sử dụng thông tin của giá trị lớn nhất và nhỏ nhất của mẫu số liệu (bỏ qua thông tin của tất cả các giá trị khác), còn khoảng tức phân vị chỉ sử dụng thông tin của 50% số liệu chính giữa. Có một vài số đặc trưng khác đo độ phân tán sử dụng thông tin của tất cả các giá trị trong mẫu số liệu. Hai trong số đó là phương sai và độ lệch chuẩn."
+  },
+  {
+    "bbox": [
+      183,
+      920,
+      1462,
+      1014
+    ],
+    "category": "Text",
+    "text": "Cụ thể là với mẫu số liệu $x_1, x_2, \\dots, x_n$, nếu gọi số trung bình là $\\bar{x}$ thì với mỗi giá trị $x_i$, độ lệch của nó so với giá trị trung bình là $x_i - \\bar{x}$."
+  },
+  {
+    "bbox": [
+      202,
+      1040,
+      1041,
+      1128
+    ],
+    "category": "List-item",
+    "text": "- Phương sai là giá trị $s^2 = \\frac{(x_1 - \\bar{x})^2 + (x_2 - \\bar{x})^2 + \\dots + (x_n - \\bar{x})^2}{n}$."
+  },
+  {
+    "bbox": [
+      202,
+      1134,
+      1137,
+      1183
+    ],
+    "category": "List-item",
+    "text": "- Căn bậc hai của phương sai, $s = \\sqrt{s^2}$, được gọi là độ lệch chuẩn."
+  },
+  {
+    "bbox": [
+      183,
+      1200,
+      1244,
+      1242
+    ],
+    "category": "Text",
+    "text": "Chú ý. Người ta còn sử dụng đại lượng để đo độ phân tán của mẫu số liệu:"
+  },
+  {
+    "bbox": [
+      542,
+      1238,
+      1101,
+      1328
+    ],
+    "category": "Formula",
+    "text": "$$\n\\hat{s}^2 = \\frac{(x_1 - \\bar{x})^2 + (x_2 - \\bar{x})^2 + \\dots + (x_n - \\bar{x})^2}{n-1}\n$$"
+  },
+  {
+    "bbox": [
+      183,
+      1343,
+      1283,
+      1386
+    ],
+    "category": "Text",
+    "text": "Ý nghĩa. Nếu số liệu càng phân tán thì phương sai và độ lệch chuẩn càng lớn."
+  },
+  {
+    "bbox": [
+      142,
+      1396,
+      183,
+      1437
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      183,
+      1396,
+      1380,
+      1437
+    ],
+    "category": "Text",
+    "text": "Ví dụ 3. Mẫu số liệu sau đây cho biết số của 5 lớp khối 10 tại một trường Trung học:"
+  },
+  {
+    "bbox": [
+      642,
+      1450,
+      1003,
+      1483
+    ],
+    "category": "Text",
+    "text": "43 45 46 41 40."
+  },
+  {
+    "bbox": [
+      183,
+      1498,
+      952,
+      1540
+    ],
+    "category": "Text",
+    "text": "Tìm phương sai và độ lệch chuẩn cho mẫu số liệu này."
+  },
+  {
+    "bbox": [
+      183,
+      1561,
+      246,
+      1593
+    ],
+    "category": "Text",
+    "text": "Giải"
+  },
+  {
+    "bbox": [
+      183,
+      1593,
+      1069,
+      1670
+    ],
+    "category": "Text",
+    "text": "Số trung bình của mẫu số liệu là: $\\bar{x} = \\frac{43+45+46+41+40}{5} = 43$."
+  },
+  {
+    "bbox": [
+      183,
+      1665,
+      408,
+      1702
+    ],
+    "category": "Text",
+    "text": "Ta có bảng sau:"
+  },
+  {
+    "bbox": [
+      224,
+      1718,
+      926,
+      1999
+    ],
+    "category": "Table",
+    "text": "<table><thead><tr><td>Giá trị</td><td>Độ lệch</td><td>Bình phương độ lệch</td></tr></thead><tbody><tr><td>43</td><td>43 - 43 = 0</td><td>0</td></tr><tr><td>45</td><td>45 - 43 = 2</td><td>4</td></tr><tr><td>46</td><td>46 - 43 = 3</td><td>9</td></tr><tr><td>41</td><td>41 - 43 = -2</td><td>4</td></tr><tr><td>40</td><td>40 - 43 = -3</td><td>9</td></tr><tr><td colspan=\"2\">Tổng</td><td>26</td></tr></tbody></table>"
+  },
+  {
+    "bbox": [
+      1107,
+      1635,
+      1445,
+      1811
+    ],
+    "category": "Text",
+    "text": "Bạn có thể sử dụng máy tính cầm tay, phần mềm bảng tính hay phần mềm thống kê để tính các số đặc trưng."
+  },
+  {
+    "bbox": [
+      1232,
+      1825,
+      1418,
+      1999
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      183,
+      1997,
+      1177,
+      2073
+    ],
+    "category": "Text",
+    "text": "Mẫu số liệu gồm 5 giá trị nên $n = 5$. Do đó phương sai là: $s^2 = \\frac{26}{5} = 5,2$."
+  },
+  {
+    "bbox": [
+      183,
+      2069,
+      657,
+      2116
+    ],
+    "category": "Text",
+    "text": "Độ lệch chuẩn là: $s = \\sqrt{5,2} \\approx 2,28$."
+  },
+  {
+    "bbox": [
+      130,
+      2154,
+      168,
+      2184
+    ],
+    "category": "Page-footer",
+    "text": "86"
+  }
+]

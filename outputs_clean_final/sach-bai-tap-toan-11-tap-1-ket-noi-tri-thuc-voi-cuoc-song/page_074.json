@@ -1,0 +1,82 @@
+[
+  {
+    "bbox": [
+      102,
+      133,
+      1243,
+      421
+    ],
+    "category": "List-item",
+    "text": "4.55. Cho hai mặt phẳng (P) và (Q) cắt nhau theo giao tuyến d. Khi đó A. d là tập hợp tất cả các điểm nằm trong mặt phẳng (P) và nằm ngoài mặt phẳng (Q). B. d là tập hợp tất cả các điểm nằm ngoài mặt phẳng (P) và nằm trong mặt phẳng (Q). C. d là tập hợp tất cả các điểm nằm ngoài cả hai mặt phẳng (P) và (Q). D. d là tập hợp tất cả các điểm nằm trong cả hai mặt phẳng (P) và (Q)."
+  },
+  {
+    "bbox": [
+      102,
+      433,
+      1243,
+      681
+    ],
+    "category": "List-item",
+    "text": "4.56. Cho mặt phẳng (P) và điểm A nằm ngoài mặt phẳng (P). Khẳng định nào sau đây là đúng? A. Qua A có vô số mặt phẳng song song với (P). B. Qua A có đúng một mặt phẳng song song với (P). C. Qua A không có mặt phẳng nào song song với (P). D. Qua A có đúng hai mặt phẳng song song với (P)."
+  },
+  {
+    "bbox": [
+      102,
+      715,
+      283,
+      755
+    ],
+    "category": "Section-header",
+    "text": "B. TỰ LUẬN"
+  },
+  {
+    "bbox": [
+      102,
+      773,
+      1243,
+      978
+    ],
+    "category": "List-item",
+    "text": "4.57. Cho hình chóp ngũ giác S.ABCDE. Giả sử AB song song với DE. a) Xác định giao tuyến của hai mặt phẳng (SAD) và (SBE). b) Xác định giao tuyến của hai mặt phẳng (SAB) và (SDE). c) Giả sử giao tuyến của hai mặt phẳng (SAE) và (SBC) song song với đường thẳng AE. Chứng minh rằng $AE // BC$."
+  },
+  {
+    "bbox": [
+      102,
+      991,
+      1243,
+      1195
+    ],
+    "category": "List-item",
+    "text": "4.58. Cho hình lăng trụ tam giác ABC.A'B'C'. Gọi M, N, P lần lượt là trung điểm của các cạnh AA', AB, AC. a) Chứng minh rằng $BC // (MNP)$. b) Xác định giao tuyến d của hai mặt phẳng (MNP) và (A'B'C'). c) Chứng minh rằng $d // NP$."
+  },
+  {
+    "bbox": [
+      102,
+      1208,
+      1243,
+      1493
+    ],
+    "category": "List-item",
+    "text": "4.59. Cho hình chóp S.ABCD có đáy ABCD là hình bình hành. Miets phẳng (P) chứa đường thẳng AD và cắt hai cạnh SB, SC lần lượt tại E, F. a) Xác định giao tuyến của hai mặt phẳng (EAB) và (FCD). b) Chứng minh rằng tứ giác AEFD là hình thang. c) Xác định giao tuyến của hai mặt phẳng (ECD) và (FAB). d) Chứng minh rằng giao tuyến của hai mặt phẳng (ECD) và (FAB) song song với giao tuyến của hai mặt phẳng (EAB) và (FCD)."
+  },
+  {
+    "bbox": [
+      102,
+      1507,
+      1243,
+      1710
+    ],
+    "category": "List-item",
+    "text": "4.60. Cho hình chóp S.ABCD có đáy ABCD là hình thang (AB // CD). Gọi O là một điểm nằm trong tam giác SAD. a) Xác định giao điểm của đường thẳng AO và mặt phẳng (SCD). b) Xác định giao tuyến của hai mặt phẳng (SBO) và (SAC). c) Xác định giao điểm của đường thẳng BO và mặt phẳng (SAC)."
+  },
+  {
+    "bbox": [
+      1206,
+      1823,
+      1243,
+      1851
+    ],
+    "category": "Page-footer",
+    "text": "73"
+  }
+]

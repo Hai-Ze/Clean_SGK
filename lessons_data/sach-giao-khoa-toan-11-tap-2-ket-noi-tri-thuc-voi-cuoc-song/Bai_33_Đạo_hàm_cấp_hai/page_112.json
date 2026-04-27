@@ -1,0 +1,32 @@
+[
+  {
+    "bbox": [
+      386,
+      143,
+      1261,
+      225
+    ],
+    "category": "Section-header",
+    "text": "BẢNG GIẢI THÍCH THUẬT NGỮ"
+  },
+  {
+    "bbox": [
+      149,
+      242,
+      1495,
+      2166
+    ],
+    "category": "Table",
+    "text": "<table><thead><tr><td>THUẬT NGỮ</td><td>GIẢI THÍCH</td></tr></thead><tbody><tr><td>Bất phương trình lôgarit</td><td>Bất phương trình có chứa ẩn số trong biểu thức dưới dấu lôgarit</td></tr><tr><td>Bất phương trình mũ</td><td>Bất phương trình có chứa ẩn số trong số mũ của luỹ thua</td></tr><tr><td>Đạo hàm</td><td>Đạo hàm của hàm số f(x) tại điểm x₀ là giới hạn lim<sub>x→0</sub> (f(x) - f(x₀))/(x - x₀) nếu giới hạn này tồn tại và hữu hạn</td></tr><tr><td>Góc nhị diện</td><td>Hình gồm hai nữa mặt phẳng (P), (Q) có chung bờ a được gọi là một góc nhị diện</td></tr><tr><td>Góc giữa hai mặt phẳng</td><td>Góc giữa hai đường thẳng lần lượt vuông góc với hai mặt phẳng.</td></tr><tr><td>Góc phẳng nhị diện</td><td>Góc xOy, trong đó O là điểm bất ki thuộc cạnh a của góc nhị diện [P, a, Q]; Ox, Oy tương ứng là hai tia thuộc (P), (Q) và vuông góc với a</td></tr><tr><td>Hai biến cố độc lập</td><td>Hai biến cố mà việc xảy ra hay không xảy ra của biến cố này không làm ảnh hưởng tới xác suất của biến cố kia</td></tr><tr><td>Hai biến cố xung khắc</td><td>Hai biến cố mà nếu biến cố này xảy ra thì biến cố kia không xảy ra</td></tr><tr><td>Hai mặt phẳng vuông góc</td><td>Hai mặt phẳng mà góc giữa chúng bằng 90°</td></tr><tr><td>Hàm số sơ cấp cơ bản</td><td>Hàm số đa thức, hàm số lượng giác, hàm số mũ và hàm số lôgarit</td></tr><tr><td>Hàm số sơ cấp</td><td>Hàm số tạo thành từ các hàm số sơ cấp cơ bản bằng một số hữu hạn các phép toán cộng, trừ, nhân, chia, phép lấy căn và phép lấy hàm hợp</td></tr><tr><td>Hình chóp đều</td><td>Hình chóp có đáy là đa giác đều và các cạnh bên bằng nhau</td></tr><tr><td>Hình đứng</td><td>Hình lăng trụ đứng có đáy là hình bình hành</td></tr><tr><td>Hình lăng trụ đứng</td><td>Hình lăng trụ có cạnh bên vuông góc với đáy</td></tr><tr><td>Hình lăng trụ đều</td><td>Hình lăng trụ đứng có đáy là đa giác đều</td></tr><tr><td>Phương pháp đưa về cùng cơ số</td><td>Phương pháp giải một số phương trình mũ (hoặc phương trình lôgarit) bằng cách đưa các luỹ thua (hoặc các lôgarit) trong phương trình về luỹ thua (hoặc lôgarit) với cùng một cơ số</td></tr><tr><td>Phương pháp lôgarit hoá</td><td>Phương pháp giải một số phương trình mũ (có cả hai vế đều dương) bằng cách lấy lôgarit cả hai vế theo cùng một cơ số thích hợp nào đó</td></tr><tr><td>Phương trình lôgarit</td><td>Phương trình có chứa ẩn số trong biểu thức dưới dấu lôgarit</td></tr><tr><td>Phương trình mũ</td><td>Phương trình có chứa ẩn số trong số mũ của luỹ thua</td></tr><tr><td>Phép chiếu vuông góc</td><td>Phép chiếu song song lên một mặt phẳng theo phương vuông góc với mặt phẳng đó</td></tr><tr><td>Quy tắc tính đạo hàm bằng định nghĩa</td><td>Quy tắc chỉ ra các bước tính đạo hàm của hàm số tại một điểm theo định nghĩa</td></tr></tbody></table>"
+  },
+  {
+    "bbox": [
+      1506,
+      2204,
+      1554,
+      2238
+    ],
+    "category": "Page-footer",
+    "text": "111"
+  }
+]

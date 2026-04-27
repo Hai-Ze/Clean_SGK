@@ -1,0 +1,301 @@
+[
+  {
+    "bbox": [
+      182,
+      203,
+      1019,
+      246
+    ],
+    "category": "List-item",
+    "text": "a) Điều kiểm tra trung bình của hai tổ có như nhau không?"
+  },
+  {
+    "bbox": [
+      182,
+      255,
+      1463,
+      340
+    ],
+    "category": "List-item",
+    "text": "b) Tính các khoảng biến thiên của hai mẫu số liệu. Căn cứ trên chỉ số này, các bạn tổ nào học đồng đều hơn?"
+  },
+  {
+    "bbox": [
+      182,
+      360,
+      248,
+      394
+    ],
+    "category": "Section-header",
+    "text": "Giải"
+  },
+  {
+    "bbox": [
+      182,
+      404,
+      889,
+      448
+    ],
+    "category": "List-item",
+    "text": "a) Điều kiểm tra trung bình của hai tổ đều bằng 8."
+  },
+  {
+    "bbox": [
+      182,
+      453,
+      1463,
+      540
+    ],
+    "category": "List-item",
+    "text": "b) Đối với Tổ 1: Điều kiểm tra thấp nhất, cao nhất tương ứng là 7; 9. Do đó khoảng biến thiên là: $R_1 = 9 - 7 = 2$."
+  },
+  {
+    "bbox": [
+      223,
+      541,
+      1463,
+      629
+    ],
+    "category": "Text",
+    "text": "Đối với Tổ 2: Điều kiểm tra thấp nhất, cao nhất tương ứng là 6; 10. Do đó khoảng biến thiên là: $R_2 = 10 - 6 = 4$."
+  },
+  {
+    "bbox": [
+      223,
+      633,
+      1094,
+      681
+    ],
+    "category": "Text",
+    "text": "Do $R_2 > R_1$ nên ta nói các bạn Tổ 1 học đều hơn các bạn Tổ 2."
+  },
+  {
+    "bbox": [
+      141,
+      695,
+      1306,
+      739
+    ],
+    "category": "Text",
+    "text": "L induy tập 1. Mẫu số liệu sau cho biết chiều cao (đơn vị cm) của các bạn trong tổ:"
+  },
+  {
+    "bbox": [
+      517,
+      757,
+      1129,
+      792
+    ],
+    "category": "Text",
+    "text": "163 159 172 167 165 168 170 161."
+  },
+  {
+    "bbox": [
+      182,
+      805,
+      805,
+      848
+    ],
+    "category": "Text",
+    "text": "Tính khoảng biến thiên của mẫu số liệu này."
+  },
+  {
+    "bbox": [
+      182,
+      865,
+      1463,
+      994
+    ],
+    "category": "Text",
+    "text": "Nhận xét. Sử dụng khoảng biến thiên có ưu điểm là đơn giản, dễ tính toán song khoảng biến thiên chỉ sử dụng thông tin của giá trị lớn nhất và giá trị nhỏ nhất mà bỏ qua thông tin từ tất cả các giá trị khác. Do đó, khoảng biến thiên rất dễ bị ảnh hưởng bởi các giá trị bất thường."
+  },
+  {
+    "bbox": [
+      141,
+      999,
+      1463,
+      1087
+    ],
+    "category": "Text",
+    "text": "HĐ2. Trong một tuần, nhiệt độ cao nhất trong ngày (đơn vị °C) tại hai thành phố Hà Nội và Điện Biên được cho như sau:"
+  },
+  {
+    "bbox": [
+      223,
+      1101,
+      924,
+      1138
+    ],
+    "category": "Text",
+    "text": "Hà Nội: 23 25 28 28 32 33 35."
+  },
+  {
+    "bbox": [
+      223,
+      1152,
+      924,
+      1188
+    ],
+    "category": "Text",
+    "text": "Điện Biên: 16 24 26 26 26 27 28."
+  },
+  {
+    "bbox": [
+      182,
+      1197,
+      1065,
+      1240
+    ],
+    "category": "List-item",
+    "text": "a) Tính các khoảng biến thiên của mỗi mẫu số liệu và so sánh."
+  },
+  {
+    "bbox": [
+      182,
+      1245,
+      1463,
+      1328
+    ],
+    "category": "List-item",
+    "text": "b) Em có nhận xét gì về sự ảnh hưởng của giá trị 16 đến khoảng biến thiên của mẫu số liệu về nhiệt độ cao nhất trong ngày tại Điện Biên?"
+  },
+  {
+    "bbox": [
+      182,
+      1333,
+      1463,
+      1419
+    ],
+    "category": "List-item",
+    "text": "c) Tính các tức phân vị và hiệu $Q_3 - Q_1$ cho mỗi mẫu số liệu. Có thể dùng hiệu này để đo độ phân tán của mẫu số liệu không?"
+  },
+  {
+    "bbox": [
+      201,
+      1443,
+      887,
+      1527
+    ],
+    "category": "Text",
+    "text": "Khoảng tức phân vị, kí hiệu là $\\Delta_Q$, là hiệu số giữa tức phân vị thứ ba và tức phân vị thứ nhất, tức là:"
+  },
+  {
+    "bbox": [
+      471,
+      1538,
+      654,
+      1580
+    ],
+    "category": "Formula",
+    "text": "$$\n\\Delta_Q = Q_3 - Q_1.\n$$"
+  },
+  {
+    "bbox": [
+      1027,
+      1445,
+      1448,
+      1587
+    ],
+    "category": "Text",
+    "text": "Về bản chất, khoảng tức phân vị là khoảng biến thiên của 50% số liệu chính giữa của mẫu số liệu đã sắp xếp."
+  },
+  {
+    "bbox": [
+      182,
+      1594,
+      1020,
+      1723
+    ],
+    "category": "Text",
+    "text": "Ý nghĩa. Khoảng tức phân vị cũng là một số đo độ phân tán của mẫu số liệu. Khoảng tức phân vị càng lớn thì mẫu số liệu càng phân tán."
+  },
+  {
+    "bbox": [
+      182,
+      1732,
+      1020,
+      1819
+    ],
+    "category": "Text",
+    "text": "Chú ý. Một số tài liệu gọi khoảng biến thiên là biên độ và khoảng tức phân vị là độ trải giữa."
+  },
+  {
+    "bbox": [
+      1173,
+      1642,
+      1334,
+      1800
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      141,
+      1836,
+      1330,
+      1880
+    ],
+    "category": "Text",
+    "text": "Ví dụ 2. Mẫu số liệu sau cho biết số ghế trống tại một rạp chiếu phim trong 9 ngày:"
+  },
+  {
+    "bbox": [
+      285,
+      1887,
+      1139,
+      1922
+    ],
+    "category": "Text",
+    "text": "7 8 22 20 15 18 19 13 11."
+  },
+  {
+    "bbox": [
+      182,
+      1933,
+      799,
+      1976
+    ],
+    "category": "Text",
+    "text": "Tìm khoảng tức phân vị cho mẫu số liệu này."
+  },
+  {
+    "bbox": [
+      182,
+      1981,
+      248,
+      2015
+    ],
+    "category": "Section-header",
+    "text": "Giải"
+  },
+  {
+    "bbox": [
+      182,
+      2028,
+      1004,
+      2071
+    ],
+    "category": "Text",
+    "text": "Trước hết, ta sắp xếp mẫu số liệu theo thứ tự không giảm:"
+  },
+  {
+    "bbox": [
+      285,
+      2079,
+      995,
+      2114
+    ],
+    "category": "Text",
+    "text": "7 8 11 13 15 18 19 20 22."
+  },
+  {
+    "bbox": [
+      1475,
+      2153,
+      1511,
+      2185
+    ],
+    "category": "Page-footer",
+    "text": "85"
+  }
+]

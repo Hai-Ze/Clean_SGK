@@ -1,0 +1,182 @@
+[
+  {
+    "bbox": [
+      182,
+      203,
+      1077,
+      360
+    ],
+    "category": "List-item",
+    "text": "b) Cho đồ thị hàm số $y = f(x)$ (H.6.17). Xét trên từng khoảng $(-\\infty; 1)$, $(1; 3)$, $(3; +\\infty)$, đồ thị nằm phía trên hay nằm phía dưới trục Ox?"
+  },
+  {
+    "bbox": [
+      182,
+      375,
+      1077,
+      466
+    ],
+    "category": "List-item",
+    "text": "c) NHận xét về dấu của $f(x)$ và dấu của hệ số $a$ trên từng khoảng đó."
+  },
+  {
+    "bbox": [
+      1133,
+      221,
+      1380,
+      501
+    ],
+    "category": "Picture",
+    "text": ""
+  },
+  {
+    "bbox": [
+      1205,
+      527,
+      1335,
+      557
+    ],
+    "category": "Caption",
+    "text": "Hình 6.17"
+  },
+  {
+    "bbox": [
+      142,
+      538,
+      1006,
+      580
+    ],
+    "category": "List-item",
+    "text": "HĐ3. Cho đồ thị hàm số $y = g(x) = -2x^2 + x + 3$ như Hình 6.18."
+  },
+  {
+    "bbox": [
+      182,
+      596,
+      1077,
+      732
+    ],
+    "category": "List-item",
+    "text": "a) Xét trên từng khoảng $(-\\infty; -1)$, $(-1; \\frac{3}{2})$, $(\\frac{3}{2}; +\\infty)$, đồ thị nằm phía trên trục Ox hay nằm phía dưới trục Ox?"
+  },
+  {
+    "bbox": [
+      182,
+      740,
+      1077,
+      819
+    ],
+    "category": "List-item",
+    "text": "b) NHận xét về dấu của $g(x)$ và dấu của hệ số $a$ trên từng khoảng đó."
+  },
+  {
+    "bbox": [
+      1161,
+      681,
+      1398,
+      982
+    ],
+    "category": "Picture",
+    "text": ""
+  },
+  {
+    "bbox": [
+      1205,
+      1002,
+      1335,
+      1032
+    ],
+    "category": "Caption",
+    "text": "Hình 6.18"
+  },
+  {
+    "bbox": [
+      182,
+      852,
+      320,
+      890
+    ],
+    "category": "Section-header",
+    "text": "Nhận xét"
+  },
+  {
+    "bbox": [
+      182,
+      912,
+      1077,
+      1164
+    ],
+    "category": "Text",
+    "text": "Từ HĐ2 và HĐ3 ta thấy, nếu tam thức bậc hai $f(x) = ax^2 + bx + c$ có hai nghiệm phân biệt $x_1, x_2$ ($x_1 < x_2$) thì $f(x)$ luôn cùng dấu với hệ số $a$ với mọi giá trị $x \\in (-\\infty; x_1) \\cup (x_2; +\\infty)$ (ở ngoài đoạn hai nghiệm) và trái dấu với $a$ với mọi giá trị $x \\in (x_1; x_2)$ (ở trong khoảng hai nghiệm)."
+  },
+  {
+    "bbox": [
+      142,
+      1255,
+      1184,
+      1297
+    ],
+    "category": "List-item",
+    "text": "HĐ4. Nêu nội dung thay vào ô có dấu “?” trong bảng sau cho thích hợp."
+  },
+  {
+    "bbox": [
+      182,
+      1309,
+      456,
+      1348
+    ],
+    "category": "List-item",
+    "text": "- Trường hợp $a > 0$"
+  },
+  {
+    "bbox": [
+      184,
+      1365,
+      1453,
+      2030
+    ],
+    "category": "Table",
+    "text": "<table><thead><tr><th></th><th> < 0</th><th> = 0</th><th> > 0</th></tr></thead><tbody><tr><td>Dạng đồ thị</td><td></td><td></td><td></td></tr><tr><td>Vị trí của đồ thị so với trục Ox</td><td>Đồ thị nằm hoàn toàn phía trên trục Ox.</td><td>Đồ thị nằm phía trên trục Ox và tiếp xúc với trục Ox tại điểm có hoành độ $x = -\\frac{b}{2a}$.</td><td>- Đồ thị nằm phía trên trục Ox khi $x < x_1$ hoặc $x > x_2$.<br>- Đồ thị nằm phía dưới trục Ox khi $x_1 < x < x_2$.</td></tr></tbody></table>"
+  },
+  {
+    "bbox": [
+      458,
+      1426,
+      738,
+      1740
+    ],
+    "category": "Picture",
+    "text": ""
+  },
+  {
+    "bbox": [
+      803,
+      1426,
+      1073,
+      1752
+    ],
+    "category": "Picture",
+    "text": ""
+  },
+  {
+    "bbox": [
+      1140,
+      1426,
+      1409,
+      1738
+    ],
+    "category": "Picture",
+    "text": ""
+  },
+  {
+    "bbox": [
+      129,
+      2153,
+      169,
+      2185
+    ],
+    "category": "Page-footer",
+    "text": "20"
+  }
+]

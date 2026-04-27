@@ -1,0 +1,192 @@
+[
+  {
+    "bbox": [
+      115,
+      143,
+      1231,
+      262
+    ],
+    "category": "List-item",
+    "text": "6.19. Một người gửi tiết ki 100 triệu đồng vào ngân hàng theo thể thức lãi kép kì hạn 6 tháng với lãi suất 8% một năm. Giả sử lãi suất không thay đổi. Hỏi sau bao lâu người đó nhận được ít nhất 120 triệu đồng?"
+  },
+  {
+    "bbox": [
+      115,
+      278,
+      1231,
+      548
+    ],
+    "category": "List-item",
+    "text": "6.20. Nồng độ cồn trong máu (BAC) là chỉ số dùng để đo lượng cồn trong máu của một người. Chẳng hạn, BAC 0,02% hay 0,2 mg/ml, nghĩa là có 0,02 g cồn trong 100 ml máu. Nếu một người với BAC bằng 0,02% có nguy cơ bị tai nạn ô tô cao cấp 1,4 lần so với một người không uống rược, thì nguy cơ tương đối của tai nạn với BAC 0,02% là 1,4. Nghiên cứu y tế gần đây cho thấy rằng nguy cơ tương đối của việc gặp tai nạn khi đang lái ô tô có thể được mô hình hoá bằng một phương trình có dạng"
+  },
+  {
+    "bbox": [
+      612,
+      564,
+      730,
+      603
+    ],
+    "category": "Formula",
+    "text": "$$ R = e^{kx}, $$"
+  },
+  {
+    "bbox": [
+      154,
+      618,
+      989,
+      660
+    ],
+    "category": "Text",
+    "text": "trong đó $x$ (%) là nồng độ cồn trong máu và $k$ là một hằng số."
+  },
+  {
+    "bbox": [
+      154,
+      668,
+      1231,
+      747
+    ],
+    "category": "Text",
+    "text": "a) Nghiên cứu chỉ ra rằng nguy cơ tương đối của một người bị tai nạn với BAC bằng 0,02% là 1,4. Tìm hằng số $k$ trong phương trình."
+  },
+  {
+    "bbox": [
+      154,
+      754,
+      1158,
+      795
+    ],
+    "category": "Text",
+    "text": "b) Nguy cơ tương đối là bao nhiêu nếu nồng độ cồn trong máu là 0,17%?"
+  },
+  {
+    "bbox": [
+      154,
+      804,
+      885,
+      845
+    ],
+    "category": "Text",
+    "text": "c) Tìm BAC tương ứng với nguy cơ tương đối là 100."
+  },
+  {
+    "bbox": [
+      154,
+      853,
+      1231,
+      969
+    ],
+    "category": "Text",
+    "text": "d) Giả sử nếu một người có nguy cơ tương đối từ 5 trở lên sẽ không được phép lái xe, thì một người có nồng độ cồn trong máu từ bao nhiêu trở lên sẽ không được phép lái xe?"
+  },
+  {
+    "bbox": [
+      617,
+      1066,
+      727,
+      1107
+    ],
+    "category": "Section-header",
+    "text": "BÀI 20"
+  },
+  {
+    "bbox": [
+      298,
+      1153,
+      1047,
+      1204
+    ],
+    "category": "Section-header",
+    "text": "HÀM SỐ MỮ VÀ HÀM SỐ LÔGARIT"
+  },
+  {
+    "bbox": [
+      115,
+      1259,
+      473,
+      1297
+    ],
+    "category": "Section-header",
+    "text": "A – Kiến thức cần nhớ"
+  },
+  {
+    "bbox": [
+      115,
+      1323,
+      585,
+      1364
+    ],
+    "category": "List-item",
+    "text": "1. Cho $a$ là số thực dương khác 1."
+  },
+  {
+    "bbox": [
+      154,
+      1382,
+      816,
+      1424
+    ],
+    "category": "Text",
+    "text": "Hàm số $y = a^x$ được gọi là hàm số mũ cơ số $a$."
+  },
+  {
+    "bbox": [
+      115,
+      1460,
+      427,
+      1501
+    ],
+    "category": "List-item",
+    "text": "2. Hàm số mũ $y = a^x$:"
+  },
+  {
+    "bbox": [
+      154,
+      1524,
+      794,
+      1565
+    ],
+    "category": "Text",
+    "text": "- Có tập xác định là $\\mathbb{R}$ và tập giá trị là $(0; +\\infty)$;"
+  },
+  {
+    "bbox": [
+      154,
+      1579,
+      1057,
+      1621
+    ],
+    "category": "Text",
+    "text": "- Đồng biến trên $\\mathbb{R}$ khi $a > 1$ và nghịch biến trên $\\mathbb{R}$ khi $0 < a < 1$;"
+  },
+  {
+    "bbox": [
+      154,
+      1638,
+      396,
+      1673
+    ],
+    "category": "Text",
+    "text": "- Liên tục trên $\\mathbb{R}$;"
+  },
+  {
+    "bbox": [
+      154,
+      1692,
+      1165,
+      1735
+    ],
+    "category": "Text",
+    "text": "- Có đồ thị đi qua các điểm $(0; 1)$, $(1; a)$ và luôn nằm phía trên trục hoành."
+  },
+  {
+    "bbox": [
+      1196,
+      1803,
+      1227,
+      1831
+    ],
+    "category": "Page-footer",
+    "text": "11"
+  }
+]

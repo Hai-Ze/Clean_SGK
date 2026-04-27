@@ -1,0 +1,242 @@
+[
+  {
+    "bbox": [
+      148,
+      158,
+      1045,
+      283
+    ],
+    "category": "Formula",
+    "text": "$$ \\text{Do đó } \\lim_{x \\to 0} \\frac{\\sqrt{x+9}-3}{x} = \\lim_{x \\to 0} \\frac{1}{\\sqrt{x+9}+3} = \\frac{1}{\\lim_{x \\to 0} [\\sqrt{x+9}+3]} = \\frac{1}{6}. $$"
+  },
+  {
+    "bbox": [
+      106,
+      305,
+      148,
+      348
+    ],
+    "category": "Picture",
+    "text": ""
+  },
+  {
+    "bbox": [
+      148,
+      288,
+      559,
+      373
+    ],
+    "category": "Text",
+    "text": "L cruc 1. Tinh lim $\\frac{x-1}{\\sqrt{x-1}}$"
+  },
+  {
+    "bbox": [
+      106,
+      387,
+      148,
+      429
+    ],
+    "category": "Picture",
+    "text": ""
+  },
+  {
+    "bbox": [
+      148,
+      385,
+      825,
+      431
+    ],
+    "category": "Text",
+    "text": "H02. NHN biet khai niem giori han mone ben"
+  },
+  {
+    "bbox": [
+      148,
+      462,
+      534,
+      552
+    ],
+    "category": "Formula",
+    "text": "$$ \\text{Cho hàm số } f(x) = \\frac{|x-1|}{x-1}. $$"
+  },
+  {
+    "bbox": [
+      148,
+      564,
+      1066,
+      648
+    ],
+    "category": "Formula",
+    "text": "$$ a) \\text{ Cho } x_n = \\frac{n}{n+1} \\text{ và } x'_n = \\frac{n+1}{n}. \\text{ Tinh } y_n = f(x_n) \\text{ và } y'_n = f(x'_n). $$"
+  },
+  {
+    "bbox": [
+      148,
+      656,
+      813,
+      707
+    ],
+    "category": "Formula",
+    "text": "$$ b) \\text{ Tinh giori han cua cak days so } (y_n) \\text{ và } (y'_n). $$"
+  },
+  {
+    "bbox": [
+      148,
+      728,
+      1494,
+      835
+    ],
+    "category": "Formula",
+    "text": "$$ c) \\text{ Cho cak days so } (x_n) \\text{ và } (x'_n) \\text{ bất kia sao cho } x_n < 1 < x'_n \\text{ và } x_n \\to 1, x'_n \\to 1, \\text{ tinh } \\lim_{n \\to +\\infty} f(x_n) \\text{ và } \\lim_{n \\to +\\infty} f(x'_n). $$"
+  },
+  {
+    "bbox": [
+      168,
+      914,
+      1480,
+      1096
+    ],
+    "category": "List-item",
+    "text": "- Cho hàm số $y = f(x)$ xác định trên khoảng $(x_0; b)$. Ta nói số $L$ là giới hạn bên phải của $f(x)$ khi $x \\to x_0$ nếu với dãy số $(x_n)$ bất kia thoả mãn $x_0 < x_n < b$ và $x_n \\to x_0$, ta có $f(x_n) \\to L$, kí hiệu $\\lim_{x \\to x_0^+} f(x) = L$."
+  },
+  {
+    "bbox": [
+      168,
+      1098,
+      1480,
+      1297
+    ],
+    "category": "List-item",
+    "text": "- Cho hàm số $y = f(x)$ xác định trên khoảng $(a; x_0)$. Ta nói số $L$ là giới hạn bên trái của $f(x)$ khi $x \\to x_0$ nếu với dãy số $(x_n)$ bất kia thoả mãn $a < x_n < x_0$ và $x_n \\to x_0$, ta có $f(x_n) \\to L$, kí hiệu $\\lim_{x \\to x_0^-} f(x) = L$."
+  },
+  {
+    "bbox": [
+      106,
+      1398,
+      148,
+      1440
+    ],
+    "category": "Picture",
+    "text": ""
+  },
+  {
+    "bbox": [
+      148,
+      1370,
+      851,
+      1473
+    ],
+    "category": "Text",
+    "text": "Ví dụ 4. Cho hàm số $f(x) = \\begin{cases} x^2 & \\text{nếu } 0 < x < 1 \\\\ x+1 & \\text{nếu } 1 \\le x < 2. \\end{cases}$"
+  },
+  {
+    "bbox": [
+      148,
+      1484,
+      552,
+      1552
+    ],
+    "category": "Formula",
+    "text": "$$ \\text{Tinh } \\lim_{x \\to 1^-} f(x) \\text{ và } \\lim_{x \\to 1^+} f(x). $$"
+  },
+  {
+    "bbox": [
+      148,
+      1546,
+      218,
+      1580
+    ],
+    "category": "Text",
+    "text": "Giải"
+  },
+  {
+    "bbox": [
+      148,
+      1602,
+      1152,
+      1654
+    ],
+    "category": "Formula",
+    "text": "$$ \\text{Với dãy số } (x_n) \\text{ bất kia sao cho } 0 < x_n < 1 \\text{ và } x_n \\to 1, \\text{ ta có } f(x_n) = x_n^2. $$"
+  },
+  {
+    "bbox": [
+      148,
+      1665,
+      624,
+      1732
+    ],
+    "category": "Formula",
+    "text": "$$ \\text{Do đó } \\lim_{x \\to 1^-} f(x) = \\lim_{n \\to +\\infty} f(x_n) = 1. $$"
+  },
+  {
+    "bbox": [
+      148,
+      1741,
+      959,
+      1870
+    ],
+    "category": "Formula",
+    "text": "$$ \\text{Tương tự, với dãy số } (x_n) \\text{ bất kia mà } 1 < x_n < 2, x_n \\to 1, \\text{ ta có } f(x_n) = x_n + 1, \\text{ cho nên } \\lim_{x \\to 1^+} f(x) = \\lim_{n \\to +\\infty} f(x_n) = 2. $$"
+  },
+  {
+    "bbox": [
+      1089,
+      1718,
+      1483,
+      1853
+    ],
+    "category": "Formula",
+    "text": "$$ \\lim_{x \\to x_0} f(x) = L \\text{ khi và chỉ khi } \\lim_{x \\to x_0^+} f(x) = \\lim_{x \\to x_0^-} f(x) = L. $$"
+  },
+  {
+    "bbox": [
+      106,
+      1933,
+      148,
+      1975
+    ],
+    "category": "Picture",
+    "text": ""
+  },
+  {
+    "bbox": [
+      148,
+      1902,
+      863,
+      2007
+    ],
+    "category": "Text",
+    "text": "L cruc 2. Cho hàm số $f(x) = \\begin{cases} -x & \\text{nếu } x < 0 \\\\ \\sqrt{x} & \\text{nếu } x \\ge 0. \\end{cases}$"
+  },
+  {
+    "bbox": [
+      148,
+      2027,
+      698,
+      2094
+    ],
+    "category": "Formula",
+    "text": "$$ \\text{Tinh } \\lim_{x \\to 0^+} f(x), \\lim_{x \\to 0^-} f(x) \\text{ và } \\lim_{x \\to 0} f(x). $$"
+  },
+  {
+    "bbox": [
+      1104,
+      1876,
+      1418,
+      2114
+    ],
+    "category": "Picture",
+    "text": ""
+  },
+  {
+    "bbox": [
+      1504,
+      2203,
+      1558,
+      2239
+    ],
+    "category": "Page-footer",
+    "text": "113"
+  }
+]

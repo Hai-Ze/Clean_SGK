@@ -1,0 +1,152 @@
+[
+  {
+    "bbox": [
+      123,
+      149,
+      456,
+      212
+    ],
+    "category": "Section-header",
+    "text": "## CHƯƠNG III"
+  },
+  {
+    "bbox": [
+      123,
+      231,
+      1163,
+      552
+    ],
+    "category": "Section-header",
+    "text": "### CÁC SỐ ĐẠC TRƯNG ĐO XU THẾ TRUNG TÂM CỦA MẪU SỐ LIỆU GHÉP NHÓM"
+  },
+  {
+    "bbox": [
+      148,
+      702,
+      1035,
+      909
+    ],
+    "category": "Text",
+    "text": "Ở lớp 10 ta đã được làm quen với các số đặc trưng của mẫu số liệu không ghép nhóm. Trong nhiều trường hợp, ta chỉ có số liệu dưới dạng ghép nhóm. Chương này giới thiệu về mẫu số liệu ghép nhóm và cách tính các số đặc trưng đo xu thế trung tâm cho mẫu số liệu này."
+  },
+  {
+    "bbox": [
+      1084,
+      592,
+      1494,
+      902
+    ],
+    "category": "Picture",
+    "text": ""
+  },
+  {
+    "bbox": [
+      135,
+      1001,
+      284,
+      1097
+    ],
+    "category": "Section-header",
+    "text": "## cul 8"
+  },
+  {
+    "bbox": [
+      484,
+      1028,
+      1160,
+      1108
+    ],
+    "category": "Section-header",
+    "text": "### MẪU SỐ LIỆU GHÉP NHÓM"
+  },
+  {
+    "bbox": [
+      187,
+      1261,
+      406,
+      1308
+    ],
+    "category": "Section-header",
+    "text": "THUẬT NGỮ"
+  },
+  {
+    "bbox": [
+      187,
+      1322,
+      503,
+      1360
+    ],
+    "category": "Text",
+    "text": "Mẫu số liệu ghép nhóm"
+  },
+  {
+    "bbox": [
+      654,
+      1256,
+      1018,
+      1305
+    ],
+    "category": "Section-header",
+    "text": "KIẾN THỨC, KĨ NĂNG"
+  },
+  {
+    "bbox": [
+      654,
+      1313,
+      1237,
+      1352
+    ],
+    "category": "List-item",
+    "text": "- Đọc và giải thích mẫu số liệu ghép nhóm."
+  },
+  {
+    "bbox": [
+      654,
+      1356,
+      1014,
+      1395
+    ],
+    "category": "List-item",
+    "text": "- Ghép nhóm mẫu số liệu."
+  },
+  {
+    "bbox": [
+      148,
+      1476,
+      1498,
+      1602
+    ],
+    "category": "Text",
+    "text": "Trong kì thi tốt nghiệp Trung học phổ thông năm 2021 đợt 1 có 344 752 thí sinh dự thi cả ba môn Toán, Vật lí, Hoá học (theo: vietnamnet.vn, ngày 26/07/2021). Giả sử điểm thi của các thí sinh này được cho trong bảng số liệu sau:"
+  },
+  {
+    "bbox": [
+      150,
+      1634,
+      1494,
+      1975
+    ],
+    "category": "Table",
+    "text": "<table><thead><tr><td>STT</td><td>Điểm Toán</td><td>Điểm Vật lí</td><td>Điểm Hoá học</td><td>Tổng điểm</td></tr></thead><tbody><tr><td>1</td><td>8,00</td><td>7,25</td><td>7,75</td><td>23,00</td></tr><tr><td>2</td><td>6,00</td><td>7,75</td><td>6,50</td><td>20,25</td></tr><tr><td>...</td><td>...</td><td>...</td><td>...</td><td>...</td></tr><tr><td>344 752</td><td>4,50</td><td>5,75</td><td>6,25</td><td>16,50</td></tr></tbody></table>"
+  },
+  {
+    "bbox": [
+      148,
+      2011,
+      1498,
+      2137
+    ],
+    "category": "Text",
+    "text": "Các trường đại học, cao đẳng tuyển sinh theo tổ hợp A00 quan tâm đến tổng điểm ba môn của các thí sinh này. Biểu diễn dãy số liệu về tổng điểm ba môn của các thí sinh này thế nào để các trường thấy đượcttức tranh tổng thể về kết quả thi?"
+  },
+  {
+    "bbox": [
+      92,
+      2203,
+      133,
+      2237
+    ],
+    "category": "Page-footer",
+    "text": "58"
+  }
+]

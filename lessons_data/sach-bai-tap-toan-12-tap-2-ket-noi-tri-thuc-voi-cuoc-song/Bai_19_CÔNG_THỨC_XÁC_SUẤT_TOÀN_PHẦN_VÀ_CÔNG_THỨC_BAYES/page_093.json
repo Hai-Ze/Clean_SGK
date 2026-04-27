@@ -1,0 +1,252 @@
+[
+  {
+    "bbox": [
+      153,
+      107,
+      289,
+      149
+    ],
+    "category": "Section-header",
+    "text": "6.14. D."
+  },
+  {
+    "bbox": [
+      201,
+      164,
+      1549,
+      284
+    ],
+    "category": "Text",
+    "text": "Gọi E là biến cố: \"Gia đình đó có một con trai, một con gál\"; F là biến cố: \"Gia đình đó có con gál\". Cần tính $P(E|F)$."
+  },
+  {
+    "bbox": [
+      201,
+      299,
+      674,
+      351
+    ],
+    "category": "Formula",
+    "text": "$$ F = \\{GT, GG, TG\\}, n(F) = 3; $$"
+  },
+  {
+    "bbox": [
+      201,
+      362,
+      888,
+      414
+    ],
+    "category": "Formula",
+    "text": "$$ E = \\{TG, GT\\}, EF = \\{TG, GT\\}, n(EF) = 2. $$"
+  },
+  {
+    "bbox": [
+      201,
+      434,
+      1206,
+      549
+    ],
+    "category": "Formula",
+    "text": "$$ \\text{Do đó } P(F) = \\frac{3}{4}, P(EF) = \\frac{2}{4} \\text{ suy ra } P(E|F) = \\frac{P(EF)}{P(F)} = \\frac{2}{3}. $$"
+  },
+  {
+    "bbox": [
+      153,
+      574,
+      286,
+      615
+    ],
+    "category": "Section-header",
+    "text": "6.15. B."
+  },
+  {
+    "bbox": [
+      201,
+      634,
+      1429,
+      695
+    ],
+    "category": "Text",
+    "text": "Gọi A là biến cố: \"Tổng số chấm xuất hiện trên hai con xúc xắc bằng 7\";"
+  },
+  {
+    "bbox": [
+      265,
+      695,
+      1243,
+      755
+    ],
+    "category": "Text",
+    "text": "B là biến cố: \"Có một con xúc xắc xuất hiện mặt 5 chấm\"."
+  },
+  {
+    "bbox": [
+      201,
+      765,
+      573,
+      822
+    ],
+    "category": "Text",
+    "text": "Ta phải tính $P(A|B)$."
+  },
+  {
+    "bbox": [
+      201,
+      840,
+      937,
+      898
+    ],
+    "category": "Formula",
+    "text": "$$ A = \\{(1, 6); (2, 5); (3, 4); (4, 3); (5, 2); (6, 1)\\}. $$"
+  },
+  {
+    "bbox": [
+      201,
+      902,
+      1512,
+      963
+    ],
+    "category": "Formula",
+    "text": "$$ B = \\{(5, 1); (1, 5); (2, 5); (5, 2); (3, 5); (5, 3); (4, 5); (5, 4); (5, 5); (6, 5); (5, 6)\\}. $$"
+  },
+  {
+    "bbox": [
+      201,
+      963,
+      677,
+      1016
+    ],
+    "category": "Formula",
+    "text": "$$ AB = A \\cap B = \\{(2, 5); (5, 2)\\}. $$"
+  },
+  {
+    "bbox": [
+      196,
+      1040,
+      1220,
+      1137
+    ],
+    "category": "Formula",
+    "text": "$$ \\text{Từ đó } n(B) = 11, n(AB) = 2, \\text{ suy ra } P(B) = \\frac{11}{36}, P(AB) = \\frac{2}{36}. $$"
+  },
+  {
+    "bbox": [
+      193,
+      1151,
+      677,
+      1261
+    ],
+    "category": "Formula",
+    "text": "$$ \\text{Vậy } P(A|B) = \\frac{P(AB)}{P(B)} = \\frac{2}{11}. $$"
+  },
+  {
+    "bbox": [
+      140,
+      1290,
+      277,
+      1331
+    ],
+    "category": "Section-header",
+    "text": "6.16. A."
+  },
+  {
+    "bbox": [
+      190,
+      1351,
+      1357,
+      1417
+    ],
+    "category": "Text",
+    "text": "Gọi C là biến cố: \"Ít nhất có một con xúc xắc xuất hiện mặt 3 chấm\";"
+  },
+  {
+    "bbox": [
+      265,
+      1415,
+      1431,
+      1484
+    ],
+    "category": "Text",
+    "text": "D là biến cố: \"Tổng số chấm xuất hiện trên hai con xúc xắc bằng 8\"."
+  },
+  {
+    "bbox": [
+      187,
+      1478,
+      1172,
+      1542
+    ],
+    "category": "Formula",
+    "text": "$$ D = \\{(2, 6); (3, 5); (4, 4); (5, 3); (6, 2)\\}; CD = \\{(3, 5); (5, 3)\\}. $$"
+  },
+  {
+    "bbox": [
+      184,
+      1557,
+      1202,
+      1658
+    ],
+    "category": "Formula",
+    "text": "$$ \\text{Từ đó } n(D) = 5, n(CD) = 2, \\text{ suy ra } P(D) = \\frac{5}{36}, P(CD) = \\frac{2}{36}. $$"
+  },
+  {
+    "bbox": [
+      181,
+      1667,
+      653,
+      1782
+    ],
+    "category": "Formula",
+    "text": "$$ \\text{Vậy } P(C|D) = \\frac{P(CD)}{P(D)} = \\frac{2}{5}. $$"
+  },
+  {
+    "bbox": [
+      128,
+      1813,
+      266,
+      1855
+    ],
+    "category": "Section-header",
+    "text": "6.17. D."
+  },
+  {
+    "bbox": [
+      177,
+      1875,
+      946,
+      1938
+    ],
+    "category": "Text",
+    "text": "Gọi A là biến cố: \"Em đó đăng kí thi ĐHQG\";"
+  },
+  {
+    "bbox": [
+      240,
+      1940,
+      928,
+      2000
+    ],
+    "category": "Text",
+    "text": "B là biến cố: \"Em đó đăng kí thi ĐHBK\"."
+  },
+  {
+    "bbox": [
+      171,
+      2004,
+      1554,
+      2133
+    ],
+    "category": "Text",
+    "text": "Ta có biến cố $A \\cup B$: \"Em đó đăng kí thi ĐHQG hoặc ĐHBK\" là biến cố đối của biến cố: \"Em đó không đăng kí thi cả hai đại học này\"."
+  },
+  {
+    "bbox": [
+      119,
+      2183,
+      162,
+      2221
+    ],
+    "category": "Page-footer",
+    "text": "96"
+  }
+]

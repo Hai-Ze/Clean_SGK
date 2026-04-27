@@ -1,0 +1,272 @@
+[
+  {
+    "bbox": [
+      141,
+      181,
+      217,
+      219
+    ],
+    "category": "Section-header",
+    "text": "Giải"
+  },
+  {
+    "bbox": [
+      141,
+      240,
+      974,
+      351
+    ],
+    "category": "List-item",
+    "text": "a) Do hình chữ nhật $ABCD$ có $AB = a$, $AD = a\\sqrt{2}$ nên độ dài hai đường chéo $AC$, $BD$ bằng"
+  },
+  {
+    "bbox": [
+      191,
+      355,
+      698,
+      433
+    ],
+    "category": "Formula",
+    "text": "$$ \\sqrt{a^2 + (a\\sqrt{2})^2} = a\\sqrt{3}. \\quad (\\text{H.4.3a}) $$"
+  },
+  {
+    "bbox": [
+      186,
+      451,
+      974,
+      545
+    ],
+    "category": "Text",
+    "text": "Theo tính chất giao hoán và kết hợp phép cộng vecto, ta có"
+  },
+  {
+    "bbox": [
+      191,
+      568,
+      1036,
+      689
+    ],
+    "category": "Formula",
+    "text": "$$ \\begin{aligned} \\overrightarrow{DC} + \\overrightarrow{BD} + \\overrightarrow{AB} &= \\overrightarrow{AB} + \\overrightarrow{BD} + \\overrightarrow{DC} \\\\ &= (\\overrightarrow{AB} + \\overrightarrow{BD}) + \\overrightarrow{DC} = \\overrightarrow{AD} + \\overrightarrow{DC} = \\overrightarrow{AC}. \\end{aligned} $$"
+  },
+  {
+    "bbox": [
+      186,
+      711,
+      799,
+      770
+    ],
+    "category": "Formula",
+    "text": "$$ \\text{Do đó } |\\overrightarrow{DC} + \\overrightarrow{BD} + \\overrightarrow{AB}| = |\\overrightarrow{AC}| = a\\sqrt{3}. $$"
+  },
+  {
+    "bbox": [
+      141,
+      793,
+      983,
+      1125
+    ],
+    "category": "List-item",
+    "text": "b) Do $\\overrightarrow{DC} + \\overrightarrow{BD} + \\overrightarrow{AB} = \\overrightarrow{AC}$ nên $\\overrightarrow{DC} + \\overrightarrow{BD} + \\overrightarrow{AB} = \\overrightarrow{BM} \\Leftrightarrow \\overrightarrow{AC} = \\overrightarrow{BM}$ (H.4.3b). Theo kết quả bài tập 4.3, SGK Toán 10 tập 1, đẳng thức $\\overrightarrow{AC} = \\overrightarrow{BM}$ tương đương với tứ giác $ABMC$ là một hình bình hành. Từ đó $\\overrightarrow{CM} = \\overrightarrow{AB} = \\overrightarrow{DC}$. Vì vậy điểm $M$ cần tìm là điểm đối xứng với $D$ qua $C$."
+  },
+  {
+    "bbox": [
+      1002,
+      181,
+      1485,
+      507
+    ],
+    "category": "Picture",
+    "text": ""
+  },
+  {
+    "bbox": [
+      1160,
+      515,
+      1308,
+      549
+    ],
+    "category": "Caption",
+    "text": "Hình 4.3a"
+  },
+  {
+    "bbox": [
+      1027,
+      589,
+      1485,
+      1191
+    ],
+    "category": "Picture",
+    "text": ""
+  },
+  {
+    "bbox": [
+      1193,
+      1148,
+      1344,
+      1182
+    ],
+    "category": "Caption",
+    "text": "Hình 4.3b"
+  },
+  {
+    "bbox": [
+      141,
+      1208,
+      1245,
+      1257
+    ],
+    "category": "Text",
+    "text": "Ví dụ 2. Cho lục giác đều $ABCDEF$ tâm $O$, độ dài các cạnh bằng 1."
+  },
+  {
+    "bbox": [
+      141,
+      1268,
+      474,
+      1317
+    ],
+    "category": "List-item",
+    "text": "a) Chứng minh rằng"
+  },
+  {
+    "bbox": [
+      290,
+      1333,
+      896,
+      1384
+    ],
+    "category": "Formula",
+    "text": "$$ \\overrightarrow{OA} + \\overrightarrow{OB} + \\overrightarrow{OC} + \\overrightarrow{OD} + \\overrightarrow{OE} + \\overrightarrow{OF} = \\vec{0}. $$"
+  },
+  {
+    "bbox": [
+      141,
+      1408,
+      1041,
+      1462
+    ],
+    "category": "List-item",
+    "text": "b) Tính độ dài của các vecto $\\overrightarrow{AB} + \\overrightarrow{OE}$, $\\overrightarrow{AB} + \\overrightarrow{CD} + \\overrightarrow{EF}$."
+  },
+  {
+    "bbox": [
+      141,
+      1493,
+      217,
+      1531
+    ],
+    "category": "Section-header",
+    "text": "Giải"
+  },
+  {
+    "bbox": [
+      141,
+      1549,
+      1052,
+      1690
+    ],
+    "category": "List-item",
+    "text": "a) Do $O$ là tâm của lục giác đều $ABCDEF$ nên $O$ là trung điểm của các đường chéo $AD$, $BE$, $CF$ (H.4.4a)."
+  },
+  {
+    "bbox": [
+      186,
+      1705,
+      1002,
+      1759
+    ],
+    "category": "Formula",
+    "text": "$$ \\text{Khi đó } \\overrightarrow{OA} + \\overrightarrow{OD} = \\vec{0}, \\overrightarrow{OB} + \\overrightarrow{OE} = \\vec{0}, \\overrightarrow{OC} + \\overrightarrow{OF} = \\vec{0}. $$"
+  },
+  {
+    "bbox": [
+      186,
+      1786,
+      919,
+      1842
+    ],
+    "category": "Formula",
+    "text": "$$ \\text{Suy ra } \\overrightarrow{OA} + \\overrightarrow{OB} + \\overrightarrow{OC} + \\overrightarrow{OD} + \\overrightarrow{OE} + \\overrightarrow{OF} = \\vec{0}. $$"
+  },
+  {
+    "bbox": [
+      141,
+      1856,
+      808,
+      1905
+    ],
+    "category": "List-item",
+    "text": "b) Theo kết quả của bài tập 4.4, ta được"
+  },
+  {
+    "bbox": [
+      265,
+      1922,
+      866,
+      1976
+    ],
+    "category": "Formula",
+    "text": "$$ \\overrightarrow{AB} + \\overrightarrow{OE} = \\overrightarrow{FO} + \\overrightarrow{OE} = \\overrightarrow{FE} \\quad (\\text{H.4.4b}). $$"
+  },
+  {
+    "bbox": [
+      186,
+      1988,
+      1052,
+      2099
+    ],
+    "category": "Text",
+    "text": "Từ đó, do độ dài các cạnh của lục giác $ABCDEF$ bằng 1 nên $|\\overrightarrow{AB} + \\overrightarrow{OE}| = |\\overrightarrow{EF}| = 1$."
+  },
+  {
+    "bbox": [
+      1077,
+      1277,
+      1485,
+      1649
+    ],
+    "category": "Picture",
+    "text": ""
+  },
+  {
+    "bbox": [
+      1191,
+      1670,
+      1342,
+      1704
+    ],
+    "category": "Caption",
+    "text": "Hình 4.4a"
+  },
+  {
+    "bbox": [
+      1077,
+      1732,
+      1485,
+      2104
+    ],
+    "category": "Picture",
+    "text": ""
+  },
+  {
+    "bbox": [
+      1191,
+      2115,
+      1342,
+      2149
+    ],
+    "category": "Caption",
+    "text": "Hình 4.4b"
+  },
+  {
+    "bbox": [
+      1441,
+      2197,
+      1485,
+      2229
+    ],
+    "category": "Page-footer",
+    "text": "49"
+  }
+]

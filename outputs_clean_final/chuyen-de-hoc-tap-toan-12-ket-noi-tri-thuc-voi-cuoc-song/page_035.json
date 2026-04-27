@@ -1,0 +1,52 @@
+[
+  {
+    "bbox": [
+      148,
+      148,
+      1502,
+      536
+    ],
+    "category": "List-item",
+    "text": "2.3. Một nhà máy hoá chất sản xuất hai hợp chất X và Y. Khi sản xuất một đơn vị hợp chất X sẽ có 2 dm³ khí CO (carbon monoxide) và 6 dm³ khí SO₂ (sulfur dioxide) phát tán ra môi trường. Khi sản xuất một đơn vị hợp chất Y sẽ có 4 dm³ khí CO và 3 dm³ khí SO₂ phát tán ra môi trường. Các yêu cầu về khí thải chỉ cho phép nhà máy phát thải ra môi trường mỗi tuần không quá 3 000 dm³ khí CO và không quá 5 400 dm³ khí SO₂. Nhà máy có thể bán hết tất cả các đơn vị hợp chất X và Y sản xuất ra với giá 36 000 đồng một đơn vị hợp chất X và 24 000 đồng một đơn vị hợp chất Y. Xác định số đơn vị hợp chất X và Y mỗi loại cần sản xuất trong một tuần để thu được lợi nhuận cao nhất mà vẫn đảm bảo các yêu cầu về khí thải môi trường."
+  },
+  {
+    "bbox": [
+      148,
+      547,
+      1502,
+      808
+    ],
+    "category": "List-item",
+    "text": "2.4. Chế độ ăn của một người yêu cầu mỗi ngày tối thiểu 400 đơn vị vitamin, 500 đơn vị khoáng chất và 1 400 đơn vị calo. Có hai loại thức ăn $F_1$ và $F_2$; mỗi đơn vị $F_1$ giá 1 200 đồng và mỗi đơn vị $F_2$ giá 720 đồng. Mỗi đơn vị thức ăn $F_1$ chứa 2 đơn vị vitamin, 1 đơn vị khoáng chất và 4 đơn vị calo. Mỗi đơn vị thức ăn $F_2$ chứa 1 đơn vị vitamin, 2 đơn vị khoáng chất và 4 đơn vị calo. Tìm chế ăn hỗn hợp $F_1$ và $F_2$ sao cho chi phí là ít nhất mà vẫn đảm bảo các yêu cầu về dinh dưỡng."
+  },
+  {
+    "bbox": [
+      148,
+      819,
+      1502,
+      1209
+    ],
+    "category": "List-item",
+    "text": "2.5. Một hăng bán gà rán nghiên cứu thấy rằng để làm ra món gà rán có chất lượng tốt nhất thì thức ăn cho gà cần được bổ sung thêm 4 loại vitamin V1, V2, V3 và V4. Tổng lượng vitamin tối thiểu phải bổ sung cho mỗi 100g thức ăn cho gà là: V1 cần 50 đơn vị, V2 cần 100 đơn vị, V3 cần 60 đơn vị và V4 cần 180 đơn vị. Có hai loại thức ăn S1 và S2 cung cấp 4 loại vitamin này. Loại S1 có giá 720 đồng một gam và mỗi gam S1 có chứa 5 đơn vị V1, 25 đơn vị V2, 10 đơn vị V3 và 35 đơn vị V4. Loại S2 có giá 960 đồng một gam và mỗi gam S2 có chứa 25 đơn vị V1, 10 đơn vị V2, 10 đơn vị V3 và 20 đơn vị V4. Hỏi cần phải thêm vào 100 gam thức ăn cho gà mỗi loại S1 và S2 bao nhiêu gam để chi phí là thấp nhất mà vẫn đảm bảo dinh dưỡng cho gà?"
+  },
+  {
+    "bbox": [
+      498,
+      1298,
+      1143,
+      1502
+    ],
+    "category": "Text",
+    "text": "KẾT NỐI TRI THỨC VỚI CUỘC SỐNG"
+  },
+  {
+    "bbox": [
+      1508,
+      2207,
+      1550,
+      2241
+    ],
+    "category": "Page-footer",
+    "text": "33"
+  }
+]

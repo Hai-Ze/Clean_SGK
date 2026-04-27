@@ -1,0 +1,222 @@
+[
+  {
+    "bbox": [
+      138,
+      149,
+      1155,
+      235
+    ],
+    "category": "Text",
+    "text": "6.15. Ta có: $\\log_{49} 32 = \\log_{49} 2^5 = 5\\log_{49} 2 = \\frac{5}{\\log_2 49} = \\frac{5}{\\log_2 7^2} = \\frac{5}{2} \\cdot \\frac{1}{\\log_2 7}$"
+  },
+  {
+    "bbox": [
+      180,
+      246,
+      1186,
+      323
+    ],
+    "category": "Text",
+    "text": "Do $\\log_2 14 = a$ nên $a = \\log_2(7 \\cdot 2) = 1 + \\log_2 7$. Suy ra $\\log_{49} 32 = \\frac{5}{2} \\cdot \\frac{1}{a-1}$."
+  },
+  {
+    "bbox": [
+      138,
+      348,
+      465,
+      434
+    ],
+    "category": "Text",
+    "text": "6.16. a) $\\log_4 \\frac{1}{3} < \\log_3 4$."
+  },
+  {
+    "bbox": [
+      742,
+      348,
+      997,
+      417
+    ],
+    "category": "Text",
+    "text": "b) $2^{\\log_6 3} > 3^{\\log_6 \\frac{1}{2}}$."
+  },
+  {
+    "bbox": [
+      138,
+      456,
+      1114,
+      505
+    ],
+    "category": "Text",
+    "text": "6.17. Số chữ số của $2^{2023}$ là: $[\\log_2 2^{2023}] + 1 = [2023 \\cdot \\log_2 2] + 1 = 609$."
+  },
+  {
+    "bbox": [
+      138,
+      518,
+      817,
+      561
+    ],
+    "category": "Text",
+    "text": "6.18. Để số tiền ban đâu tăng cấp đối thì $A = 2P$."
+  },
+  {
+    "bbox": [
+      180,
+      570,
+      746,
+      607
+    ],
+    "category": "Text",
+    "text": "Thay $A = 2P$ vào công thức lãi kép ta có:"
+  },
+  {
+    "bbox": [
+      287,
+      619,
+      1106,
+      662
+    ],
+    "category": "Formula",
+    "text": "$$ 2P = P(1 + r)^t, \\text{ suy ra } (1 + r)^t = 2, \\text{ tức là } t = \\log_{1+r} 2 \\text{ (năm).} $$"
+  },
+  {
+    "bbox": [
+      138,
+      675,
+      1125,
+      716
+    ],
+    "category": "Text",
+    "text": "6.19. Lãi suất năm là 8% nên lãi suất kì hạn 6 tháng sẽ là $r = 4\\% = 0,04$."
+  },
+  {
+    "bbox": [
+      180,
+      722,
+      1188,
+      768
+    ],
+    "category": "Text",
+    "text": "Thay $P = 100; r = 0,04$ và $A = 120$ vào công thức $A = P(1 + r)^t$, ta được:"
+  },
+  {
+    "bbox": [
+      554,
+      786,
+      835,
+      826
+    ],
+    "category": "Formula",
+    "text": "$$ 120 = 100(1 + 0,04)^t. $$"
+  },
+  {
+    "bbox": [
+      180,
+      850,
+      784,
+      892
+    ],
+    "category": "Formula",
+    "text": "$$ \\text{Suy ra } 1,2 = 1,04^t, \\text{ hay } t = \\log_{1,04} 1,2 \\approx 4,65. $$"
+  },
+  {
+    "bbox": [
+      180,
+      908,
+      1253,
+      987
+    ],
+    "category": "Text",
+    "text": "Vậy sau 5 kì gửi tiết kia kì hạn 6 tháng, tức là sau 30 tháng, người đó sẽ nhận được ít nhất 120 triệu đồng."
+  },
+  {
+    "bbox": [
+      138,
+      1001,
+      1162,
+      1071
+    ],
+    "category": "Text",
+    "text": "6.20. a) Thay $R = 1,4$ và $x = 0,02\\%$ vào công thức, ta được: $1,4 = e^{k \\cdot \\frac{0,02}{100}}$."
+  },
+  {
+    "bbox": [
+      180,
+      1084,
+      456,
+      1122
+    ],
+    "category": "Formula",
+    "text": "$$ \\text{Suy ra } k \\approx 1\\,682,36. $$"
+  },
+  {
+    "bbox": [
+      180,
+      1134,
+      559,
+      1204
+    ],
+    "category": "Formula",
+    "text": "$$ \\text{b) } R = e^{1\\,682,36 \\cdot \\frac{0,17}{100}} \\approx 17,46. $$"
+  },
+  {
+    "bbox": [
+      180,
+      1218,
+      1228,
+      1261
+    ],
+    "category": "Formula",
+    "text": "$$ \\text{c) Thay } R = 100 \\text{ vào công thức, ta được: } 100 = e^{1\\,682,36x}. \\text{ Suy ra } x \\approx 0,27\\%. $$"
+  },
+  {
+    "bbox": [
+      180,
+      1272,
+      1251,
+      1356
+    ],
+    "category": "Formula",
+    "text": "$$ \\text{d) Với } R \\ge 5 \\text{ thì } x \\ge 0,096\\%, \\text{ tức là một người có nồng độ cồn trong máu từ khoảng } 0,096\\% \\text{ trở lên thì không được lái xe.} $$"
+  },
+  {
+    "bbox": [
+      167,
+      1433,
+      1080,
+      1484
+    ],
+    "category": "Section-header",
+    "text": "## protection"
+  },
+  {
+    "bbox": [
+      138,
+      1517,
+      979,
+      1558
+    ],
+    "category": "Text",
+    "text": "6.21. a) Lập bảng giá trị của hàm số tại một số điểm như sau:"
+  },
+  {
+    "bbox": [
+      178,
+      1573,
+      1251,
+      1728
+    ],
+    "category": "Table",
+    "text": "<table><tr><td>x</td><td>-4</td><td>-2</td><td>0</td><td>2</td><td>4</td></tr><tr><td>y = (√3)<sup>x</sup></td><td>1/9</td><td>1/3</td><td>1</td><td>3</td><td>9</td></tr></table>"
+  },
+  {
+    "bbox": [
+      138,
+      1803,
+      174,
+      1831
+    ],
+    "category": "Page-footer",
+    "text": "76"
+  }
+]

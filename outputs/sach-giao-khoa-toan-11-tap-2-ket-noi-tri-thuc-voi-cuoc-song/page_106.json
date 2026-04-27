@@ -1,0 +1,441 @@
+[
+  {
+    "bbox": [
+      478,
+      219,
+      1193,
+      298
+    ],
+    "category": "Page-header",
+    "text": "BÀI TẬP ÔN TẬP CUỐI NĂM"
+  },
+  {
+    "bbox": [
+      148,
+      392,
+      468,
+      449
+    ],
+    "category": "Section-header",
+    "text": "A - TRẮC NGHIỆM"
+  },
+  {
+    "bbox": [
+      151,
+      463,
+      706,
+      508
+    ],
+    "category": "List-item",
+    "text": "1. Khẳng định nào sau đây là sai?"
+  },
+  {
+    "bbox": [
+      234,
+      524,
+      819,
+      567
+    ],
+    "category": "List-item",
+    "text": "A. $\\cos(\\alpha + \\beta) = \\cos\\alpha\\cos\\beta + \\sin\\alpha\\sin\\beta$."
+  },
+  {
+    "bbox": [
+      234,
+      592,
+      807,
+      636
+    ],
+    "category": "List-item",
+    "text": "C. $\\sin(\\alpha + \\beta) = \\sin\\alpha\\cos\\beta + \\cos\\alpha\\sin\\beta$."
+  },
+  {
+    "bbox": [
+      1021,
+      503,
+      1346,
+      590
+    ],
+    "category": "List-item",
+    "text": "B. $\\sin(\\frac{\\pi}{2} + \\alpha) = \\cos\\alpha$."
+  },
+  {
+    "bbox": [
+      1021,
+      592,
+      1411,
+      631
+    ],
+    "category": "List-item",
+    "text": "D. $\\cos 2\\alpha = \\cos^2 \\alpha - \\sin^2 \\alpha$."
+  },
+  {
+    "bbox": [
+      151,
+      649,
+      735,
+      694
+    ],
+    "category": "List-item",
+    "text": "2. Khẳng định nào sau đây là đúng?"
+  },
+  {
+    "bbox": [
+      234,
+      709,
+      879,
+      753
+    ],
+    "category": "List-item",
+    "text": "A. Hàm số $y = \\sin x$ tuần hoàn với chu kì $\\pi$."
+  },
+  {
+    "bbox": [
+      234,
+      772,
+      906,
+      816
+    ],
+    "category": "List-item",
+    "text": "B. Hàm số $y = \\cos x$ tuần hoàn với chu kì $2\\pi$."
+  },
+  {
+    "bbox": [
+      234,
+      833,
+      900,
+      877
+    ],
+    "category": "List-item",
+    "text": "C. Hàm số $y = \\tan x$ tuần hoàn với chu kì $2\\pi$."
+  },
+  {
+    "bbox": [
+      234,
+      894,
+      898,
+      938
+    ],
+    "category": "List-item",
+    "text": "D. Hàm số $y = \\cot x$ tuần hoàn với chu kì $2\\pi$."
+  },
+  {
+    "bbox": [
+      151,
+      962,
+      921,
+      1011
+    ],
+    "category": "List-item",
+    "text": "3. Cho dãy số $(u_n)$ với $u_n = 5^n$. Số hạng $u_{2n}$ bằng"
+  },
+  {
+    "bbox": [
+      234,
+      1025,
+      367,
+      1062
+    ],
+    "category": "List-item",
+    "text": "A. $2 \\cdot 5^n$."
+  },
+  {
+    "bbox": [
+      535,
+      1025,
+      639,
+      1062
+    ],
+    "category": "List-item",
+    "text": "B. $25^n$."
+  },
+  {
+    "bbox": [
+      1021,
+      1025,
+      1124,
+      1062
+    ],
+    "category": "List-item",
+    "text": "C. $10^n$."
+  },
+  {
+    "bbox": [
+      1346,
+      1019,
+      1444,
+      1062
+    ],
+    "category": "List-item",
+    "text": "D. $5^{2n}$."
+  },
+  {
+    "bbox": [
+      151,
+      1082,
+      1498,
+      1168
+    ],
+    "category": "List-item",
+    "text": "4. Hãy cho biết dãy số $(u_n)$ nào dưới đây là dãy số tăng, nếu biết công thức số hạng tổng quát của nó là"
+  },
+  {
+    "bbox": [
+      234,
+      1170,
+      385,
+      1249
+    ],
+    "category": "List-item",
+    "text": "A. $\\frac{1}{n^2 + 1}$."
+  },
+  {
+    "bbox": [
+      535,
+      1186,
+      637,
+      1223
+    ],
+    "category": "List-item",
+    "text": "B. $2^{-n}$."
+  },
+  {
+    "bbox": [
+      1021,
+      1186,
+      1160,
+      1258
+    ],
+    "category": "List-item",
+    "text": "C. $\\log_1 n$."
+  },
+  {
+    "bbox": [
+      1346,
+      1172,
+      1478,
+      1249
+    ],
+    "category": "List-item",
+    "text": "D. $\\frac{n}{n+1}$."
+  },
+  {
+    "bbox": [
+      151,
+      1279,
+      706,
+      1323
+    ],
+    "category": "List-item",
+    "text": "5. Khẳng định nào sau đây là sai?"
+  },
+  {
+    "bbox": [
+      234,
+      1323,
+      866,
+      1400
+    ],
+    "category": "List-item",
+    "text": "A. Nếu $\\lim_{x \\to x_0} f(x) = L \\ge 0$ thì $\\lim_{x \\to x_0} \\sqrt{f(x)} = \\sqrt{L}$."
+  },
+  {
+    "bbox": [
+      1021,
+      1323,
+      1242,
+      1400
+    ],
+    "category": "List-item",
+    "text": "B. $\\lim_{x \\to 0} \\frac{1}{x} = -\\infty$."
+  },
+  {
+    "bbox": [
+      234,
+      1408,
+      648,
+      1481
+    ],
+    "category": "List-item",
+    "text": "C. Nếu $|q| \\le 1$ thì $\\lim_{n \\to +\\infty} q^n = 0$."
+  },
+  {
+    "bbox": [
+      1021,
+      1408,
+      1256,
+      1487
+    ],
+    "category": "List-item",
+    "text": "D. $\\lim_{n \\to +\\infty} \\frac{\\sin n}{n+1} = 0$."
+  },
+  {
+    "bbox": [
+      151,
+      1483,
+      917,
+      1527
+    ],
+    "category": "List-item",
+    "text": "6. Hàm số nào dưới đây không liên tục trên $\\mathbb{R}$?"
+  },
+  {
+    "bbox": [
+      234,
+      1542,
+      423,
+      1605
+    ],
+    "category": "List-item",
+    "text": "A. $y = \\tan x$."
+  },
+  {
+    "bbox": [
+      535,
+      1542,
+      823,
+      1625
+    ],
+    "category": "List-item",
+    "text": "B. $y = \\frac{2x^2 + 3x - 1}{x^2 + 1}$."
+  },
+  {
+    "bbox": [
+      1021,
+      1564,
+      1203,
+      1605
+    ],
+    "category": "List-item",
+    "text": "C. $y = \\sin x$."
+  },
+  {
+    "bbox": [
+      1346,
+      1560,
+      1495,
+      1611
+    ],
+    "category": "List-item",
+    "text": "D. $y = |x|$."
+  },
+  {
+    "bbox": [
+      151,
+      1634,
+      1172,
+      1697
+    ],
+    "category": "List-item",
+    "text": "7. Cho $0 < a \\ne 1$. Giá trị của biểu thức $\\log_a (a^3 \\cdot \\sqrt[4]{a}) + (\\sqrt[3]{a})^{\\log_a 8}$ bằng"
+  },
+  {
+    "bbox": [
+      234,
+      1705,
+      332,
+      1787
+    ],
+    "category": "List-item",
+    "text": "A. $\\frac{19}{4}$."
+  },
+  {
+    "bbox": [
+      535,
+      1727,
+      605,
+      1764
+    ],
+    "category": "List-item",
+    "text": "B. 9."
+  },
+  {
+    "bbox": [
+      1021,
+      1705,
+      1113,
+      1787
+    ],
+    "category": "List-item",
+    "text": "C. $\\frac{21}{4}$."
+  },
+  {
+    "bbox": [
+      1346,
+      1705,
+      1444,
+      1787
+    ],
+    "category": "List-item",
+    "text": "D. $\\frac{47}{12}$."
+  },
+  {
+    "bbox": [
+      151,
+      1799,
+      1392,
+      1905
+    ],
+    "category": "List-item",
+    "text": "8. Cho đồ thị ba hàm số mũ $y = a^x$, $y = b^x$ và $y = c^x$ như trong hình vẽ dưới đây. Khẳng định nào sau đây là đúng?"
+  },
+  {
+    "bbox": [
+      234,
+      1923,
+      415,
+      1960
+    ],
+    "category": "List-item",
+    "text": "A. $a > c > b$."
+  },
+  {
+    "bbox": [
+      621,
+      1923,
+      800,
+      1960
+    ],
+    "category": "List-item",
+    "text": "B. $b > a > c$."
+  },
+  {
+    "bbox": [
+      234,
+      1982,
+      413,
+      2019
+    ],
+    "category": "List-item",
+    "text": "C. $c > a > b$."
+  },
+  {
+    "bbox": [
+      621,
+      1982,
+      800,
+      2019
+    ],
+    "category": "List-item",
+    "text": "D. $c > b > a$."
+  },
+  {
+    "bbox": [
+      970,
+      1852,
+      1450,
+      2248
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      1504,
+      2204,
+      1558,
+      2239
+    ],
+    "category": "Page-footer",
+    "text": "105"
+  }
+]

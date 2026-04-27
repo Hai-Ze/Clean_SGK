@@ -1,0 +1,221 @@
+[
+  {
+    "bbox": [
+      153,
+      151,
+      314,
+      206
+    ],
+    "category": "Section-header",
+    "text": "BÀI TẬP"
+  },
+  {
+    "bbox": [
+      153,
+      235,
+      1235,
+      280
+    ],
+    "category": "Text",
+    "text": "1.10. Tìm giá trị lớn nhất và giá trị nhỏ nhất (nếu có) của các hàm số sau:"
+  },
+  {
+    "bbox": [
+      195,
+      296,
+      474,
+      338
+    ],
+    "category": "Formula",
+    "text": "a) $y = -x^2 + 4x + 3$;"
+  },
+  {
+    "bbox": [
+      195,
+      367,
+      658,
+      416
+    ],
+    "category": "Formula",
+    "text": "b) $y = x^3 - 2x^2 + 1$ trên $[0; +\\infty)$;"
+  },
+  {
+    "bbox": [
+      195,
+      445,
+      644,
+      529
+    ],
+    "category": "Formula",
+    "text": "c) $y = \\frac{x^2 - 2x + 3}{x - 1}$ trên $(1; +\\infty)$;"
+  },
+  {
+    "bbox": [
+      195,
+      558,
+      449,
+      611
+    ],
+    "category": "Formula",
+    "text": "d) $y = \\sqrt{4x - 2x^2}$."
+  },
+  {
+    "bbox": [
+      153,
+      641,
+      1235,
+      685
+    ],
+    "category": "Text",
+    "text": "1.11. Tìm giá trị lớn nhất và giá trị nhỏ nhất (nếu có) của các hàm số sau:"
+  },
+  {
+    "bbox": [
+      195,
+      717,
+      474,
+      761
+    ],
+    "category": "Formula",
+    "text": "a) $y = x^4 - 2x^2 + 3$;"
+  },
+  {
+    "bbox": [
+      195,
+      796,
+      371,
+      838
+    ],
+    "category": "Formula",
+    "text": "b) $y = xe^{-x}$;"
+  },
+  {
+    "bbox": [
+      195,
+      867,
+      375,
+      908
+    ],
+    "category": "Formula",
+    "text": "c) $y = x \\ln x$;"
+  },
+  {
+    "bbox": [
+      195,
+      935,
+      524,
+      985
+    ],
+    "category": "Formula",
+    "text": "d) $y = \\sqrt{x - 1} + \\sqrt{3 - x}$."
+  },
+  {
+    "bbox": [
+      153,
+      1015,
+      1100,
+      1059
+    ],
+    "category": "Text",
+    "text": "1.12. Tìm giá trị lớn nhất và giá trị nhỏ nhất của các hàm số sau:"
+  },
+  {
+    "bbox": [
+      195,
+      1091,
+      725,
+      1135
+    ],
+    "category": "Formula",
+    "text": "a) $y = 2x^3 - 6x + 3$ trên đoạn $[-1; 2]$;"
+  },
+  {
+    "bbox": [
+      195,
+      1167,
+      704,
+      1211
+    ],
+    "category": "Formula",
+    "text": "b) $y = x^4 - 3x^2 + 2$ trên đoạn $[0; 3]$;"
+  },
+  {
+    "bbox": [
+      195,
+      1250,
+      670,
+      1296
+    ],
+    "category": "Formula",
+    "text": "c) $y = x - \\sin 2x$ trên đoạn $[0; \\pi]$;"
+  },
+  {
+    "bbox": [
+      195,
+      1335,
+      683,
+      1387
+    ],
+    "category": "Formula",
+    "text": "d) $y = (x^2 - x)e^x$ trên đoạn $[0; 1]$."
+  },
+  {
+    "bbox": [
+      153,
+      1422,
+      1499,
+      1465
+    ],
+    "category": "Text",
+    "text": "1.13. Trong các hình chữ nhật có chu vi là 24 cm, hãy tìm hình chữ nhật có diện tích lớn nhất."
+  },
+  {
+    "bbox": [
+      153,
+      1503,
+      1034,
+      1748
+    ],
+    "category": "Text",
+    "text": "1.14. Một nhà sản xuất muốn thiết kế một chiếc có dạng hình chữ nhật không có nắp, có đáy là hình vuông và diện tích bề mặt bằng $108 \\text{ cm}^2$ như Hình 1.17. Tìm các kích thước củacollective sao cho thể tích củaset là lớn nhất."
+  },
+  {
+    "bbox": [
+      1088,
+      1516,
+      1493,
+      1824
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      1198,
+      1848,
+      1334,
+      1879
+    ],
+    "category": "Caption",
+    "text": "Hình 1.17"
+  },
+  {
+    "bbox": [
+      153,
+      1903,
+      1499,
+      2101
+    ],
+    "category": "Text",
+    "text": "1.15. Một nhà sản xuất cần làm ra những collectives có dạng hình set với dung tích $1000 \\text{ cm}^3$. Bề trên và bề dưới củaset được làm bằng vật liệu có giá 1,2 nghìn đồng/$\\text{cm}^2$, trong khi bề bên củaset được làm bằng vật liệu có giá 0,75 nghìn đồng/$\\text{cm}^2$. Tìm các kích thước củaset để chi phí vật liệu sản xuất mỗi collectives là nhỏ nhất."
+  },
+  {
+    "bbox": [
+      1513,
+      2211,
+      1550,
+      2244
+    ],
+    "category": "Page-footer",
+    "text": "19"
+  }
+]

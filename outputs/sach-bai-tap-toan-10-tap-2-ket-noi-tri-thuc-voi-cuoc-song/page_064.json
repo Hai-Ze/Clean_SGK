@@ -1,0 +1,232 @@
+[
+  {
+    "bbox": [
+      137,
+      184,
+      345,
+      233
+    ],
+    "category": "Section-header",
+    "text": "## C – Bioscience"
+  },
+  {
+    "bbox": [
+      137,
+      258,
+      823,
+      307
+    ],
+    "category": "List-item",
+    "text": "9.1. Gieo một con xúc xắc liên tiếp hai lần."
+  },
+  {
+    "bbox": [
+      183,
+      318,
+      597,
+      367
+    ],
+    "category": "Text",
+    "text": "a) Mô tả không gian mẫu."
+  },
+  {
+    "bbox": [
+      183,
+      376,
+      1452,
+      480
+    ],
+    "category": "Text",
+    "text": "b) Gọi A là biến cố: “Tổng số chấm xuất hiện lớn hơn hay bằng 8”. Biến cố A và $\\bar{A}$ là các tập con nào của không gian mẫu?"
+  },
+  {
+    "bbox": [
+      147,
+      502,
+      1454,
+      593
+    ],
+    "category": "List-item",
+    "text": "9.2. Gieo một con xúc xắc đồng thời rút ngẫu nhiên một thẻ từ một套 có 4 thẻ A, B, C, D."
+  },
+  {
+    "bbox": [
+      183,
+      607,
+      597,
+      655
+    ],
+    "category": "Text",
+    "text": "a) Mô tả không gian mẫu."
+  },
+  {
+    "bbox": [
+      183,
+      665,
+      557,
+      713
+    ],
+    "category": "Text",
+    "text": "b) Xét các biến cố sau:"
+  },
+  {
+    "bbox": [
+      183,
+      722,
+      724,
+      770
+    ],
+    "category": "Text",
+    "text": "E: “Con xúc xắc xuất hiện mặt 6”;"
+  },
+  {
+    "bbox": [
+      183,
+      781,
+      1063,
+      828
+    ],
+    "category": "Text",
+    "text": "F: “Rút được thẻ A hoặc con xúc xắc xuất hiện mặt 5”."
+  },
+  {
+    "bbox": [
+      183,
+      843,
+      1272,
+      899
+    ],
+    "category": "Text",
+    "text": "Các biến cố E, $\\bar{E}$, F và $\\bar{F}$ là các tập con nào của không gian mẫu?"
+  },
+  {
+    "bbox": [
+      137,
+      926,
+      1452,
+      1020
+    ],
+    "category": "List-item",
+    "text": "9.3. Hai túi I và II chứa các tấm thẻ được đánh số. Túi I: {1; 2; 3; 4}, túi II: {1; 2; 3; 4; 5}. Rút ngẫu nhiên từ mỗi túi I và II một tấm thẻ."
+  },
+  {
+    "bbox": [
+      183,
+      1031,
+      597,
+      1078
+    ],
+    "category": "Text",
+    "text": "a) Mô tả không gian mẫu."
+  },
+  {
+    "bbox": [
+      183,
+      1089,
+      557,
+      1137
+    ],
+    "category": "Text",
+    "text": "b) Xét các biến cố sau:"
+  },
+  {
+    "bbox": [
+      183,
+      1146,
+      814,
+      1194
+    ],
+    "category": "Text",
+    "text": "A: “Hai số trên hai tấm thẻ bằng nhau”;"
+  },
+  {
+    "bbox": [
+      183,
+      1205,
+      859,
+      1253
+    ],
+    "category": "Text",
+    "text": "B: “Hai số trên hai tấm thẻ chênh nhau 2”;"
+  },
+  {
+    "bbox": [
+      183,
+      1264,
+      1158,
+      1312
+    ],
+    "category": "Text",
+    "text": "C: “Hai số trên hai tấm thẻ chênh nhau lớn hơn hay bằng 2”."
+  },
+  {
+    "bbox": [
+      183,
+      1327,
+      1339,
+      1381
+    ],
+    "category": "Text",
+    "text": "Các biến cố A, $\\bar{A}$, B, $\\bar{B}$, C, $\\bar{C}$, là các tập con nào của không gian mẫu?"
+  },
+  {
+    "bbox": [
+      137,
+      1408,
+      1452,
+      1504
+    ],
+    "category": "List-item",
+    "text": "9.4. Gieo một đồng xu và một con xúc xắc đồng thời. Tính xác suất của biến cố A: “Đồng xu xuất hiện mặt sấp hoặc con xúc xắc xuất hiện mặt 5 chấm”."
+  },
+  {
+    "bbox": [
+      137,
+      1526,
+      1452,
+      1663
+    ],
+    "category": "List-item",
+    "text": "9.5. Có hai套 I và II. Hộp thứ nhất chứa 12 tấm thẻ vàng đánh số từ 1 đến 12. Hộp thứ hai chứa 6 tấm thẻ đỏ đánh số từ 1 đến 6. Rút ngẫu nhiên từ mỗi套 một tấm thẻ. Tính xác suất của các biến cố:"
+  },
+  {
+    "bbox": [
+      183,
+      1676,
+      796,
+      1724
+    ],
+    "category": "Text",
+    "text": "a) A: “Cả hai tấm thẻ đều mang số 5”."
+  },
+  {
+    "bbox": [
+      183,
+      1733,
+      881,
+      1781
+    ],
+    "category": "Text",
+    "text": "b) B: “Tổng hai số trên hai tấm thẻ bằng 6”."
+  },
+  {
+    "bbox": [
+      137,
+      1804,
+      1452,
+      1991
+    ],
+    "category": "List-item",
+    "text": "9.6. Có ba chiếc套. Hộp thứ nhất chứa 5 tấm thẻ đánh số từ 1 đến 5. Hộp thứ hai chứa 6 tấm thẻ đánh số từ 1 đến 6. Hộp thứ ba chứa 7 tấm thẻ đánh số từ 1 đến 7. Từ mỗi套 rút ngẫu nhiên một tấm thẻ. Tính xác suất để tổng ba số ghi trên ba tấm thẻ bằng 15."
+  },
+  {
+    "bbox": [
+      1413,
+      2159,
+      1452,
+      2192
+    ],
+    "category": "Page-footer",
+    "text": "63"
+  }
+]

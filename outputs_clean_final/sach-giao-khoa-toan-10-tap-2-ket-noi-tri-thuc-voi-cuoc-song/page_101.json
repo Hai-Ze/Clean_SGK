@@ -1,0 +1,232 @@
+[
+  {
+    "bbox": [
+      503,
+      265,
+      1171,
+      371
+    ],
+    "category": "Page-header",
+    "text": "Nhà xuất bản Giáo dục Việt Nam xin trân trọng cảm on các tác giả có tác phẩm, tư liệu được sử dụng, trích dẫn trong cuốn sách này."
+  },
+  {
+    "bbox": [
+      268,
+      704,
+      679,
+      744
+    ],
+    "category": "Section-header",
+    "text": "Chịu trách nhiệm xuất bản:"
+  },
+  {
+    "bbox": [
+      268,
+      755,
+      989,
+      843
+    ],
+    "category": "Text",
+    "text": "Chủ tịch Hội đồng Thành viên NGUYỄN ĐỨC THÁI Tổng Giám đốc HOÀNG LÊ BÁCH"
+  },
+  {
+    "bbox": [
+      268,
+      893,
+      683,
+      931
+    ],
+    "category": "Section-header",
+    "text": "Chịu trách nhiệm nội dung:"
+  },
+  {
+    "bbox": [
+      268,
+      936,
+      755,
+      977
+    ],
+    "category": "Text",
+    "text": "Tổng Giám đốc HOÀNG LÊ BÁCH"
+  },
+  {
+    "bbox": [
+      268,
+      1028,
+      980,
+      1070
+    ],
+    "category": "Text",
+    "text": "Biên tập nội dung: HOÀNG VIỆT – LƯU THẾ SƠN"
+  },
+  {
+    "bbox": [
+      268,
+      1075,
+      797,
+      1115
+    ],
+    "category": "Text",
+    "text": "Biên tập mĩ thuật: NGUYỄN BÍCH LA"
+  },
+  {
+    "bbox": [
+      268,
+      1120,
+      725,
+      1157
+    ],
+    "category": "Text",
+    "text": "Thiết kế sách: TRẦN ANH MINH"
+  },
+  {
+    "bbox": [
+      268,
+      1167,
+      742,
+      1208
+    ],
+    "category": "Text",
+    "text": "Trình bày bìa: NGUYỄN BÍCH LA"
+  },
+  {
+    "bbox": [
+      268,
+      1213,
+      626,
+      1252
+    ],
+    "category": "Text",
+    "text": "Minh hoạ: BÙI VIỆT DUY"
+  },
+  {
+    "bbox": [
+      268,
+      1259,
+      744,
+      1299
+    ],
+    "category": "Text",
+    "text": "Sửa bản in: NGUYỄN NGỌC TÚ"
+  },
+  {
+    "bbox": [
+      268,
+      1304,
+      1169,
+      1344
+    ],
+    "category": "Text",
+    "text": "Chế bản: CÔNG TY CỔ PHẦN MĨ THUẬT VÀ TRUYỀN THÔNG"
+  },
+  {
+    "bbox": [
+      361,
+      1448,
+      1251,
+      1491
+    ],
+    "category": "Text",
+    "text": "Bản quyền © (2021) thuộc Nhà xuất bản Giáo dục Việt Nam."
+  },
+  {
+    "bbox": [
+      268,
+      1549,
+      1411,
+      1672
+    ],
+    "category": "Text",
+    "text": "Xuất bản phẩm đã đăng kí quyền tác giả. tất cả các phần của nội dung cuốn sách này đều không được sao chép, lưu trữ, chuyển thể dưới bất kì hình thức nào khi chưa có sự cho phép bằng văn bản của Nhà xuất bản Giáo dục Việt Nam."
+  },
+  {
+    "bbox": [
+      268,
+      1762,
+      625,
+      1802
+    ],
+    "category": "Section-header",
+    "text": "TOÁN 10 - TẬP HAI"
+  },
+  {
+    "bbox": [
+      268,
+      1808,
+      381,
+      1839
+    ],
+    "category": "Text",
+    "text": "Mã số: ..."
+  },
+  {
+    "bbox": [
+      268,
+      1849,
+      683,
+      1882
+    ],
+    "category": "Text",
+    "text": "In ... bản, (QĐ ...) khô 19 x 26,5 cm."
+  },
+  {
+    "bbox": [
+      268,
+      1891,
+      410,
+      1920
+    ],
+    "category": "Text",
+    "text": "Đơn vị in: ..."
+  },
+  {
+    "bbox": [
+      268,
+      1929,
+      385,
+      1959
+    ],
+    "category": "Text",
+    "text": "Địa chỉ: ..."
+  },
+  {
+    "bbox": [
+      268,
+      1967,
+      599,
+      1997
+    ],
+    "category": "Text",
+    "text": "Số ĐKXB: .../CXBIPH/.../GD."
+  },
+  {
+    "bbox": [
+      268,
+      2006,
+      873,
+      2039
+    ],
+    "category": "Text",
+    "text": "Số QĐXB: .../QĐ - GD - HN ngày ... tháng ... năm ...."
+  },
+  {
+    "bbox": [
+      268,
+      2047,
+      768,
+      2079
+    ],
+    "category": "Text",
+    "text": "In xong và nộp lưu chiếu tháng ... năm 20..."
+  },
+  {
+    "bbox": [
+      268,
+      2085,
+      445,
+      2115
+    ],
+    "category": "Text",
+    "text": "Mã số ISBN: ..."
+  }
+]

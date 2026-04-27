@@ -1,0 +1,292 @@
+[
+  {
+    "bbox": [
+      115,
+      145,
+      1227,
+      221
+    ],
+    "category": "Text",
+    "text": "Ví dụ 5. Bằng cách sử dụng giá trị lượng giác của các góc liên quan đặc biệt, hãy tính:"
+  },
+  {
+    "bbox": [
+      163,
+      227,
+      343,
+      299
+    ],
+    "category": "Formula",
+    "text": "a) $\\cos \\frac{-15\\pi}{4}$;"
+  },
+  {
+    "bbox": [
+      568,
+      244,
+      768,
+      283
+    ],
+    "category": "Formula",
+    "text": "b) $\\cot(-675^\\circ)$;"
+  },
+  {
+    "bbox": [
+      940,
+      227,
+      1082,
+      299
+    ],
+    "category": "Formula",
+    "text": "c) $\\sin \\frac{11\\pi}{3}$."
+  },
+  {
+    "bbox": [
+      117,
+      323,
+      278,
+      355
+    ],
+    "category": "Text",
+    "text": "Giải. Ta có:"
+  },
+  {
+    "bbox": [
+      154,
+      366,
+      1201,
+      447
+    ],
+    "category": "Formula",
+    "text": "a) $\\cos \\frac{-15\\pi}{4} = \\cos \\frac{15\\pi}{4} = \\cos \\left(3\\pi + \\frac{3\\pi}{4}\\right) = -\\cos \\frac{3\\pi}{4} = \\cos \\left(\\pi - \\frac{3\\pi}{4}\\right) = \\cos \\frac{\\pi}{4} = \\frac{\\sqrt{2}}{2}$."
+  },
+  {
+    "bbox": [
+      154,
+      469,
+      795,
+      507
+    ],
+    "category": "Formula",
+    "text": "b) $\\cot(-675^\\circ) = \\cot(45^\\circ - 720^\\circ) = \\cot 45^\\circ = 1$."
+  },
+  {
+    "bbox": [
+      154,
+      522,
+      1112,
+      607
+    ],
+    "category": "Formula",
+    "text": "c) $\\sin \\frac{11\\pi}{3} = \\sin \\left(3\\pi + \\frac{2\\pi}{3}\\right) = -\\sin \\frac{2\\pi}{3} = -\\sin \\left(\\pi - \\frac{2\\pi}{3}\\right) = -\\sin \\frac{\\pi}{3} = -\\frac{\\sqrt{3}}{2}$."
+  },
+  {
+    "bbox": [
+      117,
+      651,
+      278,
+      689
+    ],
+    "category": "Section-header",
+    "text": "## C. BÀI TẬP"
+  },
+  {
+    "bbox": [
+      117,
+      711,
+      478,
+      748
+    ],
+    "category": "Text",
+    "text": "1.1. Hoàn thành bảng sau:"
+  },
+  {
+    "bbox": [
+      117,
+      760,
+      1224,
+      919
+    ],
+    "category": "Table",
+    "text": "<table><tr><td>Số đo độ</td><td>20°</td><td>?</td><td>150°</td><td>500°</td><td>?</td><td>?</td></tr><tr><td>Số đo radian</td><td>?</td><td>$\\frac{11\\pi}{2}$</td><td>?</td><td>?</td><td>$\\frac{-5\\pi}{6}$</td><td>$\\frac{7\\pi}{15}$</td></tr></table>"
+  },
+  {
+    "bbox": [
+      117,
+      951,
+      1227,
+      1020
+    ],
+    "category": "Text",
+    "text": "1.2. Trên đường tròn lượng giác, xác định điểm Q biểu diễn các góc lượng giác có số đo sau:"
+  },
+  {
+    "bbox": [
+      154,
+      1034,
+      231,
+      1105
+    ],
+    "category": "Formula",
+    "text": "a) $\\frac{\\pi}{6}$;"
+  },
+  {
+    "bbox": [
+      417,
+      1032,
+      527,
+      1105
+    ],
+    "category": "Formula",
+    "text": "b) $\\frac{-5\\pi}{7}$;"
+  },
+  {
+    "bbox": [
+      720,
+      1050,
+      834,
+      1086
+    ],
+    "category": "Formula",
+    "text": "c) $270^\\circ$;"
+  },
+  {
+    "bbox": [
+      1022,
+      1050,
+      1152,
+      1086
+    ],
+    "category": "Formula",
+    "text": "d) $-415^\\circ$."
+  },
+  {
+    "bbox": [
+      117,
+      1128,
+      1227,
+      1195
+    ],
+    "category": "Text",
+    "text": "1.3. Một đường tròn có bán kính 20 m. Tìm độ dài của cung trên đường tròn đó có số đo là:"
+  },
+  {
+    "bbox": [
+      154,
+      1208,
+      246,
+      1280
+    ],
+    "category": "Formula",
+    "text": "a) $\\frac{2\\pi}{7}$;"
+  },
+  {
+    "bbox": [
+      417,
+      1226,
+      514,
+      1262
+    ],
+    "category": "Formula",
+    "text": "b) $36^\\circ$."
+  },
+  {
+    "bbox": [
+      117,
+      1291,
+      1227,
+      1404
+    ],
+    "category": "Text",
+    "text": "1.4. Cho $\\cos x = -\\frac{5}{13}$ ($90^\\circ < x < 180^\\circ$). Tính các giá trị lượng giác còn lại của góc $x$."
+  },
+  {
+    "bbox": [
+      117,
+      1418,
+      721,
+      1455
+    ],
+    "category": "Text",
+    "text": "1.5. Cho $\\sin a + \\cos a = m$. Hãy tính theo $m$."
+  },
+  {
+    "bbox": [
+      154,
+      1467,
+      337,
+      1507
+    ],
+    "category": "Formula",
+    "text": "a) $\\sin a \\cos a$;"
+  },
+  {
+    "bbox": [
+      417,
+      1467,
+      661,
+      1507
+    ],
+    "category": "Formula",
+    "text": "b) $\\sin^3 a + \\cos^3 a$;"
+  },
+  {
+    "bbox": [
+      720,
+      1467,
+      962,
+      1507
+    ],
+    "category": "Formula",
+    "text": "c) $\\sin^4 a + \\cos^4 a$."
+  },
+  {
+    "bbox": [
+      117,
+      1528,
+      617,
+      1566
+    ],
+    "category": "Text",
+    "text": "1.6. Chứng minh các đằng thức sau:"
+  },
+  {
+    "bbox": [
+      154,
+      1576,
+      592,
+      1618
+    ],
+    "category": "Formula",
+    "text": "a) $\\cos^4 x - \\sin^4 x = 2\\cos^2 x - 1$;"
+  },
+  {
+    "bbox": [
+      154,
+      1634,
+      617,
+      1676
+    ],
+    "category": "Formula",
+    "text": "b) $\\tan^2 x - \\sin^2 x = \\tan^2 x \\cdot \\sin^2 x$;"
+  },
+  {
+    "bbox": [
+      154,
+      1692,
+      695,
+      1734
+    ],
+    "category": "Formula",
+    "text": "c) $(\\sin x + \\cos x)^2 + (\\sin x - \\cos x)^2 = 2$."
+  },
+  {
+    "bbox": [
+      1210,
+      1803,
+      1227,
+      1831
+    ],
+    "category": "Page-footer",
+    "text": "7"
+  }
+]

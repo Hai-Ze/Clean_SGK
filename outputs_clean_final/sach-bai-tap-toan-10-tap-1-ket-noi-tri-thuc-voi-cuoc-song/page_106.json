@@ -1,0 +1,250 @@
+[
+  {
+    "bbox": [
+      181,
+      198,
+      288,
+      249
+    ],
+    "category": "Page-header",
+    "text": "Bài 8"
+  },
+  {
+    "bbox": [
+      390,
+      182,
+      1196,
+      257
+    ],
+    "category": "Page-header",
+    "text": "TỔNG VÀ HIỆU CỦA HAI VECTƠ"
+  },
+  {
+    "bbox": [
+      138,
+      308,
+      927,
+      425
+    ],
+    "category": "List-item",
+    "text": "4.7. Từ một điểm O bất kí, ta vẽ $\\overrightarrow{OA} = \\vec{a}$ rồi vẽ $\\overrightarrow{AB} = \\vec{b}$. Khi đó $\\overrightarrow{OB} = \\vec{a} + \\vec{b}$ (H.4.22)."
+  },
+  {
+    "bbox": [
+      184,
+      438,
+      927,
+      662
+    ],
+    "category": "Text",
+    "text": "Vì $\\vec{a}, \\vec{b}$ không cùng phương nên O, A, B không thẳng hàng. Khi đó, trong tam giác OAB, ta có $OA - AB < OB < OA + AB$ hay là $|\\vec{a}| - |\\vec{b}| < |\\vec{a} + \\vec{b}| < |\\vec{a}| + |\\vec{b}|$."
+  },
+  {
+    "bbox": [
+      950,
+      313,
+      1485,
+      591
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      1137,
+      619,
+      1287,
+      655
+    ],
+    "category": "Caption",
+    "text": "Hình 4.22"
+  },
+  {
+    "bbox": [
+      138,
+      682,
+      814,
+      777
+    ],
+    "category": "List-item",
+    "text": "4.8. (H.4.23) a) HD. Chứng minh hai tam giác BOM và DON bằng nhau."
+  },
+  {
+    "bbox": [
+      184,
+      785,
+      814,
+      879
+    ],
+    "category": "Text",
+    "text": "b) Do O là trung điểm của BD và MN nên BMDN là một hình bình hành."
+  },
+  {
+    "bbox": [
+      184,
+      895,
+      799,
+      953
+    ],
+    "category": "Formula",
+    "text": "$$ \\text{Suy ra } \\overrightarrow{BM} + \\overrightarrow{DN} = \\vec{0}. \\quad (1) $$"
+  },
+  {
+    "bbox": [
+      184,
+      965,
+      724,
+      1012
+    ],
+    "category": "Text",
+    "text": "Do G là trọng tâm tam giác BCD"
+  },
+  {
+    "bbox": [
+      184,
+      1022,
+      799,
+      1079
+    ],
+    "category": "Formula",
+    "text": "$$ \\text{nên } \\overrightarrow{GB} + \\overrightarrow{GC} + \\overrightarrow{GD} = \\vec{0}. \\quad (2) $$"
+  },
+  {
+    "bbox": [
+      858,
+      707,
+      1481,
+      1005
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      1095,
+      1036,
+      1246,
+      1071
+    ],
+    "category": "Caption",
+    "text": "Hình 4.23"
+  },
+  {
+    "bbox": [
+      184,
+      1096,
+      1483,
+      1200
+    ],
+    "category": "Text",
+    "text": "Theo quy tắc ba điểm, ta có $\\overrightarrow{GM} = \\overrightarrow{GB} + \\overrightarrow{BM}$ và $\\overrightarrow{GN} = \\overrightarrow{GD} + \\overrightarrow{DN}$. Từ đó và (1), (2) suy ra"
+  },
+  {
+    "bbox": [
+      368,
+      1206,
+      1246,
+      1329
+    ],
+    "category": "Formula",
+    "text": "$$ \\begin{aligned} \\overrightarrow{GC} + \\overrightarrow{GM} + \\overrightarrow{GN} &= \\overrightarrow{GC} + (\\overrightarrow{GB} + \\overrightarrow{BM}) + (\\overrightarrow{GD} + \\overrightarrow{DN}) \\\\ &= (\\overrightarrow{GB} + \\overrightarrow{GC} + \\overrightarrow{GD}) + (\\overrightarrow{BM} + \\overrightarrow{DN}) = \\vec{0}. \\end{aligned} $$"
+  },
+  {
+    "bbox": [
+      184,
+      1344,
+      801,
+      1391
+    ],
+    "category": "Text",
+    "text": "Suy ra G là trọng tâm tam giác MNC."
+  },
+  {
+    "bbox": [
+      138,
+      1400,
+      1087,
+      1451
+    ],
+    "category": "List-item",
+    "text": "4.9. a) Theo tính chất kết hợp của phép cộng vecto, ta có"
+  },
+  {
+    "bbox": [
+      338,
+      1460,
+      1281,
+      1648
+    ],
+    "category": "Formula",
+    "text": "$$ \\begin{aligned} \\overrightarrow{AB} + \\overrightarrow{BC} + \\overrightarrow{CD} + \\overrightarrow{DA} &= (\\overrightarrow{AB} + \\overrightarrow{BC}) + \\overrightarrow{CD} + \\overrightarrow{DA} \\\\ &= \\overrightarrow{AC} + \\overrightarrow{CD} + \\overrightarrow{DA} = (\\overrightarrow{AC} + \\overrightarrow{CD}) + \\overrightarrow{DA} \\\\ &= \\overrightarrow{AD} + \\overrightarrow{DA} = \\overrightarrow{AA} = \\vec{0}. \\end{aligned} $$"
+  },
+  {
+    "bbox": [
+      184,
+      1667,
+      1365,
+      1723
+    ],
+    "category": "Text",
+    "text": "b) Do $\\overrightarrow{AB} + \\overrightarrow{BC} + \\overrightarrow{CD} + \\overrightarrow{DA} = \\vec{0}$ nên $(\\overrightarrow{AB} + \\overrightarrow{BC} + \\overrightarrow{CD} + \\overrightarrow{DA}) + \\overrightarrow{AD} = \\overrightarrow{AD}$."
+  },
+  {
+    "bbox": [
+      184,
+      1737,
+      1403,
+      1793
+    ],
+    "category": "Text",
+    "text": "Do tính kết hợp của phép cộng, ta được $\\overrightarrow{AB} + \\overrightarrow{BC} + \\overrightarrow{CD} = \\overrightarrow{AD}$. (1)"
+  },
+  {
+    "bbox": [
+      184,
+      1803,
+      876,
+      1857
+    ],
+    "category": "Formula",
+    "text": "$$ \\text{Từ đó } (\\overrightarrow{AB} + \\overrightarrow{BC} + \\overrightarrow{CD}) + \\overrightarrow{CB} = \\overrightarrow{AD} + \\overrightarrow{CB}. $$"
+  },
+  {
+    "bbox": [
+      184,
+      1872,
+      1447,
+      1926
+    ],
+    "category": "Text",
+    "text": "Do tính kết hợp, giao hoán của phép cộng vecto, tính chất của vecto $\\vec{0}$, nên"
+  },
+  {
+    "bbox": [
+      241,
+      1937,
+      1376,
+      1989
+    ],
+    "category": "Formula",
+    "text": "$$ \\overrightarrow{AD} + \\overrightarrow{CB} = \\overrightarrow{AB} + \\overrightarrow{BC} + \\overrightarrow{CD} + \\overrightarrow{CB} = \\overrightarrow{AB} + \\overrightarrow{CD} + (\\overrightarrow{BC} + \\overrightarrow{CB}) = \\overrightarrow{AB} + \\overrightarrow{CD}. $$"
+  },
+  {
+    "bbox": [
+      138,
+      2002,
+      1485,
+      2108
+    ],
+    "category": "List-item",
+    "text": "4.10. a) Do D là trung điểm của BC, E là trung điểm của CA, F là trung điểm của AB nên $\\overrightarrow{AF} = \\overrightarrow{FB}$, $\\overrightarrow{BD} = \\overrightarrow{DC}$, $\\overrightarrow{CE} = \\overrightarrow{DF}$."
+  },
+  {
+    "bbox": [
+      1423,
+      2196,
+      1485,
+      2231
+    ],
+    "category": "Page-footer",
+    "text": "105"
+  }
+]

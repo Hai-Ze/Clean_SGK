@@ -1,0 +1,249 @@
+[
+  {
+    "bbox": [
+      182,
+      198,
+      549,
+      249
+    ],
+    "category": "Section-header",
+    "text": "# 1. KHÁI NIỆM HÀM SỐ"
+  },
+  {
+    "bbox": [
+      142,
+      258,
+      1465,
+      345
+    ],
+    "category": "List-item",
+    "text": "HĐ1. Bảng 6.1 cho biết nồng độ buli PM 2.5 trong không khí theo thời gian trong ngày 25-3-2021 tại một trạm quan trắc ở Thủ đô Hà Nội:"
+  },
+  {
+    "bbox": [
+      180,
+      360,
+      1023,
+      497
+    ],
+    "category": "Table",
+    "text": "<table><thead><tr><td>Thời điểm (giờ)</td><td>0</td><td>4</td><td>8</td><td>12</td><td>16</td></tr></thead><tbody><tr><td>Nồng độ buli PM 2.5 (µg/m³)</td><td>74,27</td><td>64,58</td><td>57,9</td><td>69,07</td><td>81,78</td></tr></tbody></table>"
+  },
+  {
+    "bbox": [
+      373,
+      516,
+      829,
+      552
+    ],
+    "category": "Caption",
+    "text": "Bảng 6.1 (Theo moitruongthudo.vn)"
+  },
+  {
+    "bbox": [
+      182,
+      556,
+      1018,
+      641
+    ],
+    "category": "List-item",
+    "text": "a) Hãy cho biết nồng độ buli PM 2.5 tại mỗi thời điểm 8 giờ, 12 giờ, 16 giờ."
+  },
+  {
+    "bbox": [
+      182,
+      650,
+      1019,
+      733
+    ],
+    "category": "List-item",
+    "text": "b) Trong Bảng 6.1, mỗi thời điểm tương ứng với bao nhiêu giá trị của nồng độ buli PM 2.5?"
+  },
+  {
+    "bbox": [
+      1090,
+      374,
+      1445,
+      504
+    ],
+    "category": "Text",
+    "text": "Bụi PM 2.5 là hạt buli mịn có đường kính nhỏ hơn 2,5 micrômét, gây tác hại cho sức khoẻ."
+  },
+  {
+    "bbox": [
+      1215,
+      536,
+      1439,
+      706
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      142,
+      762,
+      525,
+      802
+    ],
+    "category": "List-item",
+    "text": "HĐ2. Quan sát Hình 6.1."
+  },
+  {
+    "bbox": [
+      182,
+      815,
+      736,
+      933
+    ],
+    "category": "List-item",
+    "text": "a) Thời gian theo dõi mực nước biển ở Trường Sa được thể hiện trong hình từ năm nào đến năm nào?"
+  },
+  {
+    "bbox": [
+      182,
+      950,
+      736,
+      1070
+    ],
+    "category": "List-item",
+    "text": "b) Trong khoảng thời gian đó, năm nào mực nước biển trung bình tại Trường Sa cao nhất, thấp nhất?"
+  },
+  {
+    "bbox": [
+      774,
+      774,
+      1488,
+      1069
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      913,
+      1078,
+      1373,
+      1117
+    ],
+    "category": "Caption",
+    "text": "Hình 6.1 (Theo Tổng cực Thống kê)"
+  },
+  {
+    "bbox": [
+      142,
+      1102,
+      468,
+      1142
+    ],
+    "category": "List-item",
+    "text": "HĐ3. Tính tiền điện"
+  },
+  {
+    "bbox": [
+      182,
+      1155,
+      736,
+      1318
+    ],
+    "category": "List-item",
+    "text": "a) Dựa vào Bảng 6.2 về giá bán lẻ điện sinh hoạt, hãy tính số tiền phải trả ứng với mỗi lượng điện tiêu thụ ở Bảng 6.3:"
+  },
+  {
+    "bbox": [
+      225,
+      1327,
+      692,
+      1503
+    ],
+    "category": "Table",
+    "text": "<table><tr><td>Lượng điện tiêu thụ (kWh)</td><td>50</td><td>100</td><td>200</td></tr><tr><td>Số tiền (nghìn đồng)</td><td>?</td><td>?</td><td>?</td></tr></table>"
+  },
+  {
+    "bbox": [
+      399,
+      1508,
+      520,
+      1542
+    ],
+    "category": "Caption",
+    "text": "Bảng 6.3"
+  },
+  {
+    "bbox": [
+      750,
+      1165,
+      1469,
+      1528
+    ],
+    "category": "Table",
+    "text": "<table><thead><tr><td>Mức điện tiêu thụ</td><td>Giá bán điện (đồng/kWh)</td></tr></thead><tbody><tr><td>Bạc 1 (từ 0 đến 50 kWh)</td><td>1 678</td></tr><tr><td>Bạc 2 (từ trên 50 đến 100 kWh)</td><td>1 734</td></tr><tr><td>Bạc 3 (từ trên 100 đến 200 kWh)</td><td>2 014</td></tr><tr><td>Bạc 4 (từ trên 200 đến 300 kWh)</td><td>2 536</td></tr><tr><td>Bạc 5 (từ trên 300 đến 400 kWh)</td><td>2 834</td></tr><tr><td>Bạc 6 (từ trên 400 kWh trở lên)</td><td>2 927</td></tr></tbody></table>"
+  },
+  {
+    "bbox": [
+      777,
+      1533,
+      1444,
+      1603
+    ],
+    "category": "Caption",
+    "text": "Bảng 6.2 (Theo Tập đoàn Điện lực Việt Nam ngày 20-3-2019)"
+  },
+  {
+    "bbox": [
+      182,
+      1636,
+      739,
+      1833
+    ],
+    "category": "List-item",
+    "text": "b) Gọi x là lượng điện tiêu thụ (đơn vị kWh) và y là số tiền phải trả tương ứng (đơn vị nghìn đồng). Hãy viết công thức mô tả sự phụ thuộc của y vào x khi $0 \\le x \\le 50$."
+  },
+  {
+    "bbox": [
+      819,
+      1634,
+      1447,
+      1793
+    ],
+    "category": "Text",
+    "text": "kWh hay kW.h (kilôoát giờ, còn gọi là số điện) là đơn vị để đo lượng điện tiêu thụ. Ví dụ, mộtchi bàn là công suất 2 kW, nếu sử dụng liên tục trong 1 giờ sẽ tiêu thụ lượng điện là 2 kWh."
+  },
+  {
+    "bbox": [
+      182,
+      1859,
+      1029,
+      2022
+    ],
+    "category": "Text",
+    "text": "Trong HĐ1, nếu gọi x là thời điểm và y là nồng độ buli PM 2.5 thì với mỗi giá trị của x, xác định được chỉ một giá trị tương ứng của y. Ta tìm thấy mối quan hệ phụ thuộc tương tự giữa các đại lượng trong HĐ2, HĐ3."
+  },
+  {
+    "bbox": [
+      182,
+      2037,
+      1028,
+      2119
+    ],
+    "category": "Text",
+    "text": "Giả sử có đại lượng y phụ thuộc vào đại lượng thay đổi x, trong đó x nhận giá trị thuộc tập hợp số D."
+  },
+  {
+    "bbox": [
+      1227,
+      1840,
+      1413,
+      2014
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      1485,
+      2153,
+      1505,
+      2184
+    ],
+    "category": "Page-footer",
+    "text": "5"
+  }
+]

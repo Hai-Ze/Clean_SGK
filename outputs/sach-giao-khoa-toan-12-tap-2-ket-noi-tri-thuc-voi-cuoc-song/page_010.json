@@ -1,0 +1,262 @@
+[
+  {
+    "bbox": [
+      107,
+      153,
+      1493,
+      410
+    ],
+    "category": "Text",
+    "text": "Vận dụng. Doanh thu bán hàng của một công ty khi bán một loại sản phẩm là số tiền $R(x)$ (triệu đồng) thu được khi $x$ đơn vị sản phẩm được bán ra. Tốc độ biến động (thay đổi) của doanh thu khi $x$ đơn vị sản phẩm đã được bán là hàm số $M_R(x) = R'(x)$. Một công ty công nghệ cho biết, tốc độ biến đổi của doanh thu khi bán một loại con chíp của hăng được cho bởi $M_R(x) = 300 - 0,1x$, ở đó $x$ là số lượng chíp đã bán. Tìm doanh thu của công ty khi đã bán 1 000 con chíp."
+  },
+  {
+    "bbox": [
+      149,
+      424,
+      1395,
+      474
+    ],
+    "category": "Text",
+    "text": "Hướng dẫn: Vì $R'(x) = M_R(x)$ nên doanh thu $R(x)$ là một nguyên hàm của $M_R(x)$."
+  },
+  {
+    "bbox": [
+      149,
+      504,
+      1072,
+      562
+    ],
+    "category": "Section-header",
+    "text": "### 3. NGUYÊN HÀM CỦA MỘT SỐ HÀM SỐ THƯỜNG GẬP"
+  },
+  {
+    "bbox": [
+      149,
+      568,
+      765,
+      622
+    ],
+    "category": "Section-header",
+    "text": "#### a) Nguyên hàm của hàm số luỹ thua"
+  },
+  {
+    "bbox": [
+      149,
+      634,
+      956,
+      680
+    ],
+    "category": "Text",
+    "text": "Hàm số $y = x^\\alpha$, với $\\alpha \\in \\mathbb{R}$, được gọi là hàm số luỹ thua."
+  },
+  {
+    "bbox": [
+      149,
+      692,
+      1269,
+      740
+    ],
+    "category": "Text",
+    "text": "Tập xác định của hàm số luỹ thua $y = x^\\alpha$ tuỳ thuộc vào giá trị của $\\alpha$. Cụ thể:"
+  },
+  {
+    "bbox": [
+      149,
+      757,
+      776,
+      799
+    ],
+    "category": "List-item",
+    "text": "- Với $\\alpha$ nguyên dương, tập xác định là $\\mathbb{R}$;"
+  },
+  {
+    "bbox": [
+      149,
+      814,
+      986,
+      863
+    ],
+    "category": "List-item",
+    "text": "- Với $\\alpha$ nguyên âm hoặc bằng 0, tập xác định là $\\mathbb{R} \\setminus \\{0\\}$;"
+  },
+  {
+    "bbox": [
+      149,
+      877,
+      848,
+      919
+    ],
+    "category": "List-item",
+    "text": "- Với $\\alpha$ không nguyên, tập xác định là $(0; +\\infty)$."
+  },
+  {
+    "bbox": [
+      149,
+      927,
+      1244,
+      981
+    ],
+    "category": "Text",
+    "text": "Ở lớp 11, ta đã biết đạo hàm của các hàm số $y = x^n$ ($n \\in \\mathbb{N}^*$) và $y = \\sqrt{x}$ là:"
+  },
+  {
+    "bbox": [
+      532,
+      983,
+      722,
+      1046
+    ],
+    "category": "Formula",
+    "text": "$$\n(x^n)' = nx^{n-1};\n$$"
+  },
+  {
+    "bbox": [
+      525,
+      1046,
+      1120,
+      1154
+    ],
+    "category": "Formula",
+    "text": "$$\n(\\sqrt{x})' = \\frac{1}{2\\sqrt{x}} \\text{ hay } \\left(x^{\\frac{1}{2}}\\right)' = \\frac{1}{2}x^{\\frac{1}{2}-1} \\quad (x > 0).\n$$"
+  },
+  {
+    "bbox": [
+      149,
+      1165,
+      720,
+      1210
+    ],
+    "category": "Text",
+    "text": "Tổng quát, người ta chứng minh được"
+  },
+  {
+    "bbox": [
+      379,
+      1246,
+      1275,
+      1359
+    ],
+    "category": "Text",
+    "text": "Hàm số luỹ thua $y = x^\\alpha$ ($\\alpha \\in \\mathbb{R}$) có đạo hàm với mọi $x > 0$ và\n$$ (x^\\alpha)' = \\alpha x^{\\alpha-1}. $$"
+  },
+  {
+    "bbox": [
+      115,
+      1381,
+      1499,
+      1543
+    ],
+    "category": "Text",
+    "text": "Bằng cách viết lại các hàm số sau dưới dạng hàm số luỹ thua $y = x^\\alpha$ ($x > 0$), hãy tính đạo hàm của các hàm số sau với $x > 0$: $y = \\frac{1}{x^4}$; $y = x^{\\sqrt{2}}$; $y = \\frac{1}{\\sqrt[3]{x}}$."
+  },
+  {
+    "bbox": [
+      107,
+      1563,
+      930,
+      1607
+    ],
+    "category": "Section-header",
+    "text": "#### HĐ5. Khám phá nguyên hàm của hàm số luỹ thua"
+  },
+  {
+    "bbox": [
+      149,
+      1603,
+      984,
+      1688
+    ],
+    "category": "Text",
+    "text": "a) Với $\\alpha \\neq -1$, tính đạo hàm của hàm số $y = \\frac{x^{\\alpha+1}}{\\alpha+1}$ ($x > 0$)."
+  },
+  {
+    "bbox": [
+      149,
+      1682,
+      1493,
+      1765
+    ],
+    "category": "Text",
+    "text": "b) Cho hàm số $y = \\ln|x|$ ($x \\neq 0$). Tính đạo hàm của hàm số này trong hai trường hợp: $x > 0$ và $x < 0$."
+  },
+  {
+    "bbox": [
+      149,
+      1794,
+      544,
+      1839
+    ],
+    "category": "Text",
+    "text": "Từ kết quả của HĐ5, ta có"
+  },
+  {
+    "bbox": [
+      597,
+      1858,
+      1038,
+      1945
+    ],
+    "category": "Formula",
+    "text": "$$\n\\int x^{\\alpha} dx = \\frac{x^{\\alpha+1}}{\\alpha+1} + C \\quad (\\alpha \\neq -1).\n$$"
+  },
+  {
+    "bbox": [
+      597,
+      1949,
+      905,
+      2031
+    ],
+    "category": "Formula",
+    "text": "$$\n\\int \\frac{1}{x} dx = \\ln|x| + C.\n$$"
+  },
+  {
+    "bbox": [
+      107,
+      2055,
+      336,
+      2098
+    ],
+    "category": "Section-header",
+    "text": "#### Ví dụ 6. Tìm:"
+  },
+  {
+    "bbox": [
+      149,
+      2100,
+      414,
+      2177
+    ],
+    "category": "Formula",
+    "text": "a) $\\int \\sqrt{x} dx \\ (x > 0)$;"
+  },
+  {
+    "bbox": [
+      620,
+      2096,
+      778,
+      2177
+    ],
+    "category": "Formula",
+    "text": "b) $\\int \\frac{1}{x^3} dx$;"
+  },
+  {
+    "bbox": [
+      957,
+      2092,
+      1244,
+      2185
+    ],
+    "category": "Formula",
+    "text": "c) $\\int \\left( 2x^2 + \\frac{3}{\\sqrt{x}} \\right) dx$."
+  },
+  {
+    "bbox": [
+      102,
+      2208,
+      125,
+      2240
+    ],
+    "category": "Page-footer",
+    "text": "8"
+  }
+]

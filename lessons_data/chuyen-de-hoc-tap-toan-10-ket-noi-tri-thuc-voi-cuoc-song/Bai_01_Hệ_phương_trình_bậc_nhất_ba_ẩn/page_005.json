@@ -1,0 +1,92 @@
+[
+  {
+    "bbox": [
+      688,
+      146,
+      958,
+      214
+    ],
+    "category": "Section-header",
+    "text": "# MỤC LỤC"
+  },
+  {
+    "bbox": [
+      504,
+      402,
+      1139,
+      488
+    ],
+    "category": "Section-header",
+    "text": "## CHUYÊN ĐỀ 1 HỆ PHƯƠNG TRÌNH BẬC NHẤT BA ẦN"
+  },
+  {
+    "bbox": [
+      186,
+      519,
+      1450,
+      654
+    ],
+    "category": "Table",
+    "text": "<table><tr><td>Bài 1. Hệ phương trình bậc nhất ba ẩn</td><td>5</td></tr><tr><td>Bài 2. Ứng dụng của hệ phương trình bậc nhất ba ẩn</td><td>15</td></tr><tr><td>Bài tập cuối chuyên đề 1</td><td>23</td></tr></table>"
+  },
+  {
+    "bbox": [
+      337,
+      819,
+      1306,
+      905
+    ],
+    "category": "Section-header",
+    "text": "## CHUYÊN ĐỀ 2 PHƯƠNG PHÁP QUY NẠP TOÁN HỌC. NHỊ THỨC NEWTON"
+  },
+  {
+    "bbox": [
+      186,
+      940,
+      1450,
+      1071
+    ],
+    "category": "Table",
+    "text": "<table><tr><td>Bài 3. Phương pháp quy nạp toán học</td><td>25</td></tr><tr><td>Bài 4. Nhị thức Newton</td><td>32</td></tr><tr><td>Bài tập cuối chuyên đề 2</td><td>38</td></tr></table>"
+  },
+  {
+    "bbox": [
+      536,
+      1217,
+      1106,
+      1303
+    ],
+    "category": "Section-header",
+    "text": "## CHUYÊN ĐỀ 3 BA ĐƯỜNG CONIC VÀ ỨNG DỤNG"
+  },
+  {
+    "bbox": [
+      186,
+      1338,
+      1450,
+      1561
+    ],
+    "category": "Table",
+    "text": "<table><tr><td>Bài 5. Elip</td><td>39</td></tr><tr><td>Bài 6. Hypebol</td><td>47</td></tr><tr><td>Bài 7. Parabol</td><td>54</td></tr><tr><td>Bài 8. Hypotenuse of a right triangle</td><td>57</td></tr><tr><td>Bài tập cuối chuyên đề 3</td><td>61</td></tr></table>"
+  },
+  {
+    "bbox": [
+      196,
+      1708,
+      1458,
+      1792
+    ],
+    "category": "Table",
+    "text": "<table><tr><td>Bảng tra cứu thuật ngữ</td><td>62</td></tr><tr><td>Bảng giải thích thuật ngữ</td><td>63</td></tr></table>"
+  },
+  {
+    "bbox": [
+      101,
+      2187,
+      124,
+      2219
+    ],
+    "category": "Page-footer",
+    "text": "4"
+  }
+]

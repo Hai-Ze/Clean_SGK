@@ -1,0 +1,150 @@
+[
+  {
+    "bbox": [
+      216,
+      182,
+      1051,
+      238
+    ],
+    "category": "Text",
+    "text": "Do $\\overline{CE} = \\overline{DF}$ nên tức giác $CEFD$ là hình bình hành."
+  },
+  {
+    "bbox": [
+      216,
+      253,
+      811,
+      304
+    ],
+    "category": "Formula",
+    "text": "$$\n\\text{Từ đó } -\\overline{BD} + \\overline{CE} = \\overline{CD} + \\overline{CE} = \\overline{CF}.\n$$"
+  },
+  {
+    "bbox": [
+      216,
+      319,
+      1059,
+      375
+    ],
+    "category": "Formula",
+    "text": "$$\n\\text{Suy ra } \\overline{AF} - \\overline{BD} + \\overline{CE} = \\overline{FB} + \\overline{CF} = \\overline{CF} + \\overline{FB} = \\overline{CB}.\n$$"
+  },
+  {
+    "bbox": [
+      216,
+      390,
+      1509,
+      559
+    ],
+    "category": "Text",
+    "text": "b) Giả sử tìm được điểm $M$ thoả mãn $\\overline{AF} - \\overline{BD} + \\overline{CE} = \\overline{MA}$. Khi đó, theo kết quả câu a, ta được $\\overline{CB} = \\overline{MA}$. Suy ra tức giác $ABCM$ là hình bình hành. Và do đó điểm $M$ cần tìm đối xứng với $B$ qua $E$."
+  },
+  {
+    "bbox": [
+      216,
+      574,
+      1057,
+      629
+    ],
+    "category": "Text",
+    "text": "c) Do $ABCM$ là một hình bình hành, nên $\\overline{MC} = \\overline{AB}$."
+  },
+  {
+    "bbox": [
+      165,
+      654,
+      1146,
+      957
+    ],
+    "category": "List-item",
+    "text": "4.11. Ta sử dụng các vecto $\\overline{AB}$, $\\overline{AC}$, $\\overline{AD}$ lần lượt biểu thị cho các lực $\\overline{F_1}$, $\\overline{F_2}$, $\\overline{F_3}$ và vecto $\\overline{AE}$ biểu thị cho hợp lực $\\overline{F}$ của $\\overline{F_1}$, $\\overline{F_2}$ (H.4.24). Khi đó, do $\\widehat{BAC} = 90^\\circ$, nên tức giác $ABEC$ là hình chữ nhật. Từ đó, do $AB = 30$ (N), $AC = 40$ (N), suy ra"
+  },
+  {
+    "bbox": [
+      327,
+      968,
+      865,
+      1029
+    ],
+    "category": "Formula",
+    "text": "$$\n|\\overline{F}| = AE = \\sqrt{30^2 + 40^2} = 50 \\text{ (N).}\n$$"
+  },
+  {
+    "bbox": [
+      216,
+      1054,
+      1146,
+      1301
+    ],
+    "category": "Text",
+    "text": "Do vật ở vị trí cân bằng, nên hai lực $\\overline{F}$ và $\\overline{F_3}$ có cùng cường độ và ngược hướng, tức là các vecto $\\overline{AE}$ và $\\overline{AD}$ là các vecto có cùng độ dài và ngược hướng. Byi vậy, cường độ của lực $\\overline{F_3}$ bằng $|\\overline{F_3}| = |\\overline{F}| = AE = 50$ (N)."
+  },
+  {
+    "bbox": [
+      1197,
+      638,
+      1506,
+      1246
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      1278,
+      1267,
+      1430,
+      1303
+    ],
+    "category": "Caption",
+    "text": "Hình 4.24"
+  },
+  {
+    "bbox": [
+      165,
+      1330,
+      1506,
+      1579
+    ],
+    "category": "List-item",
+    "text": "4.12. Ta sử dụng các vecto $\\overline{AB}$, $\\overline{AC}$, $\\overline{AD}$ lần lượt biểu thị cho các lực $\\overline{F_1}$, $\\overline{F_2}$, $\\overline{F_3}$ và vecto $\\overline{AE}$ để biểu thị cho hợp lực $\\overline{F}$ của hai lực $\\overline{F_1}$, $\\overline{F_2}$ (H.4.25). Khi đó, tức giác $BACE$ là một hình bình hành. Từ đó, do $AB = AC = 2\\sqrt{3}$ và $\\widehat{BAC} = 60^\\circ$ nên $BACE$ là một hình thoi và tam giác $ABC$ là một tam giác đều."
+  },
+  {
+    "bbox": [
+      216,
+      1586,
+      663,
+      1688
+    ],
+    "category": "Formula",
+    "text": "$$\n\\text{Do đó } AE = 2 \\cdot \\frac{AB\\sqrt{3}}{2} = 6.\n$$"
+  },
+  {
+    "bbox": [
+      280,
+      1698,
+      1444,
+      2091
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      747,
+      2063,
+      899,
+      2098
+    ],
+    "category": "Caption",
+    "text": "Hình 4.25"
+  },
+  {
+    "bbox": [
+      170,
+      2197,
+      229,
+      2230
+    ],
+    "category": "Page-footer",
+    "text": "106"
+  }
+]

@@ -1,0 +1,282 @@
+[
+  {
+    "bbox": [
+      128,
+      101,
+      1551,
+      156
+    ],
+    "category": "Text",
+    "text": "5.31. Trong không gian Oxyz, côsin của góc giữa hai đường thẳng:"
+  },
+  {
+    "bbox": [
+      208,
+      160,
+      1030,
+      331
+    ],
+    "category": "Formula",
+    "text": "$$\n\\Delta: \\begin{cases} x = 1+2t \\\\ y = -1+t \\\\ z = -2+t \\end{cases} \\text{ và } \\Delta': \\frac{x+2}{1} = \\frac{y+3}{2} = \\frac{z-1}{-5} \\text{ bằng}\n$$"
+  },
+  {
+    "bbox": [
+      208,
+      364,
+      339,
+      470
+    ],
+    "category": "List-item",
+    "text": "A. $\\frac{\\sqrt{5}}{30}$."
+  },
+  {
+    "bbox": [
+      514,
+      364,
+      665,
+      470
+    ],
+    "category": "List-item",
+    "text": "B. $\\frac{-\\sqrt{5}}{30}$."
+  },
+  {
+    "bbox": [
+      817,
+      364,
+      968,
+      470
+    ],
+    "category": "List-item",
+    "text": "C. $\\frac{3\\sqrt{5}}{10}$."
+  },
+  {
+    "bbox": [
+      1119,
+      364,
+      1290,
+      470
+    ],
+    "category": "List-item",
+    "text": "D. $\\frac{-3\\sqrt{5}}{10}$."
+  },
+  {
+    "bbox": [
+      141,
+      506,
+      1558,
+      679
+    ],
+    "category": "Text",
+    "text": "5.32. Trong không gian Oxyz, góc giữa đường thẳng $\\Delta: \\frac{x+3}{1} = \\frac{y+1}{\\sqrt{2}} = \\frac{z+2}{1}$ và mặt phẳng (Oxz) bằng"
+  },
+  {
+    "bbox": [
+      217,
+      712,
+      336,
+      753
+    ],
+    "category": "List-item",
+    "text": "A. 45°."
+  },
+  {
+    "bbox": [
+      523,
+      712,
+      648,
+      753
+    ],
+    "category": "List-item",
+    "text": "B. 30°."
+  },
+  {
+    "bbox": [
+      824,
+      712,
+      951,
+      753
+    ],
+    "category": "List-item",
+    "text": "C. 60°."
+  },
+  {
+    "bbox": [
+      1124,
+      712,
+      1249,
+      753
+    ],
+    "category": "List-item",
+    "text": "D. 90°."
+  },
+  {
+    "bbox": [
+      147,
+      789,
+      1562,
+      918
+    ],
+    "category": "Text",
+    "text": "5.33. Trong không gian Oxyz, phương trình mặt cầu (S) có tâm $I(1;2;-1)$ và (S) đi qua $A(-1;1;0)$ là"
+  },
+  {
+    "bbox": [
+      220,
+      951,
+      820,
+      1013
+    ],
+    "category": "Formula",
+    "text": "$$\n\\text{A. } (x-1)^2 + (y-2)^2 + (z+1)^2 = \\sqrt{6}.\n$$"
+  },
+  {
+    "bbox": [
+      220,
+      1047,
+      808,
+      1108
+    ],
+    "category": "Formula",
+    "text": "$$\n\\text{B. } (x+1)^2 + (y+2)^2 + (z-1)^2 = 6.\n$$"
+  },
+  {
+    "bbox": [
+      220,
+      1142,
+      810,
+      1203
+    ],
+    "category": "Formula",
+    "text": "$$\n\\text{C. } (x-1)^2 + (y-2)^2 + (z+1)^2 = 6.\n$$"
+  },
+  {
+    "bbox": [
+      220,
+      1237,
+      722,
+      1299
+    ],
+    "category": "Formula",
+    "text": "$$\n\\text{D. } (x+1)^2 + (y-1)^2 + z^2 = 6.\n$$"
+  },
+  {
+    "bbox": [
+      147,
+      1335,
+      1583,
+      1464
+    ],
+    "category": "Text",
+    "text": "5.34. Trong không gian Oxyz, phương trình $x^2 + y^2 + z^2 - 2x + 4y + 1 = 0$ là phương trình của mặt cầu có tâm $I$ và bán kính $R$ lần lượt là"
+  },
+  {
+    "bbox": [
+      220,
+      1490,
+      565,
+      1545
+    ],
+    "category": "List-item",
+    "text": "A. $I(-1;2;0); R = 2$."
+  },
+  {
+    "bbox": [
+      837,
+      1490,
+      1168,
+      1545
+    ],
+    "category": "List-item",
+    "text": "B. $I(1;-2;0); R = 2$."
+  },
+  {
+    "bbox": [
+      220,
+      1582,
+      567,
+      1637
+    ],
+    "category": "List-item",
+    "text": "C. $I(-1;2;0); R = 4$."
+  },
+  {
+    "bbox": [
+      837,
+      1582,
+      1175,
+      1637
+    ],
+    "category": "List-item",
+    "text": "D. $I(1;-2;0); R = 4$."
+  },
+  {
+    "bbox": [
+      147,
+      1665,
+      1595,
+      1722
+    ],
+    "category": "Text",
+    "text": "5.35. Trong không gian Oxyz, một vecto pháp tuyến của mặt phẳng chứa đường"
+  },
+  {
+    "bbox": [
+      220,
+      1734,
+      1113,
+      1909
+    ],
+    "category": "Formula",
+    "text": "$$\n\\text{thẳng } \\Delta: \\begin{cases} x = 1+t \\\\ y = -2+2t \\\\ z = 3-t \\end{cases} \\text{ và đi qua điểm } A(2;-1;1) \\text{ là}\n$$"
+  },
+  {
+    "bbox": [
+      220,
+      1945,
+      501,
+      2010
+    ],
+    "category": "List-item",
+    "text": "A. $\\vec{n}_1 = (3;-1;1)$."
+  },
+  {
+    "bbox": [
+      845,
+      1945,
+      1125,
+      2010
+    ],
+    "category": "List-item",
+    "text": "B. $\\vec{n}_2 = (3;1;-1)$."
+  },
+  {
+    "bbox": [
+      220,
+      2046,
+      509,
+      2111
+    ],
+    "category": "List-item",
+    "text": "C. $\\vec{n}_3 = (1;-1;3)$."
+  },
+  {
+    "bbox": [
+      845,
+      2046,
+      1129,
+      2111
+    ],
+    "category": "List-item",
+    "text": "D. $\\vec{n}_4 = (-1;3;1)$."
+  },
+  {
+    "bbox": [
+      151,
+      2209,
+      196,
+      2246
+    ],
+    "category": "Page-footer",
+    "text": "36"
+  }
+]

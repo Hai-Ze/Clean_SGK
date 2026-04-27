@@ -1,0 +1,219 @@
+[
+  {
+    "bbox": [
+      148,
+      153,
+      1501,
+      242
+    ],
+    "category": "Text",
+    "text": "**Nhận xét.** Khoảng cách từ $M$ đến đường thẳng $a$ (mặt phẳng ($P$)) là khoảng cách nhỏ nhất giữa $M$ và một điểm thuộc $a$ (thuộc ($P$))."
+  },
+  {
+    "bbox": [
+      148,
+      277,
+      1501,
+      365
+    ],
+    "category": "Text",
+    "text": "**Chú ý.** Khoảng cách từ đến mặt phẳng chứa mặt đáy của một hình chóp được gọi là **chiều cao của hình chóp** đó."
+  },
+  {
+    "bbox": [
+      106,
+      398,
+      894,
+      528
+    ],
+    "category": "List-item",
+    "text": ">> **Ví dụ 1.** Cho hình chóp đều $S.ABC$. Biết độ dài cạnh đáy, cạnh bên tương ứng bằng $a, b$ ($a < b\\sqrt{3}$). Tính chiều cao của hình chóp."
+  },
+  {
+    "bbox": [
+      148,
+      545,
+      355,
+      587
+    ],
+    "category": "Text",
+    "text": "**Giải.** (H.7.76)"
+  },
+  {
+    "bbox": [
+      148,
+      615,
+      894,
+      715
+    ],
+    "category": "Text",
+    "text": "Hình chiếu của $S$ trên mặt phẳng ($ABC$) là tâm $O$ của tam giác đều $ABC$. Trong tam giác đều $ABC$,"
+  },
+  {
+    "bbox": [
+      148,
+      757,
+      894,
+      840
+    ],
+    "category": "Text",
+    "text": "ta có $OA = \\frac{a}{\\sqrt{3}}$. Trong tam giác vuông $SOA$, ta có"
+  },
+  {
+    "bbox": [
+      155,
+      840,
+      589,
+      936
+    ],
+    "category": "Formula",
+    "text": "$$ SO = \\sqrt{SA^2 - OA^2} = \\sqrt{b^2 - \\frac{a^2}{3}} $$"
+  },
+  {
+    "bbox": [
+      148,
+      940,
+      856,
+      1037
+    ],
+    "category": "Text",
+    "text": "Vậy chiều cao của hình chóp là $SO = \\sqrt{b^2 - \\frac{a^2}{3}}$."
+  },
+  {
+    "bbox": [
+      931,
+      373,
+      1488,
+      856
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      1143,
+      880,
+      1279,
+      913
+    ],
+    "category": "Caption",
+    "text": "Hình 7.76"
+  },
+  {
+    "bbox": [
+      106,
+      1089,
+      894,
+      1217
+    ],
+    "category": "List-item",
+    "text": ">> **Lpolation tập 1.** Cho hình lăng trụ đứng $ABC.A'B'C'$ có $ABC$ là tam giác vuông cân tại $A$, $AB = a, AA' = h$ (H.7.77)."
+  },
+  {
+    "bbox": [
+      148,
+      1232,
+      762,
+      1319
+    ],
+    "category": "List-item",
+    "text": "a) Tính khoảng cách từ $A$ đến mặt phẳng ($BCC'B'$)."
+  },
+  {
+    "bbox": [
+      148,
+      1336,
+      819,
+      1417
+    ],
+    "category": "List-item",
+    "text": "b) Tam giác $ABC'$ là tam giác gì? Tính khoảng cách từ $A$ đến $BC'$."
+  },
+  {
+    "bbox": [
+      976,
+      961,
+      1425,
+      1417
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      1143,
+      1421,
+      1279,
+      1454
+    ],
+    "category": "Caption",
+    "text": "Hình 7.77"
+  },
+  {
+    "bbox": [
+      148,
+      1528,
+      1497,
+      1633
+    ],
+    "category": "Section-header",
+    "text": "## 2. KHOẢNG CÁCH GIỮA CÁC ĐƯỜNG THỂNG VÀ MẠT PHẢNG SONG SONG, GIỮA HAI MẠT PHẢNG SONG SONG"
+  },
+  {
+    "bbox": [
+      106,
+      1648,
+      859,
+      1822
+    ],
+    "category": "List-item",
+    "text": ">> **HĐ2.** Cho đường thẳng $a$ song song với mặt phẳng ($P$). Lấy hai điểm $M, N$ bất kí thuộc $a$ và gọi $A, B$ tương ứng là các hình chiếu của chúng trên ($P$) (H.7.78)."
+  },
+  {
+    "bbox": [
+      148,
+      1839,
+      859,
+      1925
+    ],
+    "category": "Text",
+    "text": "Giải thích vì sao $ABNM$ là một hình chữ nhật và $M, N$ có cùng khoảng cách đến ($P$)."
+  },
+  {
+    "bbox": [
+      879,
+      1615,
+      1491,
+      1927
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      1121,
+      1957,
+      1256,
+      1990
+    ],
+    "category": "Caption",
+    "text": "Hình 7.78"
+  },
+  {
+    "bbox": [
+      168,
+      2047,
+      1478,
+      2134
+    ],
+    "category": "Text",
+    "text": "Khoảng cách giữa đường thẳng $a$ và mặt phẳng ($P$) song song với $a$, kí hiệu $d(a, (P))$, là khoảng cách từ một điểm bất kí trên $a$ đến ($P$)."
+  },
+  {
+    "bbox": [
+      1508,
+      2203,
+      1551,
+      2238
+    ],
+    "category": "Page-footer",
+    "text": "55"
+  }
+]

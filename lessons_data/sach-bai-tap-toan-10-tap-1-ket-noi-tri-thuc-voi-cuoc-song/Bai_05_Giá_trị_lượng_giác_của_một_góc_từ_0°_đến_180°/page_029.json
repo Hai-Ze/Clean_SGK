@@ -1,0 +1,82 @@
+[
+  {
+    "bbox": [
+      214,
+      177,
+      1508,
+      285
+    ],
+    "category": "Text",
+    "text": "và máy $M_2$ làm việc không quá 4 giờ một ngày. Hỏi số tiền lãi lớn nhất mà phân xưởng này có thể thu được trong một ngày là bao nhiêu?"
+  },
+  {
+    "bbox": [
+      167,
+      307,
+      1510,
+      607
+    ],
+    "category": "List-item",
+    "text": "2.29. Giả sử một người ăn kiêng cần được cung cấp ít nhất 300 calo, 36 đơn vị vitamin A và 90 đơn vị vitamin C mỗi ngày từ hai loại đồ uống I và II. Mỗi cốc đồ uống I cung cấp 60 calo, 12 đơn vị vitamin A và 10 đơn vị vitamin C. Mối cốc đồ uống II cung cấp 60 calo, 6 đơn vị vitamin A và 30 đơn vị vitamin C. Biết rằng một cốc đồ uống I có giá 12 nghìn đồng và một cốc đồ uống II có giá 15 nghìn đồng."
+  },
+  {
+    "bbox": [
+      167,
+      616,
+      1508,
+      762
+    ],
+    "category": "List-item",
+    "text": "a) Gọi $x$ và $y$ tương ứng là số cốc đồ uống I và II. Viết các bất phương trình biểu thị các điều kiện của bài toán thành một hệ bất phương trình và xác định miền nghiệm của hệ đó."
+  },
+  {
+    "bbox": [
+      167,
+      772,
+      1508,
+      871
+    ],
+    "category": "List-item",
+    "text": "b) Gọi $F$ (nghìn đồng) là số tiền phải trả cho $x$ cốc đồ uống I và $y$ cốc đồ uống II. Hãy biểu diễn $F$ theo $x$ và $y$."
+  },
+  {
+    "bbox": [
+      167,
+      881,
+      1508,
+      1077
+    ],
+    "category": "List-item",
+    "text": "c) Biết rằng $F$ đạt giá trị nhỏ nhất trên miền nghiệm tìm được ở câu a tại một trong các định của miền nghiệm, tìm giá trị nhỏ nhất đó. Từ đó suy ra người đó cần uống bao nhiêu cốc loại I và loại II để chi phí là nhỏ nhất mà vẫn đáp ứng được yêu cầu hằng ngày."
+  },
+  {
+    "bbox": [
+      451,
+      871,
+      1196,
+      1246
+    ],
+    "category": "Picture",
+    "text": ""
+  },
+  {
+    "bbox": [
+      508,
+      1316,
+      1134,
+      1509
+    ],
+    "category": "Text",
+    "text": "KẾT NỐI TRI THỨC VỚI CUỘC SỐNG"
+  },
+  {
+    "bbox": [
+      167,
+      2196,
+      209,
+      2231
+    ],
+    "category": "Page-footer",
+    "text": "28"
+  }
+]

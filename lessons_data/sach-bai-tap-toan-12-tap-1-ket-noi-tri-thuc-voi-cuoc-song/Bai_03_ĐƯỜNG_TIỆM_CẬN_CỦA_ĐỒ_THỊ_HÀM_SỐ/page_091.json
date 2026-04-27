@@ -1,0 +1,172 @@
+[
+  {
+    "bbox": [
+      125,
+      164,
+      244,
+      219
+    ],
+    "category": "Page-header",
+    "text": "BÀI 5"
+  },
+  {
+    "bbox": [
+      349,
+      152,
+      1423,
+      294
+    ],
+    "category": "Page-header",
+    "text": "ỨNG DỤNG ĐẠO HÀM ĐỀ GIẢI QUYẾT MỘT SỐ VẤN ĐỀ LIÊN QUAN ĐẾN THỰC TIỂN"
+  },
+  {
+    "bbox": [
+      88,
+      346,
+      1529,
+      452
+    ],
+    "category": "List-item",
+    "text": "1.41. Gọi $x, y$ (m) lần lượt là chiều dài hai cạnh của thửa ruộng hình chữ nhật. Giả sử cạnh giáplassong của thửa ruộng có độ dài là $y$ (m)."
+  },
+  {
+    "bbox": [
+      141,
+      465,
+      1169,
+      518
+    ],
+    "category": "Text",
+    "text": "Khi đó, theo đề bài ta có: $2x + y = 240$ hay $y = 240 - 2x$."
+  },
+  {
+    "bbox": [
+      144,
+      545,
+      613,
+      594
+    ],
+    "category": "Text",
+    "text": "Do đó: $0 < x < 120$; $y > 0$."
+  },
+  {
+    "bbox": [
+      146,
+      620,
+      628,
+      668
+    ],
+    "category": "Text",
+    "text": "Diện tích của thửa ruộng là"
+  },
+  {
+    "bbox": [
+      376,
+      692,
+      1243,
+      753
+    ],
+    "category": "Formula",
+    "text": "$$ S = xy = x(240 - 2x) = 240x - 2x^2, 0 < x < 120. $$"
+  },
+  {
+    "bbox": [
+      149,
+      777,
+      1154,
+      827
+    ],
+    "category": "Text",
+    "text": "Ta có: $S' = 240 - 4x$; $S' = 0 \\Leftrightarrow x = 60$ (vì $0 < x < 120$)."
+  },
+  {
+    "bbox": [
+      152,
+      849,
+      683,
+      896
+    ],
+    "category": "Text",
+    "text": "Khi đó $y = 240 - 2 \\cdot 60 = 120$."
+  },
+  {
+    "bbox": [
+      154,
+      920,
+      515,
+      970
+    ],
+    "category": "Text",
+    "text": "Lập bảng biến thiên:"
+  },
+  {
+    "bbox": [
+      303,
+      986,
+      1320,
+      1327
+    ],
+    "category": "Table",
+    "text": "<table><tr><td>$x$</td><td>0</td><td>60</td><td>120</td></tr><tr><td>$S'$</td><td>+</td><td>0</td><td>-</td></tr><tr><td>$S$</td><td>0</td><td>7 200</td><td>0</td></tr></table>"
+  },
+  {
+    "bbox": [
+      156,
+      1344,
+      1519,
+      1454
+    ],
+    "category": "Text",
+    "text": "Vậy thửa ruộng có diện tích lớn nhất là $S = 60 \\cdot 120 = 7200$ ($m^2$) (khi cạnh giáplassong và cạnh đối diện có độ dài 120 m, hai cạnh kia có độ dài 60 m)."
+  },
+  {
+    "bbox": [
+      156,
+      1463,
+      1519,
+      1618
+    ],
+    "category": "Text",
+    "text": "Chú ý. Nếu phải rào cả bốn cạnh của thửa ruộng thì dễ thấy thửa ruộng có diện tích lớn nhất khi nó là hình vuông, tức là bốn cạnh đều dài 60 m, và khi đó diện tích lớn nhất là $3600 m^2$."
+  },
+  {
+    "bbox": [
+      107,
+      1656,
+      1355,
+      1778
+    ],
+    "category": "List-item",
+    "text": "1.42. Hàm biểu thị tốc độ bán hàng là $R'(x) = \\frac{25\\,000e^{-x}}{(1 + 5e^{-x})^2}, x \\ge 0$. Ta có:"
+  },
+  {
+    "bbox": [
+      253,
+      1805,
+      1369,
+      2086
+    ],
+    "category": "Formula",
+    "text": "$$ \\begin{aligned} R''(x) &= \\frac{-25\\,000e^{-x}(1 + 5e^{-x})^2 + 25\\,000e^{-x} \\cdot 2(1 + 5e^{-x}) \\cdot 5e^{-x}}{(1 + 5e^{-x})^4} \\\\ &= \\frac{25\\,000e^{-x}(5e^{-x} - 1)}{(1 + 5e^{-x})^3}; \\end{aligned} $$"
+  },
+  {
+    "bbox": [
+      245,
+      2112,
+      745,
+      2167
+    ],
+    "category": "Formula",
+    "text": "$$ R''(x) = 0 \\Leftrightarrow x = \\ln 5 \\approx 1,61. $$"
+  },
+  {
+    "bbox": [
+      1473,
+      2250,
+      1513,
+      2284
+    ],
+    "category": "Page-footer",
+    "text": "93"
+  }
+]

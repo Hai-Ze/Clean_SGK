@@ -1,0 +1,192 @@
+[
+  {
+    "bbox": [
+      167,
+      176,
+      1272,
+      225
+    ],
+    "category": "Text",
+    "text": "3. Bảng giá trị lượng giác (GTLG) của một số góc đặc biệt cần nhớ"
+  },
+  {
+    "bbox": [
+      167,
+      243,
+      1505,
+      925
+    ],
+    "category": "Table",
+    "text": "<table><thead><tr><th>Góc<br>GTLG</th><th>0°</th><th>30°</th><th>45°</th><th>60°</th><th>90°</th><th>120°</th><th>135°</th><th>150°</th><th>180°</th></tr></thead><tbody><tr><th>sin</th><td>0</td><td>1/2</td><td>1/√2</td><td>√3/2</td><td>1</td><td>√3/2</td><td>1/√2</td><td>1/2</td><td>0</td></tr><tr><th>cos</th><td>1</td><td>√3/2</td><td>1/√2</td><td>1/2</td><td>0</td><td>-1/2</td><td>-1/√2</td><td>-√3/2</td><td>-1</td></tr><tr><th>tan</th><td>0</td><td>1/√3</td><td>1</td><td>√3</td><td>||</td><td>-√3</td><td>-1</td><td>-1/√3</td><td>0</td></tr><tr><th>cot</th><td>||</td><td>√3</td><td>1</td><td>1/√3</td><td>0</td><td>-1/√3</td><td>-1</td><td>-√3</td><td>||</td></tr></tbody></table>"
+  },
+  {
+    "bbox": [
+      473,
+      943,
+      1251,
+      986
+    ],
+    "category": "Caption",
+    "text": "Bảng 3.1. Giá trị lượng giác của một số góc đặc biệt"
+  },
+  {
+    "bbox": [
+      167,
+      1012,
+      374,
+      1054
+    ],
+    "category": "Text",
+    "text": "4. Tính chất"
+  },
+  {
+    "bbox": [
+      167,
+      1075,
+      877,
+      1120
+    ],
+    "category": "Text",
+    "text": "a) Giá trị lượng giác của hai góc phụ nhau:"
+  },
+  {
+    "bbox": [
+      485,
+      1142,
+      1169,
+      1187
+    ],
+    "category": "Formula",
+    "text": "$$ \\sin(90° - \\alpha) = \\cos \\alpha, \\cos(90° - \\alpha) = \\sin \\alpha, $$"
+  },
+  {
+    "bbox": [
+      485,
+      1207,
+      1164,
+      1252
+    ],
+    "category": "Formula",
+    "text": "$$ \\tan(90° - \\alpha) = \\cot \\alpha, \\cot(90° - \\alpha) = \\tan \\alpha. $$"
+  },
+  {
+    "bbox": [
+      167,
+      1275,
+      856,
+      1320
+    ],
+    "category": "Text",
+    "text": "b) Giá trị lượng giác của hai góc bù nhau:"
+  },
+  {
+    "bbox": [
+      451,
+      1344,
+      1198,
+      1389
+    ],
+    "category": "Formula",
+    "text": "$$ \\sin(180° - \\alpha) = \\sin \\alpha, \\cos(180° - \\alpha) = -\\cos \\alpha, $$"
+  },
+  {
+    "bbox": [
+      451,
+      1408,
+      1222,
+      1453
+    ],
+    "category": "Formula",
+    "text": "$$ \\tan(180° - \\alpha) = -\\tan \\alpha, \\cot(180° - \\alpha) = -\\cot \\alpha. $$"
+  },
+  {
+    "bbox": [
+      167,
+      1476,
+      1080,
+      1521
+    ],
+    "category": "Text",
+    "text": "c) Hệ thức cơ bản (bài tập 3.3, SGK Toán 10, tập một):"
+  },
+  {
+    "bbox": [
+      451,
+      1541,
+      753,
+      1586
+    ],
+    "category": "Formula",
+    "text": "$$ \\sin^2 \\alpha + \\cos^2 \\alpha = 1 $$"
+  },
+  {
+    "bbox": [
+      451,
+      1605,
+      970,
+      1698
+    ],
+    "category": "Formula",
+    "text": "$$ 1 + \\tan^2 \\alpha = \\frac{1}{\\cos^2 \\alpha} \\quad (\\alpha \\neq 90°) $$"
+  },
+  {
+    "bbox": [
+      451,
+      1709,
+      1075,
+      1802
+    ],
+    "category": "Formula",
+    "text": "$$ 1 + \\cot^2 \\alpha = \\frac{1}{\\sin^2 \\alpha} \\quad (0° < \\alpha < 180°). $$"
+  },
+  {
+    "bbox": [
+      451,
+      1821,
+      1226,
+      1866
+    ],
+    "category": "Formula",
+    "text": "$$ \\tan \\alpha \\cdot \\cot \\alpha = 1 \\quad (0° < \\alpha < 180°, \\alpha \\neq 90°). $$"
+  },
+  {
+    "bbox": [
+      167,
+      1923,
+      342,
+      1970
+    ],
+    "category": "Section-header",
+    "text": "B - Ví dụ"
+  },
+  {
+    "bbox": [
+      167,
+      2000,
+      1230,
+      2045
+    ],
+    "category": "Text",
+    "text": "Ví dụ 1. Không dùng máy tính, tính giá trị của các biểu thức sau:"
+  },
+  {
+    "bbox": [
+      167,
+      2068,
+      1219,
+      2113
+    ],
+    "category": "Formula",
+    "text": "$$ a) A = \\sin 45° \\cdot \\cos 135° + \\cos 60° \\cdot \\sin 150° - \\cos 30° \\cdot \\sin 120°; $$"
+  },
+  {
+    "bbox": [
+      167,
+      2196,
+      208,
+      2229
+    ],
+    "category": "Page-footer",
+    "text": "30"
+  }
+]

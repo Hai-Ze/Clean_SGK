@@ -1,0 +1,238 @@
+[
+  {
+    "bbox": [
+      243,
+      233,
+      1445,
+      330
+    ],
+    "category": "Text",
+    "text": "Giá trị $|a - \\bar{a}|$ phản ánh mức độ sai lệch giữa số đúng $\\bar{a}$ và số gần đúng $a$, được gọi là **sai số tuyệt đối** của số gần đúng $a$, kí hiệu là $\\Delta_a$, tức là:"
+  },
+  {
+    "bbox": [
+      796,
+      341,
+      950,
+      388
+    ],
+    "category": "Formula",
+    "text": "$$ \\Delta_a = |a - \\bar{a}| $$"
+  },
+  {
+    "bbox": [
+      184,
+      443,
+      274,
+      481
+    ],
+    "category": "Section-header",
+    "text": "## Chú ý"
+  },
+  {
+    "bbox": [
+      184,
+      496,
+      1464,
+      591
+    ],
+    "category": "List-item",
+    "text": "* Trên thực tế, nhiều khi ta không biết $\\bar{a}$ nên cũng không biết $\\Delta_a$. Tuy nhiên, ta có thể đánh giá được $\\Delta_a$ không vượt quá một số dương $d$ nào đó."
+  },
+  {
+    "bbox": [
+      224,
+      605,
+      1149,
+      648
+    ],
+    "category": "Text",
+    "text": "Chẳng hạn, trong HĐ3, ta thấy $|13,1 - \\bar{a}| < |13,1 - 13| = 0,1 \\text{ (cm}^3\\text{)}$."
+  },
+  {
+    "bbox": [
+      224,
+      664,
+      1204,
+      707
+    ],
+    "category": "Text",
+    "text": "Vậy với $a = 13,1 \\text{ (cm}^3\\text{)}$, sai số tuyệt đối của $a$ không vượt quá $0,1 \\text{ cm}^3$."
+  },
+  {
+    "bbox": [
+      184,
+      722,
+      1464,
+      857
+    ],
+    "category": "List-item",
+    "text": "* Nếu $\\Delta_a \\le d$ thì $a - d \\le \\bar{a} \\le a + d$, khi đó ta viết $\\bar{a} = a \\pm d$ và hiểu là số đúng $\\bar{a}$ nằm trong đoạn $[a - d; a + d]$. Do $d$ càng nhỏ thì $a$ càng gần $\\bar{a}$ nên $d$ được gọi là **độ chính xác của số gần đúng**."
+  },
+  {
+    "bbox": [
+      143,
+      875,
+      184,
+      916
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      184,
+      875,
+      1074,
+      1040
+    ],
+    "category": "Text",
+    "text": "**Ví dụ 2.** Một công ty sử dụng dây chuyền A để đóngsigma vào bao với khối lượng mong muốn là 5 kg. Trên bao bì ghi thông tin khối lượng là $5 \\pm 0,2$ kg. Gọi $\\bar{a}$ là khối lượng thực của một baosigma do dây chuyền A đóng gối."
+  },
+  {
+    "bbox": [
+      184,
+      1049,
+      895,
+      1092
+    ],
+    "category": "List-item",
+    "text": "a) Xác định số đúng, số gần đúng và độ chính xác."
+  },
+  {
+    "bbox": [
+      184,
+      1102,
+      706,
+      1144
+    ],
+    "category": "List-item",
+    "text": "b) Giá trị của $\\bar{a}$ nằm trong đoạn nào?"
+  },
+  {
+    "bbox": [
+      1127,
+      841,
+      1446,
+      1187
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      184,
+      1165,
+      246,
+      1198
+    ],
+    "category": "Section-header",
+    "text": "##"
+  },
+  {
+    "bbox": [
+      184,
+      1214,
+      1464,
+      1297
+    ],
+    "category": "List-item",
+    "text": "a) Khối lượng thực của baosigma $\\bar{a}$ là số đúng. Tuy không biết $\\bar{a}$ nhưng ta xem khối lượng baosigma là 5 kg nên 5 là số gần đúng cho $\\bar{a}$. Độ chính xác là $d = 0,2$ (kg)."
+  },
+  {
+    "bbox": [
+      184,
+      1307,
+      1068,
+      1350
+    ],
+    "category": "List-item",
+    "text": "b) Giá trị của $\\bar{a}$ nằm trong đoạn $[5 - 0,2; 5 + 0,2]$ hay $[4,8; 5,2]$."
+  },
+  {
+    "bbox": [
+      143,
+      1370,
+      184,
+      1411
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      184,
+      1370,
+      1464,
+      1451
+    ],
+    "category": "Text",
+    "text": "**Lpolation tập 2.** Một phép đo đường kính nhân tế bảo cho kết quả là $5 \\pm 0,3 \\text{ µm}$. Đường kính thực của nhân tế bảo thuộc đoạn nào?"
+  },
+  {
+    "bbox": [
+      184,
+      1467,
+      1464,
+      1630
+    ],
+    "category": "Text",
+    "text": "**Chú ý.** Trong các phép đo, độ chính xác $d$ của số gần đúng bằng một half đơn vị của thước đo. Chẳng hạn, một thước đo có chia vạch đến xentimét thì mọi giá trị đo nằm giữa 6,5 cm và 7,5 cm đều được coi là 7 cm. Vì vậy, thước đo có thang đo càng nhỏ thì cho giá trị đo càng chính xác."
+  },
+  {
+    "bbox": [
+      184,
+      1662,
+      494,
+      1710
+    ],
+    "category": "Section-header",
+    "text": "## b. Sai số tương đối"
+  },
+  {
+    "bbox": [
+      143,
+      1725,
+      184,
+      1766
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      184,
+      1725,
+      1464,
+      1814
+    ],
+    "category": "Text",
+    "text": "**HĐ4.** Công ty (trong Ví dụ 2) cũng sử dụng dây chuyền B để đóngsigma với khối lượng chính xác là 20 kg. Trên bao bì ghi thông tin khối lượng là $20 \\pm 0,5$ kg."
+  },
+  {
+    "bbox": [
+      184,
+      1830,
+      1116,
+      1873
+    ],
+    "category": "Text",
+    "text": "Khẳng định “Dây chuyền A tốt hơn dây chuyền B” là đúng hay sai?"
+  },
+  {
+    "bbox": [
+      184,
+      1893,
+      1464,
+      2019
+    ],
+    "category": "Text",
+    "text": "Mặc dù độ chính xác của khối lượng baosigma đóng bằng dây chuyền A nhỏ hơn nhưng do baosigma đóng bằng dây chuyền B nặng hơn nhiều nên ta không dựa vào sai số tuyệt đối mà dựa vào **sai số tương đối** để so sánh."
+  },
+  {
+    "bbox": [
+      1476,
+      2154,
+      1511,
+      2185
+    ],
+    "category": "Page-footer",
+    "text": "75"
+  }
+]

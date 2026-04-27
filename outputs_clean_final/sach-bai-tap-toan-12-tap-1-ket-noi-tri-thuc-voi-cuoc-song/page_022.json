@@ -1,0 +1,101 @@
+[
+  {
+    "bbox": [
+      195,
+      128,
+      446,
+      181
+    ],
+    "category": "Text",
+    "text": "Sự biến thiên:"
+  },
+  {
+    "bbox": [
+      195,
+      204,
+      1526,
+      324
+    ],
+    "category": "List-item",
+    "text": "* Ta có: $y = x + 3 + \\frac{4}{x + 1}$, $y' = \\frac{x^2 + 2x - 3}{(x + 1)^2}$, $y' = 0 \\Leftrightarrow x = -3$ hoặc $x = 1$."
+  },
+  {
+    "bbox": [
+      195,
+      340,
+      1571,
+      454
+    ],
+    "category": "List-item",
+    "text": "* Hàm số đồng biến trên từng khoảng $(-\\infty; -3)$ và $(1; +\\infty)$, nghịch biến trên từng khoảng $(-3; -1)$ và $(-1; 1)$."
+  },
+  {
+    "bbox": [
+      195,
+      466,
+      1571,
+      581
+    ],
+    "category": "List-item",
+    "text": "* Hàm số đạt cực đại tại $x = -3$ với $y_{CĐ} = -2$, hàm số đạt cực tiểu tại $x = 1$ với $y_{CT} = 6$."
+  },
+  {
+    "bbox": [
+      195,
+      597,
+      1569,
+      705
+    ],
+    "category": "List-item",
+    "text": "* Tiệm cận: Đồ thị hàm số có tiệm cận đứng là đường thẳng $x = -1$, tiệm cận xiên là đường thẳng $y = x + 3$."
+  },
+  {
+    "bbox": [
+      195,
+      713,
+      533,
+      765
+    ],
+    "category": "List-item",
+    "text": "* Bảng biến thiên:"
+  },
+  {
+    "bbox": [
+      202,
+      779,
+      1566,
+      1154
+    ],
+    "category": "Table",
+    "text": "<table><tr><td>$x$</td><td>$-\\infty$</td><td>$-3$</td><td>$-1$</td><td>$1$</td><td>$+\\infty$</td></tr><tr><td>$y'$</td><td colspan=\"3\">$+$ $0$ $-$</td><td>$-$ $0$ $+$</td><td></td></tr><tr><td>$y$</td><td>$-\\infty$</td><td>$-2$</td><td>$-\\infty$</td><td>$6$</td><td>$+\\infty$</td></tr></table>"
+  },
+  {
+    "bbox": [
+      195,
+      1159,
+      1569,
+      1321
+    ],
+    "category": "Text",
+    "text": "Đồ thị: Đồ thị của hàm số cắt trục tung tại điểm $(0; 7)$. Đồ thị hàm số không cắt trục hoành.úp điểm $(-1; 2)$ là tâm đối xứng của đồ thị. Đồ thị có hai trục đối xứng là hai đường phân giác của các góc tạo bởi hai đường tiệm cận."
+  },
+  {
+    "bbox": [
+      441,
+      1334,
+      1321,
+      2148
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      138,
+      2242,
+      182,
+      2279
+    ],
+    "category": "Page-footer",
+    "text": "24"
+  }
+]

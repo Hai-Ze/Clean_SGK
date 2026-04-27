@@ -1,0 +1,172 @@
+[
+  {
+    "bbox": [
+      113,
+      121,
+      1560,
+      385
+    ],
+    "category": "List-item",
+    "text": "1.9. Một con lào lò xo, gồm một vật nặng có khối lượng 1 kg được gắn vào một lò xo được cố định một đầu, dao động điều hoà với biến độ $A = 0,24 \\text{ m}$ và chu key $T = 4$ giây. Ví trí $x$ (mét) của vật tại thời điểm $t$ được cho bởi $x(t) = A \\cos(\\omega t)$, trong đó $\\omega = \\frac{2\\pi}{T}$ là tần số góc và thời gian $t$ tính bằng giây."
+  },
+  {
+    "bbox": [
+      170,
+      402,
+      1269,
+      465
+    ],
+    "category": "List-item",
+    "text": "a) Tim ví trí của vật tại thời điểm $t$ và tại thời điểm $t = 0,5$ giây."
+  },
+  {
+    "bbox": [
+      170,
+      467,
+      1549,
+      530
+    ],
+    "category": "List-item",
+    "text": "b) Tim vận tốc $v$ của vật tại thời điểm $t$ giây và tim vận tốc của vật khi $t = 0,5$ giây."
+  },
+  {
+    "bbox": [
+      170,
+      532,
+      602,
+      589
+    ],
+    "category": "List-item",
+    "text": "c) Tim gia tốc $a$ của vật."
+  },
+  {
+    "bbox": [
+      170,
+      601,
+      1556,
+      707
+    ],
+    "category": "List-item",
+    "text": "d) Sử dụng Đinh luật thứ hai của Newton $F = ma$, tìm độ lớn và hướng của lực tác dụng lôn vật khi $t = 0,5$ giây."
+  },
+  {
+    "bbox": [
+      170,
+      715,
+      1556,
+      818
+    ],
+    "category": "List-item",
+    "text": "e) Tim thời gian tối th little độ vật chuyển động từ ví trí ban đâu đến ví trí $x = -0,12 \\text{ m}$. Tim vận tốc của vật khi $x = -0,12 \\text{ m}$."
+  },
+  {
+    "bbox": [
+      126,
+      842,
+      1556,
+      1009
+    ],
+    "category": "List-item",
+    "text": "1.10. Một vật chuyển động dọc theo một trục số nắm ngang, chiếu dương từ trái sang phải. Giả sử ví trí của vật $x$ (mét) từ thời điểm $t = 0$ giây đến thời điểm $t = 5$ giây được cho bởi công thức $x(t) = t^3 - 7t^2 + 11t + 5$."
+  },
+  {
+    "bbox": [
+      170,
+      1023,
+      1556,
+      1128
+    ],
+    "category": "List-item",
+    "text": "a) Xác định vận tốc $v$ của vật. Xác định khoảng thời gian vật chuyển động sang phải và khoảng thời gian vật chuyển động sang trái."
+  },
+  {
+    "bbox": [
+      170,
+      1134,
+      1556,
+      1239
+    ],
+    "category": "List-item",
+    "text": "b) Tim tốc độ của vật và thời điểm vật dùng lại. Tính tốc độ cực đại của vật trong khoảng thời gian từ $t = 1$ giây đến $t = 4$ giây."
+  },
+  {
+    "bbox": [
+      170,
+      1245,
+      1556,
+      1350
+    ],
+    "category": "List-item",
+    "text": "c) Xác định gia tốc $a$ của vật. Tim khoảng thời gian vật tăng tốc và khoảng thời gian vật giảm tốc."
+  },
+  {
+    "bbox": [
+      782,
+      1469,
+      903,
+      1524
+    ],
+    "category": "Section-header",
+    "text": "BÀI 2"
+  },
+  {
+    "bbox": [
+      317,
+      1563,
+      1368,
+      1703
+    ],
+    "category": "Section-header",
+    "text": "GIÁ TRỊ LỚN NHẤT VÀ GIÁ TRỊ NHỎ NHẤT CỦA HÀM SỐ"
+  },
+  {
+    "bbox": [
+      118,
+      1777,
+      607,
+      1834
+    ],
+    "category": "Section-header",
+    "text": "A. Kiến thức cần nhớ"
+  },
+  {
+    "bbox": [
+      118,
+      1863,
+      875,
+      1918
+    ],
+    "category": "List-item",
+    "text": "1. Cho hàm số $y = f(x)$ xác định trên tập $D$."
+  },
+  {
+    "bbox": [
+      170,
+      1924,
+      1556,
+      2047
+    ],
+    "category": "List-item",
+    "text": "- Số $M$ được gọi là giá trị lớn nhất của hàm số $y = f(x)$ trên tập $D$ nếu $f(x) \\le M$ với mọi $x \\in D$ và tồn tại $x_0 \\in D$ sao cho $f(x_0) = M$."
+  },
+  {
+    "bbox": [
+      211,
+      2074,
+      616,
+      2149
+    ],
+    "category": "Formula",
+    "text": "$$ \\text{Kí hiệu } M = \\max_{x \\in D} f(x). $$"
+  },
+  {
+    "bbox": [
+      118,
+      2256,
+      160,
+      2296
+    ],
+    "category": "Page-footer",
+    "text": "10"
+  }
+]

@@ -1,0 +1,161 @@
+[
+  {
+    "bbox": [
+      164,
+      175,
+      1142,
+      224
+    ],
+    "category": "Text",
+    "text": "7.56. Trong mặt phẳng Oxy, cho hai điểm $A(-1,0)$ và $B(3;1)$."
+  },
+  {
+    "bbox": [
+      212,
+      241,
+      1041,
+      289
+    ],
+    "category": "List-item",
+    "text": "a) Viết phương trình đường tròn tâm $A$ và đi qua $B$."
+  },
+  {
+    "bbox": [
+      212,
+      296,
+      1062,
+      345
+    ],
+    "category": "List-item",
+    "text": "b) Viết phương trình tổng quát của đường thẳng $AB$."
+  },
+  {
+    "bbox": [
+      212,
+      353,
+      1375,
+      402
+    ],
+    "category": "List-item",
+    "text": "c) Viết phương trình đường tròn tâm $O$ và tiếp xúc với đường thẳng $AB$."
+  },
+  {
+    "bbox": [
+      164,
+      429,
+      1277,
+      477
+    ],
+    "category": "Text",
+    "text": "7.57. Cho đường tròn $(C)$ có phương trình $x^2 + y^2 - 4x + 6y - 12 = 0$."
+  },
+  {
+    "bbox": [
+      212,
+      496,
+      895,
+      541
+    ],
+    "category": "List-item",
+    "text": "a) Tìm toạ độ tâm $I$ và bán kính $R$ của $(C)$."
+  },
+  {
+    "bbox": [
+      212,
+      555,
+      1488,
+      659
+    ],
+    "category": "List-item",
+    "text": "b) Chứng minh rằng điểm $M(5;1)$ thuộc $(C)$. Viết phương trình tiếp tuyến $d$ của $(C)$ tại $M$."
+  },
+  {
+    "bbox": [
+      164,
+      680,
+      1488,
+      772
+    ],
+    "category": "Text",
+    "text": "7.58. Các phương trình dưới đây là phương trình chính tắc của đường nào? Khi đó hãy tìm các tiêu điểm, tiêu cự, đường chuẩn (nếu là đường parabol)."
+  },
+  {
+    "bbox": [
+      212,
+      811,
+      409,
+      857
+    ],
+    "category": "Formula",
+    "text": "a) $y^2 = 10x$."
+  },
+  {
+    "bbox": [
+      640,
+      811,
+      869,
+      857
+    ],
+    "category": "Formula",
+    "text": "b) $x^2 - y^2 = 1$."
+  },
+  {
+    "bbox": [
+      1117,
+      786,
+      1358,
+      879
+    ],
+    "category": "Formula",
+    "text": "c) $\\frac{x^2}{25} + \\frac{y^2}{16} = 1$."
+  },
+  {
+    "bbox": [
+      164,
+      914,
+      1485,
+      1057
+    ],
+    "category": "Text",
+    "text": "7.59. Cho elip $(E)$ có phương trình là $\\frac{x^2}{25} + \\frac{y^2}{9} = 1$. Tìm toạ độ các điểm $M$ thuộc $(E)$, biết rằng $M$ nhìn hai tiêu điểm của $(E)$ dưới một góc vuông."
+  },
+  {
+    "bbox": [
+      164,
+      1078,
+      1488,
+      1230
+    ],
+    "category": "Text",
+    "text": "7.60. Lập phương trình chính tắc của parabol $(P)$ biết rằng, $(P)$ đi qua điểm $A(2;4)$. Khi đó hãy tìm điểm $M$ thuộc $(P)$ và cách tiêu điểm của $(P)$ một khoảng bằng 5."
+  },
+  {
+    "bbox": [
+      164,
+      1251,
+      972,
+      1646
+    ],
+    "category": "Text",
+    "text": "7.61. Hình vẽ bên minh hoạ một phòng thì thầm (whispering gallery) với mặt cắt ngang là một hình bán elip với chiều cao 24 feet và chiều rộng 80 feet. Một âm thanh được phát ra từ một tiêu điểm của phòng thì thầm có thể được nghe thấy tại tiêu điểm còn lại. Hỏi hai người nói thầm qua lại với nhau thì sẽ cách trung tâm của phòng bao nhiêu mét? Theo đơn vị đo lường quốc tế, $1 \\text{ feet} = 0,3048 \\text{ m}$."
+  },
+  {
+    "bbox": [
+      1004,
+      1291,
+      1488,
+      1594
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      164,
+      2159,
+      206,
+      2193
+    ],
+    "category": "Page-footer",
+    "text": "50"
+  }
+]

@@ -1,0 +1,312 @@
+[
+  {
+    "bbox": [
+      150,
+      159,
+      1499,
+      247
+    ],
+    "category": "Text",
+    "text": "Giá bán một tấn thực phẩm X là 100 triệu đồng, giá bán một tấn thực phẩm Y là 112 triệu đồng. Hỏi cần sản xuất mỗi loại thực phẩm bao nhiêu tấn để có doanh thu lớn nhất?"
+  },
+  {
+    "bbox": [
+      150,
+      253,
+      1040,
+      298
+    ],
+    "category": "Text",
+    "text": "Gọi $x$ và $y$ lần lượt là số tấn thực phẩm X và Y cần sản xuất."
+  },
+  {
+    "bbox": [
+      150,
+      304,
+      1282,
+      349
+    ],
+    "category": "List-item",
+    "text": "a) Viết biểu thức $F(x; y)$ biểu thị số tiền bán thực phẩm thu được theo $x$ và $y$."
+  },
+  {
+    "bbox": [
+      150,
+      355,
+      1421,
+      400
+    ],
+    "category": "List-item",
+    "text": "b) Lập hệ bất phương trình bậc nhất hai ẩn $x$ và $y$ biểu thị các ràng buộc của bài toán."
+  },
+  {
+    "bbox": [
+      150,
+      406,
+      1499,
+      494
+    ],
+    "category": "List-item",
+    "text": "c) Biểu diễn miền nghiệm của hệ bất phương trình tìm được trong ý b. Tìm toạ độ các đỉnh của miền nghiệm và tính giá trị của $F(x; y)$ tại các điểm đó."
+  },
+  {
+    "bbox": [
+      150,
+      510,
+      216,
+      546
+    ],
+    "category": "Section-header",
+    "text": "Giải"
+  },
+  {
+    "bbox": [
+      150,
+      567,
+      682,
+      612
+    ],
+    "category": "List-item",
+    "text": "a) $F(x; y) = 100x + 112y$ triệu đồng."
+  },
+  {
+    "bbox": [
+      150,
+      624,
+      1355,
+      671
+    ],
+    "category": "List-item",
+    "text": "b) Số tấn bột để sản xuất $x$ tấn thực phẩm X và $y$ tấn thực phẩm Y là $0,5x + 0,6y$."
+  },
+  {
+    "bbox": [
+      193,
+      679,
+      1411,
+      726
+    ],
+    "category": "Text",
+    "text": "Số tấn đường để sản xuất $x$ tấn thực phẩm X và $y$ tấn thực phẩm Y là $0,5x + 0,3y$."
+  },
+  {
+    "bbox": [
+      193,
+      736,
+      1494,
+      782
+    ],
+    "category": "Text",
+    "text": "Số tấn dầu thực vật để sản xuất $x$ tấn thực phẩm X và $y$ tấn thực phẩm Y là $0,2x + 0,5y$."
+  },
+  {
+    "bbox": [
+      193,
+      794,
+      1278,
+      837
+    ],
+    "category": "Text",
+    "text": "Vì lượng nguyên liệu sử dụng không vượt quá lượng dự trữ nên ta có hệ:"
+  },
+  {
+    "bbox": [
+      695,
+      848,
+      953,
+      1044
+    ],
+    "category": "Formula",
+    "text": "$$ \\begin{cases} 0,5x + 0,6y \\le 15 \\\\ 0,5x + 0,3y \\le 12 \\\\ 0,2x + 0,5y \\le 10 \\\\ x \\ge 0, y \\ge 0. \\end{cases} $$"
+  },
+  {
+    "bbox": [
+      150,
+      1059,
+      1330,
+      1104
+    ],
+    "category": "List-item",
+    "text": "c) Tập các phương án chấp nhận được là miền ngũ giác tô màu trong Hình 2.1."
+  },
+  {
+    "bbox": [
+      193,
+      1114,
+      634,
+      1158
+    ],
+    "category": "Text",
+    "text": "Các đỉnh của miền nghiệm là:"
+  },
+  {
+    "bbox": [
+      197,
+      1173,
+      932,
+      1262
+    ],
+    "category": "Formula",
+    "text": "$$ O(0;0), A(0;20), B\\left(\\frac{150}{13}; \\frac{200}{13}\\right), C(18;10), D(24;0). $$"
+  },
+  {
+    "bbox": [
+      193,
+      1274,
+      284,
+      1311
+    ],
+    "category": "Text",
+    "text": "Ta có:"
+  },
+  {
+    "bbox": [
+      193,
+      1334,
+      603,
+      1375
+    ],
+    "category": "Formula",
+    "text": "$$ F(0; 0) = 100 \\cdot 0 + 112 \\cdot 0 = 0; $$"
+  },
+  {
+    "bbox": [
+      193,
+      1397,
+      699,
+      1438
+    ],
+    "category": "Formula",
+    "text": "$$ F(0; 20) = 100 \\cdot 0 + 112 \\cdot 20 = 2240; $$"
+  },
+  {
+    "bbox": [
+      193,
+      1456,
+      861,
+      1545
+    ],
+    "category": "Formula",
+    "text": "$$ F\\left(\\frac{150}{13}; \\frac{200}{13}\\right) = 100 \\cdot \\frac{150}{13} + 112 \\cdot \\frac{200}{13} = \\frac{37400}{13}; $$"
+  },
+  {
+    "bbox": [
+      193,
+      1560,
+      729,
+      1601
+    ],
+    "category": "Formula",
+    "text": "$$ F(18; 10) = 100 \\cdot 18 + 112 \\cdot 10 = 2920; $$"
+  },
+  {
+    "bbox": [
+      193,
+      1623,
+      707,
+      1664
+    ],
+    "category": "Formula",
+    "text": "$$ F(24; 0) = 100 \\cdot 24 + 112 \\cdot 0 = 2400. $$"
+  },
+  {
+    "bbox": [
+      991,
+      1137,
+      1499,
+      1528
+    ],
+    "category": "Picture",
+    "text": ""
+  },
+  {
+    "bbox": [
+      1214,
+      1535,
+      1319,
+      1565
+    ],
+    "category": "Caption",
+    "text": "Hình 2.1"
+  },
+  {
+    "bbox": [
+      108,
+      1717,
+      147,
+      1758
+    ],
+    "category": "Picture",
+    "text": ""
+  },
+  {
+    "bbox": [
+      150,
+      1717,
+      452,
+      1758
+    ],
+    "category": "Section-header",
+    "text": "Ví dụ 2. Xét bài toán:"
+  },
+  {
+    "bbox": [
+      650,
+      1771,
+      995,
+      1812
+    ],
+    "category": "Formula",
+    "text": "$$ F(x; y) = 3x + 2y \\rightarrow \\min $$"
+  },
+  {
+    "bbox": [
+      150,
+      1833,
+      419,
+      1873
+    ],
+    "category": "Text",
+    "text": "với các ràng buộc"
+  },
+  {
+    "bbox": [
+      748,
+      1861,
+      897,
+      2009
+    ],
+    "category": "Formula",
+    "text": "$$ \\begin{cases} x - y \\le 1 \\\\ x + y \\ge 3 \\\\ x \\ge 0. \\end{cases} $$"
+  },
+  {
+    "bbox": [
+      150,
+      2015,
+      1175,
+      2058
+    ],
+    "category": "List-item",
+    "text": "a) Biểu diễn tập nghiệm của hệ các ràng buộc trên mặt phẳng toạ độ."
+  },
+  {
+    "bbox": [
+      150,
+      2064,
+      1499,
+      2154
+    ],
+    "category": "List-item",
+    "text": "b) Gọi $A, B$ là giao điểm của đường thẳng $d: x + y = 3$ với đường thẳng $d'$: $x - y = 1$ và trục $Oy$. Tính giá trị $F(x; y)$ tại các điểm $A$ và $B$."
+  },
+  {
+    "bbox": [
+      1509,
+      2208,
+      1549,
+      2241
+    ],
+    "category": "Page-footer",
+    "text": "25"
+  }
+]

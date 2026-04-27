@@ -1,0 +1,199 @@
+[
+  {
+    "bbox": [
+      148,
+      125,
+      725,
+      411
+    ],
+    "category": "Section-header",
+    "text": "## CHUYÊN ĐỀ 3 # MỘT SỐ YẾU TỐ VỀ KĨ THUẬT"
+  },
+  {
+    "bbox": [
+      183,
+      602,
+      909,
+      1024
+    ],
+    "category": "Text",
+    "text": "Bản vẽ kĩ thuật là một tài liệu thường được dùng trong kĩ thuật. Nó chứa đầy đủ các thông tin về hình dạng, kết cấu và kích thước của sản phẩm và do đó giúp cho việc truyền đạt ý tưởng của người thiết kế đến người thi công, thực hiện bản vẽ được dễ dàng hơn. Trong chương trình môn Công nghệ ở lớp 8 và lớp 10, ta đã được học về các tiêu chuẩn của một bản vẽ kĩ thuật. Chuyên đề này sẽ giúp ta hiểu biết sâu hơn về bản vẽ kĩ thuật dựa trên nền tảng kiến thức đã biết về hình học không gian."
+  },
+  {
+    "bbox": [
+      966,
+      613,
+      1565,
+      1019
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      176,
+      1136,
+      353,
+      1221
+    ],
+    "category": "Section-header",
+    "text": "##�Bài 11"
+  },
+  {
+    "bbox": [
+      553,
+      1130,
+      1231,
+      1282
+    ],
+    "category": "Section-header",
+    "text": "## HÌNH CHIẾU VUÔNG GÓC VÀ HÌNH CHIẾU TRỤC ĐO"
+  },
+  {
+    "bbox": [
+      226,
+      1371,
+      442,
+      1419
+    ],
+    "category": "Section-header",
+    "text": "### THUẬT NGỮ"
+  },
+  {
+    "bbox": [
+      185,
+      1431,
+      424,
+      1465
+    ],
+    "category": "List-item",
+    "text": "- Hình biểu diễn"
+  },
+  {
+    "bbox": [
+      185,
+      1483,
+      523,
+      1522
+    ],
+    "category": "List-item",
+    "text": "- Hình chiếu vuông góc"
+  },
+  {
+    "bbox": [
+      185,
+      1536,
+      476,
+      1572
+    ],
+    "category": "List-item",
+    "text": "- Hình chiếu trục đo"
+  },
+  {
+    "bbox": [
+      185,
+      1588,
+      564,
+      1662
+    ],
+    "category": "List-item",
+    "text": "- Hình chiếu trục đo vuông góc đều"
+  },
+  {
+    "bbox": [
+      185,
+      1675,
+      471,
+      1718
+    ],
+    "category": "List-item",
+    "text": "- Hệ số biến dạng"
+  },
+  {
+    "bbox": [
+      641,
+      1366,
+      1005,
+      1415
+    ],
+    "category": "Section-header",
+    "text": "### KIỂN THỨC, KĨ NĂNG"
+  },
+  {
+    "bbox": [
+      600,
+      1431,
+      1214,
+      1468
+    ],
+    "category": "List-item",
+    "text": "- nhận biết được hình biểu diễn của vật thể."
+  },
+  {
+    "bbox": [
+      600,
+      1483,
+      1156,
+      1522
+    ],
+    "category": "List-item",
+    "text": "- nhận biết được hình chiếu vuông góc."
+  },
+  {
+    "bbox": [
+      600,
+      1536,
+      1455,
+      1610
+    ],
+    "category": "List-item",
+    "text": "- nhận biết được hình chiếu trục đo và hình chiếu trục đo vuông góc đều."
+  },
+  {
+    "bbox": [
+      176,
+      1797,
+      811,
+      2096
+    ],
+    "category": "Text",
+    "text": "Trong vẽ kĩ thuật, người ta thường sử dụng các hình vẽ trên giấy để biểu diễn, mô tả các vật thể trong không gian (H.3.1). Toán học mô tả các hình vẽ đó như thế nào, và chúng có những đặc điểm gì? Em hãy cùng tìm hiểu qua bài học này."
+  },
+  {
+    "bbox": [
+      927,
+      1803,
+      1110,
+      2122
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      1198,
+      1868,
+      1413,
+      2080
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      912,
+      2142,
+      1403,
+      2177
+    ],
+    "category": "Caption",
+    "text": "Hình 3.1. Hình vẽ mô tả một chi tiết máy"
+  },
+  {
+    "bbox": [
+      93,
+      2205,
+      135,
+      2239
+    ],
+    "category": "Page-footer",
+    "text": "52"
+  }
+]

@@ -1,0 +1,344 @@
+[
+  {
+    "bbox": [
+      182,
+      197,
+      801,
+      256
+    ],
+    "category": "Section-header",
+    "text": "## 5. MỆNH ĐỀ CÓ CHỨA KÍ HIỆU $\\forall, \\exists$"
+  },
+  {
+    "bbox": [
+      182,
+      273,
+      1022,
+      360
+    ],
+    "category": "List-item",
+    "text": "* Câu “Mại số thực đều có bình phương không âm” là một m命h đề. Có thể viết m命h đề này như sau:"
+  },
+  {
+    "bbox": [
+      492,
+      368,
+      759,
+      410
+    ],
+    "category": "Formula",
+    "text": "$$\nP: \\forall x \\in \\mathbb{R}, x^2 \\ge 0.\n$$"
+  },
+  {
+    "bbox": [
+      182,
+      436,
+      1022,
+      523
+    ],
+    "category": "List-item",
+    "text": "* Câu “Có một số hữu tỉ mà bình phương của nó bằng 2” là một m命h đề. Có thể viết m命h đề này như sau:"
+  },
+  {
+    "bbox": [
+      492,
+      531,
+      766,
+      573
+    ],
+    "category": "Formula",
+    "text": "$$\nQ: \\exists x \\in \\mathbb{Q}, x^2 = 2.\n$$"
+  },
+  {
+    "bbox": [
+      1094,
+      288,
+      1444,
+      360
+    ],
+    "category": "Text",
+    "text": "Kí hiệu $\\forall$ đọc là “với mọi”;\nkí hiệu $\\exists$ đọc là “tồn tại”."
+  },
+  {
+    "bbox": [
+      1172,
+      393,
+      1360,
+      569
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      150,
+      595,
+      220,
+      667
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      225,
+      623,
+      962,
+      665
+    ],
+    "category": "Text",
+    "text": "Em hãy xác định tính đúng sai của hai m命h đề trên."
+  },
+  {
+    "bbox": [
+      141,
+      713,
+      182,
+      754
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      182,
+      711,
+      1335,
+      754
+    ],
+    "category": "Text",
+    "text": "L induy tập 5. Phát biểu bằng lời m命h đề sau và cho biết m命h đề đó đúng hay sai."
+  },
+  {
+    "bbox": [
+      696,
+      764,
+      950,
+      806
+    ],
+    "category": "Formula",
+    "text": "$$\n\\forall x \\in \\mathbb{R}, x^2 + 1 \\le 0.\n$$"
+  },
+  {
+    "bbox": [
+      182,
+      830,
+      1158,
+      873
+    ],
+    "category": "Text",
+    "text": "Dưới đây ta xét m命h đề phủ định của m命h đề có chứa kí hiệu $\\forall, \\exists$."
+  },
+  {
+    "bbox": [
+      238,
+      921,
+      585,
+      993
+    ],
+    "category": "Text",
+    "text": "Mại số tự nhiên nhân với 1 đều bằng chính nó."
+  },
+  {
+    "bbox": [
+      306,
+      996,
+      478,
+      1171
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      703,
+      958,
+      908,
+      1195
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      1015,
+      921,
+      1428,
+      993
+    ],
+    "category": "Text",
+    "text": "Không đúng. Có một số tự nhiên nhân với 1 không bằng chính nó."
+  },
+  {
+    "bbox": [
+      1164,
+      1013,
+      1333,
+      1187
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      182,
+      1238,
+      1465,
+      1323
+    ],
+    "category": "Text",
+    "text": "M命h đề “Có một số tự nhiên nhân với 1 không bằng chính nó” là phủ định của m命h đề “Mại số tự nhiên nhân với 1 đều bằng chính nó”."
+  },
+  {
+    "bbox": [
+      182,
+      1337,
+      1378,
+      1384
+    ],
+    "category": "Text",
+    "text": "Như vậy m命h đề phủ định của $P: \\forall n \\in \\mathbb{N}, n \\cdot 1 = n$” là m命h đề $\\bar{P}: \\exists n \\in \\mathbb{N}, n \\cdot 1 \\neq n$”."
+  },
+  {
+    "bbox": [
+      141,
+      1410,
+      182,
+      1451
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      182,
+      1410,
+      280,
+      1451
+    ],
+    "category": "Text",
+    "text": "Ví dụ 6"
+  },
+  {
+    "bbox": [
+      182,
+      1466,
+      1220,
+      1510
+    ],
+    "category": "Text",
+    "text": "Viết m命h đề phủ định của m命h đề sau và xác định tính đúng sai của nó."
+  },
+  {
+    "bbox": [
+      690,
+      1527,
+      993,
+      1567
+    ],
+    "category": "Formula",
+    "text": "$$\nP: \\exists x \\in \\mathbb{R}, x^2 + 1 = 0.\n$$"
+  },
+  {
+    "bbox": [
+      182,
+      1590,
+      247,
+      1623
+    ],
+    "category": "Text",
+    "text": "Giải"
+  },
+  {
+    "bbox": [
+      182,
+      1629,
+      1462,
+      1672
+    ],
+    "category": "Text",
+    "text": "M命h đề $P$ có thể phát biểu là: “Tồn tại một số thực mà bình phương của nó cộng với 1 bằng 0”."
+  },
+  {
+    "bbox": [
+      182,
+      1672,
+      1462,
+      1759
+    ],
+    "category": "Text",
+    "text": "Phủ định của m命h đề $P$ là: “Không tồn tại một số thực mà bình phương của nó cộng với 1 bằng 0”, tức là: “Mại số thực đều có bình phương cộng với 1 khác 0”."
+  },
+  {
+    "bbox": [
+      182,
+      1773,
+      1462,
+      1819
+    ],
+    "category": "Text",
+    "text": "Ta có thể viết m命h đề phủ định của $P$ là $\\bar{P}: \\forall x \\in \\mathbb{R}, x^2 + 1 \\neq 0$. M命h đề phủ định này đúng."
+  },
+  {
+    "bbox": [
+      141,
+      1838,
+      182,
+      1879
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      182,
+      1838,
+      341,
+      1879
+    ],
+    "category": "Text",
+    "text": "L induy tập 6"
+  },
+  {
+    "bbox": [
+      182,
+      1894,
+      1354,
+      1938
+    ],
+    "category": "Text",
+    "text": "Trong tiết học môn Toán, Nam phát biểu: “Mại số thực đều có bình phương khác 1”."
+  },
+  {
+    "bbox": [
+      182,
+      1954,
+      1087,
+      1997
+    ],
+    "category": "Text",
+    "text": "Mai phát biểu: “Có một số thực mà bình phương của nó bằng 1”."
+  },
+  {
+    "bbox": [
+      182,
+      2007,
+      746,
+      2050
+    ],
+    "category": "List-item",
+    "text": "a) Hãy cho biết bạn nào phát biểu đúng."
+  },
+  {
+    "bbox": [
+      182,
+      2059,
+      1333,
+      2103
+    ],
+    "category": "List-item",
+    "text": "b) Dùng kí hiệu $\\forall, \\exists$ để viết lại các phát biểu của Nam và Mai dưới dạng m命h đề."
+  },
+  {
+    "bbox": [
+      132,
+      2153,
+      169,
+      2186
+    ],
+    "category": "Page-footer",
+    "text": "10"
+  }
+]

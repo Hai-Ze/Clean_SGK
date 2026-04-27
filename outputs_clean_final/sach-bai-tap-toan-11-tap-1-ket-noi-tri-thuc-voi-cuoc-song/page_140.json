@@ -1,0 +1,188 @@
+[
+  {
+    "bbox": [
+      112,
+      153,
+      305,
+      189
+    ],
+    "category": "Text",
+    "text": "4.31. (H.4.58)"
+  },
+  {
+    "bbox": [
+      151,
+      192,
+      707,
+      268
+    ],
+    "category": "Text",
+    "text": "a) Trong mặt phẳng ($SAB$), vẽ $EF \\parallel AB$ ($F \\in SB$)."
+  },
+  {
+    "bbox": [
+      151,
+      273,
+      707,
+      349
+    ],
+    "category": "Text",
+    "text": "Trong mặt phẳng ($SBC$), vẽ $FG \\parallel BC$ ($G \\in SC$)."
+  },
+  {
+    "bbox": [
+      151,
+      354,
+      707,
+      430
+    ],
+    "category": "Text",
+    "text": "Trong mặt phẳng ($SCD$), vẽ $GH \\parallel CD$ ($H \\in SD$)."
+  },
+  {
+    "bbox": [
+      151,
+      435,
+      707,
+      511
+    ],
+    "category": "Text",
+    "text": "Các giao tuyến cần tìm là các đường thẳng $EF, FG, GH, HE$."
+  },
+  {
+    "bbox": [
+      151,
+      516,
+      707,
+      588
+    ],
+    "category": "Text",
+    "text": "b) Hình tạo bởi các giao tuyến là hình bình hành $EFGH$."
+  },
+  {
+    "bbox": [
+      751,
+      142,
+      1199,
+      516
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      932,
+      531,
+      1069,
+      562
+    ],
+    "category": "Caption",
+    "text": "Hình 4.58"
+  },
+  {
+    "bbox": [
+      103,
+      609,
+      532,
+      645
+    ],
+    "category": "Text",
+    "text": "4.32. (H.4.59) Giả sử $AB \\parallel CD$."
+  },
+  {
+    "bbox": [
+      141,
+      650,
+      707,
+      801
+    ],
+    "category": "Text",
+    "text": "Các mặt $ABB'A'$ và $CDD'C'$ của hình lăng trụ là hình bình hành nên $AB \\parallel A'B'$ và $CD \\parallel C'D'$. Vì vậy ta có $A'B' \\parallel C'D'$, tức là tứ giác $A'B'C'D'$ là hình thang."
+  },
+  {
+    "bbox": [
+      794,
+      601,
+      1173,
+      916
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      930,
+      932,
+      1067,
+      963
+    ],
+    "category": "Caption",
+    "text": "Hình 4.59"
+  },
+  {
+    "bbox": [
+      112,
+      984,
+      707,
+      1164
+    ],
+    "category": "Text",
+    "text": "4.33. (H.4.60) Các đường thẳng $AB, CD, EF$ đối một song song với nhau. Hai mặt phẳng ($ADF$) và ($BCE$) song song với nhau (xem SGK,�Bài 14, Ví dụ 1). Do đó $ADF.BCE$ là hình lăng trụ tam giác."
+  },
+  {
+    "bbox": [
+      785,
+      976,
+      1204,
+      1263
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      932,
+      1279,
+      1069,
+      1310
+    ],
+    "category": "Caption",
+    "text": "Hình 4.60"
+  },
+  {
+    "bbox": [
+      103,
+      1333,
+      707,
+      1574
+    ],
+    "category": "Text",
+    "text": "4.34. (H.4.61) Vì hai mặt ($ABCD$) và ($A'B'C'D'$) của hình hộp song song với nhau nên giao tuyến của mặt phẳng ($EFGH$) và hai mặt phẳng đó song song với nhau, tức là $EF \\parallel HG$. Tương tự có $EH \\parallel FG$ nên tứ giác $EFGH$ là hình bình hành."
+  },
+  {
+    "bbox": [
+      733,
+      1322,
+      1232,
+      1673
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      930,
+      1688,
+      1067,
+      1719
+    ],
+    "category": "Caption",
+    "text": "Hình 4.61"
+  },
+  {
+    "bbox": [
+      1193,
+      1823,
+      1241,
+      1850
+    ],
+    "category": "Page-footer",
+    "text": "139"
+  }
+]

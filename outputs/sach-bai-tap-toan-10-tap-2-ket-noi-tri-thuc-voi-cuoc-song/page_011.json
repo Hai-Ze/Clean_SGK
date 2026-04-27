@@ -1,0 +1,142 @@
+[
+  {
+    "bbox": [
+      757,
+      183,
+      891,
+      234
+    ],
+    "category": "Page-header",
+    "text": "BÀI 16"
+  },
+  {
+    "bbox": [
+      600,
+      288,
+      1046,
+      357
+    ],
+    "category": "Section-header",
+    "text": "HÀM SỐ BẬC HAI"
+  },
+  {
+    "bbox": [
+      164,
+      426,
+      587,
+      471
+    ],
+    "category": "Section-header",
+    "text": "A – Kiến thức cần nhớ"
+  },
+  {
+    "bbox": [
+      164,
+      508,
+      1486,
+      669
+    ],
+    "category": "List-item",
+    "text": "1. Hàm số bậc hai là hàm số cho bởi công thức $y = ax^2 + bx + c$, trong đó $x$ là biến số $a, b, c$ là các hằng số và $a \\neq 0$. Tập xác định của hàm số bậc hai là $D = \\mathbb{R}$."
+  },
+  {
+    "bbox": [
+      164,
+      714,
+      1486,
+      931
+    ],
+    "category": "List-item",
+    "text": "2. Đồ thị của hàm số bậc hai $y = ax^2 + bx + c$ ($a \\neq 0$) là một đường parabol có định là điểm $l\\left(-\\frac{b}{2a}; -\\frac{\\Delta}{4a}\\right)$, có trục đối xứng là đường thẳng $x = -\\frac{b}{2a}$. Parabol này quay bề lõm lên trên nếu $a > 0$, quay bề lõm xuống dưới nếu $a < 0$."
+  },
+  {
+    "bbox": [
+      164,
+      965,
+      1210,
+      1016
+    ],
+    "category": "List-item",
+    "text": "3. Để vẽ đường parabol $y = ax^2 + bx + c$ ($a \\neq 0$) ta làm như sau:"
+  },
+  {
+    "bbox": [
+      212,
+      1041,
+      815,
+      1137
+    ],
+    "category": "Formula",
+    "text": "$$\n+ \\text{Xác định toạ độ định } l\\left(-\\frac{b}{2a}; -\\frac{\\Delta}{4a}\\right);\n$$"
+  },
+  {
+    "bbox": [
+      212,
+      1166,
+      776,
+      1255
+    ],
+    "category": "Formula",
+    "text": "$$\n+ \\text{Xác định trục đối xứng } x = -\\frac{b}{2a};\n$$"
+  },
+  {
+    "bbox": [
+      212,
+      1272,
+      1486,
+      1364
+    ],
+    "category": "Text",
+    "text": "+ Xác định toạ độ các giao điểm của parabol với trục tung, trục hoành (nếu có) và một vài điểm đặc biệt trên parabol;"
+  },
+  {
+    "bbox": [
+      212,
+      1378,
+      428,
+      1423
+    ],
+    "category": "Text",
+    "text": "+ Vẽ parabol."
+  },
+  {
+    "bbox": [
+      164,
+      1452,
+      1486,
+      1562
+    ],
+    "category": "List-item",
+    "text": "4. Từ đồ thị hàm số $y = ax^2 + bx + c$ ($a \\neq 0$), ta suy ra các tính chất của hàm số $y = ax^2 + bx + c$ ($a \\neq 0$):"
+  },
+  {
+    "bbox": [
+      212,
+      1587,
+      1486,
+      1796
+    ],
+    "category": "Text",
+    "text": "+ Với $a > 0$: Hàm số nghịch biến trên khoảng $(-\\infty; -\\frac{b}{2a})$, đồng biến trên khoảng $(-\\frac{b}{2a}; +\\infty)$; $-\\frac{\\Delta}{4a}$ là giá trị nhỏ nhất của hàm số."
+  },
+  {
+    "bbox": [
+      212,
+      1825,
+      1486,
+      2037
+    ],
+    "category": "Text",
+    "text": "+ Với $a < 0$: Hàm số đồng biến trên khoảng $(-\\infty; -\\frac{b}{2a})$, nghịch biến trên khoảng $(-\\frac{b}{2a}; +\\infty)$; $-\\frac{\\Delta}{4a}$ là giá trị lớn nhất của hàm số."
+  },
+  {
+    "bbox": [
+      164,
+      2159,
+      206,
+      2192
+    ],
+    "category": "Page-footer",
+    "text": "10"
+  }
+]

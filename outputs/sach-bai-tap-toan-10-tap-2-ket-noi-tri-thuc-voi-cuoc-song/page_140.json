@@ -1,0 +1,232 @@
+[
+  {
+    "bbox": [
+      201,
+      185,
+      966,
+      236
+    ],
+    "category": "Text",
+    "text": "Đà Năng: $R_1 = 290,8$; $\\Delta_Q = 165,55$; $s_1 \\approx 103,93$."
+  },
+  {
+    "bbox": [
+      201,
+      265,
+      919,
+      316
+    ],
+    "category": "Text",
+    "text": "Hà Nội: $R_2 = 214,3$; $\\Delta'_Q = 145,3$; $s_2 \\approx 76,07$."
+  },
+  {
+    "bbox": [
+      201,
+      338,
+      1453,
+      427
+    ],
+    "category": "Text",
+    "text": "Dãy số liệu về lượng mua trung bình các tháng tại Đà Nẵng phân tán hơn so với tại Hà Nội."
+  },
+  {
+    "bbox": [
+      138,
+      458,
+      1308,
+      515
+    ],
+    "category": "List-item",
+    "text": "17. Không gian mẫu $\\Omega = \\{\\overline{abcd} ; a, b, c, d \\in \\{0; 1; 2; 3; 4; 5; 6; 7; 8; 9\\}\\}$."
+  },
+  {
+    "bbox": [
+      201,
+      541,
+      814,
+      590
+    ],
+    "category": "Text",
+    "text": "Theo quy tắc nhân, ta có $n(\\Omega) = 10^4$."
+  },
+  {
+    "bbox": [
+      201,
+      611,
+      1429,
+      702
+    ],
+    "category": "Text",
+    "text": "Gọi $E$ là biến cố “An trúng giải nhất”. Khi đó $E = \\{0347\\}$; $n(E)=1$. Vì $P(E) = \\frac{1}{10^4}$."
+  },
+  {
+    "bbox": [
+      201,
+      721,
+      768,
+      770
+    ],
+    "category": "Text",
+    "text": "Gọi $F$ là biến cố “An trúng giải nhì”."
+  },
+  {
+    "bbox": [
+      201,
+      786,
+      1453,
+      888
+    ],
+    "category": "Text",
+    "text": "Khi đó $F = \\{\\overline{a347}; \\overline{0b47}; \\overline{03c7}; \\overline{034d} \\mid a \\in \\{1; 2; 3; 4; 5; 6; 7; 8; 9\\}; b \\in \\{0; 1; 2; 4; 5; 6; 7; 8; 9\\}; c \\in \\{0; 1; 2; 3; 5; 6; 7; 8; 9\\}; d \\in \\{0; 1; 2; 3; 4; 5; 6; 8; 9\\}\\}$."
+  },
+  {
+    "bbox": [
+      201,
+      907,
+      1122,
+      998
+    ],
+    "category": "Text",
+    "text": "Ta có $n(F) = 9 + 9 + 9 + 9 = 36$. Vì $P(F) = \\frac{36}{10^4} = 0,0036$."
+  },
+  {
+    "bbox": [
+      138,
+      1033,
+      1453,
+      1130
+    ],
+    "category": "List-item",
+    "text": "18. Không gian mẫu $\\Omega$ là tập hợp tất cả các tập con có 6 phần tử của tập $\\{1; 2; \\dots; 44; 45\\}$."
+  },
+  {
+    "bbox": [
+      201,
+      1155,
+      589,
+      1207
+    ],
+    "category": "Formula",
+    "text": "$$\nn(\\Omega) = C_{45}^{6} = 8\\,145\\,060.\n$$"
+  },
+  {
+    "bbox": [
+      201,
+      1229,
+      886,
+      1278
+    ],
+    "category": "Text",
+    "text": "Gọi $E$ là biến cố: “Bạn Bình trúng giải nhì”."
+  },
+  {
+    "bbox": [
+      201,
+      1291,
+      1453,
+      1376
+    ],
+    "category": "Text",
+    "text": "$E$ là tập hợp tất cả các tập con gồm sáu phần tử của tập $\\{1; 2; 3; \\dots; 45\\}$ có tính chất:"
+  },
+  {
+    "bbox": [
+      201,
+      1395,
+      1078,
+      1444
+    ],
+    "category": "List-item",
+    "text": "- Bốn phần tử của nó thuộc tập $\\{4; 12; 20; 31; 32; 33\\}$;"
+  },
+  {
+    "bbox": [
+      201,
+      1457,
+      1169,
+      1506
+    ],
+    "category": "List-item",
+    "text": "- Hai phần tử còn lại không thuộc tập $\\{4; 12; 20; 31; 32; 33\\}$."
+  },
+  {
+    "bbox": [
+      201,
+      1519,
+      1074,
+      1568
+    ],
+    "category": "Text",
+    "text": "Mối phần tử của $E$ được hình thành từ hai công đoạn."
+  },
+  {
+    "bbox": [
+      201,
+      1585,
+      1446,
+      1686
+    ],
+    "category": "Text",
+    "text": "Công đoạn 1: Chọn 4 phần tử trong tập $\\{4; 12; 20; 31; 32; 33\\}$. Có $C_6^4 = 15$ cách chọn."
+  },
+  {
+    "bbox": [
+      201,
+      1703,
+      1210,
+      1752
+    ],
+    "category": "Text",
+    "text": "Công đoạn 2: Chọn 2 phần tử còn lại trong 39 phần tử của tập"
+  },
+  {
+    "bbox": [
+      201,
+      1771,
+      1259,
+      1822
+    ],
+    "category": "Text",
+    "text": "$\\{1; 2; \\dots; 44; 45\\} \\setminus \\{4; 12; 20; 31; 32; 33\\}$. Có $C_{39}^2 = 741$ cách chọn."
+  },
+  {
+    "bbox": [
+      201,
+      1844,
+      1453,
+      1893
+    ],
+    "category": "Text",
+    "text": "Theo quy tắc nhân, tập $E$ có $15 \\cdot 741 = 11\\,115$ phần tử. Vì $n(E) = 11\\,115$."
+  },
+  {
+    "bbox": [
+      201,
+      1898,
+      304,
+      1937
+    ],
+    "category": "Text",
+    "text": "Từ đó"
+  },
+  {
+    "bbox": [
+      569,
+      1962,
+      1081,
+      2053
+    ],
+    "category": "Formula",
+    "text": "$$\nP(E) = \\frac{11\\,115}{8\\,145\\,060} \\approx 0,001365.\n$$"
+  },
+  {
+    "bbox": [
+      1398,
+      2157,
+      1453,
+      2190
+    ],
+    "category": "Page-footer",
+    "text": "139"
+  }
+]

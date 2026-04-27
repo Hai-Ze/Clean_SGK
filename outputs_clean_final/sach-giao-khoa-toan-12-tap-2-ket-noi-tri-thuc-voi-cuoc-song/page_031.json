@@ -1,0 +1,239 @@
+[
+  {
+    "bbox": [
+      147,
+      150,
+      1023,
+      414
+    ],
+    "category": "Section-header",
+    "text": "# CHƯƠNG V PHƯƠNG PHÁP TOẠ ĐỘ TRONG KHÔNG GIAN"
+  },
+  {
+    "bbox": [
+      147,
+      672,
+      812,
+      888
+    ],
+    "category": "Text",
+    "text": "Nối tiếp ý tưởng phương pháp toạ độ trong mặt phẳng ở lớp 10, trong chương này, thông qua hệ trục toạ độ, ta sẽ thể hiện mặt phẳng, đường thẳng, mặt cầu theo ngôn ngữ của đại số."
+  },
+  {
+    "bbox": [
+      860,
+      483,
+      1490,
+      881
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      126,
+      944,
+      327,
+      1042
+    ],
+    "category": "Section-header",
+    "text": "##�Bài 14"
+  },
+  {
+    "bbox": [
+      480,
+      970,
+      1222,
+      1053
+    ],
+    "category": "Section-header",
+    "text": "## PHƯƠNG TRÌNH MẠT PHẢNG"
+  },
+  {
+    "bbox": [
+      187,
+      1155,
+      411,
+      1204
+    ],
+    "category": "Section-header",
+    "text": "### THUẬT NGỮ"
+  },
+  {
+    "bbox": [
+      187,
+      1213,
+      528,
+      1290
+    ],
+    "category": "List-item",
+    "text": "- Vecto pháp tuyến của mặt phẳng"
+  },
+  {
+    "bbox": [
+      187,
+      1304,
+      536,
+      1377
+    ],
+    "category": "List-item",
+    "text": "- Cập vecto chỉ phương của mặt phẳng"
+  },
+  {
+    "bbox": [
+      187,
+      1388,
+      548,
+      1463
+    ],
+    "category": "List-item",
+    "text": "- Phương trình tổng quát của mặt phẳng"
+  },
+  {
+    "bbox": [
+      187,
+      1475,
+      579,
+      1551
+    ],
+    "category": "List-item",
+    "text": "- Khoảng cách từ một điểm đến một mặt phẳng"
+  },
+  {
+    "bbox": [
+      633,
+      1148,
+      995,
+      1200
+    ],
+    "category": "Section-header",
+    "text": "### KIẾN THỨC, KĨ NĂNG"
+  },
+  {
+    "bbox": [
+      633,
+      1215,
+      1149,
+      1256
+    ],
+    "category": "List-item",
+    "text": "- NHận biết phương trình mặt phẳng."
+  },
+  {
+    "bbox": [
+      633,
+      1270,
+      1475,
+      1382
+    ],
+    "category": "List-item",
+    "text": "- Viết phương trình mặt phẳng trong các trường hợp: qua một điểm và biết vecto pháp tuyến, qua một điểm và biết cập vecto chỉ phương, qua ba điểm không thẳng hàng."
+  },
+  {
+    "bbox": [
+      633,
+      1395,
+      1471,
+      1437
+    ],
+    "category": "List-item",
+    "text": "- NHận biết hai mặt phẳng song song, hai mặt phẳng vuông góc."
+  },
+  {
+    "bbox": [
+      633,
+      1449,
+      1365,
+      1490
+    ],
+    "category": "List-item",
+    "text": "- Tính khoảng cách từ một điểm đến một mặt phẳng."
+  },
+  {
+    "bbox": [
+      633,
+      1503,
+      1475,
+      1616
+    ],
+    "category": "List-item",
+    "text": "- Vận dụng kiến thức về phương trình mặt phẳng, công thức tính khoảng cách từ một điểm đến một mặt phẳng vào một số bài toán liên quan đến thực tiễn."
+  },
+  {
+    "bbox": [
+      150,
+      1661,
+      1499,
+      1791
+    ],
+    "category": "Text",
+    "text": "Một vật thể chuyển động trong không gian Oxyz. Ati mỗi thời điểm $t$, vật thể ở vị trí $M(\\cos t - \\sin t; \\cos t + \\sin t; \\cos t)$. Hỏi vật thể có chuyển động trong một mặt phẳng cố định hay không?"
+  },
+  {
+    "bbox": [
+      150,
+      1827,
+      1039,
+      1930
+    ],
+    "category": "Section-header",
+    "text": "### 1. VECTO PHÁP TUYỂN VÀ CẬP VECTO CHỈ PHƯƠNG CỦA MẠT PHẢNG"
+  },
+  {
+    "bbox": [
+      108,
+      1945,
+      147,
+      1987
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      150,
+      1945,
+      853,
+      1989
+    ],
+    "category": "Section-header",
+    "text": "#### H01. Hình thành khái niệm vecto pháp tuyến"
+  },
+  {
+    "bbox": [
+      150,
+      2005,
+      1039,
+      2177
+    ],
+    "category": "Text",
+    "text": "Trên mặt bàn phẳng, đặt một vật. Khi đó, mặt bàn tác động lên vật phản lực pháp tuyến $\\vec{n}$, giá của vecto $\\vec{n}$ vuông góc với mặt bàn. Nếu mặt bàn thuộc mặt phẳng nằm ngang thì $\\vec{n}$ có phương gì? (H.5.1)"
+  },
+  {
+    "bbox": [
+      1082,
+      1795,
+      1485,
+      2123
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      1233,
+      2123,
+      1349,
+      2155
+    ],
+    "category": "Caption",
+    "text": "Hình 5.1"
+  },
+  {
+    "bbox": [
+      1509,
+      2208,
+      1549,
+      2241
+    ],
+    "category": "Page-footer",
+    "text": "29"
+  }
+]

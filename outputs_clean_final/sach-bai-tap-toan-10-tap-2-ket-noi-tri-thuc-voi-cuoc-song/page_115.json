@@ -1,0 +1,252 @@
+[
+  {
+    "bbox": [
+      228,
+      178,
+      1488,
+      276
+    ],
+    "category": "Text",
+    "text": "Mối kí hiệu còn lại có thể được thay bằng 8 cách khác nhau. Do đó có tổng cộng"
+  },
+  {
+    "bbox": [
+      656,
+      297,
+      1061,
+      342
+    ],
+    "category": "Formula",
+    "text": "$$ 8 \\cdot 8 \\cdot 8 \\cdot 8 = 4\\,096 \\text{ (cách).} $$"
+  },
+  {
+    "bbox": [
+      231,
+      368,
+      1173,
+      418
+    ],
+    "category": "Text",
+    "text": "Theo quy tắc nhân, số các số từ 1 đến 999 999 cần tìm là:"
+  },
+  {
+    "bbox": [
+      650,
+      437,
+      1066,
+      485
+    ],
+    "category": "Formula",
+    "text": "$$ 30 \\cdot 4\\,096 = 122\\,880 \\text{ (số).} $$"
+  },
+  {
+    "bbox": [
+      163,
+      525,
+      1488,
+      624
+    ],
+    "category": "Text",
+    "text": "8.12. a) Từ KHIÊNG có 6 chữ cái khác nhau. Do đó, số cách sắp xếp 6 chữ cái khác nhau theo yêu cầu là:"
+  },
+  {
+    "bbox": [
+      599,
+      651,
+      1118,
+      695
+    ],
+    "category": "Formula",
+    "text": "$$ 6! = 6 \\cdot 5 \\cdot 4 \\cdot 3 \\cdot 2 \\cdot 1 = 720 \\text{ (cách).} $$"
+  },
+  {
+    "bbox": [
+      228,
+      717,
+      1488,
+      814
+    ],
+    "category": "Text",
+    "text": "b) Từ \"KHIÊNG\" có 4 phụ âm là K, H, N và G. Việc sắp xếp 6 chữ cái thoả mãn yêu cầu có thể được thực hiện qua hai công đoạn:"
+  },
+  {
+    "bbox": [
+      228,
+      831,
+      1404,
+      881
+    ],
+    "category": "List-item",
+    "text": "- Công đoạn 1: chọn 2 trong số 4 phụ âm để xếp vào hai vị trí đâu tiên;"
+  },
+  {
+    "bbox": [
+      228,
+      898,
+      1311,
+      949
+    ],
+    "category": "List-item",
+    "text": "- Công đoạn 2: xếp 6 – 2 = 4 chữ cái còn lại vào 4 vị trí tiếp theo."
+  },
+  {
+    "bbox": [
+      228,
+      968,
+      1362,
+      1018
+    ],
+    "category": "Text",
+    "text": "Số các cách chọn ra 2 trong 4 phụ âm để xếp vào hai vị trí đâu tiên là:"
+  },
+  {
+    "bbox": [
+      684,
+      1042,
+      1035,
+      1093
+    ],
+    "category": "Formula",
+    "text": "$$ A_4^2 = 4 \\cdot 3 = 12 \\text{ (cách).} $$"
+  },
+  {
+    "bbox": [
+      228,
+      1116,
+      1152,
+      1166
+    ],
+    "category": "Text",
+    "text": "Số các cách xếp 4 chữ cái còn lại vào 4 vị trí tiếp theo là:"
+  },
+  {
+    "bbox": [
+      613,
+      1191,
+      1100,
+      1237
+    ],
+    "category": "Formula",
+    "text": "$$ P_4 = 4! = 4 \\cdot 3 \\cdot 2 \\cdot 1 = 24 \\text{ (cách).} $$"
+  },
+  {
+    "bbox": [
+      228,
+      1263,
+      996,
+      1313
+    ],
+    "category": "Text",
+    "text": "Theo quy tắc nhân, số cách sắp xếp cần tìm là:"
+  },
+  {
+    "bbox": [
+      694,
+      1334,
+      1024,
+      1378
+    ],
+    "category": "Formula",
+    "text": "$$ 12 \\cdot 24 = 288 \\text{ (cách).} $$"
+  },
+  {
+    "bbox": [
+      228,
+      1400,
+      1488,
+      1497
+    ],
+    "category": "Text",
+    "text": "c) Có 4 phụ âm trong từ KHIÊNG và ta yêu cầu chúng phải đứng liên tiếp nhau, do đó có ba phương án cho vị trí của các phụ âm:"
+  },
+  {
+    "bbox": [
+      228,
+      1518,
+      1245,
+      1565
+    ],
+    "category": "List-item",
+    "text": "- Phương án 1: vị trí các phụ âm (từ trái qua phải) là 1, 2, 3, 4;"
+  },
+  {
+    "bbox": [
+      228,
+      1584,
+      1245,
+      1632
+    ],
+    "category": "List-item",
+    "text": "- Phương án 2: vị trí các phụ âm (từ trái qua phải) là 2, 3, 4, 5;"
+  },
+  {
+    "bbox": [
+      228,
+      1651,
+      1245,
+      1699
+    ],
+    "category": "List-item",
+    "text": "- Phương án 3: vị trí các phụ âm (từ trái qua phải) là 3, 4, 5, 6."
+  },
+  {
+    "bbox": [
+      228,
+      1716,
+      1476,
+      1766
+    ],
+    "category": "Text",
+    "text": "Đối với phương án 1, việc xếp các chữ cái được thực hiện qua hai công đoạn:"
+  },
+  {
+    "bbox": [
+      228,
+      1785,
+      1115,
+      1833
+    ],
+    "category": "List-item",
+    "text": "- Công đoạn 1: xếp 4 phụ âm vào các vị trí 1, 2, 3, 4;"
+  },
+  {
+    "bbox": [
+      228,
+      1852,
+      1096,
+      1900
+    ],
+    "category": "List-item",
+    "text": "- Công đoạn 2: xếp 2 nguyên âm vào 2 vị trí còn lại."
+  },
+  {
+    "bbox": [
+      228,
+      1918,
+      889,
+      1968
+    ],
+    "category": "Text",
+    "text": "Số các cách xếp 4 phụ âm vào 4 vị trí là:"
+  },
+  {
+    "bbox": [
+      650,
+      1988,
+      1066,
+      2034
+    ],
+    "category": "Formula",
+    "text": "$$ 4! = 4 \\cdot 3 \\cdot 2 \\cdot 1 = 24 \\text{ (cách).} $$"
+  },
+  {
+    "bbox": [
+      163,
+      2157,
+      223,
+      2190
+    ],
+    "category": "Page-footer",
+    "text": "114"
+  }
+]

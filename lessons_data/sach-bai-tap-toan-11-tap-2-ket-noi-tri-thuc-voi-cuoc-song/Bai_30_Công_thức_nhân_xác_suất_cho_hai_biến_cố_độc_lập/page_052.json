@@ -1,0 +1,242 @@
+[
+  {
+    "bbox": [
+      116,
+      153,
+      291,
+      194
+    ],
+    "category": "Section-header",
+    "text": "## C – Biosap"
+  },
+  {
+    "bbox": [
+      116,
+      212,
+      1228,
+      251
+    ],
+    "category": "List-item",
+    "text": "8.9. Cho $P(A) = 0,4$; $P(B) = 0,5$; $P(A \\cup B) = 0,6$. Hỏi A và B có độc lập hay không?"
+  },
+  {
+    "bbox": [
+      116,
+      272,
+      1224,
+      346
+    ],
+    "category": "List-item",
+    "text": "8.10. Cho $P(A) = \\frac{2}{5}$, $P(B) = \\frac{1}{3}$, $P(A \\cup B) = \\frac{1}{2}$. Hỏi A và B có độc lập hay không?"
+  },
+  {
+    "bbox": [
+      116,
+      359,
+      1228,
+      439
+    ],
+    "category": "List-item",
+    "text": "8.11. Gieo hai đồng xu cân đối. Xét các biến cố A: “Cả hai đồng xu đều ra mặt sấp”, B: “Có ít nhất một đồng xu ra mặt sấp”. Hỏi A và B có độc lập hay không?"
+  },
+  {
+    "bbox": [
+      116,
+      452,
+      1230,
+      570
+    ],
+    "category": "List-item",
+    "text": "8.12. Gieo hai con xúc xắc cân đối. Xét các biến cố A: “Có ít nhất một con xúc xắc xuất hiện mặt 5 chấm”, B: “Tổng số chấm xuất hiện trên hai con xúc xắc bằng 7”. Chứng tỏ rằng A và B không độc lập."
+  },
+  {
+    "bbox": [
+      116,
+      583,
+      1230,
+      661
+    ],
+    "category": "List-item",
+    "text": "8.13. Có 3 I, II, III. Mỗi chứa ba tấm thẻ đánh số 1, 2, 3. Từ mỗi rút ngẫu nhiên một tấm thẻ. Xét các biến cố sau:"
+  },
+  {
+    "bbox": [
+      154,
+      669,
+      1224,
+      710
+    ],
+    "category": "Text",
+    "text": "A: “Tổng các số ghi trên ba tấm thẻ là 6”; B: “Ba tấm thẻ có ghi số bằng nhau”."
+  },
+  {
+    "bbox": [
+      154,
+      722,
+      412,
+      759
+    ],
+    "category": "List-item",
+    "text": "a) Tính $P(A)$, $P(B)$."
+  },
+  {
+    "bbox": [
+      154,
+      769,
+      566,
+      807
+    ],
+    "category": "List-item",
+    "text": "b) Hỏi A, B có độc lập không?"
+  },
+  {
+    "bbox": [
+      116,
+      821,
+      1230,
+      938
+    ],
+    "category": "List-item",
+    "text": "8.14. Hai bạn An và Bình không quen biết nhau và đều học xa nhà. Xác suất để bạn An về thăm nhà vào ngày Chủ nhật là 0,2 và của bạn Bình là 0,25. Dùng so đồ hình cây để tính xác suất vào ngày Chủ nhật:"
+  },
+  {
+    "bbox": [
+      154,
+      946,
+      587,
+      985
+    ],
+    "category": "List-item",
+    "text": "a) Cả hai bạn đều về thăm nhà."
+  },
+  {
+    "bbox": [
+      154,
+      995,
+      632,
+      1035
+    ],
+    "category": "List-item",
+    "text": "b) Có ít nhất một bạn về thăm nhà."
+  },
+  {
+    "bbox": [
+      154,
+      1044,
+      677,
+      1084
+    ],
+    "category": "List-item",
+    "text": "c) Cả hai bạn đều không về thăm nhà."
+  },
+  {
+    "bbox": [
+      154,
+      1094,
+      571,
+      1133
+    ],
+    "category": "List-item",
+    "text": "d) Chỉ có bạn An về thăm nhà."
+  },
+  {
+    "bbox": [
+      154,
+      1142,
+      614,
+      1182
+    ],
+    "category": "List-item",
+    "text": "e) Có đúng một bạn về thăm nhà."
+  },
+  {
+    "bbox": [
+      116,
+      1197,
+      1224,
+      1241
+    ],
+    "category": "List-item",
+    "text": "8.15. Cho A, B là hai biến cố độc lập và $P(AB) = 0,1$; $P(A\\bar{B}) = 0,4$. Tìm $P(A \\cup \\bar{B})$."
+  },
+  {
+    "bbox": [
+      370,
+      1313,
+      974,
+      1370
+    ],
+    "category": "Section-header",
+    "text": "## BÀI TẬP CUỐI CHƯƠNG VIII"
+  },
+  {
+    "bbox": [
+      116,
+      1403,
+      381,
+      1446
+    ],
+    "category": "Section-header",
+    "text": "### A – Trắc nghiệm"
+  },
+  {
+    "bbox": [
+      116,
+      1467,
+      1230,
+      1698
+    ],
+    "category": "List-item",
+    "text": "8.16. Một vận động viên thi bắn súng. Biết rằng xác suất để vận động viên bắn trúng vòng 10 là 0,2; bắn trúng vòng 9 là 0,25 và bắn trúng vòng 8 là 0,3. Nếu bắn trúng vòng $k$ thì được $k$ điểm. Vận động viên đạt huy chương vàng nếu được 20 điểm, đạt huy chương bạc nếu được 19 điểm và đạt huy chương đồng nếu được 18 điểm. Vận động viên thực hiện bắn hai lần và hai lần bắn độc lập với nhau. Xác suất để vận động viên đạt được huy chương bạc là"
+  },
+  {
+    "bbox": [
+      154,
+      1709,
+      271,
+      1742
+    ],
+    "category": "List-item",
+    "text": "A. 0,15."
+  },
+  {
+    "bbox": [
+      442,
+      1709,
+      530,
+      1742
+    ],
+    "category": "List-item",
+    "text": "B. 0,1."
+  },
+  {
+    "bbox": [
+      726,
+      1709,
+      817,
+      1742
+    ],
+    "category": "List-item",
+    "text": "C. 0,2."
+  },
+  {
+    "bbox": [
+      1012,
+      1709,
+      1128,
+      1742
+    ],
+    "category": "List-item",
+    "text": "D. 0,12."
+  },
+  {
+    "bbox": [
+      1195,
+      1803,
+      1226,
+      1831
+    ],
+    "category": "Page-footer",
+    "text": "51"
+  }
+]

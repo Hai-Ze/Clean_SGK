@@ -1,0 +1,252 @@
+[
+  {
+    "bbox": [
+      115,
+      144,
+      858,
+      262
+    ],
+    "category": "List-item",
+    "text": "7.5. (H.7.25) Gọi A, B là hai điểm tại hai vị trí chân thang và C, D là hai điểm tại hai vị trí ngọn thang, EF là đường chân tường."
+  },
+  {
+    "bbox": [
+      154,
+      272,
+      815,
+      316
+    ],
+    "category": "Text",
+    "text": "Ta có $EF // AB$ nên $(EF, AC) = (AB, AC) = \\widehat{BAC}$."
+  },
+  {
+    "bbox": [
+      154,
+      331,
+      673,
+      370
+    ],
+    "category": "Text",
+    "text": "Kẻ CH vuông góc với AB tại H, khi đó"
+  },
+  {
+    "bbox": [
+      160,
+      382,
+      658,
+      456
+    ],
+    "category": "Formula",
+    "text": "$$ AH = \\frac{AB - CD}{2} = 10 \\text{ (cm)} = 0,1 \\text{ (m)}. $$"
+  },
+  {
+    "bbox": [
+      154,
+      470,
+      582,
+      508
+    ],
+    "category": "Text",
+    "text": "Tam giác ACH vuông tại H nên"
+  },
+  {
+    "bbox": [
+      158,
+      518,
+      539,
+      595
+    ],
+    "category": "Formula",
+    "text": "$$ \\cos \\widehat{CAH} = \\frac{AH}{AC} = \\frac{0,1}{6} = \\frac{1}{60}, $$"
+  },
+  {
+    "bbox": [
+      154,
+      611,
+      458,
+      656
+    ],
+    "category": "Text",
+    "text": "suy ra $\\widehat{CAH} \\approx 89,05^\\circ$."
+  },
+  {
+    "bbox": [
+      154,
+      665,
+      1225,
+      707
+    ],
+    "category": "Text",
+    "text": "Vậy góc tạo giữa đường thẳng chân tường và cạnh cột thang bằng khoảng 89,05°."
+  },
+  {
+    "bbox": [
+      878,
+      154,
+      1231,
+      606
+    ],
+    "category": "Picture",
+    "text": ""
+  },
+  {
+    "bbox": [
+      946,
+      611,
+      1068,
+      639
+    ],
+    "category": "Caption",
+    "text": "Hình 7.25"
+  },
+  {
+    "bbox": [
+      143,
+      789,
+      952,
+      908
+    ],
+    "category": "Section-header",
+    "text": "##�Bài 23 ĐƯỜNG THỂNG VUÔNG GÓC VỚI MẠT PHẢNG"
+  },
+  {
+    "bbox": [
+      115,
+      936,
+      289,
+      972
+    ],
+    "category": "List-item",
+    "text": "7.6. (H.7.26)"
+  },
+  {
+    "bbox": [
+      154,
+      983,
+      818,
+      1071
+    ],
+    "category": "Text",
+    "text": "a) Ta có: $BC \\perp AB$ và $SA \\perp (ABC)$ nên $SA \\perp BC$, suy ra $BC \\perp (SAB)$."
+  },
+  {
+    "bbox": [
+      154,
+      1080,
+      824,
+      1175
+    ],
+    "category": "Text",
+    "text": "b) Vì $BC \\perp (SAB)$ nên $BC \\perp AM$, mà $AM \\perp SB$, suy ra $AM \\perp (SBC)$."
+  },
+  {
+    "bbox": [
+      154,
+      1192,
+      827,
+      1286
+    ],
+    "category": "Text",
+    "text": "c) Vì $AM \\perp (SBC)$ nên $AM \\perp SC$, mà $AN \\perp SC$, suy ra $SC \\perp (AMN)$."
+  },
+  {
+    "bbox": [
+      946,
+      975,
+      1193,
+      1251
+    ],
+    "category": "Picture",
+    "text": ""
+  },
+  {
+    "bbox": [
+      997,
+      1255,
+      1119,
+      1283
+    ],
+    "category": "Caption",
+    "text": "Hình 7.26"
+  },
+  {
+    "bbox": [
+      115,
+      1310,
+      289,
+      1346
+    ],
+    "category": "List-item",
+    "text": "7.7. (H.7.27)"
+  },
+  {
+    "bbox": [
+      154,
+      1358,
+      758,
+      1451
+    ],
+    "category": "Text",
+    "text": "a) Vì $OA \\perp OB$, $OA \\perp OC$ nên $OA \\perp (OBC)$, suy ra $OA \\perp BC$."
+  },
+  {
+    "bbox": [
+      154,
+      1463,
+      592,
+      1557
+    ],
+    "category": "Text",
+    "text": "Vì $OH \\perp (ABC)$ nên $OH \\perp BC$, suy ra $BC \\perp (OAH)$."
+  },
+  {
+    "bbox": [
+      154,
+      1573,
+      866,
+      1651
+    ],
+    "category": "Text",
+    "text": "b) Vì $BC \\perp (OAH)$ nên $BC \\perp AH$. Tương tự, $CA \\perp BH$, do đó H là trực tâm của tam giác ABC."
+  },
+  {
+    "bbox": [
+      154,
+      1658,
+      1231,
+      1737
+    ],
+    "category": "Text",
+    "text": "c) Gọi K là giao điểm của AH và BC, ta có: $OK \\perp BC$ và $OA \\perp OK$ nên $OK$ là đường cao của tam giác vuông OBC và $OH$ là đường cao của tam giác vuông OAK."
+  },
+  {
+    "bbox": [
+      891,
+      1356,
+      1223,
+      1603
+    ],
+    "category": "Picture",
+    "text": ""
+  },
+  {
+    "bbox": [
+      991,
+      1612,
+      1113,
+      1640
+    ],
+    "category": "Caption",
+    "text": "Hình 7.27"
+  },
+  {
+    "bbox": [
+      1195,
+      1803,
+      1231,
+      1831
+    ],
+    "category": "Page-footer",
+    "text": "87"
+  }
+]

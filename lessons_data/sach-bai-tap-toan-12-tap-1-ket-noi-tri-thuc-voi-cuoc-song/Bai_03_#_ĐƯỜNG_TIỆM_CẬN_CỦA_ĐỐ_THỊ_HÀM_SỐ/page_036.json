@@ -1,0 +1,202 @@
+[
+  {
+    "bbox": [
+      762,
+      286,
+      894,
+      344
+    ],
+    "category": "Page-header",
+    "text": "BÀI 6"
+  },
+  {
+    "bbox": [
+      434,
+      396,
+      1212,
+      459
+    ],
+    "category": "Section-header",
+    "text": "# VECTƠ TRONG KHÔNG GIAN"
+  },
+  {
+    "bbox": [
+      51,
+      520,
+      572,
+      580
+    ],
+    "category": "Section-header",
+    "text": "## A. Kiến thức cần nhớ"
+  },
+  {
+    "bbox": [
+      51,
+      615,
+      1333,
+      681
+    ],
+    "category": "Section-header",
+    "text": "### 1. Vectơ trong không gian, độ dài và giá của vectơ trong không gian"
+  },
+  {
+    "bbox": [
+      103,
+      687,
+      1081,
+      747
+    ],
+    "category": "Text",
+    "text": "- Vectơ trong không gian là một đoạn thẳng có hướng."
+  },
+  {
+    "bbox": [
+      103,
+      749,
+      1094,
+      877
+    ],
+    "category": "Text",
+    "text": "Vectơ có điểm đâu là $A$, điểm cuối là $B$ được kí hiệu là $\\overline{AB}$. Vectơ còn được kí hiệu là $\\vec{a}, \\vec{b}, \\vec{x}, \\vec{y}, \\dots$"
+  },
+  {
+    "bbox": [
+      1160,
+      698,
+      1556,
+      870
+    ],
+    "category": "Picture",
+    "text": ""
+  },
+  {
+    "bbox": [
+      99,
+      897,
+      1582,
+      996
+    ],
+    "category": "Text",
+    "text": "- độ dài của một vectơ trong không gian là khoảng cách giữa điểm đâu và điểm cuối của vectơ đó."
+  },
+  {
+    "bbox": [
+      94,
+      1028,
+      1578,
+      1149
+    ],
+    "category": "Text",
+    "text": "Độ dài của vectơ $\\overline{AB}$ được kí hiệu là $|\\overline{AB}|$, độ dài của vectơ $\\vec{a}$ được kí hiệu là $|\\vec{a}|$."
+  },
+  {
+    "bbox": [
+      90,
+      1179,
+      1575,
+      1278
+    ],
+    "category": "Text",
+    "text": "- Giá của một vectơ trong không gian là đường thẳng đi qua điểm đâu và điểm cuối của vectơ đó."
+  },
+  {
+    "bbox": [
+      487,
+      1295,
+      1169,
+      1376
+    ],
+    "category": "Picture",
+    "text": ""
+  },
+  {
+    "bbox": [
+      523,
+      1398,
+      1075,
+      1446
+    ],
+    "category": "Text",
+    "text": "Đường thẳng $d$ là giá của vectơ $\\vec{a}$"
+  },
+  {
+    "bbox": [
+      80,
+      1471,
+      1557,
+      1536
+    ],
+    "category": "Text",
+    "text": "- Hai vectơ gọi là cùng phương nếu giá của chúng song song hoặc trùng nhau."
+  },
+  {
+    "bbox": [
+      196,
+      1552,
+      667,
+      1796
+    ],
+    "category": "Picture",
+    "text": ""
+  },
+  {
+    "bbox": [
+      184,
+      1825,
+      619,
+      1917
+    ],
+    "category": "Caption",
+    "text": "a) Hai vectơ cùng phương và cùng hướng"
+  },
+  {
+    "bbox": [
+      1028,
+      1592,
+      1268,
+      1617
+    ],
+    "category": "Picture",
+    "text": ""
+  },
+  {
+    "bbox": [
+      1105,
+      1743,
+      1421,
+      1768
+    ],
+    "category": "Picture",
+    "text": ""
+  },
+  {
+    "bbox": [
+      979,
+      1829,
+      1412,
+      1923
+    ],
+    "category": "Caption",
+    "text": "b) Hai vectơ cùng phương vàledo hướng"
+  },
+  {
+    "bbox": [
+      67,
+      1937,
+      1485,
+      2000
+    ],
+    "category": "Text",
+    "text": "- Nếu hai vectơ cùng phương thì chúng cùng hướng hoặcledo hướng."
+  },
+  {
+    "bbox": [
+      11,
+      2098,
+      57,
+      2134
+    ],
+    "category": "Page-footer",
+    "text": "38"
+  }
+]

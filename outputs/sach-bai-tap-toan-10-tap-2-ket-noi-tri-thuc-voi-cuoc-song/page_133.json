@@ -1,0 +1,142 @@
+[
+  {
+    "bbox": [
+      377,
+      183,
+      1274,
+      271
+    ],
+    "category": "Page-header",
+    "text": "BÀI TẬP ÔN TẬP CUỐI NĂM"
+  },
+  {
+    "bbox": [
+      165,
+      385,
+      1487,
+      494
+    ],
+    "category": "List-item",
+    "text": "1. a) + Mindh đề $P \\Rightarrow Q$: Nếu phương trình bậc hai $ax^2 + bx + c = 0$ có hai nghiệm phân biệt thì nó có biệt thức $\\Delta = b^2 - 4ac > 0$. Mindh đề này đúng."
+  },
+  {
+    "bbox": [
+      230,
+      521,
+      1487,
+      628
+    ],
+    "category": "Text",
+    "text": "+ Mindh đề $Q \\Rightarrow P$: Nếu phương trình bậc hai $ax^2 + bx + c = 0$ có biệt thức $\\Delta = b^2 - 4ac > 0$ thì nó có hai nghiệm phân biệt. Mindh đề này đúng."
+  },
+  {
+    "bbox": [
+      230,
+      651,
+      1487,
+      753
+    ],
+    "category": "Text",
+    "text": "+ Mindh đề $P \\Leftrightarrow Q$: Phương trình bậc hai $ax^2 + bx + c = 0$ có hai nghiệm phân biệt khi và chỉ khi nó có biệt thức $\\Delta = b^2 - 4ac > 0$. Mindh đề này đúng."
+  },
+  {
+    "bbox": [
+      230,
+      776,
+      1487,
+      885
+    ],
+    "category": "Text",
+    "text": "+ Mindh đề $\\overline{P} \\Rightarrow \\overline{Q}$: Nếu phương trình bậc hai $ax^2 + bx + c = 0$ không có hai nghiệm phân biệt thì nó có biệt thức $\\Delta = b^2 - 4ac \\le 0$. Mindh đề này đúng."
+  },
+  {
+    "bbox": [
+      230,
+      908,
+      1487,
+      1008
+    ],
+    "category": "Text",
+    "text": "b) + Phương trình bậc hai $ax^2 + bx + c = 0$ có hai nghiệm phân biệt là điều kiện đủ để nó có biệt thức $\\Delta = b^2 - 4ac > 0$."
+  },
+  {
+    "bbox": [
+      230,
+      1033,
+      1487,
+      1130
+    ],
+    "category": "Text",
+    "text": "+ Phương trình bậc hai $ax^2 + bx + c = 0$ có biệt thức $\\Delta = b^2 - 4ac > 0$ là điều kiện cần để nó có hai nghiệm phân biệt."
+  },
+  {
+    "bbox": [
+      230,
+      1151,
+      1487,
+      1247
+    ],
+    "category": "Text",
+    "text": "c) Các phương trình bậc hai $ax^2 + bx + c = 0$ có hệ số $a$ và $c$ trái dấu thì luôn có hai nghiệm trái dấu. Vì thế $Y \\subset X$."
+  },
+  {
+    "bbox": [
+      165,
+      1277,
+      1487,
+      1418
+    ],
+    "category": "List-item",
+    "text": "2. a) Bước 1: Trục Oy có phương trình $x = 0$ và điểm $(1; 0)$ thoả mãn $1 > 0$. Do đó miền nghiệm của bất phương trình $x \\ge 0$ là half mặt phẳng bờ Oy chứa điểm $(1; 0)$ (miền không bị gạch)."
+  },
+  {
+    "bbox": [
+      230,
+      1441,
+      1487,
+      1589
+    ],
+    "category": "Text",
+    "text": "Bước 2: Trục Ox có phương trình $y = 0$ và điểm $(0; 1)$ thoả mãn $1 > 0$. Do đó miền nghiệm của bất phương trình $y \\ge 0$ là half mặt phẳng bờ Ox chứa điểm $(0; 1)$ (miền không bị gạch)."
+  },
+  {
+    "bbox": [
+      230,
+      1604,
+      1487,
+      1791
+    ],
+    "category": "Text",
+    "text": "Bước 3: Vẽ đường thẳng $d_1$: $3x - 2y = -6$. Lấy điểm $O(0; 0)$ không thuộc $d_1$ và thay $x = 0, y = 0$ vào biểu thức $3x - 2y$ ta được: $3 \\cdot 0 - 2 \\cdot 0 = 0 > -6$. Do đó miền nghiệm của bất phương trình $3x - 2y \\ge -6$ là half mặt phẳng bờ $d_1$ chứa điểm $O(0; 0)$ (miền không bị gạch)."
+  },
+  {
+    "bbox": [
+      230,
+      1804,
+      1487,
+      1947
+    ],
+    "category": "Text",
+    "text": "Bước 4: Vẽ đường thẳng $d_2$: $2x + y = 10$ và điểm $O(0; 0)$ thoả mãn $2 \\cdot 0 + 0 = 0 < 10$. Do đó miền nghiệm của bất phương trình $2x + y \\le 10$ là half mặt phẳng bờ $d_2$ chứa điểm $O(0; 0)$ (miền không bị gạch)."
+  },
+  {
+    "bbox": [
+      230,
+      1962,
+      1487,
+      2057
+    ],
+    "category": "Text",
+    "text": "Vậy miền nghiệm $D$ của hệ là miền tư giác OABC (miền không bị gạch), trong đó $A(0; 3), B(2; 6), C(5; 0)$, như hình vẽ sau:"
+  },
+  {
+    "bbox": [
+      165,
+      2157,
+      222,
+      2190
+    ],
+    "category": "Page-footer",
+    "text": "132"
+  }
+]

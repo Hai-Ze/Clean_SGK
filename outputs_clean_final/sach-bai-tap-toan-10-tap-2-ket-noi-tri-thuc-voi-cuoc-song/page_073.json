@@ -1,0 +1,222 @@
+[
+  {
+    "bbox": [
+      211,
+      175,
+      1486,
+      268
+    ],
+    "category": "List-item",
+    "text": "c) Dựa trên mô hình này, hãy ước lượng xem khi nào thì số điện thoại di động bán được được vượt mức 300 nghìn chiếc."
+  },
+  {
+    "bbox": [
+      164,
+      297,
+      1486,
+      417
+    ],
+    "category": "List-item",
+    "text": "7. Find các giá trị của tham số $m$ để hàm số $y = \\sqrt{x^2 + 2mx - 2m + 3}$ có tập xác định là toàn bộ tập số thực $\\mathbb{R}$."
+  },
+  {
+    "bbox": [
+      164,
+      456,
+      886,
+      502
+    ],
+    "category": "List-item",
+    "text": "8.a) $\\sqrt{3x^2 - 4x + 1} = \\sqrt{x^2 - x}$; b) $\\sqrt{6x^2 - 11x - 3} = 2x - 1$."
+  },
+  {
+    "bbox": [
+      211,
+      517,
+      645,
+      576
+    ],
+    "category": "Formula",
+    "text": "a) $\\sqrt{3x^2 - 4x + 1} = \\sqrt{x^2 - x}$;"
+  },
+  {
+    "bbox": [
+      878,
+      517,
+      1304,
+      576
+    ],
+    "category": "Formula",
+    "text": "b) $\\sqrt{6x^2 - 11x - 3} = 2x - 1$."
+  },
+  {
+    "bbox": [
+      164,
+      605,
+      1486,
+      835
+    ],
+    "category": "List-item",
+    "text": "9. Đội văn nghệ của một trường trung học phổ thông gồm có 5 học sinh khối lớp 10, 5 học sinh khối lớp 11 và 5 học sinh khối lớp 12. Nhà trường cần chọn một đội gồm 10 học sinh để tham gia thi văn nghệ cấp huyện. Tính số cách lập đội văn nghệ sao cho có học sinh ở cả ba khối lớp và có nhiều nhất 2 học sinh khối lớp 10."
+  },
+  {
+    "bbox": [
+      164,
+      862,
+      1449,
+      910
+    ],
+    "category": "List-item",
+    "text": "10. Viết khai triển nhi thức Newton của $(3x - 2)^n$, biết $n$ là số tự nhiên thoả mãn"
+  },
+  {
+    "bbox": [
+      732,
+      937,
+      960,
+      987
+    ],
+    "category": "Formula",
+    "text": "$$ A_n^2 + 2C_n^1 = 30. $$"
+  },
+  {
+    "bbox": [
+      164,
+      1025,
+      990,
+      1071
+    ],
+    "category": "List-item",
+    "text": "11. Cho tam giác $ABC$ có $AB = 2$, $AC = 3$, $BC = 4$."
+  },
+  {
+    "bbox": [
+      211,
+      1090,
+      738,
+      1136
+    ],
+    "category": "List-item",
+    "text": "a) Tính diện tích $S$ của tam giác."
+  },
+  {
+    "bbox": [
+      211,
+      1147,
+      1066,
+      1195
+    ],
+    "category": "List-item",
+    "text": "b) Tính bán kính đường tròn ngoại tiếp của tam giác."
+  },
+  {
+    "bbox": [
+      164,
+      1218,
+      1486,
+      1312
+    ],
+    "category": "List-item",
+    "text": "12. Trong mặt phẳng toạ độ $Oxy$, cho hai điểm $A(3; 4)$, $B(8; 6)$. Kẻ đường phân giác trong $OD$ của tam giác $OAB$ ($D$ thuộc đoạn $AB$)."
+  },
+  {
+    "bbox": [
+      211,
+      1323,
+      475,
+      1369
+    ],
+    "category": "List-item",
+    "text": "a) Tính $OA$, $OB$."
+  },
+  {
+    "bbox": [
+      211,
+      1388,
+      853,
+      1477
+    ],
+    "category": "List-item",
+    "text": "b) Chứng minh rằng $\\overline{OD} = \\frac{2}{3}\\overline{OA} + \\frac{1}{3}\\overline{OB}$."
+  },
+  {
+    "bbox": [
+      211,
+      1492,
+      564,
+      1539
+    ],
+    "category": "List-item",
+    "text": "c) Find toạ độ điểm $D$."
+  },
+  {
+    "bbox": [
+      164,
+      1564,
+      1486,
+      1703
+    ],
+    "category": "List-item",
+    "text": "13. Trong mặt phẳng toạ độ $Oxy$, cho tam giác $ABC$ có $M, N, P$ lần lượt là trung điểm của các đoạn thẳng $BC, AC, AB$. Biết rằng $M(1; 2)$, $N(0; -1)$ và $P(-2; 3)$."
+  },
+  {
+    "bbox": [
+      211,
+      1714,
+      1050,
+      1762
+    ],
+    "category": "List-item",
+    "text": "a) Lập phương trình tham số của đường thẳng $BC$."
+  },
+  {
+    "bbox": [
+      211,
+      1777,
+      1388,
+      1825
+    ],
+    "category": "List-item",
+    "text": "b) Lập phương trình tổng quát của đường trung trực của đoạn thẳng $BC$."
+  },
+  {
+    "bbox": [
+      164,
+      1848,
+      1486,
+      1945
+    ],
+    "category": "List-item",
+    "text": "14. Cho đường thẳng $\\Delta: 3x + 4y - 25 = 0$. Gọi $(C)$ là đường tròn tâm $O$ và tiếp xúc với $\\Delta$."
+  },
+  {
+    "bbox": [
+      211,
+      1962,
+      805,
+      2010
+    ],
+    "category": "List-item",
+    "text": "a) Viết phương trình đường tròn $(C)$."
+  },
+  {
+    "bbox": [
+      211,
+      2021,
+      858,
+      2067
+    ],
+    "category": "List-item",
+    "text": "b) Find toạ độ tiếp điểm $H$ của $\\Delta$ và $(C)$."
+  },
+  {
+    "bbox": [
+      164,
+      2158,
+      206,
+      2193
+    ],
+    "category": "Page-footer",
+    "text": "72"
+  }
+]

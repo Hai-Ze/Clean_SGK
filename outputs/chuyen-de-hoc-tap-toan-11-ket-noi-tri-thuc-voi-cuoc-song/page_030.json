@@ -1,0 +1,177 @@
+[
+  {
+    "bbox": [
+      106,
+      153,
+      1034,
+      273
+    ],
+    "category": "Text",
+    "text": "Vận dụng 2. Quan sát Hình 1.47 và cho biết hình nào trong hai hình nhỏ không phải là ảnh của hình lớn qua một phép vị tự. Nêu lí do cho sự lựa chọn đó."
+  },
+  {
+    "bbox": [
+      275,
+      311,
+      939,
+      761
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      590,
+      761,
+      618,
+      791
+    ],
+    "category": "Caption",
+    "text": "a)"
+  },
+  {
+    "bbox": [
+      1084,
+      158,
+      1499,
+      438
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      1278,
+      443,
+      1305,
+      472
+    ],
+    "category": "Caption",
+    "text": "b)"
+  },
+  {
+    "bbox": [
+      1086,
+      481,
+      1497,
+      758
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      1278,
+      761,
+      1305,
+      791
+    ],
+    "category": "Caption",
+    "text": "c)"
+  },
+  {
+    "bbox": [
+      924,
+      795,
+      1046,
+      825
+    ],
+    "category": "Caption",
+    "text": "Hình 1.47"
+  },
+  {
+    "bbox": [
+      150,
+      814,
+      296,
+      865
+    ],
+    "category": "Section-header",
+    "text": "BÀI TẬP"
+  },
+  {
+    "bbox": [
+      150,
+      881,
+      1499,
+      1013
+    ],
+    "category": "List-item",
+    "text": "1.20. Cho hình thang $ABCD$ có hai đáy $AB$ và $CD$, $CD = 2AB$. Gọi $O$ là giao của hai cạnh bên và $I$ là giao của hai đường chéo. Tìm ảnh của đoạn thẳng $AB$ qua các phép vị tự $V_{(0,2)}$, $V_{(1,-2)}$."
+  },
+  {
+    "bbox": [
+      150,
+      1023,
+      1499,
+      1112
+    ],
+    "category": "List-item",
+    "text": "1.21. Trong mặt phẳng toạ độ $Oxy$, cho $A(1; 2)$, $B(3; 6)$. Viết phương trình đường tròn ($C$) là ảnh của đường tròn đường kính $AB$ qua phép vị tự $V_{(0,3)}$."
+  },
+  {
+    "bbox": [
+      150,
+      1150,
+      1034,
+      1282
+    ],
+    "category": "List-item",
+    "text": "1.22. Ở Hình 1.48, $A'$, $B'$, $C'$, $D'$, $E'$ tương ứng là trung điểm của các đoạn thẳng $IA$, $IB$, $IC$, $ID$, $IE$. Hỏi năm điểm đó có thuộc một đường tròn hay không? Vì sao?"
+  },
+  {
+    "bbox": [
+      1087,
+      1089,
+      1477,
+      1475
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      1231,
+      1490,
+      1352,
+      1520
+    ],
+    "category": "Caption",
+    "text": "Hình 1.48"
+  },
+  {
+    "bbox": [
+      150,
+      1528,
+      1499,
+      1615
+    ],
+    "category": "List-item",
+    "text": "1.23. Quan sát ba hình được tô màu ở Hình 1.49, hình nhỏ nào là ảnh của hình lớn qua một phép vị tự?"
+  },
+  {
+    "bbox": [
+      515,
+      1591,
+      1061,
+      2141
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      727,
+      2157,
+      851,
+      2187
+    ],
+    "category": "Caption",
+    "text": "Hình 1.49"
+  },
+  {
+    "bbox": [
+      1509,
+      2206,
+      1550,
+      2240
+    ],
+    "category": "Page-footer",
+    "text": "29"
+  }
+]

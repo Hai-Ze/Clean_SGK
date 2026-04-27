@@ -1,0 +1,219 @@
+[
+  {
+    "bbox": [
+      143,
+      185,
+      332,
+      268
+    ],
+    "category": "Page-header",
+    "text": "Bài 23"
+  },
+  {
+    "bbox": [
+      475,
+      177,
+      1247,
+      334
+    ],
+    "category": "Page-header",
+    "text": "ĐƯỜNG THẢNG VUÔNG GÓC VỚI MẠT PHẢNG"
+  },
+  {
+    "bbox": [
+      188,
+      410,
+      404,
+      459
+    ],
+    "category": "Section-header",
+    "text": "## THUẬT NGỮ"
+  },
+  {
+    "bbox": [
+      188,
+      472,
+      566,
+      545
+    ],
+    "category": "List-item",
+    "text": "- Đường thẳng vuông góc với mặt phẳng"
+  },
+  {
+    "bbox": [
+      188,
+      557,
+      518,
+      631
+    ],
+    "category": "List-item",
+    "text": "- Mặt phẳng trung trực của đoạn thẳng"
+  },
+  {
+    "bbox": [
+      600,
+      405,
+      963,
+      455
+    ],
+    "category": "Section-header",
+    "text": "## KIỂN THỨC, KĨ NĂNG"
+  },
+  {
+    "bbox": [
+      600,
+      472,
+      1311,
+      510
+    ],
+    "category": "List-item",
+    "text": "- NHận biết đường thẳng vuông góc với mặt phẳng."
+  },
+  {
+    "bbox": [
+      600,
+      521,
+      1352,
+      561
+    ],
+    "category": "List-item",
+    "text": "- Điều kiện để đường thẳng vuông góc với mặt phẳng."
+  },
+  {
+    "bbox": [
+      600,
+      575,
+      1458,
+      649
+    ],
+    "category": "List-item",
+    "text": "- Giải thích mối liên hệ giữa quan hệ song song và quan hệ vuông góc của đường thẳng và mặt phẳng."
+  },
+  {
+    "bbox": [
+      600,
+      661,
+      1456,
+      735
+    ],
+    "category": "List-item",
+    "text": "- Vận dụng kiến thức về quan hệ vuông góc giữa đường thẳng và mặt phẳng vào thực tế."
+  },
+  {
+    "bbox": [
+      150,
+      808,
+      1496,
+      1201
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      296,
+      1221,
+      1353,
+      1259
+    ],
+    "category": "Caption",
+    "text": "Hình 7.9. Quảng trường mầu nhiệm (Square of Miracles) ở Pisa, Toscana, Italy"
+  },
+  {
+    "bbox": [
+      148,
+      1288,
+      1499,
+      1505
+    ],
+    "category": "Text",
+    "text": "Hầu hết các công trình kiến trúc đều được xây dựng theo phương thẳng đứng để có thể vững chãi, mặc dù vậy, cũng có những công trình có phương nghiêng. Nếu đứng tại Quảng trường mầu nhiệm ở Pisa (H.7.9), bằng mắt thường, ta có thể cảm nhận rằng tháp ngoài cùng bên phải trong hình là nghiêng và các công trình còn lại đều thẳng đứng. Sau bài học, ta có thể diễn giải chính xác và bản chất hơn về điều này."
+  },
+  {
+    "bbox": [
+      148,
+      1556,
+      978,
+      1611
+    ],
+    "category": "Section-header",
+    "text": "## 1. ĐƯỜNG THẢNG VUÔNG GÓC VỚI MẠT PHẢNG"
+  },
+  {
+    "bbox": [
+      107,
+      1626,
+      145,
+      1668
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      148,
+      1626,
+      1075,
+      1755
+    ],
+    "category": "Text",
+    "text": "HĐ1. Đối với carnh cửa như trong Hình 7.10, khi đóng – mở carnh cửa, ta coi mép dưới BC của carnh cửa luôn sát sàn nhà (khe hở không đáng kể)."
+  },
+  {
+    "bbox": [
+      148,
+      1771,
+      1075,
+      1857
+    ],
+    "category": "List-item",
+    "text": "a) Từ quan sát trên, hãy giải thích vì sao đường thẳng AB vuông góc với mọi đường thẳng đi qua B trên sàn nhà."
+  },
+  {
+    "bbox": [
+      148,
+      1872,
+      1075,
+      1960
+    ],
+    "category": "List-item",
+    "text": "b) Giải thích vì sao đường thẳng AB vuông góc với mọi đường thẳng trên sàn nhà."
+  },
+  {
+    "bbox": [
+      168,
+      2026,
+      1053,
+      2111
+    ],
+    "category": "Text",
+    "text": "Đường thẳng $\\Delta$ được gọi là vuông góc với mặt phẳng ($P$) nếu $\\Delta$ vuông góc với mọi đường thẳng nằm trong ($P$)."
+  },
+  {
+    "bbox": [
+      1160,
+      1528,
+      1460,
+      2105
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      1239,
+      2133,
+      1375,
+      2164
+    ],
+    "category": "Caption",
+    "text": "Hình 7.10"
+  },
+  {
+    "bbox": [
+      1509,
+      2205,
+      1547,
+      2238
+    ],
+    "category": "Page-footer",
+    "text": "31"
+  }
+]

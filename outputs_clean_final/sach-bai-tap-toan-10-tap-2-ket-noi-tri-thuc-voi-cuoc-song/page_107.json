@@ -1,0 +1,142 @@
+[
+  {
+    "bbox": [
+      228,
+      178,
+      1489,
+      329
+    ],
+    "category": "Text",
+    "text": "Với những xe tải có chiều cao 2,8 m, chiều rộng của xe tải là 3 m, tương ứng với $x = 1,5$. Thay vào phương trình của elip để ta tìm ra độ cao $y$ của điểm $M$ (có hoành độ bằng 1,5 thuộc (E)) so với trục Ox"
+  },
+  {
+    "bbox": [
+      505,
+      355,
+      1211,
+      462
+    ],
+    "category": "Formula",
+    "text": "$$ y_M = 3 \\cdot \\sqrt{1 - \\frac{x_M^2}{16}} = 3 \\cdot \\sqrt{1 - \\frac{1,5^2}{16}} \\approx 2,905 > 2,8. $$"
+  },
+  {
+    "bbox": [
+      228,
+      490,
+      1487,
+      591
+    ],
+    "category": "Text",
+    "text": "Kết luận: Ô tô tải có thể đi được qua hầm, tuy nhiên cần khuyến cáo ô tô phải đi vào chính giữa hầm."
+  },
+  {
+    "bbox": [
+      163,
+      629,
+      1481,
+      757
+    ],
+    "category": "Text",
+    "text": "7.36. Trong phương trình chính tắc của (E) ta có $a = \\sqrt{2}$, $b = 1$, $c = \\sqrt{a^2 - b^2} = 1$. (E) có hai tiêu điểm là $F_1(-1;0)$, $F_2(1;0)$."
+  },
+  {
+    "bbox": [
+      228,
+      797,
+      1186,
+      871
+    ],
+    "category": "Formula",
+    "text": "$$ \\text{a) Ta có } MF_1^2 - MF_2^2 = (x_0 + 1)^2 + y_0^2 - \\left[(x_0 - 1)^2 + y_0^2\\right] = 4x_0. $$"
+  },
+  {
+    "bbox": [
+      228,
+      903,
+      1487,
+      961
+    ],
+    "category": "Formula",
+    "text": "$$ \\text{Mặt khác, do } M \\text{ thuộc (E) nên ta có } MF_1 + MF_2 = 2a = 2\\sqrt{2}. \\quad (1) $$"
+  },
+  {
+    "bbox": [
+      228,
+      993,
+      1487,
+      1098
+    ],
+    "category": "Formula",
+    "text": "$$ \\text{Từ đó suy ra } MF_1 - MF_2 = \\frac{MF_1^2 - MF_2^2}{MF_1 + MF_2} = \\frac{4x_0}{2\\sqrt{2}} = \\sqrt{2}x_0. \\quad (2) $$"
+  },
+  {
+    "bbox": [
+      228,
+      1127,
+      874,
+      1338
+    ],
+    "category": "Formula",
+    "text": "$$ \\text{Từ (1) và (2) ta suy ra } \\begin{cases} MF_1 = \\sqrt{2} + \\frac{x_0}{\\sqrt{2}} \\\\ MF_2 = \\sqrt{2} - \\frac{x_0}{\\sqrt{2}}. \\end{cases} $$"
+  },
+  {
+    "bbox": [
+      228,
+      1365,
+      839,
+      1415
+    ],
+    "category": "Text",
+    "text": "b) Sử dụng kết quả của phần a) ta có"
+  },
+  {
+    "bbox": [
+      338,
+      1442,
+      1374,
+      1541
+    ],
+    "category": "Formula",
+    "text": "$$ MF_2 = 2MF_1 \\Leftrightarrow \\sqrt{2} - \\frac{x_0}{\\sqrt{2}} = 2\\left(\\sqrt{2} + \\frac{x_0}{\\sqrt{2}}\\right) \\Leftrightarrow \\frac{3x_0}{\\sqrt{2}} = -\\sqrt{2} \\Leftrightarrow x_0 = -\\frac{2}{3}. $$"
+  },
+  {
+    "bbox": [
+      228,
+      1572,
+      810,
+      1618
+    ],
+    "category": "Text",
+    "text": "Mặt khác do $M$ thuộc (E) nên ta có"
+  },
+  {
+    "bbox": [
+      403,
+      1643,
+      1307,
+      1858
+    ],
+    "category": "Formula",
+    "text": "$$ \\frac{x_0^2}{2} + \\frac{y_0^2}{1} = 1 \\Leftrightarrow y_0^2 = 1 - \\frac{x_0^2}{2} = 1 - \\frac{\\left(-\\frac{2}{3}\\right)^2}{2} = \\frac{7}{9} \\Leftrightarrow \\begin{cases} y_0 = \\frac{\\sqrt{7}}{3} \\\\ y_0 = -\\frac{\\sqrt{7}}{3}. \\end{cases} $$"
+  },
+  {
+    "bbox": [
+      228,
+      1887,
+      848,
+      2005
+    ],
+    "category": "Formula",
+    "text": "$$ \\text{Vậy } M\\left(-\\frac{2}{3}; \\frac{\\sqrt{7}}{3}\\right) \\text{ hoặc } M\\left(-\\frac{2}{3}; -\\frac{\\sqrt{7}}{3}\\right). $$"
+  },
+  {
+    "bbox": [
+      163,
+      2157,
+      224,
+      2190
+    ],
+    "category": "Page-footer",
+    "text": "106"
+  }
+]

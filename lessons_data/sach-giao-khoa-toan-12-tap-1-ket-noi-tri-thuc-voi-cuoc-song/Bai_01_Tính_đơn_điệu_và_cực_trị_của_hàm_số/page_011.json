@@ -1,0 +1,282 @@
+[
+  {
+    "bbox": [
+      107,
+      171,
+      146,
+      215
+    ],
+    "category": "Picture",
+    "text": ""
+  },
+  {
+    "bbox": [
+      150,
+      171,
+      1022,
+      215
+    ],
+    "category": "Text",
+    "text": "L cruc 3. T im các khoảng đơn điệu cua cua ham so sau:"
+  },
+  {
+    "bbox": [
+      150,
+      240,
+      529,
+      322
+    ],
+    "category": "Formula",
+    "text": "a) $y = \\frac{1}{3}x^3 + 3x^2 + 5x + 2$;"
+  },
+  {
+    "bbox": [
+      707,
+      237,
+      996,
+      322
+    ],
+    "category": "Formula",
+    "text": "b) $y = \\frac{-x^2 + 5x - 7}{x - 2}$."
+  },
+  {
+    "bbox": [
+      107,
+      356,
+      146,
+      399
+    ],
+    "category": "Picture",
+    "text": ""
+  },
+  {
+    "bbox": [
+      150,
+      353,
+      1033,
+      444
+    ],
+    "category": "Text",
+    "text": "V crn 1. Gi al bai to an cua t in h ong m o 3 b a c c h thuc h i en l n l l u o t cua y e ca sau:"
+  },
+  {
+    "bbox": [
+      150,
+      463,
+      1033,
+      553
+    ],
+    "category": "List-item",
+    "text": "a) Theo ý ngh i ha c o h o l cua d ao ham, v crn t o c v(t) l a d ao ham cua s(t). Ha y t im v crn t o c v(t)."
+  },
+  {
+    "bbox": [
+      150,
+      572,
+      863,
+      616
+    ],
+    "category": "List-item",
+    "text": "b) X et dau cua ham v(t), t u r do suy ra cau tr a l i."
+  },
+  {
+    "bbox": [
+      1136,
+      322,
+      1449,
+      437
+    ],
+    "category": "Text",
+    "text": "Ch a t di em ch y en do n theo chi 3 d uong k h i v crn t o c v(t) > 0."
+  },
+  {
+    "bbox": [
+      1161,
+      471,
+      1392,
+      705
+    ],
+    "category": "Picture",
+    "text": ""
+  },
+  {
+    "bbox": [
+      150,
+      659,
+      618,
+      721
+    ],
+    "category": "Section-header",
+    "text": "2. C ỰC TR I CỦA HÀM SỐ"
+  },
+  {
+    "bbox": [
+      150,
+      745,
+      692,
+      798
+    ],
+    "category": "Section-header",
+    "text": "a) Khái niệm cực trị của hàm số"
+  },
+  {
+    "bbox": [
+      107,
+      822,
+      146,
+      865
+    ],
+    "category": "Picture",
+    "text": ""
+  },
+  {
+    "bbox": [
+      150,
+      820,
+      1019,
+      865
+    ],
+    "category": "Text",
+    "text": "H 4. N h a n bi et k hái n i em c ực d l a i, c ực ti ểu c u a hà m số"
+  },
+  {
+    "bbox": [
+      150,
+      886,
+      1033,
+      1024
+    ],
+    "category": "Text",
+    "text": "Quan sát đồ thị của hàm số $y = x^3 + 3x^2 - 4$ (H.1.7). Xét dấu đạo hàm của hàm số đã cho và hoàn thành các bảng sau vào v o ̂n:"
+  },
+  {
+    "bbox": [
+      150,
+      1044,
+      569,
+      1275
+    ],
+    "category": "Table",
+    "text": "<table><tr><td>x</td><td>-3</td><td>-2</td><td>-1</td></tr><tr><td>y'</td><td>?</td><td>0</td><td>?</td></tr><tr><td>y</td><td>-4</td><td>?</td><td>-2</td></tr></table>"
+  },
+  {
+    "bbox": [
+      611,
+      1044,
+      1033,
+      1275
+    ],
+    "category": "Table",
+    "text": "<table><tr><td>x</td><td>-1</td><td>0</td><td>1</td></tr><tr><td>y'</td><td>?</td><td>0</td><td>?</td></tr><tr><td>y</td><td>-2</td><td>?</td><td>0</td></tr></table>"
+  },
+  {
+    "bbox": [
+      1086,
+      790,
+      1517,
+      1262
+    ],
+    "category": "Picture",
+    "text": ""
+  },
+  {
+    "bbox": [
+      1233,
+      1290,
+      1351,
+      1324
+    ],
+    "category": "Caption",
+    "text": "Hình 1.7"
+  },
+  {
+    "bbox": [
+      150,
+      1311,
+      629,
+      1355
+    ],
+    "category": "Text",
+    "text": "Tổng quát, ta có định nghĩa sau:"
+  },
+  {
+    "bbox": [
+      170,
+      1391,
+      1481,
+      1488
+    ],
+    "category": "Text",
+    "text": "Cho hàm số $y = f(x)$ xác định và liên tục trên khoảng $(a; b)$ ($a$ có thể là $-\\infty$, $b$ có thể là $+\\infty$) và điểm $x_0 \\in (a; b)$."
+  },
+  {
+    "bbox": [
+      170,
+      1498,
+      1481,
+      1593
+    ],
+    "category": "List-item",
+    "text": "- Nếu tồn tại số $h > 0$ sao cho $f(x) < f(x_0)$ với mọi $x \\in (x_0 - h; x_0 + h) \\subset (a; b)$ và $x \\neq x_0$ thì ta nói hàm số $f(x)$ đạt cực đại tại $x_0$."
+  },
+  {
+    "bbox": [
+      170,
+      1603,
+      1481,
+      1700
+    ],
+    "category": "List-item",
+    "text": "- Nếu tồn tại số $h > 0$ sao cho $f(x) > f(x_0)$ với mọi $x \\in (x_0 - h; x_0 + h) \\subset (a; b)$ và $x \\neq x_0$ thì ta nói hàm số $f(x)$ đạt cực tiểu tại $x_0$."
+  },
+  {
+    "bbox": [
+      150,
+      1735,
+      247,
+      1775
+    ],
+    "category": "Section-header",
+    "text": "Chú ý"
+  },
+  {
+    "bbox": [
+      150,
+      1784,
+      1497,
+      1923
+    ],
+    "category": "List-item",
+    "text": "- Nếu hàm số $y = f(x)$ đạt cực đại tại $x_0$ thì $x_0$ được gọi là điểm cực đại của hàm số $f(x)$. Khi đó, $f(x_0)$ được gọi là giá trị cực đại của hàm số $f(x)$ và kí hiệu là $f_{CD}$ hay $y_{CD}$.ú ̂n 0 (x_0; f(x_0)) được gọi là điểm cực đại của đồ thị hàm số."
+  },
+  {
+    "bbox": [
+      150,
+      1929,
+      1497,
+      2068
+    ],
+    "category": "List-item",
+    "text": "- Nếu hàm số $y = f(x)$ đạt cực tiểu tại $x_0$ thì $x_0$ được gọi là điểm cực tiểu của hàm số $f(x)$. Khi đó, $f(x_0)$ được gọi là giá trị cực tiểu của hàm số $f(x)$ và kí hiệu là $f_{CT}$ hay $y_{CT}$.ú ̂n 0 (x_0; f(x_0)) được gọi là điểm cực tiểu của đồ thị hàm số."
+  },
+  {
+    "bbox": [
+      150,
+      2076,
+      1497,
+      2166
+    ],
+    "category": "List-item",
+    "text": "- Các điểm cực đại và điểm cực tiểu được gọi chung là điểm cực trị. Giá trị cực đại và giá trị cực tiểu được gọi chung là giá trị cực trị (hay cực trị) của hàm số."
+  },
+  {
+    "bbox": [
+      1519,
+      2212,
+      1541,
+      2244
+    ],
+    "category": "Page-footer",
+    "text": "9"
+  }
+]

@@ -1,0 +1,132 @@
+[
+  {
+    "bbox": [
+      235,
+      155,
+      1500,
+      286
+    ],
+    "category": "List-item",
+    "text": "Biết rằng, xác suất bắn trúng máy bay của mỗi quả tên lửa là 0,8 và các bệ phóng tên lửa hoạt động độc lập. máy bay bị bắn hạ nếu nó trúng ít nhất 1 quả tên lửa. Tính xác suất bắn hạ máy bay đối phương trong phương án tác chiến nêu trên."
+  },
+  {
+    "bbox": [
+      150,
+      299,
+      1500,
+      473
+    ],
+    "category": "List-item",
+    "text": "6.8. Có hai chuồng to. Chuồng I có 5 con to đen và 10 con to trắng. Chuồng II có 7 con to đen và 3 con to trắng. Trước tiên, từ chuồng II lấy ra ngẫu nhiên 1 con to rồi cho vào chuồng I. Sau đó, từ chuồng I lấy ra ngẫu nhiên 1 con to. Tính xác suất để con to được lấy ra là con to trắng."
+  },
+  {
+    "bbox": [
+      150,
+      486,
+      1500,
+      746
+    ],
+    "category": "List-item",
+    "text": "6.9. tại nhà máy X sản xuất linh kiện điện tử tỉ lệ sản phẩm đạt tiêu chuẩn là 80%. Trước khi xuất xưởng ra thị trường, các linh kiện điện tử đều phải qua khâu kiểm tra chất lượng để đóng dấu OTK. Vì sự kiểm tra không tuyệt đối hoàn hảo nên nếu một linh kiện điện tử đạt tiêu chuẩn thì nó có xác suất 0,99 được đóng dấu OTK; nếu một linh kiện điện tử không đạt tiêu chuẩn thì nó có xác suất 0,95 không được đóng dấu OTK. Chọn ngẫu nhiên một linh kiện điện tử của nhà máy X trên thị trường."
+  },
+  {
+    "bbox": [
+      235,
+      760,
+      1133,
+      805
+    ],
+    "category": "List-item",
+    "text": "a) Tính xác suất để linh kiện điện tử đó được đóng dấu OTK."
+  },
+  {
+    "bbox": [
+      235,
+      819,
+      1500,
+      908
+    ],
+    "category": "List-item",
+    "text": "b) Dùng sơ đồ hình cây, hãy mô tả cách tính xác suất để linh kiện điện tử được chọn không được đóng dấu OTK."
+  },
+  {
+    "bbox": [
+      150,
+      922,
+      1500,
+      1052
+    ],
+    "category": "List-item",
+    "text": "6.10. Có hai đội thi đấu môn Bắn súng. Đội I có 5 vận động viên, đội II có 7 vận động viên. Xác suất đạt huy chương vàng của mỗi vận động viên đội I và đội II tương ứng là 0,65 và 0,55. Chọn ngẫu nhiên một vận động viên."
+  },
+  {
+    "bbox": [
+      235,
+      1066,
+      1133,
+      1112
+    ],
+    "category": "List-item",
+    "text": "a) Tính xác suất để vận động viên này đạt huy chương vàng;"
+  },
+  {
+    "bbox": [
+      235,
+      1126,
+      1500,
+      1215
+    ],
+    "category": "List-item",
+    "text": "b) Giả sử vận động viên được chọn đạt huy chương vàng. Tính xác suất để vận động viên này thuộc đội I."
+  },
+  {
+    "bbox": [
+      150,
+      1229,
+      1500,
+      1398
+    ],
+    "category": "List-item",
+    "text": "6.11. Một bộ lọc được sử dụng để chặn thư rác trong các tài khoản thư điện tử. Tuy nhiên, vì bộ lọc không tuyệt đối hoàn hảo nên một thư rác bị chặn với xác suất 0,95 và một thư đúng (không phải là thư rác) bị chặn với xác suất 0,01. Thống kê cho thấy tỉ lệ thư rác là 3%."
+  },
+  {
+    "bbox": [
+      235,
+      1416,
+      1242,
+      1462
+    ],
+    "category": "List-item",
+    "text": "a) Chọn ngẫu nhiên một thư bị chặn. Tính xác suất để đó là thư rác."
+  },
+  {
+    "bbox": [
+      235,
+      1476,
+      1370,
+      1522
+    ],
+    "category": "List-item",
+    "text": "b) Chọn ngẫu nhiên một thư không bị chặn. Tính xác suất để đó là thư đúng."
+  },
+  {
+    "bbox": [
+      235,
+      1536,
+      1500,
+      1625
+    ],
+    "category": "List-item",
+    "text": "c) Trong số các thư bị chặn, có bao nhiêu phần trăm là thư đúng? Trong số các thư không bị chặn, có bao nhiêu phần trăm là thư rác?"
+  },
+  {
+    "bbox": [
+      93,
+      2207,
+      135,
+      2241
+    ],
+    "category": "Page-footer",
+    "text": "78"
+  }
+]

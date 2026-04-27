@@ -1,0 +1,191 @@
+[
+  {
+    "bbox": [
+      166,
+      136,
+      285,
+      173
+    ],
+    "category": "Text",
+    "text": "d) Ta có"
+  },
+  {
+    "bbox": [
+      171,
+      183,
+      1202,
+      346
+    ],
+    "category": "Formula",
+    "text": "$$ \\begin{aligned} \\sin^4 x + \\cos^4 x &= \\frac{1}{2}\\sin^2 2x \\Leftrightarrow (\\sin^2 x + \\cos^2 x)^2 - 2\\sin^2 x \\cos^2 x = \\frac{1}{2}\\sin^2 2x \\\\ &\\Leftrightarrow 1 - \\frac{1}{2}(2\\sin x \\cos x)^2 = \\frac{1}{2}\\sin^2 2x. \\end{aligned} $$"
+  },
+  {
+    "bbox": [
+      166,
+      359,
+      1107,
+      435
+    ],
+    "category": "Formula",
+    "text": "$$ \\text{Từ đó, ta được } 1 - \\frac{1}{2}\\sin^2 2x = \\frac{1}{2}\\sin^2 2x \\Leftrightarrow \\sin^2 2x = 1 \\Leftrightarrow \\cos 2x = 0 $$"
+  },
+  {
+    "bbox": [
+      573,
+      454,
+      1120,
+      524
+    ],
+    "category": "Formula",
+    "text": "$$ \\Leftrightarrow 2x = \\frac{\\pi}{2} + k\\pi \\Leftrightarrow x = \\frac{\\pi}{4} + k\\frac{\\pi}{2} (k \\in \\mathbb{Z}). $$"
+  },
+  {
+    "bbox": [
+      129,
+      541,
+      1221,
+      620
+    ],
+    "category": "List-item",
+    "text": "1.64. a) Mặt cắt của thanh xà gồ (hình dưới) là hình chữ nhật có hai kích thước là $AB = 30 \\cos \\theta$ và $BC = 30 \\sin \\theta$."
+  },
+  {
+    "bbox": [
+      504,
+      646,
+      926,
+      850
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      166,
+      873,
+      1118,
+      911
+    ],
+    "category": "Text",
+    "text": "Vậy diện tích mặt cắt là $S = AB \\cdot BC = 30 \\cdot 30 \\sin \\theta \\cos \\theta = 450 \\sin 2\\theta$."
+  },
+  {
+    "bbox": [
+      166,
+      918,
+      1266,
+      1010
+    ],
+    "category": "Text",
+    "text": "b) Ta có $S = 450 \\sin 2\\theta \\le 450$. Vì vậy diện tích mặt cắt của thanh xà gồ lớn nhất khi $\\sin 2\\theta = 1$ hay góc $\\theta = 45^\\circ$."
+  },
+  {
+    "bbox": [
+      129,
+      1024,
+      605,
+      1066
+    ],
+    "category": "List-item",
+    "text": "1.65. a) Huyết áp là 100 mmHg khi"
+  },
+  {
+    "bbox": [
+      171,
+      1072,
+      707,
+      1153
+    ],
+    "category": "Formula",
+    "text": "$$ P(t) = 100 \\Leftrightarrow 100 + 20 \\sin \\left( \\frac{7\\pi}{3} t \\right) = 100 $$"
+  },
+  {
+    "bbox": [
+      325,
+      1168,
+      997,
+      1249
+    ],
+    "category": "Formula",
+    "text": "$$ \\Leftrightarrow \\sin \\left( \\frac{7\\pi}{3} t \\right) = 0 \\Leftrightarrow \\frac{7\\pi}{3} t = k\\pi \\Leftrightarrow t = \\frac{3k}{7} (k \\in \\mathbb{Z}). $$"
+  },
+  {
+    "bbox": [
+      166,
+      1265,
+      1028,
+      1339
+    ],
+    "category": "Formula",
+    "text": "$$ \\text{Xét } 0 < t < 1 \\Leftrightarrow 0 < \\frac{3k}{7} < 1 \\Leftrightarrow 0 < k < \\frac{7}{3} \\Leftrightarrow k \\in \\{1,2\\} \\text{ vì } k \\in \\mathbb{Z}. $$"
+  },
+  {
+    "bbox": [
+      166,
+      1345,
+      1074,
+      1386
+    ],
+    "category": "Text",
+    "text": "Vậy trong khoảng từ 0 đến 1 giây, có 2 lần huyết áp là 100 mmHg."
+  },
+  {
+    "bbox": [
+      166,
+      1389,
+      568,
+      1428
+    ],
+    "category": "Text",
+    "text": "b) Huyết áp là 120 mmHg khi"
+  },
+  {
+    "bbox": [
+      171,
+      1438,
+      707,
+      1518
+    ],
+    "category": "Formula",
+    "text": "$$ P(t) = 120 \\Leftrightarrow 100 + 20 \\sin \\left( \\frac{7\\pi}{3} t \\right) = 120 $$"
+  },
+  {
+    "bbox": [
+      325,
+      1535,
+      1136,
+      1615
+    ],
+    "category": "Formula",
+    "text": "$$ \\Leftrightarrow \\sin \\left( \\frac{7\\pi}{3} t \\right) = 1 \\Leftrightarrow \\frac{7\\pi}{3} t = \\frac{\\pi}{2} + k2\\pi \\Leftrightarrow t = \\frac{3}{14} + \\frac{6k}{7} (k \\in \\mathbb{Z}). $$"
+  },
+  {
+    "bbox": [
+      166,
+      1631,
+      1100,
+      1706
+    ],
+    "category": "Formula",
+    "text": "$$ \\text{Xét } 0 < t < 1 \\Leftrightarrow 0 < \\frac{3}{14} + \\frac{6k}{7} < 1 \\Leftrightarrow -\\frac{1}{4} < k < \\frac{11}{12} \\Leftrightarrow k = 0 \\text{ vì } k \\in \\mathbb{Z}. $$"
+  },
+  {
+    "bbox": [
+      166,
+      1713,
+      1074,
+      1754
+    ],
+    "category": "Text",
+    "text": "Vậy trong khoảng từ 0 đến 1 giây, có 1 lần huyết áp là 120 mmHg."
+  },
+  {
+    "bbox": [
+      129,
+      1823,
+      178,
+      1850
+    ],
+    "category": "Page-footer",
+    "text": "116"
+  }
+]

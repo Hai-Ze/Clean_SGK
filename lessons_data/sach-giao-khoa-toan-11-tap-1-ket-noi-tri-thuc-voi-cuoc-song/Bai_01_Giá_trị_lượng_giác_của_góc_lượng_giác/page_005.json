@@ -1,0 +1,342 @@
+[
+  {
+    "bbox": [
+      694,
+      158,
+      955,
+      225
+    ],
+    "category": "Section-header",
+    "text": "# MỤC LỤC"
+  },
+  {
+    "bbox": [
+      181,
+      319,
+      750,
+      401
+    ],
+    "category": "Section-header",
+    "text": "## CHƯƠNG I. HÀM SỐ LƯỢNG GIÁC VÀ PHƯƠNG TRÌNH LƯỢNG GIÁC"
+  },
+  {
+    "bbox": [
+      186,
+      441,
+      747,
+      522
+    ],
+    "category": "Text",
+    "text": "Bài 1. Giá trị lượng giác của góc lượng giác 5"
+  },
+  {
+    "bbox": [
+      186,
+      556,
+      747,
+      597
+    ],
+    "category": "Text",
+    "text": "Bài 2. Công thức lượng giác 17"
+  },
+  {
+    "bbox": [
+      186,
+      629,
+      747,
+      672
+    ],
+    "category": "Text",
+    "text": "Bài 3. Hàm số lượng giác 22"
+  },
+  {
+    "bbox": [
+      186,
+      709,
+      747,
+      782
+    ],
+    "category": "Text",
+    "text": "Bài 4. Phương trình lượng giác cơ bản 31"
+  },
+  {
+    "bbox": [
+      186,
+      819,
+      747,
+      860
+    ],
+    "category": "Text",
+    "text": "Bài tập cuối chương I 40"
+  },
+  {
+    "bbox": [
+      191,
+      959,
+      744,
+      1041
+    ],
+    "category": "Section-header",
+    "text": "## CHƯƠNG II. DÃY SỐ. CẤP SỐ CỘNG VÀ CẤP SỐ NHÂN"
+  },
+  {
+    "bbox": [
+      186,
+      1087,
+      747,
+      1130
+    ],
+    "category": "Text",
+    "text": "Bài 5. Dãy số 42"
+  },
+  {
+    "bbox": [
+      186,
+      1163,
+      747,
+      1206
+    ],
+    "category": "Text",
+    "text": "Bài 6. Cấp số cộng 48"
+  },
+  {
+    "bbox": [
+      186,
+      1239,
+      747,
+      1282
+    ],
+    "category": "Text",
+    "text": "Bài 7. Cấp số nhân 52"
+  },
+  {
+    "bbox": [
+      186,
+      1315,
+      747,
+      1358
+    ],
+    "category": "Text",
+    "text": "Bài tập cuối chương II 56"
+  },
+  {
+    "bbox": [
+      186,
+      1459,
+      747,
+      1580
+    ],
+    "category": "Section-header",
+    "text": "## CHƯƠNG III. CÁC SỐ ĐẠC TRƯNG ĐO XU THẾ TRUNG TÂM CỦA MẪU SỐ LIỆU GHÉP NHÓM"
+  },
+  {
+    "bbox": [
+      186,
+      1616,
+      747,
+      1659
+    ],
+    "category": "Text",
+    "text": "Bài 8. Mẫu số liệu ghép nhóm 58"
+  },
+  {
+    "bbox": [
+      186,
+      1692,
+      747,
+      1775
+    ],
+    "category": "Text",
+    "text": "Bài 9. Các số đặc trưng đo xu thế trung tâm 62"
+  },
+  {
+    "bbox": [
+      186,
+      1808,
+      747,
+      1851
+    ],
+    "category": "Text",
+    "text": "Bài tập cuối chương III 69"
+  },
+  {
+    "bbox": [
+      977,
+      324,
+      1359,
+      436
+    ],
+    "category": "Section-header",
+    "text": "## CHƯƠNG IV. QUAN HỆ SONG SONG TRONG KHÔNG GIAN"
+  },
+  {
+    "bbox": [
+      882,
+      460,
+      1458,
+      543
+    ],
+    "category": "Text",
+    "text": "Bài 10. Đường thẳng và mặt phẳng trong không gian 70"
+  },
+  {
+    "bbox": [
+      882,
+      558,
+      1458,
+      640
+    ],
+    "category": "Text",
+    "text": "Bài 11. Hai đường thẳng song song 78"
+  },
+  {
+    "bbox": [
+      882,
+      655,
+      1458,
+      737
+    ],
+    "category": "Text",
+    "text": "Bài 12. Đường thẳng và mặt phẳng song song 84"
+  },
+  {
+    "bbox": [
+      882,
+      752,
+      1458,
+      795
+    ],
+    "category": "Text",
+    "text": "Bài 13. Hai mặt phẳng song song 88"
+  },
+  {
+    "bbox": [
+      882,
+      810,
+      1458,
+      853
+    ],
+    "category": "Text",
+    "text": "Bài 14. Phép chiếu song song 95"
+  },
+  {
+    "bbox": [
+      882,
+      868,
+      1458,
+      911
+    ],
+    "category": "Text",
+    "text": "Bài tập cuối chương IV 102"
+  },
+  {
+    "bbox": [
+      981,
+      1004,
+      1354,
+      1084
+    ],
+    "category": "Section-header",
+    "text": "## CHƯƠNG V. GIỚI HẠN. HÀM SỐ LIÊN TỤC"
+  },
+  {
+    "bbox": [
+      882,
+      1118,
+      1458,
+      1161
+    ],
+    "category": "Text",
+    "text": "Bài 15. Giới hạn của dãy số 104"
+  },
+  {
+    "bbox": [
+      882,
+      1184,
+      1458,
+      1227
+    ],
+    "category": "Text",
+    "text": "Bài 16. Giới hạn của hàm số 111"
+  },
+  {
+    "bbox": [
+      882,
+      1242,
+      1458,
+      1285
+    ],
+    "category": "Text",
+    "text": "Bài 17. Hàm số liên tục 119"
+  },
+  {
+    "bbox": [
+      882,
+      1300,
+      1458,
+      1343
+    ],
+    "category": "Text",
+    "text": "Bài tập cuối chương V 123"
+  },
+  {
+    "bbox": [
+      953,
+      1433,
+      1379,
+      1513
+    ],
+    "category": "Section-header",
+    "text": "## HOẠT ĐỘNG THỰC HÀNH TRẢI NGHIỆM"
+  },
+  {
+    "bbox": [
+      882,
+      1545,
+      1458,
+      1625
+    ],
+    "category": "Text",
+    "text": "Một vài áp dụng của Toán học trong tài chính 124"
+  },
+  {
+    "bbox": [
+      882,
+      1644,
+      1458,
+      1687
+    ],
+    "category": "Text",
+    "text": "Lực căng mặt ngoài của nước 128"
+  },
+  {
+    "bbox": [
+      891,
+      1799,
+      1458,
+      1838
+    ],
+    "category": "Text",
+    "text": "Bảng tra cứu thuật ngữ 130"
+  },
+  {
+    "bbox": [
+      891,
+      1862,
+      1458,
+      1899
+    ],
+    "category": "Text",
+    "text": "Bảng giải thích thuật ngữ 131"
+  },
+  {
+    "bbox": [
+      102,
+      2205,
+      124,
+      2236
+    ],
+    "category": "Page-footer",
+    "text": "4"
+  }
+]

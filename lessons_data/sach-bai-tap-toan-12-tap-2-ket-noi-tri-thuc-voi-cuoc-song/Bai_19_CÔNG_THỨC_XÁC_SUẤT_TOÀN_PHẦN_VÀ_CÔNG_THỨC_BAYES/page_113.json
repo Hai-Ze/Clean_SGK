@@ -1,0 +1,162 @@
+[
+  {
+    "bbox": [
+      321,
+      201,
+      1308,
+      285
+    ],
+    "category": "Section-header",
+    "text": "# ĐỀ MINH HOẠ KIỂM TRA CUỐI HỌC KÌ II"
+  },
+  {
+    "bbox": [
+      98,
+      382,
+      440,
+      438
+    ],
+    "category": "Section-header",
+    "text": "## A – Trắc nghiệm"
+  },
+  {
+    "bbox": [
+      151,
+      451,
+      1511,
+      804
+    ],
+    "category": "Table",
+    "text": "<table><tr><td>1. C</td><td>2. A</td><td>3. A</td><td>4. D</td><td>5. D</td><td>6. A</td><td>7. C</td></tr><tr><td>8. B</td><td>9. A</td><td>10. D</td><td>11. B</td><td>12. C</td><td>13. B</td><td>14. D</td></tr><tr><td>15. C</td><td>16. A</td><td>17. C</td><td>18. B</td><td>19. C</td><td>20. C</td><td>21. B</td></tr><tr><td>22. C</td><td>23. A</td><td>24. B</td><td>25. A</td><td>26. D</td><td>27. C</td><td>28. B</td></tr><tr><td>29. C</td><td>30. B</td><td>31. A</td><td>32. B</td><td>33. B</td><td>34. C</td><td>35. B</td></tr></table>"
+  },
+  {
+    "bbox": [
+      111,
+      837,
+      413,
+      888
+    ],
+    "category": "Section-header",
+    "text": "### Hướng dẫn giải"
+  },
+  {
+    "bbox": [
+      111,
+      905,
+      381,
+      947
+    ],
+    "category": "Text",
+    "text": "Câu 14. Ta có:"
+  },
+  {
+    "bbox": [
+      191,
+      967,
+      1252,
+      1188
+    ],
+    "category": "Formula",
+    "text": "$$ \\begin{aligned} P(B) \\cdot P(A|B) &= P(A) \\cdot P(B|A) \\Rightarrow P(B) = 0,4 \\cdot 0,3 : 0,7 = \\frac{6}{35} \\\\ \\Rightarrow P(\\bar{B}) &= 1 - P(B) = \\frac{29}{35}. \\end{aligned} $$"
+  },
+  {
+    "bbox": [
+      116,
+      1204,
+      1076,
+      1320
+    ],
+    "category": "Text",
+    "text": "Câu 26. Gọi biến cố A: “Xạ thủ đó bắn trúng bia số 1”; B: “Xạ thủ đó bắn trúng bia số 2”."
+  },
+  {
+    "bbox": [
+      188,
+      1340,
+      967,
+      1399
+    ],
+    "category": "Formula",
+    "text": "$$ \\text{Ta có } P(A) = 0,8; P(B) = 0,9; P(AB) = 0,75. $$"
+  },
+  {
+    "bbox": [
+      188,
+      1413,
+      1542,
+      1520
+    ],
+    "category": "Text",
+    "text": "Biết xạ thủ đó bắn không trúng bia số 1, xác suất để xạ thủ đó bắn trúng bia số 2 là"
+  },
+  {
+    "bbox": [
+      381,
+      1539,
+      1280,
+      1671
+    ],
+    "category": "Formula",
+    "text": "$$ P(B|\\bar{A}) = \\frac{P(B\\bar{A})}{P(\\bar{A})} = \\frac{P(B) - P(BA)}{1 - P(A)} = \\frac{0,9 - 0,75}{1 - 0,8} = \\frac{3}{4}. $$"
+  },
+  {
+    "bbox": [
+      119,
+      1694,
+      1210,
+      1750
+    ],
+    "category": "Text",
+    "text": "Câu 28. Hoành độ điểm cân bằng là nghiệm của phương trình"
+  },
+  {
+    "bbox": [
+      388,
+      1767,
+      1276,
+      1819
+    ],
+    "category": "Formula",
+    "text": "$$ -0,01e^x + 19 = 0,09e^x + 1 \\Rightarrow 0,1e^x = 18 \\Rightarrow x = \\ln 180. $$"
+  },
+  {
+    "bbox": [
+      191,
+      1841,
+      1205,
+      1903
+    ],
+    "category": "Formula",
+    "text": "$$ \\text{Suy ra tung độ điểm cân bằng là } y = 0,09 \\cdot e^{\\ln 180} + 1 = 17,2. $$"
+  },
+  {
+    "bbox": [
+      191,
+      1917,
+      958,
+      1978
+    ],
+    "category": "Text",
+    "text": "Thặng dư sản xuất cho sản phẩm đã cho là"
+  },
+  {
+    "bbox": [
+      553,
+      1995,
+      1117,
+      2127
+    ],
+    "category": "Formula",
+    "text": "$$ \\int_{0}^{\\ln 180} |17,2 - 0,09e^x - 1| dx \\approx 68,02. $$"
+  },
+  {
+    "bbox": [
+      128,
+      2244,
+      189,
+      2278
+    ],
+    "category": "Page-footer",
+    "text": "116"
+  }
+]

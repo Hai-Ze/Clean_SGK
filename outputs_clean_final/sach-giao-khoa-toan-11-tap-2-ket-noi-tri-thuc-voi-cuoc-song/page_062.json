@@ -1,0 +1,268 @@
+[
+  {
+    "bbox": [
+      144,
+      186,
+      329,
+      268
+    ],
+    "category": "Page-header",
+    "text": "Bài 27"
+  },
+  {
+    "bbox": [
+      745,
+      198,
+      969,
+      272
+    ],
+    "category": "Page-header",
+    "text": "THỂ TÍCH"
+  },
+  {
+    "bbox": [
+      188,
+      399,
+      403,
+      448
+    ],
+    "category": "Section-header",
+    "text": "THUẬT NGỮ"
+  },
+  {
+    "bbox": [
+      188,
+      459,
+      465,
+      498
+    ],
+    "category": "List-item",
+    "text": "- Thể tích khối (√3/3)"
+  },
+  {
+    "bbox": [
+      188,
+      510,
+      517,
+      549
+    ],
+    "category": "List-item",
+    "text": "- Thế tích khối lăng trụ"
+  },
+  {
+    "bbox": [
+      188,
+      562,
+      479,
+      601
+    ],
+    "category": "List-item",
+    "text": "- Thế tích khối (√3/3)"
+  },
+  {
+    "bbox": [
+      188,
+      614,
+      530,
+      653
+    ],
+    "category": "List-item",
+    "text": "- Thế tích khối (√3/3)"
+  },
+  {
+    "bbox": [
+      618,
+      393,
+      978,
+      444
+    ],
+    "category": "Section-header",
+    "text": "KIẾN THỨC, KĨ NĂNG"
+  },
+  {
+    "bbox": [
+      600,
+      458,
+      1456,
+      534
+    ],
+    "category": "List-item",
+    "text": "- NHận biết công thức tính thể tích của khối (√3/3), khối lăng trụ, khối (√3/3), khối (√3/3)"
+  },
+  {
+    "bbox": [
+      600,
+      545,
+      1456,
+      620
+    ],
+    "category": "List-item",
+    "text": "- Tính thể tích của khối (√3/3), khối lăng trụ, khối (√3/3), khối (√3/3)"
+  },
+  {
+    "bbox": [
+      600,
+      632,
+      1456,
+      705
+    ],
+    "category": "List-item",
+    "text": "- Vận dụng kiến thức, kĩ năng về thể tích vào một số bài toán thực tế."
+  },
+  {
+    "bbox": [
+      148,
+      790,
+      1499,
+      921
+    ],
+    "category": "Text",
+    "text": "Thể tích là một trong những khái niệm toán học xuất hiện thường xuyên trong cuộc sống, đo sự chiếm chỗ của vật thể trong không gian.�Bài học này đưa ra công thức thể tích của các hình khối ứng với các hình mà ta đã học."
+  },
+  {
+    "bbox": [
+      148,
+      940,
+      1033,
+      1152
+    ],
+    "category": "Text",
+    "text": "H01. Khi mua máy điều hoà, bác An được hướng dẫn rằng mỗi mét khối của phòng cần công suất điều hoà khoảng 200 BTU. Căn phòng bác An cần lắp máy có dạng hình chữ nhật, rộng 4 m, dài 5 m và cao 3 m. Hỏi bác An cần mua loại điều hoà có công suất bao nhiêu BTU?"
+  },
+  {
+    "bbox": [
+      1086,
+      910,
+      1496,
+      1142
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      1226,
+      1154,
+      1359,
+      1184
+    ],
+    "category": "Caption",
+    "text": "Hình 7.92"
+  },
+  {
+    "bbox": [
+      168,
+      1238,
+      1482,
+      1409
+    ],
+    "category": "Text",
+    "text": "Phần không gian được giới hạn bởi hình chóp, hình chóp cụt đều, hình lăng trụ, hình tương ứng được gọi là khối chóp, khối chóp cụt đều, khối lăng trụ, khối.Đỉnh, mặt, cạnh, đường cao của các khối hình đó lần lượt là đỉnh, mặt, cạnh, đường cao của hình chóp, hình chóp cụt đều, hình lăng trụ, hình tương ứng."
+  },
+  {
+    "bbox": [
+      168,
+      1419,
+      1259,
+      1498
+    ],
+    "category": "List-item",
+    "text": "- Thể tích của khối chóp có diện tích đáy S và chiều cao h là $V = \\frac{1}{3} \\cdot h \\cdot S$."
+  },
+  {
+    "bbox": [
+      168,
+      1499,
+      1482,
+      1623
+    ],
+    "category": "List-item",
+    "text": "- Thể tích của khối chóp cụt đều có diện tích đáy lớn S, diện tích đáy bé S' và chiều cao h là $V = \\frac{1}{3} \\cdot h \\cdot (S + S' + \\sqrt{S \\cdot S'})$."
+  },
+  {
+    "bbox": [
+      168,
+      1631,
+      1254,
+      1676
+    ],
+    "category": "List-item",
+    "text": "- Thể tích của khối lăng trụ có diện tích đáy S và chiều cao h là $V = h \\cdot S$."
+  },
+  {
+    "bbox": [
+      177,
+      1700,
+      521,
+      2050
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      249,
+      2066,
+      414,
+      2144
+    ],
+    "category": "Formula",
+    "text": "$$ V = \\frac{1}{3} \\cdot h \\cdot S $$"
+  },
+  {
+    "bbox": [
+      650,
+      1800,
+      1003,
+      2050
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      628,
+      2064,
+      1017,
+      2144
+    ],
+    "category": "Formula",
+    "text": "$$ V = \\frac{1}{3} \\cdot h \\cdot (S + S' + \\sqrt{S \\cdot S'}) $$"
+  },
+  {
+    "bbox": [
+      1143,
+      1748,
+      1467,
+      2050
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      1267,
+      2089,
+      1385,
+      2122
+    ],
+    "category": "Formula",
+    "text": "$$ V = h \\cdot S $$"
+  },
+  {
+    "bbox": [
+      756,
+      2155,
+      892,
+      2185
+    ],
+    "category": "Caption",
+    "text": "Hình 7.93"
+  },
+  {
+    "bbox": [
+      1509,
+      2205,
+      1547,
+      2237
+    ],
+    "category": "Page-footer",
+    "text": "61"
+  }
+]

@@ -1,0 +1,32 @@
+[
+  {
+    "bbox": [
+      651,
+      214,
+      1028,
+      340
+    ],
+    "category": "Section-header",
+    "text": "MỤC LỤC"
+  },
+  {
+    "bbox": [
+      144,
+      354,
+      1525,
+      2028
+    ],
+    "category": "Table",
+    "text": "<table><thead><tr><th rowspan=\"2\">Nội dung</th><th colspan=\"2\">Trang</th></tr><tr><th>Đề bài</th><th>Lời giải –<br>Hướng dẫn –<br>Đáp số</th></tr></thead><tbody><tr><td>CHƯƠNG VI. HÀM SỐ, ĐỒ THỊ VÀ ỨNG DỤNG</td><td>3</td><td>74</td></tr><tr><td>Bài 15. Hàm số</td><td>3</td><td>74</td></tr><tr><td>Bài 16. Hàm số bậc hai</td><td>10</td><td>78</td></tr><tr><td>Bài 17. Dấu của tam thức bậc hai</td><td>16</td><td>82</td></tr><tr><td>Bài 18. Phương trình quy về phương trình bậc hai</td><td>19</td><td>84</td></tr><tr><td>Bài tập cuối chương VI</td><td>22</td><td>85</td></tr><tr><td>CHƯƠNG VII. PHƯƠNG PHÁP TOẠ ĐỘ TRONG MẠT PHẢNG</td><td>28</td><td>92</td></tr><tr><td>Bài 19. Phương trình đường thẳng</td><td>28</td><td>92</td></tr><tr><td>Bài 20. Vị trí tương đối giữa hai đường thẳng. Góc và khoảng cách</td><td>32</td><td>94</td></tr><tr><td>Bài 21. Đường tròn trong mặt phẳng toạ độ</td><td>39</td><td>99</td></tr><tr><td>Bài 22. Ba đường conic</td><td>42</td><td>103</td></tr><tr><td>Bài tập cuối chương VII</td><td>47</td><td>108</td></tr><tr><td>CHƯƠNG VIII. ĐẠI SỐ TỔ HỢP</td><td>51</td><td>111</td></tr><tr><td>Bài 23. Quy tắc đếm</td><td>51</td><td>111</td></tr><tr><td>Bài 24. Hoán vị, chỉnh hợp và tổ hợp</td><td>54</td><td>112</td></tr><tr><td>Bài 25. Nhị thức Newton</td><td>56</td><td>115</td></tr><tr><td>Bài tập cuối chương VIII</td><td>58</td><td>117</td></tr><tr><td>CHƯƠNG IX. TÍNH XÁC SUẤT THEO ĐỊNH NGHĨA CỔ ĐIỂN</td><td>61</td><td>126</td></tr><tr><td>Bài 26. Biến cố và định nghĩa cổ điển của xác suất</td><td>61</td><td>126</td></tr><tr><td>Bài 27. Thực hành tính xác suất theo định nghĩa cổ điển</td><td>64</td><td>127</td></tr><tr><td>Bài tập cuối chương IX</td><td>67</td><td>129</td></tr><tr><td>BÀI TẬP ÔN TẬP CUỐI NĂM</td><td>70</td><td>132</td></tr></tbody></table>"
+  },
+  {
+    "bbox": [
+      163,
+      2202,
+      187,
+      2234
+    ],
+    "category": "Page-footer",
+    "text": "2"
+  }
+]

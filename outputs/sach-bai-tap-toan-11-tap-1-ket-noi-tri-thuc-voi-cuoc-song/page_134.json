@@ -1,0 +1,129 @@
+[
+  {
+    "bbox": [
+      102,
+      149,
+      598,
+      295
+    ],
+    "category": "List-item",
+    "text": "4.9. Ba điểm $C, D, E$ đều thuộc giao tuyến của hai mặt phẳng ($OAB$) và ($Q$) nên ba điểm đó thẳng hàng (H.4.42)."
+  },
+  {
+    "bbox": [
+      643,
+      140,
+      1235,
+      496
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      883,
+      504,
+      1023,
+      535
+    ],
+    "category": "Caption",
+    "text": "Hình 4.42"
+  },
+  {
+    "bbox": [
+      102,
+      554,
+      1242,
+      630
+    ],
+    "category": "List-item",
+    "text": "4.10. Đường cắt là giao tuyến của hai mặt phẳng: mặt phẳng chứa tờ giấy và mặt phẳng tạo bởi hai lối kéo. Do đó đường cắt luôn là đường thẳng."
+  },
+  {
+    "bbox": [
+      102,
+      640,
+      1242,
+      716
+    ],
+    "category": "List-item",
+    "text": "4.11. Vệt màu trên mỗi thành bể là giao tuyến của hai mặt phẳng: mặt phẳng tạo bởi thành bể và mặt nước. Do đó vệt màu luôn là đường thẳng."
+  },
+  {
+    "bbox": [
+      102,
+      727,
+      1242,
+      804
+    ],
+    "category": "List-item",
+    "text": "4.12. Mặt bàn có thể được đỡ cố định bằng khung sát dựa theo tính chất: một mặt phẳng được hoàn toàn xác định khi biết nó chứa hai đường thẳng cắt nhau."
+  },
+  {
+    "bbox": [
+      147,
+      911,
+      1040,
+      969
+    ],
+    "category": "Section-header",
+    "text": "BÀI 11. HAI ĐƯỜNG THẢNG SONG SONG"
+  },
+  {
+    "bbox": [
+      102,
+      1026,
+      1242,
+      1103
+    ],
+    "category": "List-item",
+    "text": "4.13. a) Trong mặt phẳng ($ABD$) vẽ đường thẳng $MQ // BD$ ($Q \\in AD$) thì $Q$ là giao điểm của đường thẳng $AD$ và mặt phẳng ($MNP$) (H.4.43a)."
+  },
+  {
+    "bbox": [
+      141,
+      1103,
+      1242,
+      1218
+    ],
+    "category": "List-item",
+    "text": "b) Trong mặt phẳng ($BCD$), gọi $R$ là giao điểm của $NP$ và $BD$. Trong mặt phẳng ($ABD$), gọi $S$ là giao điểm của $MR$ và $AD$. Khi đó $R$ là giao điểm của đường thẳng $AD$ và mặt phẳng ($MNP$) (H.4.43b)."
+  },
+  {
+    "bbox": [
+      155,
+      1235,
+      551,
+      1720
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      647,
+      1224,
+      1221,
+      1720
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      625,
+      1728,
+      761,
+      1759
+    ],
+    "category": "Caption",
+    "text": "Hình 4.43"
+  },
+  {
+    "bbox": [
+      1193,
+      1823,
+      1242,
+      1850
+    ],
+    "category": "Page-footer",
+    "text": "133"
+  }
+]

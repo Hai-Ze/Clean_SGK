@@ -1,0 +1,152 @@
+[
+  {
+    "bbox": [
+      447,
+      219,
+      1289,
+      313
+    ],
+    "category": "Page-header",
+    "text": "BÀI TẬP CUỐI CHUYÊN ĐỀ 1"
+  },
+  {
+    "bbox": [
+      151,
+      427,
+      1493,
+      516
+    ],
+    "category": "List-item",
+    "text": "1.27. Trong mặt phẳng toạ độ Oxy, cho đường thẳng $\\Delta: 2x - y - 1 = 0$ và hai điểm $A(-1; 2)$, $B(-3; 4)$."
+  },
+  {
+    "bbox": [
+      234,
+      530,
+      1222,
+      576
+    ],
+    "category": "List-item",
+    "text": "a) Tìm toạ độ điểm $A'$ là ảnh của điểm $A$ qua phép đối xứng trục $\\Delta$."
+  },
+  {
+    "bbox": [
+      234,
+      590,
+      1379,
+      636
+    ],
+    "category": "List-item",
+    "text": "b) Xác định điểm $M$ thuộc đường thẳng $\\Delta$ sao cho $MA + MB$ đạt giá trị nhỏ nhất."
+  },
+  {
+    "bbox": [
+      151,
+      650,
+      1498,
+      740
+    ],
+    "category": "List-item",
+    "text": "1.28. Trong mặt phẳng toạ độ Oxy, cho đường thẳng $d: 2x - y + 5 = 0$. Viết phương trình đường thẳng $d'$ là ảnh của đường thẳng $d$ qua phép tịnh tiến theo vecto $\\vec{u}(-3; 4)$."
+  },
+  {
+    "bbox": [
+      151,
+      751,
+      1499,
+      883
+    ],
+    "category": "List-item",
+    "text": "1.29. Trong mặt phẳng toạ độ Oxy, cho đường tròn $(C): x^2 + y^2 - 2x - 4y - 4 = 0$. Viết phương trình của đường tròn $(C')$ là ảnh của đường tròn $(C)$ qua phép đối xứng tâm $A(3; -3)$."
+  },
+  {
+    "bbox": [
+      151,
+      912,
+      1498,
+      1056
+    ],
+    "category": "List-item",
+    "text": "1.30. Trong mặt phẳng toạ độ Oxy, cho đường tròn $(C): (x - 1)^2 + (y + 2)^2 = 9$. Phép vị tự tâm $O(0; 0)$ với tỉ số $k = -2$ biến đường tròn $(C)$ thành đường tròn $(C')$. Viết phương trình đường tròn $(C')$."
+  },
+  {
+    "bbox": [
+      151,
+      1069,
+      1499,
+      1195
+    ],
+    "category": "List-item",
+    "text": "1.31. Cho đường thẳng $d$ và hai điểm $A, B$ cùng thuộc một half mặt phẳng bờ $d$. Hai điểm $E, F$ thay đổi trên $d$ sao cho $\\overline{EF}$ không đổi. Xác định vị trí của hai điểm $E, F$ để $AE + BF$ nhỏ nhất."
+  },
+  {
+    "bbox": [
+      151,
+      1214,
+      1499,
+      1344
+    ],
+    "category": "List-item",
+    "text": "1.32. Cho tam giác $ABC$ nội tiếp đường tròn tâm $O$. Các định $B, C$ cố định còn định $A$ thay đổi trên đường tròn đó. Vẽ hình bình hành $ABCD$. Chứng minh rằng điểm $D$ luôn thuộc một đường tròn cố định."
+  },
+  {
+    "bbox": [
+      151,
+      1359,
+      1499,
+      1491
+    ],
+    "category": "List-item",
+    "text": "1.33. Cho half đường tròn tâm $O$, đường kinh $AB$ và điểm $M$ trên half đường tròn đó. Dựng về phía ngoài của tam giác $ABM$ tam giác $AMN$ vuông cân tại $M$. Chứng minh rằng khi $M$ thay đổi trên half đường tròn thì điểm $N$ luôn thuộc một half đường tròn cố định."
+  },
+  {
+    "bbox": [
+      151,
+      1505,
+      1499,
+      1593
+    ],
+    "category": "List-item",
+    "text": "1.34. Bằng quan sát và đo đạc, hãy cho biết hai hình sau (H.1.55) có đồng dạng với nhau hay không."
+  },
+  {
+    "bbox": [
+      236,
+      1603,
+      849,
+      1789
+    ],
+    "category": "Picture",
+    "text": ""
+  },
+  {
+    "bbox": [
+      885,
+      1603,
+      1498,
+      1974
+    ],
+    "category": "Picture",
+    "text": ""
+  },
+  {
+    "bbox": [
+      763,
+      1997,
+      886,
+      2027
+    ],
+    "category": "Caption",
+    "text": "Hình 1.55"
+  },
+  {
+    "bbox": [
+      1509,
+      2206,
+      1550,
+      2239
+    ],
+    "category": "Page-footer",
+    "text": "33"
+  }
+]

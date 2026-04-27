@@ -1,0 +1,322 @@
+[
+  {
+    "bbox": [
+      141,
+      185,
+      330,
+      268
+    ],
+    "category": "Page-header",
+    "text": "Bài 33"
+  },
+  {
+    "bbox": [
+      612,
+      222,
+      1098,
+      301
+    ],
+    "category": "Page-header",
+    "text": "ĐẠO HÀM CẤP HAI"
+  },
+  {
+    "bbox": [
+      185,
+      418,
+      403,
+      466
+    ],
+    "category": "Section-header",
+    "text": "THUẬT NGỮ"
+  },
+  {
+    "bbox": [
+      185,
+      476,
+      462,
+      515
+    ],
+    "category": "List-item",
+    "text": "- Đạo hàm cấp hai"
+  },
+  {
+    "bbox": [
+      185,
+      528,
+      439,
+      565
+    ],
+    "category": "List-item",
+    "text": "- Gia tốc tức thời"
+  },
+  {
+    "bbox": [
+      615,
+      412,
+      977,
+      463
+    ],
+    "category": "Section-header",
+    "text": "KIẾN THỨC, KĨ NĂNG"
+  },
+  {
+    "bbox": [
+      615,
+      476,
+      1375,
+      515
+    ],
+    "category": "List-item",
+    "text": "- NHận biết khái niệm đạo hàm cấp hai của một hàm số."
+  },
+  {
+    "bbox": [
+      615,
+      528,
+      1338,
+      567
+    ],
+    "category": "List-item",
+    "text": "- Tính đạo hàm cấp hai của một số hàm số đơn giản."
+  },
+  {
+    "bbox": [
+      615,
+      580,
+      1453,
+      653
+    ],
+    "category": "List-item",
+    "text": "- Vận dụng đạo hàm cấp hai để giải quyết một số bài toán thực tiễn."
+  },
+  {
+    "bbox": [
+      149,
+      700,
+      1215,
+      788
+    ],
+    "category": "Text",
+    "text": "Chuyển động của một vật gắn trên con lắc lò xo (khi bỏ qua ma sát và sức cản không khí) được cho bởi phương trình sau:"
+  },
+  {
+    "bbox": [
+      540,
+      801,
+      866,
+      888
+    ],
+    "category": "Formula",
+    "text": "$$ x(t) = 4\\cos\\left(2\\pi t + \\frac{\\pi}{3}\\right), $$"
+  },
+  {
+    "bbox": [
+      149,
+      896,
+      1188,
+      984
+    ],
+    "category": "Text",
+    "text": "ở đó $x$ tính bằng centimét và thời gian $t$ tính bằng giây. Tìm gia tốc tức thời của vật tại thời điểm $t = 5$ giây (làm tròn kết quả đến hàng đơn vị)."
+  },
+  {
+    "bbox": [
+      1334,
+      722,
+      1457,
+      984
+    ],
+    "category": "Picture",
+    "text": ""
+  },
+  {
+    "bbox": [
+      1345,
+      999,
+      1460,
+      1030
+    ],
+    "category": "Caption",
+    "text": "Hình 9.9"
+  },
+  {
+    "bbox": [
+      149,
+      1053,
+      713,
+      1108
+    ],
+    "category": "Section-header",
+    "text": "1. KHÁI NIỆM ĐẠO HÀM CẤP HAI"
+  },
+  {
+    "bbox": [
+      108,
+      1131,
+      146,
+      1173
+    ],
+    "category": "Picture",
+    "text": ""
+  },
+  {
+    "bbox": [
+      149,
+      1131,
+      915,
+      1173
+    ],
+    "category": "Section-header",
+    "text": "HĐ1. NHận biết đạo hàm cấp hai của một hàm số"
+  },
+  {
+    "bbox": [
+      149,
+      1179,
+      1077,
+      1267
+    ],
+    "category": "List-item",
+    "text": "a) Gọi $g(x)$ là đạo hàm của hàm số $y = \\sin\\left(2x + \\frac{\\pi}{4}\\right)$. Tìm $g(x)$."
+  },
+  {
+    "bbox": [
+      149,
+      1267,
+      729,
+      1314
+    ],
+    "category": "List-item",
+    "text": "b) Tính đạo hàm của hàm số $y = g(x)$."
+  },
+  {
+    "bbox": [
+      168,
+      1388,
+      1481,
+      1540
+    ],
+    "category": "Text",
+    "text": "Giả sử hàm số $y = f(x)$ có đạo hàm tại mỗi điểm $x \\in (a; b)$. Nếu hàm số $y' = f'(x)$ lại có đạo hàm tại $x$ thì ta gọi đạo hàm của $y'$ là đạo hàm cấp hai của hàm số $y = f(x)$ tại $x$, kí hiệu là $y''$ hoặc $f''(x)$."
+  },
+  {
+    "bbox": [
+      108,
+      1650,
+      146,
+      1692
+    ],
+    "category": "Picture",
+    "text": ""
+  },
+  {
+    "bbox": [
+      149,
+      1648,
+      1229,
+      1692
+    ],
+    "category": "Section-header",
+    "text": "Ví dụ 1. Tính đạo hàm cấp hai của hàm số $y = x^2 + e^{2x-1}$. Từ đó tính $y''(0)$."
+  },
+  {
+    "bbox": [
+      149,
+      1711,
+      216,
+      1746
+    ],
+    "category": "Text",
+    "text": "Giải"
+  },
+  {
+    "bbox": [
+      149,
+      1763,
+      782,
+      1815
+    ],
+    "category": "Formula",
+    "text": "$$ \\text{Ta có: } y' = 2x + (2x - 1)' \\cdot e^{2x-1} = 2x + 2e^{2x-1}; $$"
+  },
+  {
+    "bbox": [
+      246,
+      1822,
+      768,
+      1874
+    ],
+    "category": "Formula",
+    "text": "$$ y'' = 2 + 2(2x - 1)' \\cdot e^{2x-1} = 2 + 4e^{2x-1}. $$"
+  },
+  {
+    "bbox": [
+      149,
+      1885,
+      1007,
+      1931
+    ],
+    "category": "Text",
+    "text": "Vậy đạo hàm cấp hai của hàm số đã cho là $y'' = 2 + 4e^{2x-1}$."
+  },
+  {
+    "bbox": [
+      149,
+      1947,
+      578,
+      1991
+    ],
+    "category": "Text",
+    "text": "Khi đó ta có: $y''(0) = 2 + 4e^{-1}$."
+  },
+  {
+    "bbox": [
+      108,
+      2034,
+      146,
+      2076
+    ],
+    "category": "Picture",
+    "text": ""
+  },
+  {
+    "bbox": [
+      149,
+      2032,
+      959,
+      2076
+    ],
+    "category": "Section-header",
+    "text": "Lpolation tập 1. Tính đạo hàm cấp hai của các hàm số sau:"
+  },
+  {
+    "bbox": [
+      149,
+      2092,
+      317,
+      2135
+    ],
+    "category": "Formula",
+    "text": "a) $y = xe^{2x}$;"
+  },
+  {
+    "bbox": [
+      583,
+      2092,
+      831,
+      2138
+    ],
+    "category": "Formula",
+    "text": "b) $y = \\ln(2x + 3)$."
+  },
+  {
+    "bbox": [
+      1509,
+      2205,
+      1550,
+      2238
+    ],
+    "category": "Page-footer",
+    "text": "95"
+  }
+]

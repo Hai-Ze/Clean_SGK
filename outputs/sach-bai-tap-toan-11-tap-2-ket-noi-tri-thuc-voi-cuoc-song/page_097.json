@@ -1,0 +1,200 @@
+[
+  {
+    "bbox": [
+      177,
+      148,
+      1144,
+      193
+    ],
+    "category": "Text",
+    "text": "Vì $AC$ cắt $BD$ tại trung điểm của $AC$ nên $d(C, (A'BD)) = d(A, (A'BD))$."
+  },
+  {
+    "bbox": [
+      177,
+      205,
+      984,
+      245
+    ],
+    "category": "Text",
+    "text": "Kẻ $AK$ vuông góc với $A'H$ tại $K$. Khi đó $AK \\perp (A'BD)$, suy ra"
+  },
+  {
+    "bbox": [
+      182,
+      251,
+      1096,
+      334
+    ],
+    "category": "Formula",
+    "text": "$$\nd(A, (A'BD)) = AK = \\frac{AH \\cdot AA'}{A'H} = \\frac{a\\sqrt{66}}{11}. \\quad \\text{Vậy } d(CD', BD) = \\frac{a\\sqrt{66}}{11}.\n$$"
+  },
+  {
+    "bbox": [
+      138,
+      356,
+      332,
+      392
+    ],
+    "category": "Text",
+    "text": "7.31. (H.7.50)"
+  },
+  {
+    "bbox": [
+      177,
+      402,
+      932,
+      443
+    ],
+    "category": "Text",
+    "text": "a) Kẻ $AH$ vuông góc với $B'C'$ tại $H$ thì $d(A, B'C') = AH$."
+  },
+  {
+    "bbox": [
+      177,
+      458,
+      852,
+      541
+    ],
+    "category": "Formula",
+    "text": "$$\n\\text{Ta có: } AB' = AC' = B'C' = a\\sqrt{2} \\text{ nên } AH = \\frac{a\\sqrt{6}}{2}.\n$$"
+  },
+  {
+    "bbox": [
+      177,
+      554,
+      503,
+      638
+    ],
+    "category": "Formula",
+    "text": "$$\n\\text{Vậy } d(A, B'C') = \\frac{a\\sqrt{6}}{2}.\n$$"
+  },
+  {
+    "bbox": [
+      177,
+      653,
+      492,
+      691
+    ],
+    "category": "Text",
+    "text": "b) Vì $BC \\parallel (AB'C')$ nên"
+  },
+  {
+    "bbox": [
+      344,
+      703,
+      972,
+      747
+    ],
+    "category": "Formula",
+    "text": "$$\nd(BC, AB') = d(BC, (AB'C')) = d(C, (AB'C')).\n$$"
+  },
+  {
+    "bbox": [
+      177,
+      760,
+      764,
+      801
+    ],
+    "category": "Text",
+    "text": "Mà $CA'$ cắt $AC'$ tại trung điểm của $CA'$ nên"
+  },
+  {
+    "bbox": [
+      344,
+      813,
+      761,
+      855
+    ],
+    "category": "Formula",
+    "text": "$$\nd(C, (AB'C')) = d(A', (AB'C')).\n$$"
+  },
+  {
+    "bbox": [
+      177,
+      871,
+      1246,
+      958
+    ],
+    "category": "Formula",
+    "text": "$$\n\\text{Đặt } d(A', (AB'C')) = h \\text{ thì } \\frac{1}{h^2} = \\frac{1}{A'A^2} + \\frac{1}{A'B'^2} + \\frac{1}{A'C'^2} = \\frac{3}{a^2}, \\text{ suy ra } h = \\frac{a\\sqrt{3}}{3}.\n$$"
+  },
+  {
+    "bbox": [
+      177,
+      966,
+      510,
+      1048
+    ],
+    "category": "Formula",
+    "text": "$$\n\\text{Vậy } d(BC, AB') = \\frac{a\\sqrt{3}}{3}.\n$$"
+  },
+  {
+    "bbox": [
+      1002,
+      369,
+      1252,
+      716
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      1067,
+      725,
+      1188,
+      753
+    ],
+    "category": "Caption",
+    "text": "Hình 7.50"
+  },
+  {
+    "bbox": [
+      138,
+      1067,
+      1254,
+      1307
+    ],
+    "category": "Text",
+    "text": "7.32. (H.7.51). Gọi $AB$ là giao tuyến của mặt phẳng mái nhà và mặt phẳng nằm ngang, $AD$ là đường thẳng nằm trên mái nhà và vuông góc với $AB$, đường thẳng $DE$ là chiếc cột vuông góc với mái nhà, đường thẳng $AE$ nằm trên mặt phẳng nằm ngang, khi đó tam giác $ADE$ vuông tại $D$, đường thẳng $AE$ là hình chiếu vuông góc của $DE$ trên mặt phẳng nằm ngang, mà góc $DAE$ bằng $30^\\circ$ nên góc giữa hai đường thẳng $DE$ và $AE$ bằng $60^\\circ$."
+  },
+  {
+    "bbox": [
+      177,
+      1315,
+      1254,
+      1397
+    ],
+    "category": "Text",
+    "text": "Vậy góc giữa đường thẳng $DE$ (chiếc cột) và mặt phẳng nằm ngang bằng góc giữa hai đường thẳng $DE$ và $AE$ bằng $60^\\circ$."
+  },
+  {
+    "bbox": [
+      339,
+      1404,
+      1053,
+      1687
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      634,
+      1702,
+      754,
+      1730
+    ],
+    "category": "Caption",
+    "text": "Hình 7.51"
+  },
+  {
+    "bbox": [
+      138,
+      1803,
+      174,
+      1831
+    ],
+    "category": "Page-footer",
+    "text": "96"
+  }
+]

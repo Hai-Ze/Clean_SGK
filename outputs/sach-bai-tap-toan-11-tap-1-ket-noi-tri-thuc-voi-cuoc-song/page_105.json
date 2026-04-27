@@ -1,0 +1,172 @@
+[
+  {
+    "bbox": [
+      167,
+      145,
+      901,
+      214
+    ],
+    "category": "Text",
+    "text": "Từ đó ta được $2x = \\frac{\\pi}{2} + k\\pi$ hay $x = \\frac{\\pi}{4} + k\\frac{\\pi}{2}$ ($k \\in \\mathbb{Z}$)."
+  },
+  {
+    "bbox": [
+      167,
+      221,
+      672,
+      261
+    ],
+    "category": "Text",
+    "text": "d) Điều kiện $\\sin x \\neq 0$ và $\\cos 2x \\neq 0$."
+  },
+  {
+    "bbox": [
+      167,
+      269,
+      1067,
+      303
+    ],
+    "category": "Text",
+    "text": "Ta có $\\tan 2x \\cot x = 1 \\Leftrightarrow \\tan 2x = \\tan x \\Leftrightarrow 2x = x + k\\pi \\Leftrightarrow x = k\\pi$."
+  },
+  {
+    "bbox": [
+      167,
+      311,
+      1264,
+      392
+    ],
+    "category": "Text",
+    "text": "Ta thấy $x = k\\pi$ không thoả mãn điều kiện $\\sin x \\neq 0$. vậy phương trình đã cho vô nghiệm."
+  },
+  {
+    "bbox": [
+      129,
+      412,
+      1261,
+      536
+    ],
+    "category": "List-item",
+    "text": "1.28. a) Giá trị tương ứng của hai hàm số $y = \\cos\\left(2x - \\frac{\\pi}{3}\\right)$ và $y = \\cos\\left(x - \\frac{\\pi}{4}\\right)$ bằng nhau nếu"
+  },
+  {
+    "bbox": [
+      529,
+      541,
+      901,
+      622
+    ],
+    "category": "Formula",
+    "text": "$$\n\\cos\\left(2x - \\frac{\\pi}{3}\\right) = \\cos\\left(x - \\frac{\\pi}{4}\\right)\n$$"
+  },
+  {
+    "bbox": [
+      324,
+      642,
+      1106,
+      811
+    ],
+    "category": "Formula",
+    "text": "$$\n\\Leftrightarrow \\begin{cases} 2x - \\frac{\\pi}{3} = x - \\frac{\\pi}{4} + k2\\pi \\\\ 2x - \\frac{\\pi}{3} = -\\left(x - \\frac{\\pi}{4}\\right) + k2\\pi \\end{cases} \\Leftrightarrow \\begin{cases} x = \\frac{\\pi}{12} + k2\\pi \\\\ x = \\frac{7\\pi}{36} + k\\frac{2\\pi}{3} \\end{cases} \\quad (k \\in \\mathbb{Z}).\n$$"
+  },
+  {
+    "bbox": [
+      167,
+      830,
+      1264,
+      952
+    ],
+    "category": "List-item",
+    "text": "b) Giá trị tương ứng của hai hàm số $y = \\sin\\left(3x - \\frac{\\pi}{4}\\right)$ và $y = \\sin\\left(x - \\frac{\\pi}{6}\\right)$ bằng nhau nếu"
+  },
+  {
+    "bbox": [
+      539,
+      965,
+      892,
+      1047
+    ],
+    "category": "Formula",
+    "text": "$$\n\\sin\\left(3x - \\frac{\\pi}{4}\\right) = \\sin\\left(x - \\frac{\\pi}{6}\\right)\n$$"
+  },
+  {
+    "bbox": [
+      310,
+      1065,
+      1121,
+      1235
+    ],
+    "category": "Formula",
+    "text": "$$\n\\Leftrightarrow \\begin{cases} 3x - \\frac{\\pi}{4} = x - \\frac{\\pi}{6} + k2\\pi \\\\ 3x - \\frac{\\pi}{4} = \\pi - \\left(x - \\frac{\\pi}{6}\\right) + k2\\pi \\end{cases} \\Leftrightarrow \\begin{cases} x = \\frac{\\pi}{24} + k\\pi \\\\ x = \\frac{17\\pi}{48} + k\\frac{\\pi}{2} \\end{cases} \\quad (k \\in \\mathbb{Z}).\n$$"
+  },
+  {
+    "bbox": [
+      129,
+      1265,
+      1261,
+      1348
+    ],
+    "category": "List-item",
+    "text": "1.29. a) Vì $-1 \\le \\sin 2\\pi\\left(x - \\frac{1}{4}\\right) \\le 1$ nên $-2,5 \\le 2,5 \\sin 2\\pi\\left(x - \\frac{1}{4}\\right) \\le 2,5$ và do đó ta có"
+  },
+  {
+    "bbox": [
+      271,
+      1372,
+      1124,
+      1452
+    ],
+    "category": "Formula",
+    "text": "$$\n-0,5 = 2 - 2,5 \\le 2 + 2,5 \\sin 2\\pi\\left(x - \\frac{1}{4}\\right) \\le 2 + 2,5 = 4,5 \\quad \\forall x \\in \\mathbb{R}.\n$$"
+  },
+  {
+    "bbox": [
+      167,
+      1458,
+      595,
+      1498
+    ],
+    "category": "Text",
+    "text": "Suy ra, gầu ở vị trí cao nhất khi"
+  },
+  {
+    "bbox": [
+      271,
+      1508,
+      1156,
+      1588
+    ],
+    "category": "Formula",
+    "text": "$$\n\\sin 2\\pi\\left(x - \\frac{1}{4}\\right) = 1 \\Leftrightarrow 2\\pi\\left(x - \\frac{1}{4}\\right) = \\frac{\\pi}{2} + k2\\pi \\Leftrightarrow x = \\frac{1}{2} + k \\quad (k \\in \\mathbb{Z}).\n$$"
+  },
+  {
+    "bbox": [
+      167,
+      1605,
+      991,
+      1680
+    ],
+    "category": "Text",
+    "text": "Vậy gầu ở vị trí cao nhất tại các thời điểm $\\frac{1}{2}, \\frac{3}{2}, \\frac{5}{2}, \\dots$ phút."
+  },
+  {
+    "bbox": [
+      167,
+      1686,
+      649,
+      1727
+    ],
+    "category": "Text",
+    "text": "Tương tự, gầu ở vị trí thấp nhất khi"
+  },
+  {
+    "bbox": [
+      129,
+      1823,
+      178,
+      1850
+    ],
+    "category": "Page-footer",
+    "text": "104"
+  }
+]

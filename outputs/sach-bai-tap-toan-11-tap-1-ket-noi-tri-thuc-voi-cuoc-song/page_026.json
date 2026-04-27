@@ -1,0 +1,332 @@
+[
+  {
+    "bbox": [
+      117,
+      144,
+      1231,
+      251
+    ],
+    "category": "List-item",
+    "text": "1.30. Số giờ có ánh sáng mặt trời của một thành phố A trong ngày thứ t (ở đây t là số ngày tính từ ngày 1 tháng giêng) của một năm không nhuận được mô hình hoá bởi hàm số"
+  },
+  {
+    "bbox": [
+      295,
+      262,
+      1089,
+      343
+    ],
+    "category": "Formula",
+    "text": "$$\nL(t) = 12 + 2,83 \\sin \\left( \\frac{2\\pi}{365} (t - 80) \\right) \\text{ với } t \\in \\mathbb{Z} \\text{ và } 0 < t \\le 365.\n$$"
+  },
+  {
+    "bbox": [
+      154,
+      350,
+      1202,
+      391
+    ],
+    "category": "List-item",
+    "text": "a) Vào ngày nào trong năm thì thành phố A có ít giờ ánh sáng mặt trời nhất?"
+  },
+  {
+    "bbox": [
+      154,
+      394,
+      1217,
+      435
+    ],
+    "category": "List-item",
+    "text": "b) Vào ngày nào trong năm thì thành phố A có nhiều giờ ánh sáng mặt trời nhất?"
+  },
+  {
+    "bbox": [
+      154,
+      435,
+      1217,
+      475
+    ],
+    "category": "List-item",
+    "text": "c) Vào ngày nào trong năm thì thành phố A có khoảng 10 giờ ánh sáng mặt trời?"
+  },
+  {
+    "bbox": [
+      401,
+      583,
+      943,
+      639
+    ],
+    "category": "Section-header",
+    "text": "BÀI TẬP CUỐI CHƯƠNG I"
+  },
+  {
+    "bbox": [
+      117,
+      676,
+      375,
+      720
+    ],
+    "category": "Section-header",
+    "text": "A. TRẮC NGHIỆM"
+  },
+  {
+    "bbox": [
+      117,
+      746,
+      876,
+      787
+    ],
+    "category": "List-item",
+    "text": "Câu 1.31. Đổi số đo góc $\\alpha = 105^\\circ$ sang radian ta được"
+  },
+  {
+    "bbox": [
+      154,
+      796,
+      308,
+      868
+    ],
+    "category": "List-item",
+    "text": "A. $\\alpha = \\frac{5\\pi}{8}$."
+  },
+  {
+    "bbox": [
+      419,
+      803,
+      554,
+      868
+    ],
+    "category": "List-item",
+    "text": "B. $\\alpha = \\frac{\\pi}{8}$."
+  },
+  {
+    "bbox": [
+      721,
+      796,
+      876,
+      868
+    ],
+    "category": "List-item",
+    "text": "C. $\\alpha = \\frac{7\\pi}{12}$."
+  },
+  {
+    "bbox": [
+      1023,
+      796,
+      1175,
+      868
+    ],
+    "category": "List-item",
+    "text": "D. $\\alpha = \\frac{9\\pi}{12}$."
+  },
+  {
+    "bbox": [
+      117,
+      880,
+      1231,
+      971
+    ],
+    "category": "List-item",
+    "text": "Câu 1.32. Cho góc lượng giác (Ou, Ov) có số đo $\\alpha$ mà $\\widehat{Ov}$ là góc tù. Mindh đề nào sau đây đúng?"
+  },
+  {
+    "bbox": [
+      154,
+      978,
+      814,
+      1051
+    ],
+    "category": "List-item",
+    "text": "A. Có số nguyên $k$ để $\\frac{\\pi}{2} + k2\\pi < \\alpha < \\frac{3\\pi}{2} + k2\\pi$."
+  },
+  {
+    "bbox": [
+      922,
+      983,
+      1152,
+      1051
+    ],
+    "category": "List-item",
+    "text": "B. $-\\pi \\le \\alpha < -\\frac{\\pi}{2}$."
+  },
+  {
+    "bbox": [
+      154,
+      1065,
+      391,
+      1139
+    ],
+    "category": "List-item",
+    "text": "C. $-\\frac{\\pi}{2} < \\alpha \\le \\frac{3\\pi}{2}$."
+  },
+  {
+    "bbox": [
+      922,
+      1072,
+      1116,
+      1139
+    ],
+    "category": "List-item",
+    "text": "D. $\\frac{\\pi}{2} < \\alpha < \\pi$."
+  },
+  {
+    "bbox": [
+      117,
+      1148,
+      541,
+      1221
+    ],
+    "category": "List-item",
+    "text": "Câu 1.33. Giá trị $\\cot \\frac{89\\pi}{6}$ bằng"
+  },
+  {
+    "bbox": [
+      154,
+      1230,
+      276,
+      1313
+    ],
+    "category": "List-item",
+    "text": "A. $-\\frac{\\sqrt{3}}{3}$."
+  },
+  {
+    "bbox": [
+      419,
+      1250,
+      508,
+      1292
+    ],
+    "category": "List-item",
+    "text": "B. $\\sqrt{3}$."
+  },
+  {
+    "bbox": [
+      721,
+      1250,
+      828,
+      1292
+    ],
+    "category": "List-item",
+    "text": "C. $-\\sqrt{3}$."
+  },
+  {
+    "bbox": [
+      1023,
+      1230,
+      1122,
+      1313
+    ],
+    "category": "List-item",
+    "text": "D. $\\frac{\\sqrt{3}}{3}$."
+  },
+  {
+    "bbox": [
+      117,
+      1330,
+      876,
+      1397
+    ],
+    "category": "List-item",
+    "text": "Câu 1.34. Cho $\\frac{\\pi}{2} < \\alpha < \\pi$. Mindh đề nào sau đây đúng?"
+  },
+  {
+    "bbox": [
+      154,
+      1406,
+      466,
+      1439
+    ],
+    "category": "List-item",
+    "text": "A. $\\sin \\alpha < 0; \\cos \\alpha > 0$."
+  },
+  {
+    "bbox": [
+      721,
+      1406,
+      1032,
+      1439
+    ],
+    "category": "List-item",
+    "text": "B. $\\sin \\alpha > 0; \\cos \\alpha > 0$."
+  },
+  {
+    "bbox": [
+      154,
+      1456,
+      466,
+      1489
+    ],
+    "category": "List-item",
+    "text": "C. $\\sin \\alpha < 0; \\cos \\alpha < 0$."
+  },
+  {
+    "bbox": [
+      721,
+      1456,
+      1032,
+      1489
+    ],
+    "category": "List-item",
+    "text": "D. $\\sin \\alpha > 0; \\cos \\alpha < 0$."
+  },
+  {
+    "bbox": [
+      117,
+      1515,
+      888,
+      1556
+    ],
+    "category": "List-item",
+    "text": "Câu 1.35. Trong các đằng thức sau, đằng thức nào sai?"
+  },
+  {
+    "bbox": [
+      154,
+      1563,
+      462,
+      1643
+    ],
+    "category": "List-item",
+    "text": "A. $\\sin(\\frac{\\pi}{2} - x) = \\cos x$."
+  },
+  {
+    "bbox": [
+      721,
+      1563,
+      1027,
+      1643
+    ],
+    "category": "List-item",
+    "text": "B. $\\sin(\\frac{\\pi}{2} + x) = \\cos x$."
+  },
+  {
+    "bbox": [
+      154,
+      1653,
+      462,
+      1734
+    ],
+    "category": "List-item",
+    "text": "C. $\\tan(\\frac{\\pi}{2} - x) = \\cot x$."
+  },
+  {
+    "bbox": [
+      721,
+      1653,
+      1027,
+      1734
+    ],
+    "category": "List-item",
+    "text": "D. $\\tan(\\frac{\\pi}{2} + x) = \\cot x$."
+  },
+  {
+    "bbox": [
+      1195,
+      1803,
+      1228,
+      1832
+    ],
+    "category": "Page-footer",
+    "text": "25"
+  }
+]

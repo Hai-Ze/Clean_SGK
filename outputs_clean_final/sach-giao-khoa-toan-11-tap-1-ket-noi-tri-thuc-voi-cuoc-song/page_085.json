@@ -1,0 +1,255 @@
+[
+  {
+    "bbox": [
+      126,
+      135,
+      318,
+      233
+    ],
+    "category": "Page-header",
+    "text": "Bài 12"
+  },
+  {
+    "bbox": [
+      443,
+      131,
+      1202,
+      286
+    ],
+    "category": "Page-header",
+    "text": "ĐƯỜNG THẢNG VÀ MẠT PHẢNG SONG SONG"
+  },
+  {
+    "bbox": [
+      188,
+      382,
+      406,
+      431
+    ],
+    "category": "Section-header",
+    "text": "## THUẬT NGỮ"
+  },
+  {
+    "bbox": [
+      188,
+      437,
+      591,
+      511
+    ],
+    "category": "List-item",
+    "text": "- Đường thẳng song song với mặt phẳng"
+  },
+  {
+    "bbox": [
+      188,
+      516,
+      591,
+      556
+    ],
+    "category": "List-item",
+    "text": "- Đường thẳng cắt mặt phẳng"
+  },
+  {
+    "bbox": [
+      630,
+      376,
+      992,
+      428
+    ],
+    "category": "Section-header",
+    "text": "## KIẾN THỨC, KĨ NĂNG"
+  },
+  {
+    "bbox": [
+      630,
+      435,
+      1329,
+      474
+    ],
+    "category": "List-item",
+    "text": "- NHận biết đường thẳng song song với mặt phẳng."
+  },
+  {
+    "bbox": [
+      630,
+      478,
+      1482,
+      518
+    ],
+    "category": "List-item",
+    "text": "- suggests the direction of the straight line is the direction of the straight line."
+  },
+  {
+    "bbox": [
+      630,
+      522,
+      1485,
+      596
+    ],
+    "category": "List-item",
+    "text": "- suggests the direction of the straight line is the direction of the straight line."
+  },
+  {
+    "bbox": [
+      630,
+      600,
+      1393,
+      675
+    ],
+    "category": "List-item",
+    "text": "- The direction of the straight line is the direction of the straight line."
+  },
+  {
+    "bbox": [
+      148,
+      734,
+      869,
+      1033
+    ],
+    "category": "Text",
+    "text": "Khi xây tường gạch, người thợ thường bắt đâu với việc xây các viên gạch dẫn, sau đó căng dây nhợ dọc theo cạnh của các viên gạch dẫn đó để làm chuẩn rồi mới xây các viên gạch tiếp theo. Việc sử dụng dây căng như vậy có tác dụng gì? Toán học mô tả vị trí giữa dây căng, các mép gạch với mặt đất như thế nào?"
+  },
+  {
+    "bbox": [
+      945,
+      728,
+      1503,
+      1033
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      148,
+      1081,
+      1074,
+      1143
+    ],
+    "category": "Section-header",
+    "text": "## 1. ĐƯỜNG THẢNG SONG SONG VỚI MẠT PHẢNG"
+  },
+  {
+    "bbox": [
+      107,
+      1172,
+      148,
+      1212
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      148,
+      1174,
+      510,
+      1414
+    ],
+    "category": "Text",
+    "text": "HĐ1. Quan sát hình ảnh khung thành bóng đá và nhận xét vị trí của xà ngang, cột dọc, thanh chống và thanh bên của khung thành với mặt đất."
+  },
+  {
+    "bbox": [
+      544,
+      1186,
+      913,
+      1469
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      967,
+      1199,
+      1263,
+      1489
+    ],
+    "category": "Text",
+    "text": "Kích thước của khung thành được quy định khác nhau tuỳ theo sân bóng. Trong sân bóng đá mini 5 người, xà ngang của khung thành dài 3 mét, cột dọc dài 2 mét."
+  },
+  {
+    "bbox": [
+      1272,
+      1253,
+      1510,
+      1499
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      212,
+      1564,
+      1485,
+      1652
+    ],
+    "category": "Text",
+    "text": "Cho đường thẳng $d$ và mặt phẳng $(\\alpha)$. Nếu $d$ và $(\\alpha)$ không có điểm chung thì ta nói $d$ song song với $(\\alpha)$ hay $(\\alpha)$ song song với $d$ và kí hiệu là $d \\parallel (\\alpha)$ hay $(\\alpha) \\parallel d$."
+  },
+  {
+    "bbox": [
+      194,
+      1704,
+      331,
+      1744
+    ],
+    "category": "Text",
+    "text": "Ngoài ra:"
+  },
+  {
+    "bbox": [
+      151,
+      1754,
+      1498,
+      1843
+    ],
+    "category": "List-item",
+    "text": "- Nếu $d$ và $(\\alpha)$ có một điểm chung duy nhất $M$ thì ta nói $d$ và $(\\alpha)$ cắt nhau tại điểm $M$ và kí hiệu $d \\cap (\\alpha) = \\{M\\}$ hay $d \\cap (\\alpha) = M$."
+  },
+  {
+    "bbox": [
+      151,
+      1854,
+      1498,
+      1941
+    ],
+    "category": "List-item",
+    "text": "- Nếu $d$ và $(\\alpha)$ có nhiều hơn một điểm chung thì ta nói $d$ nằm trong $(\\alpha)$ hay $(\\alpha)$ chứa $d$ và kí hiệu $d \\subset (\\alpha)$ hay $(\\alpha) \\supset d$."
+  },
+  {
+    "bbox": [
+      315,
+      1950,
+      639,
+      2167
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      662,
+      1950,
+      982,
+      2167
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      1008,
+      2002,
+      1331,
+      2167
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      94,
+      2205,
+      135,
+      2238
+    ],
+    "category": "Page-footer",
+    "text": "84"
+  }
+]

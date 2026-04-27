@@ -1,0 +1,211 @@
+[
+  {
+    "bbox": [
+      76,
+      105,
+      765,
+      645
+    ],
+    "category": "List-item",
+    "text": "5.27. Một quả bóng hình cầu có bán kính 2 m được treo lơ lửng trên một mặt đất phẳng. Tâm quả bóng cách mặt đất 10 m. Chọn hệ trục toạ độ Oxyz có gốc toạ độ O là hình chiếu vuông góc của tâm quả cầu trên mặt đất, tia Oz chứa tâm của quả cầu, các trục Ox, Oy thuộc mặt đất như hình vẽ. Viết phương trình của mặt cầu bề mặt quả bóng."
+  },
+  {
+    "bbox": [
+      823,
+      95,
+      1491,
+      779
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      493,
+      824,
+      1082,
+      889
+    ],
+    "category": "Section-header",
+    "text": "BÀI TẬP CUỐI CHƯƠNG V"
+  },
+  {
+    "bbox": [
+      91,
+      908,
+      478,
+      972
+    ],
+    "category": "Section-header",
+    "text": "A – Trắc nghiệm"
+  },
+  {
+    "bbox": [
+      91,
+      987,
+      1496,
+      1109
+    ],
+    "category": "List-item",
+    "text": "5.28. Trong không gian Oxyz, phương trình mặt phẳng (P) đi qua $A(1;0;-3)$ và nhận vecto $\\vec{n} = (2;1;1)$ làm vecto pháp tuyến là"
+  },
+  {
+    "bbox": [
+      161,
+      1129,
+      509,
+      1174
+    ],
+    "category": "List-item",
+    "text": "A. $2x + y + z - 1 = 0$."
+  },
+  {
+    "bbox": [
+      758,
+      1132,
+      1098,
+      1177
+    ],
+    "category": "List-item",
+    "text": "B. $2x + y + z + 1 = 0$."
+  },
+  {
+    "bbox": [
+      161,
+      1194,
+      447,
+      1235
+    ],
+    "category": "List-item",
+    "text": "C. $x - 3z + 1 = 0$."
+  },
+  {
+    "bbox": [
+      758,
+      1198,
+      1041,
+      1237
+    ],
+    "category": "List-item",
+    "text": "D. $x + 3z + 1 = 0$."
+  },
+  {
+    "bbox": [
+      91,
+      1252,
+      1499,
+      1304
+    ],
+    "category": "List-item",
+    "text": "5.29. Trong không gian Oxyz, một vecto chỉ phương của đường thẳng có"
+  },
+  {
+    "bbox": [
+      161,
+      1304,
+      636,
+      1472
+    ],
+    "category": "Formula",
+    "text": "$$ \\text{phương trình } \\begin{cases} x = 1 + 2t \\\\ y = 3 - 2t \\\\ z = -2 + t \\end{cases} \\text{ là} $$"
+  },
+  {
+    "bbox": [
+      161,
+      1495,
+      435,
+      1554
+    ],
+    "category": "List-item",
+    "text": "A. $\\vec{u}_1 = (1;3;-2)$."
+  },
+  {
+    "bbox": [
+      761,
+      1495,
+      1043,
+      1558
+    ],
+    "category": "List-item",
+    "text": "B. $\\vec{u}_2 = (2;-2;0)$."
+  },
+  {
+    "bbox": [
+      161,
+      1577,
+      419,
+      1639
+    ],
+    "category": "List-item",
+    "text": "C. $\\vec{u}_3 = (2;2;1)$."
+  },
+  {
+    "bbox": [
+      761,
+      1577,
+      1041,
+      1642
+    ],
+    "category": "List-item",
+    "text": "D. $\\vec{u}_4 = (2;-2;1)$."
+  },
+  {
+    "bbox": [
+      87,
+      1664,
+      1508,
+      1860
+    ],
+    "category": "List-item",
+    "text": "5.30. Trong không gian Oxyz, cho mặt phẳng (P): $2x + 3y - z - 1 = 0$ và điểm $A(1;2;-1)$. Phương trình chính tắc của đường thẳng $d$ đi qua $A$ và vuông góc với mặt phẳng (P) là"
+  },
+  {
+    "bbox": [
+      155,
+      1885,
+      563,
+      1982
+    ],
+    "category": "List-item",
+    "text": "A. $\\frac{x+1}{2} = \\frac{y+2}{3} = \\frac{z-1}{-1}$."
+  },
+  {
+    "bbox": [
+      761,
+      1890,
+      1165,
+      1991
+    ],
+    "category": "List-item",
+    "text": "B. $\\frac{x-1}{2} = \\frac{y-2}{3} = \\frac{z+1}{-1}$."
+  },
+  {
+    "bbox": [
+      155,
+      2005,
+      563,
+      2102
+    ],
+    "category": "List-item",
+    "text": "C. $\\frac{x-1}{1} = \\frac{y-2}{2} = \\frac{z+1}{-1}$."
+  },
+  {
+    "bbox": [
+      761,
+      2011,
+      1170,
+      2112
+    ],
+    "category": "List-item",
+    "text": "D. $\\frac{x+1}{1} = \\frac{y+2}{2} = \\frac{z-1}{-1}$."
+  },
+  {
+    "bbox": [
+      1473,
+      2219,
+      1516,
+      2255
+    ],
+    "category": "Page-footer",
+    "text": "35"
+  }
+]

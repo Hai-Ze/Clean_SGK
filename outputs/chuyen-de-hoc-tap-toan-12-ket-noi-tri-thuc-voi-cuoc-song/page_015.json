@@ -1,0 +1,202 @@
+[
+  {
+    "bbox": [
+      151,
+      174,
+      294,
+      224
+    ],
+    "category": "Section-header",
+    "text": "BÀI TẬP"
+  },
+  {
+    "bbox": [
+      151,
+      242,
+      1501,
+      329
+    ],
+    "category": "List-item",
+    "text": "1.1. Giả sử số ca cấp cứu ở một bệnh viện vào tối thứ Bảy là một biến ngẫu nhiên rời rạc X có bảng phân bố xác suất như sau:"
+  },
+  {
+    "bbox": [
+      266,
+      346,
+      1466,
+      488
+    ],
+    "category": "Table",
+    "text": "<table><tr><td>X</td><td>0</td><td>1</td><td>2</td><td>3</td><td>4</td><td>5</td></tr><tr><td>P</td><td>0,12</td><td>0,28</td><td>0,31</td><td>0,19</td><td>0,08</td><td>0,02</td></tr></table>"
+  },
+  {
+    "bbox": [
+      235,
+      501,
+      1436,
+      545
+    ],
+    "category": "List-item",
+    "text": "a) Tính xác suất để xảy ra ít nhất một ca cấp cứu ở bệnh viện đó vào tối thứ Bảy."
+  },
+  {
+    "bbox": [
+      235,
+      561,
+      1496,
+      648
+    ],
+    "category": "List-item",
+    "text": "b) Biết rằng nếu có hơn 3 ca cấp cứu thì bệnh viện phải tăng cường thêm bác sĩ trực. Tính xác suất phải tăng cường bác sĩ trực vào tối thứ Bảy ở bệnh viện đó."
+  },
+  {
+    "bbox": [
+      235,
+      665,
+      658,
+      711
+    ],
+    "category": "List-item",
+    "text": "c) Tính $E(X)$, $V(X)$ và $\\sigma(X)$."
+  },
+  {
+    "bbox": [
+      151,
+      741,
+      1498,
+      827
+    ],
+    "category": "List-item",
+    "text": "1.2. Số cuộc điện thoại gọi đến một trung tâm cứu hộ trong khoảng thời gian từ 12 giờ đến 13 giờ là một biến ngẫu nhiên rời rạc X có bảng phân bố xác suất như sau:"
+  },
+  {
+    "bbox": [
+      266,
+      844,
+      1466,
+      986
+    ],
+    "category": "Table",
+    "text": "<table><tr><td>X</td><td>0</td><td>1</td><td>2</td><td>3</td><td>4</td><td>5</td></tr><tr><td>P</td><td>0,25</td><td>0,2</td><td>0,15</td><td>0,15</td><td>0,13</td><td>0,12</td></tr></table>"
+  },
+  {
+    "bbox": [
+      235,
+      1000,
+      1270,
+      1043
+    ],
+    "category": "List-item",
+    "text": "a) Tính xác suất để xảy ra ít nhất 2 cuộc gọi đến trung tâm cứu hộ đó."
+  },
+  {
+    "bbox": [
+      235,
+      1059,
+      1333,
+      1103
+    ],
+    "category": "List-item",
+    "text": "b) Tính xác suất để xảy ra nhiều nhất 3 cuộc gọi đến trung tâm cứu hộ đó."
+  },
+  {
+    "bbox": [
+      235,
+      1121,
+      658,
+      1165
+    ],
+    "category": "List-item",
+    "text": "c) Tính $E(X)$, $V(X)$ và $\\sigma(X)$."
+  },
+  {
+    "bbox": [
+      151,
+      1178,
+      1498,
+      1265
+    ],
+    "category": "List-item",
+    "text": "1.3. Một túi gồm các tấm thẻ giống hệt nhau chỉ khác màu, trong đó có 10 tấm thẻ màu đỏ và 6 tấm thẻ màu xanh. Rút ngẫu nhiên đồng thời ra 3 tấm thẻ từ trong túi."
+  },
+  {
+    "bbox": [
+      235,
+      1281,
+      1496,
+      1325
+    ],
+    "category": "List-item",
+    "text": "a) Gọi X là số thẻ đỏ trong ba thẻ rút ra. Lập bảng phân bố xác suất của X. Tính $E(X)$."
+  },
+  {
+    "bbox": [
+      235,
+      1341,
+      1498,
+      1465
+    ],
+    "category": "List-item",
+    "text": "b) Giả sử rút mỗi tấm thẻ màu đỏ được 5 điểm và rút mỗi tấm thẻ màu xanh được 8 điểm. Gọi Y là số điểm thu được sau khi rút 3 tấm thẻ từ trong túi. Lập bảng phân bố xác suất của Y."
+  },
+  {
+    "bbox": [
+      151,
+      1486,
+      1498,
+      1615
+    ],
+    "category": "List-item",
+    "text": "1.4. Hai xạ thủ An và Bình tập bắn một cách độc lập với nhau. Mỗi người thực hiện hai phát bắn một cách độc lập. Xác suất bắn trúng bia của An và của Bình trong mỗi phát bắn tương ứng là 0,4 và 0,5."
+  },
+  {
+    "bbox": [
+      235,
+      1631,
+      1333,
+      1675
+    ],
+    "category": "Text",
+    "text": "Gọi X là số phát bắn trúng bia của An, Y là số phát bắn trúng bia của Bình."
+  },
+  {
+    "bbox": [
+      235,
+      1691,
+      821,
+      1735
+    ],
+    "category": "List-item",
+    "text": "a) Lập bảng phân bố xác suất của X, Y."
+  },
+  {
+    "bbox": [
+      235,
+      1753,
+      682,
+      1797
+    ],
+    "category": "List-item",
+    "text": "b) Tính $E(X)$, $E(Y)$, $V(X)$, $V(Y)$."
+  },
+  {
+    "bbox": [
+      151,
+      1811,
+      1498,
+      1981
+    ],
+    "category": "List-item",
+    "text": "1.5. Trong mộtchiес集合 có 10 quả cầu có kích thước và khối lượng giống nhau, trong đó có 4 quả ghi số 1; 3 quả ghi số 2; 2 quả ghi số 3 và 1 quả ghi số 4. Lấy ngẫu nhiên đồng thời hai quả cầu rồi cộng hai số trên hai quả cầu với nhau. Gọi X là kết quả thu được. Lập bảng phân bố xác suất của X."
+  },
+  {
+    "bbox": [
+      1512,
+      2208,
+      1548,
+      2241
+    ],
+    "category": "Page-footer",
+    "text": "13"
+  }
+]

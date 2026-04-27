@@ -1,0 +1,142 @@
+[
+  {
+    "bbox": [
+      178,
+      148,
+      1255,
+      244
+    ],
+    "category": "Text",
+    "text": "Vì cơ số $0,5 < 1$ nên bất phương trình trở thành $(x - 3)(x - 2) \\le 2$, hay $x^2 - 5x + 4 \\le 0$."
+  },
+  {
+    "bbox": [
+      178,
+      256,
+      1253,
+      334
+    ],
+    "category": "Text",
+    "text": "Giải bất phương trình bậc hai này, ta được $1 \\le x \\le 4$. Kết hợp với điều kiện, ta được $3 < x \\le 4$."
+  },
+  {
+    "bbox": [
+      178,
+      346,
+      914,
+      388
+    ],
+    "category": "Text",
+    "text": "Vậy tập nghiệm của bất phương trình đã cho là (3; 4]."
+  },
+  {
+    "bbox": [
+      137,
+      405,
+      1255,
+      584
+    ],
+    "category": "Text",
+    "text": "**Ví dụ 3.** (Vận dụng thực tiễn) Dân số thế giới năm 2020 là khoảng 7,79 tỉ người và tăng với tốc độ khoảng 1,05% mỗi năm (theo danso.org). Giả sử tốc độ tăng này không đổi. Khi đó mô hình $P(t) = 7,79 \\cdot (1,0105)^{t-2020}$ có thể dùng để ước tính dân số thế giới (theo đơn vị tỉ người) vào năm $t$."
+  },
+  {
+    "bbox": [
+      137,
+      592,
+      988,
+      634
+    ],
+    "category": "Text",
+    "text": "a) Theo mô hình này, khi nào dân số thế giới đạt 8,5 tỉ người?"
+  },
+  {
+    "bbox": [
+      137,
+      641,
+      981,
+      683
+    ],
+    "category": "Text",
+    "text": "b) Theo mô hình này, khi nào dân số thế giới đạt 10 tỉ người?"
+  },
+  {
+    "bbox": [
+      137,
+      699,
+      203,
+      731
+    ],
+    "category": "Text",
+    "text": "**Giải**"
+  },
+  {
+    "bbox": [
+      137,
+      743,
+      1001,
+      785
+    ],
+    "category": "Text",
+    "text": "a) Dân số thế giới đạt 8,5 tỉ người khi $t$ thoả mãn phương trình:"
+  },
+  {
+    "bbox": [
+      445,
+      798,
+      990,
+      1146
+    ],
+    "category": "Formula",
+    "text": "$$ \\begin{aligned} 7,79 \\cdot (1,0105)^{t-2020} &= 8,5 \\\\ \\Leftrightarrow 1,0105^{t-2020} &= \\frac{8,5}{7,79} \\\\ \\Leftrightarrow t - 2020 &= \\log_{1,0105} \\frac{8,5}{7,79} \\\\ \\Leftrightarrow t &= 2020 + \\log_{1,0105} \\frac{8,5}{7,79} \\approx 2028,35. \\end{aligned} $$"
+  },
+  {
+    "bbox": [
+      178,
+      1163,
+      1207,
+      1205
+    ],
+    "category": "Text",
+    "text": "Vậy theo mô hình đã cho thì đến năm 2029 dân số thế giới đạt 8,5 tỉ người."
+  },
+  {
+    "bbox": [
+      137,
+      1212,
+      973,
+      1254
+    ],
+    "category": "Text",
+    "text": "b) Dân số thế giới là 10 tỉ người khi $t$ thoả mãn phương trình:"
+  },
+  {
+    "bbox": [
+      445,
+      1267,
+      1001,
+      1616
+    ],
+    "category": "Formula",
+    "text": "$$ \\begin{aligned} 7,79 \\cdot (1,0105)^{t-2020} &= 10 \\\\ \\Leftrightarrow (1,0105)^{t-2020} &= \\frac{10}{7,79} \\\\ \\Leftrightarrow t - 2020 &= \\log_{1,0105} \\frac{10}{7,79} \\\\ \\Leftrightarrow t &= 2020 + \\log_{1,0105} \\frac{10}{7,79} \\approx 2043,91. \\end{aligned} $$"
+  },
+  {
+    "bbox": [
+      178,
+      1633,
+      1199,
+      1675
+    ],
+    "category": "Text",
+    "text": "Vậy theo mô hình đã cho thì đến năm 2044 dân số thế giới đạt 10 tỉ người."
+  },
+  {
+    "bbox": [
+      137,
+      1803,
+      175,
+      1831
+    ],
+    "category": "Page-footer",
+    "text": "18"
+  }
+]

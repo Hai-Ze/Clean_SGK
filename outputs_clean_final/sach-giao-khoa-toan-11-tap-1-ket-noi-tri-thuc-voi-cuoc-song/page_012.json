@@ -1,0 +1,250 @@
+[
+  {
+    "bbox": [
+      106,
+      153,
+      1502,
+      277
+    ],
+    "category": "List-item",
+    "text": "Luyên tập 4. Xác định các điểm $M$ và $N$ trên đường tròn lượng giác lần lượt biểu diễn các góc lượng giác có số đo bằng $-\\frac{15\\pi}{4}$ và $420^\\circ$."
+  },
+  {
+    "bbox": [
+      148,
+      308,
+      895,
+      360
+    ],
+    "category": "Section-header",
+    "text": "b) Các giá trị lượng giác của góc lượng giác"
+  },
+  {
+    "bbox": [
+      106,
+      373,
+      972,
+      502
+    ],
+    "category": "List-item",
+    "text": "HĐ4. Nhắc lại khái niệm các giá trị lượng giác $\\sin \\alpha, \\cos \\alpha, \\tan \\alpha, \\cot \\alpha$ của góc $\\alpha$ ($0^\\circ \\le \\alpha \\le 180^\\circ$) đã học ở lớp 10 (H.1.9a)."
+  },
+  {
+    "bbox": [
+      365,
+      523,
+      751,
+      779
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      476,
+      801,
+      610,
+      832
+    ],
+    "category": "Caption",
+    "text": "Hình 1.9a"
+  },
+  {
+    "bbox": [
+      1084,
+      379,
+      1500,
+      787
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      1208,
+      801,
+      1344,
+      832
+    ],
+    "category": "Caption",
+    "text": "Hình 1.9b"
+  },
+  {
+    "bbox": [
+      148,
+      868,
+      1499,
+      1008
+    ],
+    "category": "Text",
+    "text": "Ta có thể mở rộng khái niệm giá trị lượng giác cho các góc lượng giác có số đo tuỳ ý như sau: Giả sử $M(x; y)$ là điểm trên đường tròn lượng giác, biểu diễn góc lượng giác có số đo $\\alpha$ (H.1.9b)."
+  },
+  {
+    "bbox": [
+      251,
+      1060,
+      1252,
+      1104
+    ],
+    "category": "List-item",
+    "text": "- Hoành độ $x$ của điểm $M$ được gọi là **côsin** của $\\alpha$, kí hiệu là $\\cos \\alpha$."
+  },
+  {
+    "bbox": [
+      782,
+      1117,
+      926,
+      1147
+    ],
+    "category": "Formula",
+    "text": "$$ \\cos \\alpha = x. $$"
+  },
+  {
+    "bbox": [
+      251,
+      1170,
+      1185,
+      1214
+    ],
+    "category": "List-item",
+    "text": "- Tung độ $y$ của điểm $M$ được gọi là **sin** của $\\alpha$, kí hiệu là $\\sin \\alpha$."
+  },
+  {
+    "bbox": [
+      786,
+      1236,
+      924,
+      1273
+    ],
+    "category": "Formula",
+    "text": "$$ \\sin \\alpha = y. $$"
+  },
+  {
+    "bbox": [
+      251,
+      1275,
+      1273,
+      1354
+    ],
+    "category": "List-item",
+    "text": "- Nếu $\\cos \\alpha \\neq 0$, tỉ số $\\frac{\\sin \\alpha}{\\cos \\alpha}$ được gọi là **tang** của $\\alpha$, kí hiệu là $\\tan \\alpha$."
+  },
+  {
+    "bbox": [
+      664,
+      1367,
+      1043,
+      1448
+    ],
+    "category": "Formula",
+    "text": "$$ \\tan \\alpha = \\frac{\\sin \\alpha}{\\cos \\alpha} = \\frac{y}{x} \\quad (x \\neq 0). $$"
+  },
+  {
+    "bbox": [
+      251,
+      1474,
+      1297,
+      1551
+    ],
+    "category": "List-item",
+    "text": "- Nếu $\\sin \\alpha \\neq 0$, tỉ số $\\frac{\\cos \\alpha}{\\sin \\alpha}$ được gọi là **côtang** của $\\alpha$, kí hiệu là $\\cot \\alpha$."
+  },
+  {
+    "bbox": [
+      662,
+      1566,
+      1042,
+      1647
+    ],
+    "category": "Formula",
+    "text": "$$ \\cot \\alpha = \\frac{\\cos \\alpha}{\\sin \\alpha} = \\frac{x}{y} \\quad (y \\neq 0). $$"
+  },
+  {
+    "bbox": [
+      251,
+      1663,
+      1395,
+      1705
+    ],
+    "category": "List-item",
+    "text": "- Các giá trị $\\cos \\alpha, \\sin \\alpha, \\tan \\alpha, \\cot \\alpha$ được gọi là các **giá trị lượng giác** của $\\alpha$."
+  },
+  {
+    "bbox": [
+      148,
+      1758,
+      243,
+      1797
+    ],
+    "category": "Section-header",
+    "text": "Chú ý"
+  },
+  {
+    "bbox": [
+      148,
+      1814,
+      1005,
+      1855
+    ],
+    "category": "List-item",
+    "text": "a) Ta còn gọi trục tung là **trục sin**, trục hoành là **trục côsin**."
+  },
+  {
+    "bbox": [
+      148,
+      1870,
+      544,
+      1911
+    ],
+    "category": "List-item",
+    "text": "b) Từ định nghĩa ta suy ra:"
+  },
+  {
+    "bbox": [
+      148,
+      1929,
+      926,
+      1970
+    ],
+    "category": "List-item",
+    "text": "- $\\sin \\alpha, \\cos \\alpha$ xác định với mọi giá trị của $\\alpha$ và ta có:"
+  },
+  {
+    "bbox": [
+      190,
+      1988,
+      1445,
+      2033
+    ],
+    "category": "Formula",
+    "text": "$$ -1 \\le \\sin \\alpha \\le 1; \\quad -1 \\le \\cos \\alpha \\le 1; \\quad \\sin(\\alpha + k2\\pi) = \\sin \\alpha; \\quad \\cos(\\alpha + k2\\pi) = \\cos \\alpha \\quad (k \\in \\mathbb{Z}). $$"
+  },
+  {
+    "bbox": [
+      148,
+      2038,
+      734,
+      2111
+    ],
+    "category": "List-item",
+    "text": "- $\\tan \\alpha$ xác định khi $\\alpha \\neq \\frac{\\pi}{2} + k\\pi \\quad (k \\in \\mathbb{Z})$."
+  },
+  {
+    "bbox": [
+      148,
+      2112,
+      673,
+      2153
+    ],
+    "category": "List-item",
+    "text": "- $\\cot \\alpha$ xác định khi $\\alpha \\neq k\\pi \\quad (k \\in \\mathbb{Z})$."
+  },
+  {
+    "bbox": [
+      1514,
+      2204,
+      1546,
+      2238
+    ],
+    "category": "Page-footer",
+    "text": "11"
+  }
+]

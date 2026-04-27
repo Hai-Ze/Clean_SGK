@@ -1,0 +1,102 @@
+[
+  {
+    "bbox": [
+      126,
+      129,
+      1531,
+      344
+    ],
+    "category": "List-item",
+    "text": "3.21. Để đánh giá độ chính xác của hai hệ thống đóng gói tự động các mút cà phê của hai phân xưởng người ta đã tiến hành thu thập mẫu số liệu về khối lượng của một số gói cà phê (đơn vị tính là gam) của mỗi phân xưởng cho kết quả như sau:"
+  },
+  {
+    "bbox": [
+      178,
+      365,
+      444,
+      412
+    ],
+    "category": "Text",
+    "text": "Phân xưởng A:"
+  },
+  {
+    "bbox": [
+      402,
+      412,
+      1251,
+      537
+    ],
+    "category": "Text",
+    "text": "203, 207, 205, 197, 208, 192, 206, 202, 200, 196, 195, 194, 203, 197, 193, 199, 198, 195, 206, 204."
+  },
+  {
+    "bbox": [
+      183,
+      559,
+      446,
+      605
+    ],
+    "category": "Text",
+    "text": "Phân xưởng B:"
+  },
+  {
+    "bbox": [
+      183,
+      599,
+      1525,
+      763
+    ],
+    "category": "Table",
+    "text": "<table><tr><td>Cân nặng (g)</td><td>[190; 194)</td><td>[194; 198)</td><td>[198; 202)</td><td>[202; 206)</td><td>[206; 210)</td></tr><tr><td>Số gói</td><td>2</td><td>5</td><td>6</td><td>5</td><td>2</td></tr></table>"
+  },
+  {
+    "bbox": [
+      183,
+      765,
+      1527,
+      928
+    ],
+    "category": "Text",
+    "text": "Tính số trung bình và độ lệch chuẩn của khối lượng một gói cà phê do các phân xưởng A, B sản xuất. Dựa trên kết quả tính được, hãy nêu nhận xét về độ chính xác của hai hệ thống đóng gói."
+  },
+  {
+    "bbox": [
+      134,
+      937,
+      1527,
+      1103
+    ],
+    "category": "List-item",
+    "text": "3.22. Một người đâu tư cùng một số tiền vào hai lĩnh vực A và B. Nhà đâu tư này ghi lại số tiền thu được hằng tháng trong hai năm theo mỗi lĩnh vực cho kết quả như sau:"
+  },
+  {
+    "bbox": [
+      181,
+      1103,
+      1525,
+      1328
+    ],
+    "category": "Table",
+    "text": "<table><tr><td>Số tiền (triệu đồng)</td><td>[5; 10)</td><td>[10; 15)</td><td>[15; 20)</td><td>[20; 25)</td><td>[25; 30)</td></tr><tr><td>Số tháng theo lĩnh vực A</td><td>2</td><td>5</td><td>10</td><td>5</td><td>2</td></tr><tr><td>Số tháng theo lĩnh vực B</td><td>1</td><td>8</td><td>7</td><td>6</td><td>2</td></tr></table>"
+  },
+  {
+    "bbox": [
+      176,
+      1332,
+      1527,
+      1444
+    ],
+    "category": "Text",
+    "text": "Tính độ lệch chuẩn của hai mẫu số liệu ghép nhóm và nhận xét về mức độ ổn định của số tiền thu được hằng tháng khi đâu tư vào hai lĩnh vực trên."
+  },
+  {
+    "bbox": [
+      1488,
+      2251,
+      1531,
+      2288
+    ],
+    "category": "Page-footer",
+    "text": "69"
+  }
+]

@@ -1,0 +1,112 @@
+[
+  {
+    "bbox": [
+      446,
+      221,
+      1298,
+      315
+    ],
+    "category": "Page-header",
+    "text": "BÀI TẬP CUỐI CHUYÊN ĐỀ 2"
+  },
+  {
+    "bbox": [
+      149,
+      468,
+      1500,
+      683
+    ],
+    "category": "List-item",
+    "text": "2.11. Một cửa hàng chuyên về cà phê, có sẵn 75 kg cà phê Colombia nguyên chất và 120 kg cà phê thương hiệu của cửa hàng. Những thứ này sẽ được pha thành các gói cà phê 1 kg như sau: Một gói tiêu chuẩn có chứa 250 g cà phê Colombia nguyên chất và 750 g cà phê thương hiệu; một gói cao cấp chứa 500 g cà phê Colombia nguyên chất và 500 g cà phê thương hiệu."
+  },
+  {
+    "bbox": [
+      235,
+      689,
+      1500,
+      777
+    ],
+    "category": "List-item",
+    "text": "a) Gọi $x$ là số gói cà phê tiêu chuẩn và $y$ là số gói cà phê cao cấp, hãy viết hệ bất phương trình bậc nhất mô tả số lượng gói có thể có của mỗi loại."
+  },
+  {
+    "bbox": [
+      235,
+      783,
+      1500,
+      870
+    ],
+    "category": "List-item",
+    "text": "b) Biểu diễn hình học miền nghiệm của hệ bất phương trình bậc nhất nhận được ở câu a và tìm các định của miền nghiệm."
+  },
+  {
+    "bbox": [
+      235,
+      876,
+      1500,
+      1006
+    ],
+    "category": "List-item",
+    "text": "c) Lợi nhuận của mỗi gói cà phê tiêu chuẩn là 30 nghìn đồng và của mỗi gói cà phê cao cấp là 40 nghìn đồng. Hỏi cần chuẩn bị bao nhiêu gói cà phê mỗi loại để lợi nhuận thu được là lớn nhất? Giả sử rằng tất cả các gói cà phê đã chuẩn bị đều có thể bán được."
+  },
+  {
+    "bbox": [
+      149,
+      1012,
+      1500,
+      1313
+    ],
+    "category": "List-item",
+    "text": "2.12. Một nhà máy sản xuất hai loại sản phẩm, mỗi sản phẩm yêu cầu sử dụng ba máy. máy đầu tiên có thể được sử dụng nhiều nhất là 70 giờ, máy thứ hai nhiều nhất là 40 giờ và máy thứ ba nhiều nhất là 90 giờ. sản phẩm thứ nhất cần 2 giờ trên máy I, 1 giờ trên máy II và 1 giờ trên máy III; sản phẩm thứ hai cần 1 giờ cho mỗi máy I, II và 3 giờ trên máy III. Nếu lợi nhuận là 400 nghìn đồng/đơn vị cho sản phẩm thứ nhất và 600 nghìn đồng/đơn vị cho sản phẩm thứ hai, thì cần sản xuất bao nhiêu đơn vị mỗi sản phẩm để lợi nhuận thu được là lớn nhất?"
+  },
+  {
+    "bbox": [
+      149,
+      1319,
+      1500,
+      1705
+    ],
+    "category": "List-item",
+    "text": "2.13. Một công ty bán hàng toàn quốc đang lên kế hoạch tổ chức cuộc họp bán hàng tại Đà Nẵng. Giá vé máy bay khứ hồi thấp nhất từ Hà Nội đến Đà Nẵng là 2 triệu đồng và giá vé khứ hồi thấp nhất từ Thành phố Hồ Chí Minh đến Đà Nẵng là 2,4 triệu đồng. Có 28 đại diện bán hàng ở Hà Nội và 22 đại diện bán hàng ở Thành phố Hồ Chí Minh có thể đến Đà Nẵng dự cuộc họp này. Tổng cộng ít nhất 40 đại diện bán hàng từ Hà Nội và Thành phố Hồ Chí Minh phải tham dự cuộc họp này với ít nhất 12 người từ Hà Nội và 16 người từ Thành phố Hồ Chí Minh. Cần cử bao nhiêu đại diện bán hàng ở Hà Nội và bao nhiêu đại diện bán hàng ở Thành phố Hồ Chí Minh đến dự cuộc họp bán hàng ở Đà Nẵng để tổng chi phí vé máy bay là nhỏ nhất?"
+  },
+  {
+    "bbox": [
+      149,
+      1718,
+      1500,
+      1850
+    ],
+    "category": "List-item",
+    "text": "2.14. Một vật nặng có khối lượng $m$ được kéo dọc theo mặt phẳng nằm ngang nhờ một sợi dây hợp với phương ngang một góc $\\theta$. Trong Vật lí, ta biết rằng lực kéo $F$ cần thiết để di chuyển vật được cho bởi công thức"
+  },
+  {
+    "bbox": [
+      688,
+      1861,
+      957,
+      1940
+    ],
+    "category": "Formula",
+    "text": "$$\nF = \\frac{cmg}{c \\sin \\theta + \\cos \\theta},\n$$"
+  },
+  {
+    "bbox": [
+      235,
+      1958,
+      1500,
+      2085
+    ],
+    "category": "Text",
+    "text": "trong đó $g$ là gia tốc trọng trường và $c$ là hệ số ma sát của bề mặt (Theo Sullivan and Miranda, Calculus, W.H. Freeman and Company, 2014). Chứng tỏ rằng lực kéo $F$ nhỏ nhất khi $\\tan \\theta = c$."
+  },
+  {
+    "bbox": [
+      93,
+      2208,
+      135,
+      2241
+    ],
+    "category": "Page-footer",
+    "text": "44"
+  }
+]

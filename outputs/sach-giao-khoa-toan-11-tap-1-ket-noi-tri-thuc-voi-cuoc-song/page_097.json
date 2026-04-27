@@ -1,0 +1,237 @@
+[
+  {
+    "bbox": [
+      168,
+      168,
+      1481,
+      252
+    ],
+    "category": "Text",
+    "text": "Cho mặt phẳng ($\\alpha$) và đường thẳng $\\Delta$ cắt ($\\alpha$). Với mỗi điểm $M$ trong không gian ta xác định điểm $M'$ như sau:"
+  },
+  {
+    "bbox": [
+      168,
+      261,
+      893,
+      306
+    ],
+    "category": "List-item",
+    "text": "- Nếu $M$ thuộc $\\Delta$ thì $M'$ là giao điểm của ($\\alpha$) và $\\Delta$."
+  },
+  {
+    "bbox": [
+      168,
+      313,
+      1477,
+      359
+    ],
+    "category": "List-item",
+    "text": "- Nếu $M$ không thuộc $\\Delta$ thì $M'$ là giao điểm của ($\\alpha$) và đường thẳng qua $M$ song song với $\\Delta$."
+  },
+  {
+    "bbox": [
+      168,
+      371,
+      1477,
+      418
+    ],
+    "category": "Text",
+    "text": "Điểm $M'$ được gọi là hình chiếu song song của điểm $M$ trên mặt phẳng ($\\alpha$) theo phương $\\Delta$."
+  },
+  {
+    "bbox": [
+      168,
+      428,
+      1477,
+      513
+    ],
+    "category": "Text",
+    "text": "Phép đặt tương ứng mỗi điểm $M$ với hình chiếu $M'$ của nó được gọi là **phép chiếu song song lên ($\\alpha$) theo phương $\\Delta$**."
+  },
+  {
+    "bbox": [
+      168,
+      526,
+      1376,
+      572
+    ],
+    "category": "Text",
+    "text": "Mặt phẳng ($\\alpha$) được gọi là mặt phẳng chiếu, phương $\\Delta$ được gọi là **phương chiếu**."
+  },
+  {
+    "bbox": [
+      114,
+      605,
+      188,
+      682
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      193,
+      627,
+      1499,
+      672
+    ],
+    "category": "Text",
+    "text": "Trong HĐ1, làm thế nào để xác định được bóng của toàn bộ song cửa CD trên sàn nhà?"
+  },
+  {
+    "bbox": [
+      168,
+      722,
+      1477,
+      810
+    ],
+    "category": "Text",
+    "text": "Cho hình $\\mathcal{H}$. Tập hợp $\\mathcal{H}'$ các hình chiếu $M'$ của các điểm $M$ thuộc $\\mathcal{H}$ qua phép chiếu song song được gọi là **hình chiếu** của $\\mathcal{H}$ qua phép chiếu song song đó**."
+  },
+  {
+    "bbox": [
+      367,
+      881,
+      739,
+      1227
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      325,
+      1278,
+      710,
+      1315
+    ],
+    "category": "Caption",
+    "text": "Hình chiếu của hình chữ “A”"
+  },
+  {
+    "bbox": [
+      947,
+      872,
+      1498,
+      1248
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      927,
+      1278,
+      1477,
+      1352
+    ],
+    "category": "Caption",
+    "text": "Bóng đổ của người bán hàng rong dưới ánh mặt trời trên đường phố Hội An"
+  },
+  {
+    "bbox": [
+      148,
+      1378,
+      1498,
+      1505
+    ],
+    "category": "Text",
+    "text": "**Chú ý.** Nếu một đường thẳng song song với phương chiếu thì hình chiếu của đường thẳng đó là một điểm. Kể từ đây, nếu không nói gì thêm ta chỉ xét các phép chiếu mà phương chiếu không song song với mặt phẳng chiếu."
+  },
+  {
+    "bbox": [
+      105,
+      1557,
+      148,
+      1599
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      148,
+      1557,
+      835,
+      1599
+    ],
+    "category": "Text",
+    "text": "**Ví dụ 1.** Cho hình lăng trụ tam giác $ABC.A'B'C'$."
+  },
+  {
+    "bbox": [
+      148,
+      1614,
+      1033,
+      1701
+    ],
+    "category": "List-item",
+    "text": "a) Xác định hình chiếu của điểm $A$ trên mặt phẳng ($A'B'C'$) theo phương $CC'$."
+  },
+  {
+    "bbox": [
+      148,
+      1715,
+      1033,
+      1802
+    ],
+    "category": "List-item",
+    "text": "b) Gọi $M$ là một điểm thuộc đoạn thẳng $AB$. Xác định hình chiếu của $M$ trên mặt phẳng ($A'B'C'$) theo phương $CC'$."
+  },
+  {
+    "bbox": [
+      148,
+      1821,
+      346,
+      1862
+    ],
+    "category": "Text",
+    "text": "**Giải** (H.4.57)"
+  },
+  {
+    "bbox": [
+      148,
+      1880,
+      1033,
+      2009
+    ],
+    "category": "List-item",
+    "text": "a) Vì $ABC.A'B'C'$ là hình lăng trụ nên $AA' // BB' // CC'$. Vì $A'$ thuộc mặt phẳng ($A'B'C'$) nên $A'$ là hình chiếu của $A$ trên mặt phẳng ($A'B'C'$) theo phương $CC'$."
+  },
+  {
+    "bbox": [
+      148,
+      2024,
+      1033,
+      2153
+    ],
+    "category": "List-item",
+    "text": "b) Trong mặt phẳng ($ABB'A'$) vẽ $MM' // AA'$ với $M'$ thuộc $A'B'$ thì $MM' // CC'$. Vì $M'$ thuộc mặt phẳng ($A'B'C'$) nên $M'$ là hình chiếu của $M$ trên mặt phẳng ($A'B'C'$) theo phương $CC'$."
+  },
+  {
+    "bbox": [
+      1068,
+      1646,
+      1530,
+      2077
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      1202,
+      2110,
+      1340,
+      2143
+    ],
+    "category": "Caption",
+    "text": "Hình 4.57"
+  },
+  {
+    "bbox": [
+      93,
+      2204,
+      135,
+      2238
+    ],
+    "category": "Page-footer",
+    "text": "96"
+  }
+]

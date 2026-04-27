@@ -1,0 +1,172 @@
+[
+  {
+    "bbox": [
+      115,
+      145,
+      1231,
+      401
+    ],
+    "category": "List-item",
+    "text": "2.9. Vi�uẩn E. Coli sinh sản thông qua một quá trình gọi là quá trình phân代. Vi�uẩn E. Coli phân chia làm代 cứ sau 20 phút. Giả sử tốc độ phân chia này được duy trì trong 12 giờ kể từ khi vi�uẩn ban đầu xâm nhập vào cơ thể. Hỏi sau 12 giờ sẽ có bao nhiêu vi�uẩn E. Coli trong cơ thể? Giả sử có một nguồn dinh dưỡng vô hạn để vijuẩn E. Coli duy trì tốc độ phân chia như cũ trong 48 giờ kể từ khi vijuẩn ban đầu xâm nhập vào cơ thể. Hỏi sau 48 giờ sẽ có bao nhiêu vijuẩn E. Coli trong cơ thể?"
+  },
+  {
+    "bbox": [
+      115,
+      411,
+      1231,
+      589
+    ],
+    "category": "List-item",
+    "text": "2.10. Một công ty dược phẩm đang thử nghiệm một loại thuốc mới. Một thí nghiệm bắt đầu với $1,0 \\times 10^9$ vijuẩn. Một liều thuốc được sử dụng sau mỗi bốn giờ có thể tiêu diệt $4,0 \\times 10^8$ vijuẩn. Giữa các liều thuốc, số lượng vijuẩn tăng lên 25%."
+  },
+  {
+    "bbox": [
+      154,
+      589,
+      1216,
+      631
+    ],
+    "category": "List-item",
+    "text": "a) Viết hệ thức truy hồi cho số lượng vijuẩn sống trước mỗi lần sử dụng thuốc."
+  },
+  {
+    "bbox": [
+      154,
+      631,
+      1014,
+      673
+    ],
+    "category": "List-item",
+    "text": "b) Tìm số vijuẩn còn sống trước lần sử dụng thuốc thứ năm."
+  },
+  {
+    "bbox": [
+      510,
+      719,
+      834,
+      855
+    ],
+    "category": "Section-header",
+    "text": "BÀI 6\nCẤP SỐ CỘNG"
+  },
+  {
+    "bbox": [
+      115,
+      888,
+      480,
+      927
+    ],
+    "category": "Section-header",
+    "text": "A. KIẾN THỨC CẦN NHỚ"
+  },
+  {
+    "bbox": [
+      115,
+      944,
+      1231,
+      1059
+    ],
+    "category": "List-item",
+    "text": "1. Cấp số cộng là một dãy số (hữ hạn hay vô hạn), trong đó kể từ số hạng thứ hai, mỗi số hạng đều bằng số hạng đứng ngay trước nó cộng với một số không đổi $d$. Số $d$ được gọi là công sai của cấp số cộng."
+  },
+  {
+    "bbox": [
+      115,
+      1074,
+      1016,
+      1118
+    ],
+    "category": "List-item",
+    "text": "2. Cấp số cộng $(u_n)$ với công sai $d$ được cho bởi hệ thức truy hồi"
+  },
+  {
+    "bbox": [
+      524,
+      1132,
+      858,
+      1169
+    ],
+    "category": "Formula",
+    "text": "$$\nu_n = u_{n-1} + d \\text{ với } n \\ge 2.\n$$"
+  },
+  {
+    "bbox": [
+      115,
+      1192,
+      1231,
+      1282
+    ],
+    "category": "List-item",
+    "text": "3. Nếu cấp số cộng $(u_n)$ có số hạng đầu $u_1$ và công sai $d$ thì số hạng tổng quát $u_n$ của nó được xác định theo công thức"
+  },
+  {
+    "bbox": [
+      566,
+      1295,
+      817,
+      1338
+    ],
+    "category": "Formula",
+    "text": "$$\nu_n = u_1 + (n - 1)d.\n$$"
+  },
+  {
+    "bbox": [
+      115,
+      1360,
+      1150,
+      1404
+    ],
+    "category": "List-item",
+    "text": "4. Cho cấp số cộng $(u_n)$ với công sai $d$. Đặt $S_n = u_1 + u_2 + \\dots + u_n$. Khi đó"
+  },
+  {
+    "bbox": [
+      434,
+      1419,
+      945,
+      1499
+    ],
+    "category": "Formula",
+    "text": "$$\nS_n = \\frac{n}{2}[2u_1 + (n - 1)d] = \\frac{n(u_1 + u_n)}{2}.\n$$"
+  },
+  {
+    "bbox": [
+      115,
+      1537,
+      243,
+      1577
+    ],
+    "category": "Section-header",
+    "text": "B. VÍ DỤ"
+  },
+  {
+    "bbox": [
+      115,
+      1593,
+      562,
+      1633
+    ],
+    "category": "Section-header",
+    "text": "Ví dụ 1. (Nhận biết cấp số cộng)"
+  },
+  {
+    "bbox": [
+      154,
+      1635,
+      1231,
+      1724
+    ],
+    "category": "Text",
+    "text": "Chứng tỏ rằng dãy số $(u_n)$ với $u_n = 4 - n$ là một cấp số cộng. Tìm số hạng đầu và công sai của nó."
+  },
+  {
+    "bbox": [
+      1195,
+      1803,
+      1231,
+      1831
+    ],
+    "category": "Page-footer",
+    "text": "35"
+  }
+]

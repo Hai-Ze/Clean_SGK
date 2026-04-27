@@ -1,0 +1,246 @@
+[
+  {
+    "bbox": [
+      150,
+      154,
+      817,
+      206
+    ],
+    "category": "Section-header",
+    "text": "## b) Hiệu của hai vecto trong không gian"
+  },
+  {
+    "bbox": [
+      110,
+      245,
+      148,
+      286
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      150,
+      243,
+      624,
+      338
+    ],
+    "category": "Section-header",
+    "text": "### H05. NHận biết vecto đối của một vecto trong không gian"
+  },
+  {
+    "bbox": [
+      150,
+      360,
+      626,
+      743
+    ],
+    "category": "Text",
+    "text": "Hình 2.15 mô tả một lọ hoa được đặt trên bàn, trọng lượng của lọ hoa tạo nên một lực tác dụng lên mặt bàn và một phản lực từ mặt bàn lên lọ hoa. Có nhận xét gì về độ dài và hướng của các vecto biểu diễn hai lực đó?"
+  },
+  {
+    "bbox": [
+      681,
+      260,
+      1032,
+      682
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      802,
+      708,
+      937,
+      741
+    ],
+    "category": "Caption",
+    "text": "Hình 2.15"
+  },
+  {
+    "bbox": [
+      1105,
+      273,
+      1486,
+      456
+    ],
+    "category": "Text",
+    "text": "Theo Định luật III Newton, lực tác dụng và phản lực là hai lực cùng phương, against hướng và có độ lớn bằng nhau."
+  },
+  {
+    "bbox": [
+      1164,
+      496,
+      1394,
+      731
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      170,
+      813,
+      1486,
+      906
+    ],
+    "category": "Text",
+    "text": "Trong không gian, vecto có cùng độ dài và against hướng với vecto $\\vec{a}$ được gọi là vecto đối của vecto $\\vec{a}$, kí hiệu là $-\\vec{a}$."
+  },
+  {
+    "bbox": [
+      150,
+      963,
+      247,
+      1002
+    ],
+    "category": "Section-header",
+    "text": "### Chú ý"
+  },
+  {
+    "bbox": [
+      150,
+      1025,
+      1032,
+      1117
+    ],
+    "category": "List-item",
+    "text": "- Hai vecto là đối nhau nếu và chỉ nếu tổng của chúng bằng $\\vec{0}$."
+  },
+  {
+    "bbox": [
+      150,
+      1136,
+      804,
+      1182
+    ],
+    "category": "List-item",
+    "text": "- Vecto $\\vec{BA}$ là một vecto đối của vecto $\\vec{AB}$."
+  },
+  {
+    "bbox": [
+      150,
+      1204,
+      836,
+      1248
+    ],
+    "category": "List-item",
+    "text": "- Vecto $\\vec{0}$ được coi là vecto đối của chính nó."
+  },
+  {
+    "bbox": [
+      1095,
+      1086,
+      1493,
+      1204
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      150,
+      1291,
+      1499,
+      1387
+    ],
+    "category": "Text",
+    "text": "Tương tự như hiệu của hai vecto trong mặt phẳng, ta có định nghĩa về hiệu của hai vecto trong không gian:"
+  },
+  {
+    "bbox": [
+      265,
+      1436,
+      1310,
+      1484
+    ],
+    "category": "Text",
+    "text": "Vecto $\\vec{a} + (-\\vec{b})$ được gọi là hiệu của hai vecto $\\vec{a}$ và $\\vec{b}$ và kí hiệu là $\\vec{a} - \\vec{b}$."
+  },
+  {
+    "bbox": [
+      265,
+      1510,
+      1363,
+      1555
+    ],
+    "category": "Text",
+    "text": "Trong không gian, phép lấy hiệu của hai vecto được gọi là phép trừ vecto."
+  },
+  {
+    "bbox": [
+      150,
+      1621,
+      1280,
+      1667
+    ],
+    "category": "Text",
+    "text": "Nhận xét. Với ba điểm $O, A, B$ bất kì trong không gian, ta có $\\vec{OB} - \\vec{OA} = \\vec{AB}$."
+  },
+  {
+    "bbox": [
+      110,
+      1724,
+      148,
+      1765
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      150,
+      1723,
+      1032,
+      1869
+    ],
+    "category": "Text",
+    "text": "### Ví dụ 6. Cho hình chóp $S.ABCD$ có đáy $ABCD$ là hình bình hành. Gọi $M, N$ lần lượt là trung điểm của $AB, CD$ (H.2.16). Chứng minh rằng:"
+  },
+  {
+    "bbox": [
+      150,
+      1889,
+      677,
+      1936
+    ],
+    "category": "List-item",
+    "text": "a) $\\vec{AM}$ và $\\vec{CN}$ là hai vecto đối nhau;"
+  },
+  {
+    "bbox": [
+      150,
+      1958,
+      491,
+      2005
+    ],
+    "category": "List-item",
+    "text": "b) $\\vec{SC} - \\vec{AM} - \\vec{AN} = \\vec{SA}$."
+  },
+  {
+    "bbox": [
+      1089,
+      1733,
+      1478,
+      2098
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      1199,
+      2131,
+      1336,
+      2163
+    ],
+    "category": "Caption",
+    "text": "Hình 2.16"
+  },
+  {
+    "bbox": [
+      1511,
+      2211,
+      1547,
+      2244
+    ],
+    "category": "Page-footer",
+    "text": "51"
+  }
+]

@@ -1,0 +1,192 @@
+[
+  {
+    "bbox": [
+      148,
+      151,
+      312,
+      206
+    ],
+    "category": "Section-header",
+    "text": "BÀI TẬP"
+  },
+  {
+    "bbox": [
+      148,
+      235,
+      1497,
+      319
+    ],
+    "category": "List-item",
+    "text": "3.4. Quăng đường (km) từ nhà đến nơi làm việc của 40 công nhân một nhà máy được ghi lại như sau:"
+  },
+  {
+    "bbox": [
+      247,
+      329,
+      1442,
+      418
+    ],
+    "category": "Text",
+    "text": "5 3 10 20 25 11 13 7 12 31 19 10 12 17 18 11 32 17 16 2 7 9 7 8 3 5 12 15 18 3 12 14 2 9 6 15 15 7 6 12."
+  },
+  {
+    "bbox": [
+      191,
+      437,
+      1497,
+      524
+    ],
+    "category": "List-item",
+    "text": "a) Ghép nhóm dãy số liệu trên thành các khoảng có độ rộng bằng nhau, khoảng đâu tiên là [0; 5). Tìm giá trị đại diện cho mỗi nhóm."
+  },
+  {
+    "bbox": [
+      191,
+      530,
+      1497,
+      615
+    ],
+    "category": "List-item",
+    "text": "b) Tính số trung bình của mẫu số liệu không ghép nhóm và mẫu số liệu ghép nhóm. Giá trị nào chính xác hơn?"
+  },
+  {
+    "bbox": [
+      191,
+      623,
+      1167,
+      668
+    ],
+    "category": "List-item",
+    "text": "c) Xác định nhóm chứa mốt của mẫu số liệu ghép nhóm thu được."
+  },
+  {
+    "bbox": [
+      148,
+      683,
+      1077,
+      728
+    ],
+    "category": "List-item",
+    "text": "3.5. Tuổi thọ (năm) của 50 bình ắc quy ô tô được cho như sau:"
+  },
+  {
+    "bbox": [
+      191,
+      753,
+      1497,
+      911
+    ],
+    "category": "Table",
+    "text": "<table><tr><td>Tuổi thọ (năm)</td><td>[2; 2,5)</td><td>[2,5; 3)</td><td>[3; 3,5)</td><td>[3,5; 4)</td><td>[4; 4,5)</td><td>[4,5; 5)</td></tr><tr><td>Tần số</td><td>4</td><td>9</td><td>14</td><td>11</td><td>7</td><td>5</td></tr></table>"
+  },
+  {
+    "bbox": [
+      191,
+      932,
+      741,
+      977
+    ],
+    "category": "List-item",
+    "text": "a) Xác định mốt và giải thích ý nghĩa."
+  },
+  {
+    "bbox": [
+      191,
+      983,
+      1002,
+      1028
+    ],
+    "category": "List-item",
+    "text": "b) Tính tuổi thọ trung bình của 50 bình ắc quy ô tô này."
+  },
+  {
+    "bbox": [
+      148,
+      1041,
+      1497,
+      1126
+    ],
+    "category": "List-item",
+    "text": "3.6. Điều thi môn Toán (thang điểm 100, điểm được làm tròn đến 1) của 60 thí sinh được cho trong bảng sau:"
+  },
+  {
+    "bbox": [
+      191,
+      1151,
+      1497,
+      1461
+    ],
+    "category": "Table",
+    "text": "<table><tr><td>Điểm</td><td>0 - 9</td><td>10 - 19</td><td>20 - 29</td><td>30 - 39</td><td>40 - 49</td></tr><tr><td>Số thí sinh</td><td>1</td><td>2</td><td>4</td><td>6</td><td>15</td></tr><tr><td>Điểm</td><td>50 - 59</td><td>60 - 69</td><td>70 - 79</td><td>80 - 89</td><td>90 - 99</td></tr><tr><td>Số thí sinh</td><td>12</td><td>10</td><td>6</td><td>3</td><td>1</td></tr></table>"
+  },
+  {
+    "bbox": [
+      191,
+      1482,
+      1164,
+      1527
+    ],
+    "category": "List-item",
+    "text": "a) Hiệu chỉnh để thu được mẫu số liệu ghép nhóm dạng Bảng 3.2."
+  },
+  {
+    "bbox": [
+      191,
+      1535,
+      980,
+      1580
+    ],
+    "category": "List-item",
+    "text": "b) Tìm các tử phân vị và giải thích ý nghĩa của chúng."
+  },
+  {
+    "bbox": [
+      148,
+      1619,
+      813,
+      1745
+    ],
+    "category": "List-item",
+    "text": "3.7. Phỏng vấn một số học sinh khối 11 về thời gian (giờ) ngủ của một buổi tối, thu được bảng số liệu ở bên."
+  },
+  {
+    "bbox": [
+      191,
+      1761,
+      813,
+      1846
+    ],
+    "category": "List-item",
+    "text": "a) So sánh thời gian ngủ trung bình của các bạn học sinh nam và nữ."
+  },
+  {
+    "bbox": [
+      191,
+      1862,
+      813,
+      1949
+    ],
+    "category": "List-item",
+    "text": "b) Hãy cho biết 75% học sinh khối 11 ngủ ít nhất bao nhiêu giờ?"
+  },
+  {
+    "bbox": [
+      887,
+      1625,
+      1497,
+      2028
+    ],
+    "category": "Table",
+    "text": "<table><thead><tr><td>Thời gian</td><td>Số học sinh nam</td><td>Số học sinh nữ</td></tr></thead><tbody><tr><td>[4; 5)</td><td>6</td><td>4</td></tr><tr><td>[5; 6)</td><td>10</td><td>8</td></tr><tr><td>[6; 7)</td><td>13</td><td>10</td></tr><tr><td>[7; 8)</td><td>9</td><td>11</td></tr><tr><td>[8; 9)</td><td>7</td><td>8</td></tr></tbody></table>"
+  },
+  {
+    "bbox": [
+      1508,
+      2202,
+      1548,
+      2238
+    ],
+    "category": "Page-footer",
+    "text": "67"
+  }
+]

@@ -1,0 +1,182 @@
+[
+  {
+    "bbox": [
+      168,
+      175,
+      1478,
+      268
+    ],
+    "category": "Text",
+    "text": "Để tính **tứ phân vị thứ nhất** $Q_1$ của mẫu số liệu ghép nhóm, trước hết ta xác định nhóm chứa $Q_1$, giả sử đó là nhóm thứ $p$: $[a_p; a_{p+1})$. Khi đó,"
+  },
+  {
+    "bbox": [
+      554,
+      298,
+      1153,
+      424
+    ],
+    "category": "Formula",
+    "text": "$$ Q_1 = a_p + \\frac{\\frac{n}{4} - (m_1 + \\dots + m_{p-1})}{m_p} \\cdot (a_{p+1} - a_p), $$"
+  },
+  {
+    "bbox": [
+      168,
+      438,
+      1375,
+      492
+    ],
+    "category": "Text",
+    "text": "trong đó, $n$ là cỡ mẫu, $m_p$ là tần số nhóm $p$, với $p = 1$ ta quy ước $m_1 + \\dots + m_{p-1} = 0$."
+  },
+  {
+    "bbox": [
+      168,
+      494,
+      1478,
+      585
+    ],
+    "category": "Text",
+    "text": "Để tính **tứ phân vị thứ ba** $Q_3$ của mẫu số liệu ghép nhóm, trước hết ta xác định nhóm chứa $Q_3$. Giả sử đó là nhóm thứ $p$: $[a_p; a_{p+1})$. Khi đó,"
+  },
+  {
+    "bbox": [
+      554,
+      613,
+      1172,
+      744
+    ],
+    "category": "Formula",
+    "text": "$$ Q_3 = a_p + \\frac{\\frac{3n}{4} - (m_1 + \\dots + m_{p-1})}{m_p} \\cdot (a_{p+1} - a_p), $$"
+  },
+  {
+    "bbox": [
+      168,
+      754,
+      1375,
+      806
+    ],
+    "category": "Text",
+    "text": "trong đó, $n$ là cỡ mẫu, $m_p$ là tần số nhóm $p$, với $p = 1$ ta quy ước $m_1 + \\dots + m_{p-1} = 0$."
+  },
+  {
+    "bbox": [
+      168,
+      812,
+      792,
+      858
+    ],
+    "category": "Text",
+    "text": "Tứ phân vị thứ hai $Q_2$ chính là trung vị $M_e$."
+  },
+  {
+    "bbox": [
+      106,
+      942,
+      1499,
+      1026
+    ],
+    "category": "Text",
+    "text": "### Ví dụ 3. Tìm tứ phân vị thứ nhất $Q_1$ và tứ phân vị thứ ba $Q_3$ của mẫu số liệu ghép nhóm cho trong Ví dụ 2."
+  },
+  {
+    "bbox": [
+      150,
+      1041,
+      217,
+      1075
+    ],
+    "category": "Text",
+    "text": "**Giải**"
+  },
+  {
+    "bbox": [
+      150,
+      1100,
+      407,
+      1139
+    ],
+    "category": "Text",
+    "text": "Cỡ mẫu là $n = 56$."
+  },
+  {
+    "bbox": [
+      150,
+      1154,
+      1499,
+      1292
+    ],
+    "category": "Text",
+    "text": "Tứ phân vị thứ nhất $Q_1$ là $\\frac{x_{14} + x_{15}}{2}$. Do $x_{14}, x_{15}$ đều thuộc nhóm $[12,5; 15,5)$ nên nhóm này chứa $Q_1$. Do đó, $p = 2$; $a_2 = 12,5$; $m_2 = 12$; $m_1 = 3$, $a_3 - a_2 = 3$ và ta có"
+  },
+  {
+    "bbox": [
+      535,
+      1311,
+      964,
+      1430
+    ],
+    "category": "Formula",
+    "text": "$$ Q_1 = 12,5 + \\frac{\\frac{56}{4} - 3}{12} \\cdot 3 = 15,25. $$"
+  },
+  {
+    "bbox": [
+      150,
+      1456,
+      1499,
+      1593
+    ],
+    "category": "Text",
+    "text": "Với tứ phân vị thứ ba $Q_3$ là $\\frac{x_{42} + x_{43}}{2}$. Do $x_{42}, x_{43}$ đều thuộc nhóm $[18,5; 21,5)$ nên nhóm này chứa $Q_3$. Do đó, $p = 4$; $a_4 = 18,5$; $m_4 = 24$; $m_1 + m_2 + m_3 = 3 + 12 + 15 = 30$; $a_5 - a_4 = 3$ và ta có"
+  },
+  {
+    "bbox": [
+      535,
+      1622,
+      969,
+      1742
+    ],
+    "category": "Formula",
+    "text": "$$ Q_3 = 18,5 + \\frac{\\frac{3 \\cdot 56}{4} - 30}{24} \\cdot 3 = 20. $$"
+  },
+  {
+    "bbox": [
+      150,
+      1762,
+      1499,
+      1894
+    ],
+    "category": "Text",
+    "text": "**Nhận xét.** Ta cũng có thể xác định nhóm chứa tứ phân vị thứ $r$ nhờ tính chất: có khoảng $\\left(\\frac{r \\cdot n}{4}\\right)$ giá trị nhỏ hơn tứ phân vị này."
+  },
+  {
+    "bbox": [
+      106,
+      1923,
+      1499,
+      2009
+    ],
+    "category": "Text",
+    "text": "### Lpolation tập 3. Tìm tứ phân vị thứ nhất và tứ phân vị thứ ba cho mẫu số liệu ghép nhóm ở Lpolation tập 2."
+  },
+  {
+    "bbox": [
+      150,
+      2025,
+      1499,
+      2117
+    ],
+    "category": "Text",
+    "text": "**Ý nghĩa.** Các tứ phân vị của mẫu số liệu ghép nhóm xấp xỉ cho các tứ phân vị của mẫu số liệu gốc, chúng chia mẫu số liệu thành 4 phần, mỗi phần chứa 25% giá trị."
+  },
+  {
+    "bbox": [
+      1509,
+      2204,
+      1550,
+      2238
+    ],
+    "category": "Page-footer",
+    "text": "65"
+  }
+]

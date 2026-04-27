@@ -1,0 +1,200 @@
+[
+  {
+    "bbox": [
+      225,
+      234,
+      1446,
+      360
+    ],
+    "category": "Text",
+    "text": "Xét (P) là một parabol với tiêu điểm F, đường chuẩn $\\Delta$. Gọi H là hình chiếu vuông góc của F trên $\\Delta$. Khi đó, trong hệ trục toạ độ Oxy với gốc O là trung điểm của HF, tia Ox trùng tia OF, parabol (P) có phương trình"
+  },
+  {
+    "bbox": [
+      681,
+      371,
+      1442,
+      415
+    ],
+    "category": "Formula",
+    "text": "$$ y^2 = 2px \\text{ (với } p > 0\\text{).} \\qquad (5) $$"
+  },
+  {
+    "bbox": [
+      244,
+      425,
+      1211,
+      468
+    ],
+    "category": "Text",
+    "text": "Phương trình (5) được gọi là phương trình chính tắc của parabol (P)."
+  },
+  {
+    "bbox": [
+      244,
+      477,
+      1444,
+      611
+    ],
+    "category": "Text",
+    "text": "Ngược lại, mỗi phương trình dạng (5), với $p > 0$, là phương trình chính tắc của parabol có tiêu điểm $F\\left(\\frac{p}{2}; 0\\right)$ và đường chuẩn $\\Delta$: $x = -\\frac{p}{2}$."
+  },
+  {
+    "bbox": [
+      142,
+      731,
+      621,
+      773
+    ],
+    "category": "Section-header",
+    "text": "### Ví dụ 5. Cho parabol (P): $y^2 = x$."
+  },
+  {
+    "bbox": [
+      183,
+      781,
+      802,
+      825
+    ],
+    "category": "Text",
+    "text": "a) Tìm tiêu điểm F, đường chuẩn $\\Delta$ của (P)."
+  },
+  {
+    "bbox": [
+      183,
+      845,
+      985,
+      889
+    ],
+    "category": "Text",
+    "text": "b) Tìm những điểm trên (P) có khoảng cách tới F bằng 3."
+  },
+  {
+    "bbox": [
+      183,
+      909,
+      247,
+      942
+    ],
+    "category": "Text",
+    "text": "**Giải**"
+  },
+  {
+    "bbox": [
+      183,
+      948,
+      560,
+      1024
+    ],
+    "category": "Text",
+    "text": "a) Ta có $2p = 1$ nên $p = \\frac{1}{2}$."
+  },
+  {
+    "bbox": [
+      225,
+      1008,
+      1071,
+      1091
+    ],
+    "category": "Text",
+    "text": "Parabol có tiêu điểm $F\\left(\\frac{1}{4}; 0\\right)$ và đường chuẩn $\\Delta$: $x = -\\frac{1}{4}$."
+  },
+  {
+    "bbox": [
+      183,
+      1091,
+      1457,
+      1187
+    ],
+    "category": "Text",
+    "text": "b) Diểm $M(x_0; y_0)$ thuộc (P) có khoảng cách tới F bằng 3 khi và chỉ khi $y_0^2 = x_0$ và $MF = 3$. Do $MF = d(M, \\Delta)$ nên $d(M, \\Delta) = 3$."
+  },
+  {
+    "bbox": [
+      183,
+      1222,
+      1201,
+      1307
+    ],
+    "category": "Text",
+    "text": "Mặt khác $\\Delta$: $x + \\frac{1}{4} = 0$ và $x_0 = y_0^2 \\ge 0$ nên $3 = d(M, \\Delta) = \\left|x_0 + \\frac{1}{4}\\right| = x_0 + \\frac{1}{4}$."
+  },
+  {
+    "bbox": [
+      183,
+      1331,
+      794,
+      1419
+    ],
+    "category": "Text",
+    "text": "Vậy $x_0 = \\frac{11}{4}$ và $y_0 = \\frac{\\sqrt{11}}{2}$ hoặc $y_0 = -\\frac{\\sqrt{11}}{2}$."
+  },
+  {
+    "bbox": [
+      183,
+      1452,
+      1274,
+      1552
+    ],
+    "category": "Text",
+    "text": "Vậy có hai điểm $M$ thoả mãn bài toán với toạ độ là $\\left(\\frac{11}{4}; \\frac{\\sqrt{11}}{2}\\right)$ và $\\left(\\frac{11}{4}; -\\frac{\\sqrt{11}}{2}\\right)$."
+  },
+  {
+    "bbox": [
+      1159,
+      762,
+      1415,
+      842
+    ],
+    "category": "Text",
+    "text": "Sử dụng M cách đều F và $\\Delta$."
+  },
+  {
+    "bbox": [
+      1188,
+      867,
+      1376,
+      1042
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      142,
+      1608,
+      897,
+      1822
+    ],
+    "category": "Section-header",
+    "text": "### Vận dụng 2. Ati một vùng biển giữa đất liền và một đảo, người ta phân định một đường ranh giới cách đều đất liền và đảo (H.7.28). Coi bờ biển vùng đất liền đó là một đường thẳng và đảo là hình tròn. Hỏi đường ranh giới nói trên có hình gì? Vì sao?"
+  },
+  {
+    "bbox": [
+      948,
+      1613,
+      1425,
+      2046
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      1123,
+      2060,
+      1250,
+      2090
+    ],
+    "category": "Caption",
+    "text": "Hình 7.28"
+  },
+  {
+    "bbox": [
+      1475,
+      2154,
+      1511,
+      2185
+    ],
+    "category": "Page-footer",
+    "text": "53"
+  }
+]

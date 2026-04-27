@@ -1,0 +1,202 @@
+[
+  {
+    "bbox": [
+      105,
+      154,
+      1498,
+      236
+    ],
+    "category": "Text",
+    "text": "Vận dụng. Một công ty may quần áo đồng phục học sinh cho biết cỡ áo theo chiều cao của học sinh được tính như sau:"
+  },
+  {
+    "bbox": [
+      150,
+      263,
+      1498,
+      384
+    ],
+    "category": "Table",
+    "text": "<table><tr><td>Chiều cao (cm)</td><td>[150;160)</td><td>[160; 167)</td><td>[167; 170)</td><td>[170; 175)</td><td>[175; 180)</td></tr><tr><td>Cỡ áo</td><td>S</td><td>M</td><td>L</td><td>XL</td><td>XXL</td></tr></table>"
+  },
+  {
+    "bbox": [
+      148,
+      412,
+      1498,
+      497
+    ],
+    "category": "Text",
+    "text": "Công ty muốn ước lượng tỉ lệ các cỡ áo khi may cho học sinh lớp 11 đã đo chiều cao của 36 học sinh nam khối 11 của một trường và thu được mẫu số liệu sau (đơn vị là centimét):"
+  },
+  {
+    "bbox": [
+      288,
+      511,
+      1366,
+      664
+    ],
+    "category": "Text",
+    "text": "160 161 161 162 162 162 163 163 163 164 164 164 164 165 165 165 165 165 166 166 166 166 167 167 168 168 168 168 169 169 170 171 171 172 172 174."
+  },
+  {
+    "bbox": [
+      148,
+      680,
+      1355,
+      726
+    ],
+    "category": "List-item",
+    "text": "a) Lập bảng tần số ghép nhóm của mẫu số liệu với các nhóm đã cho ở bảng trên."
+  },
+  {
+    "bbox": [
+      148,
+      739,
+      1498,
+      818
+    ],
+    "category": "List-item",
+    "text": "b) Công ty may 500 áo đồng phục cho học sinh lớp 11 thì nên may số lượng áo theo mỗi cỡ là bao nhiêu chiếc?"
+  },
+  {
+    "bbox": [
+      148,
+      869,
+      312,
+      924
+    ],
+    "category": "Section-header",
+    "text": "BÀI TẬP"
+  },
+  {
+    "bbox": [
+      148,
+      953,
+      1498,
+      1039
+    ],
+    "category": "List-item",
+    "text": "3.1. Trong các mẫu số liệu sau, mẫu nào là mẫu số liệu ghép nhóm? Đọc và giải thích mẫu số liệu ghép nhóm đó."
+  },
+  {
+    "bbox": [
+      192,
+      1051,
+      1243,
+      1096
+    ],
+    "category": "List-item",
+    "text": "a) Số tiền mà sinh viên chi cho thanh toán cước điện thoại trong tháng."
+  },
+  {
+    "bbox": [
+      235,
+      1112,
+      1496,
+      1226
+    ],
+    "category": "Table",
+    "text": "<table><tr><td>Số tiền (nghìn đồng)</td><td>[0; 50)</td><td>[50; 100)</td><td>[100; 150)</td><td>[150; 200)</td><td>[200; 250)</td></tr><tr><td>Số sinh viên</td><td>5</td><td>12</td><td>23</td><td>17</td><td>3</td></tr></table>"
+  },
+  {
+    "bbox": [
+      192,
+      1254,
+      1306,
+      1300
+    ],
+    "category": "List-item",
+    "text": "b) Thống kê nhiệt độ tại một địa điểm trong 40 ngày, ta có bảng số liệu sau:"
+  },
+  {
+    "bbox": [
+      235,
+      1315,
+      1498,
+      1430
+    ],
+    "category": "Table",
+    "text": "<table><tr><td>Nhiệt độ (°C)</td><td>[19; 22)</td><td>[22; 25)</td><td>[25; 28)</td><td>[28; 31)</td></tr><tr><td>Số ngày</td><td>7</td><td>15</td><td>12</td><td>6</td></tr></table>"
+  },
+  {
+    "bbox": [
+      148,
+      1458,
+      1312,
+      1504
+    ],
+    "category": "List-item",
+    "text": "3.2. Số sản phẩm một công nhân làm được trong một ngày được cho như sau:"
+  },
+  {
+    "bbox": [
+      277,
+      1518,
+      1352,
+      1605
+    ],
+    "category": "Text",
+    "text": "18 25 39 12 54 27 46 25 19 8 36 22 20 19 17 44 5 18 23 28 25 34 46 27 16."
+  },
+  {
+    "bbox": [
+      192,
+      1630,
+      1418,
+      1676
+    ],
+    "category": "Text",
+    "text": "Hãy chuyển mẫu số liệu sang dạng ghép nhóm với sáu nhóm có độ dài bằng nhau."
+  },
+  {
+    "bbox": [
+      148,
+      1688,
+      1498,
+      1769
+    ],
+    "category": "List-item",
+    "text": "3.3. Thời gian ra sân (giờ) của một số cựu cầu thủ ở giải ngoại hạng Anh qua các thời kì được cho như sau:"
+  },
+  {
+    "bbox": [
+      235,
+      1788,
+      1409,
+      1826
+    ],
+    "category": "Text",
+    "text": "653 632 609 572 565 535 516 514 508 505 504 504 503 499 496 492."
+  },
+  {
+    "bbox": [
+      958,
+      1849,
+      1498,
+      1886
+    ],
+    "category": "Text",
+    "text": "(Theo: https://www.premierleague.com/)"
+  },
+  {
+    "bbox": [
+      192,
+      1898,
+      1486,
+      1944
+    ],
+    "category": "Text",
+    "text": "Hãy chuyển mẫu số liệu trên sang dạng ghép nhóm với bảy nhóm có độ dài bằng nhau."
+  },
+  {
+    "bbox": [
+      1508,
+      2204,
+      1547,
+      2238
+    ],
+    "category": "Page-footer",
+    "text": "61"
+  }
+]

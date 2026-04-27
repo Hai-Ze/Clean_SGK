@@ -1,0 +1,222 @@
+[
+  {
+    "bbox": [
+      137,
+      146,
+      1255,
+      225
+    ],
+    "category": "List-item",
+    "text": "7.28. Cho hình chóp $S.ABC$ có đáy là tam giác $ABC$ đều cạnh bằng $a$, $SA \\perp (ABC)$ và $SA = 2a$. Tính theo $a$ khoảng cách:"
+  },
+  {
+    "bbox": [
+      178,
+      232,
+      676,
+      274
+    ],
+    "category": "List-item",
+    "text": "a) Từ điểm $B$ đến mặt phẳng ($SAC$)."
+  },
+  {
+    "bbox": [
+      178,
+      282,
+      676,
+      323
+    ],
+    "category": "List-item",
+    "text": "b) Từ điểm $A$ đến mặt phẳng ($SBC$)."
+  },
+  {
+    "bbox": [
+      178,
+      331,
+      671,
+      372
+    ],
+    "category": "List-item",
+    "text": "c) Giữa hai đường thẳng $AB$ và $SC$."
+  },
+  {
+    "bbox": [
+      137,
+      388,
+      1255,
+      504
+    ],
+    "category": "List-item",
+    "text": "7.29. Cho hình chóp $S.ABC$ có đáy $ABC$ là tam giác vuông tại $A$, góc $ABC$ bằng $60^\\circ$, biết tam giác $SBC$ đều cạnh $a$ và nằm trong mặt phẳng vuông góc với mặt phẳng $(ABC)$. Tính theo $a$ khoảng cách:"
+  },
+  {
+    "bbox": [
+      178,
+      512,
+      676,
+      553
+    ],
+    "category": "List-item",
+    "text": "a) Từ điểm $S$ đến mặt phẳng $(ABC)$."
+  },
+  {
+    "bbox": [
+      178,
+      561,
+      676,
+      602
+    ],
+    "category": "List-item",
+    "text": "b) Từ điểm $B$ đến mặt phẳng ($SAC$)."
+  },
+  {
+    "bbox": [
+      178,
+      610,
+      671,
+      651
+    ],
+    "category": "List-item",
+    "text": "c) Giữa hai đường thẳng $AB$ và $SC$."
+  },
+  {
+    "bbox": [
+      137,
+      667,
+      1248,
+      757
+    ],
+    "category": "List-item",
+    "text": "7.30. Cho hình hộchữ nhật $ABCD.A'B'C'D'$ có $AB = a$, $AD = a\\sqrt{2}$, $AA' = a\\sqrt{3}$. Tính theo $a$ khoảng cách:"
+  },
+  {
+    "bbox": [
+      178,
+      766,
+      712,
+      807
+    ],
+    "category": "List-item",
+    "text": "a) Từ điểm $A$ đến mặt phẳng ($BDD'B'$)."
+  },
+  {
+    "bbox": [
+      178,
+      815,
+      683,
+      856
+    ],
+    "category": "List-item",
+    "text": "b) Giữa hai đường thẳng $BD$ và $CD'$."
+  },
+  {
+    "bbox": [
+      137,
+      878,
+      1255,
+      958
+    ],
+    "category": "List-item",
+    "text": "7.31. Cho hình lăng trụ đứng $ABC.A'B'C'$ có đáy $ABC$ là tam giác vuông tại $A$ và $AB = AC = AA' = a$. Tính theo $a$ khoảng cách:"
+  },
+  {
+    "bbox": [
+      178,
+      966,
+      683,
+      1007
+    ],
+    "category": "List-item",
+    "text": "a) Từ điểm $A$ đến đường thẳng $B'C'$."
+  },
+  {
+    "bbox": [
+      178,
+      1015,
+      683,
+      1056
+    ],
+    "category": "List-item",
+    "text": "b) Giữa hai đường thẳng $BC$ và $AB'$."
+  },
+  {
+    "bbox": [
+      137,
+      1077,
+      1255,
+      1194
+    ],
+    "category": "List-item",
+    "text": "7.32. Trên một mái nhà nghiêng $30^\\circ$ so với mặt phẳng nằm ngang, người ta dụng một chiếc cột vuông góc với mái nhà. Hỏi chiếc cột tạo với mặt phẳng nằm ngang một góc bao nhiêu độ? Vì sao?"
+  },
+  {
+    "bbox": [
+      532,
+      1275,
+      859,
+      1402
+    ],
+    "category": "Section-header",
+    "text": "BÀI 27 # THỂ TÍCH"
+  },
+  {
+    "bbox": [
+      137,
+      1452,
+      497,
+      1490
+    ],
+    "category": "Section-header",
+    "text": "## A – Kiến thức cần nhớ"
+  },
+  {
+    "bbox": [
+      137,
+      1516,
+      486,
+      1557
+    ],
+    "category": "List-item",
+    "text": "1. Thể tích của khối chóp"
+  },
+  {
+    "bbox": [
+      178,
+      1565,
+      1165,
+      1640
+    ],
+    "category": "Text",
+    "text": "Thể tích của khối chóp có diện tích đáy $S$ và chiều cao $h$ là $V = \\frac{1}{3} \\cdot S \\cdot h$."
+  },
+  {
+    "bbox": [
+      137,
+      1654,
+      464,
+      1695
+    ],
+    "category": "List-item",
+    "text": "2. Thể tích khối lăng trụ"
+  },
+  {
+    "bbox": [
+      178,
+      1703,
+      1160,
+      1744
+    ],
+    "category": "Text",
+    "text": "Thể tích của khối lăng trụ có diện tích đáy $S$ và chiều cao $h$ là $V = S \\cdot h$."
+  },
+  {
+    "bbox": [
+      137,
+      1802,
+      174,
+      1831
+    ],
+    "category": "Page-footer",
+    "text": "38"
+  }
+]

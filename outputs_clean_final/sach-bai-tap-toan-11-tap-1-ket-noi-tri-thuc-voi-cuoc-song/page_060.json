@@ -1,0 +1,242 @@
+[
+  {
+    "bbox": [
+      141,
+      133,
+      1242,
+      210
+    ],
+    "category": "Text",
+    "text": "đường thẳng $NP, BC, EF$ không thể đồng quy. Vì vậy $NP, BC, EF$ đối một song song và nói riêng ta có $NP // EF$."
+  },
+  {
+    "bbox": [
+      141,
+      211,
+      1242,
+      287
+    ],
+    "category": "Text",
+    "text": "**Nhận xét.** Để chứng minh hai đường thẳng $a$ và $b$ trong không gian song song với nhau, ta có thể sử dụng một trong các cách sau:"
+  },
+  {
+    "bbox": [
+      141,
+      287,
+      1242,
+      400
+    ],
+    "category": "Text",
+    "text": "- Chứng minh một trong hai đường thẳng $a$ và $b$, giả sử là $a$, là giao tuyến của hai mặt phẳng chứa hai đường thẳng song song, đồng thời một trong hai đường thẳng song song đó là $b$."
+  },
+  {
+    "bbox": [
+      141,
+      400,
+      1242,
+      477
+    ],
+    "category": "Text",
+    "text": "- Sử dụng định lí ba đường giao tuyến: chứng minh $a$ và $b$ là hai trong ba giao tuyến phân biệt của ba mặt phẳng nào đó."
+  },
+  {
+    "bbox": [
+      141,
+      477,
+      1062,
+      518
+    ],
+    "category": "Text",
+    "text": "- Chứng minh $a$ và $b$ cùng song song với một đường thẳng thứ ba."
+  },
+  {
+    "bbox": [
+      141,
+      523,
+      1242,
+      601
+    ],
+    "category": "Text",
+    "text": "Tuy nhiên có thể nhận thấy rằng phương pháp sử dụng định lí ba đường giao tuyến thường dài hơn so với hai phương pháp còn lại."
+  },
+  {
+    "bbox": [
+      104,
+      632,
+      266,
+      672
+    ],
+    "category": "Section-header",
+    "text": "### C. BÀI TẬP"
+  },
+  {
+    "bbox": [
+      104,
+      688,
+      1242,
+      800
+    ],
+    "category": "List-item",
+    "text": "4.13. Cho tức diện $ABCD$. Gọi $M, N, P$ lần lượt là các điểm thuộc các cạnh $AB, BC, CD$. Xác định giao điểm của đường thẳng $AD$ và mặt phẳng ($MNP$) trong các trường hợp sau:"
+  },
+  {
+    "bbox": [
+      141,
+      800,
+      861,
+      841
+    ],
+    "category": "List-item",
+    "text": "a) Đường thẳng $NP$ song song với đường thẳng $BD$;"
+  },
+  {
+    "bbox": [
+      141,
+      841,
+      709,
+      882
+    ],
+    "category": "List-item",
+    "text": "b) Đường thẳng $NP$ cắt đường thẳng $BD$."
+  },
+  {
+    "bbox": [
+      104,
+      895,
+      1242,
+      968
+    ],
+    "category": "List-item",
+    "text": "4.14. Cho hình chóp $S.ABCD$ có đáy $ABCD$ là hình bình hành. Gọi $M$ là một điểm bất kí thuộc cạnh $SC$."
+  },
+  {
+    "bbox": [
+      141,
+      971,
+      1193,
+      1012
+    ],
+    "category": "List-item",
+    "text": "a) Xác định các giao tuyến của mặt phẳng ($MAB$) với các mặt của hình chóp."
+  },
+  {
+    "bbox": [
+      141,
+      1012,
+      1193,
+      1053
+    ],
+    "category": "List-item",
+    "text": "b) Xác định các giao tuyến của mặt phẳng ($MAD$) với các mặt của hình chóp."
+  },
+  {
+    "bbox": [
+      104,
+      1065,
+      1242,
+      1137
+    ],
+    "category": "List-item",
+    "text": "4.15. Cho hình chóp $S.ABCD$ có đáy $ABCD$ là hình thang ($AB // CD$). Gọi $M, N$ lần lượt là các điểm thuộc các cạnh $SA, SD$."
+  },
+  {
+    "bbox": [
+      141,
+      1139,
+      977,
+      1180
+    ],
+    "category": "List-item",
+    "text": "a) Xác định giao tuyến $d$ của hai mặt phẳng ($MCD$) và ($NAB$)."
+  },
+  {
+    "bbox": [
+      141,
+      1180,
+      530,
+      1222
+    ],
+    "category": "List-item",
+    "text": "b) Chứng minh rằng $d // AB$."
+  },
+  {
+    "bbox": [
+      104,
+      1237,
+      1242,
+      1311
+    ],
+    "category": "List-item",
+    "text": "4.16. Cho tức diện $ABCD$. Gọi $M, N, P, Q$ lần lượt là trung điểm của các cạnh $AB, BC, CD, DA$."
+  },
+  {
+    "bbox": [
+      141,
+      1311,
+      955,
+      1352
+    ],
+    "category": "List-item",
+    "text": "a) Xác định giao tuyến của hai mặt phẳng ($ANP$) và ($CMQ$)."
+  },
+  {
+    "bbox": [
+      141,
+      1352,
+      947,
+      1394
+    ],
+    "category": "List-item",
+    "text": "b) Xác định giao tuyến của hai mặt phẳng ($ANP$) và ($ABD$)."
+  },
+  {
+    "bbox": [
+      141,
+      1394,
+      955,
+      1436
+    ],
+    "category": "List-item",
+    "text": "c) Xác định giao tuyến của hai mặt phẳng ($CMQ$) và ($BCD$)."
+  },
+  {
+    "bbox": [
+      141,
+      1436,
+      1202,
+      1478
+    ],
+    "category": "List-item",
+    "text": "d) Chứng minh rằng các giao tuyến tìm được ở trên đối một song song với nhau."
+  },
+  {
+    "bbox": [
+      104,
+      1497,
+      1242,
+      1610
+    ],
+    "category": "List-item",
+    "text": "4.17. Cho hai hình bình hành $ABCD$ và $ABEF$ không cùng nằm trong một mặt phẳng. Gọi $G, H$ lần lượt là giao điểm của hai đường chéo của hai hình bình hành đó. Chứng minh rằng ba đường thẳng $GH, CE, DF$ đối một song song."
+  },
+  {
+    "bbox": [
+      104,
+      1621,
+      1242,
+      1695
+    ],
+    "category": "List-item",
+    "text": "4.18. Cho hình chóp $S.ABCD$ có đáy $ABCD$ là hình thang ($AB // CD$). Gọi $E, F$ lần lượt là trọng tâm của các tam giác $SAD, SBC$."
+  },
+  {
+    "bbox": [
+      1206,
+      1822,
+      1242,
+      1850
+    ],
+    "category": "Page-footer",
+    "text": "59"
+  }
+]

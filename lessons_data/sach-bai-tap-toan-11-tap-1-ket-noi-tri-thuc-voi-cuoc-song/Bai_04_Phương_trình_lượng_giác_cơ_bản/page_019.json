@@ -1,0 +1,312 @@
+[
+  {
+    "bbox": [
+      178,
+      153,
+      536,
+      196
+    ],
+    "category": "Formula",
+    "text": "c) $y = 3\\cos^2 x + 4\\cos 2x$;"
+  },
+  {
+    "bbox": [
+      744,
+      158,
+      1016,
+      196
+    ],
+    "category": "Formula",
+    "text": "d) $y = \\sin x + \\cos x$."
+  },
+  {
+    "bbox": [
+      140,
+      217,
+      722,
+      253
+    ],
+    "category": "Text",
+    "text": "1.18. Xét tính chẫn lẻ của các hàm số sau:"
+  },
+  {
+    "bbox": [
+      178,
+      265,
+      382,
+      341
+    ],
+    "category": "Formula",
+    "text": "a) $y = \\frac{\\cos 2x}{x^3}$;"
+  },
+  {
+    "bbox": [
+      744,
+      282,
+      980,
+      319
+    ],
+    "category": "Formula",
+    "text": "b) $y = x - \\sin 3x$;"
+  },
+  {
+    "bbox": [
+      178,
+      368,
+      423,
+      413
+    ],
+    "category": "Formula",
+    "text": "c) $y = \\sqrt{1 + \\cos x}$;"
+  },
+  {
+    "bbox": [
+      744,
+      355,
+      1153,
+      435
+    ],
+    "category": "Formula",
+    "text": "d) $y = 1 + \\cos x \\sin\\left(\\frac{3\\pi}{2} - 2x\\right)$."
+  },
+  {
+    "bbox": [
+      140,
+      456,
+      759,
+      492
+    ],
+    "category": "Text",
+    "text": "1.19. Xét tính tuần hoàn của các hàm số sau:"
+  },
+  {
+    "bbox": [
+      178,
+      504,
+      599,
+      544
+    ],
+    "category": "Formula",
+    "text": "a) $y = A \\sin(\\omega x + \\varphi)$ với $A > 0$;"
+  },
+  {
+    "bbox": [
+      720,
+      504,
+      1143,
+      544
+    ],
+    "category": "Formula",
+    "text": "b) $y = A \\tan(\\omega x + \\varphi)$ với $A > 0$;"
+  },
+  {
+    "bbox": [
+      178,
+      582,
+      526,
+      619
+    ],
+    "category": "Formula",
+    "text": "c) $y = 3 \\sin 2x + 3 \\cos 2x$;"
+  },
+  {
+    "bbox": [
+      720,
+      561,
+      1236,
+      643
+    ],
+    "category": "Formula",
+    "text": "d) $y = 3 \\sin\\left(2x + \\frac{\\pi}{6}\\right) + 3 \\sin\\left(2x - \\frac{\\pi}{3}\\right)$."
+  },
+  {
+    "bbox": [
+      140,
+      664,
+      858,
+      704
+    ],
+    "category": "Text",
+    "text": "1.20. Với giá trị nào của $x$, mỗi đẳng thức sau đúng?"
+  },
+  {
+    "bbox": [
+      178,
+      728,
+      411,
+      765
+    ],
+    "category": "Formula",
+    "text": "a) $\\tan x \\cot x = 1$;"
+  },
+  {
+    "bbox": [
+      744,
+      711,
+      1052,
+      788
+    ],
+    "category": "Formula",
+    "text": "b) $1 + \\tan^2 x = \\frac{1}{\\cos^2 x}$;"
+  },
+  {
+    "bbox": [
+      178,
+      804,
+      476,
+      883
+    ],
+    "category": "Formula",
+    "text": "c) $1 + \\cot^2 x = \\frac{1}{\\sin^2 x}$;"
+  },
+  {
+    "bbox": [
+      744,
+      804,
+      1083,
+      880
+    ],
+    "category": "Formula",
+    "text": "d) $\\tan x + \\cot x = \\frac{2}{\\sin 2x}$."
+  },
+  {
+    "bbox": [
+      140,
+      902,
+      1005,
+      943
+    ],
+    "category": "Text",
+    "text": "1.21. Từ đồ thị hàm số $y = \\cos x$, hãy vẽ các đồ thị hàm số sau:"
+  },
+  {
+    "bbox": [
+      178,
+      954,
+      377,
+      989
+    ],
+    "category": "Formula",
+    "text": "a) $y = -\\cos x$;"
+  },
+  {
+    "bbox": [
+      744,
+      950,
+      932,
+      995
+    ],
+    "category": "Formula",
+    "text": "b) $y = |\\cos x|$;"
+  },
+  {
+    "bbox": [
+      178,
+      1031,
+      405,
+      1067
+    ],
+    "category": "Formula",
+    "text": "c) $y = \\cos x + 1$;"
+  },
+  {
+    "bbox": [
+      744,
+      1008,
+      1012,
+      1090
+    ],
+    "category": "Formula",
+    "text": "d) $y = \\cos\\left(x + \\frac{\\pi}{2}\\right)$."
+  },
+  {
+    "bbox": [
+      140,
+      1111,
+      1252,
+      1233
+    ],
+    "category": "Text",
+    "text": "1.22. Từ đồ thị hàm số $y = \\sin x$, hãy xác định các giá trị của $x$ trên đoạn $\\left[-\\frac{3\\pi}{2}, \\frac{5\\pi}{2}\\right]$ sao cho:"
+  },
+  {
+    "bbox": [
+      178,
+      1243,
+      345,
+      1279
+    ],
+    "category": "Formula",
+    "text": "a) $\\sin x = 0$;"
+  },
+  {
+    "bbox": [
+      744,
+      1243,
+      911,
+      1279
+    ],
+    "category": "Formula",
+    "text": "b) $\\sin x > 0$."
+  },
+  {
+    "bbox": [
+      140,
+      1298,
+      821,
+      1452
+    ],
+    "category": "Text",
+    "text": "1.23. Một con lắc lò xo dao động điều hoà quanh vị trí cân bằng theo phương trình $y = 25\\sin 4\\pi t$ ở đó $y$ được được tính bằng centimét còn thời gian $t$ được tính bằng giây."
+  },
+  {
+    "bbox": [
+      178,
+      1452,
+      744,
+      1491
+    ],
+    "category": "Text",
+    "text": "a) Tìm chu kì dao động của con lắc lò xo."
+  },
+  {
+    "bbox": [
+      178,
+      1494,
+      821,
+      1573
+    ],
+    "category": "Text",
+    "text": "b) Tìm tần số dao động của con lắc, tức là số lần dao động trong một giây."
+  },
+  {
+    "bbox": [
+      178,
+      1575,
+      821,
+      1654
+    ],
+    "category": "Text",
+    "text": "c) Tìm khoảng cách giữa điểm cao nhất và thấp nhất của con lắc."
+  },
+  {
+    "bbox": [
+      862,
+      1332,
+      1236,
+      1679
+    ],
+    "category": "Picture",
+    "text": ""
+  },
+  {
+    "bbox": [
+      140,
+      1803,
+      174,
+      1831
+    ],
+    "category": "Page-footer",
+    "text": "18"
+  }
+]

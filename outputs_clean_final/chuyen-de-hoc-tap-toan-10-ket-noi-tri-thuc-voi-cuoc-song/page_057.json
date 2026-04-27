@@ -1,0 +1,170 @@
+[
+  {
+    "bbox": [
+      147,
+      132,
+      1500,
+      309
+    ],
+    "category": "Text",
+    "text": "parabol, ta có $x_0 \\ge 0$. Do đó, theo công thức bán kính qua tiêu, ta có $MF = x_0 + \\frac{p}{2} \\ge \\frac{p}{2}$. Dấu đằng thức xảy ra khi và chỉ khi $x_0 = 0$ (và do đó $y_0 = 0$), tức là $M$ trùng với định $O(0; 0)$ của parabol. Từ đó, ta nhận được điều phải chứng minh."
+  },
+  {
+    "bbox": [
+      106,
+      318,
+      1500,
+      527
+    ],
+    "category": "List-item",
+    "text": "Luyên tập 3. Một sao chổi chuyển động theo quỹ đạo parabol nhận tâm Mặt Trời làm tiêu điểm. Khoảng cách ngắn nhất từ sao chổi đến tâm Mặt Trời là 106 km. Lập phương trình chính tắc của quỹ đạo theo đơn vị kilômét. Hỏi khi sao chổi nằm trên đường vuông góc với trục đối xứng của quỹ đạo tại tâm Mặt Trời, thì khoảng cách từ sao chổi đến tâm Mặt Trời là bao nhiêu kilômét?"
+  },
+  {
+    "bbox": [
+      106,
+      543,
+      1500,
+      588
+    ],
+    "category": "List-item",
+    "text": "Vận dụng. Theo các bước sau, hãy giải quyết vấn đề đã được nêu ra ở phần mở đâu bài học."
+  },
+  {
+    "bbox": [
+      192,
+      602,
+      1007,
+      647
+    ],
+    "category": "List-item",
+    "text": "a) Tìm chiều cao của cổng mà bác Vinh đã tham quan;"
+  },
+  {
+    "bbox": [
+      192,
+      661,
+      1353,
+      706
+    ],
+    "category": "List-item",
+    "text": "b) Tìm chiều cao và chiều rộng của mô hình thu nhỏ mà bác Vinh dự định làm;"
+  },
+  {
+    "bbox": [
+      192,
+      722,
+      1137,
+      767
+    ],
+    "category": "List-item",
+    "text": "c) Tìm phương trình chính tắc của mô hình đó, theo đơn vị mét;"
+  },
+  {
+    "bbox": [
+      192,
+      781,
+      1500,
+      865
+    ],
+    "category": "List-item",
+    "text": "d) Nếu tại tiêu điểm của mô hình, bác Vinh treo mộti sao thìi sao đó ở độ cao bao nhiêu mét so với mặt đất?"
+  },
+  {
+    "bbox": [
+      150,
+      890,
+      296,
+      941
+    ],
+    "category": "Section-header",
+    "text": "BÀI TẬP"
+  },
+  {
+    "bbox": [
+      192,
+      962,
+      1500,
+      1049
+    ],
+    "category": "Text",
+    "text": "3.13. Cho parabol có phương trình $y^2 = 12x$. Tìm tiêu điểm và đường chuẩn của parabol. Tính bán kính qua tiêu của điểm $M$ thuộc parabol và có hoành độ bằng 5."
+  },
+  {
+    "bbox": [
+      192,
+      1063,
+      1500,
+      1169
+    ],
+    "category": "Text",
+    "text": "3.14. Trong mặt phẳng toạ độ Oxy, parabol (P) có phương trình chính tắc và đi qua điểm $M(3; 3\\sqrt{2})$. Tìm bán kính qua tiêu và khoảng cách từ tiêu điểm tới đường chuẩn của (P)."
+  },
+  {
+    "bbox": [
+      192,
+      1210,
+      811,
+      1381
+    ],
+    "category": "Text",
+    "text": "3.15. Xétđèn có bát đáy parabol với kích thước được thể hiện trên Hình 3.20. Dây tóc bóng đèn được đặt ở vị trí tiêu điểm. Tính khoảng các từ dây tóc tới định bát đáy."
+  },
+  {
+    "bbox": [
+      992,
+      1188,
+      1353,
+      1621
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      1118,
+      1642,
+      1253,
+      1673
+    ],
+    "category": "Caption",
+    "text": "Hình 3.20"
+  },
+  {
+    "bbox": [
+      192,
+      1649,
+      811,
+      1900
+    ],
+    "category": "Text",
+    "text": "3.16. Anten vệ tinh parabol ở Hình 3.21 có đâu thu đặt tại tiêu điểm, đường kính miếng anten là 240 cm, khoảng cách từ vị trí đặt đâu thu tới miếng anten là 130 cm. Tính khoảng cách từ vị trí đặt đâu thu tới định anten."
+  },
+  {
+    "bbox": [
+      956,
+      1740,
+      1374,
+      2163
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      1102,
+      2200,
+      1234,
+      2231
+    ],
+    "category": "Caption",
+    "text": "Hình 3.21"
+  },
+  {
+    "bbox": [
+      93,
+      2186,
+      135,
+      2220
+    ],
+    "category": "Page-footer",
+    "text": "56"
+  }
+]

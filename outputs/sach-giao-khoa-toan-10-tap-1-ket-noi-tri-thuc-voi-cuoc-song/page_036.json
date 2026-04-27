@@ -1,0 +1,239 @@
+[
+  {
+    "bbox": [
+      141,
+      206,
+      852,
+      248
+    ],
+    "category": "Section-header",
+    "text": "## Ví dụ 1. Tìm các giá trị lượng giác của góc 135°."
+  },
+  {
+    "bbox": [
+      183,
+      267,
+      352,
+      305
+    ],
+    "category": "Text",
+    "text": "Giải (H.3.3)"
+  },
+  {
+    "bbox": [
+      183,
+      323,
+      973,
+      452
+    ],
+    "category": "Text",
+    "text": "Gọi $M$ là điểm trên nữa đường tròn đơn vị sao cho $\\angle xOM = 135^\\circ$. Gọi $N, P$ tương ứng là hình chiếu vuông góc của $M$ lên các trục $Ox, Oy$."
+  },
+  {
+    "bbox": [
+      183,
+      463,
+      973,
+      572
+    ],
+    "category": "Text",
+    "text": "Vì $\\angle xOM = 135^\\circ$ nên $\\angle MON = 45^\\circ, \\angle MOP = 45^\\circ$. Vì vậy các tam giác $MON, MOP$ là vuông cân với cạnh huyền $OM = 1$."
+  },
+  {
+    "bbox": [
+      183,
+      575,
+      973,
+      753
+    ],
+    "category": "Text",
+    "text": "Từ đó, ta có $ON = OP = \\frac{\\sqrt{2}}{2}$. Мặt khác, điểm $M$ nằm bên trái trục tung nên có toạ độ là $\\left(-\\frac{\\sqrt{2}}{2}; \\frac{\\sqrt{2}}{2}\\right)$."
+  },
+  {
+    "bbox": [
+      183,
+      758,
+      508,
+      797
+    ],
+    "category": "Text",
+    "text": "Theo định nghĩa, ta có:"
+  },
+  {
+    "bbox": [
+      183,
+      802,
+      727,
+      887
+    ],
+    "category": "Formula",
+    "text": "$$\n\\sin 135^\\circ = \\frac{\\sqrt{2}}{2}; \\quad \\cos 135^\\circ = -\\frac{\\sqrt{2}}{2};\n$$"
+  },
+  {
+    "bbox": [
+      183,
+      897,
+      689,
+      935
+    ],
+    "category": "Formula",
+    "text": "$$\n\\tan 135^\\circ = -1; \\quad \\cot 135^\\circ = -1.\n$$"
+  },
+  {
+    "bbox": [
+      1008,
+      300,
+      1434,
+      573
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      1153,
+      590,
+      1267,
+      620
+    ],
+    "category": "Caption",
+    "text": "Hình 3.3"
+  },
+  {
+    "bbox": [
+      1008,
+      703,
+      1446,
+      964
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      1153,
+      981,
+      1267,
+      1011
+    ],
+    "category": "Caption",
+    "text": "Hình 3.4"
+  },
+  {
+    "bbox": [
+      141,
+      975,
+      995,
+      1017
+    ],
+    "category": "Section-header",
+    "text": "## Lpolation tập 1. Tìm các giá trị lượng giác của góc 120° (H.3.4)."
+  },
+  {
+    "bbox": [
+      183,
+      1045,
+      973,
+      1174
+    ],
+    "category": "Text",
+    "text": "Ta có thể sử dụng máy tính cầm tay để tính (đúng hoặc gần đúng) các giá trị lượng giác của một góc và tính góc khi biết giá trị lượng giác của góc đó."
+  },
+  {
+    "bbox": [
+      183,
+      1191,
+      973,
+      1406
+    ],
+    "category": "Text",
+    "text": "Chẳng hạn, với một loại máy tính cầm tay, sau khi mở máy ta bấm phím `SHIFT MODE` (SETUP) rồi bấm phím `3` để chọn đơn vị đo góc là “độ”. Sau đó tính giá trị lượng giác của góc hoặc tính góc khi biết giá trị lượng giác của góc đó."
+  },
+  {
+    "bbox": [
+      183,
+      1411,
+      762,
+      1452
+    ],
+    "category": "Text",
+    "text": "- Tính giá trị lượng giác của một số góc:"
+  },
+  {
+    "bbox": [
+      183,
+      1475,
+      1482,
+      1722
+    ],
+    "category": "Table",
+    "text": "<table><thead><tr><td>Tính</td><td>Bấm phím</td><td>Kết quả</td></tr></thead><tbody><tr><td>sin 48°50'40\"</td><td>sin 4 8 ... 5 0 ... 4 0 ... =</td><td>sin 48°50'40\" ≈ 0,7529256291</td></tr><tr><td>cos 112°12'45\"</td><td>cos 1 1 2 ... 1 2 ... 4 5 ... =</td><td>cos 112°12'45\" ≈ -0,3780427715</td></tr><tr><td>tan 15°</td><td>tan 1 5 =</td><td>tan 15° = 2 - √3</td></tr></tbody></table>"
+  },
+  {
+    "bbox": [
+      183,
+      1738,
+      926,
+      1780
+    ],
+    "category": "Text",
+    "text": "- Tìm góc khi biết một giá trị lượng giác của góc đó:"
+  },
+  {
+    "bbox": [
+      183,
+      1795,
+      1475,
+      1899
+    ],
+    "category": "Table",
+    "text": "<table><thead><tr><td>Tìm x, biết</td><td>Bấm phím</td><td>Kết quả</td></tr></thead><tbody><tr><td>sin x = 0,3456</td><td>SHIFT sin (sin⁻¹) 0 • 3 4 5 6 = ...</td><td>x ≈ 20°13'7\"</td></tr></tbody></table>"
+  },
+  {
+    "bbox": [
+      1106,
+      1051,
+      1317,
+      1426
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      183,
+      1942,
+      273,
+      1978
+    ],
+    "category": "Section-header",
+    "text": "### Chú ý"
+  },
+  {
+    "bbox": [
+      183,
+      1983,
+      964,
+      2024
+    ],
+    "category": "List-item",
+    "text": "- Khi tìm $x$ biết $\\sin x$, máy tính chỉ đưa ra giá trị $x \\le 90^\\circ$."
+  },
+  {
+    "bbox": [
+      183,
+      2028,
+      1462,
+      2106
+    ],
+    "category": "List-item",
+    "text": "- Muốn tìm $x$ khi biết $\\cos x, \\tan x$, ta cũng làm tương tự như trên, chỉ thay phím `sin` tương ứng bởi phím `cos, tan`."
+  },
+  {
+    "bbox": [
+      1475,
+      2153,
+      1510,
+      2183
+    ],
+    "category": "Page-footer",
+    "text": "35"
+  }
+]

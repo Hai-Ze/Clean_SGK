@@ -1,0 +1,191 @@
+[
+  {
+    "bbox": [
+      772,
+      226,
+      929,
+      284
+    ],
+    "category": "Page-header",
+    "text": "BÀI 18"
+  },
+  {
+    "bbox": [
+      631,
+      271,
+      1070,
+      319
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      542,
+      351,
+      1155,
+      422
+    ],
+    "category": "Section-header",
+    "text": "# XÁC SUẤT CÓ ĐIỀU KIỆN"
+  },
+  {
+    "bbox": [
+      96,
+      473,
+      669,
+      533
+    ],
+    "category": "Section-header",
+    "text": "## A – Kiến thức cần nhớ"
+  },
+  {
+    "bbox": [
+      102,
+      549,
+      1607,
+      675
+    ],
+    "category": "List-item",
+    "text": "* Cho hai biến cố $A$ và $B$. Xác suất của biến cố $A$, tính trong điều kiện biết rằng biến cố $B$ đã xảy ra, được kí hiệu là $P(A|B)$."
+  },
+  {
+    "bbox": [
+      102,
+      694,
+      890,
+      747
+    ],
+    "category": "List-item",
+    "text": "* Với hai biến cố $A$ và $B$ với $P(B) > 0$, ta có"
+  },
+  {
+    "bbox": [
+      685,
+      762,
+      1046,
+      880
+    ],
+    "category": "Formula",
+    "text": "$$ P(A|B) = \\frac{P(AB)}{P(B)}. $$"
+  },
+  {
+    "bbox": [
+      96,
+      900,
+      1040,
+      953
+    ],
+    "category": "List-item",
+    "text": "* Với hai biến cố $A$ và $B$ bất kì, ta có công thức sau"
+  },
+  {
+    "bbox": [
+      633,
+      971,
+      1088,
+      1026
+    ],
+    "category": "Formula",
+    "text": "$$ P(AB) = P(B) \\cdot P(A|B). $$"
+  },
+  {
+    "bbox": [
+      139,
+      1044,
+      1117,
+      1099
+    ],
+    "category": "Text",
+    "text": "Công thức trên được gọi là công thức nhân xác suất."
+  },
+  {
+    "bbox": [
+      81,
+      1150,
+      311,
+      1208
+    ],
+    "category": "Section-header",
+    "text": "## B – Ví dụ"
+  },
+  {
+    "bbox": [
+      76,
+      1245,
+      1342,
+      1303
+    ],
+    "category": "Text",
+    "text": "**Ví dụ 1.** Cho $P(A) = 0,5$; $P(B) = 0,6$; $P(B|A) = 0,9$. Tính $P(A|B)$."
+  },
+  {
+    "bbox": [
+      76,
+      1342,
+      159,
+      1384
+    ],
+    "category": "Text",
+    "text": "**Giải**"
+  },
+  {
+    "bbox": [
+      125,
+      1405,
+      810,
+      1460
+    ],
+    "category": "Text",
+    "text": "Theo công thức nhân xác suất ta có:"
+  },
+  {
+    "bbox": [
+      348,
+      1485,
+      1123,
+      1543
+    ],
+    "category": "Formula",
+    "text": "$$ P(AB) = P(A) \\cdot P(B|A) = 0,5 \\cdot 0,9 = 0,45. $$"
+  },
+  {
+    "bbox": [
+      344,
+      1577,
+      950,
+      1699
+    ],
+    "category": "Formula",
+    "text": "$$ P(A|B) = \\frac{P(AB)}{P(B)} = \\frac{0,45}{0,6} = 0,75. $$"
+  },
+  {
+    "bbox": [
+      57,
+      1747,
+      1600,
+      1918
+    ],
+    "category": "Text",
+    "text": "**Ví dụ 2.** Một cuộc thi đánh giá năng lực có hai vòng. Thí sinh đỗ nếu vượt qua được cả hai vòng. Bình tham dự kì thi này. Xác suất để Bình qua được vòng 1 là 0,9. Nếu qua được vòng 1 thì xác suất để Bình qua được vòng 2 là 0,8."
+  },
+  {
+    "bbox": [
+      109,
+      1929,
+      935,
+      1988
+    ],
+    "category": "List-item",
+    "text": "a) Tính xác suất để Bình đỗ được kì thi này."
+  },
+  {
+    "bbox": [
+      52,
+      2082,
+      97,
+      2119
+    ],
+    "category": "Page-footer",
+    "text": "40"
+  }
+]

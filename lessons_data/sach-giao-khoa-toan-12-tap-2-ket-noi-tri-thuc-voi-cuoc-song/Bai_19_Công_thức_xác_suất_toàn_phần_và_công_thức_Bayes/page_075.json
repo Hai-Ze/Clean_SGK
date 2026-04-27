@@ -1,0 +1,172 @@
+[
+  {
+    "bbox": [
+      106,
+      153,
+      1499,
+      326
+    ],
+    "category": "Text",
+    "text": "Ví dụ 1. Ông An hằng ngày đi làm bằng xe máy hoặc xe buýt. Nếu hôm nay ông đi làm bằng xe buýt thì xác suất để hôm sau ông đi làm bằng xe máy là 0,4. Nếu hôm nay ông đi làm bằng xe máy thì xác suất để hôm sau ông đi làm bằng xe buýt là 0,7. Xét một tuần mà thứ Hai ông An đi làm bằng xe buýt. Tính xác suất để thứ Tư trong tuần đó, ông An đi làm bằng xe máy."
+  },
+  {
+    "bbox": [
+      151,
+      346,
+      218,
+      380
+    ],
+    "category": "Section-header",
+    "text": "Giải"
+  },
+  {
+    "bbox": [
+      151,
+      401,
+      1497,
+      488
+    ],
+    "category": "Text",
+    "text": "Gọi A là biến cố: “Thứ Ba, ông An đi làm bằng xe máy”; B là biến cố: “Thứ Tư, ông An đi làm bằng xe máy”. Ta cần tính $P(B)$. Theo công thức xác suất toàn phần, ta có:"
+  },
+  {
+    "bbox": [
+      548,
+      499,
+      1096,
+      548
+    ],
+    "category": "Formula",
+    "text": "$$ P(B) = P(A) \\cdot P(B | A) + P(\\bar{A}) \\cdot P(B | \\bar{A}). $$"
+  },
+  {
+    "bbox": [
+      151,
+      564,
+      1497,
+      651
+    ],
+    "category": "List-item",
+    "text": "- Tính $P(A)$: Vì thứ Hai, ông An đi làm bằng xe buýt nên xác suất để thứ Ba (hôm sau), ông đi làm bằng xe máy là 0,4. vậy $P(A) = 0,4$."
+  },
+  {
+    "bbox": [
+      151,
+      659,
+      787,
+      721
+    ],
+    "category": "List-item",
+    "text": "- Tính $P(\\bar{A})$: Ta có $P(\\bar{A}) = 1 - 0,4 = 0,6$."
+  },
+  {
+    "bbox": [
+      151,
+      725,
+      1497,
+      812
+    ],
+    "category": "List-item",
+    "text": "- Tính $P(B | A)$: Đây là xác suất để thứ Tư, ông An đi làm bằng xe máy nếu thứ Ba, ông An đi làm bằng xe máy."
+  },
+  {
+    "bbox": [
+      151,
+      827,
+      1497,
+      957
+    ],
+    "category": "List-item",
+    "text": "- Theo giả thiết, nếu hôm nay ông đi làm bằng xe máy thì xác suất để hôm sau ông đi làm bằng xe buýt là 0,7 và đi làm bằng xe máy là $1 - 0,7 = 0,3$. Do đó, nếu thứ Ba, ông An đi làm bằng xe máy thì xác suất để thứ Tư, ông An đi làm bằng xe máy là 0,3. vậy $P(B | A) = 0,3$."
+  },
+  {
+    "bbox": [
+      151,
+      972,
+      1497,
+      1184
+    ],
+    "category": "List-item",
+    "text": "- Tính $P(B | \\bar{A})$: Đây là xác suất để thứ Tư, ông An đi làm bằng xe máy nếu thứ Ba, ông An đi làm bằng xe buýt. Theo giả thiết, nếu hôm nay ông đi làm bằng xe buýt thì xác suất để hôm sau ông đi làm bằng xe máy là 0,4. Do đó nếu thứ Ba, ông An đi làm bằng xe buýt thì xác suất để thứ Tư, ông An đi làm bằng xe máy là 0,4. Suy ra $P(B | \\bar{A}) = 0,4$. vậy:"
+  },
+  {
+    "bbox": [
+      349,
+      1186,
+      1294,
+      1235
+    ],
+    "category": "Formula",
+    "text": "$$ P(B) = P(A) \\cdot P(B | A) + P(\\bar{A}) \\cdot P(B | \\bar{A}) = 0,4 \\cdot 0,3 + 0,6 \\cdot 0,4 = 0,36. $$"
+  },
+  {
+    "bbox": [
+      106,
+      1268,
+      1497,
+      1314
+    ],
+    "category": "Text",
+    "text": "Lpolation tập 1. Trở lại tình huống mở đâu Mục 1. Tính xác suất để nhà tổ chức sự kiện bán hết vé."
+  },
+  {
+    "bbox": [
+      151,
+      1347,
+      1497,
+      1391
+    ],
+    "category": "Text",
+    "text": "Chú ý. Một phương pháp mô tả trực quan công thức xác suất toàn phần là dùng sơ đồ hình cây."
+  },
+  {
+    "bbox": [
+      151,
+      1405,
+      1497,
+      1493
+    ],
+    "category": "Text",
+    "text": "Trở lại Ví dụ 1. Kí hiệu A là biến cố: “Thứ Ba, ông An đi làm bằng xe máy”; B là biến cố: “Thứ Tư, ông An đi làm bằng xe máy”."
+  },
+  {
+    "bbox": [
+      151,
+      1508,
+      599,
+      1552
+    ],
+    "category": "Text",
+    "text": "Ta vẽ sơ đồ hình cây như sau:"
+  },
+  {
+    "bbox": [
+      544,
+      1589,
+      1110,
+      2109
+    ],
+    "category": "Picture",
+    "text": ""
+  },
+  {
+    "bbox": [
+      471,
+      2131,
+      1174,
+      2172
+    ],
+    "category": "Caption",
+    "text": "Hình 6.2. Sơ đồ hình cây mô tả xác suất của biến cố"
+  },
+  {
+    "bbox": [
+      1510,
+      2208,
+      1549,
+      2241
+    ],
+    "category": "Page-footer",
+    "text": "73"
+  }
+]

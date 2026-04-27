@@ -1,0 +1,222 @@
+[
+  {
+    "bbox": [
+      151,
+      158,
+      219,
+      193
+    ],
+    "category": "Section-header",
+    "text": "Giải"
+  },
+  {
+    "bbox": [
+      151,
+      214,
+      1497,
+      352
+    ],
+    "category": "List-item",
+    "text": "a) Gọi A là biến cố: “Xsansa nhiều nhất 1 vụ vi phạm Luật Giao thông vào tối thứ Bsansa”. Khi đó, A là hợp của hai biến cố xung khắc: $\\{X = 0\\}$ và $\\{X = 1\\}$. Tức là $A = \\{X = 0\\} \\cup \\{X = 1\\}$.\n\nTheo quy tắc cộng xác suất, ta có:"
+  },
+  {
+    "bbox": [
+      516,
+      369,
+      1169,
+      416
+    ],
+    "category": "Formula",
+    "text": "$$\nP(A) = P(X = 0) + P(X = 1) = 0,1 + 0,2 = 0,3.\n$$"
+  },
+  {
+    "bbox": [
+      151,
+      426,
+      1354,
+      472
+    ],
+    "category": "List-item",
+    "text": "b) Gọi B là biến cố: “Xsansa ít nhất 3 vụ vi phạm Luật Giao thông vào tối thứ Bsansa”;"
+  },
+  {
+    "bbox": [
+      253,
+      482,
+      1359,
+      528
+    ],
+    "category": "List-item",
+    "text": "C là biến cố: “Xsansa 4 hoặc 5 vụ vi phạm Luật Giao thông vào tối thứ Bsansa”."
+  },
+  {
+    "bbox": [
+      193,
+      543,
+      1497,
+      629
+    ],
+    "category": "Text",
+    "text": "Khi đó, B là hợp của hai biến cố xung khắc: biến cố $\\{X = 3\\}$ và biến cố C. Theo quy tắc cộng xác suất, ta có:"
+  },
+  {
+    "bbox": [
+      658,
+      629,
+      1033,
+      676
+    ],
+    "category": "Formula",
+    "text": "$$\nP(B) = P(X = 3) + P(C).\n$$"
+  },
+  {
+    "bbox": [
+      193,
+      678,
+      1497,
+      761
+    ],
+    "category": "Text",
+    "text": "Biến cố C là hợp của hai biến cố xung khắc: $\\{X = 4\\}$ và $\\{X = 5\\}$. Theo quy tắc cộng xác suất, ta có:"
+  },
+  {
+    "bbox": [
+      607,
+      765,
+      1039,
+      813
+    ],
+    "category": "Formula",
+    "text": "$$\nP(C) = P(X = 4) + P(X = 5).\n$$"
+  },
+  {
+    "bbox": [
+      193,
+      819,
+      286,
+      854
+    ],
+    "category": "Text",
+    "text": "Do đó"
+  },
+  {
+    "bbox": [
+      205,
+      867,
+      1441,
+      914
+    ],
+    "category": "Formula",
+    "text": "$$\nP(B) = P(X = 3) + P(C) = P(X = 3) + P(X = 4) + P(X = 5) = 0,2 + 0,15 + 0,05 = 0,4.\n$$"
+  },
+  {
+    "bbox": [
+      151,
+      925,
+      1497,
+      1013
+    ],
+    "category": "List-item",
+    "text": "c) Gọi D là biến cố: “Xsansa ít nhất 2 vụ vi phạm Luật Giao thông vào tối thứ Bsansa”. Suy ra D là biến cố đối của biến cố A. Vậy $P(D) = 1 - P(A) = 1 - 0,3 = 0,7$."
+  },
+  {
+    "bbox": [
+      107,
+      1046,
+      1497,
+      1174
+    ],
+    "category": "Text",
+    "text": "» Ví dụ 4. Một túi待用 6 viên bi đỏ và 4 viên bi xanh. Các viên bi có cùng kích thước và khối lượng. Lấy ngẫu nhiên đồng thời 3 viên bi từ trong túi. Gọi X là số viên bi xanh trong 3 viên bi lấy ra. Lập bảng phân bố xác suất của X."
+  },
+  {
+    "bbox": [
+      151,
+      1193,
+      219,
+      1228
+    ],
+    "category": "Section-header",
+    "text": "Giải"
+  },
+  {
+    "bbox": [
+      151,
+      1249,
+      825,
+      1295
+    ],
+    "category": "Text",
+    "text": "Các giá trị có thể của X thuộc tập $\\{0; 1; 2; 3\\}$."
+  },
+  {
+    "bbox": [
+      151,
+      1300,
+      1097,
+      1346
+    ],
+    "category": "Text",
+    "text": "Tiếp theo, ta cần tính $P(X = 0)$, $P(X = 1)$, $P(X = 2)$, $P(X = 3)$."
+  },
+  {
+    "bbox": [
+      151,
+      1350,
+      603,
+      1396
+    ],
+    "category": "Text",
+    "text": "Số kết quả có thể là $C_{10}^3 = 120$."
+  },
+  {
+    "bbox": [
+      151,
+      1419,
+      1356,
+      1536
+    ],
+    "category": "List-item",
+    "text": "- Tính $P(X = 0)$: Biến cố $\\{X = 0\\}$ là: “Lấy được 3 viên bi đỏ”. Số kết quả thuận lợi cho biến cố $\\{X = 0\\}$ là $C_6^3 = 20$. Do đó $P(X = 0) = \\frac{20}{120} = \\frac{1}{6}$."
+  },
+  {
+    "bbox": [
+      151,
+      1539,
+      1497,
+      1808
+    ],
+    "category": "List-item",
+    "text": "- Tính $P(X = 1)$: Biến cố $\\{X = 1\\}$ là: “Lấy được 1 viên bi xanh và 2 viên bi đỏ”. Có $C_4^1 = 4$ cách chọn 1 viên bi xanh trong 4 viên bi xanh và $C_6^2 = 15$ cách chọn 2 viên bi đỏ trong 6 viên bi đỏ. Theo quy tắc nhân ta có $4 \\cdot 15 = 60$ cách chọn 1 viên bi xanh và 2 viên bi đỏ. Số kết quả thuận lợi cho biến cố $\\{X = 1\\}$ là 60. Do đó $P(X = 1) = \\frac{60}{120} = \\frac{1}{2}$."
+  },
+  {
+    "bbox": [
+      151,
+      1811,
+      1497,
+      2081
+    ],
+    "category": "List-item",
+    "text": "- Tính $P(X = 2)$: Biến cố $\\{X = 2\\}$ là: “Lấy được 2 viên bi xanh và 1 viên bi đỏ”. Có $C_4^2 = 6$ cách chọn 2 viên bi xanh trong 4 viên bi xanh và $C_6^1 = 6$ cách chọn 1 viên bi đỏ trong 6 viên bi đỏ. Theo quy tắc nhân ta có $6 \\cdot 6 = 36$ cách chọn 2 viên bi xanh và 1 viên bi đỏ. Số kết quả thuận lợi cho biến cố $\\{X = 2\\}$ là 36. Do đó $P(X = 2) = \\frac{36}{120} = \\frac{3}{10}$."
+  },
+  {
+    "bbox": [
+      151,
+      2084,
+      1356,
+      2202
+    ],
+    "category": "List-item",
+    "text": "- Tính $P(X = 3)$: Biến cố $\\{X = 3\\}$ là: “Lấy được 3 viên bi xanh”. Số kết quả thuận lợi cho biến cố $\\{X = 3\\}$ là $C_4^3 = 4$. Do đó $P(X = 3) = \\frac{4}{120} = \\frac{1}{30}$."
+  },
+  {
+    "bbox": [
+      102,
+      2208,
+      125,
+      2241
+    ],
+    "category": "Page-footer",
+    "text": "8"
+  }
+]

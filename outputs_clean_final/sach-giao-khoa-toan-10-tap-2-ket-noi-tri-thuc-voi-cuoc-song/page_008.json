@@ -1,0 +1,309 @@
+[
+  {
+    "bbox": [
+      182,
+      208,
+      570,
+      262
+    ],
+    "category": "Section-header",
+    "text": "## 2. ĐỒ THỊ CỦA HÀM SỐ"
+  },
+  {
+    "bbox": [
+      141,
+      253,
+      1491,
+      335
+    ],
+    "category": "List-item",
+    "text": "HĐ4. Quan sát Hình 6.2 và cho biết những điểm nào sau đây nằm trên đồ thị của hàm số $y = \\frac{1}{2}x^2$:"
+  },
+  {
+    "bbox": [
+      572,
+      331,
+      1046,
+      371
+    ],
+    "category": "Text",
+    "text": "(0; 0), (2; 2), (-2; 2), (1; 2), (-1; 2)."
+  },
+  {
+    "bbox": [
+      182,
+      396,
+      1020,
+      482
+    ],
+    "category": "Text",
+    "text": "Nêu nhận xét về mối quan hệ giữa hoành độ và tung độ của những điểm nằm trên đồ thị."
+  },
+  {
+    "bbox": [
+      200,
+      508,
+      1011,
+      623
+    ],
+    "category": "Text",
+    "text": "Đồ thị của hàm số $y = f(x)$ xác định trên tập $D$ là tập hợp tất cả các điểm $M(x; f(x))$ trên mặt phẳng toạ độ với mọi $x$ thuộc $D$."
+  },
+  {
+    "bbox": [
+      1082,
+      352,
+      1450,
+      727
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      1200,
+      740,
+      1313,
+      771
+    ],
+    "category": "Caption",
+    "text": "Hình 6.2"
+  },
+  {
+    "bbox": [
+      141,
+      662,
+      1030,
+      748
+    ],
+    "category": "List-item",
+    "text": "Ví dụ 4. Viết công thức của hàm số cho ở HĐ3b. Tìm tập xác định, tập giá trị và vẽ đồ thị của hàm số này."
+  },
+  {
+    "bbox": [
+      182,
+      760,
+      248,
+      794
+    ],
+    "category": "Text",
+    "text": "Giải"
+  },
+  {
+    "bbox": [
+      182,
+      801,
+      1028,
+      881
+    ],
+    "category": "Text",
+    "text": "Công thức của hàm số cho ở HĐ3b là $y = 1,678x$ với $0 \\le x \\le 50$."
+  },
+  {
+    "bbox": [
+      182,
+      888,
+      796,
+      932
+    ],
+    "category": "Text",
+    "text": "Tập xác định của hàm số này là $D = [0; 50]$."
+  },
+  {
+    "bbox": [
+      182,
+      946,
+      765,
+      987
+    ],
+    "category": "Text",
+    "text": "Vì $0 \\le x \\le 50$ nên $0 \\le y \\le 1,678 \\cdot 50 = 83,9$."
+  },
+  {
+    "bbox": [
+      182,
+      996,
+      714,
+      1039
+    ],
+    "category": "Text",
+    "text": "Vậy tập giá trị của hàm số là $[0; 83,9]$."
+  },
+  {
+    "bbox": [
+      182,
+      1046,
+      1028,
+      1134
+    ],
+    "category": "Text",
+    "text": "Đồ thị của hàm số $y = 1,678x$ trên $[0; 50]$ là một đoạn thẳng (H.6.3)."
+  },
+  {
+    "bbox": [
+      1035,
+      788,
+      1500,
+      1058
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      1213,
+      1045,
+      1327,
+      1075
+    ],
+    "category": "Caption",
+    "text": "Hình 6.3"
+  },
+  {
+    "bbox": [
+      141,
+      1149,
+      340,
+      1190
+    ],
+    "category": "List-item",
+    "text": "Lpolation tập 2"
+  },
+  {
+    "bbox": [
+      223,
+      1175,
+      1164,
+      1251
+    ],
+    "category": "List-item",
+    "text": "a) Dựa vào đồ thị của hàm số $y = \\frac{1}{2}x^2$ (H.6.2), tìm $x$ sao cho $y = 8$."
+  },
+  {
+    "bbox": [
+      223,
+      1245,
+      1375,
+      1289
+    ],
+    "category": "List-item",
+    "text": "b) Vẽ đồ thị của các hàm số $y = 2x + 1$ và $y = 2x^2$ trên cùng một mặt phẳng toạ độ."
+  },
+  {
+    "bbox": [
+      141,
+      1302,
+      1463,
+      1388
+    ],
+    "category": "List-item",
+    "text": "Vận dụng 1. Nếu lượng điện tiêu use từ trên 50 đến 100 kWh ($50 < x \\le 100$) thì công thức liên hệ giữa $y$ và $x$ đã thiết lập ở HĐ3 không còn đúng nữa."
+  },
+  {
+    "bbox": [
+      182,
+      1393,
+      1144,
+      1435
+    ],
+    "category": "Text",
+    "text": "Theo bảng giá bán lẻ điện sinh hoạt (Bảng 6.2) thì số tiền phải trả là:"
+  },
+  {
+    "bbox": [
+      214,
+      1439,
+      1428,
+      1483
+    ],
+    "category": "Formula",
+    "text": "$$ y = 1,678 \\cdot 50 + 1,734(x - 50) = 83,9 + 1,734(x - 50), \\text{ hay } y = 1,734x - 2,8 \\text{ (nghìn đồng).} $$"
+  },
+  {
+    "bbox": [
+      182,
+      1488,
+      1463,
+      1574
+    ],
+    "category": "Text",
+    "text": "Vậy trên tập xác định $D = (50; 100]$, hàm số $y$ mô tả số tiền phải thanh toán có công thức là $y = 1,734x - 2,8$; tập giá trị của nó là $(83,9; 170,6]$."
+  },
+  {
+    "bbox": [
+      182,
+      1577,
+      1460,
+      1621
+    ],
+    "category": "Text",
+    "text": "Hãy vẽ đồ thị ở Hình 6.3 vào vở rồi vẽ tiếp đồ thị của hàm số $y = 1,734x - 2,8$ trên tập $D = (50; 100]$."
+  },
+  {
+    "bbox": [
+      251,
+      1626,
+      468,
+      1662
+    ],
+    "category": "Text",
+    "text": "Tìm hiểu thêm"
+  },
+  {
+    "bbox": [
+      214,
+      1673,
+      1442,
+      1756
+    ],
+    "category": "Text",
+    "text": "Hàm số mô tả sự phụ thuộc của $y$ (số tiền phải trả) vào $x$ (lượng điện tiêu use) trên từng khoảng giá trị $x$ được cho bằng công thức như sau:"
+  },
+  {
+    "bbox": [
+      217,
+      1770,
+      806,
+      2060
+    ],
+    "category": "Formula",
+    "text": "$$ y = \\begin{cases} 1,678x & \\text{nếu } 0 \\le x \\le 50 \\\\ 1,734x - 2,8 & \\text{nếu } 50 < x \\le 100 \\\\ 2,014x - 30,8 & \\text{nếu } 100 < x \\le 200 \\\\ 2,536x - 135,2 & \\text{nếu } 200 < x \\le 300 \\\\ 2,834x - 224,6 & \\text{nếu } 300 < x \\le 400 \\\\ 2,927x - 261,8 & \\text{nếu } x > 400 \\end{cases} $$"
+  },
+  {
+    "bbox": [
+      214,
+      2067,
+      861,
+      2109
+    ],
+    "category": "Text",
+    "text": "Đồ thị của hàm số trên được vẽ như Hình 6.4."
+  },
+  {
+    "bbox": [
+      978,
+      1734,
+      1375,
+      2080
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      1144,
+      2092,
+      1258,
+      2122
+    ],
+    "category": "Caption",
+    "text": "Hình 6.4"
+  },
+  {
+    "bbox": [
+      1484,
+      2153,
+      1505,
+      2184
+    ],
+    "category": "Page-footer",
+    "text": "7"
+  }
+]

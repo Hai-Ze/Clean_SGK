@@ -1,0 +1,112 @@
+[
+  {
+    "bbox": [
+      154,
+      149,
+      933,
+      211
+    ],
+    "category": "Text",
+    "text": "Giả sử $\\lim_{x \\to x_0} f(x) = L \\neq 0$ và $\\lim_{x \\to x_0} g(x) = +\\infty$ (hoặc $-\\infty$)."
+  },
+  {
+    "bbox": [
+      154,
+      226,
+      1057,
+      288
+    ],
+    "category": "Text",
+    "text": "Khi đó $\\lim_{x \\to x_0} f(x)g(x)$ được tính theo quy tắc cho trong bảng sau:"
+  },
+  {
+    "bbox": [
+      213,
+      295,
+      1128,
+      638
+    ],
+    "category": "Table",
+    "text": "<table><thead><tr><th>lim<sub>x→x₀</sub> f(x)</th><th>lim<sub>x→x₀</sub> g(x)</th><th>lim<sub>x→x₀</sub> f(x)g(x)</th></tr></thead><tbody><tr><td rowspan=\"2\">L > 0</td><td>+∞</td><td>+∞</td></tr><tr><td>-∞</td><td>-∞</td></tr><tr><td rowspan=\"2\">L < 0</td><td>+∞</td><td>-∞</td></tr><tr><td>-∞</td><td>+∞</td></tr></tbody></table>"
+  },
+  {
+    "bbox": [
+      193,
+      647,
+      756,
+      735
+    ],
+    "category": "List-item",
+    "text": "- Quy tắc tìm giới hạn của thương $\\frac{f(x)}{g(x)}$."
+  },
+  {
+    "bbox": [
+      197,
+      743,
+      1143,
+      1176
+    ],
+    "category": "Table",
+    "text": "<table><thead><tr><th>lim<sub>x→x₀</sub> f(x)</th><th>lim<sub>x→x₀</sub> g(x)</th><th>Dấu của g(x)</th><th>lim<sub>x→x₀</sub> $\\frac{f(x)}{g(x)}$</th></tr></thead><tbody><tr><td>L</td><td>±∞</td><td>Tuỳ ý</td><td>0</td></tr><tr><td rowspan=\"2\">L > 0</td><td rowspan=\"2\">0</td><td>+</td><td>+∞</td></tr><tr><td>-</td><td>-∞</td></tr><tr><td rowspan=\"2\">L < 0</td><td rowspan=\"2\">0</td><td>+</td><td>-∞</td></tr><tr><td>-</td><td>+∞</td></tr></tbody></table>"
+  },
+  {
+    "bbox": [
+      154,
+      1189,
+      1228,
+      1272
+    ],
+    "category": "Text",
+    "text": "Các quy tắc trên vẫn đúng cho các trường hợp $x \\to x_0^+$, $x \\to x_0^-$, $x \\to +\\infty$ và $x \\to -\\infty$."
+  },
+  {
+    "bbox": [
+      115,
+      1312,
+      242,
+      1352
+    ],
+    "category": "Section-header",
+    "text": "## B. VÍ DỤ"
+  },
+  {
+    "bbox": [
+      115,
+      1372,
+      472,
+      1455
+    ],
+    "category": "Text",
+    "text": "Ví dụ 1. Tính $\\lim_{x \\to 4} \\frac{\\sqrt{x} - 2}{x - 4}$."
+  },
+  {
+    "bbox": [
+      115,
+      1476,
+      178,
+      1507
+    ],
+    "category": "Text",
+    "text": "Giải"
+  },
+  {
+    "bbox": [
+      160,
+      1518,
+      915,
+      1622
+    ],
+    "category": "Formula",
+    "text": "$$ \\lim_{x \\to 4} \\frac{\\sqrt{x} - 2}{x - 4} = \\lim_{x \\to 4} \\frac{\\sqrt{x} - 2}{(\\sqrt{x} - 2)(\\sqrt{x} + 2)} = \\lim_{x \\to 4} \\frac{1}{\\sqrt{x} + 2} = \\frac{1}{4}. $$"
+  },
+  {
+    "bbox": [
+      1195,
+      1803,
+      1224,
+      1830
+    ],
+    "category": "Page-footer",
+    "text": "81"
+  }
+]

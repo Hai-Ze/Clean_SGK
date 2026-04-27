@@ -1,0 +1,264 @@
+[
+  {
+    "bbox": [
+      107,
+      133,
+      182,
+      208
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      192,
+      154,
+      1497,
+      241
+    ],
+    "category": "Text",
+    "text": "Hãy tìm một số hình ảnh về hai đường thẳng song song, hai đường thẳng chéo nhau trong thực tiễn."
+  },
+  {
+    "bbox": [
+      188,
+      280,
+      826,
+      608
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      232,
+      636,
+      783,
+      710
+    ],
+    "category": "Text",
+    "text": "Dệt vải bằng khung cửi, một trong những net đẹp văn hoá của một số dân tộc."
+  },
+  {
+    "bbox": [
+      880,
+      280,
+      1497,
+      608
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      912,
+      636,
+      1463,
+      710
+    ],
+    "category": "Text",
+    "text": "Hành lang với bộ cảm biến an ninh gồm các tia laze đối một không cắt nhau."
+  },
+  {
+    "bbox": [
+      151,
+      751,
+      293,
+      789
+    ],
+    "category": "Section-header",
+    "text": "## Nhận xét"
+  },
+  {
+    "bbox": [
+      148,
+      807,
+      926,
+      894
+    ],
+    "category": "List-item",
+    "text": "- Hai đường thẳng song song là hai đường thẳng đồng phẳng và không có điểm chung."
+  },
+  {
+    "bbox": [
+      148,
+      909,
+      926,
+      997
+    ],
+    "category": "List-item",
+    "text": "- Có đúng một mặt phẳng chứa hai đường thẳng song song."
+  },
+  {
+    "bbox": [
+      1054,
+      758,
+      1497,
+      867
+    ],
+    "category": "Text",
+    "text": "Hai đường thẳng không có điểm chung thì có thể song song hoặc chéo nhau."
+  },
+  {
+    "bbox": [
+      1153,
+      886,
+      1402,
+      1111
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      107,
+      1118,
+      146,
+      1161
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      148,
+      1119,
+      993,
+      1202
+    ],
+    "category": "Text",
+    "text": "Ví dụ 1. Cho hai hình bình hành $ABCD$ và $ABEF$ không cùng nằm trong một mặt phẳng (H.4.16)."
+  },
+  {
+    "bbox": [
+      148,
+      1216,
+      993,
+      1347
+    ],
+    "category": "List-item",
+    "text": "a) Quan sát bốn đường thẳng $AB, BC, CD, DA$. Chỉ ra các.cup đường thẳng cắt nhau, các cup đường thẳng song song."
+  },
+  {
+    "bbox": [
+      148,
+      1362,
+      993,
+      1449
+    ],
+    "category": "List-item",
+    "text": "b) Trong ba đường thẳng $AB, AF, BE$ có hai đường thẳng nào chéo nhau hay không?"
+  },
+  {
+    "bbox": [
+      1075,
+      1151,
+      1415,
+      1395
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      1202,
+      1436,
+      1337,
+      1468
+    ],
+    "category": "Caption",
+    "text": "Hình 4.16"
+  },
+  {
+    "bbox": [
+      151,
+      1465,
+      216,
+      1499
+    ],
+    "category": "Section-header",
+    "text": "##"
+  },
+  {
+    "bbox": [
+      148,
+      1521,
+      1346,
+      1617
+    ],
+    "category": "List-item",
+    "text": "a) Các cup đường thẳng cắt nhau là $AB$ và $BC$, $AB$ và $DA$, $BC$ và $CD$, $CD$ và $DA$. Các cup đường thẳng song song là $AB$ và $CD$, $DA$ và $BC$."
+  },
+  {
+    "bbox": [
+      148,
+      1629,
+      1497,
+      1714
+    ],
+    "category": "List-item",
+    "text": "b) Các đường thẳng $AB, AF, BE$ cùng nằm trong mặt phẳng ($ABEF$) nên trong ba đường thẳng đó không có hai đường thẳng nào chéo nhau."
+  },
+  {
+    "bbox": [
+      107,
+      1751,
+      146,
+      1793
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      148,
+      1751,
+      989,
+      1832
+    ],
+    "category": "Text",
+    "text": "Lpolation 1. Cho hình chóp $S.ABCD$ có đáy $ABCD$ là hình bình hành (H.4.17)."
+  },
+  {
+    "bbox": [
+      148,
+      1847,
+      989,
+      1934
+    ],
+    "category": "List-item",
+    "text": "a) Trong các đường thẳng $AB, AC, CD$, hai đường thẳng nào song song, hai đường thẳng nào cắt nhau?"
+  },
+  {
+    "bbox": [
+      148,
+      1948,
+      989,
+      2079
+    ],
+    "category": "List-item",
+    "text": "b) Gọi $M, N$ lần lượt là hai điểm thuộc hai cạnh $SA, SB$. Trong các đường thẳng $SA, MN, AB$ có hai đường thẳng nào chéo nhau hay không?"
+  },
+  {
+    "bbox": [
+      1100,
+      1748,
+      1466,
+      2105
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      1182,
+      2130,
+      1317,
+      2162
+    ],
+    "category": "Caption",
+    "text": "Hình 4.17"
+  },
+  {
+    "bbox": [
+      1510,
+      2205,
+      1550,
+      2238
+    ],
+    "category": "Page-footer",
+    "text": "79"
+  }
+]

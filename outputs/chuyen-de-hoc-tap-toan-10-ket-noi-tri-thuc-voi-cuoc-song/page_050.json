@@ -1,0 +1,221 @@
+[
+  {
+    "bbox": [
+      148,
+      136,
+      1129,
+      189
+    ],
+    "category": "Section-header",
+    "text": "## 2. BÁN KÍNH QUA TIÊU, TÂM SAI VÀ ĐƯỜNG CHUẦN"
+  },
+  {
+    "bbox": [
+      106,
+      217,
+      1500,
+      317
+    ],
+    "category": "List-item",
+    "text": "»**HĐ2.** Cho điểm $M(x_0; y_0)$ thuộc hypebol có hai tiêu điểm $F_1(-c; 0)$, $F_2(c; 0)$, độ dài trục thực bằng $2a$."
+  },
+  {
+    "bbox": [
+      192,
+      341,
+      488,
+      390
+    ],
+    "category": "List-item",
+    "text": "a) Tính $MF_1^2 - MF_2^2$."
+  },
+  {
+    "bbox": [
+      192,
+      404,
+      1287,
+      455
+    ],
+    "category": "List-item",
+    "text": "b) Giả sử $M(x_0; y_0)$ thuộc nhánh chứa định $A_2(a; 0)$, tức là, $MF_1 - MF_2 = 2a$."
+  },
+  {
+    "bbox": [
+      202,
+      465,
+      595,
+      514
+    ],
+    "category": "Text",
+    "text": "Tính $MF_1 + MF_2, MF_1, MF_2$."
+  },
+  {
+    "bbox": [
+      192,
+      524,
+      1304,
+      574
+    ],
+    "category": "List-item",
+    "text": "c) Giả sử $M(x_0; y_0)$ thuộc nhánh chứa định $A_1(-a; 0)$, tức là, $MF_2 - MF_1 = 2a$."
+  },
+  {
+    "bbox": [
+      202,
+      584,
+      595,
+      633
+    ],
+    "category": "Text",
+    "text": "Tính $MF_1 + MF_2, MF_1, MF_2$."
+  },
+  {
+    "bbox": [
+      175,
+      662,
+      1498,
+      791
+    ],
+    "category": "Text",
+    "text": "Cho hypebol có phương trình chính tắc $\\frac{x^2}{a^2} - \\frac{y^2}{b^2} = 1$ với các tiêu điểm $F_1(-c; 0)$, $F_2(c; 0)$ (với $c = \\sqrt{a^2 + b^2}$). Với điểm $M(x; y)$ thuộc hypebol, ta có"
+  },
+  {
+    "bbox": [
+      618,
+      815,
+      1066,
+      906
+    ],
+    "category": "Formula",
+    "text": "$$\nMF_1 = \\left| a + \\frac{c}{a} x \\right|, \\quad MF_2 = \\left| a - \\frac{c}{a} x \\right|.\n$$"
+  },
+  {
+    "bbox": [
+      175,
+      925,
+      1189,
+      977
+    ],
+    "category": "Text",
+    "text": "Các đoạn thẳng $MF_1, MF_2$ được gọi là bán kính qua tiêu của điểm $M$."
+  },
+  {
+    "bbox": [
+      115,
+      984,
+      188,
+      1056
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      192,
+      1013,
+      1500,
+      1098
+    ],
+    "category": "Text",
+    "text": "Hiệu độ dài hai bán kính qua tiêu của một điểm thuộc hypebol có mối quan hệ gì với độ dài trục thực?"
+  },
+  {
+    "bbox": [
+      148,
+      1105,
+      1500,
+      1236
+    ],
+    "category": "Text",
+    "text": "**Chú ý.** Macro dù công thức độ dài bán kính qua tiêu nói trên có chứa dấu giá trị tuyệt đối, nhưng từ đó, em cũng có thể dễ dàng suy luận ngược trở lại công thức bán kính qua tiêu ứng với từng nhánh hypebol mà em đã đạt được trong HĐ2:"
+  },
+  {
+    "bbox": [
+      192,
+      1249,
+      881,
+      1300
+    ],
+    "category": "List-item",
+    "text": "- Nếu $M(x; y)$ thuộc nhánh chứa định $A_2(a; 0)$"
+  },
+  {
+    "bbox": [
+      233,
+      1312,
+      1500,
+      1445
+    ],
+    "category": "Text",
+    "text": "thì $x \\ge a \\Rightarrow a + \\frac{c}{a}x > 0$ nên $MF_1 = \\left| a + \\frac{c}{a}x \\right| = a + \\frac{c}{a}x$ và $MF_2 = \\left| a - \\frac{c}{a}x \\right| = -a + \\frac{c}{a}x$ (để ý rằng $c > a$)."
+  },
+  {
+    "bbox": [
+      192,
+      1489,
+      898,
+      1540
+    ],
+    "category": "List-item",
+    "text": "- Nếu $M(x; y)$ thuộc nhánh chứa định $A_1(-a; 0)$"
+  },
+  {
+    "bbox": [
+      243,
+      1558,
+      1376,
+      1739
+    ],
+    "category": "Text",
+    "text": "thì $x \\le -a \\Rightarrow a + \\frac{c}{a}x < 0$ (để ý rằng $c > a$) nên $MF_1 = \\left| a + \\frac{c}{a}x \\right| = -\\left( a + \\frac{c}{a}x \\right)$ và $MF_2 = \\left| a - \\frac{c}{a}x \\right| = a - \\frac{c}{a}x$."
+  },
+  {
+    "bbox": [
+      106,
+      1742,
+      1500,
+      1881
+    ],
+    "category": "List-item",
+    "text": "»**Ví dụ 2.** Cho hypebol $\\frac{x^2}{4} - \\frac{y^2}{21} = 1$. Tính độ dài hai bán kính qua tiêu của một điểm $M$ thuộc hypebol và có hoành độ bằng $-10$."
+  },
+  {
+    "bbox": [
+      148,
+      1901,
+      217,
+      1937
+    ],
+    "category": "Section-header",
+    "text": "###解"
+  },
+  {
+    "bbox": [
+      148,
+      1949,
+      1500,
+      2051
+    ],
+    "category": "Text",
+    "text": "Ta có $a^2 = 4$; $b^2 = 21$. Suy ra $a = 2$, $b = \\sqrt{21}$, và $c = \\sqrt{a^2 + b^2} = 5$. Do đó, hypebol có hai tiêu điểm là $F_1(-5; 0)$, $F_2(5; 0)$. Biểm $M$ thuộc hypebol và có hoành độ $x_0 = -10$ nên"
+  },
+  {
+    "bbox": [
+      280,
+      2058,
+      1376,
+      2148
+    ],
+    "category": "Formula",
+    "text": "$$\nMF_1 = \\left| a + \\frac{c}{a} x_0 \\right| = \\left| 2 + \\frac{5}{2} \\cdot (-10) \\right| = 23 \\text{ và } MF_2 = \\left| a - \\frac{c}{a} x_0 \\right| = \\left| 2 - \\frac{5}{2} \\cdot (-10) \\right| = 27.\n$$"
+  },
+  {
+    "bbox": [
+      1509,
+      2187,
+      1550,
+      2221
+    ],
+    "category": "Page-footer",
+    "text": "49"
+  }
+]

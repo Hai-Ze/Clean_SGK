@@ -1,0 +1,191 @@
+[
+  {
+    "bbox": [
+      146,
+      185,
+      307,
+      266
+    ],
+    "category": "Page-header",
+    "text": "Bài 6"
+  },
+  {
+    "bbox": [
+      727,
+      230,
+      999,
+      302
+    ],
+    "category": "Page-header",
+    "text": "PHÉP VỊ TỰ"
+  },
+  {
+    "bbox": [
+      190,
+      441,
+      407,
+      489
+    ],
+    "category": "Section-header",
+    "text": "THUẬT NGỮ"
+  },
+  {
+    "bbox": [
+      190,
+      504,
+      375,
+      539
+    ],
+    "category": "List-item",
+    "text": "- Phép vị tự"
+  },
+  {
+    "bbox": [
+      190,
+      556,
+      365,
+      591
+    ],
+    "category": "List-item",
+    "text": "- Mind position"
+  },
+  {
+    "bbox": [
+      190,
+      606,
+      511,
+      645
+    ],
+    "category": "List-item",
+    "text": "- Index of the formula"
+  },
+  {
+    "bbox": [
+      620,
+      435,
+      981,
+      485
+    ],
+    "category": "Section-header",
+    "text": "KIỂN THỨC, KĨ NĂNG"
+  },
+  {
+    "bbox": [
+      620,
+      502,
+      1115,
+      546
+    ],
+    "category": "List-item",
+    "text": "- Understand the concept of the formula"
+  },
+  {
+    "bbox": [
+      620,
+      558,
+      1159,
+      601
+    ],
+    "category": "List-item",
+    "text": "- Understand the concept of the formula"
+  },
+  {
+    "bbox": [
+      620,
+      613,
+      1458,
+      695
+    ],
+    "category": "List-item",
+    "text": "- Determine the image of the point, the line, the plane, the line segment"
+  },
+  {
+    "bbox": [
+      248,
+      794,
+      1378,
+      1368
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      544,
+      1397,
+      1101,
+      1432
+    ],
+    "category": "Caption",
+    "text": "Hình 1.41. Em bé ôm chú gà (Tranh Đông Hồ)"
+  },
+  {
+    "bbox": [
+      149,
+      1507,
+      1499,
+      1629
+    ],
+    "category": "Text",
+    "text": "Haitt phép vị tự ở Hình 1.41 có hình dạng giống nhau nhưng khác nhau về kích thước, nên không có phép dời hình biếntt phép vị tự. Tuy vậy, ta sẽ biếttt phép vị tự – đối tượng mà ta sẽ học trong bài này."
+  },
+  {
+    "bbox": [
+      149,
+      1707,
+      402,
+      1756
+    ],
+    "category": "Section-header",
+    "text": "1. PHÉP VỊ TỰ"
+  },
+  {
+    "bbox": [
+      149,
+      1774,
+      1498,
+      1858
+    ],
+    "category": "Text",
+    "text": "H01. Trong haitt phép vị tự ở Hình 1.41, các hình chữ nhật ABCD, A'B'C'D' có các cạnh tương ứng song song,tt phép vị tự lớn có kích thước gấp đốitt phép vị tự nhỏ."
+  },
+  {
+    "bbox": [
+      149,
+      1873,
+      1341,
+      1917
+    ],
+    "category": "List-item",
+    "text": "a) Giải thích vì sao các đường thẳng AA', BB', CC', DD' cùng đi qua một điểm O."
+  },
+  {
+    "bbox": [
+      149,
+      1925,
+      771,
+      2007
+    ],
+    "category": "List-item",
+    "text": "b) Hãy tính các tỉ số $\\frac{OA}{OA'}, \\frac{OB}{OB'}, \\frac{OC}{OC'}, \\frac{OD}{OD'}$"
+  },
+  {
+    "bbox": [
+      149,
+      2010,
+      1498,
+      2097
+    ],
+    "category": "List-item",
+    "text": "c) Dùng thước thẳng nối hai điểm tương ứng nào đó trên haitt phép vị tự (chẳng hạn, đầu mỏ trên của chú gà ở haitt phép vị tự). Đường thẳng đó có đi qua O hay không?"
+  },
+  {
+    "bbox": [
+      94,
+      2206,
+      135,
+      2239
+    ],
+    "category": "Page-footer",
+    "text": "26"
+  }
+]

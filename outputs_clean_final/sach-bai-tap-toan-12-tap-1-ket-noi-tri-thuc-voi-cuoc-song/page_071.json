@@ -1,0 +1,192 @@
+[
+  {
+    "bbox": [
+      165,
+      160,
+      624,
+      214
+    ],
+    "category": "Text",
+    "text": "Từ bảng biến thiên, ta có:"
+  },
+  {
+    "bbox": [
+      165,
+      224,
+      1121,
+      279
+    ],
+    "category": "Text",
+    "text": "Hàm số nghịch biến trên các khoảng $(-\\infty; -1)$ và $(0; 1)$."
+  },
+  {
+    "bbox": [
+      165,
+      298,
+      1098,
+      353
+    ],
+    "category": "Text",
+    "text": "Hàm số đồng biến trên các khoảng $(-1; 0)$ và $(1; +\\infty)$."
+  },
+  {
+    "bbox": [
+      165,
+      378,
+      1029,
+      433
+    ],
+    "category": "Text",
+    "text": "Hàm số đạt cực đại tại $x = 0$ và $y_{CD} = y(0) = 3$."
+  },
+  {
+    "bbox": [
+      165,
+      459,
+      1074,
+      514
+    ],
+    "category": "Text",
+    "text": "Hàm số đạt cực tiểu tại $x = -1$ và $y_{CT} = y(-1) = 2$."
+  },
+  {
+    "bbox": [
+      165,
+      541,
+      1022,
+      596
+    ],
+    "category": "Text",
+    "text": "Hàm số đạt cực tiểu tại $x = 1$ và $y_{CT} = y(1) = 2$."
+  },
+  {
+    "bbox": [
+      165,
+      621,
+      836,
+      676
+    ],
+    "category": "Text",
+    "text": "b) Tập xác định của hàm số là $(0; +\\infty)$."
+  },
+  {
+    "bbox": [
+      165,
+      703,
+      904,
+      796
+    ],
+    "category": "Text",
+    "text": "Ta có: $y' = 2x \\ln x + x$; $y' = 0 \\Leftrightarrow x = e^{-\\frac{1}{2}}$."
+  },
+  {
+    "bbox": [
+      165,
+      815,
+      744,
+      870
+    ],
+    "category": "Text",
+    "text": "Lập bảng biến thiên của hàm số:"
+  },
+  {
+    "bbox": [
+      320,
+      877,
+      1337,
+      1342
+    ],
+    "category": "Table",
+    "text": "<table><tr><td>$x$</td><td>$0$</td><td>$e^{-\\frac{1}{2}}$</td><td>$+\\infty$</td></tr><tr><td>$y'$</td><td>$-$</td><td>$0$</td><td>$+$</td></tr><tr><td>$y$</td><td>$0$</td><td>$-\\frac{1}{2e}$</td><td>$+\\infty$</td></tr></table>"
+  },
+  {
+    "bbox": [
+      165,
+      1361,
+      884,
+      1454
+    ],
+    "category": "Text",
+    "text": "Hàm số nghịch biến trên khoảng $(0; e^{-\\frac{1}{2}})$."
+  },
+  {
+    "bbox": [
+      165,
+      1475,
+      884,
+      1569
+    ],
+    "category": "Text",
+    "text": "Hàm số đồng biến trên khoảng $(e^{-\\frac{1}{2}}; +\\infty)$."
+  },
+  {
+    "bbox": [
+      165,
+      1594,
+      1162,
+      1709
+    ],
+    "category": "Text",
+    "text": "Hàm số đạt cực tiểu tại $x = e^{-\\frac{1}{2}}$ và $y_{CT} = y(e^{-\\frac{1}{2}}) = -\\frac{1}{2e}$."
+  },
+  {
+    "bbox": [
+      118,
+      1736,
+      732,
+      1789
+    ],
+    "category": "Text",
+    "text": "1.5. Tập xác định của hàm số là $\\mathbb{R}$."
+  },
+  {
+    "bbox": [
+      165,
+      1810,
+      633,
+      1865
+    ],
+    "category": "Text",
+    "text": "Ta có: $y' = 3x^2 + 2mx + 3$."
+  },
+  {
+    "bbox": [
+      165,
+      1888,
+      1521,
+      2001
+    ],
+    "category": "Text",
+    "text": "Hàm số đồng biến trên $\\mathbb{R} \\Leftrightarrow y' \\ge 0$ với mọi $x \\in \\mathbb{R}$ và $y' = 0$ chỉ tại hữu hạn điểm trong $\\mathbb{R}$."
+  },
+  {
+    "bbox": [
+      165,
+      2012,
+      1521,
+      2129
+    ],
+    "category": "Text",
+    "text": "Do $y'$ là tam thức bậc hai có hệ số $a = 3 > 0$, nên điều kiện trên của $y'$ tương đương với $\\Delta = 4m^2 - 36 \\le 0$ hay $m \\in [-3; 3]$."
+  },
+  {
+    "bbox": [
+      165,
+      2144,
+      1077,
+      2199
+    ],
+    "category": "Text",
+    "text": "Vậy hàm số đã cho đồng biến trên $\\mathbb{R}$ khi $m \\in [-3; 3]$."
+  },
+  {
+    "bbox": [
+      1473,
+      2270,
+      1514,
+      2306
+    ],
+    "category": "Page-footer",
+    "text": "73"
+  }
+]

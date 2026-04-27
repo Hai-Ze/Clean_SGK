@@ -1,0 +1,252 @@
+[
+  {
+    "bbox": [
+      147,
+      160,
+      1038,
+      206
+    ],
+    "category": "Text",
+    "text": "Đối với các giá trị lượng giác, ta có các hệ thức cơ bản sau:"
+  },
+  {
+    "bbox": [
+      530,
+      267,
+      799,
+      309
+    ],
+    "category": "Formula",
+    "text": "$$ \\sin^2 \\alpha + \\cos^2 \\alpha = 1 $$"
+  },
+  {
+    "bbox": [
+      530,
+      316,
+      1095,
+      405
+    ],
+    "category": "Formula",
+    "text": "$$ 1 + \\tan^2 \\alpha = \\frac{1}{\\cos^2 \\alpha} \\left( \\alpha \\neq \\frac{\\pi}{2} + k\\pi, k \\in \\mathbb{Z} \\right) $$"
+  },
+  {
+    "bbox": [
+      530,
+      418,
+      1023,
+      503
+    ],
+    "category": "Formula",
+    "text": "$$ 1 + \\cot^2 \\alpha = \\frac{1}{\\sin^2 \\alpha} \\left( \\alpha \\neq k\\pi, k \\in \\mathbb{Z} \\right) $$"
+  },
+  {
+    "bbox": [
+      530,
+      516,
+      1000,
+      605
+    ],
+    "category": "Formula",
+    "text": "$$ \\tan \\alpha \\cdot \\cot \\alpha = 1 \\left( \\alpha \\neq \\frac{k\\pi}{2}, k \\in \\mathbb{Z} \\right). $$"
+  },
+  {
+    "bbox": [
+      106,
+      677,
+      1303,
+      758
+    ],
+    "category": "Text",
+    "text": ">> **Ví dụ 8.** Tính các giá trị lượng giác của góc $\\alpha$, biết: $\\sin \\alpha = \\frac{3}{5}$ và $90^\\circ < \\alpha < 180^\\circ$."
+  },
+  {
+    "bbox": [
+      150,
+      754,
+      217,
+      788
+    ],
+    "category": "Text",
+    "text": "**Giải**"
+  },
+  {
+    "bbox": [
+      147,
+      802,
+      1183,
+      849
+    ],
+    "category": "Text",
+    "text": "Vì $90^\\circ < \\alpha < 180^\\circ$ nên $\\cos \\alpha < 0$. Mặt khác, từ $\\sin^2 \\alpha + \\cos^2 \\alpha = 1$ suy ra"
+  },
+  {
+    "bbox": [
+      548,
+      858,
+      1095,
+      951
+    ],
+    "category": "Formula",
+    "text": "$$ \\cos \\alpha = -\\sqrt{1 - \\sin^2 \\alpha} = -\\sqrt{1 - \\frac{9}{25}} = -\\frac{4}{5}. $$"
+  },
+  {
+    "bbox": [
+      160,
+      944,
+      1050,
+      1106
+    ],
+    "category": "Formula",
+    "text": "$$ \\text{Do đó, } \\tan \\alpha = \\frac{\\sin \\alpha}{\\cos \\alpha} = \\frac{\\frac{3}{5}}{-\\frac{4}{5}} = -\\frac{3}{4} \\text{ và } \\cot \\alpha = \\frac{1}{\\tan \\alpha} = \\frac{1}{-\\frac{3}{4}} = -\\frac{4}{3}. $$"
+  },
+  {
+    "bbox": [
+      106,
+      1128,
+      1339,
+      1212
+    ],
+    "category": "Text",
+    "text": ">> **Lpolation tập 6.** Tính các giá trị lượng giác của góc $\\alpha$, biết: $\\cos \\alpha = -\\frac{2}{3}$ và $\\pi < \\alpha < \\frac{3\\pi}{2}$."
+  },
+  {
+    "bbox": [
+      147,
+      1243,
+      1064,
+      1295
+    ],
+    "category": "Section-header",
+    "text": "b) Giá trị lượng giác của các góc có liên quan đặc biệt"
+  },
+  {
+    "bbox": [
+      106,
+      1330,
+      1211,
+      1375
+    ],
+    "category": "Text",
+    "text": ">> **HĐ6.** NHận biết liên hệ giữa giá trị lượng giác của các góc đối nhau"
+  },
+  {
+    "bbox": [
+      147,
+      1389,
+      1416,
+      1434
+    ],
+    "category": "Text",
+    "text": "Xét hai điểm $M, N$ trên đường tròn lượng giác xác định bởi hai góc đối nhau (H1.12a)."
+  },
+  {
+    "bbox": [
+      147,
+      1446,
+      1497,
+      1533
+    ],
+    "category": "List-item",
+    "text": "a) Có nhận xét gì về vị trí của hai điểm $M, N$ đối với hệ trục Oxy. Từ đó rút ra liên hệ giữa: $\\cos(-\\alpha)$ và $\\cos \\alpha$; $\\sin(-\\alpha)$ và $\\sin \\alpha$."
+  },
+  {
+    "bbox": [
+      147,
+      1549,
+      1243,
+      1594
+    ],
+    "category": "List-item",
+    "text": "b) Từ kết quả HĐ6a, rút ra liên hệ giữa: $\\tan(-\\alpha)$ và $\\tan \\alpha$; $\\cot(-\\alpha)$ và $\\cot \\alpha$."
+  },
+  {
+    "bbox": [
+      147,
+      1607,
+      999,
+      1652
+    ],
+    "category": "Text",
+    "text": "Với kết quả HĐ6, ta có liên hệ giữa các giá trị lượng giác:"
+  },
+  {
+    "bbox": [
+      147,
+      1664,
+      540,
+      1708
+    ],
+    "category": "List-item",
+    "text": "- Góc đối nhau ($\\alpha$ và $-\\alpha$)"
+  },
+  {
+    "bbox": [
+      212,
+      1751,
+      446,
+      1789
+    ],
+    "category": "Formula",
+    "text": "$$ \\cos(-\\alpha) = \\cos \\alpha $$"
+  },
+  {
+    "bbox": [
+      210,
+      1801,
+      446,
+      1840
+    ],
+    "category": "Formula",
+    "text": "$$ \\sin(-\\alpha) = -\\sin \\alpha $$"
+  },
+  {
+    "bbox": [
+      210,
+      1852,
+      455,
+      1891
+    ],
+    "category": "Formula",
+    "text": "$$ \\tan(-\\alpha) = -\\tan \\alpha $$"
+  },
+  {
+    "bbox": [
+      212,
+      1903,
+      459,
+      1942
+    ],
+    "category": "Formula",
+    "text": "$$ \\cot(-\\alpha) = -\\cot \\alpha. $$"
+  },
+  {
+    "bbox": [
+      794,
+      1688,
+      1177,
+      2047
+    ],
+    "category": "Picture",
+    "text": ""
+  },
+  {
+    "bbox": [
+      892,
+      2074,
+      1043,
+      2106
+    ],
+    "category": "Caption",
+    "text": "Hình 1.12a"
+  },
+  {
+    "bbox": [
+      96,
+      2205,
+      135,
+      2238
+    ],
+    "category": "Page-footer",
+    "text": "14"
+  }
+]

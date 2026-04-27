@@ -1,0 +1,292 @@
+[
+  {
+    "bbox": [
+      150,
+      143,
+      1089,
+      207
+    ],
+    "category": "Section-header",
+    "text": "### 3. TỔNG $n$ SỐ HẠNG ĐẦU CỦA MỘT CẤP SỐ CỘNG"
+  },
+  {
+    "bbox": [
+      107,
+      234,
+      146,
+      277
+    ],
+    "category": "Picture",
+    "text": ""
+  },
+  {
+    "bbox": [
+      150,
+      234,
+      1211,
+      280
+    ],
+    "category": "Section-header",
+    "text": "#### HĐ3. Xây dựng công thức tính tổng $n$ số hạng đâu của cấp số cộng"
+  },
+  {
+    "bbox": [
+      150,
+      295,
+      978,
+      345
+    ],
+    "category": "Text",
+    "text": "Cho cấp số cộng $(u_n)$ với số hạng đâu $u_1$ và công sai $d$."
+  },
+  {
+    "bbox": [
+      150,
+      351,
+      615,
+      397
+    ],
+    "category": "Text",
+    "text": "Để tính tổng của $n$ số hạng đầu"
+  },
+  {
+    "bbox": [
+      628,
+      411,
+      1021,
+      453
+    ],
+    "category": "Formula",
+    "text": "$$ S_n = u_1 + u_2 + \\dots + u_{n-1} + u_n, $$"
+  },
+  {
+    "bbox": [
+      150,
+      461,
+      736,
+      506
+    ],
+    "category": "Text",
+    "text": "hãy lần lượt thực hiện các yêu cầu sau:"
+  },
+  {
+    "bbox": [
+      150,
+      520,
+      1246,
+      567
+    ],
+    "category": "List-item",
+    "text": "a) Biểu diễn mỗi số hạng trong tổng $S_n$ theo số hạng đâu $u_1$ và công sai $d$."
+  },
+  {
+    "bbox": [
+      150,
+      581,
+      1499,
+      672
+    ],
+    "category": "List-item",
+    "text": "b) Viết $S_n$ theo thứ tự ngược lại: $S_n = u_n + u_{n-1} + \\dots + u_2 + u_1$ và sử dụng kết quả ở phần a) để biểu diễn mỗi số hạng trong tổng này theo $u_1$ và $d$."
+  },
+  {
+    "bbox": [
+      150,
+      685,
+      1246,
+      733
+    ],
+    "category": "List-item",
+    "text": "c) Cộng từng vế hai đằng thức nhận được ở a), b), để tính $S_n$ theo $u_1$ và $d$."
+  },
+  {
+    "bbox": [
+      312,
+      791,
+      1336,
+      841
+    ],
+    "category": "Text",
+    "text": "Cho cấp số cộng $(u_n)$ với công sai $d$. Đặt $S_n = u_1 + u_2 + \\dots + u_n$. Khi đó"
+  },
+  {
+    "bbox": [
+      653,
+      843,
+      988,
+      916
+    ],
+    "category": "Formula",
+    "text": "$$ S_n = \\frac{n}{2} [2u_1 + (n-1)d]. $$"
+  },
+  {
+    "bbox": [
+      150,
+      957,
+      1284,
+      1004
+    ],
+    "category": "Text",
+    "text": "Chú ý. Sử dụng công thức $u_n = u_1 + (n-1)d$, ta có thể viết tổng $S_n$ dưới dạng"
+  },
+  {
+    "bbox": [
+      705,
+      1050,
+      940,
+      1137
+    ],
+    "category": "Formula",
+    "text": "$$ S_n = \\frac{n(u_1 + u_n)}{2}. $$"
+  },
+  {
+    "bbox": [
+      107,
+      1199,
+      146,
+      1241
+    ],
+    "category": "Picture",
+    "text": ""
+  },
+  {
+    "bbox": [
+      150,
+      1197,
+      779,
+      1241
+    ],
+    "category": "Section-header",
+    "text": "#### Ví dụ 5."
+  },
+  {
+    "bbox": [
+      150,
+      1251,
+      1499,
+      1351
+    ],
+    "category": "Text",
+    "text": "Giải. Số ghế ở mỗi hàng của nhà hát lập thành một cấp số cộng, gồm 25 số hạng, với số hạng đâu $u_1 = 16$ và công sai $d = 2$. Tổng các số hạng này là"
+  },
+  {
+    "bbox": [
+      301,
+      1365,
+      1348,
+      1448
+    ],
+    "category": "Formula",
+    "text": "$$ S_{25} = u_1 + u_2 + \\dots + u_{25} = \\frac{25}{2} [2u_1 + (25-1)d] = \\frac{25}{2} [2 \\cdot 16 + 24 \\cdot 2] = 1000. $$"
+  },
+  {
+    "bbox": [
+      150,
+      1454,
+      741,
+      1499
+    ],
+    "category": "Text",
+    "text": "Vậy nhà hát đó có tổng cộng 1 000 ghế."
+  },
+  {
+    "bbox": [
+      107,
+      1512,
+      146,
+      1554
+    ],
+    "category": "Picture",
+    "text": ""
+  },
+  {
+    "bbox": [
+      150,
+      1508,
+      1499,
+      1592
+    ],
+    "category": "Section-header",
+    "text": "#### Ví dụ 6."
+  },
+  {
+    "bbox": [
+      150,
+      1608,
+      216,
+      1643
+    ],
+    "category": "Text",
+    "text": ""
+  },
+  {
+    "bbox": [
+      150,
+      1673,
+      1499,
+      1758
+    ],
+    "category": "Text",
+    "text": "Cấp số cộng này có số hạng đâu $u_1 = 2$ và công sai $d = 3$. Gọi $n$ là số các số hạng đâu của cấp số cộng cần lấy tổng, ta có"
+  },
+  {
+    "bbox": [
+      396,
+      1762,
+      1293,
+      1837
+    ],
+    "category": "Formula",
+    "text": "$$ 345 = S_n = \\frac{n}{2} [2u_1 + (n-1)d] = \\frac{n}{2} [2 \\cdot 2 + (n-1) \\cdot 3] = \\frac{n}{2} (3n + 1). $$"
+  },
+  {
+    "bbox": [
+      150,
+      1848,
+      1484,
+      1928
+    ],
+    "category": "Text",
+    "text": "Do đó $3n^2 + n - 690 = 0$. $3n^2 + n - 690 = 0$ $n = -\\frac{230}{15}$ () $n = 15$."
+  },
+  {
+    "bbox": [
+      150,
+      1932,
+      1434,
+      1978
+    ],
+    "category": "Text",
+    "text": "Vậy phải lấy tổng của 15 số hạng đâu của cấp số cộng đã cho để được tổng bằng 345."
+  },
+  {
+    "bbox": [
+      107,
+      2011,
+      146,
+      2053
+    ],
+    "category": "Picture",
+    "text": ""
+  },
+  {
+    "bbox": [
+      150,
+      2008,
+      1499,
+      2166
+    ],
+    "category": "Text",
+    "text": "Vận dụng. Anh Nam được nhận vào làm việc ở một công ty về công nghệ với mức lương khởi điểm là 100 triệu đồng một năm. Công ty sẽ tăng thêm lương cho anh Nam mỗi năm là 20 triệu đồng. Tính tổng số tiền lương mà anh Nam nhận được sau 10 năm làm việc cho công ty đó."
+  },
+  {
+    "bbox": [
+      93,
+      2204,
+      134,
+      2238
+    ],
+    "category": "Page-footer",
+    "text": "50"
+  }
+]

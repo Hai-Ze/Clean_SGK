@@ -1,0 +1,162 @@
+[
+  {
+    "bbox": [
+      136,
+      177,
+      1455,
+      409
+    ],
+    "category": "List-item",
+    "text": "- $\\Delta_1$ song song với $\\Delta_2 \\Leftrightarrow$ hệ (I) vô nghiệm $\\Leftrightarrow \\begin{vmatrix} a_1 & b_1 \\\\ a_2 & b_2 \\end{vmatrix} = 0$ và $\\begin{vmatrix} b_1 & c_1 \\\\ b_2 & c_2 \\end{vmatrix}$ hoặc $\\begin{vmatrix} c_1 & a_1 \\\\ c_2 & a_2 \\end{vmatrix}$ khác 0;"
+  },
+  {
+    "bbox": [
+      136,
+      428,
+      1344,
+      545
+    ],
+    "category": "List-item",
+    "text": "- $\\Delta_1$ trùng $\\Delta_2 \\Leftrightarrow$ hệ (I) có vô số nghiệm $\\Leftrightarrow \\begin{vmatrix} a_1 & b_1 \\\\ a_2 & b_2 \\end{vmatrix} = \\begin{vmatrix} b_1 & c_1 \\\\ b_2 & c_2 \\end{vmatrix} = \\begin{vmatrix} c_1 & a_1 \\\\ c_2 & a_2 \\end{vmatrix} = 0$."
+  },
+  {
+    "bbox": [
+      184,
+      564,
+      985,
+      615
+    ],
+    "category": "Text",
+    "text": "Trong trường hợp $a_2, b_2, c_2$ đều khác 0 thì ta có:"
+  },
+  {
+    "bbox": [
+      136,
+      639,
+      663,
+      739
+    ],
+    "category": "List-item",
+    "text": "- $\\Delta_1$ và $\\Delta_2$ cắt nhau $\\Leftrightarrow \\frac{a_1}{a_2} \\neq \\frac{b_1}{b_2}$;"
+  },
+  {
+    "bbox": [
+      136,
+      762,
+      775,
+      862
+    ],
+    "category": "List-item",
+    "text": "- $\\Delta_1$ song song với $\\Delta_2 \\Leftrightarrow \\frac{a_1}{a_2} = \\frac{b_1}{b_2} \\neq \\frac{c_1}{c_2}$;"
+  },
+  {
+    "bbox": [
+      136,
+      885,
+      631,
+      985
+    ],
+    "category": "List-item",
+    "text": "- $\\Delta_1$ trùng $\\Delta_2 \\Leftrightarrow \\frac{a_1}{a_2} = \\frac{b_1}{b_2} = \\frac{c_1}{c_2}$."
+  },
+  {
+    "bbox": [
+      184,
+      1006,
+      1455,
+      1124
+    ],
+    "category": "Text",
+    "text": "Xét hai đường thẳng $\\Delta_1$ và $\\Delta_2$ có hai vecto chỉ phương $\\vec{u}_1, \\vec{u}_2$ và hai vecto pháp tuyến $\\vec{n}_1, \\vec{n}_2$. Lấy một điểm $M$ thuộc $\\Delta_1$. Khi đó ta cũng có kết quả sau:"
+  },
+  {
+    "bbox": [
+      136,
+      1145,
+      1455,
+      1264
+    ],
+    "category": "List-item",
+    "text": "- $\\Delta_1$ và $\\Delta_2$ trùng nhau khi và chỉ khi $\\vec{n}_1$ cùng phương với $\\vec{n}_2$ (hoặc $\\vec{u}_1$ cùng phương với $\\vec{u}_2$) và $M$ thuộc $\\Delta_2$."
+  },
+  {
+    "bbox": [
+      136,
+      1285,
+      1455,
+      1403
+    ],
+    "category": "List-item",
+    "text": "- $\\Delta_1$ và $\\Delta_2$ song song khi và chỉ khi $\\vec{n}_1$ cùng phương với $\\vec{n}_2$ (hoặc $\\vec{u}_1$ cùng phương với $\\vec{u}_2$) và $M$ không thuộc $\\Delta_2$."
+  },
+  {
+    "bbox": [
+      136,
+      1424,
+      1455,
+      1543
+    ],
+    "category": "List-item",
+    "text": "- $\\Delta_1$ và $\\Delta_2$ cắt nhau khi và chỉ khi $\\vec{n}_1$ không cùng phương với $\\vec{n}_2$ (hay khi và chỉ khi $\\vec{u}_1$ không cùng phương với $\\vec{u}_2$)."
+  },
+  {
+    "bbox": [
+      136,
+      1570,
+      642,
+      1621
+    ],
+    "category": "Section-header",
+    "text": "## 2. Góc giữa hai đường thẳng"
+  },
+  {
+    "bbox": [
+      184,
+      1630,
+      684,
+      1679
+    ],
+    "category": "Text",
+    "text": "Cho hai đường thẳng cắt nhau"
+  },
+  {
+    "bbox": [
+      433,
+      1698,
+      1206,
+      1747
+    ],
+    "category": "Formula",
+    "text": "$$ \\Delta_1: a_1x + b_1y + c_1 = 0 \\text{ và } \\Delta_2: a_2x + b_2y + c_2 = 0. $$"
+  },
+  {
+    "bbox": [
+      184,
+      1768,
+      1455,
+      1878
+    ],
+    "category": "Text",
+    "text": "Khi đó, $\\vec{n}_1(a_1; b_1)$, $\\vec{n}_2(a_2; b_2)$ tương ứng là các vecto pháp tuyến của $\\Delta_1$, $\\Delta_2$ và góc $\\varphi$ giữa hai đường thẳng $\\Delta_1$, $\\Delta_2$ được xác định thông qua công thức"
+  },
+  {
+    "bbox": [
+      407,
+      1901,
+      1231,
+      2043
+    ],
+    "category": "Formula",
+    "text": "$$ \\cos \\varphi = \\left| \\cos(\\vec{n}_1, \\vec{n}_2) \\right| = \\frac{\\left| \\vec{n}_1 \\cdot \\vec{n}_2 \\right|}{\\left| \\vec{n}_1 \\right| \\left| \\vec{n}_2 \\right|} = \\frac{\\left| a_1 a_2 + b_1 b_2 \\right|}{\\sqrt{a_1^2 + b_1^2} \\sqrt{a_2^2 + b_2^2}}. $$"
+  },
+  {
+    "bbox": [
+      1413,
+      2159,
+      1455,
+      2193
+    ],
+    "category": "Page-footer",
+    "text": "33"
+  }
+]

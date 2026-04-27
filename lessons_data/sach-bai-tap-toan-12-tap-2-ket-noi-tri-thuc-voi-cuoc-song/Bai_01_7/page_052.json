@@ -1,0 +1,162 @@
+[
+  {
+    "bbox": [
+      162,
+      131,
+      1601,
+      260
+    ],
+    "category": "List-item",
+    "text": "36. Trong không gian Oxyz, cho mặt cầu (S): $x^2 + y^2 + (z-2)^2 = 9$ và mặt phẳng (P): $2x+2y-z+8=0$."
+  },
+  {
+    "bbox": [
+      232,
+      287,
+      1097,
+      349
+    ],
+    "category": "List-item",
+    "text": "a) Xác định tâm I và bán kính R của mặt cầu (S)."
+  },
+  {
+    "bbox": [
+      232,
+      354,
+      1596,
+      468
+    ],
+    "category": "List-item",
+    "text": "b) Chứng minh rằng mặt phẳng (P) cắt mặt cầu (S). Tính bán kính r của đường tròn là giao tuyến của (P) và (S)."
+  },
+  {
+    "bbox": [
+      158,
+      476,
+      1048,
+      539
+    ],
+    "category": "List-item",
+    "text": "37. Trong không gian Oxyz, cho hai đường thẳng:"
+  },
+  {
+    "bbox": [
+      235,
+      547,
+      842,
+      727
+    ],
+    "category": "Formula",
+    "text": "$$ \\Delta: \\begin{cases} x=3 \\\\ y=1+t \\\\ z=-1+3t \\end{cases} \\quad \\text{và} \\quad \\Delta': \\begin{cases} x=1+s \\\\ y=-2+3s \\\\ z=-5. \\end{cases} $$"
+  },
+  {
+    "bbox": [
+      229,
+      753,
+      1125,
+      810
+    ],
+    "category": "List-item",
+    "text": "a) Xét vị trí tương đối của hai đường thẳng $\\Delta$ và $\\Delta'$."
+  },
+  {
+    "bbox": [
+      229,
+      825,
+      1141,
+      880
+    ],
+    "category": "List-item",
+    "text": "b) Tính côsin của góc giữa hai đường thẳng $\\Delta$ và $\\Delta'$."
+  },
+  {
+    "bbox": [
+      155,
+      898,
+      1279,
+      958
+    ],
+    "category": "List-item",
+    "text": "38. Trong không gian Oxyz, cho hai điểm $A(1;2;0)$ và $B(3;2;2)$."
+  },
+  {
+    "bbox": [
+      225,
+      975,
+      1123,
+      1032
+    ],
+    "category": "List-item",
+    "text": "a) Viết phương trình tham số của đường thẳng AB."
+  },
+  {
+    "bbox": [
+      225,
+      1043,
+      1024,
+      1097
+    ],
+    "category": "List-item",
+    "text": "b) Viết phương trình mặt cầu đường kính AB."
+  },
+  {
+    "bbox": [
+      223,
+      1109,
+      908,
+      1164
+    ],
+    "category": "List-item",
+    "text": "c) Viết phương trình mặt phẳng (OAB)."
+  },
+  {
+    "bbox": [
+      221,
+      1184,
+      1571,
+      1294
+    ],
+    "category": "List-item",
+    "text": "d) Tìm toạ độ điểm M trên mặt phẳng toạ độ (Oyz) sao cho $MA^2 + MB^2$ nhỏ nhất."
+  },
+  {
+    "bbox": [
+      144,
+      1316,
+      1119,
+      1866
+    ],
+    "category": "List-item",
+    "text": "39. Một quả bóng được chuyển theo một đường parabol nằm trong một mặt phẳng ($\\alpha$) vuông góc với mặt sân cỏ, từ vị trí O đến vị trí A cách O một khoảng 20 m về hướng S30°E (hướng tạo với hướng nam góc 30° và tạo với hướng đông góc 60°). Các vị trí O, A đều thuộc sân cỏ. Chọn hệ trục toạ độ Oyz có gốc tại điểm O, các trục Ox, Oy thuộc mặt sân cỏ (phẳng), tia Ox chỉ hướng nam, tia Oy chỉ hướng đông, đơn vị đo theo mét. Viết phương trình mặt phẳng ($\\alpha$)."
+  },
+  {
+    "bbox": [
+      1151,
+      1336,
+      1558,
+      1752
+    ],
+    "category": "Picture",
+    "text": ""
+  },
+  {
+    "bbox": [
+      123,
+      1878,
+      1571,
+      2155
+    ],
+    "category": "List-item",
+    "text": "40. Đối với một vị trí P trong không trung, gọi M là giao điểm của tia OP với bề mặt Trái Đất. Khi đó vĩ độ, kinh độ của M cũng tương ứng được gọi là vĩ độ, kinh độ của P, độ dài PM được gọi là cao độ (so với mặt đất) của P. Vị trí P trong không trung hoàn toàn xác định khi biết vĩ độ, kinh độ và cao độ của nó. tại một thời điểm, một vệ tinh ở vị trí có độ cao 19 113 km so với mặt đất"
+  },
+  {
+    "bbox": [
+      117,
+      2239,
+      160,
+      2274
+    ],
+    "category": "Page-footer",
+    "text": "54"
+  }
+]

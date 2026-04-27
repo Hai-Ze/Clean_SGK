@@ -1,0 +1,200 @@
+[
+  {
+    "bbox": [
+      142,
+      247,
+      182,
+      289
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      182,
+      247,
+      656,
+      592
+    ],
+    "category": "Text",
+    "text": "Vận dụng. Mộtchi đù quay có bán kính 75 m, tâm của vòng quay ở độ cao 90 m (H.3.7), thời gian thực hiện mỗi vòng quay của đù quay là 30 phút. Nếu một người vào cabin tại vị trí thấp nhất của vòng quay, thì sau 20 phút quay, người đó ở độ cao bao nhiêu mét?"
+  },
+  {
+    "bbox": [
+      686,
+      208,
+      1516,
+      1075
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      990,
+      1099,
+      1103,
+      1129
+    ],
+    "category": "Caption",
+    "text": "Hình 3.7"
+  },
+  {
+    "bbox": [
+      182,
+      1130,
+      338,
+      1183
+    ],
+    "category": "Section-header",
+    "text": "BÀI TẬP"
+  },
+  {
+    "bbox": [
+      182,
+      1215,
+      1328,
+      1257
+    ],
+    "category": "Text",
+    "text": "3.1. Không dùng bảng số hay máy tính cầm tay, tính giá trị của các biểu thức sau:"
+  },
+  {
+    "bbox": [
+      224,
+      1272,
+      1013,
+      1324
+    ],
+    "category": "Formula",
+    "text": "$$ a) (2\\sin 30^{\\circ} + \\cos 135^{\\circ} - 3\\tan 150^{\\circ}) \\cdot (\\cos 180^{\\circ} - \\cot 60^{\\circ}); $$"
+  },
+  {
+    "bbox": [
+      224,
+      1335,
+      969,
+      1375
+    ],
+    "category": "Formula",
+    "text": "$$ b) \\sin^2 90^{\\circ} + \\cos^2 120^{\\circ} + \\cos^2 0^{\\circ} - \\tan^2 60^{\\circ} + \\cot^2 135^{\\circ}; $$"
+  },
+  {
+    "bbox": [
+      224,
+      1394,
+      632,
+      1435
+    ],
+    "category": "Formula",
+    "text": "$$ c) \\cos 60^{\\circ} \\cdot \\sin 30^{\\circ} + \\cos^2 30^{\\circ}. $$"
+  },
+  {
+    "bbox": [
+      224,
+      1454,
+      1260,
+      1497
+    ],
+    "category": "Formula",
+    "text": "$$ \\text{Chú ý. } \\sin^2 \\alpha = (\\sin \\alpha)^2, \\cos^2 \\alpha = (\\cos \\alpha)^2, \\tan^2 \\alpha = (\\tan \\alpha)^2, \\cot^2 \\alpha = (\\cot \\alpha)^2. $$"
+  },
+  {
+    "bbox": [
+      182,
+      1514,
+      643,
+      1555
+    ],
+    "category": "Text",
+    "text": "3.2. Đơn giản các biểu thức sau:"
+  },
+  {
+    "bbox": [
+      224,
+      1574,
+      781,
+      1614
+    ],
+    "category": "Formula",
+    "text": "$$ a) \\sin 100^{\\circ} + \\sin 80^{\\circ} + \\cos 16^{\\circ} + \\cos 164^{\\circ}; $$"
+  },
+  {
+    "bbox": [
+      224,
+      1631,
+      1317,
+      1683
+    ],
+    "category": "Formula",
+    "text": "$$ b) 2\\sin(180^{\\circ} - \\alpha) \\cdot \\cot \\alpha - \\cos(180^{\\circ} - \\alpha) \\cdot \\tan \\alpha \\cdot \\cot(180^{\\circ} - \\alpha), \\text{ với } 0^{\\circ} < \\alpha < 90^{\\circ}. $$"
+  },
+  {
+    "bbox": [
+      182,
+      1694,
+      661,
+      1734
+    ],
+    "category": "Text",
+    "text": "3.3. Chứng minh các hệ thức sau:"
+  },
+  {
+    "bbox": [
+      224,
+      1753,
+      515,
+      1792
+    ],
+    "category": "Formula",
+    "text": "$$ a) \\sin^2 \\alpha + \\cos^2 \\alpha = 1; $$"
+  },
+  {
+    "bbox": [
+      224,
+      1801,
+      658,
+      1878
+    ],
+    "category": "Formula",
+    "text": "$$ b) 1 + \\tan^2 \\alpha = \\frac{1}{\\cos^2 \\alpha} \\quad (\\alpha \\neq 90^{\\circ}); $$"
+  },
+  {
+    "bbox": [
+      224,
+      1887,
+      727,
+      1962
+    ],
+    "category": "Formula",
+    "text": "$$ c) 1 + \\cot^2 \\alpha = \\frac{1}{\\sin^2 \\alpha} \\quad (0^{\\circ} < \\alpha < 180^{\\circ}). $$"
+  },
+  {
+    "bbox": [
+      182,
+      1962,
+      878,
+      2002
+    ],
+    "category": "Text",
+    "text": "3.4. Cho góc $\\alpha$ ($0^{\\circ} < \\alpha < 180^{\\circ}$) thoả mãn $\\tan \\alpha = 3$."
+  },
+  {
+    "bbox": [
+      224,
+      2022,
+      876,
+      2098
+    ],
+    "category": "Formula",
+    "text": "$$ \\text{Tính giá trị của biểu thức: } P = \\frac{2\\sin \\alpha - 3\\cos \\alpha}{3\\sin \\alpha + 2\\cos \\alpha}. $$"
+  },
+  {
+    "bbox": [
+      1475,
+      2153,
+      1511,
+      2185
+    ],
+    "category": "Page-footer",
+    "text": "37"
+  }
+]

@@ -1,0 +1,162 @@
+[
+  {
+    "bbox": [
+      416,
+      192,
+      1203,
+      349
+    ],
+    "category": "Section-header",
+    "text": "## CHƯƠNG I MỆNH ĐỀ VÀ TẬP HỢP"
+  },
+  {
+    "bbox": [
+      614,
+      558,
+      1006,
+      635
+    ],
+    "category": "Section-header",
+    "text": "### BÀI 1"
+  },
+  {
+    "bbox": [
+      683,
+      666,
+      938,
+      735
+    ],
+    "category": "Section-header",
+    "text": "#### MỆNH ĐỀ"
+  },
+  {
+    "bbox": [
+      140,
+      806,
+      569,
+      851
+    ],
+    "category": "Section-header",
+    "text": "##### A – Kiến thức cần nhớ"
+  },
+  {
+    "bbox": [
+      140,
+      887,
+      1484,
+      990
+    ],
+    "category": "List-item",
+    "text": "* Mệnh đề là một câu nhận giá trị đúng hoặc sai, nhưng không phải cả hai. Định lí là một mệnh đề đúng và thường có dạng $P \\Rightarrow Q$, trong đó $P$ là mệnh đề đúng."
+  },
+  {
+    "bbox": [
+      140,
+      1005,
+      1208,
+      1053
+    ],
+    "category": "List-item",
+    "text": "* Mệnh đề “Nếu $P$ thì $Q$” là mệnh đề kéo theo, kí hiệu là $P \\Rightarrow Q$."
+  },
+  {
+    "bbox": [
+      186,
+      1072,
+      1484,
+      1218
+    ],
+    "category": "Text",
+    "text": "Trong định lí có dạng $P \\Rightarrow Q$, ta gọi $P$ là giả thiết, $Q$ là kết luận của định lí. Khi mệnh đề kéo theo đúng, thì người ta gọi $P$ là điều kiện đủ để có $Q$; $Q$ là điều kiện cần để có $P$."
+  },
+  {
+    "bbox": [
+      186,
+      1235,
+      1235,
+      1284
+    ],
+    "category": "Text",
+    "text": "Mệnh đề $Q \\Rightarrow P$ được gọi là mệnh đề đào của mệnh đề $P \\Rightarrow Q$."
+  },
+  {
+    "bbox": [
+      140,
+      1301,
+      1484,
+      1399
+    ],
+    "category": "List-item",
+    "text": "* Mệnh đề “$P$ nếu và chỉ nếu $Q$” được gọi là một mệnh đề tương đương và kí hiệu là $P \\Leftrightarrow Q$."
+  },
+  {
+    "bbox": [
+      186,
+      1419,
+      1484,
+      1518
+    ],
+    "category": "Text",
+    "text": "Nếu cả hai mệnh đề $P \\Rightarrow Q$ và $Q \\Rightarrow P$ đều đúng thì mệnh đề $P \\Leftrightarrow Q$ là một mệnh đề đúng."
+  },
+  {
+    "bbox": [
+      140,
+      1537,
+      1478,
+      1657
+    ],
+    "category": "List-item",
+    "text": "* Phát biểu “$\\forall x \\in X, P(x)$” là một mệnh đề đúng nếu với bất kì $x_0 \\in X, P(x_0)$ đúng và sai nếu có một $x_0 \\in X, P(x_0)$ sai."
+  },
+  {
+    "bbox": [
+      186,
+      1684,
+      1484,
+      1804
+    ],
+    "category": "Text",
+    "text": "Phát biểu “$\\exists x \\in X, P(x)$” là một mệnh đề đúng nếu có ít nhất một $x_0 \\in X$ để $P(x_0)$ đúng và sai nếu với $x_0 \\in X$ bất kì, $P(x_0)$ sai."
+  },
+  {
+    "bbox": [
+      140,
+      1833,
+      1484,
+      1936
+    ],
+    "category": "List-item",
+    "text": "* Phủ định của mệnh đề $P$ là một mệnh đề, kí hiệu là $\\overline{P}$, đúng khi $P$ sai và sai khi $P$ đúng."
+  },
+  {
+    "bbox": [
+      186,
+      1955,
+      1309,
+      2009
+    ],
+    "category": "Text",
+    "text": "Phủ định của mệnh đề “$\\forall x \\in X, P(x)$” là mệnh đề “$\\exists x \\in X, \\overline{P(x)}$”."
+  },
+  {
+    "bbox": [
+      186,
+      2038,
+      1307,
+      2093
+    ],
+    "category": "Text",
+    "text": "Phủ định của mệnh đề “$\\exists x \\in X, P(x)$” là mệnh đề “$\\forall x \\in X, \\overline{P(x)}$”."
+  },
+  {
+    "bbox": [
+      1460,
+      2196,
+      1484,
+      2229
+    ],
+    "category": "Page-footer",
+    "text": "5"
+  }
+]

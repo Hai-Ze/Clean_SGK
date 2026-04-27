@@ -1,0 +1,152 @@
+[
+  {
+    "bbox": [
+      104,
+      139,
+      520,
+      213
+    ],
+    "category": "Text",
+    "text": "5.48. Đặt $f(x) = \\frac{\\sin x}{x}$. Khi đó"
+  },
+  {
+    "bbox": [
+      142,
+      225,
+      549,
+      308
+    ],
+    "category": "Formula",
+    "text": "$$\n\\text{a) } \\lim_{x \\to 0} \\frac{\\sin x}{x^3} = \\lim_{x \\to 0} \\frac{f(x)}{x^2} = +\\infty.\n$$"
+  },
+  {
+    "bbox": [
+      142,
+      322,
+      574,
+      405
+    ],
+    "category": "Formula",
+    "text": "$$\n\\text{b) } \\lim_{x \\to 0^+} \\frac{\\sin x}{x^2} = \\lim_{x \\to 0^+} \\frac{f(x)}{x} = +\\infty.\n$$"
+  },
+  {
+    "bbox": [
+      142,
+      419,
+      574,
+      502
+    ],
+    "category": "Formula",
+    "text": "$$\n\\text{c) } \\lim_{x \\to 0^-} \\frac{\\sin x}{x^2} = \\lim_{x \\to 0^-} \\frac{f(x)}{x} = -\\infty.\n$$"
+  },
+  {
+    "bbox": [
+      104,
+      528,
+      395,
+      601
+    ],
+    "category": "Formula",
+    "text": "$$\n5.49. \\lim_{x \\to 0} x \\sin \\frac{1}{x} = 0.\n$$"
+  },
+  {
+    "bbox": [
+      142,
+      613,
+      1113,
+      687
+    ],
+    "category": "Text",
+    "text": "Thật vậy, đặt $f(x) = x \\sin \\frac{1}{x}$. Lấy dãy số $(x_n)$ bất kì thoả mãn $x_n \\to 0$."
+  },
+  {
+    "bbox": [
+      142,
+      698,
+      666,
+      792
+    ],
+    "category": "Formula",
+    "text": "$$\n\\text{Khi đó } |f(x_n)| = |x_n| \\left| \\sin \\frac{1}{x_n} \\right| \\le |x_n| \\to 0.\n$$"
+  },
+  {
+    "bbox": [
+      142,
+      806,
+      421,
+      862
+    ],
+    "category": "Formula",
+    "text": "$$\n\\text{Vậy } \\lim_{n \\to +\\infty} f(x_n) = 0.\n$$"
+  },
+  {
+    "bbox": [
+      104,
+      889,
+      650,
+      946
+    ],
+    "category": "Formula",
+    "text": "$$\n5.50. \\text{Ta có } \\lim_{x \\to 0} f(x) = 2. \\text{ Vậy } f(0) = 2.\n$$"
+  },
+  {
+    "bbox": [
+      104,
+      969,
+      484,
+      1007
+    ],
+    "category": "Formula",
+    "text": "$$\n5.51. \\text{a) } f(-1) \\cdot f(1) = -1 < 0.\n$$"
+  },
+  {
+    "bbox": [
+      142,
+      1024,
+      1241,
+      1145
+    ],
+    "category": "Formula",
+    "text": "$$\n\\text{b) Vì } f(0) = 2 \\neq 0 \\text{ và } f(x) = \\frac{1}{x} \\neq 0 \\text{ với mọi } x \\in (-1; 1) \\setminus \\{0\\} \\text{ nên phương trình } f(x) = 0 \\text{ không có nghiệm thuộc khoảng } (-1; 1).\n$$"
+  },
+  {
+    "bbox": [
+      142,
+      1156,
+      1134,
+      1198
+    ],
+    "category": "Formula",
+    "text": "$$\n\\text{c) Từ kết quả câu b, suy ra hàm số } f(x) \\text{ không liên tục trên đoạn } [-1; 1].\n$$"
+  },
+  {
+    "bbox": [
+      104,
+      1223,
+      672,
+      1313
+    ],
+    "category": "Formula",
+    "text": "$$\n5.52. \\text{a) } f(x) = \\begin{cases} 30 & \\text{nếu } 0 < x \\le 1 \\\\ 10 + 20x & \\text{nếu } x > 1. \\end{cases}\n$$"
+  },
+  {
+    "bbox": [
+      142,
+      1325,
+      735,
+      1368
+    ],
+    "category": "Formula",
+    "text": "$$\n\\text{b) Hàm số này liên tục trên khoảng } (0; +\\infty).\n$$"
+  },
+  {
+    "bbox": [
+      1193,
+      1823,
+      1238,
+      1850
+    ],
+    "category": "Page-footer",
+    "text": "151"
+  }
+]

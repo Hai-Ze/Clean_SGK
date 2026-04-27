@@ -1,0 +1,249 @@
+[
+  {
+    "bbox": [
+      107,
+      155,
+      827,
+      200
+    ],
+    "category": "Section-header",
+    "text": "### Ví dụ 8. Tính thể tích của khối cầu bán kính $R$."
+  },
+  {
+    "bbox": [
+      151,
+      218,
+      218,
+      253
+    ],
+    "category": "Text",
+    "text": "Giải"
+  },
+  {
+    "bbox": [
+      151,
+      280,
+      1031,
+      476
+    ],
+    "category": "Text",
+    "text": "Khối cầu bán kính $R$ có thể xem là vật thể sinh ra khi quay quanh trục hoành nửa hình tròn giới hạn bởi đồ thị hàm số $y = \\sqrt{R^2 - x^2}$ ($-R \\le x \\le R$), trục hoành và hai đường thẳng $x = -R, x = R$ (H.4.27)."
+  },
+  {
+    "bbox": [
+      151,
+      492,
+      770,
+      533
+    ],
+    "category": "Text",
+    "text": "Do đó, thể tích của khối cầu bán kính $R$ là"
+  },
+  {
+    "bbox": [
+      197,
+      546,
+      788,
+      767
+    ],
+    "category": "Formula",
+    "text": "$$\n\\begin{aligned}\nV &= \\pi \\int_{-R}^{R} \\left(\\sqrt{R^2 - x^2}\\right)^2 dx = \\pi \\int_{-R}^{R} (R^2 - x^2) dx \\\\\n&= \\pi \\left[ R^2 x - \\frac{x^3}{3} \\right]_{-R}^{R} = \\frac{4}{3} \\pi R^3.\n\\end{aligned}\n$$"
+  },
+  {
+    "bbox": [
+      1079,
+      177,
+      1484,
+      555
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      1227,
+      581,
+      1357,
+      612
+    ],
+    "category": "Caption",
+    "text": "Hình 4.27"
+  },
+  {
+    "bbox": [
+      107,
+      831,
+      971,
+      959
+    ],
+    "category": "Section-header",
+    "text": "### Vận dụng 3. a) Tính thể tích của khối tròn xoay sinh ra khi quay hình thang vuông $OABC$ trong mặt phẳng $Oxy$ với $OA = h, AB = R$ và $OC = r$, quanh trục $Ox$ (H.4.28)."
+  },
+  {
+    "bbox": [
+      151,
+      976,
+      969,
+      1099
+    ],
+    "category": "List-item",
+    "text": "b) Từ công thức thu được ở phần a, hãy rút ra công thức tính thể tích của khối nón có bán kính đáy bằng $R$ và chiều cao $h$."
+  },
+  {
+    "bbox": [
+      996,
+      725,
+      1487,
+      1047
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      1227,
+      1070,
+      1357,
+      1101
+    ],
+    "category": "Caption",
+    "text": "Hình 4.28"
+  },
+  {
+    "bbox": [
+      151,
+      1166,
+      294,
+      1215
+    ],
+    "category": "Section-header",
+    "text": "## BÀI TẬP"
+  },
+  {
+    "bbox": [
+      151,
+      1231,
+      1123,
+      1274
+    ],
+    "category": "List-item",
+    "text": "4.14. Tính diện tích của hình phẳng được tô màu trong Hình 4.29."
+  },
+  {
+    "bbox": [
+      151,
+      1291,
+      1041,
+      1333
+    ],
+    "category": "List-item",
+    "text": "4.15. Tính diện tích của hình phẳng giới hạn bởi các đường:"
+  },
+  {
+    "bbox": [
+      236,
+      1350,
+      698,
+      1393
+    ],
+    "category": "Formula",
+    "text": "a) $y = e^x, y = x^2 - 1, x = -1, x = 1$;"
+  },
+  {
+    "bbox": [
+      236,
+      1409,
+      680,
+      1483
+    ],
+    "category": "Formula",
+    "text": "b) $y = \\sin x, y = x, x = \\frac{\\pi}{2}, x = \\pi$;"
+  },
+  {
+    "bbox": [
+      236,
+      1483,
+      805,
+      1530
+    ],
+    "category": "Formula",
+    "text": "c) $y = 9 - x^2, y = 2x^2, x = -\\sqrt{3}, x = \\sqrt{3}$;"
+  },
+  {
+    "bbox": [
+      236,
+      1550,
+      680,
+      1598
+    ],
+    "category": "Formula",
+    "text": "d) $y = \\sqrt{x}, y = x^2, x = 0, x = 1$."
+  },
+  {
+    "bbox": [
+      1132,
+      1150,
+      1507,
+      1537
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      1217,
+      1559,
+      1346,
+      1590
+    ],
+    "category": "Caption",
+    "text": "Hình 4.29"
+  },
+  {
+    "bbox": [
+      151,
+      1615,
+      1499,
+      1909
+    ],
+    "category": "List-item",
+    "text": "4.16. Các nhà kinh tế sử dụng đường cong Lorenz để minh hoạ sự phân phối thu nhập trong một quốc gia. Gọi $x$ là đại diện cho phần trăm số gia đình trong một quốc gia và $y$ là phần trăm tổng thu nhập, mô hình $y = x$ sẽ đại diện cho một quốc gia mà các gia đình có thu nhập như nhau. Đường cong Lorenz $y = f(x)$, biểu thị phân phối thu nhập thực tế. Diện tích giữa hai mô hình này, với $0 \\le x \\le 100$, biểu thị “sự bất bình đẳng về thu nhập” của một quốc gia. Năm 2005, đường cong Lorenz của Hoa Kỳ có thể được mô hình hoá bởi hàm số"
+  },
+  {
+    "bbox": [
+      510,
+      1920,
+      1221,
+      1980
+    ],
+    "category": "Formula",
+    "text": "$$\ny = (0,00061x^2 + 0,0218x + 1\\,723)^2, \\quad 0 \\le x \\le 100,\n$$"
+  },
+  {
+    "bbox": [
+      236,
+      1989,
+      1497,
+      2076
+    ],
+    "category": "Text",
+    "text": "trong đó $x$ được tính từ các gia đình nghèo nhất đến giáu có nhất (Theo R. Larson, *Brief Calculus: An Applied Approach*, 8th edition, Cengage Learning, 2009)"
+  },
+  {
+    "bbox": [
+      236,
+      2092,
+      1100,
+      2135
+    ],
+    "category": "Text",
+    "text": "Tìm sự bất bình等 về thu nhập của Hoa Kỳ vào năm 2005."
+  },
+  {
+    "bbox": [
+      1510,
+      2208,
+      1549,
+      2241
+    ],
+    "category": "Page-footer",
+    "text": "25"
+  }
+]

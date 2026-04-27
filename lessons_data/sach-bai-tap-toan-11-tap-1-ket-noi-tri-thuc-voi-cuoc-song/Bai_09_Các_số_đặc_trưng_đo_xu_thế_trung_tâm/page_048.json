@@ -1,0 +1,162 @@
+[
+  {
+    "bbox": [
+      626,
+      154,
+      716,
+      195
+    ],
+    "category": "Page-header",
+    "text": "BÀI 9"
+  },
+  {
+    "bbox": [
+      180,
+      236,
+      1163,
+      294
+    ],
+    "category": "Section-header",
+    "text": "CÁC SỐ ĐẠC TRƯNG ĐO XU THẾ TRUNG TÂM"
+  },
+  {
+    "bbox": [
+      115,
+      347,
+      481,
+      385
+    ],
+    "category": "Section-header",
+    "text": "A. KIẾN THỨC CẦN NHỚ"
+  },
+  {
+    "bbox": [
+      115,
+      405,
+      1228,
+      527
+    ],
+    "category": "List-item",
+    "text": "1. Ở lớp 10, chúng ta đã biết cách tính các số đặc trưng của mẫu số liệu không ghép nhóm (còn gọi là mẫu số liệu gốc) $x_1, x_2, \\dots, x_n$. Tuy nhiên, trong nhiều trường hợp ta không có mẫu số liệu gốc mà chỉ có mẫu số liệu ghép nhóm dạng"
+  },
+  {
+    "bbox": [
+      171,
+      538,
+      1171,
+      657
+    ],
+    "category": "Table",
+    "text": "<table><tr><td>Nhóm</td><td>[a<sub>1</sub>; a<sub>2</sub>)</td><td>...</td><td>[a<sub>j</sub>; a<sub>j+1</sub>)</td><td>...</td><td>[a<sub>k</sub>; a<sub>k+1</sub>)</td></tr><tr><td>Tần số</td><td>m<sub>1</sub></td><td>...</td><td>m<sub>j</sub></td><td>...</td><td>m<sub>k</sub></td></tr></table>"
+  },
+  {
+    "bbox": [
+      154,
+      671,
+      1228,
+      787
+    ],
+    "category": "Text",
+    "text": "Khi đó, các số đặc trưng của mẫu số liệu ghép nhóm xấp xỉ cho các số đặc trưng của mẫu số liệu gốc. Các số đặc trưng đo xu thế trung tâm của mẫu số liệu ghép nhóm gồm số trung bình, trung vị, tức phân vị và mốt."
+  },
+  {
+    "bbox": [
+      115,
+      800,
+      756,
+      842
+    ],
+    "category": "List-item",
+    "text": "2. Số trung bình của mẫu số liệu ghép nhóm là"
+  },
+  {
+    "bbox": [
+      542,
+      850,
+      840,
+      921
+    ],
+    "category": "Formula",
+    "text": "$$ \\bar{x} = \\frac{m_1x_1 + \\dots + m_kx_k}{n} $$"
+  },
+  {
+    "bbox": [
+      154,
+      932,
+      1228,
+      1139
+    ],
+    "category": "Text",
+    "text": "trong đó, $n = m_1 + \\dots + m_k$ là tổng số quan sát (còn gọi là cỡ mẫu) và $x_j = \\frac{a_j + a_{j+1}}{2}$ gọi là giá trị đại diện của nhóm $[a_j; a_{j+1})$. Số trung bình của mẫu số liệu ghép nhóm xấp xỉ cho số trung bình của mẫu số liệu gốc, nó cho biết vị trí trung tâm của mẫu số liệu và có thể dùng để đại diện cho mẫu số liệu."
+  },
+  {
+    "bbox": [
+      115,
+      1155,
+      1026,
+      1197
+    ],
+    "category": "List-item",
+    "text": "3. Để tính trung vị $M_e$ của mẫu số liệu ghép nhóm ta làm như sau:"
+  },
+  {
+    "bbox": [
+      154,
+      1209,
+      1151,
+      1253
+    ],
+    "category": "Text",
+    "text": "Bước 1. Xác định nhóm chứa trung vị. Giả sử đó là nhóm thứ $j$: $[a_j; a_{j+1})$."
+  },
+  {
+    "bbox": [
+      154,
+      1268,
+      422,
+      1305
+    ],
+    "category": "Text",
+    "text": "Bước 2. Trung vị là"
+  },
+  {
+    "bbox": [
+      415,
+      1319,
+      969,
+      1434
+    ],
+    "category": "Formula",
+    "text": "$$ M_e = a_j + \\frac{\\frac{n}{2} - (m_1 + \\dots + m_{j-1})}{m_j} \\cdot (a_{j+1} - a_j), $$"
+  },
+  {
+    "bbox": [
+      154,
+      1449,
+      1228,
+      1623
+    ],
+    "category": "Text",
+    "text": "trong đó $n$ là cỡ mẫu. Với $j = 1$ ta quy ước $m_1 + \\dots + m_{j-1} = 0$. Trung vị chính là tức phân vị thứ hai $Q_2$. Trung vị của mẫu số liệu ghép nhóm xấp xỉ cho trung vị của mẫu số liệu gốc, nó chia mẫu số liệu thành hai phần, mỗi phần chứa 50% giá trị."
+  },
+  {
+    "bbox": [
+      115,
+      1638,
+      1228,
+      1724
+    ],
+    "category": "List-item",
+    "text": "4. Để tính tức phân vị thứ nhất $Q_1$ của mẫu số liệu ghép nhóm trước hết ta xác định nhóm chứa $Q_1$, giả sử đó là nhóm thứ $p$: $[a_p; a_{p+1})$. Khi đó,"
+  },
+  {
+    "bbox": [
+      1196,
+      1803,
+      1228,
+      1831
+    ],
+    "category": "Page-footer",
+    "text": "47"
+  }
+]

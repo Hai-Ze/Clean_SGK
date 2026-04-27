@@ -1,0 +1,222 @@
+[
+  {
+    "bbox": [
+      194,
+      156,
+      675,
+      200
+    ],
+    "category": "Text",
+    "text": "Bảng phân bố xác suất của $X$ là:"
+  },
+  {
+    "bbox": [
+      394,
+      208,
+      1251,
+      369
+    ],
+    "category": "Table",
+    "text": "<table><tr><td>X</td><td>0</td><td>1</td><td>2</td><td>3</td></tr><tr><td>P</td><td>1/6</td><td>1/2</td><td>3/10</td><td>1/30</td></tr></table>"
+  },
+  {
+    "bbox": [
+      107,
+      420,
+      1500,
+      544
+    ],
+    "category": "List-item",
+    "text": "Luyên tập 1. Một tổ có 10 học sinh nam và 6 học sinh nữ. Giáo viên chọn ngẫu nhiên đồng thời 3 học sinh. Gọi $X$ là số học sinh nam trong 3 học sinh được chọn. Lập bảng phân bố xác suất của $X$."
+  },
+  {
+    "bbox": [
+      107,
+      577,
+      1500,
+      705
+    ],
+    "category": "List-item",
+    "text": "Vận dụng 1. Một trò chơi sử dụng một集合待 20 quả cầu có kích thước và khối lượng như nhau được ghi số từ 1 đến 20. Người chơi lấy ngẫu nhiên đồng thời 3 quả cầu trong集合. Gọi $X$ là số lớn nhất ghi trên 3 quả cầu đã lấy ra."
+  },
+  {
+    "bbox": [
+      151,
+      722,
+      700,
+      765
+    ],
+    "category": "List-item",
+    "text": "a) Lập bảng phân bố xác suất của $X$."
+  },
+  {
+    "bbox": [
+      151,
+      780,
+      1497,
+      868
+    ],
+    "category": "List-item",
+    "text": "b) Người chơi thẳng cuộc nếu trong 3 quả cầu lấy ra có ít nhất 1 quả cầu ghi số lớn hơn 18. Tính xác suất thẳng của người chơi."
+  },
+  {
+    "bbox": [
+      151,
+      889,
+      335,
+      932
+    ],
+    "category": "Section-header",
+    "text": "Hướng dẫn"
+  },
+  {
+    "bbox": [
+      151,
+      947,
+      1390,
+      993
+    ],
+    "category": "List-item",
+    "text": "a) Tập các giá trị có thể của $X$ là $\\{3; 4; \\dots; 20\\}$. Ta tính $P(X = k)$, với $k \\in \\{3; 4; \\dots; 20\\}$."
+  },
+  {
+    "bbox": [
+      194,
+      1006,
+      669,
+      1054
+    ],
+    "category": "Text",
+    "text": "Số kết quả có thể là $C_{20}^3 = 1140$."
+  },
+  {
+    "bbox": [
+      194,
+      1067,
+      1497,
+      1156
+    ],
+    "category": "Text",
+    "text": "Biến cố $\\{X = k\\}$ là biến cố: “Trong 3 quả cầu lấy ra có một quả cầu đánh số $k$ và 2 quả cầu đánh số nhỏ hơn $k$”. Số kết quả thuận lợi là $C_{k-1}^2$."
+  },
+  {
+    "bbox": [
+      194,
+      1171,
+      965,
+      1268
+    ],
+    "category": "Formula",
+    "text": "$$\n\\text{Vậy } P(X = k) = \\frac{C_{k-1}^2}{C_{20}^3} = \\frac{(k-1)(k-2)}{2 \\cdot 1140} = \\frac{(k-1)(k-2)}{2280}.\n$$"
+  },
+  {
+    "bbox": [
+      151,
+      1281,
+      1356,
+      1326
+    ],
+    "category": "List-item",
+    "text": "b) Biến cố “Người chơi thẳng” là biến cố hợp của hai biến cố $\\{X = 19\\}$ và $\\{X = 20\\}$."
+  },
+  {
+    "bbox": [
+      151,
+      1387,
+      1158,
+      1445
+    ],
+    "category": "Section-header",
+    "text": "2. CÁC SỐ ĐẠC TRƯNG CỦA BIẾN NGẪU NHIÊN RỜI RẠC"
+  },
+  {
+    "bbox": [
+      151,
+      1462,
+      322,
+      1513
+    ],
+    "category": "Section-header",
+    "text": "a) Kì vọng"
+  },
+  {
+    "bbox": [
+      107,
+      1519,
+      692,
+      1562
+    ],
+    "category": "List-item",
+    "text": "HĐ3. Hình thành khái niệm kì vọng"
+  },
+  {
+    "bbox": [
+      151,
+      1569,
+      1497,
+      1741
+    ],
+    "category": "Text",
+    "text": "Giả sử số vụ vi phạm Luật Giao thông trên một đoạn đường AB trong 98 buổi tối thứ Bảy được thống kê như sau: 10 tối không có vụ nào; 20 tối có 1 vụ; 23 tối có 2 vụ; 25 tối có 3 vụ; 15 tối có 4 vụ; 5 tối có 7 vụ. Hỏi trung bình có bao nhiêu vụ vi phạm Luật Giao thông trên đoạn đường AB trong 98 buổi tối thứ Bảy đó?"
+  },
+  {
+    "bbox": [
+      151,
+      1756,
+      1497,
+      1800
+    ],
+    "category": "Text",
+    "text": "Để có một ý niệm về độ lớn trung bình của biến ngẫu nhiên $X$ ta có khái niệm kì vọng của $X$."
+  },
+  {
+    "bbox": [
+      234,
+      1839,
+      1188,
+      1884
+    ],
+    "category": "Text",
+    "text": "Cho $X$ là một biến ngẫu nhiên rời rạc với bảng phân bố xác suất:"
+  },
+  {
+    "bbox": [
+      305,
+      1901,
+      1337,
+      2025
+    ],
+    "category": "Table",
+    "text": "<table><tr><td>X</td><td>x<sub>1</sub></td><td>x<sub>2</sub></td><td>...</td><td>x<sub>n-1</sub></td><td>x<sub>n</sub></td></tr><tr><td>P</td><td>p<sub>1</sub></td><td>p<sub>2</sub></td><td>...</td><td>p<sub>n-1</sub></td><td>p<sub>n</sub></td></tr></table>"
+  },
+  {
+    "bbox": [
+      234,
+      2039,
+      1278,
+      2083
+    ],
+    "category": "Text",
+    "text": "Kì vọng của $X$, kí hiệu là $E(X)$, là một số được tính theo công thức sau:"
+  },
+  {
+    "bbox": [
+      531,
+      2101,
+      1111,
+      2146
+    ],
+    "category": "Formula",
+    "text": "$$\nE(X) = x_1p_1 + x_2p_2 + \\dots + x_{n-1}p_{n-1} + x_n p_n.\n$$"
+  },
+  {
+    "bbox": [
+      1518,
+      2208,
+      1540,
+      2240
+    ],
+    "category": "Page-footer",
+    "text": "9"
+  }
+]

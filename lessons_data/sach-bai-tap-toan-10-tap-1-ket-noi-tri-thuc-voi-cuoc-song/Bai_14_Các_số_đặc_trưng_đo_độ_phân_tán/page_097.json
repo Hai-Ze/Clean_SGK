@@ -1,0 +1,232 @@
+[
+  {
+    "bbox": [
+      211,
+      196,
+      317,
+      249
+    ],
+    "category": "Page-header",
+    "text": "Bài 6"
+  },
+  {
+    "bbox": [
+      420,
+      192,
+      1335,
+      256
+    ],
+    "category": "Page-header",
+    "text": "HỆ THỨC LƯỢNG TRONG TAM GIÁC"
+  },
+  {
+    "bbox": [
+      168,
+      299,
+      1245,
+      354
+    ],
+    "category": "Text",
+    "text": "3.7. a) Áp dụng định lí sin, tính được $b = 6\\sqrt{2}(\\sqrt{3} + 1)$, $a = 12\\sqrt{2}$."
+  },
+  {
+    "bbox": [
+      216,
+      373,
+      529,
+      422
+    ],
+    "category": "Text",
+    "text": "b) Đáp số: $R = 12$."
+  },
+  {
+    "bbox": [
+      216,
+      442,
+      862,
+      529
+    ],
+    "category": "Text",
+    "text": "c) Đáp số: $S = \\frac{1}{2}bc \\sin A = 36(\\sqrt{3} + 1)$."
+  },
+  {
+    "bbox": [
+      216,
+      554,
+      1140,
+      611
+    ],
+    "category": "Text",
+    "text": "d) Đáp số: $h_a = 3\\sqrt{2}(\\sqrt{3} + 1)$, $h_b = 6\\sqrt{2}$, $h_c = 6(\\sqrt{3} + 1)$."
+  },
+  {
+    "bbox": [
+      168,
+      647,
+      629,
+      736
+    ],
+    "category": "Text",
+    "text": "3.8. a) Đáp số: $\\cos A = -\\frac{5}{9}$."
+  },
+  {
+    "bbox": [
+      216,
+      762,
+      1482,
+      851
+    ],
+    "category": "Text",
+    "text": "b) Có thể tính diện tích theo công thức Heron hoặc công thức $S = \\frac{1}{2}bc \\sin A$."
+  },
+  {
+    "bbox": [
+      216,
+      873,
+      547,
+      926
+    ],
+    "category": "Text",
+    "text": "Đáp số: $S = 10\\sqrt{14}$."
+  },
+  {
+    "bbox": [
+      216,
+      944,
+      592,
+      1042
+    ],
+    "category": "Text",
+    "text": "c) Đáp số: $h_c = \\frac{4\\sqrt{14}}{3}$."
+  },
+  {
+    "bbox": [
+      216,
+      1064,
+      1048,
+      1165
+    ],
+    "category": "Text",
+    "text": "d) Sử dụng công thức $S = p \\cdot r$. Đáp số: $r = \\frac{\\sqrt{14}}{2}$."
+  },
+  {
+    "bbox": [
+      168,
+      1198,
+      1500,
+      1287
+    ],
+    "category": "Text",
+    "text": "3.9. a) Theo định lí côsin, $c^2 = a^2 + b^2 - 2ab \\cos C = 16 + 25 - 2 \\cdot 4 \\cdot 5 \\cdot \\frac{1}{2} = 21$."
+  },
+  {
+    "bbox": [
+      216,
+      1295,
+      479,
+      1348
+    ],
+    "category": "Text",
+    "text": "Suy ra $c = \\sqrt{21}$."
+  },
+  {
+    "bbox": [
+      216,
+      1366,
+      1251,
+      1470
+    ],
+    "category": "Text",
+    "text": "Áp dụng định lí sin, ta được $\\sin A = \\frac{a}{c} \\cdot \\sin C = \\frac{4}{\\sqrt{21}} \\cdot \\frac{\\sqrt{3}}{2} = \\frac{2}{\\sqrt{7}}$."
+  },
+  {
+    "bbox": [
+      216,
+      1499,
+      569,
+      1552
+    ],
+    "category": "Text",
+    "text": "Suy ra $\\hat{A} \\approx 49^\\circ 6' 24''$."
+  },
+  {
+    "bbox": [
+      216,
+      1570,
+      1162,
+      1675
+    ],
+    "category": "Text",
+    "text": "Cũng vậy, tính được $\\sin B = \\frac{b}{c} \\cdot \\sin C = \\frac{5}{\\sqrt{21}} \\cdot \\frac{\\sqrt{3}}{2} = \\frac{5}{2\\sqrt{7}}$."
+  },
+  {
+    "bbox": [
+      216,
+      1704,
+      587,
+      1755
+    ],
+    "category": "Text",
+    "text": "Suy ra $\\hat{B} \\approx 70^\\circ 53' 36''$."
+  },
+  {
+    "bbox": [
+      216,
+      1775,
+      554,
+      1826
+    ],
+    "category": "Text",
+    "text": "b) Đáp số: $S = 5\\sqrt{3}$."
+  },
+  {
+    "bbox": [
+      216,
+      1844,
+      1236,
+      1895
+    ],
+    "category": "Text",
+    "text": "c) Áp dụng công thức tính độ dài đường trung tuyến (Ví dụ 3)."
+  },
+  {
+    "bbox": [
+      216,
+      1911,
+      532,
+      1964
+    ],
+    "category": "Text",
+    "text": "Đáp số: $m_a = \\sqrt{19}$."
+  },
+  {
+    "bbox": [
+      168,
+      2005,
+      1429,
+      2059
+    ],
+    "category": "Text",
+    "text": "3.10. a) Từ giả thiết suy ra $\\widehat{ABC} = (90^\\circ - 24^\\circ) + (90^\\circ - 36^\\circ) = 120^\\circ$ (H.3.7)."
+  },
+  {
+    "bbox": [
+      216,
+      2071,
+      1013,
+      2121
+    ],
+    "category": "Text",
+    "text": "Áp dụng định lí côsin cho tam giác $ABC$ ta được"
+  },
+  {
+    "bbox": [
+      168,
+      2197,
+      209,
+      2230
+    ],
+    "category": "Page-footer",
+    "text": "96"
+  }
+]

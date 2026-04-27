@@ -1,0 +1,192 @@
+[
+  {
+    "bbox": [
+      201,
+      179,
+      1455,
+      319
+    ],
+    "category": "Text",
+    "text": "b) Gọi $l$ là tâm của đường tròn (C). Vì $d$ tiếp xúc với (C) tại điểm $A$ nên ta có $IA \\perp d$, do đó $l$ thuộc $\\Delta$. ặt khác, $l$ thuộc đường thẳng $d'$. Suy ra toạ độ của $l$ thoả mãn hệ phương trình"
+  },
+  {
+    "bbox": [
+      516,
+      338,
+      1139,
+      445
+    ],
+    "category": "Formula",
+    "text": "$$ \\begin{cases} 4x - 3y - 10 = 0 \\\\ 2x + y = 0 \\end{cases} \\Leftrightarrow \\begin{cases} x = 1 \\\\ y = -2 \\end{cases} \\Rightarrow l(1; -2). $$"
+  },
+  {
+    "bbox": [
+      201,
+      471,
+      1134,
+      548
+    ],
+    "category": "Formula",
+    "text": "$$ \\text{Bán kính của (C) bằng } R = IA = \\sqrt{(4-1)^2 + (2-(-2))^2} = 5. $$"
+  },
+  {
+    "bbox": [
+      201,
+      577,
+      1037,
+      635
+    ],
+    "category": "Formula",
+    "text": "$$ \\text{Vậy phương trình của (C) là } (x-1)^2 + (y+2)^2 = 25. $$"
+  },
+  {
+    "bbox": [
+      201,
+      664,
+      311,
+      707
+    ],
+    "category": "Section-header",
+    "text": "Lưu ý"
+  },
+  {
+    "bbox": [
+      201,
+      724,
+      1453,
+      812
+    ],
+    "category": "Text",
+    "text": "- Khi viết phương trình đường tròn, thông thường ta nên tìm tâm của đường tròn trước, sau đó tìm bán kính của nó."
+  },
+  {
+    "bbox": [
+      201,
+      831,
+      1307,
+      878
+    ],
+    "category": "Text",
+    "text": "- Ở câu b, sau khi tìm được tâm $l$, ta có thể tính bán kính $R$ như sau"
+  },
+  {
+    "bbox": [
+      540,
+      903,
+      1113,
+      1018
+    ],
+    "category": "Formula",
+    "text": "$$ R = d(l, d) = \\frac{|3 \\cdot 1 + 4 \\cdot (-2) - 20|}{\\sqrt{3^2 + 4^2}} = 5. $$"
+  },
+  {
+    "bbox": [
+      201,
+      1045,
+      1192,
+      1094
+    ],
+    "category": "Text",
+    "text": "- Mệnh $l$, bán kính $R$ có thể tìm dựa theo hệ điều kiện sau đây"
+  },
+  {
+    "bbox": [
+      695,
+      1118,
+      963,
+      1229
+    ],
+    "category": "Formula",
+    "text": "$$ \\begin{cases} l \\in d' \\\\ d(l, d) = R = IA. \\end{cases} $$"
+  },
+  {
+    "bbox": [
+      136,
+      1273,
+      1103,
+      1329
+    ],
+    "category": "Text",
+    "text": "7.25. Đường tròn (C) có tâm $l(1; -1)$ và có bán kính $R = \\sqrt{2}$."
+  },
+  {
+    "bbox": [
+      201,
+      1361,
+      902,
+      1411
+    ],
+    "category": "Text",
+    "text": "a) Khoảng cách từ $l$ đến đường thẳng $\\Delta$ là"
+  },
+  {
+    "bbox": [
+      641,
+      1429,
+      1013,
+      1542
+    ],
+    "category": "Formula",
+    "text": "$$ d(l, \\Delta) = \\frac{|1 - 1 + 2|}{\\sqrt{1^2 + 1^2}} = \\sqrt{2}. $$"
+  },
+  {
+    "bbox": [
+      201,
+      1569,
+      1060,
+      1620
+    ],
+    "category": "Formula",
+    "text": "$$ \\text{Ta có } d(l, \\Delta) = R, \\text{ do đó } \\Delta \\text{ là một tiếp tuyến của (C).} $$"
+  },
+  {
+    "bbox": [
+      201,
+      1646,
+      1453,
+      1743
+    ],
+    "category": "Text",
+    "text": "b) Vì đường thẳng $d$ song song với đường thẳng $\\Delta$ nên phương trình đường thẳng $d$ có dạng $x + y + m = 0$, trong đó $m \\neq 2$."
+  },
+  {
+    "bbox": [
+      201,
+      1766,
+      800,
+      1816
+    ],
+    "category": "Text",
+    "text": "$d$ là tiếp tuyến của (C) khi và chỉ khi"
+  },
+  {
+    "bbox": [
+      418,
+      1838,
+      1234,
+      1948
+    ],
+    "category": "Formula",
+    "text": "$$ d(l, d) = R \\Leftrightarrow \\frac{|1 - 1 + m|}{\\sqrt{1^2 + 1^2}} = \\sqrt{2} \\Leftrightarrow |m| = 2 \\Leftrightarrow \\begin{cases} m = 2 \\\\ m = -2. \\end{cases} $$"
+  },
+  {
+    "bbox": [
+      201,
+      1968,
+      1453,
+      2063
+    ],
+    "category": "Formula",
+    "text": "$$ \\text{Đối chiếu với điều kiện } m \\neq 2 \\text{ ta được } m = -2. \\text{ Vậy phương trình của đường thẳng } d \\text{ là } x + y - 2 = 0. $$"
+  },
+  {
+    "bbox": [
+      1398,
+      2157,
+      1448,
+      2190
+    ],
+    "category": "Page-footer",
+    "text": "101"
+  }
+]

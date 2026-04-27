@@ -1,0 +1,212 @@
+[
+  {
+    "bbox": [
+      181,
+      124,
+      1056,
+      181
+    ],
+    "category": "Text",
+    "text": "Mặt phẳng ($\\alpha$) là mặt phẳng chứa $OA$ và trục $Oz$."
+  },
+  {
+    "bbox": [
+      181,
+      208,
+      1489,
+      360
+    ],
+    "category": "Text",
+    "text": "Trục $Oz$ có vecto chỉ phương là $\\vec{k} = (0;0;1) \\Rightarrow \\vec{n} = [\\overline{OA}, \\vec{k}] = 10(\\sqrt{3};-1;0)$ là một vecto pháp tuyến của mặt phẳng ($\\alpha$). Phương trình mặt phẳng ($\\alpha$) là:"
+  },
+  {
+    "bbox": [
+      191,
+      380,
+      1039,
+      446
+    ],
+    "category": "Formula",
+    "text": "$$ \\sqrt{3}(x - 0) - 1(y - 0) + 0(z - 0) = 0 \\Leftrightarrow \\sqrt{3}x - y = 0. $$"
+  },
+  {
+    "bbox": [
+      116,
+      467,
+      1012,
+      518
+    ],
+    "category": "Text",
+    "text": "40. Theo Mục 2 bài 17 SGK Toán 12 tập hai, ta có:"
+  },
+  {
+    "bbox": [
+      194,
+      535,
+      1185,
+      657
+    ],
+    "category": "Formula",
+    "text": "$$ M(\\cos 30^{\\circ} \\cos 60^{\\circ}; -\\cos 30^{\\circ} \\sin 60^{\\circ}; \\sin 30^{\\circ}) = \\left(\\frac{\\sqrt{3}}{4}; \\frac{-3}{4}; \\frac{1}{2}\\right). $$"
+  },
+  {
+    "bbox": [
+      189,
+      678,
+      1501,
+      732
+    ],
+    "category": "Text",
+    "text": "Vì 1 đơn vị dài trong không gian $Oxyz$ tương ứng với 6 371 km trên thực tế."
+  },
+  {
+    "bbox": [
+      191,
+      742,
+      1531,
+      868
+    ],
+    "category": "Text",
+    "text": "Do đó 19 113 km trên thực tế ứng với $19\\ 113 : 6\\ 371 = 3$ đơn vị dài trong không gian $Oxyz$, tức là $OP = 3 + 1 = 4$. Do đó $\\overline{OP} = 4\\overline{OM} = (\\sqrt{3};-3;2)$."
+  },
+  {
+    "bbox": [
+      191,
+      878,
+      515,
+      949
+    ],
+    "category": "Text",
+    "text": "Vậy $P(\\sqrt{3}; -3; 2)$."
+  },
+  {
+    "bbox": [
+      122,
+      973,
+      1163,
+      1024
+    ],
+    "category": "Text",
+    "text": "41. a) Chọn giá trị đại diện cho mỗi nhóm ta có bảng số liệu:"
+  },
+  {
+    "bbox": [
+      122,
+      1040,
+      1531,
+      1251
+    ],
+    "category": "Table",
+    "text": "<table><tr><td>Giá trị đại diện</td><td>72,5</td><td>73,5</td><td>74,5</td><td>75,5</td><td>76,5</td></tr><tr><td>Số lần đo dùng thiết bị 1</td><td>1</td><td>3</td><td>8</td><td>5</td><td>3</td></tr><tr><td>Số lần đo dùng thiết bị 2</td><td>3</td><td>4</td><td>6</td><td>5</td><td>2</td></tr></table>"
+  },
+  {
+    "bbox": [
+      191,
+      1257,
+      970,
+      1310
+    ],
+    "category": "Text",
+    "text": "Với mẫu số liệu về kết quả đo dùng thiết bị 1:"
+  },
+  {
+    "bbox": [
+      191,
+      1321,
+      813,
+      1367
+    ],
+    "category": "Text",
+    "text": "Cỡ mẫu là: $n = 1 + 3 + 8 + 5 + 3 = 20$."
+  },
+  {
+    "bbox": [
+      191,
+      1394,
+      1112,
+      1486
+    ],
+    "category": "Text",
+    "text": "Số trung bình là: $\\bar{x} = \\frac{1}{20}(1 \\cdot 72,5 + \\dots + 3 \\cdot 76,5) = 74,8$."
+  },
+  {
+    "bbox": [
+      189,
+      1509,
+      1286,
+      1614
+    ],
+    "category": "Text",
+    "text": "Độ lệch chuẩn là: $s_1 = \\sqrt{\\frac{1}{20}(72,5^2 + \\dots + 3 \\cdot 76,5^2) - 74,8^2} \\approx 1,05$."
+  },
+  {
+    "bbox": [
+      189,
+      1633,
+      1249,
+      1687
+    ],
+    "category": "Text",
+    "text": "Tương tự, với mẫu số liệu về kết quả đo dùng thiết bị 2 ta có:"
+  },
+  {
+    "bbox": [
+      586,
+      1704,
+      1064,
+      1754
+    ],
+    "category": "Formula",
+    "text": "$$ n = 20; \\bar{y} = 74,45; s_2 \\approx 1,20. $$"
+  },
+  {
+    "bbox": [
+      189,
+      1774,
+      1144,
+      1828
+    ],
+    "category": "Text",
+    "text": "b) Do $s_1 < s_2$ nên thiết bị 1 cho kết quả đo ổn định hơn."
+  },
+  {
+    "bbox": [
+      116,
+      1845,
+      1537,
+      1997
+    ],
+    "category": "Text",
+    "text": "42. Gọi $A$ là biến cố: “Người đó dùng thuốc A”, $B$ là biến cố: “Người đó dùng thuốc B”, $E$ là biến cố: “Người đó hạ huyết áp”, $F$ là biến cố: “Người đó không hạ huyết áp”."
+  },
+  {
+    "bbox": [
+      189,
+      2014,
+      298,
+      2053
+    ],
+    "category": "Text",
+    "text": "Ta có:"
+  },
+  {
+    "bbox": [
+      191,
+      2079,
+      1161,
+      2137
+    ],
+    "category": "Formula",
+    "text": "$$ n(A) = 1\\ 600 + 800 = 2\\ 400, \\ n(B) = 1\\ 200 + 400 = 1\\ 600, $$"
+  },
+  {
+    "bbox": [
+      116,
+      2217,
+      179,
+      2254
+    ],
+    "category": "Page-footer",
+    "text": "112"
+  }
+]

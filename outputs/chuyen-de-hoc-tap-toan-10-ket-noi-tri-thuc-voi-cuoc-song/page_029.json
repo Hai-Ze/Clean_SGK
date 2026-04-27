@@ -1,0 +1,259 @@
+[
+  {
+    "bbox": [
+      193,
+      144,
+      814,
+      188
+    ],
+    "category": "List-item",
+    "text": "- Giả sử (2) đúng với $n = k (k \\ge 2)$, tức là"
+  },
+  {
+    "bbox": [
+      596,
+      200,
+      1097,
+      289
+    ],
+    "category": "Formula",
+    "text": "$$\n\\left(1-\\frac{1}{2^2}\\right)\\left(1-\\frac{1}{3^2}\\right)\\cdots\\left(1-\\frac{1}{k^2}\\right)=\\frac{k+1}{2k}.\n$$"
+  },
+  {
+    "bbox": [
+      150,
+      304,
+      1477,
+      349
+    ],
+    "category": "Text",
+    "text": "Ta sẽ chứng minh rằng công thức trên cũng đúng với $n = k + 1$, nghĩa là ta sẽ chứng minh"
+  },
+  {
+    "bbox": [
+      484,
+      380,
+      1211,
+      473
+    ],
+    "category": "Formula",
+    "text": "$$\n\\left(1-\\frac{1}{2^2}\\right)\\left(1-\\frac{1}{3^2}\\right)\\cdots\\left(1-\\frac{1}{k^2}\\right)\\left(1-\\frac{1}{(k+1)^2}\\right)=\\frac{k+2}{2(k+1)}.\n$$"
+  },
+  {
+    "bbox": [
+      150,
+      489,
+      762,
+      534
+    ],
+    "category": "Text",
+    "text": "Thật vậy, sử dụng giả thiết quy nạp, ta có"
+  },
+  {
+    "bbox": [
+      561,
+      546,
+      1136,
+      842
+    ],
+    "category": "Formula",
+    "text": "$$\n\\begin{aligned} & \\left(1-\\frac{1}{2^2}\\right)\\left(1-\\frac{1}{3^2}\\right)\\cdots\\left(1-\\frac{1}{k^2}\\right)\\left(1-\\frac{1}{(k+1)^2}\\right) \\\\ &= \\frac{k+1}{2k} \\cdot \\left(1-\\frac{1}{(k+1)^2}\\right) = \\frac{k+1}{2k} \\cdot \\frac{(k+1)^2-1}{(k+1)^2} \\\\ &= \\frac{k+1}{2k} \\cdot \\frac{(k+1-1)(k+1+1)}{(k+1)^2} = \\frac{k+2}{2(k+1)}. \\end{aligned}\n$$"
+  },
+  {
+    "bbox": [
+      150,
+      849,
+      725,
+      893
+    ],
+    "category": "Text",
+    "text": "Vậy (2) đúng với mọi số tự nhiên $n \\ge 2$."
+  },
+  {
+    "bbox": [
+      107,
+      912,
+      146,
+      954
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      150,
+      910,
+      1211,
+      954
+    ],
+    "category": "Text",
+    "text": "L induy tập 2. Chứng minh rằng với mọi số tự nhiên $n \\ge 2$, ta có đằng thức"
+  },
+  {
+    "bbox": [
+      488,
+      981,
+      1159,
+      1026
+    ],
+    "category": "Formula",
+    "text": "$$\na^n - b^n = (a - b)(a^{n-1} + a^{n-2}b + \\dots + ab^{n-2} + b^{n-1}).\n$$"
+  },
+  {
+    "bbox": [
+      704,
+      1091,
+      930,
+      1266
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      1018,
+      1110,
+      1465,
+      1201
+    ],
+    "category": "Formula",
+    "text": "$$\n\\begin{aligned} a^{k+1} - b^{k+1} &= a^{k+1} - a^k b + a^k b - b^{k+1} \\\\ &= a^k (a - b) + b(a^k - b^k). \\end{aligned}\n$$"
+  },
+  {
+    "bbox": [
+      150,
+      1300,
+      1378,
+      1355
+    ],
+    "category": "Section-header",
+    "text": "2. MỘT SỐ ỨNG DỤNG KHÁC CỦA PHƯƠNG PHÁP QUY NẠP TOÁN HỌC"
+  },
+  {
+    "bbox": [
+      150,
+      1376,
+      1498,
+      1462
+    ],
+    "category": "Text",
+    "text": "Trong mục 1 ta đã sử dụng phương pháp quy nạp toán học để chứng minh một số đằng thức phụ thuộc số tự nhiên $n$. Dưới đây ta xét một số ứng dụng khác của phương pháp quy nạp."
+  },
+  {
+    "bbox": [
+      107,
+      1479,
+      146,
+      1521
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      150,
+      1477,
+      854,
+      1521
+    ],
+    "category": "Text",
+    "text": "Ví dụ 3. Chứng minh rằng với mọi số tự nhiên $n$,"
+  },
+  {
+    "bbox": [
+      577,
+      1550,
+      1498,
+      1593
+    ],
+    "category": "Formula",
+    "text": "$$\nn(n+1)(n+2)\\text{ luôn chia hết cho 3.} \\qquad (3)\n$$"
+  },
+  {
+    "bbox": [
+      150,
+      1613,
+      217,
+      1647
+    ],
+    "category": "Section-header",
+    "text": "Giải"
+  },
+  {
+    "bbox": [
+      150,
+      1669,
+      744,
+      1713
+    ],
+    "category": "Text",
+    "text": "Ta chứng minh (3) bằng quy nạp theo $n$."
+  },
+  {
+    "bbox": [
+      193,
+      1731,
+      795,
+      1772
+    ],
+    "category": "List-item",
+    "text": "- Với $n = 0$ ta có $0 \\cdot (0+1) \\cdot (0+2) = 0 \\vdots 3$."
+  },
+  {
+    "bbox": [
+      150,
+      1790,
+      487,
+      1832
+    ],
+    "category": "Text",
+    "text": "Vậy (3) đúng với $n = 0$."
+  },
+  {
+    "bbox": [
+      193,
+      1850,
+      817,
+      1891
+    ],
+    "category": "List-item",
+    "text": "- Giả sử (3) đã cho đúng với $n = k$, tức là"
+  },
+  {
+    "bbox": [
+      730,
+      1911,
+      968,
+      1951
+    ],
+    "category": "Formula",
+    "text": "$$\nk(k+1)(k+2) \\vdots 3,\n$$"
+  },
+  {
+    "bbox": [
+      150,
+      1966,
+      759,
+      2010
+    ],
+    "category": "Text",
+    "text": "ta cần chứng minh (3) đúng với $n = k + 1$."
+  },
+  {
+    "bbox": [
+      150,
+      2033,
+      1308,
+      2077
+    ],
+    "category": "Text",
+    "text": "Từ giả thiết quy nạp ta suy ra $k(k+1)(k+2) = 3m$, với $m$ là số tự nhiên nào đó."
+  },
+  {
+    "bbox": [
+      93,
+      2187,
+      135,
+      2221
+    ],
+    "category": "Page-footer",
+    "text": "28"
+  }
+]

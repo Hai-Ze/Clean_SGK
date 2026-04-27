@@ -1,0 +1,202 @@
+[
+  {
+    "bbox": [
+      193,
+      154,
+      1496,
+      199
+    ],
+    "category": "List-item",
+    "text": "+ Tiền ăn uống hằng tháng: khoảng 80 nghìn đồng/ngày x 30 ngày = 2 400 nghìn đồng;"
+  },
+  {
+    "bbox": [
+      193,
+      205,
+      1496,
+      250
+    ],
+    "category": "List-item",
+    "text": "+ Tiền mua các vật dụng thiết yếu, tài liệu, dụng cụ học tập: Khoảng 200 nghìn đồng/tháng;"
+  },
+  {
+    "bbox": [
+      193,
+      256,
+      1496,
+      343
+    ],
+    "category": "List-item",
+    "text": "+ Tiền tiêu vặt, tiền phục vụ nhu cầu giải trí cá nhân (xem phim, mua sách, chuyện, ...), đi sinh nhật bạn, đóng quỹ lớp, ... đây là những khoản chi phát sinh."
+  },
+  {
+    "bbox": [
+      152,
+      346,
+      805,
+      390
+    ],
+    "category": "List-item",
+    "text": "- Bước 3: Thiết lập quy tắc thu chi cá nhân"
+  },
+  {
+    "bbox": [
+      193,
+      396,
+      1496,
+      484
+    ],
+    "category": "Text",
+    "text": "Để có thể cân đối được các khoản thu – chi và có tiền tiếtniêm, đề phòng những trường hợp đột xuất, bạn Quỳnh có thể áp dụng quy tắc: 80/10/10, ở đó:"
+  },
+  {
+    "bbox": [
+      193,
+      490,
+      1496,
+      577
+    ],
+    "category": "List-item",
+    "text": "+ Các khoản chi thiết yếu (học phí, tiền ăn, tiền thuê nhà, tiền điện, nước, ...): chiếm 80% nguồn thu;"
+  },
+  {
+    "bbox": [
+      193,
+      583,
+      1483,
+      629
+    ],
+    "category": "List-item",
+    "text": "+ Các khoản chi phát sinh (sinh nhật, đóng quỹ lớp, giải trí, ...): chiếm 10% nguồn thu;"
+  },
+  {
+    "bbox": [
+      193,
+      635,
+      781,
+      680
+    ],
+    "category": "List-item",
+    "text": "+ Tiền tiếtniêm: chiếm 10% nguồn thu."
+  },
+  {
+    "bbox": [
+      152,
+      684,
+      866,
+      726
+    ],
+    "category": "List-item",
+    "text": "- Bước 4: Tuân thủ kế hoạch tài chính cá nhân."
+  },
+  {
+    "bbox": [
+      193,
+      734,
+      1496,
+      991
+    ],
+    "category": "Text",
+    "text": "Để thực hiện thành công kế hoạch tài chính cá nhân đã lập, bạn Quỳnh cần kiến trì tuân thủ theo đúng kế hoạch đã đề ra. Nếu có khoản chi đột xuất ngoài dự kiến thì phải cắt giảm các khoản chi không thật cần thiết để tránh bị thâm hụt hay nợ nần, và có thể thu xếp thời gian ránh giúp việc cho bác chủ nhà nhằm tăng thêm khoản thu không thường xuyên để bù lại. Nếu nhu cầu thực tế có thay đổi thì lại cập nhật và điều chỉnh bản kế hoạch cho phù hợp."
+  },
+  {
+    "bbox": [
+      152,
+      1009,
+      1496,
+      1181
+    ],
+    "category": "Text",
+    "text": "Khi lập kế hoạch tài chính cá nhân cho các nhu cầu dài hạn như giáo dục hoặc sống tự lập, bên cạnh việc quản lí tài chính cá nhân thông qua việc phân bổ cân đối nguồn tài chính cá nhân cho các nhu cầu hiện tại, một vấn đề quan trọng là cần có kế hoạch để tích luỹ được số tiền cần thiết thông qua gửi tiếtniêm tích luỹ hoặc đâu tư."
+  },
+  {
+    "bbox": [
+      152,
+      1191,
+      1496,
+      1280
+    ],
+    "category": "Text",
+    "text": "Ta nhắc lại một số kiến thức về niên kim trong SGK Toán 11, tập 1 (bộ sách Kết nối tri thức với cuộc sống):"
+  },
+  {
+    "bbox": [
+      152,
+      1290,
+      1496,
+      1505
+    ],
+    "category": "List-item",
+    "text": "- *Niên kim* là một dãy các khoản tiền bằng nhau được gửi định kì. Các khoản tiền gửi định kì có thể là hằng năm, half năm, hằng quý, hằng tháng hoặc bất kì khoảng thời gian cố định nào khác. Ví dụ về niên kim là tiền gửi thường xuyên vào tài khoản tiếtniêm tích luỹ, tiền thanh toán hằng tháng khi vay mua nhà trả góp, tiền thanh toán định kì khi mua bảo hiểm nhân thọ,...."
+  },
+  {
+    "bbox": [
+      152,
+      1515,
+      1496,
+      1604
+    ],
+    "category": "List-item",
+    "text": "- Số tiền của niên kim là tổng của tất cả các khoản tiền gửi được thực hiện và tất cả các khoản tiền lãi tích lũy."
+  },
+  {
+    "bbox": [
+      193,
+      1614,
+      1496,
+      1701
+    ],
+    "category": "Text",
+    "text": "Giả sử $P$ là khoản tiền gửi được thực hiện vào cuối mỗi kì thanh toán cho một niên kim trả lãi suất $i$ trong mỗi kì thanh toán. Số tiền $A$ của niên kim sau $n$ lần gửi tiền là"
+  },
+  {
+    "bbox": [
+      714,
+      1705,
+      970,
+      1796
+    ],
+    "category": "Formula",
+    "text": "$$ A = P \\cdot \\frac{(1+i)^n - 1}{i} $$"
+  },
+  {
+    "bbox": [
+      152,
+      1800,
+      1249,
+      1846
+    ],
+    "category": "List-item",
+    "text": "- Giá trị hiện tại của niên kim là tổng các giá trị hiện tại của các khoản rút."
+  },
+  {
+    "bbox": [
+      193,
+      1860,
+      1496,
+      1948
+    ],
+    "category": "Text",
+    "text": "Giả sử một niên kim có lãi suất $i$ trong mỗi kì thanh toán. Nếu mỗi kì thanh toán rút $P$ đồng và được thực hiện trong $n$ kì, thì giá trị hiện tại $V$ của niên kim là"
+  },
+  {
+    "bbox": [
+      707,
+      1952,
+      976,
+      2045
+    ],
+    "category": "Formula",
+    "text": "$$ V = P \\cdot \\frac{1 - (1+i)^{-n}}{i} $$"
+  },
+  {
+    "bbox": [
+      1509,
+      2207,
+      1548,
+      2240
+    ],
+    "category": "Page-footer",
+    "text": "65"
+  }
+]

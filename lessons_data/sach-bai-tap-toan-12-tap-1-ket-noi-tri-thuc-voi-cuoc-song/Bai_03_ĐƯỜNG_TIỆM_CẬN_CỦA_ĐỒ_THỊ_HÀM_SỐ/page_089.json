@@ -1,0 +1,162 @@
+[
+  {
+    "bbox": [
+      138,
+      157,
+      489,
+      211
+    ],
+    "category": "Text",
+    "text": "- Bảng biến thiên:"
+  },
+  {
+    "bbox": [
+      291,
+      226,
+      1350,
+      596
+    ],
+    "category": "Table",
+    "text": "<table><tr><td>x</td><td>1</td><td>5</td><td>+∞</td></tr><tr><td>f'(x)</td><td>-</td><td>0</td><td>+</td></tr><tr><td>f(x)</td><td>15,2</td><td>12</td><td>+∞</td></tr></table>"
+  },
+  {
+    "bbox": [
+      151,
+      611,
+      1552,
+      729
+    ],
+    "category": "Text",
+    "text": "b) Số lượng sản phẩm cần sản xuất là $x = 5$ để chi phí trung bình là thấp nhất: $f_{CT} = 12$ (triệu đồng)."
+  },
+  {
+    "bbox": [
+      104,
+      762,
+      1270,
+      861
+    ],
+    "category": "Text",
+    "text": "1.38. a) Đường thẳng qua A và B có phương trình $\\frac{y-2}{-2} = \\frac{x-3}{t-3}$."
+  },
+  {
+    "bbox": [
+      160,
+      883,
+      1355,
+      983
+    ],
+    "category": "Text",
+    "text": "Hay $y = 2 - \\frac{2}{t-3}(x-3)$. Vì vậy điểm C có tung độ là $y_C = 2 + \\frac{6}{t-3}$."
+  },
+  {
+    "bbox": [
+      160,
+      1008,
+      1006,
+      1111
+    ],
+    "category": "Text",
+    "text": "Diện tích tam giác OBC là $S(t) = t \\cdot y_C = \\frac{2t^2}{t-3}$."
+  },
+  {
+    "bbox": [
+      160,
+      1131,
+      1369,
+      1186
+    ],
+    "category": "Text",
+    "text": "b) Khảo sát sự biến thiên của hàm số $y = S(t)$. Tập xác định: $(3; +\\infty)$."
+  },
+  {
+    "bbox": [
+      160,
+      1202,
+      914,
+      1296
+    ],
+    "category": "Text",
+    "text": "Sự biến thiên: Ta có $S(t) = 2t + 6 + \\frac{18}{t-3}$."
+  },
+  {
+    "bbox": [
+      160,
+      1324,
+      1072,
+      1437
+    ],
+    "category": "Formula",
+    "text": "$$ \\bullet S'(t) = \\frac{2t^2 - 12t}{(t-3)^2}, \\quad S'(t) = 0 \\Leftrightarrow t = 6 \\text{ (do } t > 3 \\text{).} $$"
+  },
+  {
+    "bbox": [
+      160,
+      1455,
+      1530,
+      1512
+    ],
+    "category": "Formula",
+    "text": "$$ \\bullet \\text{ Hàm số } S(t) \\text{ nghịch biến trên khoảng } (3; 6), \\text{ đồng biến trên khoảng } (6; +\\infty). $$"
+  },
+  {
+    "bbox": [
+      160,
+      1532,
+      986,
+      1585
+    ],
+    "category": "Formula",
+    "text": "$$ \\bullet \\text{ Hàm số đạt cực tiểu tại } t = 6 \\text{ với } S_{CT} = 24. $$"
+  },
+  {
+    "bbox": [
+      160,
+      1609,
+      1438,
+      1688
+    ],
+    "category": "Formula",
+    "text": "$$ \\bullet \\text{ Global hạn vô cực: } \\lim_{t \\to 3^+} S(t) = +\\infty, \\text{ giới hạn tại vô cực: } \\lim_{t \\to +\\infty} S(t) = +\\infty. $$"
+  },
+  {
+    "bbox": [
+      160,
+      1706,
+      508,
+      1759
+    ],
+    "category": "Text",
+    "text": "- Bảng biến thiên:"
+  },
+  {
+    "bbox": [
+      311,
+      1766,
+      1350,
+      2134
+    ],
+    "category": "Table",
+    "text": "<table><tr><td>x</td><td>3</td><td>6</td><td>+∞</td></tr><tr><td>S'(t)</td><td>-</td><td>0</td><td>+</td></tr><tr><td>S(t)</td><td>+∞</td><td>24</td><td>+∞</td></tr></table>"
+  },
+  {
+    "bbox": [
+      160,
+      2143,
+      1095,
+      2202
+    ],
+    "category": "Text",
+    "text": "c) Diện tích tam giác OBC nhỏ nhất với điểm B(6; 0)."
+  },
+  {
+    "bbox": [
+      1505,
+      2260,
+      1544,
+      2297
+    ],
+    "category": "Page-footer",
+    "text": "91"
+  }
+]

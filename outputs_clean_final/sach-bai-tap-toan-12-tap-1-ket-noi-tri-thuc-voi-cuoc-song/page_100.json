@@ -1,0 +1,172 @@
+[
+  {
+    "bbox": [
+      162,
+      148,
+      883,
+      266
+    ],
+    "category": "Text",
+    "text": "1.66. a) Ta có $y' = \\frac{mx^2 + 4mx + 4m - 1}{(x + 2)^2}$."
+  },
+  {
+    "bbox": [
+      213,
+      297,
+      1590,
+      416
+    ],
+    "category": "Text",
+    "text": "Xét phương trình: $y' = 0 \\Leftrightarrow mx^2 + 4mx + 4m - 1 = 0$ ($x = -2$ không phải là nghiệm của tử thức của $y'$ với mọi $m$)."
+  },
+  {
+    "bbox": [
+      213,
+      432,
+      1295,
+      487
+    ],
+    "category": "Text",
+    "text": "Khi $m > 0$ thì đây là phương trình bậc hai (ẩn $x$) có $\\Delta' = m > 0$."
+  },
+  {
+    "bbox": [
+      213,
+      505,
+      1227,
+      561
+    ],
+    "category": "Text",
+    "text": "Do đó, phương trình $y' = 0$ luôn có hai nghiệm phân biệt:"
+  },
+  {
+    "bbox": [
+      358,
+      587,
+      1395,
+      703
+    ],
+    "category": "Formula",
+    "text": "$$ x_1 = \\frac{-4m - \\sqrt{m}}{2m} = -2 - \\frac{1}{2\\sqrt{m}}; x_2 = \\frac{-4m + \\sqrt{m}}{2m} = -2 + \\frac{1}{2\\sqrt{m}} $$"
+  },
+  {
+    "bbox": [
+      220,
+      722,
+      855,
+      776
+    ],
+    "category": "Text",
+    "text": "Hàm số có bảng biến thiên như sau:"
+  },
+  {
+    "bbox": [
+      220,
+      789,
+      1586,
+      1178
+    ],
+    "category": "Table",
+    "text": "<table><tr><td>$x$</td><td>$-\\infty$</td><td>$x_1$</td><td>$-2$</td><td>$x_2$</td><td>$+\\infty$</td></tr><tr><td>$y'$</td><td colspan=\"3\">$+$ $0$ $-$</td><td colspan=\"2\">$-$ $0$ $+$</td></tr><tr><td>$y$</td><td>$-\\infty$</td><td>$y_1$</td><td>$-\\infty$</td><td>$y_2$</td><td>$+\\infty$</td></tr></table>"
+  },
+  {
+    "bbox": [
+      220,
+      1190,
+      1158,
+      1244
+    ],
+    "category": "Text",
+    "text": "Vậy hàm số luôn có cực đại và cực tiểu với mọi $m > 0$."
+  },
+  {
+    "bbox": [
+      220,
+      1267,
+      1035,
+      1370
+    ],
+    "category": "Text",
+    "text": "b) Với $m = 1$, hàm số trở thành $y = \\frac{x^2 + x - 1}{x + 2}$."
+  },
+  {
+    "bbox": [
+      220,
+      1389,
+      628,
+      1438
+    ],
+    "category": "Text",
+    "text": "Tập xác định: $\\mathbb{R} \\setminus \\{-2\\}$."
+  },
+  {
+    "bbox": [
+      220,
+      1469,
+      1186,
+      1584
+    ],
+    "category": "Text",
+    "text": "Ta có $y' = \\frac{x^2 + 4x + 3}{(x + 2)^2}$; $y' = 0 \\Leftrightarrow x = -3$ hoặc $x = -1$."
+  },
+  {
+    "bbox": [
+      213,
+      1611,
+      558,
+      1682
+    ],
+    "category": "Text",
+    "text": "Ta có $\\lim_{x \\to \\pm\\infty} y = \\pm\\infty$."
+  },
+  {
+    "bbox": [
+      213,
+      1708,
+      1586,
+      1845
+    ],
+    "category": "Text",
+    "text": "Ta có $\\lim_{x \\to -2^+} y = +\\infty$ và $\\lim_{x \\to -2^-} y = -\\infty$. Đồ thị nhận đường thẳng $x = -2$ làm tiệm cận đứng."
+  },
+  {
+    "bbox": [
+      213,
+      1864,
+      825,
+      1973
+    ],
+    "category": "Text",
+    "text": "Ta có $y = \\frac{x^2 + x - 1}{x + 2} = x - 1 + \\frac{1}{x + 2}$."
+  },
+  {
+    "bbox": [
+      207,
+      1998,
+      952,
+      2095
+    ],
+    "category": "Text",
+    "text": "Suy ra $\\lim_{x \\to \\pm\\infty} [y - (x - 1)] = \\lim_{x \\to \\pm\\infty} \\frac{1}{x + 2} = 0$."
+  },
+  {
+    "bbox": [
+      207,
+      2108,
+      1169,
+      2167
+    ],
+    "category": "Text",
+    "text": "Vậy đường thẳng $y = x - 1$ là tiệm cận xiên của đồ thị."
+  },
+  {
+    "bbox": [
+      155,
+      2244,
+      217,
+      2281
+    ],
+    "category": "Page-footer",
+    "text": "102"
+  }
+]

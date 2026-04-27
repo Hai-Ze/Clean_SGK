@@ -1,0 +1,202 @@
+[
+  {
+    "bbox": [
+      215,
+      183,
+      1411,
+      242
+    ],
+    "category": "Text",
+    "text": "Suy ra $DA = DB \\Leftrightarrow DA^2 = DB^2 \\Leftrightarrow (2-d)^2 + 9 = (3-d)^2 + 4 \\Leftrightarrow d = 0$."
+  },
+  {
+    "bbox": [
+      215,
+      254,
+      1021,
+      306
+    ],
+    "category": "Text",
+    "text": "Vậy điểm $D$ cần tìm trùng với gốc toạ độ $O(0; 0)$."
+  },
+  {
+    "bbox": [
+      166,
+      336,
+      1507,
+      458
+    ],
+    "category": "Text",
+    "text": "**Ví dụ 4.** Trong mặt phẳng toạ độ $Oxy$ cho hai điểm $A(1; 2)$ và $B(3; -4)$. Tìm toạ độ của điểm $C$ thuộc trục tung sao cho vecto $\\overrightarrow{CA} + \\overrightarrow{CB}$ có độ dài ngắn nhất."
+  },
+  {
+    "bbox": [
+      166,
+      479,
+      246,
+      519
+    ],
+    "category": "Text",
+    "text": "**Giải**"
+  },
+  {
+    "bbox": [
+      166,
+      541,
+      1268,
+      602
+    ],
+    "category": "Text",
+    "text": "Xét điểm $C(0; c) \\in Oy$. Khi đó $\\overrightarrow{CA} = (1; 2-c)$ và $\\overrightarrow{CB} = (3; -4-c)$."
+  },
+  {
+    "bbox": [
+      166,
+      625,
+      1256,
+      693
+    ],
+    "category": "Text",
+    "text": "Do đó $\\overrightarrow{CA} + \\overrightarrow{CB} = (4; -2 - 2c)$, suy ra $|\\overrightarrow{CA} + \\overrightarrow{CB}| = \\sqrt{16 + 4(1+c)^2}$."
+  },
+  {
+    "bbox": [
+      166,
+      717,
+      1507,
+      902
+    ],
+    "category": "Text",
+    "text": "Do $(1+c)^2 \\ge 0 \\forall c$, đằng thức xảy ra khi và chỉ khi $c = -1$, nên $|\\overrightarrow{CA} + \\overrightarrow{CB}| \\ge 4$, đằng thức xảy ra khi và chỉ khi $c = -1$. vậy với điểm $C(0; -1) \\in Oy$ thì vecto $\\overrightarrow{CA} + \\overrightarrow{CB}$ có độ dài ngắn nhất."
+  },
+  {
+    "bbox": [
+      166,
+      917,
+      329,
+      961
+    ],
+    "category": "Text",
+    "text": "**Nhận xét**"
+  },
+  {
+    "bbox": [
+      166,
+      980,
+      1507,
+      1148
+    ],
+    "category": "List-item",
+    "text": "- Với mỗi điểm $C$ đều có $\\overrightarrow{CA} + \\overrightarrow{CB} = 2\\overrightarrow{CI}$, với $I$ là trung điểm $AB$. Suy ra vecto $\\overrightarrow{CA} + \\overrightarrow{CB}$ có độ dài ngắn nhất khi và chỉ khi vecto $\\overrightarrow{CI}$ có độ dài ngắn nhất. Từ đó, do $C$ thuộc trục tung, nên $C$ là hình chiếu vuông góc của $I$ trên trục tung."
+  },
+  {
+    "bbox": [
+      166,
+      1157,
+      1507,
+      1267
+    ],
+    "category": "List-item",
+    "text": "- Khái quát, ta có bài toán tìm được điểm $C$ thuộc đường thẳng $\\Delta$ sao cho vecto $\\alpha\\overrightarrow{CA} + \\beta\\overrightarrow{CB}$ có độ dài ngắn nhất, với $\\alpha, \\beta$ là hai hằng số cho trước."
+  },
+  {
+    "bbox": [
+      166,
+      1322,
+      377,
+      1373
+    ],
+    "category": "Section-header",
+    "text": "## C -Board"
+  },
+  {
+    "bbox": [
+      166,
+      1396,
+      1507,
+      1547
+    ],
+    "category": "Text",
+    "text": "4.22. Trong mặt phẳng toạ độ $Oxy$ cho ba điểm $M(4; 0)$, $N(5; 2)$ và $P(2; 3)$. Tìm toạ độ các định của tam giác $ABC$, biết $M, N, P$ theo thứ tự là trung điểm các cạnh $BC, CA, AB$."
+  },
+  {
+    "bbox": [
+      166,
+      1567,
+      1400,
+      1618
+    ],
+    "category": "Text",
+    "text": "4.23. Trong mặt phẳng toạ độ $Oxy$ cho ba điểm $A(2; -1)$, $B(1; 4)$ và $C(7, 0)$."
+  },
+  {
+    "bbox": [
+      215,
+      1636,
+      1507,
+      1733
+    ],
+    "category": "Text",
+    "text": "a) Tính độ dài các đoạn thẳng $AB, BC$ và $CA$. Từ đó suy ra tam giác $ABC$ là một tam giác vuông cân."
+  },
+  {
+    "bbox": [
+      215,
+      1743,
+      1329,
+      1792
+    ],
+    "category": "Text",
+    "text": "b) Tìm toạ độ của điểm $D$ sao cho tức giác $ABDC$ là một hình vuông."
+  },
+  {
+    "bbox": [
+      166,
+      1808,
+      1298,
+      1859
+    ],
+    "category": "Text",
+    "text": "4.24. Trong mặt phẳng toạ độ $Oxy$ cho hai điểm $M(-2; 1)$ và $N(4; 5)$."
+  },
+  {
+    "bbox": [
+      215,
+      1877,
+      1102,
+      1926
+    ],
+    "category": "Text",
+    "text": "a) Tìm toạ độ của điểm $P$ thuộc $Ox$ sao cho $PM = PN$."
+  },
+  {
+    "bbox": [
+      215,
+      1944,
+      979,
+      1996
+    ],
+    "category": "Text",
+    "text": "b) Tìm toạ độ của điểm $Q$ sao cho $\\overrightarrow{MQ} = 2\\overrightarrow{PN}$."
+  },
+  {
+    "bbox": [
+      215,
+      2022,
+      1507,
+      2125
+    ],
+    "category": "Text",
+    "text": "c) Tìm toạ độ của điểm $R$ thoả mãn $\\overrightarrow{RM} + 2\\overrightarrow{RN} = \\vec{0}$. Từ đó suy ra $P, Q, R$ thẳng hàng."
+  },
+  {
+    "bbox": [
+      166,
+      2196,
+      210,
+      2231
+    ],
+    "category": "Page-footer",
+    "text": "58"
+  }
+]

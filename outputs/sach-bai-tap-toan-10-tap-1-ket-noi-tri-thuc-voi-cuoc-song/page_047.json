@@ -1,0 +1,201 @@
+[
+  {
+    "bbox": [
+      168,
+      179,
+      366,
+      225
+    ],
+    "category": "Section-header",
+    "text": "Giải (H.4.1)"
+  },
+  {
+    "bbox": [
+      168,
+      242,
+      935,
+      440
+    ],
+    "category": "List-item",
+    "text": "a) Do tức giác $ABCD$ là hình thoi, nên các catch cạnh đối diện song song và bằng nhau, hai đường chéo cắt nhau tại trung điểm của mỗi đường. Từ đó"
+  },
+  {
+    "bbox": [
+      215,
+      461,
+      935,
+      569
+    ],
+    "category": "List-item",
+    "text": "- Hai vecto $\\overrightarrow{AB}$ và $\\overrightarrow{DC}$ cùng hướng và cùng độ dài;"
+  },
+  {
+    "bbox": [
+      215,
+      588,
+      935,
+      696
+    ],
+    "category": "List-item",
+    "text": "- Hai vecto $\\overrightarrow{DA}$ và $\\overrightarrow{BC}$ against hướng và cùng độ dài;"
+  },
+  {
+    "bbox": [
+      215,
+      717,
+      1435,
+      776
+    ],
+    "category": "List-item",
+    "text": "- Hai vecto $\\overrightarrow{BC}$ và $\\overrightarrow{CD}$ không cùng phương, nhưng có độ dài bằng nhau;"
+  },
+  {
+    "bbox": [
+      215,
+      797,
+      1081,
+      853
+    ],
+    "category": "List-item",
+    "text": "- Hai vecto $\\overrightarrow{OA}$ và $\\overrightarrow{CO}$ cùng hướng và cùng độ dài;"
+  },
+  {
+    "bbox": [
+      215,
+      874,
+      1191,
+      932
+    ],
+    "category": "List-item",
+    "text": "- Hai vecto $\\overrightarrow{BO}$ và $\\overrightarrow{DO}$ cùng độ dài, nhưng against hướng."
+  },
+  {
+    "bbox": [
+      168,
+      947,
+      610,
+      996
+    ],
+    "category": "List-item",
+    "text": "b) Theo kết quả của câu a,"
+  },
+  {
+    "bbox": [
+      215,
+      1017,
+      1381,
+      1073
+    ],
+    "category": "List-item",
+    "text": "- Do hai vecto $\\overrightarrow{AB}$ và $\\overrightarrow{DC}$ cùng hướng và cùng độ dài, nên $\\overrightarrow{AB} = \\overrightarrow{DC}$;"
+  },
+  {
+    "bbox": [
+      215,
+      1094,
+      1381,
+      1154
+    ],
+    "category": "List-item",
+    "text": "- Do hai vecto $\\overrightarrow{OA}$ và $\\overrightarrow{CO}$ cùng hướng và cùng độ dài, nên $\\overrightarrow{OA} = \\overrightarrow{CO}$;"
+  },
+  {
+    "bbox": [
+      215,
+      1175,
+      1508,
+      1304
+    ],
+    "category": "List-item",
+    "text": "- Do hai vecto $\\overrightarrow{DA}$ và $\\overrightarrow{BC}$ có cùng độ dài, nhưng against hướng nên $\\overrightarrow{DA}$ và $\\overrightarrow{BC}$ không bằng nhau. Tương tự, $\\overrightarrow{BO}$ và $\\overrightarrow{DO}$ không bằng nhau;"
+  },
+  {
+    "bbox": [
+      215,
+      1325,
+      1508,
+      1434
+    ],
+    "category": "List-item",
+    "text": "- Do hai vecto $\\overrightarrow{BC}$ và $\\overrightarrow{CD}$ không cùng phương, vì vậy $\\overrightarrow{BC}$ và $\\overrightarrow{CD}$ không bằng nhau."
+  },
+  {
+    "bbox": [
+      215,
+      1446,
+      1508,
+      1555
+    ],
+    "category": "Text",
+    "text": "Vậy, trong những catch vecto được xét, có 2 catch gồm hai vecto bằng nhau, đó là $\\overrightarrow{AB}$ và $\\overrightarrow{DC}$; $\\overrightarrow{OA}$ và $\\overrightarrow{CO}$."
+  },
+  {
+    "bbox": [
+      981,
+      234,
+      1503,
+      592
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      1130,
+      612,
+      1258,
+      647
+    ],
+    "category": "Caption",
+    "text": "Hình 4.1"
+  },
+  {
+    "bbox": [
+      168,
+      1594,
+      1508,
+      1748
+    ],
+    "category": "Text",
+    "text": "Ví dụ 2. Cho tam giác $ABC$. Vẽ các đường trung tuyến $AD, BE, CF$ của tam giác ($D \\in BC, E \\in CA, F \\in AB$). Xét các vecto có đầu mút được lấy từ các điểm $A, B, C, D, E, F$."
+  },
+  {
+    "bbox": [
+      168,
+      1771,
+      1120,
+      1828
+    ],
+    "category": "Text",
+    "text": "Hãy chỉ ra các bộ ba vecto khác $\\vec{0}$ và đối một bằng nhau."
+  },
+  {
+    "bbox": [
+      168,
+      1853,
+      366,
+      1898
+    ],
+    "category": "Section-header",
+    "text": "Giải (H.4.2)"
+  },
+  {
+    "bbox": [
+      168,
+      1911,
+      1508,
+      2113
+    ],
+    "category": "Text",
+    "text": "Từ giả thiết suy ra $D$ là trung điểm $BC, E$ là trung điểm $CA$ và $F$ là trung điểm $AB$. Từ đó $DE, EF, FD$ là các đường trung bình của tam giác. Do đó, hai đoạn thẳng $DE, BF$ song song và bằng nhau, hai đoạn thẳng $DE, FA$ song song và bằng nhau. Suy ra các tức giác $AEDF, FEDB$ là hình bình hành. Do đó các vecto"
+  },
+  {
+    "bbox": [
+      168,
+      2197,
+      210,
+      2230
+    ],
+    "category": "Page-footer",
+    "text": "46"
+  }
+]

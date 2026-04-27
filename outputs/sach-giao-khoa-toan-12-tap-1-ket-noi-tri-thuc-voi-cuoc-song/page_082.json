@@ -1,0 +1,242 @@
+[
+  {
+    "bbox": [
+      121,
+      138,
+      324,
+      235
+    ],
+    "category": "Page-header",
+    "text": "Bài 10"
+  },
+  {
+    "bbox": [
+      554,
+      154,
+      1092,
+      292
+    ],
+    "category": "Page-header",
+    "text": "PHƯƠNG SAI VÀ ĐỘ LỆCH CHUẤN"
+  },
+  {
+    "bbox": [
+      188,
+      377,
+      407,
+      425
+    ],
+    "category": "Section-header",
+    "text": "THUẬT NGỮ"
+  },
+  {
+    "bbox": [
+      188,
+      432,
+      377,
+      468
+    ],
+    "category": "List-item",
+    "text": "- Phương sai"
+  },
+  {
+    "bbox": [
+      188,
+      472,
+      411,
+      510
+    ],
+    "category": "List-item",
+    "text": "- Độ lệch chuẩn"
+  },
+  {
+    "bbox": [
+      549,
+      372,
+      912,
+      422
+    ],
+    "category": "Section-header",
+    "text": "KIẾN THỨC, KĨ NĂNG"
+  },
+  {
+    "bbox": [
+      549,
+      428,
+      1392,
+      468
+    ],
+    "category": "List-item",
+    "text": "- Tính phương sai, độ lệch chuẩn của mẫu số liệu ghép nhóm."
+  },
+  {
+    "bbox": [
+      549,
+      472,
+      1449,
+      546
+    ],
+    "category": "List-item",
+    "text": "- Hiểu ý nghĩa, vai trò của phương sai, độ lệch chuẩn trong việc đo mức độ phân tán."
+  },
+  {
+    "bbox": [
+      149,
+      615,
+      1499,
+      758
+    ],
+    "category": "Text",
+    "text": "Để xác định độ ổn định của một máy đo độ ẩm không khí, người ta dùng máy này để đo 20 lần. Nếu độ lệch chuẩn của mẫu số liệu đo lớn hơn 0,15 thì người ta sẽ đưa máy đo đi sửa chữa. Trong một lần lấy mẫu, kĩ thuật viên có được mẫu số liệu ghép nhóm sau:"
+  },
+  {
+    "bbox": [
+      151,
+      783,
+      1492,
+      905
+    ],
+    "category": "Table",
+    "text": "<table><tr><td>Độ ẩm (%)</td><td>[52; 52,1)</td><td>[52,1; 52,2)</td><td>[52,2; 52,3)</td><td>[52,3; 52,4)</td><td>[52,4; 52,5)</td></tr><tr><td>Tần số</td><td>1</td><td>5</td><td>8</td><td>4</td><td>2</td></tr></table>"
+  },
+  {
+    "bbox": [
+      149,
+      933,
+      939,
+      977
+    ],
+    "category": "Text",
+    "text": "Liệu có cần đưa máy đo này đi sửa chữa hay không?"
+  },
+  {
+    "bbox": [
+      149,
+      1035,
+      846,
+      1096
+    ],
+    "category": "Section-header",
+    "text": "1. PHƯƠNG SAI VÀ ĐỘ LỆCH CHUẤN"
+  },
+  {
+    "bbox": [
+      107,
+      1125,
+      1497,
+      1173
+    ],
+    "category": "Text",
+    "text": "»**HĐ1.** Trở lại bài toán trong tình huống mở đầu. Gọi $x_1, \\dots, x_{20}$ là các kết quả đo (mẫu số liệu gốc)."
+  },
+  {
+    "bbox": [
+      149,
+      1182,
+      1497,
+      1228
+    ],
+    "category": "Text",
+    "text": "a) Có thể tính được chính xác phương sai và độ lệch chuẩn của mẫu số liệu gốc hay không?"
+  },
+  {
+    "bbox": [
+      149,
+      1240,
+      1489,
+      1286
+    ],
+    "category": "Text",
+    "text": "b) Thảo luận và đề xuất ước lượng cho phương sai và độ lệch chuẩn của mẫu số liệu gốc."
+  },
+  {
+    "bbox": [
+      149,
+      1307,
+      827,
+      1351
+    ],
+    "category": "Text",
+    "text": "Xét mẫu số liệu ghép nhóm cho bởi Bảng 3.1."
+  },
+  {
+    "bbox": [
+      169,
+      1429,
+      1483,
+      1520
+    ],
+    "category": "List-item",
+    "text": "- Phương sai của mẫu số liệu ghép nhóm, kí hiệu là $s^2$, là một số được tính theo công thức sau:"
+  },
+  {
+    "bbox": [
+      579,
+      1538,
+      1092,
+      1630
+    ],
+    "category": "Formula",
+    "text": "$$\ns^2 = \\frac{m_1(x_1 - \\bar{x})^2 + \\dots + m_k(x_k - \\bar{x})^2}{n};\n$$"
+  },
+  {
+    "bbox": [
+      211,
+      1642,
+      1483,
+      1719
+    ],
+    "category": "Text",
+    "text": "trong đó, $n = m_1 + \\dots + m_k$; $x_i = \\frac{a_i + a_{i+1}}{2}$ với $i = 1, 2, \\dots, k$ là giá trị đại diện cho nhóm"
+  },
+  {
+    "bbox": [
+      211,
+      1735,
+      1335,
+      1813
+    ],
+    "category": "Text",
+    "text": "$[a_i; a_{i+1}]$ và $\\bar{x} = \\frac{m_1x_1 + \\dots + m_kx_k}{n}$ là số trung bình của mẫu số liệu ghép nhóm."
+  },
+  {
+    "bbox": [
+      169,
+      1840,
+      1483,
+      1948
+    ],
+    "category": "List-item",
+    "text": "- Độ lệch chuẩn của mẫu số liệu ghép nhóm, kí hiệu là $s$, là căn bậc hai số học của phương sai của mẫu số liệu ghép nhóm, tức là $s = \\sqrt{s^2}$."
+  },
+  {
+    "bbox": [
+      149,
+      2007,
+      1441,
+      2087
+    ],
+    "category": "Text",
+    "text": "Nhận xét. Ta có thể tính phương sai theo công thức: $s^2 = \\frac{1}{n}(m_1 \\cdot x_1^2 + \\dots + m_k \\cdot x_k^2) - (\\bar{x})^2$."
+  },
+  {
+    "bbox": [
+      149,
+      2101,
+      998,
+      2146
+    ],
+    "category": "Text",
+    "text": "Độ lệch chuẩn có cùng đơn vị với đơn vị của mẫu số liệu."
+  },
+  {
+    "bbox": [
+      94,
+      2211,
+      134,
+      2243
+    ],
+    "category": "Page-footer",
+    "text": "80"
+  }
+]

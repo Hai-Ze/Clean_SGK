@@ -1,0 +1,259 @@
+[
+  {
+    "bbox": [
+      171,
+      185,
+      318,
+      281
+    ],
+    "category": "Page-header",
+    "text": "Bài 7"
+  },
+  {
+    "bbox": [
+      534,
+      192,
+      1095,
+      327
+    ],
+    "category": "Page-header",
+    "text": "HỆ TRỤC TOẠ ĐỘ\nTRONG KHÔNG GIAN"
+  },
+  {
+    "bbox": [
+      188,
+      433,
+      407,
+      481
+    ],
+    "category": "Section-header",
+    "text": "THUẬT NGỮ"
+  },
+  {
+    "bbox": [
+      188,
+      486,
+      641,
+      523
+    ],
+    "category": "List-item",
+    "text": "- Hệ trục toạ độ trong không gian"
+  },
+  {
+    "bbox": [
+      188,
+      528,
+      673,
+      567
+    ],
+    "category": "List-item",
+    "text": "- Toạ độ của điểm trong không gian"
+  },
+  {
+    "bbox": [
+      188,
+      574,
+      685,
+      611
+    ],
+    "category": "List-item",
+    "text": "- Toạ độ của vecto trong không gian"
+  },
+  {
+    "bbox": [
+      728,
+      427,
+      1087,
+      478
+    ],
+    "category": "Section-header",
+    "text": "KIẾN THỨC, KĨ NĂNG"
+  },
+  {
+    "bbox": [
+      728,
+      483,
+      1453,
+      557
+    ],
+    "category": "List-item",
+    "text": "- NHận biết toạ độ của điểm, của vecto đối với hệ trục toạ độ."
+  },
+  {
+    "bbox": [
+      728,
+      562,
+      1453,
+      642
+    ],
+    "category": "List-item",
+    "text": "- Vận dụng toạ độ của vecto để giải một số bài toán có liên quan đến thực tiễn."
+  },
+  {
+    "bbox": [
+      150,
+      720,
+      1034,
+      919
+    ],
+    "category": "Text",
+    "text": "Trong Hình 2.34, một chiếc bóng den được treo cách sàn nhà là 2 m, cách hai bước tường lần lượt là 1 m và 1,5 m. Kiến thức toán học nào giúp mô tả chính xác và ngắn hạn vị trí của chiếc bóng den trong không gian?"
+  },
+  {
+    "bbox": [
+      1086,
+      716,
+      1497,
+      1047
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      1221,
+      1074,
+      1354,
+      1106
+    ],
+    "category": "Caption",
+    "text": "Hình 2.34"
+  },
+  {
+    "bbox": [
+      150,
+      1130,
+      929,
+      1184
+    ],
+    "category": "Section-header",
+    "text": "1. HỆ TRỤC TOẠ ĐỘ TRONG KHÔNG GIAN"
+  },
+  {
+    "bbox": [
+      107,
+      1226,
+      146,
+      1267
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      150,
+      1228,
+      1034,
+      1269
+    ],
+    "category": "Section-header",
+    "text": "HĐ1. Hình thành khái niệm hệ trục toạ độ trong không gian"
+  },
+  {
+    "bbox": [
+      150,
+      1295,
+      1034,
+      1441
+    ],
+    "category": "Text",
+    "text": "Trong không gian, xét ba trục $Ox, Oy, Oz$ có chung gốc $O$ và đối một vuông góc với nhau. Gọi $\\vec{i}, \\vec{j}, \\vec{k}$ là các vecto đơn vị trên các trục đó (H.2.35)."
+  },
+  {
+    "bbox": [
+      150,
+      1465,
+      925,
+      1510
+    ],
+    "category": "List-item",
+    "text": "a) Gọi tên các mặt phẳng toạ độ có trong Hình 2.35."
+  },
+  {
+    "bbox": [
+      150,
+      1535,
+      1034,
+      1631
+    ],
+    "category": "List-item",
+    "text": "b) Các mặt phẳng toạ độ trong Hình 2.35 có đối một vuông góc với nhau không?"
+  },
+  {
+    "bbox": [
+      1086,
+      1202,
+      1492,
+      1541
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      1212,
+      1603,
+      1347,
+      1635
+    ],
+    "category": "Caption",
+    "text": "Hình 2.35"
+  },
+  {
+    "bbox": [
+      171,
+      1688,
+      1482,
+      1780
+    ],
+    "category": "Text",
+    "text": "Trong không gian, ba trục $Ox, Oy, Oz$ đối một vuông góc với nhau tại gốc $O$ của mỗi trục. Gọi $\\vec{i}, \\vec{j}, \\vec{k}$ lần lượt là các vecto đơn vị trên các trục $Ox, Oy, Oz$."
+  },
+  {
+    "bbox": [
+      171,
+      1795,
+      1482,
+      1885
+    ],
+    "category": "List-item",
+    "text": "- Hệ ba trục như vậy được gọi là hệ trục toạ độ Descartes vuông góc $Oxyz$, hay đơn giản là hệ toạ độ $Oxyz$."
+  },
+  {
+    "bbox": [
+      171,
+      1897,
+      680,
+      1942
+    ],
+    "category": "List-item",
+    "text": "-úp O được gọi là gốc toạ độ."
+  },
+  {
+    "bbox": [
+      171,
+      1955,
+      1482,
+      2048
+    ],
+    "category": "List-item",
+    "text": "- Các mặt phẳng ($Oxy$), ($Oyz$), ($Ozx$) đối một vuông góc với nhau được gọi là các mặt phẳng toạ độ."
+  },
+  {
+    "bbox": [
+      171,
+      2065,
+      1132,
+      2106
+    ],
+    "category": "Text",
+    "text": "Không gian với hệ toạ độ $Oxyz$ còn được gọi là không gian $Oxyz$."
+  },
+  {
+    "bbox": [
+      93,
+      2211,
+      134,
+      2243
+    ],
+    "category": "Page-footer",
+    "text": "60"
+  }
+]

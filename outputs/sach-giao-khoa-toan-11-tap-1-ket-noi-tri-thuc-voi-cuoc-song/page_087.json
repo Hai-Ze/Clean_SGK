@@ -1,0 +1,219 @@
+[
+  {
+    "bbox": [
+      106,
+      154,
+      1034,
+      279
+    ],
+    "category": "List-item",
+    "text": "Ví dụ 3. Trong không gian cho hai đường thẳng chéo nhau $a$ và $b$. Chứng minh rằng có một mặt phẳng chứa $a$ và song song với $b$."
+  },
+  {
+    "bbox": [
+      149,
+      294,
+      346,
+      334
+    ],
+    "category": "Text",
+    "text": "Giải (H.4.38)"
+  },
+  {
+    "bbox": [
+      149,
+      346,
+      1034,
+      433
+    ],
+    "category": "Text",
+    "text": "Lấy điểm $M$ bất kì thuộc $a$. Qua $M$ kẻ đường thẳng $b'$ song song với $b$ và đặt $(P) = mp(a, b')$."
+  },
+  {
+    "bbox": [
+      149,
+      445,
+      1034,
+      611
+    ],
+    "category": "Text",
+    "text": "Vì $a$ và $b$ chéo nhau nên đường thẳng $b$ không nằm trong mặt phẳng $(P)$. Vì $b$ song song với $b'$ nằm trong mặt phẳng $(P)$ nên $b$ song song với $(P)$. Vì vậy $(P)$ là mặt phẳng chứa $a$ và song song với $b$."
+  },
+  {
+    "bbox": [
+      1084,
+      174,
+      1500,
+      475
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      1201,
+      512,
+      1338,
+      544
+    ],
+    "category": "Caption",
+    "text": "Hình 4.38"
+  },
+  {
+    "bbox": [
+      149,
+      631,
+      1499,
+      757
+    ],
+    "category": "Text",
+    "text": "Chú ý. Ta có thể chứng minh rằng mặt phẳng $(P)$ trong Ví dụ 3 là mặt phẳng duy nhất chứa đường thẳng $a$ và song song với đường thẳng $b$. Như vậy, cho trước hai đường thẳng chéo nhau, có duy nhất một mặt phẳng chứa đường thẳng này và song song với đường thẳng kia."
+  },
+  {
+    "bbox": [
+      106,
+      798,
+      1499,
+      881
+    ],
+    "category": "List-item",
+    "text": "Luyên tập 3. Cho hình chóp $S.ABCD$ có đáy là hình thang $(AB // CD)$. Hai đường thẳng $SD$ và $AB$ có chéo nhau hay không? Chỉ ra mặt phẳng chứa đường thẳng $SD$ và song song với $AB$."
+  },
+  {
+    "bbox": [
+      106,
+      919,
+      1499,
+      1003
+    ],
+    "category": "List-item",
+    "text": "Vận dụng. Trong tình huống mở đầu, hãy giải thích tại sao dây nhợ khi căng thì song song với mặt đất. Tác dụng của việc đó là gì?"
+  },
+  {
+    "bbox": [
+      106,
+      1039,
+      1034,
+      1165
+    ],
+    "category": "List-item",
+    "text": "H03. Cho đường thẳng $a$ song song với mặt phẳng $(P)$ và $(Q)$ là một mặt phẳng chứa $a$. Giả sử $(Q)$ cắt $(P)$ theo giao tuyến $b$ (H.4.36)."
+  },
+  {
+    "bbox": [
+      1102,
+      1041,
+      1483,
+      1155
+    ],
+    "category": "Text",
+    "text": "Nhắc lại các vị trí tương đối của hai đường thẳng trong không gian."
+  },
+  {
+    "bbox": [
+      149,
+      1178,
+      927,
+      1223
+    ],
+    "category": "List-item",
+    "text": "a) Hai đường thẳng $a$ và $b$ có thể chéo nhau không?"
+  },
+  {
+    "bbox": [
+      149,
+      1235,
+      897,
+      1280
+    ],
+    "category": "List-item",
+    "text": "b) Hai đường thẳng $a$ và $b$ có thể cắt nhau không?"
+  },
+  {
+    "bbox": [
+      1115,
+      1170,
+      1445,
+      1418
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      169,
+      1333,
+      1009,
+      1457
+    ],
+    "category": "Text",
+    "text": "Cho đường thẳng $a$ song song với mặt phẳng $(P)$. Nếu mặt phẳng $(Q)$ chứa $a$ và cắt $(P)$ theo giao tuyến $b$ thì $b$ song song với $a$."
+  },
+  {
+    "bbox": [
+      106,
+      1499,
+      1499,
+      1624
+    ],
+    "category": "List-item",
+    "text": "Ví dụ 4. Cho字紛 diện $ABCD$, điểm $E$ nằm giữa hai điểm $A$ và $C$. Gọi $(P)$ là mặt phẳng qua $E$ và song song với hai đường thẳng $AB, CD$ (H.4.39). Xác định các giao tuyến của $(P)$ và các mặt của字紛 diện. Hình tạo bởi các giao tuyến là hình gì?"
+  },
+  {
+    "bbox": [
+      149,
+      1647,
+      217,
+      1682
+    ],
+    "category": "Text",
+    "text": "Giải"
+  },
+  {
+    "bbox": [
+      149,
+      1700,
+      1034,
+      1866
+    ],
+    "category": "Text",
+    "text": "Mặt phẳng $(ABC)$ chứa đường thẳng $AB$ song song với mặt phẳng $(P)$ nên mặt phẳng $(ABC)$ cắt mặt phẳng $(P)$ theo giao tuyến song song với $AB$. Vẽ $EF // AB$ ($F$ thuộc $BC$) thì $EF$ là giao tuyến của $(P)$ và $(ABC)$."
+  },
+  {
+    "bbox": [
+      149,
+      1878,
+      1034,
+      2123
+    ],
+    "category": "Text",
+    "text": "Hai mặt phẳng $(ACD)$ và $(BCD)$ cùng chứa đường thẳng $CD$ song song với mặt phẳng $(P)$ nên chúng cắt mặt phẳng $(P)$ theo giao tuyến song song với $CD$. Vẽ $EH, FG$ song song với $CD$ ($H$ thuộc $AD, G$ thuộc $BD$) thì $EH, FG$ lần lượt là giao tuyến của mặt phẳng $(P)$ với hai mặt phẳng $(ACD), (BCD)$. Khi đó $GH$ là giao tuyến của $(P)$ và $(ABD)$."
+  },
+  {
+    "bbox": [
+      1094,
+      1644,
+      1500,
+      2090
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      1201,
+      2117,
+      1338,
+      2148
+    ],
+    "category": "Caption",
+    "text": "Hình 4.39"
+  },
+  {
+    "bbox": [
+      94,
+      2205,
+      134,
+      2238
+    ],
+    "category": "Page-footer",
+    "text": "86"
+  }
+]

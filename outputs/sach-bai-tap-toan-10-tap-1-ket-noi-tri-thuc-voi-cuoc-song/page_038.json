@@ -1,0 +1,172 @@
+[
+  {
+    "bbox": [
+      186,
+      179,
+      513,
+      226
+    ],
+    "category": "Text",
+    "text": "Từ (1) và (2) suy ra"
+  },
+  {
+    "bbox": [
+      298,
+      245,
+      1322,
+      371
+    ],
+    "category": "Formula",
+    "text": "$$\n\\begin{aligned}\nAB^2 + AC^2 &= (BM^2 + CM^2) + 2(BM \\cdot MD - CM \\cdot MD) + 2AM^2 \\\\\n&= (BM^2 + CM^2) + 2AM^2\n\\end{aligned}\n$$"
+  },
+  {
+    "bbox": [
+      186,
+      396,
+      591,
+      495
+    ],
+    "category": "Formula",
+    "text": "$$\n\\text{hay } m_a^2 = \\frac{b^2 + c^2}{2} - \\frac{a^2}{4}.\n$$"
+  },
+  {
+    "bbox": [
+      139,
+      515,
+      894,
+      561
+    ],
+    "category": "Text",
+    "text": "b) Từ công thức tính diện tích tam giác suy ra"
+  },
+  {
+    "bbox": [
+      502,
+      577,
+      1162,
+      678
+    ],
+    "category": "Formula",
+    "text": "$$\n\\frac{1}{r} = \\frac{p}{S} = \\frac{a}{2S} + \\frac{b}{2S} + \\frac{c}{2S} = \\frac{1}{h_a} + \\frac{1}{h_b} + \\frac{1}{h_c}.\n$$"
+  },
+  {
+    "bbox": [
+      139,
+      700,
+      301,
+      744
+    ],
+    "category": "Section-header",
+    "text": "## NHận xét"
+  },
+  {
+    "bbox": [
+      139,
+      764,
+      1486,
+      963
+    ],
+    "category": "List-item",
+    "text": "- Công thức $m_a^2 = \\frac{b^2 + c^2}{2} - \\frac{a^2}{4}$ cho phép ta tính được độ dài đường trung tuyến của một tam giác, khi biết ba cạnh của nó. Có thể thu được công thức này bằng cách làm như trong bài 3.16 (Toán 10, tập một)."
+  },
+  {
+    "bbox": [
+      139,
+      972,
+      1486,
+      1126
+    ],
+    "category": "List-item",
+    "text": "- Nếu gọi E là điểm đối xứng với A qua M, thì tứ giác ABEC là một hình bình hành với hai đường chéo BC, AE. Khi đó công thức tính độ dài đường trung tuyến ở phần a) trở thành $BC^2 + AE^2 = AB^2 + BE^2 + EC^2 + CA^2$."
+  },
+  {
+    "bbox": [
+      139,
+      1157,
+      1486,
+      1252
+    ],
+    "category": "Text",
+    "text": "**Ví dụ 4.** Cho tam giác ABC có các góc thoả mãn $\\sin C = 2 \\cdot \\sin B \\cdot \\cos A$. Chứng minh rằng tam giác ABC là một tam giác cân."
+  },
+  {
+    "bbox": [
+      139,
+      1274,
+      217,
+      1313
+    ],
+    "category": "Section-header",
+    "text": "##解"
+  },
+  {
+    "bbox": [
+      139,
+      1328,
+      762,
+      1377
+    ],
+    "category": "Text",
+    "text": "Áp dụng các định lí sin và côsin, ta có"
+  },
+  {
+    "bbox": [
+      309,
+      1396,
+      1307,
+      1554
+    ],
+    "category": "Formula",
+    "text": "$$\n\\begin{aligned}\n\\sin C = 2\\sin B \\cos A &\\Leftrightarrow c = 2b \\cos A \\Leftrightarrow c = 2b \\cdot \\frac{b^2 + c^2 - a^2}{2bc} \\\\\n&\\Leftrightarrow c^2 = b^2 + c^2 - a^2 \\Leftrightarrow a = b.\n\\end{aligned}\n$$"
+  },
+  {
+    "bbox": [
+      139,
+      1580,
+      607,
+      1626
+    ],
+    "category": "Text",
+    "text": "Vậy tam giác ABC cân tại C."
+  },
+  {
+    "bbox": [
+      139,
+      1649,
+      1486,
+      1852
+    ],
+    "category": "Text",
+    "text": "**Ví dụ 5.** Để đo chiều cao của một toà nhà, người ta chọn hai điểm A và B thẳng hàng với chân C của toà nhà, cách nhau 15 m. Sử dụng giác kế, từ A và B tương ứng nhìn thấy định D của toà nhà dưới các góc 35° và 40° so với phương nằm ngang. Hỏi chiều cao của toà nhà đo được là bao nhiêu mét?"
+  },
+  {
+    "bbox": [
+      139,
+      1874,
+      217,
+      1913
+    ],
+    "category": "Section-header",
+    "text": "##解"
+  },
+  {
+    "bbox": [
+      139,
+      1937,
+      1486,
+      2097
+    ],
+    "category": "Text",
+    "text": "Do $\\widehat{CBD} = 40^\\circ$, $\\widehat{BAD} = 35^\\circ$ nên $\\widehat{ADB} = 40^\\circ - 35^\\circ = 5^\\circ$ (H.3.3). Áp dụng định lí $\\sin$ cho tam giác ABD ta được $BD = \\frac{AB}{\\sin D} \\cdot \\sin A = \\frac{15}{\\sin 5^\\circ} \\cdot \\sin 35^\\circ$."
+  },
+  {
+    "bbox": [
+      1439,
+      2196,
+      1486,
+      2231
+    ],
+    "category": "Page-footer",
+    "text": "37"
+  }
+]

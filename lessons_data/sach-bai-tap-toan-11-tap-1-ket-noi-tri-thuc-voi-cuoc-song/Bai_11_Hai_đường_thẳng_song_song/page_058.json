@@ -1,0 +1,132 @@
+[
+  {
+    "bbox": [
+      217,
+      153,
+      1135,
+      413
+    ],
+    "category": "Picture",
+    "text": ""
+  },
+  {
+    "bbox": [
+      632,
+      424,
+      754,
+      455
+    ],
+    "category": "Caption",
+    "text": "Hình 4.7"
+  },
+  {
+    "bbox": [
+      142,
+      463,
+      1241,
+      542
+    ],
+    "category": "Text",
+    "text": "- Nếu hai đường thẳng không cùng nằm trong bất kì mặt phẳng nào thì ta nói chúng chéo nhau (H.4.8)."
+  },
+  {
+    "bbox": [
+      509,
+      547,
+      864,
+      747
+    ],
+    "category": "Picture",
+    "text": ""
+  },
+  {
+    "bbox": [
+      630,
+      762,
+      751,
+      793
+    ],
+    "category": "Caption",
+    "text": "Hình 4.8"
+  },
+  {
+    "bbox": [
+      104,
+      834,
+      336,
+      869
+    ],
+    "category": "Section-header",
+    "text": "## 2. Các tính chất"
+  },
+  {
+    "bbox": [
+      142,
+      877,
+      1241,
+      955
+    ],
+    "category": "Text",
+    "text": "- Trong không gian, qua một điểm nằm ngoài một đường thẳng cho trước, có đúng một đường thẳng song song với đường thẳng đã cho."
+  },
+  {
+    "bbox": [
+      142,
+      958,
+      1241,
+      1036
+    ],
+    "category": "Text",
+    "text": "- Trong không gian, hai đường thẳng phân biệt cùng song song với đường thẳng thứ ba thì song song với nhau."
+  },
+  {
+    "bbox": [
+      142,
+      1038,
+      1241,
+      1154
+    ],
+    "category": "Text",
+    "text": "- (Định lí về ba đường giao tuyến) Nếu ba mặt phẳng đối một cắt nhau theo ba giao tuyến phân biệt thì ba giao tuyến đó đồng quy hoặc đối một song song với nhau (H.4.9)."
+  },
+  {
+    "bbox": [
+      254,
+      1158,
+      1127,
+      1593
+    ],
+    "category": "Picture",
+    "text": ""
+  },
+  {
+    "bbox": [
+      632,
+      1605,
+      754,
+      1636
+    ],
+    "category": "Caption",
+    "text": "Hình 4.9"
+  },
+  {
+    "bbox": [
+      142,
+      1645,
+      1241,
+      1762
+    ],
+    "category": "Text",
+    "text": "- Nếu hai mặt phẳng chứa hai đường thẳng song song thì giao tuyến của chúng (nếu có) song song với hai đường thẳng đó hoặc trùng với một trong hai đường thẳng đó (H.4.9b)."
+  },
+  {
+    "bbox": [
+      1207,
+      1823,
+      1241,
+      1850
+    ],
+    "category": "Page-footer",
+    "text": "57"
+  }
+]

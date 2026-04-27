@@ -1,0 +1,252 @@
+[
+  {
+    "bbox": [
+      148,
+      152,
+      1501,
+      251
+    ],
+    "category": "Text",
+    "text": "Tương tự như tích của một số với một vecto trong mặt phẳng, ta có định nghĩa về tích của một số với một vecto trong không gian:"
+  },
+  {
+    "bbox": [
+      168,
+      316,
+      1483,
+      414
+    ],
+    "category": "Text",
+    "text": "Trong không gian, tích của một số thực $k \\neq 0$ với một vecto $\\vec{a} \\neq \\vec{0}$ là một vecto, kí hiệu là $k\\vec{a}$, được xác định như sau:"
+  },
+  {
+    "bbox": [
+      168,
+      428,
+      1282,
+      474
+    ],
+    "category": "List-item",
+    "text": "- cùng hướng với vecto $\\vec{a}$ nếu $k > 0$; với vecto $\\vec{a}$ nếu $k < 0$;"
+  },
+  {
+    "bbox": [
+      168,
+      488,
+      539,
+      534
+    ],
+    "category": "List-item",
+    "text": "- Có độ dài bằng $|k| \\cdot |\\vec{a}|$."
+  },
+  {
+    "bbox": [
+      168,
+      548,
+      1483,
+      645
+    ],
+    "category": "Text",
+    "text": "Trong không gian, phép lấy tích của một số với một vecto được gọi là **phép nhân một số với một vecto**."
+  },
+  {
+    "bbox": [
+      106,
+      684,
+      178,
+      759
+    ],
+    "category": "Picture",
+    "text": ""
+  },
+  {
+    "bbox": [
+      193,
+      714,
+      1448,
+      759
+    ],
+    "category": "Text",
+    "text": "Hai vecto $1\\vec{a}$ và $\\vec{a}$ có bằng nhau không? Hai vecto $(-1)\\vec{a}$ và $-\\vec{a}$ có bằng nhau không?"
+  },
+  {
+    "bbox": [
+      151,
+      786,
+      247,
+      826
+    ],
+    "category": "Section-header",
+    "text": "Chú ý"
+  },
+  {
+    "bbox": [
+      151,
+      841,
+      744,
+      887
+    ],
+    "category": "List-item",
+    "text": "- Quy ước $k\\vec{a} = \\vec{0}$ nếu $k = 0$ hoặc $\\vec{a} = \\vec{0}$."
+  },
+  {
+    "bbox": [
+      151,
+      901,
+      653,
+      946
+    ],
+    "category": "List-item",
+    "text": "- Nếu $k\\vec{a} = \\vec{0}$ thì $k = 0$ hoặc $\\vec{a} = \\vec{0}$."
+  },
+  {
+    "bbox": [
+      151,
+      960,
+      1501,
+      1058
+    ],
+    "category": "List-item",
+    "text": "- Trong không gian, điều kiện cần và đủ để hai vecto $\\vec{a}$ và $\\vec{b}$ ($\\vec{b} \\neq \\vec{0}$) cùng phương là có một số thực $k$ sao cho $\\vec{a} = k\\vec{b}$."
+  },
+  {
+    "bbox": [
+      106,
+      1094,
+      146,
+      1137
+    ],
+    "category": "Picture",
+    "text": ""
+  },
+  {
+    "bbox": [
+      151,
+      1094,
+      1031,
+      1137
+    ],
+    "category": "Text",
+    "text": "Ví dụ 7. Trong HĐ6, gọi O là giao điểm của $AB'$ và $A'B$ (H.2.18)."
+  },
+  {
+    "bbox": [
+      151,
+      1160,
+      631,
+      1207
+    ],
+    "category": "Text",
+    "text": "Chứng minh rằng $\\overline{CC'} = (-2)\\overline{OM}$."
+  },
+  {
+    "bbox": [
+      151,
+      1241,
+      218,
+      1277
+    ],
+    "category": "Section-header",
+    "text": "Giải"
+  },
+  {
+    "bbox": [
+      151,
+      1305,
+      1035,
+      1558
+    ],
+    "category": "Text",
+    "text": "Vì O là trung điểm của $AB'$ nên $OM$ là đường trung bình của tam giác $AB'B$. Suy ra $B'B \\parallel OM$ và $B'B = 2OM$. Tứ giác $BCC'B'$ là hình bình hành nên $B'B \\parallel C'C$ và $B'B = C'C$. Do đó $C'C \\parallel OM$ và $C'C = 2OM$. Vì hai vecto $\\overline{CC'}$ và $\\overline{OM}$ nên $\\overline{CC'} = (-2)\\overline{OM}$."
+  },
+  {
+    "bbox": [
+      1088,
+      1111,
+      1493,
+      1440
+    ],
+    "category": "Picture",
+    "text": ""
+  },
+  {
+    "bbox": [
+      1197,
+      1462,
+      1334,
+      1495
+    ],
+    "category": "Caption",
+    "text": "Hình 2.18"
+  },
+  {
+    "bbox": [
+      106,
+      1584,
+      146,
+      1627
+    ],
+    "category": "Picture",
+    "text": ""
+  },
+  {
+    "bbox": [
+      151,
+      1582,
+      1501,
+      1717
+    ],
+    "category": "Text",
+    "text": "Lpolation tập 7. Cho hình chóp $S.ABCD$ có đáy $ABCD$ là hình bình hành. Gọi $E, F$ lần lượt là các điểm thuộc các cạnh $SA, SB$ sao cho $SE = \\frac{1}{3}SA$; $SF = \\frac{1}{3}SB$. Chứng minh rằng $\\overline{EF} = \\frac{1}{3}\\overline{DC}$."
+  },
+  {
+    "bbox": [
+      151,
+      1751,
+      1501,
+      1848
+    ],
+    "category": "Text",
+    "text": "Chú ý. Tương tự như phép nhân một số với một vecto trong mặt phẳng, phép nhân một số với một vecto trong không gian có các tính chất sau:"
+  },
+  {
+    "bbox": [
+      151,
+      1872,
+      1424,
+      1918
+    ],
+    "category": "List-item",
+    "text": "- Tính chất kết hợp: Nếu $h, k$ là hai số thực và $\\vec{a}$ là một vecto bất kì thì $h(k\\vec{a}) = (hk)\\vec{a}$."
+  },
+  {
+    "bbox": [
+      151,
+      1940,
+      1501,
+      2044
+    ],
+    "category": "List-item",
+    "text": "- Tính chất phân phối: Nếu $h, k$ là hai số thực và $\\vec{a}, \\vec{b}$ là hai vecto bất kì thì $(h+k)\\vec{a} = h\\vec{a} + k\\vec{a}$ và $k(\\vec{a}+\\vec{b}) = k\\vec{a} + k\\vec{b}$."
+  },
+  {
+    "bbox": [
+      151,
+      2070,
+      1339,
+      2116
+    ],
+    "category": "List-item",
+    "text": "- Tính chất nhân với 1 và -1: Nếu $\\vec{a}$ là một vecto bất kì thì $1\\vec{a} = \\vec{a}$ và $(-1)\\vec{a} = -\\vec{a}$."
+  },
+  {
+    "bbox": [
+      1511,
+      2211,
+      1550,
+      2244
+    ],
+    "category": "Page-footer",
+    "text": "53"
+  }
+]

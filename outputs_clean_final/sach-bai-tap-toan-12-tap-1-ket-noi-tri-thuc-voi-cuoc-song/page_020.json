@@ -1,0 +1,151 @@
+[
+  {
+    "bbox": [
+      165,
+      132,
+      416,
+      183
+    ],
+    "category": "Text",
+    "text": "Sự biến thiên:"
+  },
+  {
+    "bbox": [
+      165,
+      203,
+      1086,
+      271
+    ],
+    "category": "List-item",
+    "text": "- $y' = 3x^2 - 6x + 3 = 3(x - 1)^2 \\ge 0$ với mọi $x \\in \\mathbb{R}$."
+  },
+  {
+    "bbox": [
+      165,
+      292,
+      675,
+      345
+    ],
+    "category": "List-item",
+    "text": "- Hàm số đồng biến trên $\\mathbb{R}$."
+  },
+  {
+    "bbox": [
+      165,
+      359,
+      647,
+      412
+    ],
+    "category": "List-item",
+    "text": "- Hàm số không có cực trị."
+  },
+  {
+    "bbox": [
+      165,
+      432,
+      1037,
+      504
+    ],
+    "category": "List-item",
+    "text": "- Glới hạn tại vô cực: $\\lim_{x \\to -\\infty} y = -\\infty$, $\\lim_{x \\to +\\infty} y = +\\infty$."
+  },
+  {
+    "bbox": [
+      165,
+      526,
+      493,
+      577
+    ],
+    "category": "List-item",
+    "text": "- Bảng biến thiên:"
+  },
+  {
+    "bbox": [
+      286,
+      594,
+      1370,
+      970
+    ],
+    "category": "Table",
+    "text": "<table><tr><td>$x$</td><td>$-\\infty$</td><td>1</td><td>$+\\infty$</td></tr><tr><td>$y'$</td><td>+</td><td>0</td><td>+</td></tr><tr><td>$y$</td><td>$-\\infty$</td><td></td><td>$+\\infty$</td></tr></table>"
+  },
+  {
+    "bbox": [
+      165,
+      988,
+      1531,
+      1094
+    ],
+    "category": "Text",
+    "text": "Đồ thị: Đồ thị của hàm số cắt trục tung tại điểm $(0; -1)$ và cắt trục hoành tại điểm $(1; 0)$. Đồ thị có tâm đối xứng là điểm $(1; 0)$."
+  },
+  {
+    "bbox": [
+      465,
+      1113,
+      1155,
+      1666
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      96,
+      1702,
+      1283,
+      1798
+    ],
+    "category": "Text",
+    "text": "Ví dụ 2. Khảo sát sự biến thiên và vẽ đồ thị của hàm số $y = \\frac{3x + 2}{2 - x}$."
+  },
+  {
+    "bbox": [
+      96,
+      1832,
+      173,
+      1871
+    ],
+    "category": "Text",
+    "text": "Giải"
+  },
+  {
+    "bbox": [
+      142,
+      1896,
+      530,
+      1944
+    ],
+    "category": "Text",
+    "text": "Tập xác định: $\\mathbb{R} \\setminus \\{2\\}$."
+  },
+  {
+    "bbox": [
+      142,
+      1968,
+      386,
+      2017
+    ],
+    "category": "Text",
+    "text": "Sự biến thiên:"
+  },
+  {
+    "bbox": [
+      142,
+      2040,
+      874,
+      2145
+    ],
+    "category": "List-item",
+    "text": "- Ta có: $y' = \\frac{8}{(2 - x)^2} > 0$ với mọi $x \\neq 2$."
+  },
+  {
+    "bbox": [
+      87,
+      2248,
+      129,
+      2282
+    ],
+    "category": "Page-footer",
+    "text": "22"
+  }
+]

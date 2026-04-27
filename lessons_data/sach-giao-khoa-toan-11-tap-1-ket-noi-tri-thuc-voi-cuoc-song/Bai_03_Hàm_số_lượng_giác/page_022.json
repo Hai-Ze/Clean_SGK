@@ -1,0 +1,222 @@
+[
+  {
+    "bbox": [
+      148,
+      150,
+      313,
+      207
+    ],
+    "category": "Page-header",
+    "text": "BÀI TẬP"
+  },
+  {
+    "bbox": [
+      150,
+      255,
+      1237,
+      300
+    ],
+    "category": "Text",
+    "text": "1.7. Sử dụng $15^\\circ = 45^\\circ - 30^\\circ$, hãy tính các giá trị lượng giác của góc $15^\\circ$."
+  },
+  {
+    "bbox": [
+      150,
+      314,
+      293,
+      351
+    ],
+    "category": "Text",
+    "text": "1.8. Tính:"
+  },
+  {
+    "bbox": [
+      192,
+      395,
+      851,
+      486
+    ],
+    "category": "Formula",
+    "text": "$$ \\text{a) } \\cos\\left(a + \\frac{\\pi}{6}\\right), \\text{ biết } \\sin a = \\frac{1}{\\sqrt{3}} \\text{ và } \\frac{\\pi}{2} < a < \\pi; $$"
+  },
+  {
+    "bbox": [
+      192,
+      508,
+      855,
+      597
+    ],
+    "category": "Formula",
+    "text": "$$ \\text{b) } \\tan\\left(a - \\frac{\\pi}{4}\\right), \\text{ biết } \\cos a = -\\frac{1}{3} \\text{ và } \\pi < a < \\frac{3\\pi}{2}. $$"
+  },
+  {
+    "bbox": [
+      150,
+      612,
+      660,
+      653
+    ],
+    "category": "Text",
+    "text": "1.9. Tính $\\sin 2a$, $\\cos 2a$, $\\tan 2a$, biết:"
+  },
+  {
+    "bbox": [
+      192,
+      689,
+      551,
+      771
+    ],
+    "category": "Formula",
+    "text": "$$ \\text{a) } \\sin a = \\frac{1}{3} \\text{ và } \\frac{\\pi}{2} < a < \\pi; $$"
+  },
+  {
+    "bbox": [
+      835,
+      689,
+      1336,
+      771
+    ],
+    "category": "Formula",
+    "text": "$$ \\text{b) } \\sin a + \\cos a = \\frac{1}{2} \\text{ và } \\frac{\\pi}{2} < a < \\frac{3\\pi}{4}. $$"
+  },
+  {
+    "bbox": [
+      150,
+      789,
+      736,
+      834
+    ],
+    "category": "Text",
+    "text": "1.10. Tính giá trị của các biểu thức sau:"
+  },
+  {
+    "bbox": [
+      192,
+      859,
+      716,
+      1015
+    ],
+    "category": "Formula",
+    "text": "$$ \\text{a) } A = \\frac{\\sin \\frac{\\pi}{15} \\cos \\frac{\\pi}{10} + \\sin \\frac{\\pi}{10} \\cos \\frac{\\pi}{15}}{\\cos \\frac{2\\pi}{15} \\cos \\frac{\\pi}{5} - \\sin \\frac{2\\pi}{15} \\sin \\frac{\\pi}{5}}; $$"
+  },
+  {
+    "bbox": [
+      835,
+      899,
+      1320,
+      975
+    ],
+    "category": "Formula",
+    "text": "$$ \\text{b) } B = \\sin \\frac{\\pi}{32} \\cos \\frac{\\pi}{32} \\cos \\frac{\\pi}{16} \\cos \\frac{\\pi}{8}. $$"
+  },
+  {
+    "bbox": [
+      150,
+      1034,
+      646,
+      1078
+    ],
+    "category": "Text",
+    "text": "1.11. Chứng minh đằng thức sau:"
+  },
+  {
+    "bbox": [
+      439,
+      1096,
+      1215,
+      1148
+    ],
+    "category": "Formula",
+    "text": "$$ \\sin(a + b) \\sin(a - b) = \\sin^2 a - \\sin^2 b = \\cos^2 b - \\cos^2 a. $$"
+  },
+  {
+    "bbox": [
+      150,
+      1176,
+      1085,
+      1224
+    ],
+    "category": "Text",
+    "text": "1.12. Cho tam giác $ABC$ có $\\hat{B} = 75^\\circ$; $\\hat{C} = 45^\\circ$ và $a = BC = 12$ cm."
+  },
+  {
+    "bbox": [
+      192,
+      1244,
+      1499,
+      1370
+    ],
+    "category": "Text",
+    "text": "a) Sử dụng công thức $S = \\frac{1}{2}ab \\sin C$ và định lí $\\sin$, hãy chứng minh diện tích của tam giác $ABC$ cho bởi công thức"
+  },
+  {
+    "bbox": [
+      695,
+      1370,
+      952,
+      1460
+    ],
+    "category": "Formula",
+    "text": "$$ S = \\frac{a^2 \\sin B \\sin C}{2 \\sin A}. $$"
+  },
+  {
+    "bbox": [
+      192,
+      1482,
+      1499,
+      1567
+    ],
+    "category": "Text",
+    "text": "b) Sử dụng kết quả ở câu $a$ và công thức biến đổi tích thành tổng, hãy tính diện tích $S$ của tam giác $ABC$."
+  },
+  {
+    "bbox": [
+      150,
+      1579,
+      1499,
+      1797
+    ],
+    "category": "Text",
+    "text": "1.13. Trong Vật lí, phương trình tổng quát của một vật dao động điều hoà cho bởi công thức $x(t) = A \\cos(\\omega t + \\varphi)$, trong đó $t$ là thời điểm (tính bằng giây), $x(t)$ là li độ của vật tại thời điểm $t$, $A$ là biên độ dao động ($A > 0$) và $\\varphi \\in [-\\pi; \\pi]$ là pha ban đâu của dao động. Xét hai dao động điều hoà có phương trình:"
+  },
+  {
+    "bbox": [
+      635,
+      1838,
+      1017,
+      1911
+    ],
+    "category": "Formula",
+    "text": "$$ x_1(t) = 2 \\cos\\left(\\frac{\\pi}{3}t + \\frac{\\pi}{6}\\right) (\\text{cm}), $$"
+  },
+  {
+    "bbox": [
+      629,
+      1928,
+      1017,
+      2001
+    ],
+    "category": "Formula",
+    "text": "$$ x_2(t) = 2 \\cos\\left(\\frac{\\pi}{3}t - \\frac{\\pi}{3}\\right) (\\text{cm}). $$"
+  },
+  {
+    "bbox": [
+      192,
+      2012,
+      1499,
+      2098
+    ],
+    "category": "Text",
+    "text": "Tìm dao động tổng hợp $x(t) = x_1(t) + x_2(t)$ và sử dụng công thức biến đổi tổng thành tích để tìm biên độ và pha ban đâu của dao động tổng hợp này."
+  },
+  {
+    "bbox": [
+      1508,
+      2204,
+      1548,
+      2239
+    ],
+    "category": "Page-footer",
+    "text": "21"
+  }
+]

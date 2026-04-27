@@ -1,0 +1,222 @@
+[
+  {
+    "bbox": [
+      135,
+      119,
+      1522,
+      218
+    ],
+    "category": "Text",
+    "text": "b) Bình được thông báo là bị loại. Tính xác suất để Bình qua được vòng 1 nhưng không qua vòng 2."
+  },
+  {
+    "bbox": [
+      87,
+      237,
+      168,
+      277
+    ],
+    "category": "Section-header",
+    "text": "Giải"
+  },
+  {
+    "bbox": [
+      135,
+      297,
+      927,
+      356
+    ],
+    "category": "Text",
+    "text": "a) Gọi A là biến cố: “Bình qua được vòng 1”;"
+  },
+  {
+    "bbox": [
+      257,
+      360,
+      927,
+      419
+    ],
+    "category": "Text",
+    "text": "B là biến cố: “Bình qua được vòng 2”;"
+  },
+  {
+    "bbox": [
+      259,
+      423,
+      1128,
+      480
+    ],
+    "category": "Text",
+    "text": "C là biến cố: “Bình đỗ được kí thi”. Ta có $C = AB$."
+  },
+  {
+    "bbox": [
+      139,
+      494,
+      1375,
+      559
+    ],
+    "category": "Text",
+    "text": "Theo công thức nhân xác suất ta có: $P(C) = P(AB) = P(A) \\cdot P(B|A)$."
+  },
+  {
+    "bbox": [
+      139,
+      575,
+      837,
+      635
+    ],
+    "category": "Text",
+    "text": "Theo bài ra $P(A) = 0,9$; $P(B|A) = 0,8$."
+  },
+  {
+    "bbox": [
+      139,
+      657,
+      669,
+      711
+    ],
+    "category": "Text",
+    "text": "Do đó $P(C) = 0,9 \\cdot 0,8 = 0,72$."
+  },
+  {
+    "bbox": [
+      139,
+      732,
+      1441,
+      792
+    ],
+    "category": "Text",
+    "text": "b) Kí hiệu D là biến cố: “Bình qua được vòng 1 nhưng không qua vòng 2”."
+  },
+  {
+    "bbox": [
+      139,
+      802,
+      886,
+      874
+    ],
+    "category": "Text",
+    "text": "Ta có $D = A\\bar{B}$. Yêu cầu cần tính $P(D|\\bar{C})$."
+  },
+  {
+    "bbox": [
+      139,
+      900,
+      596,
+      1039
+    ],
+    "category": "Text",
+    "text": "Ta có $P(D|\\bar{C}) = \\frac{P(D\\bar{C})}{P(\\bar{C})}$."
+  },
+  {
+    "bbox": [
+      149,
+      1066,
+      1011,
+      1135
+    ],
+    "category": "Formula",
+    "text": "$$ P(D) = P(A\\bar{B}) = P(A) \\cdot P(\\bar{B}|A) = 0,9 \\cdot 0,2 = 0,18. $$"
+  },
+  {
+    "bbox": [
+      149,
+      1163,
+      732,
+      1230
+    ],
+    "category": "Formula",
+    "text": "$$ P(\\bar{C}) = 1 - P(C) = 1 - 0,72 = 0,28. $$"
+  },
+  {
+    "bbox": [
+      139,
+      1254,
+      1524,
+      1310
+    ],
+    "category": "Text",
+    "text": "Nếu Bình qua được vòng 1 nhưng không qua vòng 2 thì Bình không đỗ kí thi."
+  },
+  {
+    "bbox": [
+      139,
+      1310,
+      1138,
+      1370
+    ],
+    "category": "Formula",
+    "text": "$$ \\text{Do đó } P(\\bar{C}|D) = 1 \\text{ nên } P(D\\bar{C}) = P(D) \\cdot P(\\bar{C}|D) = P(D). $$"
+  },
+  {
+    "bbox": [
+      139,
+      1392,
+      1039,
+      1505
+    ],
+    "category": "Formula",
+    "text": "$$ \\text{Từ đó } P(D|\\bar{C}) = \\frac{P(D\\bar{C})}{P(\\bar{C})} = \\frac{P(D)}{P(\\bar{C})} = \\frac{0,18}{0,28} \\approx 0,6429. $$"
+  },
+  {
+    "bbox": [
+      87,
+      1542,
+      1529,
+      1639
+    ],
+    "category": "Text",
+    "text": "Ví dụ 3. Một cửa hàng bán hoa quả khảo sát 400 người xem họ thích hay không thích hai loại quả cam và chuối. Kết quả cho ở bảng thống kê sau:"
+  },
+  {
+    "bbox": [
+      153,
+      1647,
+      1465,
+      1970
+    ],
+    "category": "Table",
+    "text": "<table><thead><tr><th>Cam</th><th>Thích</th><th>Không thích</th><th></th></tr></thead><tbody><tr><td>Thích</td><td>191</td><td>34</td><td>225</td></tr><tr><td>Không thích</td><td>149</td><td>26</td><td>175</td></tr><tr><td></td><td>340</td><td>60</td><td>400</td></tr></tbody></table>"
+  },
+  {
+    "bbox": [
+      135,
+      1979,
+      1377,
+      2033
+    ],
+    "category": "Text",
+    "text": "Chọn ngẫu nhiên một người trong nhóm. Tính xác suất để người này:"
+  },
+  {
+    "bbox": [
+      135,
+      2042,
+      953,
+      2095
+    ],
+    "category": "Text",
+    "text": "a) Thích chuối biết rằng người này thích cam;"
+  },
+  {
+    "bbox": [
+      135,
+      2105,
+      1076,
+      2158
+    ],
+    "category": "Text",
+    "text": "b) Không thích cam, biết rằng người này thích chuối."
+  },
+  {
+    "bbox": [
+      1490,
+      2237,
+      1531,
+      2272
+    ],
+    "category": "Page-footer",
+    "text": "41"
+  }
+]

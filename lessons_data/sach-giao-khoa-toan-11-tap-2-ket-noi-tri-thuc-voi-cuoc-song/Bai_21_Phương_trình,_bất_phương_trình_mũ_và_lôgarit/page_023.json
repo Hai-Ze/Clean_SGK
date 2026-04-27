@@ -1,0 +1,302 @@
+[
+  {
+    "bbox": [
+      106,
+      148,
+      805,
+      194
+    ],
+    "category": "Section-header",
+    "text": "Ví dụ 3.: $4 + 3\\log(2x) = 16$."
+  },
+  {
+    "bbox": [
+      150,
+      211,
+      217,
+      245
+    ],
+    "category": "Text",
+    "text": "Giải"
+  },
+  {
+    "bbox": [
+      150,
+      266,
+      551,
+      310
+    ],
+    "category": "Text",
+    "text": "Điều kiện: $2x > 0$ hay $x > 0$."
+  },
+  {
+    "bbox": [
+      150,
+      325,
+      1434,
+      372
+    ],
+    "category": "Text",
+    "text": "Phương trình trở thành $\\log(2x) = 4$. Từ đó $2x = 10^4$ hay $x = 5\\,000$ (thoả mãn điều kiện)."
+  },
+  {
+    "bbox": [
+      150,
+      389,
+      872,
+      430
+    ],
+    "category": "Text",
+    "text": "Vậy phương trình đã cho có nghiệm là $x = 5\\,000$."
+  },
+  {
+    "bbox": [
+      106,
+      475,
+      897,
+      521
+    ],
+    "category": "Section-header",
+    "text": "Ví dụ 4.: $\\log_3(x + 1) = \\log_3(x^2 - 1)$."
+  },
+  {
+    "bbox": [
+      150,
+      538,
+      217,
+      572
+    ],
+    "category": "Text",
+    "text": "Giải"
+  },
+  {
+    "bbox": [
+      150,
+      593,
+      801,
+      637
+    ],
+    "category": "Text",
+    "text": "Điều kiện: $x + 1 > 0$ và $x^2 - 1 > 0$, tức là $x > 1$."
+  },
+  {
+    "bbox": [
+      150,
+      652,
+      943,
+      698
+    ],
+    "category": "Text",
+    "text": "Phương trình trở thành $x + 1 = x^2 - 1$ hay $x^2 - x - 2 = 0$."
+  },
+  {
+    "bbox": [
+      150,
+      713,
+      1313,
+      758
+    ],
+    "category": "Text",
+    "text": "Từ đó tìm được $x = -1$ và $x = 2$, nhưng chỉ có nghiệm $x = 2$ thoả mãn điều kiện."
+  },
+  {
+    "bbox": [
+      150,
+      773,
+      911,
+      818
+    ],
+    "category": "Text",
+    "text": "Vậy phương trình đã cho có nghiệm duy nhất $x = 2$."
+  },
+  {
+    "bbox": [
+      106,
+      854,
+      720,
+      898
+    ],
+    "category": "Section-header",
+    "text": "Luyên tập 2."
+  },
+  {
+    "bbox": [
+      150,
+      915,
+      444,
+      958
+    ],
+    "category": "Formula",
+    "text": "a) $4 - \\log(3 - x) = 3$;"
+  },
+  {
+    "bbox": [
+      583,
+      915,
+      1034,
+      958
+    ],
+    "category": "Formula",
+    "text": "b) $\\log_2(x + 2) + \\log_2(x - 1) = 1$."
+  },
+  {
+    "bbox": [
+      150,
+      996,
+      636,
+      1046
+    ],
+    "category": "Section-header",
+    "text": "3. BẤT PHƯƠNG TRÌNH MỮ"
+  },
+  {
+    "bbox": [
+      106,
+      1066,
+      920,
+      1112
+    ],
+    "category": "Section-header",
+    "text": "HĐ3. nhận biết nghiệm của bất phương trình mũ"
+  },
+  {
+    "bbox": [
+      150,
+      1129,
+      754,
+      1345
+    ],
+    "category": "Text",
+    "text": "Cho đồ thị của các hàm số $y = 2^x$ và $y = 4$ như Hình 6.7. Tìm khoảng giá trị của $x$ mà đồ thị hàm số $y = 2^x$ nằm phía trên đường thẳng $y = 4$ và từ đó suy ra tập nghiệm của bất phương trình $2^x > 4$."
+  },
+  {
+    "bbox": [
+      911,
+      988,
+      1459,
+      1487
+    ],
+    "category": "Picture",
+    "text": ""
+  },
+  {
+    "bbox": [
+      768,
+      1446,
+      892,
+      1477
+    ],
+    "category": "Caption",
+    "text": "Hình 6.7"
+  },
+  {
+    "bbox": [
+      170,
+      1551,
+      1470,
+      1596
+    ],
+    "category": "List-item",
+    "text": "- Bất phương trình mũ cơ bản có dạng $a^x > b$ (hoặc $a^x \\ge b$, $a^x < b$, $a^x \\le b$) với $a > 0$, $a \\ne 1$."
+  },
+  {
+    "bbox": [
+      170,
+      1611,
+      711,
+      1656
+    ],
+    "category": "List-item",
+    "text": "- Xét bất phương trình dạng $a^x > b$:"
+  },
+  {
+    "bbox": [
+      212,
+      1663,
+      1024,
+      1708
+    ],
+    "category": "List-item",
+    "text": "- Nếu $b \\le 0$ thì tập nghiệm của bất phương trình là $\\mathbb{R}$."
+  },
+  {
+    "bbox": [
+      212,
+      1715,
+      1127,
+      1760
+    ],
+    "category": "List-item",
+    "text": "- Nếu $b > 0$ thì bất phương trình tương đương với $a^x > a^{\\log_a b}$."
+  },
+  {
+    "bbox": [
+      254,
+      1775,
+      1030,
+      1820
+    ],
+    "category": "Text",
+    "text": "Với $a > 1$, nghiệm của bất phương trình là $x > \\log_a b$."
+  },
+  {
+    "bbox": [
+      254,
+      1835,
+      1079,
+      1880
+    ],
+    "category": "Text",
+    "text": "Với $0 < a < 1$, nghiệm của bất phương trình là $x < \\log_a b$."
+  },
+  {
+    "bbox": [
+      150,
+      1938,
+      245,
+      1977
+    ],
+    "category": "Text",
+    "text": "Chú ý"
+  },
+  {
+    "bbox": [
+      150,
+      1994,
+      1078,
+      2038
+    ],
+    "category": "Text",
+    "text": "a) Các bất phương trình mũ cơ bản còn lại được giải tương tự."
+  },
+  {
+    "bbox": [
+      150,
+      2051,
+      634,
+      2096
+    ],
+    "category": "Text",
+    "text": "b) Nếu $a > 1$ thì $a^u > a^v \\Leftrightarrow u > v$."
+  },
+  {
+    "bbox": [
+      197,
+      2111,
+      693,
+      2152
+    ],
+    "category": "Text",
+    "text": "Nếu $0 < a < 1$ thì $a^u > a^v \\Leftrightarrow u < v$."
+  },
+  {
+    "bbox": [
+      93,
+      2205,
+      135,
+      2239
+    ],
+    "category": "Page-footer",
+    "text": "22"
+  }
+]

@@ -1,0 +1,222 @@
+[
+  {
+    "bbox": [
+      138,
+      143,
+      1253,
+      221
+    ],
+    "category": "List-item",
+    "text": "8.2. Một chiến hạm có ba bộ phận A, B, C có tầm quan trọng khác nhau. Chiến hạm sẽ bị chìm khi và chỉ khi:"
+  },
+  {
+    "bbox": [
+      179,
+      230,
+      838,
+      272
+    ],
+    "category": "List-item",
+    "text": "- Hoặc có một quả ngư lôi bắn trúng bộ phận A;"
+  },
+  {
+    "bbox": [
+      179,
+      279,
+      828,
+      321
+    ],
+    "category": "List-item",
+    "text": "- Hoặc có hai quả ngư lôi bắn trúng bộ phận B;"
+  },
+  {
+    "bbox": [
+      179,
+      329,
+      822,
+      371
+    ],
+    "category": "List-item",
+    "text": "- Hoặc có ba quả ngư lôi bắn trúng bộ phận C."
+  },
+  {
+    "bbox": [
+      179,
+      377,
+      1253,
+      456
+    ],
+    "category": "Text",
+    "text": "Giả sử có hai quả ngư lôi bắn trúng chiến hạm. Xét hai biến cố K: “Hai quả trúng vào C”, H: “Một quả trúng vào B, một quả trúng vào C”."
+  },
+  {
+    "bbox": [
+      179,
+      464,
+      1253,
+      537
+    ],
+    "category": "Text",
+    "text": "Gọi M là biến cố: “Chiến hạm không bị chìm”. Chứng tỏ rằng M là biến cố hợp của H và K."
+  },
+  {
+    "bbox": [
+      138,
+      561,
+      1253,
+      678
+    ],
+    "category": "List-item",
+    "text": "8.3. Có bốn chiếc hộp I, II, III, IV mỗi hộp 10 tấm thẻ, đánh số từ 1 đến 10. Từ mỗi hộp rút ngẫu nhiên một tấm thẻ. Gọi a, b, c, d là số ghi trên thẻ tương ứng rút từ I, II, III, IV."
+  },
+  {
+    "bbox": [
+      179,
+      686,
+      458,
+      723
+    ],
+    "category": "Text",
+    "text": "Xét các biến cố sau:"
+  },
+  {
+    "bbox": [
+      179,
+      735,
+      1139,
+      774
+    ],
+    "category": "Text",
+    "text": "A: “a là số chans”; B: “b là số chans”; C: “c là số chans”; D: “d là số chans”;"
+  },
+  {
+    "bbox": [
+      179,
+      785,
+      945,
+      823
+    ],
+    "category": "Text",
+    "text": "E: “ad là số lẻ”; F: “bc là số lẻ”, G: “ad - bc là số chans”."
+  },
+  {
+    "bbox": [
+      179,
+      836,
+      387,
+      876
+    ],
+    "category": "Text",
+    "text": "Chứng tỏ rằng:"
+  },
+  {
+    "bbox": [
+      179,
+      888,
+      453,
+      931
+    ],
+    "category": "Formula",
+    "text": "$$ a) E = \\overline{AD}, F = \\overline{BC}; $$"
+  },
+  {
+    "bbox": [
+      179,
+      952,
+      416,
+      995
+    ],
+    "category": "Formula",
+    "text": "$$ b) G = EF \\cup \\overline{EF}. $$"
+  },
+  {
+    "bbox": [
+      138,
+      1018,
+      1253,
+      1091
+    ],
+    "category": "List-item",
+    "text": "8.4. Hai bạn Sơn và Tùng, mỗi bạn gieo đồng thời hai đồng xu cân đối. Xét hai biến cố sau:"
+  },
+  {
+    "bbox": [
+      179,
+      1103,
+      859,
+      1145
+    ],
+    "category": "Text",
+    "text": "E: “Cả hai đồng xu bạn Sơn gieo đều ra mặt sấp”."
+  },
+  {
+    "bbox": [
+      179,
+      1153,
+      924,
+      1194
+    ],
+    "category": "Text",
+    "text": "F: “Hai đồng xu bạn Tùng gieo có một sấp, một ngửa”."
+  },
+  {
+    "bbox": [
+      179,
+      1203,
+      592,
+      1243
+    ],
+    "category": "Text",
+    "text": "Chứng tỏ rằng E và F độc lập."
+  },
+  {
+    "bbox": [
+      138,
+      1262,
+      1253,
+      1378
+    ],
+    "category": "List-item",
+    "text": "8.5. Một chiếc Put có 12 tấm thẻ được đánh số từ 1 đến 12. Bạn Hoà rút ngẫu nhiên một tấm thẻ trong Put để sang bên cạnh.Tiếp theo, bạn Bình rút ngẫu nhiên tiếp một tấm thẻ. Xét hai biến cố sau:"
+  },
+  {
+    "bbox": [
+      179,
+      1386,
+      734,
+      1427
+    ],
+    "category": "Text",
+    "text": "M: “Bạn Hoà rút được tấm thẻ ghi số lẻ”;"
+  },
+  {
+    "bbox": [
+      179,
+      1435,
+      777,
+      1476
+    ],
+    "category": "Text",
+    "text": "N: “Bạn Bình rút được tấm thẻ ghi số chans”."
+  },
+  {
+    "bbox": [
+      179,
+      1484,
+      852,
+      1525
+    ],
+    "category": "Text",
+    "text": "Chứng tỏ rằng hai biến cố M và N không độc lập."
+  },
+  {
+    "bbox": [
+      138,
+      1803,
+      174,
+      1831
+    ],
+    "category": "Page-footer",
+    "text": "46"
+  }
+]

@@ -1,0 +1,110 @@
+[
+  {
+    "bbox": [
+      192,
+      188,
+      568,
+      274
+    ],
+    "category": "Text",
+    "text": "3.3. Cho elip $\\frac{x^2}{9} + \\frac{y^2}{5} = 1$."
+  },
+  {
+    "bbox": [
+      192,
+      280,
+      1497,
+      364
+    ],
+    "category": "Text",
+    "text": "a) Qua tiêu điểm của elip vẽ đường thẳng vuông góc với trục Ox, cắt elip tại hai điểm A và B. Tính độ dài đoạn thẳng AB."
+  },
+  {
+    "bbox": [
+      192,
+      372,
+      1497,
+      464
+    ],
+    "category": "Text",
+    "text": "b) Tìm điểm M trên elip sao cho $MF_1 = 2MF_2$ với $F_1$ và $F_2$ là hai tiêu điểm của elip (hoành độ của $F_1$ âm)."
+  },
+  {
+    "bbox": [
+      192,
+      470,
+      1497,
+      721
+    ],
+    "category": "Text",
+    "text": "3.4. Đường tròn phụ của hình elip là đường tròn có đường kính là trục nhỏ của elip (H.3.8). Do đó, đường tròn phụ là đường tròn lớn nhất có thể nằm bên trong một hình elip. Tìm phương trình đường tròn phụ của elip $\\frac{x^2}{a^2} + \\frac{y^2}{b^2} = 1$ và chứng minh rằng, nếu điểm $M(x_0; y_0)$ thuộc elip thì điểm $N(\\frac{b}{a}x_0; y_0)$ thuộc đường tròn phụ."
+  },
+  {
+    "bbox": [
+      537,
+      758,
+      1107,
+      1068
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      766,
+      1109,
+      884,
+      1140
+    ],
+    "category": "Caption",
+    "text": "Hình 3.8"
+  },
+  {
+    "bbox": [
+      192,
+      1168,
+      1497,
+      1381
+    ],
+    "category": "Text",
+    "text": "3.5. Với tâm sai khoảng 0,244, quỹ đạo elip của sao Diêm Vương “dẹt” hơn so với quỹ đạo của tám hành tinh trong hệ Mặt Trời (xem Em có biết? ở cuối bài). Nửa độ dài trục lớn của elip quỹ đạo là khoảng $590\\,635 \\cdot 10^6$ km. Tìm khoảng cách gần nhất và khoảng cách xa nhất giữa sao Diêm Vương và tâm Mặt Trời (tiêu điểm của quỹ đạo) (Theo: nssdc.gsfc.nasa.gov)."
+  },
+  {
+    "bbox": [
+      192,
+      1389,
+      1497,
+      1552
+    ],
+    "category": "Text",
+    "text": "3.6. Một phòng thì thầm có trần vòm elip với hai tiêu điểm ở độ cao 1,6 m (so với mặt sàn) và cách nhau 16 m. Đình của mái vòm cao 7,6 m (H.3.9). Hỏi âm thanh thì thầm từ một tiêu điểm thì sau bao nhiêu giây đến được tiêu điểm kia? Biết vận tốc âm thanh là 343,2m/s và làm tròn đáp số tới 4 chữ số sau dấu phấy."
+  },
+  {
+    "bbox": [
+      343,
+      1570,
+      1318,
+      1931
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      766,
+      1974,
+      884,
+      2005
+    ],
+    "category": "Caption",
+    "text": "Hình 3.9"
+  },
+  {
+    "bbox": [
+      1510,
+      2186,
+      1550,
+      2221
+    ],
+    "category": "Page-footer",
+    "text": "45"
+  }
+]

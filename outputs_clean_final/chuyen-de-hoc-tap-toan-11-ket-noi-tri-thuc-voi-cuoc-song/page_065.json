@@ -1,0 +1,208 @@
+[
+  {
+    "bbox": [
+      151,
+      157,
+      217,
+      191
+    ],
+    "category": "Section-header",
+    "text": "Giải"
+  },
+  {
+    "bbox": [
+      151,
+      213,
+      1498,
+      385
+    ],
+    "category": "Text",
+    "text": "Hình 3.24c có các góc trục đo khác 120° nên không là hình chiếu trục đo vuông góc đều. Hình 3.24b là hình chiếu trục đo vuông góc đều nhưng không thể hiện đúng kích thước của hình lập phương. Chỉ có Hình 3.24a là hình chiếu trục đo vuông góc đều và thể hiện đúng kích thước của hình lập phương."
+  },
+  {
+    "bbox": [
+      107,
+      424,
+      146,
+      464
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      151,
+      422,
+      1034,
+      594
+    ],
+    "category": "Text",
+    "text": "Luyên tập 8. Hình chiếu trục đo của một hình chữ nhật được vẽ trên giấy kẻ ô tam giác đều như trong Hình 3.25. Quy ước độ dài mỗi cạnh của tam giác đều là 10 mm, xác định kích thước mỗi chiếu của hình đó."
+  },
+  {
+    "bbox": [
+      1135,
+      367,
+      1448,
+      775
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      1232,
+      854,
+      1353,
+      882
+    ],
+    "category": "Caption",
+    "text": "Hình 3.25"
+  },
+  {
+    "bbox": [
+      107,
+      916,
+      146,
+      956
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      151,
+      914,
+      1498,
+      1043
+    ],
+    "category": "Text",
+    "text": "Vận dụng 4. Hình 3.26a thể hiện cách vẽ dạng nổi của chữ cái “L” trên giấy kẻ ô tam giác đều. Hình nhận được là một hình chiếu trục đo vuông góc đều. Bằng cách tương tự hãy vẽ dạng nổi của chữ cái “T” (H.3.26b)."
+  },
+  {
+    "bbox": [
+      163,
+      1059,
+      1499,
+      1530
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      602,
+      1561,
+      740,
+      1588
+    ],
+    "category": "Caption",
+    "text": "Hình 3.26a"
+  },
+  {
+    "bbox": [
+      1237,
+      1561,
+      1375,
+      1588
+    ],
+    "category": "Caption",
+    "text": "Hình 3.26b"
+  },
+  {
+    "bbox": [
+      151,
+      1654,
+      294,
+      1702
+    ],
+    "category": "Section-header",
+    "text": "BÀI TẬP"
+  },
+  {
+    "bbox": [
+      151,
+      1724,
+      1106,
+      1767
+    ],
+    "category": "List-item",
+    "text": "3.1. Trong các khẳng định sau, những khẳng định nào là đúng?"
+  },
+  {
+    "bbox": [
+      235,
+      1778,
+      1499,
+      1865
+    ],
+    "category": "List-item",
+    "text": "a) Hình chiếu đứng của một hình $H$ là hình chiếu song song của hình $H$ lên một mặt phẳng nào đó."
+  },
+  {
+    "bbox": [
+      235,
+      1875,
+      1496,
+      1920
+    ],
+    "category": "List-item",
+    "text": "b) Hình chiếu đứng và hình chiếu bằng nằm trong hai mặt phẳng vuông góc với nhau."
+  },
+  {
+    "bbox": [
+      235,
+      1931,
+      1229,
+      1976
+    ],
+    "category": "List-item",
+    "text": "c) Hình chiếu cạnh của một đường thẳng luôn là một đường thẳng."
+  },
+  {
+    "bbox": [
+      235,
+      1986,
+      1261,
+      2031
+    ],
+    "category": "List-item",
+    "text": "d) Hình chiếu bằng của hai điểm phân biệt luôn là hai điểm phân biệt."
+  },
+  {
+    "bbox": [
+      151,
+      2047,
+      1099,
+      2090
+    ],
+    "category": "List-item",
+    "text": "3.2. Cho ví dụ về một vật thể có cả ba hình chiếu vuông góc là:"
+  },
+  {
+    "bbox": [
+      235,
+      2110,
+      491,
+      2149
+    ],
+    "category": "List-item",
+    "text": "a) hình chữ nhật;"
+  },
+  {
+    "bbox": [
+      664,
+      2110,
+      846,
+      2149
+    ],
+    "category": "List-item",
+    "text": "b) hình tròn."
+  },
+  {
+    "bbox": [
+      94,
+      2206,
+      134,
+      2239
+    ],
+    "category": "Page-footer",
+    "text": "64"
+  }
+]

@@ -1,0 +1,122 @@
+[
+  {
+    "bbox": [
+      138,
+      173,
+      1454,
+      346
+    ],
+    "category": "List-item",
+    "text": "15. Chuyển động của một vật thể trong khoảng thời gian 180 phút được thể hiện trong mặt phẳng toạ độ. Theo đó, tại thời điểm $t$ ($0 \\le t \\le 180$), vật thể có vị trí toạ độ ($4\\cos t^\\circ; 3\\sin t^\\circ$)."
+  },
+  {
+    "bbox": [
+      182,
+      368,
+      972,
+      416
+    ],
+    "category": "List-item",
+    "text": "a) Tìm vị trí ban đâu và vị trí kết thúc của vật thể."
+  },
+  {
+    "bbox": [
+      182,
+      427,
+      849,
+      476
+    ],
+    "category": "List-item",
+    "text": "b) Tìm quỹ đạo chuyển động của vật thể."
+  },
+  {
+    "bbox": [
+      138,
+      498,
+      1452,
+      592
+    ],
+    "category": "List-item",
+    "text": "16. Bảng sau đây cho biết lượng mưa trung bình hằng tháng tại Đà Nẵng và Hà Nội (mm)."
+  },
+  {
+    "bbox": [
+      143,
+      610,
+      1446,
+      889
+    ],
+    "category": "Table",
+    "text": "<table><tr><td>Tháng</td><td>1</td><td>2</td><td>3</td><td>4</td><td>5</td><td>6</td><td>7</td><td>8</td><td>9</td><td>10</td><td>11</td><td>12</td></tr><tr><td>Đà Năng</td><td>39,5</td><td>13,2</td><td>14,1</td><td>28,0</td><td>60,2</td><td>62,5</td><td>58,6</td><td>119,6</td><td>291,2</td><td>253,5</td><td>304,0</td><td>145,1</td></tr><tr><td>Hà Nội</td><td>13,0</td><td>11,9</td><td>29,2</td><td>52,5</td><td>126,3</td><td>160,1</td><td>204,0</td><td>226,2</td><td>173,8</td><td>84,8</td><td>45,0</td><td>14,1</td></tr></table>"
+  },
+  {
+    "bbox": [
+      945,
+      911,
+      1452,
+      955
+    ],
+    "category": "Text",
+    "text": "(Theo www.weatherspark.com)"
+  },
+  {
+    "bbox": [
+      182,
+      972,
+      1272,
+      1019
+    ],
+    "category": "List-item",
+    "text": "a) Đà Nẵng hay Hà Nội có lượng mưa trung bình cả năm cao hơn?"
+  },
+  {
+    "bbox": [
+      182,
+      1029,
+      1452,
+      1169
+    ],
+    "category": "List-item",
+    "text": "b) Tính khoảng biến thiên, khoảng tức phân vị và độ lệch chuẩn của hai mẫu số liệu về lượng mưa trung bình các tháng tại Đà Nẵng và Hà Nội. Matching xét gì về sự phân tán của hai mẫu số liệu này?"
+  },
+  {
+    "bbox": [
+      138,
+      1192,
+      1454,
+      1615
+    ],
+    "category": "List-item",
+    "text": "17. Khi tham gia một trò chơi quay số trúng thưởng, mỗi người chơi chọn một số 4 chữ số (có tính cả số 0 ở đầu). Bạn An chọn số 0347. Người quản trò quay 4 tấm bìa cứng hình tròn I, II, III, IV, mỗi tấm bìa được chia thành 10 phần có diện tích bằng nhau và đánh số 0, 1, 2, 3, 4, 5, 6, 7, 8, 9 được gắn vào trục quay có mũi tên ở tâm. Giả sử mũi tên của bìa cứng số I, II, III và IV tương ứng dùng ở các số a, b, c, d. Khi đó số abcd gọi là số trúng thưởng. Nếu số của người chơi trúng hoàn toàn với số trúng thưởng thì người chơi trúng giải nhất; trúng với 3 chữ số của số trúng thưởng (tính cả thứ tự) thì người chơi trúng giải nhì."
+  },
+  {
+    "bbox": [
+      182,
+      1625,
+      920,
+      1673
+    ],
+    "category": "Text",
+    "text": "Tính xác suất bạn An trúng giải nhất, giải nhì."
+  },
+  {
+    "bbox": [
+      138,
+      1696,
+      1454,
+      2017
+    ],
+    "category": "List-item",
+    "text": "18. Khi tham gia một trò chơi bốc thăm trúng thưởng, mỗi người chơi chọn một bộ 6 số đối một khác nhau từ 45 số: 1; 2; ...; 45, chẳng hạn bạn Bình chọn bộ số {4; 12; 20; 31; 32; 33}. Sau đó, người quản trò bốc thăm ngẫu nhiên 6 quả bóng (không hoàn lại) từ một thùng kín đứng 45 quả bóng như nhau ghi các số 1; 2; ...; 45. Bộ 6 số ghi trên 6 quả bóng đó, gọi là bộ số trúng thưởng. Nếu bộ số của người chơi trúng với 4 số của bộ số trúng thưởng thì người chơi trúng giải nhì. Tính xác suất bạn Bình trúng giải nhì khi chơi."
+  },
+  {
+    "bbox": [
+      1412,
+      2158,
+      1452,
+      2192
+    ],
+    "category": "Page-footer",
+    "text": "73"
+  }
+]

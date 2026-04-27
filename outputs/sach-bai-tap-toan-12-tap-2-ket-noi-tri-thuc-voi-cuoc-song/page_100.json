@@ -1,0 +1,141 @@
+[
+  {
+    "bbox": [
+      178,
+      124,
+      1048,
+      191
+    ],
+    "category": "Formula",
+    "text": "$$\nAB = A \\cap B = \\{(2; 4); (4; 2); (3; 3)\\} \\Rightarrow n(AB) = 3.\n$$"
+  },
+  {
+    "bbox": [
+      174,
+      218,
+      1065,
+      336
+    ],
+    "category": "Formula",
+    "text": "$$\n\\text{Suy ra } P(AB) = \\frac{3}{36}. \\text{ Vậy } P(A|B) = \\frac{P(AB)}{P(B)} = \\frac{3}{16}.\n$$"
+  },
+  {
+    "bbox": [
+      103,
+      372,
+      349,
+      424
+    ],
+    "category": "Section-header",
+    "text": "## B – Tự luận"
+  },
+  {
+    "bbox": [
+      103,
+      438,
+      516,
+      488
+    ],
+    "category": "Text",
+    "text": "23. a) Tập xác định $\\mathbb{R}$."
+  },
+  {
+    "bbox": [
+      178,
+      509,
+      1238,
+      568
+    ],
+    "category": "Text",
+    "text": "Chiều biến thiên: $y' = -3x^2 + 6x$; $y' = 0 \\Leftrightarrow x = 0$ hoặc $x = 2$."
+  },
+  {
+    "bbox": [
+      178,
+      595,
+      1533,
+      728
+    ],
+    "category": "Text",
+    "text": "Hàm số đồng biến trên $(0; 2)$. Hàm số nghịch biến trên hai khoảng $(-\\infty; 0)$ và $(2; +\\infty)$."
+  },
+  {
+    "bbox": [
+      178,
+      756,
+      1492,
+      820
+    ],
+    "category": "Text",
+    "text": "Điểm cực tiểu và điểm cực đại của đồ thị hàm số lần lượt là $(0; -2)$ và $(2; 2)$."
+  },
+  {
+    "bbox": [
+      178,
+      845,
+      946,
+      920
+    ],
+    "category": "Text",
+    "text": "Giới hạn vô cực $\\lim_{x \\to -\\infty} y = +\\infty$; $\\lim_{x \\to +\\infty} y = -\\infty$."
+  },
+  {
+    "bbox": [
+      178,
+      940,
+      474,
+      991
+    ],
+    "category": "Text",
+    "text": "Bảng biến thiên:"
+  },
+  {
+    "bbox": [
+      363,
+      1010,
+      1276,
+      1305
+    ],
+    "category": "Table",
+    "text": "<table><tr><td>$x$</td><td>$-\\infty$</td><td>0</td><td>2</td><td>$+\\infty$</td></tr><tr><td>$y'$</td><td>-</td><td>0</td><td>+</td><td>-</td></tr><tr><td>$y$</td><td>$+\\infty$</td><td>$-2$</td><td>2</td><td>$-\\infty$</td></tr></table>"
+  },
+  {
+    "bbox": [
+      178,
+      1332,
+      795,
+      1384
+    ],
+    "category": "Text",
+    "text": "Đồ thị hàm số trong hình dưới đây:"
+  },
+  {
+    "bbox": [
+      523,
+      1404,
+      1100,
+      2046
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      166,
+      2060,
+      999,
+      2118
+    ],
+    "category": "Text",
+    "text": "Đồ thị nhận điểm uốn $I(1; 0)$ làm tâm đối xứng."
+  },
+  {
+    "bbox": [
+      1456,
+      2219,
+      1515,
+      2256
+    ],
+    "category": "Page-footer",
+    "text": "103"
+  }
+]

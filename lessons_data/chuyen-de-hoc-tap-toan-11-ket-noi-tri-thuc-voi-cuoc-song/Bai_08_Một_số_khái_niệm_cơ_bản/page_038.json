@@ -1,0 +1,242 @@
+[
+  {
+    "bbox": [
+      170,
+      175,
+      1412,
+      221
+    ],
+    "category": "Text",
+    "text": "Một đồ thị là đầy đủ khi và chỉ khi mỗi cập đỉnh của nó đều được nối bằng một cạnh."
+  },
+  {
+    "bbox": [
+      148,
+      264,
+      1500,
+      397
+    ],
+    "category": "Text",
+    "text": "**Nhận xét.** Một đồ thị đầy đủ là đồ thị mà mọi cập đỉnh của nó đều là kề nhau. Một đồ thị đầy đủ hoàn toàn được xác định bởi số đỉnh của nó. Đồ thị đầy đủ có $n$ đỉnh thường được kí hiệu là $K_n$."
+  },
+  {
+    "bbox": [
+      107,
+      432,
+      774,
+      478
+    ],
+    "category": "Text",
+    "text": ">> **Ví dụ 3.** Vẽ các đồ thị đầy đủ $K_2, K_3$ và $K_4$."
+  },
+  {
+    "bbox": [
+      150,
+      495,
+      217,
+      530
+    ],
+    "category": "Text",
+    "text": "**Giải**"
+  },
+  {
+    "bbox": [
+      150,
+      551,
+      804,
+      598
+    ],
+    "category": "Text",
+    "text": "Ta có các đồ thị $K_2, K_3$ và $K_4$ như Hình 2.4."
+  },
+  {
+    "bbox": [
+      427,
+      572,
+      1245,
+      857
+    ],
+    "category": "Picture",
+    "text": ""
+  },
+  {
+    "bbox": [
+      777,
+      879,
+      898,
+      911
+    ],
+    "category": "Caption",
+    "text": "Hình 2.4"
+  },
+  {
+    "bbox": [
+      107,
+      939,
+      932,
+      984
+    ],
+    "category": "Text",
+    "text": ">> **Lpolation tập 3.** Vẽ các đồ thị đầy đủ có 5 đỉnh, có 6 đỉnh."
+  },
+  {
+    "bbox": [
+      150,
+      1069,
+      454,
+      1121
+    ],
+    "category": "Section-header",
+    "text": "## 2. BẬC CỦA ĐÌNH"
+  },
+  {
+    "bbox": [
+      107,
+      1137,
+      597,
+      1181
+    ],
+    "category": "Text",
+    "text": ">> **HĐ4.** NHận biết bậc của đỉnh"
+  },
+  {
+    "bbox": [
+      150,
+      1196,
+      1030,
+      1281
+    ],
+    "category": "Text",
+    "text": "Cho đồ thị như Hình 2.5. Tìm các đỉnh là đâu mút của: 0 cạnh; 1 cạnh; 2 cạnh; 3 cạnh."
+  },
+  {
+    "bbox": [
+      1065,
+      998,
+      1525,
+      1260
+    ],
+    "category": "Picture",
+    "text": ""
+  },
+  {
+    "bbox": [
+      1232,
+      1265,
+      1351,
+      1297
+    ],
+    "category": "Caption",
+    "text": "Hình 2.5"
+  },
+  {
+    "bbox": [
+      170,
+      1340,
+      1247,
+      1385
+    ],
+    "category": "Text",
+    "text": "Một đỉnh của đồ thị được gọi là **đỉnh bậc $n$** nếu nó là đâu mút của $n$ cạnh."
+  },
+  {
+    "bbox": [
+      150,
+      1439,
+      1092,
+      1482
+    ],
+    "category": "Text",
+    "text": "**Chú ý.** Đỉnh bậc 0 gọi là **đỉnh cô lập**. Đỉnh bậc 1 gọi là **đỉnh treo**."
+  },
+  {
+    "bbox": [
+      150,
+      1496,
+      1202,
+      1541
+    ],
+    "category": "Text",
+    "text": "Trong đồ thị ở Hình 2.5, $D$ là đỉnh bậc 3, $F$ là đỉnh treo, $G$ là đỉnh cô lập."
+  },
+  {
+    "bbox": [
+      107,
+      1618,
+      972,
+      1663
+    ],
+    "category": "Text",
+    "text": ">> **Ví dụ 4.** Xác định bậc của các đỉnh của đồ thị ở Hình 2.6"
+  },
+  {
+    "bbox": [
+      150,
+      1681,
+      217,
+      1716
+    ],
+    "category": "Text",
+    "text": "**Giải**"
+  },
+  {
+    "bbox": [
+      150,
+      1737,
+      1030,
+      1822
+    ],
+    "category": "Text",
+    "text": "$A$ là đỉnh bậc 2, $B$ là đỉnh bậc 3, $C$ là đỉnh bậc 4, $D$ là đỉnh bậc 1, $E$ là đỉnh bậc 0."
+  },
+  {
+    "bbox": [
+      1051,
+      1594,
+      1501,
+      1887
+    ],
+    "category": "Picture",
+    "text": ""
+  },
+  {
+    "bbox": [
+      1232,
+      1922,
+      1351,
+      1954
+    ],
+    "category": "Caption",
+    "text": "Hình 2.6"
+  },
+  {
+    "bbox": [
+      150,
+      1942,
+      1026,
+      1987
+    ],
+    "category": "Text",
+    "text": "Ta có thể chứng minh định lí (gọi là *Định lí bắt tay*) sau đây."
+  },
+  {
+    "bbox": [
+      170,
+      2014,
+      1477,
+      2098
+    ],
+    "category": "Text",
+    "text": "Trong mọi đồ thị $G$, tổng tất cả các bậc của các đỉnh là một số chăn và bằng hai lần tổng tất cả các cạnh của $G$."
+  },
+  {
+    "bbox": [
+      1509,
+      2205,
+      1549,
+      2240
+    ],
+    "category": "Page-footer",
+    "text": "37"
+  }
+]

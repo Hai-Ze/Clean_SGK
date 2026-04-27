@@ -1,0 +1,362 @@
+[
+  {
+    "bbox": [
+      165,
+      176,
+      1507,
+      275
+    ],
+    "category": "List-item",
+    "text": "4.47. Gọi G là trọng tâm của tam giác ABC và M là trung điểm cạnh BC. Khẳng định nào sau đây là một khẳng định đúng?"
+  },
+  {
+    "bbox": [
+      215,
+      294,
+      456,
+      343
+    ],
+    "category": "List-item",
+    "text": "A. $\\overline{GA} = 2\\overline{GM}$."
+  },
+  {
+    "bbox": [
+      775,
+      294,
+      1108,
+      343
+    ],
+    "category": "List-item",
+    "text": "B. $\\overline{AB} + \\overline{AC} = 3\\overline{AG}$."
+  },
+  {
+    "bbox": [
+      215,
+      372,
+      467,
+      421
+    ],
+    "category": "List-item",
+    "text": "C. $\\overline{AM} = 3\\overline{MG}$."
+  },
+  {
+    "bbox": [
+      775,
+      372,
+      1038,
+      421
+    ],
+    "category": "List-item",
+    "text": "D. $3\\overline{GA} = 2\\overline{AM}$."
+  },
+  {
+    "bbox": [
+      165,
+      461,
+      1502,
+      572
+    ],
+    "category": "List-item",
+    "text": "4.48. Trong mặt phẳng toạ độ Oxy cho ba điểm $A(-3; 1)$, $B(2; -1)$, $C(4; 6)$. Trọng tâm G của tam giác ABC có toạ độ là"
+  },
+  {
+    "bbox": [
+      215,
+      588,
+      360,
+      635
+    ],
+    "category": "List-item",
+    "text": "A. (1; 2)."
+  },
+  {
+    "bbox": [
+      775,
+      588,
+      921,
+      635
+    ],
+    "category": "List-item",
+    "text": "B. (2; 1)."
+  },
+  {
+    "bbox": [
+      215,
+      651,
+      383,
+      698
+    ],
+    "category": "List-item",
+    "text": "C. (1; -2)."
+  },
+  {
+    "bbox": [
+      775,
+      651,
+      940,
+      698
+    ],
+    "category": "List-item",
+    "text": "D. (-2; 1)."
+  },
+  {
+    "bbox": [
+      165,
+      722,
+      1427,
+      836
+    ],
+    "category": "List-item",
+    "text": "4.49. Trong mặt phẳng toạ độ Oxy cho ba điểm $A(-3; 3)$, $B(5; -2)$ và $G(2; 2)$. Toạ độ của điểm C sao cho G là trọng tâm tam giác ABC là"
+  },
+  {
+    "bbox": [
+      215,
+      852,
+      360,
+      899
+    ],
+    "category": "List-item",
+    "text": "A. (5; 4)."
+  },
+  {
+    "bbox": [
+      775,
+      852,
+      921,
+      899
+    ],
+    "category": "List-item",
+    "text": "B. (4; 5)."
+  },
+  {
+    "bbox": [
+      215,
+      915,
+      360,
+      962
+    ],
+    "category": "List-item",
+    "text": "C. (4; 3)."
+  },
+  {
+    "bbox": [
+      775,
+      915,
+      921,
+      962
+    ],
+    "category": "List-item",
+    "text": "D. (3; 5)."
+  },
+  {
+    "bbox": [
+      165,
+      994,
+      1496,
+      1051
+    ],
+    "category": "List-item",
+    "text": "4.50. Cho hình vuông ABCD với độ dài cạnh bằng a. Tích vô hướng $\\overline{AB} \\cdot \\overline{AC}$ bằng"
+  },
+  {
+    "bbox": [
+      215,
+      1096,
+      365,
+      1145
+    ],
+    "category": "List-item",
+    "text": "A. $a^2\\sqrt{2}$."
+  },
+  {
+    "bbox": [
+      775,
+      1075,
+      893,
+      1178
+    ],
+    "category": "List-item",
+    "text": "B. $\\frac{a^2}{\\sqrt{2}}$."
+  },
+  {
+    "bbox": [
+      215,
+      1233,
+      318,
+      1280
+    ],
+    "category": "List-item",
+    "text": "C. $a^2$."
+  },
+  {
+    "bbox": [
+      775,
+      1210,
+      887,
+      1307
+    ],
+    "category": "List-item",
+    "text": "D. $\\frac{a^2}{2}$."
+  },
+  {
+    "bbox": [
+      165,
+      1346,
+      1456,
+      1407
+    ],
+    "category": "List-item",
+    "text": "4.51. Cho hai vecto $\\vec{a}$, $\\vec{b}$ cùng khác $\\vec{0}$. Khi đó $\\vec{a} \\cdot \\vec{b} = |\\vec{a}| \\cdot |\\vec{b}|$ tương đương với"
+  },
+  {
+    "bbox": [
+      215,
+      1430,
+      634,
+      1487
+    ],
+    "category": "List-item",
+    "text": "A. $\\vec{a}$ và $\\vec{b}$ cùng phương."
+  },
+  {
+    "bbox": [
+      775,
+      1430,
+      1197,
+      1487
+    ],
+    "category": "List-item",
+    "text": "B. $\\vec{a}$ và $\\vec{b}$ hướng."
+  },
+  {
+    "bbox": [
+      215,
+      1507,
+      614,
+      1564
+    ],
+    "category": "List-item",
+    "text": "C. $\\vec{a}$ và $\\vec{b}$ cùng hướng."
+  },
+  {
+    "bbox": [
+      775,
+      1507,
+      928,
+      1564
+    ],
+    "category": "List-item",
+    "text": "D. $\\vec{a} \\perp \\vec{b}$."
+  },
+  {
+    "bbox": [
+      165,
+      1596,
+      1488,
+      1657
+    ],
+    "category": "List-item",
+    "text": "4.52. Cho hai vecto $\\vec{a}$, $\\vec{b}$ cùng khác $\\vec{0}$. Khi đó $\\vec{a} \\cdot \\vec{b} = -|\\vec{a}| \\cdot |\\vec{b}|$ tương đương với"
+  },
+  {
+    "bbox": [
+      215,
+      1682,
+      634,
+      1739
+    ],
+    "category": "List-item",
+    "text": "A. $\\vec{a}$ và $\\vec{b}$ cùng phương."
+  },
+  {
+    "bbox": [
+      775,
+      1682,
+      1197,
+      1739
+    ],
+    "category": "List-item",
+    "text": "B. $\\vec{a}$ và $\\vec{b}$ hướng."
+  },
+  {
+    "bbox": [
+      215,
+      1759,
+      614,
+      1816
+    ],
+    "category": "List-item",
+    "text": "C. $\\vec{a}$ và $\\vec{b}$ cùng hướng."
+  },
+  {
+    "bbox": [
+      775,
+      1759,
+      928,
+      1816
+    ],
+    "category": "List-item",
+    "text": "D. $\\vec{a} \\perp \\vec{b}$."
+  },
+  {
+    "bbox": [
+      165,
+      1854,
+      1507,
+      1970
+    ],
+    "category": "List-item",
+    "text": "4.53. Cho tam giác ABC có $AB = 1$, $BC = 2$ và $\\widehat{ABC} = 60^\\circ$. Tích vô hướng $\\overline{BC} \\cdot \\overline{CA}$ bằng"
+  },
+  {
+    "bbox": [
+      215,
+      1991,
+      325,
+      2040
+    ],
+    "category": "List-item",
+    "text": "A. $\\sqrt{3}$."
+  },
+  {
+    "bbox": [
+      775,
+      1991,
+      905,
+      2040
+    ],
+    "category": "List-item",
+    "text": "B. $-\\sqrt{3}$."
+  },
+  {
+    "bbox": [
+      215,
+      2067,
+      295,
+      2104
+    ],
+    "category": "List-item",
+    "text": "C. 3."
+  },
+  {
+    "bbox": [
+      775,
+      2067,
+      881,
+      2104
+    ],
+    "category": "List-item",
+    "text": "D. -3."
+  },
+  {
+    "bbox": [
+      165,
+      2195,
+      209,
+      2232
+    ],
+    "category": "Page-footer",
+    "text": "68"
+  }
+]

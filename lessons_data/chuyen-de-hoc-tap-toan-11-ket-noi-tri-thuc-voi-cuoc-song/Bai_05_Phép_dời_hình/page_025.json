@@ -1,0 +1,162 @@
+[
+  {
+    "bbox": [
+      344,
+      157,
+      1285,
+      722
+    ],
+    "category": "Picture",
+    "text": ""
+  },
+  {
+    "bbox": [
+      762,
+      748,
+      887,
+      779
+    ],
+    "category": "Caption",
+    "text": "Hình 1.37"
+  },
+  {
+    "bbox": [
+      151,
+      852,
+      1499,
+      941
+    ],
+    "category": "List-item",
+    "text": "1.18. Cho một mảnh giấy hình thang cân $ABCD$ ($AB \\parallel CD$). Hãy chỉ ra một cách cắt mảnh giấy đó thành hai mảnh giấy bằng nhau."
+  },
+  {
+    "bbox": [
+      151,
+      972,
+      832,
+      1143
+    ],
+    "category": "List-item",
+    "text": "1.19. Hình 1.38 được vẽ dựa theottức tranh Kị binh (horsmen) của Escher, gồm các hình bằng nhau mô tả các kị binh trên ngựa."
+  },
+  {
+    "bbox": [
+      234,
+      1149,
+      832,
+      1237
+    ],
+    "category": "Text",
+    "text": "Bằng quan sát, hãy chỉ ra những khẳng định đúng trong các khẳng định sau."
+  },
+  {
+    "bbox": [
+      234,
+      1242,
+      832,
+      1329
+    ],
+    "category": "List-item",
+    "text": "a) Có phép tịnh tiến biến mỗi chiến binh thành một chiến binh cùng màu."
+  },
+  {
+    "bbox": [
+      234,
+      1335,
+      832,
+      1422
+    ],
+    "category": "List-item",
+    "text": "b) Có phép đối xứng trục biến mỗi chiến binh thành một chiến binh khác màu."
+  },
+  {
+    "bbox": [
+      234,
+      1430,
+      832,
+      1600
+    ],
+    "category": "List-item",
+    "text": "c) Có phép dời hình có được bằng cách thực hiện liên tiếp một phép đối xứng trục và một phép tịnh tiến biến mỗi kị binh thành một kị binh khác màu."
+  },
+  {
+    "bbox": [
+      934,
+      977,
+      1492,
+      1546
+    ],
+    "category": "Picture",
+    "text": ""
+  },
+  {
+    "bbox": [
+      1151,
+      1562,
+      1275,
+      1593
+    ],
+    "category": "Caption",
+    "text": "Hình 1.38"
+  },
+  {
+    "bbox": [
+      223,
+      1678,
+      414,
+      1716
+    ],
+    "category": "Section-header",
+    "text": "Em có biết?"
+  },
+  {
+    "bbox": [
+      183,
+      1734,
+      659,
+      2035
+    ],
+    "category": "Text",
+    "text": "Tại cáczeo trường, con phố du lịch của thành phố Lisbon (Bồ Đào Nha) hay lâu đài Alhambra (Tây Ban Nha), ta bắt gặp rất nhiều kiểu lát gạch, khảm trang trí nghệ thuật, growiendẹp mắt và thú vị."
+  },
+  {
+    "bbox": [
+      183,
+      2050,
+      659,
+      2137
+    ],
+    "category": "Text",
+    "text": "Trong mỗi phép lát mặt phẳng (không bị giới hạn) bởi các viên"
+  },
+  {
+    "bbox": [
+      697,
+      1753,
+      1449,
+      2068
+    ],
+    "category": "Picture",
+    "text": ""
+  },
+  {
+    "bbox": [
+      828,
+      2086,
+      1321,
+      2121
+    ],
+    "category": "Caption",
+    "text": "Hình 1.39. zeo trường Rossio, Lisbon"
+  },
+  {
+    "bbox": [
+      93,
+      2205,
+      135,
+      2240
+    ],
+    "category": "Page-footer",
+    "text": "24"
+  }
+]

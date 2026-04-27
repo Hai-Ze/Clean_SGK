@@ -1,0 +1,192 @@
+[
+  {
+    "bbox": [
+      95,
+      147,
+      1456,
+      227
+    ],
+    "category": "Text",
+    "text": "1.39. a) Khảo sát sự biến thiên của hàm số $y = N(t)$. Tập xác định: $[0; +\\infty)$."
+  },
+  {
+    "bbox": [
+      148,
+      227,
+      406,
+      279
+    ],
+    "category": "Text",
+    "text": "Sự biến thiên:"
+  },
+  {
+    "bbox": [
+      148,
+      303,
+      896,
+      424
+    ],
+    "category": "List-item",
+    "text": "- $N'(t) = \\frac{56}{(1 + 0,05t)^2} > 0$ với mọi $t \\ge 0$."
+  },
+  {
+    "bbox": [
+      148,
+      448,
+      902,
+      517
+    ],
+    "category": "List-item",
+    "text": "- Hàm số đồng biến trên khoảng $(0; +\\infty)$."
+  },
+  {
+    "bbox": [
+      148,
+      527,
+      654,
+      586
+    ],
+    "category": "List-item",
+    "text": "- Hàm số không có cực trị."
+  },
+  {
+    "bbox": [
+      148,
+      602,
+      887,
+      680
+    ],
+    "category": "List-item",
+    "text": "- Giới hạn tại vô cực: $\\lim_{t \\to +\\infty} N(t) = 1200$."
+  },
+  {
+    "bbox": [
+      148,
+      695,
+      504,
+      746
+    ],
+    "category": "List-item",
+    "text": "- Bảng biến thiên:"
+  },
+  {
+    "bbox": [
+      308,
+      763,
+      1342,
+      1113
+    ],
+    "category": "Table",
+    "text": "<table><tr><td>$t$</td><td>0</td><td>$+\\infty$</td></tr><tr><td>$N'(t)$</td><td colspan=\"2\">+</td></tr><tr><td>$N(t)$</td><td>80</td><td>1 200</td></tr></table>"
+  },
+  {
+    "bbox": [
+      157,
+      1125,
+      1256,
+      1180
+    ],
+    "category": "Text",
+    "text": "b) Số lượng tối đa có thể có của quần thể cá là 1 200 000 con."
+  },
+  {
+    "bbox": [
+      105,
+      1196,
+      1057,
+      1251
+    ],
+    "category": "Text",
+    "text": "1.40. a) Chiều dài của khối bưu kiện là: $y = 240 - 4x$."
+  },
+  {
+    "bbox": [
+      157,
+      1281,
+      1324,
+      1339
+    ],
+    "category": "Text",
+    "text": "Do đó, thể tích của khối bưu kiện là: $V(x) = y \\cdot x^2 = (240 - 4x)x^2$."
+  },
+  {
+    "bbox": [
+      157,
+      1361,
+      1394,
+      1424
+    ],
+    "category": "Text",
+    "text": "b) Khảo sát sự biến thiên của hàm số $y = V(x)$. Tập xác định: $(0; 60)$."
+  },
+  {
+    "bbox": [
+      157,
+      1438,
+      409,
+      1488
+    ],
+    "category": "Text",
+    "text": "Sự biến thiên:"
+  },
+  {
+    "bbox": [
+      148,
+      1512,
+      1296,
+      1572
+    ],
+    "category": "List-item",
+    "text": "- Ta có: $V'(x) = 480x - 12x^2$, $V'(x) = 0 \\Leftrightarrow x = 40$ (do $x > 0$)."
+  },
+  {
+    "bbox": [
+      148,
+      1594,
+      1497,
+      1659
+    ],
+    "category": "List-item",
+    "text": "- Hàm số đồng biến trên khoảng $(0; 40)$, nghịch biến trên khoảng $(40; 60)$."
+  },
+  {
+    "bbox": [
+      148,
+      1675,
+      1210,
+      1737
+    ],
+    "category": "List-item",
+    "text": "- Hàm số đạt cực đại tại $x = 40$ với $V_{CD} = 128\\,000$ ($\\text{cm}^3$)."
+  },
+  {
+    "bbox": [
+      148,
+      1761,
+      494,
+      1812
+    ],
+    "category": "List-item",
+    "text": "- Bảng biến thiên:"
+  },
+  {
+    "bbox": [
+      294,
+      1831,
+      1342,
+      2183
+    ],
+    "category": "Table",
+    "text": "<table><tr><td>$x$</td><td>0</td><td>40</td><td>60</td></tr><tr><td>$V'(x)$</td><td colspan=\"3\">+</td><td>0</td><td>-</td></tr><tr><td>$V(x)$</td><td>0</td><td colspan=\"3\">128 000</td><td>0</td></tr></table>"
+  },
+  {
+    "bbox": [
+      88,
+      2266,
+      132,
+      2302
+    ],
+    "category": "Page-footer",
+    "text": "92"
+  }
+]

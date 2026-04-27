@@ -1,0 +1,180 @@
+[
+  {
+    "bbox": [
+      177,
+      143,
+      1253,
+      232
+    ],
+    "category": "Text",
+    "text": "đường thẳng $SB$ và mặt phẳng ($SAC$) bằng góc giữa hai đường thẳng $SB$ và $SH$, mà $(SB,SH) = \\overline{BSH}$."
+  },
+  {
+    "bbox": [
+      177,
+      246,
+      1137,
+      332
+    ],
+    "category": "Text",
+    "text": "Ta tính được: $BH = \\frac{a\\sqrt{2}}{2}$, $SH = \\frac{a\\sqrt{26}}{2}$, suy ra $\\tan \\overline{BSH} = \\frac{BH}{SH} = \\frac{\\sqrt{13}}{13}$."
+  },
+  {
+    "bbox": [
+      177,
+      346,
+      1253,
+      473
+    ],
+    "category": "Text",
+    "text": "b) Kẻ $AK \\perp SB$ tại $K$, mà $BC \\perp (SAB)$ nên $BC \\perp AK$, suy ra $AK \\perp (SBC)$. Do đó $CK$ là hình chiếu vuông góc của $AC$ trên $(SBC)$, suy ra góc giữa đường thẳng $AC$ và $(SBC)$ bằng góc giữa hai đường thẳng $AC$ và $CK$, mà $(AC,CK) = \\overline{ACK}$."
+  },
+  {
+    "bbox": [
+      177,
+      487,
+      983,
+      572
+    ],
+    "category": "Text",
+    "text": "Ta có: $AK = \\frac{SA \\cdot AB}{SB} = a\\sqrt{\\frac{6}{7}}$, suy ra $\\sin \\overline{ACK} = \\frac{AK}{AC} = \\sqrt{\\frac{3}{7}}$."
+  },
+  {
+    "bbox": [
+      138,
+      594,
+      332,
+      632
+    ],
+    "category": "Section-header",
+    "text": "### 7.16. (H.7.35)"
+  },
+  {
+    "bbox": [
+      177,
+      641,
+      767,
+      850
+    ],
+    "category": "Text",
+    "text": "Gọi $O$ là giao điểm của $A'C'$ và $B'D'$. Ta có: $A'O$ là hình chiếu vuông góc của $AA'$ trên mặt phẳng ($A'B'C'D'$), góc giữa đường thẳng $AA'$ và mặt phẳng ($A'B'C'D'$) bằng góc giữa $AA'$ và $A'O$. Mà $(AA',A'O) = \\overline{AA'O}$, ta lại"
+  },
+  {
+    "bbox": [
+      177,
+      858,
+      764,
+      942
+    ],
+    "category": "Text",
+    "text": "có $A'O = \\frac{a\\sqrt{2}}{2}$. Do đó $\\cos \\overline{AA'O} = \\frac{OA'}{AA'} = \\frac{1}{2}$,"
+  },
+  {
+    "bbox": [
+      177,
+      951,
+      1253,
+      1035
+    ],
+    "category": "Text",
+    "text": "suy ra $\\overline{AA'O} = 60^\\circ$. Vì góc giữa đường thẳng $AA'$ và mặt phẳng ($A'B'C'D'$) bằng $60^\\circ$."
+  },
+  {
+    "bbox": [
+      785,
+      583,
+      1259,
+      889
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      884,
+      901,
+      1005,
+      929
+    ],
+    "category": "Caption",
+    "text": "Hình 7.35"
+  },
+  {
+    "bbox": [
+      138,
+      1052,
+      332,
+      1090
+    ],
+    "category": "Section-header",
+    "text": "### 7.17. (H.7.36)"
+  },
+  {
+    "bbox": [
+      177,
+      1101,
+      841,
+      1138
+    ],
+    "category": "Text",
+    "text": "a) Ta có: $SO \\perp AC$; $SO \\perp BD$ nên $SO \\perp (ABCD)$."
+  },
+  {
+    "bbox": [
+      177,
+      1147,
+      871,
+      1403
+    ],
+    "category": "Text",
+    "text": "b) Vì $AO \\perp (SBD)$ nên $SO$ là hình chiếu vuông góc của $SA$ trên mặt phẳng $(SBD)$, do đó góc giữa đường thẳng $SA$ và mặt phẳng $(SBD)$ bằng góc giữa hai đường thẳng $SA$ và $SO$. Mà $(SA,SO) = \\overline{ASO}$ nên góc giữa đường thẳng $SA$ và mặt phẳng $(SBD)$ bằng góc $ASO$."
+  },
+  {
+    "bbox": [
+      177,
+      1410,
+      1253,
+      1505
+    ],
+    "category": "Text",
+    "text": "Xét tam giác $SAC$ có $SA^2 + SC^2 = AC^2$ và $SA = SC$ nên tam giác $SAC$ vuông cân tại $S$, suy ra $\\overline{ASO} = 45^\\circ$. Vì góc giữa đường thẳng $SA$ và mặt phẳng $(SBD)$ bằng $45^\\circ$."
+  },
+  {
+    "bbox": [
+      177,
+      1515,
+      1253,
+      1744
+    ],
+    "category": "Text",
+    "text": "c) Kẻ $OK \\perp BC$ tại $K$, $OH \\perp SK$ tại $H$ thì ta chứng minh được $OH \\perp (SBC)$, suy ra $HM$ là hình chiếu vuông góc của $OM$ trên mặt phẳng $(SBC)$, do đó góc giữa đường thẳng $OM$ và mặt phẳng $(SBC)$ bằng góc giữa hai đường thẳng $OM$ và $MH$, mà $(OM, MH) = \\overline{OMH}$ nên góc giữa đường thẳng $OM$ và mặt phẳng $(SBC)$ bằng góc $OMH$ hay $\\overline{OMH} = \\alpha$."
+  },
+  {
+    "bbox": [
+      890,
+      1041,
+      1251,
+      1361
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      990,
+      1366,
+      1113,
+      1394
+    ],
+    "category": "Caption",
+    "text": "Hình 7.36"
+  },
+  {
+    "bbox": [
+      138,
+      1803,
+      174,
+      1831
+    ],
+    "category": "Page-footer",
+    "text": "90"
+  }
+]

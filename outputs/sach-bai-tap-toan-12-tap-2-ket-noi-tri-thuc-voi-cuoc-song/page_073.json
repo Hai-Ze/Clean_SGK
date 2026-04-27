@@ -1,0 +1,202 @@
+[
+  {
+    "bbox": [
+      105,
+      114,
+      1546,
+      219
+    ],
+    "category": "List-item",
+    "text": "4.28. Tổng chi phí nhiên liệu khi công ty vận tải sử dụng xe tải loại thứ nhất trong 10 năm là"
+  },
+  {
+    "bbox": [
+      268,
+      244,
+      1383,
+      385
+    ],
+    "category": "Formula",
+    "text": "$$\nS_1 = \\int_{0}^{10} C_1 dt = \\int_{0}^{10} (5,6 + 2,2t) dt = (5,6t + 1,1t^2) \\Big|_{0}^{10} = 166 \\text{ (triệu đô la).}\n$$"
+  },
+  {
+    "bbox": [
+      160,
+      400,
+      1537,
+      504
+    ],
+    "category": "Text",
+    "text": "Tổng chi phí nhiên liệu khi công ty vận tải sử dụng xe tải loại thứ hai trong 10 năm là"
+  },
+  {
+    "bbox": [
+      241,
+      531,
+      1408,
+      669
+    ],
+    "category": "Formula",
+    "text": "$$\nS_2 = \\int_{0}^{10} C_2 dt = \\int_{0}^{10} (4,7 + 2,04t) dt = (4,7t + 1,02t^2) \\Big|_{0}^{10} = 149 \\text{ (triệu đô la).}\n$$"
+  },
+  {
+    "bbox": [
+      160,
+      688,
+      1499,
+      813
+    ],
+    "category": "Text",
+    "text": "Vậy khi sử dụng loại xe tải với động cơ hiệu quả hơn, công ty tiết kia được $166 - 149 = 17$ (triệu đô la)."
+  },
+  {
+    "bbox": [
+      111,
+      826,
+      1045,
+      882
+    ],
+    "category": "List-item",
+    "text": "4.29. Hàm lợi nhuận là $P = R - C = 40 + 0,08t - 0,2t^2$."
+  },
+  {
+    "bbox": [
+      163,
+      896,
+      1076,
+      952
+    ],
+    "category": "Text",
+    "text": "Ước tính lợi nhuận trong khoảng thời gian 10 năm là"
+  },
+  {
+    "bbox": [
+      308,
+      965,
+      1322,
+      1170
+    ],
+    "category": "Formula",
+    "text": "$$\n\\begin{aligned} \\int_{0}^{10} P dt &= \\int_{0}^{10} (40 + 0,08t - 0,2t^2) dt = \\left( 40t + 0,04t^2 - 0,2 \\cdot \\frac{t^3}{3} \\right) \\Big|_{0}^{10} \\\\ &\\approx 337,33 \\text{ (triệu đô la).} \\end{aligned}\n$$"
+  },
+  {
+    "bbox": [
+      108,
+      1185,
+      1251,
+      1244
+    ],
+    "category": "List-item",
+    "text": "4.30. a) Thời gian $t$ mà dịch bệnh kết thúc thoả mãn phương trình"
+  },
+  {
+    "bbox": [
+      475,
+      1255,
+      1152,
+      1313
+    ],
+    "category": "Formula",
+    "text": "$$\n-0,2t^2 + 6t + 200 = 0 \\Leftrightarrow t = 50 \\text{ (vì } t \\ge 0\\text{).}\n$$"
+  },
+  {
+    "bbox": [
+      155,
+      1327,
+      1519,
+      1438
+    ],
+    "category": "Text",
+    "text": "b) Như vậy khi có vắc xin tiêm cho công chúng từ tuần thứ hai mưa lăm tới tuần thứ năm mưa thì kết thúc dịch (theo mô hình chỉ ra)."
+  },
+  {
+    "bbox": [
+      155,
+      1441,
+      1515,
+      1544
+    ],
+    "category": "Text",
+    "text": "Số người mà vắc xin đã ngăngea khỏi dịch bệnh trong thời gian xảy ra dịch bệnh là"
+  },
+  {
+    "bbox": [
+      359,
+      1563,
+      1282,
+      1829
+    ],
+    "category": "Formula",
+    "text": "$$\n\\begin{aligned} \\int_{25}^{50} [N_1(t) - N_2(t)] dt &= \\int_{25}^{50} (0,3t^2 - 5,5t - 50) dt \\\\ &= \\left( 0,1t^3 - 5,5 \\cdot \\frac{t^2}{2} - 50t \\right) \\Big|_{25}^{50} \\approx 4\\,531. \\end{aligned}\n$$"
+  },
+  {
+    "bbox": [
+      459,
+      1899,
+      1147,
+      1972
+    ],
+    "category": "Section-header",
+    "text": "BÀI TẬP CUỐI CHƯƠNG IV"
+  },
+  {
+    "bbox": [
+      95,
+      2002,
+      406,
+      2056
+    ],
+    "category": "Section-header",
+    "text": "A. Trắc nghiệm"
+  },
+  {
+    "bbox": [
+      95,
+      2070,
+      231,
+      2111
+    ],
+    "category": "List-item",
+    "text": "4.31. B."
+  },
+  {
+    "bbox": [
+      391,
+      2075,
+      528,
+      2115
+    ],
+    "category": "List-item",
+    "text": "4.32. A."
+  },
+  {
+    "bbox": [
+      644,
+      2078,
+      780,
+      2118
+    ],
+    "category": "List-item",
+    "text": "4.33. A."
+  },
+  {
+    "bbox": [
+      909,
+      2080,
+      1046,
+      2121
+    ],
+    "category": "List-item",
+    "text": "4.34. C."
+  },
+  {
+    "bbox": [
+      93,
+      2223,
+      135,
+      2257
+    ],
+    "category": "Page-footer",
+    "text": "76"
+  }
+]

@@ -1,0 +1,172 @@
+[
+  {
+    "bbox": [
+      103,
+      132,
+      1184,
+      175
+    ],
+    "category": "Text",
+    "text": "2.24. Từ $x, x + 2$ và $x + 3$ là ba số hạng liên tiếp của một cấp số nhân ta suy ra"
+  },
+  {
+    "bbox": [
+      482,
+      185,
+      901,
+      235
+    ],
+    "category": "Formula",
+    "text": "$$ x(x + 3) = (x + 2)^2 \\Leftrightarrow x = -4. $$"
+  },
+  {
+    "bbox": [
+      143,
+      245,
+      1026,
+      285
+    ],
+    "category": "Text",
+    "text": "Thử lại, ta có ba số là $-4; -2; -1$ thoả mãn bài toán. Vì $x = -4$."
+  },
+  {
+    "bbox": [
+      103,
+      308,
+      1240,
+      440
+    ],
+    "category": "Text",
+    "text": "2.25. a) Ta nhận thấy các số hạng của tổng là cấp số nhân có $u_1 = 1$, công bội $q = 4$ và có 10 số hạng. Vì $1 + 4 + 16 + \\dots + 4^9 = 1 \\cdot \\frac{1 - 4^{10}}{1 - 4} = 349\\,525$."
+  },
+  {
+    "bbox": [
+      143,
+      452,
+      1240,
+      569
+    ],
+    "category": "Text",
+    "text": "b) Ta nhận thấy các số hạng của tổng là cấp số nhân có $u_1 = \\frac{1}{3}$, công bội $q = 2$ và có 13 số hạng."
+  },
+  {
+    "bbox": [
+      143,
+      586,
+      803,
+      667
+    ],
+    "category": "Formula",
+    "text": "$$ \\text{Vậy } \\frac{1}{3} + \\frac{2}{3} + \\frac{2^2}{3} + \\dots + \\frac{2^{12}}{3} = \\frac{1}{3} \\cdot \\frac{1 - 2^{13}}{1 - 2} = \\frac{8\\,191}{3}. $$"
+  },
+  {
+    "bbox": [
+      103,
+      688,
+      1240,
+      910
+    ],
+    "category": "Text",
+    "text": "2.26. Gọi $u_n$ là số người bị bệnh ở cuối tuần thứ $n$. Vì có năm người bị bệnh trong tuần đâu tiên của một đợt dịch, và mỗi người bị bệnh sẽ lây bệnh cho bốn người vào cuối tuần tiếp theo nên dãy số $(u_n)$ là một cấp số nhân có $u_1 = 5$ và công bội $q = 4$. Suy ra số người bị ảnh hưởng bởi dịch bệnh ở cuối tuần 10 là $u_{10} = u_1 q^9 = 5 \\cdot 4^9 = 1\\,310\\,720$ (người)."
+  },
+  {
+    "bbox": [
+      103,
+      931,
+      1240,
+      1144
+    ],
+    "category": "Text",
+    "text": "2.27. Gọi $u_n$ là số triệu đồng mà người kĩ sư đó nhận được ở năm thứ $n$. Vì người kĩ sư được công ty thuê với mức lương hằng năm là 180 triệu đồng và nhận được mức tăng lương hằng năm là 5% nên dãy số $(u_n)$ là một cấp số nhân có $u_1 = 180$ và công bội $q = 1 + 5\\% = 1,05$. Khi bắt đâu năm thứ sáu làm việc cho công ty thì mức lương năm của người kĩ sư đó là"
+  },
+  {
+    "bbox": [
+      471,
+      1153,
+      915,
+      1197
+    ],
+    "category": "Formula",
+    "text": "$$ u_6 = u_1 q^5 = 229,73 \\text{ (triệu đồng).} $$"
+  },
+  {
+    "bbox": [
+      103,
+      1219,
+      1240,
+      1306
+    ],
+    "category": "Text",
+    "text": "2.28. Gọi $u_n$ là số triệu đồng mà cô Hoa có trong chương trình tích luỹ ở lần gửi thứ $n$ (vào đâu tháng thứ $n$). Kí hiệu $a = 0,5$ triệu đồng, $r = 0,5\\%$."
+  },
+  {
+    "bbox": [
+      143,
+      1312,
+      1013,
+      1354
+    ],
+    "category": "Text",
+    "text": "Số tiền của cô Hoa trong chương trình ở đâu tháng 1 là $u_1 = a$."
+  },
+  {
+    "bbox": [
+      143,
+      1368,
+      1174,
+      1410
+    ],
+    "category": "Text",
+    "text": "Số tiền của cô Hoa trong chương trình ở đâu tháng 2 là $u_2 = u_1(1 + r) + a$."
+  },
+  {
+    "bbox": [
+      143,
+      1420,
+      912,
+      1462
+    ],
+    "category": "Text",
+    "text": "Số tiền của cô Hoa trong chương trình ở đâu tháng 3 là"
+  },
+  {
+    "bbox": [
+      391,
+      1472,
+      988,
+      1521
+    ],
+    "category": "Formula",
+    "text": "$$ u_3 = u_2(1 + r) + a = a(1 + r)^2 + a(1 + r) + a. $$"
+  },
+  {
+    "bbox": [
+      143,
+      1531,
+      1240,
+      1610
+    ],
+    "category": "Text",
+    "text": "Tương tự cho các tháng tiếp theo, suy ra số tiền của cô Hoa trong chương trình ở đâu tháng $n$ là"
+  },
+  {
+    "bbox": [
+      148,
+      1622,
+      1228,
+      1714
+    ],
+    "category": "Formula",
+    "text": "$$ u_n = a(1 + r)^{n-1} + a(1 + r)^{n-2} + \\dots + a(1 + r) + a = a \\frac{(1 + r)^n - 1}{(1 + r) - 1} = a \\frac{(1 + r)^n - 1}{r}. $$"
+  },
+  {
+    "bbox": [
+      1193,
+      1823,
+      1240,
+      1850
+    ],
+    "category": "Page-footer",
+    "text": "123"
+  }
+]

@@ -1,0 +1,231 @@
+[
+  {
+    "bbox": [
+      150,
+      147,
+      217,
+      181
+    ],
+    "category": "Section-header",
+    "text": "##解"
+  },
+  {
+    "bbox": [
+      150,
+      199,
+      1499,
+      276
+    ],
+    "category": "Text",
+    "text": "Hệ phương trình ở câu a) không phải là hệ phương trình bậc nhất vì phương trình thứ ba chứa $z^2$."
+  },
+  {
+    "bbox": [
+      150,
+      292,
+      1499,
+      375
+    ],
+    "category": "Text",
+    "text": "Hệ phương trình ở câu b) là hệ phương trình bậc nhất ba ẩn. Thay $x = 1; y = 2; z = -3$ vào các phương trình trong hệ ta được"
+  },
+  {
+    "bbox": [
+      760,
+      387,
+      889,
+      536
+    ],
+    "category": "Formula",
+    "text": "$$\n\\begin{cases} -3 = -3 \\\\ 16 = 16 \\\\ 5 = 5. \\end{cases}\n$$"
+  },
+  {
+    "bbox": [
+      150,
+      554,
+      1038,
+      599
+    ],
+    "category": "Text",
+    "text": "Bộ ba số (1; 2; -3) nghiệm đúng cả ba phương trình của hệ."
+  },
+  {
+    "bbox": [
+      150,
+      616,
+      717,
+      658
+    ],
+    "category": "Text",
+    "text": "Do đó (1; 2; -3) là một nghiệm của hệ."
+  },
+  {
+    "bbox": [
+      107,
+      692,
+      1499,
+      778
+    ],
+    "category": "Text",
+    "text": "L induy tập 1. Hệ nào dưới đây là hệ phương trình bậc nhất ba ẩn? Kiểm tra xem bộ ba số (-3; 2; -1) có phải là nghiệm của hệ phương trình bậc nhất ba ẩn đó không."
+  },
+  {
+    "bbox": [
+      150,
+      792,
+      468,
+      940
+    ],
+    "category": "Formula",
+    "text": "$$\n\\text{a)} \\begin{cases} x + 2y - 3z = 1 \\\\ 2x - 3y + 7z = 15 \\\\ 3x^2 - 4y + z = -3; \\end{cases}\n$$"
+  },
+  {
+    "bbox": [
+      801,
+      792,
+      1136,
+      940
+    ],
+    "category": "Formula",
+    "text": "$$\n\\text{b)} \\begin{cases} -x + y + z = 4 \\\\ 2x + y - 3z = -1 \\\\ 3x - 2z = -7. \\end{cases}\n$$"
+  },
+  {
+    "bbox": [
+      150,
+      998,
+      1442,
+      1054
+    ],
+    "category": "Section-header",
+    "text": "2. GIẢI HỆ PHƯƠNG TRÌNH BẬC NHẤT BA ẦN BẦNG PHƯƠNG PHÁP GAUSS"
+  },
+  {
+    "bbox": [
+      107,
+      1068,
+      798,
+      1112
+    ],
+    "category": "Text",
+    "text": "H02. Hệ bậc nhất ba ẩn có dạng tam giác"
+  },
+  {
+    "bbox": [
+      160,
+      1131,
+      472,
+      1172
+    ],
+    "category": "Text",
+    "text": "Cho hệ phương trình"
+  },
+  {
+    "bbox": [
+      479,
+      1169,
+      727,
+      1317
+    ],
+    "category": "Formula",
+    "text": "$$\n\\begin{cases} x + y - 2z = 3 \\\\ y + z = 7 \\\\ 2z = 4. \\end{cases}\n$$"
+  },
+  {
+    "bbox": [
+      1136,
+      1127,
+      1472,
+      1249
+    ],
+    "category": "Text",
+    "text": "Hệ phương trình dạng tam giác có cách giải rất đơn giản."
+  },
+  {
+    "bbox": [
+      150,
+      1346,
+      1032,
+      1467
+    ],
+    "category": "Text",
+    "text": "Từ phương trình cuối hãy tính z, sau đó thay vào phương trình thứ hai để tìm y, cuối cùng thay y và z tìm được vào phương trình đầu để tìm x."
+  },
+  {
+    "bbox": [
+      1194,
+      1320,
+      1376,
+      1461
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      194,
+      1515,
+      1479,
+      1681
+    ],
+    "category": "Text",
+    "text": "Để giải hệ phương trình dạng tam giác, trước hết ta giải từ phương trình chứa một ẩn, sau đó thay giá trị tìm được của ẩn này vào phương trình chứa hai ẩn để tìm giá trị của ẩn thứ hai, cuối cùng thay các giá trị tìm được vào phương trình còn lại để tìm giá trị của ẩn thứ ba."
+  },
+  {
+    "bbox": [
+      107,
+      1735,
+      560,
+      1779
+    ],
+    "category": "Text",
+    "text": "Ví dụ 2. Giải hệ phương trình"
+  },
+  {
+    "bbox": [
+      709,
+      1775,
+      934,
+      1923
+    ],
+    "category": "Formula",
+    "text": "$$\n\\begin{cases} x + y - 2z = 4 \\\\ 3y + z = 2 \\\\ -z = 1. \\end{cases}\n$$"
+  },
+  {
+    "bbox": [
+      150,
+      1954,
+      217,
+      1988
+    ],
+    "category": "Section-header",
+    "text": "##解"
+  },
+  {
+    "bbox": [
+      150,
+      2008,
+      1499,
+      2089
+    ],
+    "category": "Text",
+    "text": "Từ phương trình thứ ba ta có $z = -1$. Thay $z = -1$ vào phương trình thứ hai ta có $3y - 1 = 2$ hay $y = 1$. Với $y, z$ tìm được, thay vào phương trình thứ nhất ta được $x + 1 + 2 = 4$ hay $x = 1$."
+  },
+  {
+    "bbox": [
+      150,
+      2102,
+      876,
+      2144
+    ],
+    "category": "Text",
+    "text": "Vậy nghiệm của hệ đã cho là $(x; y; z) = (1; 1; -1)$."
+  },
+  {
+    "bbox": [
+      1518,
+      2186,
+      1540,
+      2220
+    ],
+    "category": "Page-footer",
+    "text": "7"
+  }
+]

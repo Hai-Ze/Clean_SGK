@@ -1,0 +1,132 @@
+[
+  {
+    "bbox": [
+      150,
+      154,
+      501,
+      199
+    ],
+    "category": "Text",
+    "text": "b) Ta cần tìm $n$ sao cho"
+  },
+  {
+    "bbox": [
+      552,
+      203,
+      1135,
+      298
+    ],
+    "category": "Formula",
+    "text": "$$\n\\frac{(1-0)^3 \\cdot 2}{12n^2} < 0,01 \\Leftrightarrow \\frac{1}{6n^2} < 0,01 \\Leftrightarrow n > 4.\n$$"
+  },
+  {
+    "bbox": [
+      194,
+      321,
+      504,
+      359
+    ],
+    "category": "Text",
+    "text": "Do đó, ta chọn $n = 5$."
+  },
+  {
+    "bbox": [
+      150,
+      387,
+      1496,
+      472
+    ],
+    "category": "Text",
+    "text": "c) Chia đoạn $[0; 1]$ thành 5 đoạn có độ dài bằng nhau là $[0; 0,2]$, $[0,2; 0,4]$, $[0,4; 0,6]$, $[0,6; 0,8]$, $[0,8; 1]$."
+  },
+  {
+    "bbox": [
+      194,
+      487,
+      744,
+      532
+    ],
+    "category": "Text",
+    "text": "Áp dụng công thức hình thang, ta có:"
+  },
+  {
+    "bbox": [
+      410,
+      558,
+      1278,
+      673
+    ],
+    "category": "Formula",
+    "text": "$$\n\\int_{0}^{1} e^{-x^2} dx \\approx \\frac{1-0}{10} \\left[ \\frac{1}{e^0} + \\frac{2}{e^{0,04}} + \\frac{2}{e^{0,16}} + \\frac{2}{e^{0,36}} + \\frac{2}{e^{0,64}} + \\frac{1}{e} \\right] \\approx 0,744.\n$$"
+  },
+  {
+    "bbox": [
+      107,
+      739,
+      1496,
+      853
+    ],
+    "category": "List-item",
+    "text": "» Thực hành 2. Sử dụng phương pháp hình thang, tính gần đúng $\\int_{1}^{2} \\frac{e^x}{x} dx$ với độ chính xác 0,01."
+  },
+  {
+    "bbox": [
+      107,
+      903,
+      1499,
+      1032
+    ],
+    "category": "List-item",
+    "text": "» Vận dụng. Một thân cây dài 4,8 m được cắt thành các khúc gỗ dài 60 cm. Người ta đo đường kính của mỗi mặt cắt ngang và diện tích $S$ của nó được ghi lại trong bảng dưới đây, ở đây $x$ (cm) là khoảng cách tính từ đỉnh thân cây đến vết cắt."
+  },
+  {
+    "bbox": [
+      228,
+      1049,
+      1419,
+      1242
+    ],
+    "category": "Table",
+    "text": "<table><tr><td>x (cm)</td><td>0</td><td>60</td><td>120</td><td>180</td><td>240</td><td>300</td><td>360</td><td>420</td><td>480</td></tr><tr><td>S (cm²)</td><td>240</td><td>248</td><td>256</td><td>260</td><td>264</td><td>272</td><td>298</td><td>316</td><td>320</td></tr></table>"
+  },
+  {
+    "bbox": [
+      150,
+      1273,
+      744,
+      1317
+    ],
+    "category": "Text",
+    "text": "Tìm thể tích gần đúng của thân cây này."
+  },
+  {
+    "bbox": [
+      150,
+      1368,
+      328,
+      1410
+    ],
+    "category": "Text",
+    "text": "Hướng dẫn."
+  },
+  {
+    "bbox": [
+      150,
+      1433,
+      1499,
+      1636
+    ],
+    "category": "Text",
+    "text": "Thể tích cần tính là $V = \\int_{0}^{480} S(x) dx$, trong đó $S(x)$ là diện tích mặt cắt ngang tại vị trí cách đỉnh thân cây một khoảng $x$ (cm). Sử dụng phương pháp hình thang để tính gần đúng tích phân này."
+  },
+  {
+    "bbox": [
+      94,
+      2208,
+      134,
+      2241
+    ],
+    "category": "Page-footer",
+    "text": "84"
+  }
+]

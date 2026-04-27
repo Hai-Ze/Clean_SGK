@@ -1,0 +1,217 @@
+[
+  {
+    "bbox": [
+      107,
+      154,
+      786,
+      200
+    ],
+    "category": "Section-header",
+    "text": "### Ví dụ 4. 4."
+  },
+  {
+    "bbox": [
+      151,
+      215,
+      219,
+      250
+    ],
+    "category": "Text",
+    "text": ""
+  },
+  {
+    "bbox": [
+      148,
+      267,
+      800,
+      573
+    ],
+    "category": "Text",
+    "text": "Chọn hệ trục toạ độ có gốc toạ độ đặt tại vị trí khẩu pháo, trục Ox theo hướng khẩu pháo như hình bên. Khi đó, theo Vật lí, ta biết rằng quỹ đạo của quả đạn pháo có dạng đường parabol có phương trình (với $g$ là gia tốc trọng trường) $y = \\frac{-g}{2v_0^2 \\cos^2 \\alpha} x^2 + x \\tan \\alpha$."
+  },
+  {
+    "bbox": [
+      823,
+      194,
+      1516,
+      634
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      151,
+      697,
+      1292,
+      800
+    ],
+    "category": "Text",
+    "text": "Cho $y = 0$ ta được $\\frac{-g}{2v_0^2 \\cos^2 \\alpha} x^2 + x \\tan \\alpha = 0$, suy ra $x = 0$ hoặc $x = \\frac{v_0^2 \\sin 2\\alpha}{g}$."
+  },
+  {
+    "bbox": [
+      151,
+      807,
+      1496,
+      903
+    ],
+    "category": "Text",
+    "text": "Quả đạn tiếp đất khi $x = \\frac{v_0^2 \\sin 2\\alpha}{g}$. Ta có $x = \\frac{v_0^2 \\sin 2\\alpha}{g} \\le \\frac{v_0^2}{g}$, dấu bằng xảy ra khi $\\sin 2\\alpha = 1$."
+  },
+  {
+    "bbox": [
+      151,
+      916,
+      1496,
+      992
+    ],
+    "category": "Text",
+    "text": "Giải phương trình $\\sin 2\\alpha = 1$, ta được $\\alpha = \\frac{\\pi}{4} + k\\pi, k \\in \\mathbb{Z}$. Do $0 \\le \\alpha \\le \\frac{\\pi}{2}$ nên $\\alpha = \\frac{\\pi}{4}$ hay $\\alpha = 45^\\circ$."
+  },
+  {
+    "bbox": [
+      151,
+      1007,
+      982,
+      1053
+    ],
+    "category": "Text",
+    "text": "Vậy quả đạn pháo sẽ bay xa nhất khi góc bắn bằng $45^\\circ$."
+  },
+  {
+    "bbox": [
+      107,
+      1108,
+      148,
+      1154
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      151,
+      1081,
+      1294,
+      1175
+    ],
+    "category": "Text",
+    "text": "### Lyên tập 2."
+  },
+  {
+    "bbox": [
+      151,
+      1246,
+      686,
+      1296
+    ],
+    "category": "Section-header",
+    "text": "### 3. PHƯƠNG TRÌNH $\\cos x = m$"
+  },
+  {
+    "bbox": [
+      107,
+      1331,
+      148,
+      1374
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      151,
+      1331,
+      991,
+      1376
+    ],
+    "category": "Text",
+    "text": "### 3.1."
+  },
+  {
+    "bbox": [
+      228,
+      1385,
+      403,
+      1465
+    ],
+    "category": "Formula",
+    "text": "$$ \\cos x = -\\frac{1}{2} $$"
+  },
+  {
+    "bbox": [
+      151,
+      1484,
+      991,
+      1594
+    ],
+    "category": "List-item",
+    "text": "a) Quan sát Hình 1.22a, tìm các nghiệm của phương trình đã cho trong half-angle $[-\\pi; \\pi)$."
+  },
+  {
+    "bbox": [
+      151,
+      1601,
+      991,
+      1687
+    ],
+    "category": "List-item",
+    "text": "b) Dựa vào tính tuần hoàn của hàm số côsin, hãy viết công thức nghiệm của phương trình đã cho."
+  },
+  {
+    "bbox": [
+      1040,
+      1257,
+      1463,
+      1651
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      1183,
+      1663,
+      1319,
+      1692
+    ],
+    "category": "Caption",
+    "text": "Hình 1.22a"
+  },
+  {
+    "bbox": [
+      151,
+      1705,
+      1499,
+      1864
+    ],
+    "category": "Text",
+    "text": "Minh hoạ bằng đồ thị: Nghiệm của phương trình $\\cos x = -\\frac{1}{2}$ là hoành độ các giao điểm của đường thẳng $y = -\\frac{1}{2}$ và đồ thị hàm số $y = \\cos x$."
+  },
+  {
+    "bbox": [
+      151,
+      1883,
+      1486,
+      2093
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      410,
+      2113,
+      1201,
+      2188
+    ],
+    "category": "Caption",
+    "text": "Hình 1.23. Đường thẳng $y = -\\frac{1}{2}$ và đồ thị hàm số $y = \\cos x$"
+  },
+  {
+    "bbox": [
+      94,
+      2205,
+      135,
+      2238
+    ],
+    "category": "Page-footer",
+    "text": "34"
+  }
+]

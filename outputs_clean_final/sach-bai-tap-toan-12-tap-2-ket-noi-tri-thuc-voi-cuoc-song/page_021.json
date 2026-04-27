@@ -1,0 +1,142 @@
+[
+  {
+    "bbox": [
+      757,
+      158,
+      922,
+      218
+    ],
+    "category": "Page-header",
+    "text": "BÀI 14"
+  },
+  {
+    "bbox": [
+      462,
+      282,
+      1213,
+      362
+    ],
+    "category": "Section-header",
+    "text": "# PHƯƠNG TRÌNH MẠT PHẢNG"
+  },
+  {
+    "bbox": [
+      69,
+      410,
+      653,
+      471
+    ],
+    "category": "Section-header",
+    "text": "## A – Kiến thức cần nhớ"
+  },
+  {
+    "bbox": [
+      69,
+      508,
+      628,
+      565
+    ],
+    "category": "Section-header",
+    "text": "### 1. Phương trình mặt phẳng"
+  },
+  {
+    "bbox": [
+      122,
+      598,
+      1615,
+      730
+    ],
+    "category": "Text",
+    "text": "- Trong không gian Oxyz, mặt phẳng ($\\alpha$) đi qua điểm $M_0(x_0; y_0; z_0)$ và nhận $\\vec{n} = (A; B; C)$ làm vecto pháp tuyến có phương trình là:"
+  },
+  {
+    "bbox": [
+      487,
+      778,
+      1181,
+      836
+    ],
+    "category": "Formula",
+    "text": "$$ A(x - x_0) + B(y - y_0) + C(z - z_0) = 0. $$"
+  },
+  {
+    "bbox": [
+      119,
+      878,
+      1615,
+      1062
+    ],
+    "category": "Text",
+    "text": "- Trong không gian Oxyz, phương trình có dạng $Ax + By + Cz + D = 0$, với $A^2 + B^2 + C^2 \\neq 0$, là phương trình của một mặt phẳng, hơn nữa, mặt phẳng đó nhận vecto $\\vec{n} = (A; B; C)$ làm vecto pháp tuyến."
+  },
+  {
+    "bbox": [
+      114,
+      1108,
+      1615,
+      1342
+    ],
+    "category": "Text",
+    "text": "- Trong không gian Oxyz, cho $A(a; 0; 0)$, $B(0; b; 0)$, $C(0; 0; c)$ với $abc \\neq 0$. Ta có phương trình mặt phẳng ($ABC$) là: $\\frac{x}{a} + \\frac{y}{b} + \\frac{z}{c} = 1$, được gọi là phương trình mặt phẳng theo đoạn chắn."
+  },
+  {
+    "bbox": [
+      54,
+      1369,
+      1444,
+      1436
+    ],
+    "category": "Section-header",
+    "text": "### 2. Điều kiện để hai mặt phẳng song song, hai mặt phẳng vuông góc"
+  },
+  {
+    "bbox": [
+      108,
+      1456,
+      937,
+      1512
+    ],
+    "category": "Text",
+    "text": "Trong không gian Oxyz, cho hai mặt phẳng:"
+  },
+  {
+    "bbox": [
+      111,
+      1547,
+      1192,
+      1607
+    ],
+    "category": "Formula",
+    "text": "$$ (\\alpha): Ax + By + Cz + D = 0 \\text{ và } (\\beta): A'x + B'y + C'z + D' = 0. $$"
+  },
+  {
+    "bbox": [
+      102,
+      1658,
+      1615,
+      1783
+    ],
+    "category": "Text",
+    "text": "Hai mặt phẳng này lần lượt nhận $\\vec{n} = (A; B; C)$ và $\\vec{n}' = (A'; B'; C')$ làm vecto pháp tuyến."
+  },
+  {
+    "bbox": [
+      97,
+      1818,
+      826,
+      1955
+    ],
+    "category": "Formula",
+    "text": "$$ -(\\alpha) // (\\beta) \\Leftrightarrow \\begin{cases} \\vec{n} = k\\vec{n}' \\\\ D \\neq kD' \\end{cases}, \\text{ với } k \\text{ nào đó.} $$"
+  },
+  {
+    "bbox": [
+      42,
+      2092,
+      89,
+      2131
+    ],
+    "category": "Page-footer",
+    "text": "22"
+  }
+]

@@ -1,0 +1,212 @@
+[
+  {
+    "bbox": [
+      137,
+      146,
+      1254,
+      262
+    ],
+    "category": "Text",
+    "text": "Ví dụ 2. Một lớp có 29 học sinh, trong đó có 22 em học khá môn Toán, 21 em học khá môn Ngữ văn, 3 em không học khá cả hai môn Ngữ văn và Toán. Chọn ngẫu nhiên một học sinh trong lớp. Tính xác suất để học sinh đó:"
+  },
+  {
+    "bbox": [
+      137,
+      273,
+      703,
+      311
+    ],
+    "category": "List-item",
+    "text": "a) Học khá cả hai môn Toán và Ngữ văn."
+  },
+  {
+    "bbox": [
+      137,
+      324,
+      890,
+      362
+    ],
+    "category": "List-item",
+    "text": "b) Học khá môn Toán và không học khá môn Ngữ văn."
+  },
+  {
+    "bbox": [
+      137,
+      373,
+      888,
+      411
+    ],
+    "category": "List-item",
+    "text": "c) Học khá môn Ngữ văn và không học khá môn Toán."
+  },
+  {
+    "bbox": [
+      137,
+      429,
+      203,
+      461
+    ],
+    "category": "Section-header",
+    "text": "Giải"
+  },
+  {
+    "bbox": [
+      137,
+      474,
+      1254,
+      553
+    ],
+    "category": "List-item",
+    "text": "a) Gọi A là biến cố: “Học sinh đó học khá môn Toán”, B là biến số: “Học sinh đó học khá môn Ngữ văn”. Ta cần tính $P(AB)$."
+  },
+  {
+    "bbox": [
+      179,
+      575,
+      1073,
+      651
+    ],
+    "category": "Formula",
+    "text": "$$\n\\text{Ta có: } P(AB) = P(A) + P(B) - P(A \\cup B) = \\frac{22}{29} + \\frac{21}{29} - \\frac{26}{29} = \\frac{17}{29}.\n$$"
+  },
+  {
+    "bbox": [
+      137,
+      670,
+      361,
+      715
+    ],
+    "category": "List-item",
+    "text": "b) Tính $P(A\\bar{B})$:"
+  },
+  {
+    "bbox": [
+      179,
+      732,
+      917,
+      776
+    ],
+    "category": "Formula",
+    "text": "$$\n\\text{Ta có: } A = AB \\cup A\\bar{B}, \\text{ suy ra } P(A) = P(AB) + P(A\\bar{B}).\n$$"
+  },
+  {
+    "bbox": [
+      179,
+      798,
+      836,
+      873
+    ],
+    "category": "Formula",
+    "text": "$$\n\\text{Do đó } P(A\\bar{B}) = P(A) - P(AB) = \\frac{22}{29} - \\frac{17}{29} = \\frac{5}{29}.\n$$"
+  },
+  {
+    "bbox": [
+      137,
+      892,
+      355,
+      946
+    ],
+    "category": "List-item",
+    "text": "c) Tính $P(\\bar{A}B)$:"
+  },
+  {
+    "bbox": [
+      179,
+      970,
+      924,
+      1023
+    ],
+    "category": "Formula",
+    "text": "$$\n\\text{Ta có: } B = AB \\cup \\bar{A}B, \\text{ suy ra } P(B) = P(AB) + P(\\bar{A}B).\n$$"
+  },
+  {
+    "bbox": [
+      179,
+      1046,
+      827,
+      1123
+    ],
+    "category": "Formula",
+    "text": "$$\n\\text{Do đó } P(\\bar{A}B) = P(B) - P(AB) = \\frac{21}{29} - \\frac{17}{29} = \\frac{4}{29}.\n$$"
+  },
+  {
+    "bbox": [
+      137,
+      1166,
+      315,
+      1207
+    ],
+    "category": "Section-header",
+    "text": "C - Biosap"
+  },
+  {
+    "bbox": [
+      137,
+      1230,
+      1254,
+      1346
+    ],
+    "category": "List-item",
+    "text": "8.6. Trong một căn phòng có 36 người, trong đó có 25 người họ Nguyễn và 11 người họ Trần. Chọn ngẫu nhiên hai người trong phòng đó. Tính xác suất để hai người được chọn có cùng họ."
+  },
+  {
+    "bbox": [
+      137,
+      1369,
+      1254,
+      1522
+    ],
+    "category": "List-item",
+    "text": "8.7. Trong một công ty có 40 nhân viên, trong đó có 19 người thích chơi bóng bàn, 20 người thích chơi cầu lông, 8 người không thích chơi cả cầu lông và bóng bàn. Chọn ngẫu nhiên một nhân viên trong công ty đó. Tính xác suất để người đó:"
+  },
+  {
+    "bbox": [
+      179,
+      1532,
+      1023,
+      1573
+    ],
+    "category": "List-item",
+    "text": "a) Thích chơi ít nhất một trong hai môn bóng bàn và cầu lông."
+  },
+  {
+    "bbox": [
+      179,
+      1582,
+      908,
+      1623
+    ],
+    "category": "List-item",
+    "text": "b) Thích chơi cầu lông và không thích chơi bóng bàn."
+  },
+  {
+    "bbox": [
+      179,
+      1632,
+      906,
+      1672
+    ],
+    "category": "List-item",
+    "text": "c) Thích chơi bóng bàn và không thích chơi cầu lông."
+  },
+  {
+    "bbox": [
+      179,
+      1684,
+      703,
+      1722
+    ],
+    "category": "List-item",
+    "text": "d) Thích chơi đúng một trong hai môn."
+  },
+  {
+    "bbox": [
+      137,
+      1803,
+      174,
+      1831
+    ],
+    "category": "Page-footer",
+    "text": "48"
+  }
+]

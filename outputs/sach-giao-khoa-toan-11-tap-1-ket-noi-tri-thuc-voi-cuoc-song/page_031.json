@@ -1,0 +1,302 @@
+[
+  {
+    "bbox": [
+      148,
+      173,
+      1469,
+      220
+    ],
+    "category": "Text",
+    "text": "Từ đồ thị ở Hình 1.17, hãy tìm tập giá trị và các khoảng nghịch biến của hàm số $y = \\cot x$."
+  },
+  {
+    "bbox": [
+      384,
+      268,
+      644,
+      312
+    ],
+    "category": "Text",
+    "text": "Hàm số $y = \\cot x$:"
+  },
+  {
+    "bbox": [
+      384,
+      318,
+      1183,
+      364
+    ],
+    "category": "List-item",
+    "text": "- Có tập xác định là $\\mathbb{R} \\setminus \\{k\\pi | k \\in \\mathbb{Z}\\}$ và tập giá trị là $\\mathbb{R}$;"
+  },
+  {
+    "bbox": [
+      384,
+      364,
+      1013,
+      406
+    ],
+    "category": "List-item",
+    "text": "- Là hàm số lẻ và tuần hoàn với chu kì $\\pi$;"
+  },
+  {
+    "bbox": [
+      384,
+      412,
+      1128,
+      459
+    ],
+    "category": "List-item",
+    "text": "- Nghịch biến trên mỗi khoảng $(k\\pi; \\pi + k\\pi)$, $k \\in \\mathbb{Z}$;"
+  },
+  {
+    "bbox": [
+      384,
+      461,
+      937,
+      505
+    ],
+    "category": "List-item",
+    "text": "- Có đồ thị đối xứng qua gốc toạ độ."
+  },
+  {
+    "bbox": [
+      106,
+      518,
+      1501,
+      625
+    ],
+    "category": "Text",
+    "text": "» **Ví dụ 7.** Sử dụng đồ thị đã vẽ ở Hình 1.17, hãy xác định các giá trị của $x$ trên đoạn $[-\\frac{\\pi}{2}; 2\\pi]$ để hàm số $y = \\cot x$:"
+  },
+  {
+    "bbox": [
+      149,
+      637,
+      482,
+      681
+    ],
+    "category": "List-item",
+    "text": "a) NHận giá trị bằng 0;"
+  },
+  {
+    "bbox": [
+      625,
+      639,
+      901,
+      681
+    ],
+    "category": "List-item",
+    "text": "b) NHận giá trị âm."
+  },
+  {
+    "bbox": [
+      149,
+      697,
+      217,
+      732
+    ],
+    "category": "Text",
+    "text": "**Giải**"
+  },
+  {
+    "bbox": [
+      149,
+      738,
+      1233,
+      825
+    ],
+    "category": "List-item",
+    "text": "a) Từ đồ thị ta suy ra trên đoạn $[-\\frac{\\pi}{2}; 2\\pi]$ $y = 0$ khi $x = -\\frac{\\pi}{2}$; $x = \\frac{\\pi}{2}$; $x = \\frac{3\\pi}{2}$."
+  },
+  {
+    "bbox": [
+      149,
+      829,
+      1499,
+      965
+    ],
+    "category": "List-item",
+    "text": "b) Hàm số nhận giá trị âm ứng với phần đồ thị nằm dưới trục hoành. Từ đồ thị ta suy ra trên đoạn $[-\\frac{\\pi}{2}; 2\\pi]$ thì $y < 0$ khi $x \\in (-\\frac{\\pi}{2}; 0) \\cup (\\frac{\\pi}{2}; \\pi) \\cup (\\frac{3\\pi}{2}; 2\\pi)$."
+  },
+  {
+    "bbox": [
+      106,
+      992,
+      1499,
+      1167
+    ],
+    "category": "Text",
+    "text": "» **Luyên tập 7.** Sử dụng đồ thị đã vẽ ở Hình 1.17, hãy xác định các giá trị của $x$ trên đoạn $[-\\frac{\\pi}{2}; 2\\pi]$ để hàm số $y = \\cot x$ nhận giá trị dương."
+  },
+  {
+    "bbox": [
+      149,
+      1220,
+      312,
+      1275
+    ],
+    "category": "Section-header",
+    "text": "BÀI TẬP"
+  },
+  {
+    "bbox": [
+      149,
+      1304,
+      796,
+      1348
+    ],
+    "category": "Text",
+    "text": "1.15. Tìm tập xác định của các hàm số sau:"
+  },
+  {
+    "bbox": [
+      192,
+      1362,
+      426,
+      1453
+    ],
+    "category": "Formula",
+    "text": "a) $y = \\frac{1 - \\cos x}{\\sin x}$;"
+  },
+  {
+    "bbox": [
+      835,
+      1362,
+      1089,
+      1453
+    ],
+    "category": "Formula",
+    "text": "b) $y = \\sqrt{\\frac{1 + \\cos x}{2 - \\cos x}}$."
+  },
+  {
+    "bbox": [
+      149,
+      1472,
+      778,
+      1514
+    ],
+    "category": "Text",
+    "text": "1.16. Xét tính chẫn lẻ của các hàm số sau:"
+  },
+  {
+    "bbox": [
+      192,
+      1536,
+      511,
+      1581
+    ],
+    "category": "Formula",
+    "text": "a) $y = \\sin 2x + \\tan 2x$;"
+  },
+  {
+    "bbox": [
+      835,
+      1536,
+      1131,
+      1581
+    ],
+    "category": "Formula",
+    "text": "b) $y = \\cos x + \\sin^2 x$;"
+  },
+  {
+    "bbox": [
+      192,
+      1611,
+      464,
+      1650
+    ],
+    "category": "Formula",
+    "text": "c) $y = \\sin x \\cos 2x$;"
+  },
+  {
+    "bbox": [
+      835,
+      1611,
+      1115,
+      1650
+    ],
+    "category": "Formula",
+    "text": "d) $y = \\sin x + \\cos x$."
+  },
+  {
+    "bbox": [
+      149,
+      1663,
+      752,
+      1707
+    ],
+    "category": "Text",
+    "text": "1.17. Tìm tập giá trị của các hàm số sau:"
+  },
+  {
+    "bbox": [
+      192,
+      1725,
+      525,
+      1810
+    ],
+    "category": "Formula",
+    "text": "a) $y = 2 \\sin \\left( x - \\frac{\\pi}{4} \\right) - 1$;"
+  },
+  {
+    "bbox": [
+      835,
+      1737,
+      1137,
+      1790
+    ],
+    "category": "Formula",
+    "text": "b) $y = \\sqrt{1 + \\cos x} - 2$."
+  },
+  {
+    "bbox": [
+      149,
+      1802,
+      1251,
+      1846
+    ],
+    "category": "Text",
+    "text": "1.18. Từ đồ thị của hàm số $y = \\tan x$, hãy tìm các giá trị $x$ sao cho $\\tan x = 0$."
+  },
+  {
+    "bbox": [
+      149,
+      1858,
+      1499,
+      2039
+    ],
+    "category": "Text",
+    "text": "1.19. Giả sử khi một cơn sóng biển đi qua một cái cọc ở ngoài khơi, chiều cao của nước được mô hình hoá bởi hàm số $h(t) = 90 \\cos \\left( \\frac{\\pi}{10} t \\right)$, trong đó $h(t)$ là độ cao tính bằng centimét trên mực nước biển trung bình tại thời điểm $t$ giây."
+  },
+  {
+    "bbox": [
+      192,
+      2055,
+      539,
+      2097
+    ],
+    "category": "List-item",
+    "text": "a) Tìm chu kì của sóng."
+  },
+  {
+    "bbox": [
+      192,
+      2108,
+      1499,
+      2193
+    ],
+    "category": "List-item",
+    "text": "b) Tìm chiều cao của sóng, tức là khoảng cách theo phương thẳng đứng giữa đáy và đinh của sóng."
+  },
+  {
+    "bbox": [
+      93,
+      2204,
+      135,
+      2239
+    ],
+    "category": "Page-footer",
+    "text": "30"
+  }
+]

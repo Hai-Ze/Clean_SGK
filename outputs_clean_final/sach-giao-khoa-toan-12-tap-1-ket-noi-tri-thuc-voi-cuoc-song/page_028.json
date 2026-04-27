@@ -1,0 +1,350 @@
+[
+  {
+    "bbox": [
+      136,
+      136,
+      291,
+      233
+    ],
+    "category": "Page-header",
+    "text": "Bài 4"
+  },
+  {
+    "bbox": [
+      465,
+      136,
+      1189,
+      291
+    ],
+    "category": "Page-header",
+    "text": "KHẢO SÁT SỰ BIẾN THIÊN VÀ VỀ ĐỒ THỊ CỦA HÀM SỐ"
+  },
+  {
+    "bbox": [
+      188,
+      359,
+      407,
+      407
+    ],
+    "category": "Section-header",
+    "text": "THUẬT NGỮ"
+  },
+  {
+    "bbox": [
+      188,
+      411,
+      436,
+      448
+    ],
+    "category": "List-item",
+    "text": "- Chiều biến thiên"
+  },
+  {
+    "bbox": [
+      188,
+      456,
+      427,
+      494
+    ],
+    "category": "List-item",
+    "text": "- Bảng biến thiên"
+  },
+  {
+    "bbox": [
+      188,
+      501,
+      311,
+      536
+    ],
+    "category": "List-item",
+    "text": "- Cực trị"
+  },
+  {
+    "bbox": [
+      188,
+      544,
+      342,
+      580
+    ],
+    "category": "List-item",
+    "text": "- Tiệm cận"
+  },
+  {
+    "bbox": [
+      188,
+      586,
+      298,
+      623
+    ],
+    "category": "List-item",
+    "text": "- Đồ thị"
+  },
+  {
+    "bbox": [
+      188,
+      630,
+      406,
+      667
+    ],
+    "category": "List-item",
+    "text": "- Tâm đối xứng"
+  },
+  {
+    "bbox": [
+      188,
+      674,
+      406,
+      711
+    ],
+    "category": "List-item",
+    "text": "- Trục đối xứng"
+  },
+  {
+    "bbox": [
+      503,
+      354,
+      863,
+      405
+    ],
+    "category": "Section-header",
+    "text": "KIẾN THỨC, KĨ NĂNG"
+  },
+  {
+    "bbox": [
+      503,
+      411,
+      1469,
+      489
+    ],
+    "category": "List-item",
+    "text": "- Mô tả sơ đồ tổng quát để khảo sát hàm số (tìm tập xác định, xét chiều biến thiên, tìm cực trị, tìm tiệm cận, lập bảng biến thiên, vẽ đồ thị)."
+  },
+  {
+    "bbox": [
+      503,
+      494,
+      1472,
+      607
+    ],
+    "category": "List-item",
+    "text": "- Khảo sát tập xác định, chiều biến thiên, cực trị, tiệm cận, bảng biến thiên và vẽ đồ thị của các hàm số: hàm bậc ba, hàm phân thức hữu tỉ đơn giản."
+  },
+  {
+    "bbox": [
+      503,
+      612,
+      1472,
+      684
+    ],
+    "category": "List-item",
+    "text": "- NHận biết tính đối xứng (trục đối xứng, tâm đối xứng) của đồ thị các hàm số trên."
+  },
+  {
+    "bbox": [
+      148,
+      783,
+      1034,
+      1108
+    ],
+    "category": "Text",
+    "text": "Một đơn vị sản xuất hàng tiêu dùng ước tính chi phí để sản xuất x đơn vị sản phẩm là $C(x) = 2x + 45$ (triệu đồng). Khi đó, chi phí trung bình cho mỗi đơn vị sản phẩm là $f(x) = \\frac{C(x)}{x}$. Hãy giải thích tại sao chi phí trung bình giảm theo $x$ nhưng luôn lớn hơn 2 triệu đồng/sản phẩm. Điều này thể hiện trên đồ thị của hàm số $f(x)$ trong Hình 1.27 như thế nào?"
+  },
+  {
+    "bbox": [
+      1081,
+      800,
+      1491,
+      1113
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      1228,
+      1127,
+      1365,
+      1160
+    ],
+    "category": "Caption",
+    "text": "Hình 1.27"
+  },
+  {
+    "bbox": [
+      150,
+      1164,
+      700,
+      1221
+    ],
+    "category": "Section-header",
+    "text": "1. SƠ ĐỒ KHẢO SÁT HÀM SỐ"
+  },
+  {
+    "bbox": [
+      107,
+      1255,
+      146,
+      1299
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      150,
+      1255,
+      982,
+      1299
+    ],
+    "category": "Section-header",
+    "text": "HĐ1. Làm quen với việc khảo sát và vẽ đồ thị hàm số"
+  },
+  {
+    "bbox": [
+      150,
+      1314,
+      1107,
+      1359
+    ],
+    "category": "Text",
+    "text": "Cho hàm số $y = x^2 - 4x + 3$. Thực hiện lần lượt các yêu cầu sau:"
+  },
+  {
+    "bbox": [
+      150,
+      1375,
+      721,
+      1420
+    ],
+    "category": "List-item",
+    "text": "a) Tính $y'$ và tìm các điểm tại đó $y' = 0$."
+  },
+  {
+    "bbox": [
+      150,
+      1435,
+      1420,
+      1480
+    ],
+    "category": "List-item",
+    "text": "b) Xét dấu $y'$ để tìm các khoảng đồng biến, khoảng nghịch biến và cực trị của hàm số."
+  },
+  {
+    "bbox": [
+      150,
+      1496,
+      987,
+      1556
+    ],
+    "category": "List-item",
+    "text": "c) Tính $\\lim_{x \\to -\\infty} y$, $\\lim_{x \\to +\\infty} y$ và lập bảng biến thiên của hàm số."
+  },
+  {
+    "bbox": [
+      150,
+      1564,
+      1095,
+      1609
+    ],
+    "category": "List-item",
+    "text": "d) Vẽ đồ thị của hàm số và nhận xét về tính đối xứng của đồ thị."
+  },
+  {
+    "bbox": [
+      150,
+      1641,
+      641,
+      1690
+    ],
+    "category": "Text",
+    "text": "Sơ đồ khảo sát hàm số $y = f(x)$:"
+  },
+  {
+    "bbox": [
+      172,
+      1724,
+      650,
+      1767
+    ],
+    "category": "List-item",
+    "text": "1. Tìm tập xác định của hàm số."
+  },
+  {
+    "bbox": [
+      172,
+      1783,
+      739,
+      1826
+    ],
+    "category": "List-item",
+    "text": "2. Khảo sát sự biến thiên của hàm số:"
+  },
+  {
+    "bbox": [
+      214,
+      1834,
+      1350,
+      1879
+    ],
+    "category": "List-item",
+    "text": "- Tính đạo hàm $y'$. Tìm các điểm tại đó $y'$ bằng 0 hoặc đạo hàm không tồn tại."
+  },
+  {
+    "bbox": [
+      214,
+      1886,
+      1030,
+      1931
+    ],
+    "category": "List-item",
+    "text": "- Xét dấu $y'$ để chỉ ra các khoảng đơn điệu của hàm số."
+  },
+  {
+    "bbox": [
+      214,
+      1938,
+      583,
+      1981
+    ],
+    "category": "List-item",
+    "text": "- Tìm cực trị của hàm số."
+  },
+  {
+    "bbox": [
+      214,
+      1990,
+      1479,
+      2035
+    ],
+    "category": "List-item",
+    "text": "- Tìm các giới hạn tại vô cực, giới hạn vô cực và tìm tiệm cận của đồ thị hàm số (nếu có)."
+  },
+  {
+    "bbox": [
+      214,
+      2042,
+      717,
+      2085
+    ],
+    "category": "List-item",
+    "text": "- Lập bảng biến thiên của hàm số."
+  },
+  {
+    "bbox": [
+      172,
+      2102,
+      902,
+      2145
+    ],
+    "category": "List-item",
+    "text": "3. Vẽ đồ thị của hàm số dựa vào bảng biến thiên."
+  },
+  {
+    "bbox": [
+      93,
+      2211,
+      134,
+      2244
+    ],
+    "category": "Page-footer",
+    "text": "26"
+  }
+]

@@ -1,0 +1,182 @@
+[
+  {
+    "bbox": [
+      136,
+      146,
+      1253,
+      314
+    ],
+    "category": "Text",
+    "text": "**Ví dụ 3.** Cho hình chóp cụt đều $ABCD.A'B'C'D'$ có đáy lớn $ABCD$ là hình vuông cạnh bằng $a\\sqrt{2}$, đáy nhỏ $A'B'C'D'$ là hình vuông cạnh bằng $\\frac{a\\sqrt{2}}{2}$, các cạnh bên bằng nhau và bằng $a$. Tính theo $a$ thể tích khối chóp cụt $ABCD.A'B'C'D'$."
+  },
+  {
+    "bbox": [
+      139,
+      327,
+      331,
+      365
+    ],
+    "category": "Text",
+    "text": "**Giải.** (H.7.19)"
+  },
+  {
+    "bbox": [
+      177,
+      373,
+      872,
+      536
+    ],
+    "category": "Text",
+    "text": "Gọi $O$ là giao điểm của $AC$ và $BD$, $S$ là giao điểm của $AA'$ và $CC'$. Vì $A'B' = \\frac{1}{2}AB$ nên $A'$ là trung điểm của $SA$. Từ đó, suy ra $SA = SC = 2a$."
+  },
+  {
+    "bbox": [
+      177,
+      541,
+      872,
+      627
+    ],
+    "category": "Text",
+    "text": "Vì $ABCD$ là hình vuông và $AB = a\\sqrt{2}$ nên $AC = 2a$. Do đó, tam giác $SAC$ đều, có đường cao $SO$."
+  },
+  {
+    "bbox": [
+      177,
+      632,
+      1253,
+      892
+    ],
+    "category": "Text",
+    "text": "Từ đó, ta tính được $SO = a\\sqrt{3}$. Vì $A'$ là trung điểm của $SA$ và $SO \\perp (ABCD)$ nên chiều cao $h$ của hình chóp cụt $ABCD.A'B'C'D'$ bằng $\\frac{1}{2}SO = \\frac{a\\sqrt{3}}{2}$. Diện tích đáy lớn và đáy nhỏ của hình chóp cụt $ABCD.A'B'C'D'$ lần lượt là $2a^2$; $\\frac{a^2}{2}$."
+  },
+  {
+    "bbox": [
+      177,
+      898,
+      832,
+      941
+    ],
+    "category": "Text",
+    "text": "Vậy thể tích khối chóp cụt $ABCD.A'B'C'D'$ bằng"
+  },
+  {
+    "bbox": [
+      396,
+      949,
+      993,
+      1043
+    ],
+    "category": "Formula",
+    "text": "$$ \\frac{1}{3} \\cdot \\left( 2a^2 + \\frac{a^2}{2} + \\sqrt{2a^2 \\cdot \\frac{a^2}{2}} \\right) \\cdot \\frac{a\\sqrt{3}}{2} = \\frac{7a^3\\sqrt{3}}{12} $$"
+  },
+  {
+    "bbox": [
+      893,
+      346,
+      1251,
+      669
+    ],
+    "category": "Picture",
+    "text": ""
+  },
+  {
+    "bbox": [
+      971,
+      680,
+      1091,
+      710
+    ],
+    "category": "Caption",
+    "text": "Hình 7.19"
+  },
+  {
+    "bbox": [
+      136,
+      1076,
+      1253,
+      1194
+    ],
+    "category": "Text",
+    "text": "**Ví dụ 4.** Một thùng nước có dạng hình chữ nhật $ABCD.A'B'C'D'$, $AB = 5$ m, $AA' = 3$ m, $AD = 4$ m. Đáy bể là hình chữ nhật $A'B'C'D'$ được đặt trên một mặt phẳng nằm ngang."
+  },
+  {
+    "bbox": [
+      136,
+      1200,
+      1253,
+      1279
+    ],
+    "category": "List-item",
+    "text": "a)3m4m5m"
+  },
+  {
+    "bbox": [
+      136,
+      1286,
+      1253,
+      1371
+    ],
+    "category": "List-item",
+    "text": "b) 3m4m5m$V = \\times = (\\frac{1}{2} \\times 3 \\times 4) \\times 5 = 30$ m³"
+  },
+  {
+    "bbox": [
+      139,
+      1388,
+      331,
+      1426
+    ],
+    "category": "Text",
+    "text": "**Giải.** (H.7.20)"
+  },
+  {
+    "bbox": [
+      177,
+      1435,
+      785,
+      1644
+    ],
+    "category": "List-item",
+    "text": "a) 3m4m5m3m4m5m$V = \\times = (\\frac{1}{2} \\times 3 \\times 4) \\times 5 = 30$ m³"
+  },
+  {
+    "bbox": [
+      177,
+      1661,
+      768,
+      1737
+    ],
+    "category": "List-item",
+    "text": "b) 3m4m5m$V = \\times = (\\frac{1}{2} \\times 3 \\times 4) \\times 5 = 30$ m³"
+  },
+  {
+    "bbox": [
+      806,
+      1388,
+      1251,
+      1707
+    ],
+    "category": "Picture",
+    "text": ""
+  },
+  {
+    "bbox": [
+      939,
+      1707,
+      1062,
+      1735
+    ],
+    "category": "Caption",
+    "text": "Hình 7.20"
+  },
+  {
+    "bbox": [
+      139,
+      1803,
+      175,
+      1832
+    ],
+    "category": "Page-footer",
+    "text": "40"
+  }
+]

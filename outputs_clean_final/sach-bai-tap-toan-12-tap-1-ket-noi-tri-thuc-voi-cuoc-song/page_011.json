@@ -1,0 +1,181 @@
+[
+  {
+    "bbox": [
+      116,
+      154,
+      634,
+      211
+    ],
+    "category": "Section-header",
+    "text": "### Ví dụ 3. (Vận dụng thực tiễn)"
+  },
+  {
+    "bbox": [
+      120,
+      218,
+      881,
+      585
+    ],
+    "category": "Text",
+    "text": "Máng xối nước mua được làm bằng một miếng nhôm rộng 30 cm. Sau khi đánh dấu chiều dài 10 cm từ mỗi cạnh, miếng nhôm được gập lên một góc 0 (xem hình vẽ). Diện tích $S$ (cm²) của mặt cắt ngang của máng được biểu thị dưới dạng một hàm số của 0 như sau:"
+  },
+  {
+    "bbox": [
+      141,
+      611,
+      863,
+      699
+    ],
+    "category": "Formula",
+    "text": "$$ S = S(0) = 100 \\sin 0(\\cos 0 + 1), 0 \\le 0 \\le \\frac{\\pi}{2}. $$"
+  },
+  {
+    "bbox": [
+      136,
+      711,
+      1551,
+      826
+    ],
+    "category": "Text",
+    "text": "Tìm góc 0 để diện tích $S$ là lớn nhất (góc 0 này sẽ cho phép nước drain nhiều nhất qua máng xối)."
+  },
+  {
+    "bbox": [
+      928,
+      146,
+      1551,
+      541
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      141,
+      848,
+      222,
+      889
+    ],
+    "category": "Text",
+    "text": "**Giải**"
+  },
+  {
+    "bbox": [
+      192,
+      915,
+      1436,
+      1002
+    ],
+    "category": "Formula",
+    "text": "$$ \\text{Ta có: } S(0) = 100 \\sin 0 \\cos 0 + 100 \\sin 0 = 50 \\sin 2\\theta + 100 \\sin 0, 0 \\le 0 \\le \\frac{\\pi}{2}. $$"
+  },
+  {
+    "bbox": [
+      192,
+      1031,
+      1221,
+      1088
+    ],
+    "category": "Formula",
+    "text": "$$ \\text{Suy ra, } S'(0) = 100 \\cos 2\\theta + 100 \\cos 0 = 100(\\cos 2\\theta + \\cos 0). $$"
+  },
+  {
+    "bbox": [
+      192,
+      1111,
+      956,
+      1219
+    ],
+    "category": "Formula",
+    "text": "$$ \\text{Do đó trên đoạn } \\left[0; \\frac{\\pi}{2}\\right], S'(0) = 0 \\Leftrightarrow 0 = \\frac{\\pi}{3}. $$"
+  },
+  {
+    "bbox": [
+      192,
+      1240,
+      1122,
+      1347
+    ],
+    "category": "Formula",
+    "text": "$$ \\text{Mặt khác, ta có: } S(0) = 0; S\\left(\\frac{\\pi}{2}\\right) = 100; S\\left(\\frac{\\pi}{3}\\right) = 75\\sqrt{3}. $$"
+  },
+  {
+    "bbox": [
+      192,
+      1364,
+      1556,
+      1525
+    ],
+    "category": "Text",
+    "text": "Vậy để diện tích $S$ của mặt cắt ngang của máng lớn nhất thì góc uốn $\\theta$ phải bằng $\\frac{\\pi}{3}$."
+  },
+  {
+    "bbox": [
+      141,
+      1555,
+      651,
+      1612
+    ],
+    "category": "Section-header",
+    "text": "### Ví dụ 4. (Vận dụng thực tiễn)"
+  },
+  {
+    "bbox": [
+      141,
+      1618,
+      1561,
+      1850
+    ],
+    "category": "Text",
+    "text": "Một công ty ước tính rằng tổng lợi nhuận $P$ (nghìn đồng) cho một sản phẩm có thể được mô hình hoả bằng hàm số $P(x) = -x^3 + 450x^2 + 52500x$, trong đó $x$ là số lượng đơn vị sản phẩm đó được sản xuất và bán ra. Mức sản xuất nào sẽ mang lại lợi nhuận lớn nhất? Khi đó lợi nhuận lớn nhất là bao nhiêu?"
+  },
+  {
+    "bbox": [
+      141,
+      1874,
+      226,
+      1915
+    ],
+    "category": "Text",
+    "text": "**Giải**"
+  },
+  {
+    "bbox": [
+      192,
+      1942,
+      1078,
+      2004
+    ],
+    "category": "Formula",
+    "text": "$$ \\text{Xét hàm số } P(x) = -x^3 + 450x^2 + 52500x, x \\ge 0. $$"
+  },
+  {
+    "bbox": [
+      192,
+      2032,
+      1456,
+      2091
+    ],
+    "category": "Formula",
+    "text": "$$ \\text{Ta có: } P'(x) = -3x^2 + 900x + 52500; P'(x) = 0 \\Leftrightarrow x = 350 \\text{ (do } x \\ge 0 \\text{)}; $$"
+  },
+  {
+    "bbox": [
+      317,
+      2115,
+      1231,
+      2190
+    ],
+    "category": "Formula",
+    "text": "$$ P(0) = 0; P(350) = 30625000 \\text{ và } \\lim_{x \\to +\\infty} P(x) = -\\infty. $$"
+  },
+  {
+    "bbox": [
+      1520,
+      2267,
+      1559,
+      2304
+    ],
+    "category": "Page-footer",
+    "text": "13"
+  }
+]

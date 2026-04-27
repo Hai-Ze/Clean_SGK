@@ -1,0 +1,152 @@
+[
+  {
+    "bbox": [
+      228,
+      179,
+      1486,
+      318
+    ],
+    "category": "Text",
+    "text": "d) Vì $AB$ là đường kính của $(C)$ nên $(C)$ có tâm $I$ là trung điểm của $AB$ và bán kính $R = \\frac{AB}{2}$. Ta có"
+  },
+  {
+    "bbox": [
+      543,
+      341,
+      1165,
+      665
+    ],
+    "category": "Formula",
+    "text": "$$ \\begin{cases} x_I = \\frac{x_A + x_B}{2} = \\frac{4-2}{2} = 1 \\\\ y_I = \\frac{y_A + y_B}{2} = \\frac{1-5}{2} = -2 \\end{cases} \\Rightarrow I(1,-2); \\\\ R = \\frac{AB}{2} = \\frac{\\sqrt{(-2-4)^2 + (-5-1)^2}}{2} = 3\\sqrt{2}. $$"
+  },
+  {
+    "bbox": [
+      228,
+      692,
+      1251,
+      749
+    ],
+    "category": "Text",
+    "text": "Vậy phương trình của đường tròn $(C)$ là $(x-1)^2 + (y+2)^2 = 18$."
+  },
+  {
+    "bbox": [
+      163,
+      792,
+      1312,
+      842
+    ],
+    "category": "Text",
+    "text": "7.22. Gọi $I$ là tâm của đường tròn $(C)$. Ta có $I \\in \\Delta: y = 1 - x \\Rightarrow I(t; 1-t)$."
+  },
+  {
+    "bbox": [
+      228,
+      875,
+      668,
+      920
+    ],
+    "category": "Text",
+    "text": "Vì $A, B$ thuộc $(C)$ nên ta có"
+  },
+  {
+    "bbox": [
+      429,
+      943,
+      1283,
+      1247
+    ],
+    "category": "Formula",
+    "text": "$$ \\begin{aligned} AI^2 = BI^2 &\\Leftrightarrow (t-6)^2 + (1-t-2)^2 = (t+1)^2 + (1-t-3)^2 \\\\ &\\Leftrightarrow (t-6)^2 + (t+1)^2 = (t+1)^2 + (t+2)^2 \\\\ &\\Leftrightarrow t^2 - 12t + 36 = t^2 + 4t + 4 \\\\ &\\Leftrightarrow 16t = 32 \\Leftrightarrow t = 2 \\\\ &\\Rightarrow I(2;-1). \\end{aligned} $$"
+  },
+  {
+    "bbox": [
+      228,
+      1272,
+      597,
+      1321
+    ],
+    "category": "Text",
+    "text": "Bán kính của $(C)$ bằng"
+  },
+  {
+    "bbox": [
+      578,
+      1338,
+      1132,
+      1417
+    ],
+    "category": "Formula",
+    "text": "$$ R = IA = \\sqrt{(6-2)^2 + (2-(-1))^2} = 5. $$"
+  },
+  {
+    "bbox": [
+      228,
+      1445,
+      992,
+      1503
+    ],
+    "category": "Text",
+    "text": "Phương trình của $(C)$ là $(x-2)^2 + (y+1)^2 = 25$."
+  },
+  {
+    "bbox": [
+      228,
+      1526,
+      1486,
+      1619
+    ],
+    "category": "Text",
+    "text": "Lưu ý. Ta có thể viết phương trình đường thẳng trung trực $d$ của đoạn thẳng $AB$, sau đó tìm tâm $I$ là giao của hai đường thẳng $d$ và $\\Delta$."
+  },
+  {
+    "bbox": [
+      163,
+      1651,
+      1486,
+      1767
+    ],
+    "category": "Text",
+    "text": "7.23. Đường tròn $(C)$ có tâm $I(-3;2)$. Đường thẳng $\\Delta$ đi qua điểm $M(0;-2)$ và có vecto pháp tuyến là $\\vec{n}_{\\Delta} = \\vec{IM} = (3;-4)$. Phương trình của $\\Delta$ là"
+  },
+  {
+    "bbox": [
+      524,
+      1803,
+      1186,
+      1850
+    ],
+    "category": "Formula",
+    "text": "$$ 3(x - 0) - 4(y + 2) = 0 \\Leftrightarrow 3x - 4y - 8 = 0. $$"
+  },
+  {
+    "bbox": [
+      163,
+      1882,
+      1255,
+      1938
+    ],
+    "category": "Text",
+    "text": "7.24. a) Ta có $\\vec{u}_{\\Delta} = \\vec{n}_{d} = (3;4) \\rightarrow \\vec{n}_{\\Delta} = (4;-3)$. Phương trình của $\\Delta$ là"
+  },
+  {
+    "bbox": [
+      515,
+      1973,
+      1193,
+      2020
+    ],
+    "category": "Formula",
+    "text": "$$ 4(x - 4) - 3(y - 2) = 0 \\Leftrightarrow 4x - 3y - 10 = 0. $$"
+  },
+  {
+    "bbox": [
+      163,
+      2157,
+      224,
+      2190
+    ],
+    "category": "Page-footer",
+    "text": "100"
+  }
+]

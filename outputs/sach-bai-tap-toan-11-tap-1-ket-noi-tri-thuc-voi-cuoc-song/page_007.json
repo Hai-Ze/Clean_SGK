@@ -1,0 +1,191 @@
+[
+  {
+    "bbox": [
+      178,
+      143,
+      1254,
+      263
+    ],
+    "category": "Text",
+    "text": "c) Xác định điểm $N$ trên đường tròn lượng giác biểu diễn góc lượng giác có số đo bằng $\\frac{-2\\pi}{3}$."
+  },
+  {
+    "bbox": [
+      140,
+      286,
+      203,
+      317
+    ],
+    "category": "Text",
+    "text": "**Giải**"
+  },
+  {
+    "bbox": [
+      178,
+      326,
+      877,
+      615
+    ],
+    "category": "Text",
+    "text": "Để xác định điểm $M$ trên đường tròn lượng giác biểu diễn góc lượng giác $\\alpha$, ta thực hiện như sau: Chọn điểm $A(1; 0)$ làm điểm đầu của cung tròn. Xác định điểm cuối $M$ của cung tròn theo chiều xuống chiều kim đồng hồ nếu $\\alpha$ dương, hay theo chiều kim đồng hồ nếu $\\alpha$ âm, sao cho góc $\\overrightarrow{AOM} = \\alpha$."
+  },
+  {
+    "bbox": [
+      178,
+      625,
+      814,
+      665
+    ],
+    "category": "Text",
+    "text": "Điểm $M$, $N$ và $B$ được xác định trong Hình 1.1."
+  },
+  {
+    "bbox": [
+      895,
+      259,
+      1251,
+      628
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      1015,
+      634,
+      1135,
+      665
+    ],
+    "category": "Caption",
+    "text": "Hình 1.1"
+  },
+  {
+    "bbox": [
+      138,
+      701,
+      795,
+      773
+    ],
+    "category": "Text",
+    "text": "**Ví dụ 3.** Cho góc lượng giác có số đo bằng $\\frac{4\\pi}{3}$."
+  },
+  {
+    "bbox": [
+      178,
+      780,
+      1234,
+      821
+    ],
+    "category": "Text",
+    "text": "a) Xác định điểm $N$ trên đường tròn lượng giác biểu diễn góc lượng giác đã cho."
+  },
+  {
+    "bbox": [
+      178,
+      825,
+      955,
+      864
+    ],
+    "category": "Text",
+    "text": "b) Tính các giá trị lượng giác của góc lượng giác đã cho."
+  },
+  {
+    "bbox": [
+      140,
+      882,
+      203,
+      913
+    ],
+    "category": "Text",
+    "text": "**Giải**"
+  },
+  {
+    "bbox": [
+      178,
+      928,
+      1247,
+      1044
+    ],
+    "category": "Text",
+    "text": "a)úp N trên đường tròn lượng giác biểu diễn góc lượng giác có số đo $\\frac{4\\pi}{3}$ được xác định như trong Hình 1.1."
+  },
+  {
+    "bbox": [
+      178,
+      1049,
+      1205,
+      1088
+    ],
+    "category": "Text",
+    "text": "b) Từ đường tròn lượng giác và định nghĩa của các giá trị lượng giác, ta có"
+  },
+  {
+    "bbox": [
+      322,
+      1093,
+      1109,
+      1181
+    ],
+    "category": "Formula",
+    "text": "$$\n\\cos \\frac{4\\pi}{3} = -\\frac{1}{2}; \\sin \\frac{4\\pi}{3} = -\\frac{\\sqrt{3}}{2}; \\tan \\frac{4\\pi}{3} = \\sqrt{3}; \\cot \\frac{4\\pi}{3} = \\frac{1}{\\sqrt{3}}.\n$$"
+  },
+  {
+    "bbox": [
+      138,
+      1209,
+      1216,
+      1281
+    ],
+    "category": "Text",
+    "text": "**Ví dụ 4.** Tính các giá trị lượng giác của góc $\\alpha$, biết $\\sin \\alpha = \\frac{2}{7}$ và $90^{\\circ} < \\alpha < 180^{\\circ}$."
+  },
+  {
+    "bbox": [
+      138,
+      1289,
+      1234,
+      1333
+    ],
+    "category": "Text",
+    "text": "Giải. Vì $90^{\\circ} < \\alpha < 180^{\\circ}$ nên $\\cos \\alpha < 0$. Mặt khác, từ $\\sin^2 \\alpha + \\cos^2 \\alpha = 1$, suy ra"
+  },
+  {
+    "bbox": [
+      366,
+      1341,
+      1063,
+      1425
+    ],
+    "category": "Formula",
+    "text": "$$\n\\cos \\alpha = -\\sqrt{1 - \\sin^2 \\alpha} = -\\sqrt{1 - \\frac{4}{49}} = -\\frac{\\sqrt{45}}{7} = -\\frac{3\\sqrt{5}}{7}.\n$$"
+  },
+  {
+    "bbox": [
+      178,
+      1437,
+      1203,
+      1589
+    ],
+    "category": "Formula",
+    "text": "$$\n\\text{Do đó, } \\tan \\alpha = \\frac{\\sin \\alpha}{\\cos \\alpha} = \\frac{\\frac{2}{7}}{-\\frac{3\\sqrt{5}}{7}} = -\\frac{2}{3\\sqrt{5}} \\text{ và } \\cot \\alpha = \\frac{1}{\\tan \\alpha} = -\\frac{1}{\\frac{2}{3\\sqrt{5}}} = -\\frac{3\\sqrt{5}}{2}.\n$$"
+  },
+  {
+    "bbox": [
+      138,
+      1608,
+      1251,
+      1720
+    ],
+    "category": "Text",
+    "text": "**Chú ý.** Khi tính giá trị của một góc lượng giác thuộc một miền cho trước, cần xét dấu của giá trị lượng giác trong miền đã cho. Sau đó, sử dụng các công thức lượng giác cơ bản để tính các giá trị lượng giác còn lại."
+  },
+  {
+    "bbox": [
+      138,
+      1803,
+      158,
+      1831
+    ],
+    "category": "Page-footer",
+    "text": "6"
+  }
+]

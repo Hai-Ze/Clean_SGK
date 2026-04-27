@@ -1,0 +1,192 @@
+[
+  {
+    "bbox": [
+      150,
+      153,
+      1500,
+      241
+    ],
+    "category": "List-item",
+    "text": "d) Nếu bạn Nam gửi 600 nghìn đồng mỗi tháng, kể từ ngày 1/2, thì hệ thức truy hồi biểu thị số tài khoản của bạn Nam sau $n$ tháng là"
+  },
+  {
+    "bbox": [
+      442,
+      254,
+      1247,
+      342
+    ],
+    "category": "Formula",
+    "text": "$$ A_0 = 1; A_n = \\left(1 + \\frac{0,06}{12}\\right) A_{n-1} + 0,6 = 1,005 A_{n-1} + 0,6 (n \\ge 1). $$"
+  },
+  {
+    "bbox": [
+      193,
+      350,
+      1464,
+      397
+    ],
+    "category": "Text",
+    "text": "Trong trường hợp này, tính lần lượt tương tự phần b, ta được $A_6 \\approx 4,676$ (triệu đồng)."
+  },
+  {
+    "bbox": [
+      193,
+      411,
+      1372,
+      455
+    ],
+    "category": "Text",
+    "text": "Vậy trong trường hợp này, tài khoản của bạn Nam đủ thanh toán cho chuyển đi."
+  },
+  {
+    "bbox": [
+      150,
+      515,
+      1500,
+      646
+    ],
+    "category": "Text",
+    "text": "**Chú ý.** Có thể sử dụng bảng tính Excel hoặc máy tính cầm tay để tính lần lượt các số hạng của một dãy số cho bằng hệ thức truy hồi. Xem chi tiết trong phần **Em có biết?** ở cuối bài học này."
+  },
+  {
+    "bbox": [
+      107,
+      696,
+      1500,
+      778
+    ],
+    "category": "List-item",
+    "text": "Luyên tập 7. Ngày 1/1/2021, bác Hùng quyết định gửi 6 triệu đồng vào cuối mỗi quý vào một Tài khoản Hưu trí Cá nhân."
+  },
+  {
+    "bbox": [
+      150,
+      795,
+      1500,
+      884
+    ],
+    "category": "List-item",
+    "text": "a) Tìm hệ thức truy hồi biểu thị số dư tài khoản của bác Hùng vào cuối mỗi quý nếu lãi suất được giả định là 8% mỗi năm và được tính lãi hằng quý."
+  },
+  {
+    "bbox": [
+      150,
+      900,
+      1243,
+      945
+    ],
+    "category": "List-item",
+    "text": "b) Sẽ mất bao lâu trước khi giá trị của tài khoản vượt quá 500 triệu đồng?"
+  },
+  {
+    "bbox": [
+      150,
+      962,
+      1348,
+      1004
+    ],
+    "category": "List-item",
+    "text": "c) Giá trị của tài khoản sẽ là bao nhiêu sau 25 năm nữa, khi bác Hùng nghỉ hưu?"
+  },
+  {
+    "bbox": [
+      150,
+      1084,
+      294,
+      1136
+    ],
+    "category": "Section-header",
+    "text": "BÀI TẬP"
+  },
+  {
+    "bbox": [
+      150,
+      1151,
+      1500,
+      1281
+    ],
+    "category": "List-item",
+    "text": "3.13. Một trái phiếu không có phiếu giảm giá có thể được mua lại trong 5 năm tới với giá 100 triệu đồng. Ngay bây giờ, bạn cần bỏ ra bao nhiêu tiền để mua nó nếu bạn muốn nhận 1% lãi kép hằng tháng?"
+  },
+  {
+    "bbox": [
+      150,
+      1295,
+      1500,
+      1425
+    ],
+    "category": "List-item",
+    "text": "3.14. Anh Hưng đâu tư 50 triệu đồng mỗi năm vào một quỹ đâu tư trong vòng 15 năm. Nếu giá trị thị trường của quỹ tăng 5% mỗi năm, thì giá trị tài khoản của anh Hưng sau 15 lần gửi tiền sẽ là bao nhiêu?"
+  },
+  {
+    "bbox": [
+      150,
+      1440,
+      1500,
+      1528
+    ],
+    "category": "List-item",
+    "text": "3.15. Sẽ mất bao nhiêu năm để tiếtniêm được 100 triệu đồng nếu mỗi tháng bạn gửi 1 triệu đồng vào một tài khoản tích luỹ với lãi suất 6% một năm và được tính lãi kép hằng tháng?"
+  },
+  {
+    "bbox": [
+      150,
+      1543,
+      1500,
+      1629
+    ],
+    "category": "List-item",
+    "text": "3.16. Tìm giá trị hiện tại của một niên kim mà khoản tiền rút sẽ là 5 triệu đồng mỗi tháng trong vòng 48 tháng với lãi suất năm là 6%."
+  },
+  {
+    "bbox": [
+      150,
+      1644,
+      1500,
+      1774
+    ],
+    "category": "List-item",
+    "text": "3.17. Anh Dương đi làm thêm trong hè để kiếm tiền giúp trang trải chi phí học tập ở trường đại học vào năm sau. Anh Dương có thể tiếtniêm được 1,5 triệu đồng mỗi tuần trong 12 tuần và anh đâu tư nó với lãi kép 0,4% hằng tuần."
+  },
+  {
+    "bbox": [
+      235,
+      1789,
+      1069,
+      1835
+    ],
+    "category": "List-item",
+    "text": "a) Anh Dương có tổng cộng bao nhiêu tiền sau 12 tuần?"
+  },
+  {
+    "bbox": [
+      235,
+      1850,
+      1500,
+      1974
+    ],
+    "category": "List-item",
+    "text": "b) Khi năm học mới bắt đầu, anh Dương sẽ bắt đâu rút số tiền bằng nhau từ tài khoản này mỗi tuần. Số tiền anh Dương có thể rút nhiều nhất mỗi tuần trong vòng 36 tuần là bao nhiêu?"
+  },
+  {
+    "bbox": [
+      150,
+      1994,
+      1500,
+      2124
+    ],
+    "category": "List-item",
+    "text": "3.18. Anh Nam và chị Hương cần có 2 tỉ đồng để mua một căn nhà sau 4 năm nữa. Hỏi bây giờ họ cần gửi bao nhiêu tiền vào tài khoản tiếtniêm để có thể thực hiện việc này, biết rằng ngân hàng trả lãi kép 2% hằng quý?"
+  },
+  {
+    "bbox": [
+      93,
+      2207,
+      134,
+      2240
+    ],
+    "category": "Page-footer",
+    "text": "68"
+  }
+]

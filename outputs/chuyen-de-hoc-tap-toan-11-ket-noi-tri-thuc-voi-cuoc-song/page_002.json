@@ -1,0 +1,61 @@
+[
+  {
+    "bbox": [
+      462,
+      197,
+      1159,
+      320
+    ],
+    "category": "Text",
+    "text": "HÀ HUY KHOÁI (Tổng Chủ biên)\nCUNG THẾ ANH – TRẦN VĂN TẤN (đồng Chủ biên)\nLÊ VĂN CƯỜNG – PHẠM ANH MINH"
+  },
+  {
+    "bbox": [
+      458,
+      455,
+      1191,
+      553
+    ],
+    "category": "Text",
+    "text": "Chuyên đề học tập"
+  },
+  {
+    "bbox": [
+      310,
+      561,
+      1299,
+      915
+    ],
+    "category": "Title",
+    "text": "TOÁN"
+  },
+  {
+    "bbox": [
+      1103,
+      1095,
+      1357,
+      1352
+    ],
+    "category": "Text",
+    "text": "11"
+  },
+  {
+    "bbox": [
+      698,
+      1491,
+      948,
+      1742
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      480,
+      2101,
+      1141,
+      2153
+    ],
+    "category": "Text",
+    "text": "NHÀ XUẤT BẢN GIÁO DỤC VIỆT NAM"
+  }
+]

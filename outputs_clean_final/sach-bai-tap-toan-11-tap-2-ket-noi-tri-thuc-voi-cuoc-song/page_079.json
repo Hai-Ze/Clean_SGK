@@ -1,0 +1,100 @@
+[
+  {
+    "bbox": [
+      179,
+      146,
+      1051,
+      196
+    ],
+    "category": "Text",
+    "text": "Từ đó, ta vẽ được đồ thị của hàm số $y = \\log_{\\sqrt{3}} x$ như hình sau:"
+  },
+  {
+    "bbox": [
+      391,
+      208,
+      1003,
+      668
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      179,
+      683,
+      943,
+      725
+    ],
+    "category": "Text",
+    "text": "b) Lập bảng giá trị của hàm số tại một số điểm như sau:"
+  },
+  {
+    "bbox": [
+      274,
+      741,
+      1118,
+      938
+    ],
+    "category": "Table",
+    "text": "<table><tr><td>$x$</td><td>$\\frac{9}{4}$</td><td>$\\frac{3}{2}$</td><td>$1$</td><td>$\\frac{2}{3}$</td><td>$\\frac{4}{9}$</td></tr><tr><td>$y = \\log_{\\frac{2}{3}} x$</td><td>$-2$</td><td>$-1$</td><td>$0$</td><td>$1$</td><td>$2$</td></tr></table>"
+  },
+  {
+    "bbox": [
+      179,
+      952,
+      1035,
+      1027
+    ],
+    "category": "Text",
+    "text": "Từ đó, ta vẽ được đồ thị của hàm số $y = \\log_{\\frac{2}{3}} x$ như hình sau:"
+  },
+  {
+    "bbox": [
+      373,
+      1041,
+      1019,
+      1566
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      139,
+      1587,
+      526,
+      1673
+    ],
+    "category": "Formula",
+    "text": "$$ 6.23. \\text{ a) } \\frac{f(x+1)}{f(x)} = \\frac{a^{x+1}}{a^x} = a; $$"
+  },
+  {
+    "bbox": [
+      642,
+      1594,
+      1027,
+      1673
+    ],
+    "category": "Formula",
+    "text": "$$ \\text{ b) } f(-x) = a^{-x} = \\frac{1}{a^x} = \\frac{1}{f(x)}; $$"
+  },
+  {
+    "bbox": [
+      179,
+      1696,
+      815,
+      1740
+    ],
+    "category": "Formula",
+    "text": "$$ \\text{ c) } f(x_1 + x_2) = a^{x_1+x_2} = a^{x_1} \\cdot a^{x_2} = f(x_1) \\cdot f(x_2). $$"
+  },
+  {
+    "bbox": [
+      139,
+      1803,
+      174,
+      1831
+    ],
+    "category": "Page-footer",
+    "text": "78"
+  }
+]

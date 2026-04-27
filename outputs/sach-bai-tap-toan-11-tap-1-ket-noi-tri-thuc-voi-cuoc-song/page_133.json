@@ -1,0 +1,159 @@
+[
+  {
+    "bbox": [
+      136,
+      153,
+      312,
+      189
+    ],
+    "category": "Section-header",
+    "text": "### 4.6. (H.4.39)"
+  },
+  {
+    "bbox": [
+      175,
+      191,
+      707,
+      268
+    ],
+    "category": "Text",
+    "text": "a) Trong mặt phẳng (ABC), gọi G là giao điểm của EF và BC."
+  },
+  {
+    "bbox": [
+      175,
+      272,
+      707,
+      464
+    ],
+    "category": "Text",
+    "text": "Trong mặt phẳng (BCD), gọi H là giao điểm của OG và BD. Khi đó H là một điểm chung của hai mặt phẳng (OEF) và (ABD), suy ra EH là giao tuyến của hai mặt phẳng đó."
+  },
+  {
+    "bbox": [
+      175,
+      467,
+      707,
+      582
+    ],
+    "category": "Text",
+    "text": "b) Trong mặt phẳng (ABD), gọi I là giao điểm (nếu có) của EH và AD. Khi đó I là giao điểm của AD và (OEF)."
+  },
+  {
+    "bbox": [
+      778,
+      142,
+      1206,
+      554
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      925,
+      569,
+      1065,
+      600
+    ],
+    "category": "Caption",
+    "text": "Hình 4.39"
+  },
+  {
+    "bbox": [
+      127,
+      686,
+      302,
+      722
+    ],
+    "category": "Section-header",
+    "text": "### 4.7. (H.4.40)"
+  },
+  {
+    "bbox": [
+      166,
+      725,
+      711,
+      876
+    ],
+    "category": "Text",
+    "text": "a) Trong mặt phẳng (BCD), gọi E là giao điểm của BO và CD thì AE là giao tuyến của hai mặt phẳng (ABO) và (ACD)."
+  },
+  {
+    "bbox": [
+      166,
+      881,
+      711,
+      1072
+    ],
+    "category": "Text",
+    "text": "b) Trong mặt phẳng (ACD), gọi F là giao điểm của AE và NP thì F là một điểm chung của hai mặt phẳng (ABO) và (MNP), suy ra MF là giao tuyến của hai mặt phẳng đó."
+  },
+  {
+    "bbox": [
+      166,
+      1075,
+      711,
+      1189
+    ],
+    "category": "Text",
+    "text": "c) Trong mặt phẳng (ABE), gọi G là giao điểm của AO và MF thì G là giao điểm của AO và (MNP)."
+  },
+  {
+    "bbox": [
+      751,
+      677,
+      1149,
+      1107
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      943,
+      1166,
+      1081,
+      1197
+    ],
+    "category": "Caption",
+    "text": "Hình 4.40"
+  },
+  {
+    "bbox": [
+      127,
+      1216,
+      656,
+      1361
+    ],
+    "category": "Text",
+    "text": "### 4.8. Ba điểm D, E, F cùng thuộc giao tuyến của hai mặt phẳng (ABC) và (A'B'C') nên ba điểm đó thẳng hàng (H.4.41)."
+  },
+  {
+    "bbox": [
+      686,
+      1204,
+      1191,
+      1614
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      916,
+      1671,
+      1052,
+      1702
+    ],
+    "category": "Caption",
+    "text": "Hình 4.41"
+  },
+  {
+    "bbox": [
+      130,
+      1823,
+      178,
+      1850
+    ],
+    "category": "Page-footer",
+    "text": "132"
+  }
+]

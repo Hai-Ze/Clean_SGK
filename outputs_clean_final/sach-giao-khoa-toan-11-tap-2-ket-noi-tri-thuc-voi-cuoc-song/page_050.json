@@ -1,0 +1,304 @@
+[
+  {
+    "bbox": [
+      146,
+      152,
+      1090,
+      665
+    ],
+    "category": "Text",
+    "text": "góc nhi diện có hai cạnh tương ứng chứa kinh tuyến gốc và kinh tuyến đi qua $P$ (cạnh của góc nhi diện này là trục Trái Đất). Do đó, các điểm trên cùng kinh tuyến thì có cùng kinh độ. Vĩ độ của điểm $P$ là số đo của góc giữa mặt phẳng chứa đường xích đạo và đường thẳng nối $P$ với tâm Trái Đất. Mỗi điểm trên Trái Đất sẽ thuộc một trong hai bán cầu Bắc hoặc Nam và thuộc half Đông hay half Tây. Vì vậy, đi kèm số đo vĩ độ còn có chữ $E$ hoặc $W$ nếu vị trí đó tương ứng thuộc half Đông, half Tây, và có chữ $N$, $S$ nếu vị trí đó tương ứng ở bán cầu Bắc, bán cầu Nam. Chẳng hạn, Bia Chủ quyền Đảo Song Tử Tây thuộc xã Song Tử Tây, huyện Hoàng Sa, tỉnh Khánh Hoà, có vị trí: $11^\\circ 25' 55'' N, 114^\\circ 8' 00'' E$. (Theo baokhanhhoa.vn)."
+  },
+  {
+    "bbox": [
+      1130,
+      167,
+      1576,
+      632
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      1283,
+      653,
+      1421,
+      686
+    ],
+    "category": "Caption",
+    "text": "Hình 7.57"
+  },
+  {
+    "bbox": [
+      146,
+      692,
+      799,
+      749
+    ],
+    "category": "Section-header",
+    "text": "## 5. MỘT SỐ HÌNH LĂNG TRỤ ĐẠC BIỆT"
+  },
+  {
+    "bbox": [
+      146,
+      762,
+      1088,
+      893
+    ],
+    "category": "Text",
+    "text": "Trong chương IV, ta đã biết khái niệm hình lăng trụ. Với các kiến thức về quan hệ vuông góc, ta có thể định nghĩa một số hình lăng trụ đặc biệt sau đây."
+  },
+  {
+    "bbox": [
+      146,
+      902,
+      519,
+      954
+    ],
+    "category": "Section-header",
+    "text": "### a) Hình lăng trụ đứng"
+  },
+  {
+    "bbox": [
+      168,
+      981,
+      1069,
+      1066
+    ],
+    "category": "Text",
+    "text": "Hình lăng trụ đứng là hình lăng trụ có các cạnh bên vuông góc với mặt đáy."
+  },
+  {
+    "bbox": [
+      1187,
+      781,
+      1370,
+      1058
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      1217,
+      1073,
+      1350,
+      1105
+    ],
+    "category": "Caption",
+    "text": "Hình 7.58"
+  },
+  {
+    "bbox": [
+      106,
+      1103,
+      146,
+      1146
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      146,
+      1105,
+      1088,
+      1189
+    ],
+    "category": "Text",
+    "text": "H04. Các mặt bên của lăng trụ đứng là các hình gì và các mặt bên đó có vuông góc với mặt đáy không? Vì sao?"
+  },
+  {
+    "bbox": [
+      168,
+      1219,
+      1069,
+      1304
+    ],
+    "category": "Text",
+    "text": "Hình lăng trụ đứng có các mặt bên là các hình chữ nhật và vuông góc với mặt đáy."
+  },
+  {
+    "bbox": [
+      1187,
+      1172,
+      1376,
+      1418
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      1217,
+      1439,
+      1350,
+      1471
+    ],
+    "category": "Caption",
+    "text": "Hình 7.59"
+  },
+  {
+    "bbox": [
+      146,
+      1318,
+      489,
+      1372
+    ],
+    "category": "Section-header",
+    "text": "### b) Hình lăng trụ đều"
+  },
+  {
+    "bbox": [
+      168,
+      1394,
+      1069,
+      1439
+    ],
+    "category": "Text",
+    "text": "Hình lăng trụ đều là hình lăng trụ đứng có đáy là đa giác đều."
+  },
+  {
+    "bbox": [
+      118,
+      1475,
+      156,
+      1517
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      156,
+      1475,
+      1088,
+      1561
+    ],
+    "category": "Text",
+    "text": "H07. Các mặt bên của hình lăng trụ đều có phải là các hình chữ nhật có cùng kích thước hay không? Vì sao?"
+  },
+  {
+    "bbox": [
+      168,
+      1591,
+      1069,
+      1673
+    ],
+    "category": "Text",
+    "text": "Hình lăng trụ đều có các mặt bên là các hình chữ nhật có cùng kích thước."
+  },
+  {
+    "bbox": [
+      1182,
+      1518,
+      1381,
+      1778
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      1217,
+      1801,
+      1350,
+      1833
+    ],
+    "category": "Caption",
+    "text": "Hình 7.60"
+  },
+  {
+    "bbox": [
+      146,
+      1701,
+      449,
+      1753
+    ],
+    "category": "Section-header",
+    "text": "### c) Hình đứng"
+  },
+  {
+    "bbox": [
+      168,
+      1783,
+      1069,
+      1827
+    ],
+    "category": "Text",
+    "text": "Hình đứng là hình lăng trụ đứng, có đáy là hình bình hành."
+  },
+  {
+    "bbox": [
+      118,
+      1863,
+      156,
+      1905
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      156,
+      1863,
+      1088,
+      1947
+    ],
+    "category": "Text",
+    "text": "H08. Trong 6 mặt của hình đứng, có ít nhất bao nhiêu mặt là hình chữ nhật? Vì sao?"
+  },
+  {
+    "bbox": [
+      168,
+      1979,
+      930,
+      2023
+    ],
+    "category": "Text",
+    "text": "Hình đứng có các mặt bên là các hình chữ nhật."
+  },
+  {
+    "bbox": [
+      1137,
+      1884,
+      1428,
+      2107
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      1217,
+      2143,
+      1350,
+      2175
+    ],
+    "category": "Caption",
+    "text": "Hình 7.61"
+  },
+  {
+    "bbox": [
+      146,
+      2055,
+      515,
+      2107
+    ],
+    "category": "Section-header",
+    "text": "### d) Hình chữ nhật"
+  },
+  {
+    "bbox": [
+      168,
+      2147,
+      1069,
+      2191
+    ],
+    "category": "Text",
+    "text": "Hình chữ nhật là hình đứng có đáy là hình chữ nhật."
+  },
+  {
+    "bbox": [
+      1509,
+      2204,
+      1550,
+      2238
+    ],
+    "category": "Page-footer",
+    "text": "49"
+  }
+]

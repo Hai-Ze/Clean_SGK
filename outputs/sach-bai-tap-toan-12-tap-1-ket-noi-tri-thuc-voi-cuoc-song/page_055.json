@@ -1,0 +1,222 @@
+[
+  {
+    "bbox": [
+      98,
+      140,
+      1502,
+      262
+    ],
+    "category": "List-item",
+    "text": "2.41. Trong không gian Oxyz, cho hai điểm $A(-1; 9; m)$ và $B(2; m; 5)$. Biết rằng $AB = 7$, tập các giá trị của $m$ là"
+  },
+  {
+    "bbox": [
+      147,
+      280,
+      342,
+      328
+    ],
+    "category": "List-item",
+    "text": "A. $\\{3; -11\\}$."
+  },
+  {
+    "bbox": [
+      854,
+      276,
+      1047,
+      324
+    ],
+    "category": "List-item",
+    "text": "B. $\\{-3; 11\\}$."
+  },
+  {
+    "bbox": [
+      147,
+      346,
+      322,
+      394
+    ],
+    "category": "List-item",
+    "text": "C. $\\{3; 11\\}$."
+  },
+  {
+    "bbox": [
+      854,
+      342,
+      1072,
+      390
+    ],
+    "category": "List-item",
+    "text": "D. $\\{-3; -11\\}$."
+  },
+  {
+    "bbox": [
+      102,
+      458,
+      328,
+      512
+    ],
+    "category": "Section-header",
+    "text": "## B. Tự luận"
+  },
+  {
+    "bbox": [
+      102,
+      540,
+      929,
+      594
+    ],
+    "category": "List-item",
+    "text": "2.42. Cho hình tử diện $ABCD$. Chứng minh rằng:"
+  },
+  {
+    "bbox": [
+      510,
+      616,
+      1077,
+      712
+    ],
+    "category": "Formula",
+    "text": "$$\n\\overrightarrow{AB} = \\frac{1}{2}\\overrightarrow{AC} + \\frac{1}{2}\\overrightarrow{AD} + \\frac{1}{2}\\overrightarrow{CD} + \\overrightarrow{DB}.\n$$"
+  },
+  {
+    "bbox": [
+      102,
+      745,
+      1447,
+      802
+    ],
+    "category": "List-item",
+    "text": "2.43. Trong không gian, cho hai vecto $\\vec{a}$ và $\\vec{b}$ tạo với nhau một góc bằng $60^\\circ$."
+  },
+  {
+    "bbox": [
+      152,
+      823,
+      919,
+      884
+    ],
+    "category": "Text",
+    "text": "Biết $|\\vec{a}| = 2$ và $|\\vec{b}| = 3$, tính $|\\vec{a} + \\vec{b}|$ và $|\\vec{a} - \\vec{b}|$."
+  },
+  {
+    "bbox": [
+      102,
+      917,
+      1488,
+      1032
+    ],
+    "category": "List-item",
+    "text": "2.44. Trong không gian Oxyz, cho ba vecto $\\vec{a} = (-4; 6; 7)$, $\\vec{b} = (1; 0; -3)$ và $\\vec{c} = (8; 7; 2)$. Tính toạ độ của các vecto sau:"
+  },
+  {
+    "bbox": [
+      150,
+      1055,
+      486,
+      1110
+    ],
+    "category": "Formula",
+    "text": "a) $\\vec{m} = 2\\vec{a} - 3\\vec{b} + \\vec{c}$;"
+  },
+  {
+    "bbox": [
+      150,
+      1137,
+      486,
+      1192
+    ],
+    "category": "Formula",
+    "text": "b) $\\vec{n} = \\vec{a} + 3\\vec{b} + 2\\vec{c}$."
+  },
+  {
+    "bbox": [
+      102,
+      1225,
+      1485,
+      1448
+    ],
+    "category": "List-item",
+    "text": "2.45. Cho hình tử diện $ABCD$ có ba cạnh $AB, AC, AD$ đối một vuông góc và $AB = 3, AC = 4, AD = 6$. Xét hệ toạ độ Oxyz có gốc $O$ trùng với định $A$ và các tia $Ox, Oy, Oz$ lần lượt trùng với các tia $AB, AC, AD$. Gọi $E, F$ lần lượt là trọng tâm của các tam giác $ABD$ và $ACD$."
+  },
+  {
+    "bbox": [
+      141,
+      1465,
+      740,
+      1512
+    ],
+    "category": "List-item",
+    "text": "a) Tìm toạ độ của các định $B, C, D$."
+  },
+  {
+    "bbox": [
+      141,
+      1525,
+      708,
+      1577
+    ],
+    "category": "List-item",
+    "text": "b) Tìm toạ độ của các điểm $E, F$."
+  },
+  {
+    "bbox": [
+      141,
+      1591,
+      861,
+      1644
+    ],
+    "category": "List-item",
+    "text": "c) Chứng minh rằng $AD$ vuông góc với $EF$."
+  },
+  {
+    "bbox": [
+      87,
+      1671,
+      1274,
+      1728
+    ],
+    "category": "List-item",
+    "text": "2.46. Trong không gian Oxyz, cho hai điểm $A(3; -1; m)$ và $B(m; 4; m)$."
+  },
+  {
+    "bbox": [
+      135,
+      1744,
+      748,
+      1801
+    ],
+    "category": "List-item",
+    "text": "a) Tính côsin của góc $\\widehat{AOB}$ theo $m$."
+  },
+  {
+    "bbox": [
+      135,
+      1827,
+      1103,
+      1888
+    ],
+    "category": "List-item",
+    "text": "b) Xác định tất cả các giá trị của $m$ để $\\widehat{AOB}$ là góc nhọn."
+  },
+  {
+    "bbox": [
+      80,
+      1912,
+      1482,
+      2146
+    ],
+    "category": "List-item",
+    "text": "2.47. Trên phần mềm GeoGebra 3D với các trục toạ độ được dựng sẵn, bạn Minh vẽ hai hình集合 chữ nhật với một số cạnh được đặt dọc theo các trục toạ độ. Ba định thuộc mặt dưới của hình集合 thứ nhất lần lượt là $O(0; 0; 0)$, $A(2; 0; 0)$, $B(0; 3; 0)$. Biết hình集合 thứ hai ở vị trí cao hơn hình集合 thứ nhất"
+  },
+  {
+    "bbox": [
+      1429,
+      2271,
+      1473,
+      2307
+    ],
+    "category": "Page-footer",
+    "text": "57"
+  }
+]

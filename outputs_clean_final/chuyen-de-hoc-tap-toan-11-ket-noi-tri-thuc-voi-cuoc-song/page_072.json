@@ -1,0 +1,150 @@
+[
+  {
+    "bbox": [
+      106,
+      153,
+      1496,
+      241
+    ],
+    "category": "List-item",
+    "text": "Ví dụ 2. Trên bản vẽ kĩ thuật ở Hình 3.32 có bao nhiêu nét đứt mảnh? Các nét đứt mảnh đó thể hiện đường bao khuất hay cạnh khuất nào?"
+  },
+  {
+    "bbox": [
+      150,
+      265,
+      217,
+      299
+    ],
+    "category": "Section-header",
+    "text": "Giải"
+  },
+  {
+    "bbox": [
+      150,
+      321,
+      1496,
+      408
+    ],
+    "category": "Text",
+    "text": "Bản vẽ kĩ thuật ở Hình 3.32a có hai nét đứt mảnh. Hai nét đứt mảnh này thể hiện hai cạnh bị che khuất ở phần dưới của khối chữ T."
+  },
+  {
+    "bbox": [
+      106,
+      476,
+      1235,
+      521
+    ],
+    "category": "List-item",
+    "text": "Luyên tập 2. Trên bản vẽ kĩ thuật ở Hình 3.32 có bao nhiêu nét liền mảnh?"
+  },
+  {
+    "bbox": [
+      150,
+      584,
+      1496,
+      714
+    ],
+    "category": "Text",
+    "text": "Chú ý. Ngoài các quy ước về nét vẽ, bản vẽ kĩ thuật còn có các quy ước về chữ viết. Cụ thể, mỗi chữ cái, chữ số hay kí tự tuân theo một complex chữ nhất định: complex chữ được xác định bằng chiều cao $h$ của chữ hoa; chiều rộng của nét chữ thường lấy bằng $1/10 h$ (H.3.36)."
+  },
+  {
+    "bbox": [
+      156,
+      746,
+      1499,
+      850
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      502,
+      877,
+      1145,
+      914
+    ],
+    "category": "Caption",
+    "text": "Hình 3.36. Một số chữ viết, chữ số và kí tự đứng"
+  },
+  {
+    "bbox": [
+      106,
+      983,
+      1496,
+      1071
+    ],
+    "category": "List-item",
+    "text": "HĐ2. Quan sát bản vẽ kĩ thuật trong Hình 3.32 và cho biết các kích thước được viết ở vị trí nào của đường kích thước."
+  },
+  {
+    "bbox": [
+      150,
+      1102,
+      300,
+      1141
+    ],
+    "category": "Section-header",
+    "text": "Nhận xét."
+  },
+  {
+    "bbox": [
+      150,
+      1152,
+      1496,
+      1234
+    ],
+    "category": "List-item",
+    "text": "- Đường kích thước được vẽ bằng nét liền mảnh và thường song song với kích thước được viết. Ở đâu mút của đường kích thước có vẽ mũi tên."
+  },
+  {
+    "bbox": [
+      150,
+      1243,
+      1496,
+      1360
+    ],
+    "category": "List-item",
+    "text": "- Đường đóng kích thước được vẽ bằng nét liền mảnh và vượt quá đường kích thước từ 2 mm đến 4 mm. Đường đóng kích thước thường được vẽ vuông góc với đường kích thước."
+  },
+  {
+    "bbox": [
+      150,
+      1373,
+      1496,
+      1536
+    ],
+    "category": "List-item",
+    "text": "- Vị trí của chữ số kích thước phụ thuộc vào đường kích thước và được viết theo hướng dẫn trong Hình 3.37a. Trước chữ số kích thước thể hiện đường kính của đường tròn, viết kí hiệu $\\phi$ (đọc là “phi”), trước chữ số kích thước thể hiện bán kính của cung tròn, viết kí hiệu $R$ (H.3.37b)."
+  },
+  {
+    "bbox": [
+      140,
+      1536,
+      1516,
+      2054
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      780,
+      2079,
+      901,
+      2109
+    ],
+    "category": "Caption",
+    "text": "Hình 3.37"
+  },
+  {
+    "bbox": [
+      1509,
+      2205,
+      1547,
+      2240
+    ],
+    "category": "Page-footer",
+    "text": "71"
+  }
+]

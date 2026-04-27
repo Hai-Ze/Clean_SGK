@@ -1,0 +1,202 @@
+[
+  {
+    "bbox": [
+      141,
+      133,
+      592,
+      174
+    ],
+    "category": "Text",
+    "text": "Vậy hàm số đã cho là hàm số lẻ."
+  },
+  {
+    "bbox": [
+      141,
+      178,
+      1241,
+      262
+    ],
+    "category": "Text",
+    "text": "b) Tập xác định của hàm số là $D = \\mathbb{R}$. Nếu kí hiệu $f(x) = x - \\sin 3x$ thì với mọi $x \\in D$, ta có"
+  },
+  {
+    "bbox": [
+      197,
+      272,
+      1188,
+      310
+    ],
+    "category": "Formula",
+    "text": "$$ -x \\in D \\text{ và } f(-x) = (-x) - \\sin 3(-x) = -x + \\sin 3x = -(x - \\sin 3x) = -f(x). $$"
+  },
+  {
+    "bbox": [
+      141,
+      318,
+      592,
+      360
+    ],
+    "category": "Text",
+    "text": "Vậy hàm số đã cho là hàm số lẻ."
+  },
+  {
+    "bbox": [
+      141,
+      366,
+      1241,
+      453
+    ],
+    "category": "Text",
+    "text": "c) Tập xác định của hàm số là $\\mathbb{R}$. Nếu kí hiệu $f(x) = \\sqrt{1 + \\cos x}$ thì với mọi $x \\in D$, ta có"
+  },
+  {
+    "bbox": [
+      331,
+      461,
+      1049,
+      508
+    ],
+    "category": "Formula",
+    "text": "$$ -x \\in D \\text{ và } f(-x) = \\sqrt{1 + \\cos(-x)} = \\sqrt{1 + \\cos x} = f(x). $$"
+  },
+  {
+    "bbox": [
+      141,
+      519,
+      634,
+      560
+    ],
+    "category": "Text",
+    "text": "Vậy hàm số đã cho là hàm số ch."
+  },
+  {
+    "bbox": [
+      141,
+      562,
+      601,
+      603
+    ],
+    "category": "Text",
+    "text": "d) Tập xác định của hàm số là $\\mathbb{R}$."
+  },
+  {
+    "bbox": [
+      141,
+      613,
+      1200,
+      693
+    ],
+    "category": "Text",
+    "text": "Nếu kí hiệu $f(x) = 1 + \\cos x \\sin\\left(\\frac{3\\pi}{2} - 2x\\right) = 1 - \\cos x \\cos 2x$ thì với mọi $x \\in D$"
+  },
+  {
+    "bbox": [
+      141,
+      709,
+      1128,
+      750
+    ],
+    "category": "Formula",
+    "text": "$$ \\text{ta có } -x \\in D \\text{ và } f(-x) = 1 - \\cos(-x) \\cos 2(-x) = 1 - \\cos x \\cos 2x = f(x). $$"
+  },
+  {
+    "bbox": [
+      141,
+      760,
+      634,
+      801
+    ],
+    "category": "Text",
+    "text": "Vậy hàm số đã cho là hàm số ch."
+  },
+  {
+    "bbox": [
+      105,
+      820,
+      1241,
+      904
+    ],
+    "category": "Text",
+    "text": "1.19. a) Tập xác định của hàm số là $D = \\mathbb{R}$. Nếu kí hiệu $f(x) = A \\sin(\\omega x + \\varphi)$ thì với mọi $x \\in D$, ta có"
+  },
+  {
+    "bbox": [
+      156,
+      917,
+      536,
+      991
+    ],
+    "category": "Formula",
+    "text": "$$ x + \\frac{2\\pi}{\\omega} \\in D, \\quad x - \\frac{2\\pi}{\\omega} \\in D \\text{ và} $$"
+  },
+  {
+    "bbox": [
+      207,
+      1006,
+      965,
+      1150
+    ],
+    "category": "Formula",
+    "text": "$$ \\begin{aligned} f\\left(x + \\frac{2\\pi}{\\omega}\\right) &= A \\sin\\left(\\omega\\left(x + \\frac{2\\pi}{\\omega}\\right) + \\varphi\\right) \\\\ &= A \\sin(\\omega x + 2\\pi + \\varphi) = A \\sin(\\omega x + \\varphi) = f(x). \\end{aligned} $$"
+  },
+  {
+    "bbox": [
+      141,
+      1158,
+      1241,
+      1278
+    ],
+    "category": "Text",
+    "text": "Vậy hàm số đã cho là hàm số tuần hoàn. Chú ý rằng, chu kì của hàm số này là $\\frac{2\\pi}{\\omega}$."
+  },
+  {
+    "bbox": [
+      141,
+      1292,
+      1037,
+      1367
+    ],
+    "category": "Text",
+    "text": "Tương tự, hàm số $y = A \\cos(\\omega x + \\varphi)$ cũng tuần hoàn chu kì $\\frac{2\\pi}{\\omega}$."
+  },
+  {
+    "bbox": [
+      141,
+      1378,
+      1241,
+      1465
+    ],
+    "category": "Text",
+    "text": "b) Nếu kí hiệu $D$ là tập xác định của hàm số $f(x) = A \\tan(\\omega x + \\varphi)$ thì với mọi $x \\in D$, ta có:"
+  },
+  {
+    "bbox": [
+      156,
+      1483,
+      514,
+      1551
+    ],
+    "category": "Formula",
+    "text": "$$ x + \\frac{\\pi}{\\omega} \\in D, \\quad x - \\frac{\\pi}{\\omega} \\in D \\text{ và} $$"
+  },
+  {
+    "bbox": [
+      147,
+      1566,
+      1204,
+      1652
+    ],
+    "category": "Formula",
+    "text": "$$ f\\left(x + \\frac{\\pi}{\\omega}\\right) = A \\tan\\left(\\omega\\left(x + \\frac{\\pi}{\\omega}\\right) + \\varphi\\right) = A \\tan(\\omega x + \\pi + \\varphi) = A \\tan(\\omega x + \\varphi) = f(x). $$"
+  },
+  {
+    "bbox": [
+      1206,
+      1823,
+      1241,
+      1850
+    ],
+    "category": "Page-footer",
+    "text": "97"
+  }
+]

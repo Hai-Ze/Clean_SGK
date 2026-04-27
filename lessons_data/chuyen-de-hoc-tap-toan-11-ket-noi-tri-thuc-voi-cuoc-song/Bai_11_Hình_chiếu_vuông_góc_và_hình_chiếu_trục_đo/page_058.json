@@ -1,0 +1,142 @@
+[
+  {
+    "bbox": [
+      196,
+      156,
+      846,
+      720
+    ],
+    "category": "Picture",
+    "text": ""
+  },
+  {
+    "bbox": [
+      800,
+      752,
+      923,
+      782
+    ],
+    "category": "Caption",
+    "text": "Hình 3.11"
+  },
+  {
+    "bbox": [
+      171,
+      816,
+      703,
+      1050
+    ],
+    "category": "Text",
+    "text": "Một điểm trong không gian hoàn toàn được xác định nếu biết hai hình chiếu của điểm đó. Vì vậy, một vật thể hoàn toàn được xác định nếu biết hai hình chiếu của mỗi điểm thuộc vật thể đó."
+  },
+  {
+    "bbox": [
+      949,
+      145,
+      1475,
+      720
+    ],
+    "category": "Picture",
+    "text": ""
+  },
+  {
+    "bbox": [
+      758,
+      833,
+      1266,
+      1023
+    ],
+    "category": "Text",
+    "text": "Trong vẽ kĩ thuật, Hình 3.11b được gọi là đồ thức của điểm A. Khoảng cách từ điểm A đến hai mặt phẳng ($P_1$), ($P_2$) lần lượt được gọi là độ xa và độ cao của A."
+  },
+  {
+    "bbox": [
+      1302,
+      868,
+      1539,
+      1052
+    ],
+    "category": "Picture",
+    "text": ""
+  },
+  {
+    "bbox": [
+      106,
+      1111,
+      1497,
+      1194
+    ],
+    "category": "List-item",
+    "text": ">> **Ví dụ 4.** Trong Hình 3.12, hình nào thể hiện đúng hình chiếu đứng và hình chiếu bằng của một điểm A trong không gian?"
+  },
+  {
+    "bbox": [
+      185,
+      1220,
+      1430,
+      1523
+    ],
+    "category": "Picture",
+    "text": ""
+  },
+  {
+    "bbox": [
+      150,
+      1542,
+      913,
+      1593
+    ],
+    "category": "Text",
+    "text": "Hình 3.12"
+  },
+  {
+    "bbox": [
+      150,
+      1606,
+      1497,
+      1693
+    ],
+    "category": "Text",
+    "text": "Nếu $A_1$ và $A_2$ là hình chiếu đứng và hình chiếu bằng của điểm A thì đường thẳng $A_1A_2$ vuông góc với $Ox$. Do đó chỉ có Hình 3.12b thể hiện đúng hai hình chiếu của điểm A."
+  },
+  {
+    "bbox": [
+      106,
+      1735,
+      1497,
+      1819
+    ],
+    "category": "List-item",
+    "text": ">> **L induy tập 4.** Trong Hình 3.13, hình nào thể hiện đúng hình chiếu đứng và hình chiếu bằng của một điểm A trong không gian?"
+  },
+  {
+    "bbox": [
+      185,
+      1811,
+      1430,
+      2130
+    ],
+    "category": "Picture",
+    "text": ""
+  },
+  {
+    "bbox": [
+      770,
+      2137,
+      893,
+      2167
+    ],
+    "category": "Caption",
+    "text": "Hình 3.13"
+  },
+  {
+    "bbox": [
+      1509,
+      2205,
+      1550,
+      2239
+    ],
+    "category": "Page-footer",
+    "text": "57"
+  }
+]

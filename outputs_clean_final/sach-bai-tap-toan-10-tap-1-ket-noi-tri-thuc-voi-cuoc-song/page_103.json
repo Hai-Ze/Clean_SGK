@@ -1,0 +1,81 @@
+[
+  {
+    "bbox": [
+      168,
+      176,
+      1507,
+      284
+    ],
+    "category": "Text",
+    "text": "3.47. Coi người quan sát từ điểm A cách gốc cây B một khoảng bằng 30 m, nhìn ngọn cây C dưới góc 45° (H.3.13)."
+  },
+  {
+    "bbox": [
+      498,
+      301,
+      1179,
+      982
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      764,
+      1006,
+      917,
+      1039
+    ],
+    "category": "Caption",
+    "text": "Hình 3.13"
+  },
+  {
+    "bbox": [
+      216,
+      1062,
+      1509,
+      1171
+    ],
+    "category": "Text",
+    "text": "Do sùờn đồi có độ dốc 12%, nên sùờn đồi tạo với phương nằm ngang một góc $\\widehat{BAH} \\approx 7^\\circ$."
+  },
+  {
+    "bbox": [
+      216,
+      1186,
+      1020,
+      1235
+    ],
+    "category": "Text",
+    "text": "Từ đó $\\widehat{BAC} = \\widehat{HAC} - \\widehat{HAB} \\approx 38^\\circ$ và $\\widehat{BCA} = 45^\\circ$."
+  },
+  {
+    "bbox": [
+      216,
+      1248,
+      981,
+      1298
+    ],
+    "category": "Text",
+    "text": "Áp dụng định lí sin cho tam giác $ABC$, ta được"
+  },
+  {
+    "bbox": [
+      564,
+      1313,
+      1112,
+      1408
+    ],
+    "category": "Formula",
+    "text": "$$ BC = \\frac{AB}{\\sin \\widehat{BCA}} \\cdot \\sin \\widehat{BAC} \\approx 26(\\text{m}). $$"
+  },
+  {
+    "bbox": [
+      170,
+      2197,
+      229,
+      2230
+    ],
+    "category": "Page-footer",
+    "text": "102"
+  }
+]

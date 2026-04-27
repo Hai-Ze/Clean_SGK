@@ -1,0 +1,172 @@
+[
+  {
+    "bbox": [
+      226,
+      111,
+      1164,
+      228
+    ],
+    "category": "Text",
+    "text": "b) Ta có $C = \\{(1, 6); (2, 5); (3, 4); (4, 3); (5, 2); (6, 1)\\}$;\n$BC = \\{(5, 2)\\}$."
+  },
+  {
+    "bbox": [
+      226,
+      247,
+      896,
+      346
+    ],
+    "category": "Formula",
+    "text": "$$\n\\text{Do đó: } P(C) = \\frac{6}{36} = \\frac{1}{6}; P(BC) = \\frac{1}{36}.\n$$"
+  },
+  {
+    "bbox": [
+      226,
+      370,
+      761,
+      427
+    ],
+    "category": "Formula",
+    "text": "$$\n\\text{Suy ra } P(BC) = P(B) \\cdot P(C).\n$$"
+  },
+  {
+    "bbox": [
+      226,
+      446,
+      1196,
+      502
+    ],
+    "category": "Text",
+    "text": "Theoined 6.5 ta kết luận hai biến cố B và C độc lập."
+  },
+  {
+    "bbox": [
+      226,
+      523,
+      918,
+      620
+    ],
+    "category": "Formula",
+    "text": "$$\n\\text{c) Ta có } AC = \\{(1, 6)\\} \\text{ nên } P(AC) = \\frac{1}{6}.\n$$"
+  },
+  {
+    "bbox": [
+      226,
+      643,
+      757,
+      702
+    ],
+    "category": "Formula",
+    "text": "$$\n\\text{Từ đó } P(AC) = P(A) \\cdot P(C).\n$$"
+  },
+  {
+    "bbox": [
+      226,
+      721,
+      1194,
+      775
+    ],
+    "category": "Text",
+    "text": "TheoBài tập 6.5 ta kết luận hai biến cố A và C độc lập."
+  },
+  {
+    "bbox": [
+      218,
+      867,
+      1379,
+      997
+    ],
+    "category": "Section-header",
+    "text": "Bài 19 CÔNG THỨC XÁC SUẤT TOÀN PHẦN VÀ CÔNG THỨC BAYES"
+  },
+  {
+    "bbox": [
+      184,
+      1036,
+      1170,
+      1152
+    ],
+    "category": "Text",
+    "text": "6.7. Gọi A là biến cố: “Em đó thuộc đội tuyển môn Toán”;\nB là biến cố: “Em đó được giải”."
+  },
+  {
+    "bbox": [
+      236,
+      1167,
+      1273,
+      1223
+    ],
+    "category": "Text",
+    "text": "Khi đó $\\bar{A}$ là biến cố: “Em đó thuộc đội tuyển môn Ngữ văn”."
+  },
+  {
+    "bbox": [
+      252,
+      1242,
+      701,
+      1337
+    ],
+    "category": "Formula",
+    "text": "$$\nP(A) = \\frac{10}{18}, P(B|A) = 0,8.\n$$"
+  },
+  {
+    "bbox": [
+      241,
+      1360,
+      697,
+      1455
+    ],
+    "category": "Formula",
+    "text": "$$\nP(\\bar{A}) = \\frac{8}{18}, P(B|\\bar{A}) = 0,7.\n$$"
+  },
+  {
+    "bbox": [
+      236,
+      1469,
+      958,
+      1522
+    ],
+    "category": "Text",
+    "text": "Theo công thức xác suất toàn phần ta có:"
+  },
+  {
+    "bbox": [
+      576,
+      1538,
+      1250,
+      1714
+    ],
+    "category": "Formula",
+    "text": "$$\n\\begin{aligned} P(B) &= P(A) \\cdot P(B|A) + P(\\bar{A}) \\cdot P(B|\\bar{A}) \\\\ &= \\frac{10}{18} \\cdot 0,8 + \\frac{8}{18} \\cdot 0,7 = \\frac{34}{45} \\approx 0,7556. \\end{aligned}\n$$"
+  },
+  {
+    "bbox": [
+      180,
+      1743,
+      1074,
+      1988
+    ],
+    "category": "Text",
+    "text": "6.8. Gọi A là biến cố: “Tottenham gặp đội xếp trên”;\nB là biến cố: “Tottenham thắng”;\nC là biến cố: “Tottenham thua”;\nD là biến cố: “Tottenham hoà”."
+  },
+  {
+    "bbox": [
+      226,
+      2008,
+      906,
+      2108
+    ],
+    "category": "Formula",
+    "text": "$$\n\\text{Ta có: } P(A) = \\frac{7}{19}; P(\\bar{A}) = 1 - \\frac{7}{19} = \\frac{12}{19};\n$$"
+  },
+  {
+    "bbox": [
+      1551,
+      2208,
+      1595,
+      2245
+    ],
+    "category": "Page-footer",
+    "text": "93"
+  }
+]

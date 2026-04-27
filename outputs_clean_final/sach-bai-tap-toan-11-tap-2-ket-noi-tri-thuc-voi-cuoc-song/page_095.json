@@ -1,0 +1,199 @@
+[
+  {
+    "bbox": [
+      138,
+      143,
+      1255,
+      413
+    ],
+    "category": "List-item",
+    "text": "7.26. (H.7.45) Gọi $a$ là giao tuyến của mặt phẳng nằm ngang và mặt phẳng nằm nghiêng. Phương của lực hút trái đất vuông góc với mặt phẳng nằm ngang, phương của phản lực vuông góc với mặt phẳng nghiêng nên phương của hai lực nói trên đều vuông góc với đường thẳng $a$, do đó đường thẳng $a$ vuông góc với mặt phẳng ($P$) chứa hai phương của hai lực đó. Vì tổng hợp lực của trọng lực và phản lực là một lực có phương nằm trên mặt phẳng ($P$) nên phương đó vuông góc với $a$. Do đó, viên bi lăn đọc theo đường thẳng vuông góc với đường thẳng $a$."
+  },
+  {
+    "bbox": [
+      313,
+      419,
+      1118,
+      693
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      523,
+      705,
+      644,
+      733
+    ],
+    "category": "Caption",
+    "text": "Hình 7.45"
+  },
+  {
+    "bbox": [
+      168,
+      810,
+      670,
+      860
+    ],
+    "category": "Section-header",
+    "text": "Bài 26 KHOẢNG CÁCH"
+  },
+  {
+    "bbox": [
+      138,
+      905,
+      332,
+      941
+    ],
+    "category": "Text",
+    "text": "7.27. (H.7.46)"
+  },
+  {
+    "bbox": [
+      178,
+      950,
+      851,
+      1035
+    ],
+    "category": "Text",
+    "text": "a) Vì $BC'$ vuông góc với cả hai đường thẳng $AB$ và $C'D'$ nên $d(AB, C'D') = BC' = a\\sqrt{2}$."
+  },
+  {
+    "bbox": [
+      178,
+      1052,
+      530,
+      1089
+    ],
+    "category": "Text",
+    "text": "b) Vì $AC // (A'B'C'D')$ nên"
+  },
+  {
+    "bbox": [
+      183,
+      1096,
+      834,
+      1137
+    ],
+    "category": "Formula",
+    "text": "$$ d(AC, (A'B'C'D')) = d(A, (A'B'C'D')) = AA' = a. $$"
+  },
+  {
+    "bbox": [
+      178,
+      1148,
+      854,
+      1228
+    ],
+    "category": "Text",
+    "text": "c) Gọi $O'$ là giao điểm của $A'C'$ và $B'D'$, ta có $AO' \\perp B'D'$, theo định lí Pythagore, áp dụng cho"
+  },
+  {
+    "bbox": [
+      178,
+      1229,
+      1225,
+      1313
+    ],
+    "category": "Text",
+    "text": "tam giác $AA'O'$ vuông tại $A'$ thì $AO' = \\frac{a\\sqrt{6}}{2}$. Do đó $d(A, B'D') = AO' = \\frac{a\\sqrt{6}}{2}$."
+  },
+  {
+    "bbox": [
+      178,
+      1329,
+      1162,
+      1370
+    ],
+    "category": "Text",
+    "text": "d) Ta có: $d(AC, B'D') = d(AC, (A'B'C'D')) = d(A, (A'B'C'D')) = AA' = a$."
+  },
+  {
+    "bbox": [
+      873,
+      871,
+      1251,
+      1180
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      981,
+      1191,
+      1101,
+      1218
+    ],
+    "category": "Caption",
+    "text": "Hình 7.46"
+  },
+  {
+    "bbox": [
+      138,
+      1394,
+      332,
+      1431
+    ],
+    "category": "Text",
+    "text": "7.28. (H.7.47)"
+  },
+  {
+    "bbox": [
+      178,
+      1443,
+      895,
+      1562
+    ],
+    "category": "Text",
+    "text": "a) Kẻ $BH \\perp AC$ tại $H$, mà $SA \\perp (ABC)$ nên $SA \\perp BH$, suy ra $BH \\perp (SAC)$. Do đó $d(B, (SAC)) = BH = \\frac{a\\sqrt{3}}{2}$."
+  },
+  {
+    "bbox": [
+      178,
+      1569,
+      895,
+      1650
+    ],
+    "category": "Text",
+    "text": "b) Kẻ $AM \\perp BC$ tại $M$ và $AK \\perp SM$ tại $K$ thì $AK \\perp (SBC)$, suy ra $d(A, (SBC)) = AK$."
+  },
+  {
+    "bbox": [
+      178,
+      1664,
+      676,
+      1742
+    ],
+    "category": "Formula",
+    "text": "$$ \\text{Ta có: } \\frac{1}{AK^2} = \\frac{1}{SA^2} + \\frac{1}{AM^2} = \\frac{19}{12a^2}, $$"
+  },
+  {
+    "bbox": [
+      916,
+      1402,
+      1251,
+      1711
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      999,
+      1722,
+      1121,
+      1749
+    ],
+    "category": "Caption",
+    "text": "Hình 7.47"
+  },
+  {
+    "bbox": [
+      138,
+      1804,
+      174,
+      1831
+    ],
+    "category": "Page-footer",
+    "text": "94"
+  }
+]

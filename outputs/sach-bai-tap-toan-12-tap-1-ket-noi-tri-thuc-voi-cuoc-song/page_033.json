@@ -1,0 +1,201 @@
+[
+  {
+    "bbox": [
+      146,
+      136,
+      1562,
+      197
+    ],
+    "category": "Text",
+    "text": "1.60. Cho hàm số $y = f(x)$ liên tục trên $\\mathbb{R}$ và có bảng biến thlôn như dưới đây:"
+  },
+  {
+    "bbox": [
+      248,
+      220,
+      1485,
+      601
+    ],
+    "category": "Table",
+    "text": "<table><tr><td>$x$</td><td>$-\\infty$</td><td>$-1$</td><td>$1$</td><td>$+\\infty$</td></tr><tr><td>$y'$</td><td>$+$</td><td>$0$</td><td>$-$</td><td>$+$</td></tr><tr><td>$y$</td><td>$-2$</td><td>$5$</td><td>$0$</td><td>$1$</td></tr></table>"
+  },
+  {
+    "bbox": [
+      203,
+      619,
+      782,
+      673
+    ],
+    "category": "Text",
+    "text": "Khẳng định nào dưới đây là sal?"
+  },
+  {
+    "bbox": [
+      203,
+      683,
+      902,
+      736
+    ],
+    "category": "List-item",
+    "text": "A. Giá trị nhỏ nhất của hàm số bằng $-2$."
+  },
+  {
+    "bbox": [
+      203,
+      747,
+      871,
+      800
+    ],
+    "category": "List-item",
+    "text": "B. Giá trị lớn nhất của hàm số bằng $5$."
+  },
+  {
+    "bbox": [
+      203,
+      811,
+      905,
+      864
+    ],
+    "category": "List-item",
+    "text": "C. Đồ thị hàm số có hai tiệm cận ngang."
+  },
+  {
+    "bbox": [
+      203,
+      877,
+      970,
+      936
+    ],
+    "category": "List-item",
+    "text": "D.úp của đồ thị hàm số là $(1;0)$."
+  },
+  {
+    "bbox": [
+      154,
+      978,
+      1141,
+      1073
+    ],
+    "category": "Text",
+    "text": "1.61. Cho hàm số $y = \\frac{ax + b}{cx + d}$ có đồ thị như hình vẽ sau:"
+  },
+  {
+    "bbox": [
+      587,
+      1088,
+      1136,
+      1644
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      192,
+      1661,
+      905,
+      1721
+    ],
+    "category": "Text",
+    "text": "Mind đề nào sau đây là mind đề đúng?"
+  },
+  {
+    "bbox": [
+      189,
+      1736,
+      472,
+      1783
+    ],
+    "category": "List-item",
+    "text": "A. $bc < ad < 0$."
+  },
+  {
+    "bbox": [
+      921,
+      1730,
+      1194,
+      1773
+    ],
+    "category": "List-item",
+    "text": "B. $ad < 0 < bc$."
+  },
+  {
+    "bbox": [
+      189,
+      1805,
+      472,
+      1850
+    ],
+    "category": "List-item",
+    "text": "C. $0 < ad < bc$."
+  },
+  {
+    "bbox": [
+      921,
+      1796,
+      1197,
+      1841
+    ],
+    "category": "List-item",
+    "text": "D. $ad < bc < 0$."
+  },
+  {
+    "bbox": [
+      136,
+      1880,
+      1572,
+      2046
+    ],
+    "category": "Text",
+    "text": "1.62. Biết đường thẳng $y = 2x - 3$ cắt đồ thị hàm số $y = \\frac{2x + 3}{x + 3}$ tại hai điểm A và B. Toạ độ trung điểm I của đoạn thẳng AB là"
+  },
+  {
+    "bbox": [
+      183,
+      2061,
+      461,
+      2172
+    ],
+    "category": "List-item",
+    "text": "A. $I\\left(-\\frac{1}{4}; -\\frac{11}{4}\\right)$."
+  },
+  {
+    "bbox": [
+      527,
+      2061,
+      807,
+      2167
+    ],
+    "category": "List-item",
+    "text": "B. $I\\left(-\\frac{1}{4}; -\\frac{13}{4}\\right)$."
+  },
+  {
+    "bbox": [
+      919,
+      2052,
+      1194,
+      2161
+    ],
+    "category": "List-item",
+    "text": "C. $I\\left(-\\frac{1}{8}; -\\frac{13}{4}\\right)$."
+  },
+  {
+    "bbox": [
+      1277,
+      2048,
+      1532,
+      2155
+    ],
+    "category": "List-item",
+    "text": "D. $I\\left(-\\frac{1}{4}; -\\frac{7}{2}\\right)$."
+  },
+  {
+    "bbox": [
+      1527,
+      2233,
+      1569,
+      2269
+    ],
+    "category": "Page-footer",
+    "text": "35"
+  }
+]

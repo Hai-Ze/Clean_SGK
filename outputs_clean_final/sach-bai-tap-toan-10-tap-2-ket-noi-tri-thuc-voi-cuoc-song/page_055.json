@@ -1,0 +1,202 @@
+[
+  {
+    "bbox": [
+      757,
+      183,
+      892,
+      234
+    ],
+    "category": "Page-header",
+    "text": "BÀI 24"
+  },
+  {
+    "bbox": [
+      390,
+      278,
+      1256,
+      350
+    ],
+    "category": "Section-header",
+    "text": "# HOÁN VỊ, CHỈNH HỢP VÀ TỔ HỢP"
+  },
+  {
+    "bbox": [
+      164,
+      397,
+      588,
+      443
+    ],
+    "category": "Section-header",
+    "text": "## A – Kiến thức cần nhớ"
+  },
+  {
+    "bbox": [
+      212,
+      459,
+      1486,
+      554
+    ],
+    "category": "Text",
+    "text": "Trong các bài toán đếm, các khái niệm cơ bản nhất là hoán vị, tổ hợp và chỉnh hợp."
+  },
+  {
+    "bbox": [
+      212,
+      561,
+      1486,
+      711
+    ],
+    "category": "Text",
+    "text": "**Hoán vị.** Một hoán vị của một tập hợp $n$ phần tử là một cách sắp xếp có thứ tự $n$ phần tử đó ($n \\in \\mathbb{N}, n \\ge 1$). Số các hoán vị của $n$, kí hiệu là $P_n$, được tính bằng công thức:"
+  },
+  {
+    "bbox": [
+      577,
+      713,
+      1116,
+      759
+    ],
+    "category": "Formula",
+    "text": "$$ P_n = n! = n \\cdot (n-1) \\cdot (n-2) \\dots 2 \\cdot 1. $$"
+  },
+  {
+    "bbox": [
+      212,
+      779,
+      514,
+      824
+    ],
+    "category": "Text",
+    "text": "Ta quy ước $0! = 1$."
+  },
+  {
+    "bbox": [
+      212,
+      836,
+      1486,
+      990
+    ],
+    "category": "Text",
+    "text": "**Chỉnh hợp.** Một chỉnh hợp chập $k$ của $n$ là một cách sắp xếp có thứ tự $k$ phần tử từ một tập hợp $n$ phần tử, với $k, n \\in \\mathbb{N}, 1 \\le k \\le n$. Số các chỉnh hợp chập $k$ của $n$, kí hiệu là $A_n^k$ được tính bằng công thức:"
+  },
+  {
+    "bbox": [
+      568,
+      1012,
+      1125,
+      1062
+    ],
+    "category": "Formula",
+    "text": "$$ A_n^k = n \\cdot (n-1) \\cdot (n-2) \\dots (n-k+1), $$"
+  },
+  {
+    "bbox": [
+      212,
+      1084,
+      276,
+      1126
+    ],
+    "category": "Text",
+    "text": "hay"
+  },
+  {
+    "bbox": [
+      740,
+      1130,
+      953,
+      1224
+    ],
+    "category": "Formula",
+    "text": "$$ A_n^k = \\frac{n!}{(n-k)!}. $$"
+  },
+  {
+    "bbox": [
+      212,
+      1239,
+      1486,
+      1396
+    ],
+    "category": "Text",
+    "text": "**Tổ hợp.** Một tổ hợp chập $k$ của $n$ là một cách chọn $k$ phần tử từ một tập hợp $n$ phần tử, với $k, n \\in \\mathbb{N}, 0 \\le k \\le n$. Số các tổ hợp chập $k$ của $n$, kí hiệu là $C_n^k$, được tính bằng công thức:"
+  },
+  {
+    "bbox": [
+      710,
+      1405,
+      976,
+      1500
+    ],
+    "category": "Formula",
+    "text": "$$ C_n^k = \\frac{n!}{(n-k)! \\cdot k!}. $$"
+  },
+  {
+    "bbox": [
+      212,
+      1517,
+      1486,
+      1613
+    ],
+    "category": "Text",
+    "text": "Để tránh nhầm lẫn các khái niệm tổ hợp và chỉnh hợp, cần lưu ý rằng chỉnh hợp liên quan đến việc chọn có xếp thứ tự còn tổ hợp là chọn không xếp thứ tự."
+  },
+  {
+    "bbox": [
+      164,
+      1659,
+      337,
+      1707
+    ],
+    "category": "Section-header",
+    "text": "## B – Ví dụ"
+  },
+  {
+    "bbox": [
+      164,
+      1732,
+      1486,
+      1822
+    ],
+    "category": "Text",
+    "text": "**Ví dụ 1.** Có bao nhiêu số có 5 chữ số, các chữ số là đối một khác nhau, được tạo thành từ các chữ số 1, 2, 3, 4, 5?"
+  },
+  {
+    "bbox": [
+      164,
+      1845,
+      239,
+      1883
+    ],
+    "category": "Text",
+    "text": "**Giải**"
+  },
+  {
+    "bbox": [
+      212,
+      1897,
+      1486,
+      2036
+    ],
+    "category": "Text",
+    "text": "Mối số như vậy tương ứng với một cách sắp xếp có thứ tự các chữ số 1, 2, 3, 4, 5. Như vậy, số các số có 5 chữ số thoả mãn yêu cầu của bài toán bằng số các hoán vị của 5, nghĩa là có"
+  },
+  {
+    "bbox": [
+      630,
+      2036,
+      1068,
+      2084
+    ],
+    "category": "Formula",
+    "text": "$$ P_5 = 5 \\cdot 4 \\cdot 3 \\cdot 2 \\cdot 1 = 120 \\text{ (số).} $$"
+  },
+  {
+    "bbox": [
+      164,
+      2159,
+      206,
+      2193
+    ],
+    "category": "Page-footer",
+    "text": "54"
+  }
+]

@@ -1,0 +1,202 @@
+[
+  {
+    "bbox": [
+      107,
+      155,
+      1499,
+      199
+    ],
+    "category": "Text",
+    "text": "Luyên tập 1. Một vận động viên luyện tập chạy cự li 100 m đã ghi lại kết quả luyện tập như sau:"
+  },
+  {
+    "bbox": [
+      151,
+      224,
+      1496,
+      327
+    ],
+    "category": "Table",
+    "text": "<table><tr><td>Thời gian (giây)</td><td>[10,2; 10,4)</td><td>[10,4; 10,6)</td><td>[10,6; 10,8)</td><td>[10,8; 11)</td></tr><tr><td>Số vận động viên</td><td>3</td><td>7</td><td>8</td><td>2</td></tr></table>"
+  },
+  {
+    "bbox": [
+      151,
+      360,
+      1499,
+      451
+    ],
+    "category": "Text",
+    "text": "Tìm phương sai và độ lệch chuẩn của mẫu số liệu ghép nhóm này. Phương sai và độ lệch chuẩn cho biết điều gì?"
+  },
+  {
+    "bbox": [
+      107,
+      469,
+      1499,
+      559
+    ],
+    "category": "Text",
+    "text": "Vận dụng. Hãy tính độ lệch chuẩn của mẫu số liệu ghép nhóm cho bài toán trong tình huống mở đầu và cho biết có cần đưa máy đi sửa chữa hay không."
+  },
+  {
+    "bbox": [
+      151,
+      602,
+      1266,
+      663
+    ],
+    "category": "Section-header",
+    "text": "## 2. SỬ DỤNG PHƯƠNG SAI, ĐỘ LỆCH CHUẢN ĐO ĐỘ RỦI RO"
+  },
+  {
+    "bbox": [
+      151,
+      701,
+      1499,
+      842
+    ],
+    "category": "Text",
+    "text": "Trong tài chính, người ta có nhiều cách để đo độ rủi ro của một phương án đầu tư. Một trong các cách đó là sử dụng độ lệch chuẩn của lợi nhuận thu được theo phương án đầu tư. độ lệch chuẩn càng lớn thì phương án đầu tư càng rủi ro."
+  },
+  {
+    "bbox": [
+      107,
+      860,
+      1499,
+      951
+    ],
+    "category": "Text",
+    "text": "Ví dụ 2. Anh An đầu tư số tiền bằng nhau vào hai lĩnh vực kinh doanh A, B. Anh An thống kê số tiền thu được mỗi tháng trong vòng 60 tháng theo mỗi lĩnh vực cho kết quả như sau:"
+  },
+  {
+    "bbox": [
+      151,
+      976,
+      1496,
+      1130
+    ],
+    "category": "Table",
+    "text": "<table><tr><td>Số tiền (triệu đồng)</td><td>[5; 10)</td><td>[10; 15)</td><td>[15; 20)</td><td>[20; 25)</td><td>[25; 30)</td></tr><tr><td>Số tháng đầu tư vào lĩnh vực A</td><td>5</td><td>10</td><td>30</td><td>10</td><td>5</td></tr><tr><td>Số tháng đầu tư vào lĩnh vực B</td><td>20</td><td>5</td><td>10</td><td>5</td><td>20</td></tr></table>"
+  },
+  {
+    "bbox": [
+      151,
+      1165,
+      1499,
+      1253
+    ],
+    "category": "Text",
+    "text": "So sánh giá trị trung bình và độ lệch chuẩn của số tiền thu được mỗi tháng khi đầu tư vào mỗi lĩnh vực A, B. Đầu tư vào lĩnh vực nào “rủi ro” hơn?"
+  },
+  {
+    "bbox": [
+      151,
+      1271,
+      217,
+      1306
+    ],
+    "category": "Section-header",
+    "text": "###解"
+  },
+  {
+    "bbox": [
+      151,
+      1325,
+      858,
+      1368
+    ],
+    "category": "Text",
+    "text": "Chọn giá trị đại diện cho các nhóm số liệu ta có:"
+  },
+  {
+    "bbox": [
+      151,
+      1393,
+      1490,
+      1555
+    ],
+    "category": "Table",
+    "text": "<table><tr><td>Giá trị đại diện</td><td>7,5</td><td>12,5</td><td>17,5</td><td>22,5</td><td>27,5</td></tr><tr><td>Số tháng đầu tư vào lĩnh vực A</td><td>5</td><td>10</td><td>30</td><td>10</td><td>5</td></tr><tr><td>Số tháng đầu tư vào lĩnh vực B</td><td>20</td><td>5</td><td>10</td><td>5</td><td>20</td></tr></table>"
+  },
+  {
+    "bbox": [
+      151,
+      1581,
+      1247,
+      1626
+    ],
+    "category": "Text",
+    "text": "Số tiền trung bình thu được khi đầu tư vào các lĩnh vực A, B tương ứng là:"
+  },
+  {
+    "bbox": [
+      284,
+      1644,
+      988,
+      1724
+    ],
+    "category": "Formula",
+    "text": "$$\n\\bar{x}_A = \\frac{1}{60}(5 \\cdot 7,5 + \\dots + 5 \\cdot 27,5) = 17,5 \\text{ (triệu đồng)};\n$$"
+  },
+  {
+    "bbox": [
+      284,
+      1738,
+      1025,
+      1819
+    ],
+    "category": "Formula",
+    "text": "$$\n\\bar{x}_B = \\frac{1}{60}(20 \\cdot 7,5 + \\dots + 20 \\cdot 27,5) = 17,5 \\text{ (triệu đồng)}.\n$$"
+  },
+  {
+    "bbox": [
+      151,
+      1838,
+      1499,
+      1883
+    ],
+    "category": "Text",
+    "text": "Như vậy, về trung bình đầu tư vào các lĩnh vực A, B số tiền thu được hàng tháng như nhau."
+  },
+  {
+    "bbox": [
+      151,
+      1895,
+      1499,
+      1940
+    ],
+    "category": "Text",
+    "text": "Độ lệch chuẩn của số tiền thu được hàng tháng khi đầu tư vào các lĩnh vực A, B tương ứng là:"
+  },
+  {
+    "bbox": [
+      284,
+      1956,
+      954,
+      2045
+    ],
+    "category": "Formula",
+    "text": "$$\ns_A = \\sqrt{\\frac{1}{60}(5 \\cdot 7,5^2 + \\dots + 5 \\cdot 27,5^2) - (17,5)^2} = 5;\n$$"
+  },
+  {
+    "bbox": [
+      284,
+      2067,
+      1036,
+      2156
+    ],
+    "category": "Formula",
+    "text": "$$\ns_B = \\sqrt{\\frac{1}{60}(20 \\cdot 7,5^2 + \\dots + 20 \\cdot 27,5^2) - (17,5)^2} \\approx 8,42.\n$$"
+  },
+  {
+    "bbox": [
+      94,
+      2211,
+      133,
+      2244
+    ],
+    "category": "Page-footer",
+    "text": "82"
+  }
+]

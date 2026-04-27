@@ -1,0 +1,32 @@
+[
+  {
+    "bbox": [
+      407,
+      194,
+      1241,
+      272
+    ],
+    "category": "Section-header",
+    "text": "BẢNG GIẢI THÍCH THUẬT NGỮ"
+  },
+  {
+    "bbox": [
+      206,
+      346,
+      1439,
+      1597
+    ],
+    "category": "Table",
+    "text": "<table><thead><tr><td>Thuật ngữ</td><td>Giải thích</td></tr></thead><tbody><tr><td>Biến cố đối</td><td>Biến cố đối của biến cố E là biến cố xảy ra khi và chỉ khi E không xảy ra.</td></tr><tr><td>Định lí về dấu của tam thức bậc hai</td><td>Định lí cho phép xác định dấu của tam thức bậc hai $f(x) = ax^2 + bx + c$ tuỳ theo dấu của hệ số $a$ và biệt thức $\\Delta$ của nó.</td></tr><tr><td>Định nghĩa cổ điện của xác suất</td><td>Xác suất của biến cố E bằng tỉ số giữa số kết quả thuận lợi cho E và tổng số kết quả có thể.</td></tr><tr><td>Giải một phương trình</td><td>Tìm tất cả các nghiệm của nó (nghĩa là tìm tập hợp nghiệm).</td></tr><tr><td>Hai phương trình tương đương</td><td>Hai phương trình có cùng tập hợp nghiệm.</td></tr><tr><td>Nguyên lí xác suất bé</td><td>Nếu một biến cố có xác suất rất bé thì trong một phép thử biến cố đó sẽ không xảy ra.</td></tr><tr><td>Phép biến đổi tương đương một phương trình</td><td>Phép biến đổi phương trình đó thành một phương trình tương đương.</td></tr><tr><td>Phương pháp toạ độ trong mặt phẳng</td><td>Đưa vào mặt phẳng một hệ trục toạ độ và chuyển các đối tượng hình học sang đối tượng đại số tương ứng, từ đó dùng phương pháp và ngôn ngữ đại số để giải quyết các bài toán hình học.</td></tr><tr><td>Phương pháp tổ hợp</td><td>Sử dụng các quy tắc đếm, các công thức tính số hoán vị, chỉnh hợp và tổ hợp để tính số phần tử của không gian mẫu, của các biến cố.</td></tr><tr><td>Phương trình một ẩn x</td><td>Mệnh đề chứa biến có dạng $f(x) = g(x)$, trong đó $f(x)$ và $g(x)$ là những biểu thức của $x$.</td></tr><tr><td>Xác suất của biến cố đối</td><td>Tổng xác suất của biến cố E với xác suất của biến cố đối bằng 1.</td></tr><tr><td>Xét chiều biến thiên của hàm số</td><td>Tìm các khoảng đồng biến và các khoảng nghịch biến của hàm số.</td></tr></tbody></table>"
+  },
+  {
+    "bbox": [
+      1474,
+      2153,
+      1510,
+      2184
+    ],
+    "category": "Page-footer",
+    "text": "99"
+  }
+]

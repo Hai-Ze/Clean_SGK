@@ -1,0 +1,262 @@
+[
+  {
+    "bbox": [
+      138,
+      185,
+      312,
+      234
+    ],
+    "category": "Section-header",
+    "text": "## B - Ví dụ"
+  },
+  {
+    "bbox": [
+      138,
+      259,
+      985,
+      306
+    ],
+    "category": "Text",
+    "text": "Ví dụ 1. Cho đồ thị của hàm số bậc hai như Hình 6.10."
+  },
+  {
+    "bbox": [
+      183,
+      321,
+      659,
+      369
+    ],
+    "category": "List-item",
+    "text": "a) Tìm toạ độ đỉnh của đồ thị."
+  },
+  {
+    "bbox": [
+      183,
+      382,
+      1013,
+      473
+    ],
+    "category": "List-item",
+    "text": "b) Tìm khoảng đồng biến và khoảng nghịch biến của hàm số."
+  },
+  {
+    "bbox": [
+      183,
+      492,
+      740,
+      540
+    ],
+    "category": "List-item",
+    "text": "c) Tìm giá trị lớn nhất của hàm số."
+  },
+  {
+    "bbox": [
+      183,
+      554,
+      915,
+      602
+    ],
+    "category": "List-item",
+    "text": "d) Tìm tập xác định và tập giá trị của hàm số."
+  },
+  {
+    "bbox": [
+      1040,
+      185,
+      1450,
+      575
+    ],
+    "category": "Picture",
+    "text": ""
+  },
+  {
+    "bbox": [
+      1160,
+      583,
+      1313,
+      617
+    ],
+    "category": "Caption",
+    "text": "Hình 6.10"
+  },
+  {
+    "bbox": [
+      138,
+      627,
+      212,
+      663
+    ],
+    "category": "Section-header",
+    "text": "###"
+  },
+  {
+    "bbox": [
+      183,
+      689,
+      859,
+      737
+    ],
+    "category": "List-item",
+    "text": "a) Toạ độ đỉnh của đồ thị hàm số là $I(2;1)$."
+  },
+  {
+    "bbox": [
+      183,
+      772,
+      1440,
+      822
+    ],
+    "category": "List-item",
+    "text": "b) Hàm số đồng biến trên khoảng $(-\\infty;2)$ và nghịch biến trên khoảng $(2;+\\infty)$."
+  },
+  {
+    "bbox": [
+      183,
+      853,
+      1037,
+      901
+    ],
+    "category": "List-item",
+    "text": "c) Hàm số có giá trị lớn nhất là 1, đạt được khi $x = 2$."
+  },
+  {
+    "bbox": [
+      183,
+      930,
+      1261,
+      979
+    ],
+    "category": "List-item",
+    "text": "d) Tập xác định của hàm số là $\\mathbb{R}$. Tập giá trị của hàm số là $(-\\infty;1]$."
+  },
+  {
+    "bbox": [
+      138,
+      1025,
+      719,
+      1071
+    ],
+    "category": "Text",
+    "text": "Ví dụ 2. Vẽ các đường parabol sau:"
+  },
+  {
+    "bbox": [
+      183,
+      1097,
+      496,
+      1143
+    ],
+    "category": "Formula",
+    "text": "a) $y = 2x^2 + 4x - 6$;"
+  },
+  {
+    "bbox": [
+      183,
+      1180,
+      420,
+      1226
+    ],
+    "category": "Formula",
+    "text": "b) $y = -x^2 - 2$."
+  },
+  {
+    "bbox": [
+      138,
+      1260,
+      212,
+      1296
+    ],
+    "category": "Section-header",
+    "text": "###"
+  },
+  {
+    "bbox": [
+      183,
+      1326,
+      855,
+      1429
+    ],
+    "category": "Text",
+    "text": "a) (H.6.11) Ta có $a = 2 > 0$ nên parabol quay bề lõm lên trên. Đỉnh $I(-1,-8)$."
+  },
+  {
+    "bbox": [
+      183,
+      1441,
+      857,
+      1681
+    ],
+    "category": "Text",
+    "text": "Trục đối xứng $x = -1$. Giao điểm với Oy là $(0; -6)$.úp điểm đối xứng với điểm $(0; -6)$ qua trục đối xứng $x = -1$ là $(-2; -6)$. Giao điểm với Ox là $(-3; 0)$ và $(1; 0)$."
+  },
+  {
+    "bbox": [
+      183,
+      1706,
+      855,
+      1807
+    ],
+    "category": "Text",
+    "text": "b) (H.6.12) Ta có $a = -1 < 0$ nên parabol quay bề lõm xuống dưới. Đỉnh $I(0; -2)$."
+  },
+  {
+    "bbox": [
+      183,
+      1819,
+      857,
+      2061
+    ],
+    "category": "Text",
+    "text": "Trục đối xứng $x = 0$. Giao điểm với Oy là $(0; -2)$. Đồ thị hàm số không có giao điểm với trục Ox. Lấy điểm $(2; -6)$ thuộc đồ thị hàm số; điểm đối xứng với điểm đó qua trục đối xứng $x = 0$ là $(-2; -6)$."
+  },
+  {
+    "bbox": [
+      878,
+      1009,
+      1450,
+      1509
+    ],
+    "category": "Picture",
+    "text": ""
+  },
+  {
+    "bbox": [
+      1089,
+      1537,
+      1240,
+      1571
+    ],
+    "category": "Caption",
+    "text": "Hình 6.11"
+  },
+  {
+    "bbox": [
+      878,
+      1597,
+      1450,
+      2049
+    ],
+    "category": "Picture",
+    "text": ""
+  },
+  {
+    "bbox": [
+      1089,
+      2057,
+      1244,
+      2091
+    ],
+    "category": "Caption",
+    "text": "Hình 6.12"
+  },
+  {
+    "bbox": [
+      1415,
+      2160,
+      1450,
+      2192
+    ],
+    "category": "Page-footer",
+    "text": "11"
+  }
+]

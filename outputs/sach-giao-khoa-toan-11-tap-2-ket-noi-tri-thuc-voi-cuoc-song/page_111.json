@@ -1,0 +1,662 @@
+[
+  {
+    "bbox": [
+      411,
+      144,
+      1239,
+      226
+    ],
+    "category": "Section-header",
+    "text": "BẢNG TRA CỨU THUẬT NGỮ"
+  },
+  {
+    "bbox": [
+      171,
+      234,
+      592,
+      273
+    ],
+    "category": "List-item",
+    "text": "B Bất phương trình lôgarit 23"
+  },
+  {
+    "bbox": [
+      227,
+      285,
+      554,
+      323
+    ],
+    "category": "List-item",
+    "text": "Bất phương trình mũ 22"
+  },
+  {
+    "bbox": [
+      227,
+      335,
+      478,
+      373
+    ],
+    "category": "List-item",
+    "text": "Biến cố độc lập 69"
+  },
+  {
+    "bbox": [
+      227,
+      385,
+      436,
+      423
+    ],
+    "category": "List-item",
+    "text": "Biến cố giao 68"
+  },
+  {
+    "bbox": [
+      227,
+      435,
+      432,
+      473
+    ],
+    "category": "List-item",
+    "text": "Biến cố hợp 67"
+  },
+  {
+    "bbox": [
+      227,
+      485,
+      520,
+      523
+    ],
+    "category": "List-item",
+    "text": "Biến cố xung khắc 72"
+  },
+  {
+    "bbox": [
+      171,
+      535,
+      393,
+      573
+    ],
+    "category": "List-item",
+    "text": "C Căn bậc n 6"
+  },
+  {
+    "bbox": [
+      227,
+      587,
+      486,
+      625
+    ],
+    "category": "List-item",
+    "text": "Công thức cộng 74"
+  },
+  {
+    "bbox": [
+      227,
+      637,
+      486,
+      675
+    ],
+    "category": "List-item",
+    "text": "Công thức nhân 76"
+  },
+  {
+    "bbox": [
+      227,
+      687,
+      532,
+      725
+    ],
+    "category": "List-item",
+    "text": "Cơ số (của luỹ thua) 5"
+  },
+  {
+    "bbox": [
+      227,
+      737,
+      522,
+      775
+    ],
+    "category": "List-item",
+    "text": "Cơ số (của lôgarit) 10"
+  },
+  {
+    "bbox": [
+      227,
+      787,
+      604,
+      825
+    ],
+    "category": "List-item",
+    "text": "Chiều cao của hình chóp 55"
+  },
+  {
+    "bbox": [
+      227,
+      837,
+      642,
+      875
+    ],
+    "category": "List-item",
+    "text": "Chiều cao của hình lăng trụ 56"
+  },
+  {
+    "bbox": [
+      171,
+      885,
+      499,
+      923
+    ],
+    "category": "List-item",
+    "text": "Đ Đạo hàm cấp hai 95"
+  },
+  {
+    "bbox": [
+      227,
+      935,
+      395,
+      973
+    ],
+    "category": "List-item",
+    "text": "Đạo hàm 82"
+  },
+  {
+    "bbox": [
+      227,
+      985,
+      621,
+      1023
+    ],
+    "category": "List-item",
+    "text": "Đạo hàm của hàm số hợp 90"
+  },
+  {
+    "bbox": [
+      227,
+      1035,
+      733,
+      1073
+    ],
+    "category": "List-item",
+    "text": "Đạo hàm của hàm số tại một điểm 82"
+  },
+  {
+    "bbox": [
+      227,
+      1084,
+      576,
+      1157
+    ],
+    "category": "List-item",
+    "text": "Đạo hàm của hàm số trên một khoảng 83"
+  },
+  {
+    "bbox": [
+      227,
+      1171,
+      606,
+      1244
+    ],
+    "category": "List-item",
+    "text": "Đường thẳng vuông góc với mặt phẳng 31"
+  },
+  {
+    "bbox": [
+      227,
+      1260,
+      604,
+      1298
+    ],
+    "category": "List-item",
+    "text": "Đường vuông góc chung 57"
+  },
+  {
+    "bbox": [
+      171,
+      1308,
+      479,
+      1346
+    ],
+    "category": "List-item",
+    "text": "G Gia tốc tức thời 95"
+  },
+  {
+    "bbox": [
+      227,
+      1360,
+      627,
+      1398
+    ],
+    "category": "List-item",
+    "text": "Góc giữa hai đường thẳng 28"
+  },
+  {
+    "bbox": [
+      227,
+      1410,
+      593,
+      1449
+    ],
+    "category": "List-item",
+    "text": "Góc giữa hai mặt phẳng 44"
+  },
+  {
+    "bbox": [
+      227,
+      1465,
+      537,
+      1538
+    ],
+    "category": "List-item",
+    "text": "Góc giữa đường thẳng và mặt phẳng 41"
+  },
+  {
+    "bbox": [
+      227,
+      1556,
+      441,
+      1594
+    ],
+    "category": "List-item",
+    "text": "Góc nhị diện 47"
+  },
+  {
+    "bbox": [
+      227,
+      1606,
+      534,
+      1644
+    ],
+    "category": "List-item",
+    "text": "Góc phẳng nhị diện 48"
+  },
+  {
+    "bbox": [
+      171,
+      1654,
+      647,
+      1692
+    ],
+    "category": "List-item",
+    "text": "H Hai đường thẳng vuông góc 29"
+  },
+  {
+    "bbox": [
+      227,
+      1708,
+      615,
+      1746
+    ],
+    "category": "List-item",
+    "text": "Hai mặt phẳng vuông góc 44"
+  },
+  {
+    "bbox": [
+      227,
+      1760,
+      436,
+      1798
+    ],
+    "category": "List-item",
+    "text": "Hàm số hợp 90"
+  },
+  {
+    "bbox": [
+      227,
+      1810,
+      466,
+      1848
+    ],
+    "category": "List-item",
+    "text": "Hàm số lôgarit 18"
+  },
+  {
+    "bbox": [
+      227,
+      1862,
+      424,
+      1900
+    ],
+    "category": "List-item",
+    "text": "Hàm số mũ 16"
+  },
+  {
+    "bbox": [
+      227,
+      1914,
+      602,
+      1952
+    ],
+    "category": "List-item",
+    "text": "Hệ số góc của tiếp tuyến 85"
+  },
+  {
+    "bbox": [
+      227,
+      1966,
+      563,
+      2004
+    ],
+    "category": "List-item",
+    "text": "Hình chiếu vuông góc 39"
+  },
+  {
+    "bbox": [
+      227,
+      2018,
+      519,
+      2056
+    ],
+    "category": "List-item",
+    "text": "Hình chóp cụt đều 52"
+  },
+  {
+    "bbox": [
+      227,
+      2072,
+      473,
+      2110
+    ],
+    "category": "List-item",
+    "text": "Hình集合 đứng 50"
+  },
+  {
+    "bbox": [
+      227,
+      2122,
+      504,
+      2160
+    ],
+    "category": "List-item",
+    "text": "Hình lăng trụ đều 50"
+  },
+  {
+    "bbox": [
+      227,
+      2174,
+      524,
+      2212
+    ],
+    "category": "List-item",
+    "text": "Hình lăng trụ đứng 49"
+  },
+  {
+    "bbox": [
+      858,
+      240,
+      1342,
+      313
+    ],
+    "category": "List-item",
+    "text": "K Khoảng cách giữa đường thẳng và mặt phẳng song song 56"
+  },
+  {
+    "bbox": [
+      913,
+      335,
+      1389,
+      404
+    ],
+    "category": "List-item",
+    "text": "Khoảng cách giữa hai đường thẳng chéo nhau 53"
+  },
+  {
+    "bbox": [
+      913,
+      428,
+      1357,
+      501
+    ],
+    "category": "List-item",
+    "text": "Khoảng cách giữa hai mặt phẳng song song 56"
+  },
+  {
+    "bbox": [
+      913,
+      523,
+      1376,
+      596
+    ],
+    "category": "List-item",
+    "text": "Khoảng cách từ một điểm đến một đường thẳng 55"
+  },
+  {
+    "bbox": [
+      913,
+      618,
+      1376,
+      691
+    ],
+    "category": "List-item",
+    "text": "Khoảng cách từ một điểm đến một mặt phẳng 55"
+  },
+  {
+    "bbox": [
+      858,
+      717,
+      1198,
+      755
+    ],
+    "category": "List-item",
+    "text": "L Lãi kép theo định kì 4"
+  },
+  {
+    "bbox": [
+      913,
+      779,
+      1156,
+      817
+    ],
+    "category": "List-item",
+    "text": "Lãi kép liên tục 13"
+  },
+  {
+    "bbox": [
+      913,
+      831,
+      1156,
+      869
+    ],
+    "category": "List-item",
+    "text": "Lôgarit cơ số a 10"
+  },
+  {
+    "bbox": [
+      913,
+      891,
+      1191,
+      929
+    ],
+    "category": "List-item",
+    "text": "Lôgarit thập phân 12"
+  },
+  {
+    "bbox": [
+      913,
+      947,
+      1164,
+      985
+    ],
+    "category": "List-item",
+    "text": "Lôgarit tự nhiên 13"
+  },
+  {
+    "bbox": [
+      913,
+      999,
+      1284,
+      1037
+    ],
+    "category": "List-item",
+    "text": "Luỹ thua với số mũ hữu tỉ 7"
+  },
+  {
+    "bbox": [
+      913,
+      1057,
+      1305,
+      1095
+    ],
+    "category": "List-item",
+    "text": "Luỹ thua với số mũ nguyên 5"
+  },
+  {
+    "bbox": [
+      913,
+      1111,
+      1268,
+      1149
+    ],
+    "category": "List-item",
+    "text": "Luỹ thua với số mũ thực 8"
+  },
+  {
+    "bbox": [
+      913,
+      1167,
+      1264,
+      1205
+    ],
+    "category": "List-item",
+    "text": "Luỹ thua với số mũ vô tỉ 8"
+  },
+  {
+    "bbox": [
+      858,
+      1225,
+      1452,
+      1263
+    ],
+    "category": "List-item",
+    "text": "M Мặt phẳng trung trực của đoạn thẳng 34"
+  },
+  {
+    "bbox": [
+      858,
+      1275,
+      1252,
+      1313
+    ],
+    "category": "List-item",
+    "text": "P Phép chiếu vuông góc 38"
+  },
+  {
+    "bbox": [
+      913,
+      1335,
+      1275,
+      1373
+    ],
+    "category": "List-item",
+    "text": "Phương trình tiếp tuyến 85"
+  },
+  {
+    "bbox": [
+      913,
+      1395,
+      1327,
+      1433
+    ],
+    "category": "List-item",
+    "text": "Phương trình lôgarit cơ bản 21"
+  },
+  {
+    "bbox": [
+      913,
+      1449,
+      1287,
+      1487
+    ],
+    "category": "List-item",
+    "text": "Phương trình mũ cơ bản 20"
+  },
+  {
+    "bbox": [
+      858,
+      1505,
+      1019,
+      1543
+    ],
+    "category": "List-item",
+    "text": "S Số e 13"
+  },
+  {
+    "bbox": [
+      858,
+      1555,
+      1198,
+      1593
+    ],
+    "category": "List-item",
+    "text": "T Thể tích khối chóp 61"
+  },
+  {
+    "bbox": [
+      913,
+      1615,
+      1244,
+      1653
+    ],
+    "category": "List-item",
+    "text": "Thể tích của khối集合 62"
+  },
+  {
+    "bbox": [
+      913,
+      1671,
+      1293,
+      1709
+    ],
+    "category": "List-item",
+    "text": "Thể tích của khối lăng trụ 61"
+  },
+  {
+    "bbox": [
+      913,
+      1727,
+      1367,
+      1765
+    ],
+    "category": "List-item",
+    "text": "Thể tích của khối chóp cụt đều 61"
+  },
+  {
+    "bbox": [
+      913,
+      1783,
+      1084,
+      1821
+    ],
+    "category": "List-item",
+    "text": "Tiếp điểm 84"
+  },
+  {
+    "bbox": [
+      913,
+      1839,
+      1094,
+      1877
+    ],
+    "category": "List-item",
+    "text": "Tiếp tuyến 84"
+  },
+  {
+    "bbox": [
+      858,
+      1891,
+      1167,
+      1929
+    ],
+    "category": "List-item",
+    "text": "V Vận tốc tức thời 83"
+  },
+  {
+    "bbox": [
+      88,
+      2204,
+      141,
+      2239
+    ],
+    "category": "Page-footer",
+    "text": "110"
+  }
+]

@@ -1,0 +1,342 @@
+[
+  {
+    "bbox": [
+      394,
+      138,
+      952,
+      196
+    ],
+    "category": "Section-header",
+    "text": "# BÀI TẬP CUỐI CHƯƠNG II"
+  },
+  {
+    "bbox": [
+      103,
+      215,
+      364,
+      256
+    ],
+    "category": "Section-header",
+    "text": "## A. TRẮC NGHIỆM"
+  },
+  {
+    "bbox": [
+      143,
+      269,
+      252,
+      299
+    ],
+    "category": "List-item",
+    "text": "2.31. C."
+  },
+  {
+    "bbox": [
+      313,
+      269,
+      422,
+      299
+    ],
+    "category": "List-item",
+    "text": "2.32. D."
+  },
+  {
+    "bbox": [
+      507,
+      269,
+      612,
+      299
+    ],
+    "category": "List-item",
+    "text": "2.33. B."
+  },
+  {
+    "bbox": [
+      708,
+      269,
+      816,
+      299
+    ],
+    "category": "List-item",
+    "text": "2.34. D."
+  },
+  {
+    "bbox": [
+      910,
+      269,
+      1017,
+      299
+    ],
+    "category": "List-item",
+    "text": "2.35. C."
+  },
+  {
+    "bbox": [
+      1111,
+      269,
+      1218,
+      299
+    ],
+    "category": "List-item",
+    "text": "2.36. C."
+  },
+  {
+    "bbox": [
+      143,
+      311,
+      252,
+      341
+    ],
+    "category": "List-item",
+    "text": "2.37. C."
+  },
+  {
+    "bbox": [
+      313,
+      311,
+      422,
+      341
+    ],
+    "category": "List-item",
+    "text": "2.38. D."
+  },
+  {
+    "bbox": [
+      507,
+      311,
+      612,
+      341
+    ],
+    "category": "List-item",
+    "text": "2.39. C."
+  },
+  {
+    "bbox": [
+      708,
+      311,
+      816,
+      341
+    ],
+    "category": "List-item",
+    "text": "2.40. A."
+  },
+  {
+    "bbox": [
+      910,
+      311,
+      1017,
+      341
+    ],
+    "category": "List-item",
+    "text": "2.41. A."
+  },
+  {
+    "bbox": [
+      1111,
+      311,
+      1218,
+      341
+    ],
+    "category": "List-item",
+    "text": "2.42. D."
+  },
+  {
+    "bbox": [
+      103,
+      356,
+      281,
+      394
+    ],
+    "category": "Section-header",
+    "text": "## B. TỰ LUẬN"
+  },
+  {
+    "bbox": [
+      103,
+      396,
+      1241,
+      528
+    ],
+    "category": "List-item",
+    "text": "2.43. a) Từ hệ thức truy hồi ta có $u_1 = 2$; $u_2 = 3$; $u_3 = 5$. Vì $u_2 - u_1 \\neq u_3 - u_2$ và $\\frac{u_2}{u_1} \\neq \\frac{u_3}{u_2}$ nên dãy số đã cho không là cấp số cộng và cũng không là cấp số nhân."
+  },
+  {
+    "bbox": [
+      143,
+      541,
+      1094,
+      581
+    ],
+    "category": "List-item",
+    "text": "b) Từ $u_n = 6n + 3$, suy ra $u_{n+1} = 6n + 9$. Ta có $u_{n+1} - u_n = 6 \\quad \\forall n \\ge 1$."
+  },
+  {
+    "bbox": [
+      143,
+      587,
+      875,
+      628
+    ],
+    "category": "List-item",
+    "text": "Vậy dãy số đã cho là cấp số cộng với công sai $d = 6$."
+  },
+  {
+    "bbox": [
+      143,
+      633,
+      916,
+      674
+    ],
+    "category": "List-item",
+    "text": "c) Từ hệ thức truy hồi ta có $u_1 = 1$; $u_2 = 1$; $u_3 = 2$; $u_4 = 6$."
+  },
+  {
+    "bbox": [
+      143,
+      694,
+      1241,
+      814
+    ],
+    "category": "List-item",
+    "text": "Vì $u_2 - u_1 \\neq u_3 - u_2$ và $\\frac{u_2}{u_1} \\neq \\frac{u_3}{u_2}$ nên dãy số đã cho không là cấp số cộng và cũng không là cấp số nhân."
+  },
+  {
+    "bbox": [
+      143,
+      825,
+      1078,
+      867
+    ],
+    "category": "List-item",
+    "text": "d) Từ $u_n = 3 \\cdot 5^n$, suy ra $u_{n+1} = 3 \\cdot 5^{n+1}$. Ta có $u_{n+1} - u_n = 5 \\quad \\forall n \\ge 1$."
+  },
+  {
+    "bbox": [
+      143,
+      874,
+      875,
+      915
+    ],
+    "category": "List-item",
+    "text": "Vậy dãy số đã cho là cấp số nhân với công bội $q = 5$."
+  },
+  {
+    "bbox": [
+      103,
+      937,
+      1241,
+      1070
+    ],
+    "category": "List-item",
+    "text": "2.44. a) Theo giả thiết, dãy số $a_n$ là cấp số cộng với công sai $d_1$ nên $a_{n+1} = a_n + d_1 \\quad \\forall n \\ge 1$ và dãy số $b_n$ là cấp số cộng với công sai $d_2$ nên $b_{n+1} = b_n + d_2 \\quad \\forall n \\ge 1$."
+  },
+  {
+    "bbox": [
+      143,
+      1082,
+      813,
+      1124
+    ],
+    "category": "List-item",
+    "text": "Khi đó $(a_{n+1} + b_{n+1}) = (a_n + b_n) + d_1 + d_2 \\quad \\forall n \\ge 1$."
+  },
+  {
+    "bbox": [
+      143,
+      1137,
+      936,
+      1179
+    ],
+    "category": "List-item",
+    "text": "Vậy dãy số $(a_n + b_n)$ là cấp số cộng với công sai $d_1 + d_2$."
+  },
+  {
+    "bbox": [
+      143,
+      1191,
+      1241,
+      1324
+    ],
+    "category": "List-item",
+    "text": "b) Theo giả thiết, dãy số $a_n$ là cấp số nhân với công bội $q_1$ nên $a_{n+1} = a_n q_1 \\quad \\forall n \\ge 1$ và dãy số $b_n$ là cấp số nhân với công bội $q_2$ nên $b_{n+1} = b_n q_2 \\quad \\forall n \\ge 1$."
+  },
+  {
+    "bbox": [
+      143,
+      1337,
+      668,
+      1379
+    ],
+    "category": "List-item",
+    "text": "Khi đó $(a_{n+1}b_{n+1}) = (a_n b_n)q_1q_2 \\quad \\forall n \\ge 1$."
+  },
+  {
+    "bbox": [
+      143,
+      1392,
+      861,
+      1434
+    ],
+    "category": "List-item",
+    "text": "Vậy dãy số $(a_n b_n)$ là cấp số nhân với công bội $q_1q_2$."
+  },
+  {
+    "bbox": [
+      103,
+      1459,
+      1123,
+      1501
+    ],
+    "category": "List-item",
+    "text": "2.45. a) Giả sử $u_n(\\text{kg})$ là khối lượng của con chó vào cuối tuần tuổi thứ $n$."
+  },
+  {
+    "bbox": [
+      143,
+      1515,
+      1225,
+      1565
+    ],
+    "category": "List-item",
+    "text": "Ta có $u_1 = 0,4$; $u_2 = u_1 + u_124\\% = u_1(1+24\\%)$; $u_3 = u_2 + u_224\\% = u_1(1+24\\%)^2$."
+  },
+  {
+    "bbox": [
+      143,
+      1581,
+      755,
+      1631
+    ],
+    "category": "List-item",
+    "text": "Tương tự, ta có $u_n = u_1(1+24\\%)^{n-1} \\quad \\forall n \\ge 1$."
+  },
+  {
+    "bbox": [
+      143,
+      1640,
+      691,
+      1681
+    ],
+    "category": "List-item",
+    "text": "b) Sau sáu tuần tuổi thì con chó nặng là"
+  },
+  {
+    "bbox": [
+      469,
+      1691,
+      918,
+      1741
+    ],
+    "category": "Formula",
+    "text": "$$ u_6 = 0,4 \\cdot (1+24\\%)^5 = 1,17 \\text{ (kg).} $$"
+  },
+  {
+    "bbox": [
+      1193,
+      1823,
+      1241,
+      1851
+    ],
+    "category": "Page-footer",
+    "text": "125"
+  }
+]

@@ -1,0 +1,272 @@
+[
+  {
+    "bbox": [
+      387,
+      221,
+      1312,
+      296
+    ],
+    "category": "Page-header",
+    "text": "LỰC CĂNG MẠT NGOÀI CỦA NƯỚC"
+  },
+  {
+    "bbox": [
+      175,
+      438,
+      351,
+      486
+    ],
+    "category": "Section-header",
+    "text": "## MỤC TIÊU"
+  },
+  {
+    "bbox": [
+      175,
+      497,
+      1475,
+      578
+    ],
+    "category": "Text",
+    "text": "Học sinh biết thực hiện thí nghiệm để thu thập dữ liệu, biết sử dụng những số đặc trưng của số liệu ghép nhóm để so sánh kết quả và rút ra một số kết luận."
+  },
+  {
+    "bbox": [
+      148,
+      645,
+      1034,
+      889
+    ],
+    "category": "Text",
+    "text": "Nước cũng như các chất lỏng đều có lực Căng bề mặt hình thành do sự tương tác giữa các phân tử của chất lỏng. Sẽ rất khó để thổi bong bóng từ nước do lực Căng bề mặt của nước lớn. Tuy nhiên, nếu pha thêm xà phòng vào nước việc này sẽ được thực hiện do xà phòng làm giảm lực này của nước. Lực càng yếu bong bóng càng lớn."
+  },
+  {
+    "bbox": [
+      148,
+      903,
+      1034,
+      1067
+    ],
+    "category": "Text",
+    "text": "Trong bài trải nghiệm này chúng ta sẽ xem xét ảnh hưởng của nhiệt độ tới lực Căng mặt ngoài của nước xà phòng thông qua việc so sánh đường kính bong bóng thổi từ dung dịch xà phòng ở nhiệt độ khác nhau."
+  },
+  {
+    "bbox": [
+      1086,
+      652,
+      1497,
+      1037
+    ],
+    "category": "Picture",
+    "text": ""
+  },
+  {
+    "bbox": [
+      107,
+      1110,
+      148,
+      1153
+    ],
+    "category": "Picture",
+    "text": ""
+  },
+  {
+    "bbox": [
+      148,
+      1114,
+      489,
+      1153
+    ],
+    "category": "Section-header",
+    "text": "## H01. Thu thập dữ liệu"
+  },
+  {
+    "bbox": [
+      194,
+      1169,
+      339,
+      1210
+    ],
+    "category": "Text",
+    "text": "Chuẩn bị:"
+  },
+  {
+    "bbox": [
+      148,
+      1221,
+      462,
+      1260
+    ],
+    "category": "List-item",
+    "text": "- Nước, nước nóng"
+  },
+  {
+    "bbox": [
+      148,
+      1268,
+      338,
+      1308
+    ],
+    "category": "List-item",
+    "text": "- Xà phòng"
+  },
+  {
+    "bbox": [
+      148,
+      1316,
+      319,
+      1355
+    ],
+    "category": "List-item",
+    "text": "- Nhiệt kế"
+  },
+  {
+    "bbox": [
+      662,
+      1217,
+      972,
+      1259
+    ],
+    "category": "List-item",
+    "text": "- Cốc, thìa, ống hút"
+  },
+  {
+    "bbox": [
+      662,
+      1265,
+      1416,
+      1308
+    ],
+    "category": "List-item",
+    "text": "- Giấy bóng kính, giấy có đường kẻ chia centimét"
+  },
+  {
+    "bbox": [
+      662,
+      1316,
+      847,
+      1357
+    ],
+    "category": "List-item",
+    "text": "- Bút, giấy."
+  },
+  {
+    "bbox": [
+      197,
+      1387,
+      586,
+      1752
+    ],
+    "category": "Picture",
+    "text": ""
+  },
+  {
+    "bbox": [
+      627,
+      1387,
+      1032,
+      1752
+    ],
+    "category": "Picture",
+    "text": ""
+  },
+  {
+    "bbox": [
+      1072,
+      1387,
+      1499,
+      1752
+    ],
+    "category": "Picture",
+    "text": ""
+  },
+  {
+    "bbox": [
+      152,
+      1785,
+      311,
+      1822
+    ],
+    "category": "Text",
+    "text": "Thực hiện:"
+  },
+  {
+    "bbox": [
+      148,
+      1842,
+      320,
+      1876
+    ],
+    "category": "List-item",
+    "text": "- Nhóm 1:"
+  },
+  {
+    "bbox": [
+      148,
+      1888,
+      936,
+      1929
+    ],
+    "category": "List-item",
+    "text": "- Bước 1. Pha xà phòng vào nước ở nhiệt độ phòng"
+  },
+  {
+    "bbox": [
+      148,
+      1935,
+      911,
+      1976
+    ],
+    "category": "List-item",
+    "text": "- Bước 2. Đặt tờ giấy kẻ ô li xuống dưới tấm nhựa"
+  },
+  {
+    "bbox": [
+      148,
+      1984,
+      1251,
+      2026
+    ],
+    "category": "List-item",
+    "text": "- Bước 3. Dùng thìa múc một lượng nước xà phòng đổ lên trên tấm nhựa"
+  },
+  {
+    "bbox": [
+      148,
+      2032,
+      916,
+      2074
+    ],
+    "category": "List-item",
+    "text": "- Bước 4. Dùng ống hút thổi bóng đến khi bóng vỡ"
+  },
+  {
+    "bbox": [
+      148,
+      2082,
+      798,
+      2124
+    ],
+    "category": "List-item",
+    "text": "- Bước 5. Xác định đường kính bong bóng"
+  },
+  {
+    "bbox": [
+      148,
+      2130,
+      911,
+      2172
+    ],
+    "category": "List-item",
+    "text": "- Bước 6. Lưu kết quả đo vào bảng theo mẫu sau:"
+  },
+  {
+    "bbox": [
+      87,
+      2205,
+      142,
+      2238
+    ],
+    "category": "Page-footer",
+    "text": "128"
+  }
+]

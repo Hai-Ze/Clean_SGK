@@ -1,0 +1,202 @@
+[
+  {
+    "bbox": [
+      138,
+      147,
+      1253,
+      235
+    ],
+    "category": "List-item",
+    "text": "2.4. Để tính xấp xỉ giá trị $\\sqrt{p}$, người ta có thể dùng dãy số cho bởi hệ thức truy hồi sau:"
+  },
+  {
+    "bbox": [
+      450,
+      240,
+      977,
+      329
+    ],
+    "category": "Formula",
+    "text": "$$\nu_1 = k, u_n = \\frac{1}{2}\\left(u_{n-1} + \\frac{p}{u_{n-1}}\\right) \\text{ với } n \\ge 2,\n$$"
+  },
+  {
+    "bbox": [
+      178,
+      341,
+      808,
+      387
+    ],
+    "category": "Text",
+    "text": "ở đó $k$ là một giá trị dự đoán ban đầu của $\\sqrt{p}$."
+  },
+  {
+    "bbox": [
+      178,
+      397,
+      1253,
+      520
+    ],
+    "category": "Text",
+    "text": "Sử dụng hệ thức truy hồi này, hãy tính xấp xỉ các giá trị sau bằng cách tính $u_5$ và tính sai số tuyệt đối khi so với giá trị tính bằng máy tính cầm tay (làm tròn kết quả đến chữ số thập phân thứ năm)."
+  },
+  {
+    "bbox": [
+      183,
+      523,
+      418,
+      569
+    ],
+    "category": "List-item",
+    "text": "a) $\\sqrt{5}$ (lấy $k = 3$);"
+  },
+  {
+    "bbox": [
+      743,
+      523,
+      977,
+      569
+    ],
+    "category": "List-item",
+    "text": "b) $\\sqrt{8}$ (lấy $k = 3$)."
+  },
+  {
+    "bbox": [
+      138,
+      592,
+      856,
+      636
+    ],
+    "category": "List-item",
+    "text": "2.5. Cho dãy số $(u_n)$ xác định bằng hệ thức truy hồi"
+  },
+  {
+    "bbox": [
+      538,
+      652,
+      891,
+      692
+    ],
+    "category": "Formula",
+    "text": "$$\nu_1 = 1, u_{n+1} = u_n + (n + 1).\n$$"
+  },
+  {
+    "bbox": [
+      178,
+      698,
+      1226,
+      741
+    ],
+    "category": "List-item",
+    "text": "a) Mỗi số hạng của dãy số này gọi là một số tam giác. Viết bây số tam giác đầu."
+  },
+  {
+    "bbox": [
+      178,
+      748,
+      1253,
+      915
+    ],
+    "category": "List-item",
+    "text": "b) Biết rằng $1 + 2 + ... + n = \\frac{n(n+1)}{2}$. Hãy chứng tỏ công thức của số hạng tổng quát là $u_{n+1} = \\frac{(n+1)(n+2)}{2}$."
+  },
+  {
+    "bbox": [
+      178,
+      928,
+      1253,
+      1020
+    ],
+    "category": "List-item",
+    "text": "c) Chứng minh rằng $u_{n+1} + u_n = (n + 1)^2$, tức là tổng của hai số tam giác liên tiếp là một số chính phương."
+  },
+  {
+    "bbox": [
+      138,
+      1032,
+      1253,
+      1181
+    ],
+    "category": "List-item",
+    "text": "2.6. Giá của một chiếc máy photocopy lúc mới mua là 50 triệu đồng. Biết rằng giá trị của nó sau mỗi năm sử dụng chỉ còn 75% giá trị trong năm liền trước đó. Tính giá trị còn lại của chiếc máy photocopy đó sau mỗi năm, trong khoảng thời gian 5 năm kể từ khi mua."
+  },
+  {
+    "bbox": [
+      138,
+      1192,
+      1253,
+      1305
+    ],
+    "category": "List-item",
+    "text": "2.7. Nếu tỉ lệ lạm phát là 3,5% mỗi năm và giá trung bình của một căn hộ chung cư mới tại thời điểm hiện tại là 2,5 tỉ đồng thì giá trung bình của một căn hộ chung cư mới sau $n$ năm nữa được cho bởi công thức"
+  },
+  {
+    "bbox": [
+      578,
+      1315,
+      960,
+      1361
+    ],
+    "category": "Formula",
+    "text": "$$\nA_n = 2,5 \\cdot (1,035)^n \\text{ (tỉ đồng).}\n$$"
+  },
+  {
+    "bbox": [
+      178,
+      1371,
+      1071,
+      1409
+    ],
+    "category": "Text",
+    "text": "Tìm giá trung bình của một căn hộ chung cư mới sau 5 năm nữa."
+  },
+  {
+    "bbox": [
+      138,
+      1421,
+      1253,
+      1533
+    ],
+    "category": "List-item",
+    "text": "2.8. Bác An gửi tiết kiêm 200 triệu đồng kì hạn 3 tháng, với lãi suất 3% một năm. Số tiền (triệu đồng) cả vốn lẫn lãi mà bác An nhận được sau $n$ quý (mối quý là 3 tháng) sẽ là"
+  },
+  {
+    "bbox": [
+      485,
+      1539,
+      945,
+      1625
+    ],
+    "category": "Formula",
+    "text": "$$\nA_n = 200\\left(1 + \\frac{0,03}{4}\\right)^n, n = 0,1,2,\\dots\n$$"
+  },
+  {
+    "bbox": [
+      178,
+      1631,
+      655,
+      1673
+    ],
+    "category": "List-item",
+    "text": "a) Viết ba số hạng đầu của dãy số."
+  },
+  {
+    "bbox": [
+      178,
+      1675,
+      794,
+      1713
+    ],
+    "category": "List-item",
+    "text": "b) Tìm số tiền bác An nhận được sau 2 năm."
+  },
+  {
+    "bbox": [
+      138,
+      1803,
+      174,
+      1831
+    ],
+    "category": "Page-footer",
+    "text": "34"
+  }
+]

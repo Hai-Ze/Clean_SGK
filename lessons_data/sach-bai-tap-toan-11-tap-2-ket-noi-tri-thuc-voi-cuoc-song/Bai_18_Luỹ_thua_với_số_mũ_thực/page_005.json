@@ -1,0 +1,152 @@
+[
+  {
+    "bbox": [
+      194,
+      156,
+      1197,
+      277
+    ],
+    "category": "Page-header",
+    "text": "CHƯƠNG VI HÀM SỐ MỮ VÀ HÀM SỐ LÔGARIT"
+  },
+  {
+    "bbox": [
+      532,
+      468,
+      861,
+      531
+    ],
+    "category": "Picture",
+    "text": ""
+  },
+  {
+    "bbox": [
+      388,
+      558,
+      1005,
+      615
+    ],
+    "category": "Section-header",
+    "text": "BÀI 18 LUỸ THỦA VỚI SỐ MỮ THỰC"
+  },
+  {
+    "bbox": [
+      139,
+      653,
+      497,
+      692
+    ],
+    "category": "Section-header",
+    "text": "A – Kiến thức cần nhớ"
+  },
+  {
+    "bbox": [
+      139,
+      720,
+      826,
+      761
+    ],
+    "category": "List-item",
+    "text": "1. Cho $n$ là một số nguyên dương. Ta định nghĩa:"
+  },
+  {
+    "bbox": [
+      178,
+      769,
+      492,
+      810
+    ],
+    "category": "Text",
+    "text": "Với $a$ là số thực tuỳ ý:"
+  },
+  {
+    "bbox": [
+      598,
+      823,
+      796,
+      891
+    ],
+    "category": "Formula",
+    "text": "$$ a^n = \\underbrace{a \\cdot a \\dots a}_{n \\text{�a số}} $$"
+  },
+  {
+    "bbox": [
+      178,
+      908,
+      517,
+      945
+    ],
+    "category": "Text",
+    "text": "Với $a$ là số thực khác 0:"
+  },
+  {
+    "bbox": [
+      572,
+      957,
+      815,
+      1033
+    ],
+    "category": "Formula",
+    "text": "$$ a^0 = 1; a^{-n} = \\frac{1}{a^n}. $$"
+  },
+  {
+    "bbox": [
+      178,
+      1059,
+      903,
+      1101
+    ],
+    "category": "Text",
+    "text": "Trong biểu thức $a^m$, $a$ gọi là cơ số, $m$ gọi là số mũ."
+  },
+  {
+    "bbox": [
+      139,
+      1134,
+      1254,
+      1328
+    ],
+    "category": "List-item",
+    "text": "2. Cho số thực $a$ dương và số hữu tỉ $r = \\frac{m}{n}$, trong đó $m$ là một số nguyên và $n$ là số nguyên dương. Luỹ thửa của $a$ với số mũ $r$, kí hiệu là $a^r$, xác định bởi $a^r = a^{\\frac{m}{n}} = \\sqrt[n]{a^m}$."
+  },
+  {
+    "bbox": [
+      139,
+      1359,
+      1254,
+      1585
+    ],
+    "category": "List-item",
+    "text": "3. Cho $a$ là số thực dương và $\\alpha$ là một số vô tỉ. Xét dãy số hữu tỉ $(r_n)$ mà $\\lim_{n \\to +\\infty} r_n = \\alpha$. Khi đó, dãy số $(a^{r_n})$ có giới hạn xác định và không phụ thuộc vào dãy số hữu tỉ $(r_n)$ đã chọn. Giới hạn đó gọi là luỹ thửa của $a$ với số mũ $\\alpha$, kí hiệu là $a^\\alpha$."
+  },
+  {
+    "bbox": [
+      598,
+      1598,
+      794,
+      1656
+    ],
+    "category": "Formula",
+    "text": "$$ a^{\\alpha} = \\lim_{n \\to +\\infty} a^{r_n}. $$"
+  },
+  {
+    "bbox": [
+      178,
+      1671,
+      1254,
+      1751
+    ],
+    "category": "Text",
+    "text": "Chú ý. Luỹ thửa với số mũ thực (của một số dương) có đầy đủ các tính chất như luỹ thửa với số mũ nguyên."
+  },
+  {
+    "bbox": [
+      139,
+      1804,
+      158,
+      1830
+    ],
+    "category": "Page-footer",
+    "text": "4"
+  }
+]

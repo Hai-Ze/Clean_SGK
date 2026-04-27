@@ -1,0 +1,250 @@
+[
+  {
+    "bbox": [
+      146,
+      185,
+      304,
+      266
+    ],
+    "category": "Page-header",
+    "text": "Bài 7"
+  },
+  {
+    "bbox": [
+      624,
+      220,
+      1095,
+      302
+    ],
+    "category": "Page-header",
+    "text": "PHÉP ĐỒNG DẠNG"
+  },
+  {
+    "bbox": [
+      190,
+      402,
+      407,
+      450
+    ],
+    "category": "Section-header",
+    "text": "THUẬT NGỮ"
+  },
+  {
+    "bbox": [
+      190,
+      462,
+      459,
+      501
+    ],
+    "category": "List-item",
+    "text": "- Phép đồng dạng"
+  },
+  {
+    "bbox": [
+      190,
+      512,
+      453,
+      552
+    ],
+    "category": "List-item",
+    "text": "- Tỉ số đồng dạng"
+  },
+  {
+    "bbox": [
+      190,
+      565,
+      507,
+      605
+    ],
+    "category": "List-item",
+    "text": "- Hai hình đồng dạng."
+  },
+  {
+    "bbox": [
+      620,
+      395,
+      981,
+      447
+    ],
+    "category": "Section-header",
+    "text": "KIỂN THỨC, KĨ NĂNG"
+  },
+  {
+    "bbox": [
+      620,
+      462,
+      1163,
+      501
+    ],
+    "category": "List-item",
+    "text": "- NHận biết khái niệm phép đồng dạng."
+  },
+  {
+    "bbox": [
+      620,
+      512,
+      1309,
+      552
+    ],
+    "category": "List-item",
+    "text": "- Vận dụng được phép đồng dạng trong thực tiễn."
+  },
+  {
+    "bbox": [
+      148,
+      649,
+      624,
+      963
+    ],
+    "category": "Text",
+    "text": "Phép dời hình cho phép ta thể hiện mối quan hệ giống nhau cả về hình dạng và kích thước giữa các hình. Đối với các hình chỉ giống nhau về hình dạng còn kích thước có thể khác nhau thì sao? Đối tượng toán học nào cho phép ta thể hiện điều đó?"
+  },
+  {
+    "bbox": [
+      861,
+      661,
+      1497,
+      1006
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      1120,
+      1016,
+      1242,
+      1044
+    ],
+    "category": "Caption",
+    "text": "Hình 1.50"
+  },
+  {
+    "bbox": [
+      107,
+      1054,
+      1499,
+      1136
+    ],
+    "category": "List-item",
+    "text": ">> **HĐ.** Hai tấm ảnh Dinh Thống nhất ở hình trên giống nhau về hình dạng, chỉ khác nhau về kích thước."
+  },
+  {
+    "bbox": [
+      149,
+      1156,
+      1497,
+      1243
+    ],
+    "category": "List-item",
+    "text": "a) Hãy đo và cho biết chiều dài, chiều rộng của tấm ảnh lớn tương ứng cấp may lần chiều dài, chiều rộng của tấm ảnh nhỏ."
+  },
+  {
+    "bbox": [
+      149,
+      1257,
+      1497,
+      1387
+    ],
+    "category": "List-item",
+    "text": "b) Nếu lấy hai vị trí $A, B$ bất kì thuộc tấm ảnh nhỏ và các vị trí $A', B'$ tương ứng với chúng trên tấm ảnh lớn thì khoảng cách giữa $A'$ và $B'$ cấp may lần khoảng cách giữa $A$ và $B$? Hãy lấy ví dụ cụ thể các vị trí và đo để kiểm tra câu trả lời của bạn."
+  },
+  {
+    "bbox": [
+      169,
+      1432,
+      1481,
+      1519
+    ],
+    "category": "Text",
+    "text": "Phép biến hình $f$ được gọi là **phép đồng dạng** tỉ số $k$ ($k > 0$) nếu với hai điểm bất kì $M, N$ và hai ảnh $M', N'$ tương ứng của chúng, ta có $M'N' = kMN$."
+  },
+  {
+    "bbox": [
+      115,
+      1556,
+      188,
+      1626
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      193,
+      1576,
+      1497,
+      1659
+    ],
+    "category": "Text",
+    "text": "Phép dời hình và phép vị tự tỉ số $t$ có phải là các phép đồng dạng hay không? Nếu có thì có tỉ số đồng dạng là bao nhiêu?"
+  },
+  {
+    "bbox": [
+      107,
+      1676,
+      1497,
+      1771
+    ],
+    "category": "List-item",
+    "text": ">> **Ví dụ 1.** Chứng minh rằng phép biến hình có được bằng cách thực hiện liên tiếp một phép dời hình $f$ và một phép vị tự $V_{(O,k)}$ là một phép đồng dạng với tỉ số $|k|$."
+  },
+  {
+    "bbox": [
+      149,
+      1781,
+      217,
+      1815
+    ],
+    "category": "Text",
+    "text": "**Giải**"
+  },
+  {
+    "bbox": [
+      149,
+      1828,
+      1494,
+      1915
+    ],
+    "category": "Text",
+    "text": "Với hai điểm bất kì $M, N$, giả sử phép dời hình $f$ biến $M, N$ tương ứng thành $M', N'$ và $V_{(O,k)}$ biến $M', N'$ tương ứng thành $M'', N''$. Vì $f$ là phép dời hình nên $MN = M'N'$. Mietsa khác"
+  },
+  {
+    "bbox": [
+      719,
+      1930,
+      970,
+      1978
+    ],
+    "category": "Formula",
+    "text": "$$\nM''N'' = |k| M'N'.\n$$"
+  },
+  {
+    "bbox": [
+      149,
+      1980,
+      966,
+      2030
+    ],
+    "category": "Text",
+    "text": "Do đó $M''N'' = |k|MN$. vậy ta có điều phải chứng minh."
+  },
+  {
+    "bbox": [
+      107,
+      2051,
+      1497,
+      2185
+    ],
+    "category": "List-item",
+    "text": ">> **Lpolation tập 1.** Chứng minh rằng phép biến hình có được bằng cách thực hiện liên tiếp phép đồng dạng $f$ với tỉ số $k_1$ và phép đồng dạng $g$ với tỉ số $k_2$ là một phép đồng dạng với tỉ số $k_1 \\cdot k_2$."
+  },
+  {
+    "bbox": [
+      93,
+      2206,
+      135,
+      2239
+    ],
+    "category": "Page-footer",
+    "text": "30"
+  }
+]

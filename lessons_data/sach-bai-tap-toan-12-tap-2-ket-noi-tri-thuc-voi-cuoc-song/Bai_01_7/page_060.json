@@ -1,0 +1,102 @@
+[
+  {
+    "bbox": [
+      138,
+      113,
+      1188,
+      234
+    ],
+    "category": "Text",
+    "text": "Câu 27. He nguyên hàm của hàm số $y = e^x \\left( 2 + \\frac{e^{-x}}{\\cos^2 x} \\right)$ là"
+  },
+  {
+    "bbox": [
+      187,
+      266,
+      524,
+      363
+    ],
+    "category": "Formula",
+    "text": "A. $2e^x - \\frac{1}{\\cos x} + C$."
+  },
+  {
+    "bbox": [
+      918,
+      297,
+      1238,
+      344
+    ],
+    "category": "Formula",
+    "text": "B. $2e^x - \\tan x + C$."
+  },
+  {
+    "bbox": [
+      187,
+      423,
+      515,
+      470
+    ],
+    "category": "Formula",
+    "text": "C. $2e^x + \\tan x + C$."
+  },
+  {
+    "bbox": [
+      915,
+      413,
+      1247,
+      509
+    ],
+    "category": "Formula",
+    "text": "D. $2e^x + \\frac{1}{\\cos x} + C$."
+  },
+  {
+    "bbox": [
+      135,
+      528,
+      1562,
+      1104
+    ],
+    "category": "Text",
+    "text": "Câu 28. Ta đã biết rằng hàm cầu liên quan đến giá $p$ của một sản phẩm với nhu cầu của người tiêu dùng, hàm cung liên quan đến giá $p$ của sản phẩm với mức độ sẵn sàng cung cấp sản phẩm của nhà sản xuất. Điều cắt nhau $(x_0; p_0)$ của đồ thị hàm cầu $y = D(x)$ và đồ thị hàm cung $p = S(x)$ được gọi là điểm cân bằng. Các nhà kinh tế gọi diện tích của hình giới hạn bởi đồ thị hàm cầu, đường ngang $p = p_0$ và đường thẳng đứng $x = 0$ là thặng dư tiêu dùng. Tương tự, diện tích của hình giới hạn bởi đồ thị của hàm cung, đường nằm ngang $p = p_0$ và đường thẳng đứng $x = 0$ được gọi là thặng dư sản xuất, như trong hình vẽ sau:"
+  },
+  {
+    "bbox": [
+      460,
+      1145,
+      1196,
+      1821
+    ],
+    "category": "Picture",
+    "text": ""
+  },
+  {
+    "bbox": [
+      158,
+      1854,
+      1507,
+      1911
+    ],
+    "category": "Text",
+    "text": "Giả sử hàm cung và hàm cầu của một loại sản phẩm được mô hình hoá bởi:"
+  },
+  {
+    "bbox": [
+      153,
+      1933,
+      1543,
+      2111
+    ],
+    "category": "Text",
+    "text": "Hàm cầu: $y = -0,01e^x + 19$ và hàm cung: $p = 0,09e^x + 1$ trong đó $x$ là số đơn vị sản phẩm. Thặng dư tiêu dùng và thặng dư sản xuất cho sản phẩm này lần lượt là (làm tròn kết quả đến chữ số thập phân thứ hai)"
+  },
+  {
+    "bbox": [
+      100,
+      2220,
+      146,
+      2256
+    ],
+    "category": "Page-footer",
+    "text": "62"
+  }
+]

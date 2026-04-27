@@ -1,0 +1,312 @@
+[
+  {
+    "bbox": [
+      784,
+      186,
+      894,
+      238
+    ],
+    "category": "Page-header",
+    "text": "BÀI 2"
+  },
+  {
+    "bbox": [
+      253,
+      288,
+      1424,
+      354
+    ],
+    "category": "Section-header",
+    "text": "# TẬP HỢP VÀ CÁC PHÉP TOÁN TRÊN TẬP HỢP"
+  },
+  {
+    "bbox": [
+      167,
+      404,
+      597,
+      450
+    ],
+    "category": "Section-header",
+    "text": "## A – Kiến thức cần nhớ"
+  },
+  {
+    "bbox": [
+      167,
+      482,
+      1508,
+      627
+    ],
+    "category": "List-item",
+    "text": "1. Tập hợp là một khái niệm cơ bản của toán học. chúng ta có thể cho một tập hợp bằng cách liệt kê các phần tử hoặc chỉ ra tính chất đặc trưng cho các phần tử của tập hợp đó."
+  },
+  {
+    "bbox": [
+      216,
+      643,
+      1376,
+      692
+    ],
+    "category": "List-item",
+    "text": "* Tập hợp không chứa phần tử nào được gọi là tập rỗng, kí hiệu là $\\emptyset$."
+  },
+  {
+    "bbox": [
+      216,
+      707,
+      1505,
+      807
+    ],
+    "category": "List-item",
+    "text": "* Tập hợp $A$ được gọi là tập hợp con của tập hợp $B$ nếu mọi phần tử của tập hợp $A$ đều là phần tử của tập hợp $B$. Kí hiệu là $A \\subset B$."
+  },
+  {
+    "bbox": [
+      253,
+      820,
+      1503,
+      869
+    ],
+    "category": "Text",
+    "text": "Tập rỗng là tập con của mọi tập hợp và tập hợp $A$ là tập hợp con của chính nó."
+  },
+  {
+    "bbox": [
+      216,
+      884,
+      1508,
+      982
+    ],
+    "category": "List-item",
+    "text": "* Hai tập hợp $A$ và $B$ được gọi là hai tập hợp bằng nhau nếu mỗi phần tử của $A$ cũng là phần tử của $B$ và ngược lại. Kí hiệu là $A = B$."
+  },
+  {
+    "bbox": [
+      167,
+      1018,
+      745,
+      1064
+    ],
+    "category": "List-item",
+    "text": "2. Các tập con thường dùng của $\\mathbb{R}$"
+  },
+  {
+    "bbox": [
+      216,
+      1092,
+      385,
+      1138
+    ],
+    "category": "List-item",
+    "text": "* Khoảng"
+  },
+  {
+    "bbox": [
+      296,
+      1153,
+      750,
+      1209
+    ],
+    "category": "Formula",
+    "text": "$$ (a; b) = \\{x \\in \\mathbb{R} | a < x < b\\} $$"
+  },
+  {
+    "bbox": [
+      296,
+      1241,
+      716,
+      1295
+    ],
+    "category": "Formula",
+    "text": "$$ (a; +\\infty) = \\{x \\in \\mathbb{R} | a < x\\} $$"
+  },
+  {
+    "bbox": [
+      296,
+      1330,
+      708,
+      1385
+    ],
+    "category": "Formula",
+    "text": "$$ (-\\infty; b) = \\{x \\in \\mathbb{R} | x < b\\} $$"
+  },
+  {
+    "bbox": [
+      296,
+      1420,
+      529,
+      1468
+    ],
+    "category": "Formula",
+    "text": "$$ (-\\infty; +\\infty) = \\mathbb{R} $$"
+  },
+  {
+    "bbox": [
+      903,
+      1153,
+      1372,
+      1236
+    ],
+    "category": "Picture",
+    "text": ""
+  },
+  {
+    "bbox": [
+      903,
+      1241,
+      1372,
+      1324
+    ],
+    "category": "Picture",
+    "text": ""
+  },
+  {
+    "bbox": [
+      903,
+      1330,
+      1372,
+      1413
+    ],
+    "category": "Picture",
+    "text": ""
+  },
+  {
+    "bbox": [
+      903,
+      1420,
+      1372,
+      1497
+    ],
+    "category": "Picture",
+    "text": ""
+  },
+  {
+    "bbox": [
+      216,
+      1505,
+      346,
+      1545
+    ],
+    "category": "List-item",
+    "text": "* Đoạn"
+  },
+  {
+    "bbox": [
+      296,
+      1569,
+      745,
+      1623
+    ],
+    "category": "Formula",
+    "text": "$$ [a; b] = \\{x \\in \\mathbb{R} | a \\le x \\le b\\} $$"
+  },
+  {
+    "bbox": [
+      903,
+      1569,
+      1372,
+      1652
+    ],
+    "category": "Picture",
+    "text": ""
+  },
+  {
+    "bbox": [
+      216,
+      1670,
+      462,
+      1716
+    ],
+    "category": "List-item",
+    "text": "* Nửa khoảng"
+  },
+  {
+    "bbox": [
+      296,
+      1733,
+      745,
+      1787
+    ],
+    "category": "Formula",
+    "text": "$$ [a; b) = \\{x \\in \\mathbb{R} | a \\le x < b\\} $$"
+  },
+  {
+    "bbox": [
+      296,
+      1829,
+      745,
+      1883
+    ],
+    "category": "Formula",
+    "text": "$$ (a; b] = \\{x \\in \\mathbb{R} | a < x \\le b\\} $$"
+  },
+  {
+    "bbox": [
+      296,
+      1924,
+      699,
+      1979
+    ],
+    "category": "Formula",
+    "text": "$$ [a; +\\infty) = \\{x \\in \\mathbb{R} | a \\le x\\} $$"
+  },
+  {
+    "bbox": [
+      296,
+      2017,
+      708,
+      2071
+    ],
+    "category": "Formula",
+    "text": "$$ (-\\infty; b] = \\{x \\in \\mathbb{R} | x \\le b\\} $$"
+  },
+  {
+    "bbox": [
+      903,
+      1733,
+      1372,
+      1816
+    ],
+    "category": "Picture",
+    "text": ""
+  },
+  {
+    "bbox": [
+      903,
+      1829,
+      1372,
+      1912
+    ],
+    "category": "Picture",
+    "text": ""
+  },
+  {
+    "bbox": [
+      903,
+      1924,
+      1372,
+      2007
+    ],
+    "category": "Picture",
+    "text": ""
+  },
+  {
+    "bbox": [
+      903,
+      2017,
+      1372,
+      2100
+    ],
+    "category": "Picture",
+    "text": ""
+  },
+  {
+    "bbox": [
+      167,
+      2197,
+      190,
+      2229
+    ],
+    "category": "Page-footer",
+    "text": "8"
+  }
+]

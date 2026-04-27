@@ -1,0 +1,382 @@
+[
+  {
+    "bbox": [
+      514,
+      200,
+      1132,
+      265
+    ],
+    "category": "Page-header",
+    "text": "BÀI TẬP CUỐI CHƯƠNG VIII"
+  },
+  {
+    "bbox": [
+      164,
+      340,
+      480,
+      392
+    ],
+    "category": "Section-header",
+    "text": "A – Trắc nghiệm"
+  },
+  {
+    "bbox": [
+      164,
+      418,
+      1487,
+      552
+    ],
+    "category": "List-item",
+    "text": "8.18. Có 5 nhà xe vận chuyển hành khách giữa Hà Nội và Hải Phòng. Số cách để một người đi từ Hà Nội tới Hải Phòng rồi sau đó quay lại Hà Nội bằng hai nhà xe khác nhau là"
+  },
+  {
+    "bbox": [
+      211,
+      573,
+      289,
+      610
+    ],
+    "category": "List-item",
+    "text": "A. 5."
+  },
+  {
+    "bbox": [
+      523,
+      573,
+      620,
+      610
+    ],
+    "category": "List-item",
+    "text": "B. 10."
+  },
+  {
+    "bbox": [
+      880,
+      573,
+      975,
+      610
+    ],
+    "category": "List-item",
+    "text": "C. 15."
+  },
+  {
+    "bbox": [
+      1237,
+      573,
+      1336,
+      610
+    ],
+    "category": "List-item",
+    "text": "D. 20."
+  },
+  {
+    "bbox": [
+      164,
+      639,
+      1487,
+      731
+    ],
+    "category": "List-item",
+    "text": "8.19. Số các số tự nhiên ch巧 có ba chữ số, các chữ số đối một khác nhau, được tạo thành từ các chữ số 1; 2; 3; 4; 5; 6; 7; 8; 9 là"
+  },
+  {
+    "bbox": [
+      211,
+      749,
+      328,
+      786
+    ],
+    "category": "List-item",
+    "text": "A. 224."
+  },
+  {
+    "bbox": [
+      880,
+      749,
+      997,
+      786
+    ],
+    "category": "List-item",
+    "text": "B. 280."
+  },
+  {
+    "bbox": [
+      211,
+      807,
+      328,
+      844
+    ],
+    "category": "List-item",
+    "text": "C. 324."
+  },
+  {
+    "bbox": [
+      880,
+      802,
+      1421,
+      850
+    ],
+    "category": "List-item",
+    "text": "D. Không số nào trong các số đó."
+  },
+  {
+    "bbox": [
+      164,
+      874,
+      1487,
+      965
+    ],
+    "category": "List-item",
+    "text": "8.20. Số các số tự nhiên trong khoảng từ 3 000 đến 4 000, chia hết cho 5, các chữ số đối một khác nhau, được tạo thành từ các chữ số 1; 2; 3; 4; 5; 6 là"
+  },
+  {
+    "bbox": [
+      211,
+      984,
+      314,
+      1033
+    ],
+    "category": "List-item",
+    "text": "A. $C_4^2$."
+  },
+  {
+    "bbox": [
+      523,
+      984,
+      626,
+      1033
+    ],
+    "category": "List-item",
+    "text": "B. $A_4^2$."
+  },
+  {
+    "bbox": [
+      880,
+      984,
+      981,
+      1033
+    ],
+    "category": "List-item",
+    "text": "C. $A_5^2$."
+  },
+  {
+    "bbox": [
+      1237,
+      984,
+      1342,
+      1033
+    ],
+    "category": "List-item",
+    "text": "D. $C_6^4$."
+  },
+  {
+    "bbox": [
+      164,
+      1069,
+      1487,
+      1254
+    ],
+    "category": "List-item",
+    "text": "8.21. Cho số nguyên dương $n \\ge 4$. Người ta đánh dấu $n$ điểm phân biệt trên một đường tròn. Biết rằng số các hình tam giác với các định là các điểm được đánh dấu thì bằng số các tư giác với các định là các điểm được đánh dấu. Giá trị của $n$ là"
+  },
+  {
+    "bbox": [
+      211,
+      1273,
+      289,
+      1310
+    ],
+    "category": "List-item",
+    "text": "A. 4."
+  },
+  {
+    "bbox": [
+      523,
+      1273,
+      597,
+      1310
+    ],
+    "category": "List-item",
+    "text": "B. 6."
+  },
+  {
+    "bbox": [
+      880,
+      1273,
+      958,
+      1310
+    ],
+    "category": "List-item",
+    "text": "C. 7."
+  },
+  {
+    "bbox": [
+      1237,
+      1273,
+      1313,
+      1310
+    ],
+    "category": "List-item",
+    "text": "D. 9."
+  },
+  {
+    "bbox": [
+      164,
+      1341,
+      1487,
+      1435
+    ],
+    "category": "List-item",
+    "text": "8.22. Có 3 ứng viên cho 1 vị trí làm việc. Hội đồng tuyển dụng có 5 người, mỗi người bầu cho đúng 1 ứng viên. Số cách bầu của hội đồng là"
+  },
+  {
+    "bbox": [
+      211,
+      1454,
+      314,
+      1503
+    ],
+    "category": "List-item",
+    "text": "A. $C_5^3$."
+  },
+  {
+    "bbox": [
+      880,
+      1454,
+      971,
+      1491
+    ],
+    "category": "List-item",
+    "text": "B. $5^3$."
+  },
+  {
+    "bbox": [
+      211,
+      1528,
+      306,
+      1565
+    ],
+    "category": "List-item",
+    "text": "C. $3^5$."
+  },
+  {
+    "bbox": [
+      880,
+      1528,
+      1421,
+      1576
+    ],
+    "category": "List-item",
+    "text": "D. Không số nào trong các số đó."
+  },
+  {
+    "bbox": [
+      164,
+      1602,
+      1487,
+      1786
+    ],
+    "category": "List-item",
+    "text": "8.23. Tại một cuộc họp của học sinh các lớp 10A, 10B, 10C, 10D và 10E, ban tổ chức đề nghị đại diện của mỗi lớp trình bày một báo cáo. Bạn đại diện của lớp 10A đề nghị được trình bày báo cáo ngay trước đại diện của lớp 10B và được ban tổ chức đồng ý. Số cách xếp chương trình là"
+  },
+  {
+    "bbox": [
+      211,
+      1798,
+      306,
+      1835
+    ],
+    "category": "List-item",
+    "text": "A. 24."
+  },
+  {
+    "bbox": [
+      523,
+      1798,
+      620,
+      1835
+    ],
+    "category": "List-item",
+    "text": "B. 36."
+  },
+  {
+    "bbox": [
+      880,
+      1798,
+      975,
+      1835
+    ],
+    "category": "List-item",
+    "text": "C. 48."
+  },
+  {
+    "bbox": [
+      1237,
+      1798,
+      1336,
+      1835
+    ],
+    "category": "List-item",
+    "text": "D. 30."
+  },
+  {
+    "bbox": [
+      164,
+      1866,
+      1487,
+      2006
+    ],
+    "category": "List-item",
+    "text": "8.24. Người ta muốn thành lập một uỷ ban gồm 6 thành viên, trong đó có ít nhất 3 thành viên nữ từ một nhóm đại biểu gồm 6 nam và 4 nữ. Số các cách thành lập uỷ ban như vậy là"
+  },
+  {
+    "bbox": [
+      211,
+      2021,
+      328,
+      2058
+    ],
+    "category": "List-item",
+    "text": "A. 100."
+  },
+  {
+    "bbox": [
+      523,
+      2021,
+      640,
+      2058
+    ],
+    "category": "List-item",
+    "text": "B. 210."
+  },
+  {
+    "bbox": [
+      880,
+      2021,
+      975,
+      2058
+    ],
+    "category": "List-item",
+    "text": "C. 60."
+  },
+  {
+    "bbox": [
+      1237,
+      2021,
+      1336,
+      2058
+    ],
+    "category": "List-item",
+    "text": "D. 95."
+  },
+  {
+    "bbox": [
+      164,
+      2159,
+      205,
+      2192
+    ],
+    "category": "Page-footer",
+    "text": "58"
+  }
+]

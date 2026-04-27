@@ -1,0 +1,102 @@
+[
+  {
+    "bbox": [
+      641,
+      139,
+      1007,
+      216
+    ],
+    "category": "Section-header",
+    "text": "LỜI NÓI ĐẦU"
+  },
+  {
+    "bbox": [
+      292,
+      437,
+      680,
+      477
+    ],
+    "category": "Text",
+    "text": "Các em học sinh yêu quý!"
+  },
+  {
+    "bbox": [
+      292,
+      488,
+      1400,
+      655
+    ],
+    "category": "Text",
+    "text": "Tập sách nhỏ này gồm ba chuyên đề: “Biến ngẫu nhiên rời rạc. Các số đặc trưng của biến ngẫu nhiên rời rạc”; “Ứng dụng toán học để giải quyết một số bài toán tối ưu” và “Ứng dụng toán học trong một số vấn đề liên quan đến tài chính”."
+  },
+  {
+    "bbox": [
+      292,
+      672,
+      1400,
+      929
+    ],
+    "category": "Text",
+    "text": "Biến ngẫu nhiên là một chủ đề lớn trong Xác suất, tương tự như chủ đề Hàm số trong解tích. Chuyên đề thứ nhất giới thiệu một loại biến ngẫu nhiên đơn giản là biến ngẫu nhiên rời rạc và một trường hợp riêng tiêu biểu của nó là biến ngẫu nhiên có phân bố nhi thức. Các em cũng sẽ được thấy một số áp dụng lí thú của biến ngẫu nhiên rời rạc vào thực tiễn như tìm phương án cho năng suất cao, tìm phương án để rủi ro ít nhất."
+  },
+  {
+    "bbox": [
+      292,
+      940,
+      1400,
+      1112
+    ],
+    "category": "Text",
+    "text": "Chuyên đề “Ứng dụng toán học để giải quyết một số bài toán tối ưu” trình bày hai phương pháp cơ bản để giải một số bài toán tối ưu thường gặp trong thực tiễn và trong kinh tế, đó là phương pháp hình học giải bài toán quy hoạch tuyến tính và phương pháp đạo hàm."
+  },
+  {
+    "bbox": [
+      292,
+      1123,
+      1400,
+      1337
+    ],
+    "category": "Text",
+    "text": "Các kiến thức về tài chính là học vấn thiết yếu của mọi công dân thế kỉ XXI. Chuyên đề “Ứng dụng toán học trong một số vấn đề liên quan đến tài chính” sẽ giúp các em làm quen với việc quản lí tài chính cá nhân, đó là biết cách tính lãi suất của các khoản vay, gửi tiết kiệm hay đầu tư, biết thiết lập kế hoạch tài chính cá nhân cho các nhu cầu dài hạn."
+  },
+  {
+    "bbox": [
+      292,
+      1349,
+      1400,
+      1435
+    ],
+    "category": "Text",
+    "text": "Ba chuyên đề ngắn gọn, nhưng sẽ giúp chúng ta rất nhiều khi tìm kiếm vẻ đẹp của Toán học và những ứng dụng phongpurple của nó trong thực tiễn."
+  },
+  {
+    "bbox": [
+      292,
+      1448,
+      607,
+      1489
+    ],
+    "category": "Text",
+    "text": "Chúc các em học tốt!"
+  },
+  {
+    "bbox": [
+      1183,
+      1502,
+      1398,
+      1542
+    ],
+    "category": "Text",
+    "text": "CÁC TÁC GIẢ"
+  },
+  {
+    "bbox": [
+      1519,
+      2208,
+      1540,
+      2240
+    ],
+    "category": "Page-footer",
+    "text": "3"
+  }
+]

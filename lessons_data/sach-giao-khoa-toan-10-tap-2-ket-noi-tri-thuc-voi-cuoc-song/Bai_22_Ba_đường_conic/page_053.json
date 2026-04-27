@@ -1,0 +1,182 @@
+[
+  {
+    "bbox": [
+      141,
+      214,
+      1465,
+      391
+    ],
+    "category": "List-item",
+    "text": "Ví dụ 4. Cho hyperbol có phương trình chính tắc $\\frac{x^2}{9} - \\frac{y^2}{16} = 1$. Tìm các tiêu điểm và tiêu cự của hyperbol. Hiệu các khoảng cách từ một điểm nằm trên hyperbol tới hai tiêu điểm có giá trị tuyệt đối bằng bao nhiêu?"
+  },
+  {
+    "bbox": [
+      183,
+      402,
+      248,
+      435
+    ],
+    "category": "Text",
+    "text": "Giải"
+  },
+  {
+    "bbox": [
+      183,
+      442,
+      1462,
+      598
+    ],
+    "category": "Text",
+    "text": "Ta có $a^2 = 9, b^2 = 16$, nên $c = \\sqrt{a^2 + b^2} = 5$. vậy hyperbol có hai tiêu điểm là $F_1(-5; 0), F_2(5; 0)$ và có tiêu cự $2c = 10$. Hiệu các khoảng cách từ một điểm nằm trên hyperbol tới hai tiêu điểm có giá trị tuyệt đối bằng $2a = 2\\sqrt{9} = 6$."
+  },
+  {
+    "bbox": [
+      141,
+      648,
+      1209,
+      732
+    ],
+    "category": "List-item",
+    "text": "Lpolation 4. Cho $(H): \\frac{x^2}{144} - \\frac{y^2}{25} = 1$. Tìm các tiêu điểm và tiêu cự của $(H)$."
+  },
+  {
+    "bbox": [
+      183,
+      825,
+      384,
+      861
+    ],
+    "category": "Section-header",
+    "text": "3. PARABOL"
+  },
+  {
+    "bbox": [
+      141,
+      908,
+      1021,
+      1091
+    ],
+    "category": "List-item",
+    "text": "HĐ4. Cho parabol $(P)$: $y = \\frac{1}{4}x^2$. Xét $F(0; 1)$ và đường thẳng $\\Delta$: $y + 1 = 0$. Với điểm $M(x; y)$ bất kí, chứng minh rằng $MF = d(M, \\Delta) \\Leftrightarrow M(x; y)$ thuộc $(P)$."
+  },
+  {
+    "bbox": [
+      183,
+      1108,
+      1021,
+      1224
+    ],
+    "category": "Text",
+    "text": "Như vậy, parabol $(P)$: $y = \\frac{1}{4}x^2$ là tập hợp những điểm cách đều điểm $F(0; 1)$ và đường thẳng $\\Delta$: $y + 1 = 0$."
+  },
+  {
+    "bbox": [
+      1043,
+      861,
+      1454,
+      972
+    ],
+    "category": "Formula",
+    "text": "$$ \\text{Để ý rằng: } MF = \\sqrt{x^2 + (y-1)^2}, \\\\ d(M, \\Delta) = |y+1| $$"
+  },
+  {
+    "bbox": [
+      1217,
+      1020,
+      1441,
+      1189
+    ],
+    "category": "Picture",
+    "text": ""
+  },
+  {
+    "bbox": [
+      226,
+      1287,
+      1446,
+      1452
+    ],
+    "category": "Text",
+    "text": "Cho một điểm $F$ cố định và một đường thẳng $\\Delta$ cố định không đi qua $F$. Tập hợp các điểm $M$ cách đều $F$ và $\\Delta$ được gọi là **đường parabol** (hay parabol).úp của $F$ được gọi là **tiêu điểm**, $\\Delta$ được gọi là **đường chuẩn**, khoảng cách từ $F$ đến $\\Delta$ được gọi là **tham số tiêu của parabol** đó."
+  },
+  {
+    "bbox": [
+      141,
+      1514,
+      1021,
+      1688
+    ],
+    "category": "List-item",
+    "text": "HĐ5. Xét $(P)$ là một parabol với tiêu điểm $F$ và đường chuẩn $\\Delta$. Gọi $p$ là tham số tiêu của $(P)$ và $H$ là hình chiếu vuông góc của $F$ trên $\\Delta$. Chọn hệ trục toạ độ $Oxy$ có gốc $O$ là trung điểm của $HF$, tia $Ox$ trùng tia $OF$ (H.7.27)."
+  },
+  {
+    "bbox": [
+      183,
+      1699,
+      798,
+      1740
+    ],
+    "category": "List-item",
+    "text": "a) Nêu toạ độ của $F$ và phương trình của $\\Delta$."
+  },
+  {
+    "bbox": [
+      183,
+      1749,
+      959,
+      1792
+    ],
+    "category": "List-item",
+    "text": "b) Giải thích vì sao điểm $M(x; y)$ thuộc $(P)$ khi và chỉ khi"
+  },
+  {
+    "bbox": [
+      438,
+      1796,
+      762,
+      1893
+    ],
+    "category": "Formula",
+    "text": "$$ \\sqrt{\\left(x - \\frac{p}{2}\\right)^2 + y^2} = \\left|x + \\frac{p}{2}\\right| $$"
+  },
+  {
+    "bbox": [
+      1073,
+      1536,
+      1437,
+      1871
+    ],
+    "category": "Picture",
+    "text": ""
+  },
+  {
+    "bbox": [
+      1197,
+      1886,
+      1328,
+      1917
+    ],
+    "category": "Caption",
+    "text": "Hình 7.27"
+  },
+  {
+    "bbox": [
+      183,
+      1968,
+      1465,
+      2068
+    ],
+    "category": "Text",
+    "text": "Chú ý. Bình phương hai vế của phương trình cuối cùng trong HĐ5 rồi rút gọn, ta dễ dàng nhận được phương trình $y^2 = 2px$."
+  },
+  {
+    "bbox": [
+      130,
+      2153,
+      170,
+      2186
+    ],
+    "category": "Page-footer",
+    "text": "52"
+  }
+]

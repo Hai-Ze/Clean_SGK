@@ -1,0 +1,162 @@
+[
+  {
+    "bbox": [
+      115,
+      152,
+      1231,
+      236
+    ],
+    "category": "List-item",
+    "text": "9.34. Hệ số góc tiếp tuyến của đồ thị hàm số có dạng $k = y' = 2x^2 - 8x + 5$. Khi đó ta có:"
+  },
+  {
+    "bbox": [
+      321,
+      252,
+      931,
+      308
+    ],
+    "category": "Formula",
+    "text": "$$ k = 2(x^2 - 4x + 4) - 3 = 2(x - 2)^2 - 3 \\geq -3. $$"
+  },
+  {
+    "bbox": [
+      155,
+      329,
+      1231,
+      442
+    ],
+    "category": "Text",
+    "text": "Dấu “=” đạt được, $k_{min} = -3$, khi $x = 2$ và $y = \\frac{7}{3}$. Phương trình tiếp tuyến cần tìm là:"
+  },
+  {
+    "bbox": [
+      321,
+      459,
+      818,
+      533
+    ],
+    "category": "Formula",
+    "text": "$$ y - \\frac{7}{3} = -3(x - 2) \\Leftrightarrow y = -3x + \\frac{25}{3}. $$"
+  },
+  {
+    "bbox": [
+      115,
+      566,
+      284,
+      603
+    ],
+    "category": "Section-header",
+    "text": "B - Tự luận"
+  },
+  {
+    "bbox": [
+      115,
+      621,
+      786,
+      822
+    ],
+    "category": "Formula",
+    "text": "$$ \\begin{aligned} \\text{9.42. a) } y' &= 3\\left(x^2 - \\frac{2}{x} + 4\\sqrt{x}\\right)^2 \\left(x^2 - \\frac{2}{x} + 4\\sqrt{x}\\right)' \\\\ &= 6\\left(x^2 - \\frac{2}{x} + 4\\sqrt{x}\\right)^2 \\left(x + \\frac{1}{x^2} + \\frac{1}{\\sqrt{x}}\\right). \\end{aligned} $$"
+  },
+  {
+    "bbox": [
+      155,
+      848,
+      856,
+      943
+    ],
+    "category": "Formula",
+    "text": "$$ \\text{b) } y' = 2^x \\ln 2 + \\frac{(1-2x)'}{(1-2x)\\ln 3} = 2^x \\ln 2 - \\frac{2}{(1-2x)\\ln 3}. $$"
+  },
+  {
+    "bbox": [
+      155,
+      963,
+      457,
+      1062
+    ],
+    "category": "Formula",
+    "text": "$$ \\text{c) } y' = \\frac{2(x^2 - x - 1)}{(x^2 + 1)^2}. $$"
+  },
+  {
+    "bbox": [
+      155,
+      1085,
+      1007,
+      1181
+    ],
+    "category": "Formula",
+    "text": "$$ \\begin{aligned} \\text{d) } y' &= 2\\cos 2x + 2\\cos 3x (\\cos 3x)' = 2\\cos 2x - 6\\cos 3x \\sin 3x \\\\ &= 2\\cos 2x - 3\\sin 6x. \\end{aligned} $$"
+  },
+  {
+    "bbox": [
+      115,
+      1202,
+      1226,
+      1247
+    ],
+    "category": "List-item",
+    "text": "9.43. a) Điều kiện: $4 - x^2 \\geq 0 \\Leftrightarrow -2 \\leq x \\leq 2$. Tập xác định của hàm số là $[-2; 2]$."
+  },
+  {
+    "bbox": [
+      155,
+      1277,
+      780,
+      1381
+    ],
+    "category": "Formula",
+    "text": "$$ \\text{b) Ta có: } f'(x) = 1 + \\frac{(4 - x^2)'}{2\\sqrt{4 - x^2}} = 1 - \\frac{x}{\\sqrt{4 - x^2}}. $$"
+  },
+  {
+    "bbox": [
+      155,
+      1399,
+      621,
+      1442
+    ],
+    "category": "Text",
+    "text": "Tập xác định của $f'(x)$ là $(-2; 2)$."
+  },
+  {
+    "bbox": [
+      155,
+      1457,
+      276,
+      1494
+    ],
+    "category": "Text",
+    "text": "c) Ta có:"
+  },
+  {
+    "bbox": [
+      220,
+      1505,
+      1153,
+      1602
+    ],
+    "category": "Formula",
+    "text": "$$ f'(x) = 1 - \\frac{x}{\\sqrt{4 - x^2}} = 0 \\Leftrightarrow \\sqrt{4 - x^2} = x \\Leftrightarrow \\begin{cases} x > 0 \\\\ 4 - x^2 = x^2 \\end{cases} \\Leftrightarrow x = \\sqrt{2}. $$"
+  },
+  {
+    "bbox": [
+      115,
+      1630,
+      1226,
+      1729
+    ],
+    "category": "List-item",
+    "text": "9.44. Ta có $f'(x) = 2x - 1$ với $x \\in (-\\infty; 0)$ và $f'(x) = -3x^2 + m$ với $x \\in (0; +\\infty)$. Do đó, hàm số có đạo hàm tại mọi $x \\in \\mathbb{R}$ khi và chỉ khi tồn tại $f'(0)$."
+  },
+  {
+    "bbox": [
+      1182,
+      1803,
+      1231,
+      1831
+    ],
+    "category": "Page-footer",
+    "text": "115"
+  }
+]

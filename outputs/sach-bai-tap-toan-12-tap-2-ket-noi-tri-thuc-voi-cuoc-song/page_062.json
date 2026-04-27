@@ -1,0 +1,212 @@
+[
+  {
+    "bbox": [
+      138,
+      100,
+      1558,
+      465
+    ],
+    "category": "List-item",
+    "text": "Câu 32. Biết rằng nếu vị trí $M$ có vĩ độ và kính độ tương ứng là $\\alpha^{\\circ}N, \\beta^{\\circ}E$ ($0 < \\alpha, \\beta < 90$) thì có toạ độ $M(\\cos \\alpha^{\\circ} \\cos \\beta^{\\circ}; \\cos \\alpha^{\\circ} \\sin \\beta^{\\circ}; \\sin \\alpha^{\\circ})$. Biết 1 đơn vị dài trong không gian Oxyz tương ứng với 6 371 km trong thực tế. Khoảng cách trên mặt đất từ vị trí $P: 30^{\\circ}N45^{\\circ}E$ đến vị trí $Q: 60^{\\circ}N45^{\\circ}E$ là (tính chính xác tới chữ số thập phân thứ tư sau dấu phấy theo đơn vị kilômét)"
+  },
+  {
+    "bbox": [
+      195,
+      494,
+      506,
+      539
+    ],
+    "category": "List-item",
+    "text": "A. 3335,8475 km."
+  },
+  {
+    "bbox": [
+      913,
+      499,
+      1220,
+      543
+    ],
+    "category": "List-item",
+    "text": "B. 3335,8478 km."
+  },
+  {
+    "bbox": [
+      197,
+      578,
+      511,
+      622
+    ],
+    "category": "List-item",
+    "text": "C. 3355,8478 km."
+  },
+  {
+    "bbox": [
+      913,
+      583,
+      1222,
+      626
+    ],
+    "category": "List-item",
+    "text": "D. 3355,8475 km."
+  },
+  {
+    "bbox": [
+      147,
+      658,
+      1558,
+      897
+    ],
+    "category": "List-item",
+    "text": "Câu 33. Có hai chuồng thỏa. Chuồng I có 6 con thỏa đen và 10 con thỏa trắng. Chuồng II có 8 con thỏa đen và 4 con thỏa trắng. Trước tiên, từ chuồng I lấy ra ngẫu nhiên một con thỏa rồi cho vào chuồng II. Sau đó, từ chuồng II lấy ra ngẫu nhiên một con thỏa. Tính xác suất để con thỏa được lấy ra là con thỏa trắng."
+  },
+  {
+    "bbox": [
+      201,
+      934,
+      318,
+      1026
+    ],
+    "category": "List-item",
+    "text": "A. $\\frac{5}{13}$."
+  },
+  {
+    "bbox": [
+      535,
+      936,
+      665,
+      1028
+    ],
+    "category": "List-item",
+    "text": "B. $\\frac{37}{104}$."
+  },
+  {
+    "bbox": [
+      913,
+      938,
+      1031,
+      1030
+    ],
+    "category": "List-item",
+    "text": "C. $\\frac{4}{13}$."
+  },
+  {
+    "bbox": [
+      1293,
+      936,
+      1434,
+      1030
+    ],
+    "category": "List-item",
+    "text": "D. $\\frac{35}{104}$."
+  },
+  {
+    "bbox": [
+      152,
+      1066,
+      1559,
+      1359
+    ],
+    "category": "List-item",
+    "text": "Câu 34. Giả sử có một loại bệnh mà tỉ lệ người mắc bệnh là 0,01%. Nếu một người mắc bệnh thì xác suất xét nghiệm cho kết quả dương tính là 90%, nếu một người không mắc bệnh thì xác suất cho kết quả dương tính là 5%. Khi một người xét nghiệm có kết quả dương tính thì khả năng mắc bệnh của người đó là bao nhiêu phần trăm?"
+  },
+  {
+    "bbox": [
+      201,
+      1395,
+      363,
+      1438
+    ],
+    "category": "List-item",
+    "text": "A. 0,01%"
+  },
+  {
+    "bbox": [
+      535,
+      1395,
+      748,
+      1438
+    ],
+    "category": "List-item",
+    "text": "B. 4,9995%."
+  },
+  {
+    "bbox": [
+      913,
+      1395,
+      1129,
+      1438
+    ],
+    "category": "List-item",
+    "text": "C. 0,1797%."
+  },
+  {
+    "bbox": [
+      1293,
+      1395,
+      1494,
+      1438
+    ],
+    "category": "List-item",
+    "text": "D. 0,001%."
+  },
+  {
+    "bbox": [
+      147,
+      1472,
+      1565,
+      1775
+    ],
+    "category": "List-item",
+    "text": "Câu 35. Có hai đội thi đấu môn bắn súng. Đội I có 6 vận động viên, đội II có 8 vận động viên. Xác suất đạt huy chương vàng của mỗi vận động viên đội I và đội II tương ứng là 0,65 và 0,55. Chọn ngẫu nhiên một vận động viên trong hai đội. Giả sử vận động viên được chọn đạt huy chương vàng. Tính xác suất để vận động viên này thuộc đội I."
+  },
+  {
+    "bbox": [
+      193,
+      1817,
+      333,
+      1913
+    ],
+    "category": "List-item",
+    "text": "A. $\\frac{39}{140}$."
+  },
+  {
+    "bbox": [
+      531,
+      1817,
+      651,
+      1913
+    ],
+    "category": "List-item",
+    "text": "B. $\\frac{39}{83}$."
+  },
+  {
+    "bbox": [
+      917,
+      1817,
+      1039,
+      1913
+    ],
+    "category": "List-item",
+    "text": "C. $\\frac{43}{83}$."
+  },
+  {
+    "bbox": [
+      1303,
+      1817,
+      1444,
+      1913
+    ],
+    "category": "List-item",
+    "text": "D. $\\frac{37}{140}$."
+  },
+  {
+    "bbox": [
+      141,
+      2204,
+      184,
+      2241
+    ],
+    "category": "Page-footer",
+    "text": "64"
+  }
+]

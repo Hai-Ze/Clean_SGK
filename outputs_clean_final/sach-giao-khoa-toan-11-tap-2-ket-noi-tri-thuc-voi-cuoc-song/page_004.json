@@ -1,0 +1,132 @@
+[
+  {
+    "bbox": [
+      688,
+      157,
+      958,
+      225
+    ],
+    "category": "Section-header",
+    "text": "# MỤC LỤC"
+  },
+  {
+    "bbox": [
+      201,
+      341,
+      774,
+      416
+    ],
+    "category": "Section-header",
+    "text": "## CHƯƠNG VI. HÀM SỐ MỮ VÀ HÀM SỐ LÔGARIT"
+  },
+  {
+    "bbox": [
+      188,
+      451,
+      798,
+      713
+    ],
+    "category": "Table",
+    "text": "<table><tr><td>Bài 18. Luỹ thua với số mũ thực</td><td>4</td></tr><tr><td>Bài 19. Lôgarit</td><td>10</td></tr><tr><td>Bài 20. Hàm số mũ và hàm số lôgarit</td><td>16</td></tr><tr><td>Bài 21. Phương trình, bất phương trình mũ và lôgarit</td><td>20</td></tr><tr><td>Bài tập cuối chương VI</td><td>25</td></tr></table>"
+  },
+  {
+    "bbox": [
+      984,
+      338,
+      1371,
+      381
+    ],
+    "category": "Section-header",
+    "text": "## CHƯƠNG IX. ĐẠO HÀM"
+  },
+  {
+    "bbox": [
+      898,
+      424,
+      1458,
+      635
+    ],
+    "category": "Table",
+    "text": "<table><tr><td>Bài 31. Định nghĩa và ý nghĩa của đạo hàm</td><td>81</td></tr><tr><td>Bài 32. Các quy tắc tính đạo hàm</td><td>88</td></tr><tr><td>Bài 33. Đạo hàm cấp hai</td><td>95</td></tr><tr><td>Bài tập cuối chương IX</td><td>97</td></tr></table>"
+  },
+  {
+    "bbox": [
+      189,
+      863,
+      786,
+      946
+    ],
+    "category": "Section-header",
+    "text": "## CHƯƠNG VII. QUAN HỆ VUÔNG GÓC TRONG KHÔNG GIAN"
+  },
+  {
+    "bbox": [
+      188,
+      981,
+      798,
+      1404
+    ],
+    "category": "Table",
+    "text": "<table><tr><td>Bài 22. Hai đường thẳng vuông góc</td><td>27</td></tr><tr><td>Bài 23. Đường thẳng vuông góc với mặt phẳng</td><td>31</td></tr><tr><td>Bài 24. Phép chiếu vuông góc. Góc giữa đường thẳng và mặt phẳng</td><td>38</td></tr><tr><td>Bài 25. Hai mặt phẳng vuông góc</td><td>44</td></tr><tr><td>Bài 26. Khoảng cách</td><td>54</td></tr><tr><td>Bài 27. Thế tích</td><td>61</td></tr><tr><td>Bài tập cuối chương VII</td><td>64</td></tr></table>"
+  },
+  {
+    "bbox": [
+      956,
+      879,
+      1403,
+      959
+    ],
+    "category": "Section-header",
+    "text": "## HOẠT ĐỘNG THỰC HÀNH TRẢI NGHIỆM"
+  },
+  {
+    "bbox": [
+      898,
+      998,
+      1458,
+      1147
+    ],
+    "category": "Table",
+    "text": "<table><tr><td>Một vài mô hình toán học sử dụng hàm số mũ và hàm số lôgarit</td><td>99</td></tr><tr><td>Hoạt động thực hành trải nghiệm<br>Hình học</td><td>102</td></tr></table>"
+  },
+  {
+    "bbox": [
+      204,
+      1527,
+      766,
+      1612
+    ],
+    "category": "Section-header",
+    "text": "## CHƯƠNG VIII. CÁC QUY TẮC TÍNH XÁC SUẤT"
+  },
+  {
+    "bbox": [
+      188,
+      1644,
+      782,
+      1916
+    ],
+    "category": "Table",
+    "text": "<table><tr><td>Bài 28. Biến cố hợp, biến cố giao, biến cố độc lập</td><td>66</td></tr><tr><td>Bài 29. Công thức cộng xác suất</td><td>72</td></tr><tr><td>Bài 30. Công thức nhân xác suất cho hai biến cố độc lập</td><td>76</td></tr><tr><td>Bài tập cuối chương VIII</td><td>79</td></tr></table>"
+  },
+  {
+    "bbox": [
+      909,
+      1550,
+      1468,
+      1710
+    ],
+    "category": "Table",
+    "text": "<table><tr><td>Bài tập ôn tập cuối năm</td><td>105</td></tr><tr><td>Bảng tra cứu thuật ngữ</td><td>110</td></tr><tr><td>Bảng giải thích thuật ngữ</td><td>111</td></tr></table>"
+  },
+  {
+    "bbox": [
+      1518,
+      2204,
+      1540,
+      2236
+    ],
+    "category": "Page-footer",
+    "text": "3"
+  }
+]

@@ -1,0 +1,140 @@
+[
+  {
+    "bbox": [
+      112,
+      106,
+      1507,
+      226
+    ],
+    "category": "Text",
+    "text": "Đồ thị: Đồ thị của hàm số cắt trục tung tại điểm (0; 0), cắt trục hoành tại các điểm (0; 0) và (3; 0). Đồ thị nhận điểm (2; 2) làm tâm đối xứng."
+  },
+  {
+    "bbox": [
+      526,
+      230,
+      1118,
+      764
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      133,
+      785,
+      1423,
+      842
+    ],
+    "category": "Text",
+    "text": "b) Khảo sát sự biến thôn và vô đồ thị của hàm số $y = x^3 + 3x^2 + 6x + 4$."
+  },
+  {
+    "bbox": [
+      133,
+      860,
+      445,
+      908
+    ],
+    "category": "Text",
+    "text": "Tập xác định: $\\mathbb{R}$."
+  },
+  {
+    "bbox": [
+      133,
+      922,
+      389,
+      970
+    ],
+    "category": "Text",
+    "text": "Sự biến thôn:"
+  },
+  {
+    "bbox": [
+      133,
+      995,
+      875,
+      1051
+    ],
+    "category": "List-item",
+    "text": "- Ta có $y' = 3x^2 + 6x + 6 > 0$ với mọi $x$."
+  },
+  {
+    "bbox": [
+      133,
+      1069,
+      650,
+      1122
+    ],
+    "category": "List-item",
+    "text": "- Hàm số đồng biến trên $\\mathbb{R}$."
+  },
+  {
+    "bbox": [
+      133,
+      1134,
+      636,
+      1185
+    ],
+    "category": "List-item",
+    "text": "- Hàm số không có cực trị."
+  },
+  {
+    "bbox": [
+      133,
+      1204,
+      1032,
+      1273
+    ],
+    "category": "List-item",
+    "text": "-先知 hạn tại vô cực: $\\lim_{x \\to -\\infty} y = -\\infty$, $\\lim_{x \\to +\\infty} y = +\\infty$."
+  },
+  {
+    "bbox": [
+      133,
+      1283,
+      483,
+      1335
+    ],
+    "category": "List-item",
+    "text": "- Bảng biến thôn:"
+  },
+  {
+    "bbox": [
+      288,
+      1350,
+      1329,
+      1702
+    ],
+    "category": "Table",
+    "text": "<table><tr><td>$x$</td><td>$-\\infty$</td><td>$+\\infty$</td></tr><tr><td>$y'$</td><td colspan=\"2\">+</td></tr><tr><td>$y$</td><td>$-\\infty$</td><td>$+\\infty$</td></tr></table>"
+  },
+  {
+    "bbox": [
+      133,
+      1782,
+      800,
+      2043
+    ],
+    "category": "Text",
+    "text": "Đồ thị: Đồ thị của hàm số cắt trục tung tại điểm (0; 4), cắt trục hoành tại điểm (-1; 0). Đồ thị có tâm đối xứng là điểm (-1; 0)."
+  },
+  {
+    "bbox": [
+      948,
+      1731,
+      1473,
+      2217
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      89,
+      2241,
+      133,
+      2277
+    ],
+    "category": "Page-footer",
+    "text": "84"
+  }
+]

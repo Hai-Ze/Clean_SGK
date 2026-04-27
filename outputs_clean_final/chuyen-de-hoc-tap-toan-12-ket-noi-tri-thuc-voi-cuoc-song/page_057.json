@@ -1,0 +1,192 @@
+[
+  {
+    "bbox": [
+      150,
+      155,
+      615,
+      207
+    ],
+    "category": "Section-header",
+    "text": "## b) Phí sử dụng thẻ tín dụng"
+  },
+  {
+    "bbox": [
+      150,
+      223,
+      1497,
+      306
+    ],
+    "category": "Text",
+    "text": "Thẻ tín dụng là phương thức thanh toán an toàn, tiện lợi. Tuy nhiên, khi sử dụng thẻ tín dụng, chủ thẻ thường phải trả một số loại phí chính như sau:"
+  },
+  {
+    "bbox": [
+      150,
+      318,
+      1497,
+      403
+    ],
+    "category": "List-item",
+    "text": "- Phí phát hành thẻ: Đây là mức phí cần trả để đăng kí làm thẻ tín dụng. Tuỳ từng ngân hàng mà mức phí phát hành thẻ cũng sẽ khác nhau hoặc được miễn phí."
+  },
+  {
+    "bbox": [
+      150,
+      414,
+      1497,
+      499
+    ],
+    "category": "List-item",
+    "text": "- Phí thường niên: Đây là mức phí chủ thẻ cần đóng để duy trì thẻ. Mức phí này sẽ thu định kì hằng năm cho đến khi thẻ hết thời hạn hoặc chủ thẻ muốn sử dụng dịch vụ thẻ."
+  },
+  {
+    "bbox": [
+      150,
+      511,
+      1497,
+      673
+    ],
+    "category": "List-item",
+    "text": "- Phí chậm thanh toán: Khi đến hạn thanh toán dư nợ tín dụng, nếu chủ thẻ vẫn chưa trả đủ cho ngân hàng thì không chỉ phải chịu mức lãi suất phát sinh mà còn phải chịu thêm mức phí chậm thanh toán. Mức phí này được quy định cụ thể tuỳ vào từng ngân hàng và được áp dụng trên toàn bộ dư nợ cuối kì chưa thanh toán."
+  },
+  {
+    "bbox": [
+      150,
+      691,
+      1497,
+      861
+    ],
+    "category": "Text",
+    "text": "Sao kê thẻ tín dụng là hoá đơn do ngân hàng gửi cho chủ thẻ vào cuối mỗi kì sao kê, trong đó liệt kê tất cả các giao dịch phát sinh và số tiền dư nợ thẻ tín dụng, thông báo thời hạn thanh toán và số tiền tối thiểu cần phải thanh toán. Các ngân hàng thường gửi bảng sao kê cho chủ thẻ trước thời hạn thanh toán ít nhất 15 ngày."
+  },
+  {
+    "bbox": [
+      150,
+      876,
+      1497,
+      1048
+    ],
+    "category": "Text",
+    "text": "Nếu không thanh toán toàn bộ số tiền đã chi tiêu, khoản vay trả góp trong khoảng thời gian nhất định đã thoả thuận, chủ thẻ sẽ phải trả lãi cho ngân hàng. Thông thường, thời gian miễn lãi kéo dài khoảng từ 45 – 50 ngày (tuỳ từng ngân hàng). Nếu chủ thẻ trả đủ nợ trong thời gian miễn lãi thì sẽ không bị tính lãi."
+  },
+  {
+    "bbox": [
+      150,
+      1064,
+      1497,
+      1151
+    ],
+    "category": "Text",
+    "text": "Sau thời gian miễn lãi nếu không trả đủ số tiền đã tiêu, ngân hàng sẽ tính lãi suất thẻ tín dụng trên tổng số tiền đã sử dụng. Các loại lãi suất của thẻ tín dụng:"
+  },
+  {
+    "bbox": [
+      150,
+      1163,
+      1497,
+      1248
+    ],
+    "category": "List-item",
+    "text": "- Lãi suất chung: Đối với hoạt động mua sắm qua thẻ tín dụng, lãi suất tương đương với lãi suất vay thông thường."
+  },
+  {
+    "bbox": [
+      150,
+      1260,
+      1497,
+      1344
+    ],
+    "category": "List-item",
+    "text": "- Lãi suất rút tiền mặt: Tuỳ từng ngân hàng, mức lãi suất rút tiền mặt thường dao động từ 3 – 5% số tiền giao dịch."
+  },
+  {
+    "bbox": [
+      150,
+      1356,
+      1497,
+      1443
+    ],
+    "category": "List-item",
+    "text": "- Lãi suất đổi ngoại tệ: Khi chuyển đổi ngoại tệ trên thẻ tín dụng quốc tế, chủ thẻ sẽ phải chịu phí chuyển đổi dao động từ 2 – 4%."
+  },
+  {
+    "bbox": [
+      150,
+      1457,
+      1471,
+      1504
+    ],
+    "category": "Text",
+    "text": "Để tránh bị tính lãi suất cao khi dùng thẻ tín dụng, người dùng cần lưu ý những điểm sau:"
+  },
+  {
+    "bbox": [
+      150,
+      1516,
+      1497,
+      1639
+    ],
+    "category": "List-item",
+    "text": "- Thanh toán dư nợ đúng hạn, càng sớm càng tốt: Nên thanh toán dư nợ đúng hạn để không bị tính thêm lãi. Nếu không đủ khả năng thanh toán toàn bộ, hãy cố hold thanh toán một phần trong thời gian sớm nhất có thể."
+  },
+  {
+    "bbox": [
+      150,
+      1651,
+      741,
+      1695
+    ],
+    "category": "List-item",
+    "text": "- Chỉ rút tiền mặt khi thực sự cần thiết."
+  },
+  {
+    "bbox": [
+      150,
+      1709,
+      644,
+      1752
+    ],
+    "category": "List-item",
+    "text": "- Chi tiêu trong khả năng trả nợ."
+  },
+  {
+    "bbox": [
+      107,
+      1787,
+      1497,
+      2042
+    ],
+    "category": "Text",
+    "text": ">> **Ví dụ 1.** Thẻ tín dụng ngân hàng cho phép chủ thẻ sử dụng để thanh toán. Giả sử chị Hương đang sử dụng thẻ tín dụng có thời gian miễn lãi là 45 ngày, chu kí thanh toán từ 30/5 đến 30/6, hạn thanh toán là ngày 15/7, lãi suất áp dụng là 20%/năm và được tính lãi hằng ngày kể từ khi bắt đâu vay, với điều kiện số dư nợ tối thiểu cần thanh toán là 5% tổng tiền chi tiêu. Giả sử không có dư nợ đâu kí và trong tháng 6, chị Hương đã sử dụng thẻ tín dụng thực hiện các chi tiêu sau:"
+  },
+  {
+    "bbox": [
+      150,
+      2056,
+      1028,
+      2100
+    ],
+    "category": "List-item",
+    "text": "- Ngày 8/6 thanh toán mua hàng ở silo thị là 5 triệu đồng;"
+  },
+  {
+    "bbox": [
+      150,
+      2112,
+      901,
+      2156
+    ],
+    "category": "List-item",
+    "text": "- Ngày 15/6 thanh toán tiền hoá đơn 2 triệu đồng;"
+  },
+  {
+    "bbox": [
+      1510,
+      2207,
+      1549,
+      2241
+    ],
+    "category": "Page-footer",
+    "text": "55"
+  }
+]

@@ -1,0 +1,100 @@
+[
+  {
+    "bbox": [
+      192,
+      142,
+      812,
+      491
+    ],
+    "category": "Text",
+    "text": "3.12. Bốn trạm phát tín hiệu vô tuyến có vị trí $A, B, C, D$ theo thứ tự đó thẳng hàng và cách đều với khoảng cách 200 km (H.3.16). tại một thời điểm, bốn trạm cùng phát tín hiệu với vận tốc 292 000 km/s. Một tàu thuỷ nhận được tín hiệu từ trạm $C$ trước 0,0005 s so với tín hiệu từ trạm $B$ và nhận được tín hiệu từ trạm $D$ sớm 0,001 s so với tín hiệu từ trạm $A$."
+  },
+  {
+    "bbox": [
+      192,
+      507,
+      810,
+      593
+    ],
+    "category": "List-item",
+    "text": "a) Tính hiệu các khoảng cách từ tàu đến các trạm $B, C$."
+  },
+  {
+    "bbox": [
+      192,
+      606,
+      1012,
+      651
+    ],
+    "category": "List-item",
+    "text": "b) Tính hiệu các khoảng cách từ tàu đến các trạm $A, D$."
+  },
+  {
+    "bbox": [
+      192,
+      666,
+      1499,
+      797
+    ],
+    "category": "List-item",
+    "text": "c) Chọn hệ trục toạ độ $Oxy$ như trong Hình 3.16 (1 đơn vị trên mặt phẳng toạ độ ứng với 100 km trên thực tế). Hãy lập phương trình chính tắc của hai hyperbol đi qua vị trí $M$ của tàu. Từ đó, tính toạ độ của $M$ (các số được làm tròn đến hàng đơn vị)."
+  },
+  {
+    "bbox": [
+      192,
+      810,
+      1499,
+      897
+    ],
+    "category": "List-item",
+    "text": "d) Tính các khoảng cách từ tàu đến các trạm $B, C$ (đáp số được làm tròn đến hàng đơn vị, tính theo đơn vị km)."
+  },
+  {
+    "bbox": [
+      843,
+      154,
+      1489,
+      513
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      1102,
+      538,
+      1237,
+      570
+    ],
+    "category": "Caption",
+    "text": "Hình 3.16"
+  },
+  {
+    "bbox": [
+      488,
+      888,
+      1155,
+      1225
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      542,
+      1287,
+      1100,
+      1459
+    ],
+    "category": "Text",
+    "text": "KẾT NỐI TRI THỨC VỚI CUỘC SỐNG"
+  },
+  {
+    "bbox": [
+      1509,
+      2187,
+      1550,
+      2220
+    ],
+    "category": "Page-footer",
+    "text": "53"
+  }
+]

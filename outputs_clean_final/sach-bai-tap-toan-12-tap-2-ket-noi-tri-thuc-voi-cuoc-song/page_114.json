@@ -1,0 +1,202 @@
+[
+  {
+    "bbox": [
+      223,
+      100,
+      1022,
+      160
+    ],
+    "category": "Text",
+    "text": "Thặng dư tiêu dùng cho sản phẩm đã cho là"
+  },
+  {
+    "bbox": [
+      581,
+      179,
+      1174,
+      318
+    ],
+    "category": "Formula",
+    "text": "$$ \\int_{0}^{\\ln 100} |-0,01e^x + 19 - 17,2| \\, dx \\approx 7,56. $$"
+  },
+  {
+    "bbox": [
+      154,
+      338,
+      988,
+      399
+    ],
+    "category": "Text",
+    "text": "**Câu 29.** Xét phương trình $-5t + 10 = 0 \\Leftrightarrow t = 2$."
+  },
+  {
+    "bbox": [
+      228,
+      409,
+      1419,
+      482
+    ],
+    "category": "Text",
+    "text": "Do vậy, kể từ lúc người lái đạp phanh thi sau 2 giây ô tô đứng hẩn."
+  },
+  {
+    "bbox": [
+      228,
+      482,
+      1600,
+      579
+    ],
+    "category": "Text",
+    "text": "Quăng đường ô tô đi được kể từ lúc người lái đạp phanh đến khi ô tô đứng hẩn là"
+  },
+  {
+    "bbox": [
+      496,
+      616,
+      1265,
+      749
+    ],
+    "category": "Formula",
+    "text": "$$ s = \\int_{0}^{2} (-5t + 10) \\, dt = \\left[ -\\frac{5}{2}t^2 + 10t \\right]_{0}^{2} = 10 \\, (\\text{m}). $$"
+  },
+  {
+    "bbox": [
+      161,
+      775,
+      1597,
+      846
+    ],
+    "category": "Text",
+    "text": "**Câu 30.** Gọi $H$ là hình chiếu của $C$ trên mặt phẳng ($P$). Khoảng cách từ điểm $C$"
+  },
+  {
+    "bbox": [
+      233,
+      858,
+      1204,
+      973
+    ],
+    "category": "Formula",
+    "text": "$$ \\text{tới mặt phẳng } (P) \\text{ là } d(C; (P)) = CH = \\frac{|1 + 4 - 4 + 5|}{\\sqrt{1 + 2^2 + 2^2}} = 2. $$"
+  },
+  {
+    "bbox": [
+      233,
+      985,
+      1347,
+      1046
+    ],
+    "category": "Text",
+    "text": "Vùng quan sát là hình tròn tâm $H$ bán kính $HA$ và có diện tích là"
+  },
+  {
+    "bbox": [
+      665,
+      1068,
+      1082,
+      1136
+    ],
+    "category": "Formula",
+    "text": "$$ \\pi \\cdot (CH \\cdot \\tan 65^{\\circ})^2 \\approx 57,8. $$"
+  },
+  {
+    "bbox": [
+      161,
+      1156,
+      1559,
+      1224
+    ],
+    "category": "Text",
+    "text": "**Câu 31.** Ta có $d_1 // d_2$ nên hai đường thẳng đó xác định duy nhất một mặt phẳng ($P$)."
+  },
+  {
+    "bbox": [
+      233,
+      1228,
+      1545,
+      1301
+    ],
+    "category": "Text",
+    "text": "Giả sử có đường thẳng $d$ cắt cả 4 đường thẳng đã cho thi $d$ phải thuộc ($P$)."
+  },
+  {
+    "bbox": [
+      233,
+      1313,
+      1584,
+      1439
+    ],
+    "category": "Text",
+    "text": "Kiểm tra được các đường thẳng $d_3, d_4$ cắt ($P$) lần lượt tại $A$ và $B$. Vậy có duy nhất đường thẳng $AB$ cắt cả 4 đường thẳng đã cho."
+  },
+  {
+    "bbox": [
+      156,
+      1451,
+      1039,
+      1577
+    ],
+    "category": "Text",
+    "text": "**Câu 32.** Ta có: $P\\left(\\frac{\\sqrt{6}}{4}; \\frac{\\sqrt{6}}{4}; \\frac{1}{2}\\right)$, $Q\\left(\\frac{\\sqrt{2}}{4}; \\frac{\\sqrt{2}}{4}; \\frac{\\sqrt{3}}{2}\\right)$."
+  },
+  {
+    "bbox": [
+      226,
+      1605,
+      1075,
+      1745
+    ],
+    "category": "Formula",
+    "text": "$$ \\text{Từ đó } \\cos(\\widehat{POQ}) = \\frac{\\overline{OP} \\cdot \\overline{OQ}}{|\\overline{OP}| \\cdot |\\overline{OQ}|} = \\frac{\\sqrt{3}}{2} \\Rightarrow \\widehat{POQ} = \\frac{\\pi}{6}. $$"
+  },
+  {
+    "bbox": [
+      226,
+      1771,
+      934,
+      1822
+    ],
+    "category": "Text",
+    "text": "Khoảng cách trên mặt đất từ $P$ tới $Q$ là"
+  },
+  {
+    "bbox": [
+      624,
+      1852,
+      1109,
+      1948
+    ],
+    "category": "Formula",
+    "text": "$$ \\frac{30 \\cdot 2\\pi}{360} \\cdot 6\\,371 \\approx 3\\,335,8478. $$"
+  },
+  {
+    "bbox": [
+      152,
+      1968,
+      1210,
+      2030
+    ],
+    "category": "Text",
+    "text": "**Câu 33.** Gọi biến cố $A$: “Lấy từ chuồng I ra được thỏa trắng”;"
+  },
+  {
+    "bbox": [
+      508,
+      2038,
+      1203,
+      2097
+    ],
+    "category": "Text",
+    "text": "$B$: “Lấy từ chuồng II ra được thỏa trắng”;"
+  },
+  {
+    "bbox": [
+      1509,
+      2219,
+      1565,
+      2254
+    ],
+    "category": "Page-footer",
+    "text": "117"
+  }
+]

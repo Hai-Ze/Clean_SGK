@@ -1,0 +1,242 @@
+[
+  {
+    "bbox": [
+      195,
+      193,
+      886,
+      241
+    ],
+    "category": "Text",
+    "text": "+ Chọn hệ phương trình bậc nhất ba ẩn, ấn 2"
+  },
+  {
+    "bbox": [
+      195,
+      255,
+      773,
+      299
+    ],
+    "category": "Text",
+    "text": "Màn hình máy tính sẽ hiện thị như sau:"
+  },
+  {
+    "bbox": [
+      712,
+      311,
+      966,
+      412
+    ],
+    "category": "Picture",
+    "text": ""
+  },
+  {
+    "bbox": [
+      195,
+      435,
+      821,
+      480
+    ],
+    "category": "Text",
+    "text": "+ Nhập các hệ số để giải hệ phương trình."
+  },
+  {
+    "bbox": [
+      107,
+      514,
+      146,
+      558
+    ],
+    "category": "Picture",
+    "text": ""
+  },
+  {
+    "bbox": [
+      150,
+      514,
+      983,
+      558
+    ],
+    "category": "Text",
+    "text": "Ví dụ 7. Dùng máy tính cầm tay tìm nghiệm của các hệ sau:"
+  },
+  {
+    "bbox": [
+      150,
+      571,
+      452,
+      719
+    ],
+    "category": "Formula",
+    "text": "$$ \\text{a)} \\begin{cases} x + y + z = 7 \\\\ 3x - 2y + 2z = 5 \\\\ 4x - y + 3z = 10; \\end{cases} $$"
+  },
+  {
+    "bbox": [
+      802,
+      571,
+      1126,
+      719
+    ],
+    "category": "Formula",
+    "text": "$$ \\text{b)} \\begin{cases} x + y + 2z = 9 \\\\ 2x - y + 3z = 9 \\\\ 5x + 2y + 9z = 36. \\end{cases} $$"
+  },
+  {
+    "bbox": [
+      150,
+      738,
+      216,
+      772
+    ],
+    "category": "Section-header",
+    "text": "Giải"
+  },
+  {
+    "bbox": [
+      195,
+      789,
+      644,
+      834
+    ],
+    "category": "Text",
+    "text": "a) Ta ấn liên tiếp dãy các phím"
+  },
+  {
+    "bbox": [
+      595,
+      841,
+      1047,
+      1039
+    ],
+    "category": "Text",
+    "text": "MODE 5 2 1 = 1 = 1 = 7 = 3 = - 2 = 2 = 5 = 4 = - 1 = 3 = 10 = ="
+  },
+  {
+    "bbox": [
+      195,
+      1058,
+      1085,
+      1102
+    ],
+    "category": "Text",
+    "text": "Thấy hiện ra trên màn hình dòng chữ “No-Solution” như sau:"
+  },
+  {
+    "bbox": [
+      692,
+      1113,
+      954,
+      1218
+    ],
+    "category": "Picture",
+    "text": ""
+  },
+  {
+    "bbox": [
+      195,
+      1227,
+      818,
+      1268
+    ],
+    "category": "Text",
+    "text": "Tức là hệ phương trình đã cho vô nghiệm."
+  },
+  {
+    "bbox": [
+      195,
+      1279,
+      644,
+      1323
+    ],
+    "category": "Text",
+    "text": "b) Ta ấn liên tiếp dãy các phím"
+  },
+  {
+    "bbox": [
+      592,
+      1338,
+      1052,
+      1537
+    ],
+    "category": "Text",
+    "text": "MODE 5 2 1 = 1 = 2 = 9 = 2 = - 1 = 3 = 9 = 5 = 2 = 9 = 36 = ="
+  },
+  {
+    "bbox": [
+      195,
+      1566,
+      1072,
+      1610
+    ],
+    "category": "Text",
+    "text": "Thấy hiện ra trên màn hình dòng chữ “Infinite Sol” như sau:"
+  },
+  {
+    "bbox": [
+      698,
+      1623,
+      951,
+      1724
+    ],
+    "category": "Picture",
+    "text": ""
+  },
+  {
+    "bbox": [
+      195,
+      1745,
+      907,
+      1789
+    ],
+    "category": "Text",
+    "text": "Tức là hệ phương trình đã cho có vô số nghiệm."
+  },
+  {
+    "bbox": [
+      107,
+      1815,
+      146,
+      1858
+    ],
+    "category": "Picture",
+    "text": ""
+  },
+  {
+    "bbox": [
+      150,
+      1815,
+      1497,
+      1898
+    ],
+    "category": "Text",
+    "text": "Lpolation 4. Sử dụng máy tính cầm tay tìm nghiệm của các hệ phương trình trong Ví dụ 3, Ví dụ 4, Ví dụ 5 và Lpolation 3."
+  },
+  {
+    "bbox": [
+      107,
+      1920,
+      146,
+      1963
+    ],
+    "category": "Picture",
+    "text": ""
+  },
+  {
+    "bbox": [
+      150,
+      1918,
+      1499,
+      2133
+    ],
+    "category": "Text",
+    "text": "Vận dụng 2. Ati một quốc gia, khoảng 400 loài động vật nằm trong danh sách các loài có nguy cơ tuyệt chủng. Các nhóm động vật có vú, chim và cá chiếm 55% các loài có nguy cơ tuyệt chủng. Nhóm chim chiếm nhiều hơn 0,7% so với nhóm cá, nhóm cá chiếm nhiều hơn 1,5% so với động vật có vú. Hỏi mỗi nhóm động vật có vú, chim và cá chiếm bao nhiêu phần trăm trong các loài có nguy cơ tuyệt chủng?"
+  },
+  {
+    "bbox": [
+      1512,
+      2187,
+      1549,
+      2221
+    ],
+    "category": "Page-footer",
+    "text": "13"
+  }
+]

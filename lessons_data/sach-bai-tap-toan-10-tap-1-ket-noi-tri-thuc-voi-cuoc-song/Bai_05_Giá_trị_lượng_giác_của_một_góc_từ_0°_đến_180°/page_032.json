@@ -1,0 +1,192 @@
+[
+  {
+    "bbox": [
+      138,
+      189,
+      1029,
+      235
+    ],
+    "category": "Formula",
+    "text": "b) $B = \\tan 135^{\\circ} + \\cot 60^{\\circ} \\cdot \\cot 30^{\\circ} - \\tan 60^{\\circ} \\cdot \\tan 150^{\\circ}$;"
+  },
+  {
+    "bbox": [
+      138,
+      267,
+      891,
+      313
+    ],
+    "category": "Formula",
+    "text": "c) $C = 2\\sin 60^{\\circ} \\cdot \\tan 150^{\\circ} - \\cos 180^{\\circ} \\cdot \\cot 45^{\\circ}$."
+  },
+  {
+    "bbox": [
+      138,
+      338,
+      217,
+      378
+    ],
+    "category": "Section-header",
+    "text": "Giải"
+  },
+  {
+    "bbox": [
+      138,
+      393,
+      518,
+      443
+    ],
+    "category": "Text",
+    "text": "a) Từ Bảng 3.1 ta thấy"
+  },
+  {
+    "bbox": [
+      192,
+      456,
+      1472,
+      563
+    ],
+    "category": "Formula",
+    "text": "$$ \\sin 45^{\\circ} = \\frac{1}{\\sqrt{2}} = -\\cos 135^{\\circ}, \\cos 60^{\\circ} = \\frac{1}{2} = \\sin 150^{\\circ} \\text{ và } \\cos 30^{\\circ} = \\frac{\\sqrt{3}}{2} = \\sin 120^{\\circ}. $$"
+  },
+  {
+    "bbox": [
+      186,
+      582,
+      1313,
+      690
+    ],
+    "category": "Formula",
+    "text": "$$ \\text{Từ đó suy ra } A = \\frac{1}{\\sqrt{2}} \\cdot \\left(-\\frac{1}{\\sqrt{2}}\\right) + \\frac{1}{2} \\cdot \\frac{1}{2} - \\frac{\\sqrt{3}}{2} \\cdot \\frac{\\sqrt{3}}{2} = -\\frac{1}{2} + \\frac{1}{4} - \\frac{3}{4} = -1. $$"
+  },
+  {
+    "bbox": [
+      138,
+      717,
+      1377,
+      815
+    ],
+    "category": "Formula",
+    "text": "b) Do $\\tan 135^{\\circ} = -1, \\cot 60^{\\circ} = \\frac{1}{\\sqrt{3}}, \\cot 30^{\\circ} = \\tan 60^{\\circ} = \\sqrt{3}, \\tan 150^{\\circ} = -\\frac{1}{\\sqrt{3}}$"
+  },
+  {
+    "bbox": [
+      186,
+      842,
+      855,
+      944
+    ],
+    "category": "Formula",
+    "text": "$$ \\text{nên } B = -1 + \\frac{1}{\\sqrt{3}} \\cdot \\sqrt{3} - \\sqrt{3} \\cdot \\left(-\\frac{1}{\\sqrt{3}}\\right) = 1. $$"
+  },
+  {
+    "bbox": [
+      138,
+      966,
+      1466,
+      1073
+    ],
+    "category": "Formula",
+    "text": "c) Những từ Bảng 3.1, $\\sin 60^{\\circ} = \\frac{\\sqrt{3}}{2}, \\tan 150^{\\circ} = -\\frac{1}{\\sqrt{3}}, \\cos 180^{\\circ} = -1$ và $\\cot 45^{\\circ} = 1$."
+  },
+  {
+    "bbox": [
+      186,
+      1096,
+      298,
+      1140
+    ],
+    "category": "Text",
+    "text": "Suy ra"
+  },
+  {
+    "bbox": [
+      537,
+      1153,
+      1078,
+      1262
+    ],
+    "category": "Formula",
+    "text": "$$ C = 2 \\cdot \\frac{\\sqrt{3}}{2} \\cdot \\left(-\\frac{1}{\\sqrt{3}}\\right) - (-1) \\cdot 1 = 0. $$"
+  },
+  {
+    "bbox": [
+      138,
+      1281,
+      1486,
+      1377
+    ],
+    "category": "Text",
+    "text": "Chú ý. Nếu để ý đến mối liên hệ giữa các góc có trong biểu thức, như các góc bù nhau, các góc phụ nhau, thì ta có thể giải bài toán theo cách sau:"
+  },
+  {
+    "bbox": [
+      138,
+      1400,
+      1301,
+      1448
+    ],
+    "category": "Text",
+    "text": "a) Do $135^{\\circ} = 180^{\\circ} - 45^{\\circ}, 150^{\\circ} = 180^{\\circ} - 30^{\\circ}, 120^{\\circ} = 180^{\\circ} - 60^{\\circ}$ nên"
+  },
+  {
+    "bbox": [
+      335,
+      1471,
+      1333,
+      1643
+    ],
+    "category": "Formula",
+    "text": "$$ \\begin{aligned} A &= \\sin 45^{\\circ} \\cdot (-\\cos 45^{\\circ}) + \\cos 60^{\\circ} \\cdot \\sin 30^{\\circ} - \\cos 30^{\\circ} \\cdot \\sin 60^{\\circ} \\\\ &= \\frac{1}{\\sqrt{2}} \\cdot \\left(-\\frac{1}{\\sqrt{2}}\\right) + \\frac{1}{2} \\cdot \\frac{1}{2} - \\frac{\\sqrt{3}}{2} \\cdot \\frac{\\sqrt{3}}{2} = -\\frac{1}{2} + \\frac{1}{4} - \\frac{3}{4} = -1. \\end{aligned} $$"
+  },
+  {
+    "bbox": [
+      138,
+      1674,
+      1262,
+      1722
+    ],
+    "category": "Text",
+    "text": "b) Do $135^{\\circ} = 180^{\\circ} - 45^{\\circ}, 60^{\\circ} = 90^{\\circ} - 30^{\\circ}, 150^{\\circ} = 180^{\\circ} - 30^{\\circ}$ nên"
+  },
+  {
+    "bbox": [
+      511,
+      1753,
+      1103,
+      1801
+    ],
+    "category": "Formula",
+    "text": "$$ B = -1 + 1 - \\tan 60^{\\circ} \\cdot (-\\tan 30^{\\circ}) = 1. $$"
+  },
+  {
+    "bbox": [
+      138,
+      1834,
+      628,
+      1882
+    ],
+    "category": "Text",
+    "text": "c) Do $150^{\\circ} = 180^{\\circ} - 30^{\\circ}$ nên"
+  },
+  {
+    "bbox": [
+      466,
+      1899,
+      1198,
+      2085
+    ],
+    "category": "Formula",
+    "text": "$$ \\begin{aligned} C &= 2\\sin 60^{\\circ} \\cdot (-\\tan 30^{\\circ}) - \\cos 180^{\\circ} \\cdot \\cot 45^{\\circ} \\\\ &= 2 \\cdot \\frac{\\sqrt{3}}{2} \\cdot \\left(-\\frac{1}{\\sqrt{3}}\\right) - (-1) \\cdot 1 = 0. \\end{aligned} $$"
+  },
+  {
+    "bbox": [
+      1439,
+      2196,
+      1482,
+      2230
+    ],
+    "category": "Page-footer",
+    "text": "31"
+  }
+]

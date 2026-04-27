@@ -1,0 +1,122 @@
+[
+  {
+    "bbox": [
+      105,
+      135,
+      365,
+      354
+    ],
+    "category": "Page-header",
+    "text": "KẾT NỐI TRI THỨC\nVỚI CUỘC SỐNG"
+  },
+  {
+    "bbox": [
+      686,
+      148,
+      1085,
+      186
+    ],
+    "category": "Page-header",
+    "text": "HÀ HUY KHOÁI (Tổng Chủ biên)"
+  },
+  {
+    "bbox": [
+      686,
+      190,
+      1307,
+      228
+    ],
+    "category": "Page-header",
+    "text": "CUNG THẾ ANH – TRẤN VĂN TẤN (đồng Chủ biên)"
+  },
+  {
+    "bbox": [
+      686,
+      231,
+      1458,
+      269
+    ],
+    "category": "Page-header",
+    "text": "NGUYỄN ĐẠT ĐĂNG – PHẠM HOÀNG HÀ – ĐĂNG ĐÌNH HANH"
+  },
+  {
+    "bbox": [
+      686,
+      274,
+      1287,
+      312
+    ],
+    "category": "Page-header",
+    "text": "DƯƠNG ANH TUẤN – NGUYỄN CHU GIA VƯỢNG"
+  },
+  {
+    "bbox": [
+      222,
+      411,
+      923,
+      500
+    ],
+    "category": "Text",
+    "text": "CHUYÊN ĐỀ HỌC TẬP"
+  },
+  {
+    "bbox": [
+      212,
+      507,
+      1001,
+      792
+    ],
+    "category": "Title",
+    "text": "TOÁN"
+  },
+  {
+    "bbox": [
+      1150,
+      584,
+      1385,
+      761
+    ],
+    "category": "Text",
+    "text": "10"
+  },
+  {
+    "bbox": [
+      110,
+      1426,
+      722,
+      1591
+    ],
+    "category": "Formula",
+    "text": "$$\n(a + b)^n = \\sum_{k=0}^{n} C_n^k a^{n-k} b^k\n$$"
+  },
+  {
+    "bbox": [
+      140,
+      2057,
+      234,
+      2182
+    ],
+    "category": "Page-footer",
+    "text": "GD"
+  },
+  {
+    "bbox": [
+      245,
+      2132,
+      906,
+      2182
+    ],
+    "category": "Page-footer",
+    "text": "NHÀ XUẤT BẢN GIÁO DỤC VIỆT NAM"
+  },
+  {
+    "bbox": [
+      1301,
+      1937,
+      1552,
+      2190
+    ],
+    "category": "Page-footer",
+    "text": "NHÀ XUẤT BẢN GIÁO DỤC VIỆT NAM\nBẢN HẤU\nTháng 12 - 2021"
+  }
+]

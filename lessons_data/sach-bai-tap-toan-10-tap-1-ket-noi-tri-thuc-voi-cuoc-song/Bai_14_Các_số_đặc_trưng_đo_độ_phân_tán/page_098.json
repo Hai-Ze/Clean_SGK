@@ -1,0 +1,122 @@
+[
+  {
+    "bbox": [
+      308,
+      185,
+      1158,
+      349
+    ],
+    "category": "Formula",
+    "text": "$$ \\begin{aligned} AC^2 &= AB^2 + BC^2 - 2 \\cdot AB \\cdot BC \\cdot \\cos \\widehat{ABC} \\\\ &= 2500 + 16900 - 2 \\cdot 50 \\cdot 130 \\cdot \\left(-\\frac{1}{2}\\right) = 25900. \\end{aligned} $$"
+  },
+  {
+    "bbox": [
+      188,
+      369,
+      741,
+      422
+    ],
+    "category": "Text",
+    "text": "Suy ra $AC = 10\\sqrt{259} \\approx 161$ (km)."
+  },
+  {
+    "bbox": [
+      366,
+      443,
+      1302,
+      1205
+    ],
+    "category": "Picture",
+    "text": ""
+  },
+  {
+    "bbox": [
+      746,
+      1228,
+      879,
+      1261
+    ],
+    "category": "Caption",
+    "text": "Hình 3.7"
+  },
+  {
+    "bbox": [
+      188,
+      1292,
+      1475,
+      1382
+    ],
+    "category": "Text",
+    "text": "b) Áp dụng định lí sin cho tam giác $ABC$ ta được $\\sin \\widehat{CAB} = \\frac{BC}{AC} \\cdot \\sin \\widehat{ABC} \\approx 0,6993$."
+  },
+  {
+    "bbox": [
+      188,
+      1397,
+      1485,
+      1499
+    ],
+    "category": "Text",
+    "text": "Suy ra $\\widehat{CAB} \\approx 44^\\circ$ và do đó $AC$ chếnh về hướng Tây một góc $44^\\circ - 24^\\circ = 20^\\circ$ so với phương bắc."
+  },
+  {
+    "bbox": [
+      188,
+      1522,
+      739,
+      1567
+    ],
+    "category": "Text",
+    "text": "Vậy hướng từ $A$ tới $C$ là $N20^\\circ W$."
+  },
+  {
+    "bbox": [
+      141,
+      1586,
+      1461,
+      1692
+    ],
+    "category": "Text",
+    "text": "3.11. Coi điểm xuất phát là $A$, điểm tàu chuyển hướng là $B$ và đích đến là $C$ (H.3.8). Theo giả thiết"
+  },
+  {
+    "bbox": [
+      551,
+      1710,
+      1117,
+      1760
+    ],
+    "category": "Formula",
+    "text": "$$ \\widehat{ABC} = 180^\\circ - (10^\\circ + 20^\\circ) = 150^\\circ. $$"
+  },
+  {
+    "bbox": [
+      150,
+      1791,
+      1471,
+      2057
+    ],
+    "category": "Picture",
+    "text": ""
+  },
+  {
+    "bbox": [
+      746,
+      2080,
+      877,
+      2113
+    ],
+    "category": "Caption",
+    "text": "Hình 3.8"
+  },
+  {
+    "bbox": [
+      1441,
+      2197,
+      1485,
+      2229
+    ],
+    "category": "Page-footer",
+    "text": "97"
+  }
+]

@@ -1,0 +1,151 @@
+[
+  {
+    "bbox": [
+      146,
+      140,
+      638,
+      460
+    ],
+    "category": "Page-header",
+    "text": "HOẠT ĐỘNG\nTHỰC HÀNH\nTRẢI NGHIỆM"
+  },
+  {
+    "bbox": [
+      398,
+      659,
+      1299,
+      799
+    ],
+    "category": "Section-header",
+    "text": "MỘT VÀI ÁP DỤNG CỦA TOÁN HỌC\nTRONG TÀI CHÍNH"
+  },
+  {
+    "bbox": [
+      174,
+      896,
+      351,
+      944
+    ],
+    "category": "Section-header",
+    "text": "MỤC TIÊU"
+  },
+  {
+    "bbox": [
+      174,
+      956,
+      1471,
+      1037
+    ],
+    "category": "Text",
+    "text": "Học sinh biết vận dụng toán học để giải quyết một số vấn đề tài chính như bài toán gửi tiết kiệm tích luỹ, bài toán vay trả góp."
+  },
+  {
+    "bbox": [
+      150,
+      1111,
+      296,
+      1154
+    ],
+    "category": "Text",
+    "text": "Chuẩn bị:"
+  },
+  {
+    "bbox": [
+      150,
+      1168,
+      1039,
+      1212
+    ],
+    "category": "List-item",
+    "text": "- Bảng lãi suất gửi tiết kiệm tích luỹ của một số ngân hàng;"
+  },
+  {
+    "bbox": [
+      150,
+      1216,
+      1245,
+      1261
+    ],
+    "category": "List-item",
+    "text": "- Bảng lãi suất vay trả góp (khi mua nhà, ô tô, ...) của một số ngân hàng;"
+  },
+  {
+    "bbox": [
+      150,
+      1265,
+      455,
+      1310
+    ],
+    "category": "List-item",
+    "text": "- máy tính cầm tay."
+  },
+  {
+    "bbox": [
+      150,
+      1323,
+      992,
+      1366
+    ],
+    "category": "Text",
+    "text": "Thực hiện: Chia lớp làm bốn nhóm và tiến hành như sau:"
+  },
+  {
+    "bbox": [
+      150,
+      1381,
+      1497,
+      1464
+    ],
+    "category": "Text",
+    "text": "Bước 1. Các nhóm cùng thực hiện HĐ1, HĐ2, HĐ3 trong bài học, dưới sự hướng dẫn của giáo viên, để hiểu các khái niệm và công thức cần thiết."
+  },
+  {
+    "bbox": [
+      150,
+      1477,
+      1497,
+      1602
+    ],
+    "category": "Text",
+    "text": "Bước 2. Dựa vào dữ liệu đã có ở phần Chuẩn bị và gọi ý trong các Vận dụng trong bài học, GV đặt ra nhiệm vụ thực tế cụ thể cho từng nhóm. Mối nhóm sẽ thực hiện một nhiệm vụ riêng. Các nhóm hoàn thành nhiệm vụ được giao, sau đó báo cáo trước lớp."
+  },
+  {
+    "bbox": [
+      150,
+      1633,
+      910,
+      1998
+    ],
+    "category": "Text",
+    "text": "Nhiều giao dịch tài chính như gửi tiết kiệm tích luỹ, vay trả góp, ... liên quan đến các khoản thanh toán được thực hiện đều đặn. Ví dụ, nếu gửi đều đặn 5 triệu đồng mỗi tháng vào một tài khoản tích luỹ có lãi suất 6% một năm, thì giá trị tài khoản của bạn sẽ là bao nhiêu vào cuối năm thứ 5? Nếu vay 1 tỉ đồng để mua nhà với lãi suất 9% một năm, thì số tiền bạn phải trả hằng tháng là bao nhiêu để có thể trả hết khoản vay này trong 10 năm?"
+  },
+  {
+    "bbox": [
+      945,
+      1645,
+      1494,
+      2002
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      150,
+      2035,
+      1500,
+      2120
+    ],
+    "category": "Text",
+    "text": "Những câu hỏi như vậy liên quan đến tổng các số hạng của một dãy số. Trong bài này, chúng ta sẽ sử dụng kiến thức về công thức lãi kép và cấp số nhân để trả lời những câu hỏi này."
+  },
+  {
+    "bbox": [
+      1503,
+      2203,
+      1558,
+      2239
+    ],
+    "category": "Page-footer",
+    "text": "125"
+  }
+]

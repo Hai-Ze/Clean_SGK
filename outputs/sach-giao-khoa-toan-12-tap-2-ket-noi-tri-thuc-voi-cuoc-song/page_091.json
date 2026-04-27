@@ -1,0 +1,129 @@
+[
+  {
+    "bbox": [
+      148,
+      155,
+      1500,
+      244
+    ],
+    "category": "Text",
+    "text": "bò từ một vị trí ở phần giấy được tô màu đỏ sang bất kì vị trí nào ở phần giấy được tô màu xanh mà không cần leo qua mép của mặt Mobius."
+  },
+  {
+    "bbox": [
+      148,
+      257,
+      1394,
+      304
+    ],
+    "category": "Text",
+    "text": "Trong không gian toạ độ Oxyz, tập những điểm có toạ độ $(x; y; z)$ được xác định bởi"
+  },
+  {
+    "bbox": [
+      628,
+      315,
+      1061,
+      627
+    ],
+    "category": "Formula",
+    "text": "$$\n\\begin{cases} x = \\left(1 + \\frac{v}{2} \\cdot \\cos\\left(\\frac{u}{2}\\right)\\right) \\cdot \\cos(u) \\\\ y = \\left(1 + \\frac{v}{2} \\cdot \\cos\\left(\\frac{u}{2}\\right)\\right) \\cdot \\sin(u) \\\\ z = \\frac{v}{2} \\cdot \\sin\\left(\\frac{u}{2}\\right) \\end{cases}\n$$"
+  },
+  {
+    "bbox": [
+      193,
+      644,
+      1497,
+      690
+    ],
+    "category": "Text",
+    "text": "(với $u, v$ là các tham số thay đổi, thoả mãn $0 \\le u < 2\\pi$ và $-1 \\le v \\le 1$), là một mặt Mobius."
+  },
+  {
+    "bbox": [
+      148,
+      730,
+      1381,
+      777
+    ],
+    "category": "Text",
+    "text": "Ta có thể sử dụng phần mềm GeoGebra để vẽ mặt Mobius trên theo các bước sau:"
+  },
+  {
+    "bbox": [
+      148,
+      790,
+      1500,
+      879
+    ],
+    "category": "List-item",
+    "text": "- Bước 1. Mở phần mềm GeoGebra, vào mục Phối cảnh\\Vẽ đồ hoa 3D, chọn int tri hệ trục toạ độ, Show Plane."
+  },
+  {
+    "bbox": [
+      148,
+      896,
+      1275,
+      939
+    ],
+    "category": "List-item",
+    "text": "- Bước 2. Trong ô Nhập lệnh, nhập phương trình của mặt Mobius như sau:"
+  },
+  {
+    "bbox": [
+      333,
+      951,
+      1311,
+      1246
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      193,
+      1265,
+      654,
+      1309
+    ],
+    "category": "Text",
+    "text": "Trên màn hình int tri hình vẽ:"
+  },
+  {
+    "bbox": [
+      726,
+      1286,
+      1046,
+      1512
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      148,
+      1531,
+      1500,
+      1620
+    ],
+    "category": "List-item",
+    "text": "- Bước 3. Để đổi màu cho hình vẽ, chọn mặt cần đổi màu trong ô Nhập lệnh, nháy chuột phải và chọn thiết lập. Trong mục thiết lập, chọn mục Màu sắc:"
+  },
+  {
+    "bbox": [
+      433,
+      1642,
+      1250,
+      2158
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      1509,
+      2208,
+      1549,
+      2241
+    ],
+    "category": "Page-footer",
+    "text": "89"
+  }
+]

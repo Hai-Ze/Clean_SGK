@@ -1,0 +1,192 @@
+[
+  {
+    "bbox": [
+      146,
+      128,
+      363,
+      185
+    ],
+    "category": "Section-header",
+    "text": "## B – Ví dụ"
+  },
+  {
+    "bbox": [
+      146,
+      194,
+      1565,
+      359
+    ],
+    "category": "Text",
+    "text": "**Ví dụ 1.** Xác suất để ngày mai trời mua là 0,2. Nếu trời mua thì ông An đi làm bằng xe buýt với xác suất 0,5. Nếu trời không mua thì ông An đi làm bằng xe buýt với xác suất 0,05. Tính xác suất để ngày mai ông An đi làm bằng xe buýt."
+  },
+  {
+    "bbox": [
+      146,
+      355,
+      225,
+      395
+    ],
+    "category": "Text",
+    "text": "**Giải**"
+  },
+  {
+    "bbox": [
+      196,
+      413,
+      860,
+      470
+    ],
+    "category": "Text",
+    "text": "Gọi A là biến cố: “Ngày mai trời mua”;"
+  },
+  {
+    "bbox": [
+      261,
+      473,
+      1012,
+      534
+    ],
+    "category": "Text",
+    "text": "B là biến cố: “Ông An đi làm bằng xe buýt”."
+  },
+  {
+    "bbox": [
+      201,
+      543,
+      795,
+      611
+    ],
+    "category": "Formula",
+    "text": "$$\nP(A) = 0,2; P(\\bar{A}) = 1 - P(A) = 0,8.\n$$"
+  },
+  {
+    "bbox": [
+      201,
+      642,
+      732,
+      710
+    ],
+    "category": "Formula",
+    "text": "$$\nP(B|A) = 0,5; P(B|\\bar{A}) = 0,05.\n$$"
+  },
+  {
+    "bbox": [
+      196,
+      729,
+      921,
+      785
+    ],
+    "category": "Text",
+    "text": "Theo công thức xác suất toàn phần ta có:"
+  },
+  {
+    "bbox": [
+      280,
+      801,
+      1438,
+      871
+    ],
+    "category": "Formula",
+    "text": "$$\nP(B) = P(A) \\cdot P(B|A) + P(\\bar{A}) \\cdot P(B|\\bar{A}) = 0,2 \\cdot 0,5 + 0,8 \\cdot 0,05 = 0,14.\n$$"
+  },
+  {
+    "bbox": [
+      146,
+      884,
+      1555,
+      1125
+    ],
+    "category": "Text",
+    "text": "**Ví dụ 2.** Trong một vùng dân cư tỉ lệ nhiễm Covid là 2%. Nếu một người bị nhiễm Covid thì khi xét nghiệm, xác suất cho kết quả dương tính là 0,95. Nếu một người không bị nhiễm Covid thì khi xét nghiệm, xác suất cho kết quả dương tính là 0,03. Giả sử một người khi xét nghiệm cho kết quả dương tính. Tính xác suất để người đó bị nhiễm Covid."
+  },
+  {
+    "bbox": [
+      146,
+      1136,
+      225,
+      1176
+    ],
+    "category": "Text",
+    "text": "**Giải**"
+  },
+  {
+    "bbox": [
+      205,
+      1193,
+      928,
+      1246
+    ],
+    "category": "Text",
+    "text": "Gọi A là biến cố: “Người đó nhiễm Covid”;"
+  },
+  {
+    "bbox": [
+      269,
+      1251,
+      1138,
+      1308
+    ],
+    "category": "Text",
+    "text": "B là biến cố: “Xét nghiệm cho kết quả dương tính”."
+  },
+  {
+    "bbox": [
+      188,
+      1320,
+      1353,
+      1393
+    ],
+    "category": "Formula",
+    "text": "$$\n\\text{Ta có: } P(A) = 0,02; P(\\bar{A}) = 0,98; P(B|A) = 0,95; P(B|\\bar{A}) = 0,03.\n$$"
+  },
+  {
+    "bbox": [
+      186,
+      1409,
+      702,
+      1456
+    ],
+    "category": "Text",
+    "text": "Theo công thức Bayes, ta có:"
+  },
+  {
+    "bbox": [
+      201,
+      1473,
+      948,
+      1729
+    ],
+    "category": "Formula",
+    "text": "$$\n\\begin{aligned} P(A|B) &= \\frac{P(A) \\cdot P(B|A)}{P(A) \\cdot P(B|A) + P(\\bar{A}) \\cdot P(B|\\bar{A})} \\\\ &= \\frac{0,02 \\cdot 0,95}{0,02 \\cdot 0,95 + 0,98 \\cdot 0,03} \\approx 0,3926. \\end{aligned}\n$$"
+  },
+  {
+    "bbox": [
+      127,
+      1785,
+      388,
+      1844
+    ],
+    "category": "Section-header",
+    "text": "## C – Bioscience"
+  },
+  {
+    "bbox": [
+      125,
+      1873,
+      1551,
+      2131
+    ],
+    "category": "List-item",
+    "text": "6.7. Trong kí thi học sinh giải quốc gia, tỉnh X có hai đội tuyền môn Toán và môn Ngữ văn tham dự. Đội tuyền Toán có 10 em, đội tuyền Ngữ văn có 8 em. Xác suất có giải của mỗi em trong đội tuyền Toán là 0,8; trong đội tuyền Ngữ văn là 0,7. Sau giải lấy ngẫu nhiên một em của tỉnh X trong số các em thi học sinh giải môn Toán và môn Ngữ văn. Tính xác suất để đó là một em được giải."
+  },
+  {
+    "bbox": [
+      118,
+      2232,
+      162,
+      2266
+    ],
+    "category": "Page-footer",
+    "text": "44"
+  }
+]

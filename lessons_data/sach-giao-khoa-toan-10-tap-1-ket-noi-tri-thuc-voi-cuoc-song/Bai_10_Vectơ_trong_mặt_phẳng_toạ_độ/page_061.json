@@ -1,0 +1,222 @@
+[
+  {
+    "bbox": [
+      186,
+      192,
+      366,
+      286
+    ],
+    "category": "Page-header",
+    "text": "Bài 10"
+  },
+  {
+    "bbox": [
+      466,
+      202,
+      1179,
+      336
+    ],
+    "category": "Page-header",
+    "text": "VECTƠ TRONG MẠT PHẢNG TOẠ ĐỘ"
+  },
+  {
+    "bbox": [
+      216,
+      411,
+      422,
+      457
+    ],
+    "category": "Section-header",
+    "text": "THUẬT NGỮ"
+  },
+  {
+    "bbox": [
+      216,
+      462,
+      491,
+      502
+    ],
+    "category": "List-item",
+    "text": "- ặt phẳng toạ độ"
+  },
+  {
+    "bbox": [
+      216,
+      508,
+      485,
+      547
+    ],
+    "category": "List-item",
+    "text": "- Toạ độ của vecto"
+  },
+  {
+    "bbox": [
+      515,
+      405,
+      859,
+      454
+    ],
+    "category": "Section-header",
+    "text": "KIỂN THỨC, KĨ NĂNG"
+  },
+  {
+    "bbox": [
+      515,
+      462,
+      1459,
+      538
+    ],
+    "category": "List-item",
+    "text": "- NHận biết toạ độ của vecto và thể hiện các phép toán vecto theo toạ độ."
+  },
+  {
+    "bbox": [
+      515,
+      544,
+      1457,
+      586
+    ],
+    "category": "List-item",
+    "text": "- Thể hiện mối quan hệ giữa các vecto thông qua toạ độ của chúng."
+  },
+  {
+    "bbox": [
+      515,
+      590,
+      1461,
+      669
+    ],
+    "category": "List-item",
+    "text": "- Ứng dụng của toạ độ vecto trong bài toán xác định vị trí của vật trên mặt phẳng toạ độ."
+  },
+  {
+    "bbox": [
+      181,
+      737,
+      688,
+      1185
+    ],
+    "category": "Text",
+    "text": "Một bản tin dự báo thời tiết thể hiện đường đi trong 12 giờ của một cơn bão trên một mặt phẳng toạ độ. Trong khoảng thời gian đó, tâm bão di chuyển thẳng đều từ vị trí có toạ độ (13,8; 108,3) đến vị trí có toạ độ (14,1; 106,3). Dựa vào thông tin trên, liệu ta có thể dự đoán được vị trí của tâm bão tại thời điểm bất kí trong khoảng thời gian 12 giờ đó hay không?"
+  },
+  {
+    "bbox": [
+      727,
+      743,
+      1423,
+      1190
+    ],
+    "category": "Picture",
+    "text": ""
+  },
+  {
+    "bbox": [
+      635,
+      1202,
+      1488,
+      1308
+    ],
+    "category": "Caption",
+    "text": "Hình 4.31. Ta có thể dùng một phần mặt phẳng toạ độ để mô tả một phạm vi nhất định trên Trái Đất mà vị trí x° vĩ bắc, y° kinh đông của tâm áp thấp được thể hiện bởi điểm có toạ độ (x; y)."
+  },
+  {
+    "bbox": [
+      181,
+      1342,
+      1464,
+      1425
+    ],
+    "category": "Text",
+    "text": "Trong bài học này, ta gắn cho mỗi vecto trên mặt phẳng toạ độ một catch số để có thể làm việc với vecto thông qua catch số đó."
+  },
+  {
+    "bbox": [
+      181,
+      1552,
+      598,
+      1608
+    ],
+    "category": "Section-header",
+    "text": "1. TOẠ ĐỘ CỦA VECTƠ"
+  },
+  {
+    "bbox": [
+      181,
+      1639,
+      1038,
+      1842
+    ],
+    "category": "Text",
+    "text": "HĐ1. Trên trục số Ox, gọi A là điểm biểu diễn số 1 và đặt $\\overline{OA} = \\vec{i}$ (H.4.32a). Gọi M là điểm biểu diễn số 4, N là điểm biểu diễn số $-\\frac{3}{2}$. Hãy biểu thị mỗi vecto $\\overline{OM}$, $\\overline{ON}$ theo vecto $\\vec{i}$. Dùng vecto, ta có thể diễn đạt lại trục số như sau:"
+  },
+  {
+    "bbox": [
+      181,
+      1867,
+      1039,
+      2082
+    ],
+    "category": "Text",
+    "text": "Trục toạ độ (còn gọi là trục, hay trục số) là một đường thẳng mà trên đó đã xác định một điểm O và một vecto $\\vec{i}$ có độ dài bằng 1.úp O gọi là gốc toạ độ, vecto $\\vec{i}$ gọi là vecto đơn vị của trục.úp M trên trục biểu diễn số $x_0$ nếu $\\overline{OM} = x_0 \\vec{i}$ (H.4.32b)."
+  },
+  {
+    "bbox": [
+      1075,
+      1692,
+      1489,
+      1794
+    ],
+    "category": "Picture",
+    "text": ""
+  },
+  {
+    "bbox": [
+      1240,
+      1798,
+      1271,
+      1831
+    ],
+    "category": "Caption",
+    "text": "a)"
+  },
+  {
+    "bbox": [
+      1070,
+      1857,
+      1486,
+      1940
+    ],
+    "category": "Picture",
+    "text": ""
+  },
+  {
+    "bbox": [
+      1240,
+      1950,
+      1271,
+      1983
+    ],
+    "category": "Caption",
+    "text": "b)"
+  },
+  {
+    "bbox": [
+      1191,
+      2011,
+      1318,
+      2042
+    ],
+    "category": "Caption",
+    "text": "Hình 4.32"
+  },
+  {
+    "bbox": [
+      130,
+      2153,
+      169,
+      2185
+    ],
+    "category": "Page-footer",
+    "text": "60"
+  }
+]

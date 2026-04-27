@@ -1,0 +1,132 @@
+[
+  {
+    "bbox": [
+      106,
+      153,
+      911,
+      197
+    ],
+    "category": "Text",
+    "text": "»» HĐ1. Lưu dữ liệu thu được vào bảng theo mẫu sau:"
+  },
+  {
+    "bbox": [
+      342,
+      222,
+      1304,
+      735
+    ],
+    "category": "Table",
+    "text": "<table><thead><tr><td>Chiều dài gang tay (cm)</td><td>Nữ</td><td>Nam</td></tr></thead><tbody><tr><td>[16; 17)</td><td></td><td></td></tr><tr><td>[17; 18)</td><td></td><td></td></tr><tr><td>[18; 19)</td><td>\\</td><td></td></tr><tr><td>[19; 20)</td><td>\\</td><td></td></tr><tr><td>[20; 21)</td><td></td><td>\\</td></tr><tr><td>[21; 22)</td><td></td><td></td></tr><tr><td>[22; 23)</td><td></td><td>\\</td></tr><tr><td>[23; 24)</td><td></td><td></td></tr></tbody></table>"
+  },
+  {
+    "bbox": [
+      386,
+      760,
+      1261,
+      801
+    ],
+    "category": "Caption",
+    "text": "Bảng T.1. Kết quả đo gang tay của hai nhóm học sinh nữ và nam"
+  },
+  {
+    "bbox": [
+      150,
+      841,
+      827,
+      901
+    ],
+    "category": "Section-header",
+    "text": "## 2. TÓM TẮT VÀ PHÂN TÍCH DỮ LIỆU"
+  },
+  {
+    "bbox": [
+      106,
+      932,
+      1499,
+      1017
+    ],
+    "category": "Text",
+    "text": "»» HĐ2. Lập bảng tần số ghép nhóm cho dữ liệu thu được trên từng nhóm theo mẫu sau đây và minh họa bằng biểu đồ tần số."
+  },
+  {
+    "bbox": [
+      150,
+      1042,
+      1497,
+      1263
+    ],
+    "category": "Table",
+    "text": "<table><thead><tr><td>Chiều dài gang tay (cm)</td><td>[16; 17)</td><td>[17; 18)</td><td>[18; 19)</td><td>[19; 20)</td><td>[20; 21)</td><td>[21; 22)</td><td>[22; 23)</td><td>[23; 24)</td></tr></thead><tbody><tr><td>Số học sinh nam</td><td>?</td><td>?</td><td>?</td><td>?</td><td>?</td><td>?</td><td>?</td><td>?</td></tr><tr><td>Số học sinh nữ</td><td>?</td><td>?</td><td>?</td><td>?</td><td>?</td><td>?</td><td>?</td><td>?</td></tr></tbody></table>"
+  },
+  {
+    "bbox": [
+      106,
+      1291,
+      928,
+      1335
+    ],
+    "category": "Text",
+    "text": "»» HĐ3. Sử dụng bảng tần số thu được ở HĐ2, em hãy:"
+  },
+  {
+    "bbox": [
+      150,
+      1356,
+      1496,
+      1398
+    ],
+    "category": "List-item",
+    "text": "a) Tính độ dài gang tay trung bình của các học sinh nữ, học sinh nam trong lớp và so sánh."
+  },
+  {
+    "bbox": [
+      150,
+      1417,
+      1498,
+      1505
+    ],
+    "category": "List-item",
+    "text": "b) Tính phương sai, độ lệch chuẩn và từ đó tính hệ số biến thiên của độ dài gang tay của hai nhóm học sinh và so sánh."
+  },
+  {
+    "bbox": [
+      106,
+      1524,
+      1498,
+      1615
+    ],
+    "category": "Text",
+    "text": "»» HĐ4. Bảng tần số sau đây là dữ liệu thu được trên một lớp học. Hãy thực hiện HĐ3 cho mẫu số liệu này."
+  },
+  {
+    "bbox": [
+      318,
+      1639,
+      1329,
+      2114
+    ],
+    "category": "Table",
+    "text": "<table><thead><tr><td>Chiều dài gang tay (cm)</td><td>Số học sinh nữ</td><td>Số học sinh nam</td></tr></thead><tbody><tr><td>[16; 17)</td><td>3</td><td>0</td></tr><tr><td>[17; 18)</td><td>6</td><td>0</td></tr><tr><td>[18; 19)</td><td>17</td><td>1</td></tr><tr><td>[19; 20)</td><td>14</td><td>4</td></tr><tr><td>[20; 21)</td><td>2</td><td>8</td></tr><tr><td>[21; 22)</td><td>1</td><td>6</td></tr><tr><td>[22; 23)</td><td>0</td><td>3</td></tr><tr><td>[23; 24)</td><td>0</td><td>2</td></tr></tbody></table>"
+  },
+  {
+    "bbox": [
+      762,
+      2142,
+      886,
+      2179
+    ],
+    "category": "Caption",
+    "text": "Bảng T.2"
+  },
+  {
+    "bbox": [
+      1510,
+      2211,
+      1549,
+      2243
+    ],
+    "category": "Page-footer",
+    "text": "95"
+  }
+]

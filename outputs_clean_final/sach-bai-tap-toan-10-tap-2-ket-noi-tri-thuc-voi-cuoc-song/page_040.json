@@ -1,0 +1,202 @@
+[
+  {
+    "bbox": [
+      182,
+      174,
+      1452,
+      265
+    ],
+    "category": "Text",
+    "text": "b)Điểm $M$ thay đổi trên đường thẳng $d$. Tìm giá trị nhỏ nhất của chu vi tam giác $ABM$."
+  },
+  {
+    "bbox": [
+      136,
+      287,
+      1455,
+      623
+    ],
+    "category": "List-item",
+    "text": "7.18. Trong một hoạt động ngoại khoá của trường, lớp Việt định mở một gian hàng bán bánh mì và nước khoáng. Biết rằng giá gốc một bánh mì là 15 000 đồng, một chai nước là 5 000 đồng. Các bạn dự kiến bán bánh mì với giá 20 000 đồng/1 bánh mì và nước giá 8 000 đồng/1 chai. Dựa vào thống kê số người tham gia hoạt động và nhu cầu thực tế các bạn dự kiến tổng số bánh mì và số chai nước không vượt qua 200. Theo quỹ lớp thì số tiền lớp Việt được dùng không quá 2 000 000 đồng. Hỏi lớp Việt có thể đạt được tối đa lợi nhuận là bao nhiêu?"
+  },
+  {
+    "bbox": [
+      728,
+      671,
+      857,
+      721
+    ],
+    "category": "Section-header",
+    "text": "BÀI 21"
+  },
+  {
+    "bbox": [
+      226,
+      760,
+      1365,
+      834
+    ],
+    "category": "Section-header",
+    "text": "ĐƯỜNG TRÒN TRONG MẠT PHẢNG TOẠ ĐỘ"
+  },
+  {
+    "bbox": [
+      136,
+      878,
+      560,
+      923
+    ],
+    "category": "Section-header",
+    "text": "A - Kiến thức cần nhớ"
+  },
+  {
+    "bbox": [
+      136,
+      947,
+      1206,
+      994
+    ],
+    "category": "List-item",
+    "text": "- Phương trình của đường tròn $(C)$ có tâm $I(a;b)$, bán kính $R$ là"
+  },
+  {
+    "bbox": [
+      631,
+      1019,
+      1006,
+      1076
+    ],
+    "category": "Formula",
+    "text": "$$ (x-a)^2 + (y-b)^2 = R^2. $$"
+  },
+  {
+    "bbox": [
+      136,
+      1096,
+      1196,
+      1145
+    ],
+    "category": "List-item",
+    "text": "- Với các hằng số $a, b, c$ thoả mãn $a^2 + b^2 - c > 0$, phương trình"
+  },
+  {
+    "bbox": [
+      607,
+      1161,
+      1033,
+      1207
+    ],
+    "category": "Formula",
+    "text": "$$ x^2 + y^2 - 2ax - 2by + c = 0 $$"
+  },
+  {
+    "bbox": [
+      182,
+      1232,
+      1452,
+      1344
+    ],
+    "category": "Text",
+    "text": "là phương trình của một đường tròn có tâm $I(a;b)$ và có bán kính $R = \\sqrt{a^2 + b^2 - c}$."
+  },
+  {
+    "bbox": [
+      136,
+      1365,
+      1446,
+      1477
+    ],
+    "category": "List-item",
+    "text": "- Cho đường tròn $(C)$ có tâm $I(a;b)$, bán kính $R$. Phương trình tiếp tuyến $\\Delta$ của $(C)$ tại $M_0(x_0;y_0)$ là $(a-x_0) \\cdot (x-x_0) + (b-y_0) \\cdot (y-y_0) = 0$."
+  },
+  {
+    "bbox": [
+      136,
+      1531,
+      308,
+      1578
+    ],
+    "category": "Section-header",
+    "text": "B - Ví dụ"
+  },
+  {
+    "bbox": [
+      136,
+      1589,
+      1375,
+      1639
+    ],
+    "category": "Text",
+    "text": "Ví dụ 1. Cho hai điểm $I(2;-1)$, $A(-1;4)$ và đường thẳng $\\Delta: 3x - 4y - 20 = 0$."
+  },
+  {
+    "bbox": [
+      182,
+      1661,
+      1131,
+      1711
+    ],
+    "category": "List-item",
+    "text": "a) Viết phương trình đường tròn $(C_1)$ có tâm $I$ và đi qua $A$."
+  },
+  {
+    "bbox": [
+      182,
+      1733,
+      1442,
+      1784
+    ],
+    "category": "List-item",
+    "text": "b) Viết phương trình đường tròn $(C_2)$ có tâm $I$ và tiếp xúc với đường thẳng $\\Delta$."
+  },
+  {
+    "bbox": [
+      136,
+      1814,
+      212,
+      1851
+    ],
+    "category": "Section-header",
+    "text": "Giải"
+  },
+  {
+    "bbox": [
+      182,
+      1863,
+      1347,
+      1912
+    ],
+    "category": "List-item",
+    "text": "a) Vì đường tròn $(C)$ có tâm $I$ và đi qua $A$ nên $(C)$ có bán kính $R$ bằng"
+  },
+  {
+    "bbox": [
+      508,
+      1924,
+      1126,
+      1999
+    ],
+    "category": "Formula",
+    "text": "$$ R = IA = \\sqrt{(-1-2)^2 + (4-(-1))^2} = \\sqrt{34}. $$"
+  },
+  {
+    "bbox": [
+      182,
+      2023,
+      1017,
+      2078
+    ],
+    "category": "Text",
+    "text": "Vậy phương trình của $(C)$ là $(x-2)^2 + (y+1)^2 = 34$."
+  },
+  {
+    "bbox": [
+      1413,
+      2160,
+      1452,
+      2192
+    ],
+    "category": "Page-footer",
+    "text": "39"
+  }
+]

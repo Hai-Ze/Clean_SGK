@@ -1,0 +1,252 @@
+[
+  {
+    "bbox": [
+      141,
+      221,
+      1245,
+      269
+    ],
+    "category": "List-item",
+    "text": "L induy tập 1. Tìm tâm và bán kính của đường tròn (C): $(x + 2)^2 + (y - 4)^2 = 7$."
+  },
+  {
+    "bbox": [
+      184,
+      277,
+      824,
+      317
+    ],
+    "category": "Text",
+    "text": "Nhận xét. Phương trình (1) tương đương với"
+  },
+  {
+    "bbox": [
+      550,
+      332,
+      1094,
+      376
+    ],
+    "category": "Formula",
+    "text": "$$ x^2 + y^2 - 2ax - 2by + (a^2 + b^2 - R^2) = 0. $$"
+  },
+  {
+    "bbox": [
+      141,
+      405,
+      1461,
+      448
+    ],
+    "category": "List-item",
+    "text": "Ví dụ 2. Cho a, b, c là các hằng số. Tìm tập hợp những điểm M(x; y) thoả mãn phương trình"
+  },
+  {
+    "bbox": [
+      636,
+      464,
+      1464,
+      505
+    ],
+    "category": "Formula",
+    "text": "$$ x^2 + y^2 - 2ax - 2by + c = 0. \\quad (2) $$"
+  },
+  {
+    "bbox": [
+      184,
+      519,
+      247,
+      551
+    ],
+    "category": "Text",
+    "text": "Giải"
+  },
+  {
+    "bbox": [
+      193,
+      569,
+      681,
+      608
+    ],
+    "category": "Text",
+    "text": "Phương trình (2) tương đương với"
+  },
+  {
+    "bbox": [
+      353,
+      623,
+      1298,
+      667
+    ],
+    "category": "Formula",
+    "text": "$$ (x - a)^2 + (y - b)^2 + c - a^2 - b^2 = 0 \\Leftrightarrow (x - a)^2 + (y - b)^2 = a^2 + b^2 - c. $$"
+  },
+  {
+    "bbox": [
+      184,
+      689,
+      1219,
+      742
+    ],
+    "category": "Text",
+    "text": "Xét $l(a; b)$, khi đó, $IM = \\sqrt{(x - a)^2 + (y - b)^2}$ và phương trình trên trở thành"
+  },
+  {
+    "bbox": [
+      704,
+      757,
+      1464,
+      798
+    ],
+    "category": "Formula",
+    "text": "$$ IM^2 = a^2 + b^2 - c. \\quad (3) $$"
+  },
+  {
+    "bbox": [
+      184,
+      811,
+      659,
+      850
+    ],
+    "category": "Text",
+    "text": "Từ đó, ta xét các trường hợp sau:"
+  },
+  {
+    "bbox": [
+      184,
+      870,
+      1464,
+      971
+    ],
+    "category": "List-item",
+    "text": "- Nếu $a^2 + b^2 - c > 0$ thì tập hợp những điểm M thoả mãn (2) là đường tròn tâm $l(a; b)$, bán kính $R = \\sqrt{a^2 + b^2 - c}$."
+  },
+  {
+    "bbox": [
+      184,
+      988,
+      1464,
+      1077
+    ],
+    "category": "List-item",
+    "text": "- Nếu $a^2 + b^2 - c = 0$ thì (3) $\\Leftrightarrow IM = 0$. Do đó, tập hợp những điểm M thoả mãn (2) chỉ gồm một điểm là $l(a; b)$."
+  },
+  {
+    "bbox": [
+      184,
+      1087,
+      1037,
+      1130
+    ],
+    "category": "List-item",
+    "text": "- Nếu $a^2 + b^2 - c < 0$ thì tập hợp những điểm M là tập rống."
+  },
+  {
+    "bbox": [
+      227,
+      1232,
+      1444,
+      1333
+    ],
+    "category": "Text",
+    "text": "Phương trình $x^2 + y^2 - 2ax - 2by + c = 0$ là phương trình của một đường tròn (C) khi và chỉ khi $a^2 + b^2 - c > 0$. Khi đó, (C) có tâm $l(a; b)$ và bán kính $R = \\sqrt{a^2 + b^2 - c}$."
+  },
+  {
+    "bbox": [
+      141,
+      1403,
+      1464,
+      1490
+    ],
+    "category": "List-item",
+    "text": "L induy tập 2. Hãy cho biết phương trình nào dưới đây là phương trình của một đường tròn và tìm tâm, bán kính của đường tròn tương ứng."
+  },
+  {
+    "bbox": [
+      184,
+      1500,
+      562,
+      1542
+    ],
+    "category": "Formula",
+    "text": "$$ a) x^2 - y^2 - 2x + 4y - 1 = 0; $$"
+  },
+  {
+    "bbox": [
+      184,
+      1552,
+      568,
+      1594
+    ],
+    "category": "Formula",
+    "text": "$$ b) x^2 + y^2 - 2x + 4y + 6 = 0; $$"
+  },
+  {
+    "bbox": [
+      184,
+      1604,
+      568,
+      1646
+    ],
+    "category": "Formula",
+    "text": "$$ c) x^2 + y^2 + 6x - 4y + 2 = 0. $$"
+  },
+  {
+    "bbox": [
+      141,
+      1677,
+      1329,
+      1721
+    ],
+    "category": "List-item",
+    "text": "Ví dụ 3. Viết phương trình đường tròn (C) đi qua ba điểm $A(2; 0)$, $B(0; 4)$, $C(-7; 3)$."
+  },
+  {
+    "bbox": [
+      184,
+      1733,
+      247,
+      1765
+    ],
+    "category": "Text",
+    "text": "Giải"
+  },
+  {
+    "bbox": [
+      184,
+      1763,
+      1464,
+      1902
+    ],
+    "category": "Text",
+    "text": "Các đoạn thẳng $AB$, $AC$ tương ứng có trung điểm là $M(1; 2)$, $N(-\\frac{5}{2}; \\frac{3}{2})$. Đường thẳng trung trực $\\Delta_1$ của đoạn thẳng $AB$ đi qua $M(1; 2)$ và có vecto pháp tuyến $\\overline{AB}(-2; 4)$."
+  },
+  {
+    "bbox": [
+      184,
+      1936,
+      1464,
+      2047
+    ],
+    "category": "Text",
+    "text": "Vì $\\overline{AB}(-2; 4)$ cùng phương với $\\vec{n}_1(1; -2)$ nên $\\Delta_1$ cũng nhận $\\vec{n}_1(1; -2)$ là vecto pháp tuyến. Do đó, phương trình của $\\Delta_1$ là"
+  },
+  {
+    "bbox": [
+      539,
+      2055,
+      1105,
+      2101
+    ],
+    "category": "Formula",
+    "text": "$$ 1(x - 1) - 2(y - 2) = 0 \\text{ hay } x - 2y + 3 = 0. $$"
+  },
+  {
+    "bbox": [
+      131,
+      2154,
+      169,
+      2186
+    ],
+    "category": "Page-footer",
+    "text": "44"
+  }
+]

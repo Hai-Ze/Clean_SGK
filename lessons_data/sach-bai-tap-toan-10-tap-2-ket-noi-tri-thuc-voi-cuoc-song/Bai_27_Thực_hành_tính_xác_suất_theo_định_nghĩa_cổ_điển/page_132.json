@@ -1,0 +1,102 @@
+[
+  {
+    "bbox": [
+      200,
+      179,
+      1456,
+      397
+    ],
+    "category": "Text",
+    "text": "b) Gọi $E$ là biến cố: “Hai ông bà An ngồi cạnh nhau”. Ta hãy tính xem có bao nhiêu cách xếp trong đó hai ông bà An ngồi cạnh nhau. Ta coi hai ông bà An ngồi chung một ghế. Như vậy có $(5-1)! = 4! = 24$ cách xếp. Vì hai ông bà An có thể đổi chỗ cho nhau nên có $24 \\cdot 2 = 48$ cách xếp để hai ông bà An ngồi cạnh nhau."
+  },
+  {
+    "bbox": [
+      200,
+      418,
+      927,
+      509
+    ],
+    "category": "Formula",
+    "text": "$$ \\text{Vậy } n(E) = 48. \\text{ Từ đó } P(E) = \\frac{48}{120} = \\frac{2}{5} = 0,4. $$"
+  },
+  {
+    "bbox": [
+      137,
+      545,
+      1454,
+      650
+    ],
+    "category": "Text",
+    "text": "9.28. $n(\\Omega) = C_{12}^6 = 924$. Gọi $E$ là biến cố: “Chọn được 3 quả trắng, 2 quả đỏ và 1 quả đen.”"
+  },
+  {
+    "bbox": [
+      200,
+      673,
+      1248,
+      725
+    ],
+    "category": "Text",
+    "text": "Chọn 3 quả cầu trắng từ 6 quả cầu trắng, có $C_6^3 = 20$ cách chọn;"
+  },
+  {
+    "bbox": [
+      200,
+      753,
+      1143,
+      805
+    ],
+    "category": "Text",
+    "text": "Chọn 2 quả cầu đỏ từ 4 quả cầu đỏ, có $C_4^2 = 6$ cách chọn;"
+  },
+  {
+    "bbox": [
+      200,
+      826,
+      1090,
+      874
+    ],
+    "category": "Text",
+    "text": "Chọn 1 quả cầu đen từ 2 quả cầu đen, có 2 cách chọn."
+  },
+  {
+    "bbox": [
+      200,
+      894,
+      1030,
+      985
+    ],
+    "category": "Formula",
+    "text": "$$ \\text{Vậy } n(E) = 20 \\cdot 6 \\cdot 2 = 240. \\text{ Do đó } P(E) = \\frac{240}{924} = \\frac{20}{77}. $$"
+  },
+  {
+    "bbox": [
+      456,
+      878,
+      1187,
+      1244
+    ],
+    "category": "Picture",
+    "text": ""
+  },
+  {
+    "bbox": [
+      515,
+      1314,
+      1128,
+      1503
+    ],
+    "category": "Text",
+    "text": "KẾT NỐI TRI THỨC VỚI CUỘC SỐNG"
+  },
+  {
+    "bbox": [
+      1398,
+      2158,
+      1448,
+      2189
+    ],
+    "category": "Page-footer",
+    "text": "131"
+  }
+]

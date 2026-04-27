@@ -1,0 +1,202 @@
+[
+  {
+    "bbox": [
+      176,
+      158,
+      1134,
+      287
+    ],
+    "category": "Formula",
+    "text": "$$\n1.6. \\text{Xét } \\lim_{x \\to 0^-} \\frac{f(x) - f(0)}{x} = \\lim_{x \\to 0^-} \\frac{\\sqrt[3]{x^2}}{x} = \\lim_{x \\to 0^-} \\frac{1}{\\sqrt[3]{x}} = -\\infty.\n$$"
+  },
+  {
+    "bbox": [
+      227,
+      306,
+      1218,
+      434
+    ],
+    "category": "Formula",
+    "text": "$$\n\\text{Mặt khác, } \\lim_{x \\to 0^+} \\frac{f(x) - f(0)}{x} = \\lim_{x \\to 0^+} \\frac{\\sqrt[3]{x^2}}{x} = \\lim_{x \\to 0^+} \\frac{1}{\\sqrt[3]{x}} = +\\infty.\n$$"
+  },
+  {
+    "bbox": [
+      227,
+      451,
+      1269,
+      524
+    ],
+    "category": "Text",
+    "text": "Như vậy, hàm số $f(x) = \\sqrt[3]{x^2}$ không có đạo hàm tại $x = 0$."
+  },
+  {
+    "bbox": [
+      227,
+      532,
+      1565,
+      599
+    ],
+    "category": "Text",
+    "text": "Dễ thấy với mọi $x \\neq 0$, $f(x) > 0 = f(0)$ nên hàm số $f(x)$ đạt cực tiểu tại $x = 0$."
+  },
+  {
+    "bbox": [
+      176,
+      630,
+      1458,
+      701
+    ],
+    "category": "Formula",
+    "text": "$$\n1.7. \\text{Hàm lợi nhuận } P(x) = R(x) - C(x) = 2,4x - 0,0004x^2, x \\in [0; 6\\,000].\n$$"
+  },
+  {
+    "bbox": [
+      227,
+      717,
+      1262,
+      778
+    ],
+    "category": "Formula",
+    "text": "$$\n\\text{Ta có: } P'(x) = 2,4 - 0,0008x; \\quad P'(x) > 0 \\Leftrightarrow 0 < x < 3\\,000.\n$$"
+  },
+  {
+    "bbox": [
+      227,
+      796,
+      1603,
+      955
+    ],
+    "category": "Text",
+    "text": "Suy ra hàm lợi nhuận $P(x)$ đồng biến trên khoảng $(0; 3\\,000)$. Điều này nghĩa là khi số lượng đồ chơi loại đó được sản xuất và bán ra nắm trong khoảng $(0; 3\\,000)$ thì cảng sản xuất và bán nhiều, lợi nhuận thu được cảng lớn."
+  },
+  {
+    "bbox": [
+      176,
+      977,
+      1593,
+      1077
+    ],
+    "category": "Formula",
+    "text": "$$\n1.8. \\text{a) Hàm lợi nhuận trung bình } \\bar{P}(x) = \\frac{R(x) - C(x)}{x} = \\frac{50x - 1\\,000}{x} = 50 - \\frac{1\\,000}{x}.\n$$"
+  },
+  {
+    "bbox": [
+      227,
+      1086,
+      1258,
+      1145
+    ],
+    "category": "Text",
+    "text": "Ta coi tập xác định của hàm lợi nhuận trung bình là $(0; +\\infty)$."
+  },
+  {
+    "bbox": [
+      227,
+      1165,
+      999,
+      1224
+    ],
+    "category": "Formula",
+    "text": "$$\n\\text{b) Với } x = 100 \\text{ thì } \\bar{P}(100) = 40 \\text{ (triệu đồng).}\n$$"
+  },
+  {
+    "bbox": [
+      271,
+      1245,
+      1007,
+      1305
+    ],
+    "category": "Formula",
+    "text": "$$\n\\text{Với } x = 500 \\text{ thì } \\bar{P}(500) = 48 \\text{ (triệu đồng).}\n$$"
+  },
+  {
+    "bbox": [
+      271,
+      1326,
+      1062,
+      1386
+    ],
+    "category": "Formula",
+    "text": "$$\n\\text{Với } x = 1\\,000 \\text{ thì } \\bar{P}(1\\,000) = 49 \\text{ (triệu đồng).}\n$$"
+  },
+  {
+    "bbox": [
+      227,
+      1407,
+      1049,
+      1508
+    ],
+    "category": "Formula",
+    "text": "$$\n\\text{c) Ta có: } \\bar{P}'(x) = \\frac{1\\,000}{x^2} > 0 \\text{ với mọi } x \\in (0; +\\infty).\n$$"
+  },
+  {
+    "bbox": [
+      227,
+      1524,
+      1276,
+      1583
+    ],
+    "category": "Text",
+    "text": "Vậy hàm lợi nhuận trung bình đồng biến trên khoảng $(0; +\\infty)$."
+  },
+  {
+    "bbox": [
+      227,
+      1604,
+      1037,
+      1709
+    ],
+    "category": "Formula",
+    "text": "$$\n\\text{Mặt khác, } \\lim_{x \\to +\\infty} \\bar{P}(x) = \\lim_{x \\to +\\infty} \\left( 50 - \\frac{1\\,000}{x} \\right) = 50.\n$$"
+  },
+  {
+    "bbox": [
+      215,
+      1730,
+      1589,
+      1831
+    ],
+    "category": "Text",
+    "text": "Như vậy, mặc dù lợi nhuận trung bình luôn tăng khi mức sản xuất tăng nhưng sẽ không vượt quá 50 triệu đồng."
+  },
+  {
+    "bbox": [
+      162,
+      1856,
+      728,
+      1954
+    ],
+    "category": "Formula",
+    "text": "$$\n1.9. \\text{a) Ta có: } \\omega = \\frac{2\\pi}{T} = \\frac{2\\pi}{4} = \\frac{\\pi}{2}.\n$$"
+  },
+  {
+    "bbox": [
+      209,
+      1983,
+      1249,
+      2079
+    ],
+    "category": "Formula",
+    "text": "$$\n\\text{Từ đó, vị trí của vật tại thời điểm } t \\text{ là } x(t) = 0,24 \\cos \\frac{\\pi t}{2} \\text{ (m).}\n$$"
+  },
+  {
+    "bbox": [
+      207,
+      2100,
+      1572,
+      2198
+    ],
+    "category": "Formula",
+    "text": "$$\n\\text{Suy ra vị trí của vật tại thời điểm } t = 0,5 \\text{ giây là } x(0,5) = 0,24 \\cos \\frac{0,5\\pi}{2} = 0,12\\sqrt{2} \\text{ (m).}\n$$"
+  },
+  {
+    "bbox": [
+      153,
+      2257,
+      197,
+      2296
+    ],
+    "category": "Page-footer",
+    "text": "74"
+  }
+]

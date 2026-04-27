@@ -1,0 +1,182 @@
+[
+  {
+    "bbox": [
+      153,
+      150,
+      466,
+      195
+    ],
+    "category": "Text",
+    "text": "b) Ta cần tính $P(\\overline{AB})$."
+  },
+  {
+    "bbox": [
+      153,
+      208,
+      1052,
+      284
+    ],
+    "category": "Formula",
+    "text": "$$\n\\text{Ta có: } P(AB) = P(A) + P(B) - P(A \\cup B) = \\frac{19}{40} + \\frac{20}{40} - \\frac{32}{40} = \\frac{7}{40}.\n$$"
+  },
+  {
+    "bbox": [
+      158,
+      301,
+      882,
+      346
+    ],
+    "category": "Formula",
+    "text": "$$\nB = AB \\cup \\overline{AB}, \\text{ suy ra } P(B) = P(AB) + P(\\overline{AB}), \\text{ do đó}\n$$"
+  },
+  {
+    "bbox": [
+      158,
+      366,
+      735,
+      441
+    ],
+    "category": "Formula",
+    "text": "$$\nP(\\overline{AB}) = P(B) - P(AB) = \\frac{20}{40} - \\frac{7}{40} = \\frac{13}{40}.\n$$"
+  },
+  {
+    "bbox": [
+      153,
+      457,
+      1228,
+      512
+    ],
+    "category": "Text",
+    "text": "c) Ta cần tính $P(\\overline{AB})$. Ta có: $A = AB \\cup \\overline{AB}$, suy ra $P(A) = P(AB) + P(\\overline{AB})$,"
+  },
+  {
+    "bbox": [
+      153,
+      525,
+      894,
+      600
+    ],
+    "category": "Formula",
+    "text": "$$\n\\text{do đó } P(\\overline{AB}) = P(A) - P(AB) = \\frac{19}{40} - \\frac{7}{40} = \\frac{12}{40} = \\frac{3}{10}.\n$$"
+  },
+  {
+    "bbox": [
+      153,
+      610,
+      1231,
+      690
+    ],
+    "category": "Text",
+    "text": "d) Gọi $E$ là biến cố: “Người đó thích chơi đúng một trong hai môn cầu lông hay bóng bàn”."
+  },
+  {
+    "bbox": [
+      153,
+      702,
+      1192,
+      778
+    ],
+    "category": "Formula",
+    "text": "$$\n\\text{Ta có: } E = \\overline{AB} \\cup \\overline{AB}, \\text{ suy ra } P(E) = P(\\overline{AB}) + P(\\overline{AB}) = \\frac{12}{40} + \\frac{13}{40} = \\frac{25}{40} = \\frac{5}{8}.\n$$"
+  },
+  {
+    "bbox": [
+      115,
+      796,
+      1231,
+      877
+    ],
+    "category": "Text",
+    "text": "8.8. a) Gọi $A$ là biến cố: “Người đó mua cành đào”, $B$ là biến cố: “Người đó mua cây quất”."
+  },
+  {
+    "bbox": [
+      153,
+      887,
+      1169,
+      964
+    ],
+    "category": "Formula",
+    "text": "$$\n\\text{Ta cần tính } P(A \\cup B). \\text{ Ta có: } P(A) = \\frac{31}{50}; P(B) = \\frac{12}{50}; P(AB) = \\frac{5}{50} = \\frac{1}{10}.\n$$"
+  },
+  {
+    "bbox": [
+      153,
+      978,
+      1127,
+      1055
+    ],
+    "category": "Formula",
+    "text": "$$\n\\text{Do đó: } P(A \\cup B) = P(A) + P(B) - P(AB) = \\frac{31}{50} + \\frac{12}{50} - \\frac{5}{50} = \\frac{38}{50} = \\frac{19}{25}.\n$$"
+  },
+  {
+    "bbox": [
+      153,
+      1072,
+      1228,
+      1126
+    ],
+    "category": "Text",
+    "text": "b) Ta cần tính $P(\\overline{AB})$. Ta có: $A = AB \\cup \\overline{AB}$, suy ra $P(A) = P(AB) + P(\\overline{AB})$,"
+  },
+  {
+    "bbox": [
+      153,
+      1138,
+      894,
+      1214
+    ],
+    "category": "Formula",
+    "text": "$$\n\\text{do đó } P(\\overline{AB}) = P(A) - P(AB) = \\frac{31}{50} - \\frac{5}{50} = \\frac{26}{50} = \\frac{13}{25}.\n$$"
+  },
+  {
+    "bbox": [
+      153,
+      1232,
+      1189,
+      1286
+    ],
+    "category": "Text",
+    "text": "c) Ta cần tính $P(\\overline{AB})$. Ta có biến cố đối của biến cố $\\overline{AB}$ là biến cố $A \\cup B$."
+  },
+  {
+    "bbox": [
+      153,
+      1307,
+      819,
+      1382
+    ],
+    "category": "Formula",
+    "text": "$$\n\\text{Vậy } P(\\overline{AB}) = 1 - P(A \\cup B) = 1 - \\frac{38}{50} = \\frac{12}{50} = \\frac{6}{25}.\n$$"
+  },
+  {
+    "bbox": [
+      153,
+      1399,
+      1228,
+      1453
+    ],
+    "category": "Text",
+    "text": "d) Ta cần tính $P(\\overline{AB})$. Ta có: $B = AB \\cup \\overline{AB}$, suy ra $P(B) = P(AB) + P(\\overline{AB})$,"
+  },
+  {
+    "bbox": [
+      153,
+      1465,
+      819,
+      1541
+    ],
+    "category": "Formula",
+    "text": "$$\n\\text{do đó } P(\\overline{AB}) = P(B) - P(AB) = \\frac{12}{50} - \\frac{5}{50} = \\frac{7}{50}.\n$$"
+  },
+  {
+    "bbox": [
+      1182,
+      1803,
+      1231,
+      1831
+    ],
+    "category": "Page-footer",
+    "text": "105"
+  }
+]

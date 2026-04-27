@@ -1,0 +1,271 @@
+[
+  {
+    "bbox": [
+      151,
+      158,
+      248,
+      198
+    ],
+    "category": "Section-header",
+    "text": "## Chú ý"
+  },
+  {
+    "bbox": [
+      151,
+      213,
+      1499,
+      303
+    ],
+    "category": "List-item",
+    "text": "a) Để tìm họ các nguyên hàm (gọi tắt là tìm nguyên hàm) của hàm số $f(x)$ trên $K$, ta chỉ cần tìm một nguyên hàm $F(x)$ của $f(x)$ trên $K$ và khi đó"
+  },
+  {
+    "bbox": [
+      350,
+      305,
+      859,
+      379
+    ],
+    "category": "Formula",
+    "text": "$$ \\int f(x)dx = F(x) + C, C \\text{ là hằng số.} $$"
+  },
+  {
+    "bbox": [
+      151,
+      396,
+      1059,
+      486
+    ],
+    "category": "List-item",
+    "text": "b) Người ta chứng minh được rằng, nếu hàm số $f(x)$ liên tục trên khoảng $K$ thì $f(x)$ có nguyên hàm trên khoảng đó."
+  },
+  {
+    "bbox": [
+      151,
+      498,
+      1057,
+      590
+    ],
+    "category": "List-item",
+    "text": "c) Biểu thức $f(x)dx$ gọi là vi phân của nguyên hàm $F(x)$, kí hiệu là $dF(x)$. Vậy $dF(x) = F'(x)dx = f(x)dx$."
+  },
+  {
+    "bbox": [
+      151,
+      602,
+      1059,
+      725
+    ],
+    "category": "List-item",
+    "text": "d) Khi tìm nguyên hàm của một hàm số mà không chỉ rõ tập $K$, ta hiểu là tìm nguyên hàm của hàm số đó trên tập xác định của nó."
+  },
+  {
+    "bbox": [
+      1100,
+      293,
+      1499,
+      553
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      1107,
+      572,
+      1480,
+      648
+    ],
+    "category": "Caption",
+    "text": "Hình 4.2. Mối quan hệ giữa đạo hàm và nguyên hàm"
+  },
+  {
+    "bbox": [
+      107,
+      756,
+      1352,
+      832
+    ],
+    "category": "Text",
+    "text": "» Ví dụ 2. $f(x) = x^2$ $\\mathbb{R}$ $\\int x^2 dx$"
+  },
+  {
+    "bbox": [
+      151,
+      834,
+      218,
+      868
+    ],
+    "category": "Text",
+    "text": ""
+  },
+  {
+    "bbox": [
+      151,
+      888,
+      1347,
+      992
+    ],
+    "category": "Text",
+    "text": "$\\left(\\frac{x^3}{3}\\right)' = \\frac{3x^2}{3} = x^2$ $F(x) = \\frac{x^3}{3}$ $f(x) = x^2$ $\\mathbb{R}$"
+  },
+  {
+    "bbox": [
+      151,
+      998,
+      495,
+      1082
+    ],
+    "category": "Formula",
+    "text": "$$ \\text{} \\int x^2 dx = \\frac{x^3}{3} + C. $$"
+  },
+  {
+    "bbox": [
+      107,
+      1114,
+      502,
+      1190
+    ],
+    "category": "Text",
+    "text": "» Lpolation 2. $\\int x^3 dx$"
+  },
+  {
+    "bbox": [
+      151,
+      1258,
+      868,
+      1309
+    ],
+    "category": "Section-header",
+    "text": "2. TÍNH CHẤT CƠ BẢN CỦA NGUYÊN HÀM"
+  },
+  {
+    "bbox": [
+      107,
+      1336,
+      1308,
+      1382
+    ],
+    "category": "Text",
+    "text": "» H03. $f(x)$ $x^2$$k$"
+  },
+  {
+    "bbox": [
+      151,
+      1389,
+      1497,
+      1478
+    ],
+    "category": "Text",
+    "text": "$f(x)$ $k$ $F(x) = kx^2 + C$ $C$"
+  },
+  {
+    "bbox": [
+      151,
+      1500,
+      1144,
+      1547
+    ],
+    "category": "List-item",
+    "text": "a) $kF(x)$ $f(x) = x^2$$k$"
+  },
+  {
+    "bbox": [
+      151,
+      1547,
+      790,
+      1622
+    ],
+    "category": "List-item",
+    "text": "b) $\\int kf(x)dx$ $k\\int f(x)dx$"
+  },
+  {
+    "bbox": [
+      600,
+      1663,
+      1044,
+      1738
+    ],
+    "category": "Formula",
+    "text": "$$ \\int kf(x)dx = k\\int f(x)dx \\quad (k \\neq 0). $$"
+  },
+  {
+    "bbox": [
+      107,
+      1796,
+      826,
+      1842
+    ],
+    "category": "Text",
+    "text": "» Ví dụ 3."
+  },
+  {
+    "bbox": [
+      151,
+      1844,
+      312,
+      1919
+    ],
+    "category": "Formula",
+    "text": "$$ \\text{a) } \\int 3x^2 dx; $$"
+  },
+  {
+    "bbox": [
+      682,
+      1842,
+      882,
+      1922
+    ],
+    "category": "Formula",
+    "text": "$$ \\text{b) } \\int -\\frac{3}{2}x^2 dx. $$"
+  },
+  {
+    "bbox": [
+      151,
+      1929,
+      218,
+      1963
+    ],
+    "category": "Text",
+    "text": ""
+  },
+  {
+    "bbox": [
+      151,
+      1980,
+      242,
+      2014
+    ],
+    "category": "Text",
+    "text": ""
+  },
+  {
+    "bbox": [
+      151,
+      2016,
+      747,
+      2100
+    ],
+    "category": "Formula",
+    "text": "$$ \\text{a) } \\int 3x^2 dx = 3\\int x^2 dx = 3 \\cdot \\frac{x^3}{3} + C = x^3 + C. $$"
+  },
+  {
+    "bbox": [
+      151,
+      2102,
+      900,
+      2187
+    ],
+    "category": "Formula",
+    "text": "$$ \\text{b) } \\int -\\frac{3}{2}x^2 dx = -\\frac{3}{2}\\int x^2 dx = -\\frac{3}{2} \\cdot \\frac{x^3}{3} + C = -\\frac{1}{2}x^3 + C. $$"
+  },
+  {
+    "bbox": [
+      102,
+      2208,
+      125,
+      2239
+    ],
+    "category": "Page-footer",
+    "text": "6"
+  }
+]

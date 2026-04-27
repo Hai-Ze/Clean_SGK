@@ -1,0 +1,161 @@
+[
+  {
+    "bbox": [
+      107,
+      98,
+      325,
+      156
+    ],
+    "category": "Section-header",
+    "text": "## B – Ví dụ"
+  },
+  {
+    "bbox": [
+      107,
+      170,
+      737,
+      227
+    ],
+    "category": "Section-header",
+    "text": "### Ví dụ 1. (Tính diện tích hình phẳng)"
+  },
+  {
+    "bbox": [
+      160,
+      239,
+      949,
+      401
+    ],
+    "category": "Text",
+    "text": "Tính diện tích hình phẳng giới hạn bởi các đường $y = x$, $y = 8x$ và $y = \\frac{1}{x^2}$."
+  },
+  {
+    "bbox": [
+      988,
+      86,
+      1526,
+      651
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      1221,
+      662,
+      1347,
+      700
+    ],
+    "category": "Caption",
+    "text": "Hình 4.3"
+  },
+  {
+    "bbox": [
+      121,
+      691,
+      327,
+      742
+    ],
+    "category": "Section-header",
+    "text": "####解 (H.4.3)"
+  },
+  {
+    "bbox": [
+      171,
+      757,
+      1526,
+      1019
+    ],
+    "category": "Text",
+    "text": "Ta chia hình phẳng đã cho thành hai hình, trong đó hình thứ nhất được giới hạn bởi các đường $y = 8x$, $y = x$, $x = 0$, $x = \\frac{1}{2}$ và hình thứ hai được giới hạn bởi các đường $y = \\frac{1}{x^2}$, $y = x$, $x = \\frac{1}{2}$, $x = 1$. Như vậy diện tích cần tính là"
+  },
+  {
+    "bbox": [
+      368,
+      1042,
+      1279,
+      1356
+    ],
+    "category": "Formula",
+    "text": "$$\n\\begin{aligned}\nS &= \\int_{0}^{\\frac{1}{2}} |8x - x| \\, dx + \\int_{\\frac{1}{2}}^{1} \\left|\\frac{1}{x^2} - x\\right| \\, dx = \\int_{0}^{\\frac{1}{2}} 7x \\, dx + \\int_{\\frac{1}{2}}^{1} \\left(\\frac{1}{x^2} - x\\right) \\, dx \\\\\n&= \\frac{7x^2}{2} \\Big|_{0}^{\\frac{1}{2}} + \\left(-\\frac{1}{x} - \\frac{x^2}{2}\\right) \\Big|_{\\frac{1}{2}}^{1} = \\frac{3}{2}.\n\\end{aligned}\n$$"
+  },
+  {
+    "bbox": [
+      121,
+      1376,
+      770,
+      1431
+    ],
+    "category": "Section-header",
+    "text": "### Ví dụ 2. (Tính thể tích khối tròn xoay)"
+  },
+  {
+    "bbox": [
+      175,
+      1440,
+      1528,
+      1553
+    ],
+    "category": "Text",
+    "text": "Tìm thể tích của khối tròn xoay sinh ra khi quay hình phẳng giới hạn bởi các đường $y = 2x - x^2$, $y = 0$, $x = 0$, $x = 2$ xung quanh trục Ox."
+  },
+  {
+    "bbox": [
+      127,
+      1579,
+      207,
+      1620
+    ],
+    "category": "Section-header",
+    "text": "####解"
+  },
+  {
+    "bbox": [
+      177,
+      1640,
+      688,
+      1693
+    ],
+    "category": "Text",
+    "text": "Thể tích của khối tròn xoay là"
+  },
+  {
+    "bbox": [
+      202,
+      1714,
+      1452,
+      1850
+    ],
+    "category": "Formula",
+    "text": "$$\nV = \\pi \\int_{0}^{2} (2x - x^2)^2 \\, dx = \\pi \\int_{0}^{2} (4x^2 - 4x^3 + x^4) \\, dx = \\pi \\left( \\frac{4}{3}x^3 - x^4 + \\frac{x^5}{5} \\right) \\Big|_{0}^{2} = \\frac{16\\pi}{15}.\n$$"
+  },
+  {
+    "bbox": [
+      121,
+      1871,
+      633,
+      1922
+    ],
+    "category": "Section-header",
+    "text": "### Ví dụ 3. (Vận dụng thực tiễn)"
+  },
+  {
+    "bbox": [
+      175,
+      1934,
+      1534,
+      2120
+    ],
+    "category": "Text",
+    "text": "Gia tốc tại thời điểm $t$ của một vật chuyển động thẳng được cho bởi công thức $a(t) = 4\\pi\\cos t$ (cm/s²). Nếu vận tốc của vật bằng 0 tại thời điểm $t = 0$ thì vận tốc trung bình của vật trong khoảng thời gian $0 \\le t \\le \\pi$ là bao nhiêu?"
+  },
+  {
+    "bbox": [
+      1493,
+      2211,
+      1532,
+      2247
+    ],
+    "category": "Page-footer",
+    "text": "15"
+  }
+]

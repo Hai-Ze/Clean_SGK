@@ -1,0 +1,178 @@
+[
+  {
+    "bbox": [
+      106,
+      188,
+      1500,
+      364
+    ],
+    "category": "List-item",
+    "text": "Ví dụ 2. Cho elip có phương trình chính tắc $\\frac{x^2}{a^2} + \\frac{y^2}{b^2} = 1$. Chứng minh rằng, các điểm thuộc elip và khác định đều nằm trong hình chữ nhật cơ sở, còn bốn định của elip là trung điểm của các cạnh của hình chữ nhật đó."
+  },
+  {
+    "bbox": [
+      150,
+      386,
+      221,
+      422
+    ],
+    "category": "Section-header",
+    "text": "Giải"
+  },
+  {
+    "bbox": [
+      147,
+      449,
+      1500,
+      640
+    ],
+    "category": "Text",
+    "text": "Gọi $M(x_0; y_0)$ là một điểm thuộc elip. Do $\\frac{x_0^2}{a^2} + \\frac{y_0^2}{b^2} = 1$ nên $x_0^2 \\le a^2$, $y_0^2 \\le b^2$ và nếu $x_0^2 = a^2$ thì $y_0 = 0$, nếu $y_0^2 = b^2$ thì $x_0 = 0$. Vì vậy hoặc $-a < x_0 < a$, $-b < y_0 < b$ hoặc gặp $(x_0; y_0)$ là một trong bốn gặp $(-a; 0)$, $(a; 0)$, $(0; -b)$, $(0; b)$. Từ đó, ta có điều phải chứng minh."
+  },
+  {
+    "bbox": [
+      538,
+      656,
+      1103,
+      1081
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      765,
+      1088,
+      885,
+      1121
+    ],
+    "category": "Caption",
+    "text": "Hình 3.3"
+  },
+  {
+    "bbox": [
+      150,
+      1141,
+      246,
+      1181
+    ],
+    "category": "Section-header",
+    "text": "Chú ý"
+  },
+  {
+    "bbox": [
+      150,
+      1210,
+      1497,
+      1292
+    ],
+    "category": "Text",
+    "text": "Khi tỉ số $\\frac{b}{a}$ càng nhỏ (càng gần về 0), thì hình chữ nhật cơ sở càng “dẹt” và elip càng “gầy”."
+  },
+  {
+    "bbox": [
+      150,
+      1297,
+      1499,
+      1432
+    ],
+    "category": "Text",
+    "text": "Khi tỉ số $\\frac{b}{a}$ càng lớn (càng gần tới 1), thì hình chữ nhật cơ sở càng gần với hình vuông và elip càng “béo” (càng gần đường tròn) (H.3.4)."
+  },
+  {
+    "bbox": [
+      171,
+      1526,
+      542,
+      1634
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      309,
+      1732,
+      397,
+      1813
+    ],
+    "category": "Formula",
+    "text": "$$ \\frac{b}{a} = \\frac{1}{4} $$"
+  },
+  {
+    "bbox": [
+      738,
+      1512,
+      1002,
+      1650
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      829,
+      1732,
+      917,
+      1813
+    ],
+    "category": "Formula",
+    "text": "$$ \\frac{b}{a} = \\frac{1}{2} $$"
+  },
+  {
+    "bbox": [
+      1164,
+      1452,
+      1479,
+      1704
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      1282,
+      1732,
+      1370,
+      1813
+    ],
+    "category": "Formula",
+    "text": "$$ \\frac{b}{a} = \\frac{4}{5} $$"
+  },
+  {
+    "bbox": [
+      765,
+      1885,
+      885,
+      1918
+    ],
+    "category": "Caption",
+    "text": "Hình 3.4"
+  },
+  {
+    "bbox": [
+      106,
+      1945,
+      1502,
+      2075
+    ],
+    "category": "List-item",
+    "text": "Lpolation tập 2. (Phép co đường tròn). Cho đường tròn có phương trình $x^2 + y^2 = a^2$ và số $k$ ($0 < k < 1$). Với mỗi điểm $M(x_0; y_0)$ thuộc đường tròn, gọi $H(x_0; 0)$ là hình chiếu vuông góc của $M$ lên trục Ox và $N$ là điểm thuộc đoạn $MH$ sao cho $HN = kHM$ (H.3.5)."
+  },
+  {
+    "bbox": [
+      194,
+      2091,
+      703,
+      2139
+    ],
+    "category": "List-item",
+    "text": "a) Tính toạ độ của $N$ theo $x_0; y_0; k$."
+  },
+  {
+    "bbox": [
+      1510,
+      2187,
+      1547,
+      2221
+    ],
+    "category": "Page-footer",
+    "text": "41"
+  }
+]

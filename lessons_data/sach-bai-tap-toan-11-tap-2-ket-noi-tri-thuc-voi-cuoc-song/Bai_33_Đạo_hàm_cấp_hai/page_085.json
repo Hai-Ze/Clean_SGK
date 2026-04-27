@@ -1,0 +1,112 @@
+[
+  {
+    "bbox": [
+      138,
+      145,
+      1253,
+      224
+    ],
+    "category": "List-item",
+    "text": "6.56. a) Đồ thị của hai hàm số $y = e^x$ và $y = \\ln x$ trên cùng một hệ trục toạ độ như hình sau:"
+  },
+  {
+    "bbox": [
+      310,
+      236,
+      1121,
+      759
+    ],
+    "category": "Picture",
+    "text": ""
+  },
+  {
+    "bbox": [
+      178,
+      773,
+      907,
+      820
+    ],
+    "category": "List-item",
+    "text": "b) Xét điểm $A(x_0, e^{x_0})$ nằm trên đồ thị hàm số $y = e^x$."
+  },
+  {
+    "bbox": [
+      178,
+      832,
+      1201,
+      874
+    ],
+    "category": "Text",
+    "text": "Viết phương trình đường thẳng đi qua $A$ vuông góc với đường thẳng $y = x$:"
+  },
+  {
+    "bbox": [
+      548,
+      885,
+      838,
+      926
+    ],
+    "category": "Formula",
+    "text": "$$ d: y = -x + x_0 + e^{x_0}. $$"
+  },
+  {
+    "bbox": [
+      291,
+      943,
+      1100,
+      1480
+    ],
+    "category": "Picture",
+    "text": ""
+  },
+  {
+    "bbox": [
+      178,
+      1492,
+      1098,
+      1533
+    ],
+    "category": "Text",
+    "text": "Toạ độ giao điểm của đường thẳng $d$ và đường thẳng $y = x$ là điểm"
+  },
+  {
+    "bbox": [
+      535,
+      1536,
+      852,
+      1623
+    ],
+    "category": "Formula",
+    "text": "$$ B\\left(\\frac{x_0 + e^{x_0}}{2}, \\frac{x_0 + e^{x_0}}{2}\\right). $$"
+  },
+  {
+    "bbox": [
+      178,
+      1642,
+      1232,
+      1691
+    ],
+    "category": "Text",
+    "text": "Gọi $A'$ là điểm đối xứng của $A$ qua đường thẳng $y = x$. Ta tìm được $A'(e^{x_0}; x_0)$."
+  },
+  {
+    "bbox": [
+      178,
+      1709,
+      693,
+      1751
+    ],
+    "category": "Text",
+    "text": "Khi đó $A'$ thuộc đồ thị hàm số $y = \\ln x$."
+  },
+  {
+    "bbox": [
+      138,
+      1803,
+      174,
+      1831
+    ],
+    "category": "Page-footer",
+    "text": "84"
+  }
+]

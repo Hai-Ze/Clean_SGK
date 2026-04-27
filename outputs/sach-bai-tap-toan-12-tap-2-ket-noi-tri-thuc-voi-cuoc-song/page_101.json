@@ -1,0 +1,141 @@
+[
+  {
+    "bbox": [
+      185,
+      124,
+      1152,
+      179
+    ],
+    "category": "Text",
+    "text": "b) Ta có: $x^3 - 3x^2 + 5 - m = 0 \\Leftrightarrow -x^3 + 3x^2 - 2 = 3 - m$."
+  },
+  {
+    "bbox": [
+      185,
+      181,
+      1555,
+      336
+    ],
+    "category": "Text",
+    "text": "Vậy phương trình đã cho có ba nghiệm phân biệt khi và chỉ khi đường thẳng $y = 3 - m$ cắt đồ thị hàm số $y = -x^3 + 3x^2 - 2$ tại ba điểm phân biệt. Điều này tương đương với $-2 < 3 - m < 2 \\Leftrightarrow 1 < m < 5$."
+  },
+  {
+    "bbox": [
+      185,
+      346,
+      1447,
+      413
+    ],
+    "category": "Text",
+    "text": "c) Ta có $y' = -3x^2 + 6x = (-3x^2 + 6x - 3) + 3 = -3(x - 1)^2 + 3 \\le 3, \\forall x \\in \\mathbb{R}$."
+  },
+  {
+    "bbox": [
+      185,
+      415,
+      1548,
+      523
+    ],
+    "category": "Text",
+    "text": "Vậy tiếp tuyến có hệ số góc lớn nhất bằng 3 tại $x = 1$. Phương trình tiếp tuyến này là $y = y'(1)(x - 1) + y(1) \\Leftrightarrow y = 3(x - 1) + 0 \\Leftrightarrow y = 3x - 3$."
+  },
+  {
+    "bbox": [
+      115,
+      531,
+      615,
+      592
+    ],
+    "category": "Text",
+    "text": "24. a) Tập xác định: $\\mathbb{R} \\setminus \\{1\\}$."
+  },
+  {
+    "bbox": [
+      185,
+      605,
+      1544,
+      772
+    ],
+    "category": "Text",
+    "text": "Chiều biến thiên: $y' = \\frac{-1}{(x-1)^2} < 0, \\forall x \\neq 1$. vậy hàm số nghịch biến trên mỗi khoảng xác định $(-\\infty; 1)$ và $(1; +\\infty)$. Hàm số không có cực trị."
+  },
+  {
+    "bbox": [
+      185,
+      777,
+      1538,
+      903
+    ],
+    "category": "Text",
+    "text": "Giới hạn tại vô cực: $\\lim_{x \\to -\\infty} y = 2$; $\\lim_{x \\to +\\infty} y = 2$. vậy đường thẳng $y = 2$ là tiệm cận ngang của đồ thị hàm số."
+  },
+  {
+    "bbox": [
+      185,
+      905,
+      1535,
+      1031
+    ],
+    "category": "Text",
+    "text": "Giới hạn vô cực: $\\lim_{x \\to 1^-} y = -\\infty$; $\\lim_{x \\to 1^+} y = +\\infty$. vậy đường thẳng $x = 1$ là tiệm cận đứng của đồ thị hàm số."
+  },
+  {
+    "bbox": [
+      185,
+      1028,
+      476,
+      1076
+    ],
+    "category": "Text",
+    "text": "Bảng biến thiên:"
+  },
+  {
+    "bbox": [
+      363,
+      1087,
+      1275,
+      1391
+    ],
+    "category": "Table",
+    "text": "<table><tr><td>$x$</td><td>$-\\infty$</td><td>1</td><td>$+\\infty$</td></tr><tr><td>$y'$</td><td>-</td><td>-</td><td>-</td></tr><tr><td>$y$</td><td>2</td><td>$-\\infty$</td><td>$+\\infty$</td></tr></table>"
+  },
+  {
+    "bbox": [
+      179,
+      1400,
+      791,
+      1453
+    ],
+    "category": "Text",
+    "text": "Đồ thị hàm số trong hình dưới đây:"
+  },
+  {
+    "bbox": [
+      457,
+      1459,
+      1152,
+      2092
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      164,
+      2097,
+      1425,
+      2155
+    ],
+    "category": "Text",
+    "text": "Đồ thị hàm số nhận giao điểm $I(1; 2)$ của hai tiệm cận làm tâm đối xứng."
+  },
+  {
+    "bbox": [
+      97,
+      2222,
+      157,
+      2257
+    ],
+    "category": "Page-footer",
+    "text": "104"
+  }
+]

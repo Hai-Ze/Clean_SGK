@@ -1,0 +1,212 @@
+[
+  {
+    "bbox": [
+      136,
+      185,
+      1201,
+      234
+    ],
+    "category": "Text",
+    "text": "6.23. Phương trình đã cho có biệt thức thu gọn $\\Delta' = -3m^2 - m + 1$."
+  },
+  {
+    "bbox": [
+      201,
+      260,
+      1417,
+      308
+    ],
+    "category": "Text",
+    "text": "a) Phương trình đã cho có hai nghiệm phân biệt khi và chỉ khi $\\Delta' > 0$ tức là"
+  },
+  {
+    "bbox": [
+      622,
+      325,
+      1038,
+      427
+    ],
+    "category": "Formula",
+    "text": "$$ \\frac{-1-\\sqrt{13}}{6} < m < \\frac{-1+\\sqrt{13}}{6}. $$"
+  },
+  {
+    "bbox": [
+      201,
+      446,
+      1168,
+      496
+    ],
+    "category": "Text",
+    "text": "b) Phương trình đã cho có hai nghiệm trái dấu khi và chỉ khi"
+  },
+  {
+    "bbox": [
+      207,
+      517,
+      741,
+      605
+    ],
+    "category": "Formula",
+    "text": "$$ ac = 4m^2 - m < 0 \\text{ hay } 0 < m < \\frac{1}{4}. $$"
+  },
+  {
+    "bbox": [
+      136,
+      646,
+      1395,
+      694
+    ],
+    "category": "Text",
+    "text": "6.24. a) Ta có $a = -1 < 0$ nên $-x^2 + (m+1)x - 2m + 1 \\le 0, \\forall x \\in \\mathbb{R}$ khi và chỉ khi"
+  },
+  {
+    "bbox": [
+      207,
+      728,
+      973,
+      778
+    ],
+    "category": "Formula",
+    "text": "$$ \\Delta = (m+1)^2 - 4(2m-1) \\le 0 \\text{ hay } m^2 - 6m + 5 \\le 0. $$"
+  },
+  {
+    "bbox": [
+      201,
+      805,
+      610,
+      855
+    ],
+    "category": "Text",
+    "text": "Từ đó ta được $m \\in [1; 5]$."
+  },
+  {
+    "bbox": [
+      201,
+      888,
+      1336,
+      936
+    ],
+    "category": "Text",
+    "text": "b) Ta có $a = 1 > 0$ nên $x^2 - (2m+1)x + m + 2 > 0, \\forall x \\in \\mathbb{R}$ khi và chỉ khi"
+  },
+  {
+    "bbox": [
+      207,
+      965,
+      926,
+      1013
+    ],
+    "category": "Formula",
+    "text": "$$ \\Delta = (2m+1)^2 - 4(m+2) < 0 \\text{ hay } 4m^2 - 7 < 0. $$"
+  },
+  {
+    "bbox": [
+      201,
+      1040,
+      721,
+      1156
+    ],
+    "category": "Formula",
+    "text": "$$ \\text{Từ đó ta được } m \\in \\left( -\\frac{\\sqrt{7}}{2}, \\frac{\\sqrt{7}}{2} \\right). $$"
+  },
+  {
+    "bbox": [
+      136,
+      1193,
+      1130,
+      1241
+    ],
+    "category": "Text",
+    "text": "6.25. a) Doanh thu từ việc bán bình bằng 0 tức là"
+  },
+  {
+    "bbox": [
+      207,
+      1245,
+      1039,
+      1293
+    ],
+    "category": "Formula",
+    "text": "$$ R(x) = -560x^2 + 50000x = 0 \\text{ hay } x = 0 \\text{ hoặc } x \\approx 89. $$"
+  },
+  {
+    "bbox": [
+      201,
+      1301,
+      1454,
+      1396
+    ],
+    "category": "Text",
+    "text": "Vậy theo mô hình đã cho, với đơn giá 89 nghìn đồng thì công ty sẽ không có doanh thu (đơn giá cao quá dẫn đến không có ai mua hàng)."
+  },
+  {
+    "bbox": [
+      201,
+      1418,
+      1454,
+      1528
+    ],
+    "category": "Text",
+    "text": "b) Doanh thu vượt mức 1 tỉ đồng tức là $R(x) = -560x^2 + 50000x > 1000000$, hay $56x^2 - 5000x + 100000 < 0$. $30,25 < x < 59,04$."
+  },
+  {
+    "bbox": [
+      201,
+      1536,
+      1454,
+      1630
+    ],
+    "category": "Text",
+    "text": "Vậy đơn giá của bình từ khoảng 31 nghìn đồng đến 59 nghìn đồng thì doanh thu từ việc bán bình vượt mức 1 tỉ đồng."
+  },
+  {
+    "bbox": [
+      136,
+      1660,
+      965,
+      1709
+    ],
+    "category": "Text",
+    "text": "6.26. a) Phương trình chuyển động của viên đạn là"
+  },
+  {
+    "bbox": [
+      207,
+      1736,
+      1216,
+      1833
+    ],
+    "category": "Formula",
+    "text": "$$ y = \\left( \\frac{-9,8}{2 \\cdot 500^2 \\cdot \\cos^2 45^\\circ} \\right) x^2 + (\\tan 45^\\circ)x \\text{ hay } y = \\frac{-9,8}{250000} x^2 + x. $$"
+  },
+  {
+    "bbox": [
+      201,
+      1856,
+      1093,
+      1906
+    ],
+    "category": "Text",
+    "text": "b) Để viên đạn bay qua một ngọn núi cao 4 000 mét thì"
+  },
+  {
+    "bbox": [
+      218,
+      1925,
+      1344,
+      2015
+    ],
+    "category": "Formula",
+    "text": "$$ y = \\frac{-9,8}{250000} x^2 + x > 4000. \\text{Thu gọn ta được bất phương trình bậc hai} $$"
+  },
+  {
+    "bbox": [
+      1413,
+      2158,
+      1454,
+      2189
+    ],
+    "category": "Page-footer",
+    "text": "83"
+  }
+]

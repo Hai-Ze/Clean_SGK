@@ -1,0 +1,172 @@
+[
+  {
+    "bbox": [
+      194,
+      201,
+      1042,
+      284
+    ],
+    "category": "Text",
+    "text": "Do vậy hàm cầu: $p(x) = 150 - \\frac{1}{20} \\cdot 5(x - 200) = 200 - \\frac{1}{4}x$."
+  },
+  {
+    "bbox": [
+      194,
+      296,
+      873,
+      375
+    ],
+    "category": "Text",
+    "text": "Hàm doanh thu: $R(x) = x \\cdot p(x) = 200x - \\frac{1}{4}x^2$."
+  },
+  {
+    "bbox": [
+      151,
+      378,
+      1402,
+      427
+    ],
+    "category": "Text",
+    "text": "b) Để tối đa hoá doanh thu, thì ta phải tìm giá trị lớn nhất của hàm $R(x)$ với $x \\ge 200$."
+  },
+  {
+    "bbox": [
+      194,
+      425,
+      1499,
+      678
+    ],
+    "category": "Text",
+    "text": "Ta có $R'(x) = 200 - \\frac{1}{2}x$; $R'(x) = 0$ khi $x = 400$. Sử dụng quy tắc xét dấu đạo hàm bậc nhất của hàm số, ta thấy $R(400) = 40\\,000$ là giá trị lớn nhất của hàm doanh thu, đạt được khi $x = 400$. Khi đó giá của một chiếc máy sấy tóc là $p(400) = 100$ nghìn đồng. Tức là một chiếc máy sấy tóc giảm giá 50 nghìn đồng. vậy để tối đa hoá doanh thu, cửa hàng nên giảm giá 50 nghìn đồng."
+  },
+  {
+    "bbox": [
+      107,
+      741,
+      1499,
+      1040
+    ],
+    "category": "Text",
+    "text": "» Ví dụ 4. Nhânepp Ngày Quốc tế phụ nữ 8 – 3, câu lạc bộ mĩ thuật của An muốn tổ chức kinh doanh thiệp chúc mùng ngày 8 – 3 để gây quỹ sinh hoạt cho câu lạc bộ. Mỗi tấm thiệp mua về với giá 8 nghìn đồng. Các bạn trong câu lạc bộ sẽ sáng tác thêm nội dung của thiệp (về thêm hình ảnh người, hoa cỏ, lời chúc...) và sau đó bán lại. Với mức giá bán 20 nghìn đồng cho 1 tấm thiệp, câu lạc bộ có thể bán được 500 chiếc. Cứ với mỗi 1 nghìn đồng giảm giá, số lượng hàng bán ra tăng thêm 50 chiếc. vậy câu lạc bộ nên để giá bán như thế nào để gây được nhiều quỹ sinh hoạt nhất?"
+  },
+  {
+    "bbox": [
+      151,
+      1058,
+      217,
+      1094
+    ],
+    "category": "Section-header",
+    "text": "Giải"
+  },
+  {
+    "bbox": [
+      151,
+      1115,
+      1145,
+      1159
+    ],
+    "category": "Text",
+    "text": "Gọi $x$ (nghìn đồng) là số tiền giảm giá cho mỗi tấm thiệp, $0 \\le x \\le 20$."
+  },
+  {
+    "bbox": [
+      151,
+      1174,
+      865,
+      1218
+    ],
+    "category": "Text",
+    "text": "Số lượng tấm thiệp bán ra là: $500 + 50x$ (chiếc)."
+  },
+  {
+    "bbox": [
+      151,
+      1234,
+      1152,
+      1281
+    ],
+    "category": "Text",
+    "text": "Hàm chi phí cho $500 + 50x$ tấm thiệp là $(500 + 50x) \\cdot 8$ (nghìn đồng)."
+  },
+  {
+    "bbox": [
+      151,
+      1295,
+      779,
+      1338
+    ],
+    "category": "Text",
+    "text": "Hàm doanh thu cho $500 + 50x$ tấm thiệp là"
+  },
+  {
+    "bbox": [
+      566,
+      1353,
+      1078,
+      1401
+    ],
+    "category": "Formula",
+    "text": "$$ (500 + 50x) \\cdot (20 - x) \\text{ (nghìn đồng).} $$"
+  },
+  {
+    "bbox": [
+      151,
+      1417,
+      574,
+      1457
+    ],
+    "category": "Text",
+    "text": "Khi đó lợi nhuận thu được là"
+  },
+  {
+    "bbox": [
+      161,
+      1473,
+      1092,
+      1579
+    ],
+    "category": "Formula",
+    "text": "$$ \\begin{aligned} P(x) &= (20 - x)(500 + 50x) - 8 \\cdot (500 + 50x) \\\\ &= (12 - x)(500 + 50x) = 6\\,000 + 100x - 50x^2 \\text{ (nghìn đồng).} \\end{aligned} $$"
+  },
+  {
+    "bbox": [
+      151,
+      1592,
+      1382,
+      1640
+    ],
+    "category": "Text",
+    "text": "Để tối đa hoá lợi nhuận, thì ta phải tìm giá trị lớn nhất của hàm $P(x)$ với $0 \\le x \\le 20$."
+  },
+  {
+    "bbox": [
+      151,
+      1653,
+      1499,
+      1782
+    ],
+    "category": "Text",
+    "text": "Ta có $P'(x) = 100 - 100x = 0$ khi $x = 1$. Khi đó $P(1) = 6\\,050$ (nghìn đồng) là giá trị lớn nhất của hàm lợi nhuận, đạt được khi $x = 1$. Tức là mỗi tấm thiệp nên giảm giá 1 nghìn đồng. vậy giá bán mới nên là 19 nghìn đồng thì câu lạc bộ sẽ gây được nhiều quỹ sinh hoạt nhất."
+  },
+  {
+    "bbox": [
+      107,
+      1861,
+      1499,
+      2157
+    ],
+    "category": "Text",
+    "text": "» Lpolation tập 3. Một doanh nghiệp tư nhân A chuyên kinh doanh xe gắn máy các loại. Hevi nay, doanh nghiệp đang tập trung chiến lược kinh doanh một loại xe máy với chi phí mua vào là 27 triệu đồng/chiếc và giá bán ra là 31 triệu đồng/chiếc. Với giá bán này thì số lượng xe bán ra mỗi năm là 600 chiếc. Nh�m tiêu punh dòng xe đang ăn khách này, doanh nghiệp dự định giảm giá bán. Ước tính rằng cứ giảm 1 triệu đồng/chiếc thì số lượng xe bán ra trong một năm tăng thêm 200 chiếc. vậy doanh nghiệp phải định giá bán mới là bao nhiêu để thu được lợi nhuận cao nhất?"
+  },
+  {
+    "bbox": [
+      93,
+      2208,
+      135,
+      2241
+    ],
+    "category": "Page-footer",
+    "text": "40"
+  }
+]

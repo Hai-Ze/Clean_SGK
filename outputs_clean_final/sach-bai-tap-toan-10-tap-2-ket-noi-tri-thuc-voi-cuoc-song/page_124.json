@@ -1,0 +1,171 @@
+[
+  {
+    "bbox": [
+      136,
+      181,
+      1456,
+      372
+    ],
+    "category": "List-item",
+    "text": "8.33. Tổng số chấm điểm trong hình là 18. Mỗi tam giác cần đếm được tạo ra bằng cách lấy ra 3 điểm không thẳng hàng. Để đếm số các tam giác ta lấy số các cách lấy ra 3 điểm từ 18 điểm trừ đi số các cách lấy ra 3 điểm thẳng hàng từ 18 điểm."
+  },
+  {
+    "bbox": [
+      202,
+      390,
+      847,
+      437
+    ],
+    "category": "Text",
+    "text": "Số các cách chọn 3 điểm từ 18 điểm là:"
+  },
+  {
+    "bbox": [
+      623,
+      459,
+      1037,
+      550
+    ],
+    "category": "Formula",
+    "text": "$$ C_{18}^{3} = \\frac{18!}{3! 15!} = 816 \\text{ (cách).} $$"
+  },
+  {
+    "bbox": [
+      202,
+      578,
+      1453,
+      669
+    ],
+    "category": "Text",
+    "text": "Ba điểm thẳng hàng nếu chúng nằm trên cùng một cạnh. Số điểm của mỗi cạnh là 7. Do đó, số cách lấy ra 3 điểm trên mỗi cạnh là:"
+  },
+  {
+    "bbox": [
+      632,
+      688,
+      1030,
+      779
+    ],
+    "category": "Formula",
+    "text": "$$ C_{7}^{3} = \\frac{7 \\cdot 6 \\cdot 5}{3 \\cdot 2 \\cdot 1} = 35 \\text{ (cách).} $$"
+  },
+  {
+    "bbox": [
+      202,
+      798,
+      1453,
+      883
+    ],
+    "category": "Text",
+    "text": "Như vậy, theo quy tắc cộng thì số các cách chọn ra 3 điểm thẳng hàng từ 18 điểm là:"
+  },
+  {
+    "bbox": [
+      621,
+      906,
+      1039,
+      950
+    ],
+    "category": "Formula",
+    "text": "$$ 35 + 35 + 35 = 105 \\text{ (cách).} $$"
+  },
+  {
+    "bbox": [
+      202,
+      966,
+      751,
+      1015
+    ],
+    "category": "Text",
+    "text": "Suy ra số các tam giác cần tìm là:"
+  },
+  {
+    "bbox": [
+      609,
+      1032,
+      1048,
+      1076
+    ],
+    "category": "Formula",
+    "text": "$$ 816 - 105 = 711 \\text{ (tam giác).} $$"
+  },
+  {
+    "bbox": [
+      136,
+      1111,
+      1456,
+      1299
+    ],
+    "category": "List-item",
+    "text": "8.34. Trong hình đã cho, mỗi hình chữ nhật được tạo thành từ giao điểm của 2 đường thẳng của họ các đường thẳng nằm ngang và 2 đường thẳng của họ các đường thẳng nằm dọc. Số cách chọn ra 2 đường thẳng từ 6 đường thẳng nằm ngang là:"
+  },
+  {
+    "bbox": [
+      654,
+      1324,
+      1005,
+      1415
+    ],
+    "category": "Formula",
+    "text": "$$ C_{6}^{2} = \\frac{6 \\cdot 5}{2 \\cdot 1} = 15 \\text{ (cách).} $$"
+  },
+  {
+    "bbox": [
+      202,
+      1440,
+      1453,
+      1544
+    ],
+    "category": "Text",
+    "text": "Tương tự, số cách chọn ra 2 đường thẳng nằm dọc cũng là $C_6^2 = 15$ cách. Vì vậy, theo quy tắc nhân thì số hình chữ nhật được tạo ra là:"
+  },
+  {
+    "bbox": [
+      670,
+      1560,
+      986,
+      1603
+    ],
+    "category": "Formula",
+    "text": "$$ 15 \\cdot 15 = 225 \\text{ (hình).} $$"
+  },
+  {
+    "bbox": [
+      136,
+      1638,
+      1456,
+      1779
+    ],
+    "category": "List-item",
+    "text": "8.35. a) Từ \"NGHI\" có 4 chữ cái khác nhau là \"N, G, H, I\". Số cách sắp xếp chúng theo yêu cầu bằng số các hoán vị của 4 chữ cái, nghĩa là $P_4 = 4 \\cdot 3 \\cdot 2 \\cdot 1 = 24$ (từ)."
+  },
+  {
+    "bbox": [
+      202,
+      1804,
+      1456,
+      1938
+    ],
+    "category": "Text",
+    "text": "b) Từ \"NGHIÊN\" có 6 chữ cái, trong đó có 2 chữ cái giống nhau là \"N, N\". Việc xếp các chữ cái \"N, G, H, I, Ê, N\" của từ \"NGHIÊN\" theo yêu cầu giống như việc bỏ các chữ cái \"N, G, H, I, Ê, N\" vào 6 hộp, mỗi hộp có 1 chữ cái:"
+  },
+  {
+    "bbox": [
+      506,
+      1952,
+      1082,
+      2041
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      1398,
+      2157,
+      1453,
+      2190
+    ],
+    "category": "Page-footer",
+    "text": "123"
+  }
+]

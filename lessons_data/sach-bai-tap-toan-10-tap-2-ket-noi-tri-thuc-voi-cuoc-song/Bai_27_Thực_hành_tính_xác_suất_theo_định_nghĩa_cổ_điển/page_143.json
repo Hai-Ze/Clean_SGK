@@ -1,0 +1,292 @@
+[
+  {
+    "bbox": [
+      266,
+      148,
+      419,
+      492
+    ],
+    "category": "Picture",
+    "text": ""
+  },
+  {
+    "bbox": [
+      156,
+      502,
+      527,
+      534
+    ],
+    "category": "Text",
+    "text": "HUÂN CHƯƠNG HỔ CHÍ MINH"
+  },
+  {
+    "bbox": [
+      212,
+      670,
+      1414,
+      726
+    ],
+    "category": "Section-header",
+    "text": "## BỘ SÁCH BÀI TẬP LỚP 10 – KẾT NỐI TRI THỨC VỚI CUỘC SỐNG"
+  },
+  {
+    "bbox": [
+      205,
+      769,
+      567,
+      808
+    ],
+    "category": "List-item",
+    "text": "1.ài tập Ngữ văn 10, tập một"
+  },
+  {
+    "bbox": [
+      205,
+      824,
+      556,
+      862
+    ],
+    "category": "List-item",
+    "text": "2.ài tập Ngữ văn 10, tập hai"
+  },
+  {
+    "bbox": [
+      205,
+      877,
+      527,
+      915
+    ],
+    "category": "List-item",
+    "text": "3.ài tập Toán 10, tập một"
+  },
+  {
+    "bbox": [
+      205,
+      931,
+      516,
+      968
+    ],
+    "category": "List-item",
+    "text": "4.ài tập Toán 10, tập hai"
+  },
+  {
+    "bbox": [
+      205,
+      984,
+      440,
+      1022
+    ],
+    "category": "List-item",
+    "text": "5.ài tập Lịch sử 10"
+  },
+  {
+    "bbox": [
+      205,
+      1038,
+      419,
+      1076
+    ],
+    "category": "List-item",
+    "text": "6.ài tập Địa lí 10"
+  },
+  {
+    "bbox": [
+      205,
+      1092,
+      703,
+      1130
+    ],
+    "category": "List-item",
+    "text": "7.ài tập Giáo dục Kinh tế và Pháp luật 10"
+  },
+  {
+    "bbox": [
+      833,
+      765,
+      1049,
+      803
+    ],
+    "category": "List-item",
+    "text": "8.ài tập Vật lí 10"
+  },
+  {
+    "bbox": [
+      833,
+      819,
+      1081,
+      857
+    ],
+    "category": "List-item",
+    "text": "9.ài tập Hoá học 10"
+  },
+  {
+    "bbox": [
+      833,
+      873,
+      1101,
+      911
+    ],
+    "category": "List-item",
+    "text": "10.ài tập Sinh học 10"
+  },
+  {
+    "bbox": [
+      833,
+      927,
+      1084,
+      965
+    ],
+    "category": "List-item",
+    "text": "11.ài tập Tin học 10"
+  },
+  {
+    "bbox": [
+      833,
+      981,
+      1451,
+      1019
+    ],
+    "category": "List-item",
+    "text": "12.ài tập Hoạt động trải nghiệm, hướng nghiệp 10"
+  },
+  {
+    "bbox": [
+      833,
+      1035,
+      1376,
+      1073
+    ],
+    "category": "List-item",
+    "text": "13.ài tập Giáo dục quốc phòng và an ninh 10"
+  },
+  {
+    "bbox": [
+      833,
+      1089,
+      1397,
+      1127
+    ],
+    "category": "List-item",
+    "text": "14.Tiếng Anh 10 – Global Success – Sách bài tập"
+  },
+  {
+    "bbox": [
+      390,
+      1327,
+      928,
+      1375
+    ],
+    "category": "Section-header",
+    "text": "## Các đơn vị đâu mối phát hành"
+  },
+  {
+    "bbox": [
+      390,
+      1393,
+      1228,
+      1476
+    ],
+    "category": "List-item",
+    "text": "- **Miền Bắc:** CTCP Đầu tư và Phát triển Giáo dục Hà Nội CTCP Sách và"
+  },
+  {
+    "bbox": [
+      390,
+      1489,
+      1253,
+      1575
+    ],
+    "category": "List-item",
+    "text": "- **Miền Trung:** CTCP Đầu tư và Phát triển Giáo dục Đà Nẵng CTCP Sách và"
+  },
+  {
+    "bbox": [
+      390,
+      1584,
+      1316,
+      1669
+    ],
+    "category": "List-item",
+    "text": "- **Miền Nam:** CTCP Đầu tư và Phát triển Giáo dục Phương Nam CTCP Sách và"
+  },
+  {
+    "bbox": [
+      390,
+      1682,
+      1207,
+      1722
+    ],
+    "category": "List-item",
+    "text": "- **Cửu Long:** CTCP Sách và Cửu Long"
+  },
+  {
+    "bbox": [
+      390,
+      1746,
+      1049,
+      1792
+    ],
+    "category": "Text",
+    "text": "Sách điện tử: http://hanhtrangso.nxbgd.vn"
+  },
+  {
+    "bbox": [
+      194,
+      2035,
+      660,
+      2109
+    ],
+    "category": "Text",
+    "text": "Kích hoạt để mở học liệu điện tử: Cào lớp nhũ trên tem để nhận mã số. Truy cập http://hanhtrangso.nxbgd.vn và nhập mã số tại biểu tượng chìa khoá."
+  },
+  {
+    "bbox": [
+      847,
+      2042,
+      913,
+      2109
+    ],
+    "category": "Text",
+    "text": "+"
+  },
+  {
+    "bbox": [
+      1253,
+      1949,
+      1530,
+      1976
+    ],
+    "category": "Text",
+    "text": "ISBN 978-604-0-31719-3"
+  },
+  {
+    "bbox": [
+      1278,
+      1976,
+      1535,
+      2115
+    ],
+    "category": "Picture",
+    "text": ""
+  },
+  {
+    "bbox": [
+      1264,
+      2100,
+      1519,
+      2132
+    ],
+    "category": "Text",
+    "text": "9 786040 317193"
+  },
+  {
+    "bbox": [
+      1297,
+      2139,
+      1494,
+      2172
+    ],
+    "category": "Text",
+    "text": "Giá: 19.000 đ"
+  }
+]

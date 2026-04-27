@@ -1,0 +1,202 @@
+[
+  {
+    "bbox": [
+      151,
+      170,
+      549,
+      222
+    ],
+    "category": "Section-header",
+    "text": "### c) Tính chất của tiền tệ"
+  },
+  {
+    "bbox": [
+      151,
+      238,
+      1498,
+      323
+    ],
+    "category": "Text",
+    "text": "Để có thể thực hiện được các chức năng của tiền, tiền tệ phải có những tính chất cơ bản sau đây:"
+  },
+  {
+    "bbox": [
+      151,
+      336,
+      1498,
+      420
+    ],
+    "category": "List-item",
+    "text": "- Dễ bảo quản, dễ vận chuyển, dễ chia nhỏ để tiện lợi cho việc tích trữ tài sản và trao đổi hàng hoá."
+  },
+  {
+    "bbox": [
+      151,
+      431,
+      1498,
+      516
+    ],
+    "category": "List-item",
+    "text": "- Tính đồng nhất: Dù là tiền bằng chất liệu gì, phát hành vào thời điểm nào, nhưng nếu có tổng mệnh giá như nhau theo cùng một đơn vị tiền nào đó thì có giá trị bằng nhau."
+  },
+  {
+    "bbox": [
+      151,
+      528,
+      1498,
+      652
+    ],
+    "category": "List-item",
+    "text": "- Được tin tưởng và chấp nhận: mọi người chấp nhận là tiền có giá trị, sẵn sàng đổi hàng� của mình lấy tiền. Để được tin tưởng và chấp nhận, tiền phải có được giá trị ổn định, lượng cung hạn chế và khó làm giả."
+  },
+  {
+    "bbox": [
+      151,
+      681,
+      684,
+      738
+    ],
+    "category": "Section-header",
+    "text": "### d) Nguyên tắc tổng tiền bằng 0"
+  },
+  {
+    "bbox": [
+      151,
+      751,
+      1498,
+      1008
+    ],
+    "category": "Text",
+    "text": "Mại khoản tiền dương mà một tổ chức hay cá nhân nào đó đang có đều ứng với khoản nợ mà những tổ chức, cá nhân khác nợ người này, và speed lại mọi khoản tiền âm của ai đó đều ứng với những khoản tiền dương mà những người khác cho người đó vay. Tổng quát: Tổng tiền pháp định (tức là đồng tiền được phát hành chính thức bởi cơ quan nhà nước), kể cả các khoản dương (cho vay) và khoản âm (vay), là bằng 0. Đây gọi là nguyên tắc tổng tiền bằng 0."
+  },
+  {
+    "bbox": [
+      151,
+      1022,
+      1498,
+      1232
+    ],
+    "category": "Text",
+    "text": "Nguyên tắc tổng tiền bằng 0 cho ta thấy một điều rất rõ là: tổng cộng giá trị của tất cả các tài sản trên thế giới chính là do giá trị của các tài sản (ngoài tiền) tạo thành, chứa không phải do giá trị của tiền tạo thành. Tiền chỉ có tác dụng làm thước đo của tài sản và làm công cụ giao dịch tài sản, thêm tiền pháp định lưu hành trên thế giới không có nghĩa là thế giới có thêm tài sản."
+  },
+  {
+    "bbox": [
+      151,
+      1274,
+      860,
+      1325
+    ],
+    "category": "Section-header",
+    "text": "## 2. LÃI SUẤT VÀ CÁCH TÍNH LÃI SUẤT"
+  },
+  {
+    "bbox": [
+      151,
+      1341,
+      1498,
+      1470
+    ],
+    "category": "Text",
+    "text": "Số tiền vay của một cá nhân từ ngân hàng hoặc tổ chức tín dụng dưới hình thức cho vay hay số tiền vay của ngân hàng từ một cá nhân dưới hình thức tài khoản tiết kiêm, được gọi là tiền vốn (hay tiền gốc)."
+  },
+  {
+    "bbox": [
+      151,
+      1484,
+      1498,
+      1615
+    ],
+    "category": "Text",
+    "text": "Tiền lãi được hiểu là thu nhập từ một khoản vay bằng tiền tệ. Đây là số tiền mà người đi vay phải trả cho người cho vay, để bù đắp cho lợi ích của việc nắm giữ một lượng tiền trong một khoảng thời gian nhất định."
+  },
+  {
+    "bbox": [
+      151,
+      1629,
+      1498,
+      1760
+    ],
+    "category": "Text",
+    "text": "Lãi suất là tỉ lệ mà theo đó tiền lãi được người vay trả cho việc sử dụng tiền mà họ vay từ người cho vay. Lãi suất thường được thể hiện như là tỉ lệ phần trăm của tiền gốc trong khoảng thời gian một năm."
+  },
+  {
+    "bbox": [
+      151,
+      1778,
+      1252,
+      1820
+    ],
+    "category": "Text",
+    "text": "Có hai hình thức tính lãi thường gặp: Lãi đơn và lãi kép (còn gọi là lãi gộp)."
+  },
+  {
+    "bbox": [
+      151,
+      1836,
+      850,
+      1879
+    ],
+    "category": "Text",
+    "text": "Những lưu ý quan trọng đối với một khoản vay:"
+  },
+  {
+    "bbox": [
+      151,
+      1892,
+      429,
+      1935
+    ],
+    "category": "List-item",
+    "text": "- Số tiền cho vay;"
+  },
+  {
+    "bbox": [
+      151,
+      1952,
+      468,
+      1993
+    ],
+    "category": "List-item",
+    "text": "- Thời gian cho vay;"
+  },
+  {
+    "bbox": [
+      151,
+      2007,
+      320,
+      2048
+    ],
+    "category": "List-item",
+    "text": "- Lãi suất;"
+  },
+  {
+    "bbox": [
+      151,
+      2066,
+      342,
+      2105
+    ],
+    "category": "List-item",
+    "text": "- Kì tính lãi;"
+  },
+  {
+    "bbox": [
+      151,
+      2123,
+      447,
+      2162
+    ],
+    "category": "List-item",
+    "text": "- Hình thức trả nợ."
+  },
+  {
+    "bbox": [
+      94,
+      2208,
+      133,
+      2240
+    ],
+    "category": "Page-footer",
+    "text": "48"
+  }
+]

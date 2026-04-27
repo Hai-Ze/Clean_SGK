@@ -1,0 +1,192 @@
+[
+  {
+    "bbox": [
+      216,
+      176,
+      1005,
+      226
+    ],
+    "category": "Text",
+    "text": "Sắp xếp các giá trị trên theo thứ tự không giảm:"
+  },
+  {
+    "bbox": [
+      287,
+      241,
+      1467,
+      281
+    ],
+    "category": "Text",
+    "text": "-58 -56 -54 -53 -52 -50 -45 -42 -41 -37."
+  },
+  {
+    "bbox": [
+      216,
+      298,
+      1508,
+      386
+    ],
+    "category": "Text",
+    "text": "Vì $n = 10$ là số chẫn nên trung vị là trung bình cộng của hai giá trị ở các vị trí thứ 5 và thứ 6:"
+  },
+  {
+    "bbox": [
+      631,
+      411,
+      1044,
+      500
+    ],
+    "category": "Formula",
+    "text": "$$\nMe = \\frac{-52 + (-50)}{2} = -51.\n$$"
+  },
+  {
+    "bbox": [
+      166,
+      518,
+      1508,
+      714
+    ],
+    "category": "List-item",
+    "text": "b) Về trung bình, mức đóng góp của ngành du lịch cho GDP năm 2021 giảm khoảng 48,8% so với mức đóng góp của ngành du lịch cho GDP năm 2020. Trung vị $Me = -51\\%$ tức là có 50% số khu vực (5 khu vực) có mức giảm dưới 51% và có 50% số khu vực (5 khu vực) có mức giảm trên 51%."
+  },
+  {
+    "bbox": [
+      166,
+      740,
+      1508,
+      841
+    ],
+    "category": "Text",
+    "text": "**Ví dụ 2.** Tính các tức phân vị cho dữ liệu về diện tích đất (đơn vị: km²) của 266 quốc gia và vùng lãnh泽 cho số liệu như sau:"
+  },
+  {
+    "bbox": [
+      443,
+      857,
+      1231,
+      903
+    ],
+    "category": "Formula",
+    "text": "$$\nQ_1 = 20\\,574,1; \\quad Q_2 = 194\\,690; \\quad Q_3 = 1\\,249\\,825.\n$$"
+  },
+  {
+    "bbox": [
+      1237,
+      927,
+      1508,
+      965
+    ],
+    "category": "Text",
+    "text": "(Theo World Bank)"
+  },
+  {
+    "bbox": [
+      166,
+      982,
+      1478,
+      1037
+    ],
+    "category": "List-item",
+    "text": "a) Có bao nhiêu quốc gia, vùng lãnh泽 có diện tích đất lớn hơn 194 690 km²?"
+  },
+  {
+    "bbox": [
+      166,
+      1048,
+      1508,
+      1149
+    ],
+    "category": "List-item",
+    "text": "b) Diện tích đất của Việt Nam khoảng 310 070 km² có thuộc nhóm 25% quốc gia và vùng lãnh泽 có diện tích đất lớn nhất không?"
+  },
+  {
+    "bbox": [
+      166,
+      1171,
+      244,
+      1208
+    ],
+    "category": "Section-header",
+    "text": "Giải"
+  },
+  {
+    "bbox": [
+      166,
+      1229,
+      1508,
+      1333
+    ],
+    "category": "List-item",
+    "text": "a) Vì $Q_2 = 194\\,690$ nên có 133 số quốc gia, vùng lãnh泽 (50%) có diện tích đất lớn hơn 194 690 km²."
+  },
+  {
+    "bbox": [
+      166,
+      1352,
+      1508,
+      1459
+    ],
+    "category": "List-item",
+    "text": "b) Do diện tích đất của Việt Nam nhỏ hơn $Q_3 = 1\\,249\\,825$ nên Việt Nam không thuộc nhóm 25% quốc gia và vùng lãnh泽 có diện tích đất lớn nhất."
+  },
+  {
+    "bbox": [
+      166,
+      1508,
+      374,
+      1557
+    ],
+    "category": "Section-header",
+    "text": "C - Bioscience"
+  },
+  {
+    "bbox": [
+      166,
+      1581,
+      1508,
+      1723
+    ],
+    "category": "List-item",
+    "text": "5.7. Để ước lượng xem trung bình cần thực hiện bao nhiêu lần gieo xúc xắc để xuất hiện mặt 6 chấm, một nhóm học sinh đã gieo xúc xắc và đum số lần thực hiện cho đến khi xuất hiện mặt 6 chấm cho kết quả như sau:"
+  },
+  {
+    "bbox": [
+      287,
+      1739,
+      1388,
+      1777
+    ],
+    "category": "Text",
+    "text": "8 5 7 10 4 6 7 5 7 6 4 5 5 7 6 5 4 2."
+  },
+  {
+    "bbox": [
+      216,
+      1794,
+      1082,
+      1843
+    ],
+    "category": "Text",
+    "text": "Tính số lần gieo trung bình để xuất hiện mặt 6 chấm."
+  },
+  {
+    "bbox": [
+      166,
+      1868,
+      1508,
+      2101
+    ],
+    "category": "List-item",
+    "text": "5.8. Ati một lớp học chứng chỉ Tin học, nếu mức độ hoàn thành trung bình 5 bài kiểm tra của học viên lớn hơn hoặc bằng 85% thì học viên sẽ được giảm 30% học phí. An đã làm 4 bài kiểm tra với kết quả là 94%, 82%, 78%, 80%. Hỏi bài cuối cùng An cần đạt được ít nhất bao nhiêu phần trăm để được giảm 30% học phí?"
+  },
+  {
+    "bbox": [
+      166,
+      2197,
+      210,
+      2230
+    ],
+    "category": "Page-footer",
+    "text": "76"
+  }
+]

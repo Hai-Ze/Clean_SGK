@@ -1,0 +1,172 @@
+[
+  {
+    "bbox": [
+      177,
+      144,
+      1252,
+      334
+    ],
+    "category": "Text",
+    "text": "(Theo Ngân hàng Thế giới). Thu nhập bình quân đâu người của một số nền kinh tế thuộc khu vực châu Á Thái Bình Dương năm 2021 được cho như sau: 102 450, 70 700, 67 580, 55 290, 47 490, 45 440, 44 570, 28 730, 19 170, 18 530, 16 520, 13 790, 12 904, 11 090, 11 040, 10 440, 9 450, 8 150, 7 220, 6 960, 5 800, 4 430, 4 340, 4 280, 4 230, 2 100."
+  },
+  {
+    "bbox": [
+      989,
+      343,
+      1250,
+      375
+    ],
+    "category": "Text",
+    "text": "(Theo statistica.com)"
+  },
+  {
+    "bbox": [
+      177,
+      379,
+      1096,
+      419
+    ],
+    "category": "Text",
+    "text": "a) Ghép nhóm mẫu số liệu trên theo mức thu nhập của nền kinh tế."
+  },
+  {
+    "bbox": [
+      177,
+      423,
+      1250,
+      496
+    ],
+    "category": "Text",
+    "text": "b) GNIPC của Việt Nam năm 2021 là 11 040. Nền kinh tế Việt Nam được xếp ở mức nào?"
+  },
+  {
+    "bbox": [
+      138,
+      514,
+      1252,
+      592
+    ],
+    "category": "List-item",
+    "text": "3.2. Thống kê chỉ số chất lượng không khí (AQI) tại một địa điểm vào các ngày trong tháng 6/2022 được cho trong bảng sau:"
+  },
+  {
+    "bbox": [
+      170,
+      603,
+      1218,
+      731
+    ],
+    "category": "Table",
+    "text": "<table><tr><td>Chỉ số AQI</td><td>[0; 50)</td><td>[50; 100)</td><td>[100; 150)</td><td>[150; 200)</td><td>Trên 200</td></tr><tr><td>Số ngày</td><td>5</td><td>11</td><td>7</td><td>4</td><td>3</td></tr></table>"
+  },
+  {
+    "bbox": [
+      177,
+      738,
+      779,
+      778
+    ],
+    "category": "Text",
+    "text": "a) Đọc và giải thích mẫu số liệu ghép nhóm."
+  },
+  {
+    "bbox": [
+      177,
+      782,
+      1252,
+      900
+    ],
+    "category": "Text",
+    "text": "b) Chất lượng không khí được xem là tốt nếu AQI nhỏ hơn 50, là trung bình nếu AQI từ 50 đến dưới 100. Trong tháng 6/2022 tại địa điểm này có bao nhiêu ngày chất lượng không khí dưới mức trung bình?"
+  },
+  {
+    "bbox": [
+      138,
+      914,
+      1252,
+      1058
+    ],
+    "category": "List-item",
+    "text": "3.3. Trẻ sơ sinh được xem là nhẹ cân nếu cân nặng khi sinh dưới 2 kg, là thua cân nếu cân nặng khi sinh trên 4 kg, là có cân nặng trung bình nếu cân nặng khi sinh từ 2 kg đến 4 kg. Thống kê cân nặng (tính theo kg) của 15 trẻ sơ sinh tại một bệnh viện cho kết quả như sau:"
+  },
+  {
+    "bbox": [
+      268,
+      1063,
+      1159,
+      1098
+    ],
+    "category": "Text",
+    "text": "3,4 2,7 1,9 3,5 3,3 2,8 4,2 2,6 2,8 3,0 3,7 3,9 4,1 2,7 2,5."
+  },
+  {
+    "bbox": [
+      177,
+      1104,
+      1243,
+      1144
+    ],
+    "category": "Text",
+    "text": "a) Tìm số trẻ nhẹ cân, thua cân, có cân nặng trung bình trong 15 trẻ sơ sinh trên."
+  },
+  {
+    "bbox": [
+      177,
+      1147,
+      971,
+      1187
+    ],
+    "category": "Text",
+    "text": "b) Xây dựng mẫu số liệu ghép nhóm cho mẫu số liệu trên."
+  },
+  {
+    "bbox": [
+      138,
+      1202,
+      1252,
+      1272
+    ],
+    "category": "List-item",
+    "text": "3.4. Thời gian hoàn thành bài kiểm tra Toán 45 phút của các bạn trong lớp được cho như sau:"
+  },
+  {
+    "bbox": [
+      185,
+      1284,
+      1203,
+      1411
+    ],
+    "category": "Table",
+    "text": "<table><tr><td>Thời gian (phút)</td><td>[25; 30)</td><td>[30; 35)</td><td>[35; 40)</td><td>[40; 45]</td></tr><tr><td>Số học sinh</td><td>2</td><td>7</td><td>10</td><td>25</td></tr></table>"
+  },
+  {
+    "bbox": [
+      177,
+      1419,
+      808,
+      1459
+    ],
+    "category": "Text",
+    "text": "a) Nêu các nhóm số liệu và tần số tương ứng."
+  },
+  {
+    "bbox": [
+      177,
+      1463,
+      1218,
+      1503
+    ],
+    "category": "Text",
+    "text": "b) Có bao nhiêu học sinh hoàn thành bài kiểm tra trước khi hết giờ trên 5 phút?"
+  },
+  {
+    "bbox": [
+      138,
+      1803,
+      174,
+      1830
+    ],
+    "category": "Page-footer",
+    "text": "46"
+  }
+]

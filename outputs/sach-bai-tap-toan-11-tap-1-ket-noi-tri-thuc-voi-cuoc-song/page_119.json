@@ -1,0 +1,292 @@
+[
+  {
+    "bbox": [
+      167,
+      138,
+      647,
+      214
+    ],
+    "category": "Text",
+    "text": "Suy ra $\\frac{1}{3} \\le u_n \\le \\frac{1}{2}$, với mọi $n \\ge 1$."
+  },
+  {
+    "bbox": [
+      167,
+      226,
+      573,
+      269
+    ],
+    "category": "Text",
+    "text": "Do đó $(u_n)$ là dãy số bị ch�."
+  },
+  {
+    "bbox": [
+      167,
+      284,
+      916,
+      327
+    ],
+    "category": "Text",
+    "text": "b) Ta có dãy số $(u_n)$ bị ch� dưới bởi 1 với mọi $n \\ge 1$."
+  },
+  {
+    "bbox": [
+      167,
+      342,
+      902,
+      385
+    ],
+    "category": "Text",
+    "text": "c) Ta có dãy số $(u_n)$ bị ch� trên bởi 1 với mọi $n \\ge 1$."
+  },
+  {
+    "bbox": [
+      128,
+      411,
+      1221,
+      456
+    ],
+    "category": "Text",
+    "text": "2.4. a) Với $p = 5 \\Rightarrow \\sqrt{5} \\approx 2,23607$. Nếu ta chọn $u_1 = 3$ thì ta có bảng giá trị sau:"
+  },
+  {
+    "bbox": [
+      178,
+      468,
+      1256,
+      507
+    ],
+    "category": "Formula",
+    "text": "$$\nu_1 = 3 \\qquad u_2 = 2,3333 \\qquad u_3 = 2,2381 \\qquad u_4 = 2,2361 \\qquad u_5 = 2,2361.\n$$"
+  },
+  {
+    "bbox": [
+      167,
+      522,
+      616,
+      563
+    ],
+    "category": "Text",
+    "text": "Sai số tuyệt đối khoảng 0,00003."
+  },
+  {
+    "bbox": [
+      167,
+      571,
+      597,
+      614
+    ],
+    "category": "Text",
+    "text": "b) Với $p = 8$ thì $\\sqrt{8} \\approx 2,82843$."
+  },
+  {
+    "bbox": [
+      167,
+      626,
+      772,
+      667
+    ],
+    "category": "Text",
+    "text": "Nếu ta chọn $u_1 = 3$ thì ta có bảng giá trị sau"
+  },
+  {
+    "bbox": [
+      178,
+      683,
+      1256,
+      721
+    ],
+    "category": "Formula",
+    "text": "$$\nu_1 = 3 \\qquad u_2 = 2,8333 \\qquad u_3 = 2,8284 \\qquad u_4 = 2,8284 \\qquad u_5 = 2,8284.\n$$"
+  },
+  {
+    "bbox": [
+      167,
+      738,
+      616,
+      778
+    ],
+    "category": "Text",
+    "text": "Sai số tuyệt đối khoảng 0,00003."
+  },
+  {
+    "bbox": [
+      128,
+      792,
+      537,
+      833
+    ],
+    "category": "Text",
+    "text": "2.5. a) Bây số tam giác đầu là"
+  },
+  {
+    "bbox": [
+      178,
+      849,
+      1256,
+      888
+    ],
+    "category": "Formula",
+    "text": "$$\nu_1 = 1 \\qquad u_2 = 3 \\qquad u_3 = 6 \\qquad u_4 = 10 \\qquad u_5 = 15 \\qquad u_6 = 21 \\qquad u_7 = 28.\n$$"
+  },
+  {
+    "bbox": [
+      178,
+      906,
+      985,
+      948
+    ],
+    "category": "Text",
+    "text": "Ta nhận thấy $u_2 = 1 + 2, u_3 = 1 + 2 + 3, u_4 = 1 + 2 + 3 + 4, ...$"
+  },
+  {
+    "bbox": [
+      167,
+      966,
+      878,
+      1045
+    ],
+    "category": "Formula",
+    "text": "$$\n\\text{b) Ta có: } u_{n+1} = 1 + 2 + \\dots + (n + 1) = \\frac{(n + 1)(n + 2)}{2}.\n$$"
+  },
+  {
+    "bbox": [
+      167,
+      1055,
+      625,
+      1094
+    ],
+    "category": "Text",
+    "text": "c) Theo công thức ở câu b) ta có:"
+  },
+  {
+    "bbox": [
+      232,
+      1102,
+      1162,
+      1182
+    ],
+    "category": "Formula",
+    "text": "$$\nu_{n+1} + u_n = \\frac{(n + 1)(n + 2)}{2} + \\frac{n(n + 1)}{2} = \\frac{(n + 1)(n + 2 + n)}{2} = (n + 1)^2.\n$$"
+  },
+  {
+    "bbox": [
+      167,
+      1191,
+      1020,
+      1232
+    ],
+    "category": "Text",
+    "text": "Vậy tổng của hai số tam giác liên tiếp là một số chính phương."
+  },
+  {
+    "bbox": [
+      128,
+      1247,
+      890,
+      1286
+    ],
+    "category": "Text",
+    "text": "2.6. Giá trị của máy photocopy sau 1 năm sử dụng là"
+  },
+  {
+    "bbox": [
+      434,
+      1288,
+      894,
+      1329
+    ],
+    "category": "Formula",
+    "text": "$$\nT_1 = 50 \\cdot 75\\% = 37,5 \\text{ (triệu đồng).}\n$$"
+  },
+  {
+    "bbox": [
+      167,
+      1341,
+      857,
+      1380
+    ],
+    "category": "Text",
+    "text": "Giá trị của máy photocopy sau 2 năm sử dụng là"
+  },
+  {
+    "bbox": [
+      434,
+      1384,
+      928,
+      1425
+    ],
+    "category": "Formula",
+    "text": "$$\nT_2 = T_1 \\cdot 75\\% = 28,125 \\text{ (triệu đồng).}\n$$"
+  },
+  {
+    "bbox": [
+      167,
+      1436,
+      857,
+      1475
+    ],
+    "category": "Text",
+    "text": "Giá trị của máy photocopy sau 3 năm sử dụng là"
+  },
+  {
+    "bbox": [
+      434,
+      1479,
+      950,
+      1521
+    ],
+    "category": "Formula",
+    "text": "$$\nT_3 = T_2 \\cdot 75\\% = 21,0938 \\text{ (triệu đồng).}\n$$"
+  },
+  {
+    "bbox": [
+      167,
+      1536,
+      847,
+      1575
+    ],
+    "category": "Text",
+    "text": "Giá trị của máy photocopy sau 4 năm sử dụng là"
+  },
+  {
+    "bbox": [
+      434,
+      1579,
+      950,
+      1621
+    ],
+    "category": "Formula",
+    "text": "$$\nT_4 = T_3 \\cdot 75\\% = 15,8203 \\text{ (triệu đồng).}\n$$"
+  },
+  {
+    "bbox": [
+      167,
+      1634,
+      857,
+      1673
+    ],
+    "category": "Text",
+    "text": "Giá trị của máy photocopy sau 5 năm sử dụng là"
+  },
+  {
+    "bbox": [
+      434,
+      1677,
+      950,
+      1719
+    ],
+    "category": "Formula",
+    "text": "$$\nT_5 = T_4 \\cdot 75\\% = 11,8652 \\text{ (triệu đồng).}\n$$"
+  },
+  {
+    "bbox": [
+      128,
+      1823,
+      178,
+      1850
+    ],
+    "category": "Page-footer",
+    "text": "118"
+  }
+]

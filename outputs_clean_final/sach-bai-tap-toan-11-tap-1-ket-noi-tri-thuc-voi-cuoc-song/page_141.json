@@ -1,0 +1,169 @@
+[
+  {
+    "bbox": [
+      126,
+      148,
+      771,
+      297
+    ],
+    "category": "List-item",
+    "text": "4.35. (H.4.62) a) Gọi E là giao điểm của $AB'$ và $A'B$; F là giao điểm của $CD'$ và $C'D$. Đường thẳng $EF$ là giao tuyến của hai mặt phẳng ($ADC'B'$) và ($A'D'CB$)."
+  },
+  {
+    "bbox": [
+      165,
+      299,
+      771,
+      446
+    ],
+    "category": "List-item",
+    "text": "b) Hai mặt phẳng ($ADC'B'$) và ($A'D'CB$) chứa hai đường thẳng song song là $AD$ và $BC$ nên giao tuyến $EF$ của hai mặt phẳng đó song song với $AD$."
+  },
+  {
+    "bbox": [
+      165,
+      449,
+      771,
+      808
+    ],
+    "category": "List-item",
+    "text": "c) Tứ giác $ABCD$ và $BCC'B'$ là hình bình hành nên $AD \\parallel BC$, $AD = BC$ và $BC \\parallel B'C'$, $BC = B'C'$. Do đó $AD \\parallel B'C'$ và $AD = B'C'$, suy ra $ADC'B'$ là hình bình hành. Vì $E$ và $F$ lần lượt là trung điểm của $AB'$ và $C'D$ nên $EF$ đi qua trung điểm của $AC'$. Vì các đường chéo của hình cùng đi qua trung điểm của mỗi đường nên đường thẳng $EF$ đi qua trung điểm của các đường chéo đó."
+  },
+  {
+    "bbox": [
+      126,
+      823,
+      771,
+      893
+    ],
+    "category": "List-item",
+    "text": "4.36. (H.4.63) a) Theo bài tập 4.35c thì tứ giác $ADC'B'$ là hình bình hành, do đó $AB' \\parallel C'D$."
+  },
+  {
+    "bbox": [
+      165,
+      898,
+      771,
+      1125
+    ],
+    "category": "List-item",
+    "text": "b) Từ câu a suy ra $AB' \\parallel (C'BD)$. Chứng minh tương tự có $AD' \\parallel BC'$ nên $AD' \\parallel (C'BD)$. Miets phẳng ($AB'D'$) có hai đường thẳng cắt nhau $AB'$ và $AD'$ cùng song song với mặt phẳng ($C'BD$) nên hai mặt phẳng ($AB'D'$) và ($C'BD$) song song với nhau."
+  },
+  {
+    "bbox": [
+      126,
+      1183,
+      785,
+      1223
+    ],
+    "category": "List-item",
+    "text": "4.37. Áp dụng định lí Thalès tính được $B'C' = 9$."
+  },
+  {
+    "bbox": [
+      126,
+      1229,
+      771,
+      1505
+    ],
+    "category": "List-item",
+    "text": "4.38. (H.4.64) a) Áp dụng định lí Thalès cho ba mặt phẳng ($ABCD$), ($MNPQ$), ($A'B'C'D'$) và hai cát tuyến $AA'$ và $DB'$ suy ra $\\frac{AM}{MA'} = \\frac{DO}{OB'}$. Vì $O$ là trung điểm của $DB'$ nên $M$ là trung điểm của $AA'$. Chứng minh tương tự với các điểm $N, P, Q$."
+  },
+  {
+    "bbox": [
+      165,
+      1510,
+      771,
+      1587
+    ],
+    "category": "List-item",
+    "text": "b) Vì $M, N$ lần lượt là trung điểm của các cạnh $AA', BB'$ nên $MN \\parallel AB$ và $MN = AB$."
+  },
+  {
+    "bbox": [
+      165,
+      1596,
+      613,
+      1633
+    ],
+    "category": "Text",
+    "text": "Tương tự $PQ \\parallel CD$ và $PQ = CD$."
+  },
+  {
+    "bbox": [
+      165,
+      1638,
+      1245,
+      1752
+    ],
+    "category": "Text",
+    "text": "Vì $AB \\parallel CD$ và $AB = CD$ nên $MN \\parallel PQ$ và $MN = PQ$, suy ra $MNPQ$ là hình bình hành. Vì các đường thẳng $AM, BN, CP, DQ$ đối một song song nên suy ra $ABCD.MNPQ$ là hình."
+  },
+  {
+    "bbox": [
+      795,
+      141,
+      1249,
+      491
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      972,
+      506,
+      1111,
+      537
+    ],
+    "category": "Caption",
+    "text": "Hình 4.62"
+  },
+  {
+    "bbox": [
+      795,
+      813,
+      1245,
+      1127
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      972,
+      1144,
+      1111,
+      1175
+    ],
+    "category": "Caption",
+    "text": "Hình 4.63"
+  },
+  {
+    "bbox": [
+      800,
+      1223,
+      1242,
+      1578
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      972,
+      1596,
+      1111,
+      1627
+    ],
+    "category": "Caption",
+    "text": "Hình 4.64"
+  },
+  {
+    "bbox": [
+      129,
+      1823,
+      178,
+      1850
+    ],
+    "category": "Page-footer",
+    "text": "140"
+  }
+]

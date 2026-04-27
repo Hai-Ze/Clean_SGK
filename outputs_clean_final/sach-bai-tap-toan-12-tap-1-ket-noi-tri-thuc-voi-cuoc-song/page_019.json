@@ -1,0 +1,202 @@
+[
+  {
+    "bbox": [
+      646,
+      150,
+      1071,
+      225
+    ],
+    "category": "Page-header",
+    "text": "BÀI 4"
+  },
+  {
+    "bbox": [
+      174,
+      249,
+      1497,
+      339
+    ],
+    "category": "Section-header",
+    "text": "# KHẢO SÁT SỰ BIẾN THIÊN VÀ VỀ ĐỐ THỊ CỦA HÀM SỐ"
+  },
+  {
+    "bbox": [
+      112,
+      407,
+      593,
+      465
+    ],
+    "category": "Section-header",
+    "text": "## A. Kiến thức cần nhớ"
+  },
+  {
+    "bbox": [
+      116,
+      500,
+      757,
+      560
+    ],
+    "category": "List-item",
+    "text": "1. Sơ đồ khảo sát hàm số $y = f(x)$:"
+  },
+  {
+    "bbox": [
+      116,
+      579,
+      686,
+      635
+    ],
+    "category": "List-item",
+    "text": "a) Tìm tập xác định của hàm số."
+  },
+  {
+    "bbox": [
+      116,
+      644,
+      788,
+      700
+    ],
+    "category": "List-item",
+    "text": "b) Khảo sát sự biến thiên của hàm số:"
+  },
+  {
+    "bbox": [
+      168,
+      703,
+      1436,
+      767
+    ],
+    "category": "List-item",
+    "text": "- Tính đạo hàm $y'$ và tìm các điểm tại đó $y'$ bằng 0 hoặc không tồn tại."
+  },
+  {
+    "bbox": [
+      168,
+      783,
+      1160,
+      843
+    ],
+    "category": "List-item",
+    "text": "- Xét dấu $y'$ để chỉ ra các khoảng đơn điệu của hàm số."
+  },
+  {
+    "bbox": [
+      168,
+      861,
+      622,
+      914
+    ],
+    "category": "List-item",
+    "text": "- Tìm cực trị của hàm số."
+  },
+  {
+    "bbox": [
+      168,
+      918,
+      1412,
+      978
+    ],
+    "category": "List-item",
+    "text": "- Tìm các giới hạn tại vô cực, giới hạn vô cực và tìm tiệm cận (nếu có)."
+  },
+  {
+    "bbox": [
+      168,
+      986,
+      1008,
+      1040
+    ],
+    "category": "List-item",
+    "text": "- Ghi các kết quả tìm được vào bảng biến thiên."
+  },
+  {
+    "bbox": [
+      116,
+      1048,
+      971,
+      1105
+    ],
+    "category": "List-item",
+    "text": "c) Vẽ đồ thị của hàm số dựa vào bảng biến thiên."
+  },
+  {
+    "bbox": [
+      116,
+      1120,
+      1528,
+      1279
+    ],
+    "category": "List-item",
+    "text": "2. Khi vẽ đồ thị, nên xác định thêm một số điểm đặc biệt như toạ độ giao điểm của đồ thị với các trục toạ độ. Ngoài ra cần lưu ý đến tính đối xứng của đồ thị (đối xứng tâm, đối xứng trục)."
+  },
+  {
+    "bbox": [
+      116,
+      1308,
+      1524,
+      1477
+    ],
+    "category": "List-item",
+    "text": "3. Đồ thị của hàm số đa thức bậc ba $y = ax^3 + bx^2 + cx + d$ ($a \\neq 0$), có tâm đối xứng là điểm có hoành độ thoả mãn $y'' = 0$, hay $x = -\\frac{b}{3a}$."
+  },
+  {
+    "bbox": [
+      107,
+      1517,
+      1517,
+      1797
+    ],
+    "category": "List-item",
+    "text": "4. Đồ thị của các hàm phân thức $y = \\frac{ax + b}{cx + d}$ ($ad - bc \\neq 0$), $y = \\frac{ax^2 + bx + c}{px + q}$ ($a \\neq 0, p \\neq 0$, đa thức tử không chia hết cho đa thức mẫu) nhận giao điểm của hai đường tiệm cận làm tâm đối xứng và nhận hai đường phân giác của các góc tạo bởi hai đường tiệm cận này làm các trục đối xứng."
+  },
+  {
+    "bbox": [
+      102,
+      1856,
+      276,
+      1907
+    ],
+    "category": "Section-header",
+    "text": "## B. Ví dụ"
+  },
+  {
+    "bbox": [
+      98,
+      1938,
+      1469,
+      1998
+    ],
+    "category": "Text",
+    "text": "Ví dụ 1. Khảo sát sự biến thiên và vẽ đồ thị của hàm số $y = x^3 - 3x^2 + 3x - 1$."
+  },
+  {
+    "bbox": [
+      100,
+      2033,
+      177,
+      2073
+    ],
+    "category": "Text",
+    "text": "Giải"
+  },
+  {
+    "bbox": [
+      146,
+      2094,
+      447,
+      2141
+    ],
+    "category": "Text",
+    "text": "Tập xác định: $\\mathbb{R}$."
+  },
+  {
+    "bbox": [
+      1462,
+      2247,
+      1501,
+      2283
+    ],
+    "category": "Page-footer",
+    "text": "21"
+  }
+]

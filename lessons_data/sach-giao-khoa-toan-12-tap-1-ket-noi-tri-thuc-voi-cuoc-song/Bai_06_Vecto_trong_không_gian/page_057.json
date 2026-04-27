@@ -1,0 +1,182 @@
+[
+  {
+    "bbox": [
+      234,
+      185,
+      870,
+      722
+    ],
+    "category": "Picture",
+    "text": ""
+  },
+  {
+    "bbox": [
+      493,
+      726,
+      629,
+      759
+    ],
+    "category": "Caption",
+    "text": "Hình 2.21"
+  },
+  {
+    "bbox": [
+      1093,
+      251,
+      1438,
+      334
+    ],
+    "category": "Text",
+    "text": "Áp dụng định lí côsin cho tam giác OAB, ta có:"
+  },
+  {
+    "bbox": [
+      1095,
+      342,
+      1492,
+      422
+    ],
+    "category": "Formula",
+    "text": "$$ \\cos \\widehat{AOB} = \\frac{OA^2 + OB^2 - AB^2}{2OA \\cdot OB} $$"
+  },
+  {
+    "bbox": [
+      1145,
+      468,
+      1426,
+      729
+    ],
+    "category": "Picture",
+    "text": ""
+  },
+  {
+    "bbox": [
+      170,
+      827,
+      1483,
+      977
+    ],
+    "category": "Text",
+    "text": "Trong không gian, cho hai vecto $\\vec{a}$, $\\vec{b}$ khác $\\vec{0}$. Lấy một điểm O bất kì và gọi A, B là hai điểm sao cho $\\overline{OA} = \\vec{a}$, $\\overline{OB} = \\vec{b}$. Khi đó, góc $\\widehat{AOB}$ ($0^{\\circ} \\le \\widehat{AOB} \\le 180^{\\circ}$) được gọi là **góc giữa hai vecto** $\\vec{a}$ và $\\vec{b}$, kí hiệu là $(\\vec{a}, \\vec{b})$."
+  },
+  {
+    "bbox": [
+      312,
+      1032,
+      755,
+      1549
+    ],
+    "category": "Picture",
+    "text": ""
+  },
+  {
+    "bbox": [
+      493,
+      1581,
+      629,
+      1614
+    ],
+    "category": "Caption",
+    "text": "Hình 2.22"
+  },
+  {
+    "bbox": [
+      1103,
+      1074,
+      1486,
+      1241
+    ],
+    "category": "Text",
+    "text": "Nếu góc giữa hai vecto $\\vec{a}$ và $\\vec{b}$ là $90^{\\circ}$ thì ta nói hai vecto $\\vec{a}$ và $\\vec{b}$ vuông góc với nhau và kí hiệu là $\\vec{a} \\perp \\vec{b}$."
+  },
+  {
+    "bbox": [
+      1145,
+      1292,
+      1410,
+      1561
+    ],
+    "category": "Picture",
+    "text": ""
+  },
+  {
+    "bbox": [
+      152,
+      1646,
+      247,
+      1685
+    ],
+    "category": "Section-header",
+    "text": "## Chú ý"
+  },
+  {
+    "bbox": [
+      152,
+      1704,
+      1034,
+      1856
+    ],
+    "category": "List-item",
+    "text": "- Để xác định góc giữa hai vecto $\\overline{AB}$ và $\\overline{CD}$ trong không gian ta có thể lấy điểm E sao cho $\\overline{AE} = \\overline{CD}$, khi đó $(\\overline{AB}, \\overline{CD}) = \\widehat{BAE}$ (H.2.23)."
+  },
+  {
+    "bbox": [
+      152,
+      1877,
+      1034,
+      1975
+    ],
+    "category": "List-item",
+    "text": "- Quy ước góc giữa một vecto bất kì và $\\vec{0}$ có thể nhận một giá trị tuỳ ý từ $0^{\\circ}$ đến $180^{\\circ}$."
+  },
+  {
+    "bbox": [
+      107,
+      2003,
+      179,
+      2077
+    ],
+    "category": "Picture",
+    "text": ""
+  },
+  {
+    "bbox": [
+      193,
+      2025,
+      1036,
+      2120
+    ],
+    "category": "Text",
+    "text": "Xác định góc giữa hai vecto cùng hướng (và khác $\\vec{0}$), góc giữa hai vecto opposite hướng trong không gian."
+  },
+  {
+    "bbox": [
+      1108,
+      1662,
+      1486,
+      2042
+    ],
+    "category": "Picture",
+    "text": ""
+  },
+  {
+    "bbox": [
+      1227,
+      2048,
+      1362,
+      2081
+    ],
+    "category": "Caption",
+    "text": "Hình 2.23"
+  },
+  {
+    "bbox": [
+      1511,
+      2211,
+      1549,
+      2244
+    ],
+    "category": "Page-footer",
+    "text": "55"
+  }
+]

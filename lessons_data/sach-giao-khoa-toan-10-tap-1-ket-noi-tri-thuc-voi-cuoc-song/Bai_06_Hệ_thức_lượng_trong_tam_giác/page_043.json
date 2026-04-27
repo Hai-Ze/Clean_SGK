@@ -1,0 +1,312 @@
+[
+  {
+    "bbox": [
+      142,
+      206,
+      915,
+      248
+    ],
+    "category": "Section-header",
+    "text": "Ví dụ 6. Cho tam giác ABC có $a = 13$, $b = 14$, $c = 15$."
+  },
+  {
+    "bbox": [
+      183,
+      261,
+      376,
+      298
+    ],
+    "category": "List-item",
+    "text": "a) Tính $\\sin A$."
+  },
+  {
+    "bbox": [
+      183,
+      322,
+      815,
+      363
+    ],
+    "category": "List-item",
+    "text": "b) Tính diện tích $S$ bằng hai cách khác nhau."
+  },
+  {
+    "bbox": [
+      183,
+      387,
+      370,
+      426
+    ],
+    "category": "Text",
+    "text": "Giải (H.3.16)"
+  },
+  {
+    "bbox": [
+      183,
+      444,
+      615,
+      486
+    ],
+    "category": "List-item",
+    "text": "a) Áp dụng Định lí côsin, ta có:"
+  },
+  {
+    "bbox": [
+      225,
+      496,
+      817,
+      577
+    ],
+    "category": "Formula",
+    "text": "$$ \\cos A = \\frac{b^2 + c^2 - a^2}{2bc} = \\frac{14^2 + 15^2 - 13^2}{2 \\cdot 14 \\cdot 15} = 0,6. $$"
+  },
+  {
+    "bbox": [
+      225,
+      587,
+      657,
+      634
+    ],
+    "category": "Formula",
+    "text": "$$ \\text{Do đó } \\sin A = \\sqrt{1 - \\cos^2 A} = 0,8. $$"
+  },
+  {
+    "bbox": [
+      183,
+      680,
+      572,
+      754
+    ],
+    "category": "List-item",
+    "text": "b) Ta có $S = \\frac{1}{2}bc \\sin A = 84$."
+  },
+  {
+    "bbox": [
+      225,
+      754,
+      1222,
+      795
+    ],
+    "category": "Text",
+    "text": "Áp dụng Công thức Heron, ta cũng có thể tính $S$ theo cách thứ hai sau:"
+  },
+  {
+    "bbox": [
+      225,
+      798,
+      1125,
+      874
+    ],
+    "category": "Formula",
+    "text": "$$ \\text{Tam giác ABC có half chu vi là: } p = \\frac{a+b+c}{2} = \\frac{13+14+15}{2} = 21. $$"
+  },
+  {
+    "bbox": [
+      225,
+      876,
+      317,
+      909
+    ],
+    "category": "Text",
+    "text": "Khi đó"
+  },
+  {
+    "bbox": [
+      229,
+      932,
+      1400,
+      983
+    ],
+    "category": "Formula",
+    "text": "$$ S_{ABC} = \\sqrt{p(p-a)(p-b)(p-c)} = \\sqrt{21 \\cdot (21-13) \\cdot (21-14) \\cdot (21-15)} = \\sqrt{21 \\cdot 8 \\cdot 7 \\cdot 6} = 84. $$"
+  },
+  {
+    "bbox": [
+      1142,
+      354,
+      1469,
+      649
+    ],
+    "category": "Picture",
+    "text": ""
+  },
+  {
+    "bbox": [
+      1225,
+      660,
+      1352,
+      690
+    ],
+    "category": "Caption",
+    "text": "Hình 3.16"
+  },
+  {
+    "bbox": [
+      142,
+      1062,
+      923,
+      1318
+    ],
+    "category": "Section-header",
+    "text": "Vận dụng 3. Công viên Hoà Bình (Hà Nội) có dạng hình ngữ giác $ABCDE$ như Hình 3.17. Dùng chế độ tính khoảng cách giữa hai điểm của Google Maps, một người xác định được các khoảng cách như trong hình vẽ. Theo số liệu đó, em hãy tính diện tích của công viên Hoà Bình."
+  },
+  {
+    "bbox": [
+      955,
+      1028,
+      1469,
+      1415
+    ],
+    "category": "Picture",
+    "text": ""
+  },
+  {
+    "bbox": [
+      1208,
+      1428,
+      1338,
+      1458
+    ],
+    "category": "Caption",
+    "text": "Hình 3.17"
+  },
+  {
+    "bbox": [
+      183,
+      1375,
+      338,
+      1428
+    ],
+    "category": "Section-header",
+    "text": "BÀI TẬP"
+  },
+  {
+    "bbox": [
+      183,
+      1446,
+      1034,
+      1485
+    ],
+    "category": "List-item",
+    "text": "3.5. Cho tam giác $ABC$ có $a = 6$, $b = 5$, $c = 8$. Tính $\\cos A$, $S$, $r$."
+  },
+  {
+    "bbox": [
+      183,
+      1500,
+      1070,
+      1545
+    ],
+    "category": "List-item",
+    "text": "3.6. Cho tam giác $ABC$ có $a = 10$, $\\hat{A} = 45^\\circ$, $\\hat{B} = 70^\\circ$. Tính $R$, $b$, $c$."
+  },
+  {
+    "bbox": [
+      183,
+      1560,
+      1374,
+      1605
+    ],
+    "category": "List-item",
+    "text": "3.7. Giải tam giác $ABC$ và tính diện tích của tam giác đó, biết $\\hat{A} = 15^\\circ$, $\\hat{B} = 130^\\circ$, $c = 6$."
+  },
+  {
+    "bbox": [
+      183,
+      1616,
+      815,
+      1914
+    ],
+    "category": "List-item",
+    "text": "3.8. Một tàu đánh cá xuất phát từ cảng $A$, đi theo hướng $S70^\\circ E$ với vận tốc 70 km/h. Đi được 90 phút thì động cơ của tàu bị small, nên tàu trôi tự do theo hướng nam với vận tốc 8 km/h. Sau 2 giờ kể từ khi động cơ bị small, tàu neo dot được vào một hòn đảo."
+  },
+  {
+    "bbox": [
+      225,
+      1928,
+      815,
+      2010
+    ],
+    "category": "List-item",
+    "text": "a) Tính khoảng cách từ cảng $A$ tới đảo nơi tàu neo dot."
+  },
+  {
+    "bbox": [
+      225,
+      2023,
+      815,
+      2104
+    ],
+    "category": "List-item",
+    "text": "b) Xác định hướng từ cảng $A$ tới đảo nơi tàu neo dot."
+  },
+  {
+    "bbox": [
+      872,
+      1643,
+      1447,
+      1782
+    ],
+    "category": "Text",
+    "text": "Hướng $S\\alpha^\\circ E$ là hướng tạo với hướng nam góc $\\alpha^\\circ$ và tạo với hướng đông góc $90^\\circ - \\alpha^\\circ$. Các hướng $S\\alpha^\\circ W$, $N\\alpha^\\circ E$, $N\\alpha^\\circ W$ cũng được định nghĩa một cách tương tự."
+  },
+  {
+    "bbox": [
+      898,
+      1808,
+      1192,
+      2073
+    ],
+    "category": "Picture",
+    "text": ""
+  },
+  {
+    "bbox": [
+      1248,
+      1839,
+      1412,
+      1871
+    ],
+    "category": "Text",
+    "text": "N: hướng bắc"
+  },
+  {
+    "bbox": [
+      1248,
+      1888,
+      1417,
+      1918
+    ],
+    "category": "Text",
+    "text": "S: hướng nam"
+  },
+  {
+    "bbox": [
+      1248,
+      1933,
+      1412,
+      1965
+    ],
+    "category": "Text",
+    "text": "W: hướng Tây"
+  },
+  {
+    "bbox": [
+      1248,
+      1980,
+      1424,
+      2012
+    ],
+    "category": "Text",
+    "text": "E: hướng đông"
+  },
+  {
+    "bbox": [
+      131,
+      2154,
+      169,
+      2185
+    ],
+    "category": "Page-footer",
+    "text": "42"
+  }
+]

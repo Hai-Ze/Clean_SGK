@@ -1,0 +1,152 @@
+[
+  {
+    "bbox": [
+      468,
+      143,
+      1181,
+      216
+    ],
+    "category": "Section-header",
+    "text": "BẢNG TRA CỨU TỪ NGỮ"
+  },
+  {
+    "bbox": [
+      181,
+      345,
+      746,
+      706
+    ],
+    "category": "List-item",
+    "text": "B Bảng phân bố xác suất của biến ngẫu nhiên rời rạc 7 Bài toán quy hoạch tuyến tính hai biến 24 Bài toán tối ưu 23 Biến ngẫu nhiên rời rạc 6 Biến ngẫu nhiên có phân bố nhị thức 8"
+  },
+  {
+    "bbox": [
+      181,
+      718,
+      591,
+      973
+    ],
+    "category": "List-item",
+    "text": "C Công thức Bernoulli 15 Công thức lãi đơn 49 Công thức lãi kép 50 Chi phí biên 41 Chi phí trung bình 41"
+  },
+  {
+    "bbox": [
+      181,
+      986,
+      523,
+      1023
+    ],
+    "category": "List-item",
+    "text": "D Doanh thu biên 41"
+  },
+  {
+    "bbox": [
+      181,
+      1035,
+      702,
+      1283
+    ],
+    "category": "List-item",
+    "text": "Đ Đầu tư 60 Điểm cực biên 26 Định luật phản xạ ánh sáng 38 Định luật khúc xạ ánh sáng 38 Độ lệch chuẩn 11"
+  },
+  {
+    "bbox": [
+      181,
+      1292,
+      699,
+      1490
+    ],
+    "category": "List-item",
+    "text": "G Giá trị hiện tại 63 Giá trị hiện tại của niên kim 65 Giá trị tối ưu 24 Giá trị tương lai 50"
+  },
+  {
+    "bbox": [
+      181,
+      1500,
+      525,
+      1752
+    ],
+    "category": "List-item",
+    "text": "H Hàm cầu 39 Hàm chi phí 39 Hàm doanh thu 39 Hàm lợi nhuận 39 Hàm mục tiêu 24"
+  },
+  {
+    "bbox": [
+      811,
+      347,
+      1190,
+      441
+    ],
+    "category": "List-item",
+    "text": "K Khoản thanh toán 57 Kì vọng 9"
+  },
+  {
+    "bbox": [
+      811,
+      453,
+      1145,
+      695
+    ],
+    "category": "List-item",
+    "text": "L Lãi đơn 49 Lãi kép 50 Lãi suất thực 52 Lạm phát 51 Lợi nhuận biên 41"
+  },
+  {
+    "bbox": [
+      808,
+      702,
+      1449,
+      839
+    ],
+    "category": "List-item",
+    "text": "M Miền chấp nhận được 24 Miền nghiệm (của hệ bất phương trình bậc nhất) 24"
+  },
+  {
+    "bbox": [
+      811,
+      848,
+      1058,
+      885
+    ],
+    "category": "List-item",
+    "text": "N Niên kim 65"
+  },
+  {
+    "bbox": [
+      811,
+      898,
+      1347,
+      1250
+    ],
+    "category": "List-item",
+    "text": "P Phân bố nhị thức 17 Phí sử dụng thẻ tín dụng 55 Phép thử lặp 15 Phương án chấp nhận được 24 Phương án cực biên 26 Phương án tối ưu 24 Phương sai 11"
+  },
+  {
+    "bbox": [
+      811,
+      1261,
+      1227,
+      1299
+    ],
+    "category": "List-item",
+    "text": "S Số tiền của niên kim 65"
+  },
+  {
+    "bbox": [
+      811,
+      1314,
+      1474,
+      1566
+    ],
+    "category": "List-item",
+    "text": "T Tập các phương án chấp nhận được 24 Tỉ lệ lạm phát 51 Tiền tệ 47 Thẻ tín dụng 54 Trả góp 57"
+  },
+  {
+    "bbox": [
+      1508,
+      2207,
+      1546,
+      2241
+    ],
+    "category": "Page-footer",
+    "text": "71"
+  }
+]

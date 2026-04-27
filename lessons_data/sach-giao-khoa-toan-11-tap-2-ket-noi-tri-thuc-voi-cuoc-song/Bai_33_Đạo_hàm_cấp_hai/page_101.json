@@ -1,0 +1,212 @@
+[
+  {
+    "bbox": [
+      148,
+      152,
+      543,
+      196
+    ],
+    "category": "Section-header",
+    "text": "## 2. THANG ĐO LÔGARIT"
+  },
+  {
+    "bbox": [
+      148,
+      216,
+      1498,
+      388
+    ],
+    "category": "Text",
+    "text": "Khi một đại lượng vật lí thay đổi trong một phạm vi rất lớn, để thuận tiện người ta thường lấy lôgarit thập phân của nó để có một bộ số dễ quản lí hơn. chúng ta sẽ xét ba tình huống như vậy: thang đo pH đo độ acid; thang độ Richter đo cường độ của các trận động đất và thang đo decibel đo độ lớn của âm thanh."
+  },
+  {
+    "bbox": [
+      148,
+      416,
+      407,
+      466
+    ],
+    "category": "Section-header",
+    "text": "### a) Thang đo pH"
+  },
+  {
+    "bbox": [
+      148,
+      482,
+      970,
+      694
+    ],
+    "category": "Text",
+    "text": "Trước đây các nhà hoá học thường đo tính acid của một dung dịch bằng cách đo nồng độ ion hydrogen của nó. Vào năm 1909, nhà hoá học người Đan Mạch Søren Peter Lauritz Sørensen đề xuất một phương pháp thuận tiện hơn, ông định nghĩa"
+  },
+  {
+    "bbox": [
+      451,
+      714,
+      666,
+      754
+    ],
+    "category": "Formula",
+    "text": "$$ pH = -\\log [H^{+}], $$"
+  },
+  {
+    "bbox": [
+      148,
+      765,
+      970,
+      943
+    ],
+    "category": "Text",
+    "text": "trong đó $[H^+]$ là nồng độ của các ion hydrogen được đo bằng mol/lít (M). Ông làm điều này để tránh những số rất nhỏ và số âm. Ví dụ, nếu $[H^+] = 10^{-4}$ M thì $pH = -\\log[10^{-4}] = 4$."
+  },
+  {
+    "bbox": [
+      148,
+      961,
+      970,
+      1140
+    ],
+    "category": "Text",
+    "text": "Dung dịch có độ pH = 7 được xác định là trung tính, dung dịch có độ pH < 7 có tính acid và dung dịch có độ pH > 7 là dung dịch base. nhận thấy rằng khi pH tăng 1 đơn vị thì $[H^+]$ giảm đi 10 lần."
+  },
+  {
+    "bbox": [
+      994,
+      452,
+      1494,
+      1084
+    ],
+    "category": "Table",
+    "text": "<table><thead><tr><th colspan=\"2\">Độ pH của một số chất phổ biến</th></tr><tr><th>Chất</th><th>Độ pH</th></tr></thead><tbody><tr><td>Sữa magie</td><td>10,5</td></tr><tr><td>Nước biển</td><td>8,0 – 8,4</td></tr><tr><td>Máu người</td><td>7,3 – 7,5</td></tr><tr><td>Bánh quy giòn</td><td>7,0 – 8,5</td></tr><tr><td>Sữa bò</td><td>6,4 – 6,8</td></tr><tr><td>Cà chua</td><td>4,1 – 4,4</td></tr><tr><td>Cam</td><td>3,0 – 4,0</td></tr><tr><td>Táo</td><td>2,9 – 3,3</td></tr><tr><td>Pin acid</td><td>1,0</td></tr></tbody></table>"
+  },
+  {
+    "bbox": [
+      1201,
+      1105,
+      1496,
+      1140
+    ],
+    "category": "Text",
+    "text": "(Theo britannica.com)"
+  },
+  {
+    "bbox": [
+      105,
+      1176,
+      148,
+      1218
+    ],
+    "category": "Picture",
+    "text": ""
+  },
+  {
+    "bbox": [
+      148,
+      1176,
+      523,
+      1218
+    ],
+    "category": "Section-header",
+    "text": "### Vận dụng 3. (Tính độ pH)"
+  },
+  {
+    "bbox": [
+      148,
+      1224,
+      1496,
+      1310
+    ],
+    "category": "Text",
+    "text": "Nồng độ ion hydrogen của nước chanh là $[H^+] = 5,0 \\cdot 10^{-3}$ M. Hãy tính độ pH của nước chanh và cho biết nó có tính acid hay base."
+  },
+  {
+    "bbox": [
+      148,
+      1348,
+      489,
+      1398
+    ],
+    "category": "Section-header",
+    "text": "### b) Thang độ Richter"
+  },
+  {
+    "bbox": [
+      148,
+      1412,
+      970,
+      1498
+    ],
+    "category": "Text",
+    "text": "Vào năm 1935, nhà địa chất học người Mỹ Charles Richter đã định nghĩa cường độ $M$ của một trận động đất là"
+  },
+  {
+    "bbox": [
+      483,
+      1508,
+      636,
+      1587
+    ],
+    "category": "Formula",
+    "text": "$$ M = \\log \\frac{I}{S}, $$"
+  },
+  {
+    "bbox": [
+      148,
+      1601,
+      970,
+      1814
+    ],
+    "category": "Text",
+    "text": "trong đó $I$ là biên độ của trận động đất (được đo bằng biên độ của kết quả đo địa chấn lấy 100 km từ tâm động của trận động đất) và $S$ là biên độ của một trận động đất “tiêu chuẩn” (có biên độ là 1 micrômét = $10^{-6}$ mét). Cường độ của một trận động đất “tiêu chuẩn” là"
+  },
+  {
+    "bbox": [
+      457,
+      1824,
+      756,
+      1904
+    ],
+    "category": "Formula",
+    "text": "$$ M = \\log \\frac{S}{I} = \\log 1 = 0. $$"
+  },
+  {
+    "bbox": [
+      148,
+      1916,
+      970,
+      2086
+    ],
+    "category": "Text",
+    "text": "Thang độ Richter cung cấp các con số dễ quản lí hơn để làm việc. Chẳng hạn, một trận động đất có cường độ 6 độ Richter mạnh hơn 10 lần so với một trận động đất có cường độ 5 độ Richter."
+  },
+  {
+    "bbox": [
+      994,
+      1381,
+      1494,
+      2112
+    ],
+    "category": "Table",
+    "text": "<table><thead><tr><th colspan=\"3\">Những trận động đất lớn nhất (Từ năm 1900 trở lại đây)</th></tr><tr><th>Địa điểm</th><th>Năm</th><th>Độ Richter</th></tr></thead><tbody><tr><td>Chile</td><td>1960</td><td>9,5</td></tr><tr><td>Alaska</td><td>1964</td><td>9,2</td></tr><tr><td>Sumatra</td><td>2004</td><td>9,1</td></tr><tr><td>Alaska</td><td>1957</td><td>9,1</td></tr><tr><td>Kamchatka</td><td>1952</td><td>9,0</td></tr><tr><td>Chile</td><td>2010</td><td>8,8</td></tr><tr><td>Ecuador</td><td>1906</td><td>8,8</td></tr><tr><td>Alaska</td><td>1965</td><td>8,7</td></tr><tr><td>Sumatra</td><td>2005</td><td>8,7</td></tr><tr><td>Tibet</td><td>1950</td><td>8,6</td></tr></tbody></table>"
+  },
+  {
+    "bbox": [
+      1201,
+      2132,
+      1496,
+      2167
+    ],
+    "category": "Text",
+    "text": "(Theo britannica.com)"
+  },
+  {
+    "bbox": [
+      86,
+      2204,
+      142,
+      2238
+    ],
+    "category": "Page-footer",
+    "text": "100"
+  }
+]

@@ -1,0 +1,191 @@
+[
+  {
+    "bbox": [
+      184,
+      202,
+      322,
+      250
+    ],
+    "category": "Section-header",
+    "text": "BÀI TẬP"
+  },
+  {
+    "bbox": [
+      184,
+      270,
+      745,
+      309
+    ],
+    "category": "Text",
+    "text": "6.15. Xét dấu các tam thức bậc hai sau:"
+  },
+  {
+    "bbox": [
+      224,
+      324,
+      438,
+      364
+    ],
+    "category": "Formula",
+    "text": "a) $3x^2 - 4x + 1$;"
+  },
+  {
+    "bbox": [
+      793,
+      324,
+      986,
+      364
+    ],
+    "category": "Formula",
+    "text": "b) $x^2 + 2x + 1$;"
+  },
+  {
+    "bbox": [
+      224,
+      377,
+      435,
+      416
+    ],
+    "category": "Formula",
+    "text": "c) $-x^2 + 3x - 2$;"
+  },
+  {
+    "bbox": [
+      793,
+      377,
+      986,
+      416
+    ],
+    "category": "Formula",
+    "text": "d) $-x^2 + x - 1$."
+  },
+  {
+    "bbox": [
+      184,
+      427,
+      745,
+      469
+    ],
+    "category": "Text",
+    "text": "6.16.解a các bất phương trình bậc hai:"
+  },
+  {
+    "bbox": [
+      224,
+      482,
+      402,
+      521
+    ],
+    "category": "Formula",
+    "text": "a) $x^2 - 1 \\ge 0$;"
+  },
+  {
+    "bbox": [
+      793,
+      482,
+      1037,
+      521
+    ],
+    "category": "Formula",
+    "text": "b) $x^2 - 2x - 1 < 0$;"
+  },
+  {
+    "bbox": [
+      224,
+      545,
+      518,
+      584
+    ],
+    "category": "Formula",
+    "text": "c) $-3x^2 + 12x + 1 \\le 0$;"
+  },
+  {
+    "bbox": [
+      793,
+      545,
+      1041,
+      584
+    ],
+    "category": "Formula",
+    "text": "d) $5x^2 + x + 1 \\ge 0$."
+  },
+  {
+    "bbox": [
+      184,
+      613,
+      1338,
+      655
+    ],
+    "category": "Text",
+    "text": "6.17. Tìm các giá trị của tham số $m$ để tam thức bậc hai sau dương với mọi $x \\in \\mathbb{R}$:"
+  },
+  {
+    "bbox": [
+      682,
+      667,
+      1004,
+      707
+    ],
+    "category": "Formula",
+    "text": "$$\nx^2 + (m + 1)x + 2m + 3.\n$$"
+  },
+  {
+    "bbox": [
+      184,
+      731,
+      1464,
+      853
+    ],
+    "category": "Text",
+    "text": "6.18. Một vật được ném theo phương thẳng đứng xuống dưới từ độ cao 320 m với vận tốc ban đầu $v_0 = 20$ m/s. Hỏi sau ít nhất bao nhiêu giây, vật đó cách mặt đất không quá 100 m? Giả thiết rằng sức cản của không khí là không đáng kể."
+  },
+  {
+    "bbox": [
+      184,
+      893,
+      1037,
+      1137
+    ],
+    "category": "Text",
+    "text": "6.19. Xét đường tròn đường kính $AB = 4$ và một điểm $M$ di chuyển trên đoạn $AB$, đặt $AM = x$ (H.6.19). Xét hai đường tròn đường kính $AM$ và $MB$. Kí hiệu $S(x)$ là diện tích phần hình phẳng nằm trong hình tròn lớn và nằm ngoài hai hình tròn nhỏ. Xác định các giá trị của $x$ để diện tích $S(x)$ không vượt quá một half tổng diện tích hai hình tròn nhỏ."
+  },
+  {
+    "bbox": [
+      1096,
+      841,
+      1435,
+      1209
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      1205,
+      1232,
+      1333,
+      1261
+    ],
+    "category": "Caption",
+    "text": "Hình 6.19"
+  },
+  {
+    "bbox": [
+      555,
+      1296,
+      1085,
+      1459
+    ],
+    "category": "Text",
+    "text": "KẾT NỐI TRI THỨC\nVỚI CUỘC SỐNG"
+  },
+  {
+    "bbox": [
+      130,
+      2154,
+      169,
+      2185
+    ],
+    "category": "Page-footer",
+    "text": "24"
+  }
+]

@@ -1,0 +1,192 @@
+[
+  {
+    "bbox": [
+      142,
+      208,
+      1468,
+      468
+    ],
+    "category": "List-item",
+    "text": "Vận dụng. Một cửa hàng có kế hoạch nhập về hai loại máy tính A và B, giá mỗi chiếc lần lượt là 10 triệu đồng và 20 triệu đồng với số vốn ban đâu không vượt quá 4 tỉ đồng. Loại máy A mang lại lợi nhuận 2,5 triệu đồng cho mỗi máy bán được và loại máy B mang lại lợi nhuận là 4 triệu đồng mỗi máy. Cửa hàng ước tính rằng tổng nhu cầu hàng tháng sẽ không vượt quá 250 máy. Giả sử trong một tháng cửa hàng cần nhập số máy tính loại A là x và số máy tính loại B là y."
+  },
+  {
+    "bbox": [
+      182,
+      472,
+      1465,
+      556
+    ],
+    "category": "List-item",
+    "text": "a) Viết các bất phương trình biểu thị các điều kiện của bài toán thành một hệ bất phương trình rồi xác định miền nghiệm của hệ đó."
+  },
+  {
+    "bbox": [
+      182,
+      562,
+      1465,
+      645
+    ],
+    "category": "List-item",
+    "text": "b) Gọi F (triệu đồng) là lợi nhuận mà cửa hàng thu được trong tháng đó khi bán x máy tính loại A và y máy tính loại B. Hãy biểu diễn F theo x và y."
+  },
+  {
+    "bbox": [
+      182,
+      649,
+      1465,
+      731
+    ],
+    "category": "List-item",
+    "text": "c) Tìm số lượng máy tính mỗi loại cửa hàng cần nhập về trong tháng đó để lợi nhuận thu được là lớn nhất."
+  },
+  {
+    "bbox": [
+      182,
+      807,
+      338,
+      859
+    ],
+    "category": "Section-header",
+    "text": "BÀI TẬP"
+  },
+  {
+    "bbox": [
+      182,
+      889,
+      1281,
+      933
+    ],
+    "category": "List-item",
+    "text": "2.4. Hệ bất phương trình nào sau đây là hệ bất phương trình bậc nhất hai ẩn?"
+  },
+  {
+    "bbox": [
+      285,
+      946,
+      420,
+      1040
+    ],
+    "category": "Formula",
+    "text": "a) $$ \\begin{cases} x < 0 \\\\ y \\ge 0; \\end{cases} $$"
+  },
+  {
+    "bbox": [
+      492,
+      946,
+      684,
+      1040
+    ],
+    "category": "Formula",
+    "text": "b) $$ \\begin{cases} x + y^2 < 0 \\\\ y - x > 1; \\end{cases} $$"
+  },
+  {
+    "bbox": [
+      803,
+      946,
+      1027,
+      1040
+    ],
+    "category": "Formula",
+    "text": "c) $$ \\begin{cases} x + y + z < 0 \\\\ y < 0; \\end{cases} $$"
+  },
+  {
+    "bbox": [
+      1112,
+      946,
+      1344,
+      1040
+    ],
+    "category": "Formula",
+    "text": "d) $$ \\begin{cases} -2x + y < 3^2 \\\\ 4^2 x + 3y < 1. \\end{cases} $$"
+  },
+  {
+    "bbox": [
+      182,
+      1051,
+      1374,
+      1095
+    ],
+    "category": "List-item",
+    "text": "2.5. Biểu diễn miền nghiệm của mỗi hệ bất phương trình sau trên mặt phẳng toạ độ:"
+  },
+  {
+    "bbox": [
+      285,
+      1116,
+      483,
+      1256
+    ],
+    "category": "Formula",
+    "text": "a) $$ \\begin{cases} y - x < -1 \\\\ x > 0 \\\\ y < 0; \\end{cases} $$"
+  },
+  {
+    "bbox": [
+      595,
+      1116,
+      807,
+      1256
+    ],
+    "category": "Formula",
+    "text": "b) $$ \\begin{cases} x \\ge 0 \\\\ y \\ge 0 \\\\ 2x + y \\le 4; \\end{cases} $$"
+  },
+  {
+    "bbox": [
+      906,
+      1116,
+      1091,
+      1256
+    ],
+    "category": "Formula",
+    "text": "c) $$ \\begin{cases} x \\ge 0 \\\\ x + y > 5 \\\\ x - y < 0. \\end{cases} $$"
+  },
+  {
+    "bbox": [
+      182,
+      1273,
+      1465,
+      1478
+    ],
+    "category": "List-item",
+    "text": "2.6. Một gia đình cần ít nhất 900 đơn vị protein và 400 đơn vị lipit trong thức ăn mỗi ngày. Mối kilôgam thịt bò chứa 800 đơn vị protein và 200 đơn vị lipit. Mối kilôgam thịt lợn chứa 600 đơn vị protein và 400 đơn vị lipit. Biết rằng gia đình này chỉ mua nhiều nhất là 1,6 kg thịt bò và 1,1 kg thịt lợn; giá tiền 1 kg thịt bò là 250 nghìn đồng; 1 kg thịt lợn là 160 nghìn đồng. Giả sử gia đình đó mua x kilôgam thịt bò và y kilôgam thịt lợn."
+  },
+  {
+    "bbox": [
+      223,
+      1487,
+      1465,
+      1571
+    ],
+    "category": "List-item",
+    "text": "a) Viết các bất phương trình biểu thị các điều kiện của bài toán thành một hệ bất phương trình rồi xác định miền nghiệm của hệ đó."
+  },
+  {
+    "bbox": [
+      223,
+      1579,
+      1465,
+      1663
+    ],
+    "category": "List-item",
+    "text": "b) Gọi F (nghìn đồng) là số tiền phải trả cho x kilôgam thịt bò và y kilôgam thịt lợn. Hãy biểu diễn F theo x và y."
+  },
+  {
+    "bbox": [
+      223,
+      1672,
+      1231,
+      1716
+    ],
+    "category": "List-item",
+    "text": "c) Tìm số kilôgam thịt mỗi loại mà gia đình cần mua để chi phí là ít nhất."
+  },
+  {
+    "bbox": [
+      130,
+      2154,
+      169,
+      2185
+    ],
+    "category": "Page-footer",
+    "text": "30"
+  }
+]

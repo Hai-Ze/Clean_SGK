@@ -1,0 +1,141 @@
+[
+  {
+    "bbox": [
+      104,
+      135,
+      1409,
+      267
+    ],
+    "category": "Text",
+    "text": "1.68. a) Chiều cao của tam giác ABC là $AH = \\sqrt{25 - \\left(\\frac{x}{2}\\right)^2} = \\frac{1}{2}\\sqrt{100 - x^2}$."
+  },
+  {
+    "bbox": [
+      694,
+      287,
+      953,
+      608
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      171,
+      638,
+      619,
+      687
+    ],
+    "category": "Text",
+    "text": "Diện tích tam giác ABC là"
+  },
+  {
+    "bbox": [
+      368,
+      705,
+      1339,
+      803
+    ],
+    "category": "Formula",
+    "text": "$$ S_{\\triangle ABC} = \\frac{1}{2} BC \\cdot AH = \\frac{1}{2} x \\cdot \\frac{1}{2} \\sqrt{100 - x^2} = \\frac{1}{4} x \\sqrt{100 - x^2}. $$"
+  },
+  {
+    "bbox": [
+      174,
+      813,
+      582,
+      867
+    ],
+    "category": "Text",
+    "text": "Thể tích khối lăng trụ là"
+  },
+  {
+    "bbox": [
+      396,
+      884,
+      1308,
+      953
+    ],
+    "category": "Formula",
+    "text": "$$ V = S_{\\triangle ABC} \\cdot AA' = 5x\\sqrt{100 - x^2} \\ (\\text{m}^3) \\text{ với } 0 < x < 10. $$"
+  },
+  {
+    "bbox": [
+      176,
+      978,
+      1268,
+      1049
+    ],
+    "category": "Text",
+    "text": "b) Xét hàm số thể tích $f(x) = 5x\\sqrt{100 - x^2}$ trên khoảng $(0; 10)$."
+  },
+  {
+    "bbox": [
+      176,
+      1075,
+      1194,
+      1194
+    ],
+    "category": "Formula",
+    "text": "$$ \\text{Ta có } f'(x) = 5\\sqrt{100 - x^2} + 5x \\cdot \\frac{-2x}{2\\sqrt{100 - x^2}} = \\frac{500 - 10x^2}{\\sqrt{100 - x^2}}; $$"
+  },
+  {
+    "bbox": [
+      292,
+      1212,
+      782,
+      1269
+    ],
+    "category": "Formula",
+    "text": "$$ f'(x) = 0 \\Leftrightarrow x = 5\\sqrt{2} \\ (x > 0). $$"
+  },
+  {
+    "bbox": [
+      179,
+      1289,
+      463,
+      1339
+    ],
+    "category": "Text",
+    "text": "Bảng biến thiên:"
+  },
+  {
+    "bbox": [
+      296,
+      1355,
+      1370,
+      1711
+    ],
+    "category": "Table",
+    "text": "<table><tr><td>$x$</td><td>0</td><td>$5\\sqrt{2}$</td><td>10</td></tr><tr><td>$f'(x)$</td><td></td><td>+</td><td>-</td></tr><tr><td>$f(x)$</td><td colspan=\"3\">250</td></tr></table>"
+  },
+  {
+    "bbox": [
+      174,
+      1726,
+      1113,
+      1785
+    ],
+    "category": "Text",
+    "text": "Vậy hình lăng trụ có thể tích lớn nhất khi $x = 5\\sqrt{2}$ (m)."
+  },
+  {
+    "bbox": [
+      561,
+      1801,
+      1098,
+      1884
+    ],
+    "category": "Formula",
+    "text": "$$ \\max_{0<x<10} V = V(5\\sqrt{2}) = 250 \\ (\\text{m}^3). $$"
+  },
+  {
+    "bbox": [
+      1484,
+      2257,
+      1544,
+      2294
+    ],
+    "category": "Page-footer",
+    "text": "105"
+  }
+]

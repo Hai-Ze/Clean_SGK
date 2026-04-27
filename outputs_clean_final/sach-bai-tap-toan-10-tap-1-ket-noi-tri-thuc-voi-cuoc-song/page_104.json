@@ -1,0 +1,220 @@
+[
+  {
+    "bbox": [
+      536,
+      251,
+      1083,
+      307
+    ],
+    "category": "Page-header",
+    "text": "CHƯƠNG IV - VECTƠ"
+  },
+  {
+    "bbox": [
+      181,
+      463,
+      1034,
+      534
+    ],
+    "category": "Section-header",
+    "text": "Bài 7 CÁC KHÁI NIỆM MỞ ĐẦU"
+  },
+  {
+    "bbox": [
+      138,
+      579,
+      985,
+      770
+    ],
+    "category": "List-item",
+    "text": "4.1. Do $M$ là trung điểm của $BC$ và $G$ là trọng tâm của tam giác, nên $A, G, M$ thẳng hàng theo thứ tự đó và $AG = \\frac{2}{3}AM$ (H.4.17)."
+  },
+  {
+    "bbox": [
+      186,
+      790,
+      985,
+      916
+    ],
+    "category": "Text",
+    "text": "Suy ra hai vecto $\\overrightarrow{GA}, \\overrightarrow{GM}$ contragradially và $|\\overrightarrow{GA}| = 2|\\overrightarrow{GM}|$. Do đó $|\\overrightarrow{AM}| = 3|\\overrightarrow{GM}|$."
+  },
+  {
+    "bbox": [
+      186,
+      927,
+      985,
+      1024
+    ],
+    "category": "Text",
+    "text": "Từ đó, các khẳng định $a, c, d$ là các khẳng định đúng; khẳng định $b$ là khẳng định sai."
+  },
+  {
+    "bbox": [
+      1016,
+      586,
+      1483,
+      976
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      1172,
+      994,
+      1326,
+      1028
+    ],
+    "category": "Caption",
+    "text": "Hình 4.17"
+  },
+  {
+    "bbox": [
+      138,
+      1041,
+      510,
+      1092
+    ],
+    "category": "List-item",
+    "text": "4.2. Có, đó là vecto $\\vec{0}$."
+  },
+  {
+    "bbox": [
+      138,
+      1114,
+      1486,
+      1292
+    ],
+    "category": "List-item",
+    "text": "4.3. Với hai vecto khác vecto $\\vec{0}$, cùng phương thì hoặc chúng cùng hướng, hoặc chúng contragradially. Từ đó, nếu $\\vec{a}$ contragradially với $\\vec{b}$ và $\\vec{a}$ contragradially với $\\vec{c}$ thì hai vecto $\\vec{b}$ và $\\vec{c}$ cùng hướng."
+  },
+  {
+    "bbox": [
+      138,
+      1302,
+      1019,
+      1351
+    ],
+    "category": "List-item",
+    "text": "4.4. Do $ABCDEF$ là lục giác đều tâm $O$ (H.4.18), nên:"
+  },
+  {
+    "bbox": [
+      186,
+      1358,
+      907,
+      1454
+    ],
+    "category": "Text",
+    "text": "- Các gặp cạnh đối diện $AB$ và $ED$, $BC$ và $EF$, $CD$ và $FA$ song song và bằng nhau;"
+  },
+  {
+    "bbox": [
+      186,
+      1462,
+      907,
+      1557
+    ],
+    "category": "Text",
+    "text": "- Ba đường chéo chính $AD, BE, CF$ đồng quy tại trung điểm của mỗi đường;"
+  },
+  {
+    "bbox": [
+      186,
+      1565,
+      907,
+      1705
+    ],
+    "category": "Text",
+    "text": "- Mối đường chéo chính song song với một gặp cạnh có đâu mút không thuộc đường chéo ấy."
+  },
+  {
+    "bbox": [
+      186,
+      1717,
+      305,
+      1761
+    ],
+    "category": "Text",
+    "text": "Suy ra:"
+  },
+  {
+    "bbox": [
+      186,
+      1763,
+      1479,
+      1879
+    ],
+    "category": "Text",
+    "text": "a) Các vecto khác $\\vec{0}$, cùng phương với $\\overrightarrow{OA}$ là: $\\overrightarrow{OA}, \\overrightarrow{AO}, \\overrightarrow{OD}, \\overrightarrow{DO}, \\overrightarrow{BC}, \\overrightarrow{CB}, \\overrightarrow{EF}, \\overrightarrow{FE}, \\overrightarrow{AD}, \\overrightarrow{DA}$."
+  },
+  {
+    "bbox": [
+      186,
+      1887,
+      1042,
+      1946
+    ],
+    "category": "Text",
+    "text": "b) Các vecto bằng vecto $\\overrightarrow{AB}$ là: $\\overrightarrow{AB}, \\overrightarrow{FO}, \\overrightarrow{OC}, \\overrightarrow{ED}$."
+  },
+  {
+    "bbox": [
+      1076,
+      1286,
+      1483,
+      1657
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      1203,
+      1668,
+      1352,
+      1702
+    ],
+    "category": "Caption",
+    "text": "Hình 4.18"
+  },
+  {
+    "bbox": [
+      138,
+      1963,
+      1342,
+      2020
+    ],
+    "category": "List-item",
+    "text": "4.5. a) Do $AA'$ là đường kính của $(O)$, nên $\\widehat{ABA'} = \\widehat{ACA'} = 90^\\circ$ (H.4.19)."
+  },
+  {
+    "bbox": [
+      186,
+      2030,
+      1159,
+      2076
+    ],
+    "category": "Text",
+    "text": "Suy ra $A'C \\perp AC$ (1)"
+  },
+  {
+    "bbox": [
+      186,
+      2086,
+      1159,
+      2132
+    ],
+    "category": "Text",
+    "text": "và $A'B \\perp AB$. (2)"
+  },
+  {
+    "bbox": [
+      1424,
+      2196,
+      1486,
+      2230
+    ],
+    "category": "Page-footer",
+    "text": "103"
+  }
+]

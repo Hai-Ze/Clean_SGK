@@ -1,0 +1,51 @@
+[
+  {
+    "bbox": [
+      143,
+      49,
+      1526,
+      216
+    ],
+    "category": "Page-header",
+    "text": "CUNG THẾ ANH - TRẦN VĂN TẤN - ĐĂNG HÙNG THẢNG (Đồng Chủ biên)\nTRẦN MẠNH CƯỜNG - LÊ VĂN CƯỜNG - NGUYỄN ĐẠT ĐĂNG - LÊ VĂN HIỆN\nTRẦN ĐÌNH KẾ - PHẠM ANH MINH - NGUYỄN THỊ KIM SƠN"
+  },
+  {
+    "bbox": [
+      268,
+      430,
+      1119,
+      900
+    ],
+    "category": "Title",
+    "text": "Bài tập\nTOÁN"
+  },
+  {
+    "bbox": [
+      1176,
+      571,
+      1552,
+      950
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      1266,
+      988,
+      1461,
+      1051
+    ],
+    "category": "Text",
+    "text": "TẬP HAI"
+  },
+  {
+    "bbox": [
+      448,
+      2152,
+      1165,
+      2211
+    ],
+    "category": "Page-footer",
+    "text": "NHÀ XUẤT BẢN GIÁO DỤC VIỆT NAM"
+  }
+]

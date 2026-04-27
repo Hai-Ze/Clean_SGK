@@ -1,0 +1,172 @@
+[
+  {
+    "bbox": [
+      192,
+      142,
+      1500,
+      279
+    ],
+    "category": "List-item",
+    "text": "b) Chứng minh rằng khi điểm $M$ thay đổi trên đường tròn thì $N$ thay đổi trên elip có phương trình chính tắc $\\frac{x^2}{a^2} + \\frac{y^2}{(ka)^2} = 1$."
+  },
+  {
+    "bbox": [
+      150,
+      355,
+      246,
+      395
+    ],
+    "category": "Section-header",
+    "text": "### Chú ý"
+  },
+  {
+    "bbox": [
+      150,
+      410,
+      799,
+      590
+    ],
+    "category": "Text",
+    "text": "Người ta nói: Phép co về trục hoành hệ số $k$ biến đường tròn $x^2 + y^2 = a^2$ thành elip có phương trình $\\frac{x^2}{a^2} + \\frac{y^2}{(ka)^2} = 1$."
+  },
+  {
+    "bbox": [
+      984,
+      288,
+      1311,
+      616
+    ],
+    "category": "Picture",
+    "text": ""
+  },
+  {
+    "bbox": [
+      1090,
+      636,
+      1208,
+      666
+    ],
+    "category": "Caption",
+    "text": "Hình 3.5"
+  },
+  {
+    "bbox": [
+      150,
+      686,
+      1128,
+      737
+    ],
+    "category": "Section-header",
+    "text": "## 2. BÁN KÍNH QUA TIÊU, TÂM SAI VÀ ĐƯỜNG CHUẤN"
+  },
+  {
+    "bbox": [
+      107,
+      767,
+      1463,
+      818
+    ],
+    "category": "List-item",
+    "text": "» **HĐ2.** Cho elip có hai tiêu điểm $F_1(-c; 0)$, $F_2(c; 0)$ và độ dài trục lớn bằng $2a$ và điểm $M(x; y)$."
+  },
+  {
+    "bbox": [
+      192,
+      844,
+      494,
+      891
+    ],
+    "category": "List-item",
+    "text": "a) Tính $MF_1^2 - MF_2^2$."
+  },
+  {
+    "bbox": [
+      192,
+      901,
+      1212,
+      954
+    ],
+    "category": "List-item",
+    "text": "b) Khi điểm $M$ thuộc elip ($MF_1 + MF_2 = 2a$), tính $MF_1 - MF_2$, $MF_1$, $MF_2$."
+  },
+  {
+    "bbox": [
+      210,
+      1031,
+      1482,
+      1191
+    ],
+    "category": "Text",
+    "text": "Cho elip có phương trình chính tắc $\\frac{x^2}{a^2} + \\frac{y^2}{b^2} = 1$, với các tiêu điểm $F_1(-c; 0)$, $F_2(c; 0)$ (với $c = \\sqrt{a^2 - b^2}$). Với điểm $M(x; y)$ thuộc elip, ta có $MF_1 = a + \\frac{c}{a}x$, $MF_2 = a - \\frac{c}{a}x$."
+  },
+  {
+    "bbox": [
+      210,
+      1198,
+      1137,
+      1248
+    ],
+    "category": "Text",
+    "text": "Các đoạn thẳng $MF_1$, $MF_2$ được gọi là bán kính qua tiêu của $M$."
+  },
+  {
+    "bbox": [
+      107,
+      1336,
+      1498,
+      1480
+    ],
+    "category": "List-item",
+    "text": "» **Ví dụ 3.** Cho elip có phương trình chính tắc $\\frac{x^2}{a^2} + \\frac{y^2}{b^2} = 1$. Find các điểm trên elip để khoảng cách từ điểm đó đến tiêu điểm $F_1$ tương ứng đạt giá trị nhỏ nhất, lớn nhất."
+  },
+  {
+    "bbox": [
+      150,
+      1494,
+      1498,
+      1794
+    ],
+    "category": "Text",
+    "text": "**Giải.** Elip có nữa tiêu cự là $c = \\sqrt{a^2 - b^2}$. Với mỗi điểm $M(x_0; y_0)$ thuộc elip, ta có bán kính qua tiêu của $M$ ứng với tiêu điểm $F_1$ là $MF_1 = a + \\frac{c}{a}x_0$. Mặt khác $M(x_0; y_0)$ thuộc elip nên $-a \\le x_0 \\le a$. Do đó, $a - c \\le MF_1 = a + \\frac{c}{a}x_0 \\le a + c$., $MF_1 = a - c \\Leftrightarrow x_0 = -a, y_0 = 0$ và $MF_1 = a + c \\Leftrightarrow x_0 = a, y_0 = 0$. vậy $MF_1$ nhỏ nhất khi điểm $M$ trùng đỉnh $A_1(-a; 0)$ và $MF_1$ lớn nhất khi điểm $M$ trùng đỉnh $A_2(a; 0)$ của elip."
+  },
+  {
+    "bbox": [
+      150,
+      1825,
+      246,
+      1864
+    ],
+    "category": "Section-header",
+    "text": "### Chú ý"
+  },
+  {
+    "bbox": [
+      150,
+      1880,
+      1033,
+      2012
+    ],
+    "category": "Text",
+    "text": "Tương tự Ví dụ 3, khoảng cách từ $M$ đến tiêu điểm $F_2$ là nhỏ nhất khi $M$ trùng đỉnh $A_2(a; 0)$ và lớn nhất khi $M$ trùng đỉnh $A_1(-a; 0)$."
+  },
+  {
+    "bbox": [
+      1102,
+      1800,
+      1485,
+      2008
+    ],
+    "category": "Text",
+    "text": "Bán kính qua tiêu có độ dài lớn nhất bằng nữa tổng của độ dài trục lớn và tiêu cự, và có độ dài nhỏ nhất bằng nữa hiệu của độ dài trục lớn và tiêu cự."
+  },
+  {
+    "bbox": [
+      94,
+      2187,
+      135,
+      2221
+    ],
+    "category": "Page-footer",
+    "text": "42"
+  }
+]

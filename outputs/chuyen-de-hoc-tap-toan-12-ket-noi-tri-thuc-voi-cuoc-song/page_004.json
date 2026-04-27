@@ -1,0 +1,162 @@
+[
+  {
+    "bbox": [
+      420,
+      138,
+      1227,
+      226
+    ],
+    "category": "Section-header",
+    "text": "# HƯỚNG DẪN SỬ DỤNG SÁCH"
+  },
+  {
+    "bbox": [
+      151,
+      275,
+      1230,
+      320
+    ],
+    "category": "List-item",
+    "text": "1. Mỗi bài học đều được thiết kế theo cấu trúc gồm những phần sau đây."
+  },
+  {
+    "bbox": [
+      194,
+      335,
+      1006,
+      380
+    ],
+    "category": "Text",
+    "text": "**Thuật ngữ:** Điều tên các đối tượng chính của bài học."
+  },
+  {
+    "bbox": [
+      194,
+      394,
+      1498,
+      482
+    ],
+    "category": "Text",
+    "text": "**Kiến thức, kĩ năng:** Giúp em xác định những nội dung kiến thức, kĩ năng chính cần lĩnh hội và rèn luyện trong bài học."
+  },
+  {
+    "bbox": [
+      194,
+      497,
+      1498,
+      669
+    ],
+    "category": "Text",
+    "text": "**Mờ đầu:** Đưa ra tình huống làm n別 sinh nhu cầu học tập; nó có thể là một bài toán thực tế đại diện, hay là một đoạn dẫn nhập. Em không cần trả lời ngay các câu hỏi hay yêu cầu được đặt ra ở phần này, mà sẽ giải quyết chúng trong bài học, sau khi đã lĩnh hội được lượng tri thức và kĩ năng cần thiết."
+  },
+  {
+    "bbox": [
+      194,
+      684,
+      1498,
+      771
+    ],
+    "category": "Text",
+    "text": "**Mục kiến thức:** Sau phần mở đầu, bài học được chia thành các mục theo từng chủ đề. Nhìn chung, mỗi đơn vị kiến thức có cấu trúc sau đây:"
+  },
+  {
+    "bbox": [
+      278,
+      784,
+      1498,
+      934
+    ],
+    "category": "Text",
+    "text": "**Hình thành kiến thức:** Em cần tích cực tham gia vào các hoạt động (HD) để chiếm lĩnh tri thức. Các HD này cho em cơ hội quan sát và trải nghiệm, tính toán và lập luận để đi tới khung kiến thức một cách tự nhiên."
+  },
+  {
+    "bbox": [
+      278,
+      968,
+      1498,
+      1055
+    ],
+    "category": "Text",
+    "text": "**Ví dụ:** Em có thể học ở đây phương pháp, cách lập luận và tính toán, cách trình bày lời giải bài toán."
+  },
+  {
+    "bbox": [
+      278,
+      1071,
+      1498,
+      1158
+    ],
+    "category": "Text",
+    "text": "**Lpolation:** Vận dụng kiến thức đã học, tham khảo ví dụ tương ứng, em hãy luyện tập để cùng cố kiến thức và rèn luyện kĩ năng."
+  },
+  {
+    "bbox": [
+      278,
+      1173,
+      1498,
+      1302
+    ],
+    "category": "Text",
+    "text": "**Vận dụng:** Trên nền tảng kiến thức và kĩ năng đã được học, em giải quyết các bài toán gắn với thực tế, kết nối tri thức với các lĩnh vực khác nhau trong học tập, khoa học và cuộc sống."
+  },
+  {
+    "bbox": [
+      194,
+      1317,
+      1498,
+      1423
+    ],
+    "category": "Text",
+    "text": "Em có thể bắt gặp một khung chữ nhằm hỗ trợ hoặc bình luận,... cho nội dung tương ứng được đề cập ở bên cạnh."
+  },
+  {
+    "bbox": [
+      194,
+      1449,
+      1498,
+      1603
+    ],
+    "category": "Text",
+    "text": "Ngoài bốn thành phần cơ bản ở trên, trong một đơn vị kiến thức, em còn có thể có cơ hội tham gia vào *Khám phá, Trải nghiệm,右导 luận*, trả lời, mở rộng hiểu biết cùng *Em có biết?*,..."
+  },
+  {
+    "bbox": [
+      194,
+      1622,
+      1498,
+      1707
+    ],
+    "category": "Text",
+    "text": "**Bài tập:** Em chủ động thực hiện ngoài giờ trên lớp, tuy vậy, thầy/cô sẽ dành thời lượng nhất định để cùng em điểm qua các bài tập này."
+  },
+  {
+    "bbox": [
+      151,
+      1722,
+      1498,
+      1808
+    ],
+    "category": "List-item",
+    "text": "2. Các bảng tra cứu và giải thích thuật ngữ (được đặt ở cuối sách) cung cấp địa chỉ tra cứu và giải thích một số khái niệm, công thức được phát biểu trong sách."
+  },
+  {
+    "bbox": [
+      512,
+      2062,
+      1161,
+      2135
+    ],
+    "category": "Text",
+    "text": "Hãy bảo quản, giữ gìn sách giáo khoa để dành.tặng các em học sinh lớp sau!"
+  },
+  {
+    "bbox": [
+      102,
+      2208,
+      125,
+      2241
+    ],
+    "category": "Page-footer",
+    "text": "2"
+  }
+]

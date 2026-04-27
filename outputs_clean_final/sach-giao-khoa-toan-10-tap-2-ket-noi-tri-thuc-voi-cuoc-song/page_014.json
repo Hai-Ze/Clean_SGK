@@ -1,0 +1,159 @@
+[
+  {
+    "bbox": [
+      182,
+      204,
+      874,
+      326
+    ],
+    "category": "List-item",
+    "text": "b) Quan sát dạng đồ thị của hàm số $y = -2x^2 + 20x$ trong Hình 6.10, tìm toạ độ điểm cao nhất của đồ thị."
+  },
+  {
+    "bbox": [
+      182,
+      389,
+      569,
+      432
+    ],
+    "category": "List-item",
+    "text": "c) Thực hiện phép biến đổi"
+  },
+  {
+    "bbox": [
+      221,
+      435,
+      855,
+      554
+    ],
+    "category": "Formula",
+    "text": "$$ \\begin{aligned} y &= -2x^2 + 20x = -2(x^2 - 10x) \\\\ &= -2(x^2 - 2 \\cdot 5 \\cdot x + 25) + 50 = -2(x - 5)^2 + 50. \\end{aligned} $$"
+  },
+  {
+    "bbox": [
+      221,
+      573,
+      872,
+      703
+    ],
+    "category": "Text",
+    "text": "Hãy cho biết giá trị lớn nhất của diện tích mảnh đất được rào chắn. Từ đó suy ra lời giải của bài toán ở phần mở đầu."
+  },
+  {
+    "bbox": [
+      907,
+      226,
+      1435,
+      751
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      955,
+      771,
+      1404,
+      851
+    ],
+    "category": "Caption",
+    "text": "Hình 6.10. Dạng đồ thị của hàm số $y = -2x^2 + 20x$"
+  },
+  {
+    "bbox": [
+      142,
+      876,
+      1190,
+      918
+    ],
+    "category": "Text",
+    "text": ">> HĐ3. Tương tự HĐ2, ta có dạng đồ thị của một số hàm số bậc hai sau."
+  },
+  {
+    "bbox": [
+      454,
+      943,
+      755,
+      1304
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      508,
+      1329,
+      713,
+      1370
+    ],
+    "category": "Formula",
+    "text": "$$ y = x^2 + 2x + 2 $$"
+  },
+  {
+    "bbox": [
+      879,
+      943,
+      1176,
+      1304
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      919,
+      1329,
+      1153,
+      1370
+    ],
+    "category": "Formula",
+    "text": "$$ y = -2x^2 - 3x + 1 $$"
+  },
+  {
+    "bbox": [
+      182,
+      1418,
+      1002,
+      1461
+    ],
+    "category": "Text",
+    "text": "Từ các đồ thị hàm số trên, hãy hoàn thành bảng sau đây."
+  },
+  {
+    "bbox": [
+      184,
+      1477,
+      1463,
+      1804
+    ],
+    "category": "Table",
+    "text": "<table><thead><tr><th rowspan=\"2\">Hàm số</th><th rowspan=\"2\">Hệ số a</th><th colspan=\"3\">Tính chất của đồ thị</th></tr><tr><th>Bề lõm của đồ thị (Quay lên/Quay xuống)</th><th>Toạ độ điểm cao nhất/điểm thấp nhất</th><th>Trục đối xứng</th></tr></thead><tbody><tr><td>y = x<sup>2</sup> + 2x + 2</td><td>1</td><td>Quay lên</td><td>(-1; 1)</td><td>x = -1</td></tr><tr><td>y = -2x<sup>2</sup> - 3x + 1</td><td>?</td><td>?</td><td>?</td><td>?</td></tr></tbody></table>"
+  },
+  {
+    "bbox": [
+      182,
+      1855,
+      1222,
+      1899
+    ],
+    "category": "Text",
+    "text": "Tổng quát, ta có thể viết hàm số bậc hai $y = ax^2 + bx + c$ ($a \\neq 0$) dưới dạng"
+  },
+  {
+    "bbox": [
+      236,
+      1918,
+      1413,
+      2010
+    ],
+    "category": "Formula",
+    "text": "$$ y = ax^2 + bx + c = a\\left(x^2 + 2\\frac{b}{2a}x + \\frac{b^2}{4a^2}\\right) - \\frac{b^2}{4a} + c = a\\left(x + \\frac{b}{2a}\\right)^2 - \\frac{\\Delta}{4a}, \\text{ với } \\Delta = b^2 - 4ac. $$"
+  },
+  {
+    "bbox": [
+      1477,
+      2153,
+      1511,
+      2185
+    ],
+    "category": "Page-footer",
+    "text": "13"
+  }
+]

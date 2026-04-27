@@ -1,0 +1,168 @@
+[
+  {
+    "bbox": [
+      103,
+      163,
+      295,
+      199
+    ],
+    "category": "Text",
+    "text": "4.17. (H.4.47)"
+  },
+  {
+    "bbox": [
+      141,
+      202,
+      669,
+      311
+    ],
+    "category": "Text",
+    "text": "Vì $GH$ là đường trung bình của hai tam giác $ACE$ và $BDF$ nên $GH \\parallel CE$ và $GH \\parallel DF$."
+  },
+  {
+    "bbox": [
+      761,
+      147,
+      1170,
+      419
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      886,
+      427,
+      1026,
+      457
+    ],
+    "category": "Caption",
+    "text": "Hình 4.47"
+  },
+  {
+    "bbox": [
+      103,
+      464,
+      295,
+      499
+    ],
+    "category": "Text",
+    "text": "4.18. (H.4.48)"
+  },
+  {
+    "bbox": [
+      141,
+      501,
+      727,
+      617
+    ],
+    "category": "Text",
+    "text": "a) Vì $E, F$ lần lượt là trọng tâm của các tam giác $SAD, SBC$ nên $\\frac{SE}{SM} = \\frac{SF}{SN} = \\frac{2}{3}$."
+  },
+  {
+    "bbox": [
+      141,
+      621,
+      727,
+      762
+    ],
+    "category": "Text",
+    "text": "Theo định lí Thalès suy ra trong tam giác $SMN$ có $EF \\parallel MN$. Vì $MN$ là đường trung bình của hình thang $ABCD$ nên $MN \\parallel AB$. Từ đó suy ra $EF \\parallel AB$."
+  },
+  {
+    "bbox": [
+      141,
+      764,
+      727,
+      977
+    ],
+    "category": "Text",
+    "text": "b) Trong mặt phẳng ($SAD$), gọi $P$ là giao điểm của $AE$ và $SD$. Trong mặt phẳng ($SBC$), gọi $Q$ là giao điểm của $BF$ và $SC$. Các giao tuyến của mặt phẳng ($AEF$) và các mặt của hình chóp là các đường thẳng $AP, PQ, QB, AB$."
+  },
+  {
+    "bbox": [
+      141,
+      979,
+      1242,
+      1124
+    ],
+    "category": "Text",
+    "text": "c) Hai mặt phẳng ($AEF$) và ($SCD$) chứa hai đường thẳng song song là $EF$ và $CD$ (cùng song song với $AB$) nên giao tuyến của hai mặt phẳng đó song song với $EF$, tức là $PQ$ song song với $EF$. Vì vậy có hai giao tuyến song song với đường thẳng $EF$ là $AB$ và $PQ$."
+  },
+  {
+    "bbox": [
+      752,
+      506,
+      1215,
+      919
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      916,
+      927,
+      1054,
+      957
+    ],
+    "category": "Caption",
+    "text": "Hình 4.48"
+  },
+  {
+    "bbox": [
+      103,
+      1124,
+      1242,
+      1198
+    ],
+    "category": "Text",
+    "text": "4.19. a) Áp dụng định lí về ba đường giao tuyến cho ba mặt phẳng ($ABC$), ($ACD$) và ($MNPQ$) (H.4.49)."
+  },
+  {
+    "bbox": [
+      206,
+      1198,
+      541,
+      1685
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      141,
+      1724,
+      405,
+      1760
+    ],
+    "category": "Text",
+    "text": "b) Tương tự câu a."
+  },
+  {
+    "bbox": [
+      761,
+      1222,
+      1191,
+      1685
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      624,
+      1687,
+      761,
+      1717
+    ],
+    "category": "Caption",
+    "text": "Hình 4.49"
+  },
+  {
+    "bbox": [
+      1193,
+      1823,
+      1242,
+      1850
+    ],
+    "category": "Page-footer",
+    "text": "135"
+  }
+]

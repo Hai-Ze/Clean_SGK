@@ -1,0 +1,242 @@
+[
+  {
+    "bbox": [
+      150,
+      175,
+      1031,
+      222
+    ],
+    "category": "List-item",
+    "text": "b) Với mỗi số thực $m$ xét đường thẳng $d_m: 40x + 30y = m$."
+  },
+  {
+    "bbox": [
+      193,
+      235,
+      908,
+      282
+    ],
+    "category": "Text",
+    "text": "Từ hình vẽ, tìm điều kiện của $m$ để $d_m \\cap S \\neq \\emptyset$."
+  },
+  {
+    "bbox": [
+      150,
+      287,
+      1496,
+      332
+    ],
+    "category": "List-item",
+    "text": "c) Từ phần b suy ra giá trị lớn nhất của $F(x; y)$ trên miền $S$, từ đó suy ra lời giải của bài toán."
+  },
+  {
+    "bbox": [
+      150,
+      373,
+      294,
+      412
+    ],
+    "category": "Section-header",
+    "text": "## NHận xét"
+  },
+  {
+    "bbox": [
+      150,
+      429,
+      1498,
+      516
+    ],
+    "category": "Text",
+    "text": "Xét bài toán quy hoạch tuyến tính với tập các phương án chấp nhận được $S$. Người ta chứng minh được rằng:"
+  },
+  {
+    "bbox": [
+      150,
+      532,
+      955,
+      576
+    ],
+    "category": "List-item",
+    "text": "- Nếu $S = \\emptyset$ thì bài toán không có phương án tối ưu."
+  },
+  {
+    "bbox": [
+      150,
+      591,
+      1498,
+      678
+    ],
+    "category": "List-item",
+    "text": "- Nếu $S \\neq \\emptyset$ và là miền đa giác thì bài toán luôn có phương án tối ưu và phương án tối ưu là một trong các phương án cực biên."
+  },
+  {
+    "bbox": [
+      150,
+      694,
+      1437,
+      738
+    ],
+    "category": "Text",
+    "text": "Các bước giải bài toán quy hoạch tuyến tính với miền chấp nhận được là miền đa giác:"
+  },
+  {
+    "bbox": [
+      150,
+      754,
+      411,
+      796
+    ],
+    "category": "Text",
+    "text": "Bước 1. Đặt biến."
+  },
+  {
+    "bbox": [
+      150,
+      817,
+      626,
+      857
+    ],
+    "category": "Text",
+    "text": "Bước 2. Xác định hàm mục tiêu."
+  },
+  {
+    "bbox": [
+      150,
+      874,
+      1429,
+      917
+    ],
+    "category": "Text",
+    "text": "Bước 3. Xác định hệ bất phương trình bậc nhất gồm tất cả các ràng buộc của bài toán."
+  },
+  {
+    "bbox": [
+      150,
+      934,
+      1414,
+      977
+    ],
+    "category": "Text",
+    "text": "Bước 4. Biểu diễn tập các phương án chấp nhận được. Tìm các phương án cực biên."
+  },
+  {
+    "bbox": [
+      150,
+      992,
+      1498,
+      1079
+    ],
+    "category": "Text",
+    "text": "Bước 5. Tính giá trị của hàm mục tiêu tại các điểm cực biên, từ đó suy ra giá trị lớn nhất và giá trị nhỏ nhất của hàm mục tiêu rồi kết luận."
+  },
+  {
+    "bbox": [
+      107,
+      1125,
+      1498,
+      1209
+    ],
+    "category": "Text",
+    "text": ">> **Ví dụ 3. (Bài toán vitamin)** Một nhà khoa học đã nghiên cứu về tác động phối hợp của hai loại vitamin A và B đối với cơ thể con người. Kết quả như sau:"
+  },
+  {
+    "bbox": [
+      150,
+      1225,
+      1196,
+      1269
+    ],
+    "category": "List-item",
+    "text": "i) Một người mỗi ngày cần từ 400 đến 1 000 đơn vị vitamin cả A lẫn B;"
+  },
+  {
+    "bbox": [
+      150,
+      1285,
+      1498,
+      1371
+    ],
+    "category": "List-item",
+    "text": "ii) Trong một ngày mỗi người có thể tiếp nhận không quá 600 đơn vị vitamin A và không quá 500 đơn vị vitamin B;"
+  },
+  {
+    "bbox": [
+      150,
+      1387,
+      1498,
+      1516
+    ],
+    "category": "List-item",
+    "text": "iii) Do tác động phối hợp của hai loại vitamin trên, nên mỗi ngày, một người sử dụng số đơn vị vitamin B không ít hơn mộta số đơn vị vitamin A nhưng không nhiều hơn ba lần số đơn vị vitamin A."
+  },
+  {
+    "bbox": [
+      150,
+      1532,
+      1498,
+      1657
+    ],
+    "category": "Text",
+    "text": "Biết rằng mỗi đơn vị vitamin A có giá 90 đồng và mỗi đơn vị vitamin B có giá 75 đồng. Tìm phương án dùng hai loại vitamin A và B thoả mãn các điều kiện ở trên sao cho chi phí rẻ nhất."
+  },
+  {
+    "bbox": [
+      150,
+      1681,
+      217,
+      1716
+    ],
+    "category": "Section-header",
+    "text": "##"
+  },
+  {
+    "bbox": [
+      150,
+      1738,
+      1398,
+      1782
+    ],
+    "category": "Text",
+    "text": "Bước 1. Gọi $x$ và $y$ lần lượt là số đơn vị vitamin A và B mà một người dùng mỗi ngày."
+  },
+  {
+    "bbox": [
+      150,
+      1797,
+      982,
+      1842
+    ],
+    "category": "Text",
+    "text": "Bước 2. Chi phí mua vitamin là $F(x; y) = 90x + 75y$ đồng."
+  },
+  {
+    "bbox": [
+      150,
+      1858,
+      867,
+      1902
+    ],
+    "category": "Text",
+    "text": "Bước 3. Hệ bất phương trình ràng buộc $x$ và $y$ là"
+  },
+  {
+    "bbox": [
+      676,
+      1930,
+      970,
+      2166
+    ],
+    "category": "Formula",
+    "text": "$$ \\begin{cases} 0 \\le x \\le 600 \\\\ 0 \\le y \\le 500 \\\\ 400 \\le x + y \\le 1000 \\\\ \\frac{1}{2}x \\le y \\le 3x. \\end{cases} $$"
+  },
+  {
+    "bbox": [
+      1509,
+      2208,
+      1548,
+      2241
+    ],
+    "category": "Page-footer",
+    "text": "27"
+  }
+]

@@ -1,0 +1,182 @@
+[
+  {
+    "bbox": [
+      202,
+      179,
+      1038,
+      229
+    ],
+    "category": "Text",
+    "text": "Số các cách xếp 2 nguyên âm vào 2 vị trí còn lại là:"
+  },
+  {
+    "bbox": [
+      674,
+      247,
+      982,
+      291
+    ],
+    "category": "Formula",
+    "text": "$$ 2! = 2 \\cdot 1 = 2 \\text{ (cách).} $$"
+  },
+  {
+    "bbox": [
+      202,
+      306,
+      1183,
+      356
+    ],
+    "category": "Text",
+    "text": "Vậy, theo quy tắc nhân thì số cách xếp theo phương án 1 là:"
+  },
+  {
+    "bbox": [
+      684,
+      373,
+      974,
+      417
+    ],
+    "category": "Formula",
+    "text": "$$ 24 \\cdot 2 = 48 \\text{ (cách).} $$"
+  },
+  {
+    "bbox": [
+      202,
+      432,
+      1454,
+      524
+    ],
+    "category": "Text",
+    "text": "Tương tự, mỗi phương án 2 và 3 có 48 cách sắp xếp. Vì thế, theo quy tắc cộng thì số cách xếp thoả mãn là:"
+  },
+  {
+    "bbox": [
+      621,
+      541,
+      1040,
+      586
+    ],
+    "category": "Formula",
+    "text": "$$ 48 + 48 + 48 = 144 \\text{ (cách).} $$"
+  },
+  {
+    "bbox": [
+      178,
+      662,
+      1040,
+      729
+    ],
+    "category": "Section-header",
+    "text": "## BÀI 25. NHỊ THỨC NEWTON"
+  },
+  {
+    "bbox": [
+      137,
+      797,
+      219,
+      835
+    ],
+    "category": "Text",
+    "text": "8.13."
+  },
+  {
+    "bbox": [
+      202,
+      866,
+      1121,
+      973
+    ],
+    "category": "Formula",
+    "text": "$$ \\begin{aligned} \\text{a) } (x-2)^4 &= x^4 + 4x^3 \\cdot (-2) + 6x^2 \\cdot (-2)^2 + 4x \\cdot (-2)^3 + (-2)^4 \\\\ &= x^4 - 8x^3 + 24x^2 - 32x + 16. \\end{aligned} $$"
+  },
+  {
+    "bbox": [
+      202,
+      998,
+      1128,
+      1106
+    ],
+    "category": "Formula",
+    "text": "$$ \\begin{aligned} \\text{b) } (x+2)^5 &= x^5 + 5x^4 \\cdot 2 + 10x^3 \\cdot 2^2 + 10x^2 \\cdot 2^3 + 5x \\cdot 2^4 + 2^5 \\\\ &= x^5 + 10x^4 + 40x^3 + 80x^2 + 80x + 32. \\end{aligned} $$"
+  },
+  {
+    "bbox": [
+      202,
+      1131,
+      1365,
+      1245
+    ],
+    "category": "Formula",
+    "text": "$$ \\begin{aligned} \\text{c) } (2x+3y)^4 &= (2x)^4 + 4 \\cdot (2x)^3 \\cdot 3y + 6 \\cdot (2x)^2 \\cdot (3y)^2 + 4 \\cdot 2x \\cdot (3y)^3 + (3y)^4 \\\\ &= 16x^4 + 96x^3y + 216x^2y^2 + 216xy^3 + 81y^4. \\end{aligned} $$"
+  },
+  {
+    "bbox": [
+      202,
+      1270,
+      1447,
+      1448
+    ],
+    "category": "Formula",
+    "text": "$$ \\begin{aligned} \\text{d) } (2x-y)^5 &= (2x)^5 + 5 \\cdot (2x)^4 \\cdot (-y) + 10 \\cdot (2x)^3 \\cdot (-y)^2 + \\\\ & \\qquad + 10 \\cdot (2x)^2 \\cdot (-y)^3 + 5 \\cdot 2x \\cdot (-y)^4 + (-y)^5 \\\\ &= 32x^5 - 80x^4y + 80x^3y^2 - 40x^2y^3 + 10xy^4 - y^5. \\end{aligned} $$"
+  },
+  {
+    "bbox": [
+      137,
+      1486,
+      1290,
+      1536
+    ],
+    "category": "Text",
+    "text": "8.14. Áp dụng công thức khai triển của $(a+b)^5$ với $a = 5x, b = -2$, ta có"
+  },
+  {
+    "bbox": [
+      207,
+      1570,
+      1235,
+      1734
+    ],
+    "category": "Formula",
+    "text": "$$ \\begin{aligned} (5x-2)^5 &= (5x)^5 + 5 \\cdot (5x)^4 \\cdot (-2) + 10 \\cdot (5x)^3 \\cdot (-2)^2 + \\\\ & \\qquad + 10 \\cdot (5x)^2 \\cdot (-2)^3 + 5 \\cdot 5x \\cdot (-2)^4 + (-2)^5 \\\\ &= -32 + 400x - 2\\,000x^2 + 5\\,000x^3 - 6\\,250x^4 + 3\\,125x^5. \\end{aligned} $$"
+  },
+  {
+    "bbox": [
+      202,
+      1758,
+      1400,
+      1808
+    ],
+    "category": "Text",
+    "text": "Vậy, số hạng thứ hai trong khai triển theo số mũ tăng dẫn của $x$ là $400x$."
+  },
+  {
+    "bbox": [
+      137,
+      1846,
+      331,
+      1884
+    ],
+    "category": "Text",
+    "text": "8.15. Ta có:"
+  },
+  {
+    "bbox": [
+      207,
+      1915,
+      1061,
+      2031
+    ],
+    "category": "Formula",
+    "text": "$$ \\begin{aligned} 1,03^4 &= (1+0,03)^4 = 1^4 + 4 \\cdot 1^3 \\cdot 0,03 + 6 \\cdot 1^2 \\cdot (0,03)^2 + \\dots \\\\ &= 1+0,12+0,0054+\\dots \\approx 1,1254. \\end{aligned} $$"
+  },
+  {
+    "bbox": [
+      1398,
+      2157,
+      1454,
+      2189
+    ],
+    "category": "Page-footer",
+    "text": "115"
+  }
+]

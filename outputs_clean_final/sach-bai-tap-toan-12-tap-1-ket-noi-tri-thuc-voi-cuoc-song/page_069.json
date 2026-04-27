@@ -1,0 +1,192 @@
+[
+  {
+    "bbox": [
+      174,
+      134,
+      884,
+      196
+    ],
+    "category": "Text",
+    "text": "Hàm số nghịch biến trên khoảng $(-2;8)$."
+  },
+  {
+    "bbox": [
+      174,
+      212,
+      1125,
+      276
+    ],
+    "category": "Text",
+    "text": "Hàm số đạt cực đại tại $x = -2$ và $y_{CD} = y(-2) = 104$."
+  },
+  {
+    "bbox": [
+      174,
+      292,
+      1118,
+      357
+    ],
+    "category": "Text",
+    "text": "Hàm số đạt cực tiểu tại $x = 8$ và $y_{CT} = y(8) = -396$."
+  },
+  {
+    "bbox": [
+      174,
+      374,
+      773,
+      429
+    ],
+    "category": "Text",
+    "text": "b) Tập xác định của hàm số là $\\mathbb{R}$."
+  },
+  {
+    "bbox": [
+      174,
+      450,
+      1114,
+      513
+    ],
+    "category": "Text",
+    "text": "Ta có: $y' = -3x^2 + 12x$; $y' = 0 \\Leftrightarrow x = 0$ hoặc $x = 4$."
+  },
+  {
+    "bbox": [
+      174,
+      529,
+      753,
+      584
+    ],
+    "category": "Text",
+    "text": "Lập bảng biến thên của hàm số:"
+  },
+  {
+    "bbox": [
+      178,
+      596,
+      1554,
+      992
+    ],
+    "category": "Table",
+    "text": "<table><tr><td>$x$</td><td>$-\\infty$</td><td>0</td><td>4</td><td>$+\\infty$</td></tr><tr><td>$y'$</td><td>-</td><td>0</td><td>+</td><td>-</td></tr><tr><td>$y$</td><td>$+\\infty$</td><td>9</td><td>41</td><td>$-\\infty$</td></tr></table>"
+  },
+  {
+    "bbox": [
+      187,
+      1002,
+      631,
+      1055
+    ],
+    "category": "Text",
+    "text": "Từ bảng biến thên, ta có:"
+  },
+  {
+    "bbox": [
+      187,
+      1065,
+      1132,
+      1125
+    ],
+    "category": "Text",
+    "text": "Hàm số nghịch biến trên các khoảng $(-\\infty;0)$ và $(4;+\\infty)$."
+  },
+  {
+    "bbox": [
+      187,
+      1137,
+      822,
+      1194
+    ],
+    "category": "Text",
+    "text": "Hàm số đồng biến trên khoảng $(0;4)$."
+  },
+  {
+    "bbox": [
+      187,
+      1211,
+      1043,
+      1272
+    ],
+    "category": "Text",
+    "text": "Hàm số đạt cực đại tại $x = 4$ và $y_{CD} = y(4) = 41$."
+  },
+  {
+    "bbox": [
+      187,
+      1289,
+      1034,
+      1350
+    ],
+    "category": "Text",
+    "text": "Hàm số đạt cực tiểu tại $x = 0$ và $y_{CT} = y(0) = 9$."
+  },
+  {
+    "bbox": [
+      132,
+      1379,
+      871,
+      1441
+    ],
+    "category": "Text",
+    "text": "1.3. a) Tập xác định của hàm số là $\\mathbb{R} \\setminus \\{0\\}$."
+  },
+  {
+    "bbox": [
+      178,
+      1465,
+      1180,
+      1574
+    ],
+    "category": "Text",
+    "text": "Ta có: $y' = 1 - \\frac{1}{x^2} = \\frac{x^2 - 1}{x^2}$; $y' = 0 \\Leftrightarrow x = 1$ hoặc $x = -1$."
+  },
+  {
+    "bbox": [
+      178,
+      1588,
+      743,
+      1641
+    ],
+    "category": "Text",
+    "text": "Lập bảng biến thên của hàm số:"
+  },
+  {
+    "bbox": [
+      167,
+      1654,
+      1535,
+      2061
+    ],
+    "category": "Table",
+    "text": "<table><tr><td>$x$</td><td>$-\\infty$</td><td>$-1$</td><td>0</td><td>1</td><td>$+\\infty$</td></tr><tr><td>$y'$</td><td>+</td><td>0</td><td>-</td><td>-</td><td>+</td></tr><tr><td>$y$</td><td>$-\\infty$</td><td>$-2$</td><td>$-\\infty$</td><td>$+\\infty$</td><td>$+\\infty$</td></tr></table>"
+  },
+  {
+    "bbox": [
+      167,
+      2058,
+      613,
+      2111
+    ],
+    "category": "Text",
+    "text": "Từ bảng biến thên, ta có:"
+  },
+  {
+    "bbox": [
+      167,
+      2122,
+      1076,
+      2189
+    ],
+    "category": "Text",
+    "text": "Hàm số nghịch biến trên các khoảng $(-1;0)$ và $(0;1)$."
+  },
+  {
+    "bbox": [
+      1483,
+      2269,
+      1522,
+      2306
+    ],
+    "category": "Page-footer",
+    "text": "71"
+  }
+]

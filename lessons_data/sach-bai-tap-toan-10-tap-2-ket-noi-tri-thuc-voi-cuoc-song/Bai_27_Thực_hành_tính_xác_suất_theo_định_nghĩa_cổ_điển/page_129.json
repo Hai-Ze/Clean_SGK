@@ -1,0 +1,182 @@
+[
+  {
+    "bbox": [
+      164,
+      185,
+      1196,
+      232
+    ],
+    "category": "Text",
+    "text": "9.9. a) Kí hiệu Đ, X, V tương ứng là viên bi màu đỏ, xanh, vàng."
+  },
+  {
+    "bbox": [
+      228,
+      250,
+      1469,
+      554
+    ],
+    "category": "Picture",
+    "text": ""
+  },
+  {
+    "bbox": [
+      245,
+      568,
+      1465,
+      614
+    ],
+    "category": "Formula",
+    "text": "$$ \\Omega = \\{\\text{ĐXĐ}; \\text{ĐXX}; \\text{ĐVĐ}; \\text{ĐVX}; \\text{XXĐ}; \\text{XXX}; \\text{XVĐ}; \\text{XVX}; \\text{VXĐ}; \\text{VXX}; \\text{VVĐ}; \\text{VVX}\\}. $$"
+  },
+  {
+    "bbox": [
+      245,
+      632,
+      421,
+      674
+    ],
+    "category": "Formula",
+    "text": "$$ n(\\Omega) = 12. $$"
+  },
+  {
+    "bbox": [
+      228,
+      702,
+      1486,
+      793
+    ],
+    "category": "Text",
+    "text": "b) Gọi A là biến cố đang xét. Biến cố đối của A là $\\bar{A}$: “Trong ba viên bi không có viên bi màu đỏ”."
+  },
+  {
+    "bbox": [
+      234,
+      818,
+      1218,
+      909
+    ],
+    "category": "Formula",
+    "text": "$$ \\bar{A} = \\{\\text{XXX}; \\text{XVX}; \\text{VXX}; \\text{VVX}\\}, n(\\bar{A}) = 4. \\text{Vậy } P(\\bar{A}) = \\frac{4}{12} = \\frac{1}{3}. $$"
+  },
+  {
+    "bbox": [
+      231,
+      934,
+      826,
+      1025
+    ],
+    "category": "Formula",
+    "text": "$$ \\text{Do đó } P(A) = 1 - P(\\bar{A}) = 1 - \\frac{1}{3} = \\frac{2}{3}. $$"
+  },
+  {
+    "bbox": [
+      164,
+      1063,
+      1429,
+      1110
+    ],
+    "category": "Text",
+    "text": "9.10. $\\Omega = \\{(a, b, c)\\}$, trong đó $a \\in \\{1; 2; 3\\}$, $b \\in \\{2; 4; 6; 8\\}$, $c \\in \\{1; 3; 5; 7; 9; 11\\}$,"
+  },
+  {
+    "bbox": [
+      234,
+      1132,
+      544,
+      1176
+    ],
+    "category": "Formula",
+    "text": "$$ n(\\Omega) = 3 \\cdot 4 \\cdot 6 = 72. $$"
+  },
+  {
+    "bbox": [
+      229,
+      1202,
+      655,
+      1247
+    ],
+    "category": "Formula",
+    "text": "$$ A = \\{(a, b, c), a + b + c \\le 1\\}. $$"
+  },
+  {
+    "bbox": [
+      229,
+      1263,
+      1465,
+      1310
+    ],
+    "category": "Formula",
+    "text": "$$ \\text{Vậy } A = \\{(2, b, c)\\}, \\text{ trong đó } b \\in \\{2; 4; 6; 8\\}, c \\in \\{1; 3; 5; 7; 9; 11\\}, n(A) = 1 \\cdot 4 \\cdot 6 = 24. $$"
+  },
+  {
+    "bbox": [
+      229,
+      1337,
+      565,
+      1429
+    ],
+    "category": "Formula",
+    "text": "$$ \\text{Vậy } P(A) = \\frac{24}{72} = \\frac{1}{3}. $$"
+  },
+  {
+    "bbox": [
+      164,
+      1466,
+      559,
+      1515
+    ],
+    "category": "Text",
+    "text": "9.11. a) So đồ hình cây:"
+  },
+  {
+    "bbox": [
+      228,
+      1534,
+      1455,
+      1746
+    ],
+    "category": "Picture",
+    "text": ""
+  },
+  {
+    "bbox": [
+      229,
+      1767,
+      1003,
+      1813
+    ],
+    "category": "Formula",
+    "text": "$$ \\text{b) } \\Omega = \\{\\text{AA}; \\text{AB}; \\text{AC}; \\text{BA}; \\text{BB}; \\text{BC}; \\text{CA}; \\text{CB}; \\text{CC}\\}. $$"
+  },
+  {
+    "bbox": [
+      229,
+      1833,
+      841,
+      1923
+    ],
+    "category": "Formula",
+    "text": "$$ E = \\{\\text{AA}; \\text{BB}; \\text{CC}\\}. \\text{Vậy } P(E) = \\frac{3}{9} = \\frac{1}{3}. $$"
+  },
+  {
+    "bbox": [
+      229,
+      1950,
+      826,
+      2039
+    ],
+    "category": "Formula",
+    "text": "$$ F = \\{\\text{AA}; \\text{AB}; \\text{BA}; \\text{BB}\\}. \\text{Vậy } P(F) = \\frac{4}{9}. $$"
+  },
+  {
+    "bbox": [
+      164,
+      2157,
+      224,
+      2190
+    ],
+    "category": "Page-footer",
+    "text": "128"
+  }
+]

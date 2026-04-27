@@ -1,0 +1,232 @@
+[
+  {
+    "bbox": [
+      148,
+      151,
+      772,
+      411
+    ],
+    "category": "Text",
+    "text": "Sau vài lần chơi, Hoa đã phát hiện ra cách chơi để nếu được là người đặt xu trước, Hoa sẽ thẳng cuộc. Hoa cho biết sẽ đặt đồng xu đâu tiên ở vị trí O ở chính giữa mảnh giấy và đưa ra quy tắc xác định vị trí đặt đồng xu kế tiếp mỗi đồng xu Hưng đặt."
+  },
+  {
+    "bbox": [
+      148,
+      422,
+      772,
+      550
+    ],
+    "category": "Text",
+    "text": "Hỏi nếu Hưng đặt đồng xu ở vị trí M thì đến lượt mình, Hoa sẽ đặt đồng xu ở vị trí nào?"
+  },
+  {
+    "bbox": [
+      822,
+      158,
+      1497,
+      487
+    ],
+    "category": "Picture",
+    "text": ""
+  },
+  {
+    "bbox": [
+      168,
+      605,
+      1478,
+      695
+    ],
+    "category": "Text",
+    "text": "Phép biến hình trong mặt phẳng là một quy tắc để ứng với mỗi điểm $M$ thuộc mặt phẳng, xác định được duy nhất điểm $M'$ thuộc mặt phẳng đó."
+  },
+  {
+    "bbox": [
+      168,
+      707,
+      1066,
+      754
+    ],
+    "category": "Text",
+    "text": "Điểm $M'$ được gọi là ảnh của điểm $M$ qua phép biến hình đó."
+  },
+  {
+    "bbox": [
+      150,
+      813,
+      246,
+      853
+    ],
+    "category": "Section-header",
+    "text": "## Chú ý"
+  },
+  {
+    "bbox": [
+      150,
+      864,
+      1497,
+      949
+    ],
+    "category": "List-item",
+    "text": "* Nếu kí hiệu một phép biến hình là $f$ và $M'$ là ảnh của điểm $M$ qua $f$, thì ta nói $f$ biến điểm $M$ thành điểm $M'$. Ảnh $M'$ của $M$ qua $f$ được kí hiệu là $f(M)$."
+  },
+  {
+    "bbox": [
+      150,
+      958,
+      1315,
+      1005
+    ],
+    "category": "List-item",
+    "text": "* Phép biến hình biến mỗi điểm $M$ thành chính $M$ được gọi là phép đồng nhất."
+  },
+  {
+    "bbox": [
+      107,
+      1059,
+      146,
+      1103
+    ],
+    "category": "Picture",
+    "text": ""
+  },
+  {
+    "bbox": [
+      150,
+      1059,
+      824,
+      1103
+    ],
+    "category": "Text",
+    "text": "Ví dụ 1. Trong mặt phẳng, cho đường thẳng $d$."
+  },
+  {
+    "bbox": [
+      150,
+      1118,
+      1036,
+      1248
+    ],
+    "category": "List-item",
+    "text": "a) Với mỗi điểm $M$, gọi $M'$ là hình chiếu vuông góc của $M$ lên $d$. Chứng minh rằng quy tắc cho tương ứng điểm $M$ với điểm $M'$ là một phép biến hình."
+  },
+  {
+    "bbox": [
+      150,
+      1263,
+      1032,
+      1387
+    ],
+    "category": "List-item",
+    "text": "b) Gọi $a$ là một đường thẳng bất kí vuông góc với $d$. Chứng minh rằng tất cả các điểm thuộc $a$ có cùng ảnh qua phép biến hình trên."
+  },
+  {
+    "bbox": [
+      1097,
+      1058,
+      1497,
+      1371
+    ],
+    "category": "Picture",
+    "text": ""
+  },
+  {
+    "bbox": [
+      1231,
+      1378,
+      1349,
+      1410
+    ],
+    "category": "Caption",
+    "text": "Hình 1.1"
+  },
+  {
+    "bbox": [
+      150,
+      1410,
+      217,
+      1446
+    ],
+    "category": "Section-header",
+    "text": "##"
+  },
+  {
+    "bbox": [
+      150,
+      1479,
+      1497,
+      1568
+    ],
+    "category": "List-item",
+    "text": "a) Mối điểm $M$ đều có duy nhất hình chiếu vuông góc $M'$ trên $d$ (H.1.1). Do đó, quy tắc cho tương ứng điểm $M$ với điểm $M'$ như trên là một phép biến hình."
+  },
+  {
+    "bbox": [
+      150,
+      1580,
+      1497,
+      1670
+    ],
+    "category": "List-item",
+    "text": "b) Gọi $O$ là giao điểm của $a$ và $d$. Khi đó, tất cả các điểm trên $a$ đều có hình chiếu vuông góc trên $d$ là $O$. Do đó, các điểm này có cùng ảnh là $O$ qua phép biến hình nói trên."
+  },
+  {
+    "bbox": [
+      150,
+      1743,
+      1015,
+      1798
+    ],
+    "category": "Section-header",
+    "text": "## 2. ẢNH CỦA MỘT HÌNH QUA MỘT PHÉP BIỂN HÌNH"
+  },
+  {
+    "bbox": [
+      107,
+      1841,
+      146,
+      1883
+    ],
+    "category": "Picture",
+    "text": ""
+  },
+  {
+    "bbox": [
+      150,
+      1838,
+      1497,
+      1927
+    ],
+    "category": "Text",
+    "text": "H02. Trên mặt phẳng toạ độ Oxy, cho phép biến hình $f$ biến mỗi điểm $M(x; y)$ thành điểm $M'(x + 1; y + 2)$."
+  },
+  {
+    "bbox": [
+      150,
+      1942,
+      1073,
+      2046
+    ],
+    "category": "List-item",
+    "text": "a) Xét các điểm $A(-1; 5)$, $B(2; 2)$, $C(4, 0)$ thuộc $\\Delta: x + y - 4 = 0$. Xác định các ảnh của chúng qua $f$."
+  },
+  {
+    "bbox": [
+      150,
+      2061,
+      1497,
+      2150
+    ],
+    "category": "List-item",
+    "text": "b) Chứng minh rằng nếu $M(x_0; y_0)$ là điểm thuộc đường thẳng $\\Delta: x + y - 4 = 0$ thì ảnh $M'(x_0 + 1; y_0 + 2)$ của nó thuộc đường thẳng $\\Delta': x + y - 7 = 0$."
+  },
+  {
+    "bbox": [
+      102,
+      2205,
+      125,
+      2239
+    ],
+    "category": "Page-footer",
+    "text": "6"
+  }
+]

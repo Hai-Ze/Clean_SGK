@@ -1,0 +1,242 @@
+[
+  {
+    "bbox": [
+      694,
+      158,
+      954,
+      224
+    ],
+    "category": "Section-header",
+    "text": "# MỤC LỤC"
+  },
+  {
+    "bbox": [
+      185,
+      319,
+      748,
+      451
+    ],
+    "category": "Section-header",
+    "text": "## CHƯƠNG I. ỨNG DỤNG ĐẠO HÀM ĐỀ KHẢO SÁT VÀ VỀ ĐỒ THỊ HÀM SỐ"
+  },
+  {
+    "bbox": [
+      185,
+      493,
+      748,
+      569
+    ],
+    "category": "List-item",
+    "text": "Bài 1. Tính đơn điệu và cực trị của hàm số 5"
+  },
+  {
+    "bbox": [
+      185,
+      607,
+      748,
+      683
+    ],
+    "category": "List-item",
+    "text": "Bài 2. Giá trị lớn nhất và giá trị nhỏ nhất của hàm số 15"
+  },
+  {
+    "bbox": [
+      185,
+      721,
+      748,
+      797
+    ],
+    "category": "List-item",
+    "text": "Bài 3. Đường tiệm cận của đồ thị hàm số 20"
+  },
+  {
+    "bbox": [
+      185,
+      835,
+      748,
+      911
+    ],
+    "category": "List-item",
+    "text": "Bài 4. Khảo sát sự biến thiên và vẽ đồ thị của hàm số 26"
+  },
+  {
+    "bbox": [
+      185,
+      949,
+      748,
+      1069
+    ],
+    "category": "List-item",
+    "text": "Bài 5. Ứng dụng đạo hàm để giải quyết một số vấn đề liên quan đến thực tiễn 33"
+  },
+  {
+    "bbox": [
+      185,
+      1103,
+      748,
+      1146
+    ],
+    "category": "List-item",
+    "text": "Bài tập cuối chương I 42"
+  },
+  {
+    "bbox": [
+      185,
+      1273,
+      748,
+      1363
+    ],
+    "category": "Section-header",
+    "text": "## CHƯƠNG II. VECTƠ VÀ HỆ TRỤC TOẠ ĐỘ TRONG KHÔNG GIAN"
+  },
+  {
+    "bbox": [
+      185,
+      1401,
+      748,
+      1443
+    ],
+    "category": "List-item",
+    "text": "Bài 6. Vecto trong không gian 45"
+  },
+  {
+    "bbox": [
+      185,
+      1478,
+      748,
+      1556
+    ],
+    "category": "List-item",
+    "text": "Bài 7. Hệ trục toạ độ trong không gian 60"
+  },
+  {
+    "bbox": [
+      185,
+      1589,
+      748,
+      1671
+    ],
+    "category": "List-item",
+    "text": "Bài 8. Biểu thức toạ độ của các phép toán vecto 67"
+  },
+  {
+    "bbox": [
+      185,
+      1704,
+      748,
+      1747
+    ],
+    "category": "List-item",
+    "text": "Bài tập cuối chương II 73"
+  },
+  {
+    "bbox": [
+      937,
+      323,
+      1416,
+      501
+    ],
+    "category": "Section-header",
+    "text": "## CHƯƠNG III. CÁC SỐ ĐẠC TRƯNG ĐO MỨC ĐỘ PHÂN TÁN CỦA MẪU SỐ LIỆU GHÉP NHÓM"
+  },
+  {
+    "bbox": [
+      897,
+      528,
+      1458,
+      610
+    ],
+    "category": "List-item",
+    "text": "Bài 9. Khoảng biến thiên và khoảng tức phân vị 75"
+  },
+  {
+    "bbox": [
+      897,
+      645,
+      1458,
+      722
+    ],
+    "category": "List-item",
+    "text": "Bài 10. Phương sai và độ lệch chuẩn 80"
+  },
+  {
+    "bbox": [
+      897,
+      757,
+      1458,
+      800
+    ],
+    "category": "List-item",
+    "text": "Bài tập cuối chương III 85"
+  },
+  {
+    "bbox": [
+      954,
+      933,
+      1400,
+      1021
+    ],
+    "category": "Section-header",
+    "text": "## HOẠT ĐỘNG THỰC HÀNH TRẢI NGHIỆM"
+  },
+  {
+    "bbox": [
+      897,
+      1056,
+      1458,
+      1138
+    ],
+    "category": "List-item",
+    "text": "Khảo sát và vẽ đồ thị hàm số với phần mềm GeoGebra 87"
+  },
+  {
+    "bbox": [
+      897,
+      1171,
+      1458,
+      1287
+    ],
+    "category": "List-item",
+    "text": "Vẽ vecto tổng của ba vecto trong không gian bằng phần mềm GeoGebra 92"
+  },
+  {
+    "bbox": [
+      897,
+      1326,
+      1458,
+      1404
+    ],
+    "category": "List-item",
+    "text": "Độ dài gang tay (gang tay của bạn dài bao nhiêu?) 94"
+  },
+  {
+    "bbox": [
+      908,
+      1561,
+      1465,
+      1602
+    ],
+    "category": "List-item",
+    "text": "Bảng tra cứu từ ngữ 99"
+  },
+  {
+    "bbox": [
+      908,
+      1636,
+      1465,
+      1677
+    ],
+    "category": "List-item",
+    "text": "Bảng giải thích thuật ngữ 100"
+  },
+  {
+    "bbox": [
+      101,
+      2211,
+      124,
+      2242
+    ],
+    "category": "Page-footer",
+    "text": "4"
+  }
+]

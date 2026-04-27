@@ -1,0 +1,287 @@
+[
+  {
+    "bbox": [
+      106,
+      158,
+      1039,
+      242
+    ],
+    "category": "List-item",
+    "text": "Ví dụ 1. Cho góc hình học $uOv$ có số đo $60^\\circ$ (H.1.4). Xác định số đo của các góc lượng giác $(Ou, Ov)$ và $(Ov, Ou)$."
+  },
+  {
+    "bbox": [
+      149,
+      256,
+      218,
+      292
+    ],
+    "category": "Text",
+    "text": "Giải"
+  },
+  {
+    "bbox": [
+      149,
+      311,
+      242,
+      347
+    ],
+    "category": "Text",
+    "text": "Ta có:"
+  },
+  {
+    "bbox": [
+      149,
+      362,
+      992,
+      475
+    ],
+    "category": "List-item",
+    "text": "- Các góc lượng giác tia đầu $Ou$, tia cuối $Ov$ có số đo là $sđ(Ou, Ov) = 60^\\circ + k360^\\circ (k \\in \\mathbb{Z})$."
+  },
+  {
+    "bbox": [
+      149,
+      480,
+      992,
+      593
+    ],
+    "category": "List-item",
+    "text": "- Các góc lượng giác tia đầu $Ov$, tia cuối $Ou$ có số đo là $sđ(Ov, Ou) = -60^\\circ + k360^\\circ (k \\in \\mathbb{Z})$."
+  },
+  {
+    "bbox": [
+      1080,
+      174,
+      1472,
+      480
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      1219,
+      497,
+      1341,
+      529
+    ],
+    "category": "Caption",
+    "text": "Hình 1.4"
+  },
+  {
+    "bbox": [
+      106,
+      620,
+      1499,
+      703
+    ],
+    "category": "List-item",
+    "text": "Lpolation 1. Cho góc hình học $uOv = 45^\\circ$. Xác định số đo của góc lượng giác $(Ou, Ov)$ trong mỗi trường hợp sau:"
+  },
+  {
+    "bbox": [
+      439,
+      714,
+      722,
+      915
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      578,
+      922,
+      606,
+      954
+    ],
+    "category": "Text",
+    "text": "a)"
+  },
+  {
+    "bbox": [
+      829,
+      714,
+      1129,
+      926
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      1006,
+      922,
+      1036,
+      954
+    ],
+    "category": "Text",
+    "text": "b)"
+  },
+  {
+    "bbox": [
+      149,
+      972,
+      484,
+      1021
+    ],
+    "category": "Section-header",
+    "text": "b) Hệ thức Chasles"
+  },
+  {
+    "bbox": [
+      106,
+      1032,
+      653,
+      1076
+    ],
+    "category": "List-item",
+    "text": "HĐ2. NHận biết hệ thức Chasles"
+  },
+  {
+    "bbox": [
+      149,
+      1087,
+      1034,
+      1181
+    ],
+    "category": "Text",
+    "text": "Cho ba tia $Ou, Ov, Ow$ với số đo của các góc hình học $uOv$ và $vOw$ lần lượt là $30^\\circ$ và $45^\\circ$."
+  },
+  {
+    "bbox": [
+      149,
+      1198,
+      1032,
+      1286
+    ],
+    "category": "List-item",
+    "text": "a) Xác định số đo của ba góc lượng giác $(Ou, Ov), (Ov, Ow)$ và $(Ou, Ow)$ được chỉ ra ở Hình 1.5."
+  },
+  {
+    "bbox": [
+      149,
+      1301,
+      1097,
+      1397
+    ],
+    "category": "List-item",
+    "text": "b) Với các góc lượng giác ở câu a, chứng tỏ rằng có một số nguyên $k$ để $sđ(Ou, Ov) + sđ(Ov, Ow) = sđ(Ou, Ow) + k360^\\circ$."
+  },
+  {
+    "bbox": [
+      1108,
+      972,
+      1485,
+      1331
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      1232,
+      1362,
+      1352,
+      1394
+    ],
+    "category": "Caption",
+    "text": "Hình 1.5"
+  },
+  {
+    "bbox": [
+      382,
+      1481,
+      1214,
+      1591
+    ],
+    "category": "Text",
+    "text": "Hệ thức Chasles: Với ba tia $Ou, Ov, Ow$ bất kí, ta có $sđ(Ou, Ov) + sđ(Ov, Ow) = sđ(Ou, Ow) + k360^\\circ (k \\in \\mathbb{Z})$."
+  },
+  {
+    "bbox": [
+      149,
+      1659,
+      759,
+      1700
+    ],
+    "category": "Text",
+    "text": "Nhận xét. Từ hệ thức Chasles, ta suy ra:"
+  },
+  {
+    "bbox": [
+      149,
+      1714,
+      633,
+      1755
+    ],
+    "category": "Text",
+    "text": "Với ba tia tuỳ ý $Ox, Ou, Ov$ ta có"
+  },
+  {
+    "bbox": [
+      197,
+      1792,
+      1039,
+      1839
+    ],
+    "category": "Formula",
+    "text": "$$\nsđ(Ou, Ov) = sđ(Ox, Ov) - sđ(Ox, Ou) + k360^\\circ (k \\in \\mathbb{Z})\n$$"
+  },
+  {
+    "bbox": [
+      149,
+      1847,
+      1089,
+      1931
+    ],
+    "category": "Text",
+    "text": "Hệ thức này đóng vai trò quan trọng trong việc tính toán số đo của góc lượng giác."
+  },
+  {
+    "bbox": [
+      106,
+      1956,
+      1091,
+      2092
+    ],
+    "category": "List-item",
+    "text": "Ví dụ 2. Cho một góc lượng giác $(Ox, Ou)$ có số đo $-270^\\circ$ và một góc lượng giác $(Ox, Ov)$ có số đo $135^\\circ$. Tính số đo của các góc lượng giác $(Ou, Ov)$."
+  },
+  {
+    "bbox": [
+      1147,
+      1677,
+      1482,
+      1750
+    ],
+    "category": "Text",
+    "text": "Hệ thức này tương tự công thức"
+  },
+  {
+    "bbox": [
+      1203,
+      1750,
+      1427,
+      1792
+    ],
+    "category": "Formula",
+    "text": "$$\n\\overline{AB} = \\overline{OB} - \\overline{OA}\n$$"
+  },
+  {
+    "bbox": [
+      1181,
+      1830,
+      1429,
+      2037
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      1518,
+      2203,
+      1541,
+      2237
+    ],
+    "category": "Page-footer",
+    "text": "7"
+  }
+]

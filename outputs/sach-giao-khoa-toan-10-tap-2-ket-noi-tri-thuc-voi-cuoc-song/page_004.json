@@ -1,0 +1,142 @@
+[
+  {
+    "bbox": [
+      696,
+      207,
+      951,
+      272
+    ],
+    "category": "Section-header",
+    "text": "# MỤC LỤC"
+  },
+  {
+    "bbox": [
+      233,
+      382,
+      741,
+      456
+    ],
+    "category": "Section-header",
+    "text": "## CHƯƠNG VI. HÀM SỐ, ĐỒ THỊ VÀ ỨNG DỤNG"
+  },
+  {
+    "bbox": [
+      221,
+      486,
+      754,
+      735
+    ],
+    "category": "Table",
+    "text": "<table><tr><td>Bài 15. Hàm số</td><td>4</td></tr><tr><td>Bài 16. Hàm số bậc hai</td><td>11</td></tr><tr><td>Bài 17. Dấu của tam thức bậc hai</td><td>19</td></tr><tr><td>Bài 18. Phương trình quy về phương trình bậc hai</td><td>25</td></tr><tr><td>Bài tập cuối chương VI</td><td>28</td></tr></table>"
+  },
+  {
+    "bbox": [
+      928,
+      378,
+      1394,
+      456
+    ],
+    "category": "Section-header",
+    "text": "## CHƯƠNG IX. TÍNH XÁC SUẤT THEO ĐỊNH NGHĨA CỔ ĐIỂN"
+  },
+  {
+    "bbox": [
+      896,
+      484,
+      1429,
+      689
+    ],
+    "category": "Table",
+    "text": "<table><tr><td>Bài 26. Biến cố và định nghĩa cổ điển của xác suất</td><td>77</td></tr><tr><td>Bài 27. Thực hành tính xác suất theo định nghĩa cổ điển</td><td>83</td></tr><tr><td>Bài tập cuối chương IX</td><td>88</td></tr></table>"
+  },
+  {
+    "bbox": [
+      252,
+      877,
+      719,
+      955
+    ],
+    "category": "Section-header",
+    "text": "## CHƯƠNG VII. PHƯƠNG PHÁP TOẠ ĐỘ TRONG MẠT PHẢNG"
+  },
+  {
+    "bbox": [
+      221,
+      985,
+      752,
+      1267
+    ],
+    "category": "Table",
+    "text": "<table><tr><td>Bài 19. Phương trình đường thẳng</td><td>30</td></tr><tr><td>Bài 20. Đường thẳng trong mặt phẳng toạ độ</td><td>36</td></tr><tr><td>Bài 21. Đường tròn trong mặt phẳng toạ độ</td><td>43</td></tr><tr><td>Bài 22. Ba đường conic</td><td>48</td></tr><tr><td>Bài tập cuối chương VII</td><td>58</td></tr></table>"
+  },
+  {
+    "bbox": [
+      948,
+      877,
+      1374,
+      955
+    ],
+    "category": "Section-header",
+    "text": "## HOẠT ĐỘNG THỰC HÀNH TRẢI NGHIỆM"
+  },
+  {
+    "bbox": [
+      896,
+      992,
+      1427,
+      1120
+    ],
+    "category": "Table",
+    "text": "<table><tr><td>Một số nội dung cho hoạt động trải nghiệm hình học</td><td>90</td></tr><tr><td>Ước tính số cá thể trong một quần thể</td><td>93</td></tr></table>"
+  },
+  {
+    "bbox": [
+      247,
+      1388,
+      724,
+      1428
+    ],
+    "category": "Section-header",
+    "text": "## CHƯƠNG VIII. ĐẠI SỐ TỔ HỢP"
+  },
+  {
+    "bbox": [
+      221,
+      1476,
+      741,
+      1687
+    ],
+    "category": "Table",
+    "text": "<table><tr><td>Bài 23. Quy tắc đum</td><td>60</td></tr><tr><td>Bài 24. Hoán vị, chỉnh hợp và tổ hợp</td><td>66</td></tr><tr><td>Bài 25. Nhị thức Newton</td><td>72</td></tr><tr><td>Bài tập cuối chương VIII</td><td>76</td></tr></table>"
+  },
+  {
+    "bbox": [
+      904,
+      1406,
+      1435,
+      1443
+    ],
+    "category": "Table",
+    "text": "<table><tr><td>Bài tập ôn tập cuối năm</td><td>95</td></tr></table>"
+  },
+  {
+    "bbox": [
+      904,
+      1569,
+      1435,
+      1662
+    ],
+    "category": "Table",
+    "text": "<table><tr><td>Bảng tra cứu thuật ngữ</td><td>98</td></tr><tr><td>Bảng giải thích thuật ngữ</td><td>99</td></tr></table>"
+  },
+  {
+    "bbox": [
+      1484,
+      2153,
+      1504,
+      2183
+    ],
+    "category": "Page-footer",
+    "text": "3"
+  }
+]

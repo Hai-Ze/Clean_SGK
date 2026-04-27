@@ -1,0 +1,217 @@
+[
+  {
+    "bbox": [
+      106,
+      153,
+      1500,
+      236
+    ],
+    "category": "List-item",
+    "text": "Ví dụ 3. Cho đường thẳng $\\Delta$ và hai điểm $A, B$ không thuộc đường thẳng đó. Tìm điểm $M$ thuộc $\\Delta$ để $MA + MB$ nhỏ nhất."
+  },
+  {
+    "bbox": [
+      150,
+      265,
+      218,
+      299
+    ],
+    "category": "Section-header",
+    "text": "Giải"
+  },
+  {
+    "bbox": [
+      150,
+      322,
+      1034,
+      450
+    ],
+    "category": "Text",
+    "text": "Trường hợp 1. $A$ và $B$ thuộc hai half mặt phẳng bờ $\\Delta$ (H.1.18a). Khi đó đoạn thẳng $AB$ và đường thẳng $\\Delta$ giao nhau tại một điểm."
+  },
+  {
+    "bbox": [
+      150,
+      467,
+      1034,
+      638
+    ],
+    "category": "Text",
+    "text": "Ta có $MA + MB \\ge AB$, dấu đẳng thức xảy ra khi và chỉ khi $M$ thuộc đoạn thẳng $AB$. mặt khác $M$ thuộc $\\Delta$, do đó, $MA + MB$ nhỏ nhất bằng $AB$, khi $M$ là giao điểm của $\\Delta$ và đoạn thẳng $AB$."
+  },
+  {
+    "bbox": [
+      150,
+      655,
+      1034,
+      953
+    ],
+    "category": "Text",
+    "text": "Trường hợp 2. $A$ và $B$ thuộc cùng half mặt phẳng bờ $\\Delta$ (H.1.18b). Gọi $A'$ là điểm đối xứng với $A$ qua $\\Delta$. Khi đó $A'$ và $B$ thuộc hai half mặt phẳng bờ $\\Delta$ và $MA + MB = MA' + MB$. Mặt khác, theo trường hợp 1, ta có $MA' + MB$ nhỏ nhất bằng $A'B$, khi $M$ là giao điểm của $\\Delta$ và đoạn thẳng $A'B$. Do đó, $MA + MB$ nhỏ nhất bằng $A'B$, khi $M$ là giao điểm của $\\Delta$ và đoạn thẳng $A'B$."
+  },
+  {
+    "bbox": [
+      1098,
+      282,
+      1467,
+      586
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      1225,
+      600,
+      1359,
+      629
+    ],
+    "category": "Caption",
+    "text": "Hình 1.18a"
+  },
+  {
+    "bbox": [
+      1103,
+      647,
+      1475,
+      892
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      1225,
+      917,
+      1359,
+      946
+    ],
+    "category": "Caption",
+    "text": "Hình 1.18b"
+  },
+  {
+    "bbox": [
+      106,
+      982,
+      1500,
+      1152
+    ],
+    "category": "List-item",
+    "text": "Luyên tập 3. Cho đường thẳng $\\Delta$ và hai điểm $A, B$, sao cho $\\Delta$ không phải là đường trung trực của đoạn thẳng $AB$. điểm $M$ thay đổi trên $\\Delta$ ($M$ không thuộc đường thẳng $AB$). Gọi $M'$ là điểm sao cho $A, B, M, M'$ là 4 đỉnh của một hình thang cân nhận $AB$ là một cạnh đáy. Chứng minh rằng $M'$ thay đổi trên một đường thẳng cố định."
+  },
+  {
+    "bbox": [
+      106,
+      1188,
+      563,
+      1360
+    ],
+    "category": "List-item",
+    "text": "Vận dụng. Bằng quan sát, hãy cho biết, trong hai hình ảnh bên, hình nào có trục đối xứng."
+  },
+  {
+    "bbox": [
+      618,
+      1186,
+      1004,
+      1440
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      1090,
+      1229,
+      1489,
+      1409
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      150,
+      1467,
+      296,
+      1516
+    ],
+    "category": "Section-header",
+    "text": "BÀI TẬP"
+  },
+  {
+    "bbox": [
+      150,
+      1531,
+      1492,
+      1575
+    ],
+    "category": "List-item",
+    "text": "1.6. Cho hai điểm phân biệt $A$ và $B$. Xác định phép đối xứng trục biến điểm $A$ thành điểm $B$."
+  },
+  {
+    "bbox": [
+      150,
+      1592,
+      1496,
+      1680
+    ],
+    "category": "List-item",
+    "text": "1.7. Cho hai đường tròn không đồng tâm, nhưng có cùng bán kính $(O_1; R)$ và $(O_2; R)$. Xác định phép đối xứng trục biến $(O_1; R)$ thành $(O_2; R)$."
+  },
+  {
+    "bbox": [
+      150,
+      1693,
+      1500,
+      1823
+    ],
+    "category": "List-item",
+    "text": "1.8. Cho đường thẳng $d$ và hai điểm phân biệt $A, B$ sao cho đường thẳng $AB$ không vuông góc với $d$. Gọi $M, N$ tương ứng là các điểm đối xứng với $A, B$ qua $d$. Hỏi $A, B, M, N$ có là 4 đỉnh của một hình thang cân hay không?"
+  },
+  {
+    "bbox": [
+      150,
+      1866,
+      1034,
+      1992
+    ],
+    "category": "List-item",
+    "text": "1.9. Trong mặt phẳng toạ độ $Oxy$, cho $\\Delta: x + 2y - 1 = 0$. Viết phương trình đường thẳng $d$ đối xứng với $\\Delta$ qua trục $Ox$."
+  },
+  {
+    "bbox": [
+      150,
+      2011,
+      1034,
+      2097
+    ],
+    "category": "List-item",
+    "text": "1.10. Dùng com-pa, thước kẻ, bút, hãy vẽ lại các nét thẳng và tròn trong Hình 1.19."
+  },
+  {
+    "bbox": [
+      1135,
+      1811,
+      1448,
+      2121
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      1231,
+      2136,
+      1352,
+      2165
+    ],
+    "category": "Caption",
+    "text": "Hình 1.19"
+  },
+  {
+    "bbox": [
+      1512,
+      2206,
+      1550,
+      2239
+    ],
+    "category": "Page-footer",
+    "text": "15"
+  }
+]

@@ -1,0 +1,232 @@
+[
+  {
+    "bbox": [
+      165,
+      178,
+      1504,
+      236
+    ],
+    "category": "Text",
+    "text": "4.23. a) Đáp số: $AB = \\sqrt{26}$, $BC = \\sqrt{52}$, $CA = \\sqrt{26}$. Tam giác $ABC$ vuông cân tại $A$."
+  },
+  {
+    "bbox": [
+      215,
+      256,
+      1019,
+      302
+    ],
+    "category": "Text",
+    "text": "b) HD. Hình vuông $ABDC$ là một hình bình hành."
+  },
+  {
+    "bbox": [
+      215,
+      311,
+      479,
+      360
+    ],
+    "category": "Text",
+    "text": "Đáp số: $D(6; 5)$."
+  },
+  {
+    "bbox": [
+      165,
+      378,
+      565,
+      428
+    ],
+    "category": "Text",
+    "text": "4.24. a) Đáp số: $P(3; 0)$."
+  },
+  {
+    "bbox": [
+      215,
+      436,
+      545,
+      485
+    ],
+    "category": "Text",
+    "text": "b) Đáp số: $Q(0; 11)$."
+  },
+  {
+    "bbox": [
+      215,
+      501,
+      1373,
+      556
+    ],
+    "category": "Text",
+    "text": "c) Giả sử tìm được điểm $R$ thoả mãn yêu cầu. Do $\\overrightarrow{RM} + 2\\overrightarrow{RN} = \\vec{0}$ nên"
+  },
+  {
+    "bbox": [
+      438,
+      574,
+      1238,
+      664
+    ],
+    "category": "Formula",
+    "text": "$$\n\\overrightarrow{OM} + 2\\overrightarrow{ON} = (1+2)\\overrightarrow{OR} \\text{ hay } \\overrightarrow{OR} = \\frac{1}{3}\\overrightarrow{OM} + \\frac{2}{3}\\overrightarrow{ON}\n$$"
+  },
+  {
+    "bbox": [
+      215,
+      682,
+      704,
+      782
+    ],
+    "category": "Text",
+    "text": "và do đó $R$ có toạ độ $\\left(2; \\frac{11}{3}\\right)$."
+  },
+  {
+    "bbox": [
+      215,
+      800,
+      1504,
+      994
+    ],
+    "category": "Text",
+    "text": "Do $\\overrightarrow{PQ} = (-3; 11)$, $\\overrightarrow{PR} = \\left(-1; \\frac{11}{3}\\right)$. Do $\\frac{-1}{-3} = \\frac{11}{11}$ nên hai vecto $\\overrightarrow{PQ}$ và $\\overrightarrow{PR}$ cùng phương và do đó $P, Q, R$ thẳng hàng."
+  },
+  {
+    "bbox": [
+      165,
+      1010,
+      565,
+      1060
+    ],
+    "category": "Text",
+    "text": "4.25. a) Đáp số: $P(0; 5)$."
+  },
+  {
+    "bbox": [
+      215,
+      1069,
+      545,
+      1118
+    ],
+    "category": "Text",
+    "text": "b) Đáp số: $Q(-2; 7)$."
+  },
+  {
+    "bbox": [
+      215,
+      1127,
+      565,
+      1176
+    ],
+    "category": "Text",
+    "text": "c) Đáp số: $R(-3; -2)$."
+  },
+  {
+    "bbox": [
+      165,
+      1200,
+      581,
+      1252
+    ],
+    "category": "Text",
+    "text": "4.26. a) Đáp số: $E(0; 4)$."
+  },
+  {
+    "bbox": [
+      215,
+      1276,
+      536,
+      1328
+    ],
+    "category": "Text",
+    "text": "b) Đáp số: $F(7; 0)$."
+  },
+  {
+    "bbox": [
+      215,
+      1352,
+      1399,
+      1418
+    ],
+    "category": "Text",
+    "text": "c) Do $C(1; 6)$, $D(11; 2)$, nên $CD = \\sqrt{(11-1)^2 + (2-6)^2} = \\sqrt{116} = 2\\sqrt{29}$."
+  },
+  {
+    "bbox": [
+      215,
+      1442,
+      1493,
+      1498
+    ],
+    "category": "Text",
+    "text": "Gọi $I$ là trung điểm $CD$, thế thì $I(6; 4)$ và với mỗi điểm $M$ đều có $\\overrightarrow{MC} + \\overrightarrow{MD} = 2\\overrightarrow{MI}$."
+  },
+  {
+    "bbox": [
+      215,
+      1512,
+      1125,
+      1570
+    ],
+    "category": "Formula",
+    "text": "$$\n\\text{Suy ra } |\\overrightarrow{MC} + \\overrightarrow{MD}| = CD \\Leftrightarrow 2|\\overrightarrow{MI}| = 2\\sqrt{29} \\Leftrightarrow IM = \\sqrt{29}.\n$$"
+  },
+  {
+    "bbox": [
+      215,
+      1588,
+      1429,
+      1681
+    ],
+    "category": "Text",
+    "text": "Vậy tập hợp các điểm $M$ cần tìm là đường tròn tâm $I$ bán kính $\\frac{CD}{2} = \\sqrt{29}$."
+  },
+  {
+    "bbox": [
+      165,
+      1713,
+      1506,
+      1872
+    ],
+    "category": "Text",
+    "text": "4.27. a) HD. Chứng minh các vecto $\\overrightarrow{AB}$ và $\\overrightarrow{AC}$ không cùng phương. Trọng tâm của tam giác là $G\\left(2; \\frac{5}{3}\\right)$."
+  },
+  {
+    "bbox": [
+      215,
+      1884,
+      1506,
+      1934
+    ],
+    "category": "Text",
+    "text": "b) HD. Gọi $I$ là tâm đường tròn ngoại tiếp và $H$ là trực tâm của tam giác $ABC$."
+  },
+  {
+    "bbox": [
+      215,
+      1941,
+      769,
+      1988
+    ],
+    "category": "Text",
+    "text": "Thế thì $IA = IB = IC$ và $\\overrightarrow{IH} = 3\\overrightarrow{IG}$."
+  },
+  {
+    "bbox": [
+      215,
+      2008,
+      730,
+      2105
+    ],
+    "category": "Text",
+    "text": "Đáp số: $I\\left(\\frac{15}{4}; \\frac{5}{4}\\right)$, $H\\left(-\\frac{3}{2}; \\frac{5}{2}\\right)$."
+  },
+  {
+    "bbox": [
+      169,
+      2197,
+      230,
+      2231
+    ],
+    "category": "Page-footer",
+    "text": "112"
+  }
+]

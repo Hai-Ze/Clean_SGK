@@ -1,0 +1,228 @@
+[
+  {
+    "bbox": [
+      150,
+      153,
+      669,
+      208
+    ],
+    "category": "Section-header",
+    "text": "## b) Tính thể tích khối tròn xoay"
+  },
+  {
+    "bbox": [
+      107,
+      221,
+      144,
+      264
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      150,
+      221,
+      1045,
+      266
+    ],
+    "category": "Section-header",
+    "text": "### HĐ4. NHận biết công thức tính thể tích của khối tròn xoay"
+  },
+  {
+    "bbox": [
+      150,
+      266,
+      1045,
+      496
+    ],
+    "category": "Text",
+    "text": "Xét hình phẳng giới hạn bởi đồ thị hàm số $f(x) = \\frac{1}{2}x$, trục hoành và hai đường thẳng $x = 0, x = 4$. Khi quay hình phẳng này xung quanh trục hoành Ox ta được khối nón có định là gốc O, trục là Ox và đáy là hình tròn bán kính bằng 2 (H.4.25)."
+  },
+  {
+    "bbox": [
+      150,
+      502,
+      619,
+      546
+    ],
+    "category": "List-item",
+    "text": "a) Tính thể tích $V$ của khối nón."
+  },
+  {
+    "bbox": [
+      150,
+      558,
+      1045,
+      754
+    ],
+    "category": "List-item",
+    "text": "b) Chứng minh rằng khi cắt khối nón bởi mặt phẳng vuông góc với trục hoành tại điểm có hoành độ bằng $x$ ($0 \\le x \\le 4$) thì mặt cắt thu được là một hình tròn có bán kính là $f(x)$, do đó diện tích mặt cắt là $S(x) = \\pi f^2(x)$."
+  },
+  {
+    "bbox": [
+      193,
+      752,
+      711,
+      864
+    ],
+    "category": "Text",
+    "text": "Tính $\\pi \\int_{0}^{4} f^2(x) dx$ và so sánh với $V$."
+  },
+  {
+    "bbox": [
+      1092,
+      262,
+      1500,
+      647
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      1227,
+      665,
+      1357,
+      698
+    ],
+    "category": "Caption",
+    "text": "Hình 4.25"
+  },
+  {
+    "bbox": [
+      150,
+      879,
+      821,
+      924
+    ],
+    "category": "Section-header",
+    "text": "#### Công thức tính thể tích của khối tròn xoay"
+  },
+  {
+    "bbox": [
+      170,
+      949,
+      928,
+      993
+    ],
+    "category": "Text",
+    "text": "Cho hàm số $f(x)$ liên tục, không âm trên đoạn $[a; b]$."
+  },
+  {
+    "bbox": [
+      170,
+      1007,
+      1481,
+      1095
+    ],
+    "category": "Text",
+    "text": "Khi quay hình phẳng giới hạn bởi đồ thị hàm số $y = f(x)$, trục hoành và hai đường thẳng $x = a, x = b$ xung quanh trục hoành, ta được hình khối gọi là một khối tròn xoay."
+  },
+  {
+    "bbox": [
+      170,
+      1108,
+      1481,
+      1197
+    ],
+    "category": "Text",
+    "text": "Khi cắt khối tròn xoay đó bởi một mặt phẳng vuông góc với trục Ox tại điểm $x \\in [a; b]$ được một hình tròn có bán kính $f(x)$."
+  },
+  {
+    "bbox": [
+      170,
+      1212,
+      670,
+      1256
+    ],
+    "category": "Text",
+    "text": "Thể tích của khối tròn xoay này là"
+  },
+  {
+    "bbox": [
+      707,
+      1251,
+      935,
+      1363
+    ],
+    "category": "Formula",
+    "text": "$$\nV = \\pi \\int_{a}^{b} f^2(x) dx.\n$$"
+  },
+  {
+    "bbox": [
+      107,
+      1414,
+      144,
+      1457
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      150,
+      1411,
+      1498,
+      1515
+    ],
+    "category": "Section-header",
+    "text": "### Ví dụ 7. Tính thể tích khối tròn xoay sinh ra khi quay quanh trục Ox hình phẳng giới hạn bởi đồ thị hàm số $y = \\sqrt{x}$, trục hoành và hai đường thẳng $x = 0, x = 1$ (H.4.26)."
+  },
+  {
+    "bbox": [
+      485,
+      1556,
+      1171,
+      1925
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      752,
+      1929,
+      882,
+      1960
+    ],
+    "category": "Caption",
+    "text": "Hình 4.26"
+  },
+  {
+    "bbox": [
+      150,
+      1949,
+      217,
+      1984
+    ],
+    "category": "Section-header",
+    "text": "####解"
+  },
+  {
+    "bbox": [
+      150,
+      2005,
+      652,
+      2049
+    ],
+    "category": "Text",
+    "text": "Thể tích khối tròn xoay cần tính là"
+  },
+  {
+    "bbox": [
+      472,
+      2067,
+      1215,
+      2181
+    ],
+    "category": "Formula",
+    "text": "$$\nV = \\pi \\int_{0}^{1} f^2(x) dx = \\pi \\int_{0}^{1} (\\sqrt{x})^2 dx = \\pi \\int_{0}^{1} x dx = \\frac{\\pi x^2}{2} \\Big|_{0}^{1} = \\frac{\\pi}{2}.\n$$"
+  },
+  {
+    "bbox": [
+      93,
+      2208,
+      134,
+      2241
+    ],
+    "category": "Page-footer",
+    "text": "24"
+  }
+]

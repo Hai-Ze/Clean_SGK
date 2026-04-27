@@ -1,0 +1,542 @@
+[
+  {
+    "bbox": [
+      148,
+      165,
+      806,
+      213
+    ],
+    "category": "List-item",
+    "text": "9. Nếu $f(x) = \\sin^2 x + xe^{2x}$ thì $f''(0)$ bằng"
+  },
+  {
+    "bbox": [
+      234,
+      230,
+      307,
+      265
+    ],
+    "category": "List-item",
+    "text": "A. 4."
+  },
+  {
+    "bbox": [
+      493,
+      230,
+      565,
+      265
+    ],
+    "category": "List-item",
+    "text": "B. 5."
+  },
+  {
+    "bbox": [
+      801,
+      230,
+      874,
+      265
+    ],
+    "category": "List-item",
+    "text": "C. 6."
+  },
+  {
+    "bbox": [
+      1128,
+      230,
+      1198,
+      265
+    ],
+    "category": "List-item",
+    "text": "D. 0."
+  },
+  {
+    "bbox": [
+      150,
+      285,
+      1499,
+      371
+    ],
+    "category": "List-item",
+    "text": "10. Phương trình tiếp tuyến của đồ thị hàm số $y = -2x^3 + 6x^2 - 5$ tại điểm $M(3; -5)$ thuộc đồ thị là"
+  },
+  {
+    "bbox": [
+      234,
+      391,
+      476,
+      432
+    ],
+    "category": "List-item",
+    "text": "A. $y = 18x + 49$."
+  },
+  {
+    "bbox": [
+      493,
+      391,
+      736,
+      432
+    ],
+    "category": "List-item",
+    "text": "B. $y = 18x - 49$."
+  },
+  {
+    "bbox": [
+      801,
+      391,
+      1066,
+      432
+    ],
+    "category": "List-item",
+    "text": "C. $y = -18x - 49$."
+  },
+  {
+    "bbox": [
+      1128,
+      391,
+      1389,
+      432
+    ],
+    "category": "List-item",
+    "text": "D. $y = -18x + 49$."
+  },
+  {
+    "bbox": [
+      150,
+      444,
+      1492,
+      535
+    ],
+    "category": "List-item",
+    "text": "11. Cho hình chóp $S.ABC$ có đáy $ABC$ là tam giác đều cạnh $a$ và $SA \\perp (ABC)$, $SA = a\\sqrt{2}$. Khoảng cách từ $A$ đến mặt phẳng ($SBC$) bằng"
+  },
+  {
+    "bbox": [
+      234,
+      543,
+      338,
+      632
+    ],
+    "category": "List-item",
+    "text": "A. $\\frac{6a}{11}$."
+  },
+  {
+    "bbox": [
+      493,
+      543,
+      637,
+      632
+    ],
+    "category": "List-item",
+    "text": "B. $\\frac{a\\sqrt{66}}{11}$."
+  },
+  {
+    "bbox": [
+      801,
+      543,
+      926,
+      632
+    ],
+    "category": "List-item",
+    "text": "C. $\\frac{a\\sqrt{6}}{11}$."
+  },
+  {
+    "bbox": [
+      1128,
+      543,
+      1264,
+      632
+    ],
+    "category": "List-item",
+    "text": "D. $\\frac{a\\sqrt{11}}{11}$."
+  },
+  {
+    "bbox": [
+      150,
+      636,
+      1492,
+      722
+    ],
+    "category": "List-item",
+    "text": "12. Cho hình hộp $ABCD.A'B'C'D'$ có đáy $ABCD$ là hình chữ nhật. Biết $AC = AA' = 2a$. Giá trị lớn nhất của thể tích hình hộp $ABCD.A'B'C'D'$ bằng"
+  },
+  {
+    "bbox": [
+      234,
+      739,
+      340,
+      776
+    ],
+    "category": "List-item",
+    "text": "A. $8a^3$."
+  },
+  {
+    "bbox": [
+      493,
+      739,
+      595,
+      776
+    ],
+    "category": "List-item",
+    "text": "B. $6a^3$."
+  },
+  {
+    "bbox": [
+      801,
+      739,
+      907,
+      776
+    ],
+    "category": "List-item",
+    "text": "C. $4a^3$."
+  },
+  {
+    "bbox": [
+      1128,
+      739,
+      1212,
+      776
+    ],
+    "category": "List-item",
+    "text": "D. $a^3$."
+  },
+  {
+    "bbox": [
+      150,
+      797,
+      1499,
+      884
+    ],
+    "category": "List-item",
+    "text": "13. Cho tử diện đều $ABCD$ có cạnh bằng $a$. Gọi $M, N$ lần lượt là trung điểm của cạnh $AC$ và cạnh $AD$. Thể tích khối chóp $B.CMND$ bằng"
+  },
+  {
+    "bbox": [
+      234,
+      899,
+      376,
+      990
+    ],
+    "category": "List-item",
+    "text": "A. $\\frac{a^3\\sqrt{2}}{12}$."
+  },
+  {
+    "bbox": [
+      493,
+      899,
+      637,
+      990
+    ],
+    "category": "List-item",
+    "text": "B. $\\frac{a^3\\sqrt{2}}{16}$."
+  },
+  {
+    "bbox": [
+      801,
+      899,
+      945,
+      990
+    ],
+    "category": "List-item",
+    "text": "C. $\\frac{a^3\\sqrt{2}}{24}$."
+  },
+  {
+    "bbox": [
+      1128,
+      899,
+      1270,
+      990
+    ],
+    "category": "List-item",
+    "text": "D. $\\frac{a^3\\sqrt{2}}{8}$."
+  },
+  {
+    "bbox": [
+      150,
+      1003,
+      1499,
+      1090
+    ],
+    "category": "List-item",
+    "text": "14. Cho lăng trụ tam giác đều $ABC.A'B'C'$ có $AB = 1, AA' = 2$. Thể tích khối lăng trụ $ABC.A'B'C'$ bằng"
+  },
+  {
+    "bbox": [
+      234,
+      1098,
+      344,
+      1187
+    ],
+    "category": "List-item",
+    "text": "A. $\\frac{\\sqrt{3}}{2}$."
+  },
+  {
+    "bbox": [
+      493,
+      1098,
+      595,
+      1187
+    ],
+    "category": "List-item",
+    "text": "B. $\\frac{\\sqrt{3}}{6}$."
+  },
+  {
+    "bbox": [
+      801,
+      1098,
+      907,
+      1187
+    ],
+    "category": "List-item",
+    "text": "C. $\\frac{\\sqrt{3}}{4}$."
+  },
+  {
+    "bbox": [
+      1128,
+      1098,
+      1236,
+      1187
+    ],
+    "category": "List-item",
+    "text": "D. $\\frac{\\sqrt{3}}{8}$."
+  },
+  {
+    "bbox": [
+      150,
+      1195,
+      1499,
+      1284
+    ],
+    "category": "List-item",
+    "text": "15. Cho hình lập phương $ABCD.A'B'C'D'$ có $AC' = \\sqrt{3}$. Khoảng cách giữa hai đường thẳng $AB'$ và $BC'$ bằng"
+  },
+  {
+    "bbox": [
+      234,
+      1284,
+      318,
+      1373
+    ],
+    "category": "List-item",
+    "text": "A. $\\frac{1}{3}$."
+  },
+  {
+    "bbox": [
+      493,
+      1284,
+      595,
+      1373
+    ],
+    "category": "List-item",
+    "text": "B. $\\frac{\\sqrt{3}}{3}$."
+  },
+  {
+    "bbox": [
+      801,
+      1284,
+      911,
+      1373
+    ],
+    "category": "List-item",
+    "text": "C. $\\frac{\\sqrt{3}}{2}$."
+  },
+  {
+    "bbox": [
+      1128,
+      1284,
+      1212,
+      1373
+    ],
+    "category": "List-item",
+    "text": "D. $\\frac{1}{2}$."
+  },
+  {
+    "bbox": [
+      193,
+      1394,
+      929,
+      1438
+    ],
+    "category": "Text",
+    "text": "Sử dụng dữ kiện sau để trả lời các câu hỏi 16, 17."
+  },
+  {
+    "bbox": [
+      193,
+      1454,
+      1466,
+      1500
+    ],
+    "category": "Text",
+    "text": "Cho mẫu số liệu ghép nhóm về thu nhập của các công nhân tại một doanh nghiệp lớn:"
+  },
+  {
+    "bbox": [
+      234,
+      1515,
+      1461,
+      1701
+    ],
+    "category": "Table",
+    "text": "<table><tr><td>Mức thu nhập (triệu đồng/tháng)</td><td>[0; 5)</td><td>[5; 10)</td><td>[10; 15)</td><td>[15; 20)</td><td>[20; 25)</td></tr><tr><td>Số công nhân</td><td>7</td><td>18</td><td>35</td><td>57</td><td>28</td></tr></table>"
+  },
+  {
+    "bbox": [
+      150,
+      1725,
+      565,
+      1767
+    ],
+    "category": "List-item",
+    "text": "16. Nhóm chứa trung vị là"
+  },
+  {
+    "bbox": [
+      234,
+      1786,
+      382,
+      1827
+    ],
+    "category": "List-item",
+    "text": "A. [5; 10)."
+  },
+  {
+    "bbox": [
+      493,
+      1786,
+      655,
+      1827
+    ],
+    "category": "List-item",
+    "text": "B. [10; 15)."
+  },
+  {
+    "bbox": [
+      801,
+      1786,
+      965,
+      1827
+    ],
+    "category": "List-item",
+    "text": "C. [15; 20)."
+  },
+  {
+    "bbox": [
+      1128,
+      1786,
+      1292,
+      1827
+    ],
+    "category": "List-item",
+    "text": "D. [20; 25)."
+  },
+  {
+    "bbox": [
+      150,
+      1842,
+      513,
+      1884
+    ],
+    "category": "List-item",
+    "text": "17. Nhóm chứa mốt là"
+  },
+  {
+    "bbox": [
+      234,
+      1903,
+      382,
+      1944
+    ],
+    "category": "List-item",
+    "text": "A. [5; 10)."
+  },
+  {
+    "bbox": [
+      493,
+      1903,
+      655,
+      1944
+    ],
+    "category": "List-item",
+    "text": "B. [10; 15)."
+  },
+  {
+    "bbox": [
+      801,
+      1903,
+      965,
+      1944
+    ],
+    "category": "List-item",
+    "text": "C. [15; 20)."
+  },
+  {
+    "bbox": [
+      1128,
+      1903,
+      1292,
+      1944
+    ],
+    "category": "List-item",
+    "text": "D. [20; 25)."
+  },
+  {
+    "bbox": [
+      150,
+      1961,
+      1499,
+      2134
+    ],
+    "category": "List-item",
+    "text": "18. Vận động viên Tùng thi bắn súng. Biết rằng xác suất để Tùng bắn trúng vòng 10 là 0,2. Mối vận động viên được bắn hai lần và hai lần bắn là độc lập. Vận động viên đạt huy chương vàng nếu cả hai lần bắn trúng vòng 10. Xác suất để vận động viên Tùng đạt huy chương vàng là"
+  },
+  {
+    "bbox": [
+      234,
+      2143,
+      352,
+      2184
+    ],
+    "category": "List-item",
+    "text": "A. 0,04."
+  },
+  {
+    "bbox": [
+      493,
+      2143,
+      628,
+      2184
+    ],
+    "category": "List-item",
+    "text": "B. 0,035."
+  },
+  {
+    "bbox": [
+      801,
+      2143,
+      922,
+      2184
+    ],
+    "category": "List-item",
+    "text": "C. 0,05."
+  },
+  {
+    "bbox": [
+      1128,
+      2143,
+      1264,
+      2184
+    ],
+    "category": "List-item",
+    "text": "D. 0,045."
+  },
+  {
+    "bbox": [
+      86,
+      2203,
+      143,
+      2239
+    ],
+    "category": "Page-footer",
+    "text": "106"
+  }
+]

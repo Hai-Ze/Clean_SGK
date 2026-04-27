@@ -1,0 +1,242 @@
+[
+  {
+    "bbox": [
+      193,
+      195,
+      1463,
+      256
+    ],
+    "category": "Section-header",
+    "text": "## 2. MỐI QUAN HỆ GIỮA CÁC GIÁ TRỊ LƯỢNG GIÁC CỦA HAI GÓC BÙ NHAU"
+  },
+  {
+    "bbox": [
+      181,
+      294,
+      827,
+      469
+    ],
+    "category": "Text",
+    "text": "Ở lớp 9, em đã biết mối quan hệ giữa tỉ số lượng giác của hai góc phụ nhau. Trong mục này, em hãy tìm mối quan hệ giữa các giá trị lượng giác của hai góc bù nhau."
+  },
+  {
+    "bbox": [
+      181,
+      485,
+      827,
+      657
+    ],
+    "category": "Text",
+    "text": "Đối với một góc $\\alpha$ tuỳ ý ($0° \\le \\alpha \\le 180°$), gọi $M, M'$ là hai điểm trên nửa đường tròn đơn vị tương ứng với hai góc bù nhau $\\alpha$ và $180° - \\alpha$ ($\\widehat{xOM} = \\alpha, \\widehat{xOM'} = 180° - \\alpha$) (H.3.5)."
+  },
+  {
+    "bbox": [
+      908,
+      301,
+      1442,
+      609
+    ],
+    "category": "Picture",
+    "text": ""
+  },
+  {
+    "bbox": [
+      1093,
+      629,
+      1205,
+      659
+    ],
+    "category": "Caption",
+    "text": "Hình 3.5"
+  },
+  {
+    "bbox": [
+      141,
+      674,
+      1465,
+      762
+    ],
+    "category": "List-item",
+    "text": "H02. Nêu nhận xét về vị trí của hai điểm $M, M'$ đối với trục $Oy$. Từ đó, nêu các mối quan hệ giữa $\\sin \\alpha$ và $\\sin(180° - \\alpha)$, giữa $\\cos \\alpha$ và $\\cos(180° - \\alpha)$."
+  },
+  {
+    "bbox": [
+      242,
+      807,
+      877,
+      848
+    ],
+    "category": "Text",
+    "text": "Đối với hai góc bù nhau, $\\alpha$ và $180° - \\alpha$, ta có:"
+  },
+  {
+    "bbox": [
+      244,
+      864,
+      570,
+      915
+    ],
+    "category": "Formula",
+    "text": "$$ \\bullet \\sin(180° - \\alpha) = \\sin \\alpha; $$"
+  },
+  {
+    "bbox": [
+      823,
+      864,
+      1189,
+      915
+    ],
+    "category": "Formula",
+    "text": "$$ \\bullet \\cos(180° - \\alpha) = -\\cos \\alpha; $$"
+  },
+  {
+    "bbox": [
+      244,
+      924,
+      730,
+      975
+    ],
+    "category": "Formula",
+    "text": "$$ \\bullet \\tan(180° - \\alpha) = -\\tan \\alpha \\ (\\alpha \\neq 90°); $$"
+  },
+  {
+    "bbox": [
+      823,
+      924,
+      1379,
+      975
+    ],
+    "category": "Formula",
+    "text": "$$ \\bullet \\cot(180° - \\alpha) = -\\cot \\alpha \\ (0° < \\alpha < 180°). $$"
+  },
+  {
+    "bbox": [
+      141,
+      1016,
+      1065,
+      1059
+    ],
+    "category": "List-item",
+    "text": "Ví dụ 2. Tính các giá trị lượng giác của các góc 120°, 135°, 150°."
+  },
+  {
+    "bbox": [
+      183,
+      1079,
+      246,
+      1111
+    ],
+    "category": "Text",
+    "text": "Giải"
+  },
+  {
+    "bbox": [
+      183,
+      1137,
+      1079,
+      1220
+    ],
+    "category": "Text",
+    "text": "Do các góc 120°, 135°, 150° tương ứng bù với các góc 60°, 45°, 30° nên từ Bảng 3.1, ta cũng có bảng các giá trị lượng giác sau:"
+  },
+  {
+    "bbox": [
+      183,
+      1236,
+      1025,
+      1711
+    ],
+    "category": "Table",
+    "text": "<table><thead><tr><th><br>GTLG</th><th>120°</th><th>135°</th><th>150°</th></tr></thead><tbody><tr><th>sin </th><td>√3/2</td><td>√2/2</td><td>1/2</td></tr><tr><th>cos </th><td>-1/2</td><td>-√2/2</td><td>-√3/2</td></tr><tr><th>tan </th><td>-√3</td><td>-1</td><td>-√3/3</td></tr><tr><th>cot </th><td>-√3/3</td><td>-1</td><td>-√3</td></tr></tbody></table>"
+  },
+  {
+    "bbox": [
+      541,
+      1735,
+      660,
+      1769
+    ],
+    "category": "Caption",
+    "text": "Bảng 3.2"
+  },
+  {
+    "bbox": [
+      1114,
+      1167,
+      1446,
+      1271
+    ],
+    "category": "Text",
+    "text": "Hai góc bù nhau có $\\sin$ bằng nhau; có $\\cos\\alpha$, $\\tan\\alpha$, $\\cot\\alpha$ đối nhau."
+  },
+  {
+    "bbox": [
+      1224,
+      1321,
+      1410,
+      1496
+    ],
+    "category": "Picture",
+    "text": ""
+  },
+  {
+    "bbox": [
+      141,
+      1797,
+      701,
+      2114
+    ],
+    "category": "List-item",
+    "text": "Lpolation tập 2. Trong Hình 3.6, hai điểm $M, N$ ứng với hai góc phụ nhau $\\alpha$ và $90° - \\alpha$ ($\\widehat{xOM} = \\alpha, \\widehat{xON} = 90° - \\alpha$). Chứng minh rằng $\\Delta MOP = \\Delta NOQ$. Từ đó nêu mối quan hệ giữa $\\cos \\alpha$ và $\\sin(90° - \\alpha)$."
+  },
+  {
+    "bbox": [
+      764,
+      1793,
+      1171,
+      2066
+    ],
+    "category": "Picture",
+    "text": ""
+  },
+  {
+    "bbox": [
+      914,
+      2084,
+      1028,
+      2114
+    ],
+    "category": "Caption",
+    "text": "Hình 3.6"
+  },
+  {
+    "bbox": [
+      1150,
+      1771,
+      1446,
+      1909
+    ],
+    "category": "Text",
+    "text": "Hai góc phụ nhau có $\\sin$ góc này bằng $\\cos\\alpha$ góc kia, $\\tan$ góc này bằng $\\cot\\alpha$ góc kia."
+  },
+  {
+    "bbox": [
+      1203,
+      1943,
+      1424,
+      2112
+    ],
+    "category": "Picture",
+    "text": ""
+  },
+  {
+    "bbox": [
+      130,
+      2153,
+      168,
+      2184
+    ],
+    "category": "Page-footer",
+    "text": "36"
+  }
+]

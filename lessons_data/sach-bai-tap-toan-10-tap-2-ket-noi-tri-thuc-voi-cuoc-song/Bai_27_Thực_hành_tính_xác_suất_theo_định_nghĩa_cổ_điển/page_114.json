@@ -1,0 +1,222 @@
+[
+  {
+    "bbox": [
+      201,
+      178,
+      1455,
+      272
+    ],
+    "category": "Text",
+    "text": "Với công đoạn 1, ta cần xếp chỗ cho 3 hành khách nữ vào 3 trong 5 chiếc ghế cạnh cửa sổ. Số cách xếp là:"
+  },
+  {
+    "bbox": [
+      635,
+      285,
+      1028,
+      336
+    ],
+    "category": "Formula",
+    "text": "$$ A_5^3 = 5 \\cdot 4 \\cdot 3 = 60 \\text{ (cách).} $$"
+  },
+  {
+    "bbox": [
+      201,
+      358,
+      1455,
+      452
+    ],
+    "category": "Text",
+    "text": "Đối với công đoạn 2, ta cần xếp chỗ cho 2 hành khác nam vào 2 trong bất kì $10 - 3 = 7$ chiếc ghế còn lại. Số cách xếp là:"
+  },
+  {
+    "bbox": [
+      654,
+      467,
+      1007,
+      518
+    ],
+    "category": "Formula",
+    "text": "$$ A_7^2 = 7 \\cdot 6 = 42 \\text{ (cách).} $$"
+  },
+  {
+    "bbox": [
+      201,
+      538,
+      1028,
+      589
+    ],
+    "category": "Text",
+    "text": "Như vậy, theo quy tắc nhân thì số cách xếp chỗ là:"
+  },
+  {
+    "bbox": [
+      649,
+      599,
+      1013,
+      644
+    ],
+    "category": "Formula",
+    "text": "$$ 60 \\cdot 42 = 2520 \\text{ (cách).} $$"
+  },
+  {
+    "bbox": [
+      137,
+      680,
+      1435,
+      731
+    ],
+    "category": "Text",
+    "text": "8.10. Để chọn trang phục biểu diễn, các anh hề có thể thực hiện 4 công đoạn, gồm:"
+  },
+  {
+    "bbox": [
+      201,
+      753,
+      637,
+      798
+    ],
+    "category": "List-item",
+    "text": "- Công đoạn 1: chọn mũ;"
+  },
+  {
+    "bbox": [
+      201,
+      816,
+      694,
+      862
+    ],
+    "category": "List-item",
+    "text": "- Công đoạn 2: chọn tóc giả;"
+  },
+  {
+    "bbox": [
+      201,
+      880,
+      704,
+      926
+    ],
+    "category": "List-item",
+    "text": "- Công đoạn 3: chọn mũi giả;"
+  },
+  {
+    "bbox": [
+      201,
+      940,
+      715,
+      988
+    ],
+    "category": "List-item",
+    "text": "- Công đoạn 4: chọn quần áo."
+  },
+  {
+    "bbox": [
+      201,
+      1002,
+      1392,
+      1048
+    ],
+    "category": "Text",
+    "text": "Có 3 anh hề và 10 chiếc mũ nên số cách chọn mũ để đội cho 3 anh hề là:"
+  },
+  {
+    "bbox": [
+      611,
+      1066,
+      1048,
+      1116
+    ],
+    "category": "Formula",
+    "text": "$$ A_{10}^3 = 10 \\cdot 9 \\cdot 8 = 720 \\text{ (cách).} $$"
+  },
+  {
+    "bbox": [
+      201,
+      1146,
+      1455,
+      1257
+    ],
+    "category": "Text",
+    "text": "Tương tự, có $A_6^3 = 6 \\cdot 5 \\cdot 4 = 120$ cách chọn tóc giả, có $A_5^3 = 5 \\cdot 4 \\cdot 3 = 60$ cách chọn mũi hề và có $A_8^3 = 8 \\cdot 7 \\cdot 6 = 336$ cách chọn quần áo."
+  },
+  {
+    "bbox": [
+      201,
+      1281,
+      1378,
+      1331
+    ],
+    "category": "Text",
+    "text": "Như vậy, theo quy tắc nhân thì số cách chọn trang phục của 3 anh hề là:"
+  },
+  {
+    "bbox": [
+      491,
+      1347,
+      1164,
+      1394
+    ],
+    "category": "Formula",
+    "text": "$$ 720 \\cdot 120 \\cdot 60 \\cdot 336 = 1741824000 \\text{ (cách).} $$"
+  },
+  {
+    "bbox": [
+      137,
+      1428,
+      1455,
+      1588
+    ],
+    "category": "Text",
+    "text": "8.11. Các số từ 1 đến 999 999 có thể được viết một cách duy nhất dưới dạng $abcdef$, trong đó mỗi kí hiệu $a, b, c, d, e, f$ nhận một trong các giá trị 0; 1; 2; ...; 9. Chẳng hạn số $001234$ được hiểu là số 1234."
+  },
+  {
+    "bbox": [
+      201,
+      1618,
+      1455,
+      1714
+    ],
+    "category": "Text",
+    "text": "Để tạo thành một số $abcdef$ thoả mãn yêu cầu ta có thể tiến hành qua hai công đoạn:"
+  },
+  {
+    "bbox": [
+      201,
+      1729,
+      1455,
+      1818
+    ],
+    "category": "List-item",
+    "text": "- Công đoạn 1: chọn ra 2 kí hiệu trong số $a, b, c, d, e, f$ để thay bằng các chữ số 1; 2;"
+  },
+  {
+    "bbox": [
+      201,
+      1836,
+      1455,
+      1928
+    ],
+    "category": "List-item",
+    "text": "- Công đoạn 2: thay 4 kí hiệu còn lại, mỗi kí hiệu bằng một chữ số bất kì trong số tám chữ số còn lại 0; 3; 4; ...; 9."
+  },
+  {
+    "bbox": [
+      201,
+      1950,
+      1455,
+      2054
+    ],
+    "category": "Text",
+    "text": "Có $A_6^2 = 6 \\cdot 5 = 30$ cách chọn ra 2 kí hiệu từ 6 kí hiệu để thay chúng tương ứng bằng 1; 2."
+  },
+  {
+    "bbox": [
+      1398,
+      2157,
+      1455,
+      2190
+    ],
+    "category": "Page-footer",
+    "text": "113"
+  }
+]

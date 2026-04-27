@@ -1,0 +1,211 @@
+[
+  {
+    "bbox": [
+      116,
+      143,
+      1402,
+      197
+    ],
+    "category": "Text",
+    "text": "**Ví dụ 3.** Trong không gian Oxyz, cho hai điểm $M(1; 5; -3)$ và $N(3; 5; -1)$."
+  },
+  {
+    "bbox": [
+      120,
+      208,
+      1536,
+      262
+    ],
+    "category": "Text",
+    "text": "a) Chứng minh rằng tam giác $OMN$ là tam giác cân nhưng không là tam giác đều."
+  },
+  {
+    "bbox": [
+      120,
+      277,
+      755,
+      326
+    ],
+    "category": "Text",
+    "text": "b) Tính các góc của tam giác $OMN$."
+  },
+  {
+    "bbox": [
+      124,
+      351,
+      206,
+      392
+    ],
+    "category": "Text",
+    "text": "**Giải**"
+  },
+  {
+    "bbox": [
+      124,
+      418,
+      1397,
+      488
+    ],
+    "category": "Formula",
+    "text": "$$\n\\text{a) Ta có: } OM = \\sqrt{1^2 + 5^2 + (-3)^2} = \\sqrt{35}; ON = \\sqrt{3^2 + 5^2 + (-1)^2} = \\sqrt{35}.\n$$"
+  },
+  {
+    "bbox": [
+      178,
+      518,
+      1037,
+      567
+    ],
+    "category": "Text",
+    "text": "Do đó $OM = ON$, suy ra tam giác $OMN$ cân tại $O$."
+  },
+  {
+    "bbox": [
+      178,
+      585,
+      1402,
+      663
+    ],
+    "category": "Formula",
+    "text": "$$\n\\text{Ta có } MN = \\sqrt{(3-1)^2 + (5-5)^2 + (-1-(-3))^2} = \\sqrt{2^2 + 0^2 + 2^2} = \\sqrt{8}.\n$$"
+  },
+  {
+    "bbox": [
+      178,
+      687,
+      1163,
+      739
+    ],
+    "category": "Text",
+    "text": "Vì $MN \\neq OM$ nên tam giác $OMN$ không là tam giác đều."
+  },
+  {
+    "bbox": [
+      130,
+      761,
+      940,
+      823
+    ],
+    "category": "Formula",
+    "text": "$$\n\\text{b) Ta có: } \\overline{OM} = (1; 5; -3) \\text{ và } \\overline{ON} = (3; 5; -1).\n$$"
+  },
+  {
+    "bbox": [
+      183,
+      847,
+      1417,
+      1029
+    ],
+    "category": "Formula",
+    "text": "$$\n\\text{Do đó } \\cos \\widehat{MON} = \\cos(\\overline{OM}, \\overline{ON}) = \\frac{1 \\cdot 3 + 5 \\cdot 5 + (-3) \\cdot (-1)}{\\sqrt{35} \\cdot \\sqrt{35}} = \\frac{31}{35}, \\text{ suy ra } \\widehat{MON} \\approx 27,66^{\\circ}.\n$$"
+  },
+  {
+    "bbox": [
+      183,
+      1052,
+      1452,
+      1147
+    ],
+    "category": "Formula",
+    "text": "$$\n\\text{Vì tam giác } OMN \\text{ cân tại } O \\text{ nên } \\widehat{OMN} = \\widehat{ONM} \\approx \\frac{180^{\\circ} - 27,66^{\\circ}}{2} = 76,17^{\\circ}.\n$$"
+  },
+  {
+    "bbox": [
+      130,
+      1179,
+      1551,
+      1330
+    ],
+    "category": "Text",
+    "text": "**Ví dụ 4.** Trong góc phòng treo hai chiếc灯. Chiếc thứ nhất cách mặt đất 2 m và cách mỗi bước tường 1 m. Chiếc thứ hai cách mặt đất 3 m và cách mỗi bước tường 2 m."
+  },
+  {
+    "bbox": [
+      130,
+      1342,
+      1551,
+      1441
+    ],
+    "category": "Text",
+    "text": "a) Hãy lập một hệ toạ độ phù hợp trong không gian và tìm toạ độ vị trí của mỗi chiếc灯 trong hệ toạ độ đó."
+  },
+  {
+    "bbox": [
+      130,
+      1452,
+      830,
+      1506
+    ],
+    "category": "Text",
+    "text": "b) Tính khoảng cách giữa hai chiếc灯."
+  },
+  {
+    "bbox": [
+      130,
+      1532,
+      209,
+      1572
+    ],
+    "category": "Text",
+    "text": "**Giải**"
+  },
+  {
+    "bbox": [
+      124,
+      1587,
+      1078,
+      1842
+    ],
+    "category": "Text",
+    "text": "a) Chọn hệ toạ độ Oxyz có gốc $O$ trùng với góc phòng, các trục $Ox, Oy, Oz$ trùng với các mép tường như hình bên. Đơn vị đo trong không gian Oxyz được lấy theo mét. Khi đó toạ độ của chiếc灯 thứ nhất là (1; 1; 2) và toạ độ của chiếc灯 thứ hai là (2; 2; 3)."
+  },
+  {
+    "bbox": [
+      120,
+      1853,
+      778,
+      1908
+    ],
+    "category": "Text",
+    "text": "b) Khoảng cách giữa hai chiếc灯 là"
+  },
+  {
+    "bbox": [
+      191,
+      1926,
+      1010,
+      1996
+    ],
+    "category": "Formula",
+    "text": "$$\n\\sqrt{(2-1)^2 + (2-1)^2 + (3-2)^2} = \\sqrt{3} \\approx 1,73 (\\text{m}).\n$$"
+  },
+  {
+    "bbox": [
+      1103,
+      1544,
+      1551,
+      1965
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      116,
+      2016,
+      1551,
+      2174
+    ],
+    "category": "Text",
+    "text": "**Chú ý.** Trong Ví dụ 4, toạ độ của mỗi chiếc灯 phụ thuộc vào cách chọn hệ toạ độ Oxyz. Tuy nhiên, khoảng cách giữa hai chiếc灯, dù tính theo hệ toạ độ nào, cũng đều không đổi và bằng khoảng 1,73 m."
+  },
+  {
+    "bbox": [
+      1506,
+      2251,
+      1549,
+      2286
+    ],
+    "category": "Page-footer",
+    "text": "53"
+  }
+]

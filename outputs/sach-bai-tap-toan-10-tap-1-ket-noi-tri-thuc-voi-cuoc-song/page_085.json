@@ -1,0 +1,102 @@
+[
+  {
+    "bbox": [
+      167,
+      177,
+      1509,
+      274
+    ],
+    "category": "List-item",
+    "text": "5.35. Một học sinh dùng một dụng cụ đo đường kính $d$ của một viên bi (đơn vị: mm) thu được kết quả sau:"
+  },
+  {
+    "bbox": [
+      214,
+      291,
+      1507,
+      430
+    ],
+    "category": "Table",
+    "text": "<table><tr><td>Lần đo</td><td>1</td><td>2</td><td>3</td><td>4</td><td>5</td><td>6</td><td>7</td><td>8</td></tr><tr><td>$d$</td><td>6,50</td><td>6,51</td><td>6,50</td><td>6,52</td><td>6,49</td><td>6,50</td><td>6,78</td><td>6,49</td></tr></table>"
+  },
+  {
+    "bbox": [
+      214,
+      446,
+      1507,
+      546
+    ],
+    "category": "Text",
+    "text": "a) Bạn Minh cho rằng kết quả đo ở lần 7 không chính xác. Hãy kiểm tra khẳng định này của Minh."
+  },
+  {
+    "bbox": [
+      214,
+      559,
+      1004,
+      609
+    ],
+    "category": "Text",
+    "text": "b) Tìm giá trị xấp xỉ cho đường kính của viên bi."
+  },
+  {
+    "bbox": [
+      167,
+      635,
+      1507,
+      732
+    ],
+    "category": "List-item",
+    "text": "5.36. Thu nhập theo tháng (đơn vị: triệu đồng) của các công nhân trong một công ty nhỏ được cho như sau:"
+  },
+  {
+    "bbox": [
+      262,
+      762,
+      1456,
+      873
+    ],
+    "category": "Text",
+    "text": "5,5 6,0 8,0 7,0 7,5 8,0 7,0 9,5\n12,0 10,0 4,5 11,0 13,0 9,5 8,5 4,0."
+  },
+  {
+    "bbox": [
+      214,
+      905,
+      1314,
+      953
+    ],
+    "category": "Text",
+    "text": "a) Tính thu nhập trung bình theo tháng của công nhân công ty này."
+  },
+  {
+    "bbox": [
+      214,
+      966,
+      1507,
+      1113
+    ],
+    "category": "Text",
+    "text": "b) Trong đại dịch Covid-19 công ty có chính sách hỗ trợ 25% công nhân có thu nhập thấp nhất. Số nào trong các字 phân vị giúp xác định các công nhân trong diện được hỗ trợ? Tính giá trị字 phân vị đó."
+  },
+  {
+    "bbox": [
+      507,
+      1316,
+      1133,
+      1508
+    ],
+    "category": "Text",
+    "text": "KẾT NỐI TRI THỨC\nVỚI CUỘC SỐNG"
+  },
+  {
+    "bbox": [
+      167,
+      2196,
+      209,
+      2229
+    ],
+    "category": "Page-footer",
+    "text": "84"
+  }
+]

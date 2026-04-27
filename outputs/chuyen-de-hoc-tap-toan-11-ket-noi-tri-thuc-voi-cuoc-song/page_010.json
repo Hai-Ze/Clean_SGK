@@ -1,0 +1,218 @@
+[
+  {
+    "bbox": [
+      144,
+      185,
+      305,
+      266
+    ],
+    "category": "Page-header",
+    "text": "Bài 2"
+  },
+  {
+    "bbox": [
+      672,
+      223,
+      1045,
+      302
+    ],
+    "category": "Page-header",
+    "text": "PHÉP TỊNH TIẾN"
+  },
+  {
+    "bbox": [
+      188,
+      416,
+      404,
+      466
+    ],
+    "category": "Section-header",
+    "text": "THUẬT NGỮ"
+  },
+  {
+    "bbox": [
+      188,
+      477,
+      419,
+      515
+    ],
+    "category": "List-item",
+    "text": "- Phép tịnh tiến"
+  },
+  {
+    "bbox": [
+      188,
+      528,
+      425,
+      566
+    ],
+    "category": "List-item",
+    "text": "- Vecto tịnh tiến"
+  },
+  {
+    "bbox": [
+      618,
+      411,
+      978,
+      463
+    ],
+    "category": "Section-header",
+    "text": "KIẾN THỨC, KĨ NĂNG"
+  },
+  {
+    "bbox": [
+      618,
+      475,
+      1455,
+      549
+    ],
+    "category": "List-item",
+    "text": "- NHận biết phép tịnh tiến và các tính chất của phép tịnh tiến."
+  },
+  {
+    "bbox": [
+      618,
+      564,
+      1455,
+      638
+    ],
+    "category": "List-item",
+    "text": "- Xác định ảnh của điểm, đoạn thẳng, tam giác, đường tròn qua phép tịnh tiến."
+  },
+  {
+    "bbox": [
+      618,
+      651,
+      1455,
+      725
+    ],
+    "category": "List-item",
+    "text": "- Vận dụng phép tịnh tiến trong đồ hoạ và trong một số vấn đề thực tiến."
+  },
+  {
+    "bbox": [
+      148,
+      804,
+      883,
+      962
+    ],
+    "category": "Text",
+    "text": "Khi diều hành, để đội hình được giữ vững, ở mỗi bước, những người tham gia cần tiến đều nhau về cùng một hướng. Điều này có gì liên quan tới Toán học?"
+  },
+  {
+    "bbox": [
+      929,
+      814,
+      1496,
+      1149
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      951,
+      1172,
+      1478,
+      1241
+    ],
+    "category": "Caption",
+    "text": "Khối hồng kì trong Đại lễ kỉ niêm 1000 năm Thăng Long – Hà Nội (Ảnh: qdnd.vn)"
+  },
+  {
+    "bbox": [
+      148,
+      1244,
+      475,
+      1299
+    ],
+    "category": "Section-header",
+    "text": "1. PHÉP TỊNH TIẾN"
+  },
+  {
+    "bbox": [
+      107,
+      1314,
+      146,
+      1356
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      148,
+      1314,
+      748,
+      1656
+    ],
+    "category": "Text",
+    "text": "HĐ1. Ở mỗi bước của đội hình diều hành, gọi vecto dịch chuyển của mỗi người tham gia là vecto có điểm gốc và điểm ngọn tương ứng là vị trí trước và sau khi bước của người đó. Để giữ vững đội hình, ở mỗi bước, các vecto dịch chuyển của những người tham gia cần có mối quan hệ gì với nhau?"
+  },
+  {
+    "bbox": [
+      785,
+      1297,
+      1488,
+      1600
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      1061,
+      1614,
+      1166,
+      1643
+    ],
+    "category": "Caption",
+    "text": "Hình 1.5"
+  },
+  {
+    "bbox": [
+      169,
+      1724,
+      1478,
+      1824
+    ],
+    "category": "Text",
+    "text": "Cho vecto $\\vec{u}$. Phép biến hình biến mỗi điểm $M$ thành điểm $M'$ sao cho $\\overline{MM'} = \\vec{u}$ gọi là phép tịnh tiến theo $\\vec{u}$, kí hiệu $T_{\\vec{u}}$. Vecto $\\vec{u}$ được gọi là vecto tịnh tiến."
+  },
+  {
+    "bbox": [
+      148,
+      1906,
+      944,
+      1953
+    ],
+    "category": "Text",
+    "text": "Chú ý. Phép tịnh tiến theo vecto $\\vec{u}$ là phép đồng nhất."
+  },
+  {
+    "bbox": [
+      115,
+      2012,
+      188,
+      2081
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      193,
+      2031,
+      1497,
+      2113
+    ],
+    "category": "Text",
+    "text": "Nếu phép tịnh tiến $T_{\\vec{u}}$ biến điểm $M$ thành điểm $M'$ thì phép tịnh tiến $T_{-\\vec{u}}$ biến điểm $M'$ thành điểm nào?"
+  },
+  {
+    "bbox": [
+      1519,
+      2207,
+      1540,
+      2238
+    ],
+    "category": "Page-footer",
+    "text": "9"
+  }
+]

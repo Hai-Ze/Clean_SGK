@@ -1,0 +1,111 @@
+[
+  {
+    "bbox": [
+      146,
+      137,
+      1164,
+      193
+    ],
+    "category": "List-item",
+    "text": "- Hàm số đồng biến trên từng khoảng $(-\\infty; 2)$ và $(2; +\\infty)$."
+  },
+  {
+    "bbox": [
+      146,
+      214,
+      639,
+      267
+    ],
+    "category": "List-item",
+    "text": "- Hàm số không có cực trị."
+  },
+  {
+    "bbox": [
+      146,
+      280,
+      1546,
+      388
+    ],
+    "category": "List-item",
+    "text": "- Tiệm cận: Đồ thị của hàm số có tiệm cận đứng là đường thẳng $x = 2$, tiệm cận ngang là đường thẳng $y = -3$."
+  },
+  {
+    "bbox": [
+      146,
+      409,
+      484,
+      462
+    ],
+    "category": "List-item",
+    "text": "- Bảng biến thiên:"
+  },
+  {
+    "bbox": [
+      150,
+      480,
+      1539,
+      861
+    ],
+    "category": "Table",
+    "text": "<table><tr><td>$x$</td><td>$-\\infty$</td><td>2</td><td>$+\\infty$</td></tr><tr><td>$y'$</td><td colspan=\"2\">+</td><td>+</td></tr><tr><td>$y$</td><td>$-3$</td><td>$+\\infty$</td><td>$-3$</td></tr></table>"
+  },
+  {
+    "bbox": [
+      154,
+      879,
+      1529,
+      1098
+    ],
+    "category": "Text",
+    "text": "Đồ thị: Đồ thị của hàm số cắt trục tung tại điểm $(0; 1)$, cắt trục hoành tại điểm $\\left(-\\frac{2}{3}; 0\\right)$. Đồ thị có tâm đối xứng là điểm $(2; -3)$. Hai trục đối xứng của đồ thị là hai đường phân giác của các góc tạo bởi hai đường tiệm cận."
+  },
+  {
+    "bbox": [
+      281,
+      1117,
+      1338,
+      1882
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      95,
+      1922,
+      1375,
+      2027
+    ],
+    "category": "Text",
+    "text": "**Ví dụ 3.** Khảo sát sự biến thiên và vẽ đồ thị của hàm số $y = \\frac{x^2 + 4x + 7}{x + 1}$."
+  },
+  {
+    "bbox": [
+      98,
+      2061,
+      177,
+      2100
+    ],
+    "category": "Text",
+    "text": "**Giải**"
+  },
+  {
+    "bbox": [
+      146,
+      2127,
+      552,
+      2182
+    ],
+    "category": "Text",
+    "text": "Tập xác định: $\\mathbb{R} \\setminus \\{-1\\}$."
+  },
+  {
+    "bbox": [
+      1464,
+      2252,
+      1503,
+      2285
+    ],
+    "category": "Page-footer",
+    "text": "23"
+  }
+]

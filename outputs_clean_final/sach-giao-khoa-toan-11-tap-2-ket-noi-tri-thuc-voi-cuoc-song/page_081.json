@@ -1,0 +1,222 @@
+[
+  {
+    "bbox": [
+      148,
+      152,
+      381,
+      203
+    ],
+    "category": "Section-header",
+    "text": "B - TỰ LUẬN"
+  },
+  {
+    "bbox": [
+      148,
+      233,
+      1498,
+      321
+    ],
+    "category": "List-item",
+    "text": "8.22. Hai vận động viên bắn súng A và B mỗi người bắn một viên đạn vào tấm bia một cách độc lập. Xét các biến cố sau:"
+  },
+  {
+    "bbox": [
+      278,
+      344,
+      878,
+      390
+    ],
+    "category": "Text",
+    "text": "M: “Vận động viên A bắn trúng vòng 10”;"
+  },
+  {
+    "bbox": [
+      278,
+      413,
+      878,
+      458
+    ],
+    "category": "Text",
+    "text": "N: “Vận động viên B bắn trúng vòng 10”."
+  },
+  {
+    "bbox": [
+      235,
+      481,
+      994,
+      526
+    ],
+    "category": "Text",
+    "text": "Hãy biểu diễn các biến cố sau theo biến cố M và N:"
+  },
+  {
+    "bbox": [
+      278,
+      549,
+      1078,
+      595
+    ],
+    "category": "List-item",
+    "text": "• C: “Có ít nhất một vận động viên bắn trúng vòng 10”;"
+  },
+  {
+    "bbox": [
+      278,
+      618,
+      965,
+      664
+    ],
+    "category": "List-item",
+    "text": "• D: “Cả hai vận động viên bắn trúng vòng 10”;"
+  },
+  {
+    "bbox": [
+      278,
+      685,
+      1127,
+      731
+    ],
+    "category": "List-item",
+    "text": "• E: “Cả hai vận động viên đều không bắn trúng vòng 10”;"
+  },
+  {
+    "bbox": [
+      278,
+      754,
+      1432,
+      800
+    ],
+    "category": "List-item",
+    "text": "• F: “Vận động viên A bắn trúng và vận động viên B không bắn trúng vòng 10”;"
+  },
+  {
+    "bbox": [
+      278,
+      823,
+      1163,
+      868
+    ],
+    "category": "List-item",
+    "text": "• G: “Chỉ có duy nhất một vận động viên bắn trúng vòng 10”."
+  },
+  {
+    "bbox": [
+      148,
+      899,
+      1498,
+      1029
+    ],
+    "category": "List-item",
+    "text": "8.23. Một đoàn khách du lịch gồm 31 người, trong đó có 7 người đến từ Hà Nội, 5 người đến từ Hải Phòng. Chọn ngẫu nhiên một người trong đoàn. Tính xác suất để người đó đến từ Hà Nội hoặc đến từ Hải Phòng."
+  },
+  {
+    "bbox": [
+      148,
+      1060,
+      1384,
+      1106
+    ],
+    "category": "List-item",
+    "text": "8.24. Gieo một con xúc xắc cân đối, đồng chất liên tiếp hai lần. Xét các biến cố sau:"
+  },
+  {
+    "bbox": [
+      278,
+      1128,
+      1242,
+      1174
+    ],
+    "category": "Text",
+    "text": "A: “Ở lần gieo thứ nhất, số chấm xuất hiện trên con xúc xắc là 1”;"
+  },
+  {
+    "bbox": [
+      278,
+      1197,
+      1221,
+      1243
+    ],
+    "category": "Text",
+    "text": "B: “Ở lần gieo thứ hai, số chấm xuất hiện trên con xúc xắc là 2”;"
+  },
+  {
+    "bbox": [
+      278,
+      1265,
+      1233,
+      1311
+    ],
+    "category": "Text",
+    "text": "C: “Tổng số chấm xuất hiện trên con xúc xắc ở hai lần gieo là 8”;"
+  },
+  {
+    "bbox": [
+      278,
+      1334,
+      1233,
+      1380
+    ],
+    "category": "Text",
+    "text": "D: “Tổng số chấm xuất hiện trên con xúc xắc ở hai lần gieo là 7”."
+  },
+  {
+    "bbox": [
+      235,
+      1403,
+      1264,
+      1449
+    ],
+    "category": "Text",
+    "text": "Chứng tỏ rằng các gặp biến cố A và C; B và C; C và D không độc lập."
+  },
+  {
+    "bbox": [
+      148,
+      1479,
+      1499,
+      1611
+    ],
+    "category": "List-item",
+    "text": "8.25. Hai chuyển bay của hai hăng hàng không X và Y, hoạt động độc lập với nhau. Xác suất để chuyển bay của hăng X và hăng Y khởi hành đúng giờ tương ứng là 0,92 và 0,98. Dùng sơ đồ hình cây, tính xác suất để:"
+  },
+  {
+    "bbox": [
+      235,
+      1634,
+      857,
+      1680
+    ],
+    "category": "List-item",
+    "text": "a) Cả hai chuyển bay khởi hành đúng giờ;"
+  },
+  {
+    "bbox": [
+      235,
+      1703,
+      1193,
+      1749
+    ],
+    "category": "List-item",
+    "text": "b) Chỉ có duy nhất một trong hai chuyển bay khởi hành đúng giờ;"
+  },
+  {
+    "bbox": [
+      235,
+      1772,
+      1104,
+      1817
+    ],
+    "category": "List-item",
+    "text": "c) Có ít nhất một trong hai chuyển bay khởi hành đúng giờ."
+  },
+  {
+    "bbox": [
+      93,
+      2204,
+      135,
+      2239
+    ],
+    "category": "Page-footer",
+    "text": "80"
+  }
+]

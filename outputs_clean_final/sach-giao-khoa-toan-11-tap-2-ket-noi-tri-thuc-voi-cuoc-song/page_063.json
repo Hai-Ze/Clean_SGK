@@ -1,0 +1,259 @@
+[
+  {
+    "bbox": [
+      150,
+      157,
+      294,
+      197
+    ],
+    "category": "Section-header",
+    "text": "## NHẬN XÉT"
+  },
+  {
+    "bbox": [
+      150,
+      213,
+      1500,
+      298
+    ],
+    "category": "List-item",
+    "text": "* Thể tích khối tư diện bằng một phần ba tích của chiều cao từ một đỉnh và diện tích mặt đối diện với đỉnh đó."
+  },
+  {
+    "bbox": [
+      150,
+      314,
+      1500,
+      400
+    ],
+    "category": "List-item",
+    "text": "* Thể tích của khối bằng tích của diện tích một mặt và chiều cao của khối ứng với mặt đó."
+  },
+  {
+    "bbox": [
+      106,
+      440,
+      1035,
+      567
+    ],
+    "category": "List-item",
+    "text": ">> **Ví dụ 1.** Cho khối tư diện OABC có các cạnh OA, OB, OC đối một vuông góc với nhau và $OA = a$, $OB = b$, $OC = c$. Tính thể tích của khối tư diện."
+  },
+  {
+    "bbox": [
+      150,
+      585,
+      354,
+      626
+    ],
+    "category": "Text",
+    "text": "**Giải.** (H.7.94)"
+  },
+  {
+    "bbox": [
+      150,
+      626,
+      864,
+      707
+    ],
+    "category": "Text",
+    "text": "Tam giác vuông OBC có diện tích là $S_{OBC} = \\frac{1}{2}bc$."
+  },
+  {
+    "bbox": [
+      150,
+      704,
+      1035,
+      788
+    ],
+    "category": "Text",
+    "text": "OA vuông góc với mặt phẳng (OBC) nên tư diện OABC có chiều cao ứng với đỉnh A bằng OA."
+  },
+  {
+    "bbox": [
+      150,
+      788,
+      1019,
+      869
+    ],
+    "category": "Text",
+    "text": "Vậy thể tích của khối tư diện là $V_{OABC} = \\frac{1}{3}AO \\cdot S_{OBC} = \\frac{1}{6}abc$."
+  },
+  {
+    "bbox": [
+      1080,
+      420,
+      1503,
+      848
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      1227,
+      848,
+      1365,
+      878
+    ],
+    "category": "Caption",
+    "text": "Hình 7.94"
+  },
+  {
+    "bbox": [
+      106,
+      892,
+      1500,
+      978
+    ],
+    "category": "List-item",
+    "text": ">> **L induy tập 1.** Cho khối chóp đều $S.ABCD$ có cạnh đáy bằng $a$, cạnh bên bằng $b$. Tính thể tích của khối chóp."
+  },
+  {
+    "bbox": [
+      106,
+      1014,
+      1035,
+      1186
+    ],
+    "category": "List-item",
+    "text": ">> **Ví dụ 2.** Cho khối lăng trụ $ABC.A'B'C'$ có đáy là các tam giác đều cạnh $a$, mặt $(ACC'A')$ vuông góc với hai mặt đáy, tam giác $A'AC$ cân tại $A$ và $AA' = b$ ($a < 2b$). Tính thể tích của khối lăng trụ."
+  },
+  {
+    "bbox": [
+      150,
+      1204,
+      354,
+      1245
+    ],
+    "category": "Text",
+    "text": "**Giải.** (H.7.95)"
+  },
+  {
+    "bbox": [
+      150,
+      1263,
+      1035,
+      1348
+    ],
+    "category": "Text",
+    "text": "Gọi $A'H$ là đường cao của tam giác cân $A'AC$. Khi đó, $H$ là trung điểm của $AC$."
+  },
+  {
+    "bbox": [
+      150,
+      1366,
+      968,
+      1407
+    ],
+    "category": "Text",
+    "text": "Do $(ACC'A') \\perp (ABC)$ và $A'H \\perp AC$ nên $A'H \\perp (ABC)$."
+  },
+  {
+    "bbox": [
+      150,
+      1427,
+      1098,
+      1523
+    ],
+    "category": "Text",
+    "text": "Vậy khối lăng trụ có chiều cao là $A'H = \\sqrt{AA'^2 - AH^2} = \\sqrt{b^2 - \\frac{a^2}{4}}$."
+  },
+  {
+    "bbox": [
+      150,
+      1523,
+      854,
+      1615
+    ],
+    "category": "Text",
+    "text": "Tam giác đều $ABC$ có diện tích là $S_{ABC} = \\frac{a^2\\sqrt{3}}{4}$."
+  },
+  {
+    "bbox": [
+      150,
+      1615,
+      1349,
+      1711
+    ],
+    "category": "Text",
+    "text": "Vậy khối lăng trụ có thể tích là $V = A'H \\cdot S_{ABC} = \\sqrt{b^2 - \\frac{a^2}{4}} \\cdot \\frac{a^2\\sqrt{3}}{4} = \\frac{a^2\\sqrt{3(4b^2 - a^2)}}{8}$."
+  },
+  {
+    "bbox": [
+      1092,
+      1017,
+      1495,
+      1369
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      1257,
+      1352,
+      1392,
+      1382
+    ],
+    "category": "Caption",
+    "text": "Hình 7.95"
+  },
+  {
+    "bbox": [
+      106,
+      1765,
+      1035,
+      1893
+    ],
+    "category": "List-item",
+    "text": ">> **L induy tập 2.** Cho khối chóp cụt đều $ABC.A'B'C'$ có đường cao $HH' = h$, hai mặt đáy $ABC, A'B'C'$ có cạnh tương ứng bằng $2a, a$."
+  },
+  {
+    "bbox": [
+      150,
+      1907,
+      654,
+      1952
+    ],
+    "category": "List-item",
+    "text": "a) Tính thể tích của khối chóp cụt."
+  },
+  {
+    "bbox": [
+      150,
+      1978,
+      1035,
+      2126
+    ],
+    "category": "List-item",
+    "text": "b) Gọi $B_1, C_1$ tương ứng là trung điểm của $AB, AC$. Chứng minh rằng $AB_1C_1.A'B'C'$ là một hình lăng trụ. Tính thể tích khối lăng trụ $AB_1C_1.A'B'C'$."
+  },
+  {
+    "bbox": [
+      1057,
+      1783,
+      1469,
+      2111
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      1225,
+      2126,
+      1359,
+      2156
+    ],
+    "category": "Caption",
+    "text": "Hình 7.96"
+  },
+  {
+    "bbox": [
+      94,
+      2205,
+      135,
+      2238
+    ],
+    "category": "Page-footer",
+    "text": "62"
+  }
+]

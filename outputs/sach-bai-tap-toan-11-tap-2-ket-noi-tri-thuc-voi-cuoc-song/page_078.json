@@ -1,0 +1,90 @@
+[
+  {
+    "bbox": [
+      154,
+      154,
+      1011,
+      203
+    ],
+    "category": "Text",
+    "text": "Từ đó, ta vẽ được đồ thị của hàm số $y = (\\sqrt{3})^x$ như hình sau:"
+  },
+  {
+    "bbox": [
+      396,
+      222,
+      948,
+      751
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      154,
+      764,
+      922,
+      805
+    ],
+    "category": "Text",
+    "text": "b) Lập bảng giá trị của hàm số tại một số điểm như sau:"
+  },
+  {
+    "bbox": [
+      263,
+      820,
+      1079,
+      992
+    ],
+    "category": "Table",
+    "text": "<table><tr><td>$x$</td><td>$-2$</td><td>$-1$</td><td>$0$</td><td>$1$</td><td>$2$</td></tr><tr><td>$y = (\\frac{1}{4})^x$</td><td>$16$</td><td>$4$</td><td>$1$</td><td>$\\frac{1}{4}$</td><td>$\\frac{1}{16}$</td></tr></table>"
+  },
+  {
+    "bbox": [
+      154,
+      1007,
+      997,
+      1093
+    ],
+    "category": "Text",
+    "text": "Từ đó, ta vẽ được đồ thị của hàm số $y = (\\frac{1}{4})^x$ như hình sau:"
+  },
+  {
+    "bbox": [
+      415,
+      1104,
+      966,
+      1517
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      116,
+      1531,
+      956,
+      1572
+    ],
+    "category": "Text",
+    "text": "6.22. a) Lập bảng giá trị của hàm số tại một số điểm như sau:"
+  },
+  {
+    "bbox": [
+      263,
+      1587,
+      1079,
+      1749
+    ],
+    "category": "Table",
+    "text": "<table><tr><td>$x$</td><td>$\\frac{1}{9}$</td><td>$\\frac{1}{3}$</td><td>$1$</td><td>$3$</td><td>$9$</td></tr><tr><td>$y = \\log_{\\sqrt{3}} x$</td><td>$-4$</td><td>$-2$</td><td>$0$</td><td>$2$</td><td>$4$</td></tr></table>"
+  },
+  {
+    "bbox": [
+      1195,
+      1803,
+      1228,
+      1830
+    ],
+    "category": "Page-footer",
+    "text": "77"
+  }
+]

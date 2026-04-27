@@ -1,0 +1,277 @@
+[
+  {
+    "bbox": [
+      177,
+      235,
+      357,
+      313
+    ],
+    "category": "Page-header",
+    "text": "Bài 22"
+  },
+  {
+    "bbox": [
+      598,
+      272,
+      1071,
+      332
+    ],
+    "category": "Page-header",
+    "text": "BA ĐƯỜNG CONIC"
+  },
+  {
+    "bbox": [
+      260,
+      449,
+      467,
+      495
+    ],
+    "category": "Section-header",
+    "text": "THUẬT NGỮ"
+  },
+  {
+    "bbox": [
+      260,
+      509,
+      514,
+      594
+    ],
+    "category": "List-item",
+    "text": "- Conic, Elip, Hypebol, Parabol"
+  },
+  {
+    "bbox": [
+      260,
+      605,
+      427,
+      639
+    ],
+    "category": "List-item",
+    "text": "- Tiêu điểm"
+  },
+  {
+    "bbox": [
+      260,
+      658,
+      403,
+      691
+    ],
+    "category": "List-item",
+    "text": "- Tiêu cự"
+  },
+  {
+    "bbox": [
+      260,
+      706,
+      597,
+      742
+    ],
+    "category": "List-item",
+    "text": "- Phương trình chính tắc"
+  },
+  {
+    "bbox": [
+      260,
+      755,
+      642,
+      792
+    ],
+    "category": "List-item",
+    "text": "- Đường chuẩn, tham số tiêu"
+  },
+  {
+    "bbox": [
+      716,
+      444,
+      1062,
+      492
+    ],
+    "category": "Section-header",
+    "text": "KIỂN THỨC, KĨ NĂNG"
+  },
+  {
+    "bbox": [
+      716,
+      507,
+      1288,
+      543
+    ],
+    "category": "List-item",
+    "text": "- NHận biết ba đường conic bằng hình học."
+  },
+  {
+    "bbox": [
+      716,
+      557,
+      1427,
+      622
+    ],
+    "category": "List-item",
+    "text": "- NHận biết phương trình chính tắc của ba đường conic."
+  },
+  {
+    "bbox": [
+      716,
+      638,
+      1427,
+      705
+    ],
+    "category": "List-item",
+    "text": "-解决 quyết một số vấn đề thực tiễn gắn với ba đường conic."
+  },
+  {
+    "bbox": [
+      315,
+      846,
+      585,
+      1191
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      437,
+      1198,
+      467,
+      1228
+    ],
+    "category": "Caption",
+    "text": "a)"
+  },
+  {
+    "bbox": [
+      608,
+      938,
+      1018,
+      1191
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      800,
+      1198,
+      828,
+      1228
+    ],
+    "category": "Caption",
+    "text": "b)"
+  },
+  {
+    "bbox": [
+      1047,
+      819,
+      1329,
+      1191
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      1173,
+      1198,
+      1199,
+      1228
+    ],
+    "category": "Caption",
+    "text": "c)"
+  },
+  {
+    "bbox": [
+      745,
+      1241,
+      875,
+      1271
+    ],
+    "category": "Caption",
+    "text": "Hình 7.17"
+  },
+  {
+    "bbox": [
+      181,
+      1280,
+      1466,
+      1581
+    ],
+    "category": "Text",
+    "text": "Trong thực tế, em có thể bắt gặp nhiều hình ảnh ứng với các đường elip (ellipse), hypebol (hyperbola), parabol (parabola), gọi chung là ba đường conic. Được phát hiện và nghiên cứu từ thời Hy Lạp cổ đại, nhưng các ứng dụng phong phú và quan trọng của các đường conic chỉ được phát hiện trong những thế kỉ gần đây, khởi đầu là định luật nổi tiếng của Kepler (Johannes Kepler, 1571–1630) về quỹ đạo của các hành tinh trong hệ Mặt Trời. Để có thể tiếp tục câu chuyện thú vị này, ta cần tìm hiểu kĩ hơn, đặc biệt là tìm phương trình đại số mô tả các đường conic."
+  },
+  {
+    "bbox": [
+      181,
+      1638,
+      298,
+      1673
+    ],
+    "category": "Section-header",
+    "text": "1. ELIP"
+  },
+  {
+    "bbox": [
+      142,
+      1706,
+      181,
+      1746
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      181,
+      1706,
+      1022,
+      1907
+    ],
+    "category": "Text",
+    "text": "H01. Đính hai đầu của một sợi dây không đàn hồi vào hai vị trí cố định $F_1, F_2$ trên một mặt bàn (độ dài sợi dây lớn hơn khoảng cách giữa hai điểm $F_1, F_2$). Kéo căng sợi dây tại một điểm $M$ bởi một đầu bút da (hoặc phấn). Di chuyển đầu bút da để nó vẽ trên mặt bàn một đường khép kín (H.7.18)."
+  },
+  {
+    "bbox": [
+      181,
+      1920,
+      1022,
+      1995
+    ],
+    "category": "List-item",
+    "text": "a) Đường vừa nhận được có liên hệ với hình ảnh nào ở Hình 7.17?"
+  },
+  {
+    "bbox": [
+      181,
+      2010,
+      1022,
+      2135
+    ],
+    "category": "List-item",
+    "text": "b) Trong quá trình đầu bút di chuyển để vẽ nên đường nói trên, tổng các khoảng cách từ nó tới các vị trí $F_1, F_2$ có thay đổi không? Vì sao?"
+  },
+  {
+    "bbox": [
+      1050,
+      1712,
+      1449,
+      2018
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      1202,
+      2050,
+      1332,
+      2080
+    ],
+    "category": "Caption",
+    "text": "Hình 7.18"
+  },
+  {
+    "bbox": [
+      131,
+      2154,
+      169,
+      2185
+    ],
+    "category": "Page-footer",
+    "text": "48"
+  }
+]

@@ -1,0 +1,122 @@
+[
+  {
+    "bbox": [
+      116,
+      126,
+      926,
+      234
+    ],
+    "category": "Text",
+    "text": "1.18. Xét hàm số $I = \\frac{a}{x^2} + \\frac{b}{(s-x)^2}$, $0 < x \\le s$."
+  },
+  {
+    "bbox": [
+      167,
+      256,
+      1205,
+      382
+    ],
+    "category": "Formula",
+    "text": "$$\n\\text{Ta có: } I' = -\\frac{2a}{x^3} + \\frac{2b}{(s-x)^3} = \\frac{2[bx^3 - a(s-x)^3]}{x^3(s-x)^3}, \\quad 0 < x < s.\n$$"
+  },
+  {
+    "bbox": [
+      171,
+      399,
+      974,
+      516
+    ],
+    "category": "Formula",
+    "text": "$$\n\\text{Do đó: } I' = 0 \\Leftrightarrow \\frac{x}{s-x} = \\frac{\\sqrt[3]{a}}{\\sqrt[3]{b}} \\Leftrightarrow x = \\frac{s\\sqrt[3]{a}}{\\sqrt[3]{a} + \\sqrt[3]{b}}.\n$$"
+  },
+  {
+    "bbox": [
+      174,
+      530,
+      671,
+      581
+    ],
+    "category": "Text",
+    "text": "Lập bảng biến thiên hàm số:"
+  },
+  {
+    "bbox": [
+      322,
+      599,
+      1342,
+      1034
+    ],
+    "category": "Table",
+    "text": "<table><tr><td>x</td><td>0</td><td colspan=\"3\">$\\frac{s\\sqrt[3]{a}}{\\sqrt[3]{a} + \\sqrt[3]{b}}$</td><td>s</td></tr><tr><td>I'</td><td></td><td>-</td><td>0</td><td>+</td><td></td></tr><tr><td>I</td><td>$+\\infty$</td><td colspan=\"3\">$I(x)$</td><td>$+\\infty$</td></tr></table>"
+  },
+  {
+    "bbox": [
+      182,
+      1047,
+      1541,
+      1204
+    ],
+    "category": "Text",
+    "text": "Vậy tại điểm P trên đoạn AB và cách A một khoảng $PA = x = \\frac{s\\sqrt[3]{a}}{\\sqrt[3]{a} + \\sqrt[3]{b}}$ (m) thì nhiệt độ sẽ thấp nhất."
+  },
+  {
+    "bbox": [
+      134,
+      1225,
+      342,
+      1265
+    ],
+    "category": "Text",
+    "text": "1.19. Ta có:"
+  },
+  {
+    "bbox": [
+      188,
+      1284,
+      1522,
+      1395
+    ],
+    "category": "Formula",
+    "text": "$$\nR(\\theta) = \\frac{v_0^2 \\sqrt{2}}{16} (\\cos \\theta \\sin \\theta - \\cos^2 \\theta) = \\frac{v_0^2 \\sqrt{2}}{32} (\\sin 2\\theta - \\cos 2\\theta - 1), 45^{\\circ} < \\theta < 90^{\\circ}.\n$$"
+  },
+  {
+    "bbox": [
+      180,
+      1408,
+      1535,
+      1648
+    ],
+    "category": "Formula",
+    "text": "$$\n\\text{Do đó: } R'(\\theta) = \\frac{v_0^2 \\sqrt{2}}{16} (\\cos 2\\theta + \\sin 2\\theta); \\quad R'(\\theta) = 0 \\Leftrightarrow 2\\theta = 135^{\\circ} \\Leftrightarrow \\theta = 67,5^{\\circ} \\quad (\\text{do } 45^{\\circ} < \\theta < 90^{\\circ}). \\quad \\text{Mặt khác, } R(45^{\\circ}) = 0; R(67,5^{\\circ}) = \\frac{v_0^2(2-\\sqrt{2})}{32}; R(90^{\\circ}) = 0.\n$$"
+  },
+  {
+    "bbox": [
+      179,
+      1655,
+      465,
+      1705
+    ],
+    "category": "Text",
+    "text": "Bảng biến thiên:"
+  },
+  {
+    "bbox": [
+      322,
+      1721,
+      1349,
+      2164
+    ],
+    "category": "Table",
+    "text": "<table><tr><td>θ</td><td>45°</td><td colspan=\"2\">67,5°</td><td>90°</td></tr><tr><td>R'</td><td></td><td>+</td><td>0</td><td>-</td></tr><tr><td>R</td><td>0</td><td colspan=\"3\">$\\frac{v_0^2(2-\\sqrt{2})}{32}$</td><td>0</td></tr></table>"
+  },
+  {
+    "bbox": [
+      127,
+      2222,
+      169,
+      2255
+    ],
+    "category": "Page-footer",
+    "text": "80"
+  }
+]

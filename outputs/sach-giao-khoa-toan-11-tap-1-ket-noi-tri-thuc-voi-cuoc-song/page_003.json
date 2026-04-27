@@ -1,0 +1,171 @@
+[
+  {
+    "bbox": [
+      418,
+      137,
+      1229,
+      226
+    ],
+    "category": "Section-header",
+    "text": "# HƯỚNG DẪN SỬ DỤNG SÁCH"
+  },
+  {
+    "bbox": [
+      150,
+      274,
+      1230,
+      320
+    ],
+    "category": "List-item",
+    "text": "1. Mối bài học đều được thiết kế theo cấu trúc gồm những phần sau đây."
+  },
+  {
+    "bbox": [
+      193,
+      332,
+      1006,
+      376
+    ],
+    "category": "Text",
+    "text": "**Thuật ngữ:** Điều tên các đối tượng chính của bài học."
+  },
+  {
+    "bbox": [
+      193,
+      388,
+      1498,
+      474
+    ],
+    "category": "Text",
+    "text": "**Kiến thức, kĩ năng:** Giúp em xác định những nội dung kiến thức, kĩ năng chính cần lĩnh hội và rèn luyện trong bài học."
+  },
+  {
+    "bbox": [
+      193,
+      485,
+      1499,
+      652
+    ],
+    "category": "Text",
+    "text": "**Mở đầu:** Đưa ra tình huống làm nay sinh nhu cầu học tập; nó có thể là một bài toán thực tế đại diện, hay là một đoạn dẫn nhập. Em không cần trả lời ngay các câu hỏi hay yêu cầu được đặt ra ở phần này, mà sẽ giải quyết chúng trong bài học, sau khi đã lĩnh hội được lượng tri thức và kĩ năng cần thiết."
+  },
+  {
+    "bbox": [
+      193,
+      663,
+      1496,
+      748
+    ],
+    "category": "Text",
+    "text": "**Mục kiến thức:** Sau phần mở đầu, bài học được chia thành các mục theo từng chủ đề. Nhìn chung, mỗi đơn vị kiến thức có cấu trúc sau đây:"
+  },
+  {
+    "bbox": [
+      277,
+      758,
+      1499,
+      906
+    ],
+    "category": "Text",
+    "text": "**Hình thành kiến thức:** Em cần tích cực tham gia vào các hoạt động (HĐ) để chiếm lĩnh tri thức. Các HĐ này cho em cơ hội quan sát và trải nghiệm, tính toán và lập luận để đi tới khung kiến thức một cách tự nhiên."
+  },
+  {
+    "bbox": [
+      277,
+      940,
+      1499,
+      1025
+    ],
+    "category": "Text",
+    "text": "**Ví dụ:** Em có thể học ở đây phương pháp, cách lập luận và tính toán, cách trình bày lời giải bài toán."
+  },
+  {
+    "bbox": [
+      277,
+      1037,
+      1498,
+      1123
+    ],
+    "category": "Text",
+    "text": "**Lpolation tập:** Vận dụng kiến thức đã học, tham khảo ví dụ tương ứng, em hãy luyện tập để cùng cố kiến thức và rèn luyện kĩ năng."
+  },
+  {
+    "bbox": [
+      277,
+      1134,
+      1499,
+      1259
+    ],
+    "category": "Text",
+    "text": "**Vận dụng:** Trên nền tảng kiến thức và kĩ năng đã được học, em giải quyết các bài toán gắn với thực tế, kết nối tri thức với các lĩnh vực khác nhau trong học tập, khoa học và cuộc sống."
+  },
+  {
+    "bbox": [
+      193,
+      1293,
+      1499,
+      1398
+    ],
+    "category": "Text",
+    "text": "Em có thể bắt gặp một khung chữ nhằm hỗ trợ hoặc bình luận,... cho nội dung tương ứng được đề cập ở bên cạnh."
+  },
+  {
+    "bbox": [
+      193,
+      1425,
+      1499,
+      1578
+    ],
+    "category": "Text",
+    "text": "Ngoài bốn thành phần cơ bản ở trên, trong một đơn vị kiến thức, em còn có thể có cơ hội tham gia vào *Khám phá, Trải nghiệm,右导** luận, trả lời, mở rộng hiểu biết cùng *Em có biết?,...*"
+  },
+  {
+    "bbox": [
+      1059,
+      1458,
+      1135,
+      1535
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      193,
+      1594,
+      1499,
+      1677
+    ],
+    "category": "Text",
+    "text": "**Bài tập:** Em chủ động thực hiện ngoài giờ trên lớp, tuy vậy, thây/cô sẽ dành thời lượng nhất định để cùng em điểm qua các bài tập này."
+  },
+  {
+    "bbox": [
+      150,
+      1689,
+      1499,
+      1774
+    ],
+    "category": "List-item",
+    "text": "2. Các bảng tra cứu và giải thích thuật ngữ (được đặt ở cuối sách) cung cấp địa chỉ tra cứu và giải thích một số khái niệm, công thức được phát biểu trong sách."
+  },
+  {
+    "bbox": [
+      575,
+      2047,
+      1113,
+      2134
+    ],
+    "category": "Text",
+    "text": "Hãy bảo quản, giữ gìn sách giáo khoa để dành.tặng các em học sinh lớp sau!"
+  },
+  {
+    "bbox": [
+      102,
+      2205,
+      125,
+      2238
+    ],
+    "category": "Page-footer",
+    "text": "2"
+  }
+]

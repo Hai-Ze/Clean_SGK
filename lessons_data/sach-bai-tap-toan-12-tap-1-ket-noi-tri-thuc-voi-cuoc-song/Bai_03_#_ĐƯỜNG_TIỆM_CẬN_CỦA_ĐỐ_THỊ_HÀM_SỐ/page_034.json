@@ -1,0 +1,202 @@
+[
+  {
+    "bbox": [
+      148,
+      121,
+      386,
+      179
+    ],
+    "category": "Section-header",
+    "text": "## B. Tự luận"
+  },
+  {
+    "bbox": [
+      148,
+      217,
+      1142,
+      327
+    ],
+    "category": "Text",
+    "text": "1.63. Cho hàm số $y = \\frac{1}{3}x^3 + (m-1)x^2 + (2m-3)x + \\frac{2}{3}$."
+  },
+  {
+    "bbox": [
+      198,
+      329,
+      1270,
+      397
+    ],
+    "category": "List-item",
+    "text": "a) Khảo sát sự biến thên và vẽ đồ thị của hàm số khí $m = 2$."
+  },
+  {
+    "bbox": [
+      198,
+      406,
+      1468,
+      485
+    ],
+    "category": "List-item",
+    "text": "b) Tìm $m$ để hàm số có hai điểm cực trị $x_1$ và $x_2$ thoả mãn $x_1^2 + x_2^2 = 5$."
+  },
+  {
+    "bbox": [
+      198,
+      481,
+      882,
+      543
+    ],
+    "category": "List-item",
+    "text": "c) Tìm $m$ để hàm số đồng biến trên $\\mathbb{R}$."
+  },
+  {
+    "bbox": [
+      198,
+      551,
+      1095,
+      625
+    ],
+    "category": "List-item",
+    "text": "d) Tìm $m$ để hàm số đồng biến trên khoảng $(1; +\\infty)$."
+  },
+  {
+    "bbox": [
+      148,
+      655,
+      1027,
+      727
+    ],
+    "category": "Text",
+    "text": "1.64. Cho hàm số $y = x^3 - 3x^2 + 2$ có đồ thị (C)."
+  },
+  {
+    "bbox": [
+      198,
+      739,
+      1284,
+      807
+    ],
+    "category": "List-item",
+    "text": "a) Khảo sát sự biến thên và vẽ đồ thị (C) của hàm số đã cho."
+  },
+  {
+    "bbox": [
+      198,
+      819,
+      1562,
+      961
+    ],
+    "category": "List-item",
+    "text": "b) Viết phương trình tiếp tuyến $\\Delta$ của đồ thị (C) tại tâm đối xứng của nó. Chứng minh rằng $\\Delta$ là tiếp tuyến có hệ số góc nhỏ nhất của (C)."
+  },
+  {
+    "bbox": [
+      191,
+      979,
+      1562,
+      1081
+    ],
+    "category": "List-item",
+    "text": "c) Tìm các giá trị của tham số $m$ để phương trình $x^3 - 3x^2 - m = 0$ có ba nghiệm phân biệt."
+  },
+  {
+    "bbox": [
+      138,
+      1115,
+      858,
+      1213
+    ],
+    "category": "Text",
+    "text": "1.65. Cho hàm số $y = \\frac{(m+1)x - 2m + 1}{x - 1}$."
+  },
+  {
+    "bbox": [
+      184,
+      1227,
+      1327,
+      1299
+    ],
+    "category": "List-item",
+    "text": "a) Tìm $m$ để tiệm cận ngang của đồ thị hàm số đi qua điểm $(1; 2)$."
+  },
+  {
+    "bbox": [
+      181,
+      1305,
+      1483,
+      1372
+    ],
+    "category": "List-item",
+    "text": "b) Khảo sát và vẽ đồ thị (H) của hàm số $y = f(x)$ với $m$ tìm được ở câu a."
+  },
+  {
+    "bbox": [
+      178,
+      1381,
+      1547,
+      1460
+    ],
+    "category": "List-item",
+    "text": "c) Từ đồ thị (H) của hàm số $y = f(x)$ ở câu b, vẽ đồ thị của hàm số $y = |f(x)|$."
+  },
+  {
+    "bbox": [
+      123,
+      1486,
+      1197,
+      1594
+    ],
+    "category": "Text",
+    "text": "1.66. Cho hàm số $y = \\frac{mx^2 + (2m-1)x - 1}{x + 2}$ với $m$ là tham số."
+  },
+  {
+    "bbox": [
+      168,
+      1610,
+      1516,
+      1677
+    ],
+    "category": "List-item",
+    "text": "a) Chứng minh rằng hàm số đã cho luôn có cực đại, cực tiểu với mọi $m > 0$."
+  },
+  {
+    "bbox": [
+      165,
+      1684,
+      1219,
+      1745
+    ],
+    "category": "List-item",
+    "text": "b) Khảo sát và vẽ đồ thị (H) của hàm số đã cho với $m = 1$."
+  },
+  {
+    "bbox": [
+      159,
+      1769,
+      1553,
+      1959
+    ],
+    "category": "List-item",
+    "text": "c) Giả sử $\\Delta$ là tiếp tuyến của đồ thị (H) tại điểm $M \\in (H)$ bất kí. Chứng minh rằng nếu $\\Delta$ cắt tiệm cận đứng và tiệm cận xiên của (H) tại $A$ và $B$ thì $M$ luôn là trung điểm của đoạn $AB$."
+  },
+  {
+    "bbox": [
+      106,
+      1983,
+      1547,
+      2148
+    ],
+    "category": "Text",
+    "text": "1.67. Cắt bỏ hình quạt tròn $AOB$ (hình phẳng có nét gạch trong hình dưới đây) từ một mảnh các tông hình tròn bán kính $R$ rồi dán hai bán kính $OA$ và $OB$ của hình quạt tròn còn lại với nhau để được một cái phễu có dạng"
+  },
+  {
+    "bbox": [
+      102,
+      2237,
+      148,
+      2273
+    ],
+    "category": "Page-footer",
+    "text": "36"
+  }
+]

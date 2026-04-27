@@ -1,0 +1,199 @@
+[
+  {
+    "bbox": [
+      106,
+      157,
+      1500,
+      320
+    ],
+    "category": "List-item",
+    "text": "Ví dụ 4. Cho hình chóp S.ABCD có $SA \\perp (ABCD)$, đáy $ABCD$ là hình thoi có cạnh bằng $a$, $AC = a$, $SA = \\frac{1}{2}a$. Gọi $O$ là giao điểm của hai đường chéo hình thoi $ABCD$ và $H$ là hình chiếu của $O$ trên $SC$."
+  },
+  {
+    "bbox": [
+      148,
+      338,
+      1175,
+      385
+    ],
+    "category": "List-item",
+    "text": "a) Tính số đo của các góc nhị diện $[B, SA, D]$; $[S, BD, A]$; $[S, BD, C]$."
+  },
+  {
+    "bbox": [
+      148,
+      393,
+      1200,
+      445
+    ],
+    "category": "List-item",
+    "text": "b) Chứng minh rằng $\\widehat{BHD}$ là một góc phẳng của góc nhị diện $[B, SC, D]$."
+  },
+  {
+    "bbox": [
+      148,
+      461,
+      355,
+      502
+    ],
+    "category": "Text",
+    "text": "Giải. (H.7.54)"
+  },
+  {
+    "bbox": [
+      148,
+      516,
+      1089,
+      958
+    ],
+    "category": "List-item",
+    "text": "a) Vì $SA \\perp (ABCD)$ nên $AB$ và $AD$ vuông góc với $SA$. Vì $\\widehat{BAD}$ là một góc phẳng của góc nhị diện $[B, SA, D]$. Hình thoi $ABCD$ có cạnh bằng $a$ và $AC = a$ nên các tam giác $ABC, ACD$ đều. Do đó $\\widehat{BAD} = 120^\\circ$. Vì số đo của góc nhị diện $[B, SA, D]$ bằng $120^\\circ$. Vì $BD \\perp AC$ và $BD \\perp SA$ nên $BD \\perp (SAC)$. Vì $AC$ và $SO$ vuông góc với $BD$. Suy ra $\\widehat{AOS}$ là một góc phẳng của góc nhị diện $[S, BD, A]$ và $\\widehat{COS}$ là một góc phẳng của góc nhị diện $[S, BD, C]$."
+  },
+  {
+    "bbox": [
+      192,
+      958,
+      1087,
+      1079
+    ],
+    "category": "Text",
+    "text": "Tam giác $SAO$ vuông tại $A$ và có $SA = \\frac{1}{2}a = AO$ nên $\\widehat{AOS} = 45^\\circ$. Suy ra $\\widehat{COS} = 180^\\circ - \\widehat{AOS} = 135^\\circ$."
+  },
+  {
+    "bbox": [
+      192,
+      1094,
+      1320,
+      1139
+    ],
+    "category": "Text",
+    "text": "Vậy các góc nhị diện $[S, BD, A]$, $[S, BD, C]$ tương ứng có số đo là $45^\\circ, 135^\\circ$."
+  },
+  {
+    "bbox": [
+      1111,
+      549,
+      1526,
+      945
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      1239,
+      962,
+      1376,
+      994
+    ],
+    "category": "Caption",
+    "text": "Hình 7.54"
+  },
+  {
+    "bbox": [
+      148,
+      1159,
+      1492,
+      1257
+    ],
+    "category": "List-item",
+    "text": "b) Theo chứng minh trên, $BD \\perp (SAC)$ nên $BD \\perp SC$. Mặt khác, $OH \\perp SC$ nên $SC \\perp (BOD)$. Do đó, $\\widehat{BHD}$ là một góc phẳng của góc nhị diện $[B, SC, D]$."
+  },
+  {
+    "bbox": [
+      106,
+      1303,
+      1085,
+      1427
+    ],
+    "category": "List-item",
+    "text": "Lpolation 4. Cho hình chóp S.ABC có $SA \\perp (ABC)$, $AB = AC = a$, $\\widehat{BAC} = 120^\\circ$, $SA = \\frac{a}{2\\sqrt{3}}$. Gọi $M$ là trung điểm của $BC$."
+  },
+  {
+    "bbox": [
+      148,
+      1437,
+      1087,
+      1528
+    ],
+    "category": "List-item",
+    "text": "a) Chứng minh rằng $\\widehat{SMA}$ là một góc phẳng của góc nhị diện $[S, BC, A]$."
+  },
+  {
+    "bbox": [
+      148,
+      1542,
+      765,
+      1588
+    ],
+    "category": "List-item",
+    "text": "b) Tính số đo của góc nhị diện $[S, BC, A]$."
+  },
+  {
+    "bbox": [
+      1111,
+      1241,
+      1517,
+      1578
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      1228,
+      1568,
+      1365,
+      1598
+    ],
+    "category": "Caption",
+    "text": "Hình 7.55"
+  },
+  {
+    "bbox": [
+      106,
+      1612,
+      1089,
+      1912
+    ],
+    "category": "List-item",
+    "text": "Vận dụng 1. Trong cửa sổ ở Hình 7.56,ycnhungcua"
+  },
+  {
+    "bbox": [
+      148,
+      1924,
+      1089,
+      2183
+    ],
+    "category": "Text",
+    "text": "Trở lại vấn đề được nêu ở đâu bài học. Trên Trái Đất, mỗi kinh tuyến là một half đường tròn có đường kính là trục của Trái Đất (đoạn thẳng nối cực Bắc và cực Nam). Kinh tuyến gốc là kinh tuyến đi qua Đài Thiên văn Greeanwich ở London. Miếng phẳng chứa kinh tuyến gốc chia Trái Đất làm hai half là Đông và Tây, nước ta nằm ở half Đông. Kinh độ của một điểm $P$ trên Trái Đất là số đo của"
+  },
+  {
+    "bbox": [
+      1130,
+      1612,
+      1560,
+      2044
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      1273,
+      2068,
+      1407,
+      2100
+    ],
+    "category": "Caption",
+    "text": "Hình 7.56"
+  },
+  {
+    "bbox": [
+      94,
+      2205,
+      135,
+      2238
+    ],
+    "category": "Page-footer",
+    "text": "48"
+  }
+]

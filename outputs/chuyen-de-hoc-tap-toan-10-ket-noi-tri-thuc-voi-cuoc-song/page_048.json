@@ -1,0 +1,219 @@
+[
+  {
+    "bbox": [
+      144,
+      175,
+      306,
+      256
+    ],
+    "category": "Page-header",
+    "text": "Bài 6"
+  },
+  {
+    "bbox": [
+      718,
+      231,
+      1028,
+      294
+    ],
+    "category": "Page-header",
+    "text": "HYPEBOL"
+  },
+  {
+    "bbox": [
+      230,
+      427,
+      407,
+      472
+    ],
+    "category": "Section-header",
+    "text": "## Thuật ngữ"
+  },
+  {
+    "bbox": [
+      230,
+      485,
+      487,
+      520
+    ],
+    "category": "List-item",
+    "text": "- Director, độ dài trục"
+  },
+  {
+    "bbox": [
+      230,
+      535,
+      566,
+      573
+    ],
+    "category": "List-item",
+    "text": "- Đường chuẩn, tâm sai"
+  },
+  {
+    "bbox": [
+      230,
+      590,
+      503,
+      625
+    ],
+    "category": "List-item",
+    "text": "- Bán kính qua tiêu"
+  },
+  {
+    "bbox": [
+      230,
+      642,
+      544,
+      677
+    ],
+    "category": "List-item",
+    "text": "- Hình chữ nhật cơ sở"
+  },
+  {
+    "bbox": [
+      643,
+      422,
+      948,
+      472
+    ],
+    "category": "Section-header",
+    "text": "## Kiến thức, kĩ năng"
+  },
+  {
+    "bbox": [
+      643,
+      483,
+      1456,
+      557
+    ],
+    "category": "List-item",
+    "text": "- Xác định các yếu tố đặc trưng của đường hypebol (hyperbola) khi biết phương trình chính tắc của nó."
+  },
+  {
+    "bbox": [
+      643,
+      569,
+      1456,
+      644
+    ],
+    "category": "List-item",
+    "text": "- Giải quyết một số vấn đề thực tiễn gắn với đường hypebol."
+  },
+  {
+    "bbox": [
+      148,
+      744,
+      810,
+      1086
+    ],
+    "category": "Text",
+    "text": "Sao chổi Borisov (2I/Borisov) chuyển động theo quỹ đạo hypebol với tâm sai khoảng 3,3567 (theo: minor.planetcenter.net), chỉ đi vào hệ mặt Trời một lần, không quay lại (H.3.11). Chỉ với thông tin tâm sai, máy tính đã có thể vẽ được hình ảnh thu nhỏ của hypebol quỹ đạo. vậy tâm sai của hypebol là gì? Ta sẽ cùng tìm hiểu trong bài học này."
+  },
+  {
+    "bbox": [
+      997,
+      752,
+      1340,
+      1004
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      843,
+      1039,
+      1496,
+      1172
+    ],
+    "category": "Caption",
+    "text": "Hình 3.11\nSao chổi Borisov được phát hiện vào ngày 30/8/2019 bởi nhà thiên văn học nghiệp dư Gennady Borisov."
+  },
+  {
+    "bbox": [
+      148,
+      1227,
+      696,
+      1279
+    ],
+    "category": "Section-header",
+    "text": "## 1. HÌNH DẠNG CỦA HYPEBOL"
+  },
+  {
+    "bbox": [
+      106,
+      1305,
+      146,
+      1348
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      148,
+      1284,
+      1356,
+      1371
+    ],
+    "category": "Text",
+    "text": "HĐ1. Trong mặt phẳng toạ độ, cho hypebol có phương trình chính tắc $\\frac{x^2}{a^2} - \\frac{y^2}{b^2} = 1$."
+  },
+  {
+    "bbox": [
+      192,
+      1373,
+      1496,
+      1467
+    ],
+    "category": "List-item",
+    "text": "a) Hãy giải thích vì sao nếu điểm $M(x_0; y_0)$ thuộc hypebol thì các điểm có toạ độ $(x_0; -y_0)$, $(-x_0; y_0)$, $(-x_0; -y_0)$ cũng thuộc hypebol (H.3.12)."
+  },
+  {
+    "bbox": [
+      192,
+      1474,
+      1498,
+      1563
+    ],
+    "category": "List-item",
+    "text": "b) Tìm toạ độ các giao điểm của hypebol với trục hoành. Hypebol có cắt trục tung hay không? Vì sao?"
+  },
+  {
+    "bbox": [
+      192,
+      1575,
+      1055,
+      1628
+    ],
+    "category": "List-item",
+    "text": "c) Với điểm $M(x_0; y_0)$ thuộc hypebol, hãy so sánh $|x_0|$ với $a$."
+  },
+  {
+    "bbox": [
+      496,
+      1665,
+      1150,
+      2108
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      757,
+      2105,
+      892,
+      2136
+    ],
+    "category": "Caption",
+    "text": "Hình 3.12"
+  },
+  {
+    "bbox": [
+      1510,
+      2187,
+      1548,
+      2220
+    ],
+    "category": "Page-footer",
+    "text": "47"
+  }
+]

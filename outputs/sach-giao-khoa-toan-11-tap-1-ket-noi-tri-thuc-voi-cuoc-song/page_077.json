@@ -1,0 +1,228 @@
+[
+  {
+    "bbox": [
+      106,
+      155,
+      1035,
+      239
+    ],
+    "category": "List-item",
+    "text": "Ví dụ 5. Cho hình chóp S.ABCD (H.4.11). Hình chóp đó có bao nhiêu đỉnh, bao nhiêu cạnh?"
+  },
+  {
+    "bbox": [
+      149,
+      260,
+      218,
+      294
+    ],
+    "category": "Text",
+    "text": "Giải"
+  },
+  {
+    "bbox": [
+      149,
+      318,
+      1035,
+      401
+    ],
+    "category": "Text",
+    "text": "Hình chóp S.ABCD có 5 đỉnh là S, A, B, C, D và có 8 cạnh là SA, SB, SC, SD, AB, BC, CD, DA."
+  },
+  {
+    "bbox": [
+      106,
+      443,
+      1035,
+      526
+    ],
+    "category": "List-item",
+    "text": "Lpolation 5. Cho hình chóp S.ABCD. Gọi tên các mặt bên và mặt đáy của hình chóp đó."
+  },
+  {
+    "bbox": [
+      1111,
+      155,
+      1469,
+      471
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      1234,
+      498,
+      1367,
+      531
+    ],
+    "category": "Caption",
+    "text": "Hình 4.11"
+  },
+  {
+    "bbox": [
+      106,
+      577,
+      1497,
+      660
+    ],
+    "category": "List-item",
+    "text": "H08. Trong các hình chóp ở HĐ7, hình chóp nào có ít đỉnh nhất? Xác định số đỉnh, số cạnh và số mặt của hình chóp đó."
+  },
+  {
+    "bbox": [
+      172,
+      698,
+      1012,
+      822
+    ],
+    "category": "List-item",
+    "text": "- Cho bốn điểm A, B, C, D không đồng phẳng. Hình gồm bốn tam giác ABC, ACD, ABD và BCD được gọi là hình tử diện và được kí hiệu là ABCD."
+  },
+  {
+    "bbox": [
+      172,
+      832,
+      1012,
+      1034
+    ],
+    "category": "List-item",
+    "text": "- Trong hình tử diện ABCD, các điểm A, B, C, D được gọi là các đỉnh của tử diện, các đoạn thẳng AB, BC, CD, DA, AC, BD được gọi là các cạnh của tử diện, các tam giác ABC, ACD, ABD, BCD được gọi là các mặt của tử diện."
+  },
+  {
+    "bbox": [
+      172,
+      1048,
+      1012,
+      1171
+    ],
+    "category": "List-item",
+    "text": "- Trong hình tử diện, hai cạnh không có đỉnh chung được gọi là hai cạnh đối diện, đỉnh không nằm trên một mặt được gọi là đỉnh đối diện với mặt đó."
+  },
+  {
+    "bbox": [
+      1088,
+      764,
+      1487,
+      875
+    ],
+    "category": "Text",
+    "text": "Hình tử diện có bốn mặt là các tam giác đều gọi là hình tử diện đều."
+  },
+  {
+    "bbox": [
+      1153,
+      915,
+      1413,
+      1131
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      152,
+      1206,
+      1497,
+      1290
+    ],
+    "category": "Text",
+    "text": "Nhận xét. Hình tử diện là một hình chóp tam giác mà mặt nào của hình tử diện cũng có thể được coi là mặt đáy."
+  },
+  {
+    "bbox": [
+      106,
+      1334,
+      1035,
+      1506
+    ],
+    "category": "List-item",
+    "text": "Ví dụ 6. Cho hình tử diện ABCD và E là một điểm nằm trong tam giác BCD. Gọi F là một điểm nằm giữa A và E (H.4.12). Xác định giao điểm của đường thẳng BF và mặt phẳng (ACD)."
+  },
+  {
+    "bbox": [
+      152,
+      1525,
+      219,
+      1559
+    ],
+    "category": "Text",
+    "text": "Giải"
+  },
+  {
+    "bbox": [
+      152,
+      1579,
+      1035,
+      1795
+    ],
+    "category": "Text",
+    "text": "Vì điểm E nằm trong tam giác BCD nên đường thẳng BE cắt cạnh CD tại một điểm M. Các điểm A, E thuộc mặt phẳng (ABM) nên đường thẳng AE thuộc mặt phẳng (ABM), do đó điểm F thuộc mặt phẳng (ABM). Như vậy các điểm A, B, E, F, M cùng thuộc mặt phẳng (ABM)."
+  },
+  {
+    "bbox": [
+      152,
+      1811,
+      1035,
+      1982
+    ],
+    "category": "Text",
+    "text": "Trong tam giác ABM, đường thẳng BF cắt AM tại N. Vì N thuộc AM và A, M cùng thuộc mặt phẳng (ACD) nên N thuộc mặt phẳng (ACD). vậy N là giao điểm của đường thẳng BF và mặt phẳng (ACD)."
+  },
+  {
+    "bbox": [
+      106,
+      1999,
+      1035,
+      2085
+    ],
+    "category": "List-item",
+    "text": "Lpolation 6. Trong Ví dụ 6, xác định giao điểm của đường thẳng DF và mặt phẳng (ABC)."
+  },
+  {
+    "bbox": [
+      1127,
+      1279,
+      1456,
+      1665
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      1209,
+      1673,
+      1346,
+      1706
+    ],
+    "category": "Caption",
+    "text": "Hình 4.12"
+  },
+  {
+    "bbox": [
+      1082,
+      1737,
+      1490,
+      1958
+    ],
+    "category": "Text",
+    "text": "Để xác định giao điểm của một đường thẳng và một mặt phẳng, ta có thể tìm giao điểm của đường thẳng đó với một đường thẳng nằm trong mặt phẳng đã cho."
+  },
+  {
+    "bbox": [
+      1143,
+      1974,
+      1361,
+      2170
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      94,
+      2204,
+      135,
+      2238
+    ],
+    "category": "Page-footer",
+    "text": "76"
+  }
+]

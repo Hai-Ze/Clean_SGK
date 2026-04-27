@@ -1,0 +1,152 @@
+[
+  {
+    "bbox": [
+      108,
+      115,
+      1555,
+      500
+    ],
+    "category": "List-item",
+    "text": "1.29. Đồ thị hàm số $f(x)$ có tiệm cận đứng là đường thẳng $x = 3$, tiệm cận ngang là đường thẳng $y = 1$. Khoảng cách từ điểm $M = (x; y) \\in (C)$, $x > 3$, đến tiệm cận đứng là $d_1 = x - 3$. Khoảng cách từ $M$ đến tiệm cận ngang là $d_2 = \\frac{x+2}{x-3} - 1 = \\frac{5}{x-3}$. Vậy $g(x) = d_1 + d_2 = x - 3 + \\frac{5}{x-3}$. Đồ thị hàm số $y = g(x)$, $x > 3$, có tiệm cận đứng là đường thẳng $x = 3$, tiệm cận xiên là đường thẳng $y = x - 3$."
+  },
+  {
+    "bbox": [
+      120,
+      523,
+      1552,
+      684
+    ],
+    "category": "List-item",
+    "text": "1.30. a) Nồng độ dung dịch muối trong bình sau khi thêm vào $x$ ml dung dịch muối với nồng độ 10 mg/ml là $C(x) = \\frac{1000 + 10x}{200 + x}$."
+  },
+  {
+    "bbox": [
+      176,
+      698,
+      1555,
+      943
+    ],
+    "category": "Text",
+    "text": "b) Để có dung dịch muối với nồng độ 9 mg/ml, ta phải thêm vào bình $x$ ml với $x$ thoả mãn $C(x) = 9$. Khi đó ta có $x = 800$ (ml). Rõ ràng $C(x)$ là hàm đồng biến trên khoảng $(0; +\\infty)$ và $\\lim_{x \\to +\\infty} C(x) = 10$. Do đó, nồng độ muối trong bình không thể đạt đến 10 mg/ml."
+  },
+  {
+    "bbox": [
+      179,
+      1034,
+      295,
+      1086
+    ],
+    "category": "Section-header",
+    "text": "BÀI 4"
+  },
+  {
+    "bbox": [
+      404,
+      1023,
+      1380,
+      1153
+    ],
+    "category": "Section-header",
+    "text": "KHẢO SÁT SỰ BIẾN THIÊN VÀ VỀ ĐỒ THỊ CỦA HÀM SỐ"
+  },
+  {
+    "bbox": [
+      140,
+      1194,
+      1435,
+      1253
+    ],
+    "category": "List-item",
+    "text": "1.31. a) Khảo sát sự biến thiên và vẽ đồ thị của hàm số $y = x^3 - 6x^2 + 9x$."
+  },
+  {
+    "bbox": [
+      191,
+      1278,
+      493,
+      1324
+    ],
+    "category": "Text",
+    "text": "Tập xác định: $\\mathbb{R}$."
+  },
+  {
+    "bbox": [
+      191,
+      1337,
+      438,
+      1385
+    ],
+    "category": "Text",
+    "text": "Sự biến thiên:"
+  },
+  {
+    "bbox": [
+      191,
+      1404,
+      1375,
+      1459
+    ],
+    "category": "List-item",
+    "text": "- Ta có $y' = 3x^2 - 12x + 9$, $y' = 0$ khi và chỉ khi $x = 1$ hoặc $x = 3$."
+  },
+  {
+    "bbox": [
+      191,
+      1476,
+      1548,
+      1580
+    ],
+    "category": "List-item",
+    "text": "- Hàm số đồng biến trên từng khoảng $(-\\infty; 1)$ và $(3; +\\infty)$, nghịch biến trên khoảng $(1; 3)$."
+  },
+  {
+    "bbox": [
+      191,
+      1593,
+      1492,
+      1645
+    ],
+    "category": "List-item",
+    "text": "- Hàm số đạt cực đại tại $x = 1$ với $y_{CĐ} = 4$, đạt cực tiểu tại $x = 3$ với $y_{CT} = 0$."
+  },
+  {
+    "bbox": [
+      191,
+      1662,
+      1066,
+      1729
+    ],
+    "category": "List-item",
+    "text": "- Global hạn tại vô cực: $\\lim_{x \\to -\\infty} y = -\\infty$, $\\lim_{x \\to +\\infty} y = +\\infty$."
+  },
+  {
+    "bbox": [
+      191,
+      1753,
+      529,
+      1804
+    ],
+    "category": "List-item",
+    "text": "- Bảng biến thiên:"
+  },
+  {
+    "bbox": [
+      191,
+      1818,
+      1552,
+      2155
+    ],
+    "category": "Table",
+    "text": "<table><tr><td>$x$</td><td>$-\\infty$</td><td>1</td><td>3</td><td>$+\\infty$</td></tr><tr><td>$y'$</td><td>+</td><td>0</td><td>-</td><td>+</td></tr><tr><td>$y$</td><td>$-\\infty$</td><td>4</td><td>0</td><td>$+\\infty$</td></tr></table>"
+  },
+  {
+    "bbox": [
+      1510,
+      2225,
+      1552,
+      2259
+    ],
+    "category": "Page-footer",
+    "text": "83"
+  }
+]

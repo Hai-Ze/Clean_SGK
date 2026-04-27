@@ -1,0 +1,152 @@
+[
+  {
+    "bbox": [
+      179,
+      144,
+      861,
+      184
+    ],
+    "category": "Text",
+    "text": "Ta tính đạo hàm bên phải và bên trái điểm $x = 0$:"
+  },
+  {
+    "bbox": [
+      345,
+      198,
+      886,
+      280
+    ],
+    "category": "Formula",
+    "text": "$$ \\lim_{x \\to 0^+} \\frac{f(x) - f(0)}{x - 0} = \\lim_{x \\to 0^+} (-x^2 + m) = m; $$"
+  },
+  {
+    "bbox": [
+      345,
+      297,
+      846,
+      380
+    ],
+    "category": "Formula",
+    "text": "$$ \\lim_{x \\to 0^-} \\frac{f(x) - f(0)}{x - 0} = \\lim_{x \\to 0^-} (x - 1) = -1. $$"
+  },
+  {
+    "bbox": [
+      186,
+      391,
+      1027,
+      432
+    ],
+    "category": "Text",
+    "text": "Vậy hàm số có đạo hàm tại mọi $x \\in \\mathbb{R}$ khi và chỉ khi $m = -1$."
+  },
+  {
+    "bbox": [
+      138,
+      453,
+      1244,
+      497
+    ],
+    "category": "Text",
+    "text": "9.45. Ta có $f'(x) = 3x^2 + 2ax + 3$. Do đó, $f'(x) > 0$ với mọi $x \\in \\mathbb{R}$ khi và chỉ khi:"
+  },
+  {
+    "bbox": [
+      345,
+      517,
+      1105,
+      557
+    ],
+    "category": "Formula",
+    "text": "$$ 3x^2 + 2ax + 3 > 0, \\forall x \\Leftrightarrow \\Delta' = a^2 - 9 < 0 \\Leftrightarrow -3 < a < 3. $$"
+  },
+  {
+    "bbox": [
+      138,
+      578,
+      1254,
+      676
+    ],
+    "category": "Text",
+    "text": "9.46.Tiếp tuyến song song với đường thẳng $y = 2x - 1$ có hệ số góc $k = 2$. Mặt khác, hệ số góc của tiếp tuyến có dạng $k = y' = 3x^2 - 6x + 2$. Từ đó, ta có:"
+  },
+  {
+    "bbox": [
+      345,
+      694,
+      957,
+      781
+    ],
+    "category": "Formula",
+    "text": "$$ 3x^2 - 6x + 2 = 2 \\Leftrightarrow 3x^2 - 6x = 0 \\Leftrightarrow \\begin{cases} x = 0 \\\\ x = 2. \\end{cases} $$"
+  },
+  {
+    "bbox": [
+      179,
+      792,
+      1254,
+      979
+    ],
+    "category": "Text",
+    "text": "Thay $x = 0, x = 2$ vào biểu thức hàm số ta được $y = -1$. Thử lại ta thấy điểm $M(0; -1)$ thuộc đường thẳng $y = 2x - 1$ (tiếp tuyến trùng với đường thẳng đã cho) và điểm $M(2; -1)$ không thuộc đường thẳng đó. Vì vậy $M(2; -1)$ là điểm cần tìm."
+  },
+  {
+    "bbox": [
+      138,
+      1007,
+      1254,
+      1154
+    ],
+    "category": "Text",
+    "text": "9.47. Phương trình hoành độ giao điểm: $(x^2 - 1)^2 - 3 = 10 - x^2$. phương trình ta được nghiệm $x = 2$ và $x = -2$. Toa độ các giao điểm là $A(2; 6)$ và $B(-2; 6)$. Phương trình các tiếp tuyến cần tìm là $y = 24x - 42$ và $y = -24x - 42$."
+  },
+  {
+    "bbox": [
+      138,
+      1172,
+      807,
+      1213
+    ],
+    "category": "Text",
+    "text": "9.48. Vận tốc và gia tốc của vật tại thời điểm $t$ là:"
+  },
+  {
+    "bbox": [
+      345,
+      1226,
+      836,
+      1307
+    ],
+    "category": "Formula",
+    "text": "$$ v(t) = x'(t) = 8\\pi\\sqrt{2} \\cos\\left(\\sqrt{2}\\pi t + \\frac{\\pi}{3}\\right); $$"
+  },
+  {
+    "bbox": [
+      345,
+      1326,
+      844,
+      1407
+    ],
+    "category": "Formula",
+    "text": "$$ a(t) = x''(t) = -16\\pi^2 \\sin\\left(\\sqrt{2}\\pi t + \\frac{\\pi}{3}\\right). $$"
+  },
+  {
+    "bbox": [
+      179,
+      1418,
+      1254,
+      1545
+    ],
+    "category": "Text",
+    "text": "Tại $t = 5$ giây, vận tốc và gia tốc của vật là $v = -10,5$ m/s và $a = 150,8$ m/s². Khi ấy vật đang chuyển động theo hướng từ phải sang trái (hướng tới vách chắn cố định)."
+  },
+  {
+    "bbox": [
+      138,
+      1803,
+      191,
+      1831
+    ],
+    "category": "Page-footer",
+    "text": "116"
+  }
+]

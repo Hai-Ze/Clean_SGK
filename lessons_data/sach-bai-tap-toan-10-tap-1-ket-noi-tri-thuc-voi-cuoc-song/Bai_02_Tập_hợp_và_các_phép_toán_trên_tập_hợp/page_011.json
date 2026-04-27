@@ -1,0 +1,262 @@
+[
+  {
+    "bbox": [
+      216,
+      176,
+      1009,
+      226
+    ],
+    "category": "Text",
+    "text": "c) Vẽ biểu đồ Ven biểu diễn hai tập hợp $G$ và $H$."
+  },
+  {
+    "bbox": [
+      360,
+      242,
+      1314,
+      512
+    ],
+    "category": "Picture",
+    "text": ""
+  },
+  {
+    "bbox": [
+      166,
+      543,
+      1289,
+      592
+    ],
+    "category": "Text",
+    "text": "**Ví dụ 3.** Cho hai tập hợp $A, B$ được mô tả bởi biểu đồ Ven như sau:"
+  },
+  {
+    "bbox": [
+      585,
+      608,
+      1090,
+      938
+    ],
+    "category": "Picture",
+    "text": ""
+  },
+  {
+    "bbox": [
+      216,
+      968,
+      887,
+      1016
+    ],
+    "category": "Text",
+    "text": "a) Hãy chỉ ra các phần tử của tập hợp $A$."
+  },
+  {
+    "bbox": [
+      216,
+      1032,
+      516,
+      1077
+    ],
+    "category": "Text",
+    "text": "b) Tính $n(A \\cup B)$."
+  },
+  {
+    "bbox": [
+      216,
+      1097,
+      1364,
+      1146
+    ],
+    "category": "Text",
+    "text": "c) Hãy chỉ ra các phần tử thuộc tập hợp $A$ mà không thuộc tập hợp $B$."
+  },
+  {
+    "bbox": [
+      169,
+      1169,
+      244,
+      1207
+    ],
+    "category": "Text",
+    "text": "**Giải**"
+  },
+  {
+    "bbox": [
+      216,
+      1229,
+      548,
+      1273
+    ],
+    "category": "Text",
+    "text": "a) $A = \\{1; 2; 3; 4; 5\\}$."
+  },
+  {
+    "bbox": [
+      216,
+      1288,
+      1239,
+      1333
+    ],
+    "category": "Text",
+    "text": "b) $A \\cup B = \\{1; 2; 3; 4; 5; 7; 9; 11\\}$. Từ đó suy ra $n(A \\cup B) = 8$."
+  },
+  {
+    "bbox": [
+      216,
+      1353,
+      1356,
+      1402
+    ],
+    "category": "Text",
+    "text": "c) Các phần tử thuộc tập hợp $A$ mà không thuộc tập hợp $B$ là: $3; 4; 5$."
+  },
+  {
+    "bbox": [
+      166,
+      1427,
+      948,
+      1476
+    ],
+    "category": "Text",
+    "text": "**Ví dụ 4.** Biểu diễn các tập hợp sau trên trục số."
+  },
+  {
+    "bbox": [
+      216,
+      1492,
+      559,
+      1537
+    ],
+    "category": "Formula",
+    "text": "a) $A = [3; 9] \\setminus [-2; 7)$;"
+  },
+  {
+    "bbox": [
+      855,
+      1492,
+      1266,
+      1537
+    ],
+    "category": "Formula",
+    "text": "b) $B = [-1; +\\infty) \\cap (-4; 9]$;"
+  },
+  {
+    "bbox": [
+      216,
+      1561,
+      583,
+      1606
+    ],
+    "category": "Formula",
+    "text": "c) $C = [1; 5] \\cup [4; +\\infty)$;"
+  },
+  {
+    "bbox": [
+      855,
+      1561,
+      1165,
+      1606
+    ],
+    "category": "Formula",
+    "text": "d) $D = \\mathbb{R} \\setminus [-1; +\\infty)$."
+  },
+  {
+    "bbox": [
+      169,
+      1631,
+      244,
+      1668
+    ],
+    "category": "Text",
+    "text": "**Giải**"
+  },
+  {
+    "bbox": [
+      216,
+      1699,
+      686,
+      1744
+    ],
+    "category": "Formula",
+    "text": "a) $A = [3; 9] \\setminus [-2; 7) = [7; 9]$."
+  },
+  {
+    "bbox": [
+      874,
+      1696,
+      1506,
+      1779
+    ],
+    "category": "Picture",
+    "text": ""
+  },
+  {
+    "bbox": [
+      216,
+      1803,
+      772,
+      1849
+    ],
+    "category": "Formula",
+    "text": "b) $B = [-1; +\\infty) \\cap (-4; 9] = [-1; 9]$."
+  },
+  {
+    "bbox": [
+      874,
+      1803,
+      1506,
+      1886
+    ],
+    "category": "Picture",
+    "text": ""
+  },
+  {
+    "bbox": [
+      216,
+      1909,
+      742,
+      1954
+    ],
+    "category": "Formula",
+    "text": "c) $C = [1; 5] \\cup [4; +\\infty) = [1; +\\infty)$."
+  },
+  {
+    "bbox": [
+      874,
+      1909,
+      1506,
+      1989
+    ],
+    "category": "Picture",
+    "text": ""
+  },
+  {
+    "bbox": [
+      216,
+      2012,
+      707,
+      2057
+    ],
+    "category": "Formula",
+    "text": "d) $D = \\mathbb{R} \\setminus [-1; +\\infty) = (-\\infty; -1)$."
+  },
+  {
+    "bbox": [
+      851,
+      2012,
+      1506,
+      2092
+    ],
+    "category": "Picture",
+    "text": ""
+  },
+  {
+    "bbox": [
+      169,
+      2197,
+      209,
+      2230
+    ],
+    "category": "Page-footer",
+    "text": "10"
+  }
+]

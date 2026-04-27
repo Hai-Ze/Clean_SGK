@@ -1,0 +1,312 @@
+[
+  {
+    "bbox": [
+      147,
+      142,
+      1322,
+      188
+    ],
+    "category": "Text",
+    "text": "Để giải bài toán bằng cách lập hệ phương trình, ta tiến hành theo ba bước sau:"
+  },
+  {
+    "bbox": [
+      195,
+      223,
+      639,
+      265
+    ],
+    "category": "Text",
+    "text": "Bước 1. Lập hệ phương trình:"
+  },
+  {
+    "bbox": [
+      212,
+      279,
+      745,
+      322
+    ],
+    "category": "List-item",
+    "text": "- Chọn ẩn và đặt điều kiện cho ẩn;"
+  },
+  {
+    "bbox": [
+      212,
+      338,
+      1011,
+      425
+    ],
+    "category": "List-item",
+    "text": "- Biểu diễn các đại lượng chưa biết theo các ẩn và các đại lượng đã biết;"
+  },
+  {
+    "bbox": [
+      212,
+      441,
+      1011,
+      528
+    ],
+    "category": "List-item",
+    "text": "- Lập các phương trình biểu thị mối quan hệ giữa các đại lượng."
+  },
+  {
+    "bbox": [
+      195,
+      545,
+      760,
+      587
+    ],
+    "category": "Text",
+    "text": "Bước 2. Giải hệ phương trình nói trên."
+  },
+  {
+    "bbox": [
+      195,
+      603,
+      1011,
+      690
+    ],
+    "category": "Text",
+    "text": "Bước 3. Kiểm tra xem trong các nghiệm của hệ phương trình, nghiệm nào thích hợp với bài toán và kết luận."
+  },
+  {
+    "bbox": [
+      1118,
+      219,
+      1483,
+      509
+    ],
+    "category": "Text",
+    "text": "Việc giải nhiều bài toán trong thực tiễn dẫn đến phải đặt ẩn và giải hệ phương trình. Cách làm như vậy gọi là giải bài toán bằng cách lập hệ phương trình."
+  },
+  {
+    "bbox": [
+      1145,
+      568,
+      1432,
+      782
+    ],
+    "category": "Picture",
+    "text": ""
+  },
+  {
+    "bbox": [
+      1084,
+      824,
+      1497,
+      1119
+    ],
+    "category": "Picture",
+    "text": ""
+  },
+  {
+    "bbox": [
+      1099,
+      1131,
+      1488,
+      1167
+    ],
+    "category": "Caption",
+    "text": "Rùng ngập mặn ở Thái Bình"
+  },
+  {
+    "bbox": [
+      106,
+      717,
+      147,
+      759
+    ],
+    "category": "Picture",
+    "text": ""
+  },
+  {
+    "bbox": [
+      147,
+      717,
+      1034,
+      1014
+    ],
+    "category": "Text",
+    "text": "Ví dụ 1. Một khu rừng ngập mặn có diện tích là 1 ha. Bằng kĩ thuật viễn thám, người ta ước lượng sinh khối trên mặt đất của rừng này là 87,2 tấn/ha. Người ta đếm được trong các ô tiêu chuẩn 100 m² có tổng số 161 cây, trong đó số cây bần bằng 15% tổng số cây mắm và cây được. Khối lượng trung bình của một cây bần là 10 kg, cây được là 5 kg và cây mắm là 1 kg. Hãy tính sinh khối của từng loài trên 1 ha rừng."
+  },
+  {
+    "bbox": [
+      147,
+      1022,
+      217,
+      1057
+    ],
+    "category": "Text",
+    "text": "Giải"
+  },
+  {
+    "bbox": [
+      147,
+      1065,
+      804,
+      1108
+    ],
+    "category": "Formula",
+    "text": "$$ Đổi: 87,2 \\text{ tấn} = 87\\,200 \\text{ kg}; 1 \\text{ ha} = 10\\,000 \\text{ m}^2. $$"
+  },
+  {
+    "bbox": [
+      147,
+      1124,
+      1031,
+      1211
+    ],
+    "category": "Text",
+    "text": "Gọi $x, y, z$ theo thứ tự là số cây bần, cây được và cây mắm trong 1 ha rừng ngập mặn nói trên."
+  },
+  {
+    "bbox": [
+      147,
+      1227,
+      953,
+      1271
+    ],
+    "category": "Text",
+    "text": "100 m² có tổng số 161 cây nên 10 000 m² có số cây là"
+  },
+  {
+    "bbox": [
+      431,
+      1302,
+      752,
+      1386
+    ],
+    "category": "Formula",
+    "text": "$$ 161 \\cdot \\frac{10\\,000}{100} = 16\\,100. $$"
+  },
+  {
+    "bbox": [
+      147,
+      1400,
+      522,
+      1442
+    ],
+    "category": "Formula",
+    "text": "$$ \\text{Do đó } x + y + z = 16\\,100. $$"
+  },
+  {
+    "bbox": [
+      147,
+      1456,
+      1034,
+      1502
+    ],
+    "category": "Text",
+    "text": "Số cây bần bằng 15% tổng số cây mắm và cây được nên ta có"
+  },
+  {
+    "bbox": [
+      311,
+      1535,
+      872,
+      1616
+    ],
+    "category": "Formula",
+    "text": "$$ x = \\frac{15}{100}(y + z) \\text{ hay } 20x - 3y - 3z = 0. $$"
+  },
+  {
+    "bbox": [
+      147,
+      1648,
+      1034,
+      1731
+    ],
+    "category": "Text",
+    "text": "Khối lượng trung bình cây bần là 10 kg, cây được là 5 kg và cây mắm là 1 kg nên ta có"
+  },
+  {
+    "bbox": [
+      428,
+      1750,
+      752,
+      1790
+    ],
+    "category": "Formula",
+    "text": "$$ 10x + 5y + z = 87\\,200. $$"
+  },
+  {
+    "bbox": [
+      147,
+      1809,
+      705,
+      1851
+    ],
+    "category": "Text",
+    "text": "Vậy theo bài ra ta có hệ phương trình"
+  },
+  {
+    "bbox": [
+      410,
+      1863,
+      767,
+      2010
+    ],
+    "category": "Formula",
+    "text": "$$ \\begin{cases} x + y + z = 16\\,100 \\\\ 20x - 3y - 3z = 0 \\\\ 10x + 5y + z = 87\\,200. \\end{cases} $$"
+  },
+  {
+    "bbox": [
+      147,
+      2023,
+      1181,
+      2067
+    ],
+    "category": "Text",
+    "text": "Dùng máy tính cầm tay giải hệ ta được $x = 2\\,100, y = 13\\,050, z = 950$."
+  },
+  {
+    "bbox": [
+      147,
+      2081,
+      1497,
+      2169
+    ],
+    "category": "Text",
+    "text": "Vậy sinh khối bần là $10x = 21\\,000 \\text{ kg/ha} = 21 \\text{ tấn/ha}$; sinh khối được là $5y = 65\\,250 \\text{ kg/ha} = 62,25 \\text{ tấn/ha}$; và sinh khối mắm là $z = 950 \\text{ kg/ha} = 0,95 \\text{ tấn/ha}$."
+  },
+  {
+    "bbox": [
+      1118,
+      1231,
+      1483,
+      1444
+    ],
+    "category": "Text",
+    "text": "Sinh khối (còn gọi là sinh khối loài) là tổng trọng lượng của sinh vật sống trong sinh quyền hoặc số lượng sinh vật sống trên một đơn vị diện tích."
+  },
+  {
+    "bbox": [
+      1118,
+      1459,
+      1483,
+      1565
+    ],
+    "category": "Text",
+    "text": "(Theo SGK Sinh học 12, Nhà xuất bản Giáo dục Việt Nam, 2017)"
+  },
+  {
+    "bbox": [
+      1155,
+      1642,
+      1424,
+      1892
+    ],
+    "category": "Picture",
+    "text": ""
+  },
+  {
+    "bbox": [
+      96,
+      2186,
+      135,
+      2221
+    ],
+    "category": "Page-footer",
+    "text": "16"
+  }
+]

@@ -1,0 +1,242 @@
+[
+  {
+    "bbox": [
+      192,
+      142,
+      650,
+      188
+    ],
+    "category": "Section-header",
+    "text": "## ỨNG DỤNG TRONG HOÁ HỌC"
+  },
+  {
+    "bbox": [
+      148,
+      202,
+      1500,
+      375
+    ],
+    "category": "Text",
+    "text": "Ứng dụng đơn giản nhất của hệ phương trình bậc nhất trong môn Hoá học là để cân bằng phương trình phản ứng hoá học. Các hệ phương trình trong trường hợp này thường có vô số nghiệm và người ta thường chọn nghiệm nguyên dương nhỏ nhất. Đầu tiên ta xét phản ứng giữa khí hydrogen tác dụng với oxygen ở nhiệt độ cao để tạo thành nước."
+  },
+  {
+    "bbox": [
+      106,
+      397,
+      1129,
+      462
+    ],
+    "category": "Text",
+    "text": "Ví dụ 2. Cân bằng phương trình phản ứng hoá học $H_2 + O_2 \\xrightarrow{t^\\circ} H_2O$."
+  },
+  {
+    "bbox": [
+      150,
+      478,
+      216,
+      513
+    ],
+    "category": "Text",
+    "text": "Giải"
+  },
+  {
+    "bbox": [
+      150,
+      534,
+      1103,
+      579
+    ],
+    "category": "Text",
+    "text": "Giả sử $x, y, z$ là ba số nguyên dương thoả mãn cân bằng phản ứng"
+  },
+  {
+    "bbox": [
+      675,
+      577,
+      978,
+      639
+    ],
+    "category": "Formula",
+    "text": "$$ xH_2 + yO_2 \\xrightarrow{t^\\circ} zH_2O. $$"
+  },
+  {
+    "bbox": [
+      150,
+      647,
+      1209,
+      692
+    ],
+    "category": "Text",
+    "text": "Vì số nguyên tử hydrogen và oxygen ở hai vế phải bằng nhau nên ta có hệ"
+  },
+  {
+    "bbox": [
+      659,
+      699,
+      993,
+      794
+    ],
+    "category": "Formula",
+    "text": "$$ \\begin{cases} 2x = 2z \\\\ 2y = z \\end{cases} \\Leftrightarrow x = z = 2y. $$"
+  },
+  {
+    "bbox": [
+      150,
+      802,
+      1498,
+      889
+    ],
+    "category": "Text",
+    "text": "Về mặt toán học, hệ này có vô số nghiệm, tuy nhiên người ta thường chọn bộ nghiệm nguyên dương nhỏ nhất. Cụ thể chọn $y = 1$ ta được $x = z = 2$. Từ đó ta được phương trình cân bằng"
+  },
+  {
+    "bbox": [
+      677,
+      885,
+      968,
+      947
+    ],
+    "category": "Formula",
+    "text": "$$ 2H_2 + O_2 \\xrightarrow{t^\\circ} 2H_2O. $$"
+  },
+  {
+    "bbox": [
+      150,
+      953,
+      1498,
+      1081
+    ],
+    "category": "Text",
+    "text": "Ta xét một phản ứng nữa rất quan trọng trong hoá sinh là phản ứng quang hợp, tức là quá trình thu nhận và chuyển hoá năng lượng ánh sáng mặt trời của thực vật tạo ra hợp chất hữu cơ (glucose) làm nguồn thức ăn cho hầu hết sinh vật trên Trái Đất."
+  },
+  {
+    "bbox": [
+      106,
+      1098,
+      1031,
+      1186
+    ],
+    "category": "Text",
+    "text": "Ví dụ 3. Cân bằng phương trình phản ứng quang hợp (dưới điều kiện ánh sáng và chất diệp lục):"
+  },
+  {
+    "bbox": [
+      365,
+      1203,
+      814,
+      1245
+    ],
+    "category": "Formula",
+    "text": "$$ CO_2 + H_2O \\rightarrow C_6H_{12}O_6 + O_2. $$"
+  },
+  {
+    "bbox": [
+      150,
+      1263,
+      218,
+      1297
+    ],
+    "category": "Text",
+    "text": "Giải"
+  },
+  {
+    "bbox": [
+      150,
+      1318,
+      1028,
+      1405
+    ],
+    "category": "Text",
+    "text": "Giả sử $x, y, z, t$ là bốn số nguyên dương thoả mãn cân bằng phản ứng"
+  },
+  {
+    "bbox": [
+      357,
+      1423,
+      865,
+      1466
+    ],
+    "category": "Formula",
+    "text": "$$ xCO_2 + yH_2O \\rightarrow zC_6H_{12}O_6 + tO_2. $$"
+  },
+  {
+    "bbox": [
+      150,
+      1479,
+      1031,
+      1566
+    ],
+    "category": "Text",
+    "text": "Vì số nguyên tử carbon, hydrogen và oxygen ở hai vế phải bằng nhau nên ta có hệ"
+  },
+  {
+    "bbox": [
+      306,
+      1566,
+      871,
+      1836
+    ],
+    "category": "Formula",
+    "text": "$$ \\begin{cases} x = 6z \\\\ 2y = 12z \\\\ 2x + y = 6z + 2t \\end{cases} \\Leftrightarrow \\begin{cases} \\frac{x}{t} = 6\\frac{z}{t} \\\\ \\frac{y}{t} = 6\\frac{z}{t} \\\\ 2\\frac{x}{t} + \\frac{y}{t} = 6\\frac{z}{t} + 2. \\end{cases} $$"
+  },
+  {
+    "bbox": [
+      150,
+      1885,
+      1033,
+      2009
+    ],
+    "category": "Text",
+    "text": "Đặt $X = \\frac{x}{t}, Y = \\frac{y}{t}, Z = \\frac{z}{t}$, ta được hệ phương trình bậc nhất ba ẩn"
+  },
+  {
+    "bbox": [
+      298,
+      2008,
+      881,
+      2157
+    ],
+    "category": "Formula",
+    "text": "$$ \\begin{cases} X = 6Z \\\\ Y = 6Z \\\\ 2X + Y = 6Z + 2 \\end{cases} \\text{ hay } \\begin{cases} X - 6Z = 0 \\\\ Y - 6Z = 0 \\\\ 2X + Y - 6Z = 2. \\end{cases} $$"
+  },
+  {
+    "bbox": [
+      1085,
+      1124,
+      1499,
+      1543
+    ],
+    "category": "Picture",
+    "text": ""
+  },
+  {
+    "bbox": [
+      1101,
+      1587,
+      1483,
+      2004
+    ],
+    "category": "Text",
+    "text": "Quang hợp là quá trình thu nhận và chuyển hoá năng lượng ánh sáng mặt trời của thực vật, tạo và một số vi�uẩn để tạo ra hợp chất hữu cơ (đường glucose) phục vụ bản thân cũng như làm nguồn thức ăn cho hầu hết các sinh vật trên Trái Đất."
+  },
+  {
+    "bbox": [
+      1101,
+      2027,
+      1483,
+      2133
+    ],
+    "category": "Text",
+    "text": "(Theo SGK Sinh học 11, Nhà xuất bản Giáo dục Việt Nam, 2017)"
+  },
+  {
+    "bbox": [
+      1512,
+      2187,
+      1549,
+      2221
+    ],
+    "category": "Page-footer",
+    "text": "17"
+  }
+]

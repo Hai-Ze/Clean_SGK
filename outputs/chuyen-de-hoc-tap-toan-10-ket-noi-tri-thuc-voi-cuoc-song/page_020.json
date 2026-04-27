@@ -1,0 +1,222 @@
+[
+  {
+    "bbox": [
+      365,
+      143,
+      1256,
+      202
+    ],
+    "category": "Text",
+    "text": "$Q_{s_1}$ là lượng thịt lợn mà người bán chấp thuận bán với giá $x$."
+  },
+  {
+    "bbox": [
+      365,
+      204,
+      1248,
+      262
+    ],
+    "category": "Text",
+    "text": "$Q_{s_2}$ là lượng thịt bò mà người bán chấp thuận bán với giá $y$."
+  },
+  {
+    "bbox": [
+      365,
+      264,
+      1248,
+      321
+    ],
+    "category": "Text",
+    "text": "$Q_{s_3}$ là lượng thịt gà mà người bán chấp thuận bán với giá $z$."
+  },
+  {
+    "bbox": [
+      365,
+      323,
+      1274,
+      381
+    ],
+    "category": "Text",
+    "text": "$Q_{d_1}$ là lượng thịt lợn mà người mua chấp thuận mua với giá $x$."
+  },
+  {
+    "bbox": [
+      365,
+      383,
+      1267,
+      441
+    ],
+    "category": "Text",
+    "text": "$Q_{d_2}$ là lượng thịt bò mà người mua chấp thuận mua với giá $y$."
+  },
+  {
+    "bbox": [
+      365,
+      443,
+      1267,
+      500
+    ],
+    "category": "Text",
+    "text": "$Q_{d_3}$ là lượng thịt gà mà người mua chấp thuận mua với giá $z$."
+  },
+  {
+    "bbox": [
+      192,
+      500,
+      1498,
+      588
+    ],
+    "category": "List-item",
+    "text": "a) Mức giá thịt lợn $x$, thịt bò $y$ và thịt gà $z$ phải thoả mãn điều kiện gì để người bán và người mua cùng hài lòng, tức là mức giá hợp lí nhất?"
+  },
+  {
+    "bbox": [
+      192,
+      602,
+      1495,
+      648
+    ],
+    "category": "List-item",
+    "text": "b) Viết hệ phương trình ràng buộc giữa $x, y, z$ để người bán và người mua cùng hài lòng."
+  },
+  {
+    "bbox": [
+      196,
+      684,
+      650,
+      728
+    ],
+    "category": "Text",
+    "text": "Trong kinh tế học người ta gọi:"
+  },
+  {
+    "bbox": [
+      212,
+      743,
+      1477,
+      843
+    ],
+    "category": "List-item",
+    "text": "- Các hàm $Q_{s_1}, Q_{s_2}$ và $Q_{s_3}$ phụ thuộc vào ba biến giá $x, y, z$ là hàm cung (supply function);"
+  },
+  {
+    "bbox": [
+      212,
+      857,
+      1477,
+      955
+    ],
+    "category": "List-item",
+    "text": "- Các hàm $Q_{d_1}, Q_{d_2}$ và $Q_{d_3}$ phụ thuộc vào ba biến giá $x, y, z$ là hàm cầu (demand function);"
+  },
+  {
+    "bbox": [
+      212,
+      965,
+      1344,
+      1135
+    ],
+    "category": "List-item",
+    "text": "- Hệ phương trình $\\begin{cases} Q_{s_1} = Q_{d_1} \\\\ Q_{s_2} = Q_{d_2} \\\\ Q_{s_3} = Q_{d_3} \\end{cases}$ gọi là hệ phương trình cân bằng cung – cầu."
+  },
+  {
+    "bbox": [
+      106,
+      1184,
+      392,
+      1228
+    ],
+    "category": "Section-header",
+    "text": "Ví dụ 5. Cho biết:"
+  },
+  {
+    "bbox": [
+      151,
+      1244,
+      1495,
+      1428
+    ],
+    "category": "Table",
+    "text": "<table><tr><td>Hàm cung thịt lợn là $Q_{s_1} = -120 + 2x$</td><td>Hàm cầu thịt lợn là $Q_{d_1} = 190 - 3x + y - z$</td></tr><tr><td>Hàm cung thịt bò là $Q_{s_2} = -200 + 2y$</td><td>Hàm cầu thịt bò là $Q_{d_2} = 440 + 2x - y - z$</td></tr><tr><td>Hàm cung thịt gà là $Q_{s_3} = -210 + 3z$</td><td>Hàm cầu thịt gà là $Q_{d_3} = 260 - x - 2y + 4z$</td></tr></table>"
+  },
+  {
+    "bbox": [
+      151,
+      1442,
+      848,
+      1486
+    ],
+    "category": "Text",
+    "text": "Hãy giải hệ phương trình cân bằng cung – cầu."
+  },
+  {
+    "bbox": [
+      151,
+      1501,
+      216,
+      1535
+    ],
+    "category": "Text",
+    "text": "Giải"
+  },
+  {
+    "bbox": [
+      151,
+      1525,
+      1214,
+      1671
+    ],
+    "category": "Formula",
+    "text": "$$\n\\text{Hệ phương trình cân bằng cung – cầu là } \\begin{cases} -120 + 2x = 190 - 3x + y - z \\\\ -200 + 2y = 440 + 2x - y - z \\\\ -210 + 3z = 260 - x - 2y + 4z. \\end{cases}\n$$"
+  },
+  {
+    "bbox": [
+      151,
+      1673,
+      950,
+      1819
+    ],
+    "category": "Formula",
+    "text": "$$\n\\text{Thu gọn ta được hệ phương trình } \\begin{cases} 5x - y + z = 310 \\\\ 2x - 3y - z = -640 \\\\ x + 2y - z = 470. \\end{cases}\n$$"
+  },
+  {
+    "bbox": [
+      151,
+      1825,
+      1095,
+      1868
+    ],
+    "category": "Text",
+    "text": "Dùng máy tính cầm tay giải hệ, ta được $x = 90, y = 240, z = 100$."
+  },
+  {
+    "bbox": [
+      151,
+      1878,
+      1498,
+      1966
+    ],
+    "category": "Text",
+    "text": "Vậy giá thịt lợn 90 nghìn đồng/kg, thịt bò 240 nghìn đồng/kg và thịt gà 100 nghìn đồng/kg là giá bán hợp lí nhất."
+  },
+  {
+    "bbox": [
+      151,
+      1980,
+      1498,
+      2153
+    ],
+    "category": "Text",
+    "text": "Chú ý. Trong thực tế, thị trường hàng hoá rất�phức tap vì có nhiều mặt hàng. Khi đó, hệ phương trình cân bằng cung – cầu là một hệ phương trình nhiều ẩn, nhiều phương trình và do đó rất khó giải. Ngoài ra, giá cả của hàng hoá còn phụ thuộc vào nhiều yếu tố khác nữa,處理 không phải chỉ là quan hệ cung – cầu."
+  },
+  {
+    "bbox": [
+      1512,
+      2187,
+      1549,
+      2221
+    ],
+    "category": "Page-footer",
+    "text": "19"
+  }
+]

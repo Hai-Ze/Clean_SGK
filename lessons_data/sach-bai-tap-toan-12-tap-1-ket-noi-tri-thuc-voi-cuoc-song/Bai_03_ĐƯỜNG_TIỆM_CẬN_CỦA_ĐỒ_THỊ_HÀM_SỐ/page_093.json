@@ -1,0 +1,122 @@
+[
+  {
+    "bbox": [
+      135,
+      137,
+      1572,
+      297
+    ],
+    "category": "List-item",
+    "text": "1.45. Gọi bán kính đáy của thùng hình trụ là $r$. Suy ra, chiều cao của thùng hình trụ là $\\frac{V}{\\pi r^2}$."
+  },
+  {
+    "bbox": [
+      187,
+      322,
+      1516,
+      426
+    ],
+    "category": "Text",
+    "text": "Diện tích bề mặt của thùng hình trụ là $S = 2\\pi r^2 + \\frac{2\\pi rV}{\\pi r^2} = 2\\pi r^2 + \\frac{2V}{r}, r > 0$."
+  },
+  {
+    "bbox": [
+      187,
+      450,
+      1166,
+      563
+    ],
+    "category": "Text",
+    "text": "Ta có: $S' = 4\\pi r - \\frac{2V}{r^2} = \\frac{4\\pi r^3 - 2V}{r^2}$; $S' = 0 \\Leftrightarrow r = \\sqrt[3]{\\frac{V}{2\\pi}}$."
+  },
+  {
+    "bbox": [
+      192,
+      577,
+      696,
+      629
+    ],
+    "category": "Text",
+    "text": "Bảng biến thiên của hàm số:"
+  },
+  {
+    "bbox": [
+      340,
+      647,
+      1366,
+      1131
+    ],
+    "category": "Table",
+    "text": "<table><tr><td>x</td><td>0</td><td>$\\sqrt[3]{\\frac{V}{2\\pi}}$</td><td>$+\\infty$</td></tr><tr><td>S'</td><td>-</td><td>0</td><td>+</td></tr><tr><td>S</td><td>$+\\infty$</td><td>$S\\left(\\sqrt[3]{\\frac{V}{2\\pi}}\\right)$</td><td>$+\\infty$</td></tr></table>"
+  },
+  {
+    "bbox": [
+      192,
+      1152,
+      1557,
+      1371
+    ],
+    "category": "Text",
+    "text": "Từ bảng biến thiên: $S$ đạt giá trị nhỏ nhất khi $r = \\sqrt[3]{\\frac{V}{2\\pi}}$, khi đó chiều cao của hình trụ là $2 \\cdot \\sqrt[3]{\\frac{V}{2\\pi}} = 2r$."
+  },
+  {
+    "bbox": [
+      187,
+      1391,
+      692,
+      1442
+    ],
+    "category": "Text",
+    "text": "Đây là điều cần chứng minh."
+  },
+  {
+    "bbox": [
+      135,
+      1465,
+      1266,
+      1574
+    ],
+    "category": "List-item",
+    "text": "1.46. a) Ta có: $H'(v) = 33\\left(\\frac{5}{\\sqrt{v}} - 1\\right), v > 0$; $H'(v) = 0 \\Leftrightarrow v = 25$."
+  },
+  {
+    "bbox": [
+      187,
+      1594,
+      757,
+      1647
+    ],
+    "category": "Text",
+    "text": "Lập bảng biến thiên của hàm số:"
+  },
+  {
+    "bbox": [
+      325,
+      1664,
+      1355,
+      2004
+    ],
+    "category": "Table",
+    "text": "<table><tr><td>v</td><td>0</td><td>25</td><td>$+\\infty$</td></tr><tr><td>H'</td><td>+</td><td>0</td><td>-</td></tr><tr><td>H</td><td>344,85</td><td>1 169,85</td><td>$-\\infty$</td></tr></table>"
+  },
+  {
+    "bbox": [
+      172,
+      2022,
+      1554,
+      2177
+    ],
+    "category": "Text",
+    "text": "Ta có thể thấy mức nhiệt mất từ cơ thể tăng khi tốc độ gió tăng. Tuy nhiên, nó đạt tối đa tại mức gió là 25 m/s, sau đó giảm dần khi tốc độ gió tiếp tục tăng."
+  },
+  {
+    "bbox": [
+      1509,
+      2246,
+      1552,
+      2281
+    ],
+    "category": "Page-footer",
+    "text": "95"
+  }
+]

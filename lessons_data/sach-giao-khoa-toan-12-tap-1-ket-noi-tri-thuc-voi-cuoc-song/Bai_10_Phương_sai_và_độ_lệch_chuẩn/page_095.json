@@ -1,0 +1,132 @@
+[
+  {
+    "bbox": [
+      148,
+      152,
+      1500,
+      247
+    ],
+    "category": "Text",
+    "text": "Xác định giao điểm $E$ của hai đường thẳng đó bằng công cụ “Giao điểm của 2 đối tượng”. Vẽ vecto $\\overline{AE}$."
+  },
+  {
+    "bbox": [
+      148,
+      275,
+      961,
+      322
+    ],
+    "category": "Text",
+    "text": "Theo nguyên tắc hình bình hành, ta có: $\\overline{AE} = \\overline{AB} + \\overline{AC}$."
+  },
+  {
+    "bbox": [
+      406,
+      344,
+      1243,
+      699
+    ],
+    "category": "Picture",
+    "text": ""
+  },
+  {
+    "bbox": [
+      766,
+      732,
+      885,
+      765
+    ],
+    "category": "Caption",
+    "text": "Hình T.9"
+  },
+  {
+    "bbox": [
+      148,
+      782,
+      1500,
+      889
+    ],
+    "category": "Text",
+    "text": "Bước 5. Sử dụng công cụ vẽ đường thẳng song song để vẽ các đường thẳng song song với các vecto $\\overline{AD}$, $\\overline{AE}$ và xác định giao điểm $F$ của hai đường thẳng đó."
+  },
+  {
+    "bbox": [
+      419,
+      927,
+      1231,
+      1373
+    ],
+    "category": "Picture",
+    "text": ""
+  },
+  {
+    "bbox": [
+      758,
+      1397,
+      894,
+      1430
+    ],
+    "category": "Caption",
+    "text": "Hình T.10"
+  },
+  {
+    "bbox": [
+      148,
+      1441,
+      486,
+      1484
+    ],
+    "category": "Text",
+    "text": "Bước 6. Vẽ vecto $\\overline{AF}$."
+  },
+  {
+    "bbox": [
+      148,
+      1512,
+      1195,
+      1560
+    ],
+    "category": "Text",
+    "text": "Theo nguyên tắc hình bình hành, ta có: $\\overline{AF} = \\overline{AE} + \\overline{AD} = \\overline{AB} + \\overline{AC} + \\overline{AD}$."
+  },
+  {
+    "bbox": [
+      148,
+      1582,
+      671,
+      1630
+    ],
+    "category": "Text",
+    "text": "Vậy $\\overline{AF}$ chính là vecto $\\vec{u}$ cần dụng."
+  },
+  {
+    "bbox": [
+      419,
+      1661,
+      1231,
+      2103
+    ],
+    "category": "Picture",
+    "text": ""
+  },
+  {
+    "bbox": [
+      758,
+      2126,
+      890,
+      2158
+    ],
+    "category": "Caption",
+    "text": "Hình T.11"
+  },
+  {
+    "bbox": [
+      1510,
+      2211,
+      1550,
+      2244
+    ],
+    "category": "Page-footer",
+    "text": "93"
+  }
+]

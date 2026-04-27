@@ -1,0 +1,152 @@
+[
+  {
+    "bbox": [
+      174,
+      145,
+      1207,
+      344
+    ],
+    "category": "Table",
+    "text": "<table><tr><td>Chỉ số IQ</td><td>Dưới 70</td><td>[70; 85)</td><td>[85; 115)</td><td>[115; 130)</td><td>[130; 145)</td><td>Từ 145 trở lên</td></tr><tr><td>Số người</td><td>2</td><td>15</td><td>45</td><td>20</td><td>15</td><td>3</td></tr></table>"
+  },
+  {
+    "bbox": [
+      154,
+      347,
+      785,
+      387
+    ],
+    "category": "Text",
+    "text": "a) Nêu các nhóm số liệu và tần số tương ứng."
+  },
+  {
+    "bbox": [
+      154,
+      390,
+      1228,
+      468
+    ],
+    "category": "Text",
+    "text": "b) Người có chỉ số IQ từ 85 đến dưới 115 là ở mức trung bình. Xác định tỉ lệ người có IQ cao hơn mức trung bình."
+  },
+  {
+    "bbox": [
+      117,
+      487,
+      178,
+      516
+    ],
+    "category": "Section-header",
+    "text": "###"
+  },
+  {
+    "bbox": [
+      154,
+      525,
+      1226,
+      603
+    ],
+    "category": "Text",
+    "text": "a) Các nhóm số liệu gồm Dưới 70; [70; 85); [85; 115); [115; 130); [130; 145); Từ 145 trở lên với tần số tương ứng là 2, 15, 45, 20, 15, 3."
+  },
+  {
+    "bbox": [
+      154,
+      606,
+      1228,
+      685
+    ],
+    "category": "Text",
+    "text": "b) Số người có chỉ số IQ cao hơn mức trung bình là 20 + 15 + 3 = 38. Vậy tỉ lệ người có chỉ số IQ cao hơn mức trung bình là 38/100 = 38%."
+  },
+  {
+    "bbox": [
+      114,
+      699,
+      1228,
+      914
+    ],
+    "category": "List-item",
+    "text": "Ví dụ 2. Theo Tổ chức Y tế Thế giới (WHO), thiếu là tình trạng giảm lượng huyết sắc tố (Hb) dẫn tới sự thiếu cung cấp oxygen cho các mô trong cơ thể. Đối với nam giới trên 15 tuổi, chỉ số Hb (đơn vị tính là g/l) lớn hơn hoặc bằng 130 được xem là không bị thiếu , từ 110 đến dưới 130 là thiếu mức nhẹ, từ 80 đến dưới 110 là thiếu mức vừa, dưới 80 là mức nặng. Cho chỉ số Hb của một số học sinh nam lớp 12 cho kết quả như sau:"
+  },
+  {
+    "bbox": [
+      285,
+      918,
+      1095,
+      1027
+    ],
+    "category": "Text",
+    "text": "132, 135, 137, 131, 129, 125, 140, 147, 138, 137, 128, 112, 127, 129, 125, 98, 139, 138, 139, 141, 140, 105, 136, 133, 137, 138, 108, 133, 136, 141, 144, 134, 136, 137, 142."
+  },
+  {
+    "bbox": [
+      154,
+      1034,
+      929,
+      1074
+    ],
+    "category": "Text",
+    "text": "Ghép nhóm cho mẫu số liệu này theo mức độ thiếu ."
+  },
+  {
+    "bbox": [
+      117,
+      1093,
+      178,
+      1123
+    ],
+    "category": "Section-header",
+    "text": "###"
+  },
+  {
+    "bbox": [
+      154,
+      1132,
+      1228,
+      1247
+    ],
+    "category": "Text",
+    "text": "Có 25 học sinh có chỉ số Hb từ 130 trở lên (không bị thiếu ), 7 học sinh có chỉ số Hb từ 110 đến dưới 130 (th mức nhẹ), 3 học sinh có chỉ số Hb từ 80 đến dưới 110 (th mức trung bình). Ta có mẫu số liệu ghép nhóm:"
+  },
+  {
+    "bbox": [
+      157,
+      1262,
+      1183,
+      1400
+    ],
+    "category": "Table",
+    "text": "<table><tr><td>Chỉ số Hb (g/l)</td><td>Từ 130 trở lên</td><td>[110; 130)</td><td>[80; 110)</td></tr><tr><td>Số học sinh</td><td>25</td><td>7</td><td>3</td></tr></table>"
+  },
+  {
+    "bbox": [
+      117,
+      1451,
+      277,
+      1491
+    ],
+    "category": "Section-header",
+    "text": "## C. BÀI TẬP"
+  },
+  {
+    "bbox": [
+      114,
+      1510,
+      1228,
+      1687
+    ],
+    "category": "List-item",
+    "text": "3.1. Từ 1/7/2019, dựa trên thu nhập bình quân đâu người (kí hiệu là GNIPC, tính theo đô la Mĩ), Ngân hàng Thế giới xác định một nền kinh tế ở mức thu nhập thấp nếu GNIPC nhỏ hơn 1 026, ở mức thu nhập dưới trung bình nếu GNIPC từ 1 026 đến dưới 3 996, ở mức thu nhập trên trung bình nếu GNIPC từ 3 996 đến dưới 12 376 và ở mức thu nhập cao nếu GNIPC từ 12 376 trở lên"
+  },
+  {
+    "bbox": [
+      1195,
+      1803,
+      1228,
+      1830
+    ],
+    "category": "Page-footer",
+    "text": "45"
+  }
+]

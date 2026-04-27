@@ -1,0 +1,71 @@
+[
+  {
+    "bbox": [
+      98,
+      122,
+      339,
+      322
+    ],
+    "category": "Page-header",
+    "text": "KẾT HỒI TRI THỨC\nVỚI CUỘC SỐNG"
+  },
+  {
+    "bbox": [
+      376,
+      117,
+      1252,
+      234
+    ],
+    "category": "Page-header",
+    "text": "CUNG THẾ ANH – TRẦN VĂN TẤN – ĐĂNG HÙNG THẢNG (đồng Chủ biên)\nTRẦN MẠNH CƯƠNG – LÊ VĂN CƯƠNG – NGUYỄN ĐẠT ĐĂNG\nLÊ VĂN HIỆN – TRẦN ĐÌNH KẾ – PHẠM ANH MINH – NGUYỄN THỊ KIM SƠN"
+  },
+  {
+    "bbox": [
+      161,
+      328,
+      812,
+      676
+    ],
+    "category": "Title",
+    "text": "Bài tập\nTOÁN"
+  },
+  {
+    "bbox": [
+      958,
+      499,
+      1119,
+      726
+    ],
+    "category": "Text",
+    "text": "11\nTẬP HAI"
+  },
+  {
+    "bbox": [
+      0,
+      744,
+      1372,
+      1701
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      98,
+      1682,
+      185,
+      1797
+    ],
+    "category": "Page-footer",
+    "text": "GD"
+  },
+  {
+    "bbox": [
+      196,
+      1752,
+      810,
+      1797
+    ],
+    "category": "Page-footer",
+    "text": "NHÀ XUẤT BẢN GIÁO DỤC VIỆT NAM"
+  }
+]

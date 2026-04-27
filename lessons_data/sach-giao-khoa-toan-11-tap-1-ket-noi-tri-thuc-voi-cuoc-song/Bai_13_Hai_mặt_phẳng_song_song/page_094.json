@@ -1,0 +1,222 @@
+[
+  {
+    "bbox": [
+      167,
+      187,
+      1013,
+      272
+    ],
+    "category": "Text",
+    "text": "Hình lăng trụ tư giác $ABCD.A'B'C'D'$ có hai đáy là hình bình hành được gọi là hình."
+  },
+  {
+    "bbox": [
+      167,
+      286,
+      1013,
+      374
+    ],
+    "category": "List-item",
+    "text": "- Các catch điểm $A$ và $C'$, $B$ và $D'$, $C$ và $A'$, $D$ và $B'$ được gọi là các định đối diện của hình."
+  },
+  {
+    "bbox": [
+      167,
+      388,
+      1013,
+      476
+    ],
+    "category": "List-item",
+    "text": "- Các đoạn thẳng $AC'$, $BD'$, $CA'$ và $DB'$ được gọi là các đường chéo của hình."
+  },
+  {
+    "bbox": [
+      167,
+      492,
+      1013,
+      620
+    ],
+    "category": "List-item",
+    "text": "- Các catch tư giác $ABCD$ và $A'B'C'D'$, $ADD'A'$ và $BCC'B'$, $ABB'A'$ và $CDD'C'$ được gọi là hai mặt đối diện của hình."
+  },
+  {
+    "bbox": [
+      1100,
+      172,
+      1485,
+      394
+    ],
+    "category": "Text",
+    "text": "Hai định đối diện của hình là hai định không cùng thuộc bất kì mặt nào của hình. Hai mặt đối diện của hình là hai mặt không có điểm chung."
+  },
+  {
+    "bbox": [
+      1145,
+      419,
+      1388,
+      661
+    ],
+    "category": "Picture",
+    "text": ""
+  },
+  {
+    "bbox": [
+      106,
+      665,
+      1034,
+      794
+    ],
+    "category": "List-item",
+    "text": "Ví dụ 6. Cho hình $ABCD.A'B'C'D'$ (H.4.52). Chứng minh rằng các đường chéo $AC'$, $BD'$, $CA'$ và $DB'$ của hình cùng đi qua trung điểm của mỗi đường."
+  },
+  {
+    "bbox": [
+      150,
+      812,
+      217,
+      847
+    ],
+    "category": "Text",
+    "text": "Giải"
+  },
+  {
+    "bbox": [
+      147,
+      869,
+      1036,
+      1168
+    ],
+    "category": "Text",
+    "text": "Đáy $ABCD$ của hình là hình bình hành nên $AD // BC$ và $AD = BC$. mặt bên $BCC'B'$ của hình là hình bình hành nên $BC // B'C'$ và $BC = B'C'$. vậy $AD // B'C'$ và $AD = B'C'$, suy ra $ADC'B'$ là hình bình hành. Từ đó $AC'$ và $DB'$ cắt nhau tại trung điểm của mỗi đường. Tương tự $AC'$ và $BD'$, $AC'$ và $CA'$ cũng cắt nhau tại trung điểm của mỗi đường. vậy bốn đường chéo của hình cùng đi qua trung điểm của mỗi đường."
+  },
+  {
+    "bbox": [
+      1066,
+      745,
+      1530,
+      1059
+    ],
+    "category": "Picture",
+    "text": ""
+  },
+  {
+    "bbox": [
+      1202,
+      1081,
+      1340,
+      1114
+    ],
+    "category": "Caption",
+    "text": "Hình 4.52"
+  },
+  {
+    "bbox": [
+      106,
+      1194,
+      1499,
+      1281
+    ],
+    "category": "List-item",
+    "text": "Lpolation 6. Cho hình $ABCD.A'B'C'D'$. Chứng minh rằng hai mặt phẳng ($ADD'A'$) và ($BCC'B'$) song song với nhau."
+  },
+  {
+    "bbox": [
+      150,
+      1298,
+      796,
+      1339
+    ],
+    "category": "Text",
+    "text": "Nhận xét. Từ Ví dụ 6 và Lpolation 6, ta có:"
+  },
+  {
+    "bbox": [
+      147,
+      1353,
+      1236,
+      1398
+    ],
+    "category": "List-item",
+    "text": "- Các đường chéo của hình cùng đi qua trung điểm của mỗi đường;"
+  },
+  {
+    "bbox": [
+      147,
+      1410,
+      1496,
+      1455
+    ],
+    "category": "List-item",
+    "text": "- Các mặt đối diện của hình song song với nhau và có thể coi là hai đáy của hình."
+  },
+  {
+    "bbox": [
+      106,
+      1498,
+      1034,
+      1824
+    ],
+    "category": "List-item",
+    "text": "Vận dụng 2. Để xác định mực nước trong một chiếc bể có dạng hình, bác Hà đặt một thanh gỗ đủ dài vào trong bể sao cho một đâu của thanh gỗ dựa vào mép của nắp bể, đâu còn lại nằm trên đáy bể (H.4.53). Sau đó bác Hà rút thanh gỗ ra ngoài và tính tỉ lệ giữa độ dài của phần thanh gỗ bị ngâm trong nước và độ dài của cả thanh gỗ. Tỉ lệ này chính bằng tỉ lệ giữa mực nước và chiều cao của bể. Hãy giải thích vì sao."
+  },
+  {
+    "bbox": [
+      1069,
+      1492,
+      1545,
+      1859
+    ],
+    "category": "Picture",
+    "text": ""
+  },
+  {
+    "bbox": [
+      1226,
+      1883,
+      1359,
+      1915
+    ],
+    "category": "Caption",
+    "text": "Hình 4.53"
+  },
+  {
+    "bbox": [
+      150,
+      1908,
+      312,
+      1964
+    ],
+    "category": "Section-header",
+    "text": "BÀI TẬP"
+  },
+  {
+    "bbox": [
+      147,
+      2002,
+      1499,
+      2089
+    ],
+    "category": "List-item",
+    "text": "4.21. Trong không gian cho ba mặt phẳng phân biệt ($P$), ($Q$), ($R$). Nhữngerd minh đề nào sau đây là đúng?"
+  },
+  {
+    "bbox": [
+      192,
+      2101,
+      1355,
+      2146
+    ],
+    "category": "List-item",
+    "text": "a) Nếu ($P$) chứa một đường thẳng song song với ($Q$) thì ($P$) song song với ($Q$)."
+  },
+  {
+    "bbox": [
+      1509,
+      2205,
+      1550,
+      2238
+    ],
+    "category": "Page-footer",
+    "text": "93"
+  }
+]

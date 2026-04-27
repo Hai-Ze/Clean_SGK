@@ -1,0 +1,232 @@
+[
+  {
+    "bbox": [
+      526,
+      184,
+      1149,
+      321
+    ],
+    "category": "Page-header",
+    "text": "HOẠT ĐỘNG THỰC HÀNH TRẢI NGHIỆM HÌNH HỌC"
+  },
+  {
+    "bbox": [
+      152,
+      406,
+      1501,
+      495
+    ],
+    "category": "Text",
+    "text": "Phụ thuộc vào từng tình huống thực tế cụ thể, ta có thể thực hiện các hoạt động phù hợp để có trải nghiệm Hình học. Sau đây là một số tình huống gợi ý."
+  },
+  {
+    "bbox": [
+      152,
+      548,
+      899,
+      604
+    ],
+    "category": "Section-header",
+    "text": "## 1. GẤP GIẤY TẠO DỰNG HÌNH KHÔNG GIAN"
+  },
+  {
+    "bbox": [
+      152,
+      626,
+      1501,
+      715
+    ],
+    "category": "Text",
+    "text": "Từ một tấm bìa hình vuông (quy ước), em hãy cắt, gấp, dán các mép bìa để được các hình sau mà các đường ghép, dán chỉ ở các cạnh của hình:"
+  },
+  {
+    "bbox": [
+      152,
+      738,
+      1150,
+      783
+    ],
+    "category": "List-item",
+    "text": "a) Thùng không nắp hình hộ chữ nhật (đáy liền; không ghép, dán)."
+  },
+  {
+    "bbox": [
+      152,
+      805,
+      1126,
+      850
+    ],
+    "category": "List-item",
+    "text": "b) Thùng không nắp hình lập phương (đáy liền; không ghép, dán)."
+  },
+  {
+    "bbox": [
+      152,
+      873,
+      1377,
+      918
+    ],
+    "category": "List-item",
+    "text": "c) Hình lăng trụ đều không có hai đáy (chỉ dán 1 cạnh bên, các cạnh còn lại là liền)."
+  },
+  {
+    "bbox": [
+      152,
+      941,
+      1249,
+      986
+    ],
+    "category": "List-item",
+    "text": "d) Thùng không nắp hình lăng trụ lục giác đều (đáy liền; không ghép, dán)."
+  },
+  {
+    "bbox": [
+      152,
+      1009,
+      938,
+      1054
+    ],
+    "category": "List-item",
+    "text": "e) Hình chóp tứ giác đều (đáy liền; không ghép, dán)."
+  },
+  {
+    "bbox": [
+      152,
+      1077,
+      833,
+      1122
+    ],
+    "category": "List-item",
+    "text": "f) Thùng không nắp hình chóp cụt tứ giác đều."
+  },
+  {
+    "bbox": [
+      152,
+      1145,
+      1211,
+      1190
+    ],
+    "category": "List-item",
+    "text": "g) Hình tức diện đều (chỉ dán 3 cạnh cùng xuất phát từ một đỉnh nào đó)."
+  },
+  {
+    "bbox": [
+      152,
+      1213,
+      553,
+      1258
+    ],
+    "category": "Section-header",
+    "text": "* **Dụng cụ cần chuẩn bị:**"
+  },
+  {
+    "bbox": [
+      194,
+      1277,
+      1283,
+      1322
+    ],
+    "category": "List-item",
+    "text": "- Một số tấm bìa hình vuông (vùa có độ cứng nhất định, vùa có để gấp)."
+  },
+  {
+    "bbox": [
+      194,
+      1343,
+      1043,
+      1388
+    ],
+    "category": "List-item",
+    "text": "- Thước thẳng có chia vạch đo độ dài, ê ke, compa, bút."
+  },
+  {
+    "bbox": [
+      194,
+      1411,
+      471,
+      1456
+    ],
+    "category": "List-item",
+    "text": "- Băng dính, kéo."
+  },
+  {
+    "bbox": [
+      152,
+      1477,
+      1501,
+      1562
+    ],
+    "category": "List-item",
+    "text": "* **Gợi ý thực hiện:** Xem lại các bài tập về cách tạo thùng không nắp có dạng hình hộ chữ nhật, hình chóp cụt tứ giác đều, từ đó tìm cách làm đối với các hình còn lại."
+  },
+  {
+    "bbox": [
+      152,
+      1615,
+      592,
+      1664
+    ],
+    "category": "Section-header",
+    "text": "## 2. ĐO ĐẠC VÀ TÍNH TOÁN"
+  },
+  {
+    "bbox": [
+      152,
+      1680,
+      1501,
+      1853
+    ],
+    "category": "Text",
+    "text": "Hãy thực hiện đo và tính góc giữa đường thẳng và mặt phẳng, số đo góc diện, khoảng cách từ một điểm đến một mặt phẳng, khoảng cách giữa hai đường thẳng chéo nhau, thể tích của một khối hình, trong một số tình huống bắt gặp hoặc trong một số tình huống tạo dựng. Sau đây là một số gợi ý:"
+  },
+  {
+    "bbox": [
+      152,
+      1868,
+      1247,
+      1913
+    ],
+    "category": "Text",
+    "text": "a) Đo góc giữa đường thẳng chứa tia sáng mặt trời và mặt đất phẳng"
+  },
+  {
+    "bbox": [
+      152,
+      1928,
+      550,
+      1973
+    ],
+    "category": "Section-header",
+    "text": "* **Dụng cụ cần chuẩn bị:**"
+  },
+  {
+    "bbox": [
+      194,
+      1980,
+      1192,
+      2025
+    ],
+    "category": "List-item",
+    "text": "- Cọc nhỏ thẳng cao 1 m, thước dây đo độ dài, hình hộ chữ nhật."
+  },
+  {
+    "bbox": [
+      194,
+      2032,
+      637,
+      2077
+    ],
+    "category": "List-item",
+    "text": "- áy tính cầm tay, giấy, bút."
+  },
+  {
+    "bbox": [
+      87,
+      2204,
+      143,
+      2239
+    ],
+    "category": "Page-footer",
+    "text": "102"
+  }
+]

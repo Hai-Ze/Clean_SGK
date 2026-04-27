@@ -1,0 +1,160 @@
+[
+  {
+    "bbox": [
+      147,
+      129,
+      1501,
+      301
+    ],
+    "category": "Text",
+    "text": "Chú ý. Hệ số biến dạng trên mỗi trục đo phụ thuộc vào vị trí tương đối của mỗi trục với mặt phẳng chiếu và phụ thuộc vào phương chiếu. Mục 2 của bài này sẽ trình bày một phép chiếu trục đo đặc biệt mà ở đó các hệ số biến dạng được lựa chọn để thuận tiện cho việc vẽ hình chiếu trục đo của vật thể."
+  },
+  {
+    "bbox": [
+      106,
+      379,
+      1497,
+      467
+    ],
+    "category": "List-item",
+    "text": "Ví dụ 7. Cho một hình lập phương có độ dài mỗi cạnh là 6 cm. Hình chiếu trục đo của hình lập phương được cho như trong Hình 3.22a. Tính hệ số biến dạng theo mỗi trục đo."
+  },
+  {
+    "bbox": [
+      230,
+      515,
+      1396,
+      1000
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      761,
+      1034,
+      886,
+      1065
+    ],
+    "category": "Caption",
+    "text": "Hình 3.22"
+  },
+  {
+    "bbox": [
+      150,
+      1088,
+      217,
+      1122
+    ],
+    "category": "Section-header",
+    "text": "Giải"
+  },
+  {
+    "bbox": [
+      150,
+      1139,
+      1497,
+      1183
+    ],
+    "category": "Text",
+    "text": "Gọi O, A, B, C là các định của hình lập phương có hình chiếu lần lượt là O', A', B', C'."
+  },
+  {
+    "bbox": [
+      150,
+      1186,
+      1497,
+      1269
+    ],
+    "category": "Text",
+    "text": "Khi đó $OA = OB = OC = 6$ cm và các hệ số biến dạng lần lượt là $p = \\frac{O'A'}{OA} = \\frac{3}{6} = 0,5$;"
+  },
+  {
+    "bbox": [
+      150,
+      1243,
+      775,
+      1327
+    ],
+    "category": "Formula",
+    "text": "$$\nq = \\frac{O'B'}{OB} = \\frac{3}{6} = 0,5 \\text{ và } r = \\frac{O'C'}{OC} = \\frac{2}{6} \\approx 0,33.\n$$"
+  },
+  {
+    "bbox": [
+      106,
+      1389,
+      1497,
+      1477
+    ],
+    "category": "List-item",
+    "text": "Lpolation 7. Hình chiếu trục đo của một hình集合 chữ nhật được cho như trong Hình 3.21b. Biết các hệ số biến dạng là $p = 1$, $q = r = 0,5$. Tính kích thước thực tế của hình集合 chữ nhật đó."
+  },
+  {
+    "bbox": [
+      106,
+      1565,
+      864,
+      1862
+    ],
+    "category": "List-item",
+    "text": "HĐ7. Cho hình tử diện vuông OABC có các cạnh OA, OB, OC bằng nhau và lần lượt nằm trên các trục Ox, Oy, Oz đối một vuông góc. Xét phép chiếu vuông góc lên mặt phẳng (P) đi qua O sao cho các trục Ox, Oy, Oz tạo với (P) các góc bằng nhau (H.3.22a). Gọi A', B', C' lần lượt là hình chiếu của A, B, C."
+  },
+  {
+    "bbox": [
+      150,
+      1878,
+      773,
+      1923
+    ],
+    "category": "List-item",
+    "text": "a) Chứng minh rằng ABC là tam giác đều."
+  },
+  {
+    "bbox": [
+      150,
+      1938,
+      1497,
+      2026
+    ],
+    "category": "List-item",
+    "text": "b)解法 thích tại sao các khoảng cách từ A, B, C đến (P) bằng nhau, từ đó suy ra mặt phẳng (ABC) song song với mặt phẳng (P)."
+  },
+  {
+    "bbox": [
+      150,
+      2037,
+      1497,
+      2123
+    ],
+    "category": "List-item",
+    "text": "c) Gọi I là tâm tam giác đều ABC. 解法 thích tại sao $\\widehat{A'O'B'} = \\widehat{AIB}$, từ đó suy ra $\\widehat{A'O'B'} = \\widehat{B'O'C'} = \\widehat{A'O'C'} = 120^\\circ$."
+  },
+  {
+    "bbox": [
+      961,
+      1559,
+      1453,
+      1636
+    ],
+    "category": "Text",
+    "text": "Trong HĐ3, $AIB.A'O'B'$ là hình lăng trụ đứng tam giác."
+  },
+  {
+    "bbox": [
+      1138,
+      1663,
+      1385,
+      1899
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      94,
+      2206,
+      135,
+      2239
+    ],
+    "category": "Page-footer",
+    "text": "62"
+  }
+]

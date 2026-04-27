@@ -1,0 +1,42 @@
+[
+  {
+    "bbox": [
+      117,
+      145,
+      1230,
+      283
+    ],
+    "category": "Text",
+    "text": "CUNG THẾ ANH – TRẦN VĂN TẤN – ĐẠNG HÙNG THẢNG (đồng Chủ biên) TRẦN MẠNH CƯỜNG – LÊ VĂN CƯỜNG – NGUYỄN ĐẠT ĐĂNG – LÊ VĂN HIỆN TRẦN ĐÌNH KẾ – PHẠM ANH MINH – NGUYỄN THỊ KIM SƠN"
+  },
+  {
+    "bbox": [
+      236,
+      547,
+      1072,
+      1055
+    ],
+    "category": "Title",
+    "text": "Bài tập TOÁN 11 TẬP HAI"
+  },
+  {
+    "bbox": [
+      414,
+      1067,
+      949,
+      1231
+    ],
+    "category": "Text",
+    "text": "KẾT NỐI TRI THỨC VỚI CUỘC SỐNG"
+  },
+  {
+    "bbox": [
+      365,
+      1671,
+      977,
+      1721
+    ],
+    "category": "Text",
+    "text": "NHÀ XUẤT BẢN GIÁO DỤC VIỆT NAM"
+  }
+]

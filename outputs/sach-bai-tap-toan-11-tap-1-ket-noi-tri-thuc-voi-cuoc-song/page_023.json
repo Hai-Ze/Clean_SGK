@@ -1,0 +1,182 @@
+[
+  {
+    "bbox": [
+      177,
+      149,
+      919,
+      233
+    ],
+    "category": "Formula",
+    "text": "$$\n\\text{b) Ta có } \\sin 2x - \\cos 3x = 0 \\Leftrightarrow \\cos 3x = \\cos\\left(\\frac{\\pi}{2} - 2x\\right)\n$$"
+  },
+  {
+    "bbox": [
+      504,
+      249,
+      1246,
+      429
+    ],
+    "category": "Formula",
+    "text": "$$\n\\Leftrightarrow \\begin{cases} 3x = \\left(\\frac{\\pi}{2} - 2x\\right) + k2\\pi \\\\ 3x = -\\left(\\frac{\\pi}{2} - 2x\\right) + k2\\pi \\end{cases} \\Leftrightarrow \\begin{cases} x = \\frac{\\pi}{10} + k\\frac{2\\pi}{5} \\\\ x = -\\frac{\\pi}{2} + k2\\pi \\end{cases} (k \\in \\mathbb{Z}).\n$$"
+  },
+  {
+    "bbox": [
+      177,
+      448,
+      882,
+      531
+    ],
+    "category": "Formula",
+    "text": "$$\n\\text{c) Ta có } \\sin x + \\cos 2x = 0 \\Leftrightarrow \\cos 2x = \\cos\\left(\\frac{\\pi}{2} + x\\right)\n$$"
+  },
+  {
+    "bbox": [
+      504,
+      547,
+      1244,
+      727
+    ],
+    "category": "Formula",
+    "text": "$$\n\\Leftrightarrow \\begin{cases} 2x = \\left(\\frac{\\pi}{2} + x\\right) + k2\\pi \\\\ 2x = -\\left(\\frac{\\pi}{2} + x\\right) + k2\\pi \\end{cases} \\Leftrightarrow \\begin{cases} x = \\frac{\\pi}{2} + k2\\pi \\\\ x = -\\frac{\\pi}{6} + k\\frac{2\\pi}{3} \\end{cases} (k \\in \\mathbb{Z}).\n$$"
+  },
+  {
+    "bbox": [
+      177,
+      745,
+      1063,
+      828
+    ],
+    "category": "Formula",
+    "text": "$$\n\\text{d) Ta có } \\tan x - \\cot x = 0 \\Leftrightarrow \\tan x = \\cot x \\Leftrightarrow \\tan x = \\tan\\left(\\frac{\\pi}{2} - x\\right)\n$$"
+  },
+  {
+    "bbox": [
+      530,
+      851,
+      1117,
+      922
+    ],
+    "category": "Formula",
+    "text": "$$\n\\Leftrightarrow x = \\frac{\\pi}{2} - x + k\\pi \\Leftrightarrow x = \\frac{\\pi}{4} + k\\frac{\\pi}{2} (k \\in \\mathbb{Z}).\n$$"
+  },
+  {
+    "bbox": [
+      137,
+      945,
+      625,
+      984
+    ],
+    "category": "Text",
+    "text": "Ví dụ 3.解 các phương trình sau:"
+  },
+  {
+    "bbox": [
+      177,
+      996,
+      487,
+      1035
+    ],
+    "category": "Formula",
+    "text": "$$\n\\text{a) } \\sin 2x + 2\\cos x = 0;\n$$"
+  },
+  {
+    "bbox": [
+      743,
+      994,
+      1045,
+      1035
+    ],
+    "category": "Formula",
+    "text": "$$\n\\text{b) } \\sin^3 x + \\cos^3 x = 0;\n$$"
+  },
+  {
+    "bbox": [
+      177,
+      1050,
+      665,
+      1107
+    ],
+    "category": "Formula",
+    "text": "$$\n\\text{c) } \\sin(x + 30^\\circ)\\cos(2x - 150^\\circ) = 0;\n$$"
+  },
+  {
+    "bbox": [
+      743,
+      1050,
+      1188,
+      1107
+    ],
+    "category": "Formula",
+    "text": "$$\n\\text{d) } (3\\tan x - \\sqrt{3})(2\\sin x - 1) = 0.\n$$"
+  },
+  {
+    "bbox": [
+      137,
+      1133,
+      203,
+      1164
+    ],
+    "category": "Text",
+    "text": "Giải"
+  },
+  {
+    "bbox": [
+      177,
+      1174,
+      953,
+      1212
+    ],
+    "category": "Formula",
+    "text": "$$\n\\text{a) Ta có } \\sin 2x + 2\\cos x = 0 \\Leftrightarrow 2\\sin x \\cos x + 2\\cos x = 0\n$$"
+  },
+  {
+    "bbox": [
+      243,
+      1222,
+      1148,
+      1384
+    ],
+    "category": "Formula",
+    "text": "$$\n\\Leftrightarrow 2\\cos x(\\sin x + 1) = 0 \\Leftrightarrow \\begin{cases} \\cos x = 0 \\\\ \\sin x = -1 \\end{cases} \\Leftrightarrow \\begin{cases} x = \\frac{\\pi}{2} + k\\pi \\\\ x = -\\frac{\\pi}{2} + k2\\pi \\end{cases} (k \\in \\mathbb{Z}).\n$$"
+  },
+  {
+    "bbox": [
+      177,
+      1401,
+      1106,
+      1451
+    ],
+    "category": "Formula",
+    "text": "$$\n\\text{b) Ta có } \\sin^3 x + \\cos^3 x = 0 \\Leftrightarrow \\sin^3 x = (-\\cos x)^3 \\Leftrightarrow \\sin x = -\\cos x\n$$"
+  },
+  {
+    "bbox": [
+      527,
+      1465,
+      1241,
+      1645
+    ],
+    "category": "Formula",
+    "text": "$$\n\\Leftrightarrow \\sin x = \\sin\\left(-\\frac{\\pi}{2} + x\\right) \\Leftrightarrow \\begin{cases} x = \\left(-\\frac{\\pi}{2} + x\\right) + k2\\pi \\\\ x = \\pi - \\left(-\\frac{\\pi}{2} + x\\right) + k2\\pi \\end{cases}.\n$$"
+  },
+  {
+    "bbox": [
+      177,
+      1664,
+      1073,
+      1739
+    ],
+    "category": "Formula",
+    "text": "$$\n\\text{Từ đó, ta được nghiệm của phương trình là: } x = \\frac{3\\pi}{4} + k\\pi (k \\in \\mathbb{Z}).\n$$"
+  },
+  {
+    "bbox": [
+      137,
+      1803,
+      175,
+      1832
+    ],
+    "category": "Page-footer",
+    "text": "22"
+  }
+]

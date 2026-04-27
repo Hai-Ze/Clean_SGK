@@ -1,0 +1,161 @@
+[
+  {
+    "bbox": [
+      115,
+      145,
+      1212,
+      187
+    ],
+    "category": "List-item",
+    "text": "2.14. Find $x$ to $2x$, $3x + 2$ and $5x + 3$ are the numbers of rows in a pyramid."
+  },
+  {
+    "bbox": [
+      115,
+      195,
+      1229,
+      273
+    ],
+    "category": "List-item",
+    "text": "2.15. The total of a bag of how many numbers of the first row of a pyramid of one level is 78 and the total of the last row is -4. Find the total of the pyramid."
+  },
+  {
+    "bbox": [
+      115,
+      286,
+      782,
+      570
+    ],
+    "category": "List-item",
+    "text": "2.16. One side of the pyramid is 2.4 m, the base is 1.2 m. The number of rows is 10 cm × 10 cm. Find the number of rows on each side. How many rows are needed to reach the top?"
+  },
+  {
+    "bbox": [
+      820,
+      303,
+      1185,
+      500
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      115,
+      580,
+      1229,
+      656
+    ],
+    "category": "List-item",
+    "text": "2.17. One pyramid with 30 levels. How many rows are needed?"
+  },
+  {
+    "bbox": [
+      154,
+      657,
+      805,
+      697
+    ],
+    "category": "List-item",
+    "text": "a) How many rows are needed for the top?"
+  },
+  {
+    "bbox": [
+      154,
+      699,
+      796,
+      739
+    ],
+    "category": "List-item",
+    "text": "b) How many rows are needed to build the pyramid?"
+  },
+  {
+    "bbox": [
+      115,
+      753,
+      1229,
+      865
+    ],
+    "category": "List-item",
+    "text": "2.18. How many rows of a pyramid are there in a 2040 square base?"
+  },
+  {
+    "bbox": [
+      115,
+      875,
+      1229,
+      1019
+    ],
+    "category": "List-item",
+    "text": "2.19. If the number of rows of the pyramid is 35000, how many rows are needed to reach the top?"
+  },
+  {
+    "bbox": [
+      115,
+      1043,
+      1229,
+      1233
+    ],
+    "category": "List-item",
+    "text": "2.20. If $p, m$ and $q$ form a pyramid, find $m = \\frac{p+q}{2}$. How many rows are needed?"
+  },
+  {
+    "bbox": [
+      154,
+      1235,
+      833,
+      1273
+    ],
+    "category": "List-item",
+    "text": "a) How many rows are needed to build a pyramid with 4 and 12 rows."
+  },
+  {
+    "bbox": [
+      154,
+      1278,
+      802,
+      1319
+    ],
+    "category": "List-item",
+    "text": "b) How many rows are needed to build a pyramid with 16 and 91 rows."
+  },
+  {
+    "bbox": [
+      510,
+      1378,
+      833,
+      1517
+    ],
+    "category": "Section-header",
+    "text": "BÀI 7\nCẤP SỐ NHÂN"
+  },
+  {
+    "bbox": [
+      115,
+      1577,
+      481,
+      1616
+    ],
+    "category": "Section-header",
+    "text": "A. KIẾN THỨC CẦN NHỚ"
+  },
+  {
+    "bbox": [
+      115,
+      1637,
+      1229,
+      1749
+    ],
+    "category": "List-item",
+    "text": "1. A pyramid of $n$ rows has $n(n+1)/2$ numbers. How many rows are needed to reach the top?"
+  },
+  {
+    "bbox": [
+      1195,
+      1803,
+      1229,
+      1831
+    ],
+    "category": "Page-footer",
+    "text": "37"
+  }
+]

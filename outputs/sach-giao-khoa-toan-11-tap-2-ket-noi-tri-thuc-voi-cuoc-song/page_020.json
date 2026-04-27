@@ -1,0 +1,171 @@
+[
+  {
+    "bbox": [
+      106,
+      141,
+      733,
+      216
+    ],
+    "category": "Section-header",
+    "text": "Ví dụ 2. Vẽ đồ thị của hàm số $y = \\log_{\\frac{1}{2}} x$."
+  },
+  {
+    "bbox": [
+      150,
+      205,
+      217,
+      239
+    ],
+    "category": "Text",
+    "text": "Giải"
+  },
+  {
+    "bbox": [
+      150,
+      255,
+      935,
+      300
+    ],
+    "category": "Text",
+    "text": "Lập bảng giá trị của hàm số tại một số điểm như sau:"
+  },
+  {
+    "bbox": [
+      150,
+      316,
+      1429,
+      517
+    ],
+    "category": "Table",
+    "text": "<table><tr><td>$x$</td><td>$\\left(\\frac{1}{2}\\right)^{-3} = 8$</td><td>$\\left(\\frac{1}{2}\\right)^{-2} = 4$</td><td>$\\left(\\frac{1}{2}\\right)^{-1} = 2$</td><td>1</td><td>$\\frac{1}{2}$</td><td>$\\left(\\frac{1}{2}\\right)^2 = \\frac{1}{4}$</td><td>$\\left(\\frac{1}{2}\\right)^3 = \\frac{1}{8}$</td></tr><tr><td>$y = \\log_{\\frac{1}{2}} x$</td><td>-3</td><td>-2</td><td>-1</td><td>0</td><td>1</td><td>2</td><td>3</td></tr></table>"
+  },
+  {
+    "bbox": [
+      150,
+      544,
+      1057,
+      619
+    ],
+    "category": "Text",
+    "text": "Từ đó, ta vẽ được đồ thị của hàm số $y = \\log_{\\frac{1}{2}} x$ như Hình 6.4."
+  },
+  {
+    "bbox": [
+      392,
+      605,
+      1238,
+      1300
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      812,
+      1293,
+      930,
+      1325
+    ],
+    "category": "Caption",
+    "text": "Hình 6.4"
+  },
+  {
+    "bbox": [
+      106,
+      1353,
+      1497,
+      1438
+    ],
+    "category": "Section-header",
+    "text": "Vận dụng. Giải bài toán trong tình huống mở đầu (kết quả tính theo đơn vị triệu người và làm tròn đến chữ số thập phân thứ hai)."
+  },
+  {
+    "bbox": [
+      150,
+      1463,
+      295,
+      1513
+    ],
+    "category": "Section-header",
+    "text": "BÀI TẬP"
+  },
+  {
+    "bbox": [
+      150,
+      1515,
+      1307,
+      1604
+    ],
+    "category": "List-item",
+    "text": "6.15. Vẽ đồ thị của các hàm số sau: a) $y = 3^x$; b) $y = \\left(\\frac{1}{3}\\right)^x$."
+  },
+  {
+    "bbox": [
+      150,
+      1622,
+      1320,
+      1693
+    ],
+    "category": "List-item",
+    "text": "6.16. Vẽ đồ thị của các hàm số sau: a) $y = \\log x$; b) $y = \\log_{\\frac{1}{3}} x$."
+  },
+  {
+    "bbox": [
+      150,
+      1703,
+      1379,
+      1750
+    ],
+    "category": "List-item",
+    "text": "6.17. Tìm tập xác định của các hàm số sau: a) $y = \\log|x + 3|$; b) $y = \\ln(4 - x^2)$."
+  },
+  {
+    "bbox": [
+      150,
+      1761,
+      1499,
+      1855
+    ],
+    "category": "List-item",
+    "text": "6.18. Giả sử một chất phóng xạ bị phân rã theo cách sao cho khối lượng $m(t)$ của chất còn lại (tính bằng kilôgam) sau $t$ ngày được cho bởi hàm số $m(t) = 13e^{-0,015t}$."
+  },
+  {
+    "bbox": [
+      234,
+      1871,
+      956,
+      1915
+    ],
+    "category": "List-item",
+    "text": "a) Tìm khối lượng của chất đó tại thời điểm $t = 0$."
+  },
+  {
+    "bbox": [
+      234,
+      1930,
+      1066,
+      1975
+    ],
+    "category": "List-item",
+    "text": "b) Sau 45 ngày khối lượng chất đó còn lại là bao nhiêu?"
+  },
+  {
+    "bbox": [
+      150,
+      1993,
+      1499,
+      2205
+    ],
+    "category": "List-item",
+    "text": "6.19. Trong một nghiên cứu, một nhóm học sinh được cho xem cùng một danh sách các loài động vật và được kiểm tra lại xem họ còn nhớ bao nhiêu phần trăm danh sách đó sau mỗi tháng. Giả sử sau $t$ tháng, khả năng nhớ trung bình của nhóm học sinh đó được tính theo công thức $M(t) = 75 - 20\\ln(t + 1)$, $0 \\le t \\le 12$ (đơn vị: %). Hãy tính khả năng nhớ trung bình của nhóm học sinh đó sau 6 tháng."
+  },
+  {
+    "bbox": [
+      1513,
+      2205,
+      1550,
+      2238
+    ],
+    "category": "Page-footer",
+    "text": "19"
+  }
+]

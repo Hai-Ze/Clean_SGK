@@ -1,0 +1,260 @@
+[
+  {
+    "bbox": [
+      106,
+      141,
+      722,
+      224
+    ],
+    "category": "Text",
+    "text": "Ví dụ 1.解方程: $3^{x+1} = \\frac{1}{3^{1-2x}}$."
+  },
+  {
+    "bbox": [
+      150,
+      222,
+      217,
+      257
+    ],
+    "category": "Text",
+    "text": "Giải"
+  },
+  {
+    "bbox": [
+      148,
+      262,
+      781,
+      343
+    ],
+    "category": "Text",
+    "text": "Đưa về phải về cơ số 3, ta có $\\frac{1}{3^{1-2x}} = 3^{2x-1}$."
+  },
+  {
+    "bbox": [
+      150,
+      353,
+      1129,
+      398
+    ],
+    "category": "Text",
+    "text": "Từ đó phương trình trở thành $3^{x+1} = 3^{2x-1} \\Leftrightarrow x+1 = 2x-1 \\Leftrightarrow x = 2$."
+  },
+  {
+    "bbox": [
+      148,
+      413,
+      911,
+      458
+    ],
+    "category": "Text",
+    "text": "Vậy phương trình đã cho có nghiệm duy nhất $x = 2$."
+  },
+  {
+    "bbox": [
+      106,
+      514,
+      741,
+      561
+    ],
+    "category": "Text",
+    "text": "Ví dụ 2. 解方程: $10^{x-1} = 2\\,022$."
+  },
+  {
+    "bbox": [
+      150,
+      579,
+      217,
+      614
+    ],
+    "category": "Text",
+    "text": "Giải"
+  },
+  {
+    "bbox": [
+      150,
+      634,
+      1492,
+      680
+    ],
+    "category": "Text",
+    "text": "Lấy lôgarit thập phân hai về của phương trình ta được $x-1 = \\log 2\\,022$ hay $x = 1 + \\log 2\\,022$."
+  },
+  {
+    "bbox": [
+      150,
+      695,
+      1082,
+      740
+    ],
+    "category": "Text",
+    "text": "Vậy phương trình đã cho có nghiệm duy nhất $x = 1 + \\log 2\\,022$."
+  },
+  {
+    "bbox": [
+      106,
+      787,
+      719,
+      833
+    ],
+    "category": "Text",
+    "text": "Lernn tpt 1. 解方程"
+  },
+  {
+    "bbox": [
+      150,
+      838,
+      368,
+      920
+    ],
+    "category": "Formula",
+    "text": "a) $2^{3x-1} = \\frac{1}{2^{x+1}}$;"
+  },
+  {
+    "bbox": [
+      583,
+      855,
+      750,
+      898
+    ],
+    "category": "Formula",
+    "text": "b) $2e^{2x} = 5$."
+  },
+  {
+    "bbox": [
+      150,
+      970,
+      648,
+      1015
+    ],
+    "category": "Section-header",
+    "text": "2. PHƯƠNG TRÌNH LÔGARIT"
+  },
+  {
+    "bbox": [
+      106,
+      1034,
+      909,
+      1080
+    ],
+    "category": "Text",
+    "text": "H02. NHận biết nghiệm của phương trình lôgarit"
+  },
+  {
+    "bbox": [
+      150,
+      1097,
+      607,
+      1141
+    ],
+    "category": "Text",
+    "text": "Xét phương trình: $2\\log_2 x = -3$."
+  },
+  {
+    "bbox": [
+      150,
+      1156,
+      741,
+      1200
+    ],
+    "category": "Text",
+    "text": "a) Từ phương trình trên, hãy tính $\\log_2 x$."
+  },
+  {
+    "bbox": [
+      150,
+      1213,
+      1075,
+      1258
+    ],
+    "category": "Text",
+    "text": "b) Từ kết quả ở câu a và sử dụng định nghĩa lôgarit, hãy tìm x."
+  },
+  {
+    "bbox": [
+      171,
+      1341,
+      1020,
+      1386
+    ],
+    "category": "Text",
+    "text": "Phương trình lôgarit cơ bản có dạng $\\log_a x = b$ ($0 < a \\neq 1$)."
+  },
+  {
+    "bbox": [
+      171,
+      1398,
+      1130,
+      1443
+    ],
+    "category": "Text",
+    "text": "Phương trình lôgarit cơ bản $\\log_a x = b$ có nghiệm duy nhất $x = a^b$."
+  },
+  {
+    "bbox": [
+      150,
+      1507,
+      471,
+      1550
+    ],
+    "category": "Text",
+    "text": "Minh hoạ bằng đồ thị:"
+  },
+  {
+    "bbox": [
+      185,
+      1563,
+      677,
+      2003
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      974,
+      1563,
+      1465,
+      2003
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      765,
+      2013,
+      885,
+      2045
+    ],
+    "category": "Caption",
+    "text": "Hình 6.6"
+  },
+  {
+    "bbox": [
+      150,
+      2063,
+      1288,
+      2108
+    ],
+    "category": "Text",
+    "text": "Chú ý. Phương pháp giải phương trình lôgarit bằng cách đưa về cùng cơ số:"
+  },
+  {
+    "bbox": [
+      150,
+      2121,
+      861,
+      2166
+    ],
+    "category": "Text",
+    "text": "Nếu $u, v > 0$ và $0 < a \\neq 1$ thì $\\log_a u = \\log_a v \\Leftrightarrow u = v$."
+  },
+  {
+    "bbox": [
+      1509,
+      2204,
+      1548,
+      2239
+    ],
+    "category": "Page-footer",
+    "text": "21"
+  }
+]

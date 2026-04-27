@@ -1,0 +1,162 @@
+[
+  {
+    "bbox": [
+      122,
+      128,
+      1512,
+      339
+    ],
+    "category": "Text",
+    "text": "Xét $x \\in (2;3)$, ta có: $f(x) = x^2 - 5x + 9$ suy ra $f'(x) = 2x - 5 = 0 \\Leftrightarrow x = \\frac{5}{2}$ (thoả mãn điều kiện). Mặt khác, $f(\\frac{5}{2}) = \\frac{11}{4}$; $f(3) = 3$."
+  },
+  {
+    "bbox": [
+      122,
+      357,
+      1101,
+      439
+    ],
+    "category": "Text",
+    "text": "Vậy $\\min_{[0;3]} f(x) = f(0) = -1$; $\\max_{[0;3]} f(x) = f(2) = f(3) = 3$."
+  },
+  {
+    "bbox": [
+      79,
+      468,
+      1223,
+      565
+    ],
+    "category": "Text",
+    "text": "1.16. a) Ta có: $P' = -\\frac{3}{10}s^2 + 12s$; $P' = 0 \\Leftrightarrow s = 0$ hoặc $s = 40$."
+  },
+  {
+    "bbox": [
+      133,
+      583,
+      639,
+      635
+    ],
+    "category": "Text",
+    "text": "Lập bảng biến thiên hàm số:"
+  },
+  {
+    "bbox": [
+      284,
+      651,
+      1311,
+      1020
+    ],
+    "category": "Table",
+    "text": "<table><tr><td>s</td><td>0</td><td>40</td><td>+∞</td></tr><tr><td>P'</td><td>+</td><td>0</td><td>-</td></tr><tr><td>P</td><td>400</td><td>3 600</td><td>-∞</td></tr></table>"
+  },
+  {
+    "bbox": [
+      133,
+      1040,
+      1505,
+      1141
+    ],
+    "category": "Text",
+    "text": "Vậy để mang lại lợi nhuận tối đa, số tiền công ty phải chi cho广ảng cáo là 40 nghìn USD."
+  },
+  {
+    "bbox": [
+      133,
+      1153,
+      644,
+      1205
+    ],
+    "category": "Text",
+    "text": "b) Từ bảng biến thiên suy ra:"
+  },
+  {
+    "bbox": [
+      133,
+      1214,
+      1505,
+      1317
+    ],
+    "category": "Text",
+    "text": "+ Lợi nhuận của công ty tăng dẫn khi số tiền chi cho广ảng cáo tăng từ 0 đến 40 nghìn USD."
+  },
+  {
+    "bbox": [
+      133,
+      1327,
+      1505,
+      1430
+    ],
+    "category": "Text",
+    "text": "+ Lợi nhuận của công ty giảm dẫn khi số tiền chi cho广ảng cáo lớn hơn 40 nghìn USD và khi đó, càng tăng tiền广ảng cáo thì lợi nhuận càng giảm."
+  },
+  {
+    "bbox": [
+      77,
+      1446,
+      1505,
+      1552
+    ],
+    "category": "Text",
+    "text": "1.17. a) Ta có: $C'(x) = 3,6(-\\frac{2500}{x^2} + 1)$; $C'(x) = 0 \\Leftrightarrow x = 50$ (do $x \\in [10;75]$)."
+  },
+  {
+    "bbox": [
+      126,
+      1564,
+      1505,
+      1681
+    ],
+    "category": "Text",
+    "text": "Mặt khác, $C(10) = 936$; $C(50) = 360$; $C(75) = 390$. vậy xe tải đi với tốc độ 50 dặm/giờ thì chi phí nhiên liệu sẽ ít nhất."
+  },
+  {
+    "bbox": [
+      122,
+      1697,
+      1505,
+      1798
+    ],
+    "category": "Text",
+    "text": "b) Trong trường hợp người lái xe tải được trả lương 28 USD/giờ (khi xe chạy) thì chi phí $C(x)$ khi lái xe s dặm là"
+  },
+  {
+    "bbox": [
+      351,
+      1808,
+      1223,
+      1916
+    ],
+    "category": "Formula",
+    "text": "$$\nC(x) = 28 \\cdot \\frac{s}{x} + \\frac{s}{200} \\left( \\frac{2500}{x} + x \\right) = s \\left( \\frac{81}{2x} + \\frac{x}{200} \\right).\n$$"
+  },
+  {
+    "bbox": [
+      117,
+      1937,
+      1505,
+      2104
+    ],
+    "category": "Text",
+    "text": "Ta có: $C'(x) = s(-\\frac{81}{2x^2} + \\frac{1}{200})$. Suy ra $C'(x) < 0$ với mọi $x \\in [10;75]$, tức là hàm số $C(x)$ nghịch biến trên đoạn này."
+  },
+  {
+    "bbox": [
+      117,
+      2112,
+      1427,
+      2168
+    ],
+    "category": "Text",
+    "text": "Vậy khi xe tải di chuyển với tốc độ 75 dặm/giờ thì sẽ tiếtniêm chi phí nhất."
+  },
+  {
+    "bbox": [
+      1457,
+      2233,
+      1500,
+      2269
+    ],
+    "category": "Page-footer",
+    "text": "79"
+  }
+]

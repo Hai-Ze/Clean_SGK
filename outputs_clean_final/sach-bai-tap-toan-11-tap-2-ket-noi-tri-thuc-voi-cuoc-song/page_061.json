@@ -1,0 +1,172 @@
+[
+  {
+    "bbox": [
+      179,
+      145,
+      782,
+      185
+    ],
+    "category": "Text",
+    "text": "Thay $x = 0$ vào các đằng thức trên, ta được:"
+  },
+  {
+    "bbox": [
+      344,
+      196,
+      1025,
+      308
+    ],
+    "category": "Formula",
+    "text": "$$ f'(0) = 1 + \\frac{1}{\\cos^2 \\frac{\\pi}{4}} = 3, g'(0) = \\ln 2 \\text{ và } \\frac{f'(0)}{g'(0)} = \\frac{3}{\\ln 2}. $$"
+  },
+  {
+    "bbox": [
+      139,
+      351,
+      315,
+      391
+    ],
+    "category": "Section-header",
+    "text": "## C - Biosap"
+  },
+  {
+    "bbox": [
+      139,
+      414,
+      683,
+      451
+    ],
+    "category": "Text",
+    "text": "9.8. Tính đạo hàm của các hàm số sau:"
+  },
+  {
+    "bbox": [
+      179,
+      485,
+      494,
+      528
+    ],
+    "category": "Formula",
+    "text": "a) $y = (x + 1)^2(x^2 - 1)$;"
+  },
+  {
+    "bbox": [
+      744,
+      462,
+      1016,
+      552
+    ],
+    "category": "Formula",
+    "text": "b) $y = \\left(x^2 - \\frac{2}{\\sqrt{x}}\\right)^3$."
+  },
+  {
+    "bbox": [
+      139,
+      568,
+      683,
+      605
+    ],
+    "category": "Text",
+    "text": "9.9. Tính đạo hàm của các hàm số sau:"
+  },
+  {
+    "bbox": [
+      179,
+      617,
+      426,
+      697
+    ],
+    "category": "Formula",
+    "text": "a) $y = \\frac{x^2 - x + 1}{x + 2}$;"
+  },
+  {
+    "bbox": [
+      744,
+      617,
+      943,
+      701
+    ],
+    "category": "Formula",
+    "text": "b) $y = \\frac{1 - x^2}{x^2 + 1}$."
+  },
+  {
+    "bbox": [
+      139,
+      721,
+      1221,
+      806
+    ],
+    "category": "Text",
+    "text": "9.10. Cho hàm số $f(x) = \\frac{x}{\\sqrt{4 - x^2}}$ và $g(x) = \\frac{1}{x} + \\frac{1}{\\sqrt{x}} + x^2$. Tính $f'(0) - g'(1)$."
+  },
+  {
+    "bbox": [
+      139,
+      829,
+      1040,
+      907
+    ],
+    "category": "Text",
+    "text": "9.11. Tính đạo hàm của hàm số $y = 3 \\tan\\left(x + \\frac{\\pi}{4}\\right) - 2 \\cot\\left(\\frac{\\pi}{4} - x\\right)$."
+  },
+  {
+    "bbox": [
+      139,
+      928,
+      1252,
+      1058
+    ],
+    "category": "Text",
+    "text": "9.12. Cho hàm số $f(x) = \\cos^2 x + \\cos^2\\left(\\frac{2\\pi}{3} + x\\right) + \\cos^2\\left(\\frac{2\\pi}{3} - x\\right)$. Tính đạo hàm $f'(x)$ và chứng tỏ $f'(x) = 0$ với mọi $x \\in \\mathbb{R}$."
+  },
+  {
+    "bbox": [
+      139,
+      1080,
+      1252,
+      1210
+    ],
+    "category": "Text",
+    "text": "9.13. Cho hàm số $f(x) = 4 \\sin^2\\left(2x - \\frac{\\pi}{3}\\right)$. Chứng minh rằng $|f'(x)| \\le 8$ với mọi $x \\in \\mathbb{R}$. Tìm $x$ để $f'(x) = 8$."
+  },
+  {
+    "bbox": [
+      139,
+      1233,
+      1173,
+      1274
+    ],
+    "category": "Text",
+    "text": "9.14. Biết $y$ là hàm số của $x$ thoả mãn phương trình $xy = 1 + \\ln y$. Tính $y'(0)$."
+  },
+  {
+    "bbox": [
+      139,
+      1287,
+      1252,
+      1499
+    ],
+    "category": "Text",
+    "text": "9.15. Một vật được phóng thẳng đứng lên trên từ mặt đất với vận tốc ban đâu là $v_0$ (m/s) (bỏ qua sức cản của không khí) thì độ cao $h$ của vật (tính bằng mét) sau $t$ giây được cho bởi công thức $h = v_0 t - \\frac{1}{2}gt^2$ ($g$ là gia tốc trọng trường). Tìm vận tốc của vật khi chậm đất."
+  },
+  {
+    "bbox": [
+      139,
+      1522,
+      1252,
+      1728
+    ],
+    "category": "Text",
+    "text": "9.16. Chuyển động của một hạt trên một dây rung được cho bởi công thức $s(t) = 10 + \\sqrt{2} \\sin\\left(4\\pi t + \\frac{\\pi}{6}\\right)$, trong đó $s$ tính bằng centimét và $t$ tính bằng giây. Tính vận tốc của hạt sau $t$ giây. Vận tốc cực đại của hạt là bao nhiêu? (Làm tròn kết quả đến chữ số thập phân thứ nhất)."
+  },
+  {
+    "bbox": [
+      139,
+      1803,
+      174,
+      1831
+    ],
+    "category": "Page-footer",
+    "text": "60"
+  }
+]

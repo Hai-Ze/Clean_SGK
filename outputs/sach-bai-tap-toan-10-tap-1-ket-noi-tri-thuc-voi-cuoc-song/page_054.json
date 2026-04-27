@@ -1,0 +1,261 @@
+[
+  {
+    "bbox": [
+      138,
+      181,
+      1203,
+      239
+    ],
+    "category": "Text",
+    "text": "b) Theo quy tắc ba điểm, ta có $\\overline{AB} = \\overline{AM} + \\overline{MB}$; $\\overline{AC} = \\overline{AM} + \\overline{MC}$."
+  },
+  {
+    "bbox": [
+      186,
+      255,
+      1474,
+      308
+    ],
+    "category": "Formula",
+    "text": "$$\n\\text{Từ đó } \\overline{AB} + 2\\overline{AC} = (\\overline{AM} + \\overline{MB}) + 2(\\overline{AM} + \\overline{MC}) = 3\\overline{AM} + (\\overline{MB} + 2\\overline{MC}) = 3\\overline{AM}.\n$$"
+  },
+  {
+    "bbox": [
+      141,
+      327,
+      301,
+      371
+    ],
+    "category": "Section-header",
+    "text": "### Nhận xét"
+  },
+  {
+    "bbox": [
+      186,
+      382,
+      1462,
+      433
+    ],
+    "category": "List-item",
+    "text": "- Biểm $M$ trong ví dụ này được gọi là điểm chia đoạn thẳng $BC$ theo tỉ số $-2$."
+  },
+  {
+    "bbox": [
+      186,
+      442,
+      1485,
+      551
+    ],
+    "category": "List-item",
+    "text": "- Bằng lập luận tương tự ta chứng minh được điểm $M$ chia đoạn $AB$ theo tỉ số $k$ (tức là $\\overline{MA} = k\\overline{MB}$) khi và chỉ khi $\\overline{OA} - k\\overline{OB} = (1-k)\\overline{OM}, \\forall O$."
+  },
+  {
+    "bbox": [
+      138,
+      586,
+      1485,
+      692
+    ],
+    "category": "Text",
+    "text": "**Ví dụ 3.** Gọi $G$ và $G'$ theo thứ tự là trọng tâm của tam giác $ABC$ và tam giác $A'B'C'$. Chứng minh rằng $\\overline{AA'} + \\overline{BB'} + \\overline{CC'} = 3\\overline{GG'}$."
+  },
+  {
+    "bbox": [
+      141,
+      715,
+      217,
+      754
+    ],
+    "category": "Section-header",
+    "text": "###解"
+  },
+  {
+    "bbox": [
+      141,
+      773,
+      1365,
+      820
+    ],
+    "category": "Text",
+    "text": "Do $G$ là trọng tâm tam giác $ABC$, $G'$ là trọng tâm tam giác $A'B'C'$ nên ta có:"
+  },
+  {
+    "bbox": [
+      254,
+      836,
+      920,
+      889
+    ],
+    "category": "Formula",
+    "text": "$$\n\\overline{AG} + \\overline{BG} + \\overline{CG} = \\vec{0} \\quad (1)\n$$"
+  },
+  {
+    "bbox": [
+      186,
+      903,
+      920,
+      956
+    ],
+    "category": "Formula",
+    "text": "$$\n\\text{và } \\overline{G'A'} + \\overline{G'B'} + \\overline{G'C'} = \\vec{0}. \\quad (2)\n$$"
+  },
+  {
+    "bbox": [
+      141,
+      971,
+      600,
+      1020
+    ],
+    "category": "Text",
+    "text": "Theo quy tắc ba điểm, ta có"
+  },
+  {
+    "bbox": [
+      141,
+      1033,
+      1447,
+      1144
+    ],
+    "category": "Formula",
+    "text": "$$\n\\begin{aligned} \\overline{AA'} + \\overline{BB'} + \\overline{CC'} &= (\\overline{AG} + \\overline{GG'} + \\overline{G'A'}) + (\\overline{BG} + \\overline{GG'} + \\overline{G'B'}) + (\\overline{CG} + \\overline{GG'} + \\overline{G'C'}) \\\\ &= (\\overline{AG} + \\overline{BG} + \\overline{CG}) + 3\\overline{GG'} + (\\overline{G'A'} + \\overline{G'B'} + \\overline{G'C'}). \\end{aligned}\n$$"
+  },
+  {
+    "bbox": [
+      141,
+      1170,
+      942,
+      1224
+    ],
+    "category": "Formula",
+    "text": "$$\n\\text{Từ đó và (1), (2) suy ra } \\overline{AA'} + \\overline{BB'} + \\overline{CC'} = 3\\overline{GG'}.\n$$"
+  },
+  {
+    "bbox": [
+      141,
+      1253,
+      597,
+      1299
+    ],
+    "category": "Text",
+    "text": "**Ví dụ 4.** Cho tam giác $ABC$."
+  },
+  {
+    "bbox": [
+      141,
+      1309,
+      904,
+      1364
+    ],
+    "category": "Text",
+    "text": "a) Tìm điểm $M$ sao cho $\\overline{MA} - 2\\overline{MB} + 3\\overline{MC} = \\vec{0}$."
+  },
+  {
+    "bbox": [
+      141,
+      1375,
+      1089,
+      1436
+    ],
+    "category": "Text",
+    "text": "b) Tìm tập hợp các điểm $N$ thoả mãn $|\\overline{NA} + 3\\overline{NC}| = 4|\\overline{NB}|$."
+  },
+  {
+    "bbox": [
+      141,
+      1463,
+      217,
+      1502
+    ],
+    "category": "Section-header",
+    "text": "###解"
+  },
+  {
+    "bbox": [
+      141,
+      1517,
+      1485,
+      1568
+    ],
+    "category": "Text",
+    "text": "a) Giả sử tìm được điểm $M$ thoả mãn (H.4.9a). Khi đó, với $I$ là trung điểm $AC$, ta có"
+  },
+  {
+    "bbox": [
+      190,
+      1578,
+      1438,
+      1633
+    ],
+    "category": "Formula",
+    "text": "$$\n\\overline{MA} - 2\\overline{MB} + 3\\overline{MC} = (\\overline{MA} + \\overline{MC}) - 2(\\overline{MB} - \\overline{MC}) = 2\\overline{MI} - 2\\overline{CB} = 2(\\overline{MI} - \\overline{CB}).\n$$"
+  },
+  {
+    "bbox": [
+      186,
+      1646,
+      669,
+      1700
+    ],
+    "category": "Formula",
+    "text": "$$\n\\text{Khi đó } \\overline{MA} - 2\\overline{MB} + 3\\overline{MC} = \\vec{0}\n$$"
+  },
+  {
+    "bbox": [
+      190,
+      1717,
+      714,
+      1772
+    ],
+    "category": "Formula",
+    "text": "$$\n\\Leftrightarrow 2(\\overline{MI} - \\overline{CB}) = \\vec{0} \\Leftrightarrow \\overline{MI} = \\overline{CB}.\n$$"
+  },
+  {
+    "bbox": [
+      186,
+      1785,
+      823,
+      1927
+    ],
+    "category": "Text",
+    "text": "Do $B, C, I$ không cùng thuộc một đường thẳng, nên điều này tương đương với tử giác $BCMI$ là một hình bình hành."
+  },
+  {
+    "bbox": [
+      186,
+      1940,
+      823,
+      2132
+    ],
+    "category": "Text",
+    "text": "Vậy điểm $M$ cần tìm là định thứ tự của hình bình hành dụng trên hai cạnh $BC, BI$, tức là $M$ đối xứng với $B$ qua trung điểm của $IC$."
+  },
+  {
+    "bbox": [
+      847,
+      1696,
+      1485,
+      2057
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      1093,
+      2084,
+      1242,
+      2119
+    ],
+    "category": "Caption",
+    "text": "Hình 4.9a"
+  },
+  {
+    "bbox": [
+      1440,
+      2197,
+      1485,
+      2230
+    ],
+    "category": "Page-footer",
+    "text": "53"
+  }
+]

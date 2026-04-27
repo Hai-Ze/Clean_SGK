@@ -1,0 +1,322 @@
+[
+  {
+    "bbox": [
+      216,
+      176,
+      1138,
+      226
+    ],
+    "category": "List-item",
+    "text": "C. Chỉ có một số thực mà bình phương của nó bằng 15."
+  },
+  {
+    "bbox": [
+      216,
+      239,
+      814,
+      287
+    ],
+    "category": "List-item",
+    "text": "D. Nếu $x$ là một số thực thì $x^2 = 15$."
+  },
+  {
+    "bbox": [
+      169,
+      315,
+      1006,
+      365
+    ],
+    "category": "Text",
+    "text": "1.31. Trong cácoorhiemdeesau, orhiemdeenasong?"
+  },
+  {
+    "bbox": [
+      216,
+      382,
+      955,
+      432
+    ],
+    "category": "List-item",
+    "text": "A. Với mọi số thực $x$, nếu $x < -2$ thì $x^2 > 4$."
+  },
+  {
+    "bbox": [
+      216,
+      451,
+      955,
+      501
+    ],
+    "category": "List-item",
+    "text": "B. Với mọi số thực $x$, nếu $x^2 < 4$ thì $x < -2$."
+  },
+  {
+    "bbox": [
+      216,
+      520,
+      955,
+      570
+    ],
+    "category": "List-item",
+    "text": "C. Với mọi số thực $x$, nếu $x < -2$ thì $x^2 < 4$."
+  },
+  {
+    "bbox": [
+      216,
+      587,
+      955,
+      637
+    ],
+    "category": "List-item",
+    "text": "D. Với mọi số thực $x$, nếu $x^2 > 4$ thì $x > -2$."
+  },
+  {
+    "bbox": [
+      169,
+      667,
+      1346,
+      721
+    ],
+    "category": "Text",
+    "text": "1.32. M emh th ed phu d in cua m emh de de \"$x^2 + 3x + 1 > 0$, với mọi $x \\in \\mathbb{R}$\" là"
+  },
+  {
+    "bbox": [
+      216,
+      748,
+      891,
+      798
+    ],
+    "category": "List-item",
+    "text": "A. T on ta i $x \\in \\mathbb{R}$ sao cho $x^2 + 3x + 1 > 0$."
+  },
+  {
+    "bbox": [
+      216,
+      825,
+      891,
+      875
+    ],
+    "category": "List-item",
+    "text": "B. T on ta i $x \\in \\mathbb{R}$ sao cho $x^2 + 3x + 1 \\le 0$."
+  },
+  {
+    "bbox": [
+      216,
+      904,
+      891,
+      954
+    ],
+    "category": "List-item",
+    "text": "C. T on ta i $x \\in \\mathbb{R}$ sao cho $x^2 + 3x + 1 = 0$."
+  },
+  {
+    "bbox": [
+      216,
+      981,
+      891,
+      1031
+    ],
+    "category": "List-item",
+    "text": "D. T on ta i $x \\in \\mathbb{R}$ sao cho $x^2 + 3x + 1 < 0$."
+  },
+  {
+    "bbox": [
+      169,
+      1095,
+      388,
+      1143
+    ],
+    "category": "Section-header",
+    "text": "B – Tự luận"
+  },
+  {
+    "bbox": [
+      169,
+      1171,
+      916,
+      1221
+    ],
+    "category": "Text",
+    "text": "1.33. Xét tính đúng sai của cácm emh de de sau:"
+  },
+  {
+    "bbox": [
+      216,
+      1230,
+      1187,
+      1280
+    ],
+    "category": "List-item",
+    "text": "a) M ọi số tự nhiên có tận cùng bằng 0 đều chia hết cho 10;"
+  },
+  {
+    "bbox": [
+      216,
+      1293,
+      1008,
+      1343
+    ],
+    "category": "List-item",
+    "text": "b) Bình phương của mọi số thực đều lớn hơn 0;"
+  },
+  {
+    "bbox": [
+      216,
+      1352,
+      865,
+      1402
+    ],
+    "category": "List-item",
+    "text": "c) Tập rỗng là tập con của mọi tập hợp."
+  },
+  {
+    "bbox": [
+      169,
+      1429,
+      608,
+      1477
+    ],
+    "category": "Text",
+    "text": "1.34. Cho hai tập hợp sau:"
+  },
+  {
+    "bbox": [
+      296,
+      1487,
+      729,
+      1537
+    ],
+    "category": "Formula",
+    "text": "$$ A = \\{x \\in \\mathbb{N} | -4 \\le x \\le -1\\}; $$"
+  },
+  {
+    "bbox": [
+      963,
+      1487,
+      1372,
+      1537
+    ],
+    "category": "Formula",
+    "text": "$$ B = \\{x \\in \\mathbb{Z} | -1 \\le x \\le 3\\}. $$"
+  },
+  {
+    "bbox": [
+      216,
+      1556,
+      867,
+      1606
+    ],
+    "category": "Text",
+    "text": "Xét tính đúng sai của cácm emh de de sau:"
+  },
+  {
+    "bbox": [
+      216,
+      1617,
+      633,
+      1667
+    ],
+    "category": "List-item",
+    "text": "a) Tập hợp $A$ là tập rỗng;"
+  },
+  {
+    "bbox": [
+      216,
+      1680,
+      738,
+      1730
+    ],
+    "category": "List-item",
+    "text": "b) Tập hợp $B$ là tập con của $\\mathbb{R}$."
+  },
+  {
+    "bbox": [
+      169,
+      1751,
+      1485,
+      1801
+    ],
+    "category": "Text",
+    "text": "1.35. Biền D vào ô trống nếu m emh de de đúng, Biền S vào ô trống nếu m emh de de sai."
+  },
+  {
+    "bbox": [
+      216,
+      1814,
+      539,
+      1888
+    ],
+    "category": "List-item",
+    "text": "a) $3,274 \\in \\mathbb{Q}$ ☐;"
+  },
+  {
+    "bbox": [
+      596,
+      1814,
+      861,
+      1888
+    ],
+    "category": "List-item",
+    "text": "b) $\\mathbb{N} \\subset \\mathbb{Q}$ ☐;"
+  },
+  {
+    "bbox": [
+      910,
+      1814,
+      1191,
+      1888
+    ],
+    "category": "List-item",
+    "text": "c) $\\sqrt{2} \\in \\mathbb{R}$ ☐;"
+  },
+  {
+    "bbox": [
+      1248,
+      1814,
+      1501,
+      1888
+    ],
+    "category": "List-item",
+    "text": "d) $\\frac{3}{4} \\in \\mathbb{Z}$ ☐."
+  },
+  {
+    "bbox": [
+      169,
+      1935,
+      1381,
+      1985
+    ],
+    "category": "Text",
+    "text": "1.36. Hãy viết các tập hợp sau bằng cách liệt kê các phần tử của tập hợp."
+  },
+  {
+    "bbox": [
+      406,
+      1998,
+      1263,
+      2052
+    ],
+    "category": "Formula",
+    "text": "$$ A = \\{x \\in \\mathbb{Q} | (2x + 1)(x^2 + x - 1)(2x^2 - 3x + 1) = 0\\}; $$"
+  },
+  {
+    "bbox": [
+      606,
+      2067,
+      1069,
+      2121
+    ],
+    "category": "Formula",
+    "text": "$$ B = \\{x \\in \\mathbb{N} | x^2 > 2 \\text{ và } x < 4\\}. $$"
+  },
+  {
+    "bbox": [
+      169,
+      2196,
+      209,
+      2230
+    ],
+    "category": "Page-footer",
+    "text": "14"
+  }
+]

@@ -1,0 +1,119 @@
+[
+  {
+    "bbox": [
+      147,
+      152,
+      1499,
+      325
+    ],
+    "category": "Text",
+    "text": "Nhận xét. Bản vẽ kĩ thuật không nhất thiết phải thể hiện đầy đủ cả ba hình chiếu vuông góc, hoặc phải thể hiện đầy đủ cả hình chiếu vuông góc và hình chiếu trục đo của vật thể. Đối với một số vật thể đơn giản thì 2 hoặc 3 hình chiếu là đủ để giúp người đọc bản vẽ hình dung đầy đủ về vật thể."
+  },
+  {
+    "bbox": [
+      106,
+      353,
+      1499,
+      483
+    ],
+    "category": "List-item",
+    "text": "Ví dụ 5. Hãy quan sát một hình集合 chữ nhật có đáy là hình vuông và một hình trụ có chiều cao bằng nhau (H.3.39a), từ đó giải thích vì sao hình biểu diễn được thể hiện trong Hình 3.39b không đáp ứng nguyên tắc phản chuyển trong vẽ kĩ thuật."
+  },
+  {
+    "bbox": [
+      332,
+      513,
+      1336,
+      931
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      873,
+      938,
+      993,
+      968
+    ],
+    "category": "Caption",
+    "text": "Hình 3.39"
+  },
+  {
+    "bbox": [
+      150,
+      968,
+      217,
+      1000
+    ],
+    "category": "Section-header",
+    "text": "Giải"
+  },
+  {
+    "bbox": [
+      147,
+      1022,
+      1499,
+      1195
+    ],
+    "category": "Text",
+    "text": "Hình集合 chữ nhật và hình trụ với chiều cao 60 mm trong Hình 3.39a đều có hình chiếu đứng và hình chiếu cạnh được thể hiện như trong bản vẽ ở Hình 3.39b. Do đó bản vẽ trong Hình 3.39b không xác định duy nhất vật thể được biểu diễn và vì vậy không đáp ứng nguyên tắc phản chuyển."
+  },
+  {
+    "bbox": [
+      115,
+      1208,
+      188,
+      1281
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      193,
+      1239,
+      1499,
+      1325
+    ],
+    "category": "Text",
+    "text": "Để phân biệt hình集合 chữ nhật và hình trụ trong Hình 3.39a ta nên sử dụng thêm hình chiếu gì?"
+  },
+  {
+    "bbox": [
+      106,
+      1354,
+      1499,
+      1442
+    ],
+    "category": "List-item",
+    "text": "L induy tập 5. Một phần của bản vẽ được thể hiện trong Hình 3.40. Bản vẽ đó có đáp ứng nguyên tắc đầy đủ trong vẽ kĩ thuật không?"
+  },
+  {
+    "bbox": [
+      371,
+      1481,
+      1274,
+      2106
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      767,
+      2136,
+      890,
+      2165
+    ],
+    "category": "Caption",
+    "text": "Hình 3.40"
+  },
+  {
+    "bbox": [
+      1509,
+      2206,
+      1550,
+      2239
+    ],
+    "category": "Page-footer",
+    "text": "73"
+  }
+]

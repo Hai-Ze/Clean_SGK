@@ -1,0 +1,132 @@
+[
+  {
+    "bbox": [
+      150,
+      157,
+      246,
+      197
+    ],
+    "category": "Section-header",
+    "text": "## Chú ý"
+  },
+  {
+    "bbox": [
+      150,
+      213,
+      1499,
+      299
+    ],
+    "category": "List-item",
+    "text": "* Phép $f$ trong Ví dụ 2 được gọi là phép co về trục hay dẫn xa trục $Ox$ nếu $k$ tương ứng là nhỏ hơn hay lớn hơn 1."
+  },
+  {
+    "bbox": [
+      150,
+      314,
+      1499,
+      527
+    ],
+    "category": "List-item",
+    "text": "* Các phép co, dẫn biến đường tròn thành elip và biến elip thành elip hoặc đường tròn. nhiều phần mềm vẽ hình và xử lí hình ảnh có sử dụng phép co dẫn. Chẳng hạn, trên một số phần mềm, để vẽ đường tròn, ta lại bắt đâu với một elip và sau đó điều chỉnh để hình chữ nhật cơ sở trở thành hình vuông (giữ nguyên một chiều của hình chữ nhật, chỉ điều chỉnh chiều còn lại)."
+  },
+  {
+    "bbox": [
+      162,
+      547,
+      1499,
+      1002
+    ],
+    "category": "Picture",
+    "text": ""
+  },
+  {
+    "bbox": [
+      420,
+      1048,
+      1228,
+      1083
+    ],
+    "category": "Caption",
+    "text": "Hình 1.3: Vẽ đường tròn trên Witeboard bằng cách bắt đâu với elip"
+  },
+  {
+    "bbox": [
+      107,
+      1157,
+      1499,
+      1243
+    ],
+    "category": "Text",
+    "text": ">> Vận dụng 1. Quan sát ba täm ảnh hoa hồng ở Hình 1.4, hãy cho biết hình nào giống ảnh của hình ở giữa qua một phép co về trục."
+  },
+  {
+    "bbox": [
+      242,
+      1321,
+      1404,
+      1545
+    ],
+    "category": "Picture",
+    "text": ""
+  },
+  {
+    "bbox": [
+      770,
+      1566,
+      879,
+      1595
+    ],
+    "category": "Caption",
+    "text": "Hình 1.4"
+  },
+  {
+    "bbox": [
+      150,
+      1669,
+      295,
+      1719
+    ],
+    "category": "Section-header",
+    "text": "## BÀI TẬP"
+  },
+  {
+    "bbox": [
+      150,
+      1735,
+      1033,
+      1950
+    ],
+    "category": "List-item",
+    "text": "1.1. Trong mặt phẳng toạ độ $Oxy$ cho điểm $I(1; 2)$. Xét phép biến hình $f$ biến điểm $I$ thành điểm $I'$ và biến mỗi điểm $M$ khác $I$ thành điểm $M'$ sao cho $I$ là trung điểm của $MM'$. Tìm toạ độ ảnh của điểm $A(3; -2)$ qua phép biến hình $f$."
+  },
+  {
+    "bbox": [
+      150,
+      1971,
+      1033,
+      2091
+    ],
+    "category": "List-item",
+    "text": "1.2. Trong bảng bên quan sát quy luật điền các cặp $(A, A'), (B, B'), (C, C'), \\dots$, từ đó điền các kí hiệu $N', P', Q', R', S'$ vào các vị trí thích hợp."
+  },
+  {
+    "bbox": [
+      1151,
+      1698,
+      1451,
+      2123
+    ],
+    "category": "Table",
+    "text": "<table><tr><td>P</td><td></td><td>L'</td><td>N</td><td>M'</td></tr><tr><td>R</td><td>K</td><td>S</td><td>I'</td><td>E'</td></tr><tr><td>B</td><td>H</td><td>G</td><td>A'</td><td>C</td></tr><tr><td>F'</td><td>D</td><td></td><td>D'</td><td>F</td></tr><tr><td>C'</td><td>A</td><td>G'</td><td>H'</td><td></td></tr><tr><td>E</td><td>I</td><td></td><td>K'</td><td>B'</td></tr><tr><td>M</td><td></td><td>L</td><td>Q</td><td></td></tr></table>"
+  },
+  {
+    "bbox": [
+      102,
+      2206,
+      124,
+      2238
+    ],
+    "category": "Page-footer",
+    "text": "8"
+  }
+]

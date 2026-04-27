@@ -1,0 +1,161 @@
+[
+  {
+    "bbox": [
+      238,
+      155,
+      431,
+      194
+    ],
+    "category": "Page-header",
+    "text": "Em có biết?"
+  },
+  {
+    "bbox": [
+      196,
+      210,
+      1462,
+      295
+    ],
+    "category": "Text",
+    "text": "Ta có thể sử dụng phần mềm Geogebra để tính các tức phân vị của mẫu số liệu ghép nhóm dạng Bảng 3.2 theo các bước sau đây:"
+  },
+  {
+    "bbox": [
+      196,
+      308,
+      834,
+      353
+    ],
+    "category": "Text",
+    "text": "Bước 1. Lập bảng tần số tích luỹ dạng sau:"
+  },
+  {
+    "bbox": [
+      196,
+      368,
+      1379,
+      489
+    ],
+    "category": "Table",
+    "text": "<table><tr><td>Nhóm</td><td>&lt; a<sub>1</sub></td><td>[a<sub>1</sub>; a<sub>2</sub>)</td><td>...</td><td>[a<sub>i</sub>; a<sub>i+1</sub>)</td><td>...</td><td>[a<sub>k</sub>; a<sub>k+1</sub>)</td></tr><tr><td>Tần số tích luỹ</td><td>0</td><td>c<sub>1</sub></td><td>...</td><td>c<sub>i</sub></td><td>...</td><td>c<sub>k</sub></td></tr></table>"
+  },
+  {
+    "bbox": [
+      196,
+      514,
+      845,
+      562
+    ],
+    "category": "Text",
+    "text": "trong đó $c_i = m_1 + ... + m_{i-1}$ là tần số tích luỹ."
+  },
+  {
+    "bbox": [
+      196,
+      569,
+      1465,
+      672
+    ],
+    "category": "Text",
+    "text": "Bước 2. Vẽ đồ thị tần số tích luỹ bằng cách nối các điểm liên tiếp $M_1(a_1; 0)$, $M_2(a_2; c_1)$, ..., $M_{k+1}(a_{k+1}; c_k)$."
+  },
+  {
+    "bbox": [
+      196,
+      670,
+      1465,
+      833
+    ],
+    "category": "Text",
+    "text": "Bước 3. Qua điểm $A_1(0; \\frac{n}{4})$ vẽ tia song song với Ox, cắt đồ thị tần số tích luỹ tại $B_1(Q_1; \\frac{n}{4})$, với $n$ là cỡ mẫu, $Q_1$ chính là tức phân vị thứ nhất."
+  },
+  {
+    "bbox": [
+      196,
+      826,
+      1457,
+      961
+    ],
+    "category": "Text",
+    "text": "Qua điểm $A_2(0; \\frac{n}{2})$ vẽ tia song song với Ox, cắt đồ thị tần số tích luỹ tại $B_2(Q_2; \\frac{n}{2})$. $Q_2$ chính là tức phân vị thứ hai."
+  },
+  {
+    "bbox": [
+      196,
+      974,
+      1462,
+      1107
+    ],
+    "category": "Text",
+    "text": "Qua điểm $A_3(0; \\frac{3n}{4})$ vẽ tia song song với Ox, cắt đồ thị tần số tích luỹ tại $B_3(Q_3; \\frac{3n}{4})$. $Q_3$ chính là tức phân vị thứ ba."
+  },
+  {
+    "bbox": [
+      196,
+      1117,
+      1432,
+      1164
+    ],
+    "category": "Text",
+    "text": "Chẳng hạn, với mẫu số liệu ghép nhóm cho trong Ví dụ 2 ta có bảng tần số tích luỹ:"
+  },
+  {
+    "bbox": [
+      196,
+      1179,
+      1472,
+      1302
+    ],
+    "category": "Table",
+    "text": "<table><tr><td>Nhóm</td><td>&lt; 9,5</td><td>[9,5; 12,5)</td><td>[12,5; 15,5)</td><td>[15,5; 18,5)</td><td>[18,5; 21,5)</td><td>[21,5; 24,5)</td></tr><tr><td>Tần số tích luỹ</td><td>0</td><td>3</td><td>15</td><td>30</td><td>54</td><td>56</td></tr></table>"
+  },
+  {
+    "bbox": [
+      196,
+      1320,
+      876,
+      1366
+    ],
+    "category": "Text",
+    "text": "Sử dụng phần mềm Geogebra ta có Hình 3.1."
+  },
+  {
+    "bbox": [
+      322,
+      1390,
+      1251,
+      2048
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      741,
+      2061,
+      858,
+      2093
+    ],
+    "category": "Caption",
+    "text": "Hình 3.1"
+  },
+  {
+    "bbox": [
+      196,
+      2103,
+      890,
+      2147
+    ],
+    "category": "Text",
+    "text": "Từ hình vẽ ta có $Q_1 = 15,25$; $Q_2 = 18,1$; $Q_3 = 20$."
+  },
+  {
+    "bbox": [
+      93,
+      2204,
+      134,
+      2237
+    ],
+    "category": "Page-footer",
+    "text": "68"
+  }
+]

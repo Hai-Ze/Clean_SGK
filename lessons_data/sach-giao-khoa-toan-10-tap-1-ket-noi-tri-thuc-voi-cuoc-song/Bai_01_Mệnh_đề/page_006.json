@@ -1,0 +1,252 @@
+[
+  {
+    "bbox": [
+      178,
+      256,
+      951,
+      433
+    ],
+    "category": "Section-header",
+    "text": "# CHƯƠNG I MỆNH ĐỀ VÀ TẬP HỢP"
+  },
+  {
+    "bbox": [
+      188,
+      660,
+      800,
+      1006
+    ],
+    "category": "Text",
+    "text": "Chương này cung cấp những khái niệm và kí hiệu lôgic thường dùng, củng cố và mở rộng hiểu biết ban đâu về lí thuyết tập hợp đã được học ở các lớp dưới. Từ đó góp phần hình thành khả năng suy luận có lí, khả năng tiếp nhận, diễn đạt các vấn đề một cách chính xác, tạo cơ sở để học tốt các nội dung toán học khác."
+  },
+  {
+    "bbox": [
+      857,
+      664,
+      1498,
+      1017
+    ],
+    "category": "Picture",
+    "text": ""
+  },
+  {
+    "bbox": [
+      168,
+      1121,
+      295,
+      1215
+    ],
+    "category": "Section-header",
+    "text": "## protection"
+  },
+  {
+    "bbox": [
+      709,
+      1148,
+      937,
+      1226
+    ],
+    "category": "Section-header",
+    "text": "## MỆNH ĐỀ"
+  },
+  {
+    "bbox": [
+      216,
+      1359,
+      423,
+      1405
+    ],
+    "category": "Section-header",
+    "text": "### THUẬT NGỮ"
+  },
+  {
+    "bbox": [
+      216,
+      1410,
+      369,
+      1450
+    ],
+    "category": "List-item",
+    "text": "- Mệnh the"
+  },
+  {
+    "bbox": [
+      216,
+      1456,
+      497,
+      1498
+    ],
+    "category": "List-item",
+    "text": "- Mệnh the xác định"
+  },
+  {
+    "bbox": [
+      216,
+      1502,
+      701,
+      1542
+    ],
+    "category": "List-item",
+    "text": "- Mệnh the liên quan, mệnh the xác định"
+  },
+  {
+    "bbox": [
+      216,
+      1547,
+      564,
+      1590
+    ],
+    "category": "List-item",
+    "text": "- Mệnh the liên quan and xác định"
+  },
+  {
+    "bbox": [
+      216,
+      1593,
+      786,
+      1668
+    ],
+    "category": "List-item",
+    "text": "- Condition can, condition is, condition can and is"
+  },
+  {
+    "bbox": [
+      216,
+      1679,
+      475,
+      1716
+    ],
+    "category": "List-item",
+    "text": "- Can, is, can and is"
+  },
+  {
+    "bbox": [
+      819,
+      1353,
+      1161,
+      1399
+    ],
+    "category": "Section-header",
+    "text": "### KIẾN THỨC, KĨ NĂNG"
+  },
+  {
+    "bbox": [
+      819,
+      1405,
+      1422,
+      1523
+    ],
+    "category": "List-item",
+    "text": "- Design and tạo xác định, xác định liên quan, xác định liên quan and xác định"
+  },
+  {
+    "bbox": [
+      819,
+      1527,
+      1422,
+      1605
+    ],
+    "category": "List-item",
+    "text": "- Design and tạo can, can liên quan, can liên quan and can"
+  },
+  {
+    "bbox": [
+      819,
+      1611,
+      1422,
+      1691
+    ],
+    "category": "List-item",
+    "text": "- Verify the correct and incorrect of one mệnh the in some điều kiện"
+  },
+  {
+    "bbox": [
+      246,
+      1774,
+      558,
+      1843
+    ],
+    "category": "Text",
+    "text": "Có bao nhiêu con vật xuất hiện trong hình vẽ?"
+  },
+  {
+    "bbox": [
+      237,
+      1868,
+      572,
+      2122
+    ],
+    "category": "Picture",
+    "text": ""
+  },
+  {
+    "bbox": [
+      749,
+      1785,
+      1035,
+      1857
+    ],
+    "category": "Text",
+    "text": "Có 5 con vật xuất hiện trong hình vẽ."
+  },
+  {
+    "bbox": [
+      767,
+      1898,
+      985,
+      2082
+    ],
+    "category": "Picture",
+    "text": ""
+  },
+  {
+    "bbox": [
+      864,
+      2084,
+      905,
+      2111
+    ],
+    "category": "Text",
+    "text": "An"
+  },
+  {
+    "bbox": [
+      1111,
+      1785,
+      1407,
+      1857
+    ],
+    "category": "Text",
+    "text": "Có 6 con vật xuất hiện trong hình vẽ."
+  },
+  {
+    "bbox": [
+      1266,
+      1891,
+      1444,
+      2082
+    ],
+    "category": "Picture",
+    "text": ""
+  },
+  {
+    "bbox": [
+      1300,
+      2084,
+      1372,
+      2111
+    ],
+    "category": "Text",
+    "text": "Khoa"
+  },
+  {
+    "bbox": [
+      1483,
+      2152,
+      1504,
+      2183
+    ],
+    "category": "Page-footer",
+    "text": "5"
+  }
+]

@@ -1,0 +1,212 @@
+[
+  {
+    "bbox": [
+      107,
+      156,
+      1034,
+      287
+    ],
+    "category": "List-item",
+    "text": "Ví dụ 1. Tính diện tích hình phẳng giới hạn bởi đồ thị của hàm số $y = x^3$, trục hoành và hai đường thẳng $x = 0, x = 2$ (H.4.13)."
+  },
+  {
+    "bbox": [
+      151,
+      306,
+      218,
+      341
+    ],
+    "category": "Text",
+    "text": "Giải"
+  },
+  {
+    "bbox": [
+      151,
+      360,
+      626,
+      406
+    ],
+    "category": "Text",
+    "text": "Diện tích hình phẳng cần tính là"
+  },
+  {
+    "bbox": [
+      199,
+      413,
+      500,
+      626
+    ],
+    "category": "Formula",
+    "text": "$$ \\begin{aligned} S &= \\int_{0}^{2} |x^3| \\, dx = \\int_{0}^{2} x^3 \\, dx \\\\ &= \\frac{x^4}{4} \\Big|_{0}^{2} = 4 - 0 = 4. \\end{aligned} $$"
+  },
+  {
+    "bbox": [
+      1012,
+      123,
+      1495,
+      575
+    ],
+    "category": "Picture",
+    "text": ""
+  },
+  {
+    "bbox": [
+      1206,
+      593,
+      1338,
+      626
+    ],
+    "category": "Caption",
+    "text": "Hình 4.13"
+  },
+  {
+    "bbox": [
+      107,
+      685,
+      1499,
+      781
+    ],
+    "category": "List-item",
+    "text": "Ví dụ 2. Tính diện tích hình phẳng giới hạn bởi đồ thị hàm số $y = \\sin x$, trục hoành và hai đường thẳng $x = 0, x = 2\\pi$ (H.4.14)."
+  },
+  {
+    "bbox": [
+      151,
+      800,
+      218,
+      835
+    ],
+    "category": "Text",
+    "text": "Giải"
+  },
+  {
+    "bbox": [
+      151,
+      854,
+      626,
+      900
+    ],
+    "category": "Text",
+    "text": "Diện tích hình phẳng cần tính là"
+  },
+  {
+    "bbox": [
+      199,
+      908,
+      761,
+      1245
+    ],
+    "category": "Formula",
+    "text": "$$ \\begin{aligned} S &= \\int_{0}^{2\\pi} |\\sin x| \\, dx = \\int_{0}^{\\pi} |\\sin x| \\, dx + \\int_{\\pi}^{2\\pi} |\\sin x| \\, dx \\\\ &= \\int_{0}^{\\pi} \\sin x \\, dx + \\int_{\\pi}^{2\\pi} (-\\sin x \\, dx) \\\\ &= -\\cos x \\Big|_{0}^{\\pi} + \\cos x \\Big|_{\\pi}^{2\\pi} = 4. \\end{aligned} $$"
+  },
+  {
+    "bbox": [
+      845,
+      763,
+      1479,
+      1046
+    ],
+    "category": "Picture",
+    "text": ""
+  },
+  {
+    "bbox": [
+      1140,
+      1052,
+      1271,
+      1084
+    ],
+    "category": "Caption",
+    "text": "Hình 4.14"
+  },
+  {
+    "bbox": [
+      107,
+      1258,
+      1034,
+      1388
+    ],
+    "category": "List-item",
+    "text": "Lpolation tập 1. Tính diện tích hình phẳng giới hạn bởi parabol $y = x^2 - 4$, trục hoành và hai đường thẳng $x = 0, x = 3$ (H.4.15)."
+  },
+  {
+    "bbox": [
+      1118,
+      1117,
+      1465,
+      1655
+    ],
+    "category": "Picture",
+    "text": ""
+  },
+  {
+    "bbox": [
+      1188,
+      1693,
+      1318,
+      1726
+    ],
+    "category": "Caption",
+    "text": "Hình 4.15"
+  },
+  {
+    "bbox": [
+      151,
+      1416,
+      1034,
+      1517
+    ],
+    "category": "Section-header",
+    "text": "b) Hình phẳng giới hạn bởi hai đồ thị hàm số và hai đường thẳng $x = a, x = b$"
+  },
+  {
+    "bbox": [
+      107,
+      1528,
+      769,
+      1575
+    ],
+    "category": "List-item",
+    "text": "HĐ2. NHận biết công thức tính diện tích"
+  },
+  {
+    "bbox": [
+      151,
+      1588,
+      1034,
+      1718
+    ],
+    "category": "Text",
+    "text": "Gọi $S$ là diện tích hình phẳng giới hạn bởi đồ thị của các hàm số $f(x) = -x^2 + 4x$, $g(x) = x$ và hai đường thẳng $x = 1, x = 3$ (H.4.16)."
+  },
+  {
+    "bbox": [
+      443,
+      1693,
+      905,
+      2148
+    ],
+    "category": "Picture",
+    "text": ""
+  },
+  {
+    "bbox": [
+      603,
+      2154,
+      736,
+      2187
+    ],
+    "category": "Caption",
+    "text": "Hình 4.16"
+  },
+  {
+    "bbox": [
+      93,
+      2207,
+      134,
+      2242
+    ],
+    "category": "Page-footer",
+    "text": "20"
+  }
+]

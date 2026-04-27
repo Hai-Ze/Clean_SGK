@@ -1,0 +1,232 @@
+[
+  {
+    "bbox": [
+      117,
+      145,
+      1229,
+      222
+    ],
+    "category": "List-item",
+    "text": "1.24. Hằng ngày, Мặt Trời chiếu sáng, bóng của một toà chung cư cao 40 m in trên mặt đất, độ dài bóng của toà nhà này được tính bằng công thức"
+  },
+  {
+    "bbox": [
+      566,
+      225,
+      817,
+      309
+    ],
+    "category": "Formula",
+    "text": "$$\nS(t) = 40 \\left| \\cot \\frac{\\pi}{12} t \\right|,\n$$"
+  },
+  {
+    "bbox": [
+      154,
+      317,
+      996,
+      358
+    ],
+    "category": "Text",
+    "text": "ở đó $S$ được tính bằng mét, còn $t$ là số giờ tính từ 6 giờ sáng."
+  },
+  {
+    "bbox": [
+      154,
+      363,
+      1227,
+      442
+    ],
+    "category": "Text",
+    "text": "a) Tìm độ dài bóng của toà nhà tại các thời điểm 8 giờ sáng, 12 giờ trưa, 2 giờ chiều và 5 giờ 45 phút chiều."
+  },
+  {
+    "bbox": [
+      154,
+      444,
+      1161,
+      485
+    ],
+    "category": "Text",
+    "text": "b) At thời điểm nào thì độ dài bóng của toà nhà bằng chiều cao toà nhà?"
+  },
+  {
+    "bbox": [
+      154,
+      487,
+      1089,
+      528
+    ],
+    "category": "Text",
+    "text": "c) Bóng toà nhà sẽ như thế nào khi thời gian tiến dẫn đến 6 giờ tối?"
+  },
+  {
+    "bbox": [
+      627,
+      601,
+      717,
+      642
+    ],
+    "category": "Section-header",
+    "text": "BÀI 4"
+  },
+  {
+    "bbox": [
+      253,
+      686,
+      1087,
+      741
+    ],
+    "category": "Section-header",
+    "text": "PHƯƠNG TRÌNH LƯỢNG GIÁC CƠ BẢN"
+  },
+  {
+    "bbox": [
+      117,
+      794,
+      481,
+      833
+    ],
+    "category": "Section-header",
+    "text": "A. KIẾN THỨC CẦN NHỚ"
+  },
+  {
+    "bbox": [
+      117,
+      857,
+      565,
+      895
+    ],
+    "category": "List-item",
+    "text": "1. Phương trình $\\sin x = m$ (1)"
+  },
+  {
+    "bbox": [
+      154,
+      901,
+      772,
+      949
+    ],
+    "category": "Text",
+    "text": "- Nếu $|m| > 1$ thì phương trình (1) vô nghiệm."
+  },
+  {
+    "bbox": [
+      154,
+      962,
+      1102,
+      1045
+    ],
+    "category": "Text",
+    "text": "- Nếu $|m| \\le 1$ thì tồn tại duy nhất số $\\alpha \\in [-\\frac{\\pi}{2}; \\frac{\\pi}{2}]$ thoả mãn $\\sin \\alpha = m$."
+  },
+  {
+    "bbox": [
+      154,
+      1056,
+      723,
+      1095
+    ],
+    "category": "Text",
+    "text": "Khi đó phương trình (1) tương đương với"
+  },
+  {
+    "bbox": [
+      160,
+      1103,
+      866,
+      1189
+    ],
+    "category": "Formula",
+    "text": "$$\n\\sin x = m \\Leftrightarrow \\sin x = \\sin \\alpha \\Leftrightarrow \\begin{cases} x = \\alpha + k2\\pi \\\\ x = \\pi - \\alpha + k2\\pi \\end{cases} (k \\in \\mathbb{Z}).\n$$"
+  },
+  {
+    "bbox": [
+      117,
+      1198,
+      201,
+      1234
+    ],
+    "category": "Section-header",
+    "text": "Chú ý"
+  },
+  {
+    "bbox": [
+      154,
+      1245,
+      1161,
+      1286
+    ],
+    "category": "Text",
+    "text": "1) Nếu góc $\\alpha$ được cho bằng đơn vị độ thì công thức nghiệm trên trở thành:"
+  },
+  {
+    "bbox": [
+      160,
+      1292,
+      811,
+      1393
+    ],
+    "category": "Formula",
+    "text": "$$\n\\sin x = \\sin \\alpha^\\circ \\Leftrightarrow \\begin{cases} x = \\alpha^\\circ + k360^\\circ \\\\ x = 180^\\circ - \\alpha^\\circ + k360^\\circ \\end{cases} (k \\in \\mathbb{Z}).\n$$"
+  },
+  {
+    "bbox": [
+      154,
+      1415,
+      663,
+      1455
+    ],
+    "category": "Text",
+    "text": "2) Nếu $u, v$ là các biểu thức của $x$ thì"
+  },
+  {
+    "bbox": [
+      402,
+      1480,
+      939,
+      1568
+    ],
+    "category": "Formula",
+    "text": "$$\n\\sin u = \\sin v \\Leftrightarrow \\begin{cases} u = v + k2\\pi \\\\ u = \\pi - v + k2\\pi \\end{cases} (k \\in \\mathbb{Z}).\n$$"
+  },
+  {
+    "bbox": [
+      117,
+      1582,
+      589,
+      1620
+    ],
+    "category": "List-item",
+    "text": "2. Phương trình $\\cos x = m$ (2)"
+  },
+  {
+    "bbox": [
+      154,
+      1625,
+      772,
+      1673
+    ],
+    "category": "Text",
+    "text": "- Nếu $|m| > 1$ thì phương trình (2) vô nghiệm."
+  },
+  {
+    "bbox": [
+      154,
+      1685,
+      1064,
+      1734
+    ],
+    "category": "Text",
+    "text": "- Nếu $|m| \\le 1$ thì tồn tại duy nhất số $\\alpha \\in [0; \\pi]$ thoả mãn $\\cos \\alpha = m$."
+  },
+  {
+    "bbox": [
+      1197,
+      1804,
+      1229,
+      1831
+    ],
+    "category": "Page-footer",
+    "text": "19"
+  }
+]

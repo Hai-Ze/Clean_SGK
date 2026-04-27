@@ -1,0 +1,472 @@
+[
+  {
+    "bbox": [
+      506,
+      266,
+      1162,
+      342
+    ],
+    "category": "Page-header",
+    "text": "BÀI TẬP CUỐI CHƯƠNG VI"
+  },
+  {
+    "bbox": [
+      182,
+      425,
+      461,
+      472
+    ],
+    "category": "Section-header",
+    "text": "A - TRẮC NGHIỆM"
+  },
+  {
+    "bbox": [
+      182,
+      485,
+      513,
+      526
+    ],
+    "category": "Text",
+    "text": "Chọn phương án đúng."
+  },
+  {
+    "bbox": [
+      182,
+      520,
+      828,
+      602
+    ],
+    "category": "List-item",
+    "text": "6.24. Tập xác định của hàm số $y = \\frac{1}{\\sqrt{x-2}}$ là"
+  },
+  {
+    "bbox": [
+      223,
+      615,
+      426,
+      655
+    ],
+    "category": "List-item",
+    "text": "A. $D = [2; +\\infty)$."
+  },
+  {
+    "bbox": [
+      672,
+      615,
+      876,
+      655
+    ],
+    "category": "List-item",
+    "text": "B. $D = (2; +\\infty)$."
+  },
+  {
+    "bbox": [
+      996,
+      615,
+      1193,
+      655
+    ],
+    "category": "List-item",
+    "text": "C. $D = \\mathbb{R} \\setminus \\{2\\}$."
+  },
+  {
+    "bbox": [
+      1322,
+      615,
+      1454,
+      655
+    ],
+    "category": "List-item",
+    "text": "D. $D = \\mathbb{R}$."
+  },
+  {
+    "bbox": [
+      182,
+      677,
+      776,
+      719
+    ],
+    "category": "List-item",
+    "text": "6.25. Parabol $y = -x^2 + 2x + 3$ có định là"
+  },
+  {
+    "bbox": [
+      223,
+      732,
+      375,
+      772
+    ],
+    "category": "List-item",
+    "text": "A. $I(-1; 0)$."
+  },
+  {
+    "bbox": [
+      672,
+      732,
+      806,
+      772
+    ],
+    "category": "List-item",
+    "text": "B. $I(3; 0)$."
+  },
+  {
+    "bbox": [
+      996,
+      732,
+      1129,
+      772
+    ],
+    "category": "List-item",
+    "text": "C. $I(0; 3)$."
+  },
+  {
+    "bbox": [
+      1322,
+      732,
+      1454,
+      772
+    ],
+    "category": "List-item",
+    "text": "D. $I(1; 4)$."
+  },
+  {
+    "bbox": [
+      182,
+      794,
+      602,
+      836
+    ],
+    "category": "List-item",
+    "text": "6.26. Hàm số $y = x^2 - 5x + 4$"
+  },
+  {
+    "bbox": [
+      223,
+      855,
+      705,
+      897
+    ],
+    "category": "List-item",
+    "text": "A. Đồng biến trên khoảng $(1; +\\infty)$."
+  },
+  {
+    "bbox": [
+      956,
+      855,
+      1454,
+      897
+    ],
+    "category": "List-item",
+    "text": "B. Đồng biến trên khoảng $(-\\infty; 4)$."
+  },
+  {
+    "bbox": [
+      223,
+      918,
+      741,
+      960
+    ],
+    "category": "List-item",
+    "text": "C. Nghịch biến trên khoảng $(-\\infty; 1)$."
+  },
+  {
+    "bbox": [
+      956,
+      918,
+      1432,
+      960
+    ],
+    "category": "List-item",
+    "text": "D. Nghịch biến trên khoảng $(1; 4)$."
+  },
+  {
+    "bbox": [
+      182,
+      982,
+      1193,
+      1024
+    ],
+    "category": "List-item",
+    "text": "6.27. Bất phương trình $x^2 - 2mx + 4 > 0$ nghiệm đúng với mọi $x \\in \\mathbb{R}$ khi"
+  },
+  {
+    "bbox": [
+      223,
+      1035,
+      371,
+      1069
+    ],
+    "category": "List-item",
+    "text": "A. $m = -1$."
+  },
+  {
+    "bbox": [
+      672,
+      1035,
+      818,
+      1069
+    ],
+    "category": "List-item",
+    "text": "B. $m = -2$."
+  },
+  {
+    "bbox": [
+      996,
+      1035,
+      1126,
+      1069
+    ],
+    "category": "List-item",
+    "text": "C. $m = 2$."
+  },
+  {
+    "bbox": [
+      1322,
+      1035,
+      1449,
+      1069
+    ],
+    "category": "List-item",
+    "text": "D. $m > 2$."
+  },
+  {
+    "bbox": [
+      182,
+      1087,
+      965,
+      1137
+    ],
+    "category": "List-item",
+    "text": "6.28. Tập nghiệm của phương trình $\\sqrt{2x^2 - 3} = x - 1$ là"
+  },
+  {
+    "bbox": [
+      223,
+      1168,
+      518,
+      1224
+    ],
+    "category": "List-item",
+    "text": "A. $\\{-1-\\sqrt{5}; -1+\\sqrt{5}\\}$."
+  },
+  {
+    "bbox": [
+      631,
+      1168,
+      799,
+      1224
+    ],
+    "category": "List-item",
+    "text": "B. $\\{-1-\\sqrt{5}\\}$."
+  },
+  {
+    "bbox": [
+      956,
+      1168,
+      1132,
+      1224
+    ],
+    "category": "List-item",
+    "text": "C. $\\{-1+\\sqrt{5}\\}$."
+  },
+  {
+    "bbox": [
+      1283,
+      1168,
+      1368,
+      1224
+    ],
+    "category": "List-item",
+    "text": "D. $\\emptyset$."
+  },
+  {
+    "bbox": [
+      182,
+      1273,
+      383,
+      1315
+    ],
+    "category": "Section-header",
+    "text": "B - TỰ LUẬN"
+  },
+  {
+    "bbox": [
+      182,
+      1326,
+      768,
+      1368
+    ],
+    "category": "List-item",
+    "text": "6.29. Tìm tập xác định của các hàm số sau:"
+  },
+  {
+    "bbox": [
+      223,
+      1368,
+      569,
+      1422
+    ],
+    "category": "Formula",
+    "text": "a) $y = \\sqrt{2x-1} + \\sqrt{5-x}$;"
+  },
+  {
+    "bbox": [
+      874,
+      1368,
+      1078,
+      1445
+    ],
+    "category": "Formula",
+    "text": "b) $y = \\frac{1}{\\sqrt{x-1}}$."
+  },
+  {
+    "bbox": [
+      182,
+      1445,
+      1463,
+      1527
+    ],
+    "category": "List-item",
+    "text": "6.30. Với mỗi hàm số dưới đây, hãy vẽ đồ thị, tìm tập giá trị, khoảng đồng biến, khoảng nghịch biến của nó:"
+  },
+  {
+    "bbox": [
+      223,
+      1546,
+      514,
+      1588
+    ],
+    "category": "Formula",
+    "text": "a) $y = -x^2 + 6x - 9$;"
+  },
+  {
+    "bbox": [
+      874,
+      1546,
+      1156,
+      1588
+    ],
+    "category": "Formula",
+    "text": "b) $y = -x^2 - 4x + 1$;"
+  },
+  {
+    "bbox": [
+      223,
+      1611,
+      438,
+      1653
+    ],
+    "category": "Formula",
+    "text": "c) $y = x^2 + 4x$;"
+  },
+  {
+    "bbox": [
+      874,
+      1611,
+      1132,
+      1653
+    ],
+    "category": "Formula",
+    "text": "d) $y = 2x^2 + 2x + 1$."
+  },
+  {
+    "bbox": [
+      182,
+      1663,
+      1103,
+      1705
+    ],
+    "category": "List-item",
+    "text": "6.31. Xác định parabol (P): $y = ax^2 + bx + 3$ trong mỗi trường hợp sau:"
+  },
+  {
+    "bbox": [
+      223,
+      1716,
+      804,
+      1758
+    ],
+    "category": "List-item",
+    "text": "a) (P) đi qua hai điểm $A(1; 1)$ và $B(-1; 0)$;"
+  },
+  {
+    "bbox": [
+      223,
+      1767,
+      1235,
+      1808
+    ],
+    "category": "List-item",
+    "text": "b) (P) đi qua điểm $M(1; 2)$ và nhận đường thẳng $x = 1$ làm trục đối xứng;"
+  },
+  {
+    "bbox": [
+      223,
+      1817,
+      546,
+      1858
+    ],
+    "category": "List-item",
+    "text": "c) (P) có định là $I(1; 4)$."
+  },
+  {
+    "bbox": [
+      182,
+      1867,
+      692,
+      1909
+    ],
+    "category": "List-item",
+    "text": "6.32. các bất phương trình sau:"
+  },
+  {
+    "bbox": [
+      223,
+      1918,
+      483,
+      1960
+    ],
+    "category": "Formula",
+    "text": "a) $2x^2 - 3x + 1 > 0$;"
+  },
+  {
+    "bbox": [
+      223,
+      1967,
+      468,
+      2008
+    ],
+    "category": "Formula",
+    "text": "b) $x^2 + 5x + 4 < 0$;"
+  },
+  {
+    "bbox": [
+      223,
+      2017,
+      535,
+      2058
+    ],
+    "category": "Formula",
+    "text": "c) $-3x^2 + 12x - 12 \\ge 0$;"
+  },
+  {
+    "bbox": [
+      223,
+      2058,
+      488,
+      2098
+    ],
+    "category": "Formula",
+    "text": "d) $2x^2 + 2x + 1 < 0$."
+  },
+  {
+    "bbox": [
+      129,
+      2153,
+      169,
+      2187
+    ],
+    "category": "Page-footer",
+    "text": "28"
+  }
+]

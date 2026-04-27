@@ -1,0 +1,181 @@
+[
+  {
+    "bbox": [
+      102,
+      136,
+      1540,
+      259
+    ],
+    "category": "Text",
+    "text": "**Ví dụ 2.** Trong không gian Oxyz, cho hai điểm $A(-3; 5; 1)$ và $B(6; 5; 1)$. Tìm toạ độ của vecto $\\overrightarrow{AB}$, từ đó suy ra đường thẳng $AB$ song song với trục $Ox$."
+  },
+  {
+    "bbox": [
+      107,
+      283,
+      188,
+      324
+    ],
+    "category": "Text",
+    "text": "**Giải**"
+  },
+  {
+    "bbox": [
+      156,
+      355,
+      1537,
+      498
+    ],
+    "category": "Text",
+    "text": "Ta có $\\overrightarrow{AB} = (6 - (-3); 5 - 5; 1 - 1) = (9; 0; 0)$, suy ra $\\overrightarrow{AB} = 9\\vec{i}$. Do đó hai vecto $\\overrightarrow{AB}$ và $\\vec{i}$ cùng phương, tức là đường thẳng $AB$ song song với trục $Ox$."
+  },
+  {
+    "bbox": [
+      107,
+      525,
+      1534,
+      684
+    ],
+    "category": "Text",
+    "text": "**Ví dụ 3.** Cho hình chóp tức giác đều $S.ABCD$ có chiều cao bằng 5 và độ dài cạnh đáy bằng 4. Lập hệ toạ độ Oxyz có gốc $O$ trùng với tâm của hình vuông $ABCD$, tia $Ox$ chứa $A$, tia $Oy$ chứa $B$ và tia $Oz$ chứa $S$."
+  },
+  {
+    "bbox": [
+      114,
+      700,
+      822,
+      751
+    ],
+    "category": "List-item",
+    "text": "a) Xác định toạ độ của các điểm $S, A, B$."
+  },
+  {
+    "bbox": [
+      114,
+      767,
+      777,
+      817
+    ],
+    "category": "List-item",
+    "text": "b) Xác định toạ độ của các điểm $C, D$."
+  },
+  {
+    "bbox": [
+      118,
+      842,
+      199,
+      881
+    ],
+    "category": "Text",
+    "text": "**Giải**"
+  },
+  {
+    "bbox": [
+      118,
+      908,
+      898,
+      1139
+    ],
+    "category": "List-item",
+    "text": "a) Ta có $SO$ là đường cao của hình chóp, suy ra $SO = 5$. Vì điểm $S$ thuộc tia $Oz$ nên $\\overrightarrow{OS}$ cùng hướng với $\\vec{k}$, do đó $\\overrightarrow{OS} = 5\\vec{k}$. Suy ra $S(0; 0; 5)$."
+  },
+  {
+    "bbox": [
+      166,
+      1165,
+      898,
+      1424
+    ],
+    "category": "Text",
+    "text": "Tứ giác $ABCD$ là hình vuông có $O$ là tâm và $AB = 4$, suy ra $OA = 2\\sqrt{2}$. Vì điểm $A$ thuộc tia $Ox$ nên $\\overrightarrow{OA}$ cùng hướng với $\\vec{i}$, do đó $\\overrightarrow{OA} = 2\\sqrt{2}\\vec{i}$. Suy ra $A(2\\sqrt{2}; 0; 0)$."
+  },
+  {
+    "bbox": [
+      164,
+      1455,
+      969,
+      1526
+    ],
+    "category": "Text",
+    "text": "Lập luận tương tự ta nhận được $B(0; 2\\sqrt{2}; 0)$."
+  },
+  {
+    "bbox": [
+      112,
+      1558,
+      1469,
+      1636
+    ],
+    "category": "List-item",
+    "text": "b) Vì $O$ là trung điểm của $AC$ nên $\\overrightarrow{OC} = -\\overrightarrow{OA} = -2\\sqrt{2}\\vec{i}$, suy ra $C(-2\\sqrt{2}; 0; 0)$."
+  },
+  {
+    "bbox": [
+      161,
+      1660,
+      952,
+      1732
+    ],
+    "category": "Text",
+    "text": "Lập luận tương tự nhận được $D(0; -2\\sqrt{2}; 0)$."
+  },
+  {
+    "bbox": [
+      923,
+      917,
+      1519,
+      1404
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      107,
+      1756,
+      1521,
+      1858
+    ],
+    "category": "Text",
+    "text": "**Chú ý.** Nếu thay đổi hệ toạ độ Oxyz thì toạ độ của các điểm $S, A, B, C, D$ cũng thay đổi."
+  },
+  {
+    "bbox": [
+      107,
+      1904,
+      325,
+      1958
+    ],
+    "category": "Section-header",
+    "text": "## C. Bios"
+  },
+  {
+    "bbox": [
+      107,
+      1992,
+      1519,
+      2097
+    ],
+    "category": "Text",
+    "text": "**2.16.** Cho hình集合 chữ nhật $ABCD.A'B'C'D'$. Có thể lập hệ toạ độ Oxyz thoả mãn một trong các điều kiện sau hay không? Giải thích vì sao."
+  },
+  {
+    "bbox": [
+      158,
+      2107,
+      1460,
+      2168
+    ],
+    "category": "List-item",
+    "text": "a) Gốc $O$ trùng với đỉnh $A$, mặt phẳng (Oxy) trùng với mặt phẳng (A'B'C'D')."
+  },
+  {
+    "bbox": [
+      107,
+      2241,
+      152,
+      2275
+    ],
+    "category": "Page-footer",
+    "text": "48"
+  }
+]

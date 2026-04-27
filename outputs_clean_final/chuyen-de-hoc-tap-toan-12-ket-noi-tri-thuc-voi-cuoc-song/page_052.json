@@ -1,0 +1,320 @@
+[
+  {
+    "bbox": [
+      149,
+      155,
+      320,
+      206
+    ],
+    "category": "Section-header",
+    "text": "## b) Lãi kép"
+  },
+  {
+    "bbox": [
+      149,
+      219,
+      1498,
+      306
+    ],
+    "category": "Text",
+    "text": "Lãi kép là phương thức tính lãi mà tiền lãi sau mỗi kì được nhập vào tiền vốn để được tiền vốn mới, dùng để tính lãi cho kì tiếp theo."
+  },
+  {
+    "bbox": [
+      107,
+      336,
+      146,
+      378
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      149,
+      339,
+      669,
+      379
+    ],
+    "category": "Section-header",
+    "text": "### H02. Xây dựng công thức lãi kép"
+  },
+  {
+    "bbox": [
+      149,
+      385,
+      1501,
+      473
+    ],
+    "category": "Text",
+    "text": "Giả sử gửi một khoản tiền vốn $P$ vào ngân hàng theo thể thức lãi kép với lãi suất năm là $r$ ($r$ được cho dưới dạng số thập phân), được tính lãi $n$ kì trong một năm."
+  },
+  {
+    "bbox": [
+      149,
+      480,
+      541,
+      523
+    ],
+    "category": "List-item",
+    "text": "a) Tính lãi suất của mỗi kì."
+  },
+  {
+    "bbox": [
+      149,
+      530,
+      1033,
+      575
+    ],
+    "category": "List-item",
+    "text": "b) Tính số tiền nhận được (cả vốn lẫn lãi) sau 1 kì, sau 2 kì."
+  },
+  {
+    "bbox": [
+      149,
+      583,
+      1016,
+      627
+    ],
+    "category": "List-item",
+    "text": "c) Dự đoán công thức tính số tiền nhận được sau $N$ kì gửi."
+  },
+  {
+    "bbox": [
+      149,
+      644,
+      433,
+      685
+    ],
+    "category": "Section-header",
+    "text": "#### Công thức lãi kép"
+  },
+  {
+    "bbox": [
+      169,
+      722,
+      1481,
+      809
+    ],
+    "category": "Text",
+    "text": "Số tiền $A$ thu được sau $t$ năm do một khoản vốn $P$ được đâu tư theo thể thức lãi kép theo định kì, với lãi suất hằng năm $r$ và được tính lãi $n$ kì mỗi năm, là"
+  },
+  {
+    "bbox": [
+      731,
+      807,
+      956,
+      902
+    ],
+    "category": "Formula",
+    "text": "$$ A = P \\left(1 + \\frac{r}{n}\\right)^{nt}. $$"
+  },
+  {
+    "bbox": [
+      149,
+      945,
+      1499,
+      1031
+    ],
+    "category": "Text",
+    "text": "Chú ý. Trong công thức lãi kép, số tiền $A$ thường được gọi là giá trị tương lai và $P$ được gọi là giá trị hiện tại của tài khoản."
+  },
+  {
+    "bbox": [
+      149,
+      1047,
+      1499,
+      1132
+    ],
+    "category": "Text",
+    "text": "Lãi kép thường được sử dụng cho các khoản gửi tiếtniêm hoặc các khoản đâu tư trung và dài hạn."
+  },
+  {
+    "bbox": [
+      107,
+      1156,
+      146,
+      1198
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      149,
+      1154,
+      1498,
+      1240
+    ],
+    "category": "Section-header",
+    "text": "### Ví dụ 2. Một người gửi tiếtniêm 100 triệu đồng theo thể thức lãi kép với lãi suất năm là 9% thì số tiền nhận được sau 3 năm là bao nhiêu nếu việc tính lãi diễn ra:"
+  },
+  {
+    "bbox": [
+      149,
+      1248,
+      366,
+      1292
+    ],
+    "category": "List-item",
+    "text": "a) Hằng năm?"
+  },
+  {
+    "bbox": [
+      149,
+      1299,
+      353,
+      1344
+    ],
+    "category": "List-item",
+    "text": "b) Hằng quý?"
+  },
+  {
+    "bbox": [
+      149,
+      1351,
+      382,
+      1395
+    ],
+    "category": "List-item",
+    "text": "c) Hằng tháng?"
+  },
+  {
+    "bbox": [
+      149,
+      1402,
+      873,
+      1446
+    ],
+    "category": "Text",
+    "text": "Tính số tiền lãi nhận được trong mỗi trường hợp."
+  },
+  {
+    "bbox": [
+      149,
+      1455,
+      217,
+      1491
+    ],
+    "category": "Section-header",
+    "text": "####"
+  },
+  {
+    "bbox": [
+      149,
+      1506,
+      642,
+      1547
+    ],
+    "category": "Text",
+    "text": "Sử dụng công thức lãi kép, ta có:"
+  },
+  {
+    "bbox": [
+      484,
+      1555,
+      1159,
+      1598
+    ],
+    "category": "Formula",
+    "text": "$$ P = 100 \\text{ (triệu đồng); } r = 9\\% = 0,09; t = 3 \\text{ năm.} $$"
+  },
+  {
+    "bbox": [
+      149,
+      1605,
+      1087,
+      1650
+    ],
+    "category": "List-item",
+    "text": "a) Khi tính lãi hằng năm thì số kì tính lãi trong một năm là $n = 1$."
+  },
+  {
+    "bbox": [
+      194,
+      1657,
+      606,
+      1700
+    ],
+    "category": "Text",
+    "text": "Do đó số tiền nhận được là:"
+  },
+  {
+    "bbox": [
+      431,
+      1702,
+      1219,
+      1757
+    ],
+    "category": "Formula",
+    "text": "$$ A = P(1+r)^t = 100 \\cdot (1+0,09)^3 \\approx 129,503 \\text{ (triệu đồng).} $$"
+  },
+  {
+    "bbox": [
+      194,
+      1751,
+      385,
+      1790
+    ],
+    "category": "Text",
+    "text": "Số tiền lãi là:"
+  },
+  {
+    "bbox": [
+      554,
+      1793,
+      1089,
+      1838
+    ],
+    "category": "Formula",
+    "text": "$$ 129,503 - 100 = 29,503 \\text{ (triệu đồng).} $$"
+  },
+  {
+    "bbox": [
+      149,
+      1889,
+      1496,
+      1935
+    ],
+    "category": "List-item",
+    "text": "b) Khi tính lãi hằng quý thì số kì tính lãi trong một năm là $n = 4$. Do đó số tiền nhận được là:"
+  },
+  {
+    "bbox": [
+      405,
+      1948,
+      1245,
+      2046
+    ],
+    "category": "Formula",
+    "text": "$$ A = P \\left(1 + \\frac{r}{4}\\right)^{4t} = 100 \\cdot \\left(1 + \\frac{0,09}{4}\\right)^{12} \\approx 130,605 \\text{ (triệu đồng).} $$"
+  },
+  {
+    "bbox": [
+      194,
+      2044,
+      385,
+      2083
+    ],
+    "category": "Text",
+    "text": "Số tiền lãi là:"
+  },
+  {
+    "bbox": [
+      554,
+      2096,
+      1089,
+      2141
+    ],
+    "category": "Formula",
+    "text": "$$ 130,605 - 100 = 30,605 \\text{ (triệu đồng).} $$"
+  },
+  {
+    "bbox": [
+      94,
+      2207,
+      134,
+      2241
+    ],
+    "category": "Page-footer",
+    "text": "50"
+  }
+]

@@ -1,0 +1,162 @@
+[
+  {
+    "bbox": [
+      179,
+      144,
+      1073,
+      185
+    ],
+    "category": "Text",
+    "text": "Theo quy định, mức phạm nồng độ cồn đối với lái xe ô tô như sau:"
+  },
+  {
+    "bbox": [
+      179,
+      187,
+      1251,
+      267
+    ],
+    "category": "Text",
+    "text": "Mức 1. Nồng độ cồn trong hơi thở chưa vượt quá 0,25 phạm từ 6 đến 8 triệu đồng;"
+  },
+  {
+    "bbox": [
+      179,
+      269,
+      1251,
+      348
+    ],
+    "category": "Text",
+    "text": "Mức 2. Nồng độ cồn trong hơi thở từ trên 0,25 đến 0,4 phạm từ 16 đến 18 triệu đồng;"
+  },
+  {
+    "bbox": [
+      179,
+      350,
+      1233,
+      391
+    ],
+    "category": "Text",
+    "text": "Mức 3. Nồng độ cồn trong hơi thở vượt quá 0,4 phạm từ 30 đến 40 triệu đồng."
+  },
+  {
+    "bbox": [
+      179,
+      393,
+      1238,
+      434
+    ],
+    "category": "Text",
+    "text": "a) Lập bảng thống kê biểu diễn số lượng lái xe vi phạm theo mức tiền bị phạm."
+  },
+  {
+    "bbox": [
+      179,
+      436,
+      1251,
+      515
+    ],
+    "category": "Text",
+    "text": "b) Trung bình mỗi lái xe bị phạm bao nhiêu tiền? Tổng số tiền phạm của 20 lái xe khoảng bao nhiêu?"
+  },
+  {
+    "bbox": [
+      139,
+      529,
+      1251,
+      605
+    ],
+    "category": "List-item",
+    "text": "3.23. Bạn Chi vào website của một cửa hàng bán điện thoại tìm hiểu và đã thống kê số lượng một loại điện thoại theo giá bán cho kết quả như sau:"
+  },
+  {
+    "bbox": [
+      199,
+      612,
+      1192,
+      731
+    ],
+    "category": "Table",
+    "text": "<table><tr><td>Giá tiền (triệu đồng)</td><td>&lt; 2</td><td>[2; 4)</td><td>[4; 7)</td><td>[7; 13)</td><td>[13; 20]</td></tr><tr><td>Số lượng</td><td>20</td><td>5</td><td>11</td><td>18</td><td>21</td></tr></table>"
+  },
+  {
+    "bbox": [
+      179,
+      739,
+      837,
+      779
+    ],
+    "category": "Text",
+    "text": "a) Đọc và giải thích mẫu số liệu ghép nhóm này."
+  },
+  {
+    "bbox": [
+      179,
+      785,
+      863,
+      823
+    ],
+    "category": "Text",
+    "text": "b) 50% loại điện thoại trên có giá dưới bao nhiêu?"
+  },
+  {
+    "bbox": [
+      139,
+      836,
+      1251,
+      912
+    ],
+    "category": "List-item",
+    "text": "3.24. Số nguyên vọng đăng kí vào đại học của các bạn trong lớp được thống kê trong bảng sau:"
+  },
+  {
+    "bbox": [
+      195,
+      919,
+      1195,
+      1023
+    ],
+    "category": "Table",
+    "text": "<table><tr><td>Số nguyên vọng</td><td>1 - 3</td><td>4 - 6</td><td>7 - 9</td><td>10 - 12</td></tr><tr><td>Số học sinh</td><td>5</td><td>18</td><td>13</td><td>7</td></tr></table>"
+  },
+  {
+    "bbox": [
+      179,
+      1035,
+      1062,
+      1072
+    ],
+    "category": "Text",
+    "text": "a) Trung bình một bạn trong lớp đăng kí bao nhiêu nguyên vọng."
+  },
+  {
+    "bbox": [
+      179,
+      1075,
+      703,
+      1115
+    ],
+    "category": "Text",
+    "text": "b) Tìm các tử phân vị của mẫu số liệu."
+  },
+  {
+    "bbox": [
+      139,
+      1129,
+      1251,
+      1237
+    ],
+    "category": "List-item",
+    "text": "3.25. Trong các mẫu số liệu cho trong bài tập 3.23 và 3.24, ta có thể tìm mốt cho mẫu số liệu nào? Tìm mốt của mẫu số liệu đó và giải thích ý nghĩa của giá trị tìm được."
+  },
+  {
+    "bbox": [
+      139,
+      1803,
+      174,
+      1831
+    ],
+    "category": "Page-footer",
+    "text": "52"
+  }
+]

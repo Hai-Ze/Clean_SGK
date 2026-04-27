@@ -1,0 +1,152 @@
+[
+  {
+    "bbox": [
+      236,
+      107,
+      1206,
+      216
+    ],
+    "category": "Text",
+    "text": "b) Đặt $x = \\cos\\alpha$, ta có $M = \\frac{\\cos^2\\alpha}{\\cos\\alpha + 1} = \\frac{x^2}{x + 1}$, $x \\in (-1; 1]$."
+  },
+  {
+    "bbox": [
+      236,
+      256,
+      1585,
+      416
+    ],
+    "category": "Text",
+    "text": "Dựa vào câu a, ta có bằng biến thên của hàm số $f(x) = \\frac{x^2}{x + 1}$ trên $(-1; 1]$ dưới đây:"
+  },
+  {
+    "bbox": [
+      408,
+      443,
+      1342,
+      772
+    ],
+    "category": "Table",
+    "text": "<table><tr><td>$x$</td><td>$-1$</td><td>$0$</td><td>$1$</td></tr><tr><td>$f'(x)$</td><td colspan=\"3\">$-$ $0 $ $+$</td></tr><tr><td>$f(x)$</td><td colspan=\"3\">$+\\infty$ $0$ $\\frac{1}{2}$</td></tr></table>"
+  },
+  {
+    "bbox": [
+      242,
+      807,
+      1577,
+      971
+    ],
+    "category": "Text",
+    "text": "Suy ra $\\min_{\\alpha} \\frac{\\cos^2\\alpha}{\\cos\\alpha + 1} = \\min_{x \\in (-1; 1]} \\frac{x^2}{x + 1} = 0$ khi $x = 0 \\Leftrightarrow \\cos\\alpha = 0 \\Leftrightarrow \\alpha = \\frac{\\pi}{2} + k\\pi$ và không tồn tại giá trị lớn nhất."
+  },
+  {
+    "bbox": [
+      171,
+      992,
+      881,
+      1044
+    ],
+    "category": "Text",
+    "text": "27. a) Ta có $HN = x \\cot\\alpha$; $MN = 2x \\cot\\alpha$."
+  },
+  {
+    "bbox": [
+      242,
+      1084,
+      1097,
+      1179
+    ],
+    "category": "Text",
+    "text": "Thể tích khối chóp là $V = \\frac{1}{3}MN^2 \\cdot SH = \\frac{4}{3}x^3 \\cot^2\\alpha$."
+  },
+  {
+    "bbox": [
+      242,
+      1209,
+      735,
+      1257
+    ],
+    "category": "Text",
+    "text": "Ta tính $\\cot^2\\alpha$ theo $R$ và $x$."
+  },
+  {
+    "bbox": [
+      236,
+      1297,
+      1062,
+      1393
+    ],
+    "category": "Text",
+    "text": "Từ đằng thức $SH = IH + IS$ ta có $x = R + \\frac{R}{\\cos\\alpha}$."
+  },
+  {
+    "bbox": [
+      236,
+      1423,
+      727,
+      1518
+    ],
+    "category": "Text",
+    "text": "Do đó $\\cos\\alpha = \\frac{R}{x - R}$. Suy ra"
+  },
+  {
+    "bbox": [
+      236,
+      1554,
+      1493,
+      1677
+    ],
+    "category": "Formula",
+    "text": "$$ \\sin^2 \\alpha = 1 - \\cos^2 \\alpha = 1 - \\frac{R^2}{(x - R)^2} = \\frac{x^2 - 2Rx}{(x - R)^2}; \\cot^2 \\alpha = \\frac{\\cos^2 \\alpha}{\\sin^2 \\alpha} = \\frac{R^2}{x(x - 2R)}. $$"
+  },
+  {
+    "bbox": [
+      226,
+      1711,
+      746,
+      1819
+    ],
+    "category": "Text",
+    "text": "Từ đó ta được $V = \\frac{4R^2x^2}{3(x - 2R)}$."
+  },
+  {
+    "bbox": [
+      223,
+      1856,
+      972,
+      1966
+    ],
+    "category": "Text",
+    "text": "b) Xét hàm số $f(x) = \\frac{4R^2x^2}{3(x - 2R)}$ với $x > 2R$."
+  },
+  {
+    "bbox": [
+      221,
+      2002,
+      1394,
+      2118
+    ],
+    "category": "Text",
+    "text": "Ta có $f'(x) = \\frac{12R^2x^2 - 48R^3x}{9(x - 2R)^2} = \\frac{12R^2x(x - 4R)}{9(x - 2R)^2}$; $f'(x) = 0 \\Leftrightarrow x = 4R$."
+  },
+  {
+    "bbox": [
+      1137,
+      1017,
+      1528,
+      1492
+    ],
+    "category": "Picture",
+    "text": ""
+  },
+  {
+    "bbox": [
+      150,
+      2200,
+      209,
+      2237
+    ],
+    "category": "Page-footer",
+    "text": "108"
+  }
+]

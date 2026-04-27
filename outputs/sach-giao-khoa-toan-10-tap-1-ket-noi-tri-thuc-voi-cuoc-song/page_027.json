@@ -1,0 +1,212 @@
+[
+  {
+    "bbox": [
+      178,
+      235,
+      327,
+      327
+    ],
+    "category": "Page-header",
+    "text": "Bài 4"
+  },
+  {
+    "bbox": [
+      536,
+      235,
+      1108,
+      377
+    ],
+    "category": "Page-header",
+    "text": "HỆ BẤT PHƯƠNG TRÌNH BẬC NHẤT HAI ẢN"
+  },
+  {
+    "bbox": [
+      219,
+      474,
+      425,
+      519
+    ],
+    "category": "Section-header",
+    "text": "THUẬT NGỮ"
+  },
+  {
+    "bbox": [
+      219,
+      525,
+      541,
+      600
+    ],
+    "category": "List-item",
+    "text": "- Hệ bất phương trình bậc nhất hai ẩn"
+  },
+  {
+    "bbox": [
+      219,
+      608,
+      543,
+      719
+    ],
+    "category": "List-item",
+    "text": "- Miền nghiệm của hệ bất phương trình bậc nhất hai ẩn"
+  },
+  {
+    "bbox": [
+      596,
+      468,
+      937,
+      517
+    ],
+    "category": "Section-header",
+    "text": "KIẾN THỨC, KĨ NĂNG"
+  },
+  {
+    "bbox": [
+      596,
+      527,
+      1295,
+      570
+    ],
+    "category": "List-item",
+    "text": "- NHận biết hệ bất phương trình bậc nhất hai ẩn."
+  },
+  {
+    "bbox": [
+      596,
+      578,
+      1415,
+      658
+    ],
+    "category": "List-item",
+    "text": "- Biết biểu diễn miền nghiệm của hệ bất phương trình bậc nhất hai ẩn trên mặt phẳng toạ độ."
+  },
+  {
+    "bbox": [
+      596,
+      665,
+      1415,
+      745
+    ],
+    "category": "List-item",
+    "text": "- Vận dụng kiến thức hệ bất phương trình bậc nhất hai ẩn vào giải quyết bài toán thực tiễn."
+  },
+  {
+    "bbox": [
+      182,
+      823,
+      1462,
+      906
+    ],
+    "category": "Text",
+    "text": "Trong năm nay, một cửa hàng điện lạnh dự định kinh doanh hai loại máy điều hoà: điều hoà hai chiều và điều hoà một chiều với số vốn ban đầu không vượt quá 1,2 tỉ đồng."
+  },
+  {
+    "bbox": [
+      314,
+      938,
+      1332,
+      1108
+    ],
+    "category": "Table",
+    "text": "<table><thead><tr><td></td><td>Điều hoà hai chiều</td><td>Điều hoà một chiều</td></tr></thead><tbody><tr><td>Giá mua vào</td><td>20 triệu đồng/1 máy</td><td>10 triệu đồng/1 máy</td></tr><tr><td>Lợi nhuận dự kiến</td><td>3,5 triệu đồng/1 máy</td><td>2 triệu đồng/1 máy</td></tr></tbody></table>"
+  },
+  {
+    "bbox": [
+      182,
+      1154,
+      1462,
+      1275
+    ],
+    "category": "Text",
+    "text": "Cửa hàng ước tính rằng tổng nhu cầu của thị trường sẽ không vượt quá 100 máy cả hai loại. Nếu là chủ cửa hàng thì em cần đầu tư kinh doanh mỗi loại bao nhiêu máy để lợi nhuận thu được là lớn nhất?"
+  },
+  {
+    "bbox": [
+      182,
+      1340,
+      1001,
+      1397
+    ],
+    "category": "Section-header",
+    "text": "1. HỆ BẤT PHƯƠNG TRÌNH BẬC NHẤT HAI ẢN"
+  },
+  {
+    "bbox": [
+      182,
+      1431,
+      1462,
+      1559
+    ],
+    "category": "Text",
+    "text": "HĐ1. Trong tình huống mở đầu, gọi x và y lần lượt là số máy điều hoà loại hai chiều và một chiều mà cửa hàng cần nhập. Tính số tiền vốn mà cửa hàng phải bỏ ra để nhập hai loại máy điều hoà theo x và y."
+  },
+  {
+    "bbox": [
+      182,
+      1576,
+      1421,
+      1619
+    ],
+    "category": "List-item",
+    "text": "a) Do nhu cầu của thị trường không quá 100 máy nên x và y cần thoả mãn điều kiện gì?"
+  },
+  {
+    "bbox": [
+      182,
+      1629,
+      1462,
+      1712
+    ],
+    "category": "List-item",
+    "text": "b) Vì số vốn mà chủ cửa hàng có thể đầu tư không vượt quá 1,2 tỉ đồng nên x và y phải thoả mãn điều kiện gì?"
+  },
+  {
+    "bbox": [
+      182,
+      1723,
+      1044,
+      1766
+    ],
+    "category": "List-item",
+    "text": "c) Tính số tiền lãi mà cửa hàng dự kiến thu được theo x và y."
+  },
+  {
+    "bbox": [
+      182,
+      1787,
+      1344,
+      1831
+    ],
+    "category": "Text",
+    "text": "Như vậy, x và y trong HĐ1 phải thoả mãn một số bất phương trình bậc nhất hai ẩn."
+  },
+  {
+    "bbox": [
+      202,
+      1894,
+      1442,
+      1975
+    ],
+    "category": "List-item",
+    "text": "- Hệ bất phương trình bậc nhất hai ẩn là một hệ gồm hai hay nhiều bất phương trình bậc nhất hai ẩn."
+  },
+  {
+    "bbox": [
+      202,
+      1983,
+      1442,
+      2066
+    ],
+    "category": "List-item",
+    "text": "- Cặp số $(x_0; y_0)$ là nghiệm của một hệ bất phương trình bậc nhất hai ẩn khi $(x_0; y_0)$ đồng thời là nghiệm của tất cả các bất phương trình trong hệ đó."
+  },
+  {
+    "bbox": [
+      129,
+      2153,
+      169,
+      2185
+    ],
+    "category": "Page-footer",
+    "text": "26"
+  }
+]

@@ -1,0 +1,301 @@
+[
+  {
+    "bbox": [
+      106,
+      101,
+      1500,
+      200
+    ],
+    "category": "Text",
+    "text": "L induy tập 2. Trong không gian Oxyz, cho ba điểm A(2; 9; -1), B(9; 4; 5) và G(3; 0; 4). Tìm toạ độ điểm C sao cho tam giác ABC nhận G là trọng tâm."
+  },
+  {
+    "bbox": [
+      150,
+      230,
+      989,
+      293
+    ],
+    "category": "Section-header",
+    "text": "2. BIỂU THỨC TOẠ ĐỘ CỦA TÍCH VÔ HƯỚNG"
+  },
+  {
+    "bbox": [
+      106,
+      323,
+      1220,
+      371
+    ],
+    "category": "Text",
+    "text": "H03. thiết lập biểu thức toạ độ của tích vô hướng trong không gian"
+  },
+  {
+    "bbox": [
+      150,
+      383,
+      1148,
+      433
+    ],
+    "category": "Text",
+    "text": "Trong không gian Oxyz, cho hai vecto $\\vec{a} = (x; y; z)$ và $\\vec{b} = (x'; y'; z')$."
+  },
+  {
+    "bbox": [
+      150,
+      442,
+      802,
+      489
+    ],
+    "category": "Text",
+    "text": "a) Giải thích vì sao $\\vec{i} \\cdot \\vec{i} = 1$ và $\\vec{i} \\cdot \\vec{j} = \\vec{i} \\cdot \\vec{k} = 0$."
+  },
+  {
+    "bbox": [
+      150,
+      502,
+      1346,
+      551
+    ],
+    "category": "Text",
+    "text": "b) sử dụng biểu diễn $\\vec{a} = x\\vec{i} + y\\vec{j} + z\\vec{k}$ để tính các tích vô hướng $\\vec{a} \\cdot \\vec{i}$, $\\vec{a} \\cdot \\vec{j}$ và $\\vec{a} \\cdot \\vec{k}$."
+  },
+  {
+    "bbox": [
+      150,
+      562,
+      1122,
+      611
+    ],
+    "category": "Text",
+    "text": "c) sử dụng biểu diễn $\\vec{b} = x'\\vec{i} + y'\\vec{j} + z'\\vec{k}$ để tính tích vô hướng $\\vec{a} \\cdot \\vec{b}$."
+  },
+  {
+    "bbox": [
+      170,
+      661,
+      1481,
+      759
+    ],
+    "category": "Text",
+    "text": "Trong không gian Oxyz, tích vô hướng của hai vecto $\\vec{a} = (x; y; z)$ và $\\vec{b} = (x'; y'; z')$ được xác định bởi công thức:"
+  },
+  {
+    "bbox": [
+      674,
+      759,
+      968,
+      806
+    ],
+    "category": "Formula",
+    "text": "$$ \\vec{a} \\cdot \\vec{b} = xx' + yy' + zz'. $$"
+  },
+  {
+    "bbox": [
+      150,
+      851,
+      294,
+      890
+    ],
+    "category": "Section-header",
+    "text": "Nhận xét"
+  },
+  {
+    "bbox": [
+      150,
+      901,
+      1233,
+      948
+    ],
+    "category": "Text",
+    "text": "- Hai vecto $\\vec{a}$ và $\\vec{b}$ vuông góc với nhau nếu và chỉ nếu $xx' + yy' + zz' = 0$."
+  },
+  {
+    "bbox": [
+      150,
+      953,
+      874,
+      1008
+    ],
+    "category": "Text",
+    "text": "- Nếu $\\vec{a} = (x; y; z)$ thì $|\\vec{a}| = \\sqrt{\\vec{a} \\cdot \\vec{a}} = \\sqrt{x^2 + y^2 + z^2}$."
+  },
+  {
+    "bbox": [
+      150,
+      1021,
+      1024,
+      1072
+    ],
+    "category": "Text",
+    "text": "- Nếu $\\vec{a} = (x; y; z)$ và $\\vec{b} = (x'; y'; z')$ là hai vecto khác $\\vec{0}$ thì"
+  },
+  {
+    "bbox": [
+      456,
+      1081,
+      1190,
+      1183
+    ],
+    "category": "Formula",
+    "text": "$$ \\cos(\\vec{a}, \\vec{b}) = \\frac{\\vec{a} \\cdot \\vec{b}}{|\\vec{a}| \\cdot |\\vec{b}|} = \\frac{xx' + yy' + zz'}{\\sqrt{x^2 + y^2 + z^2} \\cdot \\sqrt{x'^2 + y'^2 + z'^2}} $$"
+  },
+  {
+    "bbox": [
+      106,
+      1207,
+      1240,
+      1256
+    ],
+    "category": "Text",
+    "text": "Ví dụ 3. Trong không gian Oxyz, cho hai vecto $\\vec{a} = (1; 4; 2)$ và $\\vec{b} = (-4; 1; 0)$."
+  },
+  {
+    "bbox": [
+      150,
+      1265,
+      1264,
+      1310
+    ],
+    "category": "Text",
+    "text": "a) Tính $\\vec{a} \\cdot \\vec{b}$ và cho biết hai vecto $\\vec{a}$ và $\\vec{b}$ có vuông góc với nhau hay không."
+  },
+  {
+    "bbox": [
+      150,
+      1324,
+      553,
+      1366
+    ],
+    "category": "Text",
+    "text": "b) Tính độ dài của vecto $\\vec{a}$."
+  },
+  {
+    "bbox": [
+      150,
+      1392,
+      217,
+      1427
+    ],
+    "category": "Section-header",
+    "text": "Giải"
+  },
+  {
+    "bbox": [
+      150,
+      1435,
+      1375,
+      1481
+    ],
+    "category": "Text",
+    "text": "a) Ta có: $\\vec{a} \\cdot \\vec{b} = 1 \\cdot (-4) + 4 \\cdot 1 + 2 \\cdot 0 = 0$. Do đó, hai vecto $\\vec{a}$ và $\\vec{b}$ vuông góc với nhau."
+  },
+  {
+    "bbox": [
+      150,
+      1494,
+      874,
+      1546
+    ],
+    "category": "Text",
+    "text": "b) độ dài của vecto $\\vec{a}$ là $|\\vec{a}| = \\sqrt{1^2 + 4^2 + 2^2} = \\sqrt{21}$."
+  },
+  {
+    "bbox": [
+      106,
+      1557,
+      736,
+      1622
+    ],
+    "category": "Text",
+    "text": "L induy tập 3. Trong Ví dụ 3, tính $(\\vec{a} + \\vec{b})^2$."
+  },
+  {
+    "bbox": [
+      106,
+      1635,
+      1086,
+      1824
+    ],
+    "category": "Text",
+    "text": "Ví dụ 4. Cho hình chóp S.ABCD có đáy ABCD là hình chữ nhật và SA vuông góc với mặt phẳng (ABCD). Giả sử $SA = 2$, $AB = 3$, $AD = 4$. Xét hệ toạ độ Oxyz với O trùng A và các tia Ox, Oy, Oz lần lượt trùng với các tia AB, AD, AS (H.2.48)."
+  },
+  {
+    "bbox": [
+      150,
+      1829,
+      837,
+      1873
+    ],
+    "category": "Text",
+    "text": "a) Xác định toạ độ của các điểm S, A, B, C, D."
+  },
+  {
+    "bbox": [
+      150,
+      1883,
+      424,
+      1923
+    ],
+    "category": "Text",
+    "text": "b) Tính BD và SC."
+  },
+  {
+    "bbox": [
+      150,
+      1928,
+      421,
+      1978
+    ],
+    "category": "Text",
+    "text": "c) Tính $(\\vec{BD}, \\vec{SC})$."
+  },
+  {
+    "bbox": [
+      150,
+      1993,
+      217,
+      2028
+    ],
+    "category": "Section-header",
+    "text": "Giải"
+  },
+  {
+    "bbox": [
+      150,
+      2043,
+      1500,
+      2179
+    ],
+    "category": "Text",
+    "text": "a) Vì A trùng gốc toạ độ nên $A(0; 0; 0)$. Vì B thuộc tia Ox và $AB = 3$ nên $B(3; 0; 0)$. Vì D thuộc tia Oy và $AD = 4$ nên $D(0; 4; 0)$. Vì S thuộc tia Oz và $AS = 2$ nên $S(0; 0; 2)$. Vì hình chiếu của C lên các trục Ox, Oy, Oz lần lượt là B, D, A nên $C(3; 4; 0)$."
+  },
+  {
+    "bbox": [
+      1123,
+      1584,
+      1504,
+      1934
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      1243,
+      1953,
+      1377,
+      1986
+    ],
+    "category": "Caption",
+    "text": "Hình 2.48"
+  },
+  {
+    "bbox": [
+      1510,
+      2211,
+      1550,
+      2244
+    ],
+    "category": "Page-footer",
+    "text": "69"
+  }
+]

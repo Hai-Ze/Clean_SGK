@@ -1,0 +1,199 @@
+[
+  {
+    "bbox": [
+      155,
+      147,
+      665,
+      231
+    ],
+    "category": "Text",
+    "text": "Ta có: $OM = \\frac{a}{2}$, $OK = \\frac{a}{2}$, $SO = \\frac{a\\sqrt{2}}{2}$."
+  },
+  {
+    "bbox": [
+      155,
+      244,
+      1136,
+      327
+    ],
+    "category": "Text",
+    "text": "Tam giác SOK vuông tại O, đường cao OH nên $OH = \\frac{SO \\cdot OK}{SK} = \\frac{a\\sqrt{6}}{6}$."
+  },
+  {
+    "bbox": [
+      155,
+      341,
+      1034,
+      424
+    ],
+    "category": "Text",
+    "text": "Vì tam giác OMH vuông tại H nên $\\sin \\alpha = \\sin \\widehat{OMH} = \\frac{OH}{OM} = \\frac{\\sqrt{6}}{3}$."
+  },
+  {
+    "bbox": [
+      116,
+      443,
+      873,
+      557
+    ],
+    "category": "List-item",
+    "text": "7.18. (H.7.37) Gọi A là vị trí con điều, B là vị trí đầu dây điều trên mặt đất, H là hình chiếu vuông góc của A trên mặt đất."
+  },
+  {
+    "bbox": [
+      155,
+      566,
+      873,
+      641
+    ],
+    "category": "Text",
+    "text": "Tam giác ABH vuông tại H, góc ABH bằng $60^\\circ$ và $AB = 10 \\text{ m} = 1\\,000 \\text{ cm}$."
+  },
+  {
+    "bbox": [
+      155,
+      653,
+      662,
+      690
+    ],
+    "category": "Text",
+    "text": "Ta có: $AH = AB \\cdot \\sin 60^\\circ \\approx 866 (\\text{cm})$."
+  },
+  {
+    "bbox": [
+      948,
+      455,
+      1155,
+      752
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      990,
+      768,
+      1109,
+      795
+    ],
+    "category": "Caption",
+    "text": "Hình 7.37"
+  },
+  {
+    "bbox": [
+      144,
+      860,
+      955,
+      923
+    ],
+    "category": "Section-header",
+    "text": "Bài 25 HAI MẠT PHẢNG VUÔNG GÓC"
+  },
+  {
+    "bbox": [
+      116,
+      961,
+      307,
+      997
+    ],
+    "category": "List-item",
+    "text": "7.19. (H.7.38)"
+  },
+  {
+    "bbox": [
+      155,
+      1006,
+      844,
+      1126
+    ],
+    "category": "Text",
+    "text": "a) Vì M là trung điểm của CD nên $CD \\perp BM$, $CD \\perp AM$, do đó $CD \\perp (ABM)$, suy ra $CD \\perp AH$, ta lại có $AH \\perp BM$ nên $AH \\perp (BCD)$."
+  },
+  {
+    "bbox": [
+      155,
+      1138,
+      844,
+      1321
+    ],
+    "category": "Text",
+    "text": "b) Vì $AM \\perp CD$, $BM \\perp CD$ nên góc giữa hai mặt phẳng (ACD) và (BCD) bằng góc giữa hai đường thẳng $AM$ và $BM$, mà $(AM, BM) = \\widehat{AMB}$ nên góc giữa hai mặt phẳng (ACD) và (BCD) bằng $\\widehat{AMB}$."
+  },
+  {
+    "bbox": [
+      155,
+      1329,
+      1229,
+      1496
+    ],
+    "category": "Text",
+    "text": "Ta có: $HM = \\frac{1}{3}BM = \\frac{a\\sqrt{3}}{6}$ và $AM = \\frac{a\\sqrt{3}}{2}$, tam giác AHM vuông tại H nên $\\cos \\widehat{AMB} = \\frac{HM}{AM} = \\frac{1}{3}$."
+  },
+  {
+    "bbox": [
+      862,
+      997,
+      1227,
+      1273
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      995,
+      1273,
+      1115,
+      1300
+    ],
+    "category": "Caption",
+    "text": "Hình 7.38"
+  },
+  {
+    "bbox": [
+      116,
+      1516,
+      844,
+      1598
+    ],
+    "category": "List-item",
+    "text": "7.20. (H.7.39) Vì M là trung điểm của AB nên $AB \\perp CM$, $AB \\perp DM$, suy ra $AB \\perp (CDM)$."
+  },
+  {
+    "bbox": [
+      155,
+      1603,
+      844,
+      1685
+    ],
+    "category": "Text",
+    "text": "Vì hai mặt phẳng (ABC) và (ABD) đều chứa đường thẳng AB nên $(ABC) \\perp (CDM)$, $(ABD) \\perp (CDM)$."
+  },
+  {
+    "bbox": [
+      865,
+      1427,
+      1208,
+      1714
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      951,
+      1716,
+      1071,
+      1743
+    ],
+    "category": "Caption",
+    "text": "Hình 7.39"
+  },
+  {
+    "bbox": [
+      1195,
+      1804,
+      1227,
+      1831
+    ],
+    "category": "Page-footer",
+    "text": "91"
+  }
+]

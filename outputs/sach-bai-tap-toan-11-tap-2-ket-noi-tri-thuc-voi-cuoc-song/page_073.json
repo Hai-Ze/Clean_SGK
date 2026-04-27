@@ -1,0 +1,182 @@
+[
+  {
+    "bbox": [
+      138,
+      144,
+      1253,
+      231
+    ],
+    "category": "List-item",
+    "text": "39. Cho hình chóp $S.ABCD$ có đáy $ABCD$ là hình vuông cạnh bằng $a$, đường thẳng $SA$ vuông góc với mặt phẳng ($ABCD$) và $SA = a\\sqrt{2}$."
+  },
+  {
+    "bbox": [
+      178,
+      242,
+      688,
+      284
+    ],
+    "category": "List-item",
+    "text": "a) Chứng minh rằng $(SBC) \\perp (SAB)$."
+  },
+  {
+    "bbox": [
+      178,
+      298,
+      963,
+      340
+    ],
+    "category": "List-item",
+    "text": "b) Tính góc giữa đường thẳng $SC$ và mặt phẳng ($ABCD$)."
+  },
+  {
+    "bbox": [
+      178,
+      347,
+      1011,
+      389
+    ],
+    "category": "List-item",
+    "text": "c) Tính theo $a$ khoảng cách từ điểm $A$ đến mặt phẳng ($SBC$)."
+  },
+  {
+    "bbox": [
+      138,
+      407,
+      1253,
+      490
+    ],
+    "category": "List-item",
+    "text": "40. Cho hình chóp đều $S.ABCD$ có đáy $ABCD$ là hình vuông cạnh bằng $a$ và $SA = a\\sqrt{2}$."
+  },
+  {
+    "bbox": [
+      178,
+      503,
+      753,
+      544
+    ],
+    "category": "List-item",
+    "text": "a) Tính theo $a$ thể tích khối chóp $S.ABCD$."
+  },
+  {
+    "bbox": [
+      178,
+      552,
+      1013,
+      594
+    ],
+    "category": "List-item",
+    "text": "b) Tính theo $a$ khoảng cách giữa hai đường thẳng $AD$ và $SB$."
+  },
+  {
+    "bbox": [
+      138,
+      615,
+      1253,
+      740
+    ],
+    "category": "List-item",
+    "text": "41. Cho hình lăng trụ tam giác $ABC.A'B'C'$ có đáy $ABC$ là tam giác đều cạnh bằng $a$, tam giác $AB'C'$ cân tại $A$, mặt phẳng ($AB'C'$) vuông góc với mặt phẳng ($A'B'C'$) và $AA' = a\\sqrt{3}$."
+  },
+  {
+    "bbox": [
+      178,
+      756,
+      806,
+      797
+    ],
+    "category": "List-item",
+    "text": "a) Chứng minh rằng $BCC'B'$ là hình chữ nhật."
+  },
+  {
+    "bbox": [
+      178,
+      807,
+      833,
+      848
+    ],
+    "category": "List-item",
+    "text": "b) Tính theo $a$ thể tích khối lăng trụ $ABC.A'B'C'$."
+  },
+  {
+    "bbox": [
+      178,
+      859,
+      966,
+      901
+    ],
+    "category": "List-item",
+    "text": "c) Tính góc giữa đường thẳng $AA'$ và mặt phẳng ($A'B'C'$)."
+  },
+  {
+    "bbox": [
+      138,
+      923,
+      1253,
+      1015
+    ],
+    "category": "List-item",
+    "text": "42. Cho hình集合 chữ nhật $ABCD.A'B'C'D'$ có $AB = a$, $AD = a\\sqrt{2}$, góc giữa đường thẳng $A'C$ và mặt phẳng ($ABCD$) bằng $30^\\circ$."
+  },
+  {
+    "bbox": [
+      178,
+      1025,
+      745,
+      1066
+    ],
+    "category": "List-item",
+    "text": "a) Tính theo $a$ thể tích khối集合 chữ nhật."
+  },
+  {
+    "bbox": [
+      178,
+      1076,
+      1024,
+      1117
+    ],
+    "category": "List-item",
+    "text": "b) Tính theo $a$ khoảng cách giữa hai đường thẳng $BD$ và $CD'$."
+  },
+  {
+    "bbox": [
+      138,
+      1138,
+      1253,
+      1227
+    ],
+    "category": "List-item",
+    "text": "43. Cho hình lăng trụ tam giác đều $ABC.A'B'C'$ có $AB = a$, $AA' = 2a$. Gọi $M, N$ lần lượt là trung điểm của các cạnh $BB'$ và $CC'$."
+  },
+  {
+    "bbox": [
+      178,
+      1237,
+      764,
+      1278
+    ],
+    "category": "List-item",
+    "text": "a) Tính theo $a$ thể tích khối tử diện $AA'MN$."
+  },
+  {
+    "bbox": [
+      178,
+      1291,
+      698,
+      1332
+    ],
+    "category": "List-item",
+    "text": "b) Tính côsin góc nhị diện $[A, MN, A']$."
+  },
+  {
+    "bbox": [
+      138,
+      1803,
+      175,
+      1832
+    ],
+    "category": "Page-footer",
+    "text": "72"
+  }
+]

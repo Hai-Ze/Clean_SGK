@@ -1,0 +1,141 @@
+[
+  {
+    "bbox": [
+      182,
+      248,
+      750,
+      330
+    ],
+    "category": "Text",
+    "text": "7.35. Cho elip (E): $\\frac{x^2}{a^2} + \\frac{y^2}{b^2} = 1$ ($a > b > 0$)."
+  },
+  {
+    "bbox": [
+      223,
+      337,
+      1464,
+      442
+    ],
+    "category": "Text",
+    "text": "a) Tìm các giao điểm $A_1, A_2$ của (E) với trục hoành và các giao điểm $B_1, B_2$ của (E) với trục tung. Tính $A_1A_2, B_1B_2$."
+  },
+  {
+    "bbox": [
+      223,
+      447,
+      805,
+      492
+    ],
+    "category": "Text",
+    "text": "b) Xét một điểm bất kì $M(x_0, y_0)$ thuộc (E)."
+  },
+  {
+    "bbox": [
+      223,
+      508,
+      929,
+      555
+    ],
+    "category": "Text",
+    "text": "Chứng minh rằng, $b^2 \\le x_0^2 + y_0^2 \\le a^2$ và $b \\le OM \\le a$."
+  },
+  {
+    "bbox": [
+      182,
+      569,
+      1466,
+      664
+    ],
+    "category": "Text",
+    "text": "Chú ý. $A_1A_2, B_1B_2$ tương ứng được gọi là trục lớn, trục nhỏ của elip (E) và tương ứng có độ dài là $2a, 2b$."
+  },
+  {
+    "bbox": [
+      182,
+      670,
+      862,
+      754
+    ],
+    "category": "Text",
+    "text": "7.36. Cho hypebol có phương trình: $\\frac{x^2}{a^2} - \\frac{y^2}{b^2} = 1$."
+  },
+  {
+    "bbox": [
+      223,
+      754,
+      1446,
+      801
+    ],
+    "category": "Text",
+    "text": "a) Tìm các giao điểm $A_1, A_2$ của hypebol với trục hoành (hoành độ của $A_1$ nhỏ hơn của $A_2$)."
+  },
+  {
+    "bbox": [
+      223,
+      806,
+      1464,
+      891
+    ],
+    "category": "Text",
+    "text": "b) Chứng minh rằng, nếu điểm $M(x; y)$ thuộc nhánh nằm bên trái trục tung của hypebol thì $x \\le -a$, nếu điểm $M(x; y)$ thuộc nhánh nằm bên phải trục tung của hypebol thì $x \\ge a$."
+  },
+  {
+    "bbox": [
+      223,
+      898,
+      1464,
+      987
+    ],
+    "category": "Text",
+    "text": "c) Tìm các điểm $M_1, M_2$ tương ứng thuộc các nhánh bên trái, bên phải trục tung của hypebol để $M_1M_2$ nhỏ nhất."
+  },
+  {
+    "bbox": [
+      182,
+      992,
+      1195,
+      1158
+    ],
+    "category": "Text",
+    "text": "7.37. Một cột trụ hình hypebol (H.7.36), có chiều cao 6 m, chỗ nhỏ nhất ở chính giữa và rộng 0,8 m, định cột và đáy cột đều rộng 1m. Tính độ rộng của cột ở độ cao 5 m (tính theo đơn vị mét và làm tròn tới hai chữ số sau dấu phấy)."
+  },
+  {
+    "bbox": [
+      1245,
+      965,
+      1432,
+      1384
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      1267,
+      1404,
+      1396,
+      1436
+    ],
+    "category": "Caption",
+    "text": "Hình 7.36"
+  },
+  {
+    "bbox": [
+      555,
+      1295,
+      1086,
+      1460
+    ],
+    "category": "Text",
+    "text": "KẾT NỐI TRI THỨC\nVỚI CUỘC SỐNG"
+  },
+  {
+    "bbox": [
+      1475,
+      2153,
+      1512,
+      2185
+    ],
+    "category": "Page-footer",
+    "text": "59"
+  }
+]

@@ -1,0 +1,230 @@
+[
+  {
+    "bbox": [
+      182,
+      208,
+      920,
+      546
+    ],
+    "category": "Section-header",
+    "text": "## CHƯƠNG V CÁC SỐ ĐẠC TRƯNG CỦA MẪU SỐ LIỆU KHÔNG GHÉP NHÓM"
+  },
+  {
+    "bbox": [
+      37,
+      64,
+      1608,
+      975
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      718,
+      968,
+      1468,
+      1053
+    ],
+    "category": "Text",
+    "text": "\"Thống kê là cơ sở của khoa học\". Karl Pearson (nhà thống kê người Anh, 1857 – 1936)"
+  },
+  {
+    "bbox": [
+      156,
+      1112,
+      341,
+      1204
+    ],
+    "category": "Section-header",
+    "text": "###Basketball"
+  },
+  {
+    "bbox": [
+      506,
+      1138,
+      1142,
+      1206
+    ],
+    "category": "Section-header",
+    "text": "### SỐ GẦN ĐÚNG VÀ SAI SỐ"
+  },
+  {
+    "bbox": [
+      218,
+      1341,
+      424,
+      1387
+    ],
+    "category": "Section-header",
+    "text": "#### THUẬT NGỮ"
+  },
+  {
+    "bbox": [
+      220,
+      1392,
+      425,
+      1433
+    ],
+    "category": "List-item",
+    "text": "- Số gần đúng"
+  },
+  {
+    "bbox": [
+      220,
+      1438,
+      463,
+      1478
+    ],
+    "category": "List-item",
+    "text": "- Sai số tuyệt đối"
+  },
+  {
+    "bbox": [
+      220,
+      1485,
+      429,
+      1522
+    ],
+    "category": "List-item",
+    "text": "- Độ chính xác"
+  },
+  {
+    "bbox": [
+      220,
+      1528,
+      479,
+      1569
+    ],
+    "category": "List-item",
+    "text": "- Sai số tương đối"
+  },
+  {
+    "bbox": [
+      220,
+      1575,
+      408,
+      1616
+    ],
+    "category": "List-item",
+    "text": "- Số quy tròn"
+  },
+  {
+    "bbox": [
+      518,
+      1333,
+      861,
+      1381
+    ],
+    "category": "Section-header",
+    "text": "#### KIẾN THỨC, KĨ NĂNG"
+  },
+  {
+    "bbox": [
+      518,
+      1388,
+      1167,
+      1429
+    ],
+    "category": "List-item",
+    "text": "- Hiểu khái niệm số gần đúng, sai số tuyệt đối."
+  },
+  {
+    "bbox": [
+      518,
+      1435,
+      1405,
+      1476
+    ],
+    "category": "List-item",
+    "text": "- Xác định số gần đúng của một số với độ chính xác cho trước."
+  },
+  {
+    "bbox": [
+      518,
+      1481,
+      1152,
+      1522
+    ],
+    "category": "List-item",
+    "text": "- Xác định sai số tương đối của số gần đúng."
+  },
+  {
+    "bbox": [
+      518,
+      1528,
+      1467,
+      1567
+    ],
+    "category": "List-item",
+    "text": "- Xác định số quy tròn của số gần đúng với độ chính xác cho trước."
+  },
+  {
+    "bbox": [
+      518,
+      1572,
+      1446,
+      1613
+    ],
+    "category": "List-item",
+    "text": "- Biết sử dụng máy tính cầm tay để tính toán với các số gần đúng."
+  },
+  {
+    "bbox": [
+      182,
+      1705,
+      1001,
+      1874
+    ],
+    "category": "Text",
+    "text": "Đỉnh Everest được mệnh danh là “nóc nhà của thế giới”, bởi đây là đỉnh núi cao nhất trên Trái Đất so với mực nước biển. Có rất nhiều con số khác nhau đã từng được công bố về chiều cao của đỉnh Everest:"
+  },
+  {
+    "bbox": [
+      271,
+      1896,
+      909,
+      1931
+    ],
+    "category": "Text",
+    "text": "8 848 m; 8 848,13 m; 8 844,43 m; 8 850 m;..."
+  },
+  {
+    "bbox": [
+      182,
+      1949,
+      999,
+      2072
+    ],
+    "category": "Text",
+    "text": "Vì sao lại có nhiều kết quả khác nhau như vậy và đâu là con số chính xác? Chúng ta sẽ cùng tìm câu trả lời trong bài học này, sau khi tìm hiểu về số gần đúng và sai số."
+  },
+  {
+    "bbox": [
+      1021,
+      1714,
+      1464,
+      2025
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      1169,
+      2061,
+      1338,
+      2091
+    ],
+    "category": "Caption",
+    "text": "Đỉnh Everest"
+  },
+  {
+    "bbox": [
+      1475,
+      2154,
+      1511,
+      2185
+    ],
+    "category": "Page-footer",
+    "text": "73"
+  }
+]

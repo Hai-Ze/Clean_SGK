@@ -1,0 +1,382 @@
+[
+  {
+    "bbox": [
+      468,
+      143,
+      1179,
+      216
+    ],
+    "category": "Section-header",
+    "text": "BẢNG TRA CỨU TỪ NGỮ"
+  },
+  {
+    "bbox": [
+      161,
+      291,
+      574,
+      330
+    ],
+    "category": "List-item",
+    "text": "B Bán kính (của mặt cầu) 54"
+  },
+  {
+    "bbox": [
+      216,
+      353,
+      507,
+      390
+    ],
+    "category": "List-item",
+    "text": "Bảng nguyên hàm 10"
+  },
+  {
+    "bbox": [
+      216,
+      411,
+      634,
+      450
+    ],
+    "category": "List-item",
+    "text": "Bảng dữ liệu thống kê 2 × 2 66"
+  },
+  {
+    "bbox": [
+      216,
+      471,
+      653,
+      510
+    ],
+    "category": "List-item",
+    "text": "Biểu thức dưới dấu tích phân 14"
+  },
+  {
+    "bbox": [
+      161,
+      532,
+      790,
+      571
+    ],
+    "category": "List-item",
+    "text": "C Cập vecto chỉ phương (của mặt phẳng) 31"
+  },
+  {
+    "bbox": [
+      216,
+      594,
+      596,
+      631
+    ],
+    "category": "List-item",
+    "text": "Cận dưới (của tích phân) 14"
+  },
+  {
+    "bbox": [
+      216,
+      654,
+      585,
+      691
+    ],
+    "category": "List-item",
+    "text": "Cận trên (của tích phân) 14"
+  },
+  {
+    "bbox": [
+      216,
+      714,
+      494,
+      751
+    ],
+    "category": "List-item",
+    "text": "Công thức Bayes 75"
+  },
+  {
+    "bbox": [
+      216,
+      772,
+      596,
+      811
+    ],
+    "category": "List-item",
+    "text": "Công thức nhân xác suất 68"
+  },
+  {
+    "bbox": [
+      216,
+      834,
+      665,
+      871
+    ],
+    "category": "List-item",
+    "text": "Công thức xác suất toàn phần 72"
+  },
+  {
+    "bbox": [
+      161,
+      894,
+      450,
+      933
+    ],
+    "category": "List-item",
+    "text": "D Dấu tích phân 14"
+  },
+  {
+    "bbox": [
+      216,
+      954,
+      596,
+      993
+    ],
+    "category": "List-item",
+    "text": "Diện tích của hình phẳng 19"
+  },
+  {
+    "bbox": [
+      161,
+      1015,
+      756,
+      1054
+    ],
+    "category": "List-item",
+    "text": "G Góc giữa đường thẳng và mặt phẳng 51"
+  },
+  {
+    "bbox": [
+      216,
+      1075,
+      617,
+      1114
+    ],
+    "category": "List-item",
+    "text": "Góc giữa hai đường thẳng 50"
+  },
+  {
+    "bbox": [
+      216,
+      1135,
+      581,
+      1174
+    ],
+    "category": "List-item",
+    "text": "Góc giữa hai mặt phẳng 51"
+  },
+  {
+    "bbox": [
+      161,
+      1196,
+      630,
+      1235
+    ],
+    "category": "List-item",
+    "text": "H Hàm số dưới dấu tích phân 14"
+  },
+  {
+    "bbox": [
+      216,
+      1261,
+      483,
+      1298
+    ],
+    "category": "List-item",
+    "text": "Hình thang cong 12"
+  },
+  {
+    "bbox": [
+      161,
+      1316,
+      624,
+      1388
+    ],
+    "category": "List-item",
+    "text": "K Khoảng cách từ một điểm đến một mặt phẳng 38"
+  },
+  {
+    "bbox": [
+      216,
+      1405,
+      455,
+      1444
+    ],
+    "category": "List-item",
+    "text": "Khối tròn xoay 24"
+  },
+  {
+    "bbox": [
+      830,
+      291,
+      1039,
+      330
+    ],
+    "category": "List-item",
+    "text": "M Мặt cầu 54"
+  },
+  {
+    "bbox": [
+      830,
+      353,
+      1083,
+      390
+    ],
+    "category": "List-item",
+    "text": "N Nguyên hàm 5"
+  },
+  {
+    "bbox": [
+      830,
+      411,
+      1270,
+      450
+    ],
+    "category": "List-item",
+    "text": "P Phương pháp hình thang 83"
+  },
+  {
+    "bbox": [
+      888,
+      471,
+      1486,
+      510
+    ],
+    "category": "List-item",
+    "text": "Phương trình chính tắc của đường thẳng 43"
+  },
+  {
+    "bbox": [
+      888,
+      532,
+      1468,
+      571
+    ],
+    "category": "List-item",
+    "text": "Phương trình tham số của đường thẳng 42"
+  },
+  {
+    "bbox": [
+      888,
+      594,
+      1283,
+      631
+    ],
+    "category": "List-item",
+    "text": "Phương trình của mặt cầu 54"
+  },
+  {
+    "bbox": [
+      888,
+      654,
+      1452,
+      691
+    ],
+    "category": "List-item",
+    "text": "Phương trình tổng quát của mặt phẳng 33"
+  },
+  {
+    "bbox": [
+      830,
+      714,
+      1186,
+      751
+    ],
+    "category": "List-item",
+    "text": "T Tâm (của mặt cầu) 54"
+  },
+  {
+    "bbox": [
+      888,
+      772,
+      1195,
+      811
+    ],
+    "category": "List-item",
+    "text": "Thể tích của vật thể 22"
+  },
+  {
+    "bbox": [
+      888,
+      834,
+      1238,
+      871
+    ],
+    "category": "List-item",
+    "text": "Thể tích khối tròn xoay 24"
+  },
+  {
+    "bbox": [
+      888,
+      894,
+      1318,
+      933
+    ],
+    "category": "List-item",
+    "text": "Tích có hướng của hai vecto 30"
+  },
+  {
+    "bbox": [
+      888,
+      954,
+      1068,
+      993
+    ],
+    "category": "List-item",
+    "text": "Tích phân 14"
+  },
+  {
+    "bbox": [
+      888,
+      1015,
+      1259,
+      1054
+    ],
+    "category": "List-item",
+    "text": "Tính gần đúng tích phân 82"
+  },
+  {
+    "bbox": [
+      830,
+      1075,
+      1411,
+      1114
+    ],
+    "category": "List-item",
+    "text": "V Vecto chỉ phương của đường thẳng 41"
+  },
+  {
+    "bbox": [
+      888,
+      1135,
+      1375,
+      1174
+    ],
+    "category": "List-item",
+    "text": "Vecto pháp tuyến của mặt phẳng 30"
+  },
+  {
+    "bbox": [
+      888,
+      1196,
+      1434,
+      1235
+    ],
+    "category": "List-item",
+    "text": "Vị trí tương đối giữa hai đường thẳng 46"
+  },
+  {
+    "bbox": [
+      830,
+      1256,
+      1218,
+      1295
+    ],
+    "category": "List-item",
+    "text": "X Xác suất có điều kiện 64"
+  },
+  {
+    "bbox": [
+      93,
+      2207,
+      133,
+      2240
+    ],
+    "category": "Page-footer",
+    "text": "94"
+  }
+]

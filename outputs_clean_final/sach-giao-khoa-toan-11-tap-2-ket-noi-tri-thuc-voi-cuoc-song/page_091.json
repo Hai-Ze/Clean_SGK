@@ -1,0 +1,241 @@
+[
+  {
+    "bbox": [
+      148,
+      163,
+      1125,
+      213
+    ],
+    "category": "Text",
+    "text": "Khi cham đất, vận tốc của vật là $v(t_2) = v_0 - gt_2 = -v_0 = -20$ (m/s)."
+  },
+  {
+    "bbox": [
+      148,
+      222,
+      1498,
+      313
+    ],
+    "category": "Text",
+    "text": "Dấu âm của $v(t_2)$ thể hiện độ cao của vật giảm với vận tốc 20 m/s (tức là chiều chuyển động của vật ngược với chiều dương đã chọn)."
+  },
+  {
+    "bbox": [
+      106,
+      346,
+      847,
+      391
+    ],
+    "category": "Section-header",
+    "text": "Luyên tập 1. Tính đạo hàm của các hàm số sau:"
+  },
+  {
+    "bbox": [
+      148,
+      403,
+      337,
+      495
+    ],
+    "category": "Formula",
+    "text": "a) $y = \\frac{\\sqrt{x}}{x+1}$;"
+  },
+  {
+    "bbox": [
+      618,
+      422,
+      960,
+      487
+    ],
+    "category": "Formula",
+    "text": "b) $y = (\\sqrt{x} + 1)(x^2 + 2)$."
+  },
+  {
+    "bbox": [
+      148,
+      531,
+      690,
+      589
+    ],
+    "category": "Section-header",
+    "text": "3. ĐẠO HÀM CỦA HÀM SỐ HỢP"
+  },
+  {
+    "bbox": [
+      148,
+      594,
+      572,
+      649
+    ],
+    "category": "Section-header",
+    "text": "a) Khái niệm hàm số hợp"
+  },
+  {
+    "bbox": [
+      148,
+      673,
+      1503,
+      835
+    ],
+    "category": "Text",
+    "text": "Diện tích của một chiếc đĩa kim loại hình tròn bán kính $r$ được cho bởi $S = \\pi r^2$. Bán kính $r$ thay đổi theo nhiệt độ $t$ của chiếc đĩa, tức là $r = r(t)$. Khi đó, diện tích của chiếc đĩa phụ thuộc nhiệt độ $S = S(t) = \\pi(r(t))^2$. Ta nói $S(t)$ là hàm số hợp của hàm $S = \\pi r^2$ với $r = r(t)$."
+  },
+  {
+    "bbox": [
+      166,
+      856,
+      685,
+      1199
+    ],
+    "category": "Text",
+    "text": "Giả sử $u = g(x)$ là hàm số xác định trên khoảng $(a; b)$, có tập giá trị chứa trong khoảng $(c; d)$ và $y = f(u)$ là hàm số xác định trên khoảng $(c; d)$. Hàm số $y = f(g(x))$ được gọi là hàm số hợp của hàm số $y = f(u)$ với $u = g(x)$."
+  },
+  {
+    "bbox": [
+      732,
+      927,
+      1557,
+      1197
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      106,
+      1254,
+      1083,
+      1305
+    ],
+    "category": "Section-header",
+    "text": "Ví dụ 4. Biểu diễn hàm số $y = (2x + 1)^{10}$ dưới dạng hàm số hợp."
+  },
+  {
+    "bbox": [
+      148,
+      1320,
+      217,
+      1356
+    ],
+    "category": "Text",
+    "text": "Giải"
+  },
+  {
+    "bbox": [
+      148,
+      1371,
+      1180,
+      1425
+    ],
+    "category": "Text",
+    "text": "Hàm số $y = (2x + 1)^{10}$ là hàm số hợp của hàm số $y = u^{10}$ với $u = 2x + 1$."
+  },
+  {
+    "bbox": [
+      148,
+      1449,
+      624,
+      1504
+    ],
+    "category": "Section-header",
+    "text": "b) Đạo hàm của hàm số hợp"
+  },
+  {
+    "bbox": [
+      106,
+      1520,
+      926,
+      1565
+    ],
+    "category": "Section-header",
+    "text": "HĐ4. NHận biết quy tắc đạo hàm của hàm số hợp"
+  },
+  {
+    "bbox": [
+      148,
+      1578,
+      687,
+      1625
+    ],
+    "category": "Text",
+    "text": "Cho các hàm số $y = u^2$ và $u = x^2 + 1$."
+  },
+  {
+    "bbox": [
+      148,
+      1633,
+      1006,
+      1691
+    ],
+    "category": "Text",
+    "text": "a) Viết công thức của hàm số hợp $y = (u(x))^2$ theo biến $x$."
+  },
+  {
+    "bbox": [
+      148,
+      1699,
+      765,
+      1748
+    ],
+    "category": "Text",
+    "text": "b) Tính và so sánh: $y'(x)$ và $y'(u) \\cdot u'(x)$."
+  },
+  {
+    "bbox": [
+      166,
+      1786,
+      1482,
+      1888
+    ],
+    "category": "Text",
+    "text": "Nếu hàm số $u = g(x)$ có đạo hàm $u'_x$ tại $x$ và hàm số $y = f(u)$ có đạo hàm $y'_u$ tại $u$ thì hàm số hợp $y = f(g(x))$ có đạo hàm $y'_x$ tại $x$ là"
+  },
+  {
+    "bbox": [
+      738,
+      1900,
+      905,
+      1945
+    ],
+    "category": "Formula",
+    "text": "$$ y'_{x} = y'_{u} \\cdot u'_{x}. $$"
+  },
+  {
+    "bbox": [
+      106,
+      1988,
+      838,
+      2044
+    ],
+    "category": "Section-header",
+    "text": "Ví dụ 5. Tính đạo hàm của hàm số $y = \\sqrt{x^2 + 1}$."
+  },
+  {
+    "bbox": [
+      148,
+      2061,
+      217,
+      2097
+    ],
+    "category": "Text",
+    "text": "Giải"
+  },
+  {
+    "bbox": [
+      148,
+      2099,
+      853,
+      2186
+    ],
+    "category": "Text",
+    "text": "Đặt $u = x^2 + 1$ thì $y = \\sqrt{u}$ và $y'_{u} = \\frac{1}{2\\sqrt{u}}$, $u'_{x} = 2x$."
+  },
+  {
+    "bbox": [
+      93,
+      2205,
+      135,
+      2239
+    ],
+    "category": "Page-footer",
+    "text": "90"
+  }
+]

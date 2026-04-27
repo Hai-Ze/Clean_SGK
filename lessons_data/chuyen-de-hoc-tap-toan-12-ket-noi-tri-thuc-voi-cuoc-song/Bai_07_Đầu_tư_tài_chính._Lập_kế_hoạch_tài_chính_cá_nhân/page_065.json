@@ -1,0 +1,232 @@
+[
+  {
+    "bbox": [
+      151,
+      153,
+      926,
+      206
+    ],
+    "category": "Section-header",
+    "text": "### c) Xác định giá trị hiện tại của một khoản tiền"
+  },
+  {
+    "bbox": [
+      151,
+      219,
+      1500,
+      390
+    ],
+    "category": "Text",
+    "text": "Khi nói đến “giá trị thời gian của tiền”, ta thường đề cập đến giá trị hiện tại của tiền. Giá trị hiện tại của số tiền $A$ sẽ nhận được vào một ngày nào đó trong tương lai là số tiền vốn $P$ mà bạn cần đâu tư ngay bây giờ để nó sẽ tăng lên thành số tiền $A$ trong khoảng thời gian được chỉ định."
+  },
+  {
+    "bbox": [
+      107,
+      443,
+      146,
+      485
+    ],
+    "category": "Picture",
+    "text": ""
+  },
+  {
+    "bbox": [
+      151,
+      443,
+      1160,
+      487
+    ],
+    "category": "Section-header",
+    "text": "#### HĐ1. Xây dựng công thức tính giá trị hiện tại của một khoản tiền"
+  },
+  {
+    "bbox": [
+      151,
+      502,
+      1500,
+      626
+    ],
+    "category": "Text",
+    "text": "Sử dụng công thức lãi kép, hãy tính số tiền vốn $P$ phải gửi theo thể thức lãi kép theo định kì với lãi suất năm $r$ và $n$ kì tính lãi trong một năm để sau $t$ năm gửi sẽ nhận được số tiền mong muốn là $A$."
+  },
+  {
+    "bbox": [
+      151,
+      648,
+      547,
+      689
+    ],
+    "category": "Section-header",
+    "text": "##### Công thức giá trị hiện tại"
+  },
+  {
+    "bbox": [
+      170,
+      732,
+      1481,
+      818
+    ],
+    "category": "Text",
+    "text": "Giá trị hiện tại $P$ của khoản tiền $A$ sẽ nhận được sau $t$ năm, khi gửi theo thể thức lãi kép theo định kì với $n$ kì tính lãi trong một năm và lãi suất hằng năm $r$, được tính như sau:"
+  },
+  {
+    "bbox": [
+      726,
+      824,
+      962,
+      921
+    ],
+    "category": "Formula",
+    "text": "$$ P = A \\left(1 + \\frac{r}{n}\\right)^{-nt} $$"
+  },
+  {
+    "bbox": [
+      151,
+      989,
+      1500,
+      1118
+    ],
+    "category": "Text",
+    "text": "Chú ý. Giá trị hiện tại của số tiền nhận được trong tương lai luôn nhỏ hơn số tiền sẽ nhận được, vì số tiền nhận được sẽ bằng giá trị hiện tại (tiền đâu tư ngay bây giờ) cộng với tiền lãi tích luỹ được trong khoảng thời gian đó."
+  },
+  {
+    "bbox": [
+      107,
+      1176,
+      146,
+      1218
+    ],
+    "category": "Picture",
+    "text": ""
+  },
+  {
+    "bbox": [
+      151,
+      1176,
+      1500,
+      1261
+    ],
+    "category": "Section-header",
+    "text": "#### Ví dụ 4. Cần đâu tư bao nhiêu tiền bây giờ ở mức lãi suất 6% mỗi năm để sau hai năm nhận được số tiền là 100 triệu đồng, khi việc tính lãi kép được thực hiện:"
+  },
+  {
+    "bbox": [
+      151,
+      1278,
+      365,
+      1321
+    ],
+    "category": "List-item",
+    "text": "a) Hằng năm?"
+  },
+  {
+    "bbox": [
+      151,
+      1338,
+      382,
+      1381
+    ],
+    "category": "List-item",
+    "text": "b) Hằng tháng?"
+  },
+  {
+    "bbox": [
+      151,
+      1398,
+      369,
+      1441
+    ],
+    "category": "List-item",
+    "text": "c) Hằng ngày?"
+  },
+  {
+    "bbox": [
+      151,
+      1460,
+      217,
+      1495
+    ],
+    "category": "Section-header",
+    "text": "#####"
+  },
+  {
+    "bbox": [
+      151,
+      1517,
+      946,
+      1560
+    ],
+    "category": "Text",
+    "text": "Ta có: $A = 100$ (triệu đồng); $r = 6\\% = 0,06$; $t = 2$ (năm)."
+  },
+  {
+    "bbox": [
+      151,
+      1575,
+      1334,
+      1620
+    ],
+    "category": "List-item",
+    "text": "a) Khi việc tính lãi kép được thực hiện hằng năm ($n = 1$) thì số tiền cần đâu tư là"
+  },
+  {
+    "bbox": [
+      446,
+      1626,
+      1200,
+      1722
+    ],
+    "category": "Formula",
+    "text": "$$ P = A \\left(1 + \\frac{r}{n}\\right)^{-nt} = 100 \\cdot (1 + 0,06)^{-2} \\approx 89 \\text{ (triệu đồng).} $$"
+  },
+  {
+    "bbox": [
+      151,
+      1739,
+      1371,
+      1782
+    ],
+    "category": "List-item",
+    "text": "b) Khi việc tính lãi kép được thực hiện hằng tháng ($n = 12$) thì số tiền cần đâu tư là"
+  },
+  {
+    "bbox": [
+      402,
+      1803,
+      1246,
+      1901
+    ],
+    "category": "Formula",
+    "text": "$$ P = A \\left(1 + \\frac{r}{n}\\right)^{-nt} = 100 \\cdot \\left(1 + \\frac{0,06}{12}\\right)^{-24} \\approx 88,719 \\text{ (triệu đồng).} $$"
+  },
+  {
+    "bbox": [
+      151,
+      1918,
+      1375,
+      1961
+    ],
+    "category": "List-item",
+    "text": "c) Khi việc tính lãi kép được thực hiện hằng ngày ($n = 365$) thì số tiền cần đâu tư là"
+  },
+  {
+    "bbox": [
+      396,
+      1982,
+      1251,
+      2081
+    ],
+    "category": "Formula",
+    "text": "$$ P = A \\left(1 + \\frac{r}{n}\\right)^{-nt} = 100 \\cdot \\left(1 + \\frac{0,06}{365}\\right)^{-730} \\approx 88,693 \\text{ (triệu đồng).} $$"
+  },
+  {
+    "bbox": [
+      1509,
+      2208,
+      1549,
+      2241
+    ],
+    "category": "Page-footer",
+    "text": "63"
+  }
+]

@@ -1,0 +1,222 @@
+[
+  {
+    "bbox": [
+      195,
+      211,
+      1074,
+      298
+    ],
+    "category": "Text",
+    "text": "Cho hypebol có phương trình chính tắc $\\frac{x^2}{a^2} - \\frac{y^2}{b^2} = 1$. Khi đó"
+  },
+  {
+    "bbox": [
+      213,
+      304,
+      1409,
+      350
+    ],
+    "category": "List-item",
+    "text": "- Hypebol có hai trục đối xứng là Ox và Oy, và có tâm đối xứng là gốc toạ độ O."
+  },
+  {
+    "bbox": [
+      213,
+      363,
+      1478,
+      449
+    ],
+    "category": "List-item",
+    "text": "- Trục Ox (chứa hai tiêu điểm) cắt hypebol tại hai điểm $A_1(-a; 0)$, $A_2(a; 0)$ và được gọi là trục thực."
+  },
+  {
+    "bbox": [
+      213,
+      465,
+      966,
+      516
+    ],
+    "category": "List-item",
+    "text": "- Hai điểm $A_1(-a; 0)$, $A_2(a; 0)$ được gọi là hai đỉnh."
+  },
+  {
+    "bbox": [
+      213,
+      525,
+      1132,
+      570
+    ],
+    "category": "List-item",
+    "text": "- Trục đối xứng Oy không cắt hypebol và được gọi là trục ảo."
+  },
+  {
+    "bbox": [
+      213,
+      587,
+      1065,
+      629
+    ],
+    "category": "List-item",
+    "text": "- $2a$, $2b$ tương ứng được gọi là độ dài trục thực, trục ảo."
+  },
+  {
+    "bbox": [
+      213,
+      644,
+      1479,
+      778
+    ],
+    "category": "List-item",
+    "text": "- Trong hai nhánh của hypebol, một nhánh chứa các điểm đều có hoành độ $x \\ge a$ (nhánh chứa đỉnh $A_2(a; 0)$), nhánh còn lại chứa các điểm đều có hoành độ $x \\le -a$ (nhánh chứa đỉnh $A_1(-a; 0)$)."
+  },
+  {
+    "bbox": [
+      213,
+      788,
+      1478,
+      873
+    ],
+    "category": "List-item",
+    "text": "- Hình chữ nhật với bốn đỉnh có toạ độ là $(-a; b)$, $(-a; -b)$, $(a; -b)$, $(a; b)$ được gọi là hình chữ nhật cơ sở."
+  },
+  {
+    "bbox": [
+      213,
+      890,
+      1478,
+      1048
+    ],
+    "category": "List-item",
+    "text": "- Hai đường thẳng chứa hai đường chéo của hình chữ nhật cơ sở được gọi là hai đường tiệm cận, và có phương trình là $y = -\\frac{b}{a}x$ và $y = \\frac{b}{a}x$."
+  },
+  {
+    "bbox": [
+      148,
+      1114,
+      1499,
+      1267
+    ],
+    "category": "Text",
+    "text": "**Chú ý.** Trong hypebol nói trên, nhánh chứa đỉnh $A_2(a; 0)$ là nhánh gồm các điểm $M$ thoả mãn $MF_1 - MF_2 = 2a$, nhánh chứa đỉnh $A_1(-a; 0)$ là nhánh gồm các điểm $M$ thoả mãn $MF_2 - MF_1 = 2a$ (với $F_1(-c; 0)$, $F_2(c; 0)$ là các tiêu điểm, $c = \\sqrt{a^2 + b^2}$)."
+  },
+  {
+    "bbox": [
+      106,
+      1270,
+      632,
+      1354
+    ],
+    "category": "Text",
+    "text": ">> **Ví dụ 1.** Cho hypebol $\\frac{x^2}{9} - \\frac{y^2}{16} = 1$."
+  },
+  {
+    "bbox": [
+      193,
+      1352,
+      808,
+      1392
+    ],
+    "category": "List-item",
+    "text": "a) Tìm độ dài các trục và toạ độ các đỉnh."
+  },
+  {
+    "bbox": [
+      193,
+      1411,
+      606,
+      1452
+    ],
+    "category": "List-item",
+    "text": "b) Tìm các đường tiệm cận."
+  },
+  {
+    "bbox": [
+      150,
+      1497,
+      217,
+      1531
+    ],
+    "category": "Section-header",
+    "text": "##"
+  },
+  {
+    "bbox": [
+      150,
+      1554,
+      1210,
+      1596
+    ],
+    "category": "Text",
+    "text": "Từ phương trình của hypebol, ta có $a^2 = 9$, $b^2 = 16$, nghĩa là $a = 3$, $b = 4$."
+  },
+  {
+    "bbox": [
+      193,
+      1614,
+      1496,
+      1704
+    ],
+    "category": "List-item",
+    "text": "a) Hypebol có độ dài trục thực là $2a = 6$, độ dài trục ảo là $2b = 8$, và hai đỉnh là $A_1(-3; 0)$, $A_2(3; 0)$."
+  },
+  {
+    "bbox": [
+      193,
+      1710,
+      1031,
+      1792
+    ],
+    "category": "List-item",
+    "text": "b) Hypebol có hai đường tiệm cận là $y = -\\frac{4}{3}x$ và $y = \\frac{4}{3}x$."
+  },
+  {
+    "bbox": [
+      150,
+      1797,
+      1499,
+      1927
+    ],
+    "category": "Text",
+    "text": "**Chú ý.** Hai đường tiệm cận không cắt hypebol. nữa khi một điểm thay đổi trên hypebol thì càng xa gốc toạ độ, khoảng cách từ nó tới một trong hai đường tiệm cận càng gần bằng 0 (điều này giải thích cho việc dùng từ “tiệm cận”)."
+  },
+  {
+    "bbox": [
+      106,
+      1956,
+      716,
+      2044
+    ],
+    "category": "Text",
+    "text": ">> **Lernien tset 1.** Cho hypebol $\\frac{x^2}{64} - \\frac{y^2}{36} = 1$."
+  },
+  {
+    "bbox": [
+      150,
+      2058,
+      671,
+      2098
+    ],
+    "category": "List-item",
+    "text": "a) Tìm tiêu cự và độ dài các trục."
+  },
+  {
+    "bbox": [
+      150,
+      2112,
+      775,
+      2153
+    ],
+    "category": "List-item",
+    "text": "b) Tìm các đỉnh và các đường tiệm cận."
+  },
+  {
+    "bbox": [
+      94,
+      2187,
+      134,
+      2221
+    ],
+    "category": "Page-footer",
+    "text": "48"
+  }
+]

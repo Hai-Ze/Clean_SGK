@@ -1,0 +1,232 @@
+[
+  {
+    "bbox": [
+      182,
+      204,
+      1321,
+      248
+    ],
+    "category": "Text",
+    "text": "b) Gọi $K$ là biến cố: \"Trong ba viên bi lấy ra có đúng một viên bi màu xanh\". Ta có"
+  },
+  {
+    "bbox": [
+      264,
+      264,
+      1037,
+      304
+    ],
+    "category": "Formula",
+    "text": "$$ K = \\{\\text{ĐXĐ}; \\text{ĐVX}; \\text{XVĐ}; \\text{VXĐ}; \\text{VVX}\\}. $$"
+  },
+  {
+    "bbox": [
+      722,
+      320,
+      960,
+      395
+    ],
+    "category": "Formula",
+    "text": "$$ P(K) = \\frac{n(K)}{n(\\Omega)} = \\frac{5}{12}. $$"
+  },
+  {
+    "bbox": [
+      142,
+      423,
+      1464,
+      510
+    ],
+    "category": "List-item",
+    "text": "Luyên tập 2. Trở lại trò chơi “Vòng quay may mắn” ở HĐ2. Tính xác suất để người chơi nhận được loại xe 110 cc có màu trắng hoặc màu xanh."
+  },
+  {
+    "bbox": [
+      142,
+      545,
+      1464,
+      629
+    ],
+    "category": "List-item",
+    "text": "Luyên tập 3. Trong một cuộc tổng điều tra dân số, điều tra viên chọn ngẫu nhiên một gia đình có ba người con và quan tâm giới tính của ba người con này."
+  },
+  {
+    "bbox": [
+      224,
+      643,
+      1131,
+      686
+    ],
+    "category": "List-item",
+    "text": "a) Vẽ sơ đồ hình cây để mô tả các phần tử của không gian mẫu."
+  },
+  {
+    "bbox": [
+      224,
+      701,
+      1464,
+      783
+    ],
+    "category": "List-item",
+    "text": "b) Giả thiết rằng khả năng sinh con trai và khả năng sinh con là như nhau. Tính xác suất để gia đình đó có một con trai và hai con."
+  },
+  {
+    "bbox": [
+      182,
+      847,
+      695,
+      895
+    ],
+    "category": "Section-header",
+    "text": "3. XÁC SUẤT CỦA BIẾN CỐ ĐỐI"
+  },
+  {
+    "bbox": [
+      142,
+      906,
+      1338,
+      959
+    ],
+    "category": "List-item",
+    "text": "HĐ3. Cho $E$ là một biến cố và $\\Omega$ là không gian mẫu. Tính $n(\\bar{E})$ theo $n(\\Omega)$ và $n(E)$."
+  },
+  {
+    "bbox": [
+      182,
+      975,
+      1443,
+      1018
+    ],
+    "category": "Text",
+    "text": "Ta có công thức sau đây liên hệ giữa xác suất của một biến cố với xác suất của biến cố đối."
+  },
+  {
+    "bbox": [
+      227,
+      1062,
+      1445,
+      1143
+    ],
+    "category": "Text",
+    "text": "Cho $E$ là một biến cố. Xác suất của biến cố $\\bar{E}$ liên hệ với xác suất của $E$ bởi công thức sau:"
+  },
+  {
+    "bbox": [
+      708,
+      1159,
+      938,
+      1205
+    ],
+    "category": "Formula",
+    "text": "$$ P(\\bar{E}) = 1 - P(E). $$"
+  },
+  {
+    "bbox": [
+      142,
+      1279,
+      1464,
+      1363
+    ],
+    "category": "List-item",
+    "text": "Ví dụ 3. Chọn ngẫu nhiên hai số từ tập $\\{1; 2; \\dots; 9\\}$. Gọi $H$ là biến cố: \"Trong hai số được chọn có ít nhất một số chắn\"."
+  },
+  {
+    "bbox": [
+      182,
+      1381,
+      546,
+      1423
+    ],
+    "category": "List-item",
+    "text": "a) Mô tả không gian mẫu."
+  },
+  {
+    "bbox": [
+      182,
+      1441,
+      889,
+      1487
+    ],
+    "category": "List-item",
+    "text": "b) Biến cố $\\bar{H}$ là tập con nào của không gian mẫu?"
+  },
+  {
+    "bbox": [
+      182,
+      1507,
+      499,
+      1564
+    ],
+    "category": "List-item",
+    "text": "c) Tính $P(\\bar{H})$ và $P(H)$."
+  },
+  {
+    "bbox": [
+      182,
+      1569,
+      247,
+      1601
+    ],
+    "category": "Text",
+    "text": "Giải"
+  },
+  {
+    "bbox": [
+      182,
+      1621,
+      1297,
+      1664
+    ],
+    "category": "List-item",
+    "text": "a) Không gian mẫu là tập tất cả các tập con có 2 phần tử của tập $\\{1; 2; \\dots; 8; 9\\}$."
+  },
+  {
+    "bbox": [
+      182,
+      1682,
+      1464,
+      1768
+    ],
+    "category": "List-item",
+    "text": "b) Biến cố $\\bar{H}$: \"Cả hai số được chọn đều là số lẻ\". Khi đó $\\bar{H}$ là tập tất cả các tập con có 2 phần tử của tập số lẻ $\\{1; 3; 5; 7; 9\\}$."
+  },
+  {
+    "bbox": [
+      182,
+      1791,
+      1038,
+      1872
+    ],
+    "category": "List-item",
+    "text": "c) Ta có $n(\\Omega) = C_9^2 = 36$, $n(\\bar{H}) = C_5^2 = 10$. Vì vậy $P(\\bar{H}) = \\frac{10}{36} = \\frac{5}{18}$."
+  },
+  {
+    "bbox": [
+      224,
+      1889,
+      730,
+      1967
+    ],
+    "category": "Formula",
+    "text": "$$ \\text{Từ đó } P(H) = 1 - P(\\bar{H}) = 1 - \\frac{5}{18} = \\frac{13}{18}. $$"
+  },
+  {
+    "bbox": [
+      182,
+      1970,
+      1464,
+      2056
+    ],
+    "category": "Text",
+    "text": "Chú ý. Trong một số bài toán, nếu tính trực tiếp xác suất của biến cố gặp khó khăn, ta có thể tính gián tiếp bằng cách tính xác suất của biến cố đối của nó."
+  },
+  {
+    "bbox": [
+      1475,
+      2154,
+      1511,
+      2185
+    ],
+    "category": "Page-footer",
+    "text": "85"
+  }
+]

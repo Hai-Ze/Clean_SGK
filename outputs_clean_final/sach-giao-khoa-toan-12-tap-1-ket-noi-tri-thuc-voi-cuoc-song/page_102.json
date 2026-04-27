@@ -1,0 +1,32 @@
+[
+  {
+    "bbox": [
+      406,
+      143,
+      1241,
+      223
+    ],
+    "category": "Section-header",
+    "text": "BẢNG GIẢI THÍCH THUẬT NGỮ"
+  },
+  {
+    "bbox": [
+      149,
+      260,
+      1473,
+      2091
+    ],
+    "category": "Table",
+    "text": "<table><thead><tr><td>Thuật ngữ</td><td>Giải thích</td></tr></thead><tbody><tr><td>Cực trị của hàm số</td><td>Giá trị cực đại hoặc giá trị cực tiểu của hàm số</td></tr><tr><td>Điểm cực trị của đồ thị hàm số</td><td>Điểm $(x_0; f(x_0))$, trong đó $x_0$ là điểm cực trị của hàm số $f(x)$</td></tr><tr><td>Điểm cực trị của hàm số</td><td>Điểm cực trị của hàm số là giá trị của biến số mà tại đó hàm số đạt cực trị</td></tr><tr><td>Giá trị lớn nhất của hàm số</td><td>Số $M$ được gọi là giá trị lớn nhất của hàm số $y = f(x)$ trên tập $D$ nếu $f(x) \\le M$ với mọi $x \\in D$ và tồn tại $x_0 \\in D$ sao cho $f(x_0) = M$</td></tr><tr><td>Giá trị nhỏ nhất của hàm số</td><td>Số $m$ được gọi là giá trị nhỏ nhất của hàm số $y = f(x)$ trên tập $D$ nếu $f(x) \\ge m$ với mọi $x \\in D$ và tồn tại $x_0 \\in D$ sao cho $f(x_0) = m$</td></tr><tr><td>Góc giữa hai vecto trong không gian</td><td>Góc $\\widehat{AOB}$, trong đó $\\overline{OA}$ và $\\overline{OB}$ là hai vecto chung gốc và lần lượt bằng hai vecto khác $\\vec{O}$ đã cho</td></tr><tr><td>Hệ toạ độ trong không gian</td><td>Hệ gồm ba trục vuông góc với nhau từng đối một với ba vecto đơn vị trên ba trục</td></tr><tr><td>Khảo sát hàm số</td><td>Việc tìm tập xác định, xét chiều biến thiên, tìm cực trị, tìm các giới hạn đặc biệt của hàm số đó và thể hiện các kết quả này trong bảng biến thiên</td></tr><tr><td>Khoảng biến thiên của mẫu số liệu ghép nhóm</td><td>Hiệu số giữa giá trị lớn nhất có thể và giá trị nhỏ nhất có thể của các giá trị trong mẫu số liệu</td></tr><tr><td>Quy tắc hình</td><td>Tổng của ba vecto là ba cạnh cùng xuất phát từ một định của hình bằng vecto đường chéo của hình xuất phát từ định đó</td></tr><tr><td>Tiệm cận đứng</td><td>Đường thẳng $x = x_0$ gọi là tiệm cận đứng của đồ thị hàm số $y = f(x)$ nếu một trong các điều kiện sau được thoả mãn:<br>$\\lim_{x \\to x_0^+} f(x) = +\\infty$; $\\lim_{x \\to x_0^-} f(x) = -\\infty$; $\\lim_{x \\to x_0^+} f(x) = -\\infty$; $\\lim_{x \\to x_0^-} f(x) = +\\infty$</td></tr><tr><td>Tiệm cận ngang</td><td>Đường thẳng $y = y_0$ gọi là tiệm cận ngang của đồ thị hàm số $y = f(x)$ nếu $\\lim_{x \\to +\\infty} f(x) = y_0$ hoặc $\\lim_{x \\to -\\infty} f(x) = y_0$</td></tr><tr><td>Tiệm cận xiên</td><td>Đường thẳng $y = ax + b (a \\neq 0)$ gọi là tiệm cận xiên của đồ thị hàm số $y = f(x)$ nếu<br>$\\lim_{x \\to +\\infty} [f(x) - (ax + b)] = 0$ hoặc $\\lim_{x \\to -\\infty} [f(x) - (ax + b)] = 0$</td></tr><tr><td>Vecto đơn vị (của trục)</td><td>Vecto có hướng trùng với hướng của trục và có độ dài bằng 1</td></tr></tbody></table>"
+  },
+  {
+    "bbox": [
+      86,
+      2210,
+      143,
+      2243
+    ],
+    "category": "Page-footer",
+    "text": "100"
+  }
+]

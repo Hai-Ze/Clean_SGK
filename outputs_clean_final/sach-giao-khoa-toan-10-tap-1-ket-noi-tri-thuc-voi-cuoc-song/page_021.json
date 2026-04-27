@@ -1,0 +1,350 @@
+[
+  {
+    "bbox": [
+      514,
+      201,
+      1134,
+      276
+    ],
+    "category": "Page-header",
+    "text": "BÀI TẬP CUỐI CHƯƠNG I"
+  },
+  {
+    "bbox": [
+      183,
+      378,
+      514,
+      438
+    ],
+    "category": "Section-header",
+    "text": "## A - TRẮC NGHIỆM"
+  },
+  {
+    "bbox": [
+      183,
+      468,
+      793,
+      510
+    ],
+    "category": "List-item",
+    "text": "1.17. Câu nào sau đây không làoorgnh"
+  },
+  {
+    "bbox": [
+      224,
+      525,
+      943,
+      567
+    ],
+    "category": "List-item",
+    "text": "A. Tam giác đều là tam giác có ba cạnh bằng nhau."
+  },
+  {
+    "bbox": [
+      224,
+      585,
+      347,
+      619
+    ],
+    "category": "List-item",
+    "text": "B. $3 < 1$."
+  },
+  {
+    "bbox": [
+      224,
+      642,
+      393,
+      676
+    ],
+    "category": "List-item",
+    "text": "C. $4 - 5 = 1$."
+  },
+  {
+    "bbox": [
+      224,
+      698,
+      514,
+      737
+    ],
+    "category": "List-item",
+    "text": "D. Bạn học giải quá!"
+  },
+  {
+    "bbox": [
+      183,
+      752,
+      1342,
+      851
+    ],
+    "category": "List-item",
+    "text": "1.18. Cho định lí: “Nếu hai tam giác bằng nhau thì diện tích của chúng bằng nhau”. Mệnh đề nào sau đây là đúng?"
+  },
+  {
+    "bbox": [
+      224,
+      864,
+      1318,
+      906
+    ],
+    "category": "List-item",
+    "text": "A. Hai tam giác bằng nhau là điều kiện cần để diện tích của chúng bằng nhau."
+  },
+  {
+    "bbox": [
+      224,
+      921,
+      1386,
+      963
+    ],
+    "category": "List-item",
+    "text": "B. Hai tam giác bằng nhau là điều kiện cần và đủ để chúng có diện tích bằng nhau."
+  },
+  {
+    "bbox": [
+      224,
+      978,
+      1286,
+      1020
+    ],
+    "category": "List-item",
+    "text": "C. Hai tam giác có diện tích bằng nhau là điều kiện đủ để chúng bằng nhau."
+  },
+  {
+    "bbox": [
+      224,
+      1035,
+      1304,
+      1077
+    ],
+    "category": "List-item",
+    "text": "D. Hai tam giác bằng nhau là điều kiện đủ để diện tích của chúng bằng nhau."
+  },
+  {
+    "bbox": [
+      183,
+      1092,
+      700,
+      1134
+    ],
+    "category": "List-item",
+    "text": "1.19. Mệnh đề nào sau đây là đúng?"
+  },
+  {
+    "bbox": [
+      224,
+      1149,
+      588,
+      1187
+    ],
+    "category": "List-item",
+    "text": "A. $\\forall x \\in \\mathbb{R}, x^2 > 1 \\Rightarrow x > -1$."
+  },
+  {
+    "bbox": [
+      700,
+      1149,
+      1043,
+      1187
+    ],
+    "category": "List-item",
+    "text": "B. $\\forall x \\in \\mathbb{R}, x^2 > 1 \\Rightarrow x > 1$."
+  },
+  {
+    "bbox": [
+      224,
+      1206,
+      588,
+      1244
+    ],
+    "category": "List-item",
+    "text": "C. $\\forall x \\in \\mathbb{R}, x > -1 \\Rightarrow x^2 > 1$."
+  },
+  {
+    "bbox": [
+      700,
+      1206,
+      1047,
+      1244
+    ],
+    "category": "List-item",
+    "text": "D. $\\forall x \\in \\mathbb{R}, x > 1 \\Rightarrow x^2 > 1$."
+  },
+  {
+    "bbox": [
+      183,
+      1263,
+      1036,
+      1305
+    ],
+    "category": "List-item",
+    "text": "1.20. Cho tập hợp $A = \\{a; b; c\\}$. Tập $A$ có bao nhiêu tập con?"
+  },
+  {
+    "bbox": [
+      224,
+      1320,
+      292,
+      1356
+    ],
+    "category": "List-item",
+    "text": "A. 4."
+  },
+  {
+    "bbox": [
+      494,
+      1320,
+      562,
+      1356
+    ],
+    "category": "List-item",
+    "text": "B. 6."
+  },
+  {
+    "bbox": [
+      700,
+      1320,
+      766,
+      1356
+    ],
+    "category": "List-item",
+    "text": "C. 8."
+  },
+  {
+    "bbox": [
+      908,
+      1320,
+      988,
+      1356
+    ],
+    "category": "List-item",
+    "text": "D. 10."
+  },
+  {
+    "bbox": [
+      183,
+      1375,
+      1011,
+      1499
+    ],
+    "category": "List-item",
+    "text": "1.21. Cho các tập hợp $A, B$ được minh hoạ bằng biểu đồ Ven như hình bên. Partn tô màu xám trong hình là biểu diễn của tập hợp nào sau đây?"
+  },
+  {
+    "bbox": [
+      224,
+      1514,
+      354,
+      1550
+    ],
+    "category": "List-item",
+    "text": "A. $A \\cap B$."
+  },
+  {
+    "bbox": [
+      509,
+      1514,
+      625,
+      1550
+    ],
+    "category": "List-item",
+    "text": "B. $A \\setminus B$."
+  },
+  {
+    "bbox": [
+      224,
+      1577,
+      354,
+      1613
+    ],
+    "category": "List-item",
+    "text": "C. $A \\cup B$."
+  },
+  {
+    "bbox": [
+      509,
+      1577,
+      625,
+      1613
+    ],
+    "category": "List-item",
+    "text": "D. $B \\setminus A$."
+  },
+  {
+    "bbox": [
+      1083,
+      1446,
+      1442,
+      1664
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      183,
+      1755,
+      416,
+      1806
+    ],
+    "category": "Section-header",
+    "text": "B - TỰ LUẬN"
+  },
+  {
+    "bbox": [
+      183,
+      1836,
+      893,
+      1878
+    ],
+    "category": "List-item",
+    "text": "1.22. Biểu diễn các tập hợp sau bằng biểu đồ Ven:"
+  },
+  {
+    "bbox": [
+      286,
+      1895,
+      536,
+      1935
+    ],
+    "category": "List-item",
+    "text": "a) $A = \\{0; 1; 2; 3\\}$;"
+  },
+  {
+    "bbox": [
+      698,
+      1895,
+      1050,
+      1935
+    ],
+    "category": "List-item",
+    "text": "b) $B = \\{Lan; Huệ; Trang\\}$."
+  },
+  {
+    "bbox": [
+      183,
+      1949,
+      1221,
+      1991
+    ],
+    "category": "List-item",
+    "text": "1.23. Partn không bị gạch trên trục số dưới đây biểu diễn tập hợp số nào?"
+  },
+  {
+    "bbox": [
+      529,
+      2016,
+      1102,
+      2106
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      130,
+      2154,
+      168,
+      2186
+    ],
+    "category": "Page-footer",
+    "text": "20"
+  }
+]

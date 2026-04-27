@@ -1,0 +1,289 @@
+[
+  {
+    "bbox": [
+      151,
+      151,
+      534,
+      195
+    ],
+    "category": "Section-header",
+    "text": "## 2. CÔNG THỨC BAYES"
+  },
+  {
+    "bbox": [
+      151,
+      210,
+      883,
+      483
+    ],
+    "category": "Text",
+    "text": "Trong Y học, để chẩn đoán bệnh X nào đó, người ta thường dùng một xét nghiệm. Xét nghiệm dương tính, tức là xét nghiệm đó kết luận một người mắc bệnh X. Xét nghiệm âm tính, tức là xét nghiệm đó kết luận một người không mắc bệnh X. Vì không có một xét nghiệm nào tuyệt đối đúng nên trên thực tế có thể xảy ra hai sai lầm sau:"
+  },
+  {
+    "bbox": [
+      151,
+      488,
+      883,
+      608
+    ],
+    "category": "List-item",
+    "text": "- Xét nghiệm dương tính nhưng thực tế người xét nghiệm không mắc bệnh. Ta gọi đây là dương tính giả."
+  },
+  {
+    "bbox": [
+      151,
+      612,
+      1496,
+      656
+    ],
+    "category": "List-item",
+    "text": "- Xét nghiệm âm tính nhưng thực tế người xét nghiệm lại mắc bệnh. Ta gọi đây là âm tính giả."
+  },
+  {
+    "bbox": [
+      151,
+      665,
+      1498,
+      788
+    ],
+    "category": "Text",
+    "text": "Ông M đi xét nghiệm bệnh hiểm nghèo X. Biết rằng, nếu một người mắc bệnh X thì với xác suất 0,95 xét nghiệm cho dương tính; nếu một người không bị bệnh X thì với xác suất 0,01 xét nghiệm cho dương tính."
+  },
+  {
+    "bbox": [
+      151,
+      800,
+      1498,
+      882
+    ],
+    "category": "Text",
+    "text": "Xét nghiệm của ông M cho kết quả dương tính. Ông M hoảng hốt khi nghĩ rằng mình có xác suất 0,95 mắc bệnh hiểm nghèo X. Mục 2 giúp chúng ta hiểu đúng xác suất đó."
+  },
+  {
+    "bbox": [
+      921,
+      168,
+      1496,
+      564
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      1052,
+      575,
+      1435,
+      613
+    ],
+    "category": "Text",
+    "text": "Ảnh: https://thuocdantoc.vn/"
+  },
+  {
+    "bbox": [
+      108,
+      913,
+      147,
+      954
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      151,
+      916,
+      689,
+      956
+    ],
+    "category": "Section-header",
+    "text": "### HĐ2. Phân biệt $P(A | B)$ và $P(B | A)$"
+  },
+  {
+    "bbox": [
+      151,
+      971,
+      1498,
+      1058
+    ],
+    "category": "Text",
+    "text": "Trong tình huống mở đâu Mục 2, gọi A là biến cố: “Ông M mắc bệnh hiểm nghèo X”; B là biến cố: “Xét nghiệm cho kết quả dương tính”."
+  },
+  {
+    "bbox": [
+      151,
+      1073,
+      1373,
+      1118
+    ],
+    "category": "List-item",
+    "text": "a) Nêu các nội dung còn thiếu tương ứng với “(?)” để hoàn thành các câu sau đây:"
+  },
+  {
+    "bbox": [
+      151,
+      1129,
+      830,
+      1174
+    ],
+    "category": "List-item",
+    "text": "- $P(A | B)$ là xác suất để (?) với điều kiện (?);"
+  },
+  {
+    "bbox": [
+      151,
+      1185,
+      830,
+      1229
+    ],
+    "category": "List-item",
+    "text": "- $P(B | A)$ là xác suất để (?) với điều kiện (?)."
+  },
+  {
+    "bbox": [
+      151,
+      1244,
+      1498,
+      1289
+    ],
+    "category": "List-item",
+    "text": "b) 0,95 là $P(A | B)$ hay $P(B | A)$? Có phải ông M có xác suất 0,95 mắc bệnh hiểm nghèo X không?"
+  },
+  {
+    "bbox": [
+      194,
+      1307,
+      1086,
+      1349
+    ],
+    "category": "Text",
+    "text": "Công thức sau đây cho ta tính $P(A | B)$ khi biết $P(B | A)$ và $P(A)$."
+  },
+  {
+    "bbox": [
+      205,
+      1378,
+      782,
+      1420
+    ],
+    "category": "Text",
+    "text": "Cho A và B là hai biến cố, với $P(B) > 0$."
+  },
+  {
+    "bbox": [
+      205,
+      1441,
+      620,
+      1480
+    ],
+    "category": "Text",
+    "text": "Khi đó, ta có công thức sau:"
+  },
+  {
+    "bbox": [
+      284,
+      1491,
+      925,
+      1602
+    ],
+    "category": "Formula",
+    "text": "$$ P(A|B) = \\frac{P(A) \\cdot P(B|A)}{P(A) \\cdot P(B|A) + P(\\bar{A}) \\cdot P(B|\\bar{A})} $$"
+  },
+  {
+    "bbox": [
+      205,
+      1613,
+      830,
+      1652
+    ],
+    "category": "Text",
+    "text": "Công thức trên có tên là công thức Bayes."
+  },
+  {
+    "bbox": [
+      1103,
+      1394,
+      1485,
+      1512
+    ],
+    "category": "Text",
+    "text": "Công thức Bayes đóng vai trò quan trọng trong Lí thuyết Xác suất."
+  },
+  {
+    "bbox": [
+      1198,
+      1524,
+      1381,
+      1725
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      1192,
+      1753,
+      1394,
+      1828
+    ],
+    "category": "Caption",
+    "text": "Thomas Bayes (1701 – 1761)"
+  },
+  {
+    "bbox": [
+      151,
+      1685,
+      885,
+      1728
+    ],
+    "category": "Text",
+    "text": "Chú ý. Theo công thức xác suất toàn phần, ta có:"
+  },
+  {
+    "bbox": [
+      293,
+      1739,
+      885,
+      1796
+    ],
+    "category": "Formula",
+    "text": "$$ P(B) = P(A) \\cdot P(B|A) + P(\\bar{A}) \\cdot P(B|\\bar{A}) $$"
+  },
+  {
+    "bbox": [
+      151,
+      1804,
+      901,
+      1848
+    ],
+    "category": "Text",
+    "text": "Do đó, công thức Bayes còn có thể viết dưới dạng:"
+  },
+  {
+    "bbox": [
+      393,
+      1863,
+      786,
+      1960
+    ],
+    "category": "Formula",
+    "text": "$$ P(A|B) = \\frac{P(A) \\cdot P(B|A)}{P(B)} $$"
+  },
+  {
+    "bbox": [
+      151,
+      1975,
+      1498,
+      2189
+    ],
+    "category": "Text",
+    "text": "Ý nghĩa của công thức Bayes: Một nhà nghiên cứu quan tâm đến xác suất xảy ra của biến cố A. Theo tính toán ban đâu A có xác suất là $P(A) = p$. Sau đó, nhà nghiên cứu có được thông tin rằng: “Biến cố B đã xảy ra”. Với thông tin mới này, nhà nghiên cứu sẽ cập nhật lại hiểu biết của mình về khả năng xảy ra biến cố A, bằng cách tính $P(A | B)$, xác suất của A khi biết B đã xảy ra. Công thức Bayes cho ta tính $P(A | B)$."
+  },
+  {
+    "bbox": [
+      1510,
+      2208,
+      1549,
+      2241
+    ],
+    "category": "Page-footer",
+    "text": "75"
+  }
+]

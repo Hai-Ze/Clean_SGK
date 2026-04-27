@@ -1,0 +1,172 @@
+[
+  {
+    "bbox": [
+      110,
+      110,
+      332,
+      156
+    ],
+    "category": "List-item",
+    "text": "3. Chọn B."
+  },
+  {
+    "bbox": [
+      183,
+      183,
+      1550,
+      567
+    ],
+    "category": "Text",
+    "text": "HD. Đồ thị hàm số $y = \\frac{x^2 + 2x}{x + 1} = x + 1 - \\frac{1}{x + 1}$ có tiệm cận đứng $x = -1$ và tiệm cận xiên $y = x + 1$. Ta có $y' = 1 + \\frac{1}{(x + 1)^2} > 0, \\forall x \\neq -1$ nên hàm số đồng biến trên mỗi khoảng xác định $(-\\infty; -1)$ và $(-1; +\\infty)$. Đồ thị hàm số đi qua gốc toạ độ và đi qua điểm $(-2; 0)$."
+  },
+  {
+    "bbox": [
+      117,
+      592,
+      341,
+      638
+    ],
+    "category": "List-item",
+    "text": "4. Chọn D."
+  },
+  {
+    "bbox": [
+      192,
+      657,
+      1393,
+      711
+    ],
+    "category": "Text",
+    "text": "HD. Phương trình hoành độ giao điểm của đồ thị và đường thẳng là:"
+  },
+  {
+    "bbox": [
+      415,
+      734,
+      1259,
+      830
+    ],
+    "category": "Formula",
+    "text": "$$ \\frac{2x + 1}{x + 1} = x + m - 1 \\Leftrightarrow x^2 + (m - 2)x + m - 2 = 0. \\quad (1) $$"
+  },
+  {
+    "bbox": [
+      192,
+      849,
+      1550,
+      1023
+    ],
+    "category": "Text",
+    "text": "Để đường thẳng cắt đồ thị tại hai điểm phân biệt thì phương trình (1) phải có hai nghiệm phân biệt, vì vậy $\\Delta = (m - 2)^2 - 4(m - 2) > 0 \\Leftrightarrow \\begin{cases} m > 6 \\\\ m < 2 \\end{cases}$."
+  },
+  {
+    "bbox": [
+      192,
+      1050,
+      1541,
+      1175
+    ],
+    "category": "Text",
+    "text": "Khi đó đường thẳng cắt đồ thị tại hai điểm $A(x_1; x_1 + m - 1)$ và $B(x_2; x_2 + m - 1)$ với $x_1$ và $x_2$ là hai nghiệm của phương trình (1). Theo định lí Viète ta có"
+  },
+  {
+    "bbox": [
+      203,
+      1204,
+      700,
+      1252
+    ],
+    "category": "Formula",
+    "text": "$$ x_1 + x_2 = 2 - m; \\quad x_1x_2 = m - 2. $$"
+  },
+  {
+    "bbox": [
+      192,
+      1276,
+      488,
+      1330
+    ],
+    "category": "Text",
+    "text": "Ta có $AB = 2\\sqrt{3}$"
+  },
+  {
+    "bbox": [
+      203,
+      1357,
+      1352,
+      1442
+    ],
+    "category": "Formula",
+    "text": "$$ \\Leftrightarrow \\sqrt{(x_1 - x_2)^2 + ((x_1 + m - 1) - (x_2 + m - 1))^2} = 2\\sqrt{3} \\Leftrightarrow (x_1 - x_2)^2 = 6 $$"
+  },
+  {
+    "bbox": [
+      192,
+      1465,
+      1559,
+      1596
+    ],
+    "category": "Formula",
+    "text": "$$ \\Leftrightarrow (x_1 + x_2)^2 - 4x_1x_2 = 6 \\text{ hay } (2 - m)^2 - 4(m - 2) = 6 \\Leftrightarrow m = 4 \\pm \\sqrt{10} \\text{ (thoả mãn } \\Delta > 0). $$"
+  },
+  {
+    "bbox": [
+      117,
+      1627,
+      341,
+      1673
+    ],
+    "category": "List-item",
+    "text": "5. Chọn B."
+  },
+  {
+    "bbox": [
+      192,
+      1690,
+      1555,
+      1858
+    ],
+    "category": "Text",
+    "text": "HD. Đồ thị hàm số $y = \\frac{x^2 - 2x + 1}{x + 1}$ không có tiệm cận ngang mà chỉ có tiệm cận đứng là $x = -1$ và tiệm cận xiên $y = x - 3$."
+  },
+  {
+    "bbox": [
+      117,
+      1883,
+      802,
+      1937
+    ],
+    "category": "List-item",
+    "text": "6. Chọn A theo định nghĩa tích phân."
+  },
+  {
+    "bbox": [
+      117,
+      1960,
+      341,
+      2006
+    ],
+    "category": "List-item",
+    "text": "7. Chọn C."
+  },
+  {
+    "bbox": [
+      187,
+      2029,
+      700,
+      2125
+    ],
+    "category": "Formula",
+    "text": "$$ HD. \\text{ Ta có } \\int \\frac{1}{x} dx = \\ln|x| + C. $$"
+  },
+  {
+    "bbox": [
+      117,
+      2230,
+      179,
+      2267
+    ],
+    "category": "Page-footer",
+    "text": "100"
+  }
+]

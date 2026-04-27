@@ -1,0 +1,182 @@
+[
+  {
+    "bbox": [
+      291,
+      116,
+      1299,
+      185
+    ],
+    "category": "Formula",
+    "text": "$$\nP(D|A) = 1 - 0,2 - 0,5 = 0,3; \\quad P(D|\\bar{A}) = 1 - 0,5 - 0,3 = 0,2.\n$$"
+  },
+  {
+    "bbox": [
+      209,
+      210,
+      933,
+      261
+    ],
+    "category": "Text",
+    "text": "Theo công thức xác suất toàn phần ta có:"
+  },
+  {
+    "bbox": [
+      582,
+      282,
+      1277,
+      463
+    ],
+    "category": "Formula",
+    "text": "$$\n\\begin{aligned}\nP(D) &= P(A) \\cdot P(D|A) + P(\\bar{A}) \\cdot P(D|\\bar{A}) \\\\\n&= \\frac{7}{19} \\cdot 0,3 + \\frac{12}{19} \\cdot 0,2 = \\frac{9}{38} \\approx 0,2368.\n\\end{aligned}\n$$"
+  },
+  {
+    "bbox": [
+      157,
+      492,
+      1254,
+      545
+    ],
+    "category": "Text",
+    "text": "6.9. Gọi A là biến cố: “Lấy được chiếc kẹo sô cô la đen từsuiti I”;"
+  },
+  {
+    "bbox": [
+      304,
+      557,
+      1287,
+      611
+    ],
+    "category": "Text",
+    "text": "B là biến cố: “Lấy được chiếc kẹo sô cô la trắng từsuiti II”."
+  },
+  {
+    "bbox": [
+      206,
+      631,
+      678,
+      725
+    ],
+    "category": "Formula",
+    "text": "$$\n\\text{Ta có } P(A) = \\frac{3}{5}, P(\\bar{A}) = \\frac{2}{5}.\n$$"
+  },
+  {
+    "bbox": [
+      202,
+      741,
+      1565,
+      1009
+    ],
+    "category": "Text",
+    "text": "Nếu A xảy ra tức là lấy được chiếc kẹo sô cô la đen từsuiti I thì thêm 2 chiếc kẹo sô cô la đen vàosuiti II. Khi đósuiti II có 9 chiếc kẹo với 6 chiếc sô cô la đen, 3 chiếc sô cô la trắng. Nếu A không xảy ra tức là chọn được chiếc kẹo sô cô la trắng từsuiti I thì thêm 2 chiếc kẹo sô cô la trắng vàosuiti II. Khi đósuiti II có 9 chiếc kẹo với 4 chiếc sô cô la đen, 5 chiếc sô cô la trắng."
+  },
+  {
+    "bbox": [
+      199,
+      1025,
+      741,
+      1118
+    ],
+    "category": "Formula",
+    "text": "$$\n\\text{Vậy } P(B|A) = \\frac{3}{9}, P(B|\\bar{A}) = \\frac{5}{9}.\n$$"
+  },
+  {
+    "bbox": [
+      197,
+      1136,
+      915,
+      1186
+    ],
+    "category": "Text",
+    "text": "Theo công thức xác suất toàn phần ta có:"
+  },
+  {
+    "bbox": [
+      364,
+      1210,
+      1377,
+      1307
+    ],
+    "category": "Formula",
+    "text": "$$\nP(B) = P(A) \\cdot P(B|A) + P(\\bar{A}) \\cdot P(B|\\bar{A}) = \\frac{3}{5} \\cdot \\frac{3}{9} + \\frac{2}{5} \\cdot \\frac{5}{9} = \\frac{19}{45}.\n$$"
+  },
+  {
+    "bbox": [
+      142,
+      1326,
+      1066,
+      1380
+    ],
+    "category": "Text",
+    "text": "6.10. Gọi A là biến cố: “Sản phẩm của phân xưởng I”;"
+  },
+  {
+    "bbox": [
+      311,
+      1390,
+      968,
+      1441
+    ],
+    "category": "Text",
+    "text": "B là biến cố: “Sản phẩm là phế phẩm”."
+  },
+  {
+    "bbox": [
+      187,
+      1456,
+      1549,
+      1565
+    ],
+    "category": "Text",
+    "text": "Khi đó $\\bar{A}$ là biến cố: “Sản phẩm của phân xưởng II”; $\\bar{B}$ là biến cố: “Sản phẩm không là phế phẩm”."
+  },
+  {
+    "bbox": [
+      197,
+      1586,
+      786,
+      1639
+    ],
+    "category": "Formula",
+    "text": "$$\n\\text{Ta có: } P(A) = 0,4; P(B|A) = 0,05;\n$$"
+  },
+  {
+    "bbox": [
+      318,
+      1668,
+      965,
+      1737
+    ],
+    "category": "Formula",
+    "text": "$$\nP(\\bar{A}) = 1 - P(A) = 0,6; P(B|\\bar{A}) = 0,02.\n$$"
+  },
+  {
+    "bbox": [
+      180,
+      1767,
+      682,
+      1813
+    ],
+    "category": "Text",
+    "text": "Theo công thức Bayes ta có:"
+  },
+  {
+    "bbox": [
+      483,
+      1839,
+      1227,
+      2078
+    ],
+    "category": "Formula",
+    "text": "$$\n\\begin{aligned}\nP(A|B) &= \\frac{P(A) \\cdot P(B|A)}{P(A) \\cdot P(B|A) + P(\\bar{A}) \\cdot P(B|\\bar{A})} \\\\\n&= \\frac{0,4 \\cdot 0,05}{0,4 \\cdot 0,05 + 0,6 \\cdot 0,02} = \\frac{5}{8}.\n\\end{aligned}\n$$"
+  },
+  {
+    "bbox": [
+      119,
+      2205,
+      161,
+      2239
+    ],
+    "category": "Page-footer",
+    "text": "94"
+  }
+]

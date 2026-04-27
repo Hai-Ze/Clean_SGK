@@ -1,0 +1,152 @@
+[
+  {
+    "bbox": [
+      134,
+      108,
+      213,
+      149
+    ],
+    "category": "Section-header",
+    "text": "Giải"
+  },
+  {
+    "bbox": [
+      182,
+      177,
+      1547,
+      312
+    ],
+    "category": "Text",
+    "text": "Đường thẳng $\\Delta$ có một vecto chỉ phương $\\vec{u} = (2;-2;1)$ và đường thẳng $\\Delta'$ có một vecto chỉ phương $\\vec{u}' = (1;2;1)$. Ta có:"
+  },
+  {
+    "bbox": [
+      239,
+      348,
+      1163,
+      509
+    ],
+    "category": "Formula",
+    "text": "$$\n\\cos(\\Delta, \\Delta') = |\\cos(\\vec{u}, \\vec{u}')| = \\frac{|\\vec{u} \\cdot \\vec{u}'|}{|\\vec{u}| \\cdot |\\vec{u}'|} = \\frac{\\sqrt{6}}{18} \\Rightarrow (\\Delta, \\Delta') \\approx 82,2^{\\circ}.\n$$"
+  },
+  {
+    "bbox": [
+      134,
+      554,
+      1537,
+      718
+    ],
+    "category": "Text",
+    "text": "Ví dụ 2. Trong không gian Oxyz, tính góc giữa đường thẳng $\\Delta: \\frac{x+2}{1} = \\frac{y-1}{2} = \\frac{z-2}{2}$ và mặt phẳng $(P): 2x - y - z - 2 = 0$."
+  },
+  {
+    "bbox": [
+      134,
+      751,
+      213,
+      792
+    ],
+    "category": "Section-header",
+    "text": "Giải"
+  },
+  {
+    "bbox": [
+      182,
+      821,
+      1542,
+      948
+    ],
+    "category": "Text",
+    "text": "Đường thẳng $\\Delta$ có một vecto chỉ phương $\\vec{u} = (1;2;2)$ và mặt phẳng $(P)$ có một vecto pháp tuyến $\\vec{n} = (2;-1;-1)$. Ta có:"
+  },
+  {
+    "bbox": [
+      365,
+      984,
+      1304,
+      1111
+    ],
+    "category": "Formula",
+    "text": "$$\n\\sin(\\Delta, (P)) = |\\cos(\\vec{u}, \\vec{n})| = \\frac{|\\vec{u} \\cdot \\vec{n}|}{|\\vec{u}| \\cdot |\\vec{n}|} = \\frac{\\sqrt{6}}{9} \\Rightarrow (\\Delta, (P)) \\approx 15,8^{\\circ}.\n$$"
+  },
+  {
+    "bbox": [
+      127,
+      1155,
+      1537,
+      1280
+    ],
+    "category": "Text",
+    "text": "Ví dụ 3. Trong không gian Oxyz, tính góc giữa hai mặt phẳng $(P): x - y + z - 3 = 0$ và $(Q): 2x + y - 2z - 3 = 0$."
+  },
+  {
+    "bbox": [
+      127,
+      1317,
+      206,
+      1358
+    ],
+    "category": "Section-header",
+    "text": "Giải"
+  },
+  {
+    "bbox": [
+      172,
+      1385,
+      1547,
+      1518
+    ],
+    "category": "Text",
+    "text": "Mặt phẳng $(P)$ có một vecto pháp tuyến $\\vec{n} = (1;-1;1)$ và mặt phẳng $(Q)$ có một vecto pháp tuyến $\\vec{n}' = (2;1;-2)$. Ta có:"
+  },
+  {
+    "bbox": [
+      296,
+      1555,
+      1365,
+      1716
+    ],
+    "category": "Formula",
+    "text": "$$\n\\cos((P), (Q)) = |\\cos(\\vec{n}, \\vec{n}')| = \\frac{|\\vec{n} \\cdot \\vec{n}'|}{|\\vec{n}| \\cdot |\\vec{n}'|} = \\frac{\\sqrt{3}}{9} \\Rightarrow ((P), (Q)) \\approx 78,9^{\\circ}.\n$$"
+  },
+  {
+    "bbox": [
+      113,
+      1780,
+      378,
+      1837
+    ],
+    "category": "Section-header",
+    "text": "C – Biosap"
+  },
+  {
+    "bbox": [
+      113,
+      1848,
+      1191,
+      1900
+    ],
+    "category": "Text",
+    "text": "5.15. Trong không gian Oxyz, tính góc giữa hai đường thẳng:"
+  },
+  {
+    "bbox": [
+      493,
+      1905,
+      1158,
+      2081
+    ],
+    "category": "Formula",
+    "text": "$$\n\\Delta: \\frac{x-2}{1} = \\frac{y+2}{-1} = \\frac{z}{2} \\text{ và } \\Delta': \\begin{cases} x = 3+2t \\\\ y = -1+t \\\\ z = 3+t. \\end{cases}\n$$"
+  },
+  {
+    "bbox": [
+      1502,
+      2208,
+      1542,
+      2245
+    ],
+    "category": "Page-footer",
+    "text": "31"
+  }
+]

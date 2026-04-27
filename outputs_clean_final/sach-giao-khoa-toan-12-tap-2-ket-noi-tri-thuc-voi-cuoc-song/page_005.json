@@ -1,0 +1,112 @@
+[
+  {
+    "bbox": [
+      692,
+      158,
+      961,
+      226
+    ],
+    "category": "Section-header",
+    "text": "# MỤC LỤC"
+  },
+  {
+    "bbox": [
+      465,
+      314,
+      1174,
+      355
+    ],
+    "category": "Section-header",
+    "text": "## CHƯƠNG IV. NGUYÊN HÀM VÀ TÍCH PHÂN"
+  },
+  {
+    "bbox": [
+      370,
+      378,
+      1268,
+      571
+    ],
+    "category": "Table",
+    "text": "<table><tr><td>Bài 11. Nguyên hàm</td><td>4</td></tr><tr><td>Bài 12. Tích phân</td><td>12</td></tr><tr><td>Bài 13. Ứng dụng hình học của tích phân</td><td>19</td></tr><tr><td>Bài tập cuối chương IV</td><td>27</td></tr></table>"
+  },
+  {
+    "bbox": [
+      516,
+      712,
+      1128,
+      789
+    ],
+    "category": "Section-header",
+    "text": "## CHƯƠNG V. PHƯƠNG PHÁP TOẠ ĐỘ TRONG KHÔNG GIAN"
+  },
+  {
+    "bbox": [
+      370,
+      812,
+      1268,
+      1058
+    ],
+    "category": "Table",
+    "text": "<table><tr><td>Bài 14. Phương trình mặt phẳng</td><td>29</td></tr><tr><td>Bài 15. Phương trình đường thẳng trong không gian</td><td>41</td></tr><tr><td>Bài 16. Công thức tính góc trong không gian</td><td>50</td></tr><tr><td>Bài 17. Phương trình mặt cầu</td><td>54</td></tr><tr><td>Bài tập cuối chương V</td><td>61</td></tr></table>"
+  },
+  {
+    "bbox": [
+      499,
+      1198,
+      1140,
+      1242
+    ],
+    "category": "Section-header",
+    "text": "## CHƯƠNG VI. XÁC SUẤT CÓ ĐIỀU KIỆN"
+  },
+  {
+    "bbox": [
+      370,
+      1258,
+      1268,
+      1403
+    ],
+    "category": "Table",
+    "text": "<table><tr><td>Bài 18. Xác suất có điều kiện</td><td>64</td></tr><tr><td>Bài 19. Công thức xác suất toàn phần và công thức Bayes</td><td>72</td></tr><tr><td>Bài tập cuối chương VI</td><td>79</td></tr></table>"
+  },
+  {
+    "bbox": [
+      486,
+      1547,
+      1152,
+      1591
+    ],
+    "category": "Section-header",
+    "text": "## HOẠT ĐỘNG THỰC HÀNH TRẢI NGHIỆM"
+  },
+  {
+    "bbox": [
+      370,
+      1608,
+      1268,
+      1746
+    ],
+    "category": "Table",
+    "text": "<table><tr><td>Tính nguyên hàm và tích phân với phần mềm GeoGebra. Tính gần đúng tích phân bằng phương pháp hình thang</td><td>81</td></tr><tr><td>Vẽ đồ hoạ 3D với phần mềm GeoGebra</td><td>85</td></tr></table>"
+  },
+  {
+    "bbox": [
+      370,
+      1908,
+      1276,
+      2053
+    ],
+    "category": "Table",
+    "text": "<table><tr><td>Bài tập ôn tập cuối năm</td><td>90</td></tr><tr><td>Bảng tra cứu từ ngữ</td><td>94</td></tr><tr><td>Bảng giải thích thuật ngữ</td><td>95</td></tr></table>"
+  },
+  {
+    "bbox": [
+      1518,
+      2208,
+      1539,
+      2239
+    ],
+    "category": "Page-footer",
+    "text": "3"
+  }
+]

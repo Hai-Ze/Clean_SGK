@@ -1,0 +1,232 @@
+[
+  {
+    "bbox": [
+      126,
+      158,
+      332,
+      257
+    ],
+    "category": "Page-header",
+    "text": "Bài 16"
+  },
+  {
+    "bbox": [
+      497,
+      146,
+      1202,
+      284
+    ],
+    "category": "Page-header",
+    "text": "CÔNG THỨC TÍNH GÓC TRONG KHÔNG GIAN"
+  },
+  {
+    "bbox": [
+      186,
+      362,
+      404,
+      410
+    ],
+    "category": "Section-header",
+    "text": "THUẬT NGỮ"
+  },
+  {
+    "bbox": [
+      186,
+      414,
+      574,
+      453
+    ],
+    "category": "List-item",
+    "text": "- Góc giữa hai đường thẳng"
+  },
+  {
+    "bbox": [
+      186,
+      458,
+      581,
+      532
+    ],
+    "category": "List-item",
+    "text": "- Góc giữa đường thẳng và mặt phẳng"
+  },
+  {
+    "bbox": [
+      186,
+      536,
+      544,
+      576
+    ],
+    "category": "List-item",
+    "text": "- Góc giữa hai mặt phẳng"
+  },
+  {
+    "bbox": [
+      616,
+      356,
+      977,
+      407
+    ],
+    "category": "Section-header",
+    "text": "KIẾN THỨC, KĨ NĂNG"
+  },
+  {
+    "bbox": [
+      616,
+      414,
+      1474,
+      489
+    ],
+    "category": "List-item",
+    "text": "- Tính góc giữa hai đường thẳng, góc giữa đường thẳng và mặt phẳng, góc giữa hai mặt phẳng."
+  },
+  {
+    "bbox": [
+      616,
+      492,
+      1472,
+      565
+    ],
+    "category": "List-item",
+    "text": "- Vận dụng kiến thức về góc vào một số bài toán liên quan đến thực tiễn."
+  },
+  {
+    "bbox": [
+      149,
+      649,
+      980,
+      902
+    ],
+    "category": "Text",
+    "text": "Một mái nhà hình tròn được đặt trên ba cây cột trụ (H.5.33). Các cây cột vuông góc với mặt sàn nhà phẳng và có độ cao lần lượt là 7 m, 6 m, 5 m. Ba chân cột là ba đỉnh của một tam giác đều trên mặt sàn nhà với cạnh dài 4 m. Hỏi mái nhà nghiêng với mặt sàn nhà một góc bao nhiêu độ?"
+  },
+  {
+    "bbox": [
+      1100,
+      647,
+      1444,
+      1102
+    ],
+    "category": "Picture",
+    "text": ""
+  },
+  {
+    "bbox": [
+      1184,
+      1122,
+      1318,
+      1152
+    ],
+    "category": "Caption",
+    "text": "Hình 5.33"
+  },
+  {
+    "bbox": [
+      149,
+      1160,
+      1031,
+      1209
+    ],
+    "category": "Section-header",
+    "text": "1. CÔNG THỨC TÍNH GÓC GIỮA HAI ĐƯỜNG THẢNG"
+  },
+  {
+    "bbox": [
+      149,
+      1238,
+      874,
+      1326
+    ],
+    "category": "Text",
+    "text": "» HĐ1. Find mối quan hệ của góc giữa hai đường thẳng và góc giữa hai vecto chỉ phương"
+  },
+  {
+    "bbox": [
+      149,
+      1344,
+      874,
+      1479
+    ],
+    "category": "Text",
+    "text": "Trong không gian Oxyz, cho hai đường thẳng $\\Delta$ và $\\Delta'$ tương ứng có các vecto chỉ phương $\\vec{u} = (a; b; c)$, $\\vec{u}' = (a'; b'; c')$ (H.5.34)."
+  },
+  {
+    "bbox": [
+      149,
+      1502,
+      874,
+      1595
+    ],
+    "category": "List-item",
+    "text": "a) Hãy tìm mối quan hệ giữa các góc ($\\Delta, \\Delta'$) và $(\\vec{u}, \\vec{u}')$."
+  },
+  {
+    "bbox": [
+      149,
+      1609,
+      874,
+      1714
+    ],
+    "category": "List-item",
+    "text": "b) Có nhận xét gì về mối quan hệ giữa $\\cos(\\Delta, \\Delta')$ và $|\\cos(\\vec{u}, \\vec{u}')|$?"
+  },
+  {
+    "bbox": [
+      923,
+      1326,
+      1192,
+      1621
+    ],
+    "category": "Picture",
+    "text": ""
+  },
+  {
+    "bbox": [
+      1216,
+      1316,
+      1493,
+      1621
+    ],
+    "category": "Picture",
+    "text": ""
+  },
+  {
+    "bbox": [
+      1158,
+      1627,
+      1294,
+      1659
+    ],
+    "category": "Caption",
+    "text": "Hình 5.34"
+  },
+  {
+    "bbox": [
+      176,
+      1764,
+      1484,
+      1850
+    ],
+    "category": "Text",
+    "text": "Trong không gian Oxyz, cho hai đường thẳng $\\Delta$ và $\\Delta'$ tương ứng có vecto chỉ phương $\\vec{u} = (a; b; c)$, $\\vec{u}' = (a'; b'; c')$. Khi đó:"
+  },
+  {
+    "bbox": [
+      417,
+      1857,
+      1235,
+      1958
+    ],
+    "category": "Formula",
+    "text": "$$ \\cos(\\Delta, \\Delta') = |\\cos(\\vec{u}, \\vec{u}')| = \\frac{|aa' + bb' + cc'|}{\\sqrt{a^2 + b^2 + c^2} \\cdot \\sqrt{a'^2 + b'^2 + c'^2}} $$"
+  },
+  {
+    "bbox": [
+      94,
+      2207,
+      134,
+      2240
+    ],
+    "category": "Page-footer",
+    "text": "50"
+  }
+]

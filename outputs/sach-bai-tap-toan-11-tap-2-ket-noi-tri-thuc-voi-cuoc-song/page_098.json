@@ -1,0 +1,218 @@
+[
+  {
+    "bbox": [
+      143,
+      149,
+      514,
+      204
+    ],
+    "category": "Page-header",
+    "text": "Bài 27 THẾ TÍCH"
+  },
+  {
+    "bbox": [
+      115,
+      251,
+      754,
+      296
+    ],
+    "category": "List-item",
+    "text": "7.33. (H.7.52) Ta có: $SA = AB \\cdot \\tan 60^{\\circ} = a\\sqrt{3}$;"
+  },
+  {
+    "bbox": [
+      160,
+      314,
+      644,
+      395
+    ],
+    "category": "Formula",
+    "text": "$$\nS_{ABC} = \\frac{1}{2} \\cdot AB \\cdot AC \\cdot \\sin \\widehat{BAC} = \\frac{a^2}{2}.\n$$"
+  },
+  {
+    "bbox": [
+      153,
+      411,
+      653,
+      494
+    ],
+    "category": "Formula",
+    "text": "$$\n\\text{Vậy } V_{S.ABC} = \\frac{1}{3} \\cdot S_{ABC} \\cdot SA = \\frac{a^3 \\sqrt{3}}{6}.\n$$"
+  },
+  {
+    "bbox": [
+      955,
+      208,
+      1191,
+      458
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      1003,
+      460,
+      1124,
+      487
+    ],
+    "category": "Caption",
+    "text": "Hình 7.52"
+  },
+  {
+    "bbox": [
+      115,
+      531,
+      919,
+      741
+    ],
+    "category": "List-item",
+    "text": "7.34. (H.7.53) Gọi O là giao điểm của AC và BD, ta có SO vuông góc với mặt đáy (ABCD). Kẻ OM vuông góc với CD tại M thì SM cũng vuông góc với CD nên góc giữa hai mặt phẳng (SCD) và (ABCD) bằng góc giữa hai đường thẳng SM và OM, mà $(SM,OM) = \\widehat{SMO} = 60^{\\circ}$."
+  },
+  {
+    "bbox": [
+      155,
+      758,
+      762,
+      842
+    ],
+    "category": "Formula",
+    "text": "$$\n\\text{Ta có: } OM = \\frac{a}{2}; SO = OM \\cdot \\tan \\widehat{SMO} = \\frac{a\\sqrt{3}}{4}.\n$$"
+  },
+  {
+    "bbox": [
+      153,
+      859,
+      888,
+      943
+    ],
+    "category": "Formula",
+    "text": "$$\n\\text{Vậy } V_{S.ABCD} = \\frac{1}{3} \\cdot S_{ABCD} \\cdot SO = \\frac{1}{3} \\cdot a^2 \\cdot \\frac{a\\sqrt{3}}{4} = \\frac{a^3\\sqrt{3}}{12}.\n$$"
+  },
+  {
+    "bbox": [
+      937,
+      549,
+      1220,
+      811
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      1003,
+      817,
+      1122,
+      845
+    ],
+    "category": "Caption",
+    "text": "Hình 7.53"
+  },
+  {
+    "bbox": [
+      115,
+      983,
+      854,
+      1022
+    ],
+    "category": "List-item",
+    "text": "7.35. (H.7.54) Kẻ $AH \\perp A'C'$ tại H thì $AH \\perp (A'B'C')$."
+  },
+  {
+    "bbox": [
+      155,
+      1041,
+      632,
+      1125
+    ],
+    "category": "Formula",
+    "text": "$$\n\\text{Ta có: } S_{A'B'C'} = \\frac{a^2\\sqrt{3}}{4}; AH = \\frac{a\\sqrt{3}}{2},\n$$"
+  },
+  {
+    "bbox": [
+      155,
+      1141,
+      583,
+      1180
+    ],
+    "category": "Formula",
+    "text": "$$\n\\text{suy ra } V_{ABC.A'B'C'} = S_{A'B'C'} \\cdot AH\n$$"
+  },
+  {
+    "bbox": [
+      401,
+      1194,
+      699,
+      1276
+    ],
+    "category": "Formula",
+    "text": "$$\n= \\frac{a^2\\sqrt{3}}{4} \\cdot \\frac{a\\sqrt{3}}{2} = \\frac{3a^3}{8}.\n$$"
+  },
+  {
+    "bbox": [
+      932,
+      965,
+      1208,
+      1283
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      980,
+      1289,
+      1098,
+      1317
+    ],
+    "category": "Caption",
+    "text": "Hình 7.54"
+  },
+  {
+    "bbox": [
+      115,
+      1347,
+      851,
+      1638
+    ],
+    "category": "List-item",
+    "text": "7.36. (H.7.55) Ta có: $AB = a\\sqrt{2}, BC = a, CA = a\\sqrt{3}$, tam giác ABC vuông tại B. Kẻ OH vuông góc với mặt phẳng (ABC) tại H. Vì $OA = OB = OC$ nên $HA = HB = HC$, hay H là trung điểm của AC. Xét tam giác OAH vuông tại H, theo định lí Pythagore ta tính được: $OH = \\frac{a}{2}$."
+  },
+  {
+    "bbox": [
+      155,
+      1653,
+      951,
+      1737
+    ],
+    "category": "Formula",
+    "text": "$$\n\\text{Do đó } V_{OABC} = \\frac{1}{3} \\cdot S_{ABC} \\cdot OH = \\frac{1}{3} \\cdot \\frac{1}{2} \\cdot a\\sqrt{2} \\cdot a \\cdot \\frac{a}{2} = \\frac{a^3\\sqrt{2}}{12}.\n$$"
+  },
+  {
+    "bbox": [
+      869,
+      1347,
+      1223,
+      1611
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      959,
+      1613,
+      1079,
+      1640
+    ],
+    "category": "Caption",
+    "text": "Hình 7.55"
+  },
+  {
+    "bbox": [
+      1195,
+      1804,
+      1230,
+      1831
+    ],
+    "category": "Page-footer",
+    "text": "97"
+  }
+]

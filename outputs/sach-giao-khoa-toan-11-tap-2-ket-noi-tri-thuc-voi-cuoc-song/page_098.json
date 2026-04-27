@@ -1,0 +1,442 @@
+[
+  {
+    "bbox": [
+      487,
+      219,
+      1179,
+      298
+    ],
+    "category": "Page-header",
+    "text": "BÀI TẬP CUỐI CHƯƠNG IX"
+  },
+  {
+    "bbox": [
+      148,
+      439,
+      468,
+      495
+    ],
+    "category": "Section-header",
+    "text": "A - TRẮC NGHIỆM"
+  },
+  {
+    "bbox": [
+      148,
+      509,
+      885,
+      555
+    ],
+    "category": "List-item",
+    "text": "9.18. Quy tắc tính đạo hàm nào sau đây là đúng?"
+  },
+  {
+    "bbox": [
+      234,
+      564,
+      517,
+      618
+    ],
+    "category": "List-item",
+    "text": "A. $(u + v)' = u' - v'$."
+  },
+  {
+    "bbox": [
+      802,
+      564,
+      1084,
+      618
+    ],
+    "category": "List-item",
+    "text": "B. $(uv)' = u'v + uv'$."
+  },
+  {
+    "bbox": [
+      234,
+      627,
+      462,
+      725
+    ],
+    "category": "List-item",
+    "text": "C. $\\left(\\frac{1}{v}\\right)' = -\\frac{1}{v^2}$."
+  },
+  {
+    "bbox": [
+      802,
+      627,
+      1081,
+      725
+    ],
+    "category": "List-item",
+    "text": "D. $\\left(\\frac{u}{v}\\right)' = \\frac{u'v + uv'}{v^2}$."
+  },
+  {
+    "bbox": [
+      148,
+      748,
+      976,
+      836
+    ],
+    "category": "List-item",
+    "text": "9.19. Cho hàm số $f(x) = x^2 + \\sin^3 x$. Khi đó $f'\\left(\\frac{\\pi}{2}\\right)$ bằng"
+  },
+  {
+    "bbox": [
+      234,
+      847,
+      314,
+      883
+    ],
+    "category": "List-item",
+    "text": "A. $\\pi$."
+  },
+  {
+    "bbox": [
+      493,
+      847,
+      587,
+      883
+    ],
+    "category": "List-item",
+    "text": "B. $2\\pi$."
+  },
+  {
+    "bbox": [
+      802,
+      847,
+      929,
+      883
+    ],
+    "category": "List-item",
+    "text": "C. $\\pi + 3$."
+  },
+  {
+    "bbox": [
+      1129,
+      847,
+      1256,
+      883
+    ],
+    "category": "List-item",
+    "text": "D. $\\pi - 3$."
+  },
+  {
+    "bbox": [
+      148,
+      895,
+      1463,
+      976
+    ],
+    "category": "List-item",
+    "text": "9.20. Cho hàm số $f(x) = \\frac{1}{3}x^3 - x^2 - 3x + 1$. Tập nghiệm của bất phương trình $f'(x) \\le 0$ là"
+  },
+  {
+    "bbox": [
+      234,
+      987,
+      362,
+      1035
+    ],
+    "category": "List-item",
+    "text": "A. $[1; 3]$."
+  },
+  {
+    "bbox": [
+      493,
+      987,
+      639,
+      1035
+    ],
+    "category": "List-item",
+    "text": "B. $[-1; 3]$."
+  },
+  {
+    "bbox": [
+      802,
+      987,
+      946,
+      1035
+    ],
+    "category": "List-item",
+    "text": "C. $[-3; 1]$."
+  },
+  {
+    "bbox": [
+      1129,
+      987,
+      1303,
+      1035
+    ],
+    "category": "List-item",
+    "text": "D. $[-3; -1]$."
+  },
+  {
+    "bbox": [
+      148,
+      1066,
+      1312,
+      1126
+    ],
+    "category": "List-item",
+    "text": "9.21. Cho hàm số $f(x) = \\sqrt{4 + 3u(x)}$ với $u(1) = 7$, $u'(1) = 10$. Khi đó $f'(1)$ bằng"
+  },
+  {
+    "bbox": [
+      234,
+      1137,
+      307,
+      1173
+    ],
+    "category": "List-item",
+    "text": "A. 1."
+  },
+  {
+    "bbox": [
+      493,
+      1137,
+      564,
+      1173
+    ],
+    "category": "List-item",
+    "text": "B. 6."
+  },
+  {
+    "bbox": [
+      802,
+      1137,
+      873,
+      1173
+    ],
+    "category": "List-item",
+    "text": "C. 3."
+  },
+  {
+    "bbox": [
+      1129,
+      1137,
+      1223,
+      1173
+    ],
+    "category": "List-item",
+    "text": "D. -3."
+  },
+  {
+    "bbox": [
+      148,
+      1192,
+      1244,
+      1242
+    ],
+    "category": "List-item",
+    "text": "9.22. Cho hàm số $f(x) = x^2e^{-2x}$. Tập nghiệm của phương trình $f'(x) = 0$ là"
+  },
+  {
+    "bbox": [
+      234,
+      1253,
+      364,
+      1301
+    ],
+    "category": "List-item",
+    "text": "A. $\\{0; 1\\}$."
+  },
+  {
+    "bbox": [
+      493,
+      1253,
+      642,
+      1301
+    ],
+    "category": "List-item",
+    "text": "B. $\\{-1; 0\\}$."
+  },
+  {
+    "bbox": [
+      802,
+      1253,
+      904,
+      1301
+    ],
+    "category": "List-item",
+    "text": "C. $\\{0\\}$."
+  },
+  {
+    "bbox": [
+      1129,
+      1253,
+      1223,
+      1301
+    ],
+    "category": "List-item",
+    "text": "D. $\\{1\\}$."
+  },
+  {
+    "bbox": [
+      148,
+      1312,
+      1498,
+      1509
+    ],
+    "category": "List-item",
+    "text": "9.23. Chuyển động của một vật có phương trình $s(t) = \\sin\\left(0,8\\pi t + \\frac{\\pi}{3}\\right)$, ở đó $s$ tính bằng centimét và thời gian $t$ tính bằng giây. At các thời điểm vận tốc bằng 0, giá trị tuyệt đối của gia tốc của vật gần với giá trị nào sau đây nhất?"
+  },
+  {
+    "bbox": [
+      234,
+      1524,
+      428,
+      1564
+    ],
+    "category": "List-item",
+    "text": "A. $4,5 \\text{ cm/s}^2$."
+  },
+  {
+    "bbox": [
+      493,
+      1524,
+      687,
+      1564
+    ],
+    "category": "List-item",
+    "text": "B. $5,5 \\text{ cm/s}^2$."
+  },
+  {
+    "bbox": [
+      802,
+      1524,
+      994,
+      1564
+    ],
+    "category": "List-item",
+    "text": "C. $6,3 \\text{ cm/s}^2$."
+  },
+  {
+    "bbox": [
+      1129,
+      1524,
+      1319,
+      1564
+    ],
+    "category": "List-item",
+    "text": "D. $7,1 \\text{ cm/s}^2$."
+  },
+  {
+    "bbox": [
+      148,
+      1581,
+      1498,
+      1673
+    ],
+    "category": "List-item",
+    "text": "9.24. Cho hàm số $y = x^3 - 3x^2 + 4x - 1$ có đồ thị là (C). Hệ số góc nhỏ nhất của tiếp tuyến tại một điểm $M$ trên đồ thị (C) là"
+  },
+  {
+    "bbox": [
+      234,
+      1688,
+      307,
+      1724
+    ],
+    "category": "List-item",
+    "text": "A. 1."
+  },
+  {
+    "bbox": [
+      493,
+      1688,
+      564,
+      1724
+    ],
+    "category": "List-item",
+    "text": "B. 2."
+  },
+  {
+    "bbox": [
+      802,
+      1688,
+      892,
+      1724
+    ],
+    "category": "List-item",
+    "text": "C. -1."
+  },
+  {
+    "bbox": [
+      1129,
+      1688,
+      1197,
+      1724
+    ],
+    "category": "List-item",
+    "text": "D. 3."
+  },
+  {
+    "bbox": [
+      148,
+      1791,
+      379,
+      1842
+    ],
+    "category": "Section-header",
+    "text": "B - TỰ LUẬN"
+  },
+  {
+    "bbox": [
+      148,
+      1855,
+      755,
+      1897
+    ],
+    "category": "List-item",
+    "text": "9.25. Tính đạo hàm của các hàm số sau:"
+  },
+  {
+    "bbox": [
+      234,
+      1908,
+      481,
+      2004
+    ],
+    "category": "Formula",
+    "text": "a) $y = \\left(\\frac{2x - 1}{x + 2}\\right)^5$;"
+  },
+  {
+    "bbox": [
+      802,
+      1917,
+      1005,
+      2004
+    ],
+    "category": "Formula",
+    "text": "b) $y = \\frac{2x}{x^2 + 1}$;"
+  },
+  {
+    "bbox": [
+      234,
+      2031,
+      471,
+      2075
+    ],
+    "category": "Formula",
+    "text": "c) $y = e^x \\sin^2 x$;"
+  },
+  {
+    "bbox": [
+      802,
+      2022,
+      1084,
+      2081
+    ],
+    "category": "Formula",
+    "text": "d) $y = \\log(x + \\sqrt{x})$."
+  },
+  {
+    "bbox": [
+      1508,
+      2204,
+      1549,
+      2239
+    ],
+    "category": "Page-footer",
+    "text": "97"
+  }
+]

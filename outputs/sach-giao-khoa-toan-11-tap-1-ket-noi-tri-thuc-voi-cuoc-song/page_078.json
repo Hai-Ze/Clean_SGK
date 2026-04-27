@@ -1,0 +1,220 @@
+[
+  {
+    "bbox": [
+      148,
+      151,
+      313,
+      207
+    ],
+    "category": "Page-header",
+    "text": "BÀI TẬP"
+  },
+  {
+    "bbox": [
+      148,
+      235,
+      1499,
+      322
+    ],
+    "category": "List-item",
+    "text": "4.1. Trong không gian, cho hai đường thẳng $a, b$ và mặt phẳng ($P$). Nhữngerd minh đề nào sau đây là đúng?"
+  },
+  {
+    "bbox": [
+      192,
+      332,
+      1063,
+      378
+    ],
+    "category": "List-item",
+    "text": "a) Nếu $a$ chứa một điểm nằm trong ($P$) thì $a$ nằm trong ($P$)."
+  },
+  {
+    "bbox": [
+      192,
+      389,
+      1128,
+      435
+    ],
+    "category": "List-item",
+    "text": "b) Nếu $a$ chứa hai điểm phân biệt thuộc ($P$) thì $a$ nằm trong ($P$)."
+  },
+  {
+    "bbox": [
+      192,
+      446,
+      1485,
+      493
+    ],
+    "category": "List-item",
+    "text": "c) Nếu $a$ và $b$ cùng nằm trong ($P$) thì giao điểm (nếu có) của $a$ và $b$ cũng nằm trong ($P$)."
+  },
+  {
+    "bbox": [
+      192,
+      504,
+      980,
+      550
+    ],
+    "category": "List-item",
+    "text": "d) Nếu $a$ nằm trong ($P$) và $a$ cắt $b$ thì $b$ nằm trong ($P$)."
+  },
+  {
+    "bbox": [
+      148,
+      561,
+      1499,
+      646
+    ],
+    "category": "List-item",
+    "text": "4.2. Cho tam giác $ABC$ và điểm $S$ không thuộc mặt phẳng ($ABC$). Lấy $D, E$ là các điểm lần lượt thuộc các cạnh $SA, SB$ và $D, E$ khác $S$."
+  },
+  {
+    "bbox": [
+      192,
+      657,
+      1074,
+      704
+    ],
+    "category": "List-item",
+    "text": "a) Đường thẳng $DE$ có nằm trong mặt phẳng ($SAB$) không?"
+  },
+  {
+    "bbox": [
+      192,
+      715,
+      1499,
+      801
+    ],
+    "category": "List-item",
+    "text": "b) Giả sử $DE$ cắt $AB$ tại $F$. Chứng minh rằng $F$ là điểm chung của hai mặt phẳng ($SAB$) và ($CDE$)."
+  },
+  {
+    "bbox": [
+      148,
+      812,
+      1499,
+      939
+    ],
+    "category": "List-item",
+    "text": "4.3. Cho mặt phẳng ($P$) và hai đường thẳng $a, b$ nằm trong ($P$). Một đường thẳng $c$ cắt hai đường thẳng $a$ và $b$ tại hai điểm phân biệt. Chứng minh rằng đường thẳng $c$ nằm trong mặt phẳng ($P$)."
+  },
+  {
+    "bbox": [
+      148,
+      950,
+      1499,
+      1077
+    ],
+    "category": "List-item",
+    "text": "4.4. Cho hình chóp tư giác $S.ABCD$ và $M$ là một điểm thuộc cạnh $SC$ ($M$ khác $S, C$). Giả sử hai đường thẳng $AB$ và $CD$ cắt nhau tại $N$. Chứng minh rằng đường thẳng $MN$ là giao tuyến của hai mặt phẳng ($ABM$) và ($SCD$)."
+  },
+  {
+    "bbox": [
+      148,
+      1088,
+      1499,
+      1213
+    ],
+    "category": "List-item",
+    "text": "4.5. Cho hình chóp tư giác $S.ABCD$ và lấy một điểm $E$ thuộc cạnh $SA$ của hình chóp ($E$ khác $S, A$). Trong mặt phẳng ($ABCD$) vẽ một đường thẳng $d$ cắt các cạnh $CB, CD$ lần lượt tại $M, N$ và cắt các tia $AB, AD$ lần lượt tại $P, Q$."
+  },
+  {
+    "bbox": [
+      192,
+      1224,
+      1255,
+      1271
+    ],
+    "category": "List-item",
+    "text": "a) Xác định giao điểm của $mp(E, d)$ với các cạnh $SB, SD$ của hình chóp."
+  },
+  {
+    "bbox": [
+      192,
+      1282,
+      1131,
+      1328
+    ],
+    "category": "List-item",
+    "text": "b) Xác định giao tuyến của $mp(E, d)$ với các mặt của hình chóp."
+  },
+  {
+    "bbox": [
+      148,
+      1339,
+      1499,
+      1424
+    ],
+    "category": "List-item",
+    "text": "4.6. Cho hình tư diện $ABCD$. Trên các cạnh $AC, BC, BD$ lần lượt lấy các điểm $M, N, P$ sao cho $AM = CM, BN = CN, BP = 2DP$."
+  },
+  {
+    "bbox": [
+      192,
+      1435,
+      1161,
+      1482
+    ],
+    "category": "List-item",
+    "text": "a) Xác định giao điểm của đường thẳng $CD$ và mặt phẳng ($MNP$)."
+  },
+  {
+    "bbox": [
+      192,
+      1493,
+      1069,
+      1539
+    ],
+    "category": "List-item",
+    "text": "b) Xác định giao tuyến của hai mặt phẳng ($ACD$) và ($MNP$)."
+  },
+  {
+    "bbox": [
+      148,
+      1571,
+      1034,
+      1775
+    ],
+    "category": "List-item",
+    "text": "4.7. Ati các nhà hàng, khácheren, nhân viên phục vụ bàn thường xuyên phải bưng bê nhiều khay, đĩa đồ ăn khác nhau. Một trong những nguyên tắc nhân viên cần nhớ là khay phải được bưng bằng ít nhất 3 ngón tay. Hãy giải thích tại sao."
+  },
+  {
+    "bbox": [
+      148,
+      1786,
+      1034,
+      2032
+    ],
+    "category": "List-item",
+    "text": "4.8. Bàn cắt giấy là một dụng cụ được sử dụng thường xuyên ở các cửa hàng photo-copy. Bàn cắt giấy gồm hai phần chính: phần bàn hình chữ nhật có chia kích thước giấy và phần dao cắt có một đầu được cố định vào bàn. Hãy giải thích tại sao khi sử dụng bàn cắt giấy thì các đường cắt luôn là đường thẳng."
+  },
+  {
+    "bbox": [
+      1085,
+      1571,
+      1497,
+      1851
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      1085,
+      1904,
+      1497,
+      2157
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      1509,
+      2203,
+      1549,
+      2239
+    ],
+    "category": "Page-footer",
+    "text": "77"
+  }
+]

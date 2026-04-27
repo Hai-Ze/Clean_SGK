@@ -1,0 +1,71 @@
+[
+  {
+    "bbox": [
+      214,
+      182,
+      1507,
+      432
+    ],
+    "category": "Text",
+    "text": "Tính giá trị của $F$ tại các định của tứ giác: $F(5; 0) = 20$, $F(0,5; -4,5) = \\frac{31}{2}$, $F(-4; 0) = -16$ và $F(0,5; 4,5) = -\\frac{23}{2}$. So sánh các giá trị đó ta được giá trị lớn nhất cần tìm là $F(5; 0) = 20$ và giá trị nhỏ nhất cần tìm là $F(-4; 0) = -16$."
+  },
+  {
+    "bbox": [
+      167,
+      446,
+      1507,
+      498
+    ],
+    "category": "Text",
+    "text": "2.9. Gọi $x$ và $y$ lần lượt là số lít nước loại $A$ và $B$ cần pha chế. Khi đó, theo đề bài"
+  },
+  {
+    "bbox": [
+      214,
+      502,
+      952,
+      775
+    ],
+    "category": "Formula",
+    "text": "$$\n\\text{ta có hệ bất phương trình } \\begin{cases} x \\ge 0 \\\\ y \\ge 0 \\\\ x + y \\le 9 \\\\ 45x + 15y \\le 315 \\\\ 0,5x + 2y \\le 12. \\end{cases}\n$$"
+  },
+  {
+    "bbox": [
+      214,
+      789,
+      1507,
+      887
+    ],
+    "category": "Text",
+    "text": "Số điểm thưởng đội chơi nhận được là $F(x; y) = 60x + 80y$ (điểm). Ta cần tìm giá trị lớn nhất của $F(x; y)$ với $(x; y)$ thoả mãn hệ trên."
+  },
+  {
+    "bbox": [
+      214,
+      893,
+      1507,
+      989
+    ],
+    "category": "Text",
+    "text": "Miền nghiệm của hệ là代近似值 $OABCD$ với $A(0; 6)$, $B(4; 5)$, $C(6; 3)$, $D(7; 0)$ và $O(0; 0)$."
+  },
+  {
+    "bbox": [
+      210,
+      1006,
+      1507,
+      2126
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      167,
+      2197,
+      210,
+      2230
+    ],
+    "category": "Page-footer",
+    "text": "90"
+  }
+]

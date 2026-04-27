@@ -1,0 +1,202 @@
+[
+  {
+    "bbox": [
+      122,
+      125,
+      1485,
+      266
+    ],
+    "category": "List-item",
+    "text": "- Nếu tồn tại số $h > 0$ sao cho $f(x) > f(x_0)$ với mọi $x \\in (x_0 - h, x_0 + h) \\subset (a, b)$ và $x \\neq x_0$ thì ta nói hàm số $f$ đạt cực tiểu tại $x_0$."
+  },
+  {
+    "bbox": [
+      77,
+      288,
+      1489,
+      427
+    ],
+    "category": "List-item",
+    "text": "5. Già sử hàm số $y = f(x)$ liên tục trên khoảng $(a; b)$ chứa điểm $x_0$ và có đạo hàm trên các khoảng $(a; x_0)$ và $(x_0; b)$."
+  },
+  {
+    "bbox": [
+      132,
+      433,
+      1489,
+      568
+    ],
+    "category": "List-item",
+    "text": "a) Nếu $f'(x) < 0$ với mọi $x \\in (a; x_0)$ và $f'(x) > 0$ với mọi $x \\in (x_0; b)$ thì $x_0$ là một điểm cực tiểu của hàm số $f(x)$."
+  },
+  {
+    "bbox": [
+      137,
+      566,
+      1489,
+      698
+    ],
+    "category": "List-item",
+    "text": "b) Nếu $f'(x) > 0$ với mọi $x \\in (a; x_0)$ và $f'(x) < 0$ với mọi $x \\in (x_0; b)$ thì $x_0$ là một điểm cực đại của hàm số $f(x)$."
+  },
+  {
+    "bbox": [
+      93,
+      722,
+      881,
+      780
+    ],
+    "category": "List-item",
+    "text": "6. Các bước tìm cực trị của hàm số $y = f(x)$:"
+  },
+  {
+    "bbox": [
+      146,
+      798,
+      691,
+      852
+    ],
+    "category": "List-item",
+    "text": "+ Tim tập xác định của hàm số."
+  },
+  {
+    "bbox": [
+      146,
+      850,
+      1489,
+      965
+    ],
+    "category": "List-item",
+    "text": "+ Tính đạo hàm $f'(x)$ và tìm các điểm mà tại đó đạo hàm $f'(x)$ bằng 0 hoặc không tồn tại."
+  },
+  {
+    "bbox": [
+      151,
+      973,
+      539,
+      1027
+    ],
+    "category": "List-item",
+    "text": "+ Lập bảng biến thiên."
+  },
+  {
+    "bbox": [
+      151,
+      1027,
+      1120,
+      1089
+    ],
+    "category": "List-item",
+    "text": "+ Từ bảng biến thiên suy ra các điểm cực trị của hàm số."
+  },
+  {
+    "bbox": [
+      104,
+      1133,
+      276,
+      1186
+    ],
+    "category": "Section-header",
+    "text": "## B. Ví dụ"
+  },
+  {
+    "bbox": [
+      104,
+      1202,
+      1164,
+      1262
+    ],
+    "category": "Text",
+    "text": "Ví dụ 1. (Xác định các khoảng đơn điệu và cực trị của hàm số)"
+  },
+  {
+    "bbox": [
+      104,
+      1274,
+      1315,
+      1337
+    ],
+    "category": "Text",
+    "text": "Tìm các khoảng đơn điệu và cực trị của hàm số $y = x^3 - 6x^2 + 9x + 2$."
+  },
+  {
+    "bbox": [
+      104,
+      1370,
+      186,
+      1412
+    ],
+    "category": "Text",
+    "text": "Giải"
+  },
+  {
+    "bbox": [
+      156,
+      1424,
+      691,
+      1480
+    ],
+    "category": "Text",
+    "text": "Tập xác định của hàm số là $\\mathbb{R}$."
+  },
+  {
+    "bbox": [
+      156,
+      1499,
+      1086,
+      1558
+    ],
+    "category": "Text",
+    "text": "Ta có: $y' = 3x^2 - 12x + 9$; $y' = 0 \\Leftrightarrow x = 1$ hoặc $x = 3$."
+  },
+  {
+    "bbox": [
+      156,
+      1572,
+      715,
+      1631
+    ],
+    "category": "Text",
+    "text": "Lập bảng biến thiên của hàm số:"
+  },
+  {
+    "bbox": [
+      156,
+      1641,
+      1505,
+      2033
+    ],
+    "category": "Table",
+    "text": "<table><tr><td>$x$</td><td>$-\\infty$</td><td>1</td><td>3</td><td>$+\\infty$</td></tr><tr><td>$y'$</td><td>+</td><td>0</td><td>-</td><td>0</td><td>+</td></tr><tr><td>$y$</td><td>$-\\infty$</td><td>6</td><td>2</td><td>$+\\infty$</td></tr></table>"
+  },
+  {
+    "bbox": [
+      156,
+      2052,
+      599,
+      2106
+    ],
+    "category": "Text",
+    "text": "Từ bảng biến thiên, ta có:"
+  },
+  {
+    "bbox": [
+      156,
+      2116,
+      1073,
+      2172
+    ],
+    "category": "Text",
+    "text": "Hàm số đồng biến trên các khoảng $(-\\infty; 1)$ và $(3; +\\infty)$."
+  },
+  {
+    "bbox": [
+      1488,
+      2247,
+      1509,
+      2283
+    ],
+    "category": "Page-footer",
+    "text": "5"
+  }
+]

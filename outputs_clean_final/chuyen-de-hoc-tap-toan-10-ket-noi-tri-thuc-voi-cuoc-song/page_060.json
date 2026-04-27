@@ -1,0 +1,151 @@
+[
+  {
+    "bbox": [
+      212,
+      165,
+      1478,
+      380
+    ],
+    "category": "Text",
+    "text": "Cho số dương $e$, điểm $F$ và đường thẳng $\\Delta$ không đi qua $F$. Khi đó, tập hợp những điểm $M$ thoả mãn $\\frac{MF}{d(M, \\Delta)} = e$ là một đường conic có **tâm sai** $e$ nhận $F$ là một tiêu điểm và $\\Delta$ là **đường chuẩn** ứng với tiêu điểm đó. hơn nữa,"
+  },
+  {
+    "bbox": [
+      212,
+      393,
+      805,
+      439
+    ],
+    "category": "List-item",
+    "text": "- Nếu $0 < e < 1$ thì conic là đường elip;"
+  },
+  {
+    "bbox": [
+      212,
+      453,
+      809,
+      498
+    ],
+    "category": "List-item",
+    "text": "- Nếu $e = 1$ thì conic là đường parabol;"
+  },
+  {
+    "bbox": [
+      212,
+      512,
+      813,
+      558
+    ],
+    "category": "List-item",
+    "text": "- Nếu $e > 1$ thì conic là đường hypebol."
+  },
+  {
+    "bbox": [
+      106,
+      591,
+      1497,
+      677
+    ],
+    "category": "List-item",
+    "text": "Ví dụ 1. Lập phương trình đường conic, biết tâm sai bằng 2, một tiêu điểm $F(4; 0)$ và đường chuẩn tương ứng $\\Delta: x - 1 = 0$."
+  },
+  {
+    "bbox": [
+      150,
+      692,
+      875,
+      737
+    ],
+    "category": "Text",
+    "text": "Giải. điểm $M(x; y)$ thuộc đường conic khi và chỉ khi"
+  },
+  {
+    "bbox": [
+      547,
+      762,
+      1098,
+      1052
+    ],
+    "category": "Formula",
+    "text": "$$ \\begin{aligned} \\frac{MF}{d(M, \\Delta)} &= 2 \\Leftrightarrow \\sqrt{(x-4)^2 + y^2} = 2|x-1| \\\\ \\Leftrightarrow (x-4)^2 + y^2 &= 4(x-1)^2 \\\\ \\Leftrightarrow 3x^2 - y^2 &= 12 \\\\ \\Leftrightarrow \\frac{x^2}{4} - \\frac{y^2}{12} &= 1. \\end{aligned} $$"
+  },
+  {
+    "bbox": [
+      192,
+      1052,
+      919,
+      1137
+    ],
+    "category": "Text",
+    "text": "Vậy đường conic có phương trình là $\\frac{x^2}{4} - \\frac{y^2}{12} = 1$."
+  },
+  {
+    "bbox": [
+      106,
+      1162,
+      1497,
+      1306
+    ],
+    "category": "List-item",
+    "text": "Lpolation 1. Lập phương trình đường conic biết tâm sai bằng $\\frac{2}{3}$, một tiêu điểm $F(-2; 0)$ và đường chuẩn tương ứng $\\Delta: x + \\frac{9}{2} = 0$."
+  },
+  {
+    "bbox": [
+      106,
+      1321,
+      1497,
+      1407
+    ],
+    "category": "List-item",
+    "text": "Vận dụng 2. Hãy cho biết quỹ đạo của từng vật thể trong bảng sau đây là parabol, elip hay hypebol."
+  },
+  {
+    "bbox": [
+      150,
+      1424,
+      1494,
+      1719
+    ],
+    "category": "Table",
+    "text": "<table><thead><tr><td>Tên</td><td>Tâm sai của quỹ đạo</td><td>Ngày phát hiện</td></tr></thead><tbody><tr><td>Sao chổi Halley</td><td>0,967</td><td>TCN</td></tr><tr><td>Sao chổi Hale-Bopp</td><td>0,995</td><td>23/07/1995</td></tr><tr><td>Sao chổi Hyakutake</td><td>0,999</td><td>31/01/1996</td></tr><tr><td>Sao chổi C/1980E1</td><td>1,058</td><td>11/02/1980</td></tr><tr><td>Oumuamua</td><td>1,201</td><td>19/10/2017</td></tr></tbody></table>"
+  },
+  {
+    "bbox": [
+      192,
+      1730,
+      898,
+      1771
+    ],
+    "category": "Text",
+    "text": "(Theo: nssdc.gsfc.nasa.gov và astronomy.com)"
+  },
+  {
+    "bbox": [
+      613,
+      1786,
+      1035,
+      2115
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      347,
+      2124,
+      1342,
+      2162
+    ],
+    "category": "Text",
+    "text": "Sao chổi Halley có chu kì khoảng 75 – 76 năm, quan sát được từ Trái Đất."
+  },
+  {
+    "bbox": [
+      1509,
+      2186,
+      1549,
+      2220
+    ],
+    "category": "Page-footer",
+    "text": "59"
+  }
+]

@@ -1,0 +1,92 @@
+[
+  {
+    "bbox": [
+      641,
+      128,
+      1007,
+      204
+    ],
+    "category": "Section-header",
+    "text": "## LỜI NÓI ĐẦU"
+  },
+  {
+    "bbox": [
+      292,
+      424,
+      681,
+      465
+    ],
+    "category": "Text",
+    "text": "Các em học sinh yêu quý!"
+  },
+  {
+    "bbox": [
+      292,
+      479,
+      1398,
+      567
+    ],
+    "category": "Text",
+    "text": "Tập sách nhỏ này gồm ba chuyên đề: Hệ phương trình bậc nhất ba ẩn; Phương pháp quy nạp toán học. Nhị thức Newton; Ba đường conic và ứng dụng."
+  },
+  {
+    "bbox": [
+      292,
+      582,
+      1399,
+      754
+    ],
+    "category": "Text",
+    "text": "Các em đã được học trong sách giáo khoa về hệ phương trình bậc nhất hai ẩn. Với chuyên đề “Hệ phương trình bậc nhất ba ẩn” các em sẽ được làm quen với những kiến thức sâu hơn nhưng không khó hơn, đồng thời biết được thêm nhiều ứng dụng của hệ phương trình bậc nhất trong thực tiễn."
+  },
+  {
+    "bbox": [
+      292,
+      769,
+      1399,
+      1066
+    ],
+    "category": "Text",
+    "text": "Chuyên đề “Phương pháp quy nạp toán học. Nhị thức Newton” trình bày về một phương pháp rất thông dụng trong chứng minh toán học, gọi là phương pháp quy nạp toán học, và một trong những công thức quan trọng nhất của toán học là Nhị thức Newton. Nhị thức Newton có mặt trong hầu hết các lĩnh vực của toán học, từ lí thuyết đến ứng dụng. Nắm vững Nhị thức Newton, các em có trong tay chiếc chìa khoá để mở những cánh cửa mới của toán học."
+  },
+  {
+    "bbox": [
+      292,
+      1083,
+      1399,
+      1424
+    ],
+    "category": "Text",
+    "text": "Các đường conic được biết đến từ thế kỉ III trước Công nguyên, trong những công trình của nhà toán học Hy Lạp Apollonius."
+  },
+  {
+    "bbox": [
+      292,
+      1439,
+      1399,
+      1612
+    ],
+    "category": "Text",
+    "text": "Như chúng ta đã biết, đối với mỗi học sinh thì kiến thức rất quan trọng, nhưng quan trọng hơn là biết cách tự học, tự tìm hiểu sâu hơn vấn đề và biết vận dụng kiến thức vào thực tiễn. Hi vọng chuyên đề học tập này sẽ giúp ích cho các em trên con đường rèn luyện kĩ năng cần thiết đó."
+  },
+  {
+    "bbox": [
+      292,
+      1625,
+      607,
+      1666
+    ],
+    "category": "Text",
+    "text": "Chúc các em học tốt!"
+  },
+  {
+    "bbox": [
+      1520,
+      2188,
+      1540,
+      2219
+    ],
+    "category": "Page-footer",
+    "text": "3"
+  }
+]

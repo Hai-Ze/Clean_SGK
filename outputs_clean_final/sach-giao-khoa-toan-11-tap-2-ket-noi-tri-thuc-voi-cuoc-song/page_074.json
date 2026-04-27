@@ -1,0 +1,252 @@
+[
+  {
+    "bbox": [
+      150,
+      158,
+      217,
+      192
+    ],
+    "category": "Section-header",
+    "text": "Giải"
+  },
+  {
+    "bbox": [
+      150,
+      214,
+      1131,
+      258
+    ],
+    "category": "Text",
+    "text": "Cặp biến cố A và B là xung khắc vì A và B không đồng thời xảy ra."
+  },
+  {
+    "bbox": [
+      150,
+      273,
+      1499,
+      360
+    ],
+    "category": "Text",
+    "text": "Cặp biến cố A và C không xung khắc vì nếu tổng số chấm xuất hiện trên hai con xúc xắc bằng 7 thì cả A và C xảy ra."
+  },
+  {
+    "bbox": [
+      150,
+      375,
+      1499,
+      462
+    ],
+    "category": "Text",
+    "text": "Cặp biến cố B và C không xung khắc vì nếu tổng số chấm xuất hiện trên hai con xúc xắc bằng 3 thì cả B và C xảy ra."
+  },
+  {
+    "bbox": [
+      107,
+      525,
+      1499,
+      653
+    ],
+    "category": "Text",
+    "text": "L induy tập 1. Một tổ học sinh có 8 bạn, trong đó có 6 bạn thích môn Bóng đá, 4 bạn thích môn Cầu lông và 2 bạn thích cả hai môn Bóng đá và Cầu lông. Chọn ngẫu nhiên một học sinh trong tổ. Xét các biến cố sau:"
+  },
+  {
+    "bbox": [
+      193,
+      672,
+      856,
+      712
+    ],
+    "category": "Text",
+    "text": "E: “Học sinh được chọn thích môn Bóng đá”;"
+  },
+  {
+    "bbox": [
+      193,
+      729,
+      859,
+      772
+    ],
+    "category": "Text",
+    "text": "F: “Học sinh được chọn thích môn Cầu lông”."
+  },
+  {
+    "bbox": [
+      150,
+      788,
+      748,
+      832
+    ],
+    "category": "Text",
+    "text": "Hai biến cố E và F có xung khắc không?"
+  },
+  {
+    "bbox": [
+      150,
+      880,
+      1074,
+      935
+    ],
+    "category": "Section-header",
+    "text": "b) Công thức cộng xác suất cho hai biến cố xung khắc"
+  },
+  {
+    "bbox": [
+      107,
+      956,
+      1155,
+      1001
+    ],
+    "category": "Text",
+    "text": "H02. Trở lại tình huống trong HĐ1. Hãy tính $P(A)$, $P(B)$ và $P(A \\cup B)$."
+  },
+  {
+    "bbox": [
+      150,
+      1041,
+      1368,
+      1086
+    ],
+    "category": "Text",
+    "text": "Với hai biến cố xung khắc, ta có công thức tính xác suất của biến cố hợp như sau:"
+  },
+  {
+    "bbox": [
+      334,
+      1150,
+      1298,
+      1199
+    ],
+    "category": "Formula",
+    "text": "$$ \\text{Nếu } A \\text{ và } B \\text{ là hai biến cố xung khắc thì } P(A \\cup B) = P(A) + P(B). $$"
+  },
+  {
+    "bbox": [
+      107,
+      1284,
+      1499,
+      1370
+    ],
+    "category": "Text",
+    "text": "Ví dụ 2. Một 919:"
+  },
+  {
+    "bbox": [
+      193,
+      1385,
+      724,
+      1428
+    ],
+    "category": "Text",
+    "text": "A: “Cả hai theo đều ghi số churrn”;"
+  },
+  {
+    "bbox": [
+      193,
+      1445,
+      724,
+      1488
+    ],
+    "category": "Text",
+    "text": "B: “Chỉ có một theo ghi số churrn”;"
+  },
+  {
+    "bbox": [
+      193,
+      1505,
+      950,
+      1548
+    ],
+    "category": "Text",
+    "text": "C: “Tích hai số ghi trên hai theo là một số churrn”."
+  },
+  {
+    "bbox": [
+      150,
+      1565,
+      613,
+      1609
+    ],
+    "category": "Text",
+    "text": "a) Chứng minh rằng $C = A \\cup B$."
+  },
+  {
+    "bbox": [
+      150,
+      1627,
+      342,
+      1668
+    ],
+    "category": "Text",
+    "text": "b) Tính $P(C)$."
+  },
+  {
+    "bbox": [
+      150,
+      1688,
+      217,
+      1722
+    ],
+    "category": "Section-header",
+    "text": "Giải"
+  },
+  {
+    "bbox": [
+      150,
+      1743,
+      1499,
+      1873
+    ],
+    "category": "Text",
+    "text": "a) Biến cố C xảy ra khi và chỉ khi trong hai theo có ít nhất một theo ghi số churrn. Nếu cả hai theo ghi số churrn thì biến cố A xảy ra. Nếu chỉ có một theo ghi số churrn thì biến cố B xảy ra. Vì vậy C là biến cố hợp của A và B."
+  },
+  {
+    "bbox": [
+      150,
+      1888,
+      1265,
+      1937
+    ],
+    "category": "Text",
+    "text": "b) Hai biến cố A và B là xung khắc. Do đó $P(C) = P(A \\cup B) = P(A) + P(B)$."
+  },
+  {
+    "bbox": [
+      193,
+      1949,
+      562,
+      1992
+    ],
+    "category": "Text",
+    "text": "Ta cần tính $P(A)$ và $P(B)$."
+  },
+  {
+    "bbox": [
+      193,
+      2008,
+      1422,
+      2052
+    ],
+    "category": "Text",
+    "text": "Không gian mẫu $\\Omega$ là tập hợp tất cả các tập con có hai phần tử của tập $\\{1; 2; \\dots; 9\\}$."
+  },
+  {
+    "bbox": [
+      193,
+      2068,
+      514,
+      2113
+    ],
+    "category": "Text",
+    "text": "Do đó $n(\\Omega) = C_9^2 = 36$."
+  },
+  {
+    "bbox": [
+      1510,
+      2205,
+      1550,
+      2239
+    ],
+    "category": "Page-footer",
+    "text": "73"
+  }
+]

@@ -1,0 +1,261 @@
+[
+  {
+    "bbox": [
+      211,
+      175,
+      529,
+      223
+    ],
+    "category": "Text",
+    "text": "Với mỗi đồ thị, hãy:"
+  },
+  {
+    "bbox": [
+      211,
+      232,
+      689,
+      280
+    ],
+    "category": "List-item",
+    "text": "a) Tìm toạ độ đỉnh của đồ thị;"
+  },
+  {
+    "bbox": [
+      211,
+      290,
+      1199,
+      339
+    ],
+    "category": "List-item",
+    "text": "b) Tìm khoảng đồng biến và khoảng nghịch biến của hàm số;"
+  },
+  {
+    "bbox": [
+      211,
+      349,
+      1106,
+      398
+    ],
+    "category": "List-item",
+    "text": "c) Tìm giá trị lớn nhất hoặc giá trị nhỏ nhất của hàm số;"
+  },
+  {
+    "bbox": [
+      211,
+      408,
+      941,
+      457
+    ],
+    "category": "List-item",
+    "text": "d) Tìm tập xác định và tập giá trị của hàm số."
+  },
+  {
+    "bbox": [
+      164,
+      481,
+      874,
+      529
+    ],
+    "category": "Text",
+    "text": "6.12. Với mỗi hàm số bậc hai cho dưới đây:"
+  },
+  {
+    "bbox": [
+      217,
+      545,
+      944,
+      595
+    ],
+    "category": "Formula",
+    "text": "$$ y = f(x) = -x^2 - x + 1; \\quad y = g(x) = x^2 - 8x + 8; $$"
+  },
+  {
+    "bbox": [
+      211,
+      616,
+      717,
+      664
+    ],
+    "category": "Text",
+    "text": "hãy thực hiện các yêu cầu sau:"
+  },
+  {
+    "bbox": [
+      211,
+      682,
+      1087,
+      737
+    ],
+    "category": "List-item",
+    "text": "a) Viết lại hàm số bậc hai dưới dạng $y = a(x - h)^2 + k$;"
+  },
+  {
+    "bbox": [
+      211,
+      755,
+      1111,
+      804
+    ],
+    "category": "List-item",
+    "text": "b) Tìm giá trị lớn nhất hoặc giá trị nhỏ nhất của hàm số;"
+  },
+  {
+    "bbox": [
+      211,
+      814,
+      605,
+      863
+    ],
+    "category": "List-item",
+    "text": "c) Vẽ đồ thị của hàm số."
+  },
+  {
+    "bbox": [
+      164,
+      887,
+      1205,
+      935
+    ],
+    "category": "Text",
+    "text": "6.13. Tìm tập xác định và tập giá trị của các hàm số bậc hai sau:"
+  },
+  {
+    "bbox": [
+      211,
+      953,
+      572,
+      1002
+    ],
+    "category": "Formula",
+    "text": "a) $f(x) = -x^2 + 4x - 3$;"
+  },
+  {
+    "bbox": [
+      878,
+      953,
+      1237,
+      1002
+    ],
+    "category": "Formula",
+    "text": "b) $f(x) = x^2 - 7x + 12$."
+  },
+  {
+    "bbox": [
+      164,
+      1041,
+      1066,
+      1089
+    ],
+    "category": "Text",
+    "text": "6.14. Tìm parabol $y = ax^2 + bx + 2$, biết rằng parabol đó"
+  },
+  {
+    "bbox": [
+      211,
+      1107,
+      828,
+      1156
+    ],
+    "category": "List-item",
+    "text": "a) đi qua hai điểm $M(1; 5)$ và $N(-2; 8)$;"
+  },
+  {
+    "bbox": [
+      211,
+      1174,
+      1041,
+      1263
+    ],
+    "category": "List-item",
+    "text": "b) đi qua điểm $A(3; -4)$ và có trục đối xứng $x = -\\frac{3}{2}$;"
+  },
+  {
+    "bbox": [
+      211,
+      1283,
+      507,
+      1330
+    ],
+    "category": "List-item",
+    "text": "c) có đỉnh $I(2; -2)$."
+  },
+  {
+    "bbox": [
+      164,
+      1352,
+      1380,
+      1400
+    ],
+    "category": "Text",
+    "text": "6.15. Tìm phương trình của parabol có đỉnh $I(-1; 2)$ và đi qua điểm $A(1; 6)$."
+  },
+  {
+    "bbox": [
+      164,
+      1431,
+      1064,
+      1642
+    ],
+    "category": "Text",
+    "text": "6.16. Xác định dấu của các hệ số $a, b, c$ và dấu của biệt thức $\\Delta = b^2 - 4ac$ của hàm số bậc hai $y = ax^2 + bx + c$, biết đồ thị của nó có dạng như Hình 6.16."
+  },
+  {
+    "bbox": [
+      1088,
+      1449,
+      1481,
+      1816
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      1203,
+      1819,
+      1356,
+      1854
+    ],
+    "category": "Caption",
+    "text": "Hình 6.16"
+  },
+  {
+    "bbox": [
+      164,
+      1670,
+      1064,
+      1806
+    ],
+    "category": "Text",
+    "text": "6.17. Bác Hùng dùng 200 m hàng rào dây therm gai để rào miếng đất đủ rộng thành một mảnh vường hình chữ nhật."
+  },
+  {
+    "bbox": [
+      211,
+      1824,
+      1380,
+      1924
+    ],
+    "category": "List-item",
+    "text": "a) Tìm công thức tính diện tích $S(x)$ của mành vường hình chữ nhật rào được theo chiều rộng $x$ (m) của mành vường đó."
+  },
+  {
+    "bbox": [
+      211,
+      1934,
+      1486,
+      2027
+    ],
+    "category": "List-item",
+    "text": "b) Tìm kích thước của mành vường hình chữ nhật có diện tích lớn nhất có thể rào được."
+  },
+  {
+    "bbox": [
+      164,
+      2159,
+      207,
+      2193
+    ],
+    "category": "Page-footer",
+    "text": "14"
+  }
+]

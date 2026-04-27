@@ -1,0 +1,190 @@
+[
+  {
+    "bbox": [
+      114,
+      147,
+      749,
+      322
+    ],
+    "category": "List-item",
+    "text": "41. a) Kẻ $AH$ vuông góc với $B'C'$ tại $H$ thì $AH \\perp (A'B'C')$ và $H$ là trung điểm của $B'C'$, tam giác $A'B'C'$ đều nên $A'H \\perp B'C'$\n$\\Rightarrow B'C' \\perp (AA'H) \\Rightarrow B'C' \\perp AA'$."
+  },
+  {
+    "bbox": [
+      153,
+      338,
+      749,
+      416
+    ],
+    "category": "Text",
+    "text": "Mà $BB' // AA'$ nên $B'C' \\perp BB'$ hay $BCC'B'$ là hình chữ nhật."
+  },
+  {
+    "bbox": [
+      153,
+      427,
+      656,
+      466
+    ],
+    "category": "Text",
+    "text": "b) Tam giác $AA'H$ vuông tại $H$, ta có:"
+  },
+  {
+    "bbox": [
+      160,
+      476,
+      735,
+      561
+    ],
+    "category": "Formula",
+    "text": "$$\nA'H = \\frac{a\\sqrt{3}}{2} \\Rightarrow AH = \\sqrt{AA'^2 - A'H^2} = \\frac{3a}{2}.\n$$"
+  },
+  {
+    "bbox": [
+      153,
+      576,
+      1001,
+      659
+    ],
+    "category": "Text",
+    "text": "Thể tích khối lăng trụ $ABC.A'B'C'$ bằng $S_{A'B'C'} \\cdot AH = \\frac{3a^3\\sqrt{3}}{8}$."
+  },
+  {
+    "bbox": [
+      153,
+      672,
+      1232,
+      807
+    ],
+    "category": "Text",
+    "text": "c) Vì $A'H$ là hình chiếu vuông góc của $AA'$ trên mặt phẳng $(A'B'C')$ nên góc giữa đường thẳng $AA'$ và mặt phẳng $(A'B'C')$ là góc giữa hai đường thẳng $AA'$ và $A'H$, mà $(AA', A'H) = \\overline{AA'H}$."
+  },
+  {
+    "bbox": [
+      153,
+      826,
+      1135,
+      903
+    ],
+    "category": "Text",
+    "text": "Tam giác $AA'H$ vuông tại $H$, ta có: $\\cos \\overline{AA'H} = \\frac{A'H}{AA'} = \\frac{1}{2} \\Rightarrow \\overline{AA'H} = 60^\\circ$."
+  },
+  {
+    "bbox": [
+      153,
+      916,
+      1038,
+      958
+    ],
+    "category": "Text",
+    "text": "Vậy góc giữa đường thẳng $AA'$ và mặt phẳng $(A'B'C')$ bằng $60^\\circ$."
+  },
+  {
+    "bbox": [
+      766,
+      157,
+      1232,
+      529
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      114,
+      984,
+      721,
+      1210
+    ],
+    "category": "List-item",
+    "text": "42. a) Góc giữa đường thẳng $A'C$ và mặt phẳng $(ABCD)$ là góc giữa hai đường thẳng $A'C$ và $AC$ bằng $\\overline{A'CA} = 30^\\circ$\n$\\Rightarrow AA' = AC \\cdot \\tan 30^\\circ = a\\sqrt{3} \\cdot \\frac{1}{\\sqrt{3}} = a$."
+  },
+  {
+    "bbox": [
+      153,
+      1222,
+      721,
+      1314
+    ],
+    "category": "Text",
+    "text": "Thể tích khối集合 chữ nhật $ABCD.A'B'C'D'$ bằng $AB \\cdot AD \\cdot AA' = a^3\\sqrt{2}$."
+  },
+  {
+    "bbox": [
+      153,
+      1332,
+      895,
+      1374
+    ],
+    "category": "Text",
+    "text": "b) Vì $CD' // (A'BD)$ và mặt phẳng $(A'BD)$ chứa $BD$ nên"
+  },
+  {
+    "bbox": [
+      321,
+      1387,
+      947,
+      1430
+    ],
+    "category": "Formula",
+    "text": "$$\nd(CD', BD) = d(CD', (A'BD)) = d(D', (A'BD)).\n$$"
+  },
+  {
+    "bbox": [
+      153,
+      1445,
+      1001,
+      1487
+    ],
+    "category": "Text",
+    "text": "Vì $AD'$ cắt mặt phẳng $(A'BD)$ tại trung điểm của đoạn $AD'$ nên"
+  },
+  {
+    "bbox": [
+      321,
+      1500,
+      732,
+      1542
+    ],
+    "category": "Formula",
+    "text": "$$\nd(D', (A'BD)) = d(A, (A'BD)).\n$$"
+  },
+  {
+    "bbox": [
+      153,
+      1558,
+      1147,
+      1648
+    ],
+    "category": "Text",
+    "text": "Đặt $d(A, (A'BD)) = h$ thì $\\frac{1}{h^2} = \\frac{1}{AB^2} + \\frac{1}{AD^2} + \\frac{1}{AA'^2} = \\frac{5}{2a^2} \\Rightarrow h = \\frac{a\\sqrt{10}}{5}$."
+  },
+  {
+    "bbox": [
+      153,
+      1661,
+      493,
+      1746
+    ],
+    "category": "Formula",
+    "text": "$$\n\\text{Vậy } d(CD', BD) = \\frac{a\\sqrt{10}}{5}.\n$$"
+  },
+  {
+    "bbox": [
+      742,
+      984,
+      1232,
+      1305
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      1182,
+      1803,
+      1232,
+      1832
+    ],
+    "category": "Page-footer",
+    "text": "123"
+  }
+]

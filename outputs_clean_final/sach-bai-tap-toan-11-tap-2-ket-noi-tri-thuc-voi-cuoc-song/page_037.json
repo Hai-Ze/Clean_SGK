@@ -1,0 +1,261 @@
+[
+  {
+    "bbox": [
+      139,
+      153,
+      285,
+      193
+    ],
+    "category": "Section-header",
+    "text": "## B – Ví dụ"
+  },
+  {
+    "bbox": [
+      139,
+      220,
+      1252,
+      296
+    ],
+    "category": "Text",
+    "text": "Ví dụ 1. Cho hình chóp $S.ABC$ có $SA \\perp (ABC)$, đáy là tam giác $ABC$ vuông tại $B$, biết $SA = AB = BC = a$. Tính theo $a$ khoảng cách:"
+  },
+  {
+    "bbox": [
+      139,
+      304,
+      627,
+      344
+    ],
+    "category": "List-item",
+    "text": "a) Từ điểm $B$ đến đường thẳng $SC$."
+  },
+  {
+    "bbox": [
+      139,
+      352,
+      634,
+      393
+    ],
+    "category": "List-item",
+    "text": "b) Từ điểm $A$ đến mặt phẳng ($SBC$)."
+  },
+  {
+    "bbox": [
+      139,
+      402,
+      782,
+      442
+    ],
+    "category": "List-item",
+    "text": "c) Giữa hai đường thẳng chéo nhau $AB$ và $SC$."
+  },
+  {
+    "bbox": [
+      139,
+      459,
+      330,
+      496
+    ],
+    "category": "Text",
+    "text": "Giải. (H.7.14)"
+  },
+  {
+    "bbox": [
+      139,
+      510,
+      955,
+      547
+    ],
+    "category": "List-item",
+    "text": "a) Ta có: $BC \\perp AB, BC \\perp SA$ nên $BC \\perp (SAB)$, suy ra $BC \\perp SB$."
+  },
+  {
+    "bbox": [
+      179,
+      551,
+      677,
+      588
+    ],
+    "category": "Text",
+    "text": "Kẻ $BH \\perp SC$ tại $H$ thì $d(B, SC) = BH$."
+  },
+  {
+    "bbox": [
+      179,
+      598,
+      677,
+      635
+    ],
+    "category": "Text",
+    "text": "Theo định lí Pythagore, ta tính được"
+  },
+  {
+    "bbox": [
+      346,
+      642,
+      727,
+      683
+    ],
+    "category": "Formula",
+    "text": "$$ SB = AC = a\\sqrt{2}, SC = a\\sqrt{3}. $$"
+  },
+  {
+    "bbox": [
+      179,
+      704,
+      846,
+      741
+    ],
+    "category": "Text",
+    "text": "Xét tam giác $SBC$ vuông tại $B$ có đường cao $BH$."
+  },
+  {
+    "bbox": [
+      179,
+      753,
+      1047,
+      841
+    ],
+    "category": "Formula",
+    "text": "$$ \\text{Khi đó: } BH = \\frac{SB \\cdot BC}{SC} = \\frac{a \\cdot a\\sqrt{2}}{a\\sqrt{3}} = \\frac{a\\sqrt{6}}{3}. \\text{ Vì vậy } d(B, SC) = \\frac{a\\sqrt{6}}{3}. $$"
+  },
+  {
+    "bbox": [
+      139,
+      860,
+      1252,
+      943
+    ],
+    "category": "List-item",
+    "text": "b) Kẻ $AK \\perp SB$ tại $K$, có $BC \\perp (SAB)$ nên $BC \\perp AK$. Suy ra $AK \\perp (SBC)$, do đó $d(A, (SBC)) = AK$. Xét tam giác $SAB$ vuông tại $A$ có đường cao $AK$."
+  },
+  {
+    "bbox": [
+      179,
+      963,
+      936,
+      1047
+    ],
+    "category": "Formula",
+    "text": "$$ \\text{Khi đó } AK = \\frac{SA \\cdot AB}{SB} = \\frac{a\\sqrt{2}}{2}. \\text{ Vì vậy } d(A, (SBC)) = \\frac{a\\sqrt{2}}{2}. $$"
+  },
+  {
+    "bbox": [
+      139,
+      1063,
+      1252,
+      1138
+    ],
+    "category": "List-item",
+    "text": "c) Dựng hình bình hành $ABCD$, vì tam giác $ABC$ vuông cân tại $B$ nên $ABCD$ là hình vuông."
+  },
+  {
+    "bbox": [
+      179,
+      1145,
+      1252,
+      1223
+    ],
+    "category": "Text",
+    "text": "Vì $CD \\perp AD, CD \\perp SA$ nên $CD \\perp (SAD)$. Kẻ $AE \\perp SD$ tại $E$, mà $AE \\perp CD$ nên $AE \\perp (SCD)$ (1)."
+  },
+  {
+    "bbox": [
+      179,
+      1233,
+      941,
+      1274
+    ],
+    "category": "Text",
+    "text": "Vì mặt phẳng ($SCD$) chứa $SC$ và song song với $AB$ nên"
+  },
+  {
+    "bbox": [
+      346,
+      1288,
+      998,
+      1330
+    ],
+    "category": "Formula",
+    "text": "$$ d(AB, SC) = d(AB, (SCD)) = d(A, (SCD)) \\ (2). $$"
+  },
+  {
+    "bbox": [
+      179,
+      1347,
+      1252,
+      1469
+    ],
+    "category": "Text",
+    "text": "Từ (1) và (2), suy ra $d(AB, SC) = AE$. Vì tam giác $SAD$ vuông cân tại $A$, có đường cao $AE$ nên $AE = \\frac{a\\sqrt{2}}{2}$. Vì vậy $d(AB, SC) = \\frac{a\\sqrt{2}}{2}$."
+  },
+  {
+    "bbox": [
+      139,
+      1498,
+      1252,
+      1574
+    ],
+    "category": "Text",
+    "text": "Ví dụ 2. Cho hình lập phương $ABCD.A'B'C'D'$ có cạnh bằng $a$. Tính theo $a$ khoảng cách:"
+  },
+  {
+    "bbox": [
+      139,
+      1585,
+      642,
+      1626
+    ],
+    "category": "List-item",
+    "text": "a) Từ điểm $A$ đến mặt phẳng ($BDA'$)."
+  },
+  {
+    "bbox": [
+      139,
+      1637,
+      801,
+      1678
+    ],
+    "category": "List-item",
+    "text": "b) Giữa hai đường thẳng song song $BC$ và $A'D'$."
+  },
+  {
+    "bbox": [
+      139,
+      1688,
+      801,
+      1728
+    ],
+    "category": "List-item",
+    "text": "c) Giữa hai đường thẳng chéo nhau $A'B$ và $B'C$."
+  },
+  {
+    "bbox": [
+      977,
+      447,
+      1252,
+      698
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      1033,
+      707,
+      1153,
+      734
+    ],
+    "category": "Caption",
+    "text": "Hình 7.14"
+  },
+  {
+    "bbox": [
+      139,
+      1803,
+      174,
+      1831
+    ],
+    "category": "Page-footer",
+    "text": "36"
+  }
+]

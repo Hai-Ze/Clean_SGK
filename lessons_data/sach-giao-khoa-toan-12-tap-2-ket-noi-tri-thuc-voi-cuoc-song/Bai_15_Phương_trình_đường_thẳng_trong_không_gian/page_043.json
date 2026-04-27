@@ -1,0 +1,352 @@
+[
+  {
+    "bbox": [
+      126,
+      169,
+      1266,
+      319
+    ],
+    "category": "Section-header",
+    "text": "Bài 15 PHƯƠNG TRÌNH ĐƯỜNG THỂNG TRONG KHÔNG GIAN"
+  },
+  {
+    "bbox": [
+      186,
+      405,
+      404,
+      453
+    ],
+    "category": "Section-header",
+    "text": "THUẬT NGỮ"
+  },
+  {
+    "bbox": [
+      186,
+      456,
+      696,
+      496
+    ],
+    "category": "List-item",
+    "text": "- Vecto chỉ phương của đường thẳng"
+  },
+  {
+    "bbox": [
+      186,
+      500,
+      747,
+      540
+    ],
+    "category": "List-item",
+    "text": "- Phương trình tham số của đường thẳng"
+  },
+  {
+    "bbox": [
+      186,
+      544,
+      758,
+      584
+    ],
+    "category": "List-item",
+    "text": "- Phương trình chính tắc của đường thẳng"
+  },
+  {
+    "bbox": [
+      186,
+      588,
+      736,
+      627
+    ],
+    "category": "List-item",
+    "text": "- Hai đường thẳng vuông góc với nhau"
+  },
+  {
+    "bbox": [
+      186,
+      631,
+      736,
+      671
+    ],
+    "category": "List-item",
+    "text": "- Hai đường thẳng song song với nhau"
+  },
+  {
+    "bbox": [
+      186,
+      675,
+      583,
+      715
+    ],
+    "category": "List-item",
+    "text": "- Hai đường thẳng trùng nhau"
+  },
+  {
+    "bbox": [
+      186,
+      719,
+      609,
+      758
+    ],
+    "category": "List-item",
+    "text": "- Hai đường thẳng chéo nhau"
+  },
+  {
+    "bbox": [
+      186,
+      762,
+      583,
+      802
+    ],
+    "category": "List-item",
+    "text": "- Hai đường thẳng cắt nhau"
+  },
+  {
+    "bbox": [
+      807,
+      397,
+      1165,
+      451
+    ],
+    "category": "Section-header",
+    "text": "KIỂN THỨC, KĨ NĂNG"
+  },
+  {
+    "bbox": [
+      807,
+      456,
+      1451,
+      531
+    ],
+    "category": "List-item",
+    "text": "- NHận biết các phương trình tham số, chính tắc của đường thẳng."
+  },
+  {
+    "bbox": [
+      807,
+      535,
+      1451,
+      610
+    ],
+    "category": "List-item",
+    "text": "- Viết phương trình đường thẳng đi qua một điểm và biết vecto chỉ phương."
+  },
+  {
+    "bbox": [
+      807,
+      614,
+      1444,
+      654
+    ],
+    "category": "List-item",
+    "text": "- Viết phương trình đường thẳng đi qua hai điểm"
+  },
+  {
+    "bbox": [
+      807,
+      658,
+      1451,
+      698
+    ],
+    "category": "List-item",
+    "text": "- NHận biết vị trí tương đối của hai đường thẳng."
+  },
+  {
+    "bbox": [
+      807,
+      702,
+      1451,
+      809
+    ],
+    "category": "List-item",
+    "text": "- Vận dụng kiến thức về phương trình đường thẳng, vị trí tương đối giữa hai đường thẳng vào một số bài toán liên quan đến thực tiễn."
+  },
+  {
+    "bbox": [
+      149,
+      857,
+      1499,
+      1030
+    ],
+    "category": "Text",
+    "text": "Trong không gian $Oxyz$, mắt một người quan sát đặt ở điểm $M(2; 3; -4)$ và vật cần quan sát đặt tại điểm $N(-1; 0; 8)$. Một tấm bìa chắn đường truyền của ánh sáng có dạng hình tròn với tâm $O(0; 0; 0)$, bán kính bằng 3 và đặt trong mặt phẳng $Oxy$. Hỏi bìa có che khuất tâm nhìn của người quan sát đối với vật đặt ở điểm $N$ hay không?"
+  },
+  {
+    "bbox": [
+      149,
+      1055,
+      742,
+      1106
+    ],
+    "category": "Section-header",
+    "text": "1. PHƯƠNG TRÌNH ĐƯỜNG THỂNG"
+  },
+  {
+    "bbox": [
+      149,
+      1131,
+      811,
+      1188
+    ],
+    "category": "Section-header",
+    "text": "a) Vecto chỉ phương của đường thẳng"
+  },
+  {
+    "bbox": [
+      149,
+      1206,
+      1143,
+      1251
+    ],
+    "category": "Section-header",
+    "text": "H01. Hình thành khái niệm vecto chỉ phương của đường thẳng"
+  },
+  {
+    "bbox": [
+      149,
+      1265,
+      1499,
+      1352
+    ],
+    "category": "Text",
+    "text": "Trong không gian, cho điểm $M$ và vecto $\\vec{u}$ khác vecto-không. Khẳng định nào trong hai khẳng định sau là đúng?"
+  },
+  {
+    "bbox": [
+      149,
+      1358,
+      1126,
+      1403
+    ],
+    "category": "List-item",
+    "text": "a) Có duy nhất đường thẳng đi qua $M$ và vuông góc với giá của $\\vec{u}$."
+  },
+  {
+    "bbox": [
+      149,
+      1409,
+      1291,
+      1455
+    ],
+    "category": "List-item",
+    "text": "b) Có duy nhất đường thẳng đi qua $M$ và song song hoặc trùng với giá của $\\vec{u}$."
+  },
+  {
+    "bbox": [
+      175,
+      1514,
+      1011,
+      1604
+    ],
+    "category": "Text",
+    "text": "Vecto $\\vec{u} \\neq \\vec{0}$ được gọi là vecto chỉ phương của đường thẳng $\\Delta$ nếu giá của $\\vec{u}$ song song hoặc trùng với $\\Delta$."
+  },
+  {
+    "bbox": [
+      1181,
+      1479,
+      1418,
+      1600
+    ],
+    "category": "Picture",
+    "text": ""
+  },
+  {
+    "bbox": [
+      1241,
+      1613,
+      1376,
+      1644
+    ],
+    "category": "Caption",
+    "text": "Hình 5.23"
+  },
+  {
+    "bbox": [
+      149,
+      1657,
+      246,
+      1696
+    ],
+    "category": "Section-header",
+    "text": "Chú ý"
+  },
+  {
+    "bbox": [
+      149,
+      1708,
+      1495,
+      1753
+    ],
+    "category": "List-item",
+    "text": "- Đường thẳng hoàn toàn xác định khi biết một điểm mà nó đi qua và một vecto chỉ phương."
+  },
+  {
+    "bbox": [
+      149,
+      1773,
+      1497,
+      1855
+    ],
+    "category": "List-item",
+    "text": "- Nếu $\\vec{u}$ là một vecto chỉ phương của $\\Delta$ thì $k\\vec{u}$ (với $k$ là một số khác 0) cũng là một vecto chỉ phương của $\\Delta$."
+  },
+  {
+    "bbox": [
+      149,
+      1901,
+      1033,
+      2028
+    ],
+    "category": "Text",
+    "text": "Ví dụ 1. Cho hình $ABCD.A'B'C'D'$. Hãy chỉ ra các vecto chỉ phương của đường thẳng $BC'$ mà điểm đâu và điểm cuối của vecto đó đều là các định của hình $ABCD.A'B'C'D'$."
+  },
+  {
+    "bbox": [
+      149,
+      2047,
+      344,
+      2087
+    ],
+    "category": "Text",
+    "text": "Giải (H.5.24)"
+  },
+  {
+    "bbox": [
+      149,
+      2101,
+      1033,
+      2190
+    ],
+    "category": "Text",
+    "text": "Đường thẳng $BC'$ nhận các vecto $\\overline{BC'}$, $\\overline{C'B}$, $\\overline{AD'}$, $\\overline{D'A}$ là các vecto chỉ phương."
+  },
+  {
+    "bbox": [
+      1106,
+      1877,
+      1508,
+      2143
+    ],
+    "category": "Picture",
+    "text": ""
+  },
+  {
+    "bbox": [
+      1238,
+      2157,
+      1374,
+      2189
+    ],
+    "category": "Caption",
+    "text": "Hình 5.24"
+  },
+  {
+    "bbox": [
+      1508,
+      2208,
+      1546,
+      2241
+    ],
+    "category": "Page-footer",
+    "text": "41"
+  }
+]

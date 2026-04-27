@@ -1,0 +1,202 @@
+[
+  {
+    "bbox": [
+      138,
+      147,
+      1255,
+      294
+    ],
+    "category": "List-item",
+    "text": "9.44. Cho hàm số $f(x) = \\begin{cases} x^2 - x & \\text{nếu } x \\le 0 \\\\ -x^3 + mx & \\text{nếu } x > 0 \\end{cases}$, với $m$ là tham số. Tim $m$ để hàm số có đạo hàm tại mọi $x \\in \\mathbb{R}$."
+  },
+  {
+    "bbox": [
+      138,
+      322,
+      1253,
+      411
+    ],
+    "category": "List-item",
+    "text": "9.45. Cho $f(x) = x^3 + ax^2 + 3x + 1$ ($a \\in \\mathbb{R}$ là tham số). Tim $a$ để $f'(x) > 0$ với mọi $x \\in \\mathbb{R}$."
+  },
+  {
+    "bbox": [
+      138,
+      441,
+      1253,
+      569
+    ],
+    "category": "List-item",
+    "text": "9.46. Cho hàm số $y = x^3 - 3x^2 + 2x - 1$ có đồ thị là đường cong (C). Tim toạ độ điểm $M$ thuộc đồ thị (C) sao cho tiếp tuyến của (C) tại điểm $M$ song song với đường thẳng có phương trình $y = 2x - 1$."
+  },
+  {
+    "bbox": [
+      138,
+      603,
+      1253,
+      712
+    ],
+    "category": "List-item",
+    "text": "9.47. Viết phương trình tiếp tuyến của đồ thị hàm số $y = (x^2 - 1)^2 - 3$ tại các giao điểm của nó với đồ thị hàm số $y = 10 - x^2$."
+  },
+  {
+    "bbox": [
+      138,
+      736,
+      839,
+      1097
+    ],
+    "category": "List-item",
+    "text": "9.48. Một vật gắn trên lò xo chuyển động theo phương ngang trên một mặt phẳng nhẫn (H.9.1). Phương trình chuyển động của vật được cho bởi $x = 8\\sin\\left(\\sqrt{2\\pi t} + \\frac{\\pi}{3}\\right)$, với $t$ tính bằng giây và $x$ tính bằng centimét. Tim vận tốc và gia tốc của vật tại thời điểm $t = 5$ giây (làm tròn kết quả đến chữ số thập phân thứ nhất). Vật chuyển động theo hướng nào tại thời điểm đó?"
+  },
+  {
+    "bbox": [
+      867,
+      772,
+      1217,
+      1009
+    ],
+    "category": "Picture",
+    "text": ""
+  },
+  {
+    "bbox": [
+      992,
+      1025,
+      1095,
+      1054
+    ],
+    "category": "Caption",
+    "text": "Hình 9.1"
+  },
+  {
+    "bbox": [
+      398,
+      1171,
+      995,
+      1227
+    ],
+    "category": "Section-header",
+    "text": "BÀI TẬP ÔN TẬP CUỐI NĂM"
+  },
+  {
+    "bbox": [
+      138,
+      1267,
+      405,
+      1311
+    ],
+    "category": "Section-header",
+    "text": "A - Trắc nghiệm"
+  },
+  {
+    "bbox": [
+      138,
+      1333,
+      616,
+      1373
+    ],
+    "category": "List-item",
+    "text": "1. Khẳng định nào sau đây là sai?"
+  },
+  {
+    "bbox": [
+      178,
+      1383,
+      631,
+      1461
+    ],
+    "category": "List-item",
+    "text": "A. $\\sin x - \\cos x = \\sqrt{2} \\sin\\left(x - \\frac{\\pi}{4}\\right)$."
+  },
+  {
+    "bbox": [
+      744,
+      1383,
+      1194,
+      1461
+    ],
+    "category": "List-item",
+    "text": "B. $\\sin x + \\cos x = \\sqrt{2} \\sin\\left(x + \\frac{\\pi}{4}\\right)$."
+  },
+  {
+    "bbox": [
+      178,
+      1476,
+      641,
+      1555
+    ],
+    "category": "List-item",
+    "text": "C. $\\sin x + \\cos x = \\sqrt{2} \\cos\\left(x + \\frac{\\pi}{4}\\right)$."
+  },
+  {
+    "bbox": [
+      744,
+      1476,
+      1203,
+      1555
+    ],
+    "category": "List-item",
+    "text": "D. $\\cos x - \\sin x = \\sqrt{2} \\cos\\left(x - \\frac{\\pi}{4}\\right)$."
+  },
+  {
+    "bbox": [
+      138,
+      1582,
+      885,
+      1656
+    ],
+    "category": "List-item",
+    "text": "2. Hàm số $y = \\cos\\frac{2x}{3}$ là hàm số tuần hoàn với chu kí"
+  },
+  {
+    "bbox": [
+      178,
+      1689,
+      265,
+      1721
+    ],
+    "category": "List-item",
+    "text": "A. $2\\pi$."
+  },
+  {
+    "bbox": [
+      456,
+      1689,
+      524,
+      1721
+    ],
+    "category": "List-item",
+    "text": "B. $\\pi$."
+  },
+  {
+    "bbox": [
+      744,
+      1671,
+      837,
+      1744
+    ],
+    "category": "List-item",
+    "text": "C. $\\frac{3\\pi}{2}$."
+  },
+  {
+    "bbox": [
+      1048,
+      1689,
+      1132,
+      1721
+    ],
+    "category": "List-item",
+    "text": "D. $3\\pi$."
+  },
+  {
+    "bbox": [
+      138,
+      1803,
+      174,
+      1831
+    ],
+    "category": "Page-footer",
+    "text": "66"
+  }
+]

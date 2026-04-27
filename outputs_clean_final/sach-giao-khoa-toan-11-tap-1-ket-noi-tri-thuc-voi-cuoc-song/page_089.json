@@ -1,0 +1,305 @@
+[
+  {
+    "bbox": [
+      125,
+      135,
+      317,
+      234
+    ],
+    "category": "Page-header",
+    "text": "Bài 13"
+  },
+  {
+    "bbox": [
+      434,
+      164,
+      1213,
+      247
+    ],
+    "category": "Page-header",
+    "text": "HAI MẠT PHẢNG SONG SONG"
+  },
+  {
+    "bbox": [
+      188,
+      373,
+      406,
+      420
+    ],
+    "category": "Section-header",
+    "text": "## THUẬT NGỮ"
+  },
+  {
+    "bbox": [
+      188,
+      427,
+      555,
+      465
+    ],
+    "category": "List-item",
+    "text": "- Hai mặt phẳng song song"
+  },
+  {
+    "bbox": [
+      188,
+      474,
+      478,
+      546
+    ],
+    "category": "List-item",
+    "text": "- Định lí Thalès trong không gian"
+  },
+  {
+    "bbox": [
+      188,
+      556,
+      390,
+      592
+    ],
+    "category": "List-item",
+    "text": "- Hình lăng trụ"
+  },
+  {
+    "bbox": [
+      188,
+      600,
+      339,
+      636
+    ],
+    "category": "List-item",
+    "text": "- Hình hộp"
+  },
+  {
+    "bbox": [
+      594,
+      366,
+      958,
+      418
+    ],
+    "category": "Section-header",
+    "text": "## KIẾN THỨC, KĨ NĂNG"
+  },
+  {
+    "bbox": [
+      594,
+      425,
+      1342,
+      463
+    ],
+    "category": "List-item",
+    "text": "- NHận biết hai mặt phẳng song song trong không gian."
+  },
+  {
+    "bbox": [
+      594,
+      468,
+      1278,
+      507
+    ],
+    "category": "List-item",
+    "text": "- Giải thích điều kiện để hai mặt phẳng song song."
+  },
+  {
+    "bbox": [
+      594,
+      511,
+      1374,
+      549
+    ],
+    "category": "List-item",
+    "text": "- Giải thích tính chất cơ bản về hai mặt phẳng song song."
+  },
+  {
+    "bbox": [
+      594,
+      558,
+      1178,
+      594
+    ],
+    "category": "List-item",
+    "text": "- Giải thích định lí Thalès trong không gian."
+  },
+  {
+    "bbox": [
+      594,
+      599,
+      1381,
+      638
+    ],
+    "category": "List-item",
+    "text": "- Giải thích tính chất cơ bản của hình lăng trụ và hình hộp."
+  },
+  {
+    "bbox": [
+      594,
+      643,
+      1463,
+      717
+    ],
+    "category": "List-item",
+    "text": "- Mô tả một số hình ảnh trong thực tiễn có liên quan đến hai mặt phẳng song song trong không gian."
+  },
+  {
+    "bbox": [
+      148,
+      768,
+      1034,
+      940
+    ],
+    "category": "Text",
+    "text": "Các đâu bếp chuyên nghiệp luôn có kĩ năng dùng dao điêu luyện để thái thức ăn như rau, củ, thịt, cá,... thành các miếng đều nhau và đẹp mắt. Các nhát cắt cần tuân thủ nguyên tắc gì để đạt được điều đó?"
+  },
+  {
+    "bbox": [
+      1087,
+      772,
+      1497,
+      998
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      148,
+      995,
+      758,
+      1058
+    ],
+    "category": "Section-header",
+    "text": "## 1. HAI MẠT PHẢNG SONG SONG"
+  },
+  {
+    "bbox": [
+      108,
+      1087,
+      148,
+      1127
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      148,
+      1089,
+      1034,
+      1211
+    ],
+    "category": "Text",
+    "text": "H01. Các mặt bậc thang trong Hình 4.40 gọi nên hình ảnh về các mặt phẳng không có điểm chung. Hãy tìm thêm một số ví dụ khác cũng gọi nên hình ảnh đó."
+  },
+  {
+    "bbox": [
+      168,
+      1255,
+      1012,
+      1379
+    ],
+    "category": "Text",
+    "text": "Hai mặt phẳng ($\\alpha$) và ($\\beta$) được gọi là song song với nhau nếu chúng không có điểm chung, kí hiệu ($\\alpha$) // ($\\beta$) hay ($\\beta$) // ($\\alpha$)."
+  },
+  {
+    "bbox": [
+      364,
+      1473,
+      768,
+      1781
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      1087,
+      1043,
+      1497,
+      1321
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      1226,
+      1336,
+      1359,
+      1366
+    ],
+    "category": "Caption",
+    "text": "Hình 4.40"
+  },
+  {
+    "bbox": [
+      1087,
+      1389,
+      1497,
+      1623
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      1087,
+      1638,
+      1500,
+      1745
+    ],
+    "category": "Text",
+    "text": "Ruộng bậc thang có các mặt bậc thang gọi nên hình ảnh về các mặt phẳng song song."
+  },
+  {
+    "bbox": [
+      1087,
+      1761,
+      1497,
+      2057
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      1095,
+      2076,
+      1493,
+      2185
+    ],
+    "category": "Text",
+    "text": "Tháp nghiêng Pisa ở Ý có các mặt sàn ở mỗi tầng không song song với mặt đất."
+  },
+  {
+    "bbox": [
+      148,
+      1828,
+      1034,
+      2026
+    ],
+    "category": "Text",
+    "text": "Nhận xét. Nếu hai mặt phẳng ($\\alpha$) và ($\\beta$) song song với nhau và đường thẳng $d$ nằm trong ($\\alpha$) thì $d$ và ($\\beta$) không có điểm chung, tức là $d$ song song với ($\\beta$). Như vậy, nếu một đường thẳng nằm trong một trong hai mặt phẳng song song thì đường thẳng đó song song với mặt phẳng còn lại."
+  },
+  {
+    "bbox": [
+      112,
+      2023,
+      185,
+      2096
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      192,
+      2042,
+      1034,
+      2128
+    ],
+    "category": "Text",
+    "text": "Trong hình ảnh mở đầu, các nhát cắt có tạo thành các mặt phẳng song song hay không?"
+  },
+  {
+    "bbox": [
+      94,
+      2205,
+      134,
+      2237
+    ],
+    "category": "Page-footer",
+    "text": "88"
+  }
+]

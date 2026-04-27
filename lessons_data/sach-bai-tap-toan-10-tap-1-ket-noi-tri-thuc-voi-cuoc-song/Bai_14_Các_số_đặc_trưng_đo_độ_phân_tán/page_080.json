@@ -1,0 +1,262 @@
+[
+  {
+    "bbox": [
+      138,
+      175,
+      1486,
+      271
+    ],
+    "category": "List-item",
+    "text": "a) Tính khoảng biến thiên, khoảng tức phân vị và độ lệch chuẩn cho mỗi dãy số liệu trên."
+  },
+  {
+    "bbox": [
+      138,
+      282,
+      1486,
+      380
+    ],
+    "category": "List-item",
+    "text": "b) Có nhận xét gì về sự biến động của nhiệt độ trung bình các tháng trong năm tại hai thành phố này?"
+  },
+  {
+    "bbox": [
+      138,
+      401,
+      219,
+      442
+    ],
+    "category": "Section-header",
+    "text": "Giải"
+  },
+  {
+    "bbox": [
+      138,
+      457,
+      1158,
+      508
+    ],
+    "category": "List-item",
+    "text": "a) Với dãy số liệu về nhiệt độ trung bình các tháng tại Hà Nội:"
+  },
+  {
+    "bbox": [
+      187,
+      518,
+      574,
+      565
+    ],
+    "category": "Text",
+    "text": "Giá trị nhỏ nhất là 16,4."
+  },
+  {
+    "bbox": [
+      187,
+      578,
+      567,
+      625
+    ],
+    "category": "Text",
+    "text": "Giá trị lớn nhất là 28,9."
+  },
+  {
+    "bbox": [
+      187,
+      641,
+      928,
+      690
+    ],
+    "category": "Text",
+    "text": "Khoảng biến thiên là: $R = 28,9 - 16,4 = 12,5$."
+  },
+  {
+    "bbox": [
+      187,
+      699,
+      923,
+      749
+    ],
+    "category": "Text",
+    "text": "Dãy số liệu sắp xếp theo thứ tự không giảm:"
+  },
+  {
+    "bbox": [
+      187,
+      762,
+      1479,
+      807
+    ],
+    "category": "Text",
+    "text": "16,4 17,0 18,2 20,2 21,4 23,7 24,6 27,2 27,3 28,2 28,8 28,9."
+  },
+  {
+    "bbox": [
+      187,
+      827,
+      862,
+      873
+    ],
+    "category": "Text",
+    "text": "Trung vị là $Q_2 = (23,7 + 24,6) : 2 = 24,15$."
+  },
+  {
+    "bbox": [
+      187,
+      893,
+      625,
+      938
+    ],
+    "category": "Text",
+    "text": "Nửa dữ liệu bên trái $Q_2$ là:"
+  },
+  {
+    "bbox": [
+      506,
+      953,
+      1193,
+      997
+    ],
+    "category": "Text",
+    "text": "16,4 17,0 18,2 20,2 21,4 23,7."
+  },
+  {
+    "bbox": [
+      187,
+      1018,
+      779,
+      1064
+    ],
+    "category": "Text",
+    "text": "Do đó, $Q_1 = (18,2 + 20,2) : 2 = 19,2$."
+  },
+  {
+    "bbox": [
+      187,
+      1084,
+      643,
+      1130
+    ],
+    "category": "Text",
+    "text": "Nửa dữ liệu bên phải $Q_2$ là:"
+  },
+  {
+    "bbox": [
+      503,
+      1148,
+      1193,
+      1191
+    ],
+    "category": "Text",
+    "text": "24,6 27,2 27,3 28,2 28,8 28,9."
+  },
+  {
+    "bbox": [
+      187,
+      1212,
+      802,
+      1257
+    ],
+    "category": "Text",
+    "text": "Do đó, $Q_3 = (27,3 + 28,2) : 2 = 27,75$."
+  },
+  {
+    "bbox": [
+      187,
+      1267,
+      1404,
+      1315
+    ],
+    "category": "Text",
+    "text": "Khoảng tức phân vị cho mẫu số liệu là: $\\Delta_Q = Q_3 - Q_1 = 27,75 - 19,2 = 8,55$."
+  },
+  {
+    "bbox": [
+      187,
+      1326,
+      1344,
+      1418
+    ],
+    "category": "Text",
+    "text": "Số trung bình của mẫu số liệu là: $\\bar{x} = \\frac{16,4 + 17,0 + \\dots + 18,2}{12} \\approx 23,49$."
+  },
+  {
+    "bbox": [
+      187,
+      1425,
+      437,
+      1472
+    ],
+    "category": "Text",
+    "text": "Độ lệch chuẩn:"
+  },
+  {
+    "bbox": [
+      387,
+      1485,
+      1263,
+      1604
+    ],
+    "category": "Formula",
+    "text": "$$ s_1 = \\sqrt{\\frac{(16,4 - 23,49)^2 + \\dots + (18,2 - 23,49)^2}{12}} \\approx 4,52. $$"
+  },
+  {
+    "bbox": [
+      187,
+      1622,
+      1486,
+      1713
+    ],
+    "category": "Text",
+    "text": "Làm tương tự với dãy số liệu về nhiệt độ trung bình cho các tháng tại Thành phố Hồ Chí Minh ta có:"
+  },
+  {
+    "bbox": [
+      187,
+      1730,
+      639,
+      1778
+    ],
+    "category": "Text",
+    "text": "Khoảng biến thiên: $R = 3,2$."
+  },
+  {
+    "bbox": [
+      187,
+      1797,
+      968,
+      1845
+    ],
+    "category": "Text",
+    "text": "Khoảng tức phân vị là: $\\Delta_Q = 27,7 - 26,55 = 1,15$."
+  },
+  {
+    "bbox": [
+      187,
+      1862,
+      590,
+      1909
+    ],
+    "category": "Text",
+    "text": "Độ lệch chuẩn $s_2 = 0,91$."
+  },
+  {
+    "bbox": [
+      138,
+      1923,
+      1486,
+      2115
+    ],
+    "category": "List-item",
+    "text": "b) Khoảng biến thiên, khoảng tức phân vị, độ lệch chuẩn của dãy số liệu về nhiệt độ trung bình các tháng tại Thành phố Hồ Chí Minh đều nhỏ hơn các số đặc trưng này tại Hà Nội nên taonce định rằng nhiệt độ trung bình các tháng ở Thành phố Hồ Chí Minh ít biến động hơn."
+  },
+  {
+    "bbox": [
+      1439,
+      2196,
+      1486,
+      2231
+    ],
+    "category": "Page-footer",
+    "text": "79"
+  }
+]

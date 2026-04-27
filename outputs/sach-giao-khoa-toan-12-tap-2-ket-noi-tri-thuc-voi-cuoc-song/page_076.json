@@ -1,0 +1,292 @@
+[
+  {
+    "bbox": [
+      150,
+      159,
+      986,
+      219
+    ],
+    "category": "Text",
+    "text": "Trên nhánh cây OA và $\\overline{OA}$ tương ứng ghi $P(A)$ và $P(\\overline{A})$;"
+  },
+  {
+    "bbox": [
+      150,
+      221,
+      1077,
+      282
+    ],
+    "category": "Text",
+    "text": "Trên nhánh cây AB và $\\overline{AB}$ tương ứng ghi $P(B|A)$ và $P(\\overline{B}|A)$;"
+  },
+  {
+    "bbox": [
+      150,
+      282,
+      1086,
+      345
+    ],
+    "category": "Text",
+    "text": "Trên nhánh cây $\\overline{AB}$ và $\\overline{\\overline{AB}}$ tương ứng ghi $P(B|\\overline{A})$ và $P(\\overline{B}|\\overline{A})$."
+  },
+  {
+    "bbox": [
+      150,
+      374,
+      855,
+      421
+    ],
+    "category": "Text",
+    "text": "Có hai nhánh cây đi tới B là OAB và $\\overline{OAB}$. Vậy:"
+  },
+  {
+    "bbox": [
+      583,
+      438,
+      1062,
+      483
+    ],
+    "category": "Formula",
+    "text": "$$\nP(B) = 0,4 \\cdot 0,3 + 0,6 \\cdot 0,4 = 0,36.\n$$"
+  },
+  {
+    "bbox": [
+      107,
+      506,
+      1497,
+      593
+    ],
+    "category": "List-item",
+    "text": "Luyên tập 2. Trở lại Ví dụ 1. Sử dụng sơ đồ hình cây, hãy mô tả cách tính xác suất để thứ Tư, ông An đi làm bằng xe buýt."
+  },
+  {
+    "bbox": [
+      107,
+      603,
+      1497,
+      690
+    ],
+    "category": "List-item",
+    "text": "Vận dụng. Hình dạng hạt của dot Hà Lan có hai型 hình: hạt trơn và hạt nhăn, có hai gene ứng với hai型 hình này là gene trội B và gene lặn b."
+  },
+  {
+    "bbox": [
+      150,
+      705,
+      1497,
+      877
+    ],
+    "category": "Text",
+    "text": "Khi cho lai hai cây dot Hà Lan, cây con lấy ngẫu nhiên một cách độc lập một gene từ cây bố và một gene từ cây mẹ để hình thành một pair gene. Giả sử cây bố và cây mẹ được chọn ngẫu nhiên từ một whan thể các cây dot Hà Lan, ở đó tỉ lệ cây mang型 gene bb, Bb tương ứng là 40% và 60%. Tính xác suất để cây con có型 gene bb."
+  },
+  {
+    "bbox": [
+      150,
+      894,
+      330,
+      937
+    ],
+    "category": "Text",
+    "text": "Hướng dẫn:"
+  },
+  {
+    "bbox": [
+      150,
+      952,
+      792,
+      997
+    ],
+    "category": "Text",
+    "text": "Gọi A là biến cố: “Cây bố có型 gene bb”;"
+  },
+  {
+    "bbox": [
+      212,
+      1012,
+      877,
+      1057
+    ],
+    "category": "Text",
+    "text": "M là biến cố: “Cây con lấy gene b từ cây bố”;"
+  },
+  {
+    "bbox": [
+      212,
+      1072,
+      882,
+      1117
+    ],
+    "category": "Text",
+    "text": "N là biến cố: “Cây con lấy gene b từ cây mẹ”;"
+  },
+  {
+    "bbox": [
+      212,
+      1132,
+      806,
+      1177
+    ],
+    "category": "Text",
+    "text": "E là biến cố: “Cây con có型 gene bb”."
+  },
+  {
+    "bbox": [
+      150,
+      1192,
+      970,
+      1239
+    ],
+    "category": "Text",
+    "text": "Theo giả thiết, M và N độc lập nên $P(E) = P(M) \\cdot P(N)$."
+  },
+  {
+    "bbox": [
+      150,
+      1252,
+      936,
+      1297
+    ],
+    "category": "Text",
+    "text": "Tính $P(M)$: Ta áp dụng công thức xác suất toàn phần:"
+  },
+  {
+    "bbox": [
+      502,
+      1306,
+      1146,
+      1357
+    ],
+    "category": "Formula",
+    "text": "$$\nP(M) = P(A) \\cdot P(M|A) + P(\\overline{A}) \\cdot P(M|\\overline{A}). \\quad (*)\n$$"
+  },
+  {
+    "bbox": [
+      150,
+      1366,
+      583,
+      1425
+    ],
+    "category": "Text",
+    "text": "Ta có $P(A) = 0,4$; $P(\\overline{A}) = 0,6$."
+  },
+  {
+    "bbox": [
+      150,
+      1436,
+      1497,
+      1483
+    ],
+    "category": "Text",
+    "text": "$P(M|A)$ là xác suất để cây con lấy gene b từ cây bố với điều kiện cây bố có型 gene bb."
+  },
+  {
+    "bbox": [
+      150,
+      1488,
+      437,
+      1533
+    ],
+    "category": "Text",
+    "text": "Do đó $P(M|A) = 1$."
+  },
+  {
+    "bbox": [
+      150,
+      1542,
+      1497,
+      1591
+    ],
+    "category": "Text",
+    "text": "$P(M|\\overline{A})$ là xác suất để cây con lấy gene b từ cây bố với điều kiện cây bố có型 gene Bb."
+  },
+  {
+    "bbox": [
+      150,
+      1596,
+      437,
+      1677
+    ],
+    "category": "Text",
+    "text": "Do đó $P(M|\\overline{A}) = \\frac{1}{2}$."
+  },
+  {
+    "bbox": [
+      150,
+      1684,
+      810,
+      1728
+    ],
+    "category": "Text",
+    "text": "Thay vào (*) ta được: $P(M) = 0,4 + 0,3 = 0,7$."
+  },
+  {
+    "bbox": [
+      150,
+      1743,
+      624,
+      1788
+    ],
+    "category": "Text",
+    "text": "Tương tự tính được $P(N) = 0,7$."
+  },
+  {
+    "bbox": [
+      150,
+      1803,
+      773,
+      1849
+    ],
+    "category": "Text",
+    "text": "Vậy $P(E) = P(M) \\cdot P(N) = 0,7 \\cdot 0,7 = 0,49$."
+  },
+  {
+    "bbox": [
+      150,
+      1864,
+      1497,
+      1992
+    ],
+    "category": "Text",
+    "text": "Từ kết quả trên suy ra trong một whan thể các cây dot Hà Lan, mà ở đó tỉ lệ cây bố và cây mẹ mang型 gene bb, Bb tương ứng là 40% và 60%, thì tỉ lệ cây con có型 gene bb là khoảng 49%."
+  },
+  {
+    "bbox": [
+      107,
+      2015,
+      799,
+      2058
+    ],
+    "category": "List-item",
+    "text": "Luyên tập 3. Với giả thiết như vận dụng trên."
+  },
+  {
+    "bbox": [
+      150,
+      2073,
+      860,
+      2118
+    ],
+    "category": "List-item",
+    "text": "a) Hãy ước lượng tỉ lệ cây con có型 gene BB."
+  },
+  {
+    "bbox": [
+      150,
+      2133,
+      1482,
+      2178
+    ],
+    "category": "List-item",
+    "text": "b) Sử dụng kết quả của vận dụng trên và câu a, hãy ước lượng tỉ lệ cây con có型 gene Bb."
+  },
+  {
+    "bbox": [
+      93,
+      2207,
+      134,
+      2241
+    ],
+    "category": "Page-footer",
+    "text": "74"
+  }
+]

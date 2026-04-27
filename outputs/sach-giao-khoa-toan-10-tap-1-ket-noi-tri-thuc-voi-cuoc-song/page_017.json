@@ -1,0 +1,431 @@
+[
+  {
+    "bbox": [
+      182,
+      208,
+      742,
+      255
+    ],
+    "category": "Section-header",
+    "text": "## b. Các tập con thường dùng của $\\mathbb{R}$"
+  },
+  {
+    "bbox": [
+      142,
+      270,
+      1056,
+      313
+    ],
+    "category": "Text",
+    "text": "HĐ6. Cho hai tập hợp $C = \\{x \\in \\mathbb{R} | x \\ge 3\\}$ và $D = \\{x \\in \\mathbb{R} | x > 3\\}$."
+  },
+  {
+    "bbox": [
+      182,
+      329,
+      640,
+      372
+    ],
+    "category": "Text",
+    "text": "Các мыngh đề sau đúng hay sai?"
+  },
+  {
+    "bbox": [
+      182,
+      383,
+      589,
+      424
+    ],
+    "category": "List-item",
+    "text": "a) $C, D$ là các tập con của $\\mathbb{R}$;"
+  },
+  {
+    "bbox": [
+      698,
+      383,
+      1010,
+      424
+    ],
+    "category": "List-item",
+    "text": "b) $\\forall x, x \\in C \\Rightarrow x \\in D$;"
+  },
+  {
+    "bbox": [
+      182,
+      437,
+      491,
+      477
+    ],
+    "category": "List-item",
+    "text": "c) $3 \\in C$ nhưng $3 \\notin D$;"
+  },
+  {
+    "bbox": [
+      698,
+      437,
+      828,
+      477
+    ],
+    "category": "List-item",
+    "text": "d) $C = D$."
+  },
+  {
+    "bbox": [
+      224,
+      523,
+      893,
+      567
+    ],
+    "category": "Text",
+    "text": "Một số tập con thường dùng của tập số thực $\\mathbb{R}$:"
+  },
+  {
+    "bbox": [
+      224,
+      582,
+      360,
+      621
+    ],
+    "category": "Text",
+    "text": "- Khoảng"
+  },
+  {
+    "bbox": [
+      224,
+      635,
+      903,
+      676
+    ],
+    "category": "Formula",
+    "text": "$$\n(a; b) = \\{x \\in \\mathbb{R} | a < x < b\\}\n$$"
+  },
+  {
+    "bbox": [
+      224,
+      690,
+      903,
+      731
+    ],
+    "category": "Formula",
+    "text": "$$\n(a; +\\infty) = \\{x \\in \\mathbb{R} | x > a\\}\n$$"
+  },
+  {
+    "bbox": [
+      224,
+      745,
+      903,
+      786
+    ],
+    "category": "Formula",
+    "text": "$$\n(-\\infty; b) = \\{x \\in \\mathbb{R} | x < b\\}\n$$"
+  },
+  {
+    "bbox": [
+      224,
+      800,
+      903,
+      841
+    ],
+    "category": "Formula",
+    "text": "$$\n(-\\infty; +\\infty)\n$$"
+  },
+  {
+    "bbox": [
+      224,
+      855,
+      325,
+      890
+    ],
+    "category": "Text",
+    "text": "- Đoạn"
+  },
+  {
+    "bbox": [
+      224,
+      903,
+      903,
+      944
+    ],
+    "category": "Formula",
+    "text": "$$\n[a; b] = \\{x \\in \\mathbb{R} | a \\le x \\le b\\}\n$$"
+  },
+  {
+    "bbox": [
+      224,
+      962,
+      422,
+      1001
+    ],
+    "category": "Text",
+    "text": "- Nửa khoảng"
+  },
+  {
+    "bbox": [
+      224,
+      1013,
+      903,
+      1054
+    ],
+    "category": "Formula",
+    "text": "$$\n[a; b] = \\{x \\in \\mathbb{R} | a \\le x < b\\}\n$$"
+  },
+  {
+    "bbox": [
+      224,
+      1069,
+      903,
+      1110
+    ],
+    "category": "Formula",
+    "text": "$$\n(a; b] = \\{x \\in \\mathbb{R} | a < x \\le b\\}\n$$"
+  },
+  {
+    "bbox": [
+      224,
+      1124,
+      903,
+      1165
+    ],
+    "category": "Formula",
+    "text": "$$\n[a; +\\infty) = \\{x \\in \\mathbb{R} | x \\ge a\\}\n$$"
+  },
+  {
+    "bbox": [
+      224,
+      1179,
+      903,
+      1220
+    ],
+    "category": "Formula",
+    "text": "$$\n(-\\infty; b] = \\{x \\in \\mathbb{R} | x \\le b\\}\n$$"
+  },
+  {
+    "bbox": [
+      1022,
+      520,
+      1445,
+      591
+    ],
+    "category": "Text",
+    "text": "Kí hiệu $+\\infty$: Đọc là dương vô cực (hoặc dương vô cùng)."
+  },
+  {
+    "bbox": [
+      1022,
+      598,
+      1445,
+      668
+    ],
+    "category": "Text",
+    "text": "Kí hiệu $-\\infty$: Đọc là âm vô cực (hoặc âm vô cùng)."
+  },
+  {
+    "bbox": [
+      1022,
+      673,
+      1445,
+      745
+    ],
+    "category": "Text",
+    "text": "a, b gọi là các đầu mút của đoạn, khoảng hay half khoảng."
+  },
+  {
+    "bbox": [
+      1069,
+      800,
+      1312,
+      1231
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      142,
+      1295,
+      1463,
+      1382
+    ],
+    "category": "Text",
+    "text": "Ví dụ 5. Viết các tập hợp sau dưới dạng các khoảng, đoạn, half khoảng trong $\\mathbb{R}$ rồi biểu diễn trên trục số: $C = \\{x \\in \\mathbb{R} | 2 \\le x \\le 7\\}$; $D = \\{x \\in \\mathbb{R} | x < 2\\}$."
+  },
+  {
+    "bbox": [
+      182,
+      1392,
+      247,
+      1427
+    ],
+    "category": "Text",
+    "text": "Giải"
+  },
+  {
+    "bbox": [
+      182,
+      1442,
+      815,
+      1483
+    ],
+    "category": "Formula",
+    "text": "$$\nC = [2; 7]\n$$"
+  },
+  {
+    "bbox": [
+      182,
+      1511,
+      815,
+      1579
+    ],
+    "category": "Formula",
+    "text": "$$\nD = (-\\infty; 2)\n$$"
+  },
+  {
+    "bbox": [
+      905,
+      1519,
+      1071,
+      1558
+    ],
+    "category": "List-item",
+    "text": "1) $x \\in [2; 5]$"
+  },
+  {
+    "bbox": [
+      905,
+      1574,
+      1071,
+      1613
+    ],
+    "category": "List-item",
+    "text": "2) $x \\in (2; 5]$"
+  },
+  {
+    "bbox": [
+      905,
+      1629,
+      1092,
+      1668
+    ],
+    "category": "List-item",
+    "text": "3) $x \\in [7; +\\infty)$"
+  },
+  {
+    "bbox": [
+      905,
+      1684,
+      1087,
+      1723
+    ],
+    "category": "List-item",
+    "text": "4) $x \\in (7; 10)$"
+  },
+  {
+    "bbox": [
+      1233,
+      1519,
+      1394,
+      1558
+    ],
+    "category": "List-item",
+    "text": "a) $2 < x \\le 5$"
+  },
+  {
+    "bbox": [
+      1233,
+      1574,
+      1343,
+      1613
+    ],
+    "category": "List-item",
+    "text": "b) $x \\ge 7$"
+  },
+  {
+    "bbox": [
+      1233,
+      1629,
+      1410,
+      1668
+    ],
+    "category": "List-item",
+    "text": "c) $7 < x < 10$"
+  },
+  {
+    "bbox": [
+      1233,
+      1684,
+      1394,
+      1723
+    ],
+    "category": "List-item",
+    "text": "d) $2 \\le x \\le 5$"
+  },
+  {
+    "bbox": [
+      1233,
+      1739,
+      1394,
+      1778
+    ],
+    "category": "List-item",
+    "text": "e) $2 \\le x < 5$"
+  },
+  {
+    "bbox": [
+      142,
+      1604,
+      826,
+      1687
+    ],
+    "category": "Text",
+    "text": "L induy tập 4. Hãy ghép mỗi dòng ở cột bên trái với một dòng thích hợp ở cột bên phải."
+  },
+  {
+    "bbox": [
+      182,
+      1783,
+      818,
+      1838
+    ],
+    "category": "Section-header",
+    "text": "## 3. CÁC PHÉP TOÁN TRÊN TẬP HỢP"
+  },
+  {
+    "bbox": [
+      182,
+      1872,
+      558,
+      1917
+    ],
+    "category": "Section-header",
+    "text": "### a. Giao của hai tập hợp"
+  },
+  {
+    "bbox": [
+      142,
+      1932,
+      1463,
+      2014
+    ],
+    "category": "Text",
+    "text": "HĐ7. Viết tập hợp $X$ gồm những thành viên tham gia cả hai chuyên đề 1 và 2 trong tình huống mở đầu."
+  },
+  {
+    "bbox": [
+      182,
+      2036,
+      1463,
+      2122
+    ],
+    "category": "Text",
+    "text": "Tập $X$ có phải là tập con của tập $A$ không? Tập $X$ có phải là tập con của tập $B$ không? ($A, B$ là các tập hợp trong HĐ1)."
+  },
+  {
+    "bbox": [
+      132,
+      2153,
+      169,
+      2186
+    ],
+    "category": "Page-footer",
+    "text": "16"
+  }
+]

@@ -1,0 +1,199 @@
+[
+  {
+    "bbox": [
+      214,
+      175,
+      1082,
+      482
+    ],
+    "category": "Text",
+    "text": "c) Lấy điểm $D$ đối xứng với $O$ qua $B$ (H.4.27b). Khi đó $\\overline{OD} = 2\\overline{OB}$. Theo quy tắc hình bình hành, ta có $\\overline{OA} + 2\\overline{OB} = \\overline{OA} + \\overline{OD} = \\overline{OE}$ với $E$ là đỉnh thứ tư của hình bình hành $OAED$ dựng trên hai cạnh $OA$, $OD$. Do tam giác $OAB$ vuông cân tại $O$ nên $OAED$ là hình chữ nhật, với $OA = a$, $OD = 2a$."
+  },
+  {
+    "bbox": [
+      214,
+      496,
+      893,
+      561
+    ],
+    "category": "Formula",
+    "text": "$$\n\\text{Suy ra } |\\overline{OE}| = OE = \\sqrt{OA^2 + OD^2} = a\\sqrt{5}.\n$$"
+  },
+  {
+    "bbox": [
+      1163,
+      171,
+      1506,
+      756
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      1252,
+      781,
+      1424,
+      817
+    ],
+    "category": "Caption",
+    "text": "Hình 4.27b"
+  },
+  {
+    "bbox": [
+      214,
+      740,
+      862,
+      894
+    ],
+    "category": "Text",
+    "text": "d) Lấy $F$ đối xứng $B$ qua $D$ và lấy $G$ đối xứng với $O$ qua $A$ (H.4.28). Khi đó $\\overline{OG} = 2\\overline{OA}$, $\\overline{OF} = 3\\overline{OB}$. Suy ra"
+  },
+  {
+    "bbox": [
+      222,
+      916,
+      826,
+      972
+    ],
+    "category": "Formula",
+    "text": "$$\n2\\overline{OA} - 3\\overline{OB} = \\overline{OG} - \\overline{OF} = \\overline{FG}. \\quad (1)\n$$"
+  },
+  {
+    "bbox": [
+      214,
+      981,
+      862,
+      1118
+    ],
+    "category": "Text",
+    "text": "Do cách dựng các điểm $F, G$, tam giác $OFG$ vuông tại $O$, $\\overline{OG} = 2\\overline{OA} = 2a$, $\\overline{OF} = 3\\overline{OB} = 3a$."
+  },
+  {
+    "bbox": [
+      214,
+      1133,
+      537,
+      1179
+    ],
+    "category": "Text",
+    "text": "Từ đó và (1) suy ra"
+  },
+  {
+    "bbox": [
+      214,
+      1192,
+      829,
+      1321
+    ],
+    "category": "Formula",
+    "text": "$$\n\\begin{aligned} |2\\overline{OA} - 3\\overline{OB}| &= |\\overline{FG}| = FG \\\\ &= \\sqrt{OF^2 + OG^2} = a\\sqrt{13}. \\end{aligned}\n$$"
+  },
+  {
+    "bbox": [
+      893,
+      802,
+      1506,
+      1249
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      1126,
+      1281,
+      1280,
+      1317
+    ],
+    "category": "Caption",
+    "text": "Hình 4.28"
+  },
+  {
+    "bbox": [
+      165,
+      1349,
+      1433,
+      1397
+    ],
+    "category": "Text",
+    "text": "4.15. a) Do $H$ là trực tâm của tam giác $ABC$, nên $\\overline{BH} \\perp \\overline{CA}$, $\\overline{CH} \\perp \\overline{AB}$. (1)"
+  },
+  {
+    "bbox": [
+      214,
+      1411,
+      1512,
+      1710
+    ],
+    "category": "Text",
+    "text": "Kẻ đường kính $AA'$ của đường tròn ngoại tiếp ($O$). Khi đó $O$ là trung điểm của $AA'$ (H.4.29). Hot nữa $\\overline{A'CA} = 90^\\circ = \\overline{A'BA}$, do đó $\\overline{A'C} \\perp \\overline{CA}$, $\\overline{A'B} \\perp \\overline{AB}$. Từ đó và (1) suy ra $\\overline{A'C} \\parallel \\overline{BH}$, $\\overline{A'B} \\parallel \\overline{CH}$ và do đó tức giác $\\overline{BHCA'}$ là hình bình hành. Mà $M$ là trung điểm của $BC$, suy ra $M$ cũng là trung điểm của $HA'$."
+  },
+  {
+    "bbox": [
+      214,
+      1716,
+      947,
+      1916
+    ],
+    "category": "Text",
+    "text": "Trong tam giác $AHA'$ có $O$ là trung điểm của $AA'$, $M$ là trung điểm của $A'H$, suy ra $\\overline{OM}$ là đường trung bình. Từ đó $\\overline{AH} \\parallel \\overline{OM}$ và $\\overline{AH} = 2\\overline{OM}$. Suy ra $\\overline{AH} = 2\\overline{OM}$."
+  },
+  {
+    "bbox": [
+      214,
+      1925,
+      780,
+      1975
+    ],
+    "category": "Text",
+    "text": "b) Do $M$ là trung điểm của $BC$ nên"
+  },
+  {
+    "bbox": [
+      414,
+      1984,
+      808,
+      2035
+    ],
+    "category": "Formula",
+    "text": "$$\n\\overline{OB} + \\overline{OC} = 2\\overline{OM} = \\overline{AH}.\n$$"
+  },
+  {
+    "bbox": [
+      214,
+      2050,
+      943,
+      2108
+    ],
+    "category": "Formula",
+    "text": "$$\n\\text{Suy ra } \\overline{OA} + \\overline{OB} + \\overline{OC} = \\overline{OA} + \\overline{AH} = \\overline{OH}. \\quad (1)\n$$"
+  },
+  {
+    "bbox": [
+      969,
+      1513,
+      1506,
+      2061
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      1168,
+      2092,
+      1319,
+      2128
+    ],
+    "category": "Caption",
+    "text": "Hình 4.29"
+  },
+  {
+    "bbox": [
+      169,
+      2196,
+      229,
+      2230
+    ],
+    "category": "Page-footer",
+    "text": "108"
+  }
+]

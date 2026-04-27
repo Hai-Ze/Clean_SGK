@@ -1,0 +1,212 @@
+[
+  {
+    "bbox": [
+      106,
+      144,
+      1494,
+      234
+    ],
+    "category": "Text",
+    "text": ">> **Ví dụ 1.** Trong mặt phẳng toạ độ Oxy, gọi f là phép biến hình biến mỗi điểm có toạ độ (x; y) thành điểm có toạ độ (-x; y + 1)."
+  },
+  {
+    "bbox": [
+      149,
+      248,
+      797,
+      293
+    ],
+    "category": "List-item",
+    "text": "a) Chứng minh rằng f là một phép dời hình."
+  },
+  {
+    "bbox": [
+      149,
+      307,
+      1242,
+      352
+    ],
+    "category": "List-item",
+    "text": "b) Chứng minh rằng với mọi điểm M, nếu f biến M thành M' thì M khác M'."
+  },
+  {
+    "bbox": [
+      149,
+      367,
+      1378,
+      413
+    ],
+    "category": "List-item",
+    "text": "c) f có là phép nào trong các phép đối xứng trục, phép quay, phép tịnh tiến hay không?"
+  },
+  {
+    "bbox": [
+      149,
+      430,
+      217,
+      466
+    ],
+    "category": "Section-header",
+    "text": "Giải"
+  },
+  {
+    "bbox": [
+      149,
+      486,
+      1496,
+      532
+    ],
+    "category": "List-item",
+    "text": "a) Hai điểm bất kì M(x; y), N(x'; y') có ảnh qua f tương ứng là M'(-x; y + 1), N'(-x'; y' + 1)."
+  },
+  {
+    "bbox": [
+      194,
+      532,
+      291,
+      568
+    ],
+    "category": "Text",
+    "text": "Khi đó"
+  },
+  {
+    "bbox": [
+      194,
+      576,
+      1210,
+      640
+    ],
+    "category": "Formula",
+    "text": "$$ M'N' = \\sqrt{(-x' - (-x))^2 + ((y' + 1) - (y + 1))^2} = \\sqrt{(x' - x)^2 + (y' - y)^2} = MN. $$"
+  },
+  {
+    "bbox": [
+      194,
+      651,
+      634,
+      693
+    ],
+    "category": "Text",
+    "text": "Do đó, f là một phép dời hình."
+  },
+  {
+    "bbox": [
+      149,
+      708,
+      1499,
+      791
+    ],
+    "category": "List-item",
+    "text": "b) Phép dời hình f biến điểm M(x; y) thành điểm có toạ độ M'(-x; y + 1). Do y ≠ y + 1 nên M khác M'."
+  },
+  {
+    "bbox": [
+      149,
+      810,
+      1499,
+      941
+    ],
+    "category": "List-item",
+    "text": "c) Vì phép đối xứng trục biến mỗi điểm trên trục đối xứng thành chính nó và phép quay biến tâm quay thành chính nó, nên từ b) ta có f không thể là phép đối xứng trục hay là phép quay."
+  },
+  {
+    "bbox": [
+      194,
+      954,
+      1107,
+      1000
+    ],
+    "category": "Text",
+    "text": "Các điểm O(0; 0), A(1; 0) tương ứng có ảnh là O'(0; 1), A'(-1; 1)."
+  },
+  {
+    "bbox": [
+      194,
+      1011,
+      1355,
+      1059
+    ],
+    "category": "Text",
+    "text": "Ta có $\\overline{OO'} = (0; 1)$, $\\overline{AA'} = (-2; 1)$. Do $\\overline{OO'} \\neq \\overline{AA'}$ nên f không thể là phép tịnh tiến."
+  },
+  {
+    "bbox": [
+      194,
+      1074,
+      1496,
+      1162
+    ],
+    "category": "Text",
+    "text": "Vậy mặc dù f là một phép dời hình, nhưng nó không phải là phép tịnh tiến, phép đối xứng trục, phép quay."
+  },
+  {
+    "bbox": [
+      106,
+      1212,
+      1499,
+      1342
+    ],
+    "category": "Text",
+    "text": ">> **Luyên tập.** Trong mặt phẳng toạ độ Oxy ở Hình 1.34, gọi f là phép biến hình biến mỗi điểm có toạ độ (x; y) thành điểm có toạ độ (-x; y + 3). Trong các grand định sau, những grand định nào đúng."
+  },
+  {
+    "bbox": [
+      149,
+      1355,
+      577,
+      1400
+    ],
+    "category": "List-item",
+    "text": "a) f biến $\\triangle ABC$ thành $\\triangle DEF$."
+  },
+  {
+    "bbox": [
+      149,
+      1415,
+      584,
+      1460
+    ],
+    "category": "List-item",
+    "text": "b) f biến $\\triangle DEF$ thành $\\triangle MNP$."
+  },
+  {
+    "bbox": [
+      149,
+      1475,
+      587,
+      1520
+    ],
+    "category": "List-item",
+    "text": "c) f biến $\\triangle ABC$ thành $\\triangle MNP$."
+  },
+  {
+    "bbox": [
+      465,
+      1542,
+      1158,
+      2120
+    ],
+    "category": "Picture",
+    "text": ""
+  },
+  {
+    "bbox": [
+      753,
+      2135,
+      876,
+      2165
+    ],
+    "category": "Caption",
+    "text": "Hình 1.34"
+  },
+  {
+    "bbox": [
+      93,
+      2205,
+      135,
+      2241
+    ],
+    "category": "Page-footer",
+    "text": "22"
+  }
+]

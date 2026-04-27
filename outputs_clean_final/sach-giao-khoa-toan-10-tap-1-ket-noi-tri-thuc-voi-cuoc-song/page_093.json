@@ -1,0 +1,148 @@
+[
+  {
+    "bbox": [
+      186,
+      196,
+      627,
+      255
+    ],
+    "category": "Section-header",
+    "text": "# 1. TIẾT KIỆM VÀ ĐẦU TƯ"
+  },
+  {
+    "bbox": [
+      141,
+      295,
+      179,
+      333
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      181,
+      293,
+      723,
+      592
+    ],
+    "category": "Text",
+    "text": "HĐ1. tháng 1 năm 2018, mẹ Việt gửi tiết kia 2 000 000 000 đồng kì hạn 36 tháng ở ngân hàng với lãi suất 7%/năm. đến tháng 1 năm 2021, mẹ Việt rút tiền tiết kia nêu trên để mua một căn hộ chung cư với giá 30 626 075 đồng/mét vuông."
+  },
+  {
+    "bbox": [
+      181,
+      602,
+      723,
+      721
+    ],
+    "category": "List-item",
+    "text": "a) Hỏi tổng số tiền tiết kia mẹ Việt rút ra được vào tháng 1 năm 2021 là bao nhiêu?"
+  },
+  {
+    "bbox": [
+      181,
+      736,
+      723,
+      859
+    ],
+    "category": "List-item",
+    "text": "b) với số tiền nêu trên, mẹ Việt mua được căn hộ chung cư với diện tích bao nhiêu mét vuông?"
+  },
+  {
+    "bbox": [
+      859,
+      308,
+      1448,
+      416
+    ],
+    "category": "Text",
+    "text": "Gửi A đồng vào ngân hàng với lãi suất kép r%/năm, sau n năm, số tiền nhận được tính theo công thức:"
+  },
+  {
+    "bbox": [
+      968,
+      416,
+      1184,
+      459
+    ],
+    "category": "Formula",
+    "text": "$$ T = A \\cdot (1 + r\\%)^n $$"
+  },
+  {
+    "bbox": [
+      859,
+      477,
+      1446,
+      872
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      186,
+      973,
+      343,
+      1011
+    ],
+    "category": "Section-header",
+    "text": "TRAO ĐỐI"
+  },
+  {
+    "bbox": [
+      186,
+      1033,
+      1470,
+      1119
+    ],
+    "category": "Text",
+    "text": "Để mua được căn hộ 100 mét vuông ở thời điểm tháng 1 năm 2021, mẹ Việt cần phải gửi tiết kia từ tháng 1 năm 2018 bao nhiêu tiền?"
+  },
+  {
+    "bbox": [
+      141,
+      1198,
+      179,
+      1236
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      181,
+      1194,
+      1462,
+      1279
+    ],
+    "category": "Text",
+    "text": "HĐ2. Cô Lan có 511 000 000 đồng và dự định đâu tư vào chứng khoán của công ty A. Biểu đồ chứng khoán của công ty A được cho trong Hình T.1 với những thời điểm khác nhau."
+  },
+  {
+    "bbox": [
+      344,
+      1299,
+      1355,
+      1945
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      740,
+      1971,
+      865,
+      2001
+    ],
+    "category": "Caption",
+    "text": "Hình T.1a"
+  },
+  {
+    "bbox": [
+      130,
+      2154,
+      169,
+      2185
+    ],
+    "category": "Page-footer",
+    "text": "92"
+  }
+]

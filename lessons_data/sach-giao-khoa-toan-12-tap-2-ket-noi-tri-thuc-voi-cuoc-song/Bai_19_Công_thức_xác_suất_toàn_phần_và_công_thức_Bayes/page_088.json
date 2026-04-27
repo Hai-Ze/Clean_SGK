@@ -1,0 +1,72 @@
+[
+  {
+    "bbox": [
+      148,
+      153,
+      1501,
+      242
+    ],
+    "category": "Text",
+    "text": "Trong hoạt động trải nghiệm này, em hãy theo hướng dẫn sau, để vẽ tam giác Penrose bằng cách dựng các hình hợp chữ nhật và lựa chọn một góc nhìn thích hợp."
+  },
+  {
+    "bbox": [
+      148,
+      285,
+      1501,
+      412
+    ],
+    "category": "Text",
+    "text": "**Chú ý.** Sử dụng giao diện GeoGebra bằng Tiếng Việt: Vào mục *Thiết lập*, chọn *Ngôn ngữ*, chọn *Tiếng Việt*. Các hướng dẫn được đưa ra trong bài học này ứng với phiên bản GeoGebra Classic."
+  },
+  {
+    "bbox": [
+      148,
+      441,
+      1483,
+      547
+    ],
+    "category": "List-item",
+    "text": "- **Bước 1.** Mở phần mềm GeoGebra, vào mục Hiển thị và lần lượt lựa chọn các mục sau: Hiển thị danh sách đối tượng, Vùng làm việc, Hiển thị dạng 3D, Khung nhập lệnh."
+  },
+  {
+    "bbox": [
+      496,
+      565,
+      1059,
+      1196
+    ],
+    "category": "Picture",
+    "text": ""
+  },
+  {
+    "bbox": [
+      148,
+      1248,
+      1218,
+      1292
+    ],
+    "category": "List-item",
+    "text": "- **Bước 2.** Trong Khung nhập lệnh, lần lượt sử dụng các đoạn lệnh sau:"
+  },
+  {
+    "bbox": [
+      150,
+      1308,
+      1483,
+      2118
+    ],
+    "category": "Table",
+    "text": "<table><thead><tr><td>Đoạn lệnh</td><td>Ý nghĩa</td></tr></thead><tbody><tr><td>DaGiac((0, 0, 0), (-1, 0, 0), 4, TrucTung)</td><td>Hình vuông có toạ độ 2 đỉnh là (0, 0, 0), (-1, 0, 0) và nằm trong mặt phẳng (Oxz).</td></tr><tr><td>DaGiac((0, 9, 0), (0, 10, 0), 4, TrucZ)</td><td>Hình vuông có toạ độ 2 đỉnh là (0, 9, 0), (0, 10, 0) và nằm trong mặt phẳng (Oxy).</td></tr><tr><td>DaGiac((-1, 0, 0), (-1, 1, 0), 4, TrucHoanh)</td><td>Hình vuông có toạ độ 2 đỉnh là (-1, 0, 0), (-1, 1, 0) và nằm trong mặt phẳng (Oyz).</td></tr><tr><td>HìnhLăngTrụ(TenDaGiac1, 9)</td><td>Hình lăng trụ có đáy là TenDagiac1 và chiều cao bằng 9 nằm ở phần dương của trục Oy.</td></tr><tr><td>HìnhLăngTrụ(TenDaGiac2, 9)</td><td>Hình lăng trụ có đáy là TenDagiac2 và chiều cao bằng 9 nằm ở phần dương của trục Oz.</td></tr><tr><td>HìnhLăngTrụ(TenDaGiac3, -9)</td><td>Hình lăng trụ có đáy là TenDagiac3 và chiều cao bằng 9 nằm ở phần âm của trục Ox.</td></tr><tr><td>DaGiac((0, 9, 0), (0, 10, 0), (0, 10, 9), (0, 9, 8))</td><td>Đa giác có toạ độ 4 đỉnh là (0, 9, 0), (0, 10, 0), (0, 10, 9), (0, 9, 8).</td></tr></tbody></table>"
+  },
+  {
+    "bbox": [
+      93,
+      2206,
+      133,
+      2239
+    ],
+    "category": "Page-footer",
+    "text": "86"
+  }
+]

@@ -1,0 +1,81 @@
+[
+  {
+    "bbox": [
+      214,
+      182,
+      1508,
+      292
+    ],
+    "category": "Text",
+    "text": "trong đó $\\overline{P_1}$ có phương vuông góc với mặt dốc, $\\overline{P_2}$ có phương song song với mặt dốc (H.4.48)."
+  },
+  {
+    "bbox": [
+      306,
+      298,
+      1374,
+      722
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      764,
+      743,
+      917,
+      777
+    ],
+    "category": "Caption",
+    "text": "Hình 4.48"
+  },
+  {
+    "bbox": [
+      214,
+      807,
+      1508,
+      933
+    ],
+    "category": "Text",
+    "text": "Ta nhận thấy rằng, $\\overline{P_1}$ không có tác dụng đối với chuyển dời $\\overline{MN}$ của xe, còn $\\overline{P_2}$逆向 hướng với $\\overline{MN}$. Do đó, công của trọng lực tác động lên xe bằng"
+  },
+  {
+    "bbox": [
+      492,
+      949,
+      1188,
+      1074
+    ],
+    "category": "Formula",
+    "text": "$$\n\\begin{aligned}\nA &= \\overline{P} \\cdot \\overline{MN} = |\\overline{P}| \\cdot |\\overline{MN}| \\cdot \\cos(\\overline{P}; \\overline{MN}) \\\\\n&= 25\\,000 \\cdot 50 \\cdot \\cos 105^\\circ \\approx -323\\,524 \\text{ (J).}\n\\end{aligned}\n$$"
+  },
+  {
+    "bbox": [
+      214,
+      1088,
+      1508,
+      1185
+    ],
+    "category": "Text",
+    "text": "Nhận xét. cũng có thể tính công $A$ nhờ định lí chiếu (xem mục nhận xét sau Ví dụ 2, bài 11) như sau:"
+  },
+  {
+    "bbox": [
+      477,
+      1197,
+      1197,
+      1335
+    ],
+    "category": "Formula",
+    "text": "$$\n\\begin{aligned}\nA &= \\overline{P} \\cdot \\overline{MN} = \\overline{P_2} \\cdot \\overline{MN} = |\\overline{P_2}| \\cdot |\\overline{MN}| \\cdot \\cos 180^\\circ \\\\\n&= -(|\\overline{P}| \\cdot \\sin 15^\\circ) \\cdot 50 \\approx -323\\,524 \\text{ (J).}\n\\end{aligned}\n$$"
+  },
+  {
+    "bbox": [
+      169,
+      2197,
+      229,
+      2230
+    ],
+    "category": "Page-footer",
+    "text": "124"
+  }
+]

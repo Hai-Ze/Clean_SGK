@@ -1,0 +1,332 @@
+[
+  {
+    "bbox": [
+      148,
+      146,
+      740,
+      198
+    ],
+    "category": "Section-header",
+    "text": "## 2. LUỸ THỬA VỚI SỐ MỮ HỮU TỈ"
+  },
+  {
+    "bbox": [
+      107,
+      217,
+      146,
+      259
+    ],
+    "category": "Picture",
+    "text": ""
+  },
+  {
+    "bbox": [
+      148,
+      217,
+      707,
+      261
+    ],
+    "category": "Section-header",
+    "text": "### H02. NHận biết khái niệm căn bậc n"
+  },
+  {
+    "bbox": [
+      148,
+      275,
+      776,
+      320
+    ],
+    "category": "List-item",
+    "text": "a) Tìm tất cả các số thực $x$ sao cho $x^2 = 4$."
+  },
+  {
+    "bbox": [
+      148,
+      334,
+      803,
+      379
+    ],
+    "category": "List-item",
+    "text": "b) Tìm tất cả các số thực $x$ sao cho $x^3 = -8$."
+  },
+  {
+    "bbox": [
+      169,
+      448,
+      1446,
+      495
+    ],
+    "category": "Text",
+    "text": "Cho số thực $a$ và số nguyên dương $n$. Số $b$ được gọi là căn bậc $n$ của số $a$ nếu $b^n = a$."
+  },
+  {
+    "bbox": [
+      148,
+      568,
+      1075,
+      662
+    ],
+    "category": "Text",
+    "text": "Nhận xét. Khi $n$ là số lẻ, mỗi số thực $a$ chỉ có một căn bậc $n$ và kí hiệu là $\\sqrt[n]{a}$. Căn bậc 1 của số $a$ chính là $a$."
+  },
+  {
+    "bbox": [
+      148,
+      681,
+      1077,
+      837
+    ],
+    "category": "Text",
+    "text": "Khi $n$ là số ch, mỗi số thực dương có đúng hai căn bậc $n$ là hai số đối nhau, giá trị dương kí hiệu là $\\sqrt[n]{a}$ (gọi là căn số học bậc $n$ của $a$), giá trị âm kí hiệu là $-\\sqrt[n]{a}$."
+  },
+  {
+    "bbox": [
+      1149,
+      602,
+      1379,
+      652
+    ],
+    "category": "Formula",
+    "text": "$$ \\sqrt[3]{0} = 0 (n \\in \\mathbb{N}^*). $$"
+  },
+  {
+    "bbox": [
+      1219,
+      725,
+      1453,
+      934
+    ],
+    "category": "Picture",
+    "text": ""
+  },
+  {
+    "bbox": [
+      115,
+      876,
+      188,
+      949
+    ],
+    "category": "Picture",
+    "text": ""
+  },
+  {
+    "bbox": [
+      194,
+      897,
+      781,
+      942
+    ],
+    "category": "Text",
+    "text": "Số âm có căn bậc ch không? Vì sao?"
+  },
+  {
+    "bbox": [
+      107,
+      1020,
+      146,
+      1061
+    ],
+    "category": "Picture",
+    "text": ""
+  },
+  {
+    "bbox": [
+      148,
+      1012,
+      484,
+      1061
+    ],
+    "category": "Text",
+    "text": "Ví dụ 2. Tính: a) $\\sqrt[3]{-64}$;"
+  },
+  {
+    "bbox": [
+      148,
+      1079,
+      217,
+      1115
+    ],
+    "category": "Text",
+    "text": "Giải"
+  },
+  {
+    "bbox": [
+      148,
+      1121,
+      498,
+      1180
+    ],
+    "category": "Formula",
+    "text": "$$ a) \\sqrt[3]{-64} = \\sqrt[3]{(-4)^3} = -4. $$"
+  },
+  {
+    "bbox": [
+      801,
+      985,
+      927,
+      1077
+    ],
+    "category": "Formula",
+    "text": "$$ b) \\sqrt[4]{\\frac{1}{16}}. $$"
+  },
+  {
+    "bbox": [
+      801,
+      1097,
+      1123,
+      1200
+    ],
+    "category": "Formula",
+    "text": "$$ b) \\sqrt[4]{\\frac{1}{16}} = \\sqrt[4]{\\left(\\frac{1}{2}\\right)^4} = \\frac{1}{2}. $$"
+  },
+  {
+    "bbox": [
+      107,
+      1269,
+      146,
+      1310
+    ],
+    "category": "Picture",
+    "text": ""
+  },
+  {
+    "bbox": [
+      148,
+      1261,
+      564,
+      1310
+    ],
+    "category": "Text",
+    "text": "Lpolation tập 2. Tính: a) $\\sqrt[3]{-125}$;"
+  },
+  {
+    "bbox": [
+      801,
+      1240,
+      921,
+      1332
+    ],
+    "category": "Formula",
+    "text": "$$ b) \\sqrt[4]{\\frac{1}{81}}. $$"
+  },
+  {
+    "bbox": [
+      107,
+      1351,
+      146,
+      1392
+    ],
+    "category": "Picture",
+    "text": ""
+  },
+  {
+    "bbox": [
+      148,
+      1351,
+      758,
+      1395
+    ],
+    "category": "Section-header",
+    "text": "### H03. NHận biết tính chất của căn bậc n"
+  },
+  {
+    "bbox": [
+      148,
+      1401,
+      805,
+      1454
+    ],
+    "category": "List-item",
+    "text": "a) Tính và so sánh: $\\sqrt[3]{-8} \\cdot \\sqrt[3]{27}$ và $\\sqrt[3]{(-8) \\cdot 27}$."
+  },
+  {
+    "bbox": [
+      148,
+      1478,
+      663,
+      1574
+    ],
+    "category": "List-item",
+    "text": "b) Tính và so sánh: $\\frac{\\sqrt[3]{-8}}{\\sqrt[3]{27}}$ và $\\sqrt[3]{\\frac{-8}{27}}$."
+  },
+  {
+    "bbox": [
+      264,
+      1608,
+      1161,
+      1653
+    ],
+    "category": "Text",
+    "text": "Giả sử $n, k$ là các số nguyên dương, $m$ là số nguyên. Khi đó:"
+  },
+  {
+    "bbox": [
+      366,
+      1665,
+      582,
+      1714
+    ],
+    "category": "Formula",
+    "text": "$$ \\sqrt[n]{a} \\cdot \\sqrt[n]{b} = \\sqrt[n]{ab}; $$"
+  },
+  {
+    "bbox": [
+      366,
+      1730,
+      522,
+      1826
+    ],
+    "category": "Formula",
+    "text": "$$ \\frac{\\sqrt[n]{a}}{\\sqrt[n]{b}} = \\sqrt[n]{\\frac{a}{b}}; $$"
+  },
+  {
+    "bbox": [
+      366,
+      1839,
+      572,
+      1893
+    ],
+    "category": "Formula",
+    "text": "$$ (\\sqrt[n]{a})^m = \\sqrt[n]{a^m}; $$"
+  },
+  {
+    "bbox": [
+      362,
+      1908,
+      695,
+      2008
+    ],
+    "category": "Formula",
+    "text": "$$ \\sqrt[n]{a^n} = \\begin{cases} a & \\text{khi } n \\text{ lẻ} \\\\ |a| & \\text{khi } n \\text{ ch} \\end{cases}; $$"
+  },
+  {
+    "bbox": [
+      366,
+      2035,
+      532,
+      2089
+    ],
+    "category": "Formula",
+    "text": "$$ \\sqrt[k]{\\sqrt[n]{a}} = \\sqrt[n]{a}. $$"
+  },
+  {
+    "bbox": [
+      298,
+      2102,
+      963,
+      2148
+    ],
+    "category": "Text",
+    "text": "(Giả thiết các biểu thức ở trên đều có nghĩa)."
+  },
+  {
+    "bbox": [
+      102,
+      2205,
+      124,
+      2237
+    ],
+    "category": "Page-footer",
+    "text": "6"
+  }
+]

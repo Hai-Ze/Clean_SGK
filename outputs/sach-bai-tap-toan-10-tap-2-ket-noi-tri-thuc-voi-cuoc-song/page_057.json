@@ -1,0 +1,192 @@
+[
+  {
+    "bbox": [
+      757,
+      183,
+      890,
+      234
+    ],
+    "category": "Page-header",
+    "text": "BÀI 25"
+  },
+  {
+    "bbox": [
+      565,
+      288,
+      1079,
+      350
+    ],
+    "category": "Section-header",
+    "text": "# NHỊ THỨC NEWTON"
+  },
+  {
+    "bbox": [
+      164,
+      402,
+      587,
+      447
+    ],
+    "category": "Section-header",
+    "text": "## A – Kiến thức cần nhớ"
+  },
+  {
+    "bbox": [
+      212,
+      473,
+      1284,
+      522
+    ],
+    "category": "Text",
+    "text": "Các công thức khai triển nhị thức Newton cho $(a + b)^4$ và $(a + b)^5$:"
+  },
+  {
+    "bbox": [
+      394,
+      549,
+      1148,
+      656
+    ],
+    "category": "Formula",
+    "text": "$$\n\\begin{aligned}\n(a + b)^4 &= C_4^0 a^4 + C_4^1 a^3 b + C_4^2 a^2 b^2 + C_4^3 a b^3 + C_4^4 b^4 \\\\\n&= a^4 + 4a^3b + 6a^2b^2 + 4ab^3 + b^4;\n\\end{aligned}\n$$"
+  },
+  {
+    "bbox": [
+      394,
+      669,
+      1294,
+      775
+    ],
+    "category": "Formula",
+    "text": "$$\n\\begin{aligned}\n(a + b)^5 &= C_5^0 a^5 + C_5^1 a^4 b + C_5^2 a^3 b^2 + C_5^3 a^2 b^3 + C_5^4 a b^4 + C_5^5 b^5 \\\\\n&= a^5 + 5a^4b + 10a^3b^2 + 10a^2b^3 + 5ab^4 + b^5.\n\\end{aligned}\n$$"
+  },
+  {
+    "bbox": [
+      164,
+      829,
+      337,
+      878
+    ],
+    "category": "Section-header",
+    "text": "## B – Ví dụ"
+  },
+  {
+    "bbox": [
+      164,
+      911,
+      607,
+      959
+    ],
+    "category": "Text",
+    "text": "Ví dụ 1. Khai triển $(x + 3)^4$."
+  },
+  {
+    "bbox": [
+      164,
+      988,
+      239,
+      1025
+    ],
+    "category": "Text",
+    "text": "Giải"
+  },
+  {
+    "bbox": [
+      212,
+      1048,
+      1249,
+      1097
+    ],
+    "category": "Text",
+    "text": "Áp dụng công thức khai triển của $(a + b)^4$ với $a = x$, $b = 3$, ta có"
+  },
+  {
+    "bbox": [
+      216,
+      1124,
+      909,
+      1225
+    ],
+    "category": "Formula",
+    "text": "$$\n\\begin{aligned}\n(x + 3)^4 &= x^4 + 4x^3 \\cdot 3 + 6x^2 \\cdot 3^2 + 4x \\cdot 3^3 + 3^4 \\\\\n&= x^4 + 12x^3 + 54x^2 + 108x + 81.\n\\end{aligned}\n$$"
+  },
+  {
+    "bbox": [
+      164,
+      1257,
+      1486,
+      1396
+    ],
+    "category": "Text",
+    "text": "Ví dụ 2. Hãy sử dụng ba hạng tử đầu tiên trong khai triển của $(3 - 0,02)^5$ để tính giá trị gần đúng của $2,98^5$. Xác định sai số tuyệt đối của giá trị gần đúng nhận được."
+  },
+  {
+    "bbox": [
+      164,
+      1421,
+      239,
+      1458
+    ],
+    "category": "Text",
+    "text": "Giải"
+  },
+  {
+    "bbox": [
+      212,
+      1479,
+      616,
+      1523
+    ],
+    "category": "Text",
+    "text": "Ta có $2,98^5 = (3 - 0,02)^5$."
+  },
+  {
+    "bbox": [
+      212,
+      1541,
+      1479,
+      1589
+    ],
+    "category": "Text",
+    "text": "Sử dụng công thức khai triển $(a + b)^5$, áp dụng cho $a = 3$, $b = -0,02$, ta thu được:"
+  },
+  {
+    "bbox": [
+      218,
+      1616,
+      1180,
+      1826
+    ],
+    "category": "Formula",
+    "text": "$$\n\\begin{aligned}\n2,98^5 &= (3 - 0,02)^5 = 3^5 + 5 \\cdot 3^4 \\cdot (-0,02) + 10 \\cdot 3^3 \\cdot (-0,02)^2 + \\dots \\\\\n&= 243 - 405 \\cdot 0,02 + 270 \\cdot 0,0004 + \\dots \\\\\n&= 243 - 8,1 + 0,108 + \\dots \\\\\n&\\approx 235,008.\n\\end{aligned}\n$$"
+  },
+  {
+    "bbox": [
+      212,
+      1845,
+      1484,
+      1940
+    ],
+    "category": "Text",
+    "text": "Bằng máy tính, ta kiểm tra được rằng giá trị đúng là 235,0072823968. Như vậy, sai số tuyệt đối của giá trị gần đúng nhận được trên đây là"
+  },
+  {
+    "bbox": [
+      465,
+      1954,
+      1225,
+      1998
+    ],
+    "category": "Formula",
+    "text": "$$\n|235,0072823968 - 235,008| = 0,0007176032.\n$$"
+  },
+  {
+    "bbox": [
+      164,
+      2159,
+      206,
+      2192
+    ],
+    "category": "Page-footer",
+    "text": "56"
+  }
+]

@@ -1,0 +1,242 @@
+[
+  {
+    "bbox": [
+      148,
+      156,
+      1019,
+      199
+    ],
+    "category": "Text",
+    "text": "Xác định góc $\\alpha$ tương ứng với các pha sau của Mặt Trăng:"
+  },
+  {
+    "bbox": [
+      148,
+      210,
+      449,
+      251
+    ],
+    "category": "List-item",
+    "text": "a) $F = 0$ (trăng mới);"
+  },
+  {
+    "bbox": [
+      148,
+      259,
+      567,
+      303
+    ],
+    "category": "List-item",
+    "text": "b) $F = 0,25$ (trăng lưới liềm);"
+  },
+  {
+    "bbox": [
+      148,
+      312,
+      805,
+      397
+    ],
+    "category": "List-item",
+    "text": "c) $F = 0,5$ (trăng bán nguyệt đâu tháng hoặc trăng bán nguyệt cuối tháng);"
+  },
+  {
+    "bbox": [
+      148,
+      408,
+      449,
+      451
+    ],
+    "category": "List-item",
+    "text": "d) $F = 1$ (trăng tròn)."
+  },
+  {
+    "bbox": [
+      842,
+      243,
+      1497,
+      458
+    ],
+    "category": "Picture",
+    "text": ""
+  },
+  {
+    "bbox": [
+      148,
+      504,
+      686,
+      554
+    ],
+    "category": "Section-header",
+    "text": "## 4. PHƯƠNG TRÌNH $\\tan x = m$"
+  },
+  {
+    "bbox": [
+      106,
+      576,
+      148,
+      620
+    ],
+    "category": "Picture",
+    "text": ""
+  },
+  {
+    "bbox": [
+      148,
+      578,
+      1113,
+      622
+    ],
+    "category": "Section-header",
+    "text": "### HĐ4. NHận biết công thức nghiệm của phương trình $\\tan x = 1$"
+  },
+  {
+    "bbox": [
+      148,
+      644,
+      1499,
+      787
+    ],
+    "category": "List-item",
+    "text": "a) Quan sát Hình 1.24, hãy cho biết đường thẳng $y = 1$ cắt đồ thị hàm số $y = \\tan x$ tại mấy điểm trên khoảng $\\left(-\\frac{\\pi}{2}; \\frac{\\pi}{2}\\right)$?"
+  },
+  {
+    "bbox": [
+      218,
+      817,
+      1453,
+      1178
+    ],
+    "category": "Picture",
+    "text": ""
+  },
+  {
+    "bbox": [
+      456,
+      1199,
+      1209,
+      1239
+    ],
+    "category": "Caption",
+    "text": "Hình 1.24. Đường thẳng $y = 1$ và đồ thị hàm số $y = \\tan x$"
+  },
+  {
+    "bbox": [
+      148,
+      1257,
+      1497,
+      1302
+    ],
+    "category": "List-item",
+    "text": "b) Dựa vào tính tuần hoàn của hàm tang, hãy viết công thức nghiệm của phương trình đã cho."
+  },
+  {
+    "bbox": [
+      169,
+      1348,
+      882,
+      1389
+    ],
+    "category": "List-item",
+    "text": "- Phương trình $\\tan x = m$ có nghiệm với mọi $m$."
+  },
+  {
+    "bbox": [
+      169,
+      1390,
+      1277,
+      1523
+    ],
+    "category": "List-item",
+    "text": "- Với mọi $m \\in \\mathbb{R}$, tồn tại duy nhất $\\alpha \\in \\left(-\\frac{\\pi}{2}; \\frac{\\pi}{2}\\right)$ thoả mãn $\\tan \\alpha = m$. Khi đó $$ \\tan x = m \\Leftrightarrow \\tan x = \\tan \\alpha \\Leftrightarrow x = \\alpha + k\\pi \\ (k \\in \\mathbb{Z}). $$"
+  },
+  {
+    "bbox": [
+      148,
+      1573,
+      1003,
+      1663
+    ],
+    "category": "Text",
+    "text": "**Chú ý.** Nếu số đo của góc $\\alpha$ được cho bằng đơn vị độ thì $$ \\tan x = \\tan \\alpha^\\circ \\Leftrightarrow x = \\alpha^\\circ + k \\cdot 180^\\circ \\ (k \\in \\mathbb{Z}). $$"
+  },
+  {
+    "bbox": [
+      106,
+      1682,
+      148,
+      1725
+    ],
+    "category": "Picture",
+    "text": ""
+  },
+  {
+    "bbox": [
+      148,
+      1676,
+      1269,
+      1725
+    ],
+    "category": "Text",
+    "text": "### Ví dụ 7. các phương trình sau: a) $\\tan x = -\\sqrt{3}$; b) $\\tan x = 2$."
+  },
+  {
+    "bbox": [
+      148,
+      1742,
+      217,
+      1777
+    ],
+    "category": "Text",
+    "text": "**Giải**"
+  },
+  {
+    "bbox": [
+      148,
+      1783,
+      969,
+      1871
+    ],
+    "category": "Formula",
+    "text": "$$ \\text{a) } \\tan x = -\\sqrt{3} \\Leftrightarrow \\tan x = \\tan \\left(-\\frac{\\pi}{3}\\right) \\Leftrightarrow x = -\\frac{\\pi}{3} + k\\pi, k \\in \\mathbb{Z}. $$"
+  },
+  {
+    "bbox": [
+      148,
+      1865,
+      1018,
+      1997
+    ],
+    "category": "Formula",
+    "text": "$$ \\text{b) Gọi } \\alpha \\in \\left(-\\frac{\\pi}{2}; \\frac{\\pi}{2}\\right) \\text{ là góc thoả mãn } \\tan \\alpha = 2. \\text{ Khi đó ta có:} \\\\ \\tan x = 2 \\Leftrightarrow \\tan x = \\tan \\alpha \\Leftrightarrow x = \\alpha + k\\pi, k \\in \\mathbb{Z}. $$"
+  },
+  {
+    "bbox": [
+      106,
+      2021,
+      148,
+      2064
+    ],
+    "category": "Picture",
+    "text": ""
+  },
+  {
+    "bbox": [
+      148,
+      2013,
+      1404,
+      2062
+    ],
+    "category": "Text",
+    "text": "### Lpolation tập 4. các phương trình sau: a) $\\sqrt{3} \\tan 2x = -1$; b) $\\tan 3x + \\tan 5x = 0$."
+  },
+  {
+    "bbox": [
+      93,
+      2204,
+      135,
+      2238
+    ],
+    "category": "Page-footer",
+    "text": "36"
+  }
+]

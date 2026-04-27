@@ -1,0 +1,232 @@
+[
+  {
+    "bbox": [
+      152,
+      145,
+      725,
+      206
+    ],
+    "category": "Section-header",
+    "text": "## 1. SỐ TIỀN CỦA MỘT NIÊN KIM"
+  },
+  {
+    "bbox": [
+      152,
+      235,
+      1500,
+      481
+    ],
+    "category": "Text",
+    "text": "Niên kim là một khoản tiền được trả bằng các khoản thanh toán đều đặn. Macro dù từ “niên kim” nghĩa là các khoản thanh toán hằng năm, thực tế chúng có thể được thực hiện thanh toán nữa năm, hằng quý, hằng tháng hoặc sau những khoảng thời gian đều đặn khác. Thanh toán thường được thực hiện vào cuối khoảng thời gian thanh toán. Số tiền của một niên kim là tổng của tất cả các khoản thanh toán riêng lẻ từ thời điểm thanh toán đâu tiên cho đến khi thanh toán cuối cùng được thực hiện, cùng với tất cả tiền lãi."
+  },
+  {
+    "bbox": [
+      110,
+      494,
+      148,
+      535
+    ],
+    "category": "Picture",
+    "text": ""
+  },
+  {
+    "bbox": [
+      152,
+      494,
+      623,
+      535
+    ],
+    "category": "Section-header",
+    "text": "### HĐ1. Số tiền của một niên kim"
+  },
+  {
+    "bbox": [
+      152,
+      549,
+      1500,
+      636
+    ],
+    "category": "Text",
+    "text": "Bác Lan gửi đều đặn 10 triệu đồng vào ngày đâu mỗi tháng trong vòng 5 năm vào một tài khoản tích luỹ hưởng lãi suất 6% mỗi năm, theo hình thức tính lãi kép hằng tháng."
+  },
+  {
+    "bbox": [
+      152,
+      647,
+      1172,
+      692
+    ],
+    "category": "Text",
+    "text": "a) Tính số tiền có trong tài khoản vào cuối kì thứ nhất, cuối kì thứ hai."
+  },
+  {
+    "bbox": [
+      152,
+      704,
+      902,
+      749
+    ],
+    "category": "Text",
+    "text": "b) Tính số tiền có trong tài khoản vào cuối kì thứ $n$."
+  },
+  {
+    "bbox": [
+      152,
+      762,
+      1159,
+      807
+    ],
+    "category": "Text",
+    "text": "c) Tính số tiền có trong tài khoản ngay sau lần thanh toán cuối cùng."
+  },
+  {
+    "bbox": [
+      152,
+      820,
+      1500,
+      985
+    ],
+    "category": "Text",
+    "text": "Nói chung, khoản thanh toán theo niên kim được gọi là tiền thuê định kì và kí hiệu là $R$. Gọi $i$ là lãi suất trong mỗi khoảng thời gian thanh toán và gọi $n$ là số lần trả. chúng ta luôn giả thiết rằng khoảng thời gian tính lãi kép bằng thời gian giữa các lần thanh toán. Bằng cách lập luận tương tự như trong HĐ1, chúng ta thấy rằng số tiền $A_f$ của một niên kim là"
+  },
+  {
+    "bbox": [
+      513,
+      998,
+      1136,
+      1047
+    ],
+    "category": "Formula",
+    "text": "$$ A_f = R + R(1+i) + R(1+i)^2 + \\dots + R(1+i)^{n-1} $$"
+  },
+  {
+    "bbox": [
+      152,
+      1058,
+      1500,
+      1143
+    ],
+    "category": "Text",
+    "text": "Vì đây là tổng của $n$ số hàng đâu tiên của một cấp số nhân với số hàng đâu tiên $a = R$ và công bội $r = 1 + i$, nên ta có"
+  },
+  {
+    "bbox": [
+      170,
+      1189,
+      491,
+      1227
+    ],
+    "category": "Section-header",
+    "text": "#### Số tiền của niên kim"
+  },
+  {
+    "bbox": [
+      170,
+      1233,
+      1481,
+      1323
+    ],
+    "category": "Text",
+    "text": "Số tiền $A_f$ của một niên kim bao gồm $n$ khoản thanh toán đều đặn bằng nhau và bằng $R$ với lãi suất $i$ trong mỗi khoảng thời gian được cho bởi"
+  },
+  {
+    "bbox": [
+      694,
+      1336,
+      951,
+      1420
+    ],
+    "category": "Formula",
+    "text": "$$ A_f = R \\frac{(1+i)^n - 1}{i} $$"
+  },
+  {
+    "bbox": [
+      106,
+      1487,
+      148,
+      1528
+    ],
+    "category": "Picture",
+    "text": ""
+  },
+  {
+    "bbox": [
+      152,
+      1484,
+      1497,
+      1569
+    ],
+    "category": "Text",
+    "text": "Vận dụng 1. Anh Bình cần đâu tư bao nhiêu tiền hằng tháng với lãi suất 9% mỗi năm, theo hình thức tính lãi kép hằng tháng, để có 200 triệu đồng sau hai năm?"
+  },
+  {
+    "bbox": [
+      152,
+      1612,
+      894,
+      1668
+    ],
+    "category": "Section-header",
+    "text": "## 2. GIÁ TRỊ HIỆN TẠI CỦA MỘT NIÊN KIM"
+  },
+  {
+    "bbox": [
+      152,
+      1679,
+      1500,
+      1924
+    ],
+    "category": "Text",
+    "text": "Nếu bạn nhận được 100 triệu đồng trong vòng 5 năm kể từ bây giờ, nó sẽ có giá trị thấp hơn nhiều so với việc nếu bạn nhận được 100 triệu đồng ngay bây giờ. Điều này là do số tiền lãi mà bạn có thể tích lũy trong 5 năm tới nếu bạn đâu tư số tiền đó ngay bây giờ. Bạn sẽ chấp nhận số tiền nhỏ hơn nào bây giờ thay vì việc nhận 100 triệu đồng trong 5 năm tới? Đây là số tiền, cùng với tiền lãi, sẽ trị giá 100 triệu đồng trong 5 năm tới. Số tiền này được gọi là giá trị hiện tại."
+  },
+  {
+    "bbox": [
+      106,
+      1938,
+      148,
+      1979
+    ],
+    "category": "Picture",
+    "text": ""
+  },
+  {
+    "bbox": [
+      152,
+      1938,
+      859,
+      1981
+    ],
+    "category": "Section-header",
+    "text": "### HĐ2. NHẬN BIẾT GIÁ TRỊ HIỆN TẠI CỦA MỘT SỐ TIỀN"
+  },
+  {
+    "bbox": [
+      152,
+      1994,
+      1500,
+      2080
+    ],
+    "category": "Text",
+    "text": "Giả sử một người gửi tiếtniêm với lãi suất không đổi 6% một năm, theo hình thức tính lãi kép hằng quý."
+  },
+  {
+    "bbox": [
+      152,
+      2091,
+      1332,
+      2136
+    ],
+    "category": "Text",
+    "text": "a) Tính lãi suất $i$ trong mỗi quý và số khoảng thời gian tính lãi trong vòng 5 năm."
+  },
+  {
+    "bbox": [
+      87,
+      2204,
+      143,
+      2238
+    ],
+    "category": "Page-footer",
+    "text": "126"
+  }
+]

@@ -1,0 +1,190 @@
+[
+  {
+    "bbox": [
+      106,
+      179,
+      1503,
+      276
+    ],
+    "category": "Text",
+    "text": "Luyên tập 8. (H.5.8) Trong không gian Oxyz, cho mặt phẳng ($\\alpha$) không đi qua gốc toạ độ và cắt ba trục Ox, Oy, Oz tương ứng tại các điểm $A(a; 0; 0)$, $B(0; b; 0)$, $C(0; 0; c)$ ($a, b, c \\neq 0$)."
+  },
+  {
+    "bbox": [
+      594,
+      321,
+      1019,
+      726
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      151,
+      772,
+      888,
+      817
+    ],
+    "category": "Text",
+    "text": "Chứng minh rằng mặt phẳng ($\\alpha$) có phương trình:"
+  },
+  {
+    "bbox": [
+      728,
+      847,
+      929,
+      923
+    ],
+    "category": "Formula",
+    "text": "$$ \\frac{x}{a} + \\frac{y}{b} + \\frac{z}{c} = 1. $$"
+  },
+  {
+    "bbox": [
+      151,
+      960,
+      1230,
+      1005
+    ],
+    "category": "Text",
+    "text": "(Phương trình trên được gọi là phương trình mặt phẳng theo đoạn chắn)."
+  },
+  {
+    "bbox": [
+      106,
+      1058,
+      1499,
+      1141
+    ],
+    "category": "Text",
+    "text": "Vận dụng 2. Trong tình huống mở đầu, hãy thực hiện các bước sau và trả lời câu hỏi đã được nêu ra."
+  },
+  {
+    "bbox": [
+      151,
+      1152,
+      1491,
+      1226
+    ],
+    "category": "Text",
+    "text": "a) Xác định toạ độ của vị trí $M_1, M_2, M_3$ của vật tương ứng với các thời điểm $t = 0, t = \\frac{\\pi}{2}, t = \\pi$."
+  },
+  {
+    "bbox": [
+      151,
+      1226,
+      1491,
+      1275
+    ],
+    "category": "Text",
+    "text": "b) Chứng minh rằng $M_1, M_2, M_3$ không thẳng hàng và viết phương trình mặt phẳng ($M_1M_2M_3$)."
+  },
+  {
+    "bbox": [
+      151,
+      1286,
+      1462,
+      1334
+    ],
+    "category": "Text",
+    "text": "c) Vị trí $M(\\cos t - \\sin t; \\cos t + \\sin t; \\cos t)$ có luôn thuộc mặt phẳng ($M_1M_2M_3$) hay không?"
+  },
+  {
+    "bbox": [
+      151,
+      1425,
+      1134,
+      1483
+    ],
+    "category": "Section-header",
+    "text": "## 4. ĐIỀU KIỆN ĐỀ HAI MẠT PHẢNG VUÔNG GÓC VỚI NHAU"
+  },
+  {
+    "bbox": [
+      106,
+      1513,
+      904,
+      1560
+    ],
+    "category": "Text",
+    "text": "HĐ8. Tim điều kiện để hai mặt phẳng vuông góc"
+  },
+  {
+    "bbox": [
+      151,
+      1573,
+      798,
+      1619
+    ],
+    "category": "Text",
+    "text": "Trong không gian Oxyz, cho hai mặt phẳng:"
+  },
+  {
+    "bbox": [
+      196,
+      1636,
+      977,
+      1680
+    ],
+    "category": "Formula",
+    "text": "$$ (\\alpha) : Ax + By + Cz + D = 0, (\\beta) : A'x + B'y + C'z + D' = 0, $$"
+  },
+  {
+    "bbox": [
+      151,
+      1691,
+      1024,
+      1780
+    ],
+    "category": "Text",
+    "text": "với hai vecto pháp tuyến $\\vec{n} = (A; B; C)$, $\\vec{n'} = (A'; B'; C')$ tương ứng."
+  },
+  {
+    "bbox": [
+      151,
+      1801,
+      1032,
+      1895
+    ],
+    "category": "Text",
+    "text": "a) Góc giữa hai mặt phẳng ($\\alpha$), ($\\beta$) và góc giữa hai giá của $\\vec{n}, \\vec{n'}$ có mối quan hệ gì?"
+  },
+  {
+    "bbox": [
+      151,
+      1916,
+      1032,
+      2010
+    ],
+    "category": "Text",
+    "text": "b) Hai mặt phẳng ($\\alpha$) và ($\\beta$) vuông góc với nhau khi và chỉ khi hai vecto pháp tuyến tương ứng $\\vec{n}, \\vec{n'}$ có mối quan hệ gì?"
+  },
+  {
+    "bbox": [
+      1090,
+      1580,
+      1468,
+      1761
+    ],
+    "category": "Text",
+    "text": "Góc giữa hai mặt phẳng bằng góc giữa hai đường thẳng bất kì tương ứng vuông góc với hai mặt phẳng đó."
+  },
+  {
+    "bbox": [
+      1181,
+      1817,
+      1395,
+      2066
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      1510,
+      2208,
+      1549,
+      2241
+    ],
+    "category": "Page-footer",
+    "text": "35"
+  }
+]

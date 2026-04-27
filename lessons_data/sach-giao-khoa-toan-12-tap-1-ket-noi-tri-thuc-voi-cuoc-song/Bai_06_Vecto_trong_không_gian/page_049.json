@@ -1,0 +1,322 @@
+[
+  {
+    "bbox": [
+      107,
+      154,
+      1032,
+      200
+    ],
+    "category": "Section-header",
+    "text": "Ví dụ 1. Cho diện ABCD có độ dài mỗi cạnh bằng 1 (H.2.5)."
+  },
+  {
+    "bbox": [
+      150,
+      210,
+      1035,
+      303
+    ],
+    "category": "List-item",
+    "text": "a) Có bao nhiêu vecto có điểm đâu là A và điểm cuối là một trong các đỉnh còn lại của diện?"
+  },
+  {
+    "bbox": [
+      150,
+      319,
+      1035,
+      413
+    ],
+    "category": "List-item",
+    "text": "b) Trong các vecto tìm được ở câu a, những vecto nào có giá nằm trong mặt phẳng (ABC)?"
+  },
+  {
+    "bbox": [
+      150,
+      430,
+      855,
+      472
+    ],
+    "category": "List-item",
+    "text": "c) Tính độ dài của các vecto tìm được ở câu a."
+  },
+  {
+    "bbox": [
+      150,
+      492,
+      219,
+      528
+    ],
+    "category": "Text",
+    "text": "Giải"
+  },
+  {
+    "bbox": [
+      150,
+      543,
+      651,
+      589
+    ],
+    "category": "List-item",
+    "text": "a) Có ba vecto là $\\overline{AB}$, $\\overline{AC}$ và $\\overline{AD}$."
+  },
+  {
+    "bbox": [
+      150,
+      600,
+      1035,
+      696
+    ],
+    "category": "List-item",
+    "text": "b) Trong ba vecto $\\overline{AB}$, $\\overline{AC}$ và $\\overline{AD}$ chỉ có hai vecto $\\overline{AB}$ và $\\overline{AC}$ có giá nằm trong mặt phẳng (ABC)."
+  },
+  {
+    "bbox": [
+      150,
+      709,
+      1035,
+      809
+    ],
+    "category": "List-item",
+    "text": "c) Vì diện ABCD có độ dài mỗi cạnh bằng 1 nên $|\\overline{AB}| = |\\overline{AC}| = |\\overline{AD}| = 1$."
+  },
+  {
+    "bbox": [
+      1098,
+      131,
+      1493,
+      583
+    ],
+    "category": "Picture",
+    "text": ""
+  },
+  {
+    "bbox": [
+      1254,
+      600,
+      1375,
+      633
+    ],
+    "category": "Caption",
+    "text": "Hình 2.5"
+  },
+  {
+    "bbox": [
+      107,
+      843,
+      1032,
+      887
+    ],
+    "category": "Section-header",
+    "text": "Lpolation tập 1. Cho hình lập phương ABCD.A'B'C'D' (H.2.6)."
+  },
+  {
+    "bbox": [
+      150,
+      900,
+      602,
+      946
+    ],
+    "category": "Text",
+    "text": "Trong các vecto $\\overline{AC}$, $\\overline{AD}$, $\\overline{AD'}$:"
+  },
+  {
+    "bbox": [
+      150,
+      961,
+      1035,
+      1005
+    ],
+    "category": "List-item",
+    "text": "a) Hai vecto nào có giá cùng nằm trong mặt phẳng (ABCD)?"
+  },
+  {
+    "bbox": [
+      150,
+      1020,
+      644,
+      1062
+    ],
+    "category": "List-item",
+    "text": "b) Hai vecto nào có cùng độ dài?"
+  },
+  {
+    "bbox": [
+      1075,
+      678,
+      1521,
+      1057
+    ],
+    "category": "Picture",
+    "text": ""
+  },
+  {
+    "bbox": [
+      1214,
+      1062,
+      1335,
+      1095
+    ],
+    "category": "Caption",
+    "text": "Hình 2.6"
+  },
+  {
+    "bbox": [
+      107,
+      1090,
+      1035,
+      1225
+    ],
+    "category": "Section-header",
+    "text": "HĐ2. Hình thành khái niệm hai vecto cùng phương, cùng hướng/ngược hướng, hai vecto bằng nhau trong không gian"
+  },
+  {
+    "bbox": [
+      150,
+      1241,
+      701,
+      1283
+    ],
+    "category": "Text",
+    "text": "Cho hình hợp ABCD.A'B'C'D' (H.2.7)."
+  },
+  {
+    "bbox": [
+      150,
+      1306,
+      808,
+      1354
+    ],
+    "category": "List-item",
+    "text": "a) So sánh độ dài của hai vecto $\\overline{AB}$ và $\\overline{D'C'}$."
+  },
+  {
+    "bbox": [
+      150,
+      1379,
+      818,
+      1425
+    ],
+    "category": "List-item",
+    "text": "b) NHận xét về giá của hai vecto $\\overline{AB}$ và $\\overline{D'C'}$."
+  },
+  {
+    "bbox": [
+      150,
+      1450,
+      887,
+      1538
+    ],
+    "category": "List-item",
+    "text": "c) Hai vecto $\\overline{AB}$ và $\\overline{D'C'}$ có cùng phương không? Có cùng hướng không?"
+  },
+  {
+    "bbox": [
+      1075,
+      1151,
+      1514,
+      1456
+    ],
+    "category": "Picture",
+    "text": ""
+  },
+  {
+    "bbox": [
+      1238,
+      1479,
+      1357,
+      1512
+    ],
+    "category": "Caption",
+    "text": "Hình 2.7"
+  },
+  {
+    "bbox": [
+      150,
+      1571,
+      1499,
+      1664
+    ],
+    "category": "Text",
+    "text": "Tương tự như trường hợp của vecto trong mặt phẳng, ta có các khái niệm sau đối với vecto trong không gian:"
+  },
+  {
+    "bbox": [
+      170,
+      1701,
+      1425,
+      1743
+    ],
+    "category": "List-item",
+    "text": "- Hai vecto được gọi là cùng phương nếu chúng có giá song song hoặc trùng nhau."
+  },
+  {
+    "bbox": [
+      170,
+      1754,
+      1272,
+      1796
+    ],
+    "category": "List-item",
+    "text": "- Nếu hai vecto cùng phương thì chúng cùng hướng hoặc ngược hướng."
+  },
+  {
+    "bbox": [
+      170,
+      1805,
+      1484,
+      1897
+    ],
+    "category": "List-item",
+    "text": "- Hai vecto $\\vec{a}$ và $\\vec{b}$ được gọi là bằng nhau, kí hiệu $\\vec{a} = \\vec{b}$, nếu chúng có cùng độ dài và cùng hướng."
+  },
+  {
+    "bbox": [
+      107,
+      1913,
+      179,
+      1988
+    ],
+    "category": "Picture",
+    "text": ""
+  },
+  {
+    "bbox": [
+      194,
+      1942,
+      1397,
+      1986
+    ],
+    "category": "Text",
+    "text": "Nếu hai vecto cùng bằng một vecto thứ ba thì hai vecto đó có bằng nhau không?"
+  },
+  {
+    "bbox": [
+      150,
+      2003,
+      1502,
+      2096
+    ],
+    "category": "Text",
+    "text": "Chú ý. Tương tự như vecto trong mặt phẳng, ta có tính chất và các quy ước sau đối với vecto trong không gian:"
+  },
+  {
+    "bbox": [
+      194,
+      2112,
+      1502,
+      2202
+    ],
+    "category": "List-item",
+    "text": "- Trong không gian, với mỗi điểm O và vecto $\\vec{a}$ cho trước, có duy nhất điểm M sao cho $\\overline{OM} = \\vec{a}$."
+  },
+  {
+    "bbox": [
+      1510,
+      2211,
+      1550,
+      2244
+    ],
+    "category": "Page-footer",
+    "text": "47"
+  }
+]

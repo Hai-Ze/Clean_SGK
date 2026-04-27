@@ -1,0 +1,311 @@
+[
+  {
+    "bbox": [
+      177,
+      233,
+      359,
+      314
+    ],
+    "category": "Page-header",
+    "text": "Bài 16"
+  },
+  {
+    "bbox": [
+      616,
+      233,
+      1051,
+      306
+    ],
+    "category": "Page-header",
+    "text": "HÀM SỐ BẬC HAI"
+  },
+  {
+    "bbox": [
+      260,
+      475,
+      466,
+      521
+    ],
+    "category": "Section-header",
+    "text": "THUẬT NGỮ"
+  },
+  {
+    "bbox": [
+      260,
+      532,
+      505,
+      566
+    ],
+    "category": "List-item",
+    "text": "- Hàm số bậc hai"
+  },
+  {
+    "bbox": [
+      260,
+      583,
+      450,
+      617
+    ],
+    "category": "List-item",
+    "text": "- Bảng giá trị"
+  },
+  {
+    "bbox": [
+      260,
+      634,
+      404,
+      664
+    ],
+    "category": "List-item",
+    "text": "- Parabol"
+  },
+  {
+    "bbox": [
+      260,
+      683,
+      363,
+      713
+    ],
+    "category": "List-item",
+    "text": "- Đỉnh"
+  },
+  {
+    "bbox": [
+      260,
+      732,
+      480,
+      767
+    ],
+    "category": "List-item",
+    "text": "- Trục đối xứng"
+  },
+  {
+    "bbox": [
+      652,
+      469,
+      996,
+      518
+    ],
+    "category": "Section-header",
+    "text": "KIỂN THỨC, KĨ NĂNG"
+  },
+  {
+    "bbox": [
+      652,
+      532,
+      1030,
+      566
+    ],
+    "category": "List-item",
+    "text": "- NHận biết hàm số bậc hai."
+  },
+  {
+    "bbox": [
+      652,
+      581,
+      1219,
+      617
+    ],
+    "category": "List-item",
+    "text": "- thiết lập bảng giá trị của hàm số bậc hai."
+  },
+  {
+    "bbox": [
+      652,
+      630,
+      1346,
+      668
+    ],
+    "category": "List-item",
+    "text": "- Vẽ parabol (parabola) là đồ thị của hàm số bậc hai."
+  },
+  {
+    "bbox": [
+      652,
+      681,
+      1426,
+      751
+    ],
+    "category": "List-item",
+    "text": "- NHận biết các yếu tố cơ bản của đường parabol như định, trục đối xứng."
+  },
+  {
+    "bbox": [
+      652,
+      764,
+      1426,
+      834
+    ],
+    "category": "List-item",
+    "text": "- NHận biết và giải thích các tính chất của hàm số bậc hai thông qua đồ thị."
+  },
+  {
+    "bbox": [
+      652,
+      846,
+      1426,
+      917
+    ],
+    "category": "List-item",
+    "text": "- Vận dụng kiến thức về hàm số bậc hai và đồ thị vào giải quyết bài toán thực tiễn."
+  },
+  {
+    "bbox": [
+      182,
+      996,
+      1021,
+      1169
+    ],
+    "category": "Text",
+    "text": "Bác Việt có một tấm mind map hình chữ nhật dài 20 m. Bác muốn dùng tấm mind map này rào chắn ba mặt áp bên bờ tường của khu vường nhà mình thành một mành đất hình chữ nhật để trồng rau."
+  },
+  {
+    "bbox": [
+      182,
+      1178,
+      1021,
+      1262
+    ],
+    "category": "Text",
+    "text": "Hỏi hai cột góc hàng rào cần phải cắm cách bờ tường bao xa để mành đất được rào chắn của bác có diện tích lớn nhất?"
+  },
+  {
+    "bbox": [
+      1064,
+      999,
+      1442,
+      1314
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      1201,
+      1332,
+      1311,
+      1361
+    ],
+    "category": "Caption",
+    "text": "Hình 6.8"
+  },
+  {
+    "bbox": [
+      182,
+      1378,
+      696,
+      1431
+    ],
+    "category": "Section-header",
+    "text": "1. KHÁI NIỆM HÀM SỐ BẬC HAI"
+  },
+  {
+    "bbox": [
+      142,
+      1456,
+      1463,
+      1542
+    ],
+    "category": "Text",
+    "text": "H01. Xét bài toán rào vường ở tình huống mở đầu. Gọi x mét ($0 < x < 10$) là khoảng cách từ điểm cắm cọc đến bờ tường (H.6.8). Hãy tính theo x:"
+  },
+  {
+    "bbox": [
+      182,
+      1551,
+      652,
+      1591
+    ],
+    "category": "Text",
+    "text": "a) độ dài cạnh $PQ$ của mành đất."
+  },
+  {
+    "bbox": [
+      182,
+      1602,
+      835,
+      1643
+    ],
+    "category": "Text",
+    "text": "b) Diện tích $S(x)$ của mành đất được rào chắn."
+  },
+  {
+    "bbox": [
+      224,
+      1654,
+      750,
+      1696
+    ],
+    "category": "Text",
+    "text": "Ở đây ta tính được $S(x) = -2x^2 + 20x$."
+  },
+  {
+    "bbox": [
+      224,
+      1707,
+      1367,
+      1749
+    ],
+    "category": "Text",
+    "text": "Đây là một hàm số cho bởi công thức và gọi là một hàm số bậc hai của biến số $x$."
+  },
+  {
+    "bbox": [
+      224,
+      1781,
+      457,
+      1823
+    ],
+    "category": "Text",
+    "text": "Tổng quát, ta có"
+  },
+  {
+    "bbox": [
+      224,
+      1847,
+      848,
+      1888
+    ],
+    "category": "Text",
+    "text": "Hàm số bậc hai là hàm số cho bởi công thức"
+  },
+  {
+    "bbox": [
+      724,
+      1902,
+      945,
+      1943
+    ],
+    "category": "Formula",
+    "text": "$$\ny = ax^2 + bx + c,\n$$"
+  },
+  {
+    "bbox": [
+      224,
+      1954,
+      938,
+      1996
+    ],
+    "category": "Text",
+    "text": "trong đó $x$ là biến số, $a, b, c$ là các hằng số và $a \\neq 0$."
+  },
+  {
+    "bbox": [
+      224,
+      2013,
+      764,
+      2053
+    ],
+    "category": "Text",
+    "text": "Tập xác định của hàm số bậc hai là $\\mathbb{R}$."
+  },
+  {
+    "bbox": [
+      1479,
+      2154,
+      1508,
+      2185
+    ],
+    "category": "Page-footer",
+    "text": "11"
+  }
+]

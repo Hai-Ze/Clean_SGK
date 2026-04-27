@@ -1,0 +1,172 @@
+[
+  {
+    "bbox": [
+      135,
+      145,
+      1532,
+      304
+    ],
+    "category": "Text",
+    "text": "Bước 2. Chọn một đại lượng thích hợp nào đó, ki hiệu là $x$, và biểu thị các đại lượng khác ở Bước 1 theo $x$. Khi đó, đại lượng $Q$ sẽ là hàm của một biến $x$. Tìm tập xác định của hàm $Q = Q(x)$."
+  },
+  {
+    "bbox": [
+      140,
+      312,
+      1530,
+      422
+    ],
+    "category": "Text",
+    "text": "Bước 3. Tìm giá trị lớn nhất hoặc giá trị nhỏ nhất của hàm số $Q = Q(x)$ bằng các phương pháp đã biết và kết luận."
+  },
+  {
+    "bbox": [
+      95,
+      466,
+      274,
+      522
+    ],
+    "category": "Section-header",
+    "text": "## B. Vi dụ"
+  },
+  {
+    "bbox": [
+      95,
+      549,
+      833,
+      606
+    ],
+    "category": "Text",
+    "text": "### Vi dụ 1. (Vận dụng trong bài toán thực tế)"
+  },
+  {
+    "bbox": [
+      95,
+      612,
+      1064,
+      722
+    ],
+    "category": "Text",
+    "text": "Tìm thể tích lớn nhất của hình nón nội tiếp được trong hình cầu có bán kinh bằng 3 (xem hình vỡ)."
+  },
+  {
+    "bbox": [
+      1118,
+      546,
+      1520,
+      947
+    ],
+    "category": "Picture",
+    "text": ""
+  },
+  {
+    "bbox": [
+      105,
+      738,
+      185,
+      782
+    ],
+    "category": "Text",
+    "text": "Giải"
+  },
+  {
+    "bbox": [
+      154,
+      802,
+      1064,
+      955
+    ],
+    "category": "Text",
+    "text": "Theo ki hiệu trong hình bên, ta có thể tích của hình nón là $V = \\frac{1}{3}(3 + y)\\pi x^2$."
+  },
+  {
+    "bbox": [
+      158,
+      982,
+      1520,
+      1078
+    ],
+    "category": "Formula",
+    "text": "$$ \\text{Do } x^2 + y^2 = 9 \\text{ nên } V = \\frac{1}{3}\\pi(3 + y)(9 - y^2) = \\frac{1}{3}\\pi(-y^3 - 3y^2 + 9y + 27), \\quad 0 \\le y < 3. $$"
+  },
+  {
+    "bbox": [
+      158,
+      1101,
+      1509,
+      1196
+    ],
+    "category": "Formula",
+    "text": "$$ \\text{Ta có: } V' = \\frac{1}{3}\\pi(-3y^2 - 6y + 9) = \\pi(-y^2 - 2y + 3); \\quad V' = 0 \\Leftrightarrow y = 1 \\text{ (do } y \\ge 0). $$"
+  },
+  {
+    "bbox": [
+      161,
+      1212,
+      659,
+      1265
+    ],
+    "category": "Text",
+    "text": "Bảng biến thiên của hàm số:"
+  },
+  {
+    "bbox": [
+      282,
+      1279,
+      1351,
+      1638
+    ],
+    "category": "Table",
+    "text": "<table><tr><td>y</td><td>0</td><td>1</td><td>3</td></tr><tr><td>V'</td><td>+</td><td>0</td><td>-</td></tr><tr><td>V</td><td>9</td><td>32/3</td><td>0</td></tr></table>"
+  },
+  {
+    "bbox": [
+      158,
+      1650,
+      1527,
+      1806
+    ],
+    "category": "Text",
+    "text": "Vậy thể tích lớn nhất của hình nón nội tiếp được trong hình cầu có bán kinh bằng 3 là $\\frac{32\\pi}{3}$."
+  },
+  {
+    "bbox": [
+      107,
+      1843,
+      648,
+      1893
+    ],
+    "category": "Text",
+    "text": "### Vi dụ 2 (Vận dụng trong Vật lí)"
+  },
+  {
+    "bbox": [
+      107,
+      1905,
+      1044,
+      2168
+    ],
+    "category": "Text",
+    "text": "Độ bền $S$ của dầm gỗ hình chữ nhật tỉ lệ với tích của chiều rộng $w$ và bình phương chiều sâu $d$ của nó (xem hình vỡ). Tìm kích thước của dầm gỗ bền nhất có thể được cắt từ một khúc gỗ hình trụ có đường kinh bằng 12 inch."
+  },
+  {
+    "bbox": [
+      1100,
+      1843,
+      1496,
+      2237
+    ],
+    "category": "Picture",
+    "text": ""
+  },
+  {
+    "bbox": [
+      114,
+      2258,
+      158,
+      2296
+    ],
+    "category": "Page-footer",
+    "text": "28"
+  }
+]

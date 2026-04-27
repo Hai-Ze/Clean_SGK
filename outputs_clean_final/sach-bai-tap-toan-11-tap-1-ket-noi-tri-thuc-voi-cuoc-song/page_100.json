@@ -1,0 +1,99 @@
+[
+  {
+    "bbox": [
+      142,
+      138,
+      1195,
+      388
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      142,
+      389,
+      1243,
+      470
+    ],
+    "category": "Text",
+    "text": "Trong hình trên, đồ thị hàm số $y = \\cos x$ là đường nét đứt còn đồ thị hàm số $y = -\\cos x$ là đường nét liền."
+  },
+  {
+    "bbox": [
+      142,
+      475,
+      261,
+      513
+    ],
+    "category": "Text",
+    "text": "b) Ta có"
+  },
+  {
+    "bbox": [
+      442,
+      520,
+      938,
+      608
+    ],
+    "category": "Formula",
+    "text": "$$ y = |\\cos x| = \\begin{cases} \\cos x & \\text{khi } \\cos x \\ge 0 \\\\ -\\cos x & \\text{khi } \\cos x < 0. \\end{cases} $$"
+  },
+  {
+    "bbox": [
+      142,
+      621,
+      1243,
+      797
+    ],
+    "category": "Text",
+    "text": "Từ đó, để vẽ đồ thị hàm số $y = |\\cos x|$ đâu tiên ta vẽ đồ thị hàm số $y = \\cos x$, sau đó giữ nguyên phần đồ thị hàm số $y = \\cos x$ ở phía trên trục Ox và lấy đối xứng qua trục Ox phần đồ thị hàm số $y = \\cos x$ ở phía dưới trục Ox. Trong hình dưới đây, đồ thị hàm số $y = |\\cos x|$ là đường nét liền."
+  },
+  {
+    "bbox": [
+      142,
+      810,
+      1195,
+      1058
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      142,
+      1061,
+      1243,
+      1231
+    ],
+    "category": "Text",
+    "text": "c) Để vẽ đồ thị hàm số $y = \\cos x + 1$, đâu tiên ta vẽ đồ thị hàm số $y = \\cos x$, sau đó dịch chuyển đồ thị này dọc theo trục Oy lên phía trên 1 đơn vị, ta được đồ thị hàm số $y = \\cos x + 1$. Trong hình dưới đây, đồ thị hàm số $y = \\cos x + 1$ là đường nét liền."
+  },
+  {
+    "bbox": [
+      142,
+      1231,
+      1195,
+      1537
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      142,
+      1547,
+      1243,
+      1713
+    ],
+    "category": "Text",
+    "text": "d) Để vẽ đồ thị hàm số $y = \\cos\\left(x + \\frac{\\pi}{2}\\right)$ đâu tiên ta vẽ đồ thị hàm số $y = \\cos x$, sau đó dịch chuyển đồ thị này dọc theo trục Ox sang bên trái $\\frac{\\pi}{2}$ đơn vị ta sẽ"
+  },
+  {
+    "bbox": [
+      1206,
+      1823,
+      1243,
+      1850
+    ],
+    "category": "Page-footer",
+    "text": "99"
+  }
+]

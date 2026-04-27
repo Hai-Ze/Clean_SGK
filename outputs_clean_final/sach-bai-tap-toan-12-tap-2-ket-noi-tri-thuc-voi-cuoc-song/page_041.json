@@ -1,0 +1,231 @@
+[
+  {
+    "bbox": [
+      126,
+      123,
+      1557,
+      279
+    ],
+    "category": "List-item",
+    "text": "6.4. Một chứa 17 viên bi đỏ, 13 viên bi xanh. An lấy ngẫu nhiên một viên bi đưa cho Bình rồi Bình lấy ngẫu nhiên tiếp một viên bi. Tính xác suất để hai viên bi Bình nhận được:"
+  },
+  {
+    "bbox": [
+      177,
+      288,
+      452,
+      341
+    ],
+    "category": "List-item",
+    "text": "a) Điều là bi đỏ;"
+  },
+  {
+    "bbox": [
+      177,
+      359,
+      654,
+      409
+    ],
+    "category": "List-item",
+    "text": "b) Là hai viên bi khác màu."
+  },
+  {
+    "bbox": [
+      126,
+      438,
+      1551,
+      551
+    ],
+    "category": "List-item",
+    "text": "6.5. Cho hai biến cố $A$ và $B$ với $P(A) > 0$, $P(B) > 0$. Chứng minh rằng nếu $P(AB) = P(A) \\cdot P(B)$ thì $A$ và $B$ độc lập."
+  },
+  {
+    "bbox": [
+      126,
+      570,
+      1302,
+      631
+    ],
+    "category": "List-item",
+    "text": "6.6. Tung con xúc xắc cân đối liên tiếp hai lần. Xét các biến cố sau:"
+  },
+  {
+    "bbox": [
+      177,
+      636,
+      1037,
+      697
+    ],
+    "category": "List-item",
+    "text": "A: “Xuất hiện mặt một chấm ở lần gieo thứ nhất”;"
+  },
+  {
+    "bbox": [
+      177,
+      702,
+      998,
+      762
+    ],
+    "category": "List-item",
+    "text": "B: “Xuất hiện mặt hai chấm ở lần gieo thứ hai”;"
+  },
+  {
+    "bbox": [
+      177,
+      767,
+      1066,
+      828
+    ],
+    "category": "List-item",
+    "text": "C: “Tổng số chấm xuất hiện ở hai lần gieo bằng 7”."
+  },
+  {
+    "bbox": [
+      177,
+      833,
+      501,
+      885
+    ],
+    "category": "Text",
+    "text": "Chứng minh rằng:"
+  },
+  {
+    "bbox": [
+      177,
+      897,
+      700,
+      952
+    ],
+    "category": "List-item",
+    "text": "a) Hai biến cố $A$ và $B$ độc lập;"
+  },
+  {
+    "bbox": [
+      177,
+      962,
+      700,
+      1016
+    ],
+    "category": "List-item",
+    "text": "b) Hai biến cố $B$ và $C$ độc lập."
+  },
+  {
+    "bbox": [
+      177,
+      1026,
+      700,
+      1080
+    ],
+    "category": "List-item",
+    "text": "c) Hai biến cố $A$ và $C$ độc lập."
+  },
+  {
+    "bbox": [
+      760,
+      1220,
+      904,
+      1272
+    ],
+    "category": "Section-header",
+    "text": "BÀI 19"
+  },
+  {
+    "bbox": [
+      628,
+      1261,
+      1037,
+      1304
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      411,
+      1335,
+      1249,
+      1463
+    ],
+    "category": "Section-header",
+    "text": "CÔNG THỨC XÁC SUẤT TOÀN PHẦN VÀ CÔNG THỨC BAYES"
+  },
+  {
+    "bbox": [
+      112,
+      1533,
+      661,
+      1589
+    ],
+    "category": "Section-header",
+    "text": "A – Kiến thức cần nhớ"
+  },
+  {
+    "bbox": [
+      112,
+      1622,
+      1055,
+      1675
+    ],
+    "category": "List-item",
+    "text": "- Cho hai biến cố $A$ và $B$. Khi đó ta có công thức sau:"
+  },
+  {
+    "bbox": [
+      522,
+      1694,
+      1178,
+      1751
+    ],
+    "category": "Formula",
+    "text": "$$ P(B) = P(A) \\cdot P(B|A) + P(\\bar{A}) \\cdot P(B|\\bar{A}). $$"
+  },
+  {
+    "bbox": [
+      159,
+      1772,
+      1178,
+      1823
+    ],
+    "category": "Text",
+    "text": "Công thức trên được gọi là công thức xác suất toàn phần."
+  },
+  {
+    "bbox": [
+      112,
+      1848,
+      1318,
+      1902
+    ],
+    "category": "List-item",
+    "text": "- Cho $A$ và $B$ là hai biến cố với $P(B) > 0$. Khi đó ta có công thức sau:"
+  },
+  {
+    "bbox": [
+      306,
+      1921,
+      1383,
+      2051
+    ],
+    "category": "Formula",
+    "text": "$$ P(A|B) = \\frac{P(A) \\cdot P(B|A)}{P(A) \\cdot P(B|A) + P(\\bar{A}) \\cdot P(B|\\bar{A})} = \\frac{P(A) \\cdot P(B|A)}{P(B)}. $$"
+  },
+  {
+    "bbox": [
+      154,
+      2075,
+      902,
+      2123
+    ],
+    "category": "Text",
+    "text": "Công thức trên có tên là công thức Bayes."
+  },
+  {
+    "bbox": [
+      1488,
+      2242,
+      1530,
+      2275
+    ],
+    "category": "Page-footer",
+    "text": "43"
+  }
+]

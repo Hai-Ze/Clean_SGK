@@ -1,0 +1,362 @@
+[
+  {
+    "bbox": [
+      168,
+      183,
+      975,
+      237
+    ],
+    "category": "List-item",
+    "text": "3.30. Tam giác $ABC$ có $\\hat{A} = 45^\\circ$, $c = 6$, $\\hat{B} = 75^\\circ$."
+  },
+  {
+    "bbox": [
+      215,
+      259,
+      669,
+      310
+    ],
+    "category": "Text",
+    "text": "Độ dài đường cao $h_b$ bằng"
+  },
+  {
+    "bbox": [
+      215,
+      336,
+      345,
+      399
+    ],
+    "category": "List-item",
+    "text": "A. $3\\sqrt{2}$."
+  },
+  {
+    "bbox": [
+      776,
+      336,
+      894,
+      431
+    ],
+    "category": "List-item",
+    "text": "B. $\\frac{3}{\\sqrt{2}}$."
+  },
+  {
+    "bbox": [
+      215,
+      448,
+      347,
+      499
+    ],
+    "category": "List-item",
+    "text": "C. $6\\sqrt{2}$."
+  },
+  {
+    "bbox": [
+      776,
+      448,
+      905,
+      499
+    ],
+    "category": "List-item",
+    "text": "D. $2\\sqrt{3}$."
+  },
+  {
+    "bbox": [
+      168,
+      539,
+      962,
+      593
+    ],
+    "category": "List-item",
+    "text": "3.31. Tam giác $ABC$ có $\\hat{A} = 45^\\circ$, $c = 6$, $\\hat{B} = 75^\\circ$."
+  },
+  {
+    "bbox": [
+      215,
+      612,
+      1158,
+      662
+    ],
+    "category": "Text",
+    "text": "Độ dài bán kính đường tròn ngoại tiếp của tam giác bằng"
+  },
+  {
+    "bbox": [
+      215,
+      672,
+      345,
+      723
+    ],
+    "category": "List-item",
+    "text": "A. $8\\sqrt{3}$."
+  },
+  {
+    "bbox": [
+      776,
+      672,
+      905,
+      723
+    ],
+    "category": "List-item",
+    "text": "B. $2\\sqrt{3}$."
+  },
+  {
+    "bbox": [
+      215,
+      740,
+      347,
+      791
+    ],
+    "category": "List-item",
+    "text": "C. $6\\sqrt{3}$."
+  },
+  {
+    "bbox": [
+      776,
+      740,
+      905,
+      791
+    ],
+    "category": "List-item",
+    "text": "D. $4\\sqrt{3}$."
+  },
+  {
+    "bbox": [
+      168,
+      835,
+      1506,
+      939
+    ],
+    "category": "List-item",
+    "text": "3.32. Tam giác $ABC$ có diện tích $S = 2R^2 \\cdot \\sin B \\sin C$, với $R$ là độ dài bán kính đường tròn ngoại tiếp của tam giác. Số đo góc $A$ bằng"
+  },
+  {
+    "bbox": [
+      215,
+      959,
+      335,
+      1000
+    ],
+    "category": "List-item",
+    "text": "A. $60^\\circ$."
+  },
+  {
+    "bbox": [
+      776,
+      959,
+      894,
+      1000
+    ],
+    "category": "List-item",
+    "text": "B. $90^\\circ$."
+  },
+  {
+    "bbox": [
+      215,
+      1028,
+      335,
+      1069
+    ],
+    "category": "List-item",
+    "text": "C. $30^\\circ$."
+  },
+  {
+    "bbox": [
+      776,
+      1028,
+      894,
+      1069
+    ],
+    "category": "List-item",
+    "text": "D. $75^\\circ$."
+  },
+  {
+    "bbox": [
+      168,
+      1107,
+      1089,
+      1162
+    ],
+    "category": "List-item",
+    "text": "3.33. Tam giác $ABC$ có $AB = \\sqrt{5}$, $AC = \\sqrt{2}$ và $\\hat{C} = 45^\\circ$."
+  },
+  {
+    "bbox": [
+      215,
+      1183,
+      571,
+      1232
+    ],
+    "category": "Text",
+    "text": "Độ dài cạnh $BC$ bằng"
+  },
+  {
+    "bbox": [
+      215,
+      1242,
+      293,
+      1283
+    ],
+    "category": "List-item",
+    "text": "A. 3."
+  },
+  {
+    "bbox": [
+      776,
+      1242,
+      854,
+      1283
+    ],
+    "category": "List-item",
+    "text": "B. 2."
+  },
+  {
+    "bbox": [
+      215,
+      1297,
+      327,
+      1348
+    ],
+    "category": "List-item",
+    "text": "C. $\\sqrt{3}$."
+  },
+  {
+    "bbox": [
+      776,
+      1297,
+      886,
+      1348
+    ],
+    "category": "List-item",
+    "text": "D. $\\sqrt{2}$."
+  },
+  {
+    "bbox": [
+      168,
+      1386,
+      1070,
+      1441
+    ],
+    "category": "List-item",
+    "text": "3.34. Tam giác $ABC$ có $\\hat{C} = 60^\\circ$, $AC = 2$ và $AB = \\sqrt{7}$."
+  },
+  {
+    "bbox": [
+      215,
+      1462,
+      764,
+      1511
+    ],
+    "category": "Text",
+    "text": "Diện tích của tam giác $ABC$ bằng"
+  },
+  {
+    "bbox": [
+      215,
+      1521,
+      335,
+      1622
+    ],
+    "category": "List-item",
+    "text": "A. $\\frac{\\sqrt{3}}{2}$."
+  },
+  {
+    "bbox": [
+      776,
+      1543,
+      905,
+      1594
+    ],
+    "category": "List-item",
+    "text": "B. $3\\sqrt{3}$."
+  },
+  {
+    "bbox": [
+      215,
+      1634,
+      356,
+      1735
+    ],
+    "category": "List-item",
+    "text": "C. $\\frac{3\\sqrt{3}}{2}$."
+  },
+  {
+    "bbox": [
+      776,
+      1657,
+      886,
+      1708
+    ],
+    "category": "List-item",
+    "text": "D. $\\sqrt{3}$."
+  },
+  {
+    "bbox": [
+      168,
+      1771,
+      1083,
+      1826
+    ],
+    "category": "List-item",
+    "text": "3.35. Tam giác $ABC$ có $\\hat{A} = 60^\\circ$, $AB = 3$ và $BC = 3\\sqrt{3}$."
+  },
+  {
+    "bbox": [
+      215,
+      1845,
+      1149,
+      1894
+    ],
+    "category": "Text",
+    "text": "Độ dài bán kính đường tròn nội tiếp của tam giác $ABC$ là"
+  },
+  {
+    "bbox": [
+      215,
+      1906,
+      442,
+      2009
+    ],
+    "category": "List-item",
+    "text": "A. $\\frac{3(\\sqrt{3} - 1)}{2}$."
+  },
+  {
+    "bbox": [
+      776,
+      1906,
+      1001,
+      2009
+    ],
+    "category": "List-item",
+    "text": "B. $\\frac{3(\\sqrt{3} + 1)}{2}$."
+  },
+  {
+    "bbox": [
+      215,
+      2021,
+      391,
+      2122
+    ],
+    "category": "List-item",
+    "text": "C. $\\frac{\\sqrt{3} - 1}{2}$."
+  },
+  {
+    "bbox": [
+      776,
+      2044,
+      946,
+      2095
+    ],
+    "category": "List-item",
+    "text": "D. $\\sqrt{3} - 1$."
+  },
+  {
+    "bbox": [
+      168,
+      2197,
+      209,
+      2230
+    ],
+    "category": "Page-footer",
+    "text": "42"
+  }
+]

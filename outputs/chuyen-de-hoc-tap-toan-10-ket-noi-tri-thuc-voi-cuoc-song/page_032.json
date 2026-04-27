@@ -1,0 +1,92 @@
+[
+  {
+    "bbox": [
+      192,
+      142,
+      1500,
+      397
+    ],
+    "category": "Text",
+    "text": "cùng màu. Bây giờ, thay vì bỏ con mèo $M_{k+1}$, ta bỏ con mèo $M_1$ để có đàn mèo gồm $k$ con là $M_2, M_3, \\dots, M_{k+1}$. Vẫn theo giả thiết quy nạp thì các con mèo $M_2, M_3, \\dots, M_{k+1}$ có cùng màu. Cuối cùng, đưa con mèo $M_1$ trở lại đàn để có đàn mèo ban đầu. Theo các lập luận trên: các con mèo $M_1, M_2, \\dots, M_k$ có cùng màu và các con mèo $M_2, M_3, \\dots, M_{k+1}$ có cùng màu. Từ đó suy ra tất cả các con mèo $M_1, M_2, \\dots, M_{k+1}$ đều có cùng màu."
+  },
+  {
+    "bbox": [
+      192,
+      409,
+      1500,
+      541
+    ],
+    "category": "Text",
+    "text": "Vậy, theo nguyên lí quy nạp thì $P(n)$ đúng với mọi số nguyên dương $n$. Nói riêng, nếu gọi $N$ là số mèo hiện tại trên Trái Đất thì việc $P(N)$ đúng cho thấy tất cả các con mèo (trên Trái Đất) đều có cùng màu!"
+  },
+  {
+    "bbox": [
+      192,
+      554,
+      1500,
+      643
+    ],
+    "category": "Text",
+    "text": "Tất nhiên là ta có thể tìm được các con mèo khác màu nhau! Theo em thì “lập luận” trên đây sai ở chỗ nào?"
+  },
+  {
+    "bbox": [
+      203,
+      683,
+      403,
+      721
+    ],
+    "category": "Section-header",
+    "text": "Em có biết?"
+  },
+  {
+    "bbox": [
+      203,
+      729,
+      1429,
+      850
+    ],
+    "category": "List-item",
+    "text": "- Phương pháp lập luận bằng quy nạp không phải là một phát minh của một cá nhân tại một thời điểm cố định nào. Người ta cho rằng các nhà toán học Hy Lạp đã biết tới nguyên lí quy nạp, nhưng không thật sự rõ ràng."
+  },
+  {
+    "bbox": [
+      203,
+      852,
+      1429,
+      974
+    ],
+    "category": "List-item",
+    "text": "- Lập luận bằng quy nạp lần đầu tiên xuất hiện một cách tường minh trong cuốn sách *Arithmeticorum Libri Duo* năm 1575 của nhà toán học và thiên văn học người Ý Francesco Maurolico (1494 – 1575)."
+  },
+  {
+    "bbox": [
+      203,
+      976,
+      1429,
+      1059
+    ],
+    "category": "List-item",
+    "text": "- Nhà toán học người Anh John Wallis (1616 – 1703) được coi là người đầu tiên sử dụng thuật ngữ *quy nạp*."
+  },
+  {
+    "bbox": [
+      542,
+      1287,
+      1100,
+      1460
+    ],
+    "category": "Text",
+    "text": "KẾT NỐI TRI THỨC\nVỚI CUỘC SỐNG"
+  },
+  {
+    "bbox": [
+      1509,
+      2186,
+      1547,
+      2221
+    ],
+    "category": "Page-footer",
+    "text": "31"
+  }
+]

@@ -1,0 +1,70 @@
+[
+  {
+    "bbox": [
+      151,
+      157,
+      218,
+      192
+    ],
+    "category": "Section-header",
+    "text": "Giải"
+  },
+  {
+    "bbox": [
+      151,
+      213,
+      1503,
+      300
+    ],
+    "category": "Text",
+    "text": "Bước 1. NHận thấy rằng vật thể có dạng khối chữ L được bao bởi một hình chữ nhật, phần nằm ngang của vật thể có rãnh cũng là hình chữ nhật (H.3.43a)."
+  },
+  {
+    "bbox": [
+      151,
+      315,
+      1503,
+      401
+    ],
+    "category": "Text",
+    "text": "Bước 2. Chọn các hướng chiếu lần lượt vuông góc với mặt trước, mặt trên và mặt bên trái của vật thể (H.3.43b)."
+  },
+  {
+    "bbox": [
+      211,
+      372,
+      1356,
+      1475
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      266,
+      1492,
+      1405,
+      2164
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      744,
+      2172,
+      865,
+      2200
+    ],
+    "category": "Caption",
+    "text": "Hình 3.43"
+  },
+  {
+    "bbox": [
+      94,
+      2206,
+      135,
+      2238
+    ],
+    "category": "Page-footer",
+    "text": "76"
+  }
+]

@@ -1,0 +1,316 @@
+[
+  {
+    "bbox": [
+      108,
+      154,
+      217,
+      196
+    ],
+    "category": "Page-header",
+    "text": "H09"
+  },
+  {
+    "bbox": [
+      148,
+      215,
+      1109,
+      256
+    ],
+    "category": "List-item",
+    "text": "a) Hình chữ nhật có bao nhiêu mặt là hình chữ nhật? Vì sao?"
+  },
+  {
+    "bbox": [
+      148,
+      272,
+      1497,
+      359
+    ],
+    "category": "List-item",
+    "text": "b) Các đường chéo của hình chữ nhật có bằng nhau và cắt nhau tại trung điểm mỗi đường hay không? Vì sao?"
+  },
+  {
+    "bbox": [
+      168,
+      402,
+      1479,
+      487
+    ],
+    "category": "Text",
+    "text": "Hình chữ nhật có các mặt bên là hình chữ nhật. Các đường chéo của hình chữ nhật có độ dài bằng nhau và chúng cắt nhau tại trung điểm của mỗi đường."
+  },
+  {
+    "bbox": [
+      108,
+      543,
+      1032,
+      628
+    ],
+    "category": "List-item",
+    "text": "Ví dụ 5. Cho hình chữ nhật $ABCD.A'B'C'D'$. Chứng minh rằng $AA'C'C$ là một hình chữ nhật."
+  },
+  {
+    "bbox": [
+      148,
+      645,
+      355,
+      685
+    ],
+    "category": "Text",
+    "text": "Giải. (H.7.62)"
+  },
+  {
+    "bbox": [
+      148,
+      687,
+      1032,
+      772
+    ],
+    "category": "Text",
+    "text": "Ta có $AA' = CC'$ và $AA' // CC'$ (vì $AA', CC'$ cùng bằng và cùng song song với $DD'$). Do đó $ACC'A'$ là một hình bình hành."
+  },
+  {
+    "bbox": [
+      148,
+      781,
+      1032,
+      864
+    ],
+    "category": "Text",
+    "text": "Mặt khác, $AA' \\perp (A'B'C'D')$ nên $AA' \\perp A'C'$. Do đó $ACC'A'$ là một hình chữ nhật."
+  },
+  {
+    "bbox": [
+      1081,
+      525,
+      1495,
+      862
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      1224,
+      879,
+      1360,
+      911
+    ],
+    "category": "Caption",
+    "text": "Hình 7.62"
+  },
+  {
+    "bbox": [
+      148,
+      888,
+      483,
+      940
+    ],
+    "category": "Section-header",
+    "text": "e) Hình lập phương"
+  },
+  {
+    "bbox": [
+      168,
+      975,
+      1189,
+      1019
+    ],
+    "category": "Text",
+    "text": "Hình lập phương là hình chữ nhật có tất cả các cạnh bằng nhau."
+  },
+  {
+    "bbox": [
+      108,
+      1059,
+      1099,
+      1103
+    ],
+    "category": "List-item",
+    "text": "H010. Các mặt của một hình lập phương là các hình gì? Vì sao?"
+  },
+  {
+    "bbox": [
+      168,
+      1148,
+      870,
+      1189
+    ],
+    "category": "Text",
+    "text": "Hình lập phương có các mặt là các hình vuông."
+  },
+  {
+    "bbox": [
+      1266,
+      935,
+      1493,
+      1147
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      1311,
+      1167,
+      1447,
+      1199
+    ],
+    "category": "Caption",
+    "text": "Hình 7.63"
+  },
+  {
+    "bbox": [
+      148,
+      1232,
+      1497,
+      1318
+    ],
+    "category": "Text",
+    "text": "Chú ý. Khi đáy của hình lăng trụ đứng (đều) là tam giác, tứ giác, ngữ giác,... khi ta cũng tương ứng gọi rõ là hình lăng trụ đứng (đều) tam giác, tứ giác, ngữ giác,..."
+  },
+  {
+    "bbox": [
+      108,
+      1339,
+      1032,
+      1424
+    ],
+    "category": "List-item",
+    "text": "Ví dụ 6. Cho hình lập phương $ABCD.A'B'C'D'$. Chứng minh rằng $A'BD$ là tam giác đều."
+  },
+  {
+    "bbox": [
+      148,
+      1433,
+      355,
+      1473
+    ],
+    "category": "Text",
+    "text": "Giải. (H.7.64)"
+  },
+  {
+    "bbox": [
+      148,
+      1483,
+      1032,
+      1568
+    ],
+    "category": "Text",
+    "text": "Gọi $a$ là độ dài các cạnh của hình lập phương. Do các mặt của hình lập phương là các hình vuông nên"
+  },
+  {
+    "bbox": [
+      207,
+      1574,
+      592,
+      1625
+    ],
+    "category": "Formula",
+    "text": "$$ A'D = \\sqrt{AA'^2 + AD^2} = a\\sqrt{2}; $$"
+  },
+  {
+    "bbox": [
+      207,
+      1634,
+      577,
+      1685
+    ],
+    "category": "Formula",
+    "text": "$$ BD = \\sqrt{AB^2 + AD^2} = a\\sqrt{2}; $$"
+  },
+  {
+    "bbox": [
+      207,
+      1696,
+      577,
+      1747
+    ],
+    "category": "Formula",
+    "text": "$$ A'B = \\sqrt{AA' + AB^2} = a\\sqrt{2}. $$"
+  },
+  {
+    "bbox": [
+      148,
+      1756,
+      1016,
+      1799
+    ],
+    "category": "Text",
+    "text": "Tam giác $A'BC$ có ba cạnh bằng nhau nên là tam giác đều."
+  },
+  {
+    "bbox": [
+      1071,
+      1353,
+      1487,
+      1688
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      1224,
+      1721,
+      1360,
+      1753
+    ],
+    "category": "Caption",
+    "text": "Hình 7.64"
+  },
+  {
+    "bbox": [
+      108,
+      1820,
+      1497,
+      1949
+    ],
+    "category": "List-item",
+    "text": "Vận dụng 2. Từ một tấm tôn hình chữ nhật, tại 4 góc bác Hùng cắt bỏ đi 4 hình vuông có cùng kích thước và sau đó hàn gắn các mép tại các góc như Hình 7.65. Why sao bằng cách đó, bác Hùng nhận được chi� thùng không nắp có dạng hình chữ nhật."
+  },
+  {
+    "bbox": [
+      249,
+      1960,
+      595,
+      2124
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      658,
+      1955,
+      1021,
+      2129
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      749,
+      2142,
+      887,
+      2174
+    ],
+    "category": "Caption",
+    "text": "Hình 7.65"
+  },
+  {
+    "bbox": [
+      1078,
+      1977,
+      1381,
+      2105
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      93,
+      2204,
+      135,
+      2238
+    ],
+    "category": "Page-footer",
+    "text": "50"
+  }
+]

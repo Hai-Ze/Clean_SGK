@@ -1,0 +1,172 @@
+[
+  {
+    "bbox": [
+      147,
+      133,
+      892,
+      432
+    ],
+    "category": "Section-header",
+    "text": "# CHUYÊN ĐỀ 1 # PHÉP BIẾN HÌNH TRONG MẠT PHẢNG"
+  },
+  {
+    "bbox": [
+      147,
+      652,
+      626,
+      944
+    ],
+    "category": "Text",
+    "text": "Nhìn những tấm bản đồ hành chính Việt Nam ở bên, ta thấy chúng giống nhau về hình dạng, hơn nữa, tấm a) và tấm d) còn giống nhau cả về kích thước. Toán học thể hiện điều đó như thế nào? Qua chuyên đề này, ta sẽ có câu trả lời."
+  },
+  {
+    "bbox": [
+      652,
+      367,
+      1537,
+      996
+    ],
+    "category": "Picture",
+    "text": ""
+  },
+  {
+    "bbox": [
+      143,
+      1132,
+      292,
+      1214
+    ],
+    "category": "Section-header",
+    "text": "##�Bài 1"
+  },
+  {
+    "bbox": [
+      628,
+      1164,
+      1042,
+      1233
+    ],
+    "category": "Section-header",
+    "text": "## PHÉP BIẾN HÌNH"
+  },
+  {
+    "bbox": [
+      188,
+      1363,
+      412,
+      1413
+    ],
+    "category": "Section-header",
+    "text": "### THUẬT NGỮ"
+  },
+  {
+    "bbox": [
+      188,
+      1425,
+      437,
+      1463
+    ],
+    "category": "List-item",
+    "text": "- Phép biến hình"
+  },
+  {
+    "bbox": [
+      188,
+      1476,
+      449,
+      1516
+    ],
+    "category": "List-item",
+    "text": "- Phép đồng nhất"
+  },
+  {
+    "bbox": [
+      188,
+      1527,
+      476,
+      1567
+    ],
+    "category": "List-item",
+    "text": "- Ảnh của một điểm"
+  },
+  {
+    "bbox": [
+      188,
+      1578,
+      471,
+      1618
+    ],
+    "category": "List-item",
+    "text": "- Ảnh của một hình"
+  },
+  {
+    "bbox": [
+      618,
+      1357,
+      994,
+      1408
+    ],
+    "category": "Section-header",
+    "text": "### KIỂN THỨC, KĨ NĂNG"
+  },
+  {
+    "bbox": [
+      618,
+      1425,
+      1143,
+      1463
+    ],
+    "category": "List-item",
+    "text": "- NHận biết khái niệm phép biến hình."
+  },
+  {
+    "bbox": [
+      618,
+      1476,
+      1457,
+      1554
+    ],
+    "category": "List-item",
+    "text": "- NHận biết khái niệm ảnh của một điểm, một hình qua một phép biến hình."
+  },
+  {
+    "bbox": [
+      147,
+      1698,
+      1498,
+      1828
+    ],
+    "category": "Text",
+    "text": "Để biểu diễn sự phụ thuộc của một đại lượng vào một đại lượng khác ta đã đi đến khái niệm hàm số. Tương tự như vậy, trong bài học này ta sẽ xây dựng đối tượng cho phép biểu diễn sự phụ thuộc của một điểm vào một điểm khác."
+  },
+  {
+    "bbox": [
+      147,
+      1884,
+      475,
+      1935
+    ],
+    "category": "Section-header",
+    "text": "### 1. PHÉP BIẾN HÌNH"
+  },
+  {
+    "bbox": [
+      147,
+      1956,
+      1498,
+      2127
+    ],
+    "category": "Text",
+    "text": "HĐ1. Hoa và Hưng cùng chơi trò sau: Hai bạn luân phiên nhau đặt các đồng xu có cùng kích thước lên trên một mặt mảnh giấy hình chữ nhật sao cho các xu nằm hoàn toàn trên mảnh giấy và xu đặt sau không chồng lên xu trước. Mối bạn, đến lượt mình được đặt một xu. Ai là người đâu tiên không còn chỗ để đặt xu là người thua cuộc."
+  },
+  {
+    "bbox": [
+      1519,
+      2205,
+      1541,
+      2238
+    ],
+    "category": "Page-footer",
+    "text": "5"
+  }
+]

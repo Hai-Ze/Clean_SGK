@@ -1,0 +1,291 @@
+[
+  {
+    "bbox": [
+      148,
+      154,
+      1499,
+      243
+    ],
+    "category": "Text",
+    "text": "Bác Minh gửi tiếtniêm số tiền 100 triệu đồng kì hạn 12 tháng với lãi suất 6% một năm. Giả sử lãi suất không thay đổi. Tính số tiền (cả vốn lẫn lãi) bác Minh thu được sau 3 năm."
+  },
+  {
+    "bbox": [
+      148,
+      295,
+      739,
+      346
+    ],
+    "category": "Section-header",
+    "text": "# 1. LUỸ THỬA VỚI SỐ MỮ NGUYÊN"
+  },
+  {
+    "bbox": [
+      148,
+      365,
+      816,
+      411
+    ],
+    "category": "Section-header",
+    "text": "## HĐ1. NHận biết luỹ thửa với số mũ nguyên"
+  },
+  {
+    "bbox": [
+      148,
+      411,
+      559,
+      505
+    ],
+    "category": "Text",
+    "text": "Tính: $(1,5)^2; \\left(-\\frac{2}{3}\\right)^3; (\\sqrt{2})^4$."
+  },
+  {
+    "bbox": [
+      169,
+      541,
+      902,
+      589
+    ],
+    "category": "List-item",
+    "text": "- Cho $n$ là một số nguyên dương. Ta định nghĩa:"
+  },
+  {
+    "bbox": [
+      211,
+      602,
+      539,
+      648
+    ],
+    "category": "Text",
+    "text": "Với $a$ là số thực tuỳ ý:"
+  },
+  {
+    "bbox": [
+      508,
+      657,
+      717,
+      738
+    ],
+    "category": "Formula",
+    "text": "$$ a^n = \\underbrace{a \\cdot a \\cdots a}_{n \\text{ thửa số}} $$"
+  },
+  {
+    "bbox": [
+      211,
+      740,
+      566,
+      782
+    ],
+    "category": "Text",
+    "text": "Với $a$ là số thực khác 0:"
+  },
+  {
+    "bbox": [
+      494,
+      773,
+      732,
+      851
+    ],
+    "category": "Formula",
+    "text": "$$ a^0 = 1; a^{-n} = \\frac{1}{a^n}. $$"
+  },
+  {
+    "bbox": [
+      169,
+      860,
+      957,
+      906
+    ],
+    "category": "List-item",
+    "text": "- Trong biểu thức $a^m$, $a$ gọi là cơ số, $m$ gọi là số mũ."
+  },
+  {
+    "bbox": [
+      1152,
+      566,
+      1481,
+      646
+    ],
+    "category": "Text",
+    "text": "$0^0$ và $0^{-n}$ ($n \\in \\mathbb{N}^*$) không có nghĩa."
+  },
+  {
+    "bbox": [
+      1254,
+      729,
+      1491,
+      938
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      148,
+      992,
+      1468,
+      1039
+    ],
+    "category": "Text",
+    "text": "Luỹ thửa với số mũ nguyên có các tính chất tương tự như luỹ thửa với số mũ nguyên dương."
+  },
+  {
+    "bbox": [
+      169,
+      1084,
+      866,
+      1130
+    ],
+    "category": "Text",
+    "text": "Với $a \\neq 0, b \\neq 0$ và $m, n$ là các số nguyên, ta có:"
+  },
+  {
+    "bbox": [
+      482,
+      1143,
+      1098,
+      1226
+    ],
+    "category": "Formula",
+    "text": "$$ a^m \\cdot a^n = a^{m+n}; \\qquad \\frac{a^m}{a^n} = a^{m-n}; $$"
+  },
+  {
+    "bbox": [
+      482,
+      1230,
+      1134,
+      1282
+    ],
+    "category": "Formula",
+    "text": "$$ (a^m)^n = a^{mn}; \\qquad (ab)^m = a^m b^m; $$"
+  },
+  {
+    "bbox": [
+      482,
+      1293,
+      656,
+      1382
+    ],
+    "category": "Formula",
+    "text": "$$ \\left(\\frac{a}{b}\\right)^m = \\frac{a^m}{b^m}. $$"
+  },
+  {
+    "bbox": [
+      148,
+      1440,
+      245,
+      1480
+    ],
+    "category": "Section-header",
+    "text": "## Chú ý"
+  },
+  {
+    "bbox": [
+      148,
+      1503,
+      811,
+      1545
+    ],
+    "category": "List-item",
+    "text": "- Nếu $a > 1$ thì $a^m > a^n$ khi và chỉ khi $m > n$."
+  },
+  {
+    "bbox": [
+      148,
+      1569,
+      864,
+      1611
+    ],
+    "category": "List-item",
+    "text": "- Nếu $0 < a < 1$ thì $a^m > a^n$ khi và chỉ khi $m < n$."
+  },
+  {
+    "bbox": [
+      148,
+      1645,
+      639,
+      1691
+    ],
+    "category": "Section-header",
+    "text": "## Ví dụ 1. Tính giá trị của biểu thức:"
+  },
+  {
+    "bbox": [
+      634,
+      1678,
+      1061,
+      1771
+    ],
+    "category": "Formula",
+    "text": "$$ A = \\left(\\frac{1}{2}\\right)^{-8} \\cdot 8^{-2} + (0,2)^{-4} \\cdot 25^{-2}. $$"
+  },
+  {
+    "bbox": [
+      148,
+      1768,
+      217,
+      1802
+    ],
+    "category": "Section-header",
+    "text": "##"
+  },
+  {
+    "bbox": [
+      324,
+      1806,
+      1333,
+      1894
+    ],
+    "category": "Formula",
+    "text": "$$ A = 2^8 \\cdot \\frac{1}{8^2} + \\frac{1}{0,2^4} \\cdot \\frac{1}{25^2} = 2^8 \\cdot \\frac{1}{2^6} + \\frac{1}{0,2^4 \\cdot 5^4} = 2^2 + \\frac{1}{(0,2 \\cdot 5)^4} = 4 + 1 = 5. $$"
+  },
+  {
+    "bbox": [
+      148,
+      1914,
+      1499,
+      2003
+    ],
+    "category": "Section-header",
+    "text": "## Luyên tập 1. Một số dương $x$ được gọi là viết dưới dạng kí hiệu khoa học nếu $x = a \\cdot 10^m$, ở đó $1 \\le a < 10$ và $m$ là một số nguyên. Hãy viết các số liệu sau dưới dạng kí hiệu khoa học:"
+  },
+  {
+    "bbox": [
+      148,
+      2017,
+      1259,
+      2063
+    ],
+    "category": "List-item",
+    "text": "a) Khối lượng của Trái Đất khoảng 5 980 000 000 000 000 000 000 kg;"
+  },
+  {
+    "bbox": [
+      148,
+      2077,
+      1456,
+      2123
+    ],
+    "category": "List-item",
+    "text": "b) Khối lượng của hạt proton khoảng 0,000 000 000 000 000 000 000 001 67262 kg."
+  },
+  {
+    "bbox": [
+      666,
+      2141,
+      1497,
+      2181
+    ],
+    "category": "Text",
+    "text": "(Theo SGK Vật lí 12, Nhà Xuất bản Giáo dục Việt Nam, 2020)"
+  },
+  {
+    "bbox": [
+      1519,
+      2204,
+      1541,
+      2237
+    ],
+    "category": "Page-footer",
+    "text": "5"
+  }
+]

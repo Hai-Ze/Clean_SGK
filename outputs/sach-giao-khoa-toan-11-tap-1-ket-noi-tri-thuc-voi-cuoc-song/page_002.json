@@ -1,0 +1,90 @@
+[
+  {
+    "bbox": [
+      598,
+      155,
+      1047,
+      198
+    ],
+    "category": "Text",
+    "text": "HÀ HUY KHOÁI (Tổng Chủ biên)"
+  },
+  {
+    "bbox": [
+      311,
+      198,
+      1336,
+      239
+    ],
+    "category": "Text",
+    "text": "CUNG THẾ ANH – TRẦN VĂN TẤN – ĐĂNG HÙNG THẮNG (đồng Chủ biên)"
+  },
+  {
+    "bbox": [
+      288,
+      239,
+      1367,
+      281
+    ],
+    "category": "Text",
+    "text": "TRẦN MẠNH CƯỜNG – LÊ VĂN CƯỜNG – NGUYỂN ĐẠT ĐĂNG – LÊ VĂN HIỆN"
+  },
+  {
+    "bbox": [
+      246,
+      281,
+      1401,
+      324
+    ],
+    "category": "Text",
+    "text": "PHAN THANH HỒNG – TRẦN ĐÌNH KẾ – PHẠM ANH MINH – NGUYỂN THỊ KIM SƠN"
+  },
+  {
+    "bbox": [
+      311,
+      462,
+      1298,
+      817
+    ],
+    "category": "Title",
+    "text": "TOÁN"
+  },
+  {
+    "bbox": [
+      1104,
+      948,
+      1359,
+      1311
+    ],
+    "category": "Text",
+    "text": "11\nTẬP MỘT"
+  },
+  {
+    "bbox": [
+      457,
+      863,
+      1517,
+      1477
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      711,
+      1712,
+      966,
+      1970
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      480,
+      2101,
+      1141,
+      2153
+    ],
+    "category": "Text",
+    "text": "NHÀ XUẤT BẢN GIÁO DỤC VIỆT NAM"
+  }
+]

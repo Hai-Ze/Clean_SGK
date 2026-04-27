@@ -1,0 +1,309 @@
+[
+  {
+    "bbox": [
+      172,
+      196,
+      1013,
+      292
+    ],
+    "category": "Text",
+    "text": "Vecto $\\vec{n} \\neq \\vec{0}$ được gọi là **vecto pháp tuyến** của mặt phẳng ($\\alpha$) nếu giá của $\\vec{n}$ vuông góc với ($\\alpha$)."
+  },
+  {
+    "bbox": [
+      1156,
+      166,
+      1492,
+      461
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      1246,
+      479,
+      1366,
+      512
+    ],
+    "category": "Caption",
+    "text": "Hình 5.2"
+  },
+  {
+    "bbox": [
+      151,
+      340,
+      250,
+      378
+    ],
+    "category": "Section-header",
+    "text": "## Chú ý"
+  },
+  {
+    "bbox": [
+      151,
+      390,
+      1118,
+      473
+    ],
+    "category": "List-item",
+    "text": "- Face phẳng hoàn toàn xác định khi biết một điểm và một vecto pháp tuyến của nó."
+  },
+  {
+    "bbox": [
+      151,
+      490,
+      1118,
+      574
+    ],
+    "category": "List-item",
+    "text": "- Nếu $\\vec{n}$ là một vecto pháp tuyến của mặt phẳng ($\\alpha$) thì $k\\vec{n}$ (với $k$ là một số khác 0) cũng là một vecto pháp tuyến của ($\\alpha$)."
+  },
+  {
+    "bbox": [
+      107,
+      609,
+      928,
+      652
+    ],
+    "category": "Text",
+    "text": "» Ví dụ 1. Cho hình lập phương $ABCD.A'B'C'D'$ (H.5.3)."
+  },
+  {
+    "bbox": [
+      151,
+      661,
+      1023,
+      706
+    ],
+    "category": "Text",
+    "text": "Trong các khẳng định sau, những khẳng định nào là đúng?"
+  },
+  {
+    "bbox": [
+      151,
+      719,
+      1107,
+      765
+    ],
+    "category": "List-item",
+    "text": "a) $\\overline{AA'}$ và $2\\overline{BB'}$ đều là vecto pháp tuyến của mặt phẳng ($ABCD$)."
+  },
+  {
+    "bbox": [
+      151,
+      779,
+      983,
+      825
+    ],
+    "category": "List-item",
+    "text": "b) $\\overline{BD}$ là một vecto pháp tuyến của mặt phẳng ($ACC'A'$)."
+  },
+  {
+    "bbox": [
+      151,
+      839,
+      986,
+      885
+    ],
+    "category": "List-item",
+    "text": "c) $\\overline{A'C'}$ là một vecto pháp tuyến của mặt phẳng ($ABCD$)."
+  },
+  {
+    "bbox": [
+      1135,
+      577,
+      1479,
+      885
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      1237,
+      906,
+      1354,
+      938
+    ],
+    "category": "Caption",
+    "text": "Hình 5.3"
+  },
+  {
+    "bbox": [
+      151,
+      906,
+      217,
+      938
+    ],
+    "category": "Section-header",
+    "text": "##解"
+  },
+  {
+    "bbox": [
+      151,
+      958,
+      1498,
+      1047
+    ],
+    "category": "Text",
+    "text": "Vì các đường thẳng $AA'$, $BB'$ vuông góc với mặt phẳng ($ABCD$) nên $\\overline{AA'}$, $2\\overline{BB'}$ đều là vecto pháp tuyến của mặt phẳng ($ABCD$)."
+  },
+  {
+    "bbox": [
+      151,
+      1061,
+      1498,
+      1150
+    ],
+    "category": "Text",
+    "text": "Đường thẳng $BD$ vuông góc với hai đường thẳng $AC$ và $AA'$ nên vuông góc với mặt phẳng ($ACC'A'$). vậy $\\overline{BD}$ là một vecto pháp tuyến của mặt phẳng ($ACC'A'$)."
+  },
+  {
+    "bbox": [
+      151,
+      1163,
+      1498,
+      1251
+    ],
+    "category": "Text",
+    "text": "Đường thẳng $A'C'$ không vuông góc với mặt phẳng ($ABCD$) nên vecto $\\overline{A'C'}$ không phải là vecto pháp tuyến của mặt phẳng đó."
+  },
+  {
+    "bbox": [
+      151,
+      1265,
+      962,
+      1311
+    ],
+    "category": "Text",
+    "text": "Vậy các khẳng định a và b là đúng, khẳng định c là sai."
+  },
+  {
+    "bbox": [
+      107,
+      1331,
+      1498,
+      1415
+    ],
+    "category": "Text",
+    "text": "» L indun tập 1. Trong không gian $Oxyz$, cho các điểm $A(1; -2; 3)$, $B(-3; 0; 1)$. Gọi ($\\alpha$) là mặt phẳng trung trực của đoạn thẳng $AB$. Hãy chỉ ra một vecto pháp tuyến của ($\\alpha$)."
+  },
+  {
+    "bbox": [
+      107,
+      1438,
+      1023,
+      1481
+    ],
+    "category": "Text",
+    "text": "» H02. T m i n m o t v e c t o vu o w n g g o c v i o h a i v e c t o cho trước"
+  },
+  {
+    "bbox": [
+      151,
+      1499,
+      1118,
+      1541
+    ],
+    "category": "Text",
+    "text": "Trong không gian $Oxyz$, cho hai vecto $\\vec{u} = (a; b; c)$ và $\\vec{v} = (a'; b'; c')$."
+  },
+  {
+    "bbox": [
+      151,
+      1559,
+      1469,
+      1601
+    ],
+    "category": "List-item",
+    "text": "a) Vecto $\\vec{n} = (bc' - b'c; ca' - c'a; ab' - a'b)$ có vuông góc với cả hai vecto $\\vec{u}$ và $\\vec{v}$ hay không?"
+  },
+  {
+    "bbox": [
+      151,
+      1615,
+      870,
+      1661
+    ],
+    "category": "List-item",
+    "text": "b) $\\vec{n} = \\vec{0}$ khi và chỉ khi $\\vec{u}$ và $\\vec{v}$ có mối quan hệ gì?"
+  },
+  {
+    "bbox": [
+      172,
+      1709,
+      1186,
+      1836
+    ],
+    "category": "Text",
+    "text": "Trong không gian $Oxyz$, cho hai vecto $\\vec{u} = (a; b; c)$ và $\\vec{v} = (a'; b'; c')$. Khi đó vecto $\\vec{n} = (bc' - b'c; ca' - c'a; ab' - a'b)$ vuông góc với cả hai vecto $\\vec{u}$ và $\\vec{v}$, được gọi là **tích có hướng** của $\\vec{u}$ và $\\vec{v}$, kí hiệu là $[\\vec{u}, \\vec{v}]$."
+  },
+  {
+    "bbox": [
+      1242,
+      1653,
+      1498,
+      1851
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      1311,
+      1863,
+      1431,
+      1895
+    ],
+    "category": "Caption",
+    "text": "Hình 5.4"
+  },
+  {
+    "bbox": [
+      151,
+      1872,
+      250,
+      1910
+    ],
+    "category": "Section-header",
+    "text": "## Chú ý"
+  },
+  {
+    "bbox": [
+      151,
+      1928,
+      807,
+      1976
+    ],
+    "category": "List-item",
+    "text": "- $[\\vec{u}, \\vec{v}] = \\vec{0}$ khi và chỉ khi $\\vec{u}, \\vec{v}$ cùng phương."
+  },
+  {
+    "bbox": [
+      151,
+      1976,
+      1491,
+      2084
+    ],
+    "category": "List-item",
+    "text": "- Với bốn số $x, y, x', y'$, ta kí hiệu $\\begin{vmatrix} x & y \\\\ x' & y' \\end{vmatrix} = xy' - x'y$. Khi đó tích có hướng của $\\vec{u} = (a; b; c)$ và $\\vec{v} = (a'; b'; c')$ là"
+  },
+  {
+    "bbox": [
+      576,
+      2088,
+      1066,
+      2188
+    ],
+    "category": "Formula",
+    "text": "$$\n[\\vec{u}, \\vec{v}] = \\begin{vmatrix} b & c \\\\ b' & c' \\\\ c & a \\\\ c' & a' \\\\ a & b \\\\ a' & b' \\end{vmatrix}.\n$$"
+  },
+  {
+    "bbox": [
+      94,
+      2208,
+      134,
+      2240
+    ],
+    "category": "Page-footer",
+    "text": "30"
+  }
+]

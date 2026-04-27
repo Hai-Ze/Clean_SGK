@@ -1,0 +1,230 @@
+[
+  {
+    "bbox": [
+      151,
+      177,
+      312,
+      232
+    ],
+    "category": "Page-header",
+    "text": "BÀI TẬP"
+  },
+  {
+    "bbox": [
+      151,
+      266,
+      1435,
+      311
+    ],
+    "category": "Text",
+    "text": "1.1. Tim các khoảng đồng biến, khoảng nghịch biến của các hàm số có đồ thị như sau:"
+  },
+  {
+    "bbox": [
+      193,
+      345,
+      764,
+      426
+    ],
+    "category": "Formula",
+    "text": "a) Đồ thị hàm số $y = x^3 - \\frac{3}{2}x^2$ (H.1.11);"
+  },
+  {
+    "bbox": [
+      834,
+      345,
+      1437,
+      422
+    ],
+    "category": "Formula",
+    "text": "b) Đồ thị hàm số $y = \\sqrt[3]{(x^2 - 4)^2}$ (H.1.12)."
+  },
+  {
+    "bbox": [
+      193,
+      496,
+      718,
+      980
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      328,
+      1017,
+      462,
+      1049
+    ],
+    "category": "Caption",
+    "text": "Hình 1.11"
+  },
+  {
+    "bbox": [
+      849,
+      457,
+      1502,
+      875
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      1066,
+      907,
+      1198,
+      939
+    ],
+    "category": "Caption",
+    "text": "Hình 1.12"
+  },
+  {
+    "bbox": [
+      151,
+      1091,
+      971,
+      1135
+    ],
+    "category": "Text",
+    "text": "1.2. Xét sự đồng biến, nghịch biến của các hàm số sau:"
+  },
+  {
+    "bbox": [
+      193,
+      1152,
+      566,
+      1232
+    ],
+    "category": "Formula",
+    "text": "a) $y = \\frac{1}{3}x^3 - 2x^2 + 3x + 1$;"
+  },
+  {
+    "bbox": [
+      193,
+      1261,
+      566,
+      1305
+    ],
+    "category": "Formula",
+    "text": "b) $y = -x^3 + 2x^2 - 5x + 3$."
+  },
+  {
+    "bbox": [
+      151,
+      1345,
+      907,
+      1388
+    ],
+    "category": "Text",
+    "text": "1.3. Tim các khoảng đơn điệu của các hàm số sau:"
+  },
+  {
+    "bbox": [
+      193,
+      1403,
+      396,
+      1487
+    ],
+    "category": "Formula",
+    "text": "a) $y = \\frac{2x-1}{x+2}$;"
+  },
+  {
+    "bbox": [
+      834,
+      1400,
+      1089,
+      1485
+    ],
+    "category": "Formula",
+    "text": "b) $y = \\frac{x^2 + x + 4}{x-3}$."
+  },
+  {
+    "bbox": [
+      151,
+      1512,
+      824,
+      1552
+    ],
+    "category": "Text",
+    "text": "1.4. Xét chiều biến thiên của các hàm số sau:"
+  },
+  {
+    "bbox": [
+      193,
+      1577,
+      413,
+      1631
+    ],
+    "category": "Formula",
+    "text": "a) $y = \\sqrt{4 - x^2}$;"
+  },
+  {
+    "bbox": [
+      834,
+      1577,
+      1035,
+      1653
+    ],
+    "category": "Formula",
+    "text": "b) $y = \\frac{x}{x^2 + 1}$."
+  },
+  {
+    "bbox": [
+      151,
+      1678,
+      1421,
+      1723
+    ],
+    "category": "Text",
+    "text": "1.5. Giả sử số dân của một thị trấn sau $t$ năm kể từ năm 2000 được mô tả bởi hàm số"
+  },
+  {
+    "bbox": [
+      672,
+      1741,
+      973,
+      1822
+    ],
+    "category": "Formula",
+    "text": "$$\nN(t) = \\frac{25t + 10}{t + 5}, t \\ge 0,\n$$"
+  },
+  {
+    "bbox": [
+      193,
+      1845,
+      818,
+      1889
+    ],
+    "category": "Text",
+    "text": "trong đó $N(t)$ được tính bằng nghìn người."
+  },
+  {
+    "bbox": [
+      193,
+      1916,
+      1045,
+      1960
+    ],
+    "category": "Text",
+    "text": "a) Tính số dân của thị trấn đó vào các năm 2000 và 2015."
+  },
+  {
+    "bbox": [
+      193,
+      1989,
+      1499,
+      2088
+    ],
+    "category": "Text",
+    "text": "b) Tính đạo hàm $N'(t)$ và $\\lim_{t \\to +\\infty} N(t)$. Từ đó, giải thích tại sao số dân của thị trấn đó luôn tăng nhưng sẽ không vượt quá một ngưỡng nào đó."
+  },
+  {
+    "bbox": [
+      1512,
+      2211,
+      1550,
+      2244
+    ],
+    "category": "Page-footer",
+    "text": "13"
+  }
+]

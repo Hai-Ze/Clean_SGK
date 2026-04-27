@@ -1,0 +1,151 @@
+[
+  {
+    "bbox": [
+      778,
+      136,
+      930,
+      194
+    ],
+    "category": "Page-header",
+    "text": "BÀI 12"
+  },
+  {
+    "bbox": [
+      718,
+      258,
+      985,
+      318
+    ],
+    "category": "Page-header",
+    "text": "TÍCH PHÂN"
+  },
+  {
+    "bbox": [
+      140,
+      363,
+      688,
+      424
+    ],
+    "category": "Section-header",
+    "text": "## A – Kiến thức cần nhớ"
+  },
+  {
+    "bbox": [
+      144,
+      457,
+      581,
+      509
+    ],
+    "category": "Section-header",
+    "text": "### 1. Định nghĩa tích phân"
+  },
+  {
+    "bbox": [
+      195,
+      523,
+      1559,
+      636
+    ],
+    "category": "Text",
+    "text": "Cho $f(x)$ là hàm số liên tục trên đoạn $[a; b]$. Giả sử $F(x)$ là một nguyên hàm bất kì của hàm $f(x)$ trên đoạn $[a; b]$."
+  },
+  {
+    "bbox": [
+      198,
+      658,
+      1558,
+      921
+    ],
+    "category": "Text",
+    "text": "Hiệu số $F(b) - F(a)$, thường kí hiệu là $F(x)|_{a}^{b}$ được gọi là tích phân từ $a$ đến $b$ của hàm số $f(x)$, kí hiệu là $\\int_{a}^{b} f(x) dx$."
+  },
+  {
+    "bbox": [
+      201,
+      948,
+      928,
+      1080
+    ],
+    "category": "Formula",
+    "text": "$$\n\\text{Như vậy } \\int_{a}^{b} f(x) dx = F(x)|_{a}^{b} = F(b) - F(a).\n$$"
+  },
+  {
+    "bbox": [
+      150,
+      1112,
+      771,
+      1168
+    ],
+    "category": "Section-header",
+    "text": "### 2. Ý nghĩa hình học của tích phân"
+  },
+  {
+    "bbox": [
+      195,
+      1180,
+      954,
+      1536
+    ],
+    "category": "Text",
+    "text": "Nếu hàm số $f(x)$ liên tục và không âm trên đoạn $[a; b]$, thì tích phân $\\int_{a}^{b} f(x) dx$ là diện tích $S$ của hình thang cong giới hạn bởi đồ thị $y = f(x)$, trục hoành và hai đường thẳng $x = a, x = b$."
+  },
+  {
+    "bbox": [
+      195,
+      1563,
+      515,
+      1696
+    ],
+    "category": "Formula",
+    "text": "$$\n\\text{Vậy } S = \\int_{a}^{b} f(x) dx.\n$$"
+  },
+  {
+    "bbox": [
+      1035,
+      1172,
+      1532,
+      1504
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      140,
+      1734,
+      630,
+      1786
+    ],
+    "category": "Section-header",
+    "text": "### 3. Tính chất của tích phân"
+  },
+  {
+    "bbox": [
+      189,
+      1811,
+      922,
+      1948
+    ],
+    "category": "Formula",
+    "text": "$$\n\\text{a) } \\int_{a}^{b} kf(x) dx = k \\int_{a}^{b} f(x) dx \\quad (k \\text{ là hằng số});\n$$"
+  },
+  {
+    "bbox": [
+      187,
+      1978,
+      961,
+      2115
+    ],
+    "category": "Formula",
+    "text": "$$\n\\text{b) } \\int_{a}^{b} [f(x) + g(x)] dx = \\int_{a}^{b} f(x) dx + \\int_{a}^{b} g(x) dx;\n$$"
+  },
+  {
+    "bbox": [
+      1534,
+      2245,
+      1556,
+      2279
+    ],
+    "category": "Page-footer",
+    "text": "9"
+  }
+]

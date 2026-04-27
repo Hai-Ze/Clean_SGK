@@ -1,0 +1,111 @@
+[
+  {
+    "bbox": [
+      200,
+      178,
+      1455,
+      344
+    ],
+    "category": "List-item",
+    "text": "ta được $y=3$. Do đó $d$ đi qua điểm $M(0;3)$. vậy phương trình tham số của đường thẳng $d$ là: $$ \\begin{cases} x = t \\\\ y = 3 - 2t. \\end{cases} $$"
+  },
+  {
+    "bbox": [
+      136,
+      373,
+      1455,
+      593
+    ],
+    "category": "List-item",
+    "text": "7.6. Do điểm $N$ nằm trên đường thẳng $\\Delta$ nên $N(2-t;2t)$, với $t$ là tham số. Khi đó ta có $\\overline{MN}(-t;2t-1)$. Từ giả thiết ta suy ra $MN = \\sqrt{(-t)^2 + (2t-1)^2} = \\sqrt{2}$.解出 phương trình trên ta được $t_1 = 1; t_2 = -\\frac{1}{5}$."
+  },
+  {
+    "bbox": [
+      200,
+      626,
+      938,
+      725
+    ],
+    "category": "Text",
+    "text": "Vậy các điểm cần tìm là $N_1(1;2); N_2(\\frac{11}{5};-\\frac{2}{5})$."
+  },
+  {
+    "bbox": [
+      136,
+      765,
+      1455,
+      981
+    ],
+    "category": "List-item",
+    "text": "7.7. Gọi $d$ là đường trung bình ứng với cạnh $BC$, khi đó $d$ đi qua trung điểm $M(1;1)$ của cạnh $AB$ và song song với $BC$. Suy ra $d$ nhận $\\overline{BC}(-6;-2)$ là một vecto chỉ phương. vậy phương trình tham số của $d$ là: $$ \\begin{cases} x = 1-6t \\\\ y = 1-2t. \\end{cases} $$"
+  },
+  {
+    "bbox": [
+      136,
+      1018,
+      1455,
+      1171
+    ],
+    "category": "List-item",
+    "text": "7.8. a) Do $ABCD$ là hình vuông nên $BC$ vuông góc với $AB$. Do đó, đường thẳng $BC$ đi qua điểm $B(1;2)$ và nhận vecto $\\overline{AB}(2;2)$ là một vecto pháp tuyến. Phương trình của $BC$ là: $x + y - 3 = 0$."
+  },
+  {
+    "bbox": [
+      200,
+      1196,
+      1455,
+      1415
+    ],
+    "category": "List-item",
+    "text": "b) Ta có $C$ thuộc đường thẳng $BC$ nên toạ độ điểm $C$ có dạng $C(t;3-t), t > 0$. Do $ABCD$ là hình vuông nên $BC = AB$. Do đó, ta có phương trình $\\sqrt{(t-1)^2 + (1-t)^2} = \\sqrt{2^2 + 2^2}$. 解出 phương trình trên ta được $t_1 = -1; t_2 = 3$. Kết hợp điều kiện ta có $C(3;0)$."
+  },
+  {
+    "bbox": [
+      136,
+      1452,
+      922,
+      1828
+    ],
+    "category": "List-item",
+    "text": "7.9. Gắn hệ trục toạ độ $Oxy$ như hình vẽ. Khi đó để tận dụng tối đa chiều cao có thể khi kê tử lạnh thì bố mẹ bạn Nam sẽ kê tử sát vào trục $Oy$. Do đó để kê được một chiếc tử lạnh 2 carnh với bề ngang 90 cm thì chiều cao của tử phải nhỏ hơn tung độ của điểm $E$ thuộc đường thẳng $BC$ với hoành độ điểm $E$ bằng 90."
+  },
+  {
+    "bbox": [
+      200,
+      1851,
+      306,
+      1890
+    ],
+    "category": "Text",
+    "text": "Ta có:"
+  },
+  {
+    "bbox": [
+      200,
+      1915,
+      836,
+      2035
+    ],
+    "category": "Formula",
+    "text": "$$\n\\begin{aligned} B(150;150), C(0;250) \\\\ \\Rightarrow \\overline{BC} = (-150;100) \\Rightarrow \\overline{n_{BC}} = (100;150). \\end{aligned}\n$$"
+  },
+  {
+    "bbox": [
+      942,
+      1457,
+      1450,
+      1909
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      1413,
+      2157,
+      1455,
+      2190
+    ],
+    "category": "Page-footer",
+    "text": "93"
+  }
+]

@@ -1,0 +1,232 @@
+[
+  {
+    "bbox": [
+      107,
+      153,
+      1129,
+      198
+    ],
+    "category": "Text",
+    "text": "Luyên tập 5. Trong không gian Oxyz, cho mặt phẳng ($\\alpha$) : $x + 2 = 0$."
+  },
+  {
+    "bbox": [
+      151,
+      211,
+      812,
+      259
+    ],
+    "category": "Text",
+    "text": "a) Điều $A(-2; 1; 0)$ có thuộc ($\\alpha$) hay không?"
+  },
+  {
+    "bbox": [
+      151,
+      272,
+      797,
+      316
+    ],
+    "category": "Text",
+    "text": "b) Hãy chỉ ra một vecto pháp tuyến của ($\\alpha$)."
+  },
+  {
+    "bbox": [
+      151,
+      346,
+      1073,
+      402
+    ],
+    "category": "Section-header",
+    "text": "### 3. LẬP PHƯƠNG TRÌNH TỔNG QUÁT CỦA MẠT PHẢNG"
+  },
+  {
+    "bbox": [
+      107,
+      433,
+      1351,
+      478
+    ],
+    "category": "Text",
+    "text": "HĐ5. Lập phương trình mặt phẳng đi qua một điểm và biết vecto pháp tuyến"
+  },
+  {
+    "bbox": [
+      151,
+      515,
+      1498,
+      609
+    ],
+    "category": "Text",
+    "text": "Trong không gian Oxyz, cho mặt phẳng ($\\alpha$) đi qua điểm $M_0(x_0; y_0; z_0)$ và có vecto pháp tuyến $\\vec{n} = (A; B; C)$."
+  },
+  {
+    "bbox": [
+      151,
+      627,
+      819,
+      669
+    ],
+    "category": "Text",
+    "text": "Dựa vào HĐ4, hãy nêu phương trình của ($\\alpha$)."
+  },
+  {
+    "bbox": [
+      169,
+      724,
+      1476,
+      828
+    ],
+    "category": "Text",
+    "text": "Trong không gian Oxyz, nếu mặt phẳng ($\\alpha$) đi qua điểm $M_0(x_0; y_0; z_0)$ và có vecto pháp tuyến $\\vec{n} = (A; B; C)$ thì có phương trình là:"
+  },
+  {
+    "bbox": [
+      180,
+      846,
+      1463,
+      891
+    ],
+    "category": "Formula",
+    "text": "$$\nA(x - x_0) + B(y - y_0) + C(z - z_0) = 0 \\Leftrightarrow Ax + By + Cz + D = 0, \\text{ với } D = -(Ax_0 + By_0 + Cz_0).\n$$"
+  },
+  {
+    "bbox": [
+      107,
+      949,
+      1498,
+      1042
+    ],
+    "category": "Text",
+    "text": "Ví dụ 6. Trong không gian Oxyz, viết phương trình mặt phẳng ($\\alpha$) đi qua điểm $M(2; -1; 0)$ và có vecto pháp tuyến $\\vec{n} = (3; -4; 6)$."
+  },
+  {
+    "bbox": [
+      151,
+      1061,
+      217,
+      1096
+    ],
+    "category": "Text",
+    "text": "Giải"
+  },
+  {
+    "bbox": [
+      151,
+      1116,
+      664,
+      1160
+    ],
+    "category": "Text",
+    "text": "Mặt phẳng ($\\alpha$) có phương trình là:"
+  },
+  {
+    "bbox": [
+      400,
+      1179,
+      1250,
+      1221
+    ],
+    "category": "Formula",
+    "text": "$$\n3(x - 2) - 4[y - (-1)] + 6(z - 0) = 0 \\Leftrightarrow 3x - 4y + 6z - 10 = 0.\n$$"
+  },
+  {
+    "bbox": [
+      107,
+      1265,
+      1491,
+      1351
+    ],
+    "category": "Text",
+    "text": "Luyên tập 6. Trong không gian Oxyz, viết phương trình mặt phẳng ($\\alpha$) đi qua điểm $M(1; 2; -4)$ và vuông góc với trục Oz."
+  },
+  {
+    "bbox": [
+      107,
+      1390,
+      1429,
+      1435
+    ],
+    "category": "Text",
+    "text": "HĐ6. Lập phương trình mặt phẳng đi qua một điểm và biết catch vecto chỉ phương"
+  },
+  {
+    "bbox": [
+      151,
+      1455,
+      1498,
+      1549
+    ],
+    "category": "Text",
+    "text": "Trong không gian Oxyz, cho mặt phẳng ($\\alpha$) đi qua điểm $M(x_0; y_0; z_0)$ và biết catch vecto chỉ phương $\\vec{u} = (a; b; c)$, $\\vec{v} = (a'; b'; c')$."
+  },
+  {
+    "bbox": [
+      151,
+      1564,
+      969,
+      1609
+    ],
+    "category": "Text",
+    "text": "a) Hãy chỉ ra một vecto pháp tuyến của mặt phẳng ($\\alpha$)."
+  },
+  {
+    "bbox": [
+      151,
+      1624,
+      688,
+      1669
+    ],
+    "category": "Text",
+    "text": "b) Viết phương trình mặt phẳng ($\\alpha$)."
+  },
+  {
+    "bbox": [
+      174,
+      1706,
+      1482,
+      1792
+    ],
+    "category": "Text",
+    "text": "Trong không gian Oxyz, bài toán viết phương trình mặt phẳng đi qua điểm $M$ và biết catch vecto chỉ phương $\\vec{u}, \\vec{v}$ có thể thực hiện theo các bước sau:"
+  },
+  {
+    "bbox": [
+      174,
+      1819,
+      693,
+      1864
+    ],
+    "category": "List-item",
+    "text": "- Tìm vecto pháp tuyến $\\vec{n} = [\\vec{u}, \\vec{v}]$."
+  },
+  {
+    "bbox": [
+      174,
+      1879,
+      1403,
+      1924
+    ],
+    "category": "List-item",
+    "text": "- Lập phương trình tổng quát của mặt phẳng đi qua $M$ và biết vecto pháp tuyến $\\vec{n}$."
+  },
+  {
+    "bbox": [
+      107,
+      2048,
+      1498,
+      2134
+    ],
+    "category": "Text",
+    "text": "Ví dụ 7. Trong không gian Oxyz, cho hình lăng trụ $ABC.A'B'C'$ với $A(1; 2; 3)$, $B(4; 3; 5)$, $C(2; 3; 2)$, $A'(1; 1; 1)$. Viết phương trình mặt phẳng ($A'B'C'$)."
+  },
+  {
+    "bbox": [
+      1510,
+      2208,
+      1548,
+      2241
+    ],
+    "category": "Page-footer",
+    "text": "33"
+  }
+]

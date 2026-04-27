@@ -1,0 +1,149 @@
+[
+  {
+    "bbox": [
+      126,
+      148,
+      752,
+      401
+    ],
+    "category": "List-item",
+    "text": "4.28. (H.4.55) Gọi hai đâu của hai thanh sắt trên mặt đất là $A, B$ và hai đâu tương ứng còn lại là $M, N$ thì $AM // BN$ và $AM = BN$, suy ra $ABNM$ là hình bình hành. Vì vậy $MN // AB$ và do đó dây phơi (nối hai điểm $M, N$) song song với mặt đất (chứa đường thẳng $AB$)."
+  },
+  {
+    "bbox": [
+      927,
+      141,
+      1159,
+      358
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      962,
+      390,
+      1101,
+      421
+    ],
+    "category": "Caption",
+    "text": "Hình 4.55"
+  },
+  {
+    "bbox": [
+      171,
+      553,
+      991,
+      615
+    ],
+    "category": "Section-header",
+    "text": "BÀI 13. HAI MẠT PHẢNG SONG SONG"
+  },
+  {
+    "bbox": [
+      126,
+      686,
+      733,
+      935
+    ],
+    "category": "List-item",
+    "text": "4.29. (H.4.56) a) Vì $a // d$ nên $a // mp(c, d)$. Vì $ABCD$ là hình bình hành nên $AB // CD$, suy ra $AB // mp(c, d)$. Miets phẳng $mp(a, b)$ chứa hai đường thẳng cắt nhau là $a$ và $AB$ cùng song song với $mp(c, d)$ nên mặt phẳng $mp(a, b)$ song song với mặt phẳng $mp(c, d)$."
+  },
+  {
+    "bbox": [
+      166,
+      939,
+      595,
+      975
+    ],
+    "category": "List-item",
+    "text": "b) Chứng minh tương tự câu a."
+  },
+  {
+    "bbox": [
+      166,
+      979,
+      731,
+      1240
+    ],
+    "category": "List-item",
+    "text": "c) Vì mặt phẳng $mp(a, b)$ song song với mặt phẳng $mp(c, d)$ nên giao tuyến của mặt phẳng $(A'B'C'D')$ với hai mặt phẳng đó song song với nhau, tức là $A'B' // C'D'$. Lập luận tương tự có $A'D' // B'C'$, suy ra tứ giác $A'B'C'D'$ là hình bình hành."
+  },
+  {
+    "bbox": [
+      758,
+      676,
+      1244,
+      1071
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      952,
+      1086,
+      1089,
+      1117
+    ],
+    "category": "Caption",
+    "text": "Hình 4.56"
+  },
+  {
+    "bbox": [
+      126,
+      1262,
+      319,
+      1298
+    ],
+    "category": "List-item",
+    "text": "4.30. (H.4.57)"
+  },
+  {
+    "bbox": [
+      166,
+      1300,
+      733,
+      1491
+    ],
+    "category": "List-item",
+    "text": "a) Trong mặt phẳng $(BCD)$, vẽ đường thẳng qua $O$ và song song với $BD$ cắt các cạnh $BC, CD$ lần lượt tại $E, F$. Khi đó $EF$ là giao tuyến của mặt phẳng $(P)$ và mặt phẳng $(BCD)$."
+  },
+  {
+    "bbox": [
+      166,
+      1495,
+      733,
+      1686
+    ],
+    "category": "List-item",
+    "text": "b) Trong mặt phẳng $(ABC)$, vẽ $EG // AB$ ($G \\in AC$) thì $EG$ là giao tuyến của mặt phẳng $(P)$ và mặt phẳng $(ABC)$. Khi đó $FG$ là giao tuyến của mặt phẳng $(P)$ và mặt phẳng $(ACD)$."
+  },
+  {
+    "bbox": [
+      815,
+      1252,
+      1224,
+      1698
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      952,
+      1714,
+      1089,
+      1745
+    ],
+    "category": "Caption",
+    "text": "Hình 4.57"
+  },
+  {
+    "bbox": [
+      130,
+      1823,
+      178,
+      1850
+    ],
+    "category": "Page-footer",
+    "text": "138"
+  }
+]

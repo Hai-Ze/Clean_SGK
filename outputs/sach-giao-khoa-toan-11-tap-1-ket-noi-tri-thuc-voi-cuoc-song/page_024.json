@@ -1,0 +1,220 @@
+[
+  {
+    "bbox": [
+      150,
+      154,
+      971,
+      199
+    ],
+    "category": "Text",
+    "text": "Từ đây, ta có định nghĩa sau về các hàm số lượng giác."
+  },
+  {
+    "bbox": [
+      170,
+      238,
+      1480,
+      322
+    ],
+    "category": "List-item",
+    "text": "- Quy tắc đặt tương ứng mỗi số thực $x$ với số thực $\\sin x$ được gọi là hàm số $\\sin$, kí hiệu là $y = \\sin x$."
+  },
+  {
+    "bbox": [
+      213,
+      328,
+      714,
+      372
+    ],
+    "category": "Text",
+    "text": "Tập xác định của hàm số $\\sin$ là $\\mathbb{R}$."
+  },
+  {
+    "bbox": [
+      170,
+      379,
+      1480,
+      469
+    ],
+    "category": "List-item",
+    "text": "- Quy tắc đặt tương ứng mỗi số thực $x$ với số thực $\\cos x$ được gọi là hàm số $\\cos$, kí hiệu là $y = \\cos x$."
+  },
+  {
+    "bbox": [
+      213,
+      477,
+      750,
+      521
+    ],
+    "category": "Text",
+    "text": "Tập xác định của hàm số $\\cos$ là $\\mathbb{R}$."
+  },
+  {
+    "bbox": [
+      170,
+      529,
+      1436,
+      610
+    ],
+    "category": "List-item",
+    "text": "- Hàm số cho bằng công thức $y = \\frac{\\sin x}{\\cos x}$ được gọi là hàm số tang, kí hiệu là $y = \\tan x$."
+  },
+  {
+    "bbox": [
+      213,
+      626,
+      978,
+      713
+    ],
+    "category": "Text",
+    "text": "Tập xác định của hàm số tang là $\\mathbb{R} \\setminus \\left\\{\\frac{\\pi}{2} + k\\pi \\mid k \\in \\mathbb{Z}\\right\\}$."
+  },
+  {
+    "bbox": [
+      170,
+      736,
+      1480,
+      815
+    ],
+    "category": "List-item",
+    "text": "- Hàm số cho bằng công thức $y = \\frac{\\cos x}{\\sin x}$ được gọi là hàm số côtang, kí hiệu là $y = \\cot x$."
+  },
+  {
+    "bbox": [
+      213,
+      821,
+      953,
+      867
+    ],
+    "category": "Text",
+    "text": "Tập xác định của hàm số côtang là $\\mathbb{R} \\setminus \\{k\\pi \\mid k \\in \\mathbb{Z}\\}$."
+  },
+  {
+    "bbox": [
+      106,
+      909,
+      851,
+      992
+    ],
+    "category": "Text",
+    "text": ">> **Ví dụ 1.** Tìm tập xác định của hàm số $y = \\frac{1}{\\cos x}$."
+  },
+  {
+    "bbox": [
+      150,
+      987,
+      217,
+      1022
+    ],
+    "category": "Text",
+    "text": "**Giải**"
+  },
+  {
+    "bbox": [
+      150,
+      1029,
+      1098,
+      1110
+    ],
+    "category": "Text",
+    "text": "Biểu thức $\\frac{1}{\\cos x}$ có nghĩa khi $\\cos x \\neq 0$, tức là $x \\neq \\frac{\\pi}{2} + k\\pi \\ (k \\in \\mathbb{Z})$."
+  },
+  {
+    "bbox": [
+      150,
+      1127,
+      1009,
+      1214
+    ],
+    "category": "Text",
+    "text": "Vậy tập xác định của hàm số đã cho là $\\mathbb{R} \\setminus \\left\\{\\frac{\\pi}{2} + k\\pi \\mid k \\in \\mathbb{Z}\\right\\}$."
+  },
+  {
+    "bbox": [
+      106,
+      1227,
+      905,
+      1308
+    ],
+    "category": "Text",
+    "text": ">> **Luyên tập 1.** Tìm tập xác định của hàm số $y = \\frac{1}{\\sin x}$."
+  },
+  {
+    "bbox": [
+      150,
+      1345,
+      1129,
+      1404
+    ],
+    "category": "Section-header",
+    "text": "## 2. HÀM SỐ CHẪN, HÀM SỐ Lẻ, HÀM SỐ TUẦN HOÀN"
+  },
+  {
+    "bbox": [
+      150,
+      1430,
+      596,
+      1483
+    ],
+    "category": "Section-header",
+    "text": "### a) Hàm số chẫn, hàm số lẻ"
+  },
+  {
+    "bbox": [
+      110,
+      1516,
+      1298,
+      1563
+    ],
+    "category": "Text",
+    "text": ">> **H02.** Cho hai hàm số $f(x) = x^2$ và $g(x) = x^3$, với các đồ thị như hình dưới đây."
+  },
+  {
+    "bbox": [
+      411,
+      1605,
+      745,
+      2086
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      396,
+      2129,
+      747,
+      2168
+    ],
+    "category": "Caption",
+    "text": "Đồ thị hàm số $y = f(x) = x^2$"
+  },
+  {
+    "bbox": [
+      888,
+      1605,
+      1244,
+      2086
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      888,
+      2129,
+      1244,
+      2168
+    ],
+    "category": "Caption",
+    "text": "Đồ thị hàm số $y = g(x) = x^3$"
+  },
+  {
+    "bbox": [
+      1509,
+      2205,
+      1549,
+      2239
+    ],
+    "category": "Page-footer",
+    "text": "23"
+  }
+]

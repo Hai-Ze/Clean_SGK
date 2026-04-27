@@ -1,0 +1,122 @@
+[
+  {
+    "bbox": [
+      230,
+      185,
+      1479,
+      341
+    ],
+    "category": "Text",
+    "text": "c) $\\frac{x^2}{25} + \\frac{y^2}{16} = 1$ là phương trình chính tắc của elip với $a = 5, b = 4, c = \\sqrt{a^2 - b^2} = 3$."
+  },
+  {
+    "bbox": [
+      230,
+      363,
+      991,
+      416
+    ],
+    "category": "Text",
+    "text": "Tiêu điểm là $F_1(-3;0), F_2(3;0)$, tiêu cự $F_1F_2 = 6$."
+  },
+  {
+    "bbox": [
+      164,
+      453,
+      1471,
+      549
+    ],
+    "category": "Text",
+    "text": "7.59. Elip $\\frac{x^2}{25} + \\frac{y^2}{9} = 1$ có $a = 5, b = 3, c = 4$ nên hai tiêu điểm là $F_1(-4;0), F_2(4,0)$."
+  },
+  {
+    "bbox": [
+      230,
+      574,
+      1485,
+      665
+    ],
+    "category": "Text",
+    "text": "Do $M$ nhìn hai tiêu điểm dưới một góc vuông nên $M$ nằm trên đường tròn ($C$) đường kính $F_1F_2$."
+  },
+  {
+    "bbox": [
+      230,
+      684,
+      1485,
+      783
+    ],
+    "category": "Text",
+    "text": "Phương trình đường tròn ($C$) là $x^2 + y^2 = 16$. Khi đó toạ độ của $M$ là nghiệm của hệ phương trình"
+  },
+  {
+    "bbox": [
+      230,
+      802,
+      1471,
+      962
+    ],
+    "category": "Formula",
+    "text": "$$\n\\begin{cases} x^2 + y^2 = 16 \\\\ \\frac{x^2}{25} + \\frac{y^2}{9} = 1 \\end{cases} \\quad \\text{Giải hệ trên ta được bốn điểm } M \\text{ thoả mãn là } M \\left( \\pm \\frac{5\\sqrt{7}}{4}; \\pm \\frac{9}{4} \\right).\n$$"
+  },
+  {
+    "bbox": [
+      164,
+      998,
+      1487,
+      1162
+    ],
+    "category": "Text",
+    "text": "7.60. Phương trình chính tắc của ($P$) có dạng $y^2 = 2px$. Do ($P$) đi qua điểm $A(2;4)$ nên ta có $4^2 = 2p \\cdot 2 \\Leftrightarrow p = 4$. vậy phương trình chính tắc của ($P$) là $y^2 = 8x$ với tiêu điểm $F(2;0)$."
+  },
+  {
+    "bbox": [
+      230,
+      1197,
+      1487,
+      1382
+    ],
+    "category": "Text",
+    "text": "Cách 1. Ta có $MF = d(M,\\Delta) = x_M + 2 = 5 \\Rightarrow x_M = 3$. Thay vào phương trình parabol ta có: $y_M^2 = 24 \\Rightarrow y_M = \\pm 2\\sqrt{6}$. vậy có hai điểm $M$ thoả mãn là $M(3;\\pm 2\\sqrt{6})$."
+  },
+  {
+    "bbox": [
+      230,
+      1412,
+      1481,
+      1520
+    ],
+    "category": "Text",
+    "text": "Cách 2. Do điểm $M$ thuộc ($P$) nên toạ độ của điểm $M$ có dạng $M\\left(\\frac{t^2}{8};t\\right)$."
+  },
+  {
+    "bbox": [
+      230,
+      1531,
+      1487,
+      1719
+    ],
+    "category": "Text",
+    "text": "Từ giả thiết $MF = 5$ ta suy ra $\\left(\\frac{t^2}{8} - 2\\right)^2 + t^2 = 25$. giải phương trình ta được $t = \\pm 2\\sqrt{6}$. vậy có hai điểm $M$ thoả mãn là $M(3;\\pm 2\\sqrt{6})$."
+  },
+  {
+    "bbox": [
+      164,
+      1756,
+      1487,
+      1922
+    ],
+    "category": "Text",
+    "text": "7.61. mặt cắt của phòng thì thầm là một nữa elip có $a = 40, b = 24$ nên $c = \\sqrt{40^2 - 24^2} = 32$. vậy nếu hai người nói chuyện với nhau trong phòng thì sẽ cách trung tâm phòng là 32 feet = 9,7536 m."
+  },
+  {
+    "bbox": [
+      164,
+      2157,
+      224,
+      2190
+    ],
+    "category": "Page-footer",
+    "text": "110"
+  }
+]

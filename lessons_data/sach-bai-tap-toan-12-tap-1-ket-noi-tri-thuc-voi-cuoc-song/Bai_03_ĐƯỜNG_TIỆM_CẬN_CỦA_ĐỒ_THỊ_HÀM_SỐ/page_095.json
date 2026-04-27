@@ -1,0 +1,162 @@
+[
+  {
+    "bbox": [
+      133,
+      133,
+      1127,
+      197
+    ],
+    "category": "Text",
+    "text": "Suy ra $C(100) = 40\\,000$; $\\bar{C}(100) = 400$; $C'(100) = 260$."
+  },
+  {
+    "bbox": [
+      133,
+      210,
+      1526,
+      321
+    ],
+    "category": "Text",
+    "text": "Vậy chi phí, chi phí trung bình và chi phí biên ở mức sản xuất 100 đơn vị hàng hoá lần lượt là 40 000 USD, 400 USD và 260 USD."
+  },
+  {
+    "bbox": [
+      138,
+      338,
+      1350,
+      445
+    ],
+    "category": "Text",
+    "text": "(II) Ta có: $\\bar{C}'(x) = -\\frac{16\\,000}{x^2} + \\frac{2}{\\sqrt{x}}$; $\\bar{C}'(x) = 0 \\Leftrightarrow x = 400$ (do $x > 0$)."
+  },
+  {
+    "bbox": [
+      142,
+      466,
+      431,
+      519
+    ],
+    "category": "Text",
+    "text": "Bảng biến thiên:"
+  },
+  {
+    "bbox": [
+      292,
+      525,
+      1328,
+      873
+    ],
+    "category": "Table",
+    "text": "<table><tr><td>x</td><td>0</td><td>400</td><td>+∞</td></tr><tr><td>C'</td><td>-</td><td>0</td><td>+</td></tr><tr><td>C</td><td>+∞</td><td>320</td><td>+∞</td></tr></table>"
+  },
+  {
+    "bbox": [
+      155,
+      886,
+      1456,
+      944
+    ],
+    "category": "Text",
+    "text": "Vậy mức sản xuất là 400 đơn vị hàng hoá sẽ giảm th little chi phí trung bình."
+  },
+  {
+    "bbox": [
+      158,
+      952,
+      1041,
+      1007
+    ],
+    "category": "Text",
+    "text": "(III) Khi đó, chi phí trung bình nhỏ nhất là 320 USD."
+  },
+  {
+    "bbox": [
+      108,
+      1024,
+      1528,
+      1154
+    ],
+    "category": "Text",
+    "text": "1.50. a) Ta có lợi nhuận $P(x) = R(x) - C(x)$ trong đó $R(x)$ là doanh thu và $C(x)$ là chi phí."
+  },
+  {
+    "bbox": [
+      160,
+      1174,
+      1530,
+      1304
+    ],
+    "category": "Text",
+    "text": "Khi lợi nhuận đạt cực đại tại $x_0$ thì $P'(x_0) = R'(x_0) - C'(x_0) = 0$ hay $R'(x_0) = C'(x_0)$, nói cách khác là doanh thu biên bằng chi phí biên."
+  },
+  {
+    "bbox": [
+      160,
+      1325,
+      578,
+      1373
+    ],
+    "category": "Text",
+    "text": "b) Ta có hàm lợi nhuận:"
+  },
+  {
+    "bbox": [
+      164,
+      1388,
+      1433,
+      1512
+    ],
+    "category": "Formula",
+    "text": "$$ \\begin{aligned} P(x) &= x \\cdot p(x) - C(x) = 1\\,700x - 7x^2 - 16\\,000 - 500x + 1,6x^2 - 0,004x^3 \\\\ &= -16\\,000 + 1200x - 5,4x^2 - 0,004x^3. \\end{aligned} $$"
+  },
+  {
+    "bbox": [
+      160,
+      1542,
+      1491,
+      1605
+    ],
+    "category": "Text",
+    "text": "Suy ra, $P'(x) = 1200 - 10,8x - 0,012x^2$; $P'(x) = 0 \\Leftrightarrow x = 100$ (do $x \\ge 0$)."
+  },
+  {
+    "bbox": [
+      160,
+      1626,
+      448,
+      1678
+    ],
+    "category": "Text",
+    "text": "Bảng biến thiên:"
+  },
+  {
+    "bbox": [
+      304,
+      1688,
+      1341,
+      2034
+    ],
+    "category": "Table",
+    "text": "<table><tr><td>x</td><td>0</td><td>100</td><td>+∞</td></tr><tr><td>P'</td><td>+</td><td>0</td><td>-</td></tr><tr><td>P</td><td>-16 000</td><td>46 000</td><td>-∞</td></tr></table>"
+  },
+  {
+    "bbox": [
+      155,
+      2052,
+      1269,
+      2107
+    ],
+    "category": "Text",
+    "text": "Vậy mức sản xuất tối đa hoá lợi nhuận là 100 đơn vị hàng hoá."
+  },
+  {
+    "bbox": [
+      1501,
+      2233,
+      1541,
+      2268
+    ],
+    "category": "Page-footer",
+    "text": "97"
+  }
+]

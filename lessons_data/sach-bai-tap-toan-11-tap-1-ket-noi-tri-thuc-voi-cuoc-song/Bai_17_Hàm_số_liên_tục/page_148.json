@@ -1,0 +1,142 @@
+[
+  {
+    "bbox": [
+      143,
+      137,
+      273,
+      171
+    ],
+    "category": "Text",
+    "text": "Mặt khác"
+  },
+  {
+    "bbox": [
+      147,
+      183,
+      1236,
+      226
+    ],
+    "category": "Formula",
+    "text": "$$ v_1 + v_2 + \\cdots + v_n = (u_2 - u_1) + (u_3 - u_2) + \\cdots + (u_{n+1} - u_n) = u_{n+1} - u_1 = u_{n+1} - 2. $$"
+  },
+  {
+    "bbox": [
+      141,
+      275,
+      695,
+      358
+    ],
+    "category": "Formula",
+    "text": "$$ \\text{Vậy } u_n = 3\\left(1 - \\frac{1}{3^n}\\right) + 2 \\text{ và } \\lim_{n \\to +\\infty} u_n = 5. $$"
+  },
+  {
+    "bbox": [
+      104,
+      384,
+      1031,
+      465
+    ],
+    "category": "Formula",
+    "text": "$$ 5.10. \\text{ Ta có } \\lim_{n \\to +\\infty} \\left( u_n - \\frac{n}{n+1} \\right) = \\lim_{n \\to +\\infty} (u_n - 1) = 0. \\text{ Vì vậy } \\lim_{n \\to +\\infty} u_n = 1. $$"
+  },
+  {
+    "bbox": [
+      147,
+      550,
+      830,
+      614
+    ],
+    "category": "Section-header",
+    "text": "BÀI 16. GIỚI HẠN CỦA HÀM SỐ"
+  },
+  {
+    "bbox": [
+      104,
+      670,
+      1041,
+      730
+    ],
+    "category": "Formula",
+    "text": "$$ 5.11. \\lim_{x \\to 1^+} f(x) = \\lim_{x \\to 1^-} f(x) = 1. \\text{ Hàm số } f(x) \\text{ có giới hạn khi } x \\to 1. $$"
+  },
+  {
+    "bbox": [
+      104,
+      751,
+      1137,
+      854
+    ],
+    "category": "Formula",
+    "text": "$$ 5.12. \\text{ a) } \\lim_{x \\to 2} \\frac{\\sqrt{4x + 1} - 3}{x - 2} = \\lim_{x \\to 2} \\frac{4x - 8}{(x - 2)(\\sqrt{4x + 1} + 3)} = \\lim_{x \\to 2} \\frac{4}{\\sqrt{4x + 1} + 3} = \\frac{2}{3}. $$"
+  },
+  {
+    "bbox": [
+      141,
+      904,
+      926,
+      1114
+    ],
+    "category": "Formula",
+    "text": "$$ \\begin{aligned} \\text{b) } \\lim_{x \\to 1} \\frac{x^3 + x^2 + x - 3}{x^3 - 1} &= \\lim_{x \\to 1} \\frac{(x^3 - 1) + (x^2 - 1) + (x - 1)}{x^3 - 1} \\\\ &= \\lim_{x \\to 1} \\frac{(x^2 + x + 1) + (x + 1) + 1}{x^2 + x + 1} = 2. \\end{aligned} $$"
+  },
+  {
+    "bbox": [
+      141,
+      1128,
+      975,
+      1226
+    ],
+    "category": "Formula",
+    "text": "$$ \\text{c) } \\lim_{x \\to 2^+} \\frac{x^2 - 5x + 6}{(x - 2)^2} = \\lim_{x \\to 2^+} \\frac{(x - 2)(x - 3)}{(x - 2)^2} = \\lim_{x \\to 2^+} \\frac{x - 3}{x - 2} = -\\infty. $$"
+  },
+  {
+    "bbox": [
+      141,
+      1244,
+      482,
+      1327
+    ],
+    "category": "Formula",
+    "text": "$$ \\text{d) } \\lim_{x \\to 0^-} \\frac{x^2 + x - 2}{x} = +\\infty. $$"
+  },
+  {
+    "bbox": [
+      104,
+      1353,
+      1242,
+      1561
+    ],
+    "category": "Formula",
+    "text": "$$ 5.13. \\text{ Theo cách xác định hàm số } f(x), \\text{ ta có } \\lim_{x \\to 3^+} f(x) = 9 + 3a \\text{ và } \\lim_{x \\to 3^-} f(x) = 28. \\text{ Hàm số này có giới hạn khi } x \\to 3 \\text{ nếu } 9 + 3a = 28, \\text{ hay } a = \\frac{19}{3}. $$"
+  },
+  {
+    "bbox": [
+      104,
+      1586,
+      1234,
+      1629
+    ],
+    "category": "Formula",
+    "text": "$$ 5.14. \\text{ Do } x = 1 \\text{ là nghiệm của mẫu số nên ta phải có } 2x^2 - ax + 1 = 0 \\text{ với } x = 1. $$"
+  },
+  {
+    "bbox": [
+      143,
+      1634,
+      1094,
+      1718
+    ],
+    "category": "Formula",
+    "text": "$$ \\text{Tức là } a = 3. \\text{ Khi đó } \\lim_{x \\to 1} \\frac{2x^2 - 3x + 1}{x^2 - 3x + 2} = \\lim_{x \\to 1} \\frac{2x - 1}{x - 2} = -1. \\text{ Vì vậy } b = -1. $$"
+  },
+  {
+    "bbox": [
+      1193,
+      1823,
+      1242,
+      1850
+    ],
+    "category": "Page-footer",
+    "text": "147"
+  }
+]

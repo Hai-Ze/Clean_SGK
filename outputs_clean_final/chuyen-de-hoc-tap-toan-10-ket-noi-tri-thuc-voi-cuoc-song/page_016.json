@@ -1,0 +1,201 @@
+[
+  {
+    "bbox": [
+      143,
+      173,
+      1338,
+      322
+    ],
+    "category": "Page-header",
+    "text": "Bài 2 ỨNG DỤNG CỦA HỆ PHƯƠNG TRÌNH BẬC NHẤT BA ẤN"
+  },
+  {
+    "bbox": [
+      230,
+      427,
+      408,
+      472
+    ],
+    "category": "Section-header",
+    "text": "## Thuật ngữ"
+  },
+  {
+    "bbox": [
+      230,
+      486,
+      411,
+      521
+    ],
+    "category": "List-item",
+    "text": "- Hàm cung"
+  },
+  {
+    "bbox": [
+      230,
+      536,
+      400,
+      569
+    ],
+    "category": "List-item",
+    "text": "- Hàm cầu"
+  },
+  {
+    "bbox": [
+      230,
+      587,
+      542,
+      626
+    ],
+    "category": "List-item",
+    "text": "- Cân bằng cung – cầu"
+  },
+  {
+    "bbox": [
+      642,
+      421,
+      949,
+      472
+    ],
+    "category": "Section-header",
+    "text": "## Kiến thức, kĩ năng"
+  },
+  {
+    "bbox": [
+      642,
+      482,
+      1458,
+      556
+    ],
+    "category": "List-item",
+    "text": "- Vận dụng hệ phương trình bậc nhất ba ẩn vào giải một số bài toán vật lí, hoá học và sinh học."
+  },
+  {
+    "bbox": [
+      642,
+      568,
+      1458,
+      644
+    ],
+    "category": "List-item",
+    "text": "- Vận dụng hệ phương trình bậc nhất ba ẩn để giải quyết một số vấn đề thực tiễn cuộc sống."
+  },
+  {
+    "bbox": [
+      148,
+      738,
+      1499,
+      911
+    ],
+    "category": "Text",
+    "text": "Hệ phương trình bậc nhất ba ẩn được vận dụng để giải quyết rất nhiều bài toán khác nhau. Trong bài này ta sẽ gặp một số ví dụ vận dụng như vậy trong các lĩnh vực vật lí, hoá học, sinh học, kinh tế học, ... chúng ta cũng sẽ được làm quen với một số dạng toán giải bằng cách lập hệ phương trình bậc nhất ba ẩn."
+  },
+  {
+    "bbox": [
+      148,
+      975,
+      1238,
+      1033
+    ],
+    "category": "Section-header",
+    "text": "## 1. GIẢI MỘT SỐ BÀI TOÁN VẬT LÍ, HOÁ HỌC VÀ SINH HỌC"
+  },
+  {
+    "bbox": [
+      192,
+      1044,
+      658,
+      1089
+    ],
+    "category": "Section-header",
+    "text": "### ỨNG DỤNG TRONG SINH HỌC"
+  },
+  {
+    "bbox": [
+      148,
+      1104,
+      1497,
+      1192
+    ],
+    "category": "Text",
+    "text": "Trong sinh học có nhiều bài toán dẫn đến việc giải hệ phương trình bậc nhất nhiều ẩn. Dưới đây giới thiệu hai ví dụ đơn giản trong ngành chăn nuôi và ngành sinh thái."
+  },
+  {
+    "bbox": [
+      148,
+      1219,
+      801,
+      1730
+    ],
+    "category": "Text",
+    "text": "Bài toán sản xuất gà giống. Trong trang trại sản xuất gà giống, việc lựa chọn tỉ lệ giữa gà trống và gà mái rất quan trọng. Nếu quá nhiều gà trống thì không hiệu quả kinh tế, nếu ít gà trống quá thì ảnh hưởng đến hiệu quả sản xuất gà giống. Các nghiên cứu chỉ ra rằng tỉ lệ giữa gà trống và gà mái để sản xuất gà giống hiệu quả nhất là 1:10,5. Một đàn gà trưởng thành có tổng số 3 000 con, trong đó tỉ lệ giữa gà trống và gà mái là 5:3. Cần chuyển bao nhiêu gà trống cho mục đích nuôi lấy thịt để hiệu quả cao nhất?"
+  },
+  {
+    "bbox": [
+      851,
+      1218,
+      1497,
+      1647
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      985,
+      1662,
+      1363,
+      1701
+    ],
+    "category": "Caption",
+    "text": "Trang trại sản xuất gà giống"
+  },
+  {
+    "bbox": [
+      106,
+      1765,
+      1497,
+      1853
+    ],
+    "category": "Text",
+    "text": "H01. Gọi số gà trống trong đàn gà là $x$, số gà mái trong đàn gà là $y$, số gà trống cần chuyển sang mục đích nuôi lấy thịt là $z$."
+  },
+  {
+    "bbox": [
+      192,
+      1867,
+      658,
+      1912
+    ],
+    "category": "List-item",
+    "text": "a) Điều kiện của $x$, $y$ và $z$ là gì?"
+  },
+  {
+    "bbox": [
+      192,
+      1926,
+      1497,
+      2015
+    ],
+    "category": "List-item",
+    "text": "b) Từ giả thiết của bài toán, hãy tìm ba phương trình bậc nhất ràng buộc $x$, $y$ và $z$, từ đó có một hệ phương trình bậc nhất ba ẩn."
+  },
+  {
+    "bbox": [
+      192,
+      2029,
+      1387,
+      2074
+    ],
+    "category": "List-item",
+    "text": "c) Giải hệ phương trình bậc nhất thu được. Từ đó đưa ra câu trả lời cho bài toán."
+  },
+  {
+    "bbox": [
+      1512,
+      2186,
+      1550,
+      2220
+    ],
+    "category": "Page-footer",
+    "text": "15"
+  }
+]

@@ -1,0 +1,249 @@
+[
+  {
+    "bbox": [
+      144,
+      175,
+      302,
+      256
+    ],
+    "category": "Page-header",
+    "text": "Bài 7"
+  },
+  {
+    "bbox": [
+      728,
+      212,
+      1018,
+      269
+    ],
+    "category": "Page-header",
+    "text": "PARABOL"
+  },
+  {
+    "bbox": [
+      230,
+      432,
+      407,
+      476
+    ],
+    "category": "Section-header",
+    "text": "## Thuật ngữ"
+  },
+  {
+    "bbox": [
+      230,
+      486,
+      382,
+      517
+    ],
+    "category": "List-item",
+    "text": "* Parabol"
+  },
+  {
+    "bbox": [
+      230,
+      531,
+      526,
+      637
+    ],
+    "category": "List-item",
+    "text": "* Đỉnh, tiêu điểm, đường chuẩn, bán kính qua tiêu"
+  },
+  {
+    "bbox": [
+      230,
+      647,
+      453,
+      681
+    ],
+    "category": "List-item",
+    "text": "* Tham số tiêu"
+  },
+  {
+    "bbox": [
+      643,
+      427,
+      949,
+      476
+    ],
+    "category": "Section-header",
+    "text": "## Kiến thức, kĩ năng"
+  },
+  {
+    "bbox": [
+      643,
+      486,
+      1457,
+      560
+    ],
+    "category": "List-item",
+    "text": "* Xác định được các yếu tố đặc trưng của đường parabol (parabola) khi biết phương trình chính tắc của nó."
+  },
+  {
+    "bbox": [
+      643,
+      572,
+      1457,
+      647
+    ],
+    "category": "List-item",
+    "text": "* Giải quyết được một số vấn đề thực tiễn gắn với đường parabol."
+  },
+  {
+    "bbox": [
+      150,
+      736,
+      883,
+      1075
+    ],
+    "category": "Text",
+    "text": "Hình ảnh parabol xuất hiện trong nhiều công trình kiến trúc đẹp. Bác Vinh tham quan một công trình kiến trúc có cổng hình parabol với phương trình chính tắc $y^2 = 48x$ (theo đơn vị mét). Cổng rộng 192 m. Bác dự định làm một mô hình thu nhỏ của nó với tỉ lệ 1:100. Liệu ta có thể giúp bác Vinh lập phương trình chính tắc cho parabol ứng với mô hình đó, theo đơn vị mét?"
+  },
+  {
+    "bbox": [
+      926,
+      745,
+      1496,
+      1066
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      930,
+      1075,
+      1494,
+      1150
+    ],
+    "category": "Caption",
+    "text": "Hình 3.17. Cầu Tyne ở Anh với thiết kế có cung parabol"
+  },
+  {
+    "bbox": [
+      150,
+      1241,
+      654,
+      1292
+    ],
+    "category": "Section-header",
+    "text": "## 1. HÌNH DẠNG CỦA PARABOL"
+  },
+  {
+    "bbox": [
+      107,
+      1307,
+      147,
+      1348
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      150,
+      1307,
+      815,
+      1394
+    ],
+    "category": "Text",
+    "text": "HĐ1. Cho parabol có phương trình chính tắc $y^2 = 2px$ (H.3.18)."
+  },
+  {
+    "bbox": [
+      193,
+      1407,
+      1031,
+      1495
+    ],
+    "category": "List-item",
+    "text": "a) Nếu điểm $M(x_0; y_0)$ thuộc parabol thì điểm $N(x_0; -y_0)$ có thuộc parabol hay không?"
+  },
+  {
+    "bbox": [
+      193,
+      1510,
+      1031,
+      1596
+    ],
+    "category": "List-item",
+    "text": "b) Từ phương trình chính tắc của parabol, có thể rút ra điều gì về hoành độ của những điểm thuộc parabol?"
+  },
+  {
+    "bbox": [
+      1085,
+      1217,
+      1481,
+      1647
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      1224,
+      1666,
+      1359,
+      1696
+    ],
+    "category": "Caption",
+    "text": "Hình 3.18"
+  },
+  {
+    "bbox": [
+      187,
+      1735,
+      1115,
+      1778
+    ],
+    "category": "Text",
+    "text": "Cho parabol có phương trình chính tắc $y^2 = 2px$ ($p > 0$). Khi đó:"
+  },
+  {
+    "bbox": [
+      187,
+      1793,
+      1462,
+      1838
+    ],
+    "category": "List-item",
+    "text": "* Parabol có một trục đối xứng là $Ox$ (đi qua tiêu điểm và vuông góc với đường chuẩn)."
+  },
+  {
+    "bbox": [
+      187,
+      1852,
+      1367,
+      1896
+    ],
+    "category": "List-item",
+    "text": "* Giao điểm $O(0; 0)$ của parabol và trục đối xứng được gọi là **đỉnh** của parabol."
+  },
+  {
+    "bbox": [
+      187,
+      1927,
+      1334,
+      2000
+    ],
+    "category": "List-item",
+    "text": "* Tham số tiêu $p$ gấp đối khoảng cách giữa đỉnh $O(0; 0)$ và tiêu điểm $F(\\frac{p}{2}; 0)$."
+  },
+  {
+    "bbox": [
+      187,
+      1998,
+      1445,
+      2040
+    ],
+    "category": "List-item",
+    "text": "* Trong phương trình chính tắc, các điểm thuộc parabol đều có hoành độ không âm."
+  },
+  {
+    "bbox": [
+      94,
+      2187,
+      134,
+      2220
+    ],
+    "category": "Page-footer",
+    "text": "54"
+  }
+]

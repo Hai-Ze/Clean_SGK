@@ -1,0 +1,162 @@
+[
+  {
+    "bbox": [
+      544,
+      156,
+      848,
+      286
+    ],
+    "category": "Page-header",
+    "text": "CHƯƠNG IX\nĐẠO HÀM"
+  },
+  {
+    "bbox": [
+      242,
+      467,
+      1150,
+      603
+    ],
+    "category": "Section-header",
+    "text": "BÀI 31\nĐỊNH NGHĨA VÀ Ý NGHĨA CỦA ĐẠO HÀM"
+  },
+  {
+    "bbox": [
+      139,
+      660,
+      497,
+      698
+    ],
+    "category": "Section-header",
+    "text": "A – Kiến thức cần nhớ"
+  },
+  {
+    "bbox": [
+      139,
+      725,
+      678,
+      764
+    ],
+    "category": "Section-header",
+    "text": "1. Đạo hàm của hàm số tại một điểm"
+  },
+  {
+    "bbox": [
+      179,
+      779,
+      1251,
+      859
+    ],
+    "category": "List-item",
+    "text": "- Định nghĩa: Cho hàm số $y = f(x)$ xác định trên khoảng $(a; b)$ và điểm $x_0 \\in (a; b)$. Nếu tồn tại, giới hạn (hữ hạn)"
+  },
+  {
+    "bbox": [
+      581,
+      869,
+      812,
+      951
+    ],
+    "category": "Formula",
+    "text": "$$\n\\lim_{x \\to x_0} \\frac{f(x) - f(x_0)}{x - x_0}\n$$"
+  },
+  {
+    "bbox": [
+      210,
+      970,
+      1249,
+      1060
+    ],
+    "category": "Text",
+    "text": "thì giới hạn đó được gọi là đạo hàm của $f(x)$ tại điểm $x_0$, kí hiệu là $f'(x_0)$ hoặc $y'(x_0)$."
+  },
+  {
+    "bbox": [
+      179,
+      1074,
+      1045,
+      1149
+    ],
+    "category": "List-item",
+    "text": "- Cách viết khác của định nghĩa: $f'(x_0) = \\lim_{h \\to 0} \\frac{f(x_0 + h) - f(x_0)}{h}$."
+  },
+  {
+    "bbox": [
+      179,
+      1163,
+      1087,
+      1205
+    ],
+    "category": "List-item",
+    "text": "- Quy tắc tính đạo hàm của hàm số tại một điểm bằng định nghĩa:"
+  },
+  {
+    "bbox": [
+      213,
+      1219,
+      568,
+      1256
+    ],
+    "category": "Text",
+    "text": "Bước 1: Tính $f(x) - f(x_0)$."
+  },
+  {
+    "bbox": [
+      213,
+      1273,
+      1067,
+      1355
+    ],
+    "category": "Text",
+    "text": "Bước 2: Lập và rút gọn tỉ số $\\frac{f(x) - f(x_0)}{x - x_0}$ với $x \\in (a; b), x \\neq x_0$."
+  },
+  {
+    "bbox": [
+      213,
+      1370,
+      753,
+      1452
+    ],
+    "category": "Text",
+    "text": "Bước 3: Tìm giới hạn $\\lim_{x \\to x_0} \\frac{f(x) - f(x_0)}{x - x_0}$."
+  },
+  {
+    "bbox": [
+      139,
+      1479,
+      626,
+      1519
+    ],
+    "category": "Section-header",
+    "text": "2. Ý nghĩa hình học của đạo hàm"
+  },
+  {
+    "bbox": [
+      179,
+      1533,
+      1253,
+      1623
+    ],
+    "category": "List-item",
+    "text": "- Hệ số góc tiếp tuyến của đồ thị hàm số $y = f(x)$ tại điểm $M(x_0; f(x_0))$ là $k = f'(x_0)$ nếu đạo hàm $f'(x_0)$ tồn tại."
+  },
+  {
+    "bbox": [
+      179,
+      1638,
+      1247,
+      1730
+    ],
+    "category": "List-item",
+    "text": "- Phương trình tiếp tuyến của đồ thị hàm số $y = f(x)$ tại điểm $M(x_0; y_0)$, $y_0 = f(x_0)$ là: $y - y_0 = f'(x_0)(x - x_0)$."
+  },
+  {
+    "bbox": [
+      139,
+      1803,
+      174,
+      1831
+    ],
+    "category": "Page-footer",
+    "text": "54"
+  }
+]

@@ -1,0 +1,202 @@
+[
+  {
+    "bbox": [
+      184,
+      178,
+      893,
+      244
+    ],
+    "category": "Text",
+    "text": "Từ đó suy ra $OM = \\sqrt{x_0^2 + y_0^2} \\ge \\sqrt{x_0^2} = x_0 \\ge 3$."
+  },
+  {
+    "bbox": [
+      184,
+      266,
+      982,
+      375
+    ],
+    "category": "Text",
+    "text": "Dấu bằng xảy ra khi và chỉ khi $\\begin{cases} y_0 = 0 \\\\ x_0 = 3 \\end{cases} \\Leftrightarrow M(3;0)$."
+  },
+  {
+    "bbox": [
+      184,
+      402,
+      394,
+      449
+    ],
+    "category": "Text",
+    "text": "Vậy $M(3;0)$."
+  },
+  {
+    "bbox": [
+      138,
+      481,
+      297,
+      522
+    ],
+    "category": "Section-header",
+    "text": "## NHận xét"
+  },
+  {
+    "bbox": [
+      138,
+      537,
+      1453,
+      673
+    ],
+    "category": "List-item",
+    "text": "- Điều $M$ thuộc nhánh bên phải của $(H)$ (nhánh nằm bên phải trục tung) sao cho khoảng cách từ $M$ đến gốc toạ độ $O$ nhỏ nhất chính là giao điểm của nhánh đó với trục $Ox$."
+  },
+  {
+    "bbox": [
+      138,
+      689,
+      1453,
+      828
+    ],
+    "category": "List-item",
+    "text": "- Một cách tương tự, ta có thể tìm được điểm $N$ thuộc nhánh bên trái của $(H)$ (nhánh nằm bên trái trục tung) sao cho khoảng cách từ $N$ đến gốc toạ độ $O$ nhỏ nhất là giao điểm của nhánh đó với trục $Ox$."
+  },
+  {
+    "bbox": [
+      138,
+      852,
+      1453,
+      954
+    ],
+    "category": "Text",
+    "text": "**Ví dụ 3.** Cho parabol $(P)$ có phương trình ở dạng chính tắc và $(P)$ đi qua điểm $A(8;8)$."
+  },
+  {
+    "bbox": [
+      184,
+      975,
+      648,
+      1023
+    ],
+    "category": "Text",
+    "text": "a) Viết phương trình của $(P)$."
+  },
+  {
+    "bbox": [
+      184,
+      1033,
+      1453,
+      1126
+    ],
+    "category": "Text",
+    "text": "b) Tìm toạ độ tiêu điểm $F$, phương trình đường chuẩn $\\Delta$ và tham số tiêu $p$ của $(P)$."
+  },
+  {
+    "bbox": [
+      184,
+      1136,
+      1428,
+      1185
+    ],
+    "category": "Text",
+    "text": "c) Cho điểm $M$ thuộc $(P)$ và có hoành độ bằng 3. Tính độ dài đoạn thẳng $MF$."
+  },
+  {
+    "bbox": [
+      138,
+      1207,
+      1332,
+      1256
+    ],
+    "category": "Text",
+    "text": "**Giải.** a) Phương trình chính tắc của $(P)$ có dạng $y^2 = 2px$, trong đó $p > 0$."
+  },
+  {
+    "bbox": [
+      184,
+      1281,
+      1210,
+      1330
+    ],
+    "category": "Text",
+    "text": "Vì $A(8;8)$ thuộc $(P)$ nên ta có phương trình $8^2 = 2p \\cdot 8 \\Leftrightarrow p = 4$."
+  },
+  {
+    "bbox": [
+      184,
+      1356,
+      934,
+      1405
+    ],
+    "category": "Text",
+    "text": "Vậy phương trình chính tắc của $(P)$ là $y^2 = 8x$."
+  },
+  {
+    "bbox": [
+      184,
+      1432,
+      1453,
+      1630
+    ],
+    "category": "Text",
+    "text": "b) $(P)$ có tiêu điểm là $F(\\frac{p}{2};0) = (2;0)$, phương trình đường chuẩn $\\Delta$ là $x = -\\frac{p}{2} = -2$ và có tham số tiêu là $p = 4$."
+  },
+  {
+    "bbox": [
+      184,
+      1651,
+      952,
+      1702
+    ],
+    "category": "Text",
+    "text": "c) Vì điểm $M$ thuộc $(P)$ nên ta có $MF = d(M, \\Delta)$."
+  },
+  {
+    "bbox": [
+      184,
+      1724,
+      1102,
+      1773
+    ],
+    "category": "Text",
+    "text": "Phương trình tổng quát của $\\Delta$ là $x + 2 = 0$. Từ đó suy ra"
+  },
+  {
+    "bbox": [
+      590,
+      1788,
+      1045,
+      1895
+    ],
+    "category": "Formula",
+    "text": "$$\nMF = d(M, \\Delta) = \\frac{|3 + 2|}{\\sqrt{1^2 + 0^2}} = 5.\n$$"
+  },
+  {
+    "bbox": [
+      138,
+      1928,
+      244,
+      1970
+    ],
+    "category": "Section-header",
+    "text": "## Lưu ý"
+  },
+  {
+    "bbox": [
+      138,
+      1983,
+      1453,
+      2077
+    ],
+    "category": "List-item",
+    "text": "- Dựa vào điều kiện điểm $M$ có hoành độ bằng 3 và $M$ thuộc $(P)$, ta có thể tìm được hai điểm $M$, từ đó tính được độ dài đoạn thẳng $MF$ (đều bằng 5)."
+  },
+  {
+    "bbox": [
+      1414,
+      2159,
+      1453,
+      2192
+    ],
+    "category": "Page-footer",
+    "text": "45"
+  }
+]

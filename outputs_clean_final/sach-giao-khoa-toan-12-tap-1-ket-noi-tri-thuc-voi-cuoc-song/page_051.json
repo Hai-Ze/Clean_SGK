@@ -1,0 +1,275 @@
+[
+  {
+    "bbox": [
+      150,
+      143,
+      1199,
+      206
+    ],
+    "category": "Section-header",
+    "text": "## 2. TỔNG VÀ HIỆU CỦA HAI VECTƠ TRONG KHÔNG GIAN"
+  },
+  {
+    "bbox": [
+      150,
+      229,
+      823,
+      286
+    ],
+    "category": "Section-header",
+    "text": "### a) Tổng của hai vectơ trong không gian"
+  },
+  {
+    "bbox": [
+      107,
+      308,
+      146,
+      352
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      150,
+      308,
+      1034,
+      402
+    ],
+    "category": "Text",
+    "text": "**HĐ3.** Hình thành khái niệm tổng của hai vectơ trong không gian"
+  },
+  {
+    "bbox": [
+      150,
+      410,
+      1034,
+      566
+    ],
+    "category": "Text",
+    "text": "Trong không gian, cho hai vectơ $\\vec{a}$ và $\\vec{b}$ không cùng phương. Lấy điểm $A$ và vẽ các vectơ $\\overrightarrow{AB} = \\vec{a}$, $\\overrightarrow{BC} = \\vec{b}$. Lấy điểm $A'$ khác $A$ và vẽ các vectơ $\\overrightarrow{A'B'} = \\vec{a}$, $\\overrightarrow{B'C'} = \\vec{b}$ (H.2.10)."
+  },
+  {
+    "bbox": [
+      150,
+      590,
+      786,
+      636
+    ],
+    "category": "Text",
+    "text": "a) Giải thích vì sao $\\overrightarrow{AA'} = \\overrightarrow{BB'}$ và $\\overrightarrow{BB'} = \\overrightarrow{CC'}$."
+  },
+  {
+    "bbox": [
+      150,
+      652,
+      1034,
+      745
+    ],
+    "category": "Text",
+    "text": "b) Giải thích vì sao $\\overrightarrow{AA'} + \\overrightarrow{CC'}$ là hình bình hành, từ đó suy ra $\\overrightarrow{AC} = \\overrightarrow{A'C'}$."
+  },
+  {
+    "bbox": [
+      197,
+      775,
+      405,
+      1019
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      450,
+      775,
+      963,
+      1040
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      503,
+      1054,
+      639,
+      1086
+    ],
+    "category": "Caption",
+    "text": "Hình 2.10"
+  },
+  {
+    "bbox": [
+      1104,
+      323,
+      1486,
+      434
+    ],
+    "category": "Text",
+    "text": "Bốn điểm $A, B, A', B'$ đồng phẳng và tứ giác $ABB'A'$ là hình bình hành."
+  },
+  {
+    "bbox": [
+      1138,
+      472,
+      1438,
+      752
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      170,
+      1145,
+      1012,
+      1331
+    ],
+    "category": "Text",
+    "text": "Trong không gian, cho hai vectơ $\\vec{a}$ và $\\vec{b}$. Lấy một điểm $A$ bất kì và các điểm $B, C$ sao cho $\\overrightarrow{AB} = \\vec{a}$, $\\overrightarrow{BC} = \\vec{b}$. Khi đó, vectơ $\\overrightarrow{AC}$ được gọi là **tổng của hai vectơ $\\vec{a}$ và $\\vec{b}$**, kí hiệu là $\\vec{a} + \\vec{b}$."
+  },
+  {
+    "bbox": [
+      170,
+      1357,
+      1012,
+      1450
+    ],
+    "category": "Text",
+    "text": "Trong không gian, phép lấy tổng của hai vectơ được gọi là **phép cộng vectơ**."
+  },
+  {
+    "bbox": [
+      1086,
+      1153,
+      1493,
+      1386
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      1223,
+      1423,
+      1352,
+      1456
+    ],
+    "category": "Caption",
+    "text": "Hình 2.11"
+  },
+  {
+    "bbox": [
+      150,
+      1497,
+      1499,
+      1592
+    ],
+    "category": "Text",
+    "text": "**Nhận xét.** Quy tắc ba điểm và quy tắc hình bình hành trong mặt phẳng vẫn đúng trong không gian:"
+  },
+  {
+    "bbox": [
+      192,
+      1606,
+      937,
+      1652
+    ],
+    "category": "List-item",
+    "text": "- Nếu $A, B, C$ là ba điểm bất kì thì $\\overrightarrow{AB} + \\overrightarrow{BC} = \\overrightarrow{AC}$;"
+  },
+  {
+    "bbox": [
+      192,
+      1666,
+      937,
+      1710
+    ],
+    "category": "List-item",
+    "text": "- Nếu $ABCD$ là hình bình hành thì $\\overrightarrow{AB} + \\overrightarrow{AD} = \\overrightarrow{AC}$."
+  },
+  {
+    "bbox": [
+      107,
+      1740,
+      146,
+      1784
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      150,
+      1738,
+      1034,
+      1834
+    ],
+    "category": "Text",
+    "text": "**Ví dụ 3.** Cho hình lập phương $ABCD.A'B'C'D'$ có độ dài mỗi cạnh bằng 1 (H.2.12). Tính độ dài của vectơ $\\overrightarrow{BC} + \\overrightarrow{DD'}$."
+  },
+  {
+    "bbox": [
+      150,
+      1862,
+      219,
+      1896
+    ],
+    "category": "Text",
+    "text": "**Giải**"
+  },
+  {
+    "bbox": [
+      150,
+      1926,
+      795,
+      1972
+    ],
+    "category": "Text",
+    "text": "Tứ giác $ABCD$ là hình vuông nên $\\overrightarrow{BC} = \\overrightarrow{AD}$."
+  },
+  {
+    "bbox": [
+      150,
+      1994,
+      656,
+      2038
+    ],
+    "category": "Text",
+    "text": "Do đó $\\overrightarrow{BC} + \\overrightarrow{DD'} = \\overrightarrow{AD} + \\overrightarrow{DD'} = \\overrightarrow{AD'}$."
+  },
+  {
+    "bbox": [
+      150,
+      2056,
+      1034,
+      2161
+    ],
+    "category": "Text",
+    "text": "Tứ giác $ADD'A'$ là hình vuông nên $\\overrightarrow{AD'} = \\sqrt{\\overrightarrow{AD}^2 + \\overrightarrow{DD'}^2} = \\sqrt{2}$, suy ra $|\\overrightarrow{BC} + \\overrightarrow{DD'}| = \\sqrt{2}$."
+  },
+  {
+    "bbox": [
+      1082,
+      1743,
+      1499,
+      2088
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      1231,
+      2104,
+      1368,
+      2137
+    ],
+    "category": "Caption",
+    "text": "Hình 2.12"
+  },
+  {
+    "bbox": [
+      1511,
+      2212,
+      1550,
+      2245
+    ],
+    "category": "Page-footer",
+    "text": "49"
+  }
+]

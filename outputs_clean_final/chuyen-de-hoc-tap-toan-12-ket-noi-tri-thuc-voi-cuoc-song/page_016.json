@@ -1,0 +1,132 @@
+[
+  {
+    "bbox": [
+      224,
+      151,
+      417,
+      190
+    ],
+    "category": "Page-header",
+    "text": "Em có biết?"
+  },
+  {
+    "bbox": [
+      393,
+      214,
+      1250,
+      261
+    ],
+    "category": "Section-header",
+    "text": "Biến ngẫu nhiên nhận một số vô hạn các giá trị có thể"
+  },
+  {
+    "bbox": [
+      170,
+      275,
+      1477,
+      489
+    ],
+    "category": "Text",
+    "text": "Bạn Tùng gieo một con xúc xắc cân đối liên tiếp một cách độc lập cho đến khi nào xuất hiện mặt 6 chấm thì stop. Gọi $X$ là số lần gieo cần thiết để xuất hiện mặt 6 chấm. Các giá trị có thể của $X$ là các số nguyên dương 1; 2; 3;... và không dự đoán trước được trước khi Tùng thực hiện việc gieo con xúc xắc. Như vậy $X$ là một biến ngẫu nhiên nhận một số vô hạn các giá trị có thể."
+  },
+  {
+    "bbox": [
+      170,
+      504,
+      1477,
+      593
+    ],
+    "category": "Text",
+    "text": "Ta hãy tính $P(X = k)$ ($k \\in \\mathbb{N}^*$) với $\\{X = k\\}$ là biến cố: “$k - 1$ lần gieo đâu tiên không xuất hiện mặt 6 chấm và lần gieo thứ $k$ xuất hiện mặt 6 chấm”."
+  },
+  {
+    "bbox": [
+      170,
+      606,
+      1474,
+      698
+    ],
+    "category": "Text",
+    "text": "Gọi $B_k$ là biến cố: “$k$ lần gieo đâu tiên không xuất hiện mặt 6 chấm”; $A_k$ là biến cố: “Lần gieo thứ $k$ xuất hiện mặt 6 chấm”. Khi đó $\\{X = k\\} = B_{k-1}A_k$."
+  },
+  {
+    "bbox": [
+      170,
+      695,
+      1468,
+      776
+    ],
+    "category": "Text",
+    "text": "Theo công thức nhân xác suất: $P(X = k) = P(B_{k-1}A_k) = P(B_{k-1}) \\cdot P(A_k) = P(B_{k-1}) \\cdot \\frac{1}{6}$. (1)"
+  },
+  {
+    "bbox": [
+      170,
+      760,
+      671,
+      855
+    ],
+    "category": "Text",
+    "text": "Ta chứng minh $P(B_k) = \\left(\\frac{5}{6}\\right)^k$. (2)"
+  },
+  {
+    "bbox": [
+      170,
+      862,
+      1376,
+      908
+    ],
+    "category": "Text",
+    "text": "Chứng minh bằng quy nạp. Bước cơ sở: Với $k = 1$ công thức (2) hiện nhiên đúng."
+  },
+  {
+    "bbox": [
+      170,
+      928,
+      1474,
+      1020
+    ],
+    "category": "Text",
+    "text": "Bước quy nạp: Giả sử khẳng định đúng với $k$. Ta phải chứng minh khẳng định đúng với $k + 1$. Ta có $B_{k+1} = B_k \\overline{A}_{k+1}$. Theo công thức nhân xác suất và giả thiết quy nạp suy ra"
+  },
+  {
+    "bbox": [
+      402,
+      1023,
+      1241,
+      1120
+    ],
+    "category": "Formula",
+    "text": "$$ P(B_{k+1}) = P(B_k \\overline{A}_{k+1}) = P(B_k) \\cdot P(\\overline{A}_{k+1}) = \\left(\\frac{5}{6}\\right)^k \\cdot \\frac{5}{6} = \\left(\\frac{5}{6}\\right)^{k+1}. $$"
+  },
+  {
+    "bbox": [
+      170,
+      1135,
+      1361,
+      1182
+    ],
+    "category": "Text",
+    "text": "Vậy khẳng định đúng với $k + 1$. Theo nguyên lí quy nạp, (2) đúng với mọi $k \\in \\mathbb{N}^*$."
+  },
+  {
+    "bbox": [
+      170,
+      1186,
+      828,
+      1282
+    ],
+    "category": "Text",
+    "text": "Từ (1) và (2) ta suy ra $P(X = k) = \\left(\\frac{5}{6}\\right)^{k-1} \\cdot \\frac{1}{6}$."
+  },
+  {
+    "bbox": [
+      96,
+      2208,
+      135,
+      2241
+    ],
+    "category": "Page-footer",
+    "text": "14"
+  }
+]

@@ -1,0 +1,192 @@
+[
+  {
+    "bbox": [
+      158,
+      135,
+      1119,
+      194
+    ],
+    "category": "Text",
+    "text": "Với mẫu số liệu về tuổi của dân số thế giới năm 2020:"
+  },
+  {
+    "bbox": [
+      368,
+      216,
+      1288,
+      269
+    ],
+    "category": "Formula",
+    "text": "$$ Q_1 \\approx 14,63; Q_3 \\approx 52,39; \\Delta_Q \\approx 52,39 - 14,63 = 37,76. $$"
+  },
+  {
+    "bbox": [
+      158,
+      282,
+      1548,
+      391
+    ],
+    "category": "Text",
+    "text": "Nhận xét. Dân số thế giới năm 2020 glà hơn và có độ tuổi phân tán hơn so với dân số thế giới năm 2000."
+  },
+  {
+    "bbox": [
+      109,
+      412,
+      892,
+      468
+    ],
+    "category": "Text",
+    "text": "3.20. Khoảng biến thlên là $R = 4 - 2,5 = 1,5$."
+  },
+  {
+    "bbox": [
+      162,
+      481,
+      949,
+      534
+    ],
+    "category": "Formula",
+    "text": "$$ \\text{Cỡ mẫu là } n = 20 + 30 + 40 + 35 + 25 = 150. $$"
+  },
+  {
+    "bbox": [
+      162,
+      563,
+      1372,
+      654
+    ],
+    "category": "Text",
+    "text": "Do $\\frac{n}{4} = 37,5$ nên nhóm chứa tử phân vị thứ nhất là [2,8; 3,1). Ta có:"
+  },
+  {
+    "bbox": [
+      523,
+      688,
+      1125,
+      787
+    ],
+    "category": "Formula",
+    "text": "$$ Q_1 = 2,8 + \\frac{37,5 - 20}{30} \\cdot 0,3 = 2,975. $$"
+  },
+  {
+    "bbox": [
+      162,
+      810,
+      1372,
+      906
+    ],
+    "category": "Text",
+    "text": "Do $\\frac{3n}{4} = 112,5$ nên nhóm chứa tử phân vị thứ ba là [3,4; 3,7). Ta có:"
+  },
+  {
+    "bbox": [
+      406,
+      938,
+      1235,
+      1034
+    ],
+    "category": "Formula",
+    "text": "$$ Q_3 = 3,4 + \\frac{112,5 - (20 + 30 + 40)}{35} \\cdot 0,3 \\approx 3,593. $$"
+  },
+  {
+    "bbox": [
+      162,
+      1060,
+      1136,
+      1112
+    ],
+    "category": "Formula",
+    "text": "$$ \\text{Do đó, khoảng tử phân vị là } \\Delta_Q \\approx 3,593 - 2,975 = 0,618. $$"
+  },
+  {
+    "bbox": [
+      109,
+      1133,
+      1531,
+      1241
+    ],
+    "category": "Text",
+    "text": "3.21. Cỡ mẫu tương ứng là $n = 20$, $m = 20$. Số trung bình của mẫu số liệu về khối lượng các gói cà phê của phân xưởng A là:"
+  },
+  {
+    "bbox": [
+      535,
+      1262,
+      1089,
+      1356
+    ],
+    "category": "Formula",
+    "text": "$$ \\bar{x}_A = \\frac{1}{20}(203 + \\dots + 204) = 200. $$"
+  },
+  {
+    "bbox": [
+      152,
+      1375,
+      1529,
+      1481
+    ],
+    "category": "Text",
+    "text": "Xét mẫu số liệu của phân xưởng B. Chọn giá trị đại diện cho các nhóm ta có bảng sau:"
+  },
+  {
+    "bbox": [
+      146,
+      1501,
+      1526,
+      1665
+    ],
+    "category": "Table",
+    "text": "<table><tr><td>Giá trị đại diện</td><td>192</td><td>196</td><td>200</td><td>204</td><td>208</td></tr><tr><td>Số gói</td><td>2</td><td>5</td><td>6</td><td>5</td><td>2</td></tr></table>"
+  },
+  {
+    "bbox": [
+      144,
+      1675,
+      1526,
+      1779
+    ],
+    "category": "Text",
+    "text": "Số trung bình của mẫu số liệu về khối lượng các gói cà phê của phân xưởng B là"
+  },
+  {
+    "bbox": [
+      476,
+      1807,
+      1136,
+      1905
+    ],
+    "category": "Formula",
+    "text": "$$ \\bar{x}_B = \\frac{1}{20}(2 \\cdot 192 + \\dots + 2 \\cdot 208) = 200. $$"
+  },
+  {
+    "bbox": [
+      136,
+      1925,
+      1526,
+      2035
+    ],
+    "category": "Text",
+    "text": "Độ lệch chuẩn của mẫu số liệu về khối lượng của các gói cà phê của phân xưởng A là"
+  },
+  {
+    "bbox": [
+      410,
+      2056,
+      1193,
+      2165
+    ],
+    "category": "Formula",
+    "text": "$$ s_A = \\sqrt{\\frac{1}{20}(203^2 + \\dots + 204^2) - 200^2} \\approx 4,93. $$"
+  },
+  {
+    "bbox": [
+      82,
+      2248,
+      144,
+      2286
+    ],
+    "category": "Page-footer",
+    "text": "118"
+  }
+]

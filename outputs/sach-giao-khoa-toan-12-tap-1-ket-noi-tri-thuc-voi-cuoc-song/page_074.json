@@ -1,0 +1,200 @@
+[
+  {
+    "bbox": [
+      106,
+      153,
+      1501,
+      246
+    ],
+    "category": "Text",
+    "text": "Luyên tập 7. Trong Ví dụ 7, khinh khí cầu thứ nhất hay thứ hai ở xa điểm xuất phát hơn?解 ra vì sao."
+  },
+  {
+    "bbox": [
+      151,
+      322,
+      311,
+      378
+    ],
+    "category": "Section-header",
+    "text": "BÀI TẬP"
+  },
+  {
+    "bbox": [
+      151,
+      396,
+      1417,
+      446
+    ],
+    "category": "Text",
+    "text": "2.20. Trong không gian Oxyz, cho ba vecto $\\vec{a} = (3; 1; 2)$, $\\vec{b} = (-3; 0; 4)$ và $\\vec{c} = (6; -1; 0)$."
+  },
+  {
+    "bbox": [
+      193,
+      446,
+      981,
+      491
+    ],
+    "category": "Text",
+    "text": "a) Tìm toạ độ của các vecto $\\vec{a} + \\vec{b} + \\vec{c}$ và $2\\vec{a} - 3\\vec{b} - 5\\vec{c}$."
+  },
+  {
+    "bbox": [
+      193,
+      500,
+      858,
+      557
+    ],
+    "category": "Text",
+    "text": "b) Tính các tích vô hướng $\\vec{a} \\cdot (-\\vec{b})$ và $(2\\vec{a}) \\cdot \\vec{c}$."
+  },
+  {
+    "bbox": [
+      151,
+      569,
+      1339,
+      615
+    ],
+    "category": "Text",
+    "text": "2.21. Trong không gian Oxyz, cho ba điểm $M(-4; 3; 3)$, $N(4; -4; 2)$ và $P(3; 6; -1)$."
+  },
+  {
+    "bbox": [
+      193,
+      622,
+      1499,
+      714
+    ],
+    "category": "Text",
+    "text": "a) Tìm toạ độ của các vecto $\\overrightarrow{MN}$, $\\overrightarrow{MP}$, từ đó chứng minh rằng ba điểm $M, N, P$ không thẳng hàng."
+  },
+  {
+    "bbox": [
+      193,
+      722,
+      1499,
+      809
+    ],
+    "category": "Text",
+    "text": "b) Tìm toạ độ của vecto $\\overrightarrow{NM} + \\overrightarrow{NP}$, từ đó suy ra toạ độ của điểm $Q$ sao cho tức giác $MNPQ$ là hình bình hành."
+  },
+  {
+    "bbox": [
+      193,
+      829,
+      808,
+      870
+    ],
+    "category": "Text",
+    "text": "c) Tính chu vi của hình bình hành $MNPQ$."
+  },
+  {
+    "bbox": [
+      151,
+      896,
+      1445,
+      938
+    ],
+    "category": "Text",
+    "text": "2.22. Trong không gian Oxyz, cho tam giác $ABC$ có $A(1; 0; 1)$, $B(0; -3; 1)$ và $C(4; -1; 4)$."
+  },
+  {
+    "bbox": [
+      193,
+      961,
+      825,
+      1002
+    ],
+    "category": "Text",
+    "text": "a) Tìm toạ độ trọng tâm của tam giác $ABC$."
+  },
+  {
+    "bbox": [
+      193,
+      1020,
+      668,
+      1068
+    ],
+    "category": "Text",
+    "text": "b) Chứng minh rằng $\\overrightarrow{BAC} = 90^\\circ$."
+  },
+  {
+    "bbox": [
+      193,
+      1084,
+      390,
+      1133
+    ],
+    "category": "Text",
+    "text": "c) Tính $\\overrightarrow{ABC}$."
+  },
+  {
+    "bbox": [
+      151,
+      1159,
+      1035,
+      1509
+    ],
+    "category": "Text",
+    "text": "2.23. Một phòng học có thiết kế dạng hình集合 chữ nhật với chiều dài là 8 m, chiều rộng là 6 m và chiều cao là 3 m. Một chiếc đèn được treo tại chính giữa trần nhà của phòng học. Xét hệ trục toạ độ Oxyz có gốc O trùng với một góc phòng và mặt phẳng (Oxy) trùng với mặt sàn, đơn vị đo được lấy theo mét (H.2.51). Hãy tìm toạ độ của điểm treo đèn."
+  },
+  {
+    "bbox": [
+      1088,
+      1171,
+      1502,
+      1456
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      1225,
+      1468,
+      1356,
+      1502
+    ],
+    "category": "Caption",
+    "text": "Hình 2.51"
+  },
+  {
+    "bbox": [
+      151,
+      1535,
+      920,
+      2065
+    ],
+    "category": "Text",
+    "text": "2.24. Trong không gian, xét hệ toạ độ Oxyz có gốc O trùng với vị trí của một giàn khoan trên biển, mặt phẳng (Oxy) trùng với mặt biển (được coi là phẳng) với trục Ox hướng về phía Tây, trục Oy hướng về phía Nam và trục Oz hướng thẳng đứng lên trời (H.2.52). Đơn vị đo trong không gian Oxyz lấy theo kilômét. Một chiếc ra đa đặt tại giàn khoan có phạm vi theo dõi là 30 km. Hỏi ra đa có thể phát hiện được một chiếc tàu thám hiểm có toạ độ là (25; 15; -10) đối với hệ toạ độ nói trên hay không? Hãy giải thích vì sao."
+  },
+  {
+    "bbox": [
+      970,
+      1551,
+      1498,
+      1985
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      1155,
+      2012,
+      1288,
+      2044
+    ],
+    "category": "Caption",
+    "text": "Hình 2.52"
+  },
+  {
+    "bbox": [
+      94,
+      2211,
+      134,
+      2244
+    ],
+    "category": "Page-footer",
+    "text": "72"
+  }
+]

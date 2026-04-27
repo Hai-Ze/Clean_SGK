@@ -1,0 +1,92 @@
+[
+  {
+    "bbox": [
+      235,
+      153,
+      1500,
+      322
+    ],
+    "category": "Text",
+    "text": "dưới đất sẽ mất 3 000 USD. Người ta dự định kéo dây điện ngầm dưới đất từ điểm A đến một điểm S trên bờ biển, nằm giữa A và B, sau đó chạy ngầm dưới nước từ điểm S đến hòn đảo C (H. 2.18). Tìm vị trí của điểm S sao cho chi phí kéo đường dây điện là nhỏ nhất."
+  },
+  {
+    "bbox": [
+      530,
+      348,
+      1129,
+      865
+    ],
+    "category": "Picture",
+    "text": ""
+  },
+  {
+    "bbox": [
+      764,
+      888,
+      887,
+      919
+    ],
+    "category": "Caption",
+    "text": "Hình 2.18"
+  },
+  {
+    "bbox": [
+      151,
+      978,
+      1500,
+      1180
+    ],
+    "category": "List-item",
+    "text": "2.8. Một xe khách tuyến có sức chứa tối đa là 60 hành khách. Nếu chuyển xe chở $x$ hành khách thì giá cho mỗi hành khách là $50\\,000\\left(3 - \\frac{x}{40}\\right)^2$ (đồng). Xe có doanh thu cao nhất khi chở bao nhiêu hành khách, và doanh thu đó bằng bao nhiêu?"
+  },
+  {
+    "bbox": [
+      151,
+      1196,
+      1500,
+      1368
+    ],
+    "category": "List-item",
+    "text": "2.9. Một công ty dự kiến chi 1 tỉ đồng sản xuất các thùng sơn hình trụ với dung tích $5\\ l$. Giá sản xuất mặt xung quanh là $100$ nghìn đồng/$m^2$, giá sản xuất mặt đáy là $120$ nghìn đồng/$m^2$. Hỏi công ty có thể sản xuất được tối đa bao nhiêu thùng sơn? (Giả sử chi phí cho các mối nối không đáng kể)"
+  },
+  {
+    "bbox": [
+      151,
+      1384,
+      1500,
+      1471
+    ],
+    "category": "List-item",
+    "text": "2.10. Giả sử $C(x) = 18\\,000 + 500x - 1,6x^2 + 0,004x^3$ (nghìn đồng) là hàm chi phí và $p(x) = 1\\,500 - 3x$ (nghìn đồng) là hàm cầu của $x$ đơn vị một loại hàng hoá nào đó."
+  },
+  {
+    "bbox": [
+      235,
+      1486,
+      1500,
+      1573
+    ],
+    "category": "List-item",
+    "text": "a) Tìm công thức của hàm lợi nhuận $P(x)$, biết rằng hàm lợi nhuận bằng hiệu của hàm doanh thu và hàm chi phí."
+  },
+  {
+    "bbox": [
+      235,
+      1588,
+      1084,
+      1632
+    ],
+    "category": "List-item",
+    "text": "b) Tìm mức sản xuất $x$ để lợi nhuận thu được là lớn nhất."
+  },
+  {
+    "bbox": [
+      1509,
+      2208,
+      1549,
+      2241
+    ],
+    "category": "Page-footer",
+    "text": "43"
+  }
+]

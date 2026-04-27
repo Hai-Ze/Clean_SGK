@@ -1,0 +1,162 @@
+[
+  {
+    "bbox": [
+      126,
+      133,
+      1265,
+      280
+    ],
+    "category": "List-item",
+    "text": "4.20. Áp dụng định lí về ba đường giao tuyến cho ba mặt phẳng: mặt sàn nhà, mặt chân tường và mặt phẳng tạo bởi bốn đâu của chân thang. Từ đó suy ra đường thẳng đi qua hai đâu của chân thang trên sàn nhà song song với đường chân tường."
+  },
+  {
+    "bbox": [
+      126,
+      289,
+      1265,
+      401
+    ],
+    "category": "List-item",
+    "text": "4.21. Hai nữa của tờ giấy có thể coi như hai mặt phẳng chứa hai đường thẳng song song là hai mép giấy. Đường nếp gấp chính là giao tuyến của hai mặt phẳng này nên nó song song với hai mép giấy."
+  },
+  {
+    "bbox": [
+      171,
+      508,
+      973,
+      637
+    ],
+    "category": "Section-header",
+    "text": "BÀI 12. ĐƯỜNG THẢNG VÀ MẠT PHẢNG SONG SONG"
+  },
+  {
+    "bbox": [
+      126,
+      706,
+      633,
+      813
+    ],
+    "category": "List-item",
+    "text": "4.22. (H.4.50) a) Vì $ABCD$ là hình bình hành nên $CD \\parallel AB$, suy ra $CD \\parallel (ABEF)$."
+  },
+  {
+    "bbox": [
+      165,
+      817,
+      631,
+      893
+    ],
+    "category": "List-item",
+    "text": "b) Vì $ABEF$ là hình bình hành nên $EF \\parallel AB$, suy ra $EF \\parallel (ABCD)$."
+  },
+  {
+    "bbox": [
+      165,
+      899,
+      631,
+      974
+    ],
+    "category": "List-item",
+    "text": "c) Vì $CEFD$ là hình bình hành nên $CE \\parallel DF$, suy ra $CE \\parallel (ADF)$."
+  },
+  {
+    "bbox": [
+      126,
+      991,
+      633,
+      1098
+    ],
+    "category": "List-item",
+    "text": "4.23. (H.4.50) a) Vì $KL$ là đường trung bình của tam giác $BDF$ nên $KL \\parallel DF$, suy ra $KL \\parallel (ADF)$."
+  },
+  {
+    "bbox": [
+      165,
+      1102,
+      428,
+      1138
+    ],
+    "category": "List-item",
+    "text": "b) Tương tự câu a."
+  },
+  {
+    "bbox": [
+      126,
+      1153,
+      633,
+      1374
+    ],
+    "category": "List-item",
+    "text": "4.24. (H.4.51) Gọi $E, F$ lần lượt là trung điểm của các cạnh $BC, CD$. Vì $G$ là trọng tâm của tam giác $ABC$, nên $A, G, E$ thẳng hàng và $\\frac{AG}{AE} = \\frac{2}{3}$."
+  },
+  {
+    "bbox": [
+      165,
+      1380,
+      631,
+      1497
+    ],
+    "category": "Text",
+    "text": "Tương tự có $A, H, F$ thẳng hàng và $\\frac{AH}{AF} = \\frac{2}{3}$. Do đó $\\frac{AG}{AE} = \\frac{AH}{AF}$."
+  },
+  {
+    "bbox": [
+      165,
+      1501,
+      633,
+      1614
+    ],
+    "category": "Text",
+    "text": "Theo định lí Thalès đảo, suy ra tam giác $AEF$ có $GH \\parallel EF$, vì vậy $GH \\parallel (BCD)$."
+  },
+  {
+    "bbox": [
+      735,
+      689,
+      1201,
+      984
+    ],
+    "category": "Picture",
+    "text": ""
+  },
+  {
+    "bbox": [
+      889,
+      1001,
+      1028,
+      1032
+    ],
+    "category": "Caption",
+    "text": "Hình 4.50"
+  },
+  {
+    "bbox": [
+      767,
+      1144,
+      1173,
+      1598
+    ],
+    "category": "Picture",
+    "text": ""
+  },
+  {
+    "bbox": [
+      902,
+      1612,
+      1040,
+      1643
+    ],
+    "category": "Caption",
+    "text": "Hình 4.51"
+  },
+  {
+    "bbox": [
+      130,
+      1823,
+      179,
+      1850
+    ],
+    "category": "Page-footer",
+    "text": "136"
+  }
+]

@@ -1,0 +1,268 @@
+[
+  {
+    "bbox": [
+      182,
+      196,
+      804,
+      255
+    ],
+    "category": "Section-header",
+    "text": "# 1. MỆNH ĐỀ, MỆNH ĐỀ CHỨA BIẾN"
+  },
+  {
+    "bbox": [
+      182,
+      284,
+      370,
+      332
+    ],
+    "category": "Section-header",
+    "text": "## a. MIndh đề"
+  },
+  {
+    "bbox": [
+      142,
+      351,
+      182,
+      390
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      182,
+      351,
+      769,
+      392
+    ],
+    "category": "Text",
+    "text": "H01. Trong các câu ở tình huống mở đầu:"
+  },
+  {
+    "bbox": [
+      182,
+      405,
+      439,
+      445
+    ],
+    "category": "List-item",
+    "text": "a) Câu nào đúng?"
+  },
+  {
+    "bbox": [
+      182,
+      458,
+      409,
+      497
+    ],
+    "category": "List-item",
+    "text": "b) Câu nào sai?"
+  },
+  {
+    "bbox": [
+      182,
+      510,
+      854,
+      550
+    ],
+    "category": "List-item",
+    "text": "c) Câu nào không xác định được tính đúng sai?"
+  },
+  {
+    "bbox": [
+      182,
+      573,
+      1464,
+      696
+    ],
+    "category": "Text",
+    "text": "Những câu nói của An và Khoa là những kh�ng định có tính đúng hoặc sai. Người ta gọi mỗi câu như vậy là một **mIndh đề lôgic** (gọi tắt là mIndh đề). Những câu không xác định được tính đúng sai không phải là mIndh đề."
+  },
+  {
+    "bbox": [
+      203,
+      739,
+      746,
+      781
+    ],
+    "category": "Text",
+    "text": "Mối mIndh đề phải hoặc đúng hoặc sai."
+  },
+  {
+    "bbox": [
+      203,
+      791,
+      801,
+      833
+    ],
+    "category": "Text",
+    "text": "Một mIndh đề không thể vừa đúng vừa sai."
+  },
+  {
+    "bbox": [
+      182,
+      876,
+      1323,
+      918
+    ],
+    "category": "Text",
+    "text": "Chú ý. Người ta thường sử dụng các chữ cái P, Q, R,... để biểu thị các mIndh đề."
+  },
+  {
+    "bbox": [
+      142,
+      943,
+      182,
+      982
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      182,
+      940,
+      1338,
+      982
+    ],
+    "category": "Text",
+    "text": "Ví dụ 1. Trong các câu sau, câu nào là mIndh đề? Câu nào không phải là mIndh đề?"
+  },
+  {
+    "bbox": [
+      182,
+      994,
+      914,
+      1035
+    ],
+    "category": "List-item",
+    "text": "a) Phương trình $3x^2 - 5x + 2 = 0$ có nghiệm nguyên;"
+  },
+  {
+    "bbox": [
+      182,
+      1048,
+      359,
+      1086
+    ],
+    "category": "List-item",
+    "text": "b) $5 < 7 - 3$;"
+  },
+  {
+    "bbox": [
+      182,
+      1098,
+      1038,
+      1139
+    ],
+    "category": "List-item",
+    "text": "c) Có bao nhiêu dấu hiệu nhận biết hai tam giác đồng dạng?"
+  },
+  {
+    "bbox": [
+      182,
+      1151,
+      644,
+      1192
+    ],
+    "category": "List-item",
+    "text": "d) Đấy là cách xử lí khôn ngoan!"
+  },
+  {
+    "bbox": [
+      1111,
+      1022,
+      1448,
+      1161
+    ],
+    "category": "Text",
+    "text": "Thông thường, những câu nghi vấn, câu cảm thán, câu cầu khiến không phải là mIndh đề."
+  },
+  {
+    "bbox": [
+      1272,
+      1146,
+      1430,
+      1282
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      182,
+      1234,
+      246,
+      1267
+    ],
+    "category": "Section-header",
+    "text": "###解"
+  },
+  {
+    "bbox": [
+      182,
+      1291,
+      1460,
+      1375
+    ],
+    "category": "Text",
+    "text": "Vì phương trình $3x^2 - 5x + 2 = 0$ có nghiệm nguyên $x = 1$ nên câu a là đúng. Câu b là sai. Do đó, câu a và câu b là những mIndh đề."
+  },
+  {
+    "bbox": [
+      182,
+      1393,
+      1464,
+      1479
+    ],
+    "category": "Text",
+    "text": "Câu c là câu hỏi; câu d là câu cảm thán, nêu lên ý kiến của người nói. Do đó, không xác định được tính đúng sai. vậy các câu c và d không phải là mIndh đề."
+  },
+  {
+    "bbox": [
+      182,
+      1496,
+      1464,
+      1580
+    ],
+    "category": "Text",
+    "text": "Chú ý. Những mIndh đề liên quan đến toán học (các mIndh đề ở câu a và câu b trong Ví dụ 1) được gọi là **mIndh đề toán học**."
+  },
+  {
+    "bbox": [
+      142,
+      1625,
+      182,
+      1664
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      182,
+      1623,
+      1168,
+      1664
+    ],
+    "category": "Text",
+    "text": "L induy tập 1. Thay dấu “?” bằng dấu “x” vào ô thích hợp trong bảng sau:"
+  },
+  {
+    "bbox": [
+      224,
+      1688,
+      1460,
+      2092
+    ],
+    "category": "Table",
+    "text": "<table><thead><tr><td>Câu</td><td>Không phải mIndh đề</td><td>MIndh đề đúng</td><td>MIndh đề sai</td></tr></thead><tbody><tr><td>13 là số nguyên tố.</td><td>?</td><td>?</td><td>?</td></tr><tr><td>Tổng độ dài hai cạnh bất kì của một tam giác nhỏ hơn độ dài cạnh còn lại.</td><td>?</td><td>?</td><td>?</td></tr><tr><td>Bạn đã làm bài tập chưa?</td><td>?</td><td>?</td><td>?</td></tr><tr><td>Thời tiết hôm nay thật đẹp!</td><td>?</td><td>?</td><td>?</td></tr></tbody></table>"
+  },
+  {
+    "bbox": [
+      137,
+      2153,
+      159,
+      2184
+    ],
+    "category": "Page-footer",
+    "text": "6"
+  }
+]

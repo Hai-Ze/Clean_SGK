@@ -1,0 +1,150 @@
+[
+  {
+    "bbox": [
+      153,
+      165,
+      961,
+      341
+    ],
+    "category": "Page-header",
+    "text": "HOẠT ĐỘNG\nTHỰC HÀNH TRẢI NGHIỆM"
+  },
+  {
+    "bbox": [
+      148,
+      642,
+      1498,
+      731
+    ],
+    "category": "Text",
+    "text": "Phần này đưa em tới những hoạt động trải nghiệm đối với hàm số mũ, hàm số lôgarit và nhiều khái niệm, tính chất và kết quả của hình học không gian."
+  },
+  {
+    "bbox": [
+      348,
+      807,
+      1320,
+      956
+    ],
+    "category": "Section-header",
+    "text": "## MỘT VÀI MÔ HÌNH TOÁN HỌC\nSỬ DỤNG HÀM SỐ MỮ VÀ HÀM SỐ LÔGARIT"
+  },
+  {
+    "bbox": [
+      148,
+      1016,
+      1082,
+      1071
+    ],
+    "category": "Section-header",
+    "text": "### 1. MÔ HÌNH TĂNG TRƯỞNG HOẠC SUY THOÁI CẤP MỮ"
+  },
+  {
+    "bbox": [
+      174,
+      1110,
+      1498,
+      1199
+    ],
+    "category": "Text",
+    "text": "Người ta thấy rằng nhiều hiện tượng tự nhiên tuân theo quy luật một đại lượng $A$ biến thiên theo thời gian $t$ theo hàm số mũ sau:"
+  },
+  {
+    "bbox": [
+      746,
+      1205,
+      926,
+      1253
+    ],
+    "category": "Formula",
+    "text": "$$\nA(t) = A_0 e^{kt}.\n$$"
+  },
+  {
+    "bbox": [
+      174,
+      1264,
+      1498,
+      1353
+    ],
+    "category": "Text",
+    "text": "Ở đây $A_0$ là lượng ban đầu (ứng với $t = 0$) và $k \\neq 0$ là một hằng số. Khi đó đại lượng $A$ được gọi là tuân theo luật hàm số mũ (tăng trưởng nếu $k > 0$, suy thoái nếu $k < 0$)."
+  },
+  {
+    "bbox": [
+      106,
+      1377,
+      148,
+      1420
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      148,
+      1377,
+      603,
+      1420
+    ],
+    "category": "Section-header",
+    "text": "#### Vận dụng 1. (Ước tính dân số)"
+  },
+  {
+    "bbox": [
+      174,
+      1436,
+      1498,
+      1566
+    ],
+    "category": "Text",
+    "text": "Năm 2020, dân số thế giới khoảng 7 795 triệu người và tỉ lệ tăng dân số là 1,05% mỗi năm (theo danso.org). Nếu tỉ lệ tăng dân số này giữ nguyên, hãy ước tính dân số thế giới vào năm 2050 (làm tròn kết quả đến hàng triệu)."
+  },
+  {
+    "bbox": [
+      174,
+      1578,
+      1498,
+      1921
+    ],
+    "category": "Text",
+    "text": "Các chất phóng xạ đều có chu kì bán rã riêng, là thời gian cần thiết để một half số chất phóng xạ bị phân rã. Trong phương pháp xác định niên đại bằng carbon, người ta sử dụng thực tế là tất cả các sinh vật sống đều chứa hai loại carbon: carbon-12 (một loại carbon ổn định) và carbon-14 (một loại carbon phóng xạ với chu kì bán rã 5 730 năm). Khi một sinh vật đang sống, tỉ lệ giữa carbon-12 và carbon-14 là không đổi. Nhưng khi một sinh vật chết đi, lượng carbon-12 ban đầu không thay đổi nhưng lượng carbon-14 bắt đầu giảm. So thay đổi lượng carbon-14 này so với lượng carbon-12 hiện tại giúp chúng ta có thể tính được thời điểm sinh vật chết."
+  },
+  {
+    "bbox": [
+      106,
+      1952,
+      148,
+      1995
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      148,
+      1952,
+      992,
+      1995
+    ],
+    "category": "Section-header",
+    "text": "#### Vận dụng 2. (Ước tính thời đại của các công cụ cổ đại)"
+  },
+  {
+    "bbox": [
+      148,
+      2007,
+      1498,
+      2180
+    ],
+    "category": "Text",
+    "text": "Dấu vết của gỗ bị đốt cháy cùng với các công cụ đá cổ đại trong một cuộc khai quật khảo cổ học được phát hiện có chứa khoảng 1,67% lượng carbon-14 ban đầu. Biết chu kì bán rã của carbon-14 là 5 730 năm (theo britannica.com), hãy ước tính khoảng thời gian cây bị chặt và đốt."
+  },
+  {
+    "bbox": [
+      1508,
+      2204,
+      1550,
+      2239
+    ],
+    "category": "Page-footer",
+    "text": "99"
+  }
+]

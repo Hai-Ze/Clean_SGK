@@ -1,0 +1,112 @@
+[
+  {
+    "bbox": [
+      168,
+      182,
+      591,
+      315
+    ],
+    "category": "Formula",
+    "text": "$$\n\\text{c) } \\int_{1}^{e} \\frac{x^2 - 3\\sqrt{x} + x \\cdot 2^x}{x} \\, dx;\n$$"
+  },
+  {
+    "bbox": [
+      973,
+      150,
+      1338,
+      312
+    ],
+    "category": "Formula",
+    "text": "$$\n\\text{d) } \\int_{0}^{\\frac{\\pi}{3}} |\\cos x - \\sin x| \\, dx.\n$$"
+  },
+  {
+    "bbox": [
+      121,
+      335,
+      200,
+      375
+    ],
+    "category": "Text",
+    "text": "Giải"
+  },
+  {
+    "bbox": [
+      168,
+      398,
+      1214,
+      534
+    ],
+    "category": "Formula",
+    "text": "$$\n\\text{a) } \\int_{0}^{1} (3x^2 - 2e^x) \\, dx = 3 \\int_{0}^{1} x^2 \\, dx - 2 \\int_{0}^{1} e^x \\, dx = x^3 \\Big|_{0}^{1} - 2e^x \\Big|_{0}^{1} = 3 - 2e.\n$$"
+  },
+  {
+    "bbox": [
+      168,
+      556,
+      1124,
+      980
+    ],
+    "category": "Formula",
+    "text": "$$\n\\begin{aligned} \\text{b) } \\int_{1}^{2} \\frac{3x^3 + 5x^2 - 6x + 4}{2x} \\, dx &= \\int_{1}^{2} \\left( \\frac{3x^3}{2x} + \\frac{5x^2}{2x} - \\frac{6x}{2x} + \\frac{4}{2x} \\right) \\, dx \\\\ &= \\frac{3}{2} \\int_{1}^{2} x^2 \\, dx + \\frac{5}{2} \\int_{1}^{2} x \\, dx - 3 \\int_{1}^{2} \\, dx + 2 \\int_{1}^{2} \\frac{1}{x} \\, dx \\\\ &= \\frac{x^3}{2} \\Big|_{1}^{2} + \\frac{5x^2}{4} \\Big|_{1}^{2} - 3x \\Big|_{1}^{2} + 2 \\ln|x| \\Big|_{1}^{2} = \\frac{17}{4} + 2 \\ln 2. \\end{aligned}\n$$"
+  },
+  {
+    "bbox": [
+      164,
+      1002,
+      1039,
+      1262
+    ],
+    "category": "Formula",
+    "text": "$$\n\\begin{aligned} \\text{c) } \\int_{1}^{e} \\frac{x^2 - 3\\sqrt{x} + x \\cdot 2^x}{x} \\, dx &= \\int_{1}^{e} x \\, dx - 3 \\int_{1}^{e} x^{-\\frac{1}{2}} \\, dx + \\int_{1}^{e} 2^x \\, dx \\\\ &= \\frac{x^2}{2} \\Big|_{1}^{e} - 6\\sqrt{x} \\Big|_{1}^{e} + \\frac{2^x}{\\ln 2} \\Big|_{1}^{e} = \\frac{e^2}{2} - 6\\sqrt{e} + \\frac{11}{2} + \\frac{2^e - 2}{\\ln 2}. \\end{aligned}\n$$"
+  },
+  {
+    "bbox": [
+      158,
+      1285,
+      1334,
+      1388
+    ],
+    "category": "Formula",
+    "text": "$$\n\\text{d) Ta có } \\cos x - \\sin x = 0 \\text{ có nghiệm } x = \\frac{\\pi}{4} \\text{ trên đoạn } \\left[0; \\frac{\\pi}{3}\\right]. \\text{ Do đó:}\n$$"
+  },
+  {
+    "bbox": [
+      156,
+      1410,
+      1372,
+      1947
+    ],
+    "category": "Formula",
+    "text": "$$\n\\begin{aligned} \\int_{0}^{\\frac{\\pi}{3}} |\\cos x - \\sin x| \\, dx &= \\int_{0}^{\\frac{\\pi}{4}} |\\cos x - \\sin x| \\, dx + \\int_{\\frac{\\pi}{4}}^{\\frac{\\pi}{3}} |\\cos x - \\sin x| \\, dx \\\\ &= \\int_{0}^{\\frac{\\pi}{4}} (\\cos x - \\sin x) \\, dx + \\int_{\\frac{\\pi}{4}}^{\\frac{\\pi}{3}} (\\sin x - \\cos x) \\, dx \\\\ &= (\\sin x + \\cos x) \\Big|_{0}^{\\frac{\\pi}{4}} + (-\\cos x - \\sin x) \\Big|_{\\frac{\\pi}{4}}^{\\frac{\\pi}{3}} = 2\\sqrt{2} - \\frac{\\sqrt{3}}{2} - \\frac{3}{2}. \\end{aligned}\n$$"
+  },
+  {
+    "bbox": [
+      87,
+      1976,
+      591,
+      2028
+    ],
+    "category": "Section-header",
+    "text": "Ví dụ 3. (Vận dụng thực tiễn)"
+  },
+  {
+    "bbox": [
+      135,
+      2053,
+      1499,
+      2178
+    ],
+    "category": "Text",
+    "text": "Nước ch正好 từ đáy bể chứa với tốc độ $r(t) = 200 - 4t$ (lít/phút), trong đó $0 \\le t \\le 50$. Tìm lượng nước ch正好 ra khỏi bể trong 10 phút đầu tiên."
+  },
+  {
+    "bbox": [
+      1452,
+      2253,
+      1492,
+      2288
+    ],
+    "category": "Page-footer",
+    "text": "11"
+  }
+]

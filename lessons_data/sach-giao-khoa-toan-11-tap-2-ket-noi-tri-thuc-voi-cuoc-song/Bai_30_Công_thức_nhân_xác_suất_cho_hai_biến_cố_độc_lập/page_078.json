@@ -1,0 +1,302 @@
+[
+  {
+    "bbox": [
+      106,
+      153,
+      1499,
+      242
+    ],
+    "category": "List-item",
+    "text": "Ví dụ 1. Trở lại tình huống mở đầu. Gọi A là biến cố “Vận động viên An đạt huy chương”; B là biến cố “Vận động viên Bình đạt huy chương”."
+  },
+  {
+    "bbox": [
+      148,
+      247,
+      881,
+      292
+    ],
+    "category": "List-item",
+    "text": "a)AB"
+  },
+  {
+    "bbox": [
+      148,
+      297,
+      1009,
+      344
+    ],
+    "category": "List-item",
+    "text": "b) AB"
+  },
+  {
+    "bbox": [
+      148,
+      348,
+      812,
+      394
+    ],
+    "category": "List-item",
+    "text": "c)"
+  },
+  {
+    "bbox": [
+      192,
+      398,
+      902,
+      441
+    ],
+    "category": "List-item",
+    "text": "- Cả hai vận động viên không đạt huy chương"
+  },
+  {
+    "bbox": [
+      192,
+      446,
+      1396,
+      488
+    ],
+    "category": "List-item",
+    "text": "- Vận động viên An đạt huy chương, vận động viên Bình không đạt huy chương"
+  },
+  {
+    "bbox": [
+      192,
+      494,
+      1396,
+      536
+    ],
+    "category": "List-item",
+    "text": "- Vận động viên An không đạt huy chương, vận động viên Bình đạt huy chương"
+  },
+  {
+    "bbox": [
+      148,
+      545,
+      217,
+      581
+    ],
+    "category": "Section-header",
+    "text": ""
+  },
+  {
+    "bbox": [
+      148,
+      592,
+      1498,
+      680
+    ],
+    "category": "List-item",
+    "text": "a) ABP(A) + P(B) = 1"
+  },
+  {
+    "bbox": [
+      148,
+      685,
+      1321,
+      731
+    ],
+    "category": "List-item",
+    "text": "b) ABP(A)P(B) = 1 - P(\\bar{A}\\bar{B})"
+  },
+  {
+    "bbox": [
+      558,
+      740,
+      1084,
+      781
+    ],
+    "category": "Formula",
+    "text": "$$ P(AB) = P(A)P(B) = 0,8 \\cdot 0,9 = 0,72. $$"
+  },
+  {
+    "bbox": [
+      148,
+      787,
+      821,
+      833
+    ],
+    "category": "List-item",
+    "text": "c) P(\\bar{A}\\bar{B}) = 1 - P(AB) = 1 - 0,72 = 0,28"
+  },
+  {
+    "bbox": [
+      192,
+      838,
+      594,
+      884
+    ],
+    "category": "Text",
+    "text": "Theo số đồ hình cây, ta có"
+  },
+  {
+    "bbox": [
+      293,
+      907,
+      649,
+      967
+    ],
+    "category": "Formula",
+    "text": "$$ P(\\bar{A}\\bar{B}) = 0,2 \\cdot 0,1 = 0,02; $$"
+  },
+  {
+    "bbox": [
+      299,
+      985,
+      651,
+      1045
+    ],
+    "category": "Formula",
+    "text": "$$ P(A\\bar{B}) = 0,8 \\cdot 0,1 = 0,08; $$"
+  },
+  {
+    "bbox": [
+      299,
+      1065,
+      653,
+      1125
+    ],
+    "category": "Formula",
+    "text": "$$ P(\\bar{A}B) = 0,2 \\cdot 0,9 = 0,18. $$"
+  },
+  {
+    "bbox": [
+      833,
+      797,
+      1332,
+      1237
+    ],
+    "category": "Picture",
+    "text": ""
+  },
+  {
+    "bbox": [
+      106,
+      1254,
+      1499,
+      1384
+    ],
+    "category": "List-item",
+    "text": "Ly 1. Các học sinh lớp 11D làm thí nghiệm gieo hai loại hạt giống A và B. Xác suất để hai loại hạt giống A và B n mầm tương ứng là 0,92 và 0,88. Giả sử việc n mầm của hạt A và hạt B là độc lập với nhau. Dùng số đồ hình cây, tính xác suất để"
+  },
+  {
+    "bbox": [
+      148,
+      1397,
+      1002,
+      1444
+    ],
+    "category": "List-item",
+    "text": "a) Hạt giống A n mầm còn hạt giống B không n mầm"
+  },
+  {
+    "bbox": [
+      148,
+      1457,
+      1004,
+      1504
+    ],
+    "category": "List-item",
+    "text": "b) Hạt giống A không n mầm còn hạt giống B n mầm"
+  },
+  {
+    "bbox": [
+      148,
+      1517,
+      890,
+      1564
+    ],
+    "category": "List-item",
+    "text": "c) Ít nhất có một trong hai loại hạt giống n mầm"
+  },
+  {
+    "bbox": [
+      148,
+      1620,
+      385,
+      1671
+    ],
+    "category": "Section-header",
+    "text": "2. VẬN DỤNG"
+  },
+  {
+    "bbox": [
+      106,
+      1693,
+      1034,
+      1910
+    ],
+    "category": "List-item",
+    "text": "Ví dụ 2. Số liệu thống kê tại một vùng cho thấy trong các vụ tai nạn ô tô có 0,37% người tử vong; 29% người không thắt dây an toàn và 0,28% người không thắt dây an toàn và tử vong. Chứng tỏ rằng việc không thắt dây an toàn khi lái xe và nguy cơ tử vong khi gặp tai nạn có liên quan với nhau"
+  },
+  {
+    "bbox": [
+      148,
+      1919,
+      217,
+      1955
+    ],
+    "category": "Section-header",
+    "text": ""
+  },
+  {
+    "bbox": [
+      148,
+      1968,
+      830,
+      2012
+    ],
+    "category": "Text",
+    "text": "Chọn ngẫu nhiên một người đã bị tai nạn ô tô"
+  },
+  {
+    "bbox": [
+      148,
+      2017,
+      1032,
+      2105
+    ],
+    "category": "Text",
+    "text": "Gọi A là biến cố “Người đó đã tử vong”; B là biến cố “Người đó đã không thắt dây an toàn”"
+  },
+  {
+    "bbox": [
+      148,
+      2111,
+      1034,
+      2199
+    ],
+    "category": "Text",
+    "text": "Khi đó, AB là biến cố “Người đó không thắt dây an toàn và đã tử vong”"
+  },
+  {
+    "bbox": [
+      1102,
+      1729,
+      1454,
+      1846
+    ],
+    "category": "Text",
+    "text": "Chú ý trong Mục 1 được sử dụng để phát hiện mối liên quan giữa hai biến cố"
+  },
+  {
+    "bbox": [
+      1231,
+      1884,
+      1480,
+      2103
+    ],
+    "category": "Picture",
+    "text": ""
+  },
+  {
+    "bbox": [
+      1508,
+      2204,
+      1549,
+      2239
+    ],
+    "category": "Page-footer",
+    "text": "77"
+  }
+]

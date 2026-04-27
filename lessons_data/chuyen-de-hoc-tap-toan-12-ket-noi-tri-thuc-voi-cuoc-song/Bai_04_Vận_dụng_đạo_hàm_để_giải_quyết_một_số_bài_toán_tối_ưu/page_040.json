@@ -1,0 +1,192 @@
+[
+  {
+    "bbox": [
+      148,
+      179,
+      1034,
+      274
+    ],
+    "category": "Text",
+    "text": "Xét phương trình $L'(x) = 0$, ta có $\\frac{x}{\\sqrt{a^2 + x^2}} = \\frac{c-x}{\\sqrt{b^2 + (c-x)^2}}$."
+  },
+  {
+    "bbox": [
+      148,
+      274,
+      1497,
+      382
+    ],
+    "category": "Text",
+    "text": "Với $0 < x < c$ ta được phương trình $\\frac{\\sqrt{a^2 + x^2}}{x} = \\frac{\\sqrt{b^2 + (c-x)^2}}{c-x}$ hay $\\sqrt{\\left(\\frac{a}{x}\\right)^2} + 1 = \\sqrt{\\left(\\frac{b}{c-x}\\right)^2} + 1$."
+  },
+  {
+    "bbox": [
+      148,
+      392,
+      737,
+      475
+    ],
+    "category": "Text",
+    "text": "Từ đó suy ra $\\frac{a}{x} = \\frac{b}{c-x}$ hay $x_0 = \\frac{ac}{a+b}$."
+  },
+  {
+    "bbox": [
+      148,
+      475,
+      1497,
+      564
+    ],
+    "category": "Text",
+    "text": "Vận dụng phương pháp tìm giá trị lớn nhất, giá trị nhỏ nhất của hàm số $L(x)$ trên đoạn $[0; c]$, ta tính các giá trị:"
+  },
+  {
+    "bbox": [
+      375,
+      569,
+      1271,
+      626
+    ],
+    "category": "Formula",
+    "text": "$$ L(0) = a + \\sqrt{b^2 + c^2}, \\quad L(c) = b + \\sqrt{a^2 + c^2}, \\quad L(x_0) = \\sqrt{(a+b)^2 + c^2}. $$"
+  },
+  {
+    "bbox": [
+      148,
+      652,
+      1189,
+      701
+    ],
+    "category": "Text",
+    "text": "Dễ thấy rằng $L(x_0)$ là giá trị nhỏ nhất trong các giá trị: $L(0)$, $L(c)$, $L(x_0)$."
+  },
+  {
+    "bbox": [
+      148,
+      701,
+      1497,
+      792
+    ],
+    "category": "Text",
+    "text": "Vậy $L(x)$ đạt giá trị nhỏ nhất tại $x_0 = \\frac{ac}{a+b}$ thoả mãn $\\frac{a}{x_0} = \\frac{b}{c-x_0}$ hay $\\cot i = \\cot i'$, tức là $i = i'$."
+  },
+  {
+    "bbox": [
+      148,
+      806,
+      1327,
+      853
+    ],
+    "category": "Text",
+    "text": "Từ đó suy ra, khi đường gấp khúc APB ngắn nhất thì góc tới bằng góc phản xạ."
+  },
+  {
+    "bbox": [
+      171,
+      927,
+      651,
+      1321
+    ],
+    "category": "Picture",
+    "text": ""
+  },
+  {
+    "bbox": [
+      671,
+      934,
+      1071,
+      972
+    ],
+    "category": "Section-header",
+    "text": "Định luật phản xạ ánh sáng"
+  },
+  {
+    "bbox": [
+      671,
+      990,
+      1173,
+      1118
+    ],
+    "category": "List-item",
+    "text": "- Tia phản xạ nằm trong cùng mặt phẳng với tia tới và đường pháp tuyến của gương tại điểm tới."
+  },
+  {
+    "bbox": [
+      671,
+      1136,
+      1145,
+      1177
+    ],
+    "category": "List-item",
+    "text": "- Góc phản xạ bằng góc tới: $i' = i$."
+  },
+  {
+    "bbox": [
+      1235,
+      994,
+      1423,
+      1167
+    ],
+    "category": "Picture",
+    "text": ""
+  },
+  {
+    "bbox": [
+      107,
+      1444,
+      751,
+      1488
+    ],
+    "category": "Section-header",
+    "text": "Lpolation tập 2. (Định luật khúc xạ ánh sáng)"
+  },
+  {
+    "bbox": [
+      148,
+      1502,
+      922,
+      1899
+    ],
+    "category": "Text",
+    "text": "Gọi $v_{kk}$ là vận tốc ánh sáng trong không khí và $v_n$ là vận tốc ánh sáng trong nước. Theo nguyên lí Fermat, một tia sáng di chuyển từ một điểm A trong không khí đến một điểm B trong nước theo đường gấp khúc APB sao cho tổng thời gian di chuyển là nhỏ nhất (H.2.13). Vận dụng đạo hàm tìm cực trị của hàm số $T(x)$ (tổng thời gian tia sáng đi từ A đến B theo đường gấp khúc APB) để chứng tỏ rằng khi $T(x)$ nhỏ nhất thì góc tới $i$ và góc khúc xạ $r$ thoả mãn"
+  },
+  {
+    "bbox": [
+      148,
+      1914,
+      522,
+      2005
+    ],
+    "category": "Formula",
+    "text": "$$ \\text{phương trình } \\frac{\\sin i}{\\sin r} = \\frac{v_{kk}}{v_n}. $$"
+  },
+  {
+    "bbox": [
+      148,
+      2011,
+      822,
+      2053
+    ],
+    "category": "Text",
+    "text": "Phương trình này được gọi là Định luật Snell."
+  },
+  {
+    "bbox": [
+      970,
+      1504,
+      1476,
+      2031
+    ],
+    "category": "Picture",
+    "text": ""
+  },
+  {
+    "bbox": [
+      94,
+      2207,
+      135,
+      2240
+    ],
+    "category": "Page-footer",
+    "text": "38"
+  }
+]

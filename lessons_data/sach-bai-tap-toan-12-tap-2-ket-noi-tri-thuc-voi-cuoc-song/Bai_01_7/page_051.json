@@ -1,0 +1,152 @@
+[
+  {
+    "bbox": [
+      116,
+      132,
+      281,
+      175
+    ],
+    "category": "Text",
+    "text": "29. Tính:"
+  },
+  {
+    "bbox": [
+      188,
+      207,
+      432,
+      365
+    ],
+    "category": "Formula",
+    "text": "a) $\\int_{0}^{\\frac{\\pi}{4}} \\sin^2 \\frac{x}{2} dx$;"
+  },
+  {
+    "bbox": [
+      191,
+      397,
+      796,
+      532
+    ],
+    "category": "Formula",
+    "text": "b) $\\int_{0}^{1} (3x - 4x^3) dx + \\int_{1}^{2} (4x^3 - 3x) dx$;"
+  },
+  {
+    "bbox": [
+      195,
+      563,
+      595,
+      697
+    ],
+    "category": "Formula",
+    "text": "c) $\\int_{0}^{6} (|2x - 2| + 4x^2) dx$."
+  },
+  {
+    "bbox": [
+      129,
+      733,
+      1535,
+      847
+    ],
+    "category": "List-item",
+    "text": "30. Cho hàm số $f(x)$ có $f'(x) = 10x - e^x$ với mọi $x \\in \\mathbb{R}$. Biết $f(0) = 1$, tính giá trị $f(2)$."
+  },
+  {
+    "bbox": [
+      132,
+      874,
+      1535,
+      1042
+    ],
+    "category": "List-item",
+    "text": "31. Một ô tô đang chạy với vận tốc 15 m/s thì tăng tốc, chuyển động nhanh dần đều với gia tốc $a = 3t - 8$ ($m/s^2$), trong đó $t$ là khoảng thời gian tính bằng giây kể từ lúc tăng vận tốc."
+  },
+  {
+    "bbox": [
+      204,
+      1075,
+      1535,
+      1214
+    ],
+    "category": "List-item",
+    "text": "a) Biết vận tốc của ô tô là $v(t) = \\frac{a}{2}t^2 + bt + c$, với $a, b, c$ là các số nguyên. Tính giá trị $a + b + c$."
+  },
+  {
+    "bbox": [
+      204,
+      1233,
+      1535,
+      1339
+    ],
+    "category": "List-item",
+    "text": "b) Quăng đường ô tô đi được sau 10 giây kể từ lúc bắt đâu tăng tốc là bao nhiêu mét? (Làm tròn kết quả đến hàng đơn vị.)"
+  },
+  {
+    "bbox": [
+      135,
+      1357,
+      1535,
+      1470
+    ],
+    "category": "List-item",
+    "text": "32. Tính diện tích hình phẳng giới hạn bởi các đường $y = \\sqrt{x} - 2$, trục hoành và các đường thẳng $x = 4, x = 9$."
+  },
+  {
+    "bbox": [
+      135,
+      1489,
+      1535,
+      1654
+    ],
+    "category": "List-item",
+    "text": "33. Tính thể tích khối tròn xoay tạo thành khi quay quanh Ox hình phẳng giới hạn bởi đường parabol $y = x^2 - 3x + 2$, trục hoành và các đường thẳng $x = 1, x = 2$."
+  },
+  {
+    "bbox": [
+      135,
+      1691,
+      1276,
+      1768
+    ],
+    "category": "List-item",
+    "text": "34. Cho tức diện đều $ABCD$ có cạnh bằng $a$. Tính $(\\overline{AB} + \\overline{AD}) \\cdot \\overline{BC}$."
+  },
+  {
+    "bbox": [
+      135,
+      1803,
+      1543,
+      1956
+    ],
+    "category": "List-item",
+    "text": "35. Trong không gian $Oxyz$, cho đường thẳng $\\Delta: \\frac{x-2}{1} = \\frac{y+2}{2} = \\frac{z-3}{2}$ và mặt phẳng $(P): 2x + y - z - 3 = 0$."
+  },
+  {
+    "bbox": [
+      204,
+      1986,
+      1079,
+      2045
+    ],
+    "category": "List-item",
+    "text": "a) Tính góc giữa đường thẳng $\\Delta$ và mặt phẳng $(P)$."
+  },
+  {
+    "bbox": [
+      204,
+      2054,
+      1543,
+      2162
+    ],
+    "category": "List-item",
+    "text": "b) Viết phương trình mặt phẳng $(Q)$ chứa $\\Delta$ và mặt phẳng $(Q)$ vuông góc với mặt phẳng $(P)$."
+  },
+  {
+    "bbox": [
+      1502,
+      2251,
+      1543,
+      2287
+    ],
+    "category": "Page-footer",
+    "text": "53"
+  }
+]

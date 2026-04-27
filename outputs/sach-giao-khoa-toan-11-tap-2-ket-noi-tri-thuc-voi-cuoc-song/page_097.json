@@ -1,0 +1,262 @@
+[
+  {
+    "bbox": [
+      148,
+      146,
+      914,
+      203
+    ],
+    "category": "Section-header",
+    "text": "## 2. Ý NGHĨA CƠ HỌC CỦA ĐẠO HÀM CẤP HAI"
+  },
+  {
+    "bbox": [
+      148,
+      216,
+      1499,
+      442
+    ],
+    "category": "Text",
+    "text": "Xét một chuyển động có vận tốc tức thời $v(t)$. Cho số gia $\\Delta t$ tại $t$ và $\\Delta v = v(t + \\Delta t) - v(t)$. Tỉ số $\\frac{\\Delta v}{\\Delta t}$ gọi là gia tốc trung bình trong khoảng thời gian $\\Delta t$.繁界 hạn của gia tốc trung bình (nếu có) khi $\\Delta t$ dẫn tới 0 được gọi là gia tốc tức thời của chuyển động tại thời điểm $t$, kí hiệu là $a(t)$. Như vậy"
+  },
+  {
+    "bbox": [
+      671,
+      426,
+      971,
+      502
+    ],
+    "category": "Formula",
+    "text": "$$\na(t) = \\lim_{\\Delta t \\to 0} \\frac{\\Delta v}{\\Delta t} = v'(t).\n$$"
+  },
+  {
+    "bbox": [
+      107,
+      523,
+      966,
+      568
+    ],
+    "category": "Section-header",
+    "text": "### HĐ2. NHận biết ý nghĩa cơ học của đạo hàm cấp hai"
+  },
+  {
+    "bbox": [
+      148,
+      582,
+      918,
+      629
+    ],
+    "category": "Text",
+    "text": "Xét một chuyển động có phương trình $s = 4 \\cos 2\\pi t$."
+  },
+  {
+    "bbox": [
+      148,
+      641,
+      968,
+      688
+    ],
+    "category": "List-item",
+    "text": "a) Tìm vận tốc tức thời của chuyển động tại thời điểm $t$."
+  },
+  {
+    "bbox": [
+      148,
+      700,
+      705,
+      747
+    ],
+    "category": "List-item",
+    "text": "b) Tính gia tốc tức thời tại thời điểm $t$."
+  },
+  {
+    "bbox": [
+      167,
+      785,
+      748,
+      832
+    ],
+    "category": "Section-header",
+    "text": "#### Ý nghĩa cơ học của đạo hàm cấp hai"
+  },
+  {
+    "bbox": [
+      167,
+      836,
+      1474,
+      925
+    ],
+    "category": "Text",
+    "text": "Một chuyển động có phương trình $s = f(t)$ thì đạo hàm cấp hai (nếu có) của hàm số $f(t)$ là gia tốc tức thời của chuyển động. Ta có:"
+  },
+  {
+    "bbox": [
+      734,
+      931,
+      910,
+      980
+    ],
+    "category": "Formula",
+    "text": "$$\na(t) = f''(t).\n$$"
+  },
+  {
+    "bbox": [
+      107,
+      1028,
+      835,
+      1073
+    ],
+    "category": "Section-header",
+    "text": "### Ví dụ 2.解题步骤"
+  },
+  {
+    "bbox": [
+      148,
+      1091,
+      217,
+      1127
+    ],
+    "category": "Text",
+    "text": "解"
+  },
+  {
+    "bbox": [
+      148,
+      1138,
+      629,
+      1182
+    ],
+    "category": "Text",
+    "text": "Vận tốc của vật tại thời điểm $t$ là"
+  },
+  {
+    "bbox": [
+      388,
+      1174,
+      1299,
+      1268
+    ],
+    "category": "Formula",
+    "text": "$$\nv(t) = x'(t) = -\\left(2\\pi t + \\frac{\\pi}{3}\\right)' \\cdot 4 \\sin\\left(2\\pi t + \\frac{\\pi}{3}\\right) = -8\\pi \\sin\\left(2\\pi t + \\frac{\\pi}{3}\\right).\n$$"
+  },
+  {
+    "bbox": [
+      148,
+      1275,
+      751,
+      1318
+    ],
+    "category": "Text",
+    "text": "Gia tốc tức thời của vật tại thời điểm $t$ là"
+  },
+  {
+    "bbox": [
+      353,
+      1326,
+      1336,
+      1422
+    ],
+    "category": "Formula",
+    "text": "$$\na(t) = v'(t) = -8\\pi \\left(2\\pi t + \\frac{\\pi}{3}\\right)' \\cdot \\cos\\left(2\\pi t + \\frac{\\pi}{3}\\right) = -16\\pi^2 \\cos\\left(2\\pi t + \\frac{\\pi}{3}\\right).\n$$"
+  },
+  {
+    "bbox": [
+      148,
+      1428,
+      689,
+      1475
+    ],
+    "category": "Text",
+    "text": "Tại thời điểm $t = 5$, gia tốc của vật là"
+  },
+  {
+    "bbox": [
+      411,
+      1479,
+      1240,
+      1567
+    ],
+    "category": "Formula",
+    "text": "$$\na(5) = -16\\pi^2 \\cos\\left(10\\pi + \\frac{\\pi}{3}\\right) = -16\\pi^2 \\cos\\frac{\\pi}{3} \\approx -79 \\, (\\text{cm/s}^2).\n$$"
+  },
+  {
+    "bbox": [
+      107,
+      1572,
+      1498,
+      1686
+    ],
+    "category": "Section-header",
+    "text": "### Vận dụng. Một vật chuyển động thẳng có phương trình $s = 2t^2 + \\frac{1}{2}t^4$ ($s$ tính bằng mét, $t$ tính bằng giây). Tìm gia tốc của vật tại thời điểm $t = 4$ giây."
+  },
+  {
+    "bbox": [
+      148,
+      1728,
+      294,
+      1780
+    ],
+    "category": "Section-header",
+    "text": "## BÀI TẬP"
+  },
+  {
+    "bbox": [
+      148,
+      1792,
+      778,
+      1841
+    ],
+    "category": "List-item",
+    "text": "9.13. Cho hàm số $f(x) = x^2 e^x$. Tính $f''(0)$."
+  },
+  {
+    "bbox": [
+      148,
+      1851,
+      1438,
+      1898
+    ],
+    "category": "List-item",
+    "text": "9.14. Tính đạo hàm cấp hai của các hàm số sau: a) $y = \\ln(x + 1)$; b) $y = \\tan 2x$."
+  },
+  {
+    "bbox": [
+      148,
+      1908,
+      1496,
+      1961
+    ],
+    "category": "List-item",
+    "text": "9.15. Cho hàm số $P(x) = ax^2 + bx + 3$ ($a, b$ là hằng số). Tìm $a, b$ biết $P'(1) = 0$ và $P''(1) = -2$."
+  },
+  {
+    "bbox": [
+      148,
+      1961,
+      1293,
+      2049
+    ],
+    "category": "List-item",
+    "text": "9.16. Cho hàm số $f(x) = 2\\sin^2\\left(x + \\frac{\\pi}{4}\\right)$. Chứng minh rằng $|f''(x)| \\le 4$ với mọi $x$."
+  },
+  {
+    "bbox": [
+      148,
+      2038,
+      1498,
+      2218
+    ],
+    "category": "List-item",
+    "text": "9.17. Phương trình chuyển động của một hạt được cho bởi $s(t) = 10 + 0,5 \\sin\\left(2\\pi t + \\frac{\\pi}{5}\\right)$, trong đó $s$ tính bằng centimét và $t$ tính bằng giây. Tính gia tốc của hạt tại thời điểm $t = 5$ giây (làm tròn kết quả đến chữ số thập phân thứ nhất)."
+  },
+  {
+    "bbox": [
+      93,
+      2204,
+      135,
+      2239
+    ],
+    "category": "Page-footer",
+    "text": "96"
+  }
+]

@@ -1,0 +1,332 @@
+[
+  {
+    "bbox": [
+      506,
+      266,
+      1163,
+      342
+    ],
+    "category": "Page-header",
+    "text": "BÀI TẬP CUỐI CHƯƠNG IX"
+  },
+  {
+    "bbox": [
+      182,
+      424,
+      455,
+      472
+    ],
+    "category": "Section-header",
+    "text": "A - TRẮC NGHIỆM"
+  },
+  {
+    "bbox": [
+      182,
+      486,
+      1464,
+      569
+    ],
+    "category": "List-item",
+    "text": "9.13. Một集合 có bốn loại bi: bi xanh, bi đỏ, bi trắng và bi vàng. Lấy ngẫu nhiên ra một viên bi. Gọi E là biến cố: “Lấy được viên bi đỏ”. Biến cố đối của E là biến cố"
+  },
+  {
+    "bbox": [
+      224,
+      576,
+      586,
+      618
+    ],
+    "category": "List-item",
+    "text": "A. Lấy được viên bi xanh."
+  },
+  {
+    "bbox": [
+      224,
+      624,
+      776,
+      667
+    ],
+    "category": "List-item",
+    "text": "B. Lấy được viên bi vàng hoặc bi trắng."
+  },
+  {
+    "bbox": [
+      224,
+      673,
+      589,
+      715
+    ],
+    "category": "List-item",
+    "text": "C. Lấy được viên bi trắng."
+  },
+  {
+    "bbox": [
+      224,
+      721,
+      965,
+      764
+    ],
+    "category": "List-item",
+    "text": "D. Lấy được viên bi vàng hoặc bi trắng hoặc bi xanh."
+  },
+  {
+    "bbox": [
+      182,
+      777,
+      1464,
+      857
+    ],
+    "category": "List-item",
+    "text": "9.14. Rút ngẫu nhiên ra một thẻ từ một集合 có 30 tấm thẻ được đánh số từ 1 đến 30. Xác suất để số trên tấm thẻ được rút ra chia hết cho 5 là"
+  },
+  {
+    "bbox": [
+      224,
+      863,
+      322,
+      939
+    ],
+    "category": "List-item",
+    "text": "A. $\\frac{1}{30}$."
+  },
+  {
+    "bbox": [
+      550,
+      863,
+      630,
+      939
+    ],
+    "category": "List-item",
+    "text": "B. $\\frac{1}{5}$."
+  },
+  {
+    "bbox": [
+      835,
+      863,
+      917,
+      939
+    ],
+    "category": "List-item",
+    "text": "C. $\\frac{1}{3}$."
+  },
+  {
+    "bbox": [
+      1119,
+      863,
+      1197,
+      939
+    ],
+    "category": "List-item",
+    "text": "D. $\\frac{2}{5}$."
+  },
+  {
+    "bbox": [
+      182,
+      944,
+      1464,
+      1026
+    ],
+    "category": "List-item",
+    "text": "9.15. Gieo hai con xúc xắc cân đối. Xác suất để tổng số chấm xuất hiện trên hai con xúc xắc không lớn hơn 4 là"
+  },
+  {
+    "bbox": [
+      224,
+      1029,
+      304,
+      1105
+    ],
+    "category": "List-item",
+    "text": "A. $\\frac{1}{7}$."
+  },
+  {
+    "bbox": [
+      550,
+      1029,
+      630,
+      1105
+    ],
+    "category": "List-item",
+    "text": "B. $\\frac{1}{6}$."
+  },
+  {
+    "bbox": [
+      835,
+      1029,
+      917,
+      1105
+    ],
+    "category": "List-item",
+    "text": "C. $\\frac{1}{8}$."
+  },
+  {
+    "bbox": [
+      1119,
+      1029,
+      1197,
+      1105
+    ],
+    "category": "List-item",
+    "text": "D. $\\frac{2}{9}$."
+  },
+  {
+    "bbox": [
+      182,
+      1109,
+      1464,
+      1231
+    ],
+    "category": "List-item",
+    "text": "9.16. Một tổ trong lớp 10T có 4 bạn nữ và 3 bạn nam. Giáo viên chọn ngẫu nhiên hai bạn trong tổ đó tham gia đội làm báo của lớp. Xác suất để hai bạn được chọn có một bạn nam và một bạn nữ là"
+  },
+  {
+    "bbox": [
+      224,
+      1233,
+      304,
+      1308
+    ],
+    "category": "List-item",
+    "text": "A. $\\frac{4}{7}$."
+  },
+  {
+    "bbox": [
+      550,
+      1233,
+      630,
+      1308
+    ],
+    "category": "List-item",
+    "text": "B. $\\frac{2}{7}$."
+  },
+  {
+    "bbox": [
+      835,
+      1233,
+      917,
+      1308
+    ],
+    "category": "List-item",
+    "text": "C. $\\frac{1}{6}$."
+  },
+  {
+    "bbox": [
+      1119,
+      1233,
+      1211,
+      1308
+    ],
+    "category": "List-item",
+    "text": "D. $\\frac{2}{21}$."
+  },
+  {
+    "bbox": [
+      182,
+      1414,
+      378,
+      1457
+    ],
+    "category": "Section-header",
+    "text": "B - TỰ LUẬN"
+  },
+  {
+    "bbox": [
+      182,
+      1465,
+      1464,
+      1548
+    ],
+    "category": "List-item",
+    "text": "9.17. Một集合支撑bày thẻ màu xanh đánh số từ 1 đến 7; năm thẻ màu đỏ đánh số từ 1 đến 5 và hai thẻ màu vàng đánh số từ 1 đến 2. Rút ngẫu nhiên ra một tấm thẻ."
+  },
+  {
+    "bbox": [
+      224,
+      1552,
+      582,
+      1595
+    ],
+    "category": "List-item",
+    "text": "a) Mô tả không gian mẫu."
+  },
+  {
+    "bbox": [
+      224,
+      1608,
+      1003,
+      1651
+    ],
+    "category": "List-item",
+    "text": "b) Mỗi biến cố sau là tập con nào của không gian mẫu?"
+  },
+  {
+    "bbox": [
+      224,
+      1666,
+      817,
+      1708
+    ],
+    "category": "List-item",
+    "text": "A: “Rút ra được thẻ màu đỏ hoặc màu vàng”;"
+  },
+  {
+    "bbox": [
+      224,
+      1723,
+      923,
+      1765
+    ],
+    "category": "List-item",
+    "text": "B: “Rút ra được thẻ mang số hoặc là 2 hoặc là 3”."
+  },
+  {
+    "bbox": [
+      182,
+      1778,
+      1464,
+      1901
+    ],
+    "category": "List-item",
+    "text": "9.18. Có集合I và集合II, mỗi集合 chứa 5 tấm thẻ đánh số từ 1 đến 5. Từ mỗi集合, rút ngẫu nhiên ra một tấm thẻ. Tính xác suất để thẻ rút ra từ集合II mang số lớn hơn số trên thẻ rút ra từ集合I."
+  },
+  {
+    "bbox": [
+      182,
+      1914,
+      1070,
+      1957
+    ],
+    "category": "List-item",
+    "text": "9.19. Gieo đồng thời hai con xúc xắc cân đối. Tính xác suất để:"
+  },
+  {
+    "bbox": [
+      224,
+      1972,
+      864,
+      2015
+    ],
+    "category": "List-item",
+    "text": "a) Tổng số chấm trên hai con xúc xắc bằng 8;"
+  },
+  {
+    "bbox": [
+      224,
+      2029,
+      913,
+      2072
+    ],
+    "category": "List-item",
+    "text": "b) Tổng số chấm trên hai con xúc xắc nhỏ hơn 8."
+  },
+  {
+    "bbox": [
+      130,
+      2153,
+      168,
+      2185
+    ],
+    "category": "Page-footer",
+    "text": "88"
+  }
+]

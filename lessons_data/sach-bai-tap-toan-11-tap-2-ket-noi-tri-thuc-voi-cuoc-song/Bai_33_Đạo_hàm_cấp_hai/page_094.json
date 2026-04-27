@@ -1,0 +1,222 @@
+[
+  {
+    "bbox": [
+      153,
+      151,
+      897,
+      256
+    ],
+    "category": "Text",
+    "text": "$(AO, A'O) = \\overline{AOA'}$ nên góc giữa hai mặt phẳng $(A'BD)$ và $(ABCD)$ bằng $\\overline{AOA'}$. Ta có:"
+  },
+  {
+    "bbox": [
+      158,
+      265,
+      705,
+      351
+    ],
+    "category": "Formula",
+    "text": "$$ OA = \\frac{a\\sqrt{2}}{2}, OA' = \\sqrt{OA^2 + AA'^2} = \\frac{a\\sqrt{6}}{2}. $$"
+  },
+  {
+    "bbox": [
+      155,
+      363,
+      575,
+      447
+    ],
+    "category": "Formula",
+    "text": "$$ \\text{Suy ra } \\cos \\overline{AOA'} = \\frac{AO}{A'O} = \\frac{\\sqrt{3}}{3}. $$"
+  },
+  {
+    "bbox": [
+      153,
+      461,
+      895,
+      550
+    ],
+    "category": "Text",
+    "text": "b) Vì $A'O \\perp BD$, $CO' \\perp BD$ nên góc nhị diện $[A', BD, C']$ bằng $\\overline{A'OC'}$."
+  },
+  {
+    "bbox": [
+      155,
+      561,
+      1225,
+      646
+    ],
+    "category": "Formula",
+    "text": "$$ \\text{Ta có } OA' = OC' = \\frac{a\\sqrt{6}}{2}, A'C' = a\\sqrt{2} \\text{ nên } \\cos \\overline{A'OC'} = \\frac{OA'^2 + OC'^2 - A'C'^2}{2 \\cdot OA' \\cdot OC'} = \\frac{2}{9}. $$"
+  },
+  {
+    "bbox": [
+      917,
+      147,
+      1228,
+      441
+    ],
+    "category": "Picture",
+    "text": ""
+  },
+  {
+    "bbox": [
+      976,
+      449,
+      1095,
+      477
+    ],
+    "category": "Caption",
+    "text": "Hình 7.42"
+  },
+  {
+    "bbox": [
+      115,
+      668,
+      902,
+      757
+    ],
+    "category": "Text",
+    "text": "7.24. (H.7.43) Ta có $SO \\perp BD$, $CO \\perp BD$ nên góc nhị diện $[S, BD, C]$ bằng $\\overline{SOC}$. Vì tam giác $SAO$ vuông tại $A$"
+  },
+  {
+    "bbox": [
+      153,
+      759,
+      633,
+      842
+    ],
+    "category": "Formula",
+    "text": "$$ \\text{nên } SO = \\sqrt{SA^2 + AO^2} = \\frac{a\\sqrt{6}}{2} \\text{ và} $$"
+  },
+  {
+    "bbox": [
+      158,
+      855,
+      682,
+      939
+    ],
+    "category": "Formula",
+    "text": "$$ \\cos \\overline{SOC} = -\\cos \\overline{SOA} = -\\frac{OA}{SO} = -\\frac{\\sqrt{3}}{3}. $$"
+  },
+  {
+    "bbox": [
+      155,
+      955,
+      904,
+      1000
+    ],
+    "category": "Text",
+    "text": "Kẻ $BM \\perp SC$ tại $M$ thì $DM \\perp SC$ nên $[B, SC, D] = \\overline{BMD}$."
+  },
+  {
+    "bbox": [
+      153,
+      1008,
+      1228,
+      1232
+    ],
+    "category": "Text",
+    "text": "Ta có $BC \\perp (SAB)$ nên tam giác $SBC$ vuông tại $B$, tính được $SB = a\\sqrt{2}$, $SC = a\\sqrt{3}$ và $DM = BM = \\frac{SB \\cdot BC}{SC} = \\frac{a\\sqrt{6}}{3}$. Áp dụng định lí côsin trong tam giác $BDM$, ta có: $\\cos \\overline{BMD} = \\frac{BM^2 + DM^2 - BD^2}{2 \\cdot BM \\cdot DM} = -\\frac{3}{4}$."
+  },
+  {
+    "bbox": [
+      923,
+      668,
+      1225,
+      901
+    ],
+    "category": "Picture",
+    "text": ""
+  },
+  {
+    "bbox": [
+      991,
+      906,
+      1112,
+      935
+    ],
+    "category": "Caption",
+    "text": "Hình 7.43"
+  },
+  {
+    "bbox": [
+      115,
+      1252,
+      307,
+      1289
+    ],
+    "category": "Text",
+    "text": "7.25. (H.7.44)"
+  },
+  {
+    "bbox": [
+      153,
+      1301,
+      848,
+      1467
+    ],
+    "category": "Text",
+    "text": "a) Ta có $(SAD) \\perp (ABCD)$ và $SH \\perp AD$ nên $SH \\perp (ABCD)$, suy ra góc giữa đường thẳng $SC$ và mặt phẳng $(ABCD)$ bằng góc giữa hai đường thẳng $SC$ và $CH$, mà $(SC, CH) = \\overline{SCH}$, ta tính"
+  },
+  {
+    "bbox": [
+      153,
+      1474,
+      770,
+      1559
+    ],
+    "category": "Formula",
+    "text": "$$ \\text{được } SH = \\frac{a\\sqrt{3}}{2}, HC = \\frac{a\\sqrt{5}}{2} \\text{ và } SC = a\\sqrt{2}. $$"
+  },
+  {
+    "bbox": [
+      155,
+      1572,
+      568,
+      1655
+    ],
+    "category": "Formula",
+    "text": "$$ \\text{Do đó } \\cos \\overline{SHC} = \\frac{HC}{SC} = \\frac{\\sqrt{10}}{4}. $$"
+  },
+  {
+    "bbox": [
+      153,
+      1669,
+      1230,
+      1751
+    ],
+    "category": "Text",
+    "text": "b) Ta có $DM \\perp CH$, $DM \\perp SH$ nên $DM \\perp (SCH)$. hơn nữa, mặt phẳng $(SDM)$ chứa đường thẳng $DM$ nên $(SDM) \\perp (SCH)$."
+  },
+  {
+    "bbox": [
+      866,
+      1273,
+      1217,
+      1546
+    ],
+    "category": "Picture",
+    "text": ""
+  },
+  {
+    "bbox": [
+      953,
+      1551,
+      1075,
+      1578
+    ],
+    "category": "Caption",
+    "text": "Hình 7.44"
+  },
+  {
+    "bbox": [
+      1195,
+      1804,
+      1230,
+      1831
+    ],
+    "category": "Page-footer",
+    "text": "93"
+  }
+]

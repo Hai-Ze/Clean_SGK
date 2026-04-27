@@ -1,0 +1,202 @@
+[
+  {
+    "bbox": [
+      115,
+      151,
+      1052,
+      233
+    ],
+    "category": "Formula",
+    "text": "$$ 30. \\text{ a) } \\lim_{x \\to -2} \\frac{2x^2 - x - 10}{x + 2} = \\lim_{x \\to -2} \\frac{(x + 2)(2x - 5)}{x + 2} = \\lim_{x \\to -2} (2x - 5) = -9. $$"
+  },
+  {
+    "bbox": [
+      153,
+      243,
+      945,
+      404
+    ],
+    "category": "Formula",
+    "text": "$$ \\text{b) } \\lim_{x \\to -\\infty} \\frac{\\sqrt{4x^2 + x + 1} - x}{2x + 1} = \\lim_{x \\to -\\infty} \\frac{-\\sqrt{4 + \\frac{1}{x} + \\frac{1}{x^2}} - 1}{2 + \\frac{1}{x}} = -\\frac{3}{2}. $$"
+  },
+  {
+    "bbox": [
+      153,
+      415,
+      784,
+      510
+    ],
+    "category": "Formula",
+    "text": "$$ \\text{c) } \\lim_{x \\to 2} \\left( \\frac{1}{x-2} - \\frac{2}{(x-2)^2} \\right) = \\lim_{x \\to 2} \\frac{x-4}{(x-2)^2} = -\\infty $$"
+  },
+  {
+    "bbox": [
+      153,
+      525,
+      1081,
+      591
+    ],
+    "category": "Text",
+    "text": "(do $\\lim_{x \\to 2} (x-4) = -2 < 0$ và $\\lim_{x \\to 2} (x-2)^2 = 0$, $(x-2)^2 > 0 \\forall x \\neq 2$)."
+  },
+  {
+    "bbox": [
+      153,
+      607,
+      424,
+      684
+    ],
+    "category": "Formula",
+    "text": "$$ \\text{d) } \\lim_{x \\to -5^{-}} \\frac{2x}{x+5} = +\\infty $$"
+  },
+  {
+    "bbox": [
+      153,
+      699,
+      1033,
+      758
+    ],
+    "category": "Text",
+    "text": "(do $\\lim_{x \\to -5^{-}} 2x = -10 < 0$, $\\lim_{x \\to -5^{-}} (x+5) = 0$ và $x+5 < 0 \\forall x < -5$)."
+  },
+  {
+    "bbox": [
+      115,
+      778,
+      1000,
+      820
+    ],
+    "category": "Text",
+    "text": "31. Dễ thấy hàm số liên tục trên các khoảng $(-\\infty; -1)$ và $(-1; +\\infty)$."
+  },
+  {
+    "bbox": [
+      153,
+      831,
+      1229,
+      907
+    ],
+    "category": "Text",
+    "text": "Hàm số liên tục trên toàn bộ tập số thực $\\mathbb{R}$ khi và chỉ khi hàm số liên tục tại $x = -1$."
+  },
+  {
+    "bbox": [
+      153,
+      917,
+      829,
+      954
+    ],
+    "category": "Text",
+    "text": "Ta xét tính liên tục của hàm số tại $x = -1$. Ta có:"
+  },
+  {
+    "bbox": [
+      159,
+      960,
+      1225,
+      1052
+    ],
+    "category": "Formula",
+    "text": "$$ \\lim_{x \\to -1^{+}} f(x) = \\lim_{x \\to -1^{+}} \\frac{\\sqrt{x+5}-2}{x+1} = \\lim_{x \\to -1^{+}} \\frac{x+5-4}{(x+1)(\\sqrt{x+5}+2)} = \\lim_{x \\to -1^{+}} \\frac{1}{\\sqrt{x+5}+2} = \\frac{1}{4} $$"
+  },
+  {
+    "bbox": [
+      159,
+      1063,
+      969,
+      1129
+    ],
+    "category": "Formula",
+    "text": "$$ \\lim_{x \\to -1^{-}} f(x) = \\lim_{x \\to -1^{-}} (m \\cdot 4^{-x} + 1) = 4m + 1, \\text{ và } f(-1) = 4m + 1. $$"
+  },
+  {
+    "bbox": [
+      153,
+      1143,
+      1101,
+      1218
+    ],
+    "category": "Text",
+    "text": "Suy ra hàm số liên tục trên $\\mathbb{R}$ khi và chỉ khi $\\frac{1}{4} = 4m + 1 \\Leftrightarrow m = -\\frac{3}{16}$."
+  },
+  {
+    "bbox": [
+      115,
+      1243,
+      1229,
+      1401
+    ],
+    "category": "Text",
+    "text": "32. a) Ta có: $3^{x^2-3x} = 4^{4x} \\Leftrightarrow x^2 - 3x = 4x\\log_3 4 \\Leftrightarrow x(x-3-4\\log_3 4) = 0 \\Leftrightarrow x = 0$ hoặc $x = 3 + 4\\log_3 4$. Vì vậy tập nghiệm của phương trình đã cho là $S = \\{0; 3 + 4\\log_3 4\\}$."
+  },
+  {
+    "bbox": [
+      153,
+      1420,
+      842,
+      1462
+    ],
+    "category": "Text",
+    "text": "b) Điều kiện: $x^2 - x - 3 > 0$ và $2x - 1 > 0$. Ta có:"
+  },
+  {
+    "bbox": [
+      159,
+      1475,
+      627,
+      1523
+    ],
+    "category": "Formula",
+    "text": "$$ \\log_3 (x^2 - x - 3) = \\log_3 (2x - 1) + 1 $$"
+  },
+  {
+    "bbox": [
+      159,
+      1534,
+      734,
+      1581
+    ],
+    "category": "Formula",
+    "text": "$$ \\Leftrightarrow \\log_3 (x^2 - x - 3) = \\log_3 (2x - 1) + \\log_3 3 $$"
+  },
+  {
+    "bbox": [
+      159,
+      1592,
+      645,
+      1639
+    ],
+    "category": "Formula",
+    "text": "$$ \\Leftrightarrow \\log_3 (x^2 - x - 3) = \\log_3 3(2x - 1) $$"
+  },
+  {
+    "bbox": [
+      159,
+      1650,
+      503,
+      1691
+    ],
+    "category": "Formula",
+    "text": "$$ \\Leftrightarrow x^2 - x - 3 = 3(2x - 1) $$"
+  },
+  {
+    "bbox": [
+      159,
+      1702,
+      590,
+      1743
+    ],
+    "category": "Formula",
+    "text": "$$ \\Leftrightarrow x^2 - 7x = 0 \\Leftrightarrow x = 0; x = 7. $$"
+  },
+  {
+    "bbox": [
+      1182,
+      1803,
+      1229,
+      1831
+    ],
+    "category": "Page-footer",
+    "text": "119"
+  }
+]

@@ -1,0 +1,258 @@
+[
+  {
+    "bbox": [
+      196,
+      166,
+      921,
+      211
+    ],
+    "category": "Text",
+    "text": "Trong khai triển của $(a + b)^n$ (với $n = 1, 2, 3, 4, 5$):"
+  },
+  {
+    "bbox": [
+      215,
+      224,
+      1252,
+      271
+    ],
+    "category": "List-item",
+    "text": "1. Có $n + 1$ số hạng, số hạng đầu tiên là $a^n$ và số hạng cuối cùng là $b^n$."
+  },
+  {
+    "bbox": [
+      213,
+      284,
+      1056,
+      330
+    ],
+    "category": "List-item",
+    "text": "2. Tổng số mũ của $a$ và $b$ trong mỗi số hạng đều bằng $n$."
+  },
+  {
+    "bbox": [
+      213,
+      343,
+      1480,
+      432
+    ],
+    "category": "List-item",
+    "text": "3. Số mũ của $a$ giảm 1 đơn vị và số mũ của $b$ tăng 1 đơn vị khi chuyển từ số hạng này đến số hạng tiếp theo, tính từ trái sang phải."
+  },
+  {
+    "bbox": [
+      150,
+      492,
+      953,
+      536
+    ],
+    "category": "Text",
+    "text": "Từ những quan sát này ta có thể dự đoán, chẳng hạn:"
+  },
+  {
+    "bbox": [
+      434,
+      550,
+      1265,
+      596
+    ],
+    "category": "Formula",
+    "text": "$$\n(a + b)^6 = a^6 + ?a^5b + ?a^4b^2 + ?a^3b^3 + ?a^2b^4 + ?ab^5 + b^6.\n$$"
+  },
+  {
+    "bbox": [
+      150,
+      609,
+      1499,
+      698
+    ],
+    "category": "Text",
+    "text": "Ở đây dấu “?” để chỉ các hệ số chưa biết. Để hoàn thành khai triển, ta cần xác định các hệ số này."
+  },
+  {
+    "bbox": [
+      107,
+      725,
+      147,
+      766
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      150,
+      728,
+      487,
+      768
+    ],
+    "category": "Section-header",
+    "text": "## HĐ2. Tam giác Pascal"
+  },
+  {
+    "bbox": [
+      150,
+      782,
+      1498,
+      871
+    ],
+    "category": "Text",
+    "text": "Viết các hệ số của khai triển $(a + b)^n$ với một số giá trị đầu tiên của $n$, trong bảng tam giác sau đây, gọi là tam giác Pascal"
+  },
+  {
+    "bbox": [
+      434,
+      893,
+      1551,
+      1227
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      150,
+      1249,
+      1498,
+      1295
+    ],
+    "category": "Text",
+    "text": "Hàng đầu quy ước gọi là hàng 0. Hàng $n$ ứng với các hệ số trong khai triển nhị thức $(a + b)^n$."
+  },
+  {
+    "bbox": [
+      196,
+      1339,
+      537,
+      1380
+    ],
+    "category": "Text",
+    "text": "Trong tam giác Pascal:"
+  },
+  {
+    "bbox": [
+      196,
+      1393,
+      1068,
+      1440
+    ],
+    "category": "Text",
+    "text": "Mại số (khác 1) đều là tổng của hai số ở ngay phía trên nó."
+  },
+  {
+    "bbox": [
+      150,
+      1497,
+      1498,
+      1583
+    ],
+    "category": "Text",
+    "text": "Từ tính chất này ta có thể tìm bất kì hàng nào của tam giác Pascal từ hàng ở ngay phía trên nó. Chẳng hạn ta có thể tìm hàng 6 từ hàng 5 như sau:"
+  },
+  {
+    "bbox": [
+      150,
+      1614,
+      1536,
+      1721
+    ],
+    "category": "Formula",
+    "text": "$$\n\\begin{array}{l} (a + b)^5 \\\\ (a + b)^6 \\end{array} \\quad \\begin{array}{ccccccccc} 1 & 5 & 10 & 10 & 5 & 1 \\\\ 1 & 6 & 15 & 20 & 15 & 6 & 1 \\end{array} \\quad \\rightarrow 1 + 5 = 6, 5 + 10 = 15, 10 + 10 = 20\n$$"
+  },
+  {
+    "bbox": [
+      115,
+      1738,
+      188,
+      1808
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      196,
+      1768,
+      811,
+      1810
+    ],
+    "category": "Text",
+    "text": "Tìm các hàng 7 và 8 của tam giác Pascal."
+  },
+  {
+    "bbox": [
+      107,
+      1848,
+      147,
+      1889
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      150,
+      1848,
+      1012,
+      1890
+    ],
+    "category": "Section-header",
+    "text": "## Ví dụ 1. Sử dụng tam giác Pascal viết khai triển của $(a + b)^6$."
+  },
+  {
+    "bbox": [
+      150,
+      1909,
+      217,
+      1943
+    ],
+    "category": "Text",
+    "text": "Giải"
+  },
+  {
+    "bbox": [
+      150,
+      1965,
+      585,
+      2009
+    ],
+    "category": "Text",
+    "text": "Khai triển của $(a + b)^6$ có dạng"
+  },
+  {
+    "bbox": [
+      434,
+      2023,
+      1265,
+      2069
+    ],
+    "category": "Formula",
+    "text": "$$\n(a + b)^6 = a^6 + ?a^5b + ?a^4b^2 + ?a^3b^3 + ?a^2b^4 + ?ab^5 + b^6.\n$$"
+  },
+  {
+    "bbox": [
+      150,
+      2082,
+      1471,
+      2128
+    ],
+    "category": "Text",
+    "text": "Các hệ số trong khai triển này là các hệ số ở hàng 6 của tam giác Pascal. Do đó ta có ngay"
+  },
+  {
+    "bbox": [
+      418,
+      2142,
+      1280,
+      2188
+    ],
+    "category": "Formula",
+    "text": "$$\n(a + b)^6 = a^6 + 6a^5b + 15a^4b^2 + 20a^3b^3 + 15a^2b^4 + 6ab^5 + b^6.\n$$"
+  },
+  {
+    "bbox": [
+      1509,
+      2186,
+      1549,
+      2220
+    ],
+    "category": "Page-footer",
+    "text": "33"
+  }
+]

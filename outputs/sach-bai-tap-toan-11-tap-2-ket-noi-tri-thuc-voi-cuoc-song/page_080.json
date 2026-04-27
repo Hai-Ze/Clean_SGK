@@ -1,0 +1,202 @@
+[
+  {
+    "bbox": [
+      116,
+      148,
+      733,
+      193
+    ],
+    "category": "Text",
+    "text": "6.24. a) Tập xác định của hàm số là $(-1; +\\infty)$."
+  },
+  {
+    "bbox": [
+      154,
+      207,
+      966,
+      256
+    ],
+    "category": "Text",
+    "text": "b) Tập xác định của hàm số là $\\mathbb{R} \\setminus \\{1\\}$ do $|x - 1| > 0 \\forall x \\neq 1$."
+  },
+  {
+    "bbox": [
+      116,
+      281,
+      692,
+      361
+    ],
+    "category": "Text",
+    "text": "6.25. a) $f(\\frac{1}{x}) = \\log_a \\frac{1}{x} = -\\log_a x = -f(x)$."
+  },
+  {
+    "bbox": [
+      154,
+      380,
+      672,
+      427
+    ],
+    "category": "Text",
+    "text": "b) $f(x^\\alpha) = \\log_a x^\\alpha = \\alpha \\log_a x = \\alpha f(x)$."
+  },
+  {
+    "bbox": [
+      116,
+      456,
+      1214,
+      531
+    ],
+    "category": "Text",
+    "text": "6.26. a) Ta có: $f(x) = \\sinh x = \\frac{1}{2}(e^x - e^{-x}) \\Rightarrow f(-x) = \\frac{1}{2}(e^{-x} - e^x) = -f(x), \\forall x \\in \\mathbb{R}$."
+  },
+  {
+    "bbox": [
+      154,
+      540,
+      524,
+      577
+    ],
+    "category": "Text",
+    "text": "Do đó, $\\sinh x$ là hàm số lẻ."
+  },
+  {
+    "bbox": [
+      154,
+      594,
+      1217,
+      669
+    ],
+    "category": "Text",
+    "text": "b) Ta có: $g(x) = \\cosh x = \\frac{1}{2}(e^x + e^{-x}) \\Rightarrow g(-x) = \\frac{1}{2}(e^{-x} + e^x) = g(x), \\forall x \\in \\mathbb{R}$."
+  },
+  {
+    "bbox": [
+      154,
+      678,
+      574,
+      716
+    ],
+    "category": "Text",
+    "text": "Do đó, $\\cosh x$ là hàm số chăn."
+  },
+  {
+    "bbox": [
+      154,
+      733,
+      1220,
+      808
+    ],
+    "category": "Text",
+    "text": "c) Ta có: $(\\cosh x)^2 - (\\sinh x)^2 = \\frac{1}{4}(e^x + e^{-x})^2 - \\frac{1}{4}(e^x - e^{-x})^2 = \\frac{1}{4} \\cdot 2e^{-x} \\cdot 2e^x = 1$."
+  },
+  {
+    "bbox": [
+      116,
+      835,
+      631,
+      878
+    ],
+    "category": "Text",
+    "text": "6.27. a) $p(10) = 100 \\cdot (0,97)^{10} \\approx 74\\%$."
+  },
+  {
+    "bbox": [
+      154,
+      898,
+      595,
+      942
+    ],
+    "category": "Text",
+    "text": "b) $p(25) = 100 \\cdot (0,97)^{25} \\approx 47\\%$."
+  },
+  {
+    "bbox": [
+      116,
+      963,
+      1230,
+      1180
+    ],
+    "category": "Text",
+    "text": "6.28. Để giải câu a và câu b, ta sử dụng công thức lãi kép theo định kì để tính tổng số tiền thu được $A = P\\left(1 + \\frac{r}{n}\\right)^t$, trong đó $P$ là số tiền vốn ban đầu, $r$ là lãi suất năm ($r$ cho dưới dạng số thập phân), $n$ là số kì tính lãi trong một năm và $t$ là số kì gửi."
+  },
+  {
+    "bbox": [
+      154,
+      1187,
+      1227,
+      1224
+    ],
+    "category": "Text",
+    "text": "a) Ta có: $P = 120, r = 6\\% = 0,06, n = 4, t = 20$. Thay vào công thức trên, ta được:"
+  },
+  {
+    "bbox": [
+      282,
+      1238,
+      1104,
+      1327
+    ],
+    "category": "Formula",
+    "text": "$$\nA = 120 \\left(1 + \\frac{0,06}{4}\\right)^{20} = 120 \\cdot 1,015^{20} \\approx 161,623 \\text{ (triệu đồng).}\n$$"
+  },
+  {
+    "bbox": [
+      154,
+      1341,
+      1227,
+      1415
+    ],
+    "category": "Text",
+    "text": "b) Ta có: $P = 120, r = 6\\% = 0,06, n = 12, t = 60$. Thay vào công thức trên, ta được:"
+  },
+  {
+    "bbox": [
+      282,
+      1428,
+      1104,
+      1518
+    ],
+    "category": "Formula",
+    "text": "$$\nA = 120 \\left(1 + \\frac{0,06}{12}\\right)^{60} = 120 \\cdot 1,005^{60} \\approx 161,862 \\text{ (triệu đồng).}\n$$"
+  },
+  {
+    "bbox": [
+      154,
+      1540,
+      1230,
+      1624
+    ],
+    "category": "Text",
+    "text": "c) Ta sử dụng công thức lãi kép liên tục $A = Pe^{rt}$, ở đây $r$ là lãi suất năm ($r$ cho dưới dạng số thập phân) và $t$ là số năm gửi tiết kiệm."
+  },
+  {
+    "bbox": [
+      154,
+      1632,
+      704,
+      1667
+    ],
+    "category": "Text",
+    "text": "Ta có: $P = 120, r = 6\\% = 0,06, t = 5$ nên"
+  },
+  {
+    "bbox": [
+      346,
+      1684,
+      1041,
+      1728
+    ],
+    "category": "Formula",
+    "text": "$$\nA = 120 \\cdot e^{0,06 \\cdot 5} = 120 \\cdot e^{0,3} \\approx 161,983 \\text{ (triệu đồng).}\n$$"
+  },
+  {
+    "bbox": [
+      1195,
+      1803,
+      1230,
+      1831
+    ],
+    "category": "Page-footer",
+    "text": "79"
+  }
+]

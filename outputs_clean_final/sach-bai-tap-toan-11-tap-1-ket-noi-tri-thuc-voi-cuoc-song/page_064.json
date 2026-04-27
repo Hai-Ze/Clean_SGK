@@ -1,0 +1,240 @@
+[
+  {
+    "bbox": [
+      104,
+      137,
+      266,
+      177
+    ],
+    "category": "Section-header",
+    "text": "C. BÀI TẬP"
+  },
+  {
+    "bbox": [
+      104,
+      195,
+      1242,
+      270
+    ],
+    "category": "List-item",
+    "text": "4.22. Cho hai hình bình hành $ABCD$ và $ABEF$ không cùng nằm trong một mặt phẳng. Chứng minh rằng:"
+  },
+  {
+    "bbox": [
+      142,
+      274,
+      370,
+      310
+    ],
+    "category": "List-item",
+    "text": "a) $CD \\parallel (ABEF)$;"
+  },
+  {
+    "bbox": [
+      506,
+      274,
+      732,
+      310
+    ],
+    "category": "List-item",
+    "text": "b) $EF \\parallel (ABCD)$;"
+  },
+  {
+    "bbox": [
+      910,
+      274,
+      1112,
+      310
+    ],
+    "category": "List-item",
+    "text": "c) $CE \\parallel (ADF)$."
+  },
+  {
+    "bbox": [
+      142,
+      313,
+      1162,
+      353
+    ],
+    "category": "Text",
+    "text": "(Gọi ý: Theo SGK.Bài 11, Lpolation tập 3, ta đã biết $CEFD$ là hình bình hành)."
+  },
+  {
+    "bbox": [
+      104,
+      368,
+      1242,
+      478
+    ],
+    "category": "List-item",
+    "text": "4.23. Cho hai hình bình hành $ABCD$ và $ABEF$ không cùng nằm trong một mặt phẳng. Gọi $K$ và $L$ lần lượt là giao điểm của hai đường chéo của hai hình bình hành đó. Chứng minh rằng:"
+  },
+  {
+    "bbox": [
+      142,
+      482,
+      344,
+      518
+    ],
+    "category": "List-item",
+    "text": "a) $KL \\parallel (ADF)$;"
+  },
+  {
+    "bbox": [
+      786,
+      482,
+      985,
+      518
+    ],
+    "category": "List-item",
+    "text": "b) $KL \\parallel (BCE)$."
+  },
+  {
+    "bbox": [
+      104,
+      534,
+      1242,
+      608
+    ],
+    "category": "List-item",
+    "text": "4.24. Cho tức diện $ABCD$. Gọi $G$ và $H$ lần lượt là trọng tâm của hai tam giác $ABC$ và $ACD$. Chứng minh rằng $GH \\parallel (BCD)$."
+  },
+  {
+    "bbox": [
+      104,
+      620,
+      1242,
+      730
+    ],
+    "category": "List-item",
+    "text": "4.25. Cho hình chóp tứ giác $S.ABCD$ và $E$ là một điểm bất kí thuộc cạnh $SA$. Gọi ($P$) là mặt phẳng qua $E$ và song song với hai đường thẳng $SB$, $SD$. Gọi $M, N$ lần lượt là giao điểm của ($P$) và các cạnh $AB, AD$."
+  },
+  {
+    "bbox": [
+      142,
+      732,
+      727,
+      770
+    ],
+    "category": "List-item",
+    "text": "a) Chứng minh rằng $EM \\parallel SB$ và $EN \\parallel SD$."
+  },
+  {
+    "bbox": [
+      142,
+      774,
+      1242,
+      851
+    ],
+    "category": "List-item",
+    "text": "b) Giả sử đường thẳng $MN$ cắt các đường thẳng $BC, CD$. Xác định giao tuyến của mặt phẳng ($P$) và các mặt phẳng ($SBC$), ($SCD$)."
+  },
+  {
+    "bbox": [
+      104,
+      868,
+      1242,
+      976
+    ],
+    "category": "List-item",
+    "text": "4.26. Cho hình chóp $S.ABCD$ có đáy $ABCD$ là hình thang ($AB \\parallel CD$). Gọi $E$ là một điểm bất kí thuộc cạnh $SA$. Gọi ($P$) là mặt phẳng qua $E$ và song song với hai đường thẳng $AB$ và $SC$."
+  },
+  {
+    "bbox": [
+      142,
+      978,
+      1242,
+      1055
+    ],
+    "category": "List-item",
+    "text": "a) Xác định giao tuyến của mặt phẳng ($P$) và mặt phẳng ($SAC$), từ đó tìm một điểm chung của mặt phẳng ($P$) và mặt phẳng ($ABCD$)."
+  },
+  {
+    "bbox": [
+      142,
+      1057,
+      1031,
+      1097
+    ],
+    "category": "List-item",
+    "text": "b) Xác định giao tuyến của mặt phẳng ($P$) và mặt phẳng ($ABCD$)."
+  },
+  {
+    "bbox": [
+      142,
+      1101,
+      1173,
+      1141
+    ],
+    "category": "List-item",
+    "text": "c) Xác định giao tuyến của mặt phẳng ($P$) và các mặt còn lại của hình chóp."
+  },
+  {
+    "bbox": [
+      104,
+      1156,
+      763,
+      1335
+    ],
+    "category": "List-item",
+    "text": "4.27. Một tấm bảng hình chữ nhật được đặt dựa vào tường như trong Hình 4.18. Hãy giải thích vì sao mép trên của tấm bảng song song với mặt đất, mép dưới của tấm bảng song song với mặt tường."
+  },
+  {
+    "bbox": [
+      908,
+      1148,
+      1138,
+      1379
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      956,
+      1402,
+      1092,
+      1433
+    ],
+    "category": "Caption",
+    "text": "Hình 4.18"
+  },
+  {
+    "bbox": [
+      104,
+      1468,
+      763,
+      1679
+    ],
+    "category": "List-item",
+    "text": "4.28. Để dụng dây phơi quần áo, bác Việt lấp hai thanh sát thẳng đứng có chiều dài bằng nhau trên mặt đất và căng dây nối hai đâu còn lại của hai thanh sát (H.4.19). Khi đó, dây phơi có song song với mặt đất không? thích vì sao."
+  },
+  {
+    "bbox": [
+      832,
+      1462,
+      1234,
+      1700
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      956,
+      1714,
+      1092,
+      1745
+    ],
+    "category": "Caption",
+    "text": "Hình 4.19"
+  },
+  {
+    "bbox": [
+      1207,
+      1823,
+      1242,
+      1850
+    ],
+    "category": "Page-footer",
+    "text": "63"
+  }
+]

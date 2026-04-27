@@ -1,0 +1,181 @@
+[
+  {
+    "bbox": [
+      137,
+      146,
+      1255,
+      265
+    ],
+    "category": "List-item",
+    "text": "7.2. Cho hình ABCD.A'B'C'D' có tất cả các cạnh bằng nhau và góc A'AD bằng 120°. Tính góc giữa các catch đường thẳng sau: A'C' và BD; AD và BB'; A'D và BB'."
+  },
+  {
+    "bbox": [
+      137,
+      282,
+      1255,
+      413
+    ],
+    "category": "List-item",
+    "text": "7.3. Cho tức diện ABCD, gọi M và N lần lượt là trung điểm của AC và BD. Biết $MN = a\\sqrt{3}$; $AB = 2\\sqrt{2}a$ và $CD = 2a$. Chứng minh rằng đường thẳng AB vuông góc với đường thẳng CD."
+  },
+  {
+    "bbox": [
+      137,
+      425,
+      1255,
+      504
+    ],
+    "category": "List-item",
+    "text": "7.4. Cho hình chóp S.ABCD có đáy là hình vuông tâm O và tất cả các cạnh của hình chóp đều bằng a. Gọi M, N lần lượt là trung điểm các cạnh SA, AB."
+  },
+  {
+    "bbox": [
+      178,
+      512,
+      1088,
+      553
+    ],
+    "category": "List-item",
+    "text": "a) Tính góc giữa các catch đường thẳng sau: MN và SD; MO và SB."
+  },
+  {
+    "bbox": [
+      178,
+      562,
+      924,
+      603
+    ],
+    "category": "List-item",
+    "text": "b) Tính tang của góc giữa hai đường thẳng SN và BC."
+  },
+  {
+    "bbox": [
+      137,
+      616,
+      898,
+      846
+    ],
+    "category": "List-item",
+    "text": "7.5. Một chiếc thang có dạng hình thang cân cao 6 m, hai chân thang cách nhau 80 cm, hai ngọn thang cách nhau 60 cm. Thang được dựa vào bờ tường như hình bên. Tính góc tạo giữa đường thẳng chân tường và cạnh cột thang (tính gần đúng theo đơn vị độ, làm tròn kết quả đến chữ số thập phân thứ hai)."
+  },
+  {
+    "bbox": [
+      951,
+      565,
+      1243,
+      947
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      641,
+      1004,
+      752,
+      1047
+    ],
+    "category": "Section-header",
+    "text": "BÀI 23"
+  },
+  {
+    "bbox": [
+      183,
+      1081,
+      1206,
+      1143
+    ],
+    "category": "Section-header",
+    "text": "ĐƯỜNG THỂNG VUÔNG GÓC VỚI MẠT PHẢNG"
+  },
+  {
+    "bbox": [
+      137,
+      1183,
+      497,
+      1221
+    ],
+    "category": "Section-header",
+    "text": "A - Kiến thức cần nhớ"
+  },
+  {
+    "bbox": [
+      137,
+      1249,
+      721,
+      1290
+    ],
+    "category": "List-item",
+    "text": "1. Đường thẳng vuông góc với mặt phẳng"
+  },
+  {
+    "bbox": [
+      178,
+      1297,
+      1253,
+      1379
+    ],
+    "category": "Text",
+    "text": "Đường thẳng $\\Delta$ được gọi là vuông góc với mặt phẳng ($P$) nếu $\\Delta$ vuông góc với mọi đường thẳng nằm trong ($P$). Kí hiệu: $\\Delta \\perp (P)$."
+  },
+  {
+    "bbox": [
+      137,
+      1397,
+      895,
+      1439
+    ],
+    "category": "List-item",
+    "text": "2. Điều kiện để đường thẳng vuông góc với mặt phẳng"
+  },
+  {
+    "bbox": [
+      178,
+      1447,
+      1253,
+      1525
+    ],
+    "category": "Text",
+    "text": "Nếu một đường thẳng vuông góc với hai đường thẳng cắt nhau thuộc cùng một mặt phẳng thì nó vuông góc với mặt phẳng đó."
+  },
+  {
+    "bbox": [
+      137,
+      1544,
+      312,
+      1579
+    ],
+    "category": "List-item",
+    "text": "3. Tính chất"
+  },
+  {
+    "bbox": [
+      178,
+      1591,
+      1253,
+      1669
+    ],
+    "category": "List-item",
+    "text": "- Nếu đường thẳng $a$ vuông góc với mặt phẳng ($P$) và mặt phẳng ($P$) song song với mặt phẳng ($Q$) thì $a$ vuông góc với ($Q$)."
+  },
+  {
+    "bbox": [
+      178,
+      1673,
+      1253,
+      1751
+    ],
+    "category": "List-item",
+    "text": "- Nếu đường thẳng $a$ vuông góc với mặt phẳng ($P$) mà đường thẳng $a$ song song với đường thẳng $b$ thì $b$ vuông góc với ($P$)."
+  },
+  {
+    "bbox": [
+      137,
+      1803,
+      175,
+      1832
+    ],
+    "category": "Page-footer",
+    "text": "26"
+  }
+]

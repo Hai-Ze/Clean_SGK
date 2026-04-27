@@ -1,0 +1,281 @@
+[
+  {
+    "bbox": [
+      182,
+      197,
+      364,
+      246
+    ],
+    "category": "Section-header",
+    "text": "## 1. BIỂN CỐ"
+  },
+  {
+    "bbox": [
+      182,
+      252,
+      903,
+      296
+    ],
+    "category": "Text",
+    "text": "Ở lớp 9 ta đã biết những khái niệm quan trọng sau:"
+  },
+  {
+    "bbox": [
+      202,
+      322,
+      1446,
+      402
+    ],
+    "category": "List-item",
+    "text": "- Phép thử ngẫu nhiên (gọi tắt là phép thử) là một thí nghiệm hay một hành động mà kết quả của nó không thể biết được trước khi phép thử được thực hiện."
+  },
+  {
+    "bbox": [
+      202,
+      404,
+      1444,
+      487
+    ],
+    "category": "List-item",
+    "text": "- Không gian mẫu của phép thử là tập hợp tất cả các kết quả có thể khi thực hiện phép thử. Không gian mẫu của phép thử được kí hiệu là $\\Omega$."
+  },
+  {
+    "bbox": [
+      202,
+      488,
+      1444,
+      568
+    ],
+    "category": "List-item",
+    "text": "- Kết quả thuận lợi cho một biến cố $E$ liên quan tới phép thử $T$ là kết quả của phép thử $T$ làm cho biến cố đó xảy ra."
+  },
+  {
+    "bbox": [
+      182,
+      609,
+      1220,
+      652
+    ],
+    "category": "Text",
+    "text": "**Chú ý.** Ta chỉ xét các phép thử mà không gian mẫu gồm hữu hạn kết quả."
+  },
+  {
+    "bbox": [
+      142,
+      664,
+      1464,
+      793
+    ],
+    "category": "List-item",
+    "text": "Ví dụ 1. Một tổ trong lớp 10A có ba học sinh nữ là Hương, Hồng, Dung và bốn học sinh nam là Sơn, Tùng, Hoàng, Tiến. Giáo viên chọn ngẫu nhiên một học sinh trong tổ đó để kiểm tra vở bài tập. Phép thử ngẫu nhiên là gì? Mô tả không gian mẫu."
+  },
+  {
+    "bbox": [
+      182,
+      805,
+      248,
+      839
+    ],
+    "category": "Text",
+    "text": "**Giải**"
+  },
+  {
+    "bbox": [
+      182,
+      854,
+      1379,
+      897
+    ],
+    "category": "Text",
+    "text": "Phép thử ngẫu nhiên là chọn ngẫu nhiên một học sinh trong tổ để kiểm tra vở bài tập."
+  },
+  {
+    "bbox": [
+      182,
+      906,
+      961,
+      948
+    ],
+    "category": "Text",
+    "text": "Không gian mẫu là tập hợp tất cả các học sinh trong tổ."
+  },
+  {
+    "bbox": [
+      182,
+      957,
+      999,
+      999
+    ],
+    "category": "Text",
+    "text": "Ta có $\\Omega = \\{\\text{Hương; Hồng; Dung; Sơn; Tùng; Hoàng; Tiến}\\}$."
+  },
+  {
+    "bbox": [
+      142,
+      1023,
+      750,
+      1065
+    ],
+    "category": "List-item",
+    "text": "HĐ1. Trở lại Ví dụ 1, xét hai biến cố sau:"
+  },
+  {
+    "bbox": [
+      182,
+      1078,
+      714,
+      1118
+    ],
+    "category": "Text",
+    "text": "A: “Học sinh được gọi là một bạn nữ”;"
+  },
+  {
+    "bbox": [
+      182,
+      1127,
+      893,
+      1169
+    ],
+    "category": "Text",
+    "text": "B: “Học sinh được gọi có tên bắt đâu bằng chữ H”."
+  },
+  {
+    "bbox": [
+      182,
+      1178,
+      881,
+      1220
+    ],
+    "category": "Text",
+    "text": "Hãy liệt kê các kết quả thuận lợi cho biến cố $A, B$."
+  },
+  {
+    "bbox": [
+      182,
+      1237,
+      1464,
+      1323
+    ],
+    "category": "Text",
+    "text": "Theo định nghĩa, ta thấy mỗi kết quả thuận lợi cho biến cố $E$ chính là một phần tử thuộc không gian mẫu $\\Omega$. Do đó về mặt toán học, ta có:"
+  },
+  {
+    "bbox": [
+      202,
+      1374,
+      912,
+      1500
+    ],
+    "category": "Text",
+    "text": "Mối biến cố là một tập con của không gian mẫu $\\Omega$. Tập con này là tập tất cả các kết quả thuận lợi cho biến cố đó."
+  },
+  {
+    "bbox": [
+      961,
+      1294,
+      1444,
+      1496
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      1024,
+      1503,
+      1435,
+      1540
+    ],
+    "category": "Caption",
+    "text": "Không gian mẫu $\\Omega$ và biến cố $E$"
+  },
+  {
+    "bbox": [
+      182,
+      1564,
+      1109,
+      1607
+    ],
+    "category": "Text",
+    "text": "Nhận xét. Biến cố chắc chắn là tập $\\Omega$, biến cố không thể là tập $\\emptyset$."
+  },
+  {
+    "bbox": [
+      142,
+      1616,
+      1151,
+      1658
+    ],
+    "category": "List-item",
+    "text": "Ví dụ 2. Trở lại tình huống mở đâu về trò chơi bốc tham trúng thưởng."
+  },
+  {
+    "bbox": [
+      182,
+      1673,
+      807,
+      1715
+    ],
+    "category": "List-item",
+    "text": "a) Phép thử là gì? Mô tả không gian mẫu $\\Omega$."
+  },
+  {
+    "bbox": [
+      182,
+      1728,
+      1456,
+      1772
+    ],
+    "category": "List-item",
+    "text": "b) Gọi $F$ là biến cố: “Bạn An trúng giải độc đắc”. Hỏi $F$ là tập con nào của không gian mẫu?"
+  },
+  {
+    "bbox": [
+      182,
+      1785,
+      1464,
+      1869
+    ],
+    "category": "List-item",
+    "text": "c) Gọi $G$ là biến cố: “Bạn An trúng giải nhất”. Hãy chỉ ra ba phần tử của tập $G$. Từ đó, hãy mô tả tập hợp $G$ bằng cách chỉ ra tính chất đặc trưng cho các phần tử của tập $G$."
+  },
+  {
+    "bbox": [
+      182,
+      1881,
+      248,
+      1915
+    ],
+    "category": "Text",
+    "text": "**Giải**"
+  },
+  {
+    "bbox": [
+      182,
+      1934,
+      1464,
+      2019
+    ],
+    "category": "List-item",
+    "text": "a) Phép thử là chọn ngẫu nhiên 6 số trong 45 số: 1; 2;... ; 45. Không gian mẫu $\\Omega$ là tập hợp tất cả các tập con có sáu phần tử của tập $\\{1; 2;...; 44; 45\\}$."
+  },
+  {
+    "bbox": [
+      182,
+      2035,
+      589,
+      2075
+    ],
+    "category": "List-item",
+    "text": "b) $F = \\{5; 13; 20; 31; 32; 35\\}$."
+  },
+  {
+    "bbox": [
+      130,
+      2153,
+      169,
+      2185
+    ],
+    "category": "Page-footer",
+    "text": "78"
+  }
+]

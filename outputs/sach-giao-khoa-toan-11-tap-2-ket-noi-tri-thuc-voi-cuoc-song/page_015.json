@@ -1,0 +1,320 @@
+[
+  {
+    "bbox": [
+      150,
+      158,
+      217,
+      192
+    ],
+    "category": "Section-header",
+    "text": "##解"
+  },
+  {
+    "bbox": [
+      150,
+      213,
+      1308,
+      258
+    ],
+    "category": "Text",
+    "text": "Ta có: $r = 6\\% = 0,06$. Do đó thời gian cần thiết để tăng cấpinter khoản đầu tư là"
+  },
+  {
+    "bbox": [
+      626,
+      273,
+      1026,
+      356
+    ],
+    "category": "Formula",
+    "text": "$$\nt = \\frac{\\ln 2}{r} = \\frac{\\ln 2}{0,06} \\approx 11,6 (\\text{năm}).\n$$"
+  },
+  {
+    "bbox": [
+      150,
+      382,
+      794,
+      438
+    ],
+    "category": "Section-header",
+    "text": "### c) Tính lôgarit bằng máy tính cầm tay"
+  },
+  {
+    "bbox": [
+      150,
+      450,
+      1091,
+      496
+    ],
+    "category": "Text",
+    "text": "Có thể dùng máy tính cầm tay để tính lôgarit của một số dương."
+  },
+  {
+    "bbox": [
+      150,
+      512,
+      1500,
+      879
+    ],
+    "category": "Table",
+    "text": "<table><thead><tr><th>Tính (làm tròn kết quả đến chữ số thập phân thứ tư)</th><th>Bấm phím</th><th>Màn hình hiện</th><th>Kết quả</th></tr></thead><tbody><tr><td>log 6,52</td><td>log 1 0 ▶ 6 • 5 2 =</td><td>0.8142475957</td><td>log 6,52 ≈ 0,8142</td></tr><tr><td>ln 6,52</td><td>ln 6 • 5 2 =</td><td>1.874874376</td><td>ln 6,52 ≈ 1,8749</td></tr><tr><td>log<sub>14</sub> 17</td><td>log<sub>14</sub> 1 4 ▶ 1 7 =</td><td>1.073570215</td><td>log<sub>14</sub> 17 ≈ 1,0736</td></tr></tbody></table>"
+  },
+  {
+    "bbox": [
+      106,
+      912,
+      146,
+      954
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      150,
+      912,
+      829,
+      954
+    ],
+    "category": "Text",
+    "text": "### Ví dụ 7. 解题答案"
+  },
+  {
+    "bbox": [
+      150,
+      965,
+      217,
+      999
+    ],
+    "category": "Section-header",
+    "text": "#### 解"
+  },
+  {
+    "bbox": [
+      150,
+      1023,
+      711,
+      1064
+    ],
+    "category": "Formula",
+    "text": "$$\n\\text{Ta có: } A = 100 \\cdot (1 + 0,06)^n = 100 \\cdot 1,06^n.\n$$"
+  },
+  {
+    "bbox": [
+      150,
+      1083,
+      1313,
+      1126
+    ],
+    "category": "Formula",
+    "text": "$$\n\\text{Với } A = 150, \\text{ ta có: } 100 \\cdot 1,06^n = 150 \\text{ hay } 1,06^n = 1,5, \\text{ tức là } n = \\log_{1,06} 1,5 \\approx 6,96.\n$$"
+  },
+  {
+    "bbox": [
+      150,
+      1141,
+      1495,
+      1184
+    ],
+    "category": "Text",
+    "text": "Vì gửi tiết kia 12 tháng (tức là 1 năm) nên $n$ phải là số nguyên. Do đó ta chọn $n = 7$."
+  },
+  {
+    "bbox": [
+      150,
+      1200,
+      1277,
+      1244
+    ],
+    "category": "Text",
+    "text": "Vậy sau ít nhất 7 năm thì bác An nhận được số tiền ít nhất là 150 triệu đồng."
+  },
+  {
+    "bbox": [
+      106,
+      1283,
+      146,
+      1325
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      150,
+      1283,
+      1243,
+      1325
+    ],
+    "category": "Text",
+    "text": "### Vận dụng. Cô Hương gửi tiết kia 100 triệu đồng với lãi suất 6% một năm."
+  },
+  {
+    "bbox": [
+      150,
+      1336,
+      1028,
+      1421
+    ],
+    "category": "List-item",
+    "text": "a) Tính số tiền cô Hương thu được (cả vốn lẫn lãi) sau 1 năm, nếu lãi suất được tính theo một trong các thể thức sau:"
+  },
+  {
+    "bbox": [
+      192,
+      1434,
+      590,
+      1475
+    ],
+    "category": "List-item",
+    "text": "- Lãi kép kia hạn 12 tháng;"
+  },
+  {
+    "bbox": [
+      192,
+      1487,
+      573,
+      1527
+    ],
+    "category": "List-item",
+    "text": "- Lãi kép kia hạn 1 tháng;"
+  },
+  {
+    "bbox": [
+      192,
+      1539,
+      467,
+      1579
+    ],
+    "category": "List-item",
+    "text": "- Lãi kép liên tục."
+  },
+  {
+    "bbox": [
+      150,
+      1594,
+      1032,
+      1765
+    ],
+    "category": "List-item",
+    "text": "b) Tính thời gian cần thiết để cô Hương thu được số tiền (cả vốn lẫn lãi) là 150 triệu đồng nếu gửi theo thể thức lãi kép liên tục (làm tròn kết quả đến chữ số thập phân thứ nhất)."
+  },
+  {
+    "bbox": [
+      1076,
+      1368,
+      1519,
+      1568
+    ],
+    "category": "List-item",
+    "text": "- Công thức lãi kép tính số tiền thu được sau $N$ kia gửi là $A = 100 \\cdot \\left(1 + \\frac{0,06}{n}\\right)^N$, trong đó $n$ là số kia tính lãi trong 1 năm."
+  },
+  {
+    "bbox": [
+      1076,
+      1588,
+      1519,
+      1711
+    ],
+    "category": "List-item",
+    "text": "- Công thức lãi kép liên tục tính số tiền thu được sau $t$ năm gửi là $A = 100 \\cdot e^{0,06t}$."
+  },
+  {
+    "bbox": [
+      150,
+      1808,
+      294,
+      1859
+    ],
+    "category": "Section-header",
+    "text": "## BÀI TẬP"
+  },
+  {
+    "bbox": [
+      150,
+      1877,
+      292,
+      1911
+    ],
+    "category": "Text",
+    "text": "6.9. Tính:"
+  },
+  {
+    "bbox": [
+      235,
+      1929,
+      406,
+      1978
+    ],
+    "category": "List-item",
+    "text": "a) $\\log_2 2^{-13}$;"
+  },
+  {
+    "bbox": [
+      541,
+      1929,
+      676,
+      1978
+    ],
+    "category": "List-item",
+    "text": "b) $\\ln e^{\\sqrt{2}}$;"
+  },
+  {
+    "bbox": [
+      766,
+      1936,
+      1034,
+      1978
+    ],
+    "category": "List-item",
+    "text": "c) $\\log_8 16 - \\log_8 2$;"
+  },
+  {
+    "bbox": [
+      1105,
+      1936,
+      1338,
+      1978
+    ],
+    "category": "List-item",
+    "text": "d) $\\log_2 6 \\cdot \\log_6 8$."
+  },
+  {
+    "bbox": [
+      150,
+      1993,
+      1495,
+      2079
+    ],
+    "category": "Text",
+    "text": "6.10. Viết mỗi biểu thức sau thành lôgarit của một biểu thức (giả thiết các biểu thức đều có nghĩa):"
+  },
+  {
+    "bbox": [
+      235,
+      2087,
+      802,
+      2173
+    ],
+    "category": "Formula",
+    "text": "$$\n\\text{a) } A = \\ln\\left(\\frac{x}{x-1}\\right) + \\ln\\left(\\frac{x+1}{x}\\right) - \\ln(x^2 - 1);\n$$"
+  },
+  {
+    "bbox": [
+      932,
+      2103,
+      1470,
+      2153
+    ],
+    "category": "Formula",
+    "text": "$$\n\\text{b) } B = 21\\log_3 \\sqrt[3]{x} + \\log_3(9x^2) - \\log_3 9.\n$$"
+  },
+  {
+    "bbox": [
+      96,
+      2205,
+      134,
+      2238
+    ],
+    "category": "Page-footer",
+    "text": "14"
+  }
+]

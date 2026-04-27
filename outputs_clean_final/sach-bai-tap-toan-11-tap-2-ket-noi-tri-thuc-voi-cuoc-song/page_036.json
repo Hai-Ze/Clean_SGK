@@ -1,0 +1,182 @@
+[
+  {
+    "bbox": [
+      115,
+      146,
+      1232,
+      258
+    ],
+    "category": "List-item",
+    "text": "7.25. Cho hình chóp S.ABCD có đáy ABCD là hình vuông cạnh a, tam giác SAD đều và nằm trong mặt phẳng vuông góc với mặt đáy (ABCD). Gọi H, M lần lượt là trung điểm của các cạnh AD và AB."
+  },
+  {
+    "bbox": [
+      154,
+      266,
+      1041,
+      306
+    ],
+    "category": "List-item",
+    "text": "a) Tính côsin của góc giữa đường thẳng SC và mặt đáy (ABCD)."
+  },
+  {
+    "bbox": [
+      154,
+      310,
+      661,
+      350
+    ],
+    "category": "List-item",
+    "text": "b) Chứng minh rằng $(SMD) \\perp (SHC)$."
+  },
+  {
+    "bbox": [
+      115,
+      368,
+      1232,
+      591
+    ],
+    "category": "List-item",
+    "text": "7.26. Một viên bi được thỏa lăn trên một mặt phẳng nằm nghiêng (so với mặt phẳng nằm ngang). Coi viên bi chịu tác dụng của hai lực chính là lực hút của Trái Đất (theo phương thẳng đứng, hướng xuống dưới) và phản lực, vuông góc với mặt phẳng nằm nghiêng, hướng lên trên. minh vì sao viên bi di chuyển trên một đường thẳng vuông góc với giao tuyến của mặt phẳng nằm nghiêng và mặt phẳng nằm ngang."
+  },
+  {
+    "bbox": [
+      499,
+      661,
+      846,
+      781
+    ],
+    "category": "Section-header",
+    "text": "BÀI 26 KHOẢNG CÁCH"
+  },
+  {
+    "bbox": [
+      115,
+      813,
+      473,
+      850
+    ],
+    "category": "Section-header",
+    "text": "A - Kiến thức cần nhớ"
+  },
+  {
+    "bbox": [
+      115,
+      873,
+      1093,
+      914
+    ],
+    "category": "List-item",
+    "text": "1. Khoảng cách từ một điểm đến một đường thẳng, đến một mặt phẳng"
+  },
+  {
+    "bbox": [
+      154,
+      917,
+      1232,
+      990
+    ],
+    "category": "List-item",
+    "text": "- Khoảng cách từ một điểm $M$ đến một đường thẳng $a$ là khoảng cách giữa điểm $M$ và hình chiếu $H$ của $M$ trên $a$."
+  },
+  {
+    "bbox": [
+      154,
+      998,
+      1232,
+      1075
+    ],
+    "category": "List-item",
+    "text": "- Khoảng cách từ một điểm $M$ đến mặt phẳng ($P$) là khoảng cách giữa điểm $M$ và hình chiếu $H$ của $M$ trên ($P$)."
+  },
+  {
+    "bbox": [
+      115,
+      1089,
+      1232,
+      1165
+    ],
+    "category": "List-item",
+    "text": "2. Khoảng cách giữa các đường thẳng và mặt phẳng song song, giữa hai mặt phẳng song song"
+  },
+  {
+    "bbox": [
+      154,
+      1170,
+      1232,
+      1247
+    ],
+    "category": "List-item",
+    "text": "- Khoảng cách giữa đường thẳng $a$ và mặt phẳng ($P$) song song với $a$ là khoảng cách từ một điểm bất kí trên $a$ đến ($P$)."
+  },
+  {
+    "bbox": [
+      154,
+      1251,
+      1232,
+      1328
+    ],
+    "category": "List-item",
+    "text": "- Khoảng cách giữa hai mặt phẳng song song ($P$) và ($Q$) là khoảng cách từ một điểm bất kí thuộc mặt phẳng này đến mặt phẳng kia."
+  },
+  {
+    "bbox": [
+      154,
+      1333,
+      1232,
+      1410
+    ],
+    "category": "List-item",
+    "text": "- Khoảng cách giữa hai đường thẳng song song $m$ và $n$ là khoảng cách từ một điểm thuộc đường thẳng này đến đường thẳng kia."
+  },
+  {
+    "bbox": [
+      115,
+      1423,
+      792,
+      1463
+    ],
+    "category": "List-item",
+    "text": "3. Khoảng cách giữa hai đường thẳng chéo nhau"
+  },
+  {
+    "bbox": [
+      154,
+      1470,
+      788,
+      1510
+    ],
+    "category": "Text",
+    "text": "Cho hai đường thẳng $a$ và $b$ chéo nhau, ta có:"
+  },
+  {
+    "bbox": [
+      154,
+      1515,
+      1232,
+      1627
+    ],
+    "category": "List-item",
+    "text": "- Diểm $A$ thuộc $a$, điểm $B$ thuộc $b$ sao cho đường thẳng $AB$ là đường vuông góc chung của $a$ và $b$ thì độ dài đoạn $AB$ là khoảng cách giữa hai đường thẳng $a$ và $b$."
+  },
+  {
+    "bbox": [
+      154,
+      1632,
+      1232,
+      1746
+    ],
+    "category": "List-item",
+    "text": "- Mietspang ($P$) chứa $a$, mặt phẳng ($Q$) chứa $b$ sao cho ($P$) song song với ($Q$), khi đó khoảng cách giữa $a$ và $b$ bằng khoảng cách giữa $a$ và ($Q$) cũng bằng khoảng cách giữa ($P$) và ($Q$)."
+  },
+  {
+    "bbox": [
+      1195,
+      1803,
+      1232,
+      1831
+    ],
+    "category": "Page-footer",
+    "text": "35"
+  }
+]

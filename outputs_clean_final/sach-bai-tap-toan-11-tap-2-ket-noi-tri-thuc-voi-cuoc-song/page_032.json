@@ -1,0 +1,182 @@
+[
+  {
+    "bbox": [
+      115,
+      148,
+      1232,
+      275
+    ],
+    "category": "List-item",
+    "text": "7.16. Cho hình ABCD.A'B'C'D' có đáy ABCD là hình vuông cạnh a và $AA' = a\\sqrt{2}$, hình chiếu vuông góc của A trên mặt phẳng (A'B'C'D') trùng với trung điểm của B'D'. Tính góc giữa đường thẳng $AA'$ và mặt phẳng (A'B'C'D')."
+  },
+  {
+    "bbox": [
+      115,
+      296,
+      1232,
+      373
+    ],
+    "category": "List-item",
+    "text": "7.17. Cho hình chóp S.ABCD có đáy ABCD là hình vuông tâm O và các cạnh đều bằng a."
+  },
+  {
+    "bbox": [
+      154,
+      383,
+      638,
+      424
+    ],
+    "category": "List-item",
+    "text": "a) Chứng minh rằng $SO \\perp (ABCD)$."
+  },
+  {
+    "bbox": [
+      154,
+      433,
+      915,
+      474
+    ],
+    "category": "List-item",
+    "text": "b) Tính góc giữa đường thẳng SA và mặt phẳng (SBD)."
+  },
+  {
+    "bbox": [
+      154,
+      483,
+      1232,
+      564
+    ],
+    "category": "List-item",
+    "text": "c) Gọi M là trung điểm của cạnh SC và $\\alpha$ là góc giữa đường thẳng OM và mặt phẳng (SBC). Tính $\\sin \\alpha$."
+  },
+  {
+    "bbox": [
+      115,
+      585,
+      1232,
+      742
+    ],
+    "category": "List-item",
+    "text": "7.18. Một con điều được thỏa với dây căng, tạo với mặt đất một góc 60°. Đoạn dây điều (từ đâu ở mặt đất đến đâu ở con điều) dài 10 m. Hỏi hình chiếu vuông góc trên mặt đất của con điều cách đâu dây điều trên mặt đất bao nhiêu centimét (lấy giá trị nguyên gần đúng)?"
+  },
+  {
+    "bbox": [
+      616,
+      830,
+      727,
+      871
+    ],
+    "category": "Section-header",
+    "text": "BÀI 25"
+  },
+  {
+    "bbox": [
+      341,
+      905,
+      1006,
+      966
+    ],
+    "category": "Section-header",
+    "text": "HAI MẠT PHẢNG VUÔNG GÓC"
+  },
+  {
+    "bbox": [
+      115,
+      1008,
+      473,
+      1045
+    ],
+    "category": "Section-header",
+    "text": "A - Kiến thức cần nhớ"
+  },
+  {
+    "bbox": [
+      115,
+      1072,
+      483,
+      1112
+    ],
+    "category": "Section-header",
+    "text": "1. Góc giữa hai mặt phẳng"
+  },
+  {
+    "bbox": [
+      154,
+      1119,
+      1232,
+      1235
+    ],
+    "category": "Text",
+    "text": "Cho hai mặt phẳng (P) và (Q). Gọi a là đường thẳng tuỳ ý vuông góc với mặt phẳng (P), b là đường thẳng tuỳ ý vuông góc với mặt phẳng (Q). Khi đó, góc giữa a và b là góc giữa hai mặt phẳng (P) và (Q)."
+  },
+  {
+    "bbox": [
+      154,
+      1243,
+      1232,
+      1397
+    ],
+    "category": "Text",
+    "text": "Lưu ý: Nếu hai mặt phẳng (P) và (Q) có giao tuyến là đường thẳng c, đường thẳng a nằm trên (P) và vuông góc với c, đường thẳng b nằm trên (Q) và vuông góc với c thì góc giữa hai mặt phẳng (P) và (Q) bằng góc giữa hai đường thẳng a và b."
+  },
+  {
+    "bbox": [
+      115,
+      1416,
+      505,
+      1456
+    ],
+    "category": "Section-header",
+    "text": "2. Hai mặt phẳng vuông góc"
+  },
+  {
+    "bbox": [
+      154,
+      1463,
+      1232,
+      1547
+    ],
+    "category": "List-item",
+    "text": "- Nếu góc giữa hai mặt phẳng (P) và (Q) bằng 90° thì ta nói hai mặt phẳng (P) và (Q) vuông góc với nhau. Kí hiệu là $(P) \\perp (Q)$."
+  },
+  {
+    "bbox": [
+      154,
+      1556,
+      1002,
+      1597
+    ],
+    "category": "List-item",
+    "text": "- Gọi $\\alpha$ là góc giữa hai mặt phẳng (P) và (Q) thì $0^\\circ \\le \\alpha \\le 90^\\circ$."
+  },
+  {
+    "bbox": [
+      115,
+      1616,
+      686,
+      1656
+    ],
+    "category": "Section-header",
+    "text": "3. Điều kiện để hai mặt phẳng vuông góc"
+  },
+  {
+    "bbox": [
+      154,
+      1665,
+      1232,
+      1744
+    ],
+    "category": "Text",
+    "text": "Hai mặt phẳng vuông góc với nhau nếu mặt phẳng này chứa một đường thẳng vuông góc với mặt phẳng kia."
+  },
+  {
+    "bbox": [
+      1195,
+      1803,
+      1227,
+      1831
+    ],
+    "category": "Page-footer",
+    "text": "31"
+  }
+]

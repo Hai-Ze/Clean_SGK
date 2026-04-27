@@ -1,0 +1,211 @@
+[
+  {
+    "bbox": [
+      184,
+      208,
+      352,
+      246
+    ],
+    "category": "Section-header",
+    "text": "## (H.2.6)"
+  },
+  {
+    "bbox": [
+      184,
+      264,
+      1463,
+      347
+    ],
+    "category": "Text",
+    "text": "Bước 1. Xác định miền nghiệm $D_1$ của bất phương trình $7x + 4y \\le 2400$ và gạch bỏ miền còn lại."
+  },
+  {
+    "bbox": [
+      184,
+      353,
+      706,
+      395
+    ],
+    "category": "List-item",
+    "text": "- Vẽ đường thẳng $d$: $7x + 4y = 2400$."
+  },
+  {
+    "bbox": [
+      184,
+      398,
+      1278,
+      481
+    ],
+    "category": "List-item",
+    "text": "- Vì $7 \\cdot 0 + 4 \\cdot 0 = 0 < 2400$ nên toạ độ điểm $O(0; 0)$ thoả mãn bất phương trình $7x + 4y \\le 2400$."
+  },
+  {
+    "bbox": [
+      184,
+      504,
+      1020,
+      591
+    ],
+    "category": "Text",
+    "text": "Do đó, miền nghiệm $D_1$ của bất phương trình $7x + 4y \\le 2400$ là half mặt phẳng bờ $d$ chứa gốc toạ độ $O$."
+  },
+  {
+    "bbox": [
+      184,
+      608,
+      1020,
+      693
+    ],
+    "category": "Text",
+    "text": "Bước 2. Tương tự, miền nghiệm $D_2$ của bất phương trình $x + y \\le 100$ là half mặt phẳng bờ $d'$ chứa gốc toạ độ $O$."
+  },
+  {
+    "bbox": [
+      184,
+      735,
+      1020,
+      821
+    ],
+    "category": "Text",
+    "text": "Bước 3. Tương tự, miền nghiệm $D_3$ của bất phương trình $x \\ge 0$ là half mặt phẳng bờ $Oy$ chứa điểm $(1; 0)$."
+  },
+  {
+    "bbox": [
+      184,
+      838,
+      1020,
+      967
+    ],
+    "category": "Text",
+    "text": "Khi đó, miền không bị gạch chính là giao các miền nghiệm của các bất phương trình trong hệ. Vì miền nghiệm của hệ là miền không bị gạch trong Hình 2.6."
+  },
+  {
+    "bbox": [
+      1043,
+      504,
+      1501,
+      932
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      1198,
+      951,
+      1308,
+      981
+    ],
+    "category": "Caption",
+    "text": "Hình 2.6"
+  },
+  {
+    "bbox": [
+      203,
+      1022,
+      1239,
+      1065
+    ],
+    "category": "Text",
+    "text": "Cách xác định miền nghiệm của một hệ bất phương trình bậc nhất hai ẩn:"
+  },
+  {
+    "bbox": [
+      203,
+      1069,
+      1444,
+      1146
+    ],
+    "category": "List-item",
+    "text": "- Trên cùng một mặt phẳng toạ độ, xác định miền nghiệm của mỗi bất phương trình bậc nhất hai ẩn trong hệ và gạch bỏ miền còn lại."
+  },
+  {
+    "bbox": [
+      203,
+      1149,
+      1182,
+      1191
+    ],
+    "category": "List-item",
+    "text": "- Miền không bị gạch là miền nghiệm của hệ bất phương trình đã cho."
+  },
+  {
+    "bbox": [
+      184,
+      1234,
+      1463,
+      1421
+    ],
+    "category": "Text",
+    "text": "Chú ý. Nếu trong HĐ2, hệ được thay bởi $\\begin{cases} x \\ge 0 \\\\ y \\ge 0 \\\\ x + y \\le 150 \\end{cases}$ thì miền nghiệm sẽ là miền tam giác OAB bỏ đi cạnh AB."
+  },
+  {
+    "bbox": [
+      143,
+      1461,
+      1463,
+      1502
+    ],
+    "category": "Text",
+    "text": "Lpolation tập 2. Biểu diễn miền nghiệm của hệ bất phương trình bậc nhất hai ẩn sau trên"
+  },
+  {
+    "bbox": [
+      184,
+      1518,
+      649,
+      1703
+    ],
+    "category": "Formula",
+    "text": "$$ \\text{mặt phẳng toạ độ: } \\begin{cases} x \\ge 0 \\\\ y > 0 \\\\ x + y \\le 100 \\\\ 2x + y < 120. \\end{cases} $$"
+  },
+  {
+    "bbox": [
+      184,
+      1754,
+      1305,
+      1814
+    ],
+    "category": "Section-header",
+    "text": "## 3. ỨNG DỤNG CỦA HỆ BẤT PHƯƠNG TRÌNH BẬC NHẤT HAI ẤN"
+  },
+  {
+    "bbox": [
+      143,
+      1839,
+      1463,
+      1921
+    ],
+    "category": "Text",
+    "text": "HĐ3. Xét biểu thức $F(x; y) = 2x + 3y$ với $(x; y)$ thuộc miền tam giác OAB ở HĐ2. Toạ độ ba định là $O(0; 0)$, $A(150; 0)$ và $B(0; 150)$ (H.2.5)."
+  },
+  {
+    "bbox": [
+      184,
+      1931,
+      987,
+      1973
+    ],
+    "category": "List-item",
+    "text": "a) Tính giá trị của biểu thức $F(x; y)$ tại mỗi định $O$, $A$ và $B$."
+  },
+  {
+    "bbox": [
+      184,
+      1983,
+      1463,
+      2066
+    ],
+    "category": "List-item",
+    "text": "b) Nêu nhận xét về dấu của hoành độ $x$ và tung độ $y$ của điểm $(x; y)$ nằm trong miền tam giác OAB. Từ đó suy ra giá trị nhỏ nhất của $F(x; y)$ trên miền tam giác OAB."
+  },
+  {
+    "bbox": [
+      130,
+      2154,
+      168,
+      2185
+    ],
+    "category": "Page-footer",
+    "text": "28"
+  }
+]

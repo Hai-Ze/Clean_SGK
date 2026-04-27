@@ -1,0 +1,161 @@
+[
+  {
+    "bbox": [
+      147,
+      151,
+      1500,
+      283
+    ],
+    "category": "Text",
+    "text": "Đầu tiên ta gắn nhân đỉnh $A$ là $I(A) = 0$ và gắn cho 2 đỉnh kề với $A$ là $B, C$ các nhânaco thời $I(A) + 3 = 3, I(A) + 1 = 1$. Chọn số nhỏ nhất trong chúng và viết $I(C) = 1$. Đỉnh $C$ bây giờ được gắn nhân veeh viễn là 1."
+  },
+  {
+    "bbox": [
+      147,
+      295,
+      1500,
+      465
+    ],
+    "category": "Text",
+    "text": "Tiếp theo ta gắn cho các đỉnh kề với $C$ là $B, D, E$ các nhânaco thời $I(C) + 6 = 7, I(C) + 4 = 5, I(C) + 5 = 6$ ($B$ hiện nay có hai nhânaco thời là 3 và 7). Nhânaco thời nhỏ nhất trong các nhân đã gán (ở $B, D, E$) hiện nay là 3 (tại $B$), nên ta viết $I(B) = 3$. Đỉnh $B$ được gắn nhân veeh viễn là 3."
+  },
+  {
+    "bbox": [
+      147,
+      484,
+      631,
+      997
+    ],
+    "category": "Text",
+    "text": "Bây giờ ta xét các đỉnh kề với $B$ (mà chưa được gắn nhân veeh viễn) là $D$ và $E$. Ta gắn cho đỉnh $D$ nhânaco thời $I(B) + 7 = 10$ ($D$ hiện nay có hai nhânaco thời là 5 và 10), gắn cho đỉnh $E$ nhânaco thời $I(B) + 2 = 5$ ($E$ có hai nhânaco thời là 6 và 5). Nhânaco thời nhỏ nhất bây giờ là 5 (tại $D$ và $E$), do đó ta viết $I(D) = 5$ và $I(E) = 5$. Hai đỉnh $D$ và $E$ đều được gắn nhân veeh viễn là 5."
+  },
+  {
+    "bbox": [
+      655,
+      514,
+      1451,
+      902
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      1007,
+      916,
+      1129,
+      946
+    ],
+    "category": "Caption",
+    "text": "Hình 2.29"
+  },
+  {
+    "bbox": [
+      147,
+      1011,
+      1500,
+      1100
+    ],
+    "category": "Text",
+    "text": "Xét đỉnh kề với $D$ là $F$, ta gắn cho $F$ nhânaco thời $I(D) + 9 = 14$. Xét đỉnh kề với $E$ là $F$, ta gắn cho $F$ nhânaco thời $I(E) + 8 = 13$. vậy đỉnh $F$ sẽ được gắn nhân veeh viễn là 13."
+  },
+  {
+    "bbox": [
+      147,
+      1108,
+      1084,
+      1155
+    ],
+    "category": "Text",
+    "text": "Vì $I(F) = 13$ nên đường đi ngắn nhất từ $A$ đến $F$ có độ dài là 13."
+  },
+  {
+    "bbox": [
+      147,
+      1163,
+      1500,
+      1395
+    ],
+    "category": "Text",
+    "text": "Để tìm một đường đi ngắn nhất từ $A$ đến $F$ như vậy, ta sẽ lần lượt từ điểm cuối $F$. Ta chỉ cần giới hạn ở việc xét những cạnh mà độ dài là hiệu của các nhân gắn tại các đâu mút của nó, đó là: $EF, BE$ và $AB$ (do $I(F) - I(E) = 13 - 5 = 8, I(E) - I(B) = 5 - 3 = 2$ và $I(B) - I(A) = 3 - 0 = 3$). Khi đó ta có thể kết luận, đường đi ngắn nhất từ $A$ đến $F$ phải đi qua các cạnh $EF, BE$ và $AB$. vậy, đường đi ngắn nhất (trong trường hợp này là duy nhất) từ $A$ đến $F$ là"
+  },
+  {
+    "bbox": [
+      722,
+      1407,
+      968,
+      1445
+    ],
+    "category": "Formula",
+    "text": "$$ A \\to B \\to E \\to F. $$"
+  },
+  {
+    "bbox": [
+      147,
+      1451,
+      246,
+      1491
+    ],
+    "category": "Section-header",
+    "text": "Chú ý"
+  },
+  {
+    "bbox": [
+      147,
+      1505,
+      1500,
+      1594
+    ],
+    "category": "List-item",
+    "text": "a) Nếu đồ thị có trọng số mà mỗi cạnh đều có trọng số là 1 thì bài toán trở thành tìm số các cạnh của đường đi ngắn nhất từ $A$ đến $F$."
+  },
+  {
+    "bbox": [
+      147,
+      1599,
+      1500,
+      1774
+    ],
+    "category": "List-item",
+    "text": "b) Các con số trong sơ đồ ở Hình 2.28 có thể là thời gian để đi dọc con đường đó, hoặc là chi phí khi đi hết con đường đó, ... Byi vậy, ta có sử dụng thuật toán giải quyết bài toán gốc về bài toán tìm đường đi ngắn nhất để giải quyết bài toán tìm đường đi nhanh nhất hoặc đường đi có chi phí rẻ nhất, ..."
+  },
+  {
+    "bbox": [
+      147,
+      1815,
+      691,
+      1861
+    ],
+    "category": "Section-header",
+    "text": "2. BÀI TOÁN NGƯỜI ĐƯA THƯ"
+  },
+  {
+    "bbox": [
+      147,
+      1880,
+      1500,
+      2052
+    ],
+    "category": "Text",
+    "text": "Bài toán người đưa thư phát biểu như sau: Một người đưa thư xuất phát từ bưu điện phải đi qua một số con đường để phát thư rồi quay lại điểm xuất phát, hỏi người đó phải đi như thế nào để đường đi là ngắn nhất. Ở đây các điểm cần phát thư nằm dọc theo các con đường cần phải đi qua."
+  },
+  {
+    "bbox": [
+      147,
+      2067,
+      1500,
+      2197
+    ],
+    "category": "Text",
+    "text": "Trong bài toán này, người đưa thư sẽ phải đi trên mỗi con đường ít nhất một lần (để phát được thư cho các điểm cần phát nằm dọc theo con đường đó) và cuối cùng quay lại vị trí xuất phát. Ngoài ra, cần đảm bảo quăng đường phải đi là nhỏ nhất có thể."
+  },
+  {
+    "bbox": [
+      1509,
+      2205,
+      1550,
+      2239
+    ],
+    "category": "Page-footer",
+    "text": "47"
+  }
+]

@@ -1,0 +1,210 @@
+[
+  {
+    "bbox": [
+      34,
+      135,
+      904,
+      446
+    ],
+    "category": "List-item",
+    "text": "2.31. Trên sân thể dục thầy giáo dựng haichiếccột vuông góc với mặt sân, chiều cao của mỗi cột lần lượt là 3 m và 2 m. Xét hệ toạ độ Oxyz sao cho mặt phẳng (Oxy) trùng với mặt sân, trục Oz hướng thẳng đứng lên trời. Đơn vị trong hệ toạ độ Oxyz được lấy theo mét."
+  },
+  {
+    "bbox": [
+      938,
+      200,
+      1469,
+      586
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      93,
+      456,
+      904,
+      611
+    ],
+    "category": "Text",
+    "text": "a) Biết rằng chân của hai cột có toạ độ lần lượt là (8; 5; 0) và (3; 2; 0), hãy tìm toạ độ điểm đâu của mỗi cột."
+  },
+  {
+    "bbox": [
+      93,
+      625,
+      1473,
+      733
+    ],
+    "category": "Text",
+    "text": "b) Thầy giáo dự định căng một sợi dây nối hai đâu của hai cột. Hỏi sợi dây cần có độ dài tối là khoảng bao nhiêu mét?"
+  },
+  {
+    "bbox": [
+      50,
+      763,
+      904,
+      1159
+    ],
+    "category": "List-item",
+    "text": "2.32. Hình bên mô tả haittứctường gạch được xây vuông góc với nhau và cùng vuông góc với mặt đất. Một người thợ xây căng dây giữa haittứctường. Đầu A của sợi dây nằm trênttứctường thứ nhất, cáchttứctường thứ hai là 3 m và cách mặt đất là 1,2 m. Đầu B của sợi dây nằm trênttứctường thứ hai, cáchttứctường thứ nhất là 1 m và cách mặt đất là 2 m."
+  },
+  {
+    "bbox": [
+      1002,
+      795,
+      1461,
+      1262
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      107,
+      1177,
+      904,
+      1274
+    ],
+    "category": "Text",
+    "text": "a) Hãy lập một hệ trục toạ độ phù hợp và tìm toạ độ của hai đâu A, B trong hệ toạ độ đó."
+  },
+  {
+    "bbox": [
+      107,
+      1289,
+      771,
+      1337
+    ],
+    "category": "Text",
+    "text": "b) Tính độ dài của sợi dây được căng."
+  },
+  {
+    "bbox": [
+      448,
+      1428,
+      1075,
+      1501
+    ],
+    "category": "Section-header",
+    "text": "BÀI TẬP CUỐI CHƯƠNG II"
+  },
+  {
+    "bbox": [
+      54,
+      1560,
+      395,
+      1619
+    ],
+    "category": "Section-header",
+    "text": "A. Trắc nghiệm"
+  },
+  {
+    "bbox": [
+      54,
+      1644,
+      1473,
+      1750
+    ],
+    "category": "List-item",
+    "text": "2.33. Chodiện ABCD. Trong các vectơ có hai đâu mút là haiđỉnh phân biệt củadiện, có bao nhiêu vectơ có giá nằm trong mặt phẳng (ABC)?"
+  },
+  {
+    "bbox": [
+      102,
+      1769,
+      188,
+      1811
+    ],
+    "category": "List-item",
+    "text": "A. 3."
+  },
+  {
+    "bbox": [
+      440,
+      1767,
+      523,
+      1807
+    ],
+    "category": "List-item",
+    "text": "B. 4."
+  },
+  {
+    "bbox": [
+      821,
+      1767,
+      904,
+      1807
+    ],
+    "category": "List-item",
+    "text": "C. 5."
+  },
+  {
+    "bbox": [
+      1205,
+      1767,
+      1289,
+      1807
+    ],
+    "category": "List-item",
+    "text": "D. 6."
+  },
+  {
+    "bbox": [
+      50,
+      1851,
+      1376,
+      1911
+    ],
+    "category": "List-item",
+    "text": "2.34. Trong không gian, cho vectơ $\\vec{a} \\neq \\vec{0}$. Khẳng định nào sau đây là đúng?"
+  },
+  {
+    "bbox": [
+      100,
+      1923,
+      711,
+      1976
+    ],
+    "category": "List-item",
+    "text": "A. Vectơ $\\vec{a}$ có đúng một vectơ đối."
+  },
+  {
+    "bbox": [
+      100,
+      1992,
+      902,
+      2046
+    ],
+    "category": "List-item",
+    "text": "B. Vectơ $\\vec{a}$ có hai vectơ đối là $\\vec{0}$ và chính nó."
+  },
+  {
+    "bbox": [
+      100,
+      2062,
+      816,
+      2112
+    ],
+    "category": "List-item",
+    "text": "C. Vectơ $\\vec{a}$ có hai vectơ đối là $\\vec{a}$ và $-\\vec{a}$."
+  },
+  {
+    "bbox": [
+      100,
+      2128,
+      801,
+      2181
+    ],
+    "category": "List-item",
+    "text": "D. Các vectơ đối của $\\vec{a}$ đều bằng nhau."
+  },
+  {
+    "bbox": [
+      1429,
+      2262,
+      1473,
+      2298
+    ],
+    "category": "Page-footer",
+    "text": "55"
+  }
+]

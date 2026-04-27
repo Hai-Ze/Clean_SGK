@@ -1,0 +1,159 @@
+[
+  {
+    "bbox": [
+      103,
+      153,
+      280,
+      189
+    ],
+    "category": "Section-header",
+    "text": "### 4.3. (H.4.36)"
+  },
+  {
+    "bbox": [
+      141,
+      191,
+      641,
+      382
+    ],
+    "category": "Text",
+    "text": "Trong mặt phẳng (ABD) gọi E là giao điểm của MP và BD, trong mặt phẳng (ACD) gọi F là giao điểm của NP và CD. Khi đó đường thẳng EF là giao tuyến cần tìm."
+  },
+  {
+    "bbox": [
+      680,
+      136,
+      1125,
+      470
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      892,
+      483,
+      1031,
+      514
+    ],
+    "category": "Caption",
+    "text": "Hình 4.36"
+  },
+  {
+    "bbox": [
+      103,
+      537,
+      280,
+      573
+    ],
+    "category": "Section-header",
+    "text": "### 4.4. (H.4.37)"
+  },
+  {
+    "bbox": [
+      141,
+      575,
+      641,
+      728
+    ],
+    "category": "Text",
+    "text": "a) Trong mặt phẳng (BCD), gọi E là giao điểm của NP và BD thì E là giao điểm của đường thẳng BD và mặt phẳng (MNP)."
+  },
+  {
+    "bbox": [
+      141,
+      731,
+      641,
+      885
+    ],
+    "category": "Text",
+    "text": "b) Trong mặt phẳng (ABC), gọi F là giao điểm của MP và AC thì F là giao điểm của đường thẳng AC và mặt phẳng (MNP)."
+  },
+  {
+    "bbox": [
+      141,
+      887,
+      641,
+      1042
+    ],
+    "category": "Text",
+    "text": "c) Trong mặt phẳng (ACD), gọi G là giao điểm của NF và AD thì G là giao điểm của đường thẳng AD và mặt phẳng (MNP)."
+  },
+  {
+    "bbox": [
+      743,
+      526,
+      1176,
+      961
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      892,
+      977,
+      1031,
+      1008
+    ],
+    "category": "Caption",
+    "text": "Hình 4.37"
+  },
+  {
+    "bbox": [
+      103,
+      1082,
+      280,
+      1118
+    ],
+    "category": "Section-header",
+    "text": "### 4.5. (H.4.38)"
+  },
+  {
+    "bbox": [
+      141,
+      1120,
+      689,
+      1348
+    ],
+    "category": "Text",
+    "text": "a) Trong mặt phẳng (SCD), gọi M là giao điểm của SO và CD. Trong mặt phẳng (ABCD), gọi N là giao điểm của BM và AC. Khi đó N là điểm chung của hai mặt phẳng (SBO) và (SAC), suy ra SN là giao tuyến của hai mặt phẳng đó."
+  },
+  {
+    "bbox": [
+      141,
+      1351,
+      689,
+      1504
+    ],
+    "category": "Text",
+    "text": "b) Trong mặt phẳng (SBO) (hay (SBM)), gọi P là giao điểm của SN và BO thì P là giao điểm của BO và (SAC)."
+  },
+  {
+    "bbox": [
+      761,
+      1070,
+      1194,
+      1458
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      919,
+      1515,
+      1057,
+      1546
+    ],
+    "category": "Caption",
+    "text": "Hình 4.38"
+  },
+  {
+    "bbox": [
+      1194,
+      1823,
+      1238,
+      1851
+    ],
+    "category": "Page-footer",
+    "text": "131"
+  }
+]

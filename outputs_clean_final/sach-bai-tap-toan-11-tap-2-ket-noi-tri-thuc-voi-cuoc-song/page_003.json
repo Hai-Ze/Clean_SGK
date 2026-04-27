@@ -1,0 +1,222 @@
+[
+  {
+    "bbox": [
+      194,
+      322,
+      898,
+      426
+    ],
+    "category": "Text",
+    "text": "Nhà xuất bản Giáo dục Việt Nam xin trân trọng cảm on các tác giả có tác phẩm, tư liệu được sử dụng, trích dẫn trong cuốn sách này."
+  },
+  {
+    "bbox": [
+      194,
+      555,
+      589,
+      590
+    ],
+    "category": "Section-header",
+    "text": "Chịu trách nhiệm xuất bản:"
+  },
+  {
+    "bbox": [
+      194,
+      595,
+      671,
+      635
+    ],
+    "category": "Text",
+    "text": "Tổng Giám đốc HOÀNG LÊ BÁCH"
+  },
+  {
+    "bbox": [
+      194,
+      689,
+      592,
+      724
+    ],
+    "category": "Section-header",
+    "text": "Chịu trách nhiệm nội dung:"
+  },
+  {
+    "bbox": [
+      194,
+      729,
+      646,
+      768
+    ],
+    "category": "Text",
+    "text": "Tổng biên tập PHẠM VĨNH THÁI"
+  },
+  {
+    "bbox": [
+      194,
+      818,
+      977,
+      860
+    ],
+    "category": "Text",
+    "text": "Biên tập nội dung: HOÀNG THỊ THANH – LƯU THẾ SƠN"
+  },
+  {
+    "bbox": [
+      194,
+      865,
+      677,
+      902
+    ],
+    "category": "Text",
+    "text": "Thiết kế sách: HOÀNG ANH TUẤN"
+  },
+  {
+    "bbox": [
+      194,
+      907,
+      652,
+      950
+    ],
+    "category": "Text",
+    "text": "Trình bày bia: NGUYỄN BÍCH LA"
+  },
+  {
+    "bbox": [
+      194,
+      957,
+      1214,
+      995
+    ],
+    "category": "Text",
+    "text": "Sửa bản in: PHAN THỊ THANH BÌNH – PHẠM THỊ TÌNH – TẠ THỊ HƯỜNG"
+  },
+  {
+    "bbox": [
+      194,
+      1000,
+      986,
+      1041
+    ],
+    "category": "Text",
+    "text": "Chế bản: CTCP DỊCH VỤ XUẤT BẢN GIÁO DỤC HÀ NỘI"
+  },
+  {
+    "bbox": [
+      194,
+      1091,
+      963,
+      1128
+    ],
+    "category": "Section-header",
+    "text": "Bản quyền thuộc Nhà xuất bản Giáo dục Việt Nam."
+  },
+  {
+    "bbox": [
+      194,
+      1138,
+      1218,
+      1251
+    ],
+    "category": "Text",
+    "text": "Tất cả các phần của nội dung cuốn sách này đều không được sao chép, lưu trữ, chuyển thể dưới bất ki hình thức nào khi chưa có sự cho phép bằng văn bản của Nhà xuất bản Giáo dục Việt Nam."
+  },
+  {
+    "bbox": [
+      194,
+      1322,
+      683,
+      1364
+    ],
+    "category": "Section-header",
+    "text": "BÀI TẬP TOÁN 11 - Tập hai"
+  },
+  {
+    "bbox": [
+      194,
+      1376,
+      485,
+      1404
+    ],
+    "category": "Text",
+    "text": "Mã số: G1BHYT002H23"
+  },
+  {
+    "bbox": [
+      194,
+      1438,
+      731,
+      1470
+    ],
+    "category": "Text",
+    "text": "In ........... bản (QĐ ............), khô 17 x 24cm."
+  },
+  {
+    "bbox": [
+      194,
+      1476,
+      801,
+      1507
+    ],
+    "category": "Text",
+    "text": "Đơn vị in ........................ địa chỉ ........................"
+  },
+  {
+    "bbox": [
+      194,
+      1513,
+      794,
+      1543
+    ],
+    "category": "Text",
+    "text": "Cơ sở in ........................ địa chỉ ........................"
+  },
+  {
+    "bbox": [
+      194,
+      1551,
+      666,
+      1579
+    ],
+    "category": "Text",
+    "text": "Số ĐKXB: 8-2023/CXBIPH/30-2097/GD"
+  },
+  {
+    "bbox": [
+      194,
+      1588,
+      879,
+      1621
+    ],
+    "category": "Text",
+    "text": "Số QĐXB: ............ /QĐ-GD ngày ... tháng ... năm 2023"
+  },
+  {
+    "bbox": [
+      194,
+      1627,
+      749,
+      1659
+    ],
+    "category": "Text",
+    "text": "In xong và nộp lưu chiếu tháng ....... năm 2023"
+  },
+  {
+    "bbox": [
+      194,
+      1665,
+      695,
+      1696
+    ],
+    "category": "Text",
+    "text": "Mã số ISBN: Tập một: 978-604-0-34973-6"
+  },
+  {
+    "bbox": [
+      351,
+      1703,
+      695,
+      1733
+    ],
+    "category": "Text",
+    "text": "Tập hai: 978-604-0-34974-3"
+  }
+]

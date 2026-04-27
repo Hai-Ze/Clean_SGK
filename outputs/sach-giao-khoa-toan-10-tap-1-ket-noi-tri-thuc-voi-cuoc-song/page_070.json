@@ -1,0 +1,260 @@
+[
+  {
+    "bbox": [
+      203,
+      227,
+      632,
+      270
+    ],
+    "category": "Section-header",
+    "text": "## Tính chất của tích vô hướng"
+  },
+  {
+    "bbox": [
+      203,
+      282,
+      927,
+      326
+    ],
+    "category": "Text",
+    "text": "Với ba vecto $\\vec{u}, \\vec{v}, \\vec{w}$ bất kì và mọi số thực $k$, ta có:"
+  },
+  {
+    "bbox": [
+      203,
+      330,
+      919,
+      373
+    ],
+    "category": "Formula",
+    "text": "$$\n\\bullet \\vec{u} \\cdot \\vec{v} = \\vec{v} \\cdot \\vec{u} \\quad (\\text{tính chất giao hoán});\n$$"
+  },
+  {
+    "bbox": [
+      203,
+      375,
+      1171,
+      421
+    ],
+    "category": "Formula",
+    "text": "$$\n\\bullet \\vec{u} \\cdot (\\vec{v} + \\vec{w}) = \\vec{u} \\cdot \\vec{v} + \\vec{u} \\cdot \\vec{w} \\quad (\\text{tính chất phân phối đối với phép cộng});\n$$"
+  },
+  {
+    "bbox": [
+      203,
+      421,
+      585,
+      466
+    ],
+    "category": "Formula",
+    "text": "$$\n\\bullet (k\\vec{u}) \\cdot \\vec{v} = k(\\vec{u} \\cdot \\vec{v}) = \\vec{u} \\cdot (k\\vec{v}).\n$$"
+  },
+  {
+    "bbox": [
+      183,
+      523,
+      984,
+      566
+    ],
+    "category": "Text",
+    "text": "**Chú ý.** Từ các tính chất trên, ta có thể chứng minh được:"
+  },
+  {
+    "bbox": [
+      228,
+      580,
+      1072,
+      625
+    ],
+    "category": "Formula",
+    "text": "$$\n\\vec{u} \\cdot (\\vec{v} - \\vec{w}) = \\vec{u} \\cdot \\vec{v} - \\vec{u} \\cdot \\vec{w} \\quad (\\text{tính chất phân phối đối với phép trừ});\n$$"
+  },
+  {
+    "bbox": [
+      223,
+      634,
+      917,
+      685
+    ],
+    "category": "Formula",
+    "text": "$$\n(\\vec{u} + \\vec{v})^2 = \\vec{u}^2 + 2\\vec{u} \\cdot \\vec{v} + \\vec{v}^2; \\quad (\\vec{u} - \\vec{v})^2 = \\vec{u}^2 - 2\\vec{u} \\cdot \\vec{v} + \\vec{v}^2;\n$$"
+  },
+  {
+    "bbox": [
+      228,
+      695,
+      554,
+      745
+    ],
+    "category": "Formula",
+    "text": "$$\n(\\vec{u} + \\vec{v}) \\cdot (\\vec{u} - \\vec{v}) = \\vec{u}^2 - \\vec{v}^2.\n$$"
+  },
+  {
+    "bbox": [
+      146,
+      781,
+      183,
+      823
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      183,
+      781,
+      929,
+      825
+    ],
+    "category": "Section-header",
+    "text": "## Ví dụ 4. (Ứng dụng của vecto trong bài toán hình học)"
+  },
+  {
+    "bbox": [
+      183,
+      858,
+      1463,
+      952
+    ],
+    "category": "Text",
+    "text": "Cho điểm $M$ thay đổi trên đường tròn tâm $O$ ngoại tiếp tam giác đều $ABC$ cho trước. Chứng minh rằng $MA^2 + MB^2 + MC^2$ không đổi."
+  },
+  {
+    "bbox": [
+      183,
+      974,
+      247,
+      1007
+    ],
+    "category": "Section-header",
+    "text": "###解"
+  },
+  {
+    "bbox": [
+      183,
+      1030,
+      1466,
+      1205
+    ],
+    "category": "Text",
+    "text": "**Cách 1 (Dùng toạ độ).** Xét hệ trục toạ độ có gốc正弦 với tâm $O$ của đường tròn ngoại tiếp tam giác $ABC$. Gọi toạ độ của các điểm là $A(x_A; y_A)$, $B(x_B; y_B)$, $C(x_C; y_C)$, $M(x; y)$. Vì tam giác $ABC$ đều nên tâm đường tròn ngoại tiếp $O(0; 0)$ đồng thời là trọng tâm của tam giác. Do đó $x_A + x_B + x_C = 0$ và $y_A + y_B + y_C = 0$."
+  },
+  {
+    "bbox": [
+      183,
+      1220,
+      836,
+      1263
+    ],
+    "category": "Formula",
+    "text": "$$\n\\text{Vì } OM^2 = OA^2 = R^2 \\text{ nên } x^2 + y^2 = x_A^2 + y_A^2 = R^2.\n$$"
+  },
+  {
+    "bbox": [
+      183,
+      1263,
+      1416,
+      1310
+    ],
+    "category": "Formula",
+    "text": "$$\n\\text{Vậy } MA^2 = (x - x_A)^2 + (y - y_A)^2 = (x^2 + y^2) + (x_A^2 + y_A^2) - 2xx_A - 2yy_A = 2R^2 - 2xx_A - 2yy_A.\n$$"
+  },
+  {
+    "bbox": [
+      183,
+      1323,
+      1077,
+      1368
+    ],
+    "category": "Formula",
+    "text": "$$\n\\text{Tương tự } MB^2 = 2R^2 - 2xx_B - 2yy_B \\text{ và } MC^2 = 2R^2 - 2xx_C - 2yy_C.\n$$"
+  },
+  {
+    "bbox": [
+      183,
+      1382,
+      1388,
+      1427
+    ],
+    "category": "Formula",
+    "text": "$$\n\\text{Do đó } MA^2 + MB^2 + MC^2 = 6R^2 - 2x(x_A + x_B + x_C) - 2y(y_A + y_B + y_C) = 6R^2 \\text{ (không đổi).}\n$$"
+  },
+  {
+    "bbox": [
+      183,
+      1446,
+      731,
+      1487
+    ],
+    "category": "Section-header",
+    "text": "**Cách 2 (Dùng tích vô hướng).** (H.4.44)"
+  },
+  {
+    "bbox": [
+      183,
+      1505,
+      1009,
+      1604
+    ],
+    "category": "Text",
+    "text": "Vì tam giác $ABC$ đều nên tâm $O$ của đường tròn ngoại tiếp đồng thời là trọng tâm của tam giác. vậy $\\vec{OA} + \\vec{OB} + \\vec{OC} = \\vec{0}$."
+  },
+  {
+    "bbox": [
+      183,
+      1624,
+      638,
+      1663
+    ],
+    "category": "Text",
+    "text": "Giả sử ($O$) có bán kính $R$. Ta có:"
+  },
+  {
+    "bbox": [
+      183,
+      1679,
+      1154,
+      1972
+    ],
+    "category": "Formula",
+    "text": "$$\n\\begin{aligned} MA^2 + MB^2 + MC^2 &= \\vec{MA}^2 + \\vec{MB}^2 + \\vec{MC}^2 \\\\ &= (\\vec{MO} + \\vec{OA})^2 + (\\vec{MO} + \\vec{OB})^2 + (\\vec{MO} + \\vec{OC})^2 \\\\ &= 3\\vec{MO}^2 + 2\\vec{MO} \\cdot \\vec{OA} + 2\\vec{MO} \\cdot \\vec{OB} + 2\\vec{MO} \\cdot \\vec{OC} + \\vec{OA}^2 + \\vec{OB}^2 + \\vec{OC}^2 \\\\ &= 3MO^2 + 2\\vec{MO} \\cdot (\\vec{OA} + \\vec{OB} + \\vec{OC}) + 3R^2 = 3R^2 + 2\\vec{MO} \\cdot \\vec{0} + 3R^2 = 6R^2. \\end{aligned}\n$$"
+  },
+  {
+    "bbox": [
+      183,
+      2004,
+      977,
+      2047
+    ],
+    "category": "Text",
+    "text": "Vậy $MA^2 + MB^2 + MC^2$ không đổi khi $M$ thay đổi trên ($O$)."
+  },
+  {
+    "bbox": [
+      1098,
+      1489,
+      1435,
+      1840
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      1184,
+      1862,
+      1311,
+      1893
+    ],
+    "category": "Caption",
+    "text": "Hình 4.44"
+  },
+  {
+    "bbox": [
+      1475,
+      2154,
+      1511,
+      2185
+    ],
+    "category": "Page-footer",
+    "text": "69"
+  }
+]

@@ -1,0 +1,62 @@
+[
+  {
+    "bbox": [
+      108,
+      118,
+      582,
+      182
+    ],
+    "category": "Section-header",
+    "text": "## B – Tự luận (3 điểm)"
+  },
+  {
+    "bbox": [
+      108,
+      221,
+      1507,
+      537
+    ],
+    "category": "List-item",
+    "text": "**Câu 36.** Hình bên dưới là một cánh cửa gỗ, phần dưới có dạng hình chữ nhật $ABCD$ và mép trên là một phần của đường parabol với kích thước như sau: $AB = 2,2 \\text{ m}$, $AD = 4 \\text{ m}$, $EO = 5,5 \\text{ m}$. Biết giá thành sản xuất cửa là $30$ triệu đồng/$\\text{m}^2$. Tính tổng chi phí để sản xuất cửa gỗ đã cho (làm tròn tới chữ số hàng phần trăm của triệu đồng)."
+  },
+  {
+    "bbox": [
+      570,
+      595,
+      1050,
+      1288
+    ],
+    "category": "Picture",
+    "text": ""
+  },
+  {
+    "bbox": [
+      124,
+      1330,
+      1521,
+      1572
+    ],
+    "category": "List-item",
+    "text": "**Câu 37.** Trong không gian $Oxyz$, cho mặt phẳng $(P): x+2y-2z+3=0$ và đường thẳng $d: \\frac{x-1}{2} = \\frac{y+1}{-1} = \\frac{z}{1}$. Tính góc tạo bởi đường thẳng $d$ và mặt phẳng $(P)$."
+  },
+  {
+    "bbox": [
+      124,
+      1605,
+      1527,
+      1887
+    ],
+    "category": "List-item",
+    "text": "**Câu 38.** Trong một kín có $10$ chiếc bút bi xanh và $6$ chiếc bút bi đỏ đều có kích thước và khối lượng như nhau. Bạn Sơn lấy ngẫu nhiên một chiếc bút bi từ trong, không trả lại. Sau đó, bạn Tùng lấy ngẫu nhiên một trong $15$ chiếc bút còn lại. Tính xác suất bạn Sơn lấy được chiếc bút bi xanh và Tùng lấy được chiếc bút bi đỏ."
+  },
+  {
+    "bbox": [
+      1493,
+      2231,
+      1535,
+      2266
+    ],
+    "category": "Page-footer",
+    "text": "65"
+  }
+]

@@ -1,0 +1,160 @@
+[
+  {
+    "bbox": [
+      194,
+      160,
+      1056,
+      311
+    ],
+    "category": "Formula",
+    "text": "$$ \\text{Do đó } \\begin{cases} x - 3 = 4 \\\\ y - 2 = 0 \\\\ z - 5 = -1 \\end{cases} \\text{ hay } x = 7, y = 2 \\text{ và } z = 4. \\text{ Vậy } B'(7; 2; 4). $$"
+  },
+  {
+    "bbox": [
+      194,
+      335,
+      759,
+      376
+    ],
+    "category": "Text",
+    "text": "Lập luận tương tự suy ra $C'(11; -3; 8)$."
+  },
+  {
+    "bbox": [
+      107,
+      401,
+      1500,
+      496
+    ],
+    "category": "List-item",
+    "text": "Luyên tập 5. Trong Ví dụ 5, xác định toạ độ của các điểm $D$ và $D'$ sao cho $ABCD.A'B'C'D'$ là hình hộp."
+  },
+  {
+    "bbox": [
+      107,
+      523,
+      855,
+      1200
+    ],
+    "category": "List-item",
+    "text": "Vận dụng 2. Để theo dõi hành trình của một chiếc máy bay, ta có thể lập hệ toạ độ $Oxyz$ có gốc $O$ trùng với vị trí của trung tâm kiểm soát không lưu, mặt phẳng ($Oxy$) trùng với mặt đất (được coi là phẳng) với trục $Ox$ hướng về phía Tây, trục $Oy$ hướng về phía Nam và trục $Oz$ hướng thẳng đứng lên trời (H.2.43). Sau khi cấtycánh và đạt độ cao nhất định, chiếc máy bay duy trì hướng bay về phía Nam với tốc độ không đổi là 890 km/h trong half giờ. Xác định toạ độ của vecto biểu diễn độ dịch chuyển của chiếc máy bay trong half giờ đó đối với hệ toạ độ đã chọn, biết rằng đơn vị đo trong không gian $Oxyz$ được lấy theo kilômét."
+  },
+  {
+    "bbox": [
+      895,
+      540,
+      1498,
+      1076
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      1119,
+      1112,
+      1252,
+      1143
+    ],
+    "category": "Caption",
+    "text": "Hình 2.43"
+  },
+  {
+    "bbox": [
+      152,
+      1276,
+      310,
+      1330
+    ],
+    "category": "Section-header",
+    "text": "BÀI TẬP"
+  },
+  {
+    "bbox": [
+      152,
+      1355,
+      1500,
+      1454
+    ],
+    "category": "List-item",
+    "text": "2.13. Trong không gian $Oxyz$, cho ba vecto $\\vec{a}, \\vec{b}, \\vec{c}$ đều khác $\\vec{O}$ và có giá double một vuông góc. Nhữngoorngheddeobvaydâng là đúng?"
+  },
+  {
+    "bbox": [
+      194,
+      1468,
+      1500,
+      1564
+    ],
+    "category": "List-item",
+    "text": "a) Có thể lập một hệ toạ độ $Oxyz$ có các trục toạ độ lần lượt song song với giá của các vecto $\\vec{a}, \\vec{b}, \\vec{c}$."
+  },
+  {
+    "bbox": [
+      194,
+      1579,
+      1500,
+      1675
+    ],
+    "category": "List-item",
+    "text": "b) Có thể lập một hệ toạ độ $Oxyz$ có các trục toạ độ lần lượt trùng với giá của các vecto $\\vec{a}, \\vec{b}, \\vec{c}$."
+  },
+  {
+    "bbox": [
+      194,
+      1690,
+      1031,
+      1788
+    ],
+    "category": "List-item",
+    "text": "c) Có thể lập một hệ toạ độ $Oxyz$ có các vecto $\\vec{i}, \\vec{j}, \\vec{k}$ lần lượt bằng các vecto $\\vec{a}, \\vec{b}, \\vec{c}$."
+  },
+  {
+    "bbox": [
+      194,
+      1801,
+      1031,
+      1901
+    ],
+    "category": "List-item",
+    "text": "d) Có thể lập một hệ toạ độ $Oxyz$ có các vecto $\\vec{i}, \\vec{j}, \\vec{k}$ lần lượt cùng phương các vecto $\\vec{a}, \\vec{b}, \\vec{c}$."
+  },
+  {
+    "bbox": [
+      152,
+      1928,
+      1033,
+      2125
+    ],
+    "category": "List-item",
+    "text": "2.14. Hãy mô tả hệ toạ độ $Oxyz$ trong căn phòng ở Hình 2.44 sao cho gốc $O$ trùng với góc trên của căn phòng, khung tranh nằm trong mặt phẳng ($Oxy$) và mặt trần nhà trùng với mặt phẳng ($Oxz$)."
+  },
+  {
+    "bbox": [
+      1086,
+      1685,
+      1498,
+      2072
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      1226,
+      2097,
+      1359,
+      2128
+    ],
+    "category": "Caption",
+    "text": "Hình 2.44"
+  },
+  {
+    "bbox": [
+      94,
+      2212,
+      134,
+      2243
+    ],
+    "category": "Page-footer",
+    "text": "64"
+  }
+]

@@ -1,0 +1,222 @@
+[
+  {
+    "bbox": [
+      148,
+      152,
+      596,
+      206
+    ],
+    "category": "Section-header",
+    "text": "## b) Số e và lôgarit tự nhiên"
+  },
+  {
+    "bbox": [
+      148,
+      219,
+      646,
+      264
+    ],
+    "category": "Section-header",
+    "text": "###ined"
+  },
+  {
+    "bbox": [
+      148,
+      277,
+      1500,
+      408
+    ],
+    "category": "Text",
+    "text": "Ta đã biết: Nếu bring gian hàng một số vốn ban đâu là $P$ theo thể thức lãi kép với lãi suất hằng năm không đổi là $r$ và chia mỗi năm thành $m$ thì tính lãi thì sau $t$ năm (tức là sau $tm$ thì) số tiền thu được (cả vốn lấn lãi) là"
+  },
+  {
+    "bbox": [
+      692,
+      408,
+      956,
+      501
+    ],
+    "category": "Formula",
+    "text": "$$ A_m = P \\left(1 + \\frac{r}{m}\\right)^{tm}. $$"
+  },
+  {
+    "bbox": [
+      148,
+      506,
+      1500,
+      608
+    ],
+    "category": "Text",
+    "text": "Nếu thì tính lãi được chia càng ngày càng nhỏ, tức là tính lãi hằng ngày, hằng giờ, hằng phút, hằng giây,... thì dẫn đến việc tính giới hạn của dãy số $A_m$ khi $m \\to +\\infty$. Ta có:"
+  },
+  {
+    "bbox": [
+      564,
+      619,
+      1079,
+      778
+    ],
+    "category": "Formula",
+    "text": "$$ A_m = P \\left(1 + \\frac{r}{m}\\right)^{tm} = P \\left[ \\left(1 + \\frac{1}{m}\\right)^{\\frac{m}{r}} \\right]^{tr}. $$"
+  },
+  {
+    "bbox": [
+      148,
+      793,
+      1017,
+      886
+    ],
+    "category": "Text",
+    "text": "Để tính giới hạn $\\lim_{m \\to +\\infty} A_m$, ta cần xét giới hạn $\\lim_{m \\to +\\infty} \\left(1 + \\frac{1}{m}\\right)^{\\frac{m}{r}}$."
+  },
+  {
+    "bbox": [
+      148,
+      917,
+      858,
+      1009
+    ],
+    "category": "Text",
+    "text": "Một cách tổng quát, ta xét giới hạn $\\lim_{x \\to +\\infty} \\left(1 + \\frac{1}{x}\\right)^x$."
+  },
+  {
+    "bbox": [
+      148,
+      1022,
+      1496,
+      1113
+    ],
+    "category": "Text",
+    "text": "Người ta chứng minh được giới hạn trên tồn tại, nó là một số vô tỉ có giá trị bằng $2,718281828...$ và kí hiệu là $e$. vậy"
+  },
+  {
+    "bbox": [
+      585,
+      1101,
+      975,
+      1193
+    ],
+    "category": "Formula",
+    "text": "$$ e = \\lim_{x \\to +\\infty} \\left(1 + \\frac{1}{x}\\right)^x \\approx 2,7183. $$"
+  },
+  {
+    "bbox": [
+      148,
+      1216,
+      761,
+      1275
+    ],
+    "category": "Text",
+    "text": "Từ các kết quả trên suy ra $\\lim_{m \\to +\\infty} A_m = Pe^{tr}$."
+  },
+  {
+    "bbox": [
+      148,
+      1275,
+      1248,
+      1320
+    ],
+    "category": "Text",
+    "text": "Thể thức tính lãi khi $m \\to +\\infty$ theo cách trên gọi là thể thức lãi kép liên tục."
+  },
+  {
+    "bbox": [
+      148,
+      1335,
+      1500,
+      1419
+    ],
+    "category": "Text",
+    "text": "Như vậy, với số vốn ban đâu là $P$, theo thể thức lãi kép liên tục, lãi suất hằng năm không đổi là $r$ thì sau $t$ năm, số tiền thu được cả vốn lấn lãi sẽ là"
+  },
+  {
+    "bbox": [
+      655,
+      1437,
+      784,
+      1475
+    ],
+    "category": "Formula",
+    "text": "$$ A = Pe^{tr}. $$"
+  },
+  {
+    "bbox": [
+      148,
+      1500,
+      849,
+      1542
+    ],
+    "category": "Text",
+    "text": "Công thức trên gọi là công thức lãi kép liên tục."
+  },
+  {
+    "bbox": [
+      148,
+      1571,
+      409,
+      1612
+    ],
+    "category": "Section-header",
+    "text": "### Lôgarit tự nhiên"
+  },
+  {
+    "bbox": [
+      148,
+      1621,
+      468,
+      1662
+    ],
+    "category": "Text",
+    "text": "Ta có định nghĩa sau:"
+  },
+  {
+    "bbox": [
+      148,
+      1677,
+      1500,
+      1766
+    ],
+    "category": "Text",
+    "text": "Lôgarit cơ số e của một số dương $M$ gọi là lôgarit tự nhiên của $M$, kí hiệu là $\\ln M$ (đọc là lôgarit Nêpe của $M$)."
+  },
+  {
+    "bbox": [
+      106,
+      1854,
+      1500,
+      1942
+    ],
+    "category": "Text",
+    "text": "» Ví dụ 6. Biết thời gian cần thiết (tính theo năm) để tăng cấp số tiền đâu tư theo thể thức lãi kép liên tục với lãi suất không đổi $r$ mỗi năm được cho bởi công thức sau:"
+  },
+  {
+    "bbox": [
+      771,
+      1948,
+      874,
+      2028
+    ],
+    "category": "Formula",
+    "text": "$$ t = \\frac{\\ln 2}{r}. $$"
+  },
+  {
+    "bbox": [
+      148,
+      2041,
+      1500,
+      2130
+    ],
+    "category": "Text",
+    "text": "Tính thời gian cần thiết để tăng cấp một khoản đâu tư khi lãi suất là 6% mỗi năm (làm tròn kết quả đến chữ số thập phân thứ nhất)."
+  },
+  {
+    "bbox": [
+      1512,
+      2205,
+      1550,
+      2239
+    ],
+    "category": "Page-footer",
+    "text": "13"
+  }
+]

@@ -1,0 +1,302 @@
+[
+  {
+    "bbox": [
+      136,
+      136,
+      288,
+      232
+    ],
+    "category": "Page-header",
+    "text": "Bài 6"
+  },
+  {
+    "bbox": [
+      627,
+      164,
+      1022,
+      245
+    ],
+    "category": "Page-header",
+    "text": "CẤP SỐ CỘNG"
+  },
+  {
+    "bbox": [
+      188,
+      382,
+      406,
+      430
+    ],
+    "category": "Section-header",
+    "text": "THUẬT NGỮ"
+  },
+  {
+    "bbox": [
+      188,
+      435,
+      387,
+      473
+    ],
+    "category": "List-item",
+    "text": "- Cấp số cộng"
+  },
+  {
+    "bbox": [
+      188,
+      481,
+      337,
+      516
+    ],
+    "category": "List-item",
+    "text": "- Công sai"
+  },
+  {
+    "bbox": [
+      188,
+      522,
+      465,
+      561
+    ],
+    "category": "List-item",
+    "text": "- Số hạng tổng quát"
+  },
+  {
+    "bbox": [
+      188,
+      565,
+      543,
+      604
+    ],
+    "category": "List-item",
+    "text": "- Tổng của $n$ số hạng đầu"
+  },
+  {
+    "bbox": [
+      584,
+      376,
+      946,
+      428
+    ],
+    "category": "Section-header",
+    "text": "KIẾN THỨC, KĨ NĂNG"
+  },
+  {
+    "bbox": [
+      584,
+      435,
+      1107,
+      473
+    ],
+    "category": "List-item",
+    "text": "- NHận biết một dãy số là cấp số cộng."
+  },
+  {
+    "bbox": [
+      584,
+      478,
+      1475,
+      517
+    ],
+    "category": "List-item",
+    "text": "- Giải thích công thức xác định số hạng tổng quát của cấp số cộng."
+  },
+  {
+    "bbox": [
+      584,
+      522,
+      1233,
+      561
+    ],
+    "category": "List-item",
+    "text": "- Tính tổng của $n$ số hạng đâu của cấp số cộng."
+  },
+  {
+    "bbox": [
+      584,
+      565,
+      1359,
+      604
+    ],
+    "category": "List-item",
+    "text": "- Giải quyết một số vấn đề thực tiễn gắn với cấp số cộng."
+  },
+  {
+    "bbox": [
+      148,
+      680,
+      826,
+      895
+    ],
+    "category": "Text",
+    "text": "Một nhà hát có 25 hàng ghế với 16 ghế ở hàng thứ nhất, 18 ghế ở hàng thứ hai, 20 ghế ở hàng thứ ba và cứ tiếp tục theo quy luật đó, tức là hàng sau nhiều hơn hàng liền trước nó 2 ghế. Tính tổng số ghế của nhà hát đó."
+  },
+  {
+    "bbox": [
+      878,
+      687,
+      1480,
+      1067
+    ],
+    "category": "Picture",
+    "text": ""
+  },
+  {
+    "bbox": [
+      151,
+      1084,
+      434,
+      1137
+    ],
+    "category": "Section-header",
+    "text": "1. ĐỊNH NGHĨA"
+  },
+  {
+    "bbox": [
+      108,
+      1165,
+      584,
+      1210
+    ],
+    "category": "Section-header",
+    "text": ">> HĐ1. NHận biết cấp số cộng"
+  },
+  {
+    "bbox": [
+      151,
+      1219,
+      1208,
+      1265
+    ],
+    "category": "Text",
+    "text": "Cho dãy số $(u_n)$ gồm tất cả các số tự nhiên lẻ, xếp theo thứ tự tăng dần."
+  },
+  {
+    "bbox": [
+      151,
+      1279,
+      696,
+      1324
+    ],
+    "category": "List-item",
+    "text": "a) Viết năm số hạng đâu của dãy số."
+  },
+  {
+    "bbox": [
+      151,
+      1340,
+      1068,
+      1386
+    ],
+    "category": "List-item",
+    "text": "b) Dự đoán công thức biểu diễn số hạng $u_n$ theo số hạng $u_{n-1}$."
+  },
+  {
+    "bbox": [
+      171,
+      1436,
+      1379,
+      1562
+    ],
+    "category": "List-item",
+    "text": "- **Cấp số cộng** là một dãy số (hữu hạn hay vô hạn), trong đó kể từ số hạng thứ hai, mỗi số hạng đều bằng số hạng đứng ngay trước nó cộng với một số không đổi $d$. Số $d$ được gọi là **công sai** của cấp số cộng."
+  },
+  {
+    "bbox": [
+      171,
+      1569,
+      1137,
+      1617
+    ],
+    "category": "List-item",
+    "text": "- Cấp số cộng $(u_n)$ với công sai $d$ được cho bởi hệ thức truy hồi"
+  },
+  {
+    "bbox": [
+      612,
+      1630,
+      938,
+      1673
+    ],
+    "category": "Formula",
+    "text": "$$ u_n = u_{n-1} + d \\text{ với } n \\ge 2. $$"
+  },
+  {
+    "bbox": [
+      108,
+      1698,
+      181,
+      1775
+    ],
+    "category": "Picture",
+    "text": ""
+  },
+  {
+    "bbox": [
+      194,
+      1728,
+      1128,
+      1773
+    ],
+    "category": "Text",
+    "text": "Dãy số không đổi $a, a, a, \\dots$ có phải là một cấp số cộng không?"
+  },
+  {
+    "bbox": [
+      108,
+      1794,
+      1497,
+      1885
+    ],
+    "category": "Text",
+    "text": ">> Ví dụ 1. Cho cấp số cộng $(u_n)$ có số hạng đâu $u_1 = 2$ và công sai $d = 3$. Hãy viết năm số hạng đâu của cấp số cộng này."
+  },
+  {
+    "bbox": [
+      151,
+      1899,
+      218,
+      1934
+    ],
+    "category": "Section-header",
+    "text": "Giải"
+  },
+  {
+    "bbox": [
+      151,
+      1950,
+      770,
+      1995
+    ],
+    "category": "Text",
+    "text": "Năm số hạng đâu của cấp số cộng này là:"
+  },
+  {
+    "bbox": [
+      197,
+      2021,
+      939,
+      2064
+    ],
+    "category": "Formula",
+    "text": "$$ u_1 = 2, u_2 = u_1 + d = 2 + 3 = 5, u_3 = u_2 + d = 5 + 3 = 8, $$"
+  },
+  {
+    "bbox": [
+      197,
+      2074,
+      890,
+      2115
+    ],
+    "category": "Formula",
+    "text": "$$ u_4 = u_3 + d = 8 + 3 = 11, u_5 = u_4 + d = 11 + 3 = 14. $$"
+  },
+  {
+    "bbox": [
+      94,
+      2205,
+      134,
+      2238
+    ],
+    "category": "Page-footer",
+    "text": "48"
+  }
+]

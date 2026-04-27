@@ -1,0 +1,422 @@
+[
+  {
+    "bbox": [
+      115,
+      148,
+      868,
+      193
+    ],
+    "category": "List-item",
+    "text": "2.33. Hãy chọn dãy số tăng trong các dãy số $(u_n)$ sau:"
+  },
+  {
+    "bbox": [
+      153,
+      214,
+      381,
+      251
+    ],
+    "category": "List-item",
+    "text": "A. $u_n = -2n + 1$."
+  },
+  {
+    "bbox": [
+      721,
+      210,
+      978,
+      251
+    ],
+    "category": "List-item",
+    "text": "B. $u_n = n^2 - n + 1$."
+  },
+  {
+    "bbox": [
+      153,
+      272,
+      385,
+      317
+    ],
+    "category": "List-item",
+    "text": "C. $u_n = (-1)^n 2^n$."
+  },
+  {
+    "bbox": [
+      721,
+      278,
+      949,
+      314
+    ],
+    "category": "List-item",
+    "text": "D. $u_n = 1 + \\sin n$."
+  },
+  {
+    "bbox": [
+      115,
+      349,
+      1229,
+      460
+    ],
+    "category": "List-item",
+    "text": "2.34. Cho dãy số $u_n = 2020 \\sin \\frac{n\\pi}{2} + 2021 \\cos \\frac{n\\pi}{3}$. Mệnh nào dưới đây là đúng?"
+  },
+  {
+    "bbox": [
+      153,
+      466,
+      339,
+      503
+    ],
+    "category": "List-item",
+    "text": "A. $u_{n+6} = u_n$."
+  },
+  {
+    "bbox": [
+      418,
+      466,
+      599,
+      503
+    ],
+    "category": "List-item",
+    "text": "B. $u_{n+9} = u_n$."
+  },
+  {
+    "bbox": [
+      721,
+      466,
+      904,
+      503
+    ],
+    "category": "List-item",
+    "text": "C. $u_{n+4} = u_n$."
+  },
+  {
+    "bbox": [
+      1023,
+      466,
+      1216,
+      503
+    ],
+    "category": "List-item",
+    "text": "D. $u_{n+12} = u_n$."
+  },
+  {
+    "bbox": [
+      115,
+      530,
+      818,
+      573
+    ],
+    "category": "List-item",
+    "text": "2.35. Chọn cấp số cộng trong các dãy số $(u_n)$ sau:"
+  },
+  {
+    "bbox": [
+      153,
+      605,
+      364,
+      642
+    ],
+    "category": "List-item",
+    "text": "A. $u_n = 3^n + 2$."
+  },
+  {
+    "bbox": [
+      721,
+      587,
+      915,
+      661
+    ],
+    "category": "List-item",
+    "text": "B. $u_n = \\frac{3}{n} + 1$."
+  },
+  {
+    "bbox": [
+      153,
+      678,
+      313,
+      715
+    ],
+    "category": "List-item",
+    "text": "C. $u_n = 3n$."
+  },
+  {
+    "bbox": [
+      721,
+      678,
+      1044,
+      715
+    ],
+    "category": "List-item",
+    "text": "D. $u_1 = 1, u_{n+1} = u_n + n$."
+  },
+  {
+    "bbox": [
+      115,
+      740,
+      1227,
+      826
+    ],
+    "category": "List-item",
+    "text": "2.36. Cho cấp số cộng với $u_1 = -2, u_9 = 22$. Tổng của 50 số hàng đâu của cấp số cộng này là"
+  },
+  {
+    "bbox": [
+      153,
+      830,
+      279,
+      861
+    ],
+    "category": "List-item",
+    "text": "A. 3 570."
+  },
+  {
+    "bbox": [
+      434,
+      830,
+      555,
+      861
+    ],
+    "category": "List-item",
+    "text": "B. 3 575."
+  },
+  {
+    "bbox": [
+      710,
+      830,
+      834,
+      861
+    ],
+    "category": "List-item",
+    "text": "C. 3 576."
+  },
+  {
+    "bbox": [
+      1041,
+      830,
+      1164,
+      861
+    ],
+    "category": "List-item",
+    "text": "D. 3 580."
+  },
+  {
+    "bbox": [
+      115,
+      888,
+      818,
+      931
+    ],
+    "category": "List-item",
+    "text": "2.37. Chọn cấp số nhân trong các dãy số $(u_n)$ sau:"
+  },
+  {
+    "bbox": [
+      153,
+      964,
+      313,
+      1001
+    ],
+    "category": "List-item",
+    "text": "A. $u_n = 2n$."
+  },
+  {
+    "bbox": [
+      721,
+      947,
+      866,
+      1019
+    ],
+    "category": "List-item",
+    "text": "B. $u_n = \\frac{2}{n}$."
+  },
+  {
+    "bbox": [
+      153,
+      1039,
+      313,
+      1076
+    ],
+    "category": "List-item",
+    "text": "C. $u_n = 2^n$."
+  },
+  {
+    "bbox": [
+      721,
+      1039,
+      1010,
+      1076
+    ],
+    "category": "List-item",
+    "text": "D. $u_1 = 1, u_{n+1} = nu_n$."
+  },
+  {
+    "bbox": [
+      115,
+      1105,
+      639,
+      1184
+    ],
+    "category": "List-item",
+    "text": "2.38. Tổng $1 + \\frac{1}{2} + \\frac{1}{2^2} + \\dots + \\frac{1}{2^n}$ bằng"
+  },
+  {
+    "bbox": [
+      153,
+      1195,
+      297,
+      1271
+    ],
+    "category": "List-item",
+    "text": "A. $2 + \\frac{1}{2^n}$."
+  },
+  {
+    "bbox": [
+      418,
+      1195,
+      583,
+      1271
+    ],
+    "category": "List-item",
+    "text": "B. $2 - \\frac{1}{2^{n-1}}$."
+  },
+  {
+    "bbox": [
+      721,
+      1195,
+      886,
+      1271
+    ],
+    "category": "List-item",
+    "text": "C. $2 - \\frac{1}{2^{n+1}}$."
+  },
+  {
+    "bbox": [
+      1023,
+      1195,
+      1164,
+      1271
+    ],
+    "category": "List-item",
+    "text": "D. $2 - \\frac{1}{2^n}$."
+  },
+  {
+    "bbox": [
+      115,
+      1289,
+      1227,
+      1365
+    ],
+    "category": "List-item",
+    "text": "2.39. Có bao nhiêu cấp số nhân có năm số hàng mà tổng của năm số hàng đó là 31 và tích của chúng là 1 024?"
+  },
+  {
+    "bbox": [
+      153,
+      1370,
+      219,
+      1401
+    ],
+    "category": "List-item",
+    "text": "A. 1."
+  },
+  {
+    "bbox": [
+      418,
+      1370,
+      482,
+      1401
+    ],
+    "category": "List-item",
+    "text": "B. 2."
+  },
+  {
+    "bbox": [
+      721,
+      1370,
+      786,
+      1401
+    ],
+    "category": "List-item",
+    "text": "C. 3."
+  },
+  {
+    "bbox": [
+      1023,
+      1370,
+      1087,
+      1401
+    ],
+    "category": "List-item",
+    "text": "D. 4."
+  },
+  {
+    "bbox": [
+      115,
+      1420,
+      1227,
+      1565
+    ],
+    "category": "List-item",
+    "text": "2.40. Ông Trung có 100 triệu đồng gửi tiết kiêm vào ngân hàng theo thể thức lãi kép kì hạn 6 tháng với lãi suất 8% một năm. Giả sử lãi suất không thay đổi. Hỏi sau 3 năm số tiền trong tài khoản tiết kiêm của ông Trung gần nhất với số nào sau đây?"
+  },
+  {
+    "bbox": [
+      153,
+      1568,
+      450,
+      1605
+    ],
+    "category": "List-item",
+    "text": "A. 126 532 000 đồng."
+  },
+  {
+    "bbox": [
+      721,
+      1568,
+      1015,
+      1605
+    ],
+    "category": "List-item",
+    "text": "B. 158 687 000 đồng."
+  },
+  {
+    "bbox": [
+      153,
+      1609,
+      453,
+      1646
+    ],
+    "category": "List-item",
+    "text": "C. 125 971 000 đồng."
+  },
+  {
+    "bbox": [
+      721,
+      1609,
+      1015,
+      1646
+    ],
+    "category": "List-item",
+    "text": "D. 112 486 000 đồng."
+  },
+  {
+    "bbox": [
+      115,
+      1666,
+      1227,
+      1741
+    ],
+    "category": "List-item",
+    "text": "2.41. Một du khách vào trường đưa ngựa xem đưa ngựa và đặt cược chọn con thẳng cuộc. Nếu chọn đúng con thẳng cuộc thì sẽ nhận được số tiền cấp đối"
+  },
+  {
+    "bbox": [
+      1196,
+      1803,
+      1225,
+      1831
+    ],
+    "category": "Page-footer",
+    "text": "41"
+  }
+]

@@ -1,0 +1,212 @@
+[
+  {
+    "bbox": [
+      138,
+      199,
+      506,
+      236
+    ],
+    "category": "Text",
+    "text": "5.2. Tính các giới hạn sau:"
+  },
+  {
+    "bbox": [
+      178,
+      243,
+      558,
+      315
+    ],
+    "category": "Formula",
+    "text": "a) $\\lim_{n \\to +\\infty} (\\sqrt{n^2 + 2n} - n - 2)$;"
+  },
+  {
+    "bbox": [
+      742,
+      243,
+      1114,
+      315
+    ],
+    "category": "Formula",
+    "text": "b) $\\lim_{n \\to +\\infty} (2 + n^2 - \\sqrt{n^4 + 1})$;"
+  },
+  {
+    "bbox": [
+      178,
+      329,
+      540,
+      401
+    ],
+    "category": "Formula",
+    "text": "c) $\\lim_{n \\to +\\infty} (\\sqrt{n^2 - n + 2} + n)$;"
+  },
+  {
+    "bbox": [
+      742,
+      329,
+      1079,
+      401
+    ],
+    "category": "Formula",
+    "text": "d) $\\lim_{n \\to +\\infty} (3n - \\sqrt{4n^2 + 1})$."
+  },
+  {
+    "bbox": [
+      138,
+      428,
+      1243,
+      580
+    ],
+    "category": "List-item",
+    "text": "5.3. Cho $u_n = \\frac{1+a+a^2+\\cdots+a^n}{1+b+b^2+\\cdots+b^n}$ với $a, b$ là các số thực thoả mãn $|a| < 1, |b| < 1$. Tính $\\lim_{n \\to +\\infty} u_n$."
+  },
+  {
+    "bbox": [
+      138,
+      606,
+      674,
+      690
+    ],
+    "category": "List-item",
+    "text": "5.4. Tính $\\lim_{n \\to +\\infty} \\frac{1+3+5+\\cdots+(2n-1)}{n^2+2n}$."
+  },
+  {
+    "bbox": [
+      138,
+      710,
+      856,
+      790
+    ],
+    "category": "List-item",
+    "text": "5.5. Tính tổng $S = -1 + \\frac{1}{5} - \\frac{1}{5^2} + \\cdots + (-1)^n \\frac{1}{5^{n-1}} + \\cdots$."
+  },
+  {
+    "bbox": [
+      138,
+      806,
+      1077,
+      848
+    ],
+    "category": "Text",
+    "text": "5.6. Viết các số thập phân vô hạn tuần hoàn sau dưới dạng phân số:"
+  },
+  {
+    "bbox": [
+      178,
+      855,
+      308,
+      895
+    ],
+    "category": "List-item",
+    "text": "a) $1, (03)$;"
+  },
+  {
+    "bbox": [
+      642,
+      855,
+      777,
+      895
+    ],
+    "category": "List-item",
+    "text": "b) $3, (23)$."
+  },
+  {
+    "bbox": [
+      138,
+      926,
+      852,
+      1002
+    ],
+    "category": "List-item",
+    "text": "5.7. Cho dãy số $(u_n)$ với $u_n = \\frac{\\cos n}{n^2}$. Tính $\\lim_{n \\to +\\infty} u_n$."
+  },
+  {
+    "bbox": [
+      138,
+      1021,
+      1252,
+      1196
+    ],
+    "category": "Text",
+    "text": "5.8. Cho tam giác $A_1B_1C_1$ có diện tích là 3 (đơn vị diện tích). Dụng tam giác $A_2B_2C_2$ bằng cách nối các trung điểm của các cạnh $B_1C_1, C_1A_1, A_1B_1$.Tiếp tục quá trình này, ta có các tam giác $A_3B_3C_3, \\dots, A_nB_nC_n, \\dots$. Kí hiệu $s_n$ là diện tích của tam giác $A_nB_nC_n$."
+  },
+  {
+    "bbox": [
+      178,
+      1208,
+      329,
+      1246
+    ],
+    "category": "List-item",
+    "text": "a) Tính $s_n$."
+  },
+  {
+    "bbox": [
+      178,
+      1256,
+      640,
+      1301
+    ],
+    "category": "List-item",
+    "text": "b) Tính tổng $s_1 + s_2 + \\cdots + s_n + \\cdots$."
+  },
+  {
+    "bbox": [
+      138,
+      1325,
+      1168,
+      1403
+    ],
+    "category": "List-item",
+    "text": "5.9. Cho dãy số $(u_n)$ với $u_1 = 2, u_{n+1} = u_n + \\frac{2}{3^n}, n \\ge 1$. Đặt $v_n = u_{n+1} - u_n$."
+  },
+  {
+    "bbox": [
+      178,
+      1416,
+      618,
+      1455
+    ],
+    "category": "List-item",
+    "text": "a) Tính $v_1 + v_2 + \\cdots + v_n$ theo $n$."
+  },
+  {
+    "bbox": [
+      178,
+      1468,
+      426,
+      1507
+    ],
+    "category": "List-item",
+    "text": "b) Tính $u_n$ theo $n$."
+  },
+  {
+    "bbox": [
+      178,
+      1520,
+      401,
+      1575
+    ],
+    "category": "List-item",
+    "text": "c) Tính $\\lim_{n \\to +\\infty} u_n$."
+  },
+  {
+    "bbox": [
+      138,
+      1602,
+      1061,
+      1685
+    ],
+    "category": "List-item",
+    "text": "5.10. Cho dãy số $(u_n)$ có tính chất $\\left|u_n - \\frac{n}{n+1}\\right| \\le \\frac{1}{n^2}$. Tính $\\lim_{n \\to +\\infty} u_n$."
+  },
+  {
+    "bbox": [
+      138,
+      1803,
+      173,
+      1831
+    ],
+    "category": "Page-footer",
+    "text": "78"
+  }
+]

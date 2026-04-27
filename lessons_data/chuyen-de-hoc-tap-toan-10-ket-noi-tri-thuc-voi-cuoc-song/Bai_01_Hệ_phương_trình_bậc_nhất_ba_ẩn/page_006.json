@@ -1,0 +1,142 @@
+[
+  {
+    "bbox": [
+      146,
+      124,
+      837,
+      412
+    ],
+    "category": "Section-header",
+    "text": "## CHUYÊN ĐỀ 1 # HỆ PHƯƠNG TRÌNH BẬC NHẤT BA ẢN"
+  },
+  {
+    "bbox": [
+      156,
+      608,
+      803,
+      995
+    ],
+    "category": "Text",
+    "text": "Ở lớp 9, các em đã biết cách giải hệ phương trình bậc nhất hai ẩn và làm quen với một vài ứng dụng của chúng. Trong chuyên đề này, các em sẽ được giới thiệu cách giải hệ phương trình bậc nhất ba ẩn bằng phương pháp Gauss và bằng máy tính cầm tay, cũng như những ứng dụng phong phủ của chúng trong vật lí, hoá học, sinh học và trong thực tế cuộc sống."
+  },
+  {
+    "bbox": [
+      136,
+      1106,
+      272,
+      1203
+    ],
+    "category": "Section-header",
+    "text": "##Bài 1"
+  },
+  {
+    "bbox": [
+      579,
+      1102,
+      1070,
+      1246
+    ],
+    "category": "Section-header",
+    "text": "## HỆ PHƯƠNG TRÌNH BẬC NHẤT BA ẢN"
+  },
+  {
+    "bbox": [
+      230,
+      1372,
+      407,
+      1416
+    ],
+    "category": "Section-header",
+    "text": "### Thuật ngữ"
+  },
+  {
+    "bbox": [
+      230,
+      1429,
+      595,
+      1497
+    ],
+    "category": "List-item",
+    "text": "- Hệ phương trình bậc nhất ba ẩn"
+  },
+  {
+    "bbox": [
+      230,
+      1517,
+      595,
+      1585
+    ],
+    "category": "List-item",
+    "text": "- Nghiêm của hệ phương trình bậc nhất ba ẩn"
+  },
+  {
+    "bbox": [
+      230,
+      1604,
+      561,
+      1641
+    ],
+    "category": "List-item",
+    "text": "- Phương pháp Gauss"
+  },
+  {
+    "bbox": [
+      673,
+      1367,
+      976,
+      1416
+    ],
+    "category": "Section-header",
+    "text": "### Kiến thức, kĩ năng"
+  },
+  {
+    "bbox": [
+      673,
+      1426,
+      1289,
+      1465
+    ],
+    "category": "List-item",
+    "text": "- NHận biết hệ phương trình bậc nhất ba ẩn."
+  },
+  {
+    "bbox": [
+      673,
+      1479,
+      1490,
+      1553
+    ],
+    "category": "List-item",
+    "text": "- Giải hệ phương trình bậc nhất ba ẩn bằng phương pháp Gauss."
+  },
+  {
+    "bbox": [
+      673,
+      1563,
+      1490,
+      1636
+    ],
+    "category": "List-item",
+    "text": "- Tìm nghiệm của hệ phương trình bậc nhất ba ẩn bằng máy tính cầm tay."
+  },
+  {
+    "bbox": [
+      146,
+      1713,
+      1500,
+      2056
+    ],
+    "category": "Text",
+    "text": "Ông An đâu tư 240 triệu đồng vào ba quỹ khác nhau: một phần trong quỹ thị trường tiền tệ (là một loại quỹ đâu tư thị trường, tập trung vào các sản phẩm tài chính ngắn hạn như tín phiếu kho bậc, trái phiếu ngắn hạn, chứng chỉ tiền gửi,...) với tiền lãi nhận được là 3% một năm, một phần trong trái phiếu chính phủ với tiền lãi nhận được là 4% một năm và phần còn lại trong một ngân hàng với tiền lãi nhận được là 7% một năm. Số tiền ông An đâu tư vào ngân hàng nhiều hơn vào trái phiếu Chính phủ là 80 triệu đồng và tổng số tiền lãi thu được sau năm đâu tiên ở cả ba quỹ là 13,4 triệu đồng. Hỏi ông An đã đâu tư bao nhiêu tiền vào mỗi loại quỹ?"
+  },
+  {
+    "bbox": [
+      1519,
+      2186,
+      1541,
+      2219
+    ],
+    "category": "Page-footer",
+    "text": "5"
+  }
+]

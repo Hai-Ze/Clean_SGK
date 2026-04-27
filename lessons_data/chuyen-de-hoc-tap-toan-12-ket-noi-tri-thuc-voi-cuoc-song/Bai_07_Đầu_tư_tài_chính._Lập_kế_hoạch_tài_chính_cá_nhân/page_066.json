@@ -1,0 +1,232 @@
+[
+  {
+    "bbox": [
+      106,
+      154,
+      1499,
+      285
+    ],
+    "category": "Text",
+    "text": "Luyên tập 4. Một trái phiếu không có phiếu giảm giá có thể được mua lại trong 10 năm tới với giá 100 triệu đồng. Ngay bây giờ, bạn cần bỏ ra bao nhiêu tiền để mua nó nếu bạn muốn nhận lãi kép 6% một năm, tính lãi hằng tháng?"
+  },
+  {
+    "bbox": [
+      151,
+      328,
+      818,
+      384
+    ],
+    "category": "Section-header",
+    "text": "### 3. LẬP KẾ HOẠCH TÀI CHÍNH CÁ NHÂN"
+  },
+  {
+    "bbox": [
+      151,
+      397,
+      1499,
+      567
+    ],
+    "category": "Text",
+    "text": "Trong môn Giáo dục kinh tế và pháp luật ở lớp 10, các em đã được học những kiến thức cơ bản về Lập kế hoạch tài chính cá nhân, bao gồm: khái niệm kế hoạch tài chính cá nhân; các loại tài chính kế hoạch cá nhân (ngắn hạn, trung hạn, dài hạn); tầm quan trọng của việc lập kế hoạch tài chính cá nhân và các bước lập kế hoạch tài chính cá nhân."
+  },
+  {
+    "bbox": [
+      151,
+      576,
+      1499,
+      833
+    ],
+    "category": "Text",
+    "text": "Việc lập và thực hiện kế hoạch tài chính cá nhân tốt sẽ giúp chúng ta chủ động cân đối được giữa thu nhập và chi tiêu, tiếtniêm: dành được những khoản chi phí cần thiết cho đời sống, học tập; chủ động nắm chắc tình hình tài chính của bản thân để điều chỉnh cho phù hợp; chi tiêu tài chính hợp lí, lành mạnh, không lăng phí, không bị thâm hụt hay nợ nần; hơn nữa, còn tiếtniêm để thực hiện các mục tiêu tài chính quan trọng trong tương lai và giúp tự chủ cuộc sống."
+  },
+  {
+    "bbox": [
+      151,
+      840,
+      1499,
+      925
+    ],
+    "category": "Text",
+    "text": "Để lập được kế hoạch tài chính cá nhân và thực hiện thành công kế hoạch này, cần thực hiện các bước cơ bản sau:"
+  },
+  {
+    "bbox": [
+      151,
+      934,
+      1052,
+      974
+    ],
+    "category": "List-item",
+    "text": "- Bước 1: Xác định mục tiêu tài chính và thời hạn thực hiện;"
+  },
+  {
+    "bbox": [
+      151,
+      978,
+      889,
+      1019
+    ],
+    "category": "List-item",
+    "text": "- Bước 2: Theo dõi và kiểm soát thu chi cá nhân;"
+  },
+  {
+    "bbox": [
+      151,
+      1026,
+      809,
+      1069
+    ],
+    "category": "List-item",
+    "text": "- Bước 3: thiết lập quy tắc thu chi cá nhân;"
+  },
+  {
+    "bbox": [
+      151,
+      1076,
+      863,
+      1116
+    ],
+    "category": "List-item",
+    "text": "- Bước 4: Tuân thủ kế hoạch tài chính cá nhân."
+  },
+  {
+    "bbox": [
+      106,
+      1147,
+      1499,
+      1318
+    ],
+    "category": "Text",
+    "text": "Ví dụ 5. Bạn Quỳnh học ở một trường trung học phổ thông xa nhà và phải ở trọ gần trường. Mỗi tháng bố mẹ cho bạn ấy tổng cộng 5 triệu đồng để trang trải các chi phí học tập và sinh hoạt. Em hãy thử lập một kế hoạch tài chính cá nhân để giúp bạn Quỳnh có thể cân đối các khoản chi tiêu trong tháng."
+  },
+  {
+    "bbox": [
+      151,
+      1329,
+      217,
+      1364
+    ],
+    "category": "Section-header",
+    "text": "####"
+  },
+  {
+    "bbox": [
+      151,
+      1377,
+      940,
+      1419
+    ],
+    "category": "Text",
+    "text": "Ta lập kế hoạch cá nhân theo các bước đã nói ở trên:"
+  },
+  {
+    "bbox": [
+      151,
+      1427,
+      1052,
+      1467
+    ],
+    "category": "List-item",
+    "text": "- Bước 1: Xác định mục tiêu tài chính và thời hạn thực hiện."
+  },
+  {
+    "bbox": [
+      193,
+      1473,
+      1499,
+      1604
+    ],
+    "category": "Text",
+    "text": "Ở đây, bạn Quỳnh cần cân đối được số tiền có hằng tháng và các khoản chi tiêu hằng tháng, để có kế hoạch chi tiêu hợp lí, lành mạnh, không lăng phí, tránh thâm hụt và nợ nần. Thời gian thực hiện kế hoạch của bạn là trong suốt 3 năm học trung học phổ thông."
+  },
+  {
+    "bbox": [
+      151,
+      1608,
+      889,
+      1648
+    ],
+    "category": "List-item",
+    "text": "- Bước 2: Theo dõi và kiểm soát thu chi cá nhân."
+  },
+  {
+    "bbox": [
+      193,
+      1657,
+      1499,
+      1744
+    ],
+    "category": "Text",
+    "text": "Bạn Quỳnh cần xác định rõ các nguồn thu và các khoản chi hằng tháng, xác định rõ khoản chi nào là thiết yếu, khoản chi nào có thể tiếtniêm. Cụ thể:"
+  },
+  {
+    "bbox": [
+      151,
+      1753,
+      420,
+      1794
+    ],
+    "category": "List-item",
+    "text": "- Các nguồn thu:"
+  },
+  {
+    "bbox": [
+      193,
+      1801,
+      1228,
+      1847
+    ],
+    "category": "List-item",
+    "text": "+ Tiền được bố mẹ cho hằng tháng: 5 triệu đồng = 5 000 nghìn đồng."
+  },
+  {
+    "bbox": [
+      193,
+      1854,
+      1499,
+      1940
+    ],
+    "category": "List-item",
+    "text": "+ Ngoài ra, bạn Quỳnh có thể có một số nguồn thu (không thường xuyên) khác như: tiền thưởng nếu được học sinh goodie ở cuối kí, tiền giúp việc cho bác chủ nhà trọ khi ránh rõi,..."
+  },
+  {
+    "bbox": [
+      151,
+      1950,
+      409,
+      1987
+    ],
+    "category": "List-item",
+    "text": "- Các khoản chi:"
+  },
+  {
+    "bbox": [
+      193,
+      2000,
+      785,
+      2042
+    ],
+    "category": "List-item",
+    "text": "+ Đóng học phí: 300 nghìn đồng/tháng."
+  },
+  {
+    "bbox": [
+      193,
+      2051,
+      1499,
+      2137
+    ],
+    "category": "List-item",
+    "text": "+ Tiền thuê nhà, chi phí điện, nước, cước điện thoại, internet (ở chung với bạn): khoảng 1 100 nghìn đồng/tháng;"
+  },
+  {
+    "bbox": [
+      93,
+      2207,
+      134,
+      2240
+    ],
+    "category": "Page-footer",
+    "text": "64"
+  }
+]

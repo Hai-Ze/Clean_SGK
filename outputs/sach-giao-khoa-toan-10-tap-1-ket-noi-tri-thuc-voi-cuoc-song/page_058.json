@@ -1,0 +1,329 @@
+[
+  {
+    "bbox": [
+      186,
+      195,
+      1225,
+      255
+    ],
+    "category": "Section-header",
+    "text": "## 2. CÁC TÍNH CHẤT CỦA PHÉP NHÂN VECTƠ VỚI MỘT SỐ"
+  },
+  {
+    "bbox": [
+      146,
+      281,
+      1244,
+      329
+    ],
+    "category": "Text",
+    "text": "H03. Với $\\vec{u} \\neq \\vec{0}$ và hai số thực $k, t$, những khẳng định nào sau đây là đúng?"
+  },
+  {
+    "bbox": [
+      186,
+      332,
+      951,
+      397
+    ],
+    "category": "List-item",
+    "text": "a) Hai vecto $k(\\vec{u})$ và $(kt)\\vec{u}$ có cùng độ dài bằng $|kt| |\\vec{u}|$."
+  },
+  {
+    "bbox": [
+      186,
+      395,
+      1035,
+      442
+    ],
+    "category": "List-item",
+    "text": "b) Nếu $kt \\ge 0$ thì cả hai vecto $k(\\vec{u})$, $(kt)\\vec{u}$ cùng hướng với $\\vec{u}$."
+  },
+  {
+    "bbox": [
+      186,
+      452,
+      1055,
+      502
+    ],
+    "category": "List-item",
+    "text": "c) Nếu $kt < 0$ thì cả hai vecto $k(\\vec{u})$, $(kt)\\vec{u}$ ngược hướng với $\\vec{u}$."
+  },
+  {
+    "bbox": [
+      186,
+      513,
+      724,
+      562
+    ],
+    "category": "List-item",
+    "text": "d) Hai vecto $k(\\vec{u})$ và $(kt)\\vec{u}$ bằng nhau."
+  },
+  {
+    "bbox": [
+      146,
+      571,
+      1049,
+      629
+    ],
+    "category": "Text",
+    "text": "H04. Hãy chỉ ra trên Hình 4.26 hai vecto $3(\\vec{u} + \\vec{v})$ và $3\\vec{u} + 3\\vec{v}$."
+  },
+  {
+    "bbox": [
+      186,
+      634,
+      889,
+      695
+    ],
+    "category": "Text",
+    "text": "Từ đó, nêu mối quan hệ giữa $3(\\vec{u} + \\vec{v})$ và $3\\vec{u} + 3\\vec{v}$."
+  },
+  {
+    "bbox": [
+      1118,
+      432,
+      1423,
+      668
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      1198,
+      666,
+      1328,
+      695
+    ],
+    "category": "Caption",
+    "text": "Hình 4.26"
+  },
+  {
+    "bbox": [
+      201,
+      737,
+      874,
+      781
+    ],
+    "category": "Text",
+    "text": "Với hai vecto $\\vec{a}, \\vec{b}$ và hai số thực $k, t$, ta luôn có:"
+  },
+  {
+    "bbox": [
+      201,
+      778,
+      404,
+      825
+    ],
+    "category": "Formula",
+    "text": "$$\n\\bullet k(\\vec{a}) = (kt)\\vec{a};\n$$"
+  },
+  {
+    "bbox": [
+      773,
+      778,
+      1035,
+      825
+    ],
+    "category": "Formula",
+    "text": "$$\n\\bullet (k + t)\\vec{a} = k\\vec{a} + t\\vec{a};\n$$"
+  },
+  {
+    "bbox": [
+      201,
+      823,
+      736,
+      870
+    ],
+    "category": "Formula",
+    "text": "$$\n\\bullet k(\\vec{a} + \\vec{b}) = k\\vec{a} + k\\vec{b}; \\quad k(\\vec{a} - \\vec{b}) = k\\vec{a} - k\\vec{b};\n$$"
+  },
+  {
+    "bbox": [
+      773,
+      823,
+      1038,
+      870
+    ],
+    "category": "Formula",
+    "text": "$$\n\\bullet 1\\vec{a} = \\vec{a}; \\quad (-1)\\vec{a} = -\\vec{a}.\n$$"
+  },
+  {
+    "bbox": [
+      146,
+      926,
+      1375,
+      971
+    ],
+    "category": "Text",
+    "text": "Ví dụ 2. Cho đoạn thẳng $AB$ có trung điểm $I$. Chứng minh rằng với điểm $O$ tuỳ ý, ta có"
+  },
+  {
+    "bbox": [
+      715,
+      976,
+      927,
+      1021
+    ],
+    "category": "Formula",
+    "text": "$$\n\\overrightarrow{OA} + \\overrightarrow{OB} = 2\\overrightarrow{OI}.\n$$"
+  },
+  {
+    "bbox": [
+      186,
+      1024,
+      247,
+      1056
+    ],
+    "category": "Text",
+    "text": "Giải"
+  },
+  {
+    "bbox": [
+      186,
+      1076,
+      997,
+      1122
+    ],
+    "category": "Text",
+    "text": "Vì $I$ là trung điểm của $AB$ nên $\\overrightarrow{IA} + \\overrightarrow{IB} = \\vec{0}$ (Ví dụ 3a, Bai 8)."
+  },
+  {
+    "bbox": [
+      186,
+      1133,
+      1019,
+      1194
+    ],
+    "category": "Formula",
+    "text": "$$\n\\text{Do đó } \\overrightarrow{OA} + \\overrightarrow{OB} = (\\overrightarrow{OI} + \\overrightarrow{IA}) + (\\overrightarrow{OI} + \\overrightarrow{IB}) = 2\\overrightarrow{OI} + (\\overrightarrow{IA} + \\overrightarrow{IB}) = 2\\overrightarrow{OI}.\n$$"
+  },
+  {
+    "bbox": [
+      146,
+      1199,
+      1419,
+      1243
+    ],
+    "category": "Text",
+    "text": "Lpolation 2. Cho tam giác $ABC$ có trọng tâm $G$. Chứng minh rằng với điểm $O$ tuỳ ý, ta có"
+  },
+  {
+    "bbox": [
+      670,
+      1254,
+      971,
+      1298
+    ],
+    "category": "Formula",
+    "text": "$$\n\\overrightarrow{OA} + \\overrightarrow{OB} + \\overrightarrow{OC} = 3\\overrightarrow{OG}.\n$$"
+  },
+  {
+    "bbox": [
+      186,
+      1316,
+      324,
+      1352
+    ],
+    "category": "Text",
+    "text": "Nhận xét"
+  },
+  {
+    "bbox": [
+      186,
+      1354,
+      1115,
+      1399
+    ],
+    "category": "List-item",
+    "text": "•úp $I$ là trung điểm của đoạn thẳng $AB$ khi và chỉ khi $\\overrightarrow{IA} + \\overrightarrow{IB} = \\vec{0}$."
+  },
+  {
+    "bbox": [
+      186,
+      1395,
+      1206,
+      1440
+    ],
+    "category": "List-item",
+    "text": "•úp $G$ là trọng tâm của tam giác $ABC$ khi và chỉ khi $\\overrightarrow{GA} + \\overrightarrow{GB} + \\overrightarrow{GC} = \\vec{0}$."
+  },
+  {
+    "bbox": [
+      146,
+      1493,
+      826,
+      1536
+    ],
+    "category": "Text",
+    "text": "Lpolation 3. Trong Hình 4.27, hãy biểu thị mỗi"
+  },
+  {
+    "bbox": [
+      186,
+      1534,
+      826,
+      1626
+    ],
+    "category": "Text",
+    "text": "vector $\\vec{u}, \\vec{v}$ theo hai vecto $\\vec{a}, \\vec{b}$, tức là tìm các số $x, y, z, t$ để $\\vec{u} = x\\vec{a} + y\\vec{b}, \\vec{v} = t\\vec{a} + z\\vec{b}$."
+  },
+  {
+    "bbox": [
+      891,
+      1481,
+      1285,
+      1732
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      964,
+      1732,
+      1091,
+      1761
+    ],
+    "category": "Caption",
+    "text": "Hình 4.27"
+  },
+  {
+    "bbox": [
+      186,
+      1852,
+      1007,
+      2027
+    ],
+    "category": "Text",
+    "text": "Chú ý. Cho hai vecto không cùng phương $\\vec{a}, \\vec{b}$ (H.4.28). Khi đó, mọi vecto $\\vec{u}$ đều biểu thị (phân tích) được một cách duy nhất theo hai vecto $\\vec{a}, \\vec{b}$, nghĩa là có duy nhất catch số $(x; y)$ sao cho $\\vec{u} = x\\vec{a} + y\\vec{b}$."
+  },
+  {
+    "bbox": [
+      1090,
+      1780,
+      1415,
+      2049
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      1149,
+      2068,
+      1277,
+      2097
+    ],
+    "category": "Caption",
+    "text": "Hình 4.28"
+  },
+  {
+    "bbox": [
+      1475,
+      2154,
+      1510,
+      2184
+    ],
+    "category": "Page-footer",
+    "text": "57"
+  }
+]

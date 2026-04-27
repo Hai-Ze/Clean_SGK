@@ -1,0 +1,252 @@
+[
+  {
+    "bbox": [
+      106,
+      185,
+      147,
+      230
+    ],
+    "category": "Picture",
+    "text": ""
+  },
+  {
+    "bbox": [
+      147,
+      173,
+      819,
+      249
+    ],
+    "category": "Text",
+    "text": "L induy tập 2. Không dùng máy tính, tính $\\cos \\frac{\\pi}{8}$."
+  },
+  {
+    "bbox": [
+      949,
+      153,
+      1199,
+      190
+    ],
+    "category": "Text",
+    "text": "Công thức hạ bậc:"
+  },
+  {
+    "bbox": [
+      1051,
+      198,
+      1301,
+      274
+    ],
+    "category": "Formula",
+    "text": "$$ \\cos^2 a = \\frac{1 + \\cos 2a}{2} $$"
+  },
+  {
+    "bbox": [
+      1051,
+      276,
+      1298,
+      349
+    ],
+    "category": "Formula",
+    "text": "$$ \\sin^2 a = \\frac{1 - \\cos 2a}{2} $$"
+  },
+  {
+    "bbox": [
+      1059,
+      377,
+      1307,
+      584
+    ],
+    "category": "Picture",
+    "text": ""
+  },
+  {
+    "bbox": [
+      150,
+      590,
+      984,
+      647
+    ],
+    "category": "Section-header",
+    "text": "3. CÔNG THỨC BIẾN ĐỔI TÍCH THÀNH TỔNG"
+  },
+  {
+    "bbox": [
+      106,
+      683,
+      147,
+      726
+    ],
+    "category": "Picture",
+    "text": ""
+  },
+  {
+    "bbox": [
+      147,
+      681,
+      944,
+      726
+    ],
+    "category": "Text",
+    "text": "HĐ3. Xây dựng công thức biến đổi tích thành tổng"
+  },
+  {
+    "bbox": [
+      147,
+      744,
+      1369,
+      790
+    ],
+    "category": "Text",
+    "text": "a) Từ các công thức cộng $\\cos(a + b)$ và $\\cos(a - b)$, hãy tìm: $\\cos a \\cos b$; $\\sin a \\sin b$."
+  },
+  {
+    "bbox": [
+      147,
+      805,
+      1182,
+      851
+    ],
+    "category": "Text",
+    "text": "b) Từ các công thức cộng $\\sin(a + b)$ và $\\sin(a - b)$, hãy tìm: $\\sin a \\cos b$."
+  },
+  {
+    "bbox": [
+      541,
+      923,
+      1130,
+      1003
+    ],
+    "category": "Formula",
+    "text": "$$ \\cos a \\cos b = \\frac{1}{2} [\\cos(a - b) + \\cos(a + b)] $$"
+  },
+  {
+    "bbox": [
+      541,
+      1016,
+      1111,
+      1098
+    ],
+    "category": "Formula",
+    "text": "$$ \\sin a \\sin b = \\frac{1}{2} [\\cos(a - b) - \\cos(a + b)] $$"
+  },
+  {
+    "bbox": [
+      541,
+      1112,
+      1117,
+      1192
+    ],
+    "category": "Formula",
+    "text": "$$ \\sin a \\cos b = \\frac{1}{2} [\\sin(a - b) + \\sin(a + b)]. $$"
+  },
+  {
+    "bbox": [
+      106,
+      1263,
+      147,
+      1306
+    ],
+    "category": "Picture",
+    "text": ""
+  },
+  {
+    "bbox": [
+      147,
+      1261,
+      706,
+      1306
+    ],
+    "category": "Text",
+    "text": "Ví dụ 4. Tính giá trị của các biểu thức:"
+  },
+  {
+    "bbox": [
+      527,
+      1321,
+      1120,
+      1403
+    ],
+    "category": "Formula",
+    "text": "$$ A = \\cos \\frac{5\\pi}{12} \\cos \\frac{7\\pi}{12}; \\quad B = \\cos 75^{\\circ} \\sin 15^{\\circ}. $$"
+  },
+  {
+    "bbox": [
+      150,
+      1422,
+      217,
+      1457
+    ],
+    "category": "Text",
+    "text": "Giải"
+  },
+  {
+    "bbox": [
+      150,
+      1486,
+      241,
+      1521
+    ],
+    "category": "Text",
+    "text": "Ta có:"
+  },
+  {
+    "bbox": [
+      263,
+      1525,
+      1063,
+      1744
+    ],
+    "category": "Formula",
+    "text": "$$ \\begin{aligned} A &= \\cos \\frac{5\\pi}{12} \\cos \\frac{7\\pi}{12} = \\frac{1}{2} \\left[ \\cos \\left( \\frac{5\\pi}{12} - \\frac{7\\pi}{12} \\right) + \\cos \\left( \\frac{5\\pi}{12} + \\frac{7\\pi}{12} \\right) \\right] \\\\ &= \\frac{1}{2} \\left[ \\cos \\left( -\\frac{\\pi}{6} \\right) + \\cos \\pi \\right] = \\frac{1}{2} \\left( \\frac{\\sqrt{3}}{2} - 1 \\right) = \\frac{\\sqrt{3} - 2}{4}. \\end{aligned} $$"
+  },
+  {
+    "bbox": [
+      263,
+      1771,
+      1013,
+      1971
+    ],
+    "category": "Formula",
+    "text": "$$ \\begin{aligned} B &= \\frac{1}{2} [\\sin(15^{\\circ} - 75^{\\circ}) + \\sin(15^{\\circ} + 75^{\\circ})] \\\\ &= \\frac{1}{2} [\\sin(-60^{\\circ}) + \\sin 90^{\\circ}] = \\frac{1}{2} \\left( -\\frac{\\sqrt{3}}{2} + 1 \\right) = \\frac{2 - \\sqrt{3}}{4}. \\end{aligned} $$"
+  },
+  {
+    "bbox": [
+      106,
+      1993,
+      147,
+      2036
+    ],
+    "category": "Picture",
+    "text": ""
+  },
+  {
+    "bbox": [
+      147,
+      1991,
+      1089,
+      2036
+    ],
+    "category": "Text",
+    "text": "L induy tập 3. Không dùng máy tính, tính giá trị của các biểu thức:"
+  },
+  {
+    "bbox": [
+      516,
+      2060,
+      1129,
+      2143
+    ],
+    "category": "Formula",
+    "text": "$$ A = \\cos 75^{\\circ} \\cos 15^{\\circ}; \\quad B = \\sin \\frac{5\\pi}{12} \\cos \\frac{7\\pi}{12}. $$"
+  },
+  {
+    "bbox": [
+      1512,
+      2205,
+      1550,
+      2238
+    ],
+    "category": "Page-footer",
+    "text": "19"
+  }
+]

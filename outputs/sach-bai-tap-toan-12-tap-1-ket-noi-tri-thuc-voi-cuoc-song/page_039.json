@@ -1,0 +1,230 @@
+[
+  {
+    "bbox": [
+      182,
+      146,
+      1441,
+      207
+    ],
+    "category": "Text",
+    "text": "- Trong không gian, cho ba vecto $\\vec{a}, \\vec{b}, \\vec{c}$ và số thực $k$. Khi đó, ta có:"
+  },
+  {
+    "bbox": [
+      269,
+      217,
+      561,
+      275
+    ],
+    "category": "Formula",
+    "text": "$$\n\\vec{a} \\cdot \\vec{b} = \\vec{b} \\cdot \\vec{a};\n$$"
+  },
+  {
+    "bbox": [
+      269,
+      292,
+      849,
+      356
+    ],
+    "category": "Formula",
+    "text": "$$\nk(\\vec{a} \\cdot \\vec{b}) = (k\\vec{a}) \\cdot \\vec{b} = \\vec{a} \\cdot (k\\vec{b});\n$$"
+  },
+  {
+    "bbox": [
+      269,
+      372,
+      776,
+      432
+    ],
+    "category": "Formula",
+    "text": "$$\n\\vec{a} \\cdot (\\vec{b} + \\vec{c}) = \\vec{a} \\cdot \\vec{b} + \\vec{a} \\cdot \\vec{c}.\n$$"
+  },
+  {
+    "bbox": [
+      140,
+      479,
+      321,
+      534
+    ],
+    "category": "Section-header",
+    "text": "## B. Ví dụ"
+  },
+  {
+    "bbox": [
+      140,
+      574,
+      1025,
+      727
+    ],
+    "category": "Text",
+    "text": "Ví dụ 1. Cho hình lăng trụ tam giác $ABC.A'B'C'$. Trong các vecto có điểm đầu và điểm cuối là hai đình phân biệt của hình lăng trụ:"
+  },
+  {
+    "bbox": [
+      140,
+      738,
+      1022,
+      839
+    ],
+    "category": "List-item",
+    "text": "a) Những vecto nào có giá nằm trong mặt phẳng $(ABC)$?"
+  },
+  {
+    "bbox": [
+      140,
+      861,
+      820,
+      917
+    ],
+    "category": "List-item",
+    "text": "b) Những vecto nào bằng vecto $\\overrightarrow{AA'}$?"
+  },
+  {
+    "bbox": [
+      140,
+      936,
+      1003,
+      992
+    ],
+    "category": "List-item",
+    "text": "c) Những vecto nào là vecto đối của vecto $\\overrightarrow{AC}$?"
+  },
+  {
+    "bbox": [
+      140,
+      1015,
+      357,
+      1065
+    ],
+    "category": "Text",
+    "text": "Giải (H.2.1)"
+  },
+  {
+    "bbox": [
+      1082,
+      515,
+      1556,
+      927
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      1235,
+      938,
+      1371,
+      976
+    ],
+    "category": "Caption",
+    "text": "Hình 2.1"
+  },
+  {
+    "bbox": [
+      140,
+      1080,
+      1490,
+      1142
+    ],
+    "category": "List-item",
+    "text": "a) Các vecto có giá nằm trong mặt phẳng $(ABC)$ là $\\overrightarrow{AB}, \\overrightarrow{AC}, \\overrightarrow{BA}, \\overrightarrow{BC}, \\overrightarrow{CA}, \\overrightarrow{CB}$."
+  },
+  {
+    "bbox": [
+      140,
+      1167,
+      1569,
+      1290
+    ],
+    "category": "List-item",
+    "text": "b) Vì $ABB'A'$ là hình bình hành nên $\\overrightarrow{AA'} = \\overrightarrow{BB'}$. Vì $ACC'A'$ là hình bình hành nên $\\overrightarrow{AA'} = \\overrightarrow{CC'}$. Vì vậy có hai vecto bằng $\\overrightarrow{AA'}$ là $\\overrightarrow{BB'}$ và $\\overrightarrow{CC'}$."
+  },
+  {
+    "bbox": [
+      140,
+      1311,
+      1569,
+      1432
+    ],
+    "category": "List-item",
+    "text": "c) Hiển nhiên $\\overrightarrow{CA}$ là một vecto đối của vecto $\\overrightarrow{AC}$. Vì $ACC'A'$ là hình bình hành nên $\\overrightarrow{CA} = \\overrightarrow{C'A'}$, suy ra $\\overrightarrow{C'A'}$ cũng là một vecto đối của vecto $\\overrightarrow{AC}$."
+  },
+  {
+    "bbox": [
+      135,
+      1457,
+      1068,
+      1615
+    ],
+    "category": "Text",
+    "text": "Ví dụ 2. Cho tử diện $ABCD$. Gọi $M, N$ lần lượt là trung điểm của $AB, CD$. Gọi $G$ là trung điểm của $MN$. Chứng minh rằng:"
+  },
+  {
+    "bbox": [
+      135,
+      1631,
+      547,
+      1727
+    ],
+    "category": "Formula",
+    "text": "$$\n\\text{a) } \\overrightarrow{GM} = \\frac{1}{2}(\\overrightarrow{GA} + \\overrightarrow{GB});\n$$"
+  },
+  {
+    "bbox": [
+      135,
+      1744,
+      645,
+      1807
+    ],
+    "category": "Formula",
+    "text": "$$\n\\text{b) } \\overrightarrow{GA} + \\overrightarrow{GB} + \\overrightarrow{GC} + \\overrightarrow{GD} = \\vec{0}.\n$$"
+  },
+  {
+    "bbox": [
+      135,
+      1843,
+      346,
+      1892
+    ],
+    "category": "Text",
+    "text": "Giải (H.2.2)"
+  },
+  {
+    "bbox": [
+      126,
+      1907,
+      1567,
+      2147
+    ],
+    "category": "Formula",
+    "text": "$$\n\\text{a) Ta có } \\overrightarrow{GM} = \\overrightarrow{GA} + \\overrightarrow{AM} = \\overrightarrow{GB} + \\overrightarrow{BM}, \\text{ suy ra } 2\\overrightarrow{GM} = (\\overrightarrow{GA} + \\overrightarrow{AM}) + (\\overrightarrow{GB} + \\overrightarrow{BM}) = \\overrightarrow{GA} + \\overrightarrow{GB} + (\\overrightarrow{AM} + \\overrightarrow{BM}). \\text{ Vì } M \\text{ là trung điểm của } AB \\text{ nên } \\overrightarrow{AM} + \\overrightarrow{BM} = \\vec{0}. \\text{ Do đó } 2\\overrightarrow{GM} = \\overrightarrow{GA} + \\overrightarrow{GB} \\text{ hay } \\overrightarrow{GM} = \\frac{1}{2}(\\overrightarrow{GA} + \\overrightarrow{GB}).\n$$"
+  },
+  {
+    "bbox": [
+      1130,
+      1448,
+      1536,
+      1899
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      1269,
+      1922,
+      1404,
+      1960
+    ],
+    "category": "Caption",
+    "text": "Hình 2.2"
+  },
+  {
+    "bbox": [
+      1522,
+      2245,
+      1561,
+      2281
+    ],
+    "category": "Page-footer",
+    "text": "41"
+  }
+]

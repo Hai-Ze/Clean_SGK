@@ -1,0 +1,52 @@
+[
+  {
+    "bbox": [
+      185,
+      175,
+      1436,
+      290
+    ],
+    "category": "Page-header",
+    "text": "CUNG THẾ ANH – TRẦN VĂN TẤN – Đặng HÙNG THẮNG (đồng Chủ biên) NGUYỄN ĐẠT ĐĂNG – PHẠM HOÀNG HÀ – Đặng ĐÌNH HANH – NGUYỄN CHU GIA VƯỢNG"
+  },
+  {
+    "bbox": [
+      288,
+      683,
+      1375,
+      1171
+    ],
+    "category": "Title",
+    "text": "Bài tập TOÁN 10"
+  },
+  {
+    "bbox": [
+      714,
+      1233,
+      903,
+      1297
+    ],
+    "category": "Text",
+    "text": "TẬP HAI"
+  },
+  {
+    "bbox": [
+      514,
+      1314,
+      1129,
+      1505
+    ],
+    "category": "Text",
+    "text": "KẾT NỐI TRI THỨC VỚI CUỘC SỐNG"
+  },
+  {
+    "bbox": [
+      454,
+      2041,
+      1163,
+      2099
+    ],
+    "category": "Page-footer",
+    "text": "NHÀ XUẤT BẢN GIÁO DỤC VIỆT NAM"
+  }
+]

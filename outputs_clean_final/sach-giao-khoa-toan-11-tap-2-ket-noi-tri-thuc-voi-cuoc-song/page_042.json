@@ -1,0 +1,219 @@
+[
+  {
+    "bbox": [
+      338,
+      128,
+      1294,
+      819
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      743,
+      843,
+      881,
+      874
+    ],
+    "category": "Caption",
+    "text": "Hình 7.38"
+  },
+  {
+    "bbox": [
+      149,
+      895,
+      1260,
+      941
+    ],
+    "category": "Text",
+    "text": "**Chú ý.** Nếu $\\alpha$ là góc giữa đường thẳng $a$ và mặt phẳng ($P$) thì $0 \\le \\alpha \\le 90^\\circ$."
+  },
+  {
+    "bbox": [
+      149,
+      981,
+      1034,
+      1154
+    ],
+    "category": "Text",
+    "text": "**Nhận xét.** Cho điểm $A$ có hình chiếu $H$ trên mặt phẳng ($P$). Lấy điểm $O$ thuộc mặt phẳng ($P$), $O$ không trùng $H$. Khi đó góc giữa đường thẳng $AO$ và mặt phẳng ($P$) bằng góc $AOH$ (H.7.39)."
+  },
+  {
+    "bbox": [
+      1094,
+      947,
+      1491,
+      1166
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      1229,
+      1186,
+      1361,
+      1217
+    ],
+    "category": "Caption",
+    "text": "Hình 7.39"
+  },
+  {
+    "bbox": [
+      107,
+      1233,
+      1311,
+      1281
+    ],
+    "category": "Text",
+    "text": ">> **Ví dụ 2.** Cho hình chóp $S.ABC$ có $SA \\perp (ABC)$, $SA = a$, $CA = CB = a\\sqrt{7}$, $AB = 2a$."
+  },
+  {
+    "bbox": [
+      149,
+      1297,
+      851,
+      1343
+    ],
+    "category": "Text",
+    "text": "a) Gọi $\\alpha$ là góc giữa $SB$ và $(ABC)$. Tính $\\tan \\alpha$."
+  },
+  {
+    "bbox": [
+      149,
+      1357,
+      610,
+      1401
+    ],
+    "category": "Text",
+    "text": "b) Tính góc giữa $SC$ và $(SAB)$."
+  },
+  {
+    "bbox": [
+      149,
+      1437,
+      354,
+      1477
+    ],
+    "category": "Text",
+    "text": "**Giải.** (H.7.40)"
+  },
+  {
+    "bbox": [
+      149,
+      1488,
+      1040,
+      1574
+    ],
+    "category": "Text",
+    "text": "a) Do $SA \\perp (ABC)$ nên $\\alpha = \\widehat{SBA}$. Tam giác $SAB$ vuông tại $A$ nên"
+  },
+  {
+    "bbox": [
+      390,
+      1577,
+      853,
+      1661
+    ],
+    "category": "Formula",
+    "text": "$$ \\tan \\alpha = \\tan \\widehat{SBA} = \\frac{SA}{AB} = \\frac{a}{2a} = \\frac{1}{2}. $$"
+  },
+  {
+    "bbox": [
+      149,
+      1664,
+      1040,
+      1745
+    ],
+    "category": "Text",
+    "text": "b) Gọi $M$ là trung điểm của $AB$. Tam giác $ABC$ cân tại $C$ nên $CM \\perp AB$."
+  },
+  {
+    "bbox": [
+      193,
+      1777,
+      1040,
+      1819
+    ],
+    "category": "Text",
+    "text": "Mặt khác, từ $SA \\perp (ABC)$ ta có $CM \\perp SA$. Do đó $CM \\perp (SAB)$."
+  },
+  {
+    "bbox": [
+      193,
+      1837,
+      790,
+      1887
+    ],
+    "category": "Text",
+    "text": "Vậy góc giữa $SC$ và $(SAB)$ bằng $\\widehat{CSM}$."
+  },
+  {
+    "bbox": [
+      1080,
+      1423,
+      1532,
+      1851
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      1246,
+      1859,
+      1379,
+      1890
+    ],
+    "category": "Caption",
+    "text": "Hình 7.40"
+  },
+  {
+    "bbox": [
+      193,
+      1908,
+      1216,
+      1960
+    ],
+    "category": "Text",
+    "text": "Tam giác $SAC$ vuông tại $A$ nên $SC = \\sqrt{SA^2 + AC^2} = \\sqrt{a^2 + 7a^2} = a\\sqrt{8}$."
+  },
+  {
+    "bbox": [
+      193,
+      1960,
+      1313,
+      2041
+    ],
+    "category": "Text",
+    "text": "Ta có $AM = \\frac{1}{2}AB = a$. Do đó, tam giác $SAM$ vuông cân tại $A$ và $SM = a\\sqrt{2}$."
+  },
+  {
+    "bbox": [
+      193,
+      2027,
+      1048,
+      2122
+    ],
+    "category": "Text",
+    "text": "Tam giác $CMS$ vuông tại $M$ và $\\cos \\widehat{CSM} = \\frac{SM}{SC} = \\frac{a\\sqrt{2}}{a\\sqrt{8}} = \\frac{1}{2}$."
+  },
+  {
+    "bbox": [
+      193,
+      2125,
+      1082,
+      2176
+    ],
+    "category": "Text",
+    "text": "Vậy $\\widehat{CSM} = 60^\\circ$ và do đó góc giữa $SC$ và $(SAB)$ bằng $60^\\circ$."
+  },
+  {
+    "bbox": [
+      1510,
+      2205,
+      1547,
+      2238
+    ],
+    "category": "Page-footer",
+    "text": "41"
+  }
+]

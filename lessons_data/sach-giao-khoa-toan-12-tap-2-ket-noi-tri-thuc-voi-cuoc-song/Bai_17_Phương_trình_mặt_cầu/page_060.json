@@ -1,0 +1,182 @@
+[
+  {
+    "bbox": [
+      147,
+      153,
+      1036,
+      497
+    ],
+    "category": "Text",
+    "text": "Ứng dụng Google Maps cho phép xác định khoảng cách giữa hai vị trí trên bề mặt Trái Đất khi biết vĩ độ và kinh độ của chúng. Khoảng cách giữa hai vị trí $P$ và $Q$ trên bề mặt Trái Đất là độ dài cung nhỏ $PQ$ của đường tròn có tâm $O$ và đi qua hai điểm $P, Q$. Cung tròn nói trên là đường đi ngắn nhất trên bề mặt Trái Đất từ $P$ đến $Q$. Trong ví dụ sau đây, ta sẽ tính khoảng cách giữa hai vị trí đã được nêu ra trong mở đâu bài học."
+  },
+  {
+    "bbox": [
+      1085,
+      172,
+      1465,
+      318
+    ],
+    "category": "Text",
+    "text": "Quy ước: Trong phần này, kết quả phép tính được làm tròn đến chữ số thập phân thứ tư sau dấu phấy."
+  },
+  {
+    "bbox": [
+      1185,
+      363,
+      1411,
+      628
+    ],
+    "category": "Picture",
+    "text": ""
+  },
+  {
+    "bbox": [
+      106,
+      665,
+      1501,
+      814
+    ],
+    "category": "List-item",
+    "text": ">> **Ví dụ 5.** Biết rằng nếu vị trí $M$ có vĩ độ và kinh độ tương ứng là $\\alpha^{\\circ}N, \\beta^{\\circ}E$ ($0 < \\alpha < 90, 0 < \\beta < 90$) thì có toạ độ $M(\\cos \\alpha^{\\circ} \\cos \\beta^{\\circ}; \\cos \\alpha^{\\circ} \\sin \\beta^{\\circ}; \\sin \\alpha^{\\circ})$. Tính khoảng cách trên mặt đất từ vị trí $P: 10^{\\circ}N, 15^{\\circ}E$ đến vị trí $Q: 80^{\\circ}N, 70^{\\circ}E$."
+  },
+  {
+    "bbox": [
+      151,
+      838,
+      218,
+      873
+    ],
+    "category": "Section-header",
+    "text": "Giải"
+  },
+  {
+    "bbox": [
+      151,
+      907,
+      235,
+      942
+    ],
+    "category": "Text",
+    "text": "Ta có"
+  },
+  {
+    "bbox": [
+      219,
+      973,
+      1426,
+      1020
+    ],
+    "category": "Formula",
+    "text": "$$ P(\\cos 10^{\\circ} \\cos 15^{\\circ}; \\cos 10^{\\circ} \\sin 15^{\\circ}; \\sin 10^{\\circ}), Q(\\cos 80^{\\circ} \\cos 70^{\\circ}; \\cos 80^{\\circ} \\sin 70^{\\circ}; \\sin 80^{\\circ}). $$"
+  },
+  {
+    "bbox": [
+      151,
+      1045,
+      251,
+      1084
+    ],
+    "category": "Text",
+    "text": "Suy ra"
+  },
+  {
+    "bbox": [
+      164,
+      1106,
+      1486,
+      1158
+    ],
+    "category": "Formula",
+    "text": "$$ \\overrightarrow{OP} = (\\cos 10^{\\circ} \\cos 15^{\\circ}; \\cos 10^{\\circ} \\sin 15^{\\circ}; \\sin 10^{\\circ}), \\overrightarrow{OQ} = (\\cos 80^{\\circ} \\cos 70^{\\circ}; \\cos 80^{\\circ} \\sin 70^{\\circ}; \\sin 80^{\\circ}). $$"
+  },
+  {
+    "bbox": [
+      151,
+      1191,
+      243,
+      1226
+    ],
+    "category": "Text",
+    "text": "Do đó"
+  },
+  {
+    "bbox": [
+      194,
+      1257,
+      1451,
+      1353
+    ],
+    "category": "Formula",
+    "text": "$$ \\begin{aligned} \\overrightarrow{OP} \\cdot \\overrightarrow{OQ} &= \\cos 10^{\\circ} \\cos 15^{\\circ} \\cos 80^{\\circ} \\cos 70^{\\circ} + \\cos 10^{\\circ} \\sin 15^{\\circ} \\cos 80^{\\circ} \\sin 70^{\\circ} + \\sin 10^{\\circ} \\sin 80^{\\circ} \\\\ &\\approx 0,2691. \\end{aligned} $$"
+  },
+  {
+    "bbox": [
+      151,
+      1387,
+      773,
+      1438
+    ],
+    "category": "Text",
+    "text": "Vì $P, Q$ thuộc mặt đất nên $|\\overrightarrow{OP}| = |\\overrightarrow{OQ}| = 1$."
+  },
+  {
+    "bbox": [
+      151,
+      1461,
+      1087,
+      1561
+    ],
+    "category": "Formula",
+    "text": "$$ \\text{Do đó } \\cos \\widehat{POQ} = \\frac{\\overrightarrow{OP} \\cdot \\overrightarrow{OQ}}{|\\overrightarrow{OP}| \\cdot |\\overrightarrow{OQ}|} \\approx 0,2691. \\text{ Suy ra } \\widehat{POQ} \\approx 74,3893^{\\circ}. $$"
+  },
+  {
+    "bbox": [
+      151,
+      1597,
+      1499,
+      1725
+    ],
+    "category": "Text",
+    "text": "Mặt khác, đường tròn tâm $O$, đi qua $P, Q$ có bán kính 1 và chu vi là $2\\pi \\approx 6,2832$, nên cung nhỏ $\\widehat{PQ}$ của đường tròn đó có độ dài xấp xỉ bằng $\\frac{74,3893}{360} \\cdot 6,2832 \\approx 1,2983$."
+  },
+  {
+    "bbox": [
+      151,
+      1727,
+      1499,
+      1822
+    ],
+    "category": "Text",
+    "text": "Do 1 đơn vị dài trong không gian $Oxyz$ tương ứng với 6 371 km trên thực tế, nên khoảng cách trên mặt đất giữa hai vị trí $P, Q$ xấp xỉ bằng $1,2983 \\cdot 6371 = 8271,4693$ (km)."
+  },
+  {
+    "bbox": [
+      106,
+      1897,
+      1499,
+      1991
+    ],
+    "category": "List-item",
+    "text": ">> **Lpolation tập 5.** Tính khoảng cách trên mặt đất từ vị trí $A$ là giao giữa kinh tuyến gốc với xích đạo đến vị trí $B: 45^{\\circ}N, 30^{\\circ}E$."
+  },
+  {
+    "bbox": [
+      106,
+      2051,
+      1499,
+      2139
+    ],
+    "category": "List-item",
+    "text": ">> **Trải nghiệm.** Trên Google Maps, thực hiện phép đo khoảng cách từ vị trí $0^{\\circ}N, 0^{\\circ}E$ đến vị trí $45^{\\circ}N, 30^{\\circ}E$ và so sánh với kết quả tính được ở Lpolation tập 5."
+  },
+  {
+    "bbox": [
+      94,
+      2207,
+      135,
+      2240
+    ],
+    "category": "Page-footer",
+    "text": "58"
+  }
+]

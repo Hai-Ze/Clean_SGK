@@ -1,0 +1,72 @@
+[
+  {
+    "bbox": [
+      207,
+      141,
+      1032,
+      422
+    ],
+    "category": "Formula",
+    "text": "$$ \\text{4.13. a) } \\int_{0}^{1} (1-2x)^2 dx = \\int_{0}^{1} (1-4x+4x^2) dx \\\\ = \\left( x - 2x^2 + \\frac{4}{3}x^3 \\right) \\Big|_{0}^{1} = \\frac{1}{3}. $$"
+  },
+  {
+    "bbox": [
+      261,
+      458,
+      1160,
+      823
+    ],
+    "category": "Formula",
+    "text": "$$ \\text{b) } \\int_{1}^{4} \\frac{x-2}{\\sqrt{x}} dx = \\int_{1}^{4} \\left( \\frac{x}{\\sqrt{x}} - \\frac{2}{\\sqrt{x}} \\right) dx = \\int_{1}^{4} \\left( \\sqrt{x} - 2 \\cdot x^{-\\frac{1}{2}} \\right) dx \\\\ = \\left( \\frac{x^{\\frac{3}{2}}}{3} - 2 \\frac{x^{\\frac{1}{2}}}{2} \\right) \\Big|_{1}^{4} = \\frac{2}{3}. $$"
+  },
+  {
+    "bbox": [
+      210,
+      855,
+      1504,
+      1181
+    ],
+    "category": "Formula",
+    "text": "$$ \\text{4.14. a) } \\int_{0}^{2} |2x-1| dx = \\int_{0}^{\\frac{1}{2}} |2x-1| dx + \\int_{\\frac{1}{2}}^{2} |2x-1| dx = \\int_{0}^{\\frac{1}{2}} (1-2x) dx + \\int_{\\frac{1}{2}}^{2} (2x-1) dx \\\\ = (x-x^2) \\Big|_{0}^{\\frac{1}{2}} + (x^2-x) \\Big|_{\\frac{1}{2}}^{2} = \\frac{5}{2}. $$"
+  },
+  {
+    "bbox": [
+      261,
+      1213,
+      1356,
+      1500
+    ],
+    "category": "Formula",
+    "text": "$$ \\text{b) } \\int_{-2}^{3} |x-1| dx = \\int_{-2}^{1} |x-1| dx + \\int_{1}^{3} |x-1| dx = \\int_{-2}^{1} (1-x) dx + \\int_{1}^{3} (x-1) dx \\\\ = \\left( x - \\frac{x^2}{2} \\right) \\Big|_{-2}^{1} + \\left( \\frac{x^2}{2} - x \\right) \\Big|_{1}^{3} = \\frac{13}{2}. $$"
+  },
+  {
+    "bbox": [
+      202,
+      1547,
+      1164,
+      1706
+    ],
+    "category": "Formula",
+    "text": "$$ \\text{4.15. a) } \\int_{0}^{\\frac{\\pi}{2}} (3 \\cos x + 2 \\sin x) dx = (3 \\sin x - 2 \\cos x) \\Big|_{0}^{\\frac{\\pi}{2}} = 5. $$"
+  },
+  {
+    "bbox": [
+      251,
+      1735,
+      1194,
+      2105
+    ],
+    "category": "Formula",
+    "text": "$$ \\text{b) } \\int_{\\frac{\\pi}{6}}^{\\frac{\\pi}{4}} \\left( \\frac{1}{\\cos^2 x} - \\frac{1}{\\sin^2 x} \\right) dx = \\int_{\\frac{\\pi}{6}}^{\\frac{\\pi}{4}} \\frac{1}{\\cos^2 x} dx - \\int_{\\frac{\\pi}{6}}^{\\frac{\\pi}{4}} \\frac{1}{\\sin^2 x} dx \\\\ = \\tan x \\Big|_{\\frac{\\pi}{6}}^{\\frac{\\pi}{4}} + \\cot x \\Big|_{\\frac{\\pi}{6}}^{\\frac{\\pi}{4}} = 2 - \\frac{4\\sqrt{3}}{3}. $$"
+  },
+  {
+    "bbox": [
+      195,
+      2258,
+      239,
+      2294
+    ],
+    "category": "Page-footer",
+    "text": "70"
+  }
+]

@@ -1,0 +1,201 @@
+[
+  {
+    "bbox": [
+      150,
+      154,
+      1397,
+      199
+    ],
+    "category": "Text",
+    "text": "Bước 5. Bass toán yêu cầu tìm giá trị lớn nhất của $F(x; y)$ trên miền lục giác OABCDE."
+  },
+  {
+    "bbox": [
+      150,
+      214,
+      1499,
+      301
+    ],
+    "category": "Text",
+    "text": "Ta biết rằng, $F(x; y)$ đạt giá trị lớn nhất tại một trong các đỉnh của lục giác. Tính giá trị của $F(x; y)$ tại các đỉnh của đa giác ta được:"
+  },
+  {
+    "bbox": [
+      262,
+      308,
+      1386,
+      397
+    ],
+    "category": "Formula",
+    "text": "$$ F(0; 0) = 0; F(1; 0) = 60; F(2; 1) = 150; F(2; 2) = F\\left(\\frac{4}{3}; \\frac{10}{3}\\right) = 180; F(0; 4) = 120. $$"
+  },
+  {
+    "bbox": [
+      150,
+      416,
+      1499,
+      731
+    ],
+    "category": "Text",
+    "text": "Chú ý rằng vì đường thẳng CD có phương trình $2x + y = 6$, nên với mọi điểm $M(x; y)$ thuộc đường thẳng CD ta đều có $F(x; y) = 60x + 30y = 30(2x + y) = 30 \\cdot 6 = 180$. vậy biểu thức $F(x; y)$ đạt giá trị lớn nhất bằng 180 tại mọi điểm $M(x; y)$ thuộc đoạn thẳng CD. Như vậy bài toán có vô số phương án tối ưu, đó là toạ độ của tất cả các điểm thuộc đoạn thẳng CD. Từ đó suy ra, công ty cần sản xuất $x$ tấn sơn nội thất và $y = 6 - 2x$ tấn sơn ngoài trời với $\\frac{4}{3} \\le x \\le 2$ thì doanh thu lớn nhất."
+  },
+  {
+    "bbox": [
+      107,
+      783,
+      1502,
+      1040
+    ],
+    "category": "Text",
+    "text": "Luyên tập 2. Một công ty cần thuê xe để chở 140 người và 9 tấn hàng. Nơi thuê xe có hai loại xe A và B, trong đó loại xe A có 10 chiếc và loại xe B có 9 chiếc. Một chiếc xe loại A cho thuê với giá 4 triệu đồng, một chiếc xe loại B cho thuê với giá 3 triệu đồng. Biết rằng mỗi xe loại A có thể chở tối đa 20 người và 0,6 tấn hàng; mỗi xe loại B có thể chở tối đa 10 người và 1,5 tấn hàng. Phải thuê bao nhiêu xe loại A và bao nhiêu xe loại B để chi phí bỏ ra là ít nhất mà vẫn chở được hết hàng và người?"
+  },
+  {
+    "bbox": [
+      150,
+      1094,
+      1499,
+      1194
+    ],
+    "category": "Section-header",
+    "text": "3. BÀI TOÁN QUY HOẠCH TUYỂN TÍNH VỚI MIỀN CHẤP NHẬN ĐƯỢC KHÔNG LÀ MIỀN ĐA GIÁC"
+  },
+  {
+    "bbox": [
+      107,
+      1223,
+      724,
+      1267
+    ],
+    "category": "Text",
+    "text": "HĐ3. Xét bài toán quy hoạch tuyến tính"
+  },
+  {
+    "bbox": [
+      649,
+      1284,
+      997,
+      1326
+    ],
+    "category": "Formula",
+    "text": "$$ F(x; y) = 3x + 4y \\rightarrow \\min $$"
+  },
+  {
+    "bbox": [
+      150,
+      1353,
+      419,
+      1395
+    ],
+    "category": "Text",
+    "text": "với các ràng buộc"
+  },
+  {
+    "bbox": [
+      738,
+      1406,
+      916,
+      1556
+    ],
+    "category": "Formula",
+    "text": "$$ \\begin{cases} x \\ge 0, y \\ge 0 \\\\ x + 2y \\ge 4 \\\\ x + y \\ge 3. \\end{cases} $$"
+  },
+  {
+    "bbox": [
+      150,
+      1604,
+      942,
+      1691
+    ],
+    "category": "List-item",
+    "text": "a) Kiểm tra lại rằng miền $S$ tô màu trong Hình 2.6 là miền chấp nhận được của bài toán."
+  },
+  {
+    "bbox": [
+      150,
+      1706,
+      772,
+      1751
+    ],
+    "category": "List-item",
+    "text": "b) Tìm tập hợp các điểm $M(x; y)$ thoả mãn"
+  },
+  {
+    "bbox": [
+      408,
+      1770,
+      732,
+      1810
+    ],
+    "category": "Formula",
+    "text": "$$ F(x; y) = 3x + 4y = 12. $$"
+  },
+  {
+    "bbox": [
+      150,
+      1826,
+      724,
+      1871
+    ],
+    "category": "List-item",
+    "text": "c) Với mỗi số thực $m$, xét đường thẳng"
+  },
+  {
+    "bbox": [
+      447,
+      1890,
+      693,
+      1932
+    ],
+    "category": "Formula",
+    "text": "$$ d_m : 3x + 4y = m. $$"
+  },
+  {
+    "bbox": [
+      193,
+      1945,
+      893,
+      1991
+    ],
+    "category": "Text",
+    "text": "Từ hình vẽ, tìm điều kiện của $m$ để $d_m \\cap S \\neq \\emptyset$."
+  },
+  {
+    "bbox": [
+      978,
+      1463,
+      1500,
+      1926
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      1194,
+      1949,
+      1301,
+      1979
+    ],
+    "category": "Caption",
+    "text": "Hình 2.6"
+  },
+  {
+    "bbox": [
+      150,
+      2011,
+      1499,
+      2098
+    ],
+    "category": "List-item",
+    "text": "d) Từ phần c suy ra giá trị nhỏ nhất của $F(x; y)$ trên miền chấp nhận được. Chứng tỏ rằng, giá trị nhỏ nhất này chính là giá trị của $F(x; y)$ tại một điểm cực biên của miền chấp nhận được."
+  },
+  {
+    "bbox": [
+      1509,
+      2208,
+      1549,
+      2241
+    ],
+    "category": "Page-footer",
+    "text": "29"
+  }
+]

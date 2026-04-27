@@ -1,0 +1,201 @@
+[
+  {
+    "bbox": [
+      229,
+      157,
+      753,
+      225
+    ],
+    "category": "Formula",
+    "text": "$$ \\bullet \\cot x = -1 \\Leftrightarrow x = -\\frac{\\pi}{4} + k\\pi (k \\in \\mathbb{Z}). $$"
+  },
+  {
+    "bbox": [
+      229,
+      245,
+      723,
+      314
+    ],
+    "category": "Formula",
+    "text": "$$ \\bullet \\cot x = 0 \\Leftrightarrow x = \\frac{\\pi}{2} + k\\pi (k \\in \\mathbb{Z}). $$"
+  },
+  {
+    "bbox": [
+      229,
+      334,
+      717,
+      402
+    ],
+    "category": "Formula",
+    "text": "$$ \\bullet \\cot x = 1 \\Leftrightarrow x = \\frac{\\pi}{4} + k\\pi (k \\in \\mathbb{Z}). $$"
+  },
+  {
+    "bbox": [
+      178,
+      409,
+      523,
+      451
+    ],
+    "category": "Text",
+    "text": "- Đồ thị hàm số $y = \\cot x$"
+  },
+  {
+    "bbox": [
+      251,
+      454,
+      1180,
+      817
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      138,
+      855,
+      266,
+      895
+    ],
+    "category": "Section-header",
+    "text": "## B. VÍ DỤ"
+  },
+  {
+    "bbox": [
+      138,
+      912,
+      776,
+      951
+    ],
+    "category": "Text",
+    "text": "Ví dụ 1. Tìm tập xác định của các hàm số sau:"
+  },
+  {
+    "bbox": [
+      178,
+      958,
+      409,
+      1033
+    ],
+    "category": "Formula",
+    "text": "$$ \\text{a) } y = \\frac{\\sin x}{\\cos x + 1}; $$"
+  },
+  {
+    "bbox": [
+      743,
+      958,
+      979,
+      1038
+    ],
+    "category": "Formula",
+    "text": "$$ \\text{b) } y = \\frac{2x}{1 - \\sin^2 x}; $$"
+  },
+  {
+    "bbox": [
+      178,
+      1059,
+      422,
+      1137
+    ],
+    "category": "Formula",
+    "text": "$$ \\text{c) } y = \\frac{\\cos x}{\\sqrt{1 + \\sin x}}; $$"
+  },
+  {
+    "bbox": [
+      743,
+      1051,
+      983,
+      1134
+    ],
+    "category": "Formula",
+    "text": "$$ \\text{d) } y = \\sqrt{\\frac{1 + \\sin x}{1 - \\sin x}}. $$"
+  },
+  {
+    "bbox": [
+      138,
+      1161,
+      202,
+      1192
+    ],
+    "category": "Text",
+    "text": "Giải"
+  },
+  {
+    "bbox": [
+      178,
+      1207,
+      1157,
+      1283
+    ],
+    "category": "Text",
+    "text": "a) Biểu thức $\\frac{\\sin x}{\\cos x + 1}$ có nghĩa khi $\\cos x \\neq -1$ hay $x \\neq \\pi + k2\\pi, k \\in \\mathbb{Z}$."
+  },
+  {
+    "bbox": [
+      178,
+      1288,
+      610,
+      1329
+    ],
+    "category": "Text",
+    "text": "Vậy tập xác định của hàm số là"
+  },
+  {
+    "bbox": [
+      545,
+      1339,
+      884,
+      1388
+    ],
+    "category": "Formula",
+    "text": "$$ D = \\mathbb{R} \\setminus \\{\\pi + k2\\pi | k \\in \\mathbb{Z}\\}. $$"
+  },
+  {
+    "bbox": [
+      178,
+      1402,
+      1057,
+      1482
+    ],
+    "category": "Text",
+    "text": "b) Biểu thức $\\frac{2x}{1 - \\sin^2 x}$ có nghĩa khi $1 - \\sin^2 x \\neq 0 \\Leftrightarrow \\cos^2 x \\neq 0$"
+  },
+  {
+    "bbox": [
+      568,
+      1503,
+      861,
+      1572
+    ],
+    "category": "Formula",
+    "text": "$$ \\Leftrightarrow x \\neq \\frac{\\pi}{2} + k\\pi, k \\in \\mathbb{Z}. $$"
+  },
+  {
+    "bbox": [
+      178,
+      1578,
+      610,
+      1619
+    ],
+    "category": "Text",
+    "text": "Vậy tập xác định của hàm số là"
+  },
+  {
+    "bbox": [
+      547,
+      1628,
+      881,
+      1711
+    ],
+    "category": "Formula",
+    "text": "$$ D = \\mathbb{R} \\setminus \\{\\frac{\\pi}{2} + k\\pi | k \\in \\mathbb{Z}\\}. $$"
+  },
+  {
+    "bbox": [
+      138,
+      1803,
+      174,
+      1832
+    ],
+    "category": "Page-footer",
+    "text": "14"
+  }
+]

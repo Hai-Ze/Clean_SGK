@@ -1,0 +1,182 @@
+[
+  {
+    "bbox": [
+      160,
+      170,
+      1128,
+      266
+    ],
+    "category": "Text",
+    "text": "b) Vận tốc của vật là $v(t) = x'(t) = -0,12\\pi \\sin \\frac{\\pi t}{2}$ (m/s)."
+  },
+  {
+    "bbox": [
+      160,
+      288,
+      661,
+      342
+    ],
+    "category": "Text",
+    "text": "Tại thời điểm $t = 0,5$ giây thì"
+  },
+  {
+    "bbox": [
+      452,
+      359,
+      1215,
+      457
+    ],
+    "category": "Formula",
+    "text": "$$ v(0,5) = -0,12\\pi \\sin \\frac{0,5\\pi}{2} = -0,06\\pi\\sqrt{2} \\text{ (m/s).} $$"
+  },
+  {
+    "bbox": [
+      166,
+      471,
+      1549,
+      584
+    ],
+    "category": "Text",
+    "text": "Dấu âm của vận tốc chứng tỏ tại thời điểm này, vật đang chuyển động theo chiều ngược với chiều dương của trục đã chọn."
+  },
+  {
+    "bbox": [
+      166,
+      602,
+      1159,
+      697
+    ],
+    "category": "Text",
+    "text": "c) Gia tốc của vật là $a(t) = v'(t) = -0,06\\pi^2 \\cos \\frac{\\pi t}{2}$ (m/s²)."
+  },
+  {
+    "bbox": [
+      166,
+      718,
+      1155,
+      773
+    ],
+    "category": "Text",
+    "text": "d) Tại thời điểm $t = 0,5$ giây, ta có lực tác động lên vật là"
+  },
+  {
+    "bbox": [
+      506,
+      787,
+      1155,
+      849
+    ],
+    "category": "Formula",
+    "text": "$$ F(0,5) = m \\cdot a(0,5) = -0,03\\pi^2\\sqrt{2} \\text{ (N).} $$"
+  },
+  {
+    "bbox": [
+      166,
+      875,
+      1543,
+      992
+    ],
+    "category": "Text",
+    "text": "Vậy độ lớn của lực tác dụng lên vật là $0,03\\pi^2\\sqrt{2}$ N và lực có hướng ngược với chiều dương của trục đã chọn."
+  },
+  {
+    "bbox": [
+      166,
+      1002,
+      1242,
+      1056
+    ],
+    "category": "Text",
+    "text": "e) Vị trí của vật tại thời điểm ban đâu $t = 0$ là $x(0) = 0,24$ (m)."
+  },
+  {
+    "bbox": [
+      166,
+      1075,
+      1028,
+      1171
+    ],
+    "category": "Formula",
+    "text": "$$ \\text{Ta có: } x(t) = 0,24 \\cos \\frac{\\pi t}{2} = -0,12 \\Leftrightarrow \\cos \\frac{\\pi t}{2} = -\\frac{1}{2} $$"
+  },
+  {
+    "bbox": [
+      166,
+      1193,
+      1168,
+      1286
+    ],
+    "category": "Text",
+    "text": "Nghiệm $t$ dương nhỏ nhất của phương trình trên là $t = \\frac{4}{3}$."
+  },
+  {
+    "bbox": [
+      166,
+      1303,
+      1537,
+      1460
+    ],
+    "category": "Text",
+    "text": "Vậy thời gian tối thiểu để vật chuyển động từ vị trí ban đâu đến vị trí $x = -0,12$ m là $t = \\frac{4}{3}$ giây."
+  },
+  {
+    "bbox": [
+      166,
+      1483,
+      1370,
+      1627
+    ],
+    "category": "Formula",
+    "text": "$$ \\text{Khi đó, vận tốc của vật là } v\\left(\\frac{4}{3}\\right) = -0,12\\pi \\sin \\frac{\\pi \\cdot \\frac{4}{3}}{2} = -0,06\\pi\\sqrt{3} \\text{ (m/s).} $$"
+  },
+  {
+    "bbox": [
+      115,
+      1664,
+      915,
+      1726
+    ],
+    "category": "Text",
+    "text": "1.10. Ta có: $x(t) = t^3 - 7t^2 + 11t + 5, t \\in [0;5]$."
+  },
+  {
+    "bbox": [
+      160,
+      1756,
+      1531,
+      1934
+    ],
+    "category": "Text",
+    "text": "a) Vận tốc của vật là $v(t) = x'(t) = 3t^2 - 14t + 11, t \\in [0;5]$; $v(t) = 0 \\Leftrightarrow t = 1$ hoặc $t = \\frac{11}{3}$."
+  },
+  {
+    "bbox": [
+      157,
+      1954,
+      1391,
+      2064
+    ],
+    "category": "Text",
+    "text": "Ta có: $v(t) > 0$ khi $t \\in (0;1)$ hoặc $t \\in (\\frac{11}{3};5)$; $v(t) < 0$ khi $t \\in (1;\\frac{11}{3})$."
+  },
+  {
+    "bbox": [
+      157,
+      2083,
+      1136,
+      2139
+    ],
+    "category": "Text",
+    "text": "Vật chuyển động theo chiều dương khi vận tốc $v(t) > 0$."
+  },
+  {
+    "bbox": [
+      1487,
+      2271,
+      1529,
+      2307
+    ],
+    "category": "Page-footer",
+    "text": "75"
+  }
+]

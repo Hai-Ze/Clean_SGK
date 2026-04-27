@@ -1,0 +1,239 @@
+[
+  {
+    "bbox": [
+      148,
+      141,
+      882,
+      193
+    ],
+    "category": "Section-header",
+    "text": "# 1. PHƯƠNG PHÁP QUY NẠP TOÁN HỌC"
+  },
+  {
+    "bbox": [
+      106,
+      242,
+      715,
+      286
+    ],
+    "category": "Text",
+    "text": ">> **H01.** Hãy quan sát các đằng thức sau:"
+  },
+  {
+    "bbox": [
+      643,
+      271,
+      1001,
+      576
+    ],
+    "category": "Formula",
+    "text": "$$\n\\begin{aligned}\n1 &= 1^2 \\\\\n1+3 &= 4 = 2^2 \\\\\n1+3+5 &= 9 = 3^2 \\\\\n1+3+5+7 &= 16 = 4^2 \\\\\n1+3+5+7+9 &= 25 = 5^2 \\\\\n......\n\\end{aligned}\n$$"
+  },
+  {
+    "bbox": [
+      148,
+      589,
+      1498,
+      674
+    ],
+    "category": "Text",
+    "text": "Có nhận xét gì về các số ở vế trái và ở vế phải của các đằng thức trên? Từ đó hãy dự đoán công thức tính tổng của $n$ số lẻ đầu tiên"
+  },
+  {
+    "bbox": [
+      662,
+      686,
+      980,
+      726
+    ],
+    "category": "Formula",
+    "text": "$$\n1+3+5+...+(2n-1).\n$$"
+  },
+  {
+    "bbox": [
+      106,
+      794,
+      680,
+      837
+    ],
+    "category": "Text",
+    "text": ">> **H02.** Xét đa thức $p(n) = n^2 - n + 41$."
+  },
+  {
+    "bbox": [
+      192,
+      863,
+      1033,
+      944
+    ],
+    "category": "Text",
+    "text": "a) Hãy tính $p(1)$, $p(2)$, $p(3)$, $p(4)$, $p(5)$ và chứng tỏ rằng các kết quả nhận được đều là số nguyên tố."
+  },
+  {
+    "bbox": [
+      192,
+      956,
+      1031,
+      1038
+    ],
+    "category": "Text",
+    "text": "b) Hãy đưa ra một dự đoán cho $p(n)$ trong trường hợp tổng quát."
+  },
+  {
+    "bbox": [
+      1119,
+      731,
+      1482,
+      852
+    ],
+    "category": "Text",
+    "text": "Số nguyên tố là số tự nhiên lớn hơn 1 chỉ có hai ước số là 1 và chính nó."
+  },
+  {
+    "bbox": [
+      1164,
+      878,
+      1412,
+      1064
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      148,
+      1085,
+      1499,
+      1216
+    ],
+    "category": "Text",
+    "text": "**Chú ý.** Khẳng định $p(n)$ là số nguyên tố với mọi số tự nhiên $n \\ge 1$ là một khẳng định sai. Most dù khẳng định này đúng với $n = 1, 2, ..., 40$, nhưng nó lại sai khi $n = 41$. Thật vậy, với $n = 41$ ta có $p(41) = 41^2$ là hợp số (vì nó chia hết cho 41)."
+  },
+  {
+    "bbox": [
+      148,
+      1229,
+      1498,
+      1318
+    ],
+    "category": "Text",
+    "text": "**Nhận xét.** Để khẳng định một **mindh đề toán học** phụ thuộc số tự nhiên $n$ là đúng, ta cần phải chứng minh dù đã kiểm nghiệm nó với bao nhiêu giá trị $n$ đi nữa."
+  },
+  {
+    "bbox": [
+      148,
+      1328,
+      798,
+      1506
+    ],
+    "category": "Text",
+    "text": "Để chứng minh tính đúng đắn của những mindh đề phụ thuộc vào số tự nhiên $n \\in \\mathbb{N}^*$, ta không thể thử trực tiếp với mọi số tự nhiên $n \\in \\mathbb{N}^*$. Tuy nhiên, ta có thể tiến hành như sau:"
+  },
+  {
+    "bbox": [
+      195,
+      1520,
+      798,
+      1608
+    ],
+    "category": "List-item",
+    "text": "1. Trước hết ta kiểm tra rằng mindh đề là đúng với $n = 1$."
+  },
+  {
+    "bbox": [
+      192,
+      1623,
+      798,
+      1753
+    ],
+    "category": "List-item",
+    "text": "2. Ta chứng minh rằng: từ giả thiết mindh đề đúng với số tự nhiên $n = k \\ge 1$, suy ra nó cũng đúng với $n = k + 1$."
+  },
+  {
+    "bbox": [
+      148,
+      1768,
+      798,
+      1852
+    ],
+    "category": "Text",
+    "text": "Như thế mindh đề là đúng với mọi số tự nhiên $n \\in \\mathbb{N}^*$."
+  },
+  {
+    "bbox": [
+      879,
+      1363,
+      1166,
+      1522
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      1181,
+      1363,
+      1469,
+      1522
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      884,
+      1545,
+      1482,
+      1666
+    ],
+    "category": "Text",
+    "text": "Phương pháp quy nạp toán học對二時是 được minh hoạ mô phỏng gắn liền với tác dụng tuần tự của hiệu ứng domino: Nếu"
+  },
+  {
+    "bbox": [
+      910,
+      1685,
+      1337,
+      1725
+    ],
+    "category": "List-item",
+    "text": "- Pan domino đầu tiên bị đổ;"
+  },
+  {
+    "bbox": [
+      910,
+      1745,
+      1482,
+      1828
+    ],
+    "category": "List-item",
+    "text": "- M每个 Pan domino đổ kéo theo Pan domino kế tiếp bị đổ;"
+  },
+  {
+    "bbox": [
+      884,
+      1846,
+      1366,
+      1887
+    ],
+    "category": "Text",
+    "text": "thì tất cả các Pan domino sẽ bị đổ."
+  },
+  {
+    "bbox": [
+      148,
+      1948,
+      1499,
+      2035
+    ],
+    "category": "Text",
+    "text": "Phương pháp lập luận trên đây gọi là phương pháp quy nạp toán học (thường gọi tất là phương pháp quy nạp)."
+  },
+  {
+    "bbox": [
+      93,
+      2187,
+      135,
+      2221
+    ],
+    "category": "Page-footer",
+    "text": "26"
+  }
+]

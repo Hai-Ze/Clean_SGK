@@ -1,0 +1,222 @@
+[
+  {
+    "bbox": [
+      616,
+      153,
+      728,
+      194
+    ],
+    "category": "Page-header",
+    "text": "BÀI 29"
+  },
+  {
+    "bbox": [
+      346,
+      238,
+      998,
+      295
+    ],
+    "category": "Section-header",
+    "text": "# CÔNG THỨC CỘNG XÁC SUẤT"
+  },
+  {
+    "bbox": [
+      116,
+      336,
+      473,
+      374
+    ],
+    "category": "Section-header",
+    "text": "## A - Kiến thức cần nhớ"
+  },
+  {
+    "bbox": [
+      116,
+      392,
+      1228,
+      471
+    ],
+    "category": "List-item",
+    "text": "* Biến cố A và biến cố B được gọi là xung khắc nếu A và B không đồng thời xảy ra."
+  },
+  {
+    "bbox": [
+      154,
+      474,
+      1228,
+      548
+    ],
+    "category": "Text",
+    "text": "Giả sử A, B là tập con của không gian mẫu $\\Omega$. A và B xung khắc khi và chỉ khi $A \\cap B = \\emptyset$."
+  },
+  {
+    "bbox": [
+      116,
+      565,
+      1228,
+      643
+    ],
+    "category": "List-item",
+    "text": "* Công thức cộng xác suất cho hai biến cố xung khắc: Cho A và B là hai biến cố xung khắc. Khi đó ta có:"
+  },
+  {
+    "bbox": [
+      501,
+      655,
+      840,
+      691
+    ],
+    "category": "Formula",
+    "text": "$$\nP(A \\cup B) = P(A) + P(B).\n$$"
+  },
+  {
+    "bbox": [
+      116,
+      710,
+      1018,
+      751
+    ],
+    "category": "List-item",
+    "text": "* Công thức cộng xác suất: Cho hai biến cố A và B. Khi đó ta có:"
+  },
+  {
+    "bbox": [
+      441,
+      762,
+      899,
+      798
+    ],
+    "category": "Formula",
+    "text": "$$\nP(A \\cup B) = P(A) + P(B) - P(AB).\n$$"
+  },
+  {
+    "bbox": [
+      116,
+      846,
+      261,
+      886
+    ],
+    "category": "Section-header",
+    "text": "## B - Ví dụ"
+  },
+  {
+    "bbox": [
+      116,
+      907,
+      1228,
+      1021
+    ],
+    "category": "Text",
+    "text": "**Ví dụ 1.** Trong một集合 có 8 viên bi xanh và 6 viên bi đỏ. Lấy ngẫu nhiên 2 viên bi trong集合. Gọi A là biến cố: “Cả hai viên bi có màu xanh”; B là biến cố: “Có một viên bi màu xanh và một viên bi màu đỏ”."
+  },
+  {
+    "bbox": [
+      116,
+      1039,
+      443,
+      1079
+    ],
+    "category": "List-item",
+    "text": "a) Tính $P(A)$ và $P(B)$."
+  },
+  {
+    "bbox": [
+      116,
+      1096,
+      1134,
+      1136
+    ],
+    "category": "List-item",
+    "text": "b) Tính xác suất để trong hai viên bi lấy ra có ít nhất một viên bi màu xanh."
+  },
+  {
+    "bbox": [
+      116,
+      1155,
+      179,
+      1185
+    ],
+    "category": "Text",
+    "text": "Giải"
+  },
+  {
+    "bbox": [
+      116,
+      1207,
+      971,
+      1253
+    ],
+    "category": "List-item",
+    "text": "a) Ta có $n(\\Omega) = C_{14}^2 = 91$; $n(A) = C_8^2 = 28$, $n(B) = 8 \\cdot 6 = 48$."
+  },
+  {
+    "bbox": [
+      154,
+      1269,
+      554,
+      1344
+    ],
+    "category": "Formula",
+    "text": "$$\n\\text{Vậy } P(A) = \\frac{28}{91}, P(B) = \\frac{48}{91}.\n$$"
+  },
+  {
+    "bbox": [
+      116,
+      1356,
+      1228,
+      1435
+    ],
+    "category": "List-item",
+    "text": "b) **Cách 1:** Xét biến cố C: “Trong hai viên bi lấy ra có ít nhất một viên bi màu xanh”, nên C là biến cố hợp của A và B. Do A và B là hai biến cố xung khắc"
+  },
+  {
+    "bbox": [
+      154,
+      1440,
+      732,
+      1514
+    ],
+    "category": "Formula",
+    "text": "$$\n\\text{nên } P(C) = P(A) + P(B) = \\frac{28}{91} + \\frac{48}{91} = \\frac{76}{91}.\n$$"
+  },
+  {
+    "bbox": [
+      154,
+      1531,
+      1228,
+      1574
+    ],
+    "category": "Text",
+    "text": "**Cách 2:** Xét biến cố đối $\\bar{C}$: “Cả hai viên bi lấy ra đều có màu đỏ”. Khi đó"
+  },
+  {
+    "bbox": [
+      154,
+      1580,
+      668,
+      1655
+    ],
+    "category": "Formula",
+    "text": "$$\nn(\\bar{C}) = C_6^2 = 15. \\text{ Suy ra } P(\\bar{C}) = \\frac{15}{91}.\n$$"
+  },
+  {
+    "bbox": [
+      154,
+      1669,
+      654,
+      1743
+    ],
+    "category": "Formula",
+    "text": "$$\n\\text{Vậy } P(C) = 1 - P(\\bar{C}) = 1 - \\frac{15}{91} = \\frac{76}{91}.\n$$"
+  },
+  {
+    "bbox": [
+      1195,
+      1803,
+      1228,
+      1831
+    ],
+    "category": "Page-footer",
+    "text": "47"
+  }
+]

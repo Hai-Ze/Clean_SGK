@@ -1,0 +1,242 @@
+[
+  {
+    "bbox": [
+      151,
+      152,
+      982,
+      208
+    ],
+    "category": "Section-header",
+    "text": "### 3. CÔNG THỨC TÍNH GÓC GIỮA HAI MẠT PHỂNG"
+  },
+  {
+    "bbox": [
+      107,
+      222,
+      1142,
+      309
+    ],
+    "category": "Section-header",
+    "text": "#### H03. Tim mối quan hệ của góc giữa hai mặt phẳng và góc giữa hai vecto pháp tuyến"
+  },
+  {
+    "bbox": [
+      151,
+      323,
+      1156,
+      454
+    ],
+    "category": "Text",
+    "text": "Trong không gian $Oxyz$, cho hai mặt phẳng ($P$), ($Q$) tương ứng có các vecto pháp tuyến là $\\vec{n} = (A; B; C)$, $\\vec{n}' = (A'; B'; C')$. Lấy các đường thẳng $\\Delta$, $\\Delta'$ tương ứng có vecto chỉ phương $\\vec{n}$, $\\vec{n}'$. (H.5.36)"
+  },
+  {
+    "bbox": [
+      151,
+      468,
+      1144,
+      556
+    ],
+    "category": "List-item",
+    "text": "a) Góc giữa hai mặt phẳng ($P$) và ($Q$) và góc giữa hai đường thẳng $\\Delta$ và $\\Delta'$ có mối quan hệ gì?"
+  },
+  {
+    "bbox": [
+      151,
+      570,
+      931,
+      616
+    ],
+    "category": "List-item",
+    "text": "b) Tính côsin của góc giữa hai mặt phẳng ($P$) và ($Q$)."
+  },
+  {
+    "bbox": [
+      1190,
+      230,
+      1510,
+      593
+    ],
+    "category": "Picture",
+    "text": ""
+  },
+  {
+    "bbox": [
+      1293,
+      593,
+      1429,
+      625
+    ],
+    "category": "Caption",
+    "text": "Hình 5.36"
+  },
+  {
+    "bbox": [
+      174,
+      645,
+      1462,
+      776
+    ],
+    "category": "Text",
+    "text": "Trong không gian $Oxyz$, cho hai mặt phẳng ($P$), ($Q$) tương ứng có các vecto pháp tuyến là $\\vec{n} = (A; B; C)$, $\\vec{n}' = (A'; B'; C')$. Khi đó, góc giữa ($P$) và ($Q$), kí hiệu là $((P), (Q))$, được tính theo công thức:"
+  },
+  {
+    "bbox": [
+      374,
+      796,
+      1274,
+      891
+    ],
+    "category": "Formula",
+    "text": "$$ \\cos((P), (Q)) = |\\cos(\\vec{n}, \\vec{n}')| = \\frac{|AA' + BB' + CC'|}{\\sqrt{A^2 + B^2 + C^2} \\cdot \\sqrt{A'^2 + B'^2 + C'^2}} $$"
+  },
+  {
+    "bbox": [
+      107,
+      941,
+      1499,
+      1027
+    ],
+    "category": "Section-header",
+    "text": "#### Ví dụ 3. Trong không gian $Oxyz$, tính góc giữa hai mặt phẳng ($P$) : $x + 2y + 2z - 1 = 0$ và ($Q$) : $x + y - z + 1 = 0$."
+  },
+  {
+    "bbox": [
+      151,
+      1046,
+      217,
+      1081
+    ],
+    "category": "Text",
+    "text": "Giải"
+  },
+  {
+    "bbox": [
+      151,
+      1100,
+      1496,
+      1147
+    ],
+    "category": "Text",
+    "text": "Các mặt phẳng ($P$), ($Q$) tương ứng có các vecto pháp tuyến là $\\vec{n} = (1; 2; 2)$, $\\vec{n}' = (1; 1; -1)$."
+  },
+  {
+    "bbox": [
+      151,
+      1153,
+      994,
+      1257
+    ],
+    "category": "Formula",
+    "text": "$$ \\text{Ta có: } \\cos((P), (Q)) = \\frac{|1 \\cdot 1 + 2 \\cdot 1 + 2 \\cdot (-1)|}{\\sqrt{1^2 + 2^2 + 2^2} \\cdot \\sqrt{1^2 + 1^2 + (-1)^2}} = \\frac{\\sqrt{3}}{9}. $$"
+  },
+  {
+    "bbox": [
+      151,
+      1259,
+      521,
+      1299
+    ],
+    "category": "Text",
+    "text": "Do đó $((P), (Q)) \\approx 78,9^\\circ$."
+  },
+  {
+    "bbox": [
+      107,
+      1335,
+      1499,
+      1427
+    ],
+    "category": "Section-header",
+    "text": "#### Lpolation tập 3. Trong không gian $Oxyz$, tính góc giữa hai mặt phẳng ($P$) : $x - \\sqrt{2}y + z - 2 = 0$ và ($Oxz$) : $y = 0$."
+  },
+  {
+    "bbox": [
+      107,
+      1470,
+      1499,
+      1557
+    ],
+    "category": "Section-header",
+    "text": "#### Ví dụ 4. Trong không gian $Oxyz$, cho $A(0; 0; 4)$, $B(0; -3; 0)$, $C(0; 3; 0)$, $D(3; 0; 0)$. Tính góc giữa hai mặt phẳng ($ABD$) và ($ACD$)."
+  },
+  {
+    "bbox": [
+      151,
+      1575,
+      344,
+      1615
+    ],
+    "category": "Text",
+    "text": "Giải (H.5.37)"
+  },
+  {
+    "bbox": [
+      151,
+      1640,
+      1038,
+      1742
+    ],
+    "category": "Text",
+    "text": "Mặt phẳng ($ABD$) có catch vecto chỉ phương là $\\overline{BD} = (3; 3; 0)$ và $\\overline{AD} = (3; 0; -4)$."
+  },
+  {
+    "bbox": [
+      151,
+      1748,
+      1040,
+      1800
+    ],
+    "category": "Text",
+    "text": "Suy ra ($ABD$) có vecto pháp tuyến $[\\overline{BD}, \\overline{AD}] = (-12; 12; -9)$."
+  },
+  {
+    "bbox": [
+      151,
+      1812,
+      1016,
+      1857
+    ],
+    "category": "Text",
+    "text": "Do đó $\\vec{n} = (-4; 4; -3)$ cũng là vecto pháp tuyến của ($ABD$)."
+  },
+  {
+    "bbox": [
+      151,
+      1873,
+      1046,
+      2084
+    ],
+    "category": "Text",
+    "text": "Mặt phẳng ($ACD$) có catch vecto chỉ phương là $\\overline{AC} = (0; 3; -4)$ và $\\overline{AD} = (3; 0; -4)$. Suy ra ($ACD$) có vecto pháp tuyến là $[\\overline{AC}, \\overline{AD}] = (-12; -12; -9)$. Do đó $\\vec{m} = (4; 4; 3)$ cũng là vecto pháp tuyến của ($ACD$)."
+  },
+  {
+    "bbox": [
+      1097,
+      1618,
+      1483,
+      2066
+    ],
+    "category": "Picture",
+    "text": ""
+  },
+  {
+    "bbox": [
+      1248,
+      2043,
+      1381,
+      2075
+    ],
+    "category": "Caption",
+    "text": "Hình 5.37"
+  },
+  {
+    "bbox": [
+      95,
+      2208,
+      133,
+      2240
+    ],
+    "category": "Page-footer",
+    "text": "52"
+  }
+]

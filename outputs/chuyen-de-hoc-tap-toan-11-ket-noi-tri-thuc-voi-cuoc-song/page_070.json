@@ -1,0 +1,198 @@
+[
+  {
+    "bbox": [
+      107,
+      153,
+      1214,
+      197
+    ],
+    "category": "Text",
+    "text": "H01. Quan sát bản vẽ kĩ thuật trong Hình 3.32 và trả lời các câu hỏi sau."
+  },
+  {
+    "bbox": [
+      149,
+      213,
+      828,
+      258
+    ],
+    "category": "List-item",
+    "text": "a) Bản vẽ kĩ thuật được vẽ trên khô giấy nào?"
+  },
+  {
+    "bbox": [
+      149,
+      273,
+      1308,
+      318
+    ],
+    "category": "List-item",
+    "text": "b) Các cạnh của khung bản vẽ cách các cạnh của khô giấy bao nhiêu milimét?"
+  },
+  {
+    "bbox": [
+      149,
+      334,
+      1445,
+      377
+    ],
+    "category": "List-item",
+    "text": "c) Khung tên được đặt ở vị trí nào của bản vẽ và trình bày những thông tin cơ bản nào?"
+  },
+  {
+    "bbox": [
+      169,
+      417,
+      1479,
+      546
+    ],
+    "category": "Text",
+    "text": "Mối bản vẽ đều có khung bản vẽ, khung tên. Khung bản vẽ cách cạnh trái của khô giấy là 20 mm và cách các cạnh còn lại là 10 mm. Khung tên ghi các nội dung về quản lí bản vẽ và được đặt ở góc dưới bên phải của bản vẽ."
+  },
+  {
+    "bbox": [
+      149,
+      576,
+      245,
+      616
+    ],
+    "category": "Section-header",
+    "text": "Chú ý"
+  },
+  {
+    "bbox": [
+      149,
+      625,
+      1499,
+      789
+    ],
+    "category": "List-item",
+    "text": "- Kích thước và nội dung khung tên của bản vẽ ở trường phổ thông được cho như trong Hình 3.33. Nội dung cụ thể của các ô trong khung tên như sau: (1) Tên vật thể/đề bài tập; (2) Tên vật liệu; (3) Tỉ lệ của bản vẽ; (4) Kí hiệu số bài tập; (5) They, tên người vẽ; (6) Ngày lập bản vẽ; (7) Chữ kí của người kiểm tra; (8) Ngày kiểm tra; (9) Tên trường, lớp."
+  },
+  {
+    "bbox": [
+      163,
+      822,
+      1075,
+      1186
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      558,
+      1199,
+      683,
+      1228
+    ],
+    "category": "Caption",
+    "text": "Hình 3.33"
+  },
+  {
+    "bbox": [
+      1168,
+      852,
+      1489,
+      1007
+    ],
+    "category": "Text",
+    "text": "Kích thước ghi trên bản vẽ kĩ thuật, nếu không nói gì thêm, luôn được lấy theo đơn vị milimét."
+  },
+  {
+    "bbox": [
+      1237,
+      1044,
+      1478,
+      1232
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      149,
+      1265,
+      1499,
+      1389
+    ],
+    "category": "List-item",
+    "text": "- Tỉ lệ ghi ở ô số (3) là tỉ số giữa kích thước đo được trên bản vẽ và kích thước thực của vật thể đó, vì vậy tỉ lệ giúp người đọc bản vẽ ước lượng được kích thước thực của vật thể. Một số tỉ lệ hay sử dụng được cho trong bảng sau."
+  },
+  {
+    "bbox": [
+      151,
+      1406,
+      1496,
+      1617
+    ],
+    "category": "Table",
+    "text": "<table><tr><td>Thu nhỏ</td><td>1 : 2</td><td>1 : 5</td><td>1 : 10</td><td>1 : 20</td><td>1 : 50</td></tr><tr><td>Nguyên hình</td><td colspan=\"5\">1 : 1</td></tr><tr><td>Phóng to</td><td>2 : 1</td><td>5 : 1</td><td>10 : 1</td><td>20 : 1</td><td>50 : 1</td></tr></table>"
+  },
+  {
+    "bbox": [
+      107,
+      1694,
+      564,
+      1902
+    ],
+    "category": "Text",
+    "text": "Ví dụ 1. Một bản vẽ kĩ thuật được vẽ trên khô giấy A3 như trong Hình 3.34a. Xác định kích thước khung bản vẽ của bản vẽ đó."
+  },
+  {
+    "bbox": [
+      590,
+      1681,
+      1039,
+      2034
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      811,
+      2036,
+      836,
+      2065
+    ],
+    "category": "Caption",
+    "text": "a)"
+  },
+  {
+    "bbox": [
+      1094,
+      1681,
+      1532,
+      2034
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      1325,
+      2036,
+      1350,
+      2065
+    ],
+    "category": "Caption",
+    "text": "b)"
+  },
+  {
+    "bbox": [
+      997,
+      2106,
+      1121,
+      2135
+    ],
+    "category": "Caption",
+    "text": "Hình 3.34"
+  },
+  {
+    "bbox": [
+      1509,
+      2206,
+      1549,
+      2239
+    ],
+    "category": "Page-footer",
+    "text": "69"
+  }
+]

@@ -1,0 +1,172 @@
+[
+  {
+    "bbox": [
+      164,
+      126,
+      822,
+      175
+    ],
+    "category": "Text",
+    "text": "Lưu ý: Trong không gian Oxyz, ta có:"
+  },
+  {
+    "bbox": [
+      164,
+      194,
+      1547,
+      521
+    ],
+    "category": "List-item",
+    "text": "- Phương trình $\\begin{cases} x = x_0 + at \\\\ y = y_0 + bt \\\\ z = z_0 + ct \\end{cases}$ (với $a, b, c$ không đồng thời bằng 0) là phương trình đường thẳng. hơn nữa, đường thẳng này đi qua điểm $(x_0; y_0; z_0)$ và nhận $\\vec{u} = (a; b; c)$ làm vecto chỉ phương."
+  },
+  {
+    "bbox": [
+      174,
+      561,
+      1549,
+      792
+    ],
+    "category": "List-item",
+    "text": "- Phương trình $\\frac{x - x_0}{a} = \\frac{y - y_0}{b} = \\frac{z - z_0}{c}$ (với $abc \\neq 0$) là phương trình đường thẳng. hơn nữa, đường thẳng này đi qua điểm $(x_0; y_0; z_0)$ và nhận $\\vec{u} = (a; b; c)$ làm vecto chỉ phương."
+  },
+  {
+    "bbox": [
+      131,
+      816,
+      709,
+      868
+    ],
+    "category": "Section-header",
+    "text": "3. Hai đường thẳng vuông góc"
+  },
+  {
+    "bbox": [
+      184,
+      885,
+      1553,
+      1019
+    ],
+    "category": "Text",
+    "text": "Trong không gian Oxyz, cho hai đường thẳng $\\Delta_1, \\Delta_2$ lần lượt có vecto chỉ phương là $\\vec{u}_1 = (a_1; b_1; c_1), \\vec{u}_2 = (a_2; b_2; c_2)$. Ta có:"
+  },
+  {
+    "bbox": [
+      488,
+      1051,
+      1199,
+      1111
+    ],
+    "category": "Formula",
+    "text": "$$ \\Delta_1 \\perp \\Delta_2 \\Leftrightarrow \\vec{u}_1 \\perp \\vec{u}_2 \\Leftrightarrow a_1a_2 + b_1b_2 + c_1c_2 = 0. $$"
+  },
+  {
+    "bbox": [
+      135,
+      1141,
+      872,
+      1193
+    ],
+    "category": "Section-header",
+    "text": "4. Vị trí tương đối của hai đường thẳng"
+  },
+  {
+    "bbox": [
+      188,
+      1207,
+      1555,
+      1341
+    ],
+    "category": "Text",
+    "text": "Trong không gian Oxyz, cho hai đường thẳng $\\Delta_1, \\Delta_2$ lần lượt đi qua điểm $A_1, A_2$ và tương ứng có vecto chỉ phương $\\vec{u}_1, \\vec{u}_2$. Ta có:"
+  },
+  {
+    "bbox": [
+      135,
+      1370,
+      885,
+      1431
+    ],
+    "category": "List-item",
+    "text": "- $\\Delta_1 // \\Delta_2 \\Leftrightarrow \\vec{u}_1, \\vec{u}_2$ cùng phương và $A_1 \\notin \\Delta_2$."
+  },
+  {
+    "bbox": [
+      135,
+      1457,
+      903,
+      1520
+    ],
+    "category": "List-item",
+    "text": "- $\\Delta_1 \\equiv \\Delta_2 \\Leftrightarrow \\vec{u}_1, \\vec{u}_2$ cùng phương và $A_1 \\in \\Delta_2$."
+  },
+  {
+    "bbox": [
+      135,
+      1542,
+      1120,
+      1623
+    ],
+    "category": "List-item",
+    "text": "- $\\Delta_1$ và $\\Delta_2$ cắt nhau $\\Leftrightarrow [\\vec{u}_1, \\vec{u}_2] \\neq \\vec{0}$ và $[\\vec{u}_1, \\vec{u}_2] \\cdot \\overrightarrow{A_1A_2} = 0$."
+  },
+  {
+    "bbox": [
+      135,
+      1653,
+      1155,
+      1734
+    ],
+    "category": "List-item",
+    "text": "- $\\Delta_1$ và $\\Delta_2$ chéo nhau $\\Leftrightarrow [\\vec{u}_1, \\vec{u}_2] \\neq \\vec{0}$ và $[\\vec{u}_1, \\vec{u}_2] \\cdot \\overrightarrow{A_1A_2} \\neq 0$."
+  },
+  {
+    "bbox": [
+      135,
+      1804,
+      356,
+      1860
+    ],
+    "category": "Section-header",
+    "text": "B – Ví dụ"
+  },
+  {
+    "bbox": [
+      135,
+      1886,
+      1307,
+      1946
+    ],
+    "category": "Text",
+    "text": "Ví dụ 1. Trong không gian Oxyz, cho hai điểm $A(-2; 2; 0)$; $B(0; 1; 1)$."
+  },
+  {
+    "bbox": [
+      188,
+      1964,
+      1569,
+      2086
+    ],
+    "category": "List-item",
+    "text": "a) Viết phương trình tham số, phương trình chính tắc của đường thẳng $\\Delta$ đi qua điểm $A$ và nhận vecto $\\vec{u} = (2; -1; 3)$ làm vecto chỉ phương."
+  },
+  {
+    "bbox": [
+      188,
+      2108,
+      1099,
+      2165
+    ],
+    "category": "List-item",
+    "text": "b) Viết phương trình tham số của đường thẳng $AB$."
+  },
+  {
+    "bbox": [
+      139,
+      2237,
+      184,
+      2272
+    ],
+    "category": "Page-footer",
+    "text": "26"
+  }
+]

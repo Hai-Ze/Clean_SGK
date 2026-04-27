@@ -1,0 +1,292 @@
+[
+  {
+    "bbox": [
+      148,
+      152,
+      397,
+      207
+    ],
+    "category": "Section-header",
+    "text": "B - TỰ LUẬN"
+  },
+  {
+    "bbox": [
+      148,
+      225,
+      1467,
+      305
+    ],
+    "category": "List-item",
+    "text": "5.25. Cho dãy số $(u_n)$ có tính chất $|u_n - 1| < \\frac{2}{n}$. Có kết luận gì về giới hạn của dãy số này?"
+  },
+  {
+    "bbox": [
+      148,
+      305,
+      722,
+      350
+    ],
+    "category": "List-item",
+    "text": "5.26. Tìm giới hạn của các dãy số sau:"
+  },
+  {
+    "bbox": [
+      192,
+      366,
+      496,
+      460
+    ],
+    "category": "Formula",
+    "text": "a) $u_n = \\frac{n^2}{3n^2 + 7n - 2}$;"
+  },
+  {
+    "bbox": [
+      619,
+      366,
+      896,
+      465
+    ],
+    "category": "Formula",
+    "text": "b) $v_n = \\sum_{k=0}^{n} \\frac{3^k + 5^k}{6^k}$;"
+  },
+  {
+    "bbox": [
+      1048,
+      373,
+      1246,
+      453
+    ],
+    "category": "Formula",
+    "text": "c) $w_n = \\frac{\\sin n}{4n}$."
+  },
+  {
+    "bbox": [
+      148,
+      480,
+      1244,
+      526
+    ],
+    "category": "List-item",
+    "text": "5.27. Viết các số thập phân vô hạn tuần hoàn sau đây dưới dạng phân số."
+  },
+  {
+    "bbox": [
+      192,
+      550,
+      329,
+      591
+    ],
+    "category": "List-item",
+    "text": "a) 1,(01);"
+  },
+  {
+    "bbox": [
+      619,
+      550,
+      772,
+      591
+    ],
+    "category": "List-item",
+    "text": "b) 5,(132)."
+  },
+  {
+    "bbox": [
+      148,
+      624,
+      562,
+      665
+    ],
+    "category": "List-item",
+    "text": "5.28. Tính các giới hạn sau:"
+  },
+  {
+    "bbox": [
+      192,
+      668,
+      452,
+      758
+    ],
+    "category": "Formula",
+    "text": "a) $\\lim_{x \\to 7} \\frac{\\sqrt{x+2}-3}{x-7}$;"
+  },
+  {
+    "bbox": [
+      577,
+      672,
+      762,
+      763
+    ],
+    "category": "Formula",
+    "text": "b) $\\lim_{x \\to 1} \\frac{x^3-1}{x^2-1}$;"
+  },
+  {
+    "bbox": [
+      192,
+      772,
+      404,
+      869
+    ],
+    "category": "Formula",
+    "text": "c) $\\lim_{x \\to 1} \\frac{2-x}{(1-x)^2}$;"
+  },
+  {
+    "bbox": [
+      577,
+      776,
+      837,
+      869
+    ],
+    "category": "Formula",
+    "text": "d) $\\lim_{x \\to -\\infty} \\frac{x+2}{\\sqrt{4x^2+1}}$."
+  },
+  {
+    "bbox": [
+      148,
+      887,
+      629,
+      928
+    ],
+    "category": "List-item",
+    "text": "5.29. Tính các giới hạn một bên:"
+  },
+  {
+    "bbox": [
+      192,
+      939,
+      415,
+      1033
+    ],
+    "category": "Formula",
+    "text": "a) $\\lim_{x \\to 3^+} \\frac{x^2-9}{|x-3|}$;"
+  },
+  {
+    "bbox": [
+      577,
+      945,
+      788,
+      1027
+    ],
+    "category": "Formula",
+    "text": "b) $\\lim_{x \\to 1^-} \\frac{x}{\\sqrt{1-x}}$."
+  },
+  {
+    "bbox": [
+      148,
+      1053,
+      929,
+      1142
+    ],
+    "category": "List-item",
+    "text": "5.30. Chứng minh rằng giới hạn $\\lim_{x \\to 0} \\frac{|x|}{x}$ không tồn tại."
+  },
+  {
+    "bbox": [
+      148,
+      1160,
+      1185,
+      1205
+    ],
+    "category": "List-item",
+    "text": "5.31.: tại sao các hàm số sau đây gián đoạn tại điểm đã cho."
+  },
+  {
+    "bbox": [
+      192,
+      1214,
+      762,
+      1351
+    ],
+    "category": "Formula",
+    "text": "a) $f(x) = \\begin{cases} \\frac{1}{x} & \\text{nếu } x \\neq 0 \\\\ 1 & \\text{nếu } x = 0 \\end{cases}$ tại điểm $x = 0$;"
+  },
+  {
+    "bbox": [
+      192,
+      1369,
+      804,
+      1466
+    ],
+    "category": "Formula",
+    "text": "b) $g(x) = \\begin{cases} 1+x & \\text{nếu } x < 1 \\\\ 2-x & \\text{nếu } x \\ge 1 \\end{cases}$ tại điểm $x = 1$."
+  },
+  {
+    "bbox": [
+      148,
+      1484,
+      1496,
+      1565
+    ],
+    "category": "List-item",
+    "text": "5.32. Lực hấp dẫn tác dụng lên một đơn vị khối lượng ở khoảng cách $r$ tính từ tâm Trái Đất là"
+  },
+  {
+    "bbox": [
+      644,
+      1576,
+      1002,
+      1758
+    ],
+    "category": "Formula",
+    "text": "$$ F(r) = \\begin{cases} \\frac{GMr}{R^3} & \\text{nếu } r < R \\\\ \\frac{GM}{r^2} & \\text{nếu } r \\ge R, \\end{cases} $$"
+  },
+  {
+    "bbox": [
+      192,
+      1773,
+      1496,
+      1872
+    ],
+    "category": "Text",
+    "text": "trong đó $M$ và $R$ lần lượt là khối lượng và bán kính của Trái Đất, $G$ là hằng số hấp dẫn. Xét tính liên tục của hàm số $F(r)$."
+  },
+  {
+    "bbox": [
+      148,
+      1887,
+      1496,
+      1974
+    ],
+    "category": "List-item",
+    "text": "5.33. Tìm tập xác định của các hàm số sau và giải thích tại sao các hàm này liên tục trên các khoảng xác định của chúng."
+  },
+  {
+    "bbox": [
+      192,
+      1996,
+      510,
+      2077
+    ],
+    "category": "Formula",
+    "text": "a) $f(x) = \\frac{\\cos x}{x^2 + 5x + 6}$;"
+  },
+  {
+    "bbox": [
+      662,
+      1992,
+      896,
+      2073
+    ],
+    "category": "Formula",
+    "text": "b) $g(x) = \\frac{x-2}{\\sin x}$."
+  },
+  {
+    "bbox": [
+      148,
+      2099,
+      1265,
+      2204
+    ],
+    "category": "List-item",
+    "text": "5.34. Tìm các giá trị của $a$ để hàm số $f(x) = \\begin{cases} x+1 & \\text{nếu } x \\le a \\\\ x^2 & \\text{nếu } x > a \\end{cases}$ liên tục trên $\\mathbb{R}$."
+  },
+  {
+    "bbox": [
+      86,
+      2204,
+      143,
+      2239
+    ],
+    "category": "Page-footer",
+    "text": "124"
+  }
+]

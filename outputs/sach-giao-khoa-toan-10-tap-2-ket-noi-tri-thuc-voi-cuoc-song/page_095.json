@@ -1,0 +1,160 @@
+[
+  {
+    "bbox": [
+      183,
+      204,
+      853,
+      248
+    ],
+    "category": "Section-header",
+    "text": "## HOẠT ĐỘNG 2. Đánh giá sai số của ước tính"
+  },
+  {
+    "bbox": [
+      183,
+      256,
+      1466,
+      385
+    ],
+    "category": "Text",
+    "text": "Trong tiết thực hành trải nghiệm của lớp 10A, tổ của Hà đã thực hiện các bước trên, trong đó lặp lại bước 3 thêm hai lần: lần hai lấy 1 cốc lạc, lần ba lấy 1,5 cốc lạc và thu được kết quả như sau:"
+  },
+  {
+    "bbox": [
+      224,
+      392,
+      748,
+      818
+    ],
+    "category": "Table",
+    "text": "<table><thead><tr><td>Lần thứ</td><td>Số hạt (n)</td><td>Số hạt có đánh dấu (k)</td></tr></thead><tbody><tr><td>1</td><td>51</td><td>4</td></tr><tr><td>2</td><td>103</td><td>11</td></tr><tr><td>3</td><td>155</td><td>16</td></tr></tbody></table>"
+  },
+  {
+    "bbox": [
+      815,
+      472,
+      1153,
+      778
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      1224,
+      520,
+      1459,
+      714
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      311,
+      835,
+      662,
+      873
+    ],
+    "category": "Caption",
+    "text": "Bảng 1. Kết quả thí nghiệm"
+  },
+  {
+    "bbox": [
+      183,
+      901,
+      1461,
+      944
+    ],
+    "category": "Text",
+    "text": "Giả sử số hạt lạc trong túi待dung là 1 000 (N = 1 000) và số hạt được đánh dấu là 100 (M = 100)."
+  },
+  {
+    "bbox": [
+      183,
+      947,
+      1034,
+      1019
+    ],
+    "category": "Text",
+    "text": "Kí hiệu $\\hat{N}$ là số quy tròn đến hàng đơn vị của đại lượng $M \\cdot \\frac{n}{k}$."
+  },
+  {
+    "bbox": [
+      183,
+      1027,
+      1239,
+      1068
+    ],
+    "category": "Text",
+    "text": "Dựa vào dữ liệu trong Bảng 1, em hãy hoàn thành bảng tính theo mẫu sau:"
+  },
+  {
+    "bbox": [
+      193,
+      1084,
+      1474,
+      1347
+    ],
+    "category": "Table",
+    "text": "<table><thead><tr><td>Lần</td><td>N</td><td>M</td><td>n</td><td>k</td><td>Ñ</td><td>Sai số tuyệt đối</td><td>Sai số tương đối</td></tr></thead><tbody><tr><td>1</td><td>1 000</td><td>100</td><td>51</td><td>4</td><td>?</td><td>?</td><td>?</td></tr><tr><td>2</td><td>1 000</td><td>100</td><td>?</td><td>?</td><td>?</td><td>?</td><td>?</td></tr><tr><td>3</td><td>1 000</td><td>100</td><td>?</td><td>?</td><td>?</td><td>?</td><td>?</td></tr></tbody></table>"
+  },
+  {
+    "bbox": [
+      698,
+      1368,
+      951,
+      1403
+    ],
+    "category": "Caption",
+    "text": "Bảng 2. Tính sai số"
+  },
+  {
+    "bbox": [
+      183,
+      1431,
+      1343,
+      1474
+    ],
+    "category": "Text",
+    "text": "Em có nhận xét gì về sai số của việc tính xấp xỉ số hạt lạc trong túi khi n càng lớn?"
+  },
+  {
+    "bbox": [
+      252,
+      1556,
+      433,
+      1592
+    ],
+    "category": "Section-header",
+    "text": "### Em có biết?"
+  },
+  {
+    "bbox": [
+      216,
+      1604,
+      1434,
+      1806
+    ],
+    "category": "Text",
+    "text": "Phương pháp đánh dấu và bắt lại còn có tên là phương pháp Petersen, đặt theo tên người có ý tưởng đánh dấu cá thể trong một nghiên cứu năm 1894. Macro dù mục đích trong nghiên cứu này là ước tính tỉ lệ cá thể bị chết, công thức ước tính N vẫn được gọi là ước lượng Petersen. Những ứng dụng đầu tiên của công thức này được thực hiện trên một số quần thể động vật như cá hồi, vịt."
+  },
+  {
+    "bbox": [
+      216,
+      1822,
+      1434,
+      1945
+    ],
+    "category": "Text",
+    "text": "Từ giữa thế kỉ XX, các nhà nghiên cứu không chỉ sử dụng phương pháp đánh dấu và bắt lại trong nghiên cứu những quần thể động vật mà còn phát triển nó để sử dụng vào việc giải quyết những vấn đề về sức khoẻ con người và một số lĩnh vực khác."
+  },
+  {
+    "bbox": [
+      130,
+      2154,
+      169,
+      2185
+    ],
+    "category": "Page-footer",
+    "text": "94"
+  }
+]

@@ -1,0 +1,421 @@
+[
+  {
+    "bbox": [
+      494,
+      183,
+      1183,
+      252
+    ],
+    "category": "Section-header",
+    "text": "# BÀI TẬP CUỐI CHƯƠNG III"
+  },
+  {
+    "bbox": [
+      168,
+      322,
+      488,
+      375
+    ],
+    "category": "Section-header",
+    "text": "## A – Trắc nghiệm"
+  },
+  {
+    "bbox": [
+      168,
+      395,
+      1241,
+      450
+    ],
+    "category": "List-item",
+    "text": "3.17. Tam giác $ABC$ có $\\hat{A} = 15^\\circ$, $\\hat{B} = 45^\\circ$. Giá trị của $\\tan C$ bằng"
+  },
+  {
+    "bbox": [
+      215,
+      488,
+      347,
+      539
+    ],
+    "category": "List-item",
+    "text": "A. $-\\sqrt{3}$."
+  },
+  {
+    "bbox": [
+      533,
+      488,
+      641,
+      539
+    ],
+    "category": "List-item",
+    "text": "B. $\\sqrt{3}$."
+  },
+  {
+    "bbox": [
+      888,
+      478,
+      1010,
+      571
+    ],
+    "category": "List-item",
+    "text": "C. $\\frac{1}{\\sqrt{3}}$."
+  },
+  {
+    "bbox": [
+      1261,
+      478,
+      1406,
+      571
+    ],
+    "category": "List-item",
+    "text": "D. $-\\frac{1}{\\sqrt{3}}$."
+  },
+  {
+    "bbox": [
+      168,
+      603,
+      1507,
+      712
+    ],
+    "category": "List-item",
+    "text": "3.18. Trên mặt phẳng toạ độ $Oxy$, lấy điểm $M$ thuộc half đường tròn đơn vị sao cho $\\widehat{xOM} = 135^\\circ$. Tích hoành độ và tung độ của điểm $M$ bằng"
+  },
+  {
+    "bbox": [
+      215,
+      725,
+      355,
+      818
+    ],
+    "category": "List-item",
+    "text": "A. $\\frac{1}{2\\sqrt{2}}$."
+  },
+  {
+    "bbox": [
+      533,
+      725,
+      625,
+      818
+    ],
+    "category": "List-item",
+    "text": "B. $\\frac{1}{2}$."
+  },
+  {
+    "bbox": [
+      896,
+      725,
+      1016,
+      818
+    ],
+    "category": "List-item",
+    "text": "C. $-\\frac{1}{2}$."
+  },
+  {
+    "bbox": [
+      1261,
+      725,
+      1427,
+      818
+    ],
+    "category": "List-item",
+    "text": "D. $-\\frac{1}{2\\sqrt{2}}$."
+  },
+  {
+    "bbox": [
+      168,
+      852,
+      1507,
+      961
+    ],
+    "category": "List-item",
+    "text": "3.19. Trên mặt phẳng toạ độ $Oxy$, lấy điểm $M$ thuộc half đường tròn đơn vị sao cho $\\widehat{xOM} = 150^\\circ$. $N$ là điểm đối xứng với $M$ qua trục tung. Giá trị của $\\tan \\widehat{xON}$ bằng"
+  },
+  {
+    "bbox": [
+      215,
+      972,
+      335,
+      1065
+    ],
+    "category": "List-item",
+    "text": "A. $\\frac{1}{\\sqrt{3}}$."
+  },
+  {
+    "bbox": [
+      533,
+      972,
+      677,
+      1065
+    ],
+    "category": "List-item",
+    "text": "B. $-\\frac{1}{\\sqrt{3}}$."
+  },
+  {
+    "bbox": [
+      888,
+      972,
+      996,
+      1065
+    ],
+    "category": "List-item",
+    "text": "C. $\\sqrt{3}$."
+  },
+  {
+    "bbox": [
+      1261,
+      972,
+      1391,
+      1065
+    ],
+    "category": "List-item",
+    "text": "D. $-\\sqrt{3}$."
+  },
+  {
+    "bbox": [
+      168,
+      1106,
+      1322,
+      1193
+    ],
+    "category": "List-item",
+    "text": "3.20. Cho góc nhọn $\\alpha$ có $\\tan \\alpha = \\frac{3}{4}$. Giá trị của tích $\\sin \\alpha \\cdot \\cos \\alpha$ bằng"
+  },
+  {
+    "bbox": [
+      215,
+      1210,
+      307,
+      1299
+    ],
+    "category": "List-item",
+    "text": "A. $\\frac{4}{3}$."
+  },
+  {
+    "bbox": [
+      533,
+      1210,
+      645,
+      1299
+    ],
+    "category": "List-item",
+    "text": "B. $\\frac{12}{25}$."
+  },
+  {
+    "bbox": [
+      888,
+      1210,
+      996,
+      1299
+    ],
+    "category": "List-item",
+    "text": "C. $\\frac{25}{12}$."
+  },
+  {
+    "bbox": [
+      1261,
+      1210,
+      1353,
+      1299
+    ],
+    "category": "List-item",
+    "text": "D. $\\frac{3}{4}$."
+  },
+  {
+    "bbox": [
+      168,
+      1336,
+      1502,
+      1389
+    ],
+    "category": "List-item",
+    "text": "3.21. Cho góc $\\alpha$ ($0^\\circ < \\alpha < 180^\\circ$) thoả mãn $\\sin \\alpha + \\cos \\alpha = 1$. Giá trị của $\\cot \\alpha$ là"
+  },
+  {
+    "bbox": [
+      215,
+      1408,
+      293,
+      1448
+    ],
+    "category": "List-item",
+    "text": "A. 0."
+  },
+  {
+    "bbox": [
+      525,
+      1408,
+      599,
+      1448
+    ],
+    "category": "List-item",
+    "text": "B. 1."
+  },
+  {
+    "bbox": [
+      896,
+      1408,
+      1004,
+      1448
+    ],
+    "category": "List-item",
+    "text": "C. -1."
+  },
+  {
+    "bbox": [
+      1223,
+      1408,
+      1499,
+      1448
+    ],
+    "category": "List-item",
+    "text": "D. Không tồn tại."
+  },
+  {
+    "bbox": [
+      168,
+      1483,
+      1363,
+      1536
+    ],
+    "category": "List-item",
+    "text": "3.22. Cho góc $\\alpha$ thoả mãn $\\sin \\alpha + \\cos \\alpha = \\sqrt{2}$. Giá trị của $\\tan \\alpha + \\cot \\alpha$ là"
+  },
+  {
+    "bbox": [
+      215,
+      1555,
+      293,
+      1595
+    ],
+    "category": "List-item",
+    "text": "A. 1."
+  },
+  {
+    "bbox": [
+      533,
+      1555,
+      631,
+      1595
+    ],
+    "category": "List-item",
+    "text": "B. -2."
+  },
+  {
+    "bbox": [
+      896,
+      1555,
+      982,
+      1595
+    ],
+    "category": "List-item",
+    "text": "C. 0."
+  },
+  {
+    "bbox": [
+      1261,
+      1555,
+      1339,
+      1595
+    ],
+    "category": "List-item",
+    "text": "D. 2."
+  },
+  {
+    "bbox": [
+      168,
+      1621,
+      896,
+      1718
+    ],
+    "category": "List-item",
+    "text": "3.23. Trên mặt phẳng toạ độ $Oxy$ lấy điểm $M$ thuộc half đường tròn đơn vị, sao cho"
+  },
+  {
+    "bbox": [
+      221,
+      1723,
+      606,
+      1810
+    ],
+    "category": "Formula",
+    "text": "$$ \\cos \\widehat{xOM} = -\\frac{3}{5} \\quad (\\text{H.3.4}). $$"
+  },
+  {
+    "bbox": [
+      215,
+      1831,
+      772,
+      1878
+    ],
+    "category": "Text",
+    "text": "Diện tích của tam giác $AOM$ bằng"
+  },
+  {
+    "bbox": [
+      215,
+      1893,
+      307,
+      1982
+    ],
+    "category": "List-item",
+    "text": "A. $\\frac{4}{5}$."
+  },
+  {
+    "bbox": [
+      525,
+      1893,
+      615,
+      1982
+    ],
+    "category": "List-item",
+    "text": "B. $\\frac{2}{5}$."
+  },
+  {
+    "bbox": [
+      215,
+      2005,
+      307,
+      2094
+    ],
+    "category": "List-item",
+    "text": "C. $\\frac{3}{5}$."
+  },
+  {
+    "bbox": [
+      525,
+      2005,
+      635,
+      2094
+    ],
+    "category": "List-item",
+    "text": "D. $\\frac{3}{10}$."
+  },
+  {
+    "bbox": [
+      927,
+      1641,
+      1505,
+      2014
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      1152,
+      2037,
+      1284,
+      2071
+    ],
+    "category": "Caption",
+    "text": "Hình 3.4"
+  },
+  {
+    "bbox": [
+      168,
+      2197,
+      209,
+      2231
+    ],
+    "category": "Page-footer",
+    "text": "40"
+  }
+]

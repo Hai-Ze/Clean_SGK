@@ -1,0 +1,301 @@
+[
+  {
+    "bbox": [
+      144,
+      185,
+      332,
+      268
+    ],
+    "category": "Page-header",
+    "text": "Bài 20"
+  },
+  {
+    "bbox": [
+      395,
+      218,
+      1276,
+      288
+    ],
+    "category": "Page-header",
+    "text": "HÀM SỐ MỮ VÀ HÀM SỐ LÔGARIT"
+  },
+  {
+    "bbox": [
+      188,
+      417,
+      404,
+      466
+    ],
+    "category": "Section-header",
+    "text": "THUẬT NGỮ"
+  },
+  {
+    "bbox": [
+      188,
+      476,
+      388,
+      512
+    ],
+    "category": "List-item",
+    "text": "- Hàm số mũ"
+  },
+  {
+    "bbox": [
+      188,
+      529,
+      440,
+      568
+    ],
+    "category": "List-item",
+    "text": "- Hàm số lôgarit"
+  },
+  {
+    "bbox": [
+      617,
+      411,
+      978,
+      464
+    ],
+    "category": "Section-header",
+    "text": "KIỂN THỨC, KĨ NĂNG"
+  },
+  {
+    "bbox": [
+      617,
+      476,
+      1458,
+      551
+    ],
+    "category": "List-item",
+    "text": "- NHận biết hàm số mũ và hàm số lôgarit. Nêu một số ví dụ thực tế về hàm số mũ, hàm số lôgarit."
+  },
+  {
+    "bbox": [
+      617,
+      563,
+      1376,
+      604
+    ],
+    "category": "List-item",
+    "text": "- NHận dạng đồ thị của các hàm số mũ, hàm số lôgarit."
+  },
+  {
+    "bbox": [
+      617,
+      616,
+      1458,
+      691
+    ],
+    "category": "List-item",
+    "text": "- Giải thích các tính chất của hàm số mũ, hàm số lôgarit thông qua đồ thị của chúng."
+  },
+  {
+    "bbox": [
+      617,
+      703,
+      1458,
+      778
+    ],
+    "category": "List-item",
+    "text": "- Giải quyết một số vấn đề có liên quan đến môn học khác hoặc thực tiễn gắn với hàm số mũ và hàm số lôgarit."
+  },
+  {
+    "bbox": [
+      150,
+      847,
+      1250,
+      892
+    ],
+    "category": "Text",
+    "text": "Sự tăng trưởng dân số được ước tính theo công thức tăng trưởng mũ sau:"
+  },
+  {
+    "bbox": [
+      807,
+      921,
+      931,
+      960
+    ],
+    "category": "Formula",
+    "text": "$$ A = Pe^{rt}, $$"
+  },
+  {
+    "bbox": [
+      147,
+      977,
+      1498,
+      1146
+    ],
+    "category": "Text",
+    "text": "trong đó $P$ là dân số của năm lấy làm mốc, $A$ là dân số sau $t$ năm, $r$ là tỉ lệ tăng dân số hằng năm. Biết rằng vào năm 2020, dân số Việt Nam là khoảng 97,34 triệu người và tỉ lệ tăng dân số là 0,91% (theo danso.org). Nếu tỉ lệ tăng dân số này giữ nguyên, hãy ước tính dân số Việt Nam vào năm 2050."
+  },
+  {
+    "bbox": [
+      150,
+      1190,
+      404,
+      1239
+    ],
+    "category": "Section-header",
+    "text": "1. HÀM SỐ MỮ"
+  },
+  {
+    "bbox": [
+      150,
+      1279,
+      565,
+      1322
+    ],
+    "category": "Section-header",
+    "text": "HĐ1. NHận biết hàm số mũ"
+  },
+  {
+    "bbox": [
+      150,
+      1338,
+      1498,
+      1426
+    ],
+    "category": "List-item",
+    "text": "a) Tính $y = 2^x$ khi $x$ lần lượt nhận các giá trị $-1$; $0$; $1$. Với mỗi giá trị của $x$ có bao nhiêu giá trị của $y = 2^x$ tương ứng?"
+  },
+  {
+    "bbox": [
+      150,
+      1441,
+      1012,
+      1486
+    ],
+    "category": "List-item",
+    "text": "b) Với những giá trị nào của $x$, biểu thức $y = 2^x$ có nghĩa?"
+  },
+  {
+    "bbox": [
+      404,
+      1535,
+      874,
+      1577
+    ],
+    "category": "Text",
+    "text": "Cho $a$ là số thực dương khác 1."
+  },
+  {
+    "bbox": [
+      404,
+      1590,
+      1092,
+      1635
+    ],
+    "category": "Text",
+    "text": "Hàm số $y = a^x$ được gọi là hàm số mũ cơ số $a$."
+  },
+  {
+    "bbox": [
+      115,
+      1675,
+      188,
+      1746
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      193,
+      1696,
+      1402,
+      1740
+    ],
+    "category": "Text",
+    "text": "Trong các hàm số sau, những hàm số nào là hàm số mũ? Khi đó hãy chỉ ra cơ số."
+  },
+  {
+    "bbox": [
+      150,
+      1746,
+      346,
+      1799
+    ],
+    "category": "Formula",
+    "text": "a) $y = (\\sqrt{2})^x$;"
+  },
+  {
+    "bbox": [
+      475,
+      1758,
+      631,
+      1799
+    ],
+    "category": "Formula",
+    "text": "b) $y = 2^{-x}$;"
+  },
+  {
+    "bbox": [
+      769,
+      1738,
+      916,
+      1799
+    ],
+    "category": "Formula",
+    "text": "c) $y = 8^{\\frac{x}{3}}$;"
+  },
+  {
+    "bbox": [
+      1104,
+      1758,
+      1252,
+      1799
+    ],
+    "category": "Formula",
+    "text": "d) $y = x^{-2}$."
+  },
+  {
+    "bbox": [
+      150,
+      1851,
+      948,
+      1894
+    ],
+    "category": "Section-header",
+    "text": "HĐ2. NHận dạng đồ thị và tính chất của hàm số mũ"
+  },
+  {
+    "bbox": [
+      150,
+      1910,
+      493,
+      1955
+    ],
+    "category": "Text",
+    "text": "Cho hàm số mũ $y = 2^x$."
+  },
+  {
+    "bbox": [
+      150,
+      1973,
+      610,
+      2014
+    ],
+    "category": "List-item",
+    "text": "a) Hoàn thành bảng giá trị sau:"
+  },
+  {
+    "bbox": [
+      193,
+      2031,
+      1536,
+      2172
+    ],
+    "category": "Table",
+    "text": "<table><tr><td>x</td><td>-3</td><td>-2</td><td>-1</td><td>0</td><td>1</td><td>2</td><td>3</td></tr><tr><td>y = 2<sup>x</sup></td><td>?</td><td>?</td><td>?</td><td>?</td><td>?</td><td>?</td><td>?</td></tr></table>"
+  },
+  {
+    "bbox": [
+      96,
+      2205,
+      135,
+      2238
+    ],
+    "category": "Page-footer",
+    "text": "16"
+  }
+]

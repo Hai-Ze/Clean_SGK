@@ -1,0 +1,192 @@
+[
+  {
+    "bbox": [
+      116,
+      121,
+      1544,
+      521
+    ],
+    "category": "Text",
+    "text": "**Ví dụ 5.** Trong Vật lí, chu kì bán rã $T_1$ của một chất phóng xạ là thời gian để một half lượng chất phóng xạ đó phân rã và biến đổi thành chất khác. Giả sử tốc độ phân rã của một chất phóng xạ được cho bởi $N'(t) = -\\lambda N_0 e^{-\\lambda t}$, trong đó $N_0$ là lượng chất phóng xạ ban đầu tại $t=0$ và $\\lambda > 0$ là hằng số (hằng số phân rã). Tìm chu kì bán rã $T_1$."
+  },
+  {
+    "bbox": [
+      116,
+      550,
+      201,
+      593
+    ],
+    "category": "Text",
+    "text": "**Giải**"
+  },
+  {
+    "bbox": [
+      166,
+      636,
+      1173,
+      737
+    ],
+    "category": "Formula",
+    "text": "$$\n\\text{Ta có: } N(t) = \\int (-\\lambda N_0 e^{-\\lambda t}) dt = -\\lambda N_0 \\cdot \\frac{e^{-\\lambda t}}{-\\lambda} + C = N_0 e^{-\\lambda t} + C.\n$$"
+  },
+  {
+    "bbox": [
+      166,
+      757,
+      1378,
+      824
+    ],
+    "category": "Formula",
+    "text": "$$\n\\text{Thay } t=0 \\text{ ta được } N(0) = N_0 + C = N_0 \\text{ suy ra } C = 0 \\text{ và } N(t) = N_0 e^{-\\lambda t}.\n$$"
+  },
+  {
+    "bbox": [
+      166,
+      850,
+      729,
+      950
+    ],
+    "category": "Formula",
+    "text": "$$\n\\text{Khi } t = T_1 \\text{ thì } N(t) = \\frac{N_0}{2}. \\text{ Do đó:}\n$$"
+  },
+  {
+    "bbox": [
+      525,
+      984,
+      1163,
+      1097
+    ],
+    "category": "Formula",
+    "text": "$$\nN_0 e^{-\\lambda T_1} = \\frac{N_0}{2} \\Leftrightarrow e^{-\\lambda T_1} = \\frac{1}{2} \\Leftrightarrow T_1 = \\frac{\\ln 2}{\\lambda}.\n$$"
+  },
+  {
+    "bbox": [
+      158,
+      1127,
+      1066,
+      1229
+    ],
+    "category": "Formula",
+    "text": "$$\n\\text{Vậy chu kì bán rã của chất phóng xạ đó là } T_1 = \\frac{\\ln 2}{\\lambda}.\n$$"
+  },
+  {
+    "bbox": [
+      102,
+      1279,
+      371,
+      1338
+    ],
+    "category": "Section-header",
+    "text": "## C – Bioscience"
+  },
+  {
+    "bbox": [
+      96,
+      1371,
+      1303,
+      1469
+    ],
+    "category": "Text",
+    "text": "4.1. Tìm hàm số $y = f(x)$, biết $f'(x) = 3\\sqrt{x} + \\frac{2}{\\sqrt[3]{x}}$ ($x > 0$) và $f(1) = 1$."
+  },
+  {
+    "bbox": [
+      92,
+      1497,
+      258,
+      1539
+    ],
+    "category": "Text",
+    "text": "4.2. Tìm:"
+  },
+  {
+    "bbox": [
+      141,
+      1568,
+      428,
+      1681
+    ],
+    "category": "Formula",
+    "text": "$$\n\\text{a) } \\int \\frac{(x+2)^2}{x^4} dx;\n$$"
+  },
+  {
+    "bbox": [
+      757,
+      1590,
+      1109,
+      1679
+    ],
+    "category": "Formula",
+    "text": "$$\n\\text{b) } \\int \\sqrt{x} (7x^2 + 6) dx.\n$$"
+  },
+  {
+    "bbox": [
+      84,
+      1711,
+      249,
+      1753
+    ],
+    "category": "Text",
+    "text": "4.3. Tìm:"
+  },
+  {
+    "bbox": [
+      132,
+      1786,
+      472,
+      1897
+    ],
+    "category": "Formula",
+    "text": "$$\n\\text{a) } \\int (3x + 4) \\sqrt[3]{x} dx;\n$$"
+  },
+  {
+    "bbox": [
+      752,
+      1786,
+      1055,
+      1903
+    ],
+    "category": "Formula",
+    "text": "$$\n\\text{b) } \\int \\frac{(2x+3)^2}{\\sqrt{x}} dx.\n$$"
+  },
+  {
+    "bbox": [
+      75,
+      1937,
+      239,
+      1979
+    ],
+    "category": "Text",
+    "text": "4.4. Tìm:"
+  },
+  {
+    "bbox": [
+      124,
+      2011,
+      465,
+      2117
+    ],
+    "category": "Formula",
+    "text": "$$\n\\text{a) } \\int \\left( 2e^x + \\frac{1}{3^x} \\right) dx;\n$$"
+  },
+  {
+    "bbox": [
+      748,
+      2020,
+      1043,
+      2110
+    ],
+    "category": "Formula",
+    "text": "$$\n\\text{b) } \\int (x^2 + 2^x) dx.\n$$"
+  },
+  {
+    "bbox": [
+      1492,
+      2233,
+      1514,
+      2267
+    ],
+    "category": "Page-footer",
+    "text": "7"
+  }
+]

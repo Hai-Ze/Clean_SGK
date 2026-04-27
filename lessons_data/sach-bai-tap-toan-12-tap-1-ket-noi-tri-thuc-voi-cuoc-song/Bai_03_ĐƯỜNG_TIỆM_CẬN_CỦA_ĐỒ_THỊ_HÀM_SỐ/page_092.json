@@ -1,0 +1,162 @@
+[
+  {
+    "bbox": [
+      122,
+      128,
+      496,
+      181
+    ],
+    "category": "Text",
+    "text": "Lập bảng biến thiên:"
+  },
+  {
+    "bbox": [
+      276,
+      197,
+      1333,
+      607
+    ],
+    "category": "Table",
+    "text": "<table><tr><td>x</td><td>0</td><td>ln5</td><td>+∞</td></tr><tr><td>R''</td><td></td><td>+</td><td>0</td><td>-</td></tr><tr><td>R'</td><td>6250/9</td><td>1250</td><td>0</td></tr></table>"
+  },
+  {
+    "bbox": [
+      135,
+      620,
+      1529,
+      716
+    ],
+    "category": "Text",
+    "text": "Từ bảng biến thiên, ta thấy tốc độ bán hàng đạt tối đa vào thời điểm năm thứ hai."
+  },
+  {
+    "bbox": [
+      89,
+      744,
+      1527,
+      899
+    ],
+    "category": "List-item",
+    "text": "1.43. Gọi $x$ (cm) là cạnh đáy của chiếc back. Khi đó, ta có chiều cao của chiếc back là $\\frac{2000}{x^2}$ (cm)."
+  },
+  {
+    "bbox": [
+      146,
+      918,
+      953,
+      970
+    ],
+    "category": "Text",
+    "text": "Suy ra, tổng diện tích bề mặt của chiếc back là"
+  },
+  {
+    "bbox": [
+      442,
+      990,
+      1174,
+      1087
+    ],
+    "category": "Formula",
+    "text": "$$ S = 2x^2 + 4x \\cdot \\frac{2000}{x^2} = 2x^2 + \\frac{8000}{x}, x > 0. $$"
+  },
+  {
+    "bbox": [
+      146,
+      1114,
+      1181,
+      1220
+    ],
+    "category": "Formula",
+    "text": "$$ \\text{Ta có: } S' = 4x - \\frac{8000}{x^2} = \\frac{4x^3 - 8000}{x^2}; S' = 0 \\Leftrightarrow x = 10\\sqrt[3]{2}. $$"
+  },
+  {
+    "bbox": [
+      146,
+      1236,
+      1525,
+      1441
+    ],
+    "category": "Text",
+    "text": "Bằng cách lập bảng biến thiên, dễ thấy lượng vật liệu dùng để sản xuất là nhỏ nhất (tức là tổng diện tích bề mặt back nhỏ nhất) khi cạnh đáy của back là $10\\sqrt[3]{2}$ cm và chiều cao của back là $\\frac{20}{\\sqrt[3]{4}}$ cm."
+  },
+  {
+    "bbox": [
+      94,
+      1467,
+      1513,
+      1522
+    ],
+    "category": "List-item",
+    "text": "1.44. Gọi khoảng cách từ thị trấn đến chỗ neo thuyền là $x$ (km), khi đó $0 \\le x \\le 12$."
+  },
+  {
+    "bbox": [
+      146,
+      1534,
+      1255,
+      1586
+    ],
+    "category": "Text",
+    "text": "Từ đề bài, ta có khoảng cách từ hòn đào đến nơi neo thuyền là"
+  },
+  {
+    "bbox": [
+      648,
+      1608,
+      974,
+      1663
+    ],
+    "category": "Formula",
+    "text": "$$ (12 - x)^2 + 9 \\text{ (km).} $$"
+  },
+  {
+    "bbox": [
+      146,
+      1691,
+      1503,
+      1807
+    ],
+    "category": "Text",
+    "text": "Thời gian để người đó từ hòn đào đến thị trấn là $T = \\frac{(12 - x)^2 + 9}{2,5} + \\frac{x}{4}$ (giờ)."
+  },
+  {
+    "bbox": [
+      146,
+      1839,
+      1066,
+      1945
+    ],
+    "category": "Formula",
+    "text": "$$ \\text{Ta có: } T' = -\\frac{2(12 - x)}{2,5} + \\frac{1}{4}; T' = 0 \\Leftrightarrow x = 11,6875. $$"
+  },
+  {
+    "bbox": [
+      146,
+      1974,
+      1124,
+      2032
+    ],
+    "category": "Formula",
+    "text": "$$ \\text{Mặt khác, } T(0) = 61,2; T(11,6875) \\approx 6,56; T(12) = 6,6. $$"
+  },
+  {
+    "bbox": [
+      146,
+      2048,
+      1525,
+      2151
+    ],
+    "category": "Text",
+    "text": "Vậy, người đó cần neo thuyền tại vị trí cách thị trấn 11,6875 km để thời gian đi lại là ngắn nhất."
+  },
+  {
+    "bbox": [
+      96,
+      2242,
+      139,
+      2275
+    ],
+    "category": "Page-footer",
+    "text": "94"
+  }
+]

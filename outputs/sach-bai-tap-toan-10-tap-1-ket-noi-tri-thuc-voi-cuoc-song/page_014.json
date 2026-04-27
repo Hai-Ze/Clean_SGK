@@ -1,0 +1,392 @@
+[
+  {
+    "bbox": [
+      141,
+      177,
+      1038,
+      227
+    ],
+    "category": "List-item",
+    "text": "1.23. Trong các tập hợp sau, tập hợp nào là tập rỗng?"
+  },
+  {
+    "bbox": [
+      185,
+      240,
+      676,
+      297
+    ],
+    "category": "List-item",
+    "text": "A. $M = \\{x \\in \\mathbb{N} | x^2 - 16 = 0\\}$."
+  },
+  {
+    "bbox": [
+      808,
+      240,
+      1356,
+      297
+    ],
+    "category": "List-item",
+    "text": "B. $N = \\{x \\in \\mathbb{R} | x^2 + 2x + 5 = 0\\}$."
+  },
+  {
+    "bbox": [
+      185,
+      322,
+      671,
+      379
+    ],
+    "category": "List-item",
+    "text": "C. $P = \\{x \\in \\mathbb{R} | x^2 - 15 = 0\\}$."
+  },
+  {
+    "bbox": [
+      808,
+      322,
+      1356,
+      379
+    ],
+    "category": "List-item",
+    "text": "D. $Q = \\{x \\in \\mathbb{Q} | x^2 + 3x - 4 = 0\\}$."
+  },
+  {
+    "bbox": [
+      141,
+      411,
+      1486,
+      553
+    ],
+    "category": "List-item",
+    "text": "1.24. Lớp 10A có 10 học sinh好聞 môn Toán, 15 học sinh好聞 môn Vật lí, 8 học sinh好聞 cả môn Toán và Vật lí. Số học sinh好聞 ít nhất một môn (Toán hoặc Vật lí) của lớp 10A là"
+  },
+  {
+    "bbox": [
+      185,
+      568,
+      286,
+      608
+    ],
+    "category": "List-item",
+    "text": "A. 17."
+  },
+  {
+    "bbox": [
+      498,
+      568,
+      595,
+      608
+    ],
+    "category": "List-item",
+    "text": "B. 25."
+  },
+  {
+    "bbox": [
+      808,
+      568,
+      907,
+      608
+    ],
+    "category": "List-item",
+    "text": "C. 18."
+  },
+  {
+    "bbox": [
+      1095,
+      568,
+      1194,
+      608
+    ],
+    "category": "List-item",
+    "text": "D. 23."
+  },
+  {
+    "bbox": [
+      141,
+      641,
+      1486,
+      751
+    ],
+    "category": "List-item",
+    "text": "1.25. Cho hai tập hợp $M = \\{x \\in \\mathbb{Z} | x^2 - 3x - 4 = 0\\}$ và $N = \\{a; -1\\}$. Với giá trị nào của $a$ thì $M = N$?"
+  },
+  {
+    "bbox": [
+      185,
+      772,
+      338,
+      812
+    ],
+    "category": "List-item",
+    "text": "A. $a = 2$."
+  },
+  {
+    "bbox": [
+      498,
+      772,
+      648,
+      812
+    ],
+    "category": "List-item",
+    "text": "B. $a = 4$."
+  },
+  {
+    "bbox": [
+      808,
+      772,
+      960,
+      812
+    ],
+    "category": "List-item",
+    "text": "C. $a = 3$."
+  },
+  {
+    "bbox": [
+      1095,
+      772,
+      1463,
+      812
+    ],
+    "category": "List-item",
+    "text": "D. $a = -1$ hoặc $a = 4$."
+  },
+  {
+    "bbox": [
+      141,
+      839,
+      946,
+      889
+    ],
+    "category": "List-item",
+    "text": "1.26. Trong cácoorhththde sau, orhththde nào sai?"
+  },
+  {
+    "bbox": [
+      185,
+      910,
+      433,
+      958
+    ],
+    "category": "List-item",
+    "text": "A. $\\mathbb{N} \\subset [0; +\\infty)$."
+  },
+  {
+    "bbox": [
+      746,
+      910,
+      1075,
+      958
+    ],
+    "category": "List-item",
+    "text": "B. $\\{-2; 3\\} \\subset [-2; 3]$."
+  },
+  {
+    "bbox": [
+      185,
+      987,
+      584,
+      1035
+    ],
+    "category": "List-item",
+    "text": "C. $[3; 7] = \\{3; 4; 5; 6; 7\\}$."
+  },
+  {
+    "bbox": [
+      746,
+      987,
+      925,
+      1035
+    ],
+    "category": "List-item",
+    "text": "D. $\\emptyset \\subset \\mathbb{Q}$."
+  },
+  {
+    "bbox": [
+      141,
+      1070,
+      1250,
+      1120
+    ],
+    "category": "List-item",
+    "text": "1.27. Cho hai tập hợp $A = (-\\infty; -1]$ và $B = (-2; 4]$. Tìm orhththde sai."
+  },
+  {
+    "bbox": [
+      185,
+      1139,
+      517,
+      1187
+    ],
+    "category": "List-item",
+    "text": "A. $A \\cap B = (-2; -1]$."
+  },
+  {
+    "bbox": [
+      746,
+      1139,
+      1075,
+      1187
+    ],
+    "category": "List-item",
+    "text": "B. $A \\setminus B = (-\\infty; -2)$."
+  },
+  {
+    "bbox": [
+      185,
+      1214,
+      517,
+      1262
+    ],
+    "category": "List-item",
+    "text": "C. $A \\cup B = (-\\infty; 4]$."
+  },
+  {
+    "bbox": [
+      746,
+      1214,
+      1045,
+      1262
+    ],
+    "category": "List-item",
+    "text": "D. $B \\setminus A = (-1; 4]$."
+  },
+  {
+    "bbox": [
+      141,
+      1293,
+      946,
+      1343
+    ],
+    "category": "List-item",
+    "text": "1.28. Trong các orhththde sau, orhththde nào sai?"
+  },
+  {
+    "bbox": [
+      185,
+      1354,
+      1113,
+      1402
+    ],
+    "category": "List-item",
+    "text": "A. Tam giác $ABC$ là tam giác đều $\\Leftrightarrow$ Tam giác $ABC$ cân."
+  },
+  {
+    "bbox": [
+      185,
+      1413,
+      1381,
+      1461
+    ],
+    "category": "List-item",
+    "text": "B. Tam giác $ABC$ là tam giác đều $\\Leftrightarrow$ Tam giác $ABC$ có ba góc bằng $60^\\circ$."
+  },
+  {
+    "bbox": [
+      185,
+      1472,
+      1421,
+      1522
+    ],
+    "category": "List-item",
+    "text": "C. Tam giác $ABC$ là tam giác đều $\\Leftrightarrow$ Tam giác $ABC$ có ba cạnh bằng nhau."
+  },
+  {
+    "bbox": [
+      185,
+      1533,
+      1436,
+      1583
+    ],
+    "category": "List-item",
+    "text": "D. Tam giác $ABC$ là tam giác đều $\\Leftrightarrow$ Tam giác $ABC$ cân và có một góc $60^\\circ$."
+  },
+  {
+    "bbox": [
+      141,
+      1606,
+      1258,
+      1656
+    ],
+    "category": "List-item",
+    "text": "1.29. MIndhthde phu định của orhththde: “Số 12 chia hết cho 4 và 3” là"
+  },
+  {
+    "bbox": [
+      185,
+      1667,
+      915,
+      1715
+    ],
+    "category": "List-item",
+    "text": "A. Số 12 chia hết cho 4 hoặc chia hết cho 3."
+  },
+  {
+    "bbox": [
+      185,
+      1726,
+      1093,
+      1776
+    ],
+    "category": "List-item",
+    "text": "B. Số 12 không chia hết cho 4 và không chia hết cho 3."
+  },
+  {
+    "bbox": [
+      185,
+      1787,
+      1136,
+      1837
+    ],
+    "category": "List-item",
+    "text": "C. Số 12 không chia hết cho 4 hoặc không chia hết cho 3."
+  },
+  {
+    "bbox": [
+      185,
+      1848,
+      983,
+      1898
+    ],
+    "category": "List-item",
+    "text": "D. Số 12 không chia hết cho 4 và chia hết cho 3."
+  },
+  {
+    "bbox": [
+      141,
+      1933,
+      978,
+      1983
+    ],
+    "category": "List-item",
+    "text": "1.30. MIndhthde “$\\exists x \\in \\mathbb{R}, x^2 = 15$” được phát biểu là"
+  },
+  {
+    "bbox": [
+      185,
+      2004,
+      881,
+      2054
+    ],
+    "category": "List-item",
+    "text": "A. Bình phương của mỗi số thực bằng 15."
+  },
+  {
+    "bbox": [
+      185,
+      2065,
+      1160,
+      2115
+    ],
+    "category": "List-item",
+    "text": "B. Có ít nhất một số thực mà bình phương của nó bằng 15."
+  },
+  {
+    "bbox": [
+      1442,
+      2196,
+      1486,
+      2232
+    ],
+    "category": "Page-footer",
+    "text": "13"
+  }
+]

@@ -1,0 +1,142 @@
+[
+  {
+    "bbox": [
+      163,
+      135,
+      875,
+      248
+    ],
+    "category": "Formula",
+    "text": "$$\n\\text{b) Ta có: } H'(2) = 33\\left(\\frac{5}{\\sqrt{2}} - 1\\right) \\approx 83,673.\n$$"
+  },
+  {
+    "bbox": [
+      163,
+      265,
+      1559,
+      384
+    ],
+    "category": "Text",
+    "text": "Điều này có nghĩa là mức nhiệt của cơ thể mất tiếp khi vận tốc blue tăng từ 2 m/s lên 3 m/s là khoảng 83,673 (Kcal/m²h)."
+  },
+  {
+    "bbox": [
+      116,
+      415,
+      1119,
+      471
+    ],
+    "category": "Text",
+    "text": "1.47. a) Hàm doanh thu biên là $R' = 1800 + 128x - 6x^2$."
+  },
+  {
+    "bbox": [
+      169,
+      494,
+      1559,
+      658
+    ],
+    "category": "Text",
+    "text": "b) Ta có doanh thu biên khi $x = 14$ là $R'(14) = 2416$. Điều này nghĩa là, doanh thu tăng lên khi cho thuê thêm một căn hộ nữa (tức là cho thuê căn hộ thứ 15) là khoảng 2 416 USD."
+  },
+  {
+    "bbox": [
+      174,
+      671,
+      1443,
+      726
+    ],
+    "category": "Text",
+    "text": "c) Ta có: $R(14) = 32256$; $R(15) = 34650$ suy ra $R(15) - R(14) = 2394$."
+  },
+  {
+    "bbox": [
+      174,
+      741,
+      1557,
+      845
+    ],
+    "category": "Text",
+    "text": "Vậy khi số căn hộ cho thuê tăng từ 14 lên 15 thì doanh thu tăng thêm 2 394 USD, glá trị này xấp xỉ với mức đã ước tính ở câu b."
+  },
+  {
+    "bbox": [
+      127,
+      871,
+      1028,
+      975
+    ],
+    "category": "Text",
+    "text": "1.48. Ta có: $\\bar{C}(x) = \\frac{C(x)}{x} = \\frac{800}{x} + 0,04 + 0,0002x$."
+  },
+  {
+    "bbox": [
+      178,
+      1002,
+      1548,
+      1162
+    ],
+    "category": "Text",
+    "text": "Suy ra, $\\bar{C}'(x) = -\\frac{800}{x^2} + 0,0002 = \\frac{0,0002x^2 - 800}{x^2}$; $\\bar{C}'(x) = 0 \\Leftrightarrow x = 2000$ (do $x > 0$)."
+  },
+  {
+    "bbox": [
+      178,
+      1175,
+      687,
+      1226
+    ],
+    "category": "Text",
+    "text": "Bảng biến thiên của hàm số:"
+  },
+  {
+    "bbox": [
+      326,
+      1242,
+      1355,
+      1576
+    ],
+    "category": "Table",
+    "text": "<table><tr><td>x</td><td>0</td><td>2 000</td><td>+∞</td></tr><tr><td>С'</td><td>-</td><td>0</td><td>+</td></tr><tr><td>С</td><td>+∞</td><td>0,84</td><td>+∞</td></tr></table>"
+  },
+  {
+    "bbox": [
+      172,
+      1591,
+      1559,
+      1696
+    ],
+    "category": "Text",
+    "text": "Từ bảng biến thiên suy ra với mức sản xuất là 2 000 thì chi phí trung bình cho mỗi đơn vị hàng hoá là nhỏ nhất."
+  },
+  {
+    "bbox": [
+      120,
+      1713,
+      1559,
+      1934
+    ],
+    "category": "Text",
+    "text": "1.49. a) Khi chi phí trung bình nhỏ nhất (tức đạt cực tiểu) thì $\\bar{C}'(x) = \\frac{C'(x) \\cdot x - C(x)}{x^2} = 0$ hay $C'(x) = \\frac{C(x)}{x}$, nói cách khác là chi phí biên bằng chi phí trung bình."
+  },
+  {
+    "bbox": [
+      166,
+      1951,
+      1557,
+      2174
+    ],
+    "category": "Text",
+    "text": "b) (i) Ta có hàm chi phí trung bình là $\\bar{C}(x) = \\frac{C(x)}{x} = \\frac{16\\,000}{x} + 200 + 4x^{\\frac{1}{2}}$; hàm chi phí biên là $C'(x) = 200 + 6x^{\\frac{1}{2}}$."
+  },
+  {
+    "bbox": [
+      116,
+      2253,
+      161,
+      2289
+    ],
+    "category": "Page-footer",
+    "text": "96"
+  }
+]

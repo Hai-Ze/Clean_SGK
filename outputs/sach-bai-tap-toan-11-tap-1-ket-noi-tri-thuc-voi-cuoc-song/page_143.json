@@ -1,0 +1,250 @@
+[
+  {
+    "bbox": [
+      126,
+      133,
+      713,
+      243
+    ],
+    "category": "List-item",
+    "text": "4.44. (H.4.68) a) Vì đường thẳng $MN$ là phương chiếu nên hình chiếu $M'$ của $M$ trùng với hình chiếu $N'$ của $N$."
+  },
+  {
+    "bbox": [
+      126,
+      254,
+      713,
+      541
+    ],
+    "category": "List-item",
+    "text": "b) Vì $M$ là trung điểm của $AB$ nên theo tính chất của phép chiếu song song suy ra $M'$ là trung điểm của $A'B'$. Tương tự có $N'$ là trung điểm của $C'D'$. Vì $M'$ trùng $N'$ nên tức giác tạo bởi bốn điểm $A', B', C', D'$ có các đường chéo đi qua trung điểm của mỗi đường, suy ra tức giác đó là hình bình hành."
+  },
+  {
+    "bbox": [
+      731,
+      133,
+      1264,
+      606
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      929,
+      625,
+      1068,
+      656
+    ],
+    "category": "Caption",
+    "text": "Hình 4.68"
+  },
+  {
+    "bbox": [
+      126,
+      690,
+      1256,
+      731
+    ],
+    "category": "List-item",
+    "text": "4.45. Học sinh tự thực hiện. Đáy của hình chóp cần có hình biểu diễn là hình bình hành."
+  },
+  {
+    "bbox": [
+      126,
+      745,
+      363,
+      777
+    ],
+    "category": "List-item",
+    "text": "4.46. Hình 4.31c."
+  },
+  {
+    "bbox": [
+      126,
+      794,
+      1264,
+      975
+    ],
+    "category": "List-item",
+    "text": "4.47. Gọi $d$ là đường thẳng song song với ba chiếc gây và ($P$) là mặt sàn. Khi đó ba đầu gây trên sàn chính là hình chiếu của ba đầu gây trên tường qua phép chiếu lên mặt phẳng ($P$) theo phương $d$. Vì phép chiếu song song bảo toàn tính thẳng hàng của các điểm nên nếu ba đầu gây trên tường thẳng hàng thì ba đầu gây trên sàn cũng thẳng hàng."
+  },
+  {
+    "bbox": [
+      409,
+      1006,
+      980,
+      1063
+    ],
+    "category": "Section-header",
+    "text": "BÀI TẬP CUỐI CHƯƠNG IV"
+  },
+  {
+    "bbox": [
+      126,
+      1094,
+      386,
+      1137
+    ],
+    "category": "Section-header",
+    "text": "A. TRẮC NGHIỆM"
+  },
+  {
+    "bbox": [
+      221,
+      1155,
+      331,
+      1186
+    ],
+    "category": "List-item",
+    "text": "4.48. D."
+  },
+  {
+    "bbox": [
+      438,
+      1155,
+      548,
+      1186
+    ],
+    "category": "List-item",
+    "text": "4.49. D."
+  },
+  {
+    "bbox": [
+      654,
+      1155,
+      763,
+      1186
+    ],
+    "category": "List-item",
+    "text": "4.50. A."
+  },
+  {
+    "bbox": [
+      872,
+      1155,
+      978,
+      1186
+    ],
+    "category": "List-item",
+    "text": "4.51. B."
+  },
+  {
+    "bbox": [
+      1089,
+      1155,
+      1195,
+      1186
+    ],
+    "category": "List-item",
+    "text": "4.52. B."
+  },
+  {
+    "bbox": [
+      221,
+      1200,
+      331,
+      1231
+    ],
+    "category": "List-item",
+    "text": "4.53. C."
+  },
+  {
+    "bbox": [
+      438,
+      1200,
+      548,
+      1231
+    ],
+    "category": "List-item",
+    "text": "4.54. A."
+  },
+  {
+    "bbox": [
+      654,
+      1200,
+      763,
+      1231
+    ],
+    "category": "List-item",
+    "text": "4.55. D."
+  },
+  {
+    "bbox": [
+      872,
+      1200,
+      978,
+      1231
+    ],
+    "category": "List-item",
+    "text": "4.56. B."
+  },
+  {
+    "bbox": [
+      126,
+      1249,
+      306,
+      1290
+    ],
+    "category": "Section-header",
+    "text": "B. TỰ LUẬN"
+  },
+  {
+    "bbox": [
+      141,
+      1306,
+      811,
+      1416
+    ],
+    "category": "List-item",
+    "text": "4.57. (H.4.69) a) Gọi $O$ là giao điểm của hai đường thẳng $AD$ và $BE$ thì $SO$ là giao tuyến của hai mặt phẳng ($SAD$) và ($SBE$)."
+  },
+  {
+    "bbox": [
+      180,
+      1416,
+      811,
+      1532
+    ],
+    "category": "List-item",
+    "text": "b) Vì $AB \\parallel DE$ nên giao tuyến của hai mặt phẳng ($SAB$) và ($SDE$) là đường thẳng $m$ đi qua $S$ và song song với $AB$."
+  },
+  {
+    "bbox": [
+      180,
+      1534,
+      811,
+      1765
+    ],
+    "category": "List-item",
+    "text": "c) Gọi $d$ là giao tuyến của hai mặt phẳng ($SAE$) và ($SBC$) thì $d \\parallel AE$. Vì $d$ nằm trong mặt phẳng ($SBC$) nên $AE \\parallel (SBC)$. Miets phẳng ($SBC$) song song với đường thẳng $AE$ nằm trong mặt phẳng ($ABCDE$) nên giao tuyến $BC$ của hai mặt phẳng đó song song với $AE$."
+  },
+  {
+    "bbox": [
+      875,
+      1303,
+      1233,
+      1694
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      1001,
+      1711,
+      1139,
+      1742
+    ],
+    "category": "Caption",
+    "text": "Hình 4.69"
+  },
+  {
+    "bbox": [
+      126,
+      1823,
+      178,
+      1851
+    ],
+    "category": "Page-footer",
+    "text": "142"
+  }
+]

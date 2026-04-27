@@ -1,0 +1,102 @@
+[
+  {
+    "bbox": [
+      193,
+      153,
+      1499,
+      250
+    ],
+    "category": "List-item",
+    "text": "a) Hãy ghép nhóm dãy số liệu trên thành các nhóm có độ dài bằng nhau với nhóm đâu tiên là [40; 50)."
+  },
+  {
+    "bbox": [
+      193,
+      273,
+      1499,
+      370
+    ],
+    "category": "List-item",
+    "text": "b) Tính khoảng biến thiên, khoảng tức phân vị của mẫu số liệu gốc và mẫu số liệu ghép nhóm thu được ở câu a. Giá trị nào là giá trị chính xác? Giá trị nào là giá trị xấp xỉ?"
+  },
+  {
+    "bbox": [
+      151,
+      395,
+      1473,
+      439
+    ],
+    "category": "Section-header",
+    "text": "3.2. Thu nhập theo tháng (đơn vị: triệu đồng) của người lao động ở hai nhà máy như sau:"
+  },
+  {
+    "bbox": [
+      193,
+      463,
+      1496,
+      695
+    ],
+    "category": "Table",
+    "text": "<table><thead><tr><th>Thu nhập</th><th>[5; 8)</th><th>[8; 11)</th><th>[11; 14)</th><th>[14; 17)</th><th>[17; 20)</th></tr></thead><tbody><tr><td>Số người của nhà máy A</td><td>20</td><td>35</td><td>45</td><td>35</td><td>20</td></tr><tr><td>Số người của nhà máy B</td><td>17</td><td>23</td><td>30</td><td>23</td><td>17</td></tr></tbody></table>"
+  },
+  {
+    "bbox": [
+      193,
+      738,
+      1499,
+      879
+    ],
+    "category": "Text",
+    "text": "Tính mức thu nhập trung bình của người lao động ở hai nhà máy trên. Dựa vào khoảng tức phân vị, hãy xác định xem mức thu nhập của người lao động ở nhà máy nào biến động nhiều hơn."
+  },
+  {
+    "bbox": [
+      151,
+      908,
+      1196,
+      952
+    ],
+    "category": "Section-header",
+    "text": "3.3. Bảng sau đây cho biết chiều cao của các học sinh lớp 12A và 12B."
+  },
+  {
+    "bbox": [
+      193,
+      976,
+      1496,
+      1289
+    ],
+    "category": "Table",
+    "text": "<table><thead><tr><th>Chiều cao (cm)</th><th>[145; 150)</th><th>[150; 155)</th><th>[155; 160)</th><th>[160; 165)</th><th>[165; 170)</th><th>[170; 175)</th></tr></thead><tbody><tr><td>Số học sinh của lớp 12A</td><td>1</td><td>0</td><td>15</td><td>12</td><td>10</td><td>5</td></tr><tr><td>Số học sinh của lớp 12B</td><td>0</td><td>0</td><td>17</td><td>10</td><td>9</td><td>6</td></tr></tbody></table>"
+  },
+  {
+    "bbox": [
+      193,
+      1329,
+      1499,
+      1425
+    ],
+    "category": "List-item",
+    "text": "a) Tìm khoảng biến thiên, khoảng tức phân vị cho các mẫu số liệu ghép nhóm về chiều cao của học sinh lớp 12A, 12B."
+  },
+  {
+    "bbox": [
+      193,
+      1449,
+      1499,
+      1546
+    ],
+    "category": "List-item",
+    "text": "b) Để so sánh độ phân tán về chiều cao của học sinh hai lớp này ta nên dùng khoảng biến thiên hay khoảng tức phân vị? Vì sao?"
+  },
+  {
+    "bbox": [
+      1510,
+      2211,
+      1550,
+      2244
+    ],
+    "category": "Page-footer",
+    "text": "79"
+  }
+]

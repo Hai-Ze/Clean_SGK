@@ -1,0 +1,142 @@
+[
+  {
+    "bbox": [
+      127,
+      139,
+      1014,
+      303
+    ],
+    "category": "Formula",
+    "text": "$$\n5.3. \\text{Ta có } u_n = \\frac{1+a+a^2+\\cdots+a^n}{1+b+b^2+\\cdots+b^n} = \\frac{\\frac{1-a^{n+1}}{1-a}}{\\frac{1-b^{n+1}}{1-b}} = \\frac{1-b}{1-a} \\cdot \\frac{1-a^{n+1}}{1-b^{n+1}}.\n$$"
+  },
+  {
+    "bbox": [
+      167,
+      313,
+      485,
+      388
+    ],
+    "category": "Formula",
+    "text": "$$\n\\text{Do đó } \\lim_{n \\to +\\infty} u_n = \\frac{1-b}{1-a}.\n$$"
+  },
+  {
+    "bbox": [
+      127,
+      415,
+      948,
+      500
+    ],
+    "category": "Formula",
+    "text": "$$\n5.4. \\text{Ta có } \\lim_{n \\to +\\infty} \\frac{1+3+5+\\cdots+(2n-1)}{n^2+2n} = \\lim_{n \\to +\\infty} \\frac{n^2}{n^2+2n} = 1.\n$$"
+  },
+  {
+    "bbox": [
+      127,
+      522,
+      1201,
+      595
+    ],
+    "category": "Text",
+    "text": "5.5. Ta thấy $S$ là tổng của cấp số nhân lùi vô hạn ($u_n$) với $u_1 = -1$ và $q = -\\frac{1}{5}$."
+  },
+  {
+    "bbox": [
+      167,
+      605,
+      254,
+      637
+    ],
+    "category": "Text",
+    "text": "Do đó"
+  },
+  {
+    "bbox": [
+      603,
+      650,
+      827,
+      762
+    ],
+    "category": "Formula",
+    "text": "$$\nS = \\frac{-1}{1 + \\frac{1}{5}} = -\\frac{5}{6}.\n$$"
+  },
+  {
+    "bbox": [
+      127,
+      789,
+      1157,
+      938
+    ],
+    "category": "Formula",
+    "text": "$$\n5.6. \\text{a) } 1,(03) = 1 + \\frac{3}{100} + \\frac{3}{100^2} + \\cdots + \\frac{3}{100^n} + \\cdots = 1 + \\frac{\\frac{3}{100}}{1 - \\frac{1}{100}} = 1\\frac{3}{99} = \\frac{102}{99}.\n$$"
+  },
+  {
+    "bbox": [
+      167,
+      985,
+      1164,
+      1134
+    ],
+    "category": "Formula",
+    "text": "$$\n\\text{b) } 3,(23) = 3 + \\frac{23}{100} + \\frac{23}{100^2} + \\cdots + \\frac{23}{100^n} + \\cdots = 3 + \\frac{\\frac{23}{100}}{1 - \\frac{1}{100}} = 3\\frac{23}{99} = \\frac{320}{99}.\n$$"
+  },
+  {
+    "bbox": [
+      127,
+      1156,
+      1128,
+      1243
+    ],
+    "category": "Formula",
+    "text": "$$\n5.7. \\text{Ta có } |u_n| = \\frac{|\\cos n|}{n^2} \\le \\frac{1}{n^2}. \\text{ Do } \\frac{1}{n^2} \\to 0 \\text{ khi } n \\to +\\infty \\text{ nên } \\lim_{n \\to +\\infty} u_n = 0.\n$$"
+  },
+  {
+    "bbox": [
+      127,
+      1264,
+      1263,
+      1338
+    ],
+    "category": "Text",
+    "text": "5.8. Theo cách xác định tam giác $A_2B_2C_2$, ta có $s_2 = \\frac{1}{4}s_1$. Tương tự, $s_3 = \\frac{1}{4}s_2, \\dots$,"
+  },
+  {
+    "bbox": [
+      171,
+      1345,
+      766,
+      1434
+    ],
+    "category": "Formula",
+    "text": "$$\ns_n = \\frac{1}{4}s_{n-1}. \\text{ Vậy } s_n = \\left(\\frac{1}{4}\\right)^{n-1}s_1 = 3\\left(\\frac{1}{4}\\right)^{n-1}.\n$$"
+  },
+  {
+    "bbox": [
+      167,
+      1447,
+      717,
+      1559
+    ],
+    "category": "Formula",
+    "text": "$$\n\\text{Từ đó } s_1 + s_2 + \\cdots + s_n + \\cdots = \\frac{3}{1 - \\frac{1}{4}} = 4.\n$$"
+  },
+  {
+    "bbox": [
+      127,
+      1584,
+      1147,
+      1744
+    ],
+    "category": "Formula",
+    "text": "$$\n5.9. \\text{Ta có } v_n = \\frac{2}{3^n}. \\text{ Do vậy } v_1 + v_2 + \\cdots + v_n = 2\\left(\\frac{1 - \\frac{1}{3^{n+1}}}{1 - \\frac{1}{3}}\\right) = 3\\left(1 - \\frac{1}{3^{n+1}}\\right).\n$$"
+  },
+  {
+    "bbox": [
+      130,
+      1823,
+      178,
+      1850
+    ],
+    "category": "Page-footer",
+    "text": "146"
+  }
+]

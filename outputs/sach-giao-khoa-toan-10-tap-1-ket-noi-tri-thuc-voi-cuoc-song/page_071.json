@@ -1,0 +1,318 @@
+[
+  {
+    "bbox": [
+      146,
+      207,
+      182,
+      246
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      182,
+      207,
+      1034,
+      290
+    ],
+    "category": "Text",
+    "text": "Luyên tập 4. Cho tam giác ABC với $A(-1; 2)$, $B(8; -1)$, $C(8; 8)$. Gọi $H$ là trực tâm của tam giác."
+  },
+  {
+    "bbox": [
+      182,
+      301,
+      870,
+      350
+    ],
+    "category": "List-item",
+    "text": "a) Chứng minh rằng $\\overline{AH} \\cdot \\overline{BC} = \\vec{0}$ và $\\overline{BH} \\cdot \\overline{CA} = \\vec{0}$."
+  },
+  {
+    "bbox": [
+      182,
+      368,
+      473,
+      408
+    ],
+    "category": "List-item",
+    "text": "b) Tìm toạ độ của $H$."
+  },
+  {
+    "bbox": [
+      182,
+      428,
+      487,
+      469
+    ],
+    "category": "List-item",
+    "text": "c) Giải tam giác ABC."
+  },
+  {
+    "bbox": [
+      1003,
+      192,
+      1445,
+      484
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      1117,
+      477,
+      1246,
+      507
+    ],
+    "category": "Caption",
+    "text": "Hình 4.45"
+  },
+  {
+    "bbox": [
+      143,
+      545,
+      182,
+      584
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      182,
+      540,
+      1464,
+      631
+    ],
+    "category": "Text",
+    "text": "Vận dụng. Một lực $\\vec{F}$ không đổi tác động vào một vật và điểm đặt của lực chuyển động thẳng từ $A$ đến $B$. Lực $\\vec{F}$ được phân tích thành hai lực thành phần là $\\vec{F}_1$ và $\\vec{F}_2$ ($\\vec{F} = \\vec{F}_1 + \\vec{F}_2$)."
+  },
+  {
+    "bbox": [
+      182,
+      641,
+      974,
+      771
+    ],
+    "category": "List-item",
+    "text": "a) Dựa vào tính chất của tích vô hướng, hãy giải thích vì sao công sinh bởi lực $\\vec{F}$ (đã được đề cập ở trên) bằng tổng của các công sinh bởi các lực $\\vec{F}_1$ và $\\vec{F}_2$."
+  },
+  {
+    "bbox": [
+      182,
+      779,
+      974,
+      956
+    ],
+    "category": "List-item",
+    "text": "b) Giả sử các lực thành phần $\\vec{F}_1$, $\\vec{F}_2$ tương ứng cùng phương, vuông góc với phương chuyển động của vật. Hãy tìm mối quan hệ giữa các công sinh bởi lực $\\vec{F}$ và lực $\\vec{F}_1$."
+  },
+  {
+    "bbox": [
+      1052,
+      690,
+      1466,
+      854
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      1187,
+      895,
+      1314,
+      926
+    ],
+    "category": "Caption",
+    "text": "Hình 4.46"
+  },
+  {
+    "bbox": [
+      182,
+      1027,
+      335,
+      1081
+    ],
+    "category": "Section-header",
+    "text": "BÀI TẬP"
+  },
+  {
+    "bbox": [
+      182,
+      1111,
+      1458,
+      1156
+    ],
+    "category": "Text",
+    "text": "4.21. Trong mặt phẳng toạ độ Oxy, hãy tính góc giữa hai vecto $\\vec{a}$ và $\\vec{b}$ trong mỗi trường hợp sau:"
+  },
+  {
+    "bbox": [
+      221,
+      1160,
+      530,
+      1207
+    ],
+    "category": "Formula",
+    "text": "a) $\\vec{a} = (-3; 1)$, $\\vec{b} = (2; 6)$;"
+  },
+  {
+    "bbox": [
+      693,
+      1160,
+      983,
+      1207
+    ],
+    "category": "Formula",
+    "text": "b) $\\vec{a} = (3; 1)$, $\\vec{b} = (2; 4)$;"
+  },
+  {
+    "bbox": [
+      1073,
+      1160,
+      1446,
+      1207
+    ],
+    "category": "Formula",
+    "text": "c) $\\vec{a} = (-\\sqrt{2}; 1)$, $\\vec{b} = (2; -\\sqrt{2})$."
+  },
+  {
+    "bbox": [
+      182,
+      1221,
+      634,
+      1263
+    ],
+    "category": "Text",
+    "text": "4.22. Tìm điều kiện của $\\vec{u}, \\vec{v}$ để:"
+  },
+  {
+    "bbox": [
+      221,
+      1275,
+      428,
+      1338
+    ],
+    "category": "Formula",
+    "text": "a) $\\vec{u} \\cdot \\vec{v} = |\\vec{u}| \\cdot |\\vec{v}|$;"
+  },
+  {
+    "bbox": [
+      697,
+      1275,
+      932,
+      1338
+    ],
+    "category": "Formula",
+    "text": "b) $\\vec{u} \\cdot \\vec{v} = -|\\vec{u}| \\cdot |\\vec{v}|$."
+  },
+  {
+    "bbox": [
+      182,
+      1342,
+      1460,
+      1426
+    ],
+    "category": "Text",
+    "text": "4.23. Trong mặt phẳng toạ độ Oxy, cho hai điểm $A(1; 2)$, $B(-4; 3)$. Gọi $M(t; 0)$ là một điểm thuộc trục hoành."
+  },
+  {
+    "bbox": [
+      221,
+      1443,
+      558,
+      1487
+    ],
+    "category": "List-item",
+    "text": "a) Tính $\\overline{AM} \\cdot \\overline{BM}$ theo $t$."
+  },
+  {
+    "bbox": [
+      221,
+      1493,
+      541,
+      1539
+    ],
+    "category": "List-item",
+    "text": "b) Tìm $t$ để $\\overline{AMB} = 90^\\circ$."
+  },
+  {
+    "bbox": [
+      182,
+      1557,
+      1458,
+      1601
+    ],
+    "category": "Text",
+    "text": "4.24. Trong mặt phẳng toạ độ Oxy, cho ba điểm không thẳng hàng $A(-4; 1)$, $B(2; 4)$, $C(2; -2)$."
+  },
+  {
+    "bbox": [
+      221,
+      1619,
+      527,
+      1659
+    ],
+    "category": "List-item",
+    "text": "a) Giải tam giác ABC."
+  },
+  {
+    "bbox": [
+      221,
+      1663,
+      837,
+      1703
+    ],
+    "category": "List-item",
+    "text": "b) Tìm toạ độ trực tâm $H$ của tam giác ABC."
+  },
+  {
+    "bbox": [
+      182,
+      1719,
+      918,
+      1762
+    ],
+    "category": "Text",
+    "text": "4.25. Chứng minh rằng với mọi tam giác ABC, ta có:"
+  },
+  {
+    "bbox": [
+      611,
+      1778,
+      1075,
+      1859
+    ],
+    "category": "Formula",
+    "text": "$$\nS_{ABC} = \\frac{1}{2} \\sqrt{\\overline{AB}^2 \\cdot \\overline{AC}^2 - (\\overline{AB} \\cdot \\overline{AC})^2}.\n$$"
+  },
+  {
+    "bbox": [
+      182,
+      1875,
+      1321,
+      1918
+    ],
+    "category": "Text",
+    "text": "4.26. Cho tam giác ABC có trọng tâm $G$. Chứng minh rằng với mọi điểm $M$, ta có:"
+  },
+  {
+    "bbox": [
+      554,
+      1934,
+      1194,
+      1973
+    ],
+    "category": "Formula",
+    "text": "$$\nMA^2 + MB^2 + MC^2 = 3MG^2 + GA^2 + GB^2 + GC^2.\n$$"
+  },
+  {
+    "bbox": [
+      130,
+      2153,
+      169,
+      2185
+    ],
+    "category": "Page-footer",
+    "text": "70"
+  }
+]

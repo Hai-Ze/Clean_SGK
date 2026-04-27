@@ -1,0 +1,142 @@
+[
+  {
+    "bbox": [
+      171,
+      220,
+      265,
+      257
+    ],
+    "category": "Page-header",
+    "text": "BÀI 4."
+  },
+  {
+    "bbox": [
+      338,
+      230,
+      1172,
+      284
+    ],
+    "category": "Page-header",
+    "text": "PHƯƠNG TRÌNH LƯỢNG GIÁC CƠ BẢN"
+  },
+  {
+    "bbox": [
+      129,
+      338,
+      321,
+      375
+    ],
+    "category": "Text",
+    "text": "1.25. a) Ta có"
+  },
+  {
+    "bbox": [
+      171,
+      381,
+      1239,
+      661
+    ],
+    "category": "Formula",
+    "text": "$$ \\begin{aligned} 2\\sin\\left(\\frac{x}{3} + 15^{\\circ}\\right) + \\sqrt{2} = 0 &\\Leftrightarrow \\sin\\left(\\frac{x}{3} + 15^{\\circ}\\right) = -\\frac{\\sqrt{2}}{2} \\Leftrightarrow \\\\ &\\Leftrightarrow \\begin{cases} \\frac{x}{3} + 15^{\\circ} = -45^{\\circ} + k360^{\\circ} \\\\ \\frac{x}{3} + 15^{\\circ} = 225^{\\circ} + k360^{\\circ} \\end{cases} \\\\ &\\Leftrightarrow \\begin{cases} x = -180^{\\circ} + k1080^{\\circ} \\\\ x = 630^{\\circ} + k1080^{\\circ} \\end{cases} \\quad (k \\in \\mathbb{Z}). \\end{aligned} $$"
+  },
+  {
+    "bbox": [
+      166,
+      675,
+      1163,
+      757
+    ],
+    "category": "Formula",
+    "text": "$$ \\text{b) Ta có } \\cos\\left(2x + \\frac{\\pi}{5}\\right) = -1 \\Leftrightarrow 2x + \\frac{\\pi}{5} = \\pi + k2\\pi \\Leftrightarrow x = \\frac{2\\pi}{5} + k\\pi \\quad (k \\in \\mathbb{Z}). $$"
+  },
+  {
+    "bbox": [
+      166,
+      769,
+      1067,
+      946
+    ],
+    "category": "Formula",
+    "text": "$$ \\begin{aligned} \\text{c) Ta có } 3 \\tan 2x + \\sqrt{3} = 0 &\\Leftrightarrow \\tan 2x = -\\frac{\\sqrt{3}}{3} \\Leftrightarrow \\tan 2x = \\tan\\left(-\\frac{\\pi}{6}\\right) \\\\ &\\Leftrightarrow 2x = -\\frac{\\pi}{6} + k\\pi \\Leftrightarrow x = -\\frac{\\pi}{12} + k\\frac{\\pi}{2} \\quad (k \\in \\mathbb{Z}). \\end{aligned} $$"
+  },
+  {
+    "bbox": [
+      166,
+      966,
+      1237,
+      1097
+    ],
+    "category": "Formula",
+    "text": "$$ \\begin{aligned} \\text{d) Ta có } \\cot(2x - 3) = \\cot 15^{\\circ} &\\Leftrightarrow \\cot(2x - 3) = \\cot\\frac{\\pi}{12} \\Leftrightarrow 2x - 3 = \\frac{\\pi}{12} + k\\pi \\Leftrightarrow x = \\frac{3}{2} + \\frac{\\pi}{24} + k\\frac{\\pi}{2} \\quad (k \\in \\mathbb{Z}). \\end{aligned} $$"
+  },
+  {
+    "bbox": [
+      129,
+      1118,
+      321,
+      1155
+    ],
+    "category": "Text",
+    "text": "1.26. a) Ta có"
+  },
+  {
+    "bbox": [
+      171,
+      1163,
+      1187,
+      1297
+    ],
+    "category": "Formula",
+    "text": "$$ \\begin{aligned} \\sin(2x + 15^{\\circ}) + \\cos(2x - 15^{\\circ}) = 0 &\\Leftrightarrow \\sin(2x + 15^{\\circ}) = -\\cos(2x - 15^{\\circ}) \\\\ &\\Leftrightarrow \\sin(2x + 15^{\\circ}) = \\sin[-90^{\\circ} + (2x - 15^{\\circ})]. \\end{aligned} $$"
+  },
+  {
+    "bbox": [
+      166,
+      1316,
+      1194,
+      1505
+    ],
+    "category": "Formula",
+    "text": "$$ \\begin{aligned} \\text{Vậy phương trình đã cho tương đương với } \\sin(2x + 15^{\\circ}) = \\sin(2x - 105^{\\circ}) & \\\\ \\Leftrightarrow \\begin{cases} 2x + 15^{\\circ} = 2x - 105^{\\circ} + k360^{\\circ} \\\\ 2x + 15^{\\circ} = 180^{\\circ} - (2x - 105^{\\circ}) + k360^{\\circ} \\end{cases} &\\Leftrightarrow \\begin{cases} 120^{\\circ} = k360^{\\circ} \\\\ x = 67,5^{\\circ} + k90^{\\circ} \\end{cases} \\quad (k \\in \\mathbb{Z}). \\end{aligned} $$"
+  },
+  {
+    "bbox": [
+      166,
+      1527,
+      721,
+      1566
+    ],
+    "category": "Formula",
+    "text": "$$ \\text{Không xảy ra trường hợp } 120^{\\circ} = k360^{\\circ}. $$"
+  },
+  {
+    "bbox": [
+      166,
+      1582,
+      1036,
+      1624
+    ],
+    "category": "Formula",
+    "text": "$$ \\text{Vậy phương trình đã cho có nghiệm } x = 67,5^{\\circ} + k90^{\\circ} \\quad (k \\in \\mathbb{Z}). $$"
+  },
+  {
+    "bbox": [
+      166,
+      1641,
+      1253,
+      1728
+    ],
+    "category": "Formula",
+    "text": "$$ \\text{b) Ta có } \\cos\\left(2x + \\frac{\\pi}{5}\\right) + \\cos\\left(3x - \\frac{\\pi}{6}\\right) = 0 \\Leftrightarrow \\cos\\left(2x + \\frac{\\pi}{5}\\right) = \\cos\\left[\\pi - \\left(3x - \\frac{\\pi}{6}\\right)\\right]. $$"
+  },
+  {
+    "bbox": [
+      129,
+      1823,
+      178,
+      1850
+    ],
+    "category": "Page-footer",
+    "text": "102"
+  }
+]

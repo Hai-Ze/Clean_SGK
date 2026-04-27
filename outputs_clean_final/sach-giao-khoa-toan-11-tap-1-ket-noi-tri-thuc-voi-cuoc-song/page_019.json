@@ -1,0 +1,232 @@
+[
+  {
+    "bbox": [
+      150,
+      158,
+      217,
+      192
+    ],
+    "category": "Section-header",
+    "text": "Giải"
+  },
+  {
+    "bbox": [
+      150,
+      192,
+      1492,
+      287
+    ],
+    "category": "Formula",
+    "text": "$$ a) \\cos 75^{\\circ} = \\cos(45^{\\circ} + 30^{\\circ}) = \\cos 45^{\\circ} \\cos 30^{\\circ} - \\sin 45^{\\circ} \\sin 30^{\\circ} = \\frac{\\sqrt{2}}{2} \\cdot \\frac{\\sqrt{3}}{2} - \\frac{\\sqrt{2}}{2} \\cdot \\frac{1}{2} = \\frac{\\sqrt{6} - \\sqrt{2}}{4}. $$"
+  },
+  {
+    "bbox": [
+      150,
+      311,
+      1163,
+      465
+    ],
+    "category": "Formula",
+    "text": "$$ b) \\tan \\frac{\\pi}{12} = \\tan \\left( \\frac{\\pi}{3} - \\frac{\\pi}{4} \\right) = \\frac{\\tan \\frac{\\pi}{3} - \\tan \\frac{\\pi}{4}}{1 + \\tan \\frac{\\pi}{3} \\cdot \\tan \\frac{\\pi}{4}} = \\frac{\\sqrt{3} - 1}{1 + \\sqrt{3}} = \\frac{(\\sqrt{3} - 1)^2}{3 - 1} = 2 - \\sqrt{3}. $$"
+  },
+  {
+    "bbox": [
+      107,
+      477,
+      959,
+      566
+    ],
+    "category": "Text",
+    "text": "Ví dụ 2. Chứng minh rằng $\\sin x + \\cos x = \\sqrt{2} \\sin \\left( x + \\frac{\\pi}{4} \\right)$."
+  },
+  {
+    "bbox": [
+      150,
+      575,
+      217,
+      609
+    ],
+    "category": "Section-header",
+    "text": "Giải"
+  },
+  {
+    "bbox": [
+      150,
+      631,
+      233,
+      665
+    ],
+    "category": "Text",
+    "text": "Ta có"
+  },
+  {
+    "bbox": [
+      150,
+      671,
+      1450,
+      774
+    ],
+    "category": "Formula",
+    "text": "$$ \\sqrt{2} \\sin \\left( x + \\frac{\\pi}{4} \\right) = \\sqrt{2} \\left( \\sin x \\cos \\frac{\\pi}{4} + \\cos x \\sin \\frac{\\pi}{4} \\right) = \\sqrt{2} \\left( \\sin x \\cdot \\frac{\\sqrt{2}}{2} + \\cos x \\cdot \\frac{\\sqrt{2}}{2} \\right) = \\sin x + \\cos x. $$"
+  },
+  {
+    "bbox": [
+      150,
+      776,
+      587,
+      820
+    ],
+    "category": "Text",
+    "text": "Đằng thức được chứng minh."
+  },
+  {
+    "bbox": [
+      107,
+      833,
+      593,
+      878
+    ],
+    "category": "Text",
+    "text": "Lpolation 1. Chứng minh rằng:"
+  },
+  {
+    "bbox": [
+      150,
+      896,
+      618,
+      984
+    ],
+    "category": "Formula",
+    "text": "$$ a) \\sin x - \\cos x = \\sqrt{2} \\sin \\left( x - \\frac{\\pi}{4} \\right); $$"
+  },
+  {
+    "bbox": [
+      150,
+      992,
+      995,
+      1081
+    ],
+    "category": "Formula",
+    "text": "$$ b) \\tan \\left( \\frac{\\pi}{4} - x \\right) = \\frac{1 - \\tan x}{1 + \\tan x} \\quad \\left( x \\neq \\frac{\\pi}{2} + k\\pi, x \\neq \\frac{3\\pi}{4} + k\\pi, k \\in \\mathbb{Z} \\right). $$"
+  },
+  {
+    "bbox": [
+      107,
+      1111,
+      892,
+      1156
+    ],
+    "category": "Text",
+    "text": "Vận dụng 1."
+  },
+  {
+    "bbox": [
+      150,
+      1231,
+      637,
+      1281
+    ],
+    "category": "Section-header",
+    "text": "2. CÔNG THỨC NHÂN ĐÔI"
+  },
+  {
+    "bbox": [
+      107,
+      1316,
+      704,
+      1360
+    ],
+    "category": "Text",
+    "text": "H02. Xây dựng công thức nhân đối"
+  },
+  {
+    "bbox": [
+      150,
+      1372,
+      1338,
+      1416
+    ],
+    "category": "Text",
+    "text": "Lấy $b = a$ trong các công thức cộng, hãy tìm công thức tính: $\\sin 2a$; $\\cos 2a$; $\\tan 2a$."
+  },
+  {
+    "bbox": [
+      436,
+      1471,
+      721,
+      1506
+    ],
+    "category": "Formula",
+    "text": "$$ \\sin 2a = 2 \\sin a \\cos a $$"
+  },
+  {
+    "bbox": [
+      436,
+      1518,
+      1143,
+      1560
+    ],
+    "category": "Formula",
+    "text": "$$ \\cos 2a = \\cos^2 a - \\sin^2 a = 2 \\cos^2 a - 1 = 1 - 2 \\sin^2 a $$"
+  },
+  {
+    "bbox": [
+      436,
+      1572,
+      704,
+      1657
+    ],
+    "category": "Formula",
+    "text": "$$ \\tan 2a = \\frac{2 \\tan a}{1 - \\tan^2 a}. $$"
+  },
+  {
+    "bbox": [
+      107,
+      1727,
+      856,
+      1815
+    ],
+    "category": "Text",
+    "text": "Ví dụ 3. Cho $\\cos a = -\\frac{1}{3} \\left( \\frac{\\pi}{2} < a < \\pi \\right)$. Tính $\\sin 2a$."
+  },
+  {
+    "bbox": [
+      150,
+      1826,
+      217,
+      1860
+    ],
+    "category": "Section-header",
+    "text": "Giải"
+  },
+  {
+    "bbox": [
+      150,
+      1906,
+      1406,
+      2015
+    ],
+    "category": "Formula",
+    "text": "$$ \\text{Vì } \\frac{\\pi}{2} < a < \\pi \\text{ nên } \\sin a > 0. \\text{ Do đó } \\sin a = \\sqrt{1 - \\cos^2 a} = \\sqrt{1 - \\left(-\\frac{1}{3}\\right)^2} = \\sqrt{1 - \\frac{1}{9}} = \\sqrt{\\frac{8}{9}} = \\frac{2\\sqrt{2}}{3}. $$"
+  },
+  {
+    "bbox": [
+      150,
+      2041,
+      877,
+      2135
+    ],
+    "category": "Formula",
+    "text": "$$ \\text{Vậy } \\sin 2a = 2 \\sin a \\cos a = 2 \\cdot \\frac{2\\sqrt{2}}{3} \\cdot \\left(-\\frac{1}{3}\\right) = -\\frac{4\\sqrt{2}}{9}. $$"
+  },
+  {
+    "bbox": [
+      97,
+      2205,
+      134,
+      2238
+    ],
+    "category": "Page-footer",
+    "text": "18"
+  }
+]

@@ -1,0 +1,252 @@
+[
+  {
+    "bbox": [
+      177,
+      234,
+      359,
+      313
+    ],
+    "category": "Page-header",
+    "text": "Bài 24"
+  },
+  {
+    "bbox": [
+      563,
+      234,
+      1106,
+      375
+    ],
+    "category": "Page-header",
+    "text": "HOÁN VỊ, CHỈNH HỢP VÀ TỔ HỢP"
+  },
+  {
+    "bbox": [
+      260,
+      470,
+      466,
+      517
+    ],
+    "category": "Section-header",
+    "text": "THUẬT NGỮ"
+  },
+  {
+    "bbox": [
+      260,
+      527,
+      377,
+      560
+    ],
+    "category": "List-item",
+    "text": "- Hoán vị"
+  },
+  {
+    "bbox": [
+      260,
+      573,
+      410,
+      607
+    ],
+    "category": "List-item",
+    "text": "- Chỉnh hợp"
+  },
+  {
+    "bbox": [
+      260,
+      616,
+      371,
+      652
+    ],
+    "category": "List-item",
+    "text": "- Tổ hợp"
+  },
+  {
+    "bbox": [
+      652,
+      465,
+      996,
+      513
+    ],
+    "category": "Section-header",
+    "text": "KIẾN THỨC, KĨ NĂNG"
+  },
+  {
+    "bbox": [
+      652,
+      527,
+      1149,
+      566
+    ],
+    "category": "List-item",
+    "text": "- Tính số hoán vị, chỉnh hợp, tổ hợp."
+  },
+  {
+    "bbox": [
+      652,
+      577,
+      1426,
+      616
+    ],
+    "category": "List-item",
+    "text": "- Tính số hoán vị, chỉnh hợp, tổ hợp bằng máy tính cầm tay."
+  },
+  {
+    "bbox": [
+      181,
+      734,
+      1463,
+      1297
+    ],
+    "category": "Text",
+    "text": "Danh sách các cầu thủ của Đội tuyển bóng đá quốc gia tham dự một trận đấu quốc tế có 23 cầu thủ gồm 3 thủ môn, 7 hậu vệ, 8 tiền vệ và 5 tiền đạo. Huấn luyện viên rất bí mật, không cho ai biết đội hình (danh sách 11 cầu thủ) sẽ ra sân. Trong cuộc họp báo, ông chỉ tiết lộ đội sẽ đá theo sơ đồ 3 – 4 – 3 (nghĩa là 3 hậu vệ, 4 tiền vệ, 3 tiền đạo và 1 thủ môn). Đối thủ đã có danh sách 23 cầu thủ (tên và vị trí của từng cầu thủ) và rất muốn dự đoán đội hình, họ xét hết các khả năng có thể xảy ra. Hỏi nếu đối thủ đã dự đoán được trước vị trí thủ môn thì họ sẽ phải xét bao nhiêu đội hình có thể?"
+  },
+  {
+    "bbox": [
+      832,
+      776,
+      1403,
+      1137
+    ],
+    "category": "Picture",
+    "text": ""
+  },
+  {
+    "bbox": [
+      181,
+      1370,
+      362,
+      1417
+    ],
+    "category": "Section-header",
+    "text": "1. HOÁN VỊ"
+  },
+  {
+    "bbox": [
+      181,
+      1425,
+      1463,
+      1512
+    ],
+    "category": "Text",
+    "text": "HĐ1. Một nhóm gồm bốn bạn Hà, Mai, Nam, Đạt xếp thành một hàng, từ trái sang phải, để tham gia một cuộc phỏng vấn."
+  },
+  {
+    "bbox": [
+      547,
+      1537,
+      650,
+      1655
+    ],
+    "category": "Picture",
+    "text": ""
+  },
+  {
+    "bbox": [
+      576,
+      1679,
+      617,
+      1708
+    ],
+    "category": "Caption",
+    "text": "Hà"
+  },
+  {
+    "bbox": [
+      701,
+      1535,
+      808,
+      1655
+    ],
+    "category": "Picture",
+    "text": ""
+  },
+  {
+    "bbox": [
+      728,
+      1679,
+      777,
+      1708
+    ],
+    "category": "Caption",
+    "text": "Mai"
+  },
+  {
+    "bbox": [
+      853,
+      1533,
+      962,
+      1655
+    ],
+    "category": "Picture",
+    "text": ""
+  },
+  {
+    "bbox": [
+      878,
+      1679,
+      939,
+      1708
+    ],
+    "category": "Caption",
+    "text": "Nam"
+  },
+  {
+    "bbox": [
+      1000,
+      1531,
+      1107,
+      1655
+    ],
+    "category": "Picture",
+    "text": ""
+  },
+  {
+    "bbox": [
+      1043,
+      1679,
+      1088,
+      1708
+    ],
+    "category": "Caption",
+    "text": "Đạt"
+  },
+  {
+    "bbox": [
+      181,
+      1729,
+      969,
+      1771
+    ],
+    "category": "List-item",
+    "text": "a) Hãy liệt kê ba cách sắp xếp bốn bạn trên theo thứ tự."
+  },
+  {
+    "bbox": [
+      181,
+      1785,
+      1239,
+      1829
+    ],
+    "category": "List-item",
+    "text": "b) Có bao nhiêu cách sắp xếp thứ tự bốn bạn trên để tham gia phỏng vấn?"
+  },
+  {
+    "bbox": [
+      181,
+      1855,
+      1463,
+      1938
+    ],
+    "category": "Text",
+    "text": "Nhận xét. Mỗi cách sắp xếp thứ tự của bốn bạn tham gia phỏng vấn ở HĐ1 được gọi là một hoán vị của tập hợp gồm bốn bạn này. Số các hoán vị của bốn bạn ở HĐ1 là 4 · 3 · 2 · 1."
+  },
+  {
+    "bbox": [
+      130,
+      2153,
+      169,
+      2185
+    ],
+    "category": "Page-footer",
+    "text": "66"
+  }
+]

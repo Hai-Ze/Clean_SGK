@@ -1,0 +1,240 @@
+[
+  {
+    "bbox": [
+      116,
+      147,
+      308,
+      184
+    ],
+    "category": "Section-header",
+    "text": "7.53. (H.7.62)"
+  },
+  {
+    "bbox": [
+      154,
+      191,
+      658,
+      231
+    ],
+    "category": "Text",
+    "text": "a) Gọi O là giao điểm của AC và BD."
+  },
+  {
+    "bbox": [
+      154,
+      241,
+      832,
+      319
+    ],
+    "category": "Text",
+    "text": "Ta có: $AD \\perp SM$, $AD // BC$ nên $BC \\perp SM$, mà $BC \\perp SN$, suy ra $BC \\perp (SMN)$."
+  },
+  {
+    "bbox": [
+      154,
+      337,
+      488,
+      375
+    ],
+    "category": "Text",
+    "text": "Do đó $(SMN) \\perp (ABCD)$."
+  },
+  {
+    "bbox": [
+      154,
+      386,
+      832,
+      479
+    ],
+    "category": "Text",
+    "text": "b) Vì $MN$ đi qua O và $OM \\perp AD$, $SM \\perp AD$ nên $[S, AD, B] = \\overline{SMO}$, ta tính được $SM = SN = MN = a$."
+  },
+  {
+    "bbox": [
+      154,
+      491,
+      784,
+      535
+    ],
+    "category": "Text",
+    "text": "Do đó tam giác $SMN$ đều, suy ra $\\overline{SMN} = 60^\\circ$."
+  },
+  {
+    "bbox": [
+      154,
+      548,
+      441,
+      590
+    ],
+    "category": "Text",
+    "text": "Vậy $[S, AD, B] = 60^\\circ$."
+  },
+  {
+    "bbox": [
+      154,
+      611,
+      1193,
+      694
+    ],
+    "category": "Text",
+    "text": "c) Ta có: $SO = \\frac{a\\sqrt{3}}{2}$, $S_{ABCD} = a^2$, suy ra $V_{S,ABCD} = \\frac{1}{3} \\cdot S_{ABCD} \\cdot SO = \\frac{a^3\\sqrt{3}}{6}$."
+  },
+  {
+    "bbox": [
+      852,
+      171,
+      1229,
+      484
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      958,
+      478,
+      1078,
+      506
+    ],
+    "category": "Caption",
+    "text": "Hình 7.62"
+  },
+  {
+    "bbox": [
+      116,
+      717,
+      308,
+      753
+    ],
+    "category": "Section-header",
+    "text": "7.54. (H.7.63)"
+  },
+  {
+    "bbox": [
+      154,
+      762,
+      818,
+      840
+    ],
+    "category": "Text",
+    "text": "a) Kẻ $AH$ vuông góc với $BC$ tại $H$, $AK$ vuông góc với $A'H$ tại $K$ thì $AK \\perp (A'BC)$, suy ra $A'H \\perp BC$."
+  },
+  {
+    "bbox": [
+      154,
+      845,
+      818,
+      933
+    ],
+    "category": "Text",
+    "text": "Góc nhị diện $[A', BC, A]$ bằng $\\overline{AHA'}$, suy ra $\\overline{AHA'} = 45^\\circ$."
+  },
+  {
+    "bbox": [
+      154,
+      947,
+      804,
+      1027
+    ],
+    "category": "Text",
+    "text": "Theo định lí côsin, áp dụng cho tam giác $ABC$, ta có:"
+  },
+  {
+    "bbox": [
+      154,
+      1043,
+      836,
+      1143
+    ],
+    "category": "Formula",
+    "text": "$$\nBC^2 = AB^2 + AC^2 - 2 \\cdot AB \\cdot AC \\cdot \\cos \\overline{BAC} = 7a^2, \\\\ \\text{suy ra } BC = a\\sqrt{7}.\n$$"
+  },
+  {
+    "bbox": [
+      154,
+      1154,
+      242,
+      1186
+    ],
+    "category": "Text",
+    "text": "Do đó"
+  },
+  {
+    "bbox": [
+      161,
+      1197,
+      787,
+      1281
+    ],
+    "category": "Formula",
+    "text": "$$\nAH = \\frac{2 \\cdot S_{ABC}}{BC} = \\frac{AB \\cdot AC \\cdot \\sin \\overline{BAC}}{BC} = \\frac{3\\sqrt{21}}{7}a.\n$$"
+  },
+  {
+    "bbox": [
+      154,
+      1294,
+      1113,
+      1378
+    ],
+    "category": "Text",
+    "text": "Vì tam giác $AHA'$ vuông cân tại $A$ nên $AK = \\frac{A'H}{2} = \\frac{AH\\sqrt{2}}{2} = \\frac{3\\sqrt{42}}{14}a$."
+  },
+  {
+    "bbox": [
+      154,
+      1385,
+      547,
+      1467
+    ],
+    "category": "Formula",
+    "text": "$$\n\\text{Vậy } d(A, (A'BC)) = \\frac{3\\sqrt{42}}{14}a.\n$$"
+  },
+  {
+    "bbox": [
+      154,
+      1481,
+      683,
+      1522
+    ],
+    "category": "Text",
+    "text": "b) Thể tích khối lăng trụ $ABC.A'B'C'$ là"
+  },
+  {
+    "bbox": [
+      321,
+      1533,
+      836,
+      1744
+    ],
+    "category": "Formula",
+    "text": "$$\n\\begin{aligned} V_{ABC.A'B'C'} &= S_{ABC} \\cdot AA' \\\\ &= \\frac{1}{2} \\cdot AB \\cdot AC \\cdot \\sin 60^\\circ \\cdot AA' \\\\ &= \\frac{27\\sqrt{7}}{14}a^3. \\end{aligned}\n$$"
+  },
+  {
+    "bbox": [
+      861,
+      765,
+      1229,
+      1218
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      984,
+      1226,
+      1104,
+      1254
+    ],
+    "category": "Caption",
+    "text": "Hình 7.63"
+  },
+  {
+    "bbox": [
+      1182,
+      1803,
+      1226,
+      1831
+    ],
+    "category": "Page-footer",
+    "text": "101"
+  }
+]

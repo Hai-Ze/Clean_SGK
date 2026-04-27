@@ -1,0 +1,242 @@
+[
+  {
+    "bbox": [
+      104,
+      137,
+      267,
+      177
+    ],
+    "category": "Section-header",
+    "text": "C. BÀI TẬP"
+  },
+  {
+    "bbox": [
+      104,
+      195,
+      1242,
+      265
+    ],
+    "category": "List-item",
+    "text": "4.41. Cho hình lăng trụ tam giác $ABC.A'B'C'$. Gọi $M$ là điểm thuộc cạnh $BC$ sao cho $MB = 2MC$."
+  },
+  {
+    "bbox": [
+      142,
+      270,
+      1242,
+      348
+    ],
+    "category": "List-item",
+    "text": "a) Xác định hình chiếu $M'$ của $M$ qua phép chiếu song song lên mặt phẳng ($A'B'C'$) theo phương $AA'$."
+  },
+  {
+    "bbox": [
+      142,
+      352,
+      607,
+      392
+    ],
+    "category": "List-item",
+    "text": "b) Chứng minh rằng $M'B' = 2M'C'$."
+  },
+  {
+    "bbox": [
+      104,
+      406,
+      1242,
+      517
+    ],
+    "category": "List-item",
+    "text": "4.42. Cho hình lăng trụ tử giác $ABCD.A'B'C'D'$. Gọi $O$ là giao điểm của $AC$ và $BD$. Gọi $O'$ là hình chiếu của $O$ qua phép chiếu song song lên mặt phẳng ($A'B'C'D'$) theo phương $AA'$. Chứng minh rằng $O'$ là giao điểm của $A'C'$ và $B'D'$."
+  },
+  {
+    "bbox": [
+      104,
+      531,
+      984,
+      569
+    ],
+    "category": "List-item",
+    "text": "4.43. Cho hình chóp $S.ABCD$ có đáy $ABCD$ không là hình thang."
+  },
+  {
+    "bbox": [
+      142,
+      569,
+      945,
+      609
+    ],
+    "category": "List-item",
+    "text": "a) Xác định giao tuyến của hai mặt phẳng ($SAB$) và ($SCD$)."
+  },
+  {
+    "bbox": [
+      142,
+      611,
+      1242,
+      690
+    ],
+    "category": "List-item",
+    "text": "b) Xác định hình chiếu của điểm $A$ qua phép chiếu song song lên mặt phẳng ($SCD$) theo phương $SB$."
+  },
+  {
+    "bbox": [
+      104,
+      704,
+      1242,
+      849
+    ],
+    "category": "List-item",
+    "text": "4.44. Cho tử diện $ABCD$. Gọi $M, N$ lần lượt là trung điểm của các cạnh $AB, CD$ và ($P$) là mặt phẳng cố định không song song với $MN$. Gọi $A', B', C', D', M', N'$ lần lượt là hình chiếu của $A, B, C, D, M, N$ qua phép chiếu lên mặt phẳng ($P$) theo phương $MN$."
+  },
+  {
+    "bbox": [
+      142,
+      851,
+      826,
+      891
+    ],
+    "category": "List-item",
+    "text": "a) Chứng minh rằng hai điểm $M'$ và $N'$ trùng nhau."
+  },
+  {
+    "bbox": [
+      142,
+      893,
+      1199,
+      933
+    ],
+    "category": "List-item",
+    "text": "b) Chứng minh rằng bốn điểm $A', B', C', D'$ là bốn định của một hình bình hành."
+  },
+  {
+    "bbox": [
+      104,
+      947,
+      1139,
+      987
+    ],
+    "category": "List-item",
+    "text": "4.45. Vẽ hình biểu diễn của hình chóp $S.ABCD$ có đáy $ABCD$ là hình vuông."
+  },
+  {
+    "bbox": [
+      104,
+      999,
+      1242,
+      1074
+    ],
+    "category": "List-item",
+    "text": "4.46. Trong các hình sau, hình nào là hình biểu diễn của hình lăng trụ tử giác có hai đáy là hình thang?"
+  },
+  {
+    "bbox": [
+      185,
+      1077,
+      385,
+      1307
+    ],
+    "category": "Picture",
+    "text": ""
+  },
+  {
+    "bbox": [
+      272,
+      1316,
+      300,
+      1350
+    ],
+    "category": "Text",
+    "text": "a)"
+  },
+  {
+    "bbox": [
+      544,
+      1107,
+      811,
+      1307
+    ],
+    "category": "Picture",
+    "text": ""
+  },
+  {
+    "bbox": [
+      663,
+      1316,
+      691,
+      1350
+    ],
+    "category": "Text",
+    "text": "b)"
+  },
+  {
+    "bbox": [
+      624,
+      1357,
+      759,
+      1388
+    ],
+    "category": "Caption",
+    "text": "Hình 4.31"
+  },
+  {
+    "bbox": [
+      966,
+      1077,
+      1196,
+      1307
+    ],
+    "category": "Picture",
+    "text": ""
+  },
+  {
+    "bbox": [
+      1068,
+      1316,
+      1096,
+      1350
+    ],
+    "category": "Text",
+    "text": "c)"
+  },
+  {
+    "bbox": [
+      104,
+      1408,
+      715,
+      1588
+    ],
+    "category": "List-item",
+    "text": "4.47. Ba chiếc gây thẳng được đặt dựa vào tường và đối một song song với nhau (H.4.32). sao nếu ba đâu gây trên tường thẳng hàng thì ba đâu gây trên mặt sàn cũng thẳng hàng."
+  },
+  {
+    "bbox": [
+      851,
+      1402,
+      1172,
+      1666
+    ],
+    "category": "Picture",
+    "text": ""
+  },
+  {
+    "bbox": [
+      943,
+      1680,
+      1078,
+      1711
+    ],
+    "category": "Caption",
+    "text": "Hình 4.32"
+  },
+  {
+    "bbox": [
+      1206,
+      1823,
+      1238,
+      1850
+    ],
+    "category": "Page-footer",
+    "text": "71"
+  }
+]

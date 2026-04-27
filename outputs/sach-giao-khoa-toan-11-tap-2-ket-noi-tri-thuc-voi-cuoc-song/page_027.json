@@ -1,0 +1,252 @@
+[
+  {
+    "bbox": [
+      148,
+      153,
+      381,
+      202
+    ],
+    "category": "Section-header",
+    "text": "B - TỰ LUẬN"
+  },
+  {
+    "bbox": [
+      148,
+      186,
+      1323,
+      288
+    ],
+    "category": "List-item",
+    "text": "6.35. Cho $0 < a \\neq 1$. Tính giá trị của biểu thức $B = \\log_a \\left( \\frac{a^2 \\cdot \\sqrt[3]{a} \\cdot \\sqrt[5]{a^4}}{\\sqrt[4]{a}} \\right) + a^{2\\log_a \\frac{\\sqrt{105}}{30}}$."
+  },
+  {
+    "bbox": [
+      148,
+      295,
+      633,
+      339
+    ],
+    "category": "List-item",
+    "text": "6.36.解出下列方程："
+  },
+  {
+    "bbox": [
+      234,
+      353,
+      423,
+      397
+    ],
+    "category": "Formula",
+    "text": "a) $3^{1-2x} = 4^x$;"
+  },
+  {
+    "bbox": [
+      800,
+      356,
+      1235,
+      400
+    ],
+    "category": "Formula",
+    "text": "b) $\\log_3(x+1) + \\log_3(x+4) = 2$."
+  },
+  {
+    "bbox": [
+      148,
+      422,
+      797,
+      466
+    ],
+    "category": "List-item",
+    "text": "6.37. 找出下列方程的解："
+  },
+  {
+    "bbox": [
+      234,
+      480,
+      487,
+      535
+    ],
+    "category": "Formula",
+    "text": "a) $y = \\sqrt{4^x - 2^{x+1}}$;"
+  },
+  {
+    "bbox": [
+      800,
+      493,
+      1053,
+      537
+    ],
+    "category": "Formula",
+    "text": "b) $y = \\ln(1 - \\ln x)$."
+  },
+  {
+    "bbox": [
+      148,
+      560,
+      1500,
+      814
+    ],
+    "category": "List-item",
+    "text": "6.38. Lạm phát là sự tăng mức giá chung một cách liên tục của hàng hoá và dịch vụ theo thời gian, tức là sự mất giá trị của một loại tiền tệ nào đó. Chẳng hạn, nếu lạm phát là 5% một năm thì sức mua của 1 triệu đồng sau một năm chỉ còn là 950 nghìn đồng (vì đã giảm mất 5% của 1 triệu đồng, tức là 50 000 đồng). Nói chung, nếu tỉ lệ lạm phát trung bình là $r\\%$ một năm thì tổng số tiền $P$ ban đầu, sau $n$ năm số tiền đó chỉ còn giá trị là"
+  },
+  {
+    "bbox": [
+      693,
+      791,
+      957,
+      882
+    ],
+    "category": "Formula",
+    "text": "$$\nA = P \\cdot \\left(1 - \\frac{r}{100}\\right)^n.\n$$"
+  },
+  {
+    "bbox": [
+      234,
+      889,
+      1500,
+      976
+    ],
+    "category": "List-item",
+    "text": "a) Nếu tỉ lệ lạm phát là 8% một năm thì sức mua của 100 triệu đồng sau hai năm sẽ còn lại bao nhiêu?"
+  },
+  {
+    "bbox": [
+      234,
+      992,
+      1500,
+      1080
+    ],
+    "category": "List-item",
+    "text": "b) Nếu sức mua của 100 triệu đồng sau hai năm chỉ còn là 90 triệu đồng thì tỉ lệ lạm phát trung bình của hai năm đó là bao nhiêu?"
+  },
+  {
+    "bbox": [
+      234,
+      1095,
+      1500,
+      1181
+    ],
+    "category": "List-item",
+    "text": "c) Nếu tỉ lệ lạm phát là 5% một năm thì sau bao nhiêu năm sức mua của số tiền ban đầu chỉ còn lại một half?"
+  },
+  {
+    "bbox": [
+      148,
+      1197,
+      1500,
+      1285
+    ],
+    "category": "List-item",
+    "text": "6.39. Giả sử quá trình nuôi cấy vi�uẩn tuân theo quy luật tăng trưởng tự do. Khi đó, nếu gọi $N_0$ là số lượng vi�uẩn ban đầu và $N(t)$ là số lượng vijuẩn sau $t$ giờ thì ta có:"
+  },
+  {
+    "bbox": [
+      775,
+      1301,
+      955,
+      1345
+    ],
+    "category": "Formula",
+    "text": "$$\nN(t) = N_0 e^{rt},\n$$"
+  },
+  {
+    "bbox": [
+      234,
+      1358,
+      925,
+      1403
+    ],
+    "category": "Text",
+    "text": "trong đó $r$ là tỉ lệ tăng trưởng vijuẩn mỗi giờ."
+  },
+  {
+    "bbox": [
+      234,
+      1418,
+      1297,
+      1463
+    ],
+    "category": "Text",
+    "text": "Giả sử ban đầu có 500 con vijuẩn và sau 1 giờ tăng lên 800 con. Hỏi:"
+  },
+  {
+    "bbox": [
+      234,
+      1478,
+      1133,
+      1523
+    ],
+    "category": "List-item",
+    "text": "a) Sau 5 giờ thì số lượng vijuẩn là khoảng bao nhiêu con?"
+  },
+  {
+    "bbox": [
+      234,
+      1538,
+      1213,
+      1583
+    ],
+    "category": "List-item",
+    "text": "b) Sau bao lâu thì số lượng vijuẩn ban đầu sẽ tăng lên gấpности?"
+  },
+  {
+    "bbox": [
+      148,
+      1598,
+      1500,
+      1866
+    ],
+    "category": "List-item",
+    "text": "6.40. Vào năm 1938, nhà vật lí Frank Benford đã đưa ra một phương pháp để xác định xem một bộ số đã được chọn ngẫu nhiên hay đã được chọn theo cách thủ công. Nếu bộ số này không được chọn ngẫu nhiên thì công thức Benford sau sẽ được dùng ước tính xác suất $P$ để chữ số $d$ là chữ số đầu tiên của bộ số đó: $P = \\log \\frac{d+1}{d}$. (Theo F. Benford, The Law of Anomalous Numbers, Proc. Am. Philos. Soc. 78 (1938), 551 – 572)."
+  },
+  {
+    "bbox": [
+      234,
+      1881,
+      1500,
+      1969
+    ],
+    "category": "Text",
+    "text": "Chẳng hạn, xác suất để chữ số đầu tiên là 9 bằng khoảng 4,6% (thay $d = 9$ trong công thức Benford để tính $P$)."
+  },
+  {
+    "bbox": [
+      234,
+      1984,
+      1077,
+      2029
+    ],
+    "category": "List-item",
+    "text": "a) Viết công thức tìm chữ số $d$ nếu cho trước xác suất $P$."
+  },
+  {
+    "bbox": [
+      234,
+      2044,
+      968,
+      2089
+    ],
+    "category": "List-item",
+    "text": "b) Tìm chữ số có xác suất bằng 9,7% được chọn."
+  },
+  {
+    "bbox": [
+      234,
+      2104,
+      829,
+      2149
+    ],
+    "category": "List-item",
+    "text": "c) Tính xác suất để chữ số đầu tiên là 1."
+  },
+  {
+    "bbox": [
+      93,
+      2204,
+      135,
+      2239
+    ],
+    "category": "Page-footer",
+    "text": "26"
+  }
+]

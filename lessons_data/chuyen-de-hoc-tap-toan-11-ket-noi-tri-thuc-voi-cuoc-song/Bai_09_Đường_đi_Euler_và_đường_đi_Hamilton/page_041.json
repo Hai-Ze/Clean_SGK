@@ -1,0 +1,332 @@
+[
+  {
+    "bbox": [
+      150,
+      157,
+      218,
+      191
+    ],
+    "category": "Section-header",
+    "text": "Giải"
+  },
+  {
+    "bbox": [
+      150,
+      205,
+      1086,
+      331
+    ],
+    "category": "Text",
+    "text": "Ta đặt tương ứng mỗi em học sinh trong lớp với một đỉnh của đồ thị và hai đỉnh được gọi là liên thông nếu hai em có số điện thoại của nhau."
+  },
+  {
+    "bbox": [
+      150,
+      339,
+      1088,
+      469
+    ],
+    "category": "Text",
+    "text": "Bài toán trở thành: Cho một đồ thị có 40 đỉnh. Biết mỗi đỉnh bất kì đều liên thông với ít nhất 20 đỉnh khác. Chứng minh rằng đồ thị là liên thông."
+  },
+  {
+    "bbox": [
+      150,
+      475,
+      1086,
+      564
+    ],
+    "category": "Text",
+    "text": "Đồ thị này có 40 đỉnh, mỗi đỉnh có bậc ít nhất là 20, do đó đồ thị là liên thông."
+  },
+  {
+    "bbox": [
+      150,
+      570,
+      1086,
+      652
+    ],
+    "category": "Text",
+    "text": "Vậy, bất cứ hai em học sinh nào trong lớp cũng có số điện thoại của nhau."
+  },
+  {
+    "bbox": [
+      1198,
+      200,
+      1503,
+      518
+    ],
+    "category": "Picture",
+    "text": ""
+  },
+  {
+    "bbox": [
+      1295,
+      546,
+      1432,
+      577
+    ],
+    "category": "Caption",
+    "text": "Hình 2.12"
+  },
+  {
+    "bbox": [
+      107,
+      679,
+      1497,
+      760
+    ],
+    "category": "Text",
+    "text": "Luyên tập 6. Chứng minh đồ thị ở Hình 2.12 là liên thông. Hãy chỉ ra một đường đi nối đỉnh 1 và đỉnh 6."
+  },
+  {
+    "bbox": [
+      150,
+      802,
+      296,
+      852
+    ],
+    "category": "Section-header",
+    "text": "BÀI TẬP"
+  },
+  {
+    "bbox": [
+      150,
+      866,
+      1353,
+      967
+    ],
+    "category": "List-item",
+    "text": "2.1. Vẽ hình biểu diễn của đồ thị $G$ với tập đỉnh $V(G) = \\{1; 2; 3; 4; 5\\}$ và tập cạnh $E(G) = \\{12; 14; 23; 25; 34, 35\\}$."
+  },
+  {
+    "bbox": [
+      234,
+      976,
+      1266,
+      1022
+    ],
+    "category": "Text",
+    "text": "Đồ thị $G$ có phải là đơn đồ thị không? Có phải là đồ thị đầy đủ không?"
+  },
+  {
+    "bbox": [
+      150,
+      1033,
+      695,
+      1077
+    ],
+    "category": "List-item",
+    "text": "2.2. Hãy vẽ một đồ thị có 4 đỉnh và:"
+  },
+  {
+    "bbox": [
+      234,
+      1091,
+      846,
+      1133
+    ],
+    "category": "List-item",
+    "text": "a) có đúng hai đỉnh cùng bậc và bậc là 1;"
+  },
+  {
+    "bbox": [
+      234,
+      1146,
+      844,
+      1188
+    ],
+    "category": "List-item",
+    "text": "b) có đúng hai đỉnh cùng bậc và bậc là 2."
+  },
+  {
+    "bbox": [
+      150,
+      1213,
+      1497,
+      1302
+    ],
+    "category": "List-item",
+    "text": "2.3. Một đồ thị con của đồ thị $G$ là một đồ thị mà mọi đỉnh của nó đều là đỉnh của $G$ và mọi cạnh của nó cũng là cạnh của $G$."
+  },
+  {
+    "bbox": [
+      234,
+      1312,
+      1383,
+      1357
+    ],
+    "category": "Text",
+    "text": "Những đồ thị nào trong các hình a), b), c) dưới đây là đồ thị con của đồ thị $G$?"
+  },
+  {
+    "bbox": [
+      220,
+      1375,
+      465,
+      1655
+    ],
+    "category": "Picture",
+    "text": ""
+  },
+  {
+    "bbox": [
+      543,
+      1452,
+      755,
+      1515
+    ],
+    "category": "Picture",
+    "text": ""
+  },
+  {
+    "bbox": [
+      657,
+      1608,
+      688,
+      1641
+    ],
+    "category": "Text",
+    "text": "a)"
+  },
+  {
+    "bbox": [
+      867,
+      1448,
+      1118,
+      1515
+    ],
+    "category": "Picture",
+    "text": ""
+  },
+  {
+    "bbox": [
+      972,
+      1608,
+      1003,
+      1641
+    ],
+    "category": "Text",
+    "text": "b)"
+  },
+  {
+    "bbox": [
+      1193,
+      1375,
+      1426,
+      1641
+    ],
+    "category": "Picture",
+    "text": ""
+  },
+  {
+    "bbox": [
+      1293,
+      1608,
+      1324,
+      1641
+    ],
+    "category": "Text",
+    "text": "c)"
+  },
+  {
+    "bbox": [
+      757,
+      1665,
+      892,
+      1696
+    ],
+    "category": "Caption",
+    "text": "Hình 2.13"
+  },
+  {
+    "bbox": [
+      150,
+      1694,
+      1236,
+      1785
+    ],
+    "category": "List-item",
+    "text": "2.4. Chứng minh rằng một đồ thị đầy đủ có $n$ đỉnh thì có $\\frac{n(n-1)}{2}$ cạnh."
+  },
+  {
+    "bbox": [
+      150,
+      1795,
+      1373,
+      1840
+    ],
+    "category": "List-item",
+    "text": "2.5. Chứng minh rằng không tồn tại đồ thị với các đỉnh có bậc là 2, 3, 3, 4, 4 và 5."
+  },
+  {
+    "bbox": [
+      150,
+      1856,
+      654,
+      1898
+    ],
+    "category": "List-item",
+    "text": "2.6. Cho đồ thị $G$ như Hình 2.14."
+  },
+  {
+    "bbox": [
+      234,
+      1916,
+      861,
+      1959
+    ],
+    "category": "List-item",
+    "text": "a) Tìm một đường đi từ đỉnh $A$ đến đỉnh $B$."
+  },
+  {
+    "bbox": [
+      234,
+      1978,
+      619,
+      2020
+    ],
+    "category": "List-item",
+    "text": "b) $G$ có liên thông không?"
+  },
+  {
+    "bbox": [
+      234,
+      2035,
+      871,
+      2079
+    ],
+    "category": "List-item",
+    "text": "c) Trong $G$ có chu trình sơ cấp nào không?"
+  },
+  {
+    "bbox": [
+      1096,
+      1856,
+      1411,
+      2161
+    ],
+    "category": "Picture",
+    "text": ""
+  },
+  {
+    "bbox": [
+      1187,
+      2178,
+      1324,
+      2209
+    ],
+    "category": "Caption",
+    "text": "Hình 2.14"
+  },
+  {
+    "bbox": [
+      94,
+      2206,
+      135,
+      2239
+    ],
+    "category": "Page-footer",
+    "text": "40"
+  }
+]

@@ -1,0 +1,262 @@
+[
+  {
+    "bbox": [
+      151,
+      151,
+      312,
+      206
+    ],
+    "category": "Page-header",
+    "text": "BÀI TẬP"
+  },
+  {
+    "bbox": [
+      151,
+      249,
+      1500,
+      347
+    ],
+    "category": "List-item",
+    "text": "2.1. Trong không gian, cho ba vecto $\\vec{a}, \\vec{b}, \\vec{c}$ phân biệt và đều khác $\\vec{0}$. Những ngh đề nào sau đây là đúng?"
+  },
+  {
+    "bbox": [
+      193,
+      360,
+      1086,
+      407
+    ],
+    "category": "List-item",
+    "text": "a) Nếu $\\vec{a}$ và $\\vec{b}$ đều cùng hướng với $\\vec{c}$ thì $\\vec{a}$ và $\\vec{b}$ cùng hướng."
+  },
+  {
+    "bbox": [
+      193,
+      421,
+      1113,
+      468
+    ],
+    "category": "List-item",
+    "text": "b) Nếu $\\vec{a}$ và $\\vec{b}$ đều controng hướng với $\\vec{c}$ thì $\\vec{a}$ và $\\vec{b}$ cùng hướng."
+  },
+  {
+    "bbox": [
+      193,
+      481,
+      1113,
+      528
+    ],
+    "category": "List-item",
+    "text": "c) Nếu $\\vec{a}$ và $\\vec{b}$ đều cùng hướng với $\\vec{c}$ thì $\\vec{a}$ và $\\vec{b}$ controng hướng."
+  },
+  {
+    "bbox": [
+      193,
+      541,
+      1138,
+      588
+    ],
+    "category": "List-item",
+    "text": "d) Nếu $\\vec{a}$ và $\\vec{b}$ đều controng hướng với $\\vec{c}$ thì $\\vec{a}$ và $\\vec{b}$ controng hướng."
+  },
+  {
+    "bbox": [
+      151,
+      614,
+      1500,
+      706
+    ],
+    "category": "List-item",
+    "text": "2.2. Cho hình hộp chữ nhật $ABCD.A'B'C'D'$ có $AB = 2, AD = 3$ và $AA' = 4$. Tính độ dài của các vecto $\\overline{BB'}, \\overline{BD}$ và $\\overline{BD'}$."
+  },
+  {
+    "bbox": [
+      151,
+      744,
+      1035,
+      1015
+    ],
+    "category": "List-item",
+    "text": "2.3. Một chiếc bàn cân đối hình chữ nhật được đặt trên mặt sàn nằm ngang, mặt bàn song song với mặt sàn và bốn chân bàn vuông góc với mặt sàn như Hình 2.29. Trọng lực tác dụng lên bàn (biểu thị bởi vecto $\\vec{a}$) phân tán đều qua bốn chân bàn và gây nên các phản lực từ mặt sàn lên các chân bàn (biểu thị bởi các vecto $\\vec{b}, \\vec{c}, \\vec{d}, \\vec{e}$)."
+  },
+  {
+    "bbox": [
+      1091,
+      734,
+      1533,
+      1079
+    ],
+    "category": "Picture",
+    "text": ""
+  },
+  {
+    "bbox": [
+      1248,
+      1084,
+      1381,
+      1117
+    ],
+    "category": "Caption",
+    "text": "Hình 2.29"
+  },
+  {
+    "bbox": [
+      193,
+      1050,
+      1035,
+      1138
+    ],
+    "category": "List-item",
+    "text": "a) Hãy chỉ ra mối quan hệ về phương và hướng của các vecto $\\vec{a}, \\vec{b}, \\vec{c}, \\vec{d}$ và $\\vec{e}$."
+  },
+  {
+    "bbox": [
+      193,
+      1163,
+      1068,
+      1210
+    ],
+    "category": "List-item",
+    "text": "b) Giải thích vì sao các vecto $\\vec{b}, \\vec{c}, \\vec{d}, \\vec{e}$ đối một bằng nhau."
+  },
+  {
+    "bbox": [
+      151,
+      1235,
+      929,
+      1278
+    ],
+    "category": "List-item",
+    "text": "2.4. Cho hình hộp $ABCD.A'B'C'D'$. Chứng minh rằng:"
+  },
+  {
+    "bbox": [
+      193,
+      1299,
+      562,
+      1346
+    ],
+    "category": "Formula",
+    "text": "a) $\\overline{AB} + \\overline{DD'} + \\overline{C'D'} = \\overline{CC'}$;"
+  },
+  {
+    "bbox": [
+      663,
+      1299,
+      982,
+      1346
+    ],
+    "category": "Formula",
+    "text": "b) $\\overline{AB} + \\overline{CD'} - \\overline{CC'} = \\vec{0}$;"
+  },
+  {
+    "bbox": [
+      1091,
+      1299,
+      1444,
+      1346
+    ],
+    "category": "Formula",
+    "text": "c) $\\overline{BC} - \\overline{CC'} + \\overline{DC} = \\overline{A'C}$."
+  },
+  {
+    "bbox": [
+      151,
+      1371,
+      1500,
+      1466
+    ],
+    "category": "List-item",
+    "text": "2.5. Cho hình lăng trụ tam giác $ABC.A'B'C'$ có $\\overline{AA'} = \\vec{a}, \\overline{AB} = \\vec{b}$ và $\\overline{AC} = \\vec{c}$. Hãy biểu diễn các vecto sau qua các vecto $\\vec{a}, \\vec{b}, \\vec{c}$:"
+  },
+  {
+    "bbox": [
+      193,
+      1489,
+      295,
+      1536
+    ],
+    "category": "List-item",
+    "text": "a) $\\overline{AB'}$;"
+  },
+  {
+    "bbox": [
+      663,
+      1489,
+      766,
+      1536
+    ],
+    "category": "List-item",
+    "text": "b) $\\overline{B'C}$;"
+  },
+  {
+    "bbox": [
+      1091,
+      1489,
+      1192,
+      1536
+    ],
+    "category": "List-item",
+    "text": "c) $\\overline{BC'}$."
+  },
+  {
+    "bbox": [
+      151,
+      1561,
+      1500,
+      1656
+    ],
+    "category": "List-item",
+    "text": "2.6. Cho hình chóp tứ giác $S.ABCD$. Chứng minh rằng tứ giác $ABCD$ là hình bình hành nếu và chỉ nếu $\\overline{SA} + \\overline{SC} = \\overline{SB} + \\overline{SD}$."
+  },
+  {
+    "bbox": [
+      151,
+      1683,
+      1500,
+      1820
+    ],
+    "category": "List-item",
+    "text": "2.7. Cho hình chóp $S.ABC$. Trên cạnh $SA$, lấy điểm $M$ sao cho $SM = 2AM$. Trên cạnh $BC$, lấy điểm $N$ sao cho $CN = 2BN$. Chứng minh rằng $\\overline{MN} = \\frac{1}{3}(\\overline{SA} + \\overline{BC}) + \\overline{AB}$."
+  },
+  {
+    "bbox": [
+      151,
+      1843,
+      1035,
+      2143
+    ],
+    "category": "List-item",
+    "text": "2.8. Trong Lpolation tập 8, ta đã biết trọng tâm của tức diện $ABCD$ là một điểm $I$ thoả mãn $\\overline{AI} = 3\\overline{IG}$, ở đó $G$ là trọng tâm của tam giác $BCD$. Áp dụng tính chất trên để tính khoảng cách từ trọng tâm của một khối rubik (đồng chất) hình tức diện đều đến một mặt của nó, biết rằng chiều cao của khối rubik là 8 cm (H.2.30)."
+  },
+  {
+    "bbox": [
+      1085,
+      1832,
+      1461,
+      2118
+    ],
+    "category": "Picture",
+    "text": ""
+  },
+  {
+    "bbox": [
+      1207,
+      2135,
+      1343,
+      2169
+    ],
+    "category": "Caption",
+    "text": "Hình 2.30"
+  },
+  {
+    "bbox": [
+      94,
+      2211,
+      134,
+      2244
+    ],
+    "category": "Page-footer",
+    "text": "58"
+  }
+]

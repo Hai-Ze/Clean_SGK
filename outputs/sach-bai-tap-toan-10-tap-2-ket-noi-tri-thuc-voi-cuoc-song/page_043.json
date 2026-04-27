@@ -1,0 +1,191 @@
+[
+  {
+    "bbox": [
+      164,
+      179,
+      1486,
+      291
+    ],
+    "category": "List-item",
+    "text": "7.23. Cho đường tròn (C) có phương trình $x^2 + y^2 + 6x - 4y - 12 = 0$. Viết phương trình tiếp tuyến $\\Delta$ của (C) tại điểm $M(0; -2)$."
+  },
+  {
+    "bbox": [
+      164,
+      328,
+      1445,
+      381
+    ],
+    "category": "List-item",
+    "text": "7.24. Cho điểm $A(4; 2)$ và hai đường thẳng $d: 3x + 4y - 20 = 0$, $d': 2x + y = 0$."
+  },
+  {
+    "bbox": [
+      212,
+      402,
+      1267,
+      452
+    ],
+    "category": "List-item",
+    "text": "a) Viết phương trình đường thẳng $\\Delta$ đi qua $A$ và vuông góc với $d$."
+  },
+  {
+    "bbox": [
+      212,
+      461,
+      1486,
+      553
+    ],
+    "category": "List-item",
+    "text": "b) Viết phương trình đường tròn (C) có tâm thuộc đường thẳng $d'$ và tiếp xúc với $d$ tại điểm $A$."
+  },
+  {
+    "bbox": [
+      164,
+      581,
+      1296,
+      630
+    ],
+    "category": "List-item",
+    "text": "7.25. Cho đường tròn (C), đường thẳng $\\Delta$ có phương trình lần lượt là:"
+  },
+  {
+    "bbox": [
+      564,
+      648,
+      1127,
+      705
+    ],
+    "category": "Formula",
+    "text": "$$\n(x - 1)^2 + (y + 1)^2 = 2, x + y + 2 = 0.\n$$"
+  },
+  {
+    "bbox": [
+      212,
+      722,
+      1193,
+      772
+    ],
+    "category": "List-item",
+    "text": "a) Chứng minh rằng $\\Delta$ là một tiếp tuyến của đường tròn (C)."
+  },
+  {
+    "bbox": [
+      212,
+      781,
+      1476,
+      831
+    ],
+    "category": "List-item",
+    "text": "b) Viết phương trình tiếp tuyến $d$ của (C), biết rằng $d$ song song với đường thẳng $\\Delta$."
+  },
+  {
+    "bbox": [
+      164,
+      859,
+      1486,
+      970
+    ],
+    "category": "List-item",
+    "text": "7.26. Cho đường thẳng $\\Delta: x \\cdot \\sin\\alpha^\\circ + y \\cdot \\cos\\alpha^\\circ - 1 = 0$, trong đó $\\alpha$ là một số thực thuộc khoảng $(0; 180)$."
+  },
+  {
+    "bbox": [
+      212,
+      989,
+      1145,
+      1039
+    ],
+    "category": "List-item",
+    "text": "a) Tính khoảng cách từ gốc toạ độ $O$ đến đường thẳng $\\Delta$."
+  },
+  {
+    "bbox": [
+      212,
+      1046,
+      1486,
+      1144
+    ],
+    "category": "List-item",
+    "text": "b) Chứng minh rằng khi $\\alpha$ thay đổi, tồn tại một đường tròn cố định luôn tiếp xúc với đường thẳng $\\Delta$."
+  },
+  {
+    "bbox": [
+      164,
+      1166,
+      1486,
+      1334
+    ],
+    "category": "List-item",
+    "text": "7.27. Vị trí của một chất điểm $M$ tại thời điểm $t$ ($t$ trong khoảng thời gian từ 0 phút đến 180 phút) có toạ độ là $(3 + 5\\sin t^\\circ; 4 + 5\\cos t^\\circ)$. Tìm toạ độ của chất điểm $M$ khi $M$ ở cách xa gốc toạ độ nhất."
+  },
+  {
+    "bbox": [
+      516,
+      1316,
+      1127,
+      1492
+    ],
+    "category": "Text",
+    "text": "KẾT NỐI TRI THỨC\nVỚI CƯƠC SƯNG"
+  },
+  {
+    "bbox": [
+      632,
+      1380,
+      1016,
+      1452
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      586,
+      1484,
+      1064,
+      1539
+    ],
+    "category": "Section-header",
+    "text": "BA ĐƯỜNG CONIC"
+  },
+  {
+    "bbox": [
+      164,
+      1596,
+      586,
+      1642
+    ],
+    "category": "Section-header",
+    "text": "A – Kiến thức cần nhớ"
+  },
+  {
+    "bbox": [
+      164,
+      1667,
+      1486,
+      1883
+    ],
+    "category": "List-item",
+    "text": "- **Định nghĩa elip**: Cho hai điểm cố định và phân biệt $F_1, F_2$. Đặt $F_1F_2 = 2c > 0$. Cho số thực $a > c$. Tập hợp các điểm $M$ sao cho $MF_1 + MF_2 = 2a$ được gọi là đường elip (E). Hai điểm $F_1, F_2$ được gọi là hai tiêu điểm và $F_1F_2 = 2c$ được gọi là tiêu cự của (E)."
+  },
+  {
+    "bbox": [
+      212,
+      1897,
+      1486,
+      2062
+    ],
+    "category": "Text",
+    "text": "Phương trình chính tắc của elip (E) có dạng $\\frac{x^2}{a^2} + \\frac{y^2}{b^2} = 1$ với $a > b > 0$. Elip (E) có hai tiêu điểm là $F_1(-c; 0), F_2(c; 0)$ và có tiêu cự là $2c$, với $c = \\sqrt{a^2 - b^2}$."
+  },
+  {
+    "bbox": [
+      164,
+      2159,
+      207,
+      2193
+    ],
+    "category": "Page-footer",
+    "text": "42"
+  }
+]

@@ -1,0 +1,344 @@
+[
+  {
+    "bbox": [
+      182,
+      197,
+      801,
+      256
+    ],
+    "category": "Section-header",
+    "text": "## 5. MỆNH ĐỀ CÓ CHỨA KÍ HIỆU $\\forall, \\exists$"
+  },
+  {
+    "bbox": [
+      182,
+      273,
+      1022,
+      360
+    ],
+    "category": "List-item",
+    "text": "* Câu “Mại số thực đều có bình phương không âm” là một mh đề. Có thể viết mh đề này như sau:"
+  },
+  {
+    "bbox": [
+      492,
+      368,
+      759,
+      410
+    ],
+    "category": "Formula",
+    "text": "$$ P: \\forall x \\in \\mathbb{R}, x^2 \\ge 0. $$"
+  },
+  {
+    "bbox": [
+      182,
+      436,
+      1022,
+      523
+    ],
+    "category": "List-item",
+    "text": "* Câu “Có một số hữu tỉ mà bình phương của nó bằng 2” là một mh đề. Có thể viết mh đề này như sau:"
+  },
+  {
+    "bbox": [
+      492,
+      531,
+      766,
+      573
+    ],
+    "category": "Formula",
+    "text": "$$ Q: \\exists x \\in \\mathbb{Q}, x^2 = 2. $$"
+  },
+  {
+    "bbox": [
+      1094,
+      288,
+      1444,
+      360
+    ],
+    "category": "Text",
+    "text": "Kí hiệu $\\forall$ đọc là “với mọi”; kí hiệu $\\exists$ đọc là “tồn tại”."
+  },
+  {
+    "bbox": [
+      1172,
+      393,
+      1360,
+      569
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      150,
+      595,
+      220,
+      667
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      225,
+      623,
+      962,
+      665
+    ],
+    "category": "Text",
+    "text": "Em hãy xác định tính đúng sai của hai mh đề trên."
+  },
+  {
+    "bbox": [
+      141,
+      713,
+      182,
+      754
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      182,
+      711,
+      1335,
+      754
+    ],
+    "category": "Text",
+    "text": "L induy tập 5. Phát biểu bằng lời mh đề sau và cho biết mh đề đó đúng hay sai."
+  },
+  {
+    "bbox": [
+      696,
+      764,
+      950,
+      806
+    ],
+    "category": "Formula",
+    "text": "$$ \\forall x \\in \\mathbb{R}, x^2 + 1 \\le 0. $$"
+  },
+  {
+    "bbox": [
+      182,
+      830,
+      1158,
+      873
+    ],
+    "category": "Text",
+    "text": "Dưới đây ta xét mh đề phủ định của mh đề có chứa kí hiệu $\\forall, \\exists$."
+  },
+  {
+    "bbox": [
+      238,
+      921,
+      585,
+      993
+    ],
+    "category": "Text",
+    "text": "Mại số tự nhiên nhân với 1 đều bằng chính nó."
+  },
+  {
+    "bbox": [
+      306,
+      996,
+      478,
+      1171
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      703,
+      958,
+      908,
+      1195
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      1015,
+      921,
+      1428,
+      993
+    ],
+    "category": "Text",
+    "text": "Không đúng. Có một số tự nhiên nhân với 1 không bằng chính nó."
+  },
+  {
+    "bbox": [
+      1164,
+      1013,
+      1333,
+      1187
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      182,
+      1238,
+      1465,
+      1323
+    ],
+    "category": "Text",
+    "text": "Mh đề “Có một số tự nhiên nhân với 1 không bằng chính nó” là phủ định của mh đề “Mại số tự nhiên nhân với 1 đều bằng chính nó”."
+  },
+  {
+    "bbox": [
+      182,
+      1337,
+      1378,
+      1384
+    ],
+    "category": "Text",
+    "text": "Như vậy mh đề phủ định của $P: \\forall n \\in \\mathbb{N}, n \\cdot 1 = n$” là mh đề $\\bar{P}: \\exists n \\in \\mathbb{N}, n \\cdot 1 \\neq n$”."
+  },
+  {
+    "bbox": [
+      141,
+      1410,
+      182,
+      1451
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      182,
+      1410,
+      280,
+      1451
+    ],
+    "category": "Text",
+    "text": "Ví dụ 6"
+  },
+  {
+    "bbox": [
+      182,
+      1466,
+      1220,
+      1510
+    ],
+    "category": "Text",
+    "text": "Viết mh đề phủ định của mh đề sau và xác định tính đúng sai của nó."
+  },
+  {
+    "bbox": [
+      690,
+      1527,
+      993,
+      1567
+    ],
+    "category": "Formula",
+    "text": "$$ P: \\exists x \\in \\mathbb{R}, x^2 + 1 = 0. $$"
+  },
+  {
+    "bbox": [
+      182,
+      1590,
+      247,
+      1623
+    ],
+    "category": "Text",
+    "text": "Giải"
+  },
+  {
+    "bbox": [
+      182,
+      1629,
+      1462,
+      1672
+    ],
+    "category": "Text",
+    "text": "Mh đề $P$ có thể phát biểu là: “Tồn tại một số thực mà bình phương của nó cộng với 1 bằng 0”."
+  },
+  {
+    "bbox": [
+      182,
+      1672,
+      1462,
+      1759
+    ],
+    "category": "Text",
+    "text": "Phủ định của mh đề $P$ là: “Không tồn tại một số thực mà bình phương của nó cộng với 1 bằng 0”, tức là: “Mại số thực đều có bình phương cộng với 1 khác 0”."
+  },
+  {
+    "bbox": [
+      182,
+      1773,
+      1462,
+      1819
+    ],
+    "category": "Text",
+    "text": "Ta có thể viết mh đề phủ định của $P$ là $\\bar{P}: \\forall x \\in \\mathbb{R}, x^2 + 1 \\neq 0$. Mh đề phủ định này đúng."
+  },
+  {
+    "bbox": [
+      141,
+      1838,
+      182,
+      1879
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      182,
+      1838,
+      341,
+      1879
+    ],
+    "category": "Text",
+    "text": "L induy tập 6"
+  },
+  {
+    "bbox": [
+      182,
+      1894,
+      1354,
+      1938
+    ],
+    "category": "Text",
+    "text": "Trong tiết học môn Toán, Nam phát biểu: “Mại số thực đều có bình phương khác 1”."
+  },
+  {
+    "bbox": [
+      182,
+      1954,
+      1087,
+      1997
+    ],
+    "category": "Text",
+    "text": "Mai phát biểu: “Có một số thực mà bình phương của nó bằng 1”."
+  },
+  {
+    "bbox": [
+      182,
+      2007,
+      746,
+      2050
+    ],
+    "category": "List-item",
+    "text": "a) Hãy cho biết bạn nào phát biểu đúng."
+  },
+  {
+    "bbox": [
+      182,
+      2059,
+      1333,
+      2103
+    ],
+    "category": "List-item",
+    "text": "b) Dùng kí hiệu $\\forall, \\exists$ để viết lại các phát biểu của Nam và Mai dưới dạng mh đề."
+  },
+  {
+    "bbox": [
+      132,
+      2153,
+      169,
+      2186
+    ],
+    "category": "Page-footer",
+    "text": "10"
+  }
+]

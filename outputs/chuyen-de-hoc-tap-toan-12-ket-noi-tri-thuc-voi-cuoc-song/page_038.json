@@ -1,0 +1,212 @@
+[
+  {
+    "bbox": [
+      106,
+      156,
+      968,
+      200
+    ],
+    "category": "Section-header",
+    "text": "Ví dụ 1. Xét bài toán ở HĐ1. Hãy trả lời các câu hỏi sau:"
+  },
+  {
+    "bbox": [
+      150,
+      212,
+      1500,
+      301
+    ],
+    "category": "List-item",
+    "text": "a) Để có thể về nhà trong thời gian ngắn nhất, người đánh cá nên chèo truyền đến điểm Q cách điểm P về phía bắc bao xa?"
+  },
+  {
+    "bbox": [
+      150,
+      314,
+      1500,
+      404
+    ],
+    "category": "List-item",
+    "text": "b) Nếu chi� truyền được gắn thêm động cơ và chạy với vận tốc 5 km/h thì anh ấy có thể lựa chọn quăng đường đi ngắn nhất như thế nào?"
+  },
+  {
+    "bbox": [
+      150,
+      422,
+      218,
+      458
+    ],
+    "category": "Section-header",
+    "text": "Giải"
+  },
+  {
+    "bbox": [
+      150,
+      477,
+      1500,
+      569
+    ],
+    "category": "Text",
+    "text": "Kí hiệu $S_1$ là quăng đường người đánh cá chèo truyền, $v_1$ là vận tốc chèo truyền. Kí hiệu $S_2$ là quăng đường người đánh cá đi bộ dọc bờ biển và $v_2$ là vận tốc đi bộ."
+  },
+  {
+    "bbox": [
+      150,
+      579,
+      1418,
+      630
+    ],
+    "category": "List-item",
+    "text": "a) Vì điểm Q ở phía bắc điểm P với $PQ = x$ (km), $x \\in [0; 6]$, nên $S_2 = BQ = 6 - x$ (km)."
+  },
+  {
+    "bbox": [
+      194,
+      657,
+      1357,
+      714
+    ],
+    "category": "Text",
+    "text": "Do tam giác $APQ$ vuông tại P nên $S_1 = AQ = \\sqrt{AP^2 + PQ^2} = \\sqrt{2^2 + x^2} = \\sqrt{4 + x^2}$."
+  },
+  {
+    "bbox": [
+      194,
+      738,
+      1500,
+      883
+    ],
+    "category": "Text",
+    "text": "Từ HĐ1, ta có $v_1 = 3$ km/h, $v_2 = 5$ km/h. Khi đó, thời gian người đánh cá chèo truyền từ A đến Q là $t_1 = \\frac{S_1}{v_1} = \\frac{\\sqrt{4 + x^2}}{3}$ (giờ). Thời gian anh ấy đi bộ từ Q về B là $t_2 = \\frac{S_2}{v_2} = \\frac{6 - x}{5}$ (giờ)."
+  },
+  {
+    "bbox": [
+      194,
+      887,
+      1500,
+      981
+    ],
+    "category": "Text",
+    "text": "Vậy nếu anh ấy chèo truyền đến Q rồi đi bộ về nhà thì hết $T(x) = \\frac{\\sqrt{4 + x^2}}{3} + \\frac{6 - x}{5}$ (giờ)."
+  },
+  {
+    "bbox": [
+      194,
+      975,
+      1202,
+      1020
+    ],
+    "category": "Text",
+    "text": "Tổng thời gian để chèo truyền và đi bộ về nhà của người đánh cá là"
+  },
+  {
+    "bbox": [
+      601,
+      1038,
+      1089,
+      1133
+    ],
+    "category": "Formula",
+    "text": "$$\nT(x) = \\frac{\\sqrt{4 + x^2}}{3} + \\frac{6 - x}{5}, \\quad 0 \\le x \\le 6.\n$$"
+  },
+  {
+    "bbox": [
+      194,
+      1144,
+      1500,
+      1232
+    ],
+    "category": "Text",
+    "text": "Miền khảo sát của hàm số $T(x)$ là $[0; 6]$. Chú ý rằng, nếu $x = 0$ thì Q trùng với P, nếu $x = 6$ thì Q trùng với B."
+  },
+  {
+    "bbox": [
+      194,
+      1248,
+      593,
+      1296
+    ],
+    "category": "Text",
+    "text": "Đạo hàm của hàm $T(x)$ là"
+  },
+  {
+    "bbox": [
+      685,
+      1301,
+      1005,
+      1391
+    ],
+    "category": "Formula",
+    "text": "$$\nT'(x) = \\frac{x}{3\\sqrt{4 + x^2}} - \\frac{1}{5}.\n$$"
+  },
+  {
+    "bbox": [
+      194,
+      1411,
+      1500,
+      1584
+    ],
+    "category": "Text",
+    "text": "Ta có: $T'(x) = 0 \\Leftrightarrow \\frac{x}{3\\sqrt{4 + x^2}} = \\frac{1}{5}$ hay $3\\sqrt{4 + x^2} = 5x$. Từ giả thiết $x \\ge 0$ ta suy ra $9(4 + x^2) = 25x^2$, hay $16x^2 = 36$. Vì $x = \\frac{3}{2}$."
+  },
+  {
+    "bbox": [
+      194,
+      1595,
+      1500,
+      1678
+    ],
+    "category": "Text",
+    "text": "Vận dụng phương pháp tìm giá trị lớn nhất, giá trị nhỏ nhất của hàm số trên một đoạn, ta có:"
+  },
+  {
+    "bbox": [
+      511,
+      1695,
+      1175,
+      1790
+    ],
+    "category": "Formula",
+    "text": "$$\nT(0) = \\frac{28}{15}, T(6) = \\frac{\\sqrt{40}}{3}, T\\left(\\frac{3}{2}\\right) = \\frac{5}{6} + \\frac{9}{10} = \\frac{26}{15}.\n$$"
+  },
+  {
+    "bbox": [
+      194,
+      1798,
+      1500,
+      1975
+    ],
+    "category": "Text",
+    "text": "Vì giá trị $T\\left(\\frac{3}{2}\\right)$ là giá trị nhỏ nhất trong ba giá trị trên, nên giá trị nhỏ nhất của $T(x)$ đạt được khi $x = \\frac{3}{2}$."
+  },
+  {
+    "bbox": [
+      194,
+      1980,
+      1500,
+      2071
+    ],
+    "category": "Text",
+    "text": "Vậy để có thể về nhà trong thời gian ngắn nhất, anh ấy nên chèo truyền đến điểm Q cách P về phía bắc 1,5 km."
+  },
+  {
+    "bbox": [
+      150,
+      2075,
+      1068,
+      2169
+    ],
+    "category": "List-item",
+    "text": "b) Khi $v_1 = v_2 = 5$ (km/h) thì $T(x) = \\frac{\\sqrt{4 + x^2}}{5} + \\frac{6 - x}{5}$, $x \\in [0; 6]$."
+  },
+  {
+    "bbox": [
+      94,
+      2207,
+      135,
+      2241
+    ],
+    "category": "Page-footer",
+    "text": "36"
+  }
+]

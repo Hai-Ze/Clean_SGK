@@ -1,0 +1,232 @@
+[
+  {
+    "bbox": [
+      167,
+      175,
+      1289,
+      226
+    ],
+    "category": "Text",
+    "text": "5.3. Biết $e$ là một số vô tỉ và $2,7182 < e < 2,7183$. Lấy $e \\approx 2,71828$."
+  },
+  {
+    "bbox": [
+      215,
+      241,
+      783,
+      291
+    ],
+    "category": "List-item",
+    "text": "a) Xác định số đúng, số gần đúng."
+  },
+  {
+    "bbox": [
+      215,
+      301,
+      1345,
+      353
+    ],
+    "category": "List-item",
+    "text": "b) Đánh giá sai số tuyệt đối và sai số tương đối của phép xấp xỉ này."
+  },
+  {
+    "bbox": [
+      167,
+      374,
+      1507,
+      466
+    ],
+    "category": "Text",
+    "text": "5.4. Sử dụng máy tính cầm tay tìm số gần đúng (làm tròn đến hàng phần nghìn) cho các số sau:"
+  },
+  {
+    "bbox": [
+      215,
+      487,
+      401,
+      541
+    ],
+    "category": "Formula",
+    "text": "a) $1 + 2\\sqrt{3}$;"
+  },
+  {
+    "bbox": [
+      895,
+      495,
+      1059,
+      541
+    ],
+    "category": "Formula",
+    "text": "b) $4\\pi - 1$."
+  },
+  {
+    "bbox": [
+      167,
+      573,
+      614,
+      620
+    ],
+    "category": "Text",
+    "text": "5.5. Thực hiện làm tròn số:"
+  },
+  {
+    "bbox": [
+      215,
+      632,
+      635,
+      682
+    ],
+    "category": "List-item",
+    "text": "a) 23 167 đến hàng trăm;"
+  },
+  {
+    "bbox": [
+      215,
+      692,
+      725,
+      743
+    ],
+    "category": "List-item",
+    "text": "b) 18,062 đến hàng phần trăm."
+  },
+  {
+    "bbox": [
+      167,
+      767,
+      919,
+      817
+    ],
+    "category": "Text",
+    "text": "5.6. Thực hiện làm tròn các số gần đúng sau:"
+  },
+  {
+    "bbox": [
+      215,
+      827,
+      1076,
+      877
+    ],
+    "category": "List-item",
+    "text": "a) Phép đo hiệu điện thế với kết quả là $120 \\pm 7,5$ V;"
+  },
+  {
+    "bbox": [
+      215,
+      892,
+      1274,
+      948
+    ],
+    "category": "List-item",
+    "text": "b) Phép đo gia tốc trọng trường với kết quả là $9,78 \\pm 0,20$ m/s²."
+  },
+  {
+    "bbox": [
+      771,
+      1063,
+      905,
+      1114
+    ],
+    "category": "Section-header",
+    "text": "BÀI 13"
+  },
+  {
+    "bbox": [
+      247,
+      1160,
+      1431,
+      1228
+    ],
+    "category": "Section-header",
+    "text": "CÁC SỐ ĐẠC TRƯNG ĐO XU THẾ TRUNG TÂM"
+  },
+  {
+    "bbox": [
+      167,
+      1293,
+      594,
+      1340
+    ],
+    "category": "Section-header",
+    "text": "A - Kiến thức cần nhớ"
+  },
+  {
+    "bbox": [
+      167,
+      1372,
+      1507,
+      1468
+    ],
+    "category": "List-item",
+    "text": "- Các số đặc trưng đo xu thế trung tâm là các số cho ta biết thông tin về vị trí trung tâm của mẫu số liệu."
+  },
+  {
+    "bbox": [
+      167,
+      1493,
+      1507,
+      1547
+    ],
+    "category": "List-item",
+    "text": "- Số trung bình của mẫu số liệu $x_1, x_2, \\dots, x_n$, kí hiệu là $\\bar{x}$ được tính bằng công"
+  },
+  {
+    "bbox": [
+      215,
+      1562,
+      679,
+      1647
+    ],
+    "category": "Formula",
+    "text": "thức: $\\bar{x} = \\frac{x_1 + x_2 + \\dots + x_n}{n}$."
+  },
+  {
+    "bbox": [
+      215,
+      1664,
+      1507,
+      1761
+    ],
+    "category": "List-item",
+    "text": "+ Trong trường hợp mẫu số liệu cho dưới dạng bảng tần số thì số trung bình được tính theo công thức:"
+  },
+  {
+    "bbox": [
+      612,
+      1782,
+      1110,
+      1869
+    ],
+    "category": "Formula",
+    "text": "$$ \\bar{x} = \\frac{m_1x_1 + m_2x_2 + \\dots + m_kx_k}{n}, $$"
+  },
+  {
+    "bbox": [
+      253,
+      1889,
+      1282,
+      1942
+    ],
+    "category": "Text",
+    "text": "trong đó $m_k$ là tần số của giá trị $x_k$ và $n = m_1 + m_2 + \\dots + m_k$."
+  },
+  {
+    "bbox": [
+      215,
+      1957,
+      1507,
+      2099
+    ],
+    "category": "List-item",
+    "text": "+ Ý nghĩa: Số trung bình là giá trị trung bình cộng của các số trong mẫu số liệu, nó cho biết vị trí trung tâm của mẫu số liệu và có thể dùng để đại diện cho mẫu số liệu."
+  },
+  {
+    "bbox": [
+      167,
+      2196,
+      210,
+      2230
+    ],
+    "category": "Page-footer",
+    "text": "74"
+  }
+]

@@ -1,0 +1,212 @@
+[
+  {
+    "bbox": [
+      167,
+      183,
+      1044,
+      239
+    ],
+    "category": "Text",
+    "text": "3.41. Cho tam giác $ABC$ có $c = 1$, $a = 2$ và $\\hat{B} = 120^{\\circ}$."
+  },
+  {
+    "bbox": [
+      216,
+      263,
+      472,
+      318
+    ],
+    "category": "Text",
+    "text": "a) Tính $b, \\hat{A}, \\hat{C}$."
+  },
+  {
+    "bbox": [
+      216,
+      341,
+      716,
+      388
+    ],
+    "category": "Text",
+    "text": "b) Tính diện tích của tam giác."
+  },
+  {
+    "bbox": [
+      216,
+      399,
+      996,
+      446
+    ],
+    "category": "Text",
+    "text": "c) Tính độ dài đường cao kẻ từ $B$ của tam giác."
+  },
+  {
+    "bbox": [
+      167,
+      466,
+      994,
+      512
+    ],
+    "category": "Text",
+    "text": "3.42. Cho tam giác $ABC$ có $a = 3$, $b = 5$ và $c = 7$."
+  },
+  {
+    "bbox": [
+      216,
+      533,
+      979,
+      581
+    ],
+    "category": "Text",
+    "text": "a) Tính các góc của tam giác, làm tròn đến độ."
+  },
+  {
+    "bbox": [
+      216,
+      592,
+      1458,
+      640
+    ],
+    "category": "Text",
+    "text": "b) Tính bán kính đường tròn nội tiếp và đường tròn ngoại tiếp của tam giác."
+  },
+  {
+    "bbox": [
+      167,
+      662,
+      1291,
+      718
+    ],
+    "category": "Text",
+    "text": "3.43. Cho tam giác $ABC$ có $\\hat{B} = 45^{\\circ}$, $\\hat{C} = 15^{\\circ}$ và $b = \\sqrt{2}$. Tính $a, h_a$."
+  },
+  {
+    "bbox": [
+      167,
+      748,
+      1028,
+      800
+    ],
+    "category": "Text",
+    "text": "3.44. Cho tam giác $ABC$, có $c = 5$, $a = 8$ và $\\hat{B} = 60^{\\circ}$."
+  },
+  {
+    "bbox": [
+      216,
+      813,
+      1506,
+      908
+    ],
+    "category": "Text",
+    "text": "a) Tính $b$ và số đo các góc $A, C$ (số đo các góc làm tròn đến hàng đơn vị, theo đơn vị độ)."
+  },
+  {
+    "bbox": [
+      216,
+      921,
+      776,
+      968
+    ],
+    "category": "Text",
+    "text": "b) Tính độ dài đường cao kẻ từ $B$."
+  },
+  {
+    "bbox": [
+      216,
+      979,
+      779,
+      1027
+    ],
+    "category": "Text",
+    "text": "c) Tính độ dài trung tuyến kẻ từ $A$."
+  },
+  {
+    "bbox": [
+      167,
+      1053,
+      1071,
+      1106
+    ],
+    "category": "Text",
+    "text": "3.45. Cho tam giác $ABC$ có $\\hat{B} = 15^{\\circ}$, $\\hat{C} = 30^{\\circ}$ và $c = 2$."
+  },
+  {
+    "bbox": [
+      216,
+      1125,
+      942,
+      1174
+    ],
+    "category": "Text",
+    "text": "a) Tính số đo góc $A$ và độ dài các cạnh $a, b$."
+  },
+  {
+    "bbox": [
+      216,
+      1185,
+      1284,
+      1235
+    ],
+    "category": "Text",
+    "text": "b) Tính diện tích và bán kính đường tròn ngoại tiếp của tam giác."
+  },
+  {
+    "bbox": [
+      216,
+      1252,
+      1506,
+      1367
+    ],
+    "category": "Text",
+    "text": "c) Lấy điểm $D$ thuộc cạnh $AB$ sao cho $\\widehat{BCD} = \\widehat{DCA}$ (tức $CD$ là phân giác của góc $\\widehat{BCA}$). Tính độ dài $CD$."
+  },
+  {
+    "bbox": [
+      167,
+      1393,
+      1506,
+      1503
+    ],
+    "category": "Text",
+    "text": "3.46. Trên biển, một mess cá xuất phát từ cảng $A$, chạy về phương đông 15 km tới $B$, rồi chuyển sang hướng $E30^{\\circ}S$ chạy tiếp 20 km nữa tới đảo $C$."
+  },
+  {
+    "bbox": [
+      216,
+      1514,
+      1490,
+      1563
+    ],
+    "category": "Text",
+    "text": "a) Tính khoảng cách từ $A$ tới $C$ (làm tròn đến hàng đơn vị, theo đơn vị kilômét)."
+  },
+  {
+    "bbox": [
+      216,
+      1574,
+      1410,
+      1622
+    ],
+    "category": "Text",
+    "text": "b) Xác định hướng từ $A$ tới $C$ (làm tròn đến hàng đơn vị, theo đơn vị độ)."
+  },
+  {
+    "bbox": [
+      167,
+      1645,
+      1508,
+      1889
+    ],
+    "category": "Text",
+    "text": "3.47. Trên sùòn đồi, với độ dốc 12% (độ dốc của sùòn đồi được tính bằng tang của góc nhọn tạo bởi sùòn đồi với phương nằm ngang) có một cây cao mọc thẳng đứng. Ở phía chân đồi, cách gốc cây 30 m, người ta nhìn ngọn cây dưới một góc $45^{\\circ}$ so với phương nằm ngang. Tính chiều cao của cây đó (làm tròn đến hàng đơn vị, theo đơn vị mét)."
+  },
+  {
+    "bbox": [
+      167,
+      2197,
+      210,
+      2230
+    ],
+    "category": "Page-footer",
+    "text": "44"
+  }
+]

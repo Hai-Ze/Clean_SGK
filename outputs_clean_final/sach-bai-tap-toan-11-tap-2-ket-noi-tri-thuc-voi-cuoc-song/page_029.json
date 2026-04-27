@@ -1,0 +1,212 @@
+[
+  {
+    "bbox": [
+      139,
+      153,
+      316,
+      194
+    ],
+    "category": "Section-header",
+    "text": "C - Vấn đề"
+  },
+  {
+    "bbox": [
+      139,
+      215,
+      1253,
+      337
+    ],
+    "category": "List-item",
+    "text": "7.6. Cho hình chóp S.ABC có SA vuông góc với mặt phẳng (ABC) và đáy là tam giác ABC vuông tại B. Kẻ AM vuông góc với SB tại M và AN vuông góc với SC tại N. Chứng minh rằng:"
+  },
+  {
+    "bbox": [
+      179,
+      354,
+      404,
+      395
+    ],
+    "category": "List-item",
+    "text": "a) $BC \\perp (SAB)$;"
+  },
+  {
+    "bbox": [
+      179,
+      421,
+      413,
+      461
+    ],
+    "category": "List-item",
+    "text": "b) $AM \\perp (SBC)$;"
+  },
+  {
+    "bbox": [
+      179,
+      487,
+      411,
+      527
+    ],
+    "category": "List-item",
+    "text": "c) $SC \\perp (AMN)$."
+  },
+  {
+    "bbox": [
+      139,
+      559,
+      1255,
+      639
+    ],
+    "category": "List-item",
+    "text": "7.7. Cho tức diện OABC có ba cạnh OA, OB, OC đối một vuông góc với nhau. Gọi H là chân đường vuông góc hạ từ O đến mặt phẳng (ABC). Chứng minh rằng:"
+  },
+  {
+    "bbox": [
+      179,
+      656,
+      409,
+      697
+    ],
+    "category": "List-item",
+    "text": "a) $BC \\perp (OAH)$;"
+  },
+  {
+    "bbox": [
+      179,
+      717,
+      658,
+      755
+    ],
+    "category": "List-item",
+    "text": "b) H là trực tâm của tam giác ABC;"
+  },
+  {
+    "bbox": [
+      179,
+      772,
+      599,
+      851
+    ],
+    "category": "List-item",
+    "text": "c) $\\frac{1}{OH^2} = \\frac{1}{OA^2} + \\frac{1}{OB^2} + \\frac{1}{OC^2}$."
+  },
+  {
+    "bbox": [
+      139,
+      883,
+      1234,
+      923
+    ],
+    "category": "List-item",
+    "text": "7.8. Cho tức diện ABCD có $AB = AC$ và $DB = DC$. Chứng minh rằng $AD \\perp BC$."
+  },
+  {
+    "bbox": [
+      139,
+      946,
+      1253,
+      1026
+    ],
+    "category": "List-item",
+    "text": "7.9. Cho hình lăng trụ tam giác ABC.A'B'C' có $AA'$ vuông góc với mặt phẳng (ABC) và đáy là tam giác ABC vuông tại B. Chứng minh rằng:"
+  },
+  {
+    "bbox": [
+      179,
+      1040,
+      417,
+      1077
+    ],
+    "category": "List-item",
+    "text": "a) $BB' \\perp (A'B'C')$;"
+  },
+  {
+    "bbox": [
+      179,
+      1090,
+      438,
+      1127
+    ],
+    "category": "List-item",
+    "text": "b) $B'C' \\perp (ABB'A')$."
+  },
+  {
+    "bbox": [
+      139,
+      1151,
+      1253,
+      1229
+    ],
+    "category": "List-item",
+    "text": "7.10. Cho hình chóp S.ABCD có đáy ABCD là hình thoi tâm O và $SA = SC$, $SB = SD$. Chứng minh rằng:"
+  },
+  {
+    "bbox": [
+      179,
+      1245,
+      428,
+      1285
+    ],
+    "category": "List-item",
+    "text": "a) $SO \\perp (ABCD)$;"
+  },
+  {
+    "bbox": [
+      179,
+      1308,
+      638,
+      1349
+    ],
+    "category": "List-item",
+    "text": "b) $AC \\perp (SBD)$ và $BD \\perp (SAC)$."
+  },
+  {
+    "bbox": [
+      139,
+      1381,
+      1253,
+      1472
+    ],
+    "category": "List-item",
+    "text": "7.11. Cho hình chóp S.ABC có $SA \\perp (ABC)$, tam giác ABC nhọn. Gọi H, K lần lượt là trực tâm của tam giác ABC và SBC. Chứng minh rằng:"
+  },
+  {
+    "bbox": [
+      179,
+      1489,
+      998,
+      1530
+    ],
+    "category": "List-item",
+    "text": "a) $BC \\perp (SAH)$ và các đường thẳng AH, BC, SK đồng quy;"
+  },
+  {
+    "bbox": [
+      179,
+      1556,
+      638,
+      1597
+    ],
+    "category": "List-item",
+    "text": "b) $SB \\perp (CHK)$ và $HK \\perp (SBC)$."
+  },
+  {
+    "bbox": [
+      139,
+      1627,
+      1253,
+      1748
+    ],
+    "category": "List-item",
+    "text": "7.12. Một cây cột được dụng trên một sàn phẳng. Người ta day dìo và ngắm thấy cột song song với day dìo. Hỏi có thể khẳng định rằng cây cột vuông góc với sàn hay không? Vì sao?"
+  },
+  {
+    "bbox": [
+      139,
+      1803,
+      174,
+      1831
+    ],
+    "category": "Page-footer",
+    "text": "28"
+  }
+]

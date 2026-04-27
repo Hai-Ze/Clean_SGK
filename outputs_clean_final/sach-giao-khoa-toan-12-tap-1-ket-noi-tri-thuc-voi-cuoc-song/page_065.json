@@ -1,0 +1,261 @@
+[
+  {
+    "bbox": [
+      151,
+      153,
+      1229,
+      198
+    ],
+    "category": "Text",
+    "text": "Người ta chứng minh được rằng bộ ba số $(x; y; z)$ trong HĐ3 là duy nhất."
+  },
+  {
+    "bbox": [
+      209,
+      246,
+      1439,
+      397
+    ],
+    "category": "Text",
+    "text": "Trong không gian $Oxyz$, cho vecto $\\vec{a}$ tuỳ ý. Bộ ba số $(x; y; z)$ duy nhất sao cho $\\vec{a} = x\\vec{i} + y\\vec{j} + z\\vec{k}$ được gọi là **toạ độ của vecto $\\vec{a}$ đối với hệ toạ độ $Oxyz$**. Khi đó, ta viết $\\vec{a} = (x; y; z)$ hoặc $\\vec{a} = (x; y; z)$."
+  },
+  {
+    "bbox": [
+      151,
+      442,
+      296,
+      481
+    ],
+    "category": "Section-header",
+    "text": "## NHận xét"
+  },
+  {
+    "bbox": [
+      151,
+      492,
+      1129,
+      539
+    ],
+    "category": "List-item",
+    "text": "- Toạ độ của vecto $\\vec{a}$ cũng là toạ độ của điểm $M$ sao cho $\\overline{OM} = \\vec{a}$."
+  },
+  {
+    "bbox": [
+      151,
+      558,
+      1500,
+      608
+    ],
+    "category": "List-item",
+    "text": "- Trong không gian, cho hai vecto $\\vec{a} = (x; y; z)$ và $\\vec{b} = (x'; y'; z')$. Khi đó, $\\vec{a} = \\vec{b}$ nếu và"
+  },
+  {
+    "bbox": [
+      195,
+      617,
+      419,
+      764
+    ],
+    "category": "Formula",
+    "text": "$$ \\text{chỉ nếu } \\begin{cases} x = x' \\\\ y = y' \\\\ z = z' \\end{cases}. $$"
+  },
+  {
+    "bbox": [
+      110,
+      794,
+      1196,
+      841
+    ],
+    "category": "Text",
+    "text": "» Ví dụ 4. Trong không gian $Oxyz$, hãy tìm toạ độ của các vecto $\\vec{i}, \\vec{j}$ và $\\vec{k}$."
+  },
+  {
+    "bbox": [
+      151,
+      856,
+      219,
+      892
+    ],
+    "category": "Text",
+    "text": "Giải"
+  },
+  {
+    "bbox": [
+      151,
+      911,
+      712,
+      959
+    ],
+    "category": "Formula",
+    "text": "$$ \\text{Vì } \\vec{i} = 1 \\cdot \\vec{i} + 0 \\cdot \\vec{j} + 0 \\cdot \\vec{k} \\text{ nên } \\vec{i} = (1; 0; 0). $$"
+  },
+  {
+    "bbox": [
+      151,
+      973,
+      718,
+      1021
+    ],
+    "category": "Formula",
+    "text": "$$ \\text{Vì } \\vec{j} = 0 \\cdot \\vec{i} + 1 \\cdot \\vec{j} + 0 \\cdot \\vec{k} \\text{ nên } \\vec{j} = (0; 1; 0). $$"
+  },
+  {
+    "bbox": [
+      151,
+      1035,
+      722,
+      1083
+    ],
+    "category": "Formula",
+    "text": "$$ \\text{Vì } \\vec{k} = 0 \\cdot \\vec{i} + 0 \\cdot \\vec{j} + 1 \\cdot \\vec{k} \\text{ nên } \\vec{k} = (0; 0; 1). $$"
+  },
+  {
+    "bbox": [
+      110,
+      1104,
+      1307,
+      1151
+    ],
+    "category": "Text",
+    "text": "» L induy tập 4. Trong không gian $Oxyz$, hãy xác định toạ độ của vecto $\\vec{i} + 2\\vec{j} + 5\\vec{k}$."
+  },
+  {
+    "bbox": [
+      110,
+      1184,
+      1037,
+      1231
+    ],
+    "category": "Text",
+    "text": "» HĐ4.Thiết lập toạ độ của vecto theo toạ độ hai đâu mút"
+  },
+  {
+    "bbox": [
+      151,
+      1246,
+      1065,
+      1292
+    ],
+    "category": "Text",
+    "text": "Trong không gian $Oxyz$, cho hai điểm $M(x; y; z)$ và $N(x'; y'; z')$."
+  },
+  {
+    "bbox": [
+      151,
+      1303,
+      1073,
+      1351
+    ],
+    "category": "List-item",
+    "text": "a) Hãy biểu diễn hai vecto $\\overline{OM}$ và $\\overline{ON}$ qua các vecto $\\vec{i}, \\vec{j}$ và $\\vec{k}$."
+  },
+  {
+    "bbox": [
+      151,
+      1366,
+      651,
+      1411
+    ],
+    "category": "List-item",
+    "text": "b) Xác định toạ độ của vecto $\\overline{MN}$."
+  },
+  {
+    "bbox": [
+      259,
+      1448,
+      1355,
+      1494
+    ],
+    "category": "Text",
+    "text": "Trong không gian $Oxyz$, cho hai điểm $M(x_M; y_M; z_M)$ và $N(x_N; y_N; z_N)$. Khi đó:"
+  },
+  {
+    "bbox": [
+      566,
+      1514,
+      1056,
+      1564
+    ],
+    "category": "Formula",
+    "text": "$$ \\overline{MN} = (x_N - x_M; y_N - y_M; z_N - z_M). $$"
+  },
+  {
+    "bbox": [
+      110,
+      1629,
+      926,
+      1775
+    ],
+    "category": "Text",
+    "text": "» Ví dụ 5. Trong không gian $Oxyz$, cho hình lăng trụ tam giác $ABC.A'B'C'$ có $A(1; 0; 2)$, $B(3; 2; 5)$, $C(7; -3; 9)$ và $A'(5; 0; 1)$."
+  },
+  {
+    "bbox": [
+      151,
+      1796,
+      485,
+      1844
+    ],
+    "category": "List-item",
+    "text": "a) Tìm toạ độ của $\\overline{AA'}$."
+  },
+  {
+    "bbox": [
+      151,
+      1868,
+      651,
+      1914
+    ],
+    "category": "List-item",
+    "text": "b) Tìm toạ độ của các điểm $B', C'$."
+  },
+  {
+    "bbox": [
+      151,
+      1940,
+      346,
+      1979
+    ],
+    "category": "Text",
+    "text": "Giải (H.2.42)"
+  },
+  {
+    "bbox": [
+      151,
+      1999,
+      941,
+      2049
+    ],
+    "category": "Formula",
+    "text": "$$ \\text{a) Ta có: } \\overline{AA'} = (x_{A'} - x_A; y_{A'} - y_A; z_{A'} - z_A) = (4; 0; -1). $$"
+  },
+  {
+    "bbox": [
+      151,
+      2068,
+      1500,
+      2169
+    ],
+    "category": "List-item",
+    "text": "b) Gọi toạ độ của điểm $B'$ là $(x; y; z)$ thì $\\overline{BB'} = (x - 3; y - 2; z - 5)$. Vì $ABC.A'B'C'$ là hình lăng trụ nên $ABB'A'$ là hình bình hành, suy ra $\\overline{AA'} = \\overline{BB'}$."
+  },
+  {
+    "bbox": [
+      963,
+      1625,
+      1496,
+      1983
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      1510,
+      2211,
+      1550,
+      2243
+    ],
+    "category": "Page-footer",
+    "text": "63"
+  }
+]

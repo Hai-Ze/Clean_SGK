@@ -1,0 +1,251 @@
+[
+  {
+    "bbox": [
+      150,
+      141,
+      296,
+      191
+    ],
+    "category": "Page-header",
+    "text": "BÀI TẬP"
+  },
+  {
+    "bbox": [
+      193,
+      213,
+      1174,
+      258
+    ],
+    "category": "Text",
+    "text": "3.17. Viết phương trình các đường chuẩn của các đường conic sau:"
+  },
+  {
+    "bbox": [
+      193,
+      285,
+      409,
+      371
+    ],
+    "category": "Formula",
+    "text": "a) $\\frac{x^2}{25} + \\frac{y^2}{16} = 1$;"
+  },
+  {
+    "bbox": [
+      620,
+      285,
+      834,
+      371
+    ],
+    "category": "Formula",
+    "text": "b) $\\frac{x^2}{9} - \\frac{y^2}{4} = 1$;"
+  },
+  {
+    "bbox": [
+      1048,
+      308,
+      1192,
+      351
+    ],
+    "category": "Formula",
+    "text": "c) $y^2 = 8x$."
+  },
+  {
+    "bbox": [
+      193,
+      408,
+      1065,
+      495
+    ],
+    "category": "Text",
+    "text": "3.18. Cho hai elip ($E_1$): $\\frac{x^2}{25} + \\frac{y^2}{16} = 1$ và ($E_2$): $\\frac{x^2}{100} + \\frac{y^2}{64} = 1$."
+  },
+  {
+    "bbox": [
+      193,
+      500,
+      951,
+      545
+    ],
+    "category": "Text",
+    "text": "a) Tìm mối quan hệ giữa hai tâm sai của các elip đó."
+  },
+  {
+    "bbox": [
+      193,
+      555,
+      1499,
+      644
+    ],
+    "category": "Text",
+    "text": "b) Chứng minh rằng với mỗi điểm $M$ thuộc elip ($E_2$) thì trung điểm $N$ của đoạn thẳng $OM$ thuộc elip ($E_1$)."
+  },
+  {
+    "bbox": [
+      193,
+      653,
+      1497,
+      736
+    ],
+    "category": "Text",
+    "text": "3.19. Viết phương trình của đường conic có tâm sai bằng 1, tiêu điểm $F(2; 0)$ và đường chuẩn là $\\Delta: x + 2 = 0$."
+  },
+  {
+    "bbox": [
+      193,
+      752,
+      1497,
+      834
+    ],
+    "category": "Text",
+    "text": "3.20. Quỹ đạo chuyển động của sao chổi Halley là một elip, nhận tâm Mặt Trời là một tiêu điểm, có tâm sai bằng 0,967."
+  },
+  {
+    "bbox": [
+      193,
+      844,
+      1497,
+      929
+    ],
+    "category": "Text",
+    "text": "a)解题思路因为sao ta có thể coi bất kì hình vẽ elip nào với tâm sai bằng 0,967 là hình ảnh thu nhỏ của quỹ đạo sao chổi Halley."
+  },
+  {
+    "bbox": [
+      193,
+      938,
+      1497,
+      1021
+    ],
+    "category": "Text",
+    "text": "b) Biết khoảng cách gần nhất từ sao chổi Halley đến tâm Mặt Trời là khoảng $88 \\cdot 10^6$ km, tính khoảng cách xa nhất (Theo: nssdc.gsfc.nasa.gov)."
+  },
+  {
+    "bbox": [
+      201,
+      1036,
+      402,
+      1074
+    ],
+    "category": "Section-header",
+    "text": "Em có biết?"
+  },
+  {
+    "bbox": [
+      201,
+      1090,
+      1458,
+      1248
+    ],
+    "category": "Text",
+    "text": "Sao chổi là một thiên thể gồm khí đóng băng, đá và bui. Macro dù chỉ rộng từ vài dặm đến hàng chục dặm, nhưng khi đi vào gần mặt Trời, sao chổi nóng lên và phun ra khí, bui với đầu phát sáng có thể rộng hơn cả một hành tinh và duôi có thể kéo dài hàng triệu dặm."
+  },
+  {
+    "bbox": [
+      745,
+      1255,
+      1185,
+      1296
+    ],
+    "category": "Text",
+    "text": "(Theo: solarsystem.nasa.gov)"
+  },
+  {
+    "bbox": [
+      201,
+      1299,
+      1458,
+      1381
+    ],
+    "category": "Text",
+    "text": "Sao chổi rất quan trọng đối với các nhà khoa học vì chúng là những thiên thể nguyên thuỷ còn sót lại từ quá trình hình thành hệ mặt Trời."
+  },
+  {
+    "bbox": [
+      201,
+      1384,
+      1458,
+      1466
+    ],
+    "category": "Text",
+    "text": "Đối với những sao chổi có quỹ đạo parabol hay hypebol chúng ta chỉ được thấy chúng một lần, sau đó chúng đi khỏi hệ mặt Trời và không bao giờ quay lại."
+  },
+  {
+    "bbox": [
+      201,
+      1469,
+      1458,
+      1552
+    ],
+    "category": "Text",
+    "text": "Dựa vào các Định luật của Newton về chuyển động, người ta có thể rút ra mối quan hệ sau giữa quỹ đạo, vận tốc tại định quỹ đạo của sao chổi:"
+  },
+  {
+    "bbox": [
+      201,
+      1564,
+      683,
+      1655
+    ],
+    "category": "Formula",
+    "text": "Quỹ đạo elip: $\\sqrt{\\frac{GM}{p}} < v < \\sqrt{\\frac{2GM}{p}}$."
+  },
+  {
+    "bbox": [
+      201,
+      1676,
+      629,
+      1767
+    ],
+    "category": "Formula",
+    "text": "Quỹ đạo parabol: $v = \\sqrt{\\frac{2GM}{p}}$."
+  },
+  {
+    "bbox": [
+      201,
+      1788,
+      637,
+      1879
+    ],
+    "category": "Formula",
+    "text": "Quỹ đạo hypebol: $v > \\sqrt{\\frac{2GM}{p}}$."
+  },
+  {
+    "bbox": [
+      201,
+      1886,
+      922,
+      2124
+    ],
+    "category": "Text",
+    "text": "Trong đó, $v$ (m/s) là vận tốc tại định quỹ đạo của sao chổi, $p$ (m) là khoảng cách từ tâm mặt Trời (tiêu điểm của quỹ đạo) tới định (gần tâm mặt Trời) của quỹ đạo, $G = 6,67408 \\cdot 10^{-11} \\text{ m}^3\\text{kg}^{-1}\\text{s}^{-2}$ (hằng số hấp dẫn), $M = 1,989 \\cdot 10^{30} \\text{ kg}$ (khối lượng mặt Trời)."
+  },
+  {
+    "bbox": [
+      944,
+      1577,
+      1464,
+      1947
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      952,
+      1962,
+      1455,
+      2071
+    ],
+    "category": "Text",
+    "text": "Đối với những vệ tinh được phỏng từ Trái Đất ta cũng có điều tương tự về mối quan hệ giữa vận tốc và quỹ đạo."
+  },
+  {
+    "bbox": [
+      94,
+      2187,
+      134,
+      2220
+    ],
+    "category": "Page-footer",
+    "text": "60"
+  }
+]

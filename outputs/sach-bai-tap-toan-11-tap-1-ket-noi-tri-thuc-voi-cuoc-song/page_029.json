@@ -1,0 +1,272 @@
+[
+  {
+    "bbox": [
+      138,
+      149,
+      1247,
+      235
+    ],
+    "category": "List-item",
+    "text": "Câu 1.49. Tổng các nghiệm thuộc khoảng $(0; 2\\pi)$ của phương trình $3\\cos x - 1 = 0$ bằng"
+  },
+  {
+    "bbox": [
+      178,
+      241,
+      324,
+      273
+    ],
+    "category": "List-item",
+    "text": "A. $S = 2\\pi$."
+  },
+  {
+    "bbox": [
+      441,
+      241,
+      569,
+      273
+    ],
+    "category": "List-item",
+    "text": "B. $S = 0$."
+  },
+  {
+    "bbox": [
+      744,
+      241,
+      889,
+      273
+    ],
+    "category": "List-item",
+    "text": "C. $S = 4\\pi$."
+  },
+  {
+    "bbox": [
+      1047,
+      241,
+      1192,
+      273
+    ],
+    "category": "List-item",
+    "text": "D. $S = 3\\pi$."
+  },
+  {
+    "bbox": [
+      138,
+      292,
+      1228,
+      334
+    ],
+    "category": "List-item",
+    "text": "Câu 1.50. Giá trị của các hàm số $y = \\sin 3x$ và $y = \\sin x$ bằng nhau khi và chỉ khi"
+  },
+  {
+    "bbox": [
+      178,
+      346,
+      527,
+      470
+    ],
+    "category": "List-item",
+    "text": "A. $\\begin{cases} x = k\\pi \\\\ x = \\frac{\\pi}{4} + k\\frac{\\pi}{2} \\end{cases} (k \\in \\mathbb{Z})$."
+  },
+  {
+    "bbox": [
+      744,
+      377,
+      1021,
+      443
+    ],
+    "category": "List-item",
+    "text": "B. $x = k\\frac{\\pi}{4} (k \\in \\mathbb{Z})$."
+  },
+  {
+    "bbox": [
+      178,
+      509,
+      459,
+      577
+    ],
+    "category": "List-item",
+    "text": "C. $x = k\\frac{\\pi}{2} (k \\in \\mathbb{Z})$."
+  },
+  {
+    "bbox": [
+      744,
+      478,
+      1101,
+      602
+    ],
+    "category": "List-item",
+    "text": "D. $\\begin{cases} x = k2\\pi \\\\ x = \\frac{\\pi}{4} + k2\\pi \\end{cases} (k \\in \\mathbb{Z})$."
+  },
+  {
+    "bbox": [
+      138,
+      612,
+      318,
+      652
+    ],
+    "category": "Section-header",
+    "text": "B. TỰ LUẬN"
+  },
+  {
+    "bbox": [
+      138,
+      669,
+      1252,
+      749
+    ],
+    "category": "List-item",
+    "text": "1.51. Trên đường tròn lượng giác, xác định điểm $M$ biểu diễn các góc lượng giác có số đo sau và tính các giá trị lượng giác của chúng:"
+  },
+  {
+    "bbox": [
+      178,
+      757,
+      292,
+      831
+    ],
+    "category": "List-item",
+    "text": "a) $\\frac{23\\pi}{4}$;"
+  },
+  {
+    "bbox": [
+      542,
+      757,
+      649,
+      831
+    ],
+    "category": "List-item",
+    "text": "b) $\\frac{31\\pi}{6}$;"
+  },
+  {
+    "bbox": [
+      945,
+      776,
+      1103,
+      812
+    ],
+    "category": "List-item",
+    "text": "c) $-1380^\\circ$."
+  },
+  {
+    "bbox": [
+      138,
+      851,
+      1252,
+      969
+    ],
+    "category": "List-item",
+    "text": "1.52. Kim phút và kim giờ của đồng hồ lớn nhà Bưu điện Thành phố Hà Nội theo thứ tự dài 1,75 m và 1,26 m. Hỏi trong 15 phút, mũi kim phút vạch nên cung tròn có độ dài bao nhiêu mét? cũng câu hỏi đó cho mũi kim giờ."
+  },
+  {
+    "bbox": [
+      138,
+      986,
+      1252,
+      1152
+    ],
+    "category": "List-item",
+    "text": "1.53. Huyện lị Quản Bạ tỉnh Hà Giang và huyện lị Cái Nước tỉnh Cà Mau cùng nằm ở $105^\\circ$ kinh đông, nhưng Quản Bạ ở $23^\\circ$ vĩ bắc, Cái Nước ở vĩ độ $9^\\circ$ bắc. Hãy tính độ dài cung kinh tuyến nối hai huyện lị đó (khoảng cách theo đường chim bay), coi Trái Đất có bán kính 6 378 km."
+  },
+  {
+    "bbox": [
+      138,
+      1173,
+      1015,
+      1310
+    ],
+    "category": "List-item",
+    "text": "1.54. Cho $\\cos \\alpha = \\frac{3}{4}$, $\\sin \\alpha > 0$; $\\sin \\beta = \\frac{3}{5}$, $\\beta \\in (\\frac{9\\pi}{2}; 5\\pi)$.\nHãy tính $\\cos 2\\alpha$, $\\sin 2\\alpha$, $\\cos 2\\beta$, $\\sin 2\\beta$, $\\cos(\\alpha + \\beta)$, $\\sin(\\alpha - \\beta)$."
+  },
+  {
+    "bbox": [
+      138,
+      1330,
+      578,
+      1370
+    ],
+    "category": "List-item",
+    "text": "1.55. Rút gọn các biểu thức sau"
+  },
+  {
+    "bbox": [
+      178,
+      1377,
+      628,
+      1495
+    ],
+    "category": "List-item",
+    "text": "a) $\\frac{\\sin(45^\\circ + \\alpha) - \\cos(45^\\circ + \\alpha)}{\\sin(45^\\circ + \\alpha) + \\cos(45^\\circ + \\alpha)}$;"
+  },
+  {
+    "bbox": [
+      744,
+      1396,
+      1043,
+      1471
+    ],
+    "category": "List-item",
+    "text": "b) $\\frac{\\sin 2\\alpha + \\sin \\alpha}{1 + \\cos 2\\alpha + \\cos \\alpha}$;"
+  },
+  {
+    "bbox": [
+      178,
+      1509,
+      453,
+      1585
+    ],
+    "category": "List-item",
+    "text": "c) $\\frac{1 + \\cos \\alpha - \\sin \\alpha}{1 - \\cos \\alpha - \\sin \\alpha}$;"
+  },
+  {
+    "bbox": [
+      744,
+      1509,
+      1121,
+      1585
+    ],
+    "category": "List-item",
+    "text": "d) $\\frac{\\sin \\alpha + \\sin 3\\alpha + \\sin 5\\alpha}{\\cos \\alpha + \\cos 3\\alpha + \\cos 5\\alpha}$."
+  },
+  {
+    "bbox": [
+      138,
+      1605,
+      965,
+      1645
+    ],
+    "category": "List-item",
+    "text": "1.56. Chứng minh các biểu thức sau không phụ thuộc vào $x$:"
+  },
+  {
+    "bbox": [
+      178,
+      1651,
+      631,
+      1731
+    ],
+    "category": "List-item",
+    "text": "a) $A = \\sin(\\frac{\\pi}{4} + x) - \\cos(\\frac{\\pi}{4} - x)$;"
+  },
+  {
+    "bbox": [
+      744,
+      1651,
+      1196,
+      1731
+    ],
+    "category": "List-item",
+    "text": "b) $B = \\cos(\\frac{\\pi}{6} - x) - \\sin(\\frac{\\pi}{3} + x)$;"
+  },
+  {
+    "bbox": [
+      138,
+      1803,
+      174,
+      1832
+    ],
+    "category": "Page-footer",
+    "text": "28"
+  }
+]

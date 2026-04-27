@@ -1,0 +1,249 @@
+[
+  {
+    "bbox": [
+      182,
+      201,
+      563,
+      255
+    ],
+    "category": "Section-header",
+    "text": "## 1. KHÁI NIỆM VECTƠ"
+  },
+  {
+    "bbox": [
+      143,
+      271,
+      1012,
+      482
+    ],
+    "category": "List-item",
+    "text": "HĐ1. Một con tàu khởi hành từ đảo A, đi thẳng về hướng đông 10 km rồi đi thẳng tiếp 10 km về hướng nam thì tới đảo B (H.4.2). Nếu từ đảo A, tàu đi thẳng (không đổi hướng) tới đảo B, thì phải đi theo hướng nào và quăng đường phải đi dài bao nhiêu kilômét?"
+  },
+  {
+    "bbox": [
+      1063,
+      237,
+      1462,
+      491
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      182,
+      510,
+      1464,
+      596
+    ],
+    "category": "Text",
+    "text": "Ta có thể gắn cho quăng đường thẳng từ đảo A tới đảo B đồng thời hai yếu tố, đó là độ dài và hướng (hướng đi thẳng từ đảo A tới đảo B). Từ thực tế này, ta đi tới khái niệm toán học sau:"
+  },
+  {
+    "bbox": [
+      205,
+      634,
+      1446,
+      710
+    ],
+    "category": "List-item",
+    "text": "- **Vecto** là một đoạn thẳng có hướng, nghĩa là, trong hai điểm mút của đoạn thẳng, đã chỉ rõ điểm đầu, điểm cuối."
+  },
+  {
+    "bbox": [
+      205,
+      717,
+      1285,
+      759
+    ],
+    "category": "List-item",
+    "text": "- **Độ dài của vecto** là khoảng cách giữa điểm đầu và điểm cuối của vecto đó."
+  },
+  {
+    "bbox": [
+      182,
+      805,
+      274,
+      844
+    ],
+    "category": "Section-header",
+    "text": "### Chú ý"
+  },
+  {
+    "bbox": [
+      182,
+      856,
+      1008,
+      936
+    ],
+    "category": "List-item",
+    "text": "- Vecto có điểm đầu A và điểm cuối B được kí hiệu là $\\overline{AB}$, đọc là vecto $AB$ (H.4.3)."
+  },
+  {
+    "bbox": [
+      182,
+      939,
+      1009,
+      1018
+    ],
+    "category": "List-item",
+    "text": "- Để vẽ một vecto, ta vẽ đoạn thẳng nối điểm đầu và điểm cuối của nó, rồi đánh dấu mũi tên ở điểm cuối (H.4.3)."
+  },
+  {
+    "bbox": [
+      182,
+      1038,
+      838,
+      1083
+    ],
+    "category": "List-item",
+    "text": "- Vecto còn được kí hiệu là $\\vec{a}, \\vec{b}, \\vec{x}, \\vec{y},...$ (H.4.4)."
+  },
+  {
+    "bbox": [
+      182,
+      1103,
+      1008,
+      1149
+    ],
+    "category": "List-item",
+    "text": "- độ dài của vecto $\\overline{AB}$, $\\vec{a}$ tương ứng được kí hiệu là $|\\overline{AB}|, |\\vec{a}|$."
+  },
+  {
+    "bbox": [
+      1027,
+      807,
+      1491,
+      1608
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      143,
+      1176,
+      1018,
+      1258
+    ],
+    "category": "List-item",
+    "text": "Ví dụ 1. Cho hình vuông $ABCD$ với cạnh có độ dài bằng 1. Tính độ dài các vecto $\\overline{AC}, \\overline{CA}, \\overline{BD}$."
+  },
+  {
+    "bbox": [
+      182,
+      1273,
+      247,
+      1306
+    ],
+    "category": "Section-header",
+    "text": "###解"
+  },
+  {
+    "bbox": [
+      182,
+      1322,
+      1020,
+      1405
+    ],
+    "category": "Text",
+    "text": "Vì cạnh của hình vuông $ABCD$ có độ dài bằng 1 nên các đường chéo của hình vuông này có độ dài bằng $\\sqrt{2}$."
+  },
+  {
+    "bbox": [
+      182,
+      1417,
+      932,
+      1465
+    ],
+    "category": "Formula",
+    "text": "$$\n\\text{Vậy } |\\overline{AC}| = AC = \\sqrt{2}, |\\overline{CA}| = CA = \\sqrt{2}, |\\overline{BD}| = BD = \\sqrt{2}.\n$$"
+  },
+  {
+    "bbox": [
+      143,
+      1484,
+      1020,
+      1612
+    ],
+    "category": "List-item",
+    "text": "Lpolation 1. Cho tam giác đều $ABC$ với cạnh có độ dài bằng $a$. Hãy chỉ ra các vecto có độ dài bằng $a$ và có điểm đầu, điểm cuối là các đỉnh của tam giác $ABC$."
+  },
+  {
+    "bbox": [
+      182,
+      1654,
+      1252,
+      1710
+    ],
+    "category": "Section-header",
+    "text": "## 2. HAI VECTƠ CÙNG PHƯƠNG, CÙNG HƯỚNG, Bowling NHAU"
+  },
+  {
+    "bbox": [
+      143,
+      1738,
+      983,
+      1823
+    ],
+    "category": "List-item",
+    "text": "HĐ2. Quan sát các làn đường trong Hình 4.5 và cho biết những nhận xét nào sau đây là đúng."
+  },
+  {
+    "bbox": [
+      182,
+      1836,
+      731,
+      1876
+    ],
+    "category": "List-item",
+    "text": "a) Các làn đường song song với nhau."
+  },
+  {
+    "bbox": [
+      182,
+      1889,
+      718,
+      1928
+    ],
+    "category": "List-item",
+    "text": "b) Các xe chạy theo cùng một hướng."
+  },
+  {
+    "bbox": [
+      182,
+      1939,
+      981,
+      2021
+    ],
+    "category": "List-item",
+    "text": "c) Hai xe bất kì đều chạy theo cùng một hướng hoặc hai hướng opposite nhau."
+  },
+  {
+    "bbox": [
+      1086,
+      1744,
+      1426,
+      2112
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      942,
+      2084,
+      1056,
+      2115
+    ],
+    "category": "Caption",
+    "text": "Hình 4.5"
+  },
+  {
+    "bbox": [
+      1476,
+      2154,
+      1511,
+      2185
+    ],
+    "category": "Page-footer",
+    "text": "47"
+  }
+]

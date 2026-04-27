@@ -1,0 +1,312 @@
+[
+  {
+    "bbox": [
+      116,
+      153,
+      291,
+      194
+    ],
+    "category": "Section-header",
+    "text": "## C – Bioscience"
+  },
+  {
+    "bbox": [
+      116,
+      217,
+      611,
+      255
+    ],
+    "category": "Text",
+    "text": "6.31. Giải các phương trình mũ sau:"
+  },
+  {
+    "bbox": [
+      155,
+      280,
+      378,
+      322
+    ],
+    "category": "Formula",
+    "text": "a) $4^{2x-1} = 8^{x+3}$;"
+  },
+  {
+    "bbox": [
+      155,
+      360,
+      425,
+      410
+    ],
+    "category": "Formula",
+    "text": "c) $(e^4)^x \\cdot e^{x^2} = e^{12}$;"
+  },
+  {
+    "bbox": [
+      720,
+      269,
+      965,
+      341
+    ],
+    "category": "Formula",
+    "text": "b) $9^{2x} \\cdot 27^{x^2} = \\frac{1}{3}$;"
+  },
+  {
+    "bbox": [
+      720,
+      368,
+      921,
+      408
+    ],
+    "category": "Formula",
+    "text": "d) $5^{2x-1} = 20$."
+  },
+  {
+    "bbox": [
+      116,
+      433,
+      653,
+      471
+    ],
+    "category": "Text",
+    "text": "6.32. Giải các phương trình lôgarit sau:"
+  },
+  {
+    "bbox": [
+      155,
+      490,
+      416,
+      528
+    ],
+    "category": "Formula",
+    "text": "a) $\\log_3(4x - 1) = 2$;"
+  },
+  {
+    "bbox": [
+      155,
+      557,
+      348,
+      595
+    ],
+    "category": "Formula",
+    "text": "c) $\\log_x 81 = 2$;"
+  },
+  {
+    "bbox": [
+      720,
+      485,
+      1126,
+      528
+    ],
+    "category": "Formula",
+    "text": "b) $\\log_2(x^2 - 1) = \\log_2(3x + 3)$;"
+  },
+  {
+    "bbox": [
+      720,
+      555,
+      935,
+      595
+    ],
+    "category": "Formula",
+    "text": "d) $\\log_2 8^x = -3$."
+  },
+  {
+    "bbox": [
+      116,
+      615,
+      663,
+      655
+    ],
+    "category": "Text",
+    "text": "6.33. Giải các bất phương trình mũ sau:"
+  },
+  {
+    "bbox": [
+      155,
+      685,
+      344,
+      757
+    ],
+    "category": "Formula",
+    "text": "a) $2^{2x-3} > \\frac{1}{4}$;"
+  },
+  {
+    "bbox": [
+      155,
+      783,
+      378,
+      825
+    ],
+    "category": "Formula",
+    "text": "c) $25^x \\le 5^{4x-3}$;"
+  },
+  {
+    "bbox": [
+      720,
+      666,
+      1002,
+      764
+    ],
+    "category": "Formula",
+    "text": "b) $\\left(\\frac{1}{2}\\right)^{x^2} \\ge \\left(\\frac{1}{2}\\right)^{5x-6}$;"
+  },
+  {
+    "bbox": [
+      720,
+      785,
+      977,
+      825
+    ],
+    "category": "Formula",
+    "text": "d) $9^x - 3^x - 6 \\le 0$."
+  },
+  {
+    "bbox": [
+      116,
+      844,
+      703,
+      884
+    ],
+    "category": "Text",
+    "text": "6.34. Giải các bất phương trình lôgarit sau:"
+  },
+  {
+    "bbox": [
+      155,
+      898,
+      421,
+      938
+    ],
+    "category": "Formula",
+    "text": "a) $\\log_3(2x + 1) \\ge 2$;"
+  },
+  {
+    "bbox": [
+      155,
+      966,
+      575,
+      1038
+    ],
+    "category": "Formula",
+    "text": "c) $\\log_{\\frac{1}{2}}(x + 1) \\le \\log_{\\frac{1}{2}}(4x - 5)$;"
+  },
+  {
+    "bbox": [
+      720,
+      898,
+      1142,
+      938
+    ],
+    "category": "Formula",
+    "text": "b) $\\log_2(3x - 1) < \\log_2(9 - 2x)$;"
+  },
+  {
+    "bbox": [
+      720,
+      960,
+      1135,
+      1008
+    ],
+    "category": "Formula",
+    "text": "d) $\\log_2(2x - 1) \\le \\log_4(x + 1)^2$."
+  },
+  {
+    "bbox": [
+      116,
+      1060,
+      712,
+      1098
+    ],
+    "category": "Text",
+    "text": "6.35. Tìm tập xác định của các hàm số sau:"
+  },
+  {
+    "bbox": [
+      155,
+      1113,
+      355,
+      1189
+    ],
+    "category": "Formula",
+    "text": "a) $y = \\frac{1}{3^x - 9}$;"
+  },
+  {
+    "bbox": [
+      155,
+      1210,
+      381,
+      1283
+    ],
+    "category": "Formula",
+    "text": "c) $y = \\log \\frac{1}{5-x}$;"
+  },
+  {
+    "bbox": [
+      720,
+      1124,
+      965,
+      1166
+    ],
+    "category": "Formula",
+    "text": "b) $y = \\ln(4 - x^2)$;"
+  },
+  {
+    "bbox": [
+      720,
+      1210,
+      972,
+      1288
+    ],
+    "category": "Formula",
+    "text": "d) $y = \\frac{2}{\\log_4(x - 1)}$."
+  },
+  {
+    "bbox": [
+      116,
+      1310,
+      1231,
+      1439
+    ],
+    "category": "Text",
+    "text": "6.36. Áp suất khí quyển $p$ lên một vật giảm khi độ cao tăng dẫn. Giả sử áp suất này (tính bằng milimét thuỷ ngân) được biểu diễn theo độ cao $h$ (tính bằng kilômét) so với mực nước biển bằng công thức $p(h) = 760 \\cdot e^{-0,145h}$."
+  },
+  {
+    "bbox": [
+      155,
+      1455,
+      1231,
+      1534
+    ],
+    "category": "Text",
+    "text": "a) Một máy bay đang chịu áp suất khí quyển 320 mmHg. Tìm độ cao của máy bay đó."
+  },
+  {
+    "bbox": [
+      155,
+      1543,
+      1231,
+      1621
+    ],
+    "category": "Text",
+    "text": "b) Một người đứng trên đỉnh của một ngọn núi và chịu áp suất khí quyển 667 mmHg. Tìm chiều cao của ngọn núi này."
+  },
+  {
+    "bbox": [
+      116,
+      1635,
+      1231,
+      1728
+    ],
+    "category": "Text",
+    "text": "6.37. Giả sử giá trị còn lại $V$ (triệu đồng) của một chiếc ô tô nào đó sau $t$ năm được cho bằng công thức $V(t) = 730 \\cdot (0,82)^t$."
+  },
+  {
+    "bbox": [
+      1197,
+      1803,
+      1231,
+      1831
+    ],
+    "category": "Page-footer",
+    "text": "19"
+  }
+]

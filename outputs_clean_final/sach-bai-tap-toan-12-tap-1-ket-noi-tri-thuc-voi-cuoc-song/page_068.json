@@ -1,0 +1,162 @@
+[
+  {
+    "bbox": [
+      105,
+      146,
+      1509,
+      319
+    ],
+    "category": "Section-header",
+    "text": "# LỜI GIẢI – HƯỚNG DÃN – ĐÁP SỐ"
+  },
+  {
+    "bbox": [
+      214,
+      488,
+      1395,
+      652
+    ],
+    "category": "Section-header",
+    "text": "## CHƯƠNG I – ỨNG DỤNG ĐẠO HÀM ĐỂ KHẢO SÁT VÀ VỀ ĐỒ THỊ HÀM SỐ"
+  },
+  {
+    "bbox": [
+      137,
+      768,
+      249,
+      823
+    ],
+    "category": "Section-header",
+    "text": "### BÀI 1"
+  },
+  {
+    "bbox": [
+      364,
+      768,
+      1355,
+      849
+    ],
+    "category": "Section-header",
+    "text": "#### TÍNH ĐƠN ĐIỆU VÀ CỰC TRỊ CỦA HÀM SỐ"
+  },
+  {
+    "bbox": [
+      95,
+      877,
+      494,
+      932
+    ],
+    "category": "Text",
+    "text": "1.1. a) Từ đồ thị, ta có:"
+  },
+  {
+    "bbox": [
+      144,
+      946,
+      1500,
+      1064
+    ],
+    "category": "List-item",
+    "text": "+ $f'(x) < 0$ trên các khoảng $(-\\infty; 0)$ và $(4; +\\infty)$ nên hàm số $f(x)$ nghịch biến trên các khoảng $(-\\infty; 0)$ và $(4; +\\infty)$."
+  },
+  {
+    "bbox": [
+      144,
+      1077,
+      1486,
+      1150
+    ],
+    "category": "List-item",
+    "text": "+ $f'(x) > 0$ trên khoảng $(0; 4)$ nên hàm số $f(x)$ đồng biến trên khoảng $(0; 4)$."
+  },
+  {
+    "bbox": [
+      140,
+      1150,
+      1496,
+      1262
+    ],
+    "category": "Text",
+    "text": "b) Vì $f'(x)$ đổi dấu từ dương sang âm khi $x$ đi qua giá trị $x = 4$ nên hàm số $f(x)$ đạt cực đại tại $x = 4$."
+  },
+  {
+    "bbox": [
+      136,
+      1281,
+      1490,
+      1391
+    ],
+    "category": "Text",
+    "text": "Vì $f'(x)$ đổi dấu từ âm sang dương khi $x$ đi qua giá trị $x = 0$ nên hàm số $f(x)$ đạt cực tiểu tại $x = 0$."
+  },
+  {
+    "bbox": [
+      85,
+      1411,
+      748,
+      1464
+    ],
+    "category": "Text",
+    "text": "1.2. a) Tập xác định của hàm số là $\\mathbb{R}$."
+  },
+  {
+    "bbox": [
+      132,
+      1484,
+      1136,
+      1549
+    ],
+    "category": "Text",
+    "text": "Ta có: $y' = 3x^2 - 18x - 48$; $y' = 0 \\Leftrightarrow x = -2$ hoặc $x = 8$."
+  },
+  {
+    "bbox": [
+      132,
+      1558,
+      700,
+      1609
+    ],
+    "category": "Text",
+    "text": "Lập bảng biến thiên của hàm số:"
+  },
+  {
+    "bbox": [
+      122,
+      1622,
+      1491,
+      2035
+    ],
+    "category": "Table",
+    "text": "<table><tr><td>$x$</td><td>$-\\infty$</td><td>$-2$</td><td>$8$</td><td>$+\\infty$</td></tr><tr><td>$y'$</td><td></td><td>$+$</td><td>$0$</td><td>$-$</td><td>$0$</td><td>$+$</td></tr><tr><td>$y$</td><td>$-\\infty$</td><td>$104$</td><td>$-396$</td><td>$+\\infty$</td></tr></table>"
+  },
+  {
+    "bbox": [
+      117,
+      2024,
+      568,
+      2075
+    ],
+    "category": "Text",
+    "text": "Từ bảng biến thiên, ta có:"
+  },
+  {
+    "bbox": [
+      117,
+      2085,
+      1074,
+      2156
+    ],
+    "category": "Text",
+    "text": "Hàm số đồng biến trên các khoảng $(-\\infty; -2)$ và $(8; +\\infty)$."
+  },
+  {
+    "bbox": [
+      63,
+      2241,
+      105,
+      2275
+    ],
+    "category": "Page-footer",
+    "text": "70"
+  }
+]

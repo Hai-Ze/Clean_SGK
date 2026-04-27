@@ -1,0 +1,190 @@
+[
+  {
+    "bbox": [
+      148,
+      135,
+      1296,
+      538
+    ],
+    "category": "Section-header",
+    "text": "## CHUYÊN ĐỀ 1\n# BIẾN NGÃU NHIÊN RỜI RẠC. CÁC SỐ ĐẠC TRƯNG CỦA BIẾN NGÃU NHIÊN RỜI RẠC"
+  },
+  {
+    "bbox": [
+      148,
+      697,
+      1503,
+      871
+    ],
+    "category": "Text",
+    "text": "Chuyên đề này giới thiệu biến ngẫu nhiên rời rạc, công thức Bernoulli (mang tên nhà toán học người Thụy Sĩ Jacob Bernoulli) và biến ngẫu nhiên có phân bố nhi thức (gắn với công thức Bernoulli). Chuyên đề cũng nêu ứng dụng của các kiến thức trên vào một số bài toán có nội dung thực tiễn."
+  },
+  {
+    "bbox": [
+      326,
+      883,
+      657,
+      1238
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      309,
+      1287,
+      676,
+      1352
+    ],
+    "category": "Caption",
+    "text": "Jacob Bernoulli (1655 – 1705)\n(Ảnh: wikipedia)"
+  },
+  {
+    "bbox": [
+      828,
+      875,
+      1397,
+      1272
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      904,
+      1284,
+      1350,
+      1352
+    ],
+    "category": "Caption",
+    "text": "Biến ngẫu nhiên có phân bố nhi thức với tham số p và n"
+  },
+  {
+    "bbox": [
+      143,
+      1411,
+      1192,
+      1563
+    ],
+    "category": "Section-header",
+    "text": "## accom 1 BIẾN NGÃU NHIÊN RỜI RẠC VÀ CÁC SỐ ĐẠC TRƯNG"
+  },
+  {
+    "bbox": [
+      188,
+      1630,
+      411,
+      1679
+    ],
+    "category": "Section-header",
+    "text": "### THUẬT NGỮ"
+  },
+  {
+    "bbox": [
+      188,
+      1690,
+      549,
+      1729
+    ],
+    "category": "List-item",
+    "text": "- Biến ngẫu nhiên rời rạc"
+  },
+  {
+    "bbox": [
+      188,
+      1742,
+      688,
+      1816
+    ],
+    "category": "List-item",
+    "text": "- Bảng phân bố xác suất của biến ngẫu nhiên rời rạc"
+  },
+  {
+    "bbox": [
+      188,
+      1832,
+      689,
+      1903
+    ],
+    "category": "List-item",
+    "text": "- Kì vọng, phương sai và độ lệch chuẩn của biến ngẫu nhiên rời rạc"
+  },
+  {
+    "bbox": [
+      739,
+      1623,
+      1117,
+      1675
+    ],
+    "category": "Section-header",
+    "text": "### KIỂN THỨC, KĨ NĂNG"
+  },
+  {
+    "bbox": [
+      739,
+      1690,
+      1375,
+      1729
+    ],
+    "category": "List-item",
+    "text": "- NHận biết khái niệm biến ngẫu nhiên rời rạc."
+  },
+  {
+    "bbox": [
+      739,
+      1742,
+      1472,
+      1816
+    ],
+    "category": "List-item",
+    "text": "- Biết lập bảng phân bố xác suất của biến ngẫu nhiên rời rạc."
+  },
+  {
+    "bbox": [
+      739,
+      1832,
+      1472,
+      1903
+    ],
+    "category": "List-item",
+    "text": "- Biết tính kì vọng, phương sai và độ lệch chuẩn của biến ngẫu nhiên rời rạc và giải thích ý nghĩa của chúng."
+  },
+  {
+    "bbox": [
+      148,
+      1986,
+      898,
+      2029
+    ],
+    "category": "Text",
+    "text": "Trong một trò chơi, các câu hỏi gồm hai loại I và II:"
+  },
+  {
+    "bbox": [
+      148,
+      2042,
+      1425,
+      2085
+    ],
+    "category": "List-item",
+    "text": "- Với câu hỏi loại I: Trả lời đúng được 20 điểm. Trả lời sai không được điểm (0 điểm)."
+  },
+  {
+    "bbox": [
+      148,
+      2097,
+      1435,
+      2140
+    ],
+    "category": "List-item",
+    "text": "- Với câu hỏi loại II: Trả lời đúng được 80 điểm. Trả lời sai không được điểm (0 điểm)."
+  },
+  {
+    "bbox": [
+      1519,
+      2208,
+      1540,
+      2239
+    ],
+    "category": "Page-footer",
+    "text": "5"
+  }
+]

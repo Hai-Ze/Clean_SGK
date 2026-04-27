@@ -1,0 +1,202 @@
+[
+  {
+    "bbox": [
+      92,
+      130,
+      1552,
+      230
+    ],
+    "category": "List-item",
+    "text": "1.2. Tim các khoảng đồng biến, khoảng nghịch biến và cực trị (nếu có) của các hàm số sau:"
+  },
+  {
+    "bbox": [
+      146,
+      258,
+      652,
+      316
+    ],
+    "category": "Formula",
+    "text": "a) $y = x^3 - 9x^2 - 48x + 52$;"
+  },
+  {
+    "bbox": [
+      146,
+      348,
+      543,
+      406
+    ],
+    "category": "Formula",
+    "text": "b) $y = -x^3 + 6x^2 + 9$."
+  },
+  {
+    "bbox": [
+      100,
+      438,
+      1341,
+      492
+    ],
+    "category": "List-item",
+    "text": "1.3. Xét tính đơn điệu và tìm các cực trị (nếu có) của các hàm số sau:"
+  },
+  {
+    "bbox": [
+      154,
+      513,
+      402,
+      608
+    ],
+    "category": "Formula",
+    "text": "a) $y = x + \\frac{1}{x}$;"
+  },
+  {
+    "bbox": [
+      887,
+      521,
+      1138,
+      616
+    ],
+    "category": "Formula",
+    "text": "b) $y = \\frac{x}{x^2 + 1}$."
+  },
+  {
+    "bbox": [
+      106,
+      639,
+      1417,
+      693
+    ],
+    "category": "List-item",
+    "text": "1.4. Tim các khoảng đơn điệu và các cực trị (nếu có) của các hàm số sau:"
+  },
+  {
+    "bbox": [
+      158,
+      714,
+      525,
+      769
+    ],
+    "category": "Formula",
+    "text": "a) $y = x^4 - 2x^2 + 3$;"
+  },
+  {
+    "bbox": [
+      887,
+      716,
+      1131,
+      771
+    ],
+    "category": "Formula",
+    "text": "b) $y = x^2 \\ln x$."
+  },
+  {
+    "bbox": [
+      110,
+      808,
+      1541,
+      917
+    ],
+    "category": "List-item",
+    "text": "1.5. Tim các giá trị của tham số $m$ sao cho hàm số $y = x^3 + mx^2 + 3x + 2$ đồng biến trên $\\mathbb{R}$."
+  },
+  {
+    "bbox": [
+      113,
+      948,
+      1539,
+      1071
+    ],
+    "category": "List-item",
+    "text": "1.6. Chứng minh rằng hàm số $f(x) = \\sqrt[3]{x^2}$ không có đạo hàm tại $x = 0$ nhưng có cực tiểu tại điểm $x = 0$."
+  },
+  {
+    "bbox": [
+      113,
+      1100,
+      1539,
+      1201
+    ],
+    "category": "List-item",
+    "text": "1.7. Một nhà phân phối đồ chơi trẻ em xác định hàm chi phí $C(x)$ và hàm doanh thu $R(x)$ (đều tính bằng trăm nghìn đồng) cho một loại đồ chơi như sau:"
+  },
+  {
+    "bbox": [
+      491,
+      1222,
+      1160,
+      1276
+    ],
+    "category": "Formula",
+    "text": "$$\nC(x) = 1,2x - 0,0001x^2, \\quad 0 \\le x \\le 6\\,000,\n$$"
+  },
+  {
+    "bbox": [
+      482,
+      1307,
+      1166,
+      1361
+    ],
+    "category": "Formula",
+    "text": "$$\nR(x) = 3,6x - 0,0005x^2, \\quad 0 \\le x \\le 6\\,000,\n$$"
+  },
+  {
+    "bbox": [
+      163,
+      1382,
+      1538,
+      1547
+    ],
+    "category": "Text",
+    "text": "trong đó $x$ là số lượng đồ chơi loại đó được sản xuất và bán ra. Xác định khoảng của $x$ để hàm lợi nhuận $P(x) = R(x) - C(x)$ đồng biến trên khoảng đó. Giải thích ý nghĩa thực tiễn của kết quả nhận được."
+  },
+  {
+    "bbox": [
+      113,
+      1568,
+      1539,
+      1738
+    ],
+    "category": "List-item",
+    "text": "1.8. Hàm chi phí và hàm doanh thu (đều tính bằng triệu đồng) của một loại sản phẩm lần lượt là $C(x) = 25,5x + 1000$ và $R(x) = 75,5x$, trong đó $x$ là số đơn vị sản phẩm đó được sản xuất và bán ra."
+  },
+  {
+    "bbox": [
+      163,
+      1752,
+      1097,
+      1849
+    ],
+    "category": "Formula",
+    "text": "a) Tim hàm lợi nhuận trung bình $\\bar{P}(x) = \\frac{R(x) - C(x)}{x}$."
+  },
+  {
+    "bbox": [
+      163,
+      1868,
+      1538,
+      1976
+    ],
+    "category": "Formula",
+    "text": "b) Tim lợi nhuận trung bình khi mức sản xuất $x$ lần lượt là 100, 500 và 1 000 đơn vị sản phẩm."
+  },
+  {
+    "bbox": [
+      163,
+      1988,
+      1538,
+      2161
+    ],
+    "category": "Formula",
+    "text": "c) Xét tính đơn điệu của hàm lợi nhuận trung bình $\\bar{P}(x)$ trên khoảng $(0; +\\infty)$ và tính giới hạn của hàm số này khi $x \\to +\\infty$. Giải thích ý nghĩa thực tiễn của kết quả nhận được."
+  },
+  {
+    "bbox": [
+      1511,
+      2245,
+      1534,
+      2276
+    ],
+    "category": "Page-footer",
+    "text": "9"
+  }
+]

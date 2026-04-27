@@ -1,0 +1,212 @@
+[
+  {
+    "bbox": [
+      203,
+      189,
+      1188,
+      357
+    ],
+    "category": "Section-header",
+    "text": "## CHƯƠNG III\nCÁC SỐ ĐẠC TRƯNG ĐO XU THẾ TRUNG TÂM\nCỦA MẪU SỐ LIỆU GHÉP NHÓM"
+  },
+  {
+    "bbox": [
+      170,
+      413,
+      919,
+      476
+    ],
+    "category": "Section-header",
+    "text": "### BÀI 8. MẪU SỐ LIỆU GHÉP NHÓM"
+  },
+  {
+    "bbox": [
+      128,
+      494,
+      553,
+      535
+    ],
+    "category": "Text",
+    "text": "3.1. a) Mẫu số liệu ghép nhóm:"
+  },
+  {
+    "bbox": [
+      175,
+      547,
+      1213,
+      646
+    ],
+    "category": "Table",
+    "text": "<table><tr><td>GNIPC</td><td>[1026; 3996)</td><td>[3996; 12376)</td><td>Từ 12376 trở lên</td></tr><tr><td>Số nền kinh tế</td><td>1</td><td>12</td><td>13</td></tr></table>"
+  },
+  {
+    "bbox": [
+      165,
+      654,
+      1077,
+      694
+    ],
+    "category": "Text",
+    "text": "b) Nền kinh tế Việt Nam được xếp ở mức thu nhập trên trung bình."
+  },
+  {
+    "bbox": [
+      128,
+      695,
+      1264,
+      805
+    ],
+    "category": "Text",
+    "text": "3.2. a) Trong tháng 6/2022 có 5 ngày chỉ số AQI dưới 50; 11 ngày chỉ số AQI từ 50 đến dưới 100; 7 ngày chỉ số AQI từ 100 đến dưới 150; 4 ngày chỉ số AQI từ 150 đến dưới 200; 3 ngày chỉ số AQI trên 200."
+  },
+  {
+    "bbox": [
+      165,
+      807,
+      1154,
+      846
+    ],
+    "category": "Text",
+    "text": "b) Số ngày chất lượng không khí dưới mức trung bình là: $7 + 4 + 3 = 14$."
+  },
+  {
+    "bbox": [
+      128,
+      847,
+      1160,
+      887
+    ],
+    "category": "Text",
+    "text": "3.3. a) Số trẻ nhẹ cân, cân nặng trung bình, thua cân tương ứng là 1, 12, 2."
+  },
+  {
+    "bbox": [
+      165,
+      888,
+      532,
+      928
+    ],
+    "category": "Text",
+    "text": "b) Mẫu số liệu ghép nhóm:"
+  },
+  {
+    "bbox": [
+      181,
+      935,
+      1207,
+      1034
+    ],
+    "category": "Table",
+    "text": "<table><tr><td>Cân nặng (kg)</td><td>Dưới 2</td><td>[2; 4]</td><td>Trên 4</td></tr><tr><td>Số trẻ</td><td>1</td><td>12</td><td>2</td></tr></table>"
+  },
+  {
+    "bbox": [
+      128,
+      1037,
+      1245,
+      1115
+    ],
+    "category": "Text",
+    "text": "3.4. a) Các nhóm số liệu [25; 30), [30; 35), [35; 40), [40; 45] với tần số tương ứng là 2, 7, 10, 25."
+  },
+  {
+    "bbox": [
+      165,
+      1118,
+      1154,
+      1194
+    ],
+    "category": "Text",
+    "text": "b) Số học sinh hoàn thành bài kiểm tra trước khi hết giờ ít nhất 5 phút là $2 + 7 + 10 = 19$."
+  },
+  {
+    "bbox": [
+      170,
+      1227,
+      1233,
+      1289
+    ],
+    "category": "Section-header",
+    "text": "### BÀI 9. CÁC SỐ ĐẠC TRƯNG ĐO XU THẾ TRUNG TÂM"
+  },
+  {
+    "bbox": [
+      128,
+      1309,
+      365,
+      1341
+    ],
+    "category": "Text",
+    "text": "3.5. ĐS. 7,48 km."
+  },
+  {
+    "bbox": [
+      128,
+      1346,
+      1215,
+      1385
+    ],
+    "category": "Text",
+    "text": "3.6. Cỡ mẫu $n = 2 + 5 + 6 + 9 + 3 = 25$. Nhóm chứa trung vị là [6; 8). Trung vị là"
+  },
+  {
+    "bbox": [
+      470,
+      1394,
+      958,
+      1501
+    ],
+    "category": "Formula",
+    "text": "$$\nM_e = 6 + \\frac{\\frac{25}{2} - (2 + 5)}{6} \\cdot (8 - 6) \\approx 7,83.\n$$"
+  },
+  {
+    "bbox": [
+      165,
+      1507,
+      1262,
+      1579
+    ],
+    "category": "Text",
+    "text": "Có 50% số cầu thủ chạy nhiều hơn 7,83 km và có 50% số cầu thủ chạy ít hơn 7,83 km."
+  },
+  {
+    "bbox": [
+      128,
+      1584,
+      681,
+      1624
+    ],
+    "category": "Text",
+    "text": "3.7. HD. Số a chính là tử phân vị thứ ba."
+  },
+  {
+    "bbox": [
+      128,
+      1631,
+      1115,
+      1719
+    ],
+    "category": "Text",
+    "text": "3.8. Nhóm chứa mốt là [8; 10). Mốt là $M_o = 8 + \\frac{(9 - 6)}{(9 - 6) + (9 - 3)} \\cdot 2 \\approx 8,67$."
+  },
+  {
+    "bbox": [
+      165,
+      1727,
+      810,
+      1767
+    ],
+    "category": "Text",
+    "text": "Số cầu thủ chạy khoảng 8,67 km là nhiều nhất."
+  },
+  {
+    "bbox": [
+      128,
+      1823,
+      177,
+      1849
+    ],
+    "category": "Page-footer",
+    "text": "128"
+  }
+]

@@ -1,0 +1,282 @@
+[
+  {
+    "bbox": [
+      504,
+      182,
+      1172,
+      253
+    ],
+    "category": "Section-header",
+    "text": "# BÀI TẬP CUỐI CHƯƠNG II"
+  },
+  {
+    "bbox": [
+      167,
+      322,
+      488,
+      375
+    ],
+    "category": "Section-header",
+    "text": "## A – Trắc nghiệm"
+  },
+  {
+    "bbox": [
+      167,
+      399,
+      1507,
+      497
+    ],
+    "category": "List-item",
+    "text": "2.10. Trong các bất phương trình sau, bất phương trình nào là bất phương trình bậc nhất hai ẩn?"
+  },
+  {
+    "bbox": [
+      215,
+      514,
+      493,
+      563
+    ],
+    "category": "List-item",
+    "text": "A. $2x^2 + 3y > 4$."
+  },
+  {
+    "bbox": [
+      776,
+      520,
+      1012,
+      563
+    ],
+    "category": "List-item",
+    "text": "B. $xy + x < 5$."
+  },
+  {
+    "bbox": [
+      215,
+      586,
+      517,
+      638
+    ],
+    "category": "List-item",
+    "text": "C. $3^2x + 4^3y \\ge 6$."
+  },
+  {
+    "bbox": [
+      776,
+      586,
+      1012,
+      638
+    ],
+    "category": "List-item",
+    "text": "D. $x + y^3 \\le 3$."
+  },
+  {
+    "bbox": [
+      167,
+      673,
+      1509,
+      771
+    ],
+    "category": "List-item",
+    "text": "2.11. Trong các hệ bất phương trình sau, hệ bất phương trình nào là hệ bất phương trình bậc nhất hai ẩn?"
+  },
+  {
+    "bbox": [
+      215,
+      781,
+      530,
+      897
+    ],
+    "category": "List-item",
+    "text": "A. $\\begin{cases} 2x + 3y > 4 \\\\ 2^3x + 3y^2 < 1. \\end{cases}$"
+  },
+  {
+    "bbox": [
+      776,
+      781,
+      1084,
+      897
+    ],
+    "category": "List-item",
+    "text": "B. $\\begin{cases} x + y > 4 \\\\ 2^3x + 3^2y < 1. \\end{cases}$"
+  },
+  {
+    "bbox": [
+      215,
+      916,
+      474,
+      1093
+    ],
+    "category": "List-item",
+    "text": "C. $\\begin{cases} x > 3 \\\\ y < 2 \\\\ x + y \\ge y^2. \\end{cases}$"
+  },
+  {
+    "bbox": [
+      776,
+      922,
+      1094,
+      1086
+    ],
+    "category": "List-item",
+    "text": "D. $\\begin{cases} x - y \\le 3 \\\\ y < 1 \\\\ x + y \\ge x + xy. \\end{cases}$"
+  },
+  {
+    "bbox": [
+      167,
+      1132,
+      1498,
+      1182
+    ],
+    "category": "List-item",
+    "text": "2.12. Điều nào dưới đây thuộc miền nghiệm của bất phương trình $2x + 5y \\le 10$?"
+  },
+  {
+    "bbox": [
+      215,
+      1201,
+      359,
+      1244
+    ],
+    "category": "List-item",
+    "text": "A. (5; 2)."
+  },
+  {
+    "bbox": [
+      776,
+      1201,
+      935,
+      1244
+    ],
+    "category": "List-item",
+    "text": "B. $(-1; 4)$."
+  },
+  {
+    "bbox": [
+      215,
+      1267,
+      361,
+      1310
+    ],
+    "category": "List-item",
+    "text": "C. (2; 1)."
+  },
+  {
+    "bbox": [
+      776,
+      1267,
+      939,
+      1310
+    ],
+    "category": "List-item",
+    "text": "D. $(-5; 6)$."
+  },
+  {
+    "bbox": [
+      167,
+      1338,
+      1507,
+      1438
+    ],
+    "category": "List-item",
+    "text": "2.13. Điều nào dưới đây không thuộc miền nghiệm của bất phương trình $2x - 3y > 13$?"
+  },
+  {
+    "bbox": [
+      215,
+      1457,
+      379,
+      1500
+    ],
+    "category": "List-item",
+    "text": "A. (1; -5)."
+  },
+  {
+    "bbox": [
+      776,
+      1457,
+      935,
+      1500
+    ],
+    "category": "List-item",
+    "text": "B. (2; -4)."
+  },
+  {
+    "bbox": [
+      215,
+      1523,
+      379,
+      1566
+    ],
+    "category": "List-item",
+    "text": "C. (3; -3)."
+  },
+  {
+    "bbox": [
+      776,
+      1523,
+      922,
+      1566
+    ],
+    "category": "List-item",
+    "text": "D. (8; 1)."
+  },
+  {
+    "bbox": [
+      167,
+      1598,
+      1366,
+      1648
+    ],
+    "category": "List-item",
+    "text": "2.14. Cho bất phương trình $x + 2y \\le 3$. Khẳng định nào sau đây là đúng?"
+  },
+  {
+    "bbox": [
+      215,
+      1661,
+      1507,
+      1761
+    ],
+    "category": "List-item",
+    "text": "A. Miền nghiệm của bất phương trình là half face phẳng bờ $d: x + 2y = 3$ chứa gốc toạ độ."
+  },
+  {
+    "bbox": [
+      215,
+      1774,
+      1507,
+      1874
+    ],
+    "category": "List-item",
+    "text": "B. Miền nghiệm của bất phương trình là half face phẳng bờ $d: x + 2y = 3$ không chứa gốc toạ độ."
+  },
+  {
+    "bbox": [
+      215,
+      1885,
+      1507,
+      1985
+    ],
+    "category": "List-item",
+    "text": "C. Miền nghiệm của bất phương trình là half face phẳng bờ $d: x + 2y = -3$ chứa gốc toạ độ."
+  },
+  {
+    "bbox": [
+      215,
+      1998,
+      1507,
+      2098
+    ],
+    "category": "List-item",
+    "text": "D. Miền nghiệm của bất phương trình là half face phẳng bờ $d: x + 2y = -3$ không chứa gốc toạ độ."
+  },
+  {
+    "bbox": [
+      167,
+      2197,
+      209,
+      2230
+    ],
+    "category": "Page-footer",
+    "text": "24"
+  }
+]

@@ -1,0 +1,220 @@
+[
+  {
+    "bbox": [
+      150,
+      154,
+      894,
+      241
+    ],
+    "category": "Text",
+    "text": "Bước 4. Miền nghiệm của hệ bất phương trình này làlục giác MNPQRS trong Hình 2.4."
+  },
+  {
+    "bbox": [
+      150,
+      256,
+      475,
+      299
+    ],
+    "category": "Text",
+    "text": "Các điểm cực biên là:"
+  },
+  {
+    "bbox": [
+      150,
+      308,
+      798,
+      489
+    ],
+    "category": "Formula",
+    "text": "$$ \\begin{aligned} M(100; 300), N\\left(\\frac{500}{3}; 500\\right), P(500; 500), \\\\ Q(600; 400), R(600; 300), S\\left(\\frac{800}{3}; \\frac{400}{3}\\right). \\end{aligned} $$"
+  },
+  {
+    "bbox": [
+      150,
+      489,
+      894,
+      702
+    ],
+    "category": "Text",
+    "text": "Bước 5.�ài toán yêu cầu tìm giá trị nhỏ nhất của $F(x; y)$ trênlục giác MNPQRS. Ta biết rằng $F(x; y)$ đạt giá trị nhỏ nhất tại một trong các đỉnh củalục giác. Tính giá trị của $F(x; y)$ tại các đỉnh củalục giác ta được:"
+  },
+  {
+    "bbox": [
+      150,
+      708,
+      1135,
+      797
+    ],
+    "category": "Formula",
+    "text": "$$ F(100; 300) = 31500; F\\left(\\frac{500}{3}; 500\\right) = 52500; F(500; 500) = 82500; $$"
+  },
+  {
+    "bbox": [
+      150,
+      807,
+      1144,
+      897
+    ],
+    "category": "Formula",
+    "text": "$$ F(600; 400) = 84000; F(600; 300) = 76500; F\\left(\\frac{800}{3}; \\frac{400}{3}\\right) = 34000. $$"
+  },
+  {
+    "bbox": [
+      150,
+      911,
+      1496,
+      999
+    ],
+    "category": "Text",
+    "text": "Giá trị nhỏ nhất của $F(x; y)$ bằng 31 500 tại $M(100; 300)$. Phương án tối ưu là (100; 300). Vậy chi phí mua vitamin nhỏ nhất là 31 500 đồng khi $x = 100$ và $y = 300$."
+  },
+  {
+    "bbox": [
+      150,
+      1013,
+      1496,
+      1101
+    ],
+    "category": "Text",
+    "text": "Bây giờ ta sẽ xét một tình huống mà phương án tối ưu của bài toán đạt được tại vô số điểm trênlục chấp nhận được."
+  },
+  {
+    "bbox": [
+      948,
+      163,
+      1506,
+      684
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      1176,
+      710,
+      1284,
+      741
+    ],
+    "category": "Caption",
+    "text": "Hình 2.4"
+  },
+  {
+    "bbox": [
+      150,
+      1124,
+      1499,
+      1423
+    ],
+    "category": "Text",
+    "text": "Ví dụ 4. Một công ty sơn sản xuất hai loại sơn là sơn nội thất và sơn ngoài trời. Nguyên liệu để sản xuất gồm hai loại X và Y với trữ lượng lần lượt là 6 tấn và 8 tấn. Để sản xuất một tấn sơn nội thất cần 2 tấn nguyên liệu X và 1 tấn nguyên liệu Y. Để sản xuất một tấn sơn ngoài trời cần 1 tấn nguyên liệu X và 2 tấn nguyên liệu Y. Qua nghiên cứu thị trường, công ty thấy rằng nhu cầu sơn nội thất không nhiều hơn sơn ngoài trời quá 1 tấn và nhu cầu cực đại của sơn nội thất là 2 tấn. Giá bán một tấn sơn nội thất là 60 triệu đồng, một tấn sơn ngoài trời là 30 triệu đồng. Công ty cần sản xuất mỗi loại sơn bao nhiêu tấn để doanh thu lớn nhất?"
+  },
+  {
+    "bbox": [
+      150,
+      1437,
+      217,
+      1472
+    ],
+    "category": "Text",
+    "text": "Giải"
+  },
+  {
+    "bbox": [
+      150,
+      1492,
+      1032,
+      1579
+    ],
+    "category": "Text",
+    "text": "Bước 1. Gọi $x$ và $y$ lần lượt là số tấn sơn nội thất và sơn ngoài trời công ty cần sản xuất."
+  },
+  {
+    "bbox": [
+      150,
+      1597,
+      654,
+      1639
+    ],
+    "category": "Text",
+    "text": "Bước 2. Doanh thu của công ty là:"
+  },
+  {
+    "bbox": [
+      358,
+      1655,
+      823,
+      1699
+    ],
+    "category": "Formula",
+    "text": "$$ F(x; y) = 60x + 30y \\text{ (triệu đồng).} $$"
+  },
+  {
+    "bbox": [
+      150,
+      1715,
+      1006,
+      1759
+    ],
+    "category": "Text",
+    "text": "Bước 3. Hệ bất phương trình bậc nhất ràng buộc $x$ và $y$ là"
+  },
+  {
+    "bbox": [
+      506,
+      1777,
+      674,
+      2026
+    ],
+    "category": "Formula",
+    "text": "$$ \\begin{cases} 0 \\le x \\le 2 \\\\ y \\ge 0 \\\\ 2x + y \\le 6 \\\\ x + 2y \\le 8 \\\\ x \\le y + 1. \\end{cases} $$"
+  },
+  {
+    "bbox": [
+      1082,
+      1472,
+      1499,
+      1977
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      1280,
+      2002,
+      1385,
+      2033
+    ],
+    "category": "Caption",
+    "text": "Hình 2.5"
+  },
+  {
+    "bbox": [
+      150,
+      2052,
+      1496,
+      2096
+    ],
+    "category": "Text",
+    "text": "Bước 4. Miền nghiệm của hệ bất phương trình này làlục giác OABCDE trong Hình 2.5."
+  },
+  {
+    "bbox": [
+      150,
+      2104,
+      1221,
+      2193
+    ],
+    "category": "Text",
+    "text": "Các điểm cực biên là: $O(0; 0)$, $A(1; 0)$, $B(2; 1)$, $C(2; 2)$, $D\\left(\\frac{4}{3}; \\frac{10}{3}\\right)$, $E(0; 4)$."
+  },
+  {
+    "bbox": [
+      93,
+      2207,
+      134,
+      2240
+    ],
+    "category": "Page-footer",
+    "text": "28"
+  }
+]

@@ -1,0 +1,202 @@
+[
+  {
+    "bbox": [
+      153,
+      181,
+      1191,
+      247
+    ],
+    "category": "Page-header",
+    "text": "CHƯƠNG VIII - CÁC QUY TẮC TÍNH XÁC SUẤT"
+  },
+  {
+    "bbox": [
+      143,
+      381,
+      1233,
+      441
+    ],
+    "category": "Section-header",
+    "text": "Bài 28 BIẾN CỐ HỢP, BIẾN CỐ GIAO, BIẾN CỐ ĐỘC LẬP"
+  },
+  {
+    "bbox": [
+      116,
+      481,
+      1022,
+      525
+    ],
+    "category": "Text",
+    "text": "8.1. $A = \\{1;2;4;7;14;28\\}; B = \\{1;2;5;7;10;14;35;70\\}; C = \\{1;2;7;14\\}$."
+  },
+  {
+    "bbox": [
+      155,
+      544,
+      513,
+      586
+    ],
+    "category": "Text",
+    "text": "Ta có $A \\cap B = \\{1;2;7;14\\}$."
+  },
+  {
+    "bbox": [
+      155,
+      600,
+      613,
+      641
+    ],
+    "category": "Text",
+    "text": "Vậy $C$ là biến cố giao của $A$ và $B$."
+  },
+  {
+    "bbox": [
+      116,
+      656,
+      1227,
+      697
+    ],
+    "category": "Text",
+    "text": "8.2. Nếu biến cố $H$ xảy ra thì $B$ trúng một quả ngư lôi, $C$ trúng một quả ngư lôi."
+  },
+  {
+    "bbox": [
+      155,
+      697,
+      1042,
+      737
+    ],
+    "category": "Text",
+    "text": "Từ điều kiện ta thấy chiến hạm không bị chìm (biến cố $M$ xảy ra)."
+  },
+  {
+    "bbox": [
+      155,
+      742,
+      1227,
+      823
+    ],
+    "category": "Text",
+    "text": "Nếu biến cố $K$ xảy ra thì $C$ trúng hai quả ngư lôi. Từ điều kiện ta thấy chiến hạm không bị chìm (biến cố $M$ xảy ra)."
+  },
+  {
+    "bbox": [
+      155,
+      831,
+      1227,
+      949
+    ],
+    "category": "Text",
+    "text": "Ngược lại giả sử chiến hạm không bị chìm, khi đó cả hai quả hoặc trúng vào $C$ (biến cố $K$ xảy ra) hoặc chỉ một quả trúng vào $B$ và quả còn lại không trúng $A$, tức là trúng $C$ (biến cố $H$ xảy ra)."
+  },
+  {
+    "bbox": [
+      155,
+      956,
+      615,
+      997
+    ],
+    "category": "Text",
+    "text": "Vậy $M$ là biến cố hợp của $H$ và $K$."
+  },
+  {
+    "bbox": [
+      116,
+      1012,
+      1227,
+      1146
+    ],
+    "category": "Text",
+    "text": "8.3. a) $ad$ là số lẻ khi và chỉ khi cả $a$ và $d$ đều là số lẻ, tức là không xảy ra cả biến cố $A$ và $D$. Vì vậy $E = \\overline{AD}$. Tương tự $bc$ là số lẻ chỉ khi cả $b$ và $c$ đều là số lẻ, tức là không xảy ra cả biến cố $B$ và $C$. Vì vậy $F = \\overline{BC}$."
+  },
+  {
+    "bbox": [
+      155,
+      1155,
+      1227,
+      1235
+    ],
+    "category": "Text",
+    "text": "b) Giả sử $G$ xảy ra, tức là $ad$ và $bc$ có cùng tính chắn, lẻ. Nếu $ad$ là số lẻ, $bc$ là số lẻ thì $E$ và $F$ đều xảy ra. Do đó $EF$ xảy ra."
+  },
+  {
+    "bbox": [
+      155,
+      1246,
+      1218,
+      1289
+    ],
+    "category": "Text",
+    "text": "Nếu $ad$ là số chắn, $bc$ là số chắn thì $E$ và $F$ đều không xảy ra. Do đó $\\overline{EF}$ xảy ra."
+  },
+  {
+    "bbox": [
+      155,
+      1296,
+      1212,
+      1337
+    ],
+    "category": "Text",
+    "text": "Ngược lại, nếu $EF$ xảy ra thì $ad$ là số lẻ, $bc$ là số lẻ. Suy ra $ad - bc$ là số chắn."
+  },
+  {
+    "bbox": [
+      155,
+      1352,
+      1180,
+      1394
+    ],
+    "category": "Text",
+    "text": "Nếu $\\overline{EF}$ xảy ra thì $ad$ là số chắn, $bc$ là số chắn. Do đó $ad - bc$ là số chắn."
+  },
+  {
+    "bbox": [
+      155,
+      1409,
+      425,
+      1452
+    ],
+    "category": "Text",
+    "text": "Vậy $G = EF \\cup \\overline{EF}$."
+  },
+  {
+    "bbox": [
+      116,
+      1476,
+      1028,
+      1549
+    ],
+    "category": "Text",
+    "text": "8.4. Nếu $F$ xảy ra thì $P(E) = \\frac{1}{4}$; nếu $F$ không xảy ra thì $P(E) = \\frac{1}{4}$."
+  },
+  {
+    "bbox": [
+      155,
+      1564,
+      1010,
+      1638
+    ],
+    "category": "Text",
+    "text": "Nếu $E$ xảy ra thì $P(F) = \\frac{1}{2}$; nếu $E$ không xảy ra thì $P(F) = \\frac{1}{2}$."
+  },
+  {
+    "bbox": [
+      155,
+      1648,
+      423,
+      1686
+    ],
+    "category": "Text",
+    "text": "Vậy $E$ và $F$ độc lập."
+  },
+  {
+    "bbox": [
+      1182,
+      1803,
+      1227,
+      1831
+    ],
+    "category": "Page-footer",
+    "text": "103"
+  }
+]

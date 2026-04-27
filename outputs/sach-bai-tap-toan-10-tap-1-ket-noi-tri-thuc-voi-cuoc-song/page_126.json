@@ -1,0 +1,222 @@
+[
+  {
+    "bbox": [
+      218,
+      195,
+      1407,
+      351
+    ],
+    "category": "Page-header",
+    "text": "CHƯƠNG V - CÁC SỐ ĐẠC TRƯNG CỦA MẪU SỐ LIỆU KHÔNG GHÉP NHÓM"
+  },
+  {
+    "bbox": [
+      180,
+      478,
+      1039,
+      546
+    ],
+    "category": "Section-header",
+    "text": "##�Bài 12 SỐ GẦN ĐÚNG VÀ SAI SỐ"
+  },
+  {
+    "bbox": [
+      140,
+      596,
+      750,
+      647
+    ],
+    "category": "List-item",
+    "text": "5.1. a) Cả hai số đều là số gần đúng."
+  },
+  {
+    "bbox": [
+      186,
+      654,
+      926,
+      706
+    ],
+    "category": "List-item",
+    "text": "b) $18,3\\pi$ là số đúng; $57,462$ là số gần đúng."
+  },
+  {
+    "bbox": [
+      140,
+      730,
+      1329,
+      777
+    ],
+    "category": "List-item",
+    "text": "5.2. Vì độ chia nhỏ nhất của thước là $1 \\text{ cm}$ nên độ chính xác $d = 0,5 \\text{ cm}$."
+  },
+  {
+    "bbox": [
+      186,
+      785,
+      1417,
+      876
+    ],
+    "category": "Text",
+    "text": "Sai số tuyệt đối $\\delta \\le d = 0,5 \\text{ cm}$ và sai số tương đối $\\delta \\le \\frac{d}{a} = \\frac{0,5}{163} \\approx 0,31\\%$."
+  },
+  {
+    "bbox": [
+      140,
+      883,
+      876,
+      934
+    ],
+    "category": "List-item",
+    "text": "5.3. a) $e$ là số đúng; $2,71828$ là số gần đúng."
+  },
+  {
+    "bbox": [
+      186,
+      943,
+      992,
+      994
+    ],
+    "category": "List-item",
+    "text": "b) Từ giả thiết ta có: $|e - 2,71828| < 0,00008 = d$."
+  },
+  {
+    "bbox": [
+      186,
+      1012,
+      1006,
+      1108
+    ],
+    "category": "Text",
+    "text": "Do đó, sai số tương đối $\\delta < \\frac{0,00008}{2,71828} \\approx 0,0029\\%$."
+  },
+  {
+    "bbox": [
+      140,
+      1131,
+      1103,
+      1181
+    ],
+    "category": "List-item",
+    "text": "5.4. HD. Sử dụng chức năng bấm căn bậc 2 và bấm số $\\pi$."
+  },
+  {
+    "bbox": [
+      140,
+      1202,
+      696,
+      1247
+    ],
+    "category": "List-item",
+    "text": "5.5. a) $23\\,200$; b) $18,06$."
+  },
+  {
+    "bbox": [
+      140,
+      1254,
+      725,
+      1307
+    ],
+    "category": "List-item",
+    "text": "5.6. a) $120 \\text{ V}$; b) $10 \\text{ m/s}^2$."
+  },
+  {
+    "bbox": [
+      180,
+      1375,
+      1486,
+      1445
+    ],
+    "category": "Section-header",
+    "text": "##Bài 13 CÁC SỐ ĐẠC TRƯNG ĐO XU THẾ TRUNG TÂM"
+  },
+  {
+    "bbox": [
+      140,
+      1503,
+      376,
+      1546
+    ],
+    "category": "List-item",
+    "text": "5.7. $\\bar{x} \\approx 5,72$."
+  },
+  {
+    "bbox": [
+      140,
+      1577,
+      296,
+      1618
+    ],
+    "category": "List-item",
+    "text": "5.8. 91%."
+  },
+  {
+    "bbox": [
+      140,
+      1641,
+      489,
+      1690
+    ],
+    "category": "List-item",
+    "text": "5.9. a) Số trung bình:"
+  },
+  {
+    "bbox": [
+      488,
+      1692,
+      1128,
+      1785
+    ],
+    "category": "Formula",
+    "text": "$$\n\\bar{x} = \\frac{190\\,174 + \\dots + 1\\,195}{15} \\approx 23\\,404,67.\n$$"
+  },
+  {
+    "bbox": [
+      186,
+      1790,
+      922,
+      1841
+    ],
+    "category": "Text",
+    "text": "Sắp xếp dãy số liệu theo thứ tự không giảm:"
+  },
+  {
+    "bbox": [
+      218,
+      1852,
+      1478,
+      1952
+    ],
+    "category": "Text",
+    "text": "1 195 1 602 1 934 2 000 2 541 3 297 3 760 4 544\n5 807 6 103 8 155 19 048 19 728 81 182 190 174."
+  },
+  {
+    "bbox": [
+      186,
+      1973,
+      1290,
+      2022
+    ],
+    "category": "Text",
+    "text": "Vì $n = 15$ nên vị trí chính giữa là vị trí số 8. Do đó, trung vị là $4\\,544$."
+  },
+  {
+    "bbox": [
+      186,
+      2030,
+      1484,
+      2127
+    ],
+    "category": "Text",
+    "text": "b) Số trung bình lớn hơn trung vị nhiều là do trong dãy số có một giá trị rất lớn là $190\\,174$. Trung vị không bị ảnh hưởng bởi giá trị “bất thường” này."
+  },
+  {
+    "bbox": [
+      1424,
+      2196,
+      1484,
+      2231
+    ],
+    "category": "Page-footer",
+    "text": "125"
+  }
+]

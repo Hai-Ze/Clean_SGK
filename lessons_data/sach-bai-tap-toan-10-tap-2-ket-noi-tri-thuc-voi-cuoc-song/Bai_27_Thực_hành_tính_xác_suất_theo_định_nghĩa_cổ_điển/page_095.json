@@ -1,0 +1,152 @@
+[
+  {
+    "bbox": [
+      231,
+      181,
+      779,
+      229
+    ],
+    "category": "Text",
+    "text": "Phương trình đường thẳng $BC$ là:"
+  },
+  {
+    "bbox": [
+      237,
+      249,
+      1054,
+      298
+    ],
+    "category": "Formula",
+    "text": "$$ 100(x - 0) + 150(y - 250) = 0 \\Leftrightarrow 2x + 3y - 750 = 0. $$"
+  },
+  {
+    "bbox": [
+      229,
+      319,
+      1487,
+      416
+    ],
+    "category": "Text",
+    "text": "Điểm $E$ thuộc $BC$ có hoành độ bằng 90 nên tung độ của $E$ tính theo công thức $2 \\cdot 90 + 3y_E - 750 = 0 \\Rightarrow y_E = 190$."
+  },
+  {
+    "bbox": [
+      229,
+      435,
+      1487,
+      526
+    ],
+    "category": "Text",
+    "text": "Do $183 \\text{ cm} < 190 \\text{ cm}$ nên bố mẹ bạn Nam có thể kê chiếc tử lạnh có bề ngang là $90 \\text{ cm}$ và chiều cao $183 \\text{ cm}$."
+  },
+  {
+    "bbox": [
+      207,
+      586,
+      1267,
+      815
+    ],
+    "category": "Section-header",
+    "text": "## BÀI 20. VỊ TRÍ TƯƠNG ĐỐI GIỮA HAI ĐƯỜNG THỂNG. GÓC VÀ KHOẢNG CÁCH"
+  },
+  {
+    "bbox": [
+      164,
+      880,
+      1383,
+      972
+    ],
+    "category": "List-item",
+    "text": "7.10. a) Từ giả thiết ta có $\\frac{1}{2} = \\frac{1}{2} = \\frac{-2}{-4}$ nên hai đường thẳng này nhau."
+  },
+  {
+    "bbox": [
+      229,
+      1000,
+      1487,
+      1108
+    ],
+    "category": "Text",
+    "text": "b) Từ giả thiết ta có $\\vec{u}_a = (2;0)$, $\\vec{u}_b = (3;1)$. Khi đó hai vecto chỉ phương của hai đường thẳng không cùng phương với nhau nên hai đường thẳng cắt nhau."
+  },
+  {
+    "bbox": [
+      229,
+      1125,
+      1487,
+      1307
+    ],
+    "category": "Text",
+    "text": "c) Từ giả thiết ta có $\\vec{n}_{d_1} = (1;-2)$, $\\vec{u}_{d_2} = (-2;-1)$. Khi đó vecto pháp tuyến của đường thẳng $d_2$ là $\\vec{n}_{d_2} = (1;-2) = \\vec{n}_{d_1}$, mà điểm $M(1;2)$ thuộc $d_2$ nhưng không thuộc $d_1$ nên hai đường thẳng song song với nhau."
+  },
+  {
+    "bbox": [
+      164,
+      1346,
+      1478,
+      1463
+    ],
+    "category": "List-item",
+    "text": "7.11. a) Gọi $\\varphi$ là góc giữa hai đường thẳng $d$ và $k$. Từ giả thiết ta có $\\vec{n}_d = (0;1)$, $\\vec{n}_k = (1;-1)$. Do đó, theo công thức tính góc của hai đường thẳng thì"
+  },
+  {
+    "bbox": [
+      363,
+      1483,
+      1347,
+      1622
+    ],
+    "category": "Formula",
+    "text": "$$ \\cos \\varphi = |\\cos(\\vec{n}_d, \\vec{n}_k)| = \\frac{|\\vec{n}_d \\cdot \\vec{n}_k|}{|\\vec{n}_d| \\cdot |\\vec{n}_k|} = \\frac{|0 \\cdot 1 + 1 \\cdot (-1)|}{1 \\cdot \\sqrt{2}} = \\frac{1}{\\sqrt{2}} \\Rightarrow \\varphi = 45^{\\circ}. $$"
+  },
+  {
+    "bbox": [
+      229,
+      1648,
+      902,
+      1697
+    ],
+    "category": "Text",
+    "text": "Vậy góc giữa hai đường thẳng là $\\varphi = 45^{\\circ}$."
+  },
+  {
+    "bbox": [
+      229,
+      1723,
+      1487,
+      1842
+    ],
+    "category": "Text",
+    "text": "b) Gọi $\\alpha$ là góc giữa hai đường thẳng $a$ và $b$. Từ giả thiết ta có $\\vec{u}_a = (1;2)$, $\\vec{n}_b = (3;1)$ nên $\\vec{u}_b = (1;-3)$. Do đó, theo công thức tính góc của hai đường thẳng thì"
+  },
+  {
+    "bbox": [
+      363,
+      1861,
+      1347,
+      2000
+    ],
+    "category": "Formula",
+    "text": "$$ \\cos \\alpha = |\\cos(\\vec{u}_a, \\vec{u}_b)| = \\frac{|\\vec{u}_a \\cdot \\vec{u}_b|}{|\\vec{u}_a| \\cdot |\\vec{u}_b|} = \\frac{|1 \\cdot 1 + 2 \\cdot (-3)|}{\\sqrt{5} \\cdot \\sqrt{10}} = \\frac{\\sqrt{2}}{2} \\Rightarrow \\alpha = 45^{\\circ}. $$"
+  },
+  {
+    "bbox": [
+      229,
+      2026,
+      1017,
+      2075
+    ],
+    "category": "Text",
+    "text": "Vậy góc giữa hai đường thẳng $a$ và $b$ là $\\alpha = 45^{\\circ}$."
+  },
+  {
+    "bbox": [
+      164,
+      2158,
+      204,
+      2190
+    ],
+    "category": "Page-footer",
+    "text": "94"
+  }
+]

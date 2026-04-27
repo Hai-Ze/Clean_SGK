@@ -1,0 +1,162 @@
+[
+  {
+    "bbox": [
+      437,
+      156,
+      991,
+      271
+    ],
+    "category": "Formula",
+    "text": "$$ Q_1 = a_p + \\frac{\\frac{n}{4} - (m_1 + \\dots + m_{p-1})}{m_p} \\cdot (a_{p+1} - a_p), $$"
+  },
+  {
+    "bbox": [
+      178,
+      285,
+      1011,
+      332
+    ],
+    "category": "Text",
+    "text": "trong đó $n$ là cỡ mẫu, với $p = 1$ ta quy ước $m_1 + \\dots + m_{p-1} = 0$."
+  },
+  {
+    "bbox": [
+      178,
+      343,
+      1253,
+      436
+    ],
+    "category": "Text",
+    "text": "Để tính tức phân vị thứ ba $Q_3$ của mẫu số liệu ghép nhóm trước hết ta xác định nhóm chứa $Q_3$. Giả sử đó là nhóm thứ $p$: $[a_p; a_{p+1})$. Khi đó,"
+  },
+  {
+    "bbox": [
+      428,
+      456,
+      1004,
+      574
+    ],
+    "category": "Formula",
+    "text": "$$ Q_3 = a_p + \\frac{\\frac{3n}{4} - (m_1 + \\dots + m_{p-1})}{m_p} \\cdot (a_{p+1} - a_p), $$"
+  },
+  {
+    "bbox": [
+      178,
+      588,
+      1011,
+      633
+    ],
+    "category": "Text",
+    "text": "trong đó $n$ là cỡ mẫu, với $p = 1$ ta quy ước $m_1 + \\dots + m_{p-1} = 0$."
+  },
+  {
+    "bbox": [
+      178,
+      644,
+      1253,
+      762
+    ],
+    "category": "Text",
+    "text": "Để xác định nhóm chứa tức phân vị thứ $r$ ($r = 1, 2, 3$) ta có thể dựa vào tính chất có khoảng $\\frac{nr}{4}$ số giá trị nhỏ hơn tức phân vị đó."
+  },
+  {
+    "bbox": [
+      178,
+      773,
+      1253,
+      901
+    ],
+    "category": "Text",
+    "text": "Các tức phân vị $Q_1, Q_2, Q_3$ của mẫu số liệu ghép nhóm xấp xỉ cho các tức phân vị của mẫu số liệu gốc, chúng chia mẫu số liệu thành 4 phần, mỗi phần chứa 25% giá trị."
+  },
+  {
+    "bbox": [
+      138,
+      912,
+      1164,
+      953
+    ],
+    "category": "List-item",
+    "text": "5. Để tìm mốt của mẫu số liệu ghép nhóm, ta thực hiện theo các bước sau:"
+  },
+  {
+    "bbox": [
+      178,
+      955,
+      1253,
+      1038
+    ],
+    "category": "Text",
+    "text": "Bước 1. Xác định nhóm có tần số lớn nhất (gọi là nhóm mốt), giả sử là nhóm $j$: $[a_j; a_{j+1})$."
+  },
+  {
+    "bbox": [
+      178,
+      1049,
+      587,
+      1088
+    ],
+    "category": "Text",
+    "text": "Bước 2. Mốt được xác định là"
+  },
+  {
+    "bbox": [
+      462,
+      1099,
+      968,
+      1203
+    ],
+    "category": "Formula",
+    "text": "$$ M_0 = a_j + \\frac{(m_j - m_{j-1})}{(m_j - m_{j-1}) + (m_j - m_{j+1})} \\cdot h, $$"
+  },
+  {
+    "bbox": [
+      178,
+      1220,
+      1011,
+      1259
+    ],
+    "category": "Text",
+    "text": "trong đó $h$ là độ rộng của nhóm và ta quy ước $m_0 = m_{k+1} = 0$."
+  },
+  {
+    "bbox": [
+      178,
+      1271,
+      1253,
+      1350
+    ],
+    "category": "Text",
+    "text": "Mốt của mẫu số liệu ghép nhóm xấp xỉ cho mốt của mẫu số liệu gốc, nó được dùng để đo xu thế trung tâm của mẫu số liệu."
+  },
+  {
+    "bbox": [
+      138,
+      1362,
+      1253,
+      1475
+    ],
+    "category": "List-item",
+    "text": "Lưu ý. Người ta chỉ định nghĩa mốt cho mẫu ghép nhóm có độ dài các nhóm bằng nhau. Một mẫu có thể không có mốt hoặc có nhiều hơn 1 mốt. Khi tần số của các nhóm bằng nhau thì mẫu số liệu ghép nhóm không có mốt."
+  },
+  {
+    "bbox": [
+      138,
+      1485,
+      1253,
+      1676
+    ],
+    "category": "List-item",
+    "text": "6. Đối với dữ liệu rời rạc, người ta thường cho các nhóm dưới dạng $k_1 - k_2$ trong đó $k_1, k_2 \\in \\mathbb{N}$. Nhóm $k_1 - k_2$ được hiểu là nhóm gồm các giá trị $k_1, k_1 + 1, \\dots, k_2$. Khi đó, ta cần hiệu chỉnh mẫu dữ liệu ghép nhóm trước khi thực hiện tính toán các số đặc trưng bằng cách hiệu chỉnh nhóm $k_1 - k_2$ thành nhóm $[k_1 - 0,5; k_2 + 0,5)$."
+  },
+  {
+    "bbox": [
+      138,
+      1803,
+      174,
+      1831
+    ],
+    "category": "Page-footer",
+    "text": "48"
+  }
+]

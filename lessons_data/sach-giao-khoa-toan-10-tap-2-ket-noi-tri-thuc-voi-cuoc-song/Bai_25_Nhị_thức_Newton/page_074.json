@@ -1,0 +1,282 @@
+[
+  {
+    "bbox": [
+      182,
+      205,
+      862,
+      403
+    ],
+    "category": "Text",
+    "text": "Nhận xét. Các tích nhận được từ sơ đồ hình cây của một tích các đa thức giống như cách lấy ra một đơn thức từ mỗi đa thức rồi nhân lại với nhau. hơn nữa, tổng của chúng cho ta khai triển của tích các đa thức đã cho."
+  },
+  {
+    "bbox": [
+      182,
+      422,
+      862,
+      665
+    ],
+    "category": "Text",
+    "text": "Chẳng hạn, trong sơ đồ hình cây (H.8.8) của $(a + b) \\cdot (c + d)$ thì các tích nhận được là $a \\cdot c$, $a \\cdot d$, $b \\cdot c$, $b \\cdot d$ cũng chính là các tích nhận được khi ta lấy một hạng tử củathức thứ nhất (là $a$ hoặc $b$) nhân với một hạng tử củathức thứ hai (là $c$ hoặc $d$). Ta có"
+  },
+  {
+    "bbox": [
+      220,
+      685,
+      823,
+      722
+    ],
+    "category": "Formula",
+    "text": "$$ (a + b) \\cdot (c + d) = a \\cdot c + a \\cdot d + b \\cdot c + b \\cdot d. $$"
+  },
+  {
+    "bbox": [
+      887,
+      254,
+      1491,
+      621
+    ],
+    "category": "Picture",
+    "text": ""
+  },
+  {
+    "bbox": [
+      1120,
+      642,
+      1233,
+      670
+    ],
+    "category": "Caption",
+    "text": "Hình 8.8"
+  },
+  {
+    "bbox": [
+      142,
+      800,
+      182,
+      838
+    ],
+    "category": "Picture",
+    "text": ""
+  },
+  {
+    "bbox": [
+      182,
+      799,
+      862,
+      1187
+    ],
+    "category": "Text",
+    "text": "HĐ3. Hãy vẽ sơ đồ hình cây của khai triển $(a + b)^4$ được mô tả như Hình 8.9. Sau khi khai triển, ta thu được một tổng gồm $2^4$ (theo quy tắc nhân) đơn thức có dạng $x \\cdot y \\cdot z \\cdot t$, trong đó mỗi $x, y, z, t$ là $a$ hoặc $b$. Chẳng hạn, nếu $x, y, t$ là $a$, còn $z$ là $b$ thì ta có đơn thức $a \\cdot a \\cdot b \\cdot a$, thu gọn là $a^3b$. Để có đơn thức này, thì trong 4 nhân tử $x, y, z, t$ có 1 nhân tử là $b$, 3 nhân tử còn lại là $a$. Khi đó số đơn thức đồng dạng với $a^3b$ trong tổng là $C_4^1$."
+  },
+  {
+    "bbox": [
+      1007,
+      800,
+      1360,
+      836
+    ],
+    "category": "Caption",
+    "text": "Sơ đồ hình cây của $(a + b)^4$"
+  },
+  {
+    "bbox": [
+      897,
+      855,
+      1465,
+      1150
+    ],
+    "category": "Picture",
+    "text": ""
+  },
+  {
+    "bbox": [
+      1128,
+      1179,
+      1240,
+      1207
+    ],
+    "category": "Caption",
+    "text": "Hình 8.9"
+  },
+  {
+    "bbox": [
+      182,
+      1250,
+      1464,
+      1335
+    ],
+    "category": "Text",
+    "text": "Lập luận tương tự trên, dùng kiến thức về tổ hợp, hãy cho biết trong tổng nêu trên, có bao nhiêu đơn thức đồng dạng với mỗi đơn thức thu gọn sau:"
+  },
+  {
+    "bbox": [
+      182,
+      1347,
+      243,
+      1383
+    ],
+    "category": "Text",
+    "text": "• $a^4$;"
+  },
+  {
+    "bbox": [
+      321,
+      1347,
+      396,
+      1383
+    ],
+    "category": "Text",
+    "text": "• $a^3b$;"
+  },
+  {
+    "bbox": [
+      474,
+      1347,
+      559,
+      1383
+    ],
+    "category": "Text",
+    "text": "• $a^2b^2$;"
+  },
+  {
+    "bbox": [
+      637,
+      1347,
+      712,
+      1383
+    ],
+    "category": "Text",
+    "text": "• $ab^3$;"
+  },
+  {
+    "bbox": [
+      792,
+      1347,
+      867,
+      1383
+    ],
+    "category": "Text",
+    "text": "• $b^4$?"
+  },
+  {
+    "bbox": [
+      182,
+      1414,
+      1055,
+      1453
+    ],
+    "category": "Text",
+    "text": "Từ HĐ3, sau khi rút gọn các đơn thức đồng dạng ta thu được:"
+  },
+  {
+    "bbox": [
+      227,
+      1515,
+      884,
+      1609
+    ],
+    "category": "Formula",
+    "text": "$$ \\begin{aligned} (a + b)^4 &= C_4^0 a^4 + C_4^1 a^3 b + C_4^2 a^2 b^2 + C_4^3 a b^3 + C_4^4 b^4 \\\\ &= a^4 + 4a^3b + 6a^2b^2 + 4ab^3 + b^4. \\end{aligned} $$"
+  },
+  {
+    "bbox": [
+      1085,
+      1485,
+      1418,
+      1600
+    ],
+    "category": "Text",
+    "text": "Trong khai triểnthức Newton $(a + b)^4$, các đơn thức có bậc là 4."
+  },
+  {
+    "bbox": [
+      142,
+      1706,
+      182,
+      1744
+    ],
+    "category": "Picture",
+    "text": ""
+  },
+  {
+    "bbox": [
+      182,
+      1703,
+      561,
+      1744
+    ],
+    "category": "Text",
+    "text": "Ví dụ 1. Khai triển $(2x + 1)^4$."
+  },
+  {
+    "bbox": [
+      182,
+      1760,
+      247,
+      1792
+    ],
+    "category": "Text",
+    "text": "Giải"
+  },
+  {
+    "bbox": [
+      182,
+      1805,
+      1139,
+      1849
+    ],
+    "category": "Text",
+    "text": "Thay $a = 2x$ và $b = 1$ trong công thức khai triển của $(a + b)^4$, ta được:"
+  },
+  {
+    "bbox": [
+      224,
+      1861,
+      1080,
+      1958
+    ],
+    "category": "Formula",
+    "text": "$$ \\begin{aligned} (2x + 1)^4 &= (2x)^4 + 4 \\cdot (2x)^3 \\cdot 1 + 6 \\cdot (2x)^2 \\cdot 1^2 + 4 \\cdot (2x) \\cdot 1^3 + 1^4 \\\\ &= 16x^4 + 32x^3 + 24x^2 + 8x + 1. \\end{aligned} $$"
+  },
+  {
+    "bbox": [
+      142,
+      2009,
+      182,
+      2047
+    ],
+    "category": "Picture",
+    "text": ""
+  },
+  {
+    "bbox": [
+      182,
+      2006,
+      602,
+      2047
+    ],
+    "category": "Text",
+    "text": "Lernh p1. Khai triển $(x - 2)^4$."
+  },
+  {
+    "bbox": [
+      1284,
+      1651,
+      1443,
+      1792
+    ],
+    "category": "Picture",
+    "text": ""
+  },
+  {
+    "bbox": [
+      1475,
+      2154,
+      1511,
+      2185
+    ],
+    "category": "Page-footer",
+    "text": "73"
+  }
+]

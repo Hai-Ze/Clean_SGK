@@ -1,0 +1,259 @@
+[
+  {
+    "bbox": [
+      106,
+      150,
+      859,
+      206
+    ],
+    "category": "List-item",
+    "text": "Ví dụ 3. Tính: a) $\\sqrt[5]{4} \\cdot \\sqrt[5]{-8}$; b) $\\sqrt[3]{-3}\\sqrt{3}$."
+  },
+  {
+    "bbox": [
+      150,
+      223,
+      217,
+      258
+    ],
+    "category": "Text",
+    "text": "Giải"
+  },
+  {
+    "bbox": [
+      150,
+      267,
+      815,
+      324
+    ],
+    "category": "Formula",
+    "text": "$$ a) \\sqrt[5]{4} \\cdot \\sqrt[5]{-8} = \\sqrt[5]{4 \\cdot (-8)} = \\sqrt[5]{-32} = \\sqrt[5]{(-2)^5} = -2. $$"
+  },
+  {
+    "bbox": [
+      150,
+      335,
+      721,
+      402
+    ],
+    "category": "Formula",
+    "text": "$$ b) \\sqrt[3]{-3}\\sqrt{3} = \\sqrt[3]{-(\\sqrt{3})^3} = \\sqrt[3]{(-\\sqrt{3})^3} = -\\sqrt{3}. $$"
+  },
+  {
+    "bbox": [
+      106,
+      446,
+      881,
+      504
+    ],
+    "category": "List-item",
+    "text": "Luyên tập 3. Tính: a) $\\sqrt[3]{5} : \\sqrt[3]{625}$; b) $\\sqrt[5]{-25}\\sqrt{5}$."
+  },
+  {
+    "bbox": [
+      106,
+      547,
+      800,
+      593
+    ],
+    "category": "List-item",
+    "text": "HĐ4. Nhận biết luỹ thua với số mũ hữu tỉ"
+  },
+  {
+    "bbox": [
+      150,
+      608,
+      576,
+      653
+    ],
+    "category": "Text",
+    "text": "Cho a là một số thực dương."
+  },
+  {
+    "bbox": [
+      150,
+      653,
+      1038,
+      790
+    ],
+    "category": "List-item",
+    "text": "a) Với $n$ là số nguyên dương, hãy thử định nghĩa $a^{\\frac{1}{n}}$ sao cho $(a^{\\frac{1}{n}})^n = a$."
+  },
+  {
+    "bbox": [
+      150,
+      794,
+      1038,
+      933
+    ],
+    "category": "List-item",
+    "text": "b) Từ kết quả của câu a, hãy thử định nghĩa $a^{\\frac{m}{n}}$, với $m$ là số nguyên và $n$ là số nguyên dương, sao cho $a^{\\frac{m}{n}} = (a^{\\frac{1}{n}})^m$."
+  },
+  {
+    "bbox": [
+      1098,
+      579,
+      1336,
+      632
+    ],
+    "category": "Text",
+    "text": "Lưu ý: $(\\sqrt[n]{a})^n = a$."
+  },
+  {
+    "bbox": [
+      1226,
+      692,
+      1459,
+      913
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      169,
+      998,
+      1479,
+      1126
+    ],
+    "category": "Text",
+    "text": "Cho số thực $a$ dương và số hữu tỉ $r = \\frac{m}{n}$, trong đó $m$ là một số nguyên và $n$ là số nguyên dương. Luỹ thua của $a$ với số mũ $r$, kí hiệu là $a^r$, xác định bởi $a^r = a^{\\frac{m}{n}} = \\sqrt[n]{a^m}$."
+  },
+  {
+    "bbox": [
+      115,
+      1157,
+      187,
+      1228
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      193,
+      1177,
+      1357,
+      1221
+    ],
+    "category": "Text",
+    "text": "Vì sao trong định nghĩa luỹ thua với số mũ hữu tỉ lại cần điều kiện cơ số $a > 0$?"
+  },
+  {
+    "bbox": [
+      150,
+      1250,
+      1497,
+      1338
+    ],
+    "category": "Text",
+    "text": "Chú ý. Luỹ thua với số mũ hữu tỉ (của một số thực dương) có đầy đủ các tính chất như luỹ thua với số mũ nguyên đã nêu trong Mục 1."
+  },
+  {
+    "bbox": [
+      106,
+      1354,
+      737,
+      1423
+    ],
+    "category": "List-item",
+    "text": "Ví dụ 4. Tính: a) $16^{\\frac{3}{2}}$; b) $8^{\\frac{-2}{3}}$."
+  },
+  {
+    "bbox": [
+      150,
+      1442,
+      217,
+      1477
+    ],
+    "category": "Text",
+    "text": "Giải"
+  },
+  {
+    "bbox": [
+      150,
+      1477,
+      750,
+      1541
+    ],
+    "category": "Formula",
+    "text": "$$ a) 16^{\\frac{3}{2}} = \\sqrt{16^3} = \\sqrt{(4^2)^3} = \\sqrt{(4^3)^2} = 4^3 = 64. $$"
+  },
+  {
+    "bbox": [
+      150,
+      1552,
+      777,
+      1639
+    ],
+    "category": "Formula",
+    "text": "$$ b) 8^{\\frac{-2}{3}} = \\sqrt[3]{8^{-2}} = \\sqrt[3]{(2^3)^{-2}} = \\sqrt[3]{(2^{-2})^3} = 2^{-2} = \\frac{1}{4}. $$"
+  },
+  {
+    "bbox": [
+      106,
+      1646,
+      988,
+      1766
+    ],
+    "category": "List-item",
+    "text": "Luyên tập 4. Rút gọn biểu thức: $A = \\frac{x^{\\frac{3}{2}}y + xy^{\\frac{3}{2}}}{\\sqrt{x} + \\sqrt{y}} \\quad (x, y > 0)$."
+  },
+  {
+    "bbox": [
+      150,
+      1793,
+      690,
+      1848
+    ],
+    "category": "Section-header",
+    "text": "### 3. LUỸ THỦA VỚI SỐ MỮ THỰC"
+  },
+  {
+    "bbox": [
+      150,
+      1856,
+      784,
+      1910
+    ],
+    "category": "Section-header",
+    "text": "#### a) Khái niệm luỹ thua với số mũ thực"
+  },
+  {
+    "bbox": [
+      106,
+      1922,
+      1038,
+      2149
+    ],
+    "category": "List-item",
+    "text": "HĐ5. Nhận biết luỹ thua với số mũ thực Ta biết rằng $\\sqrt{2}$ là một số vô tỉ và $\\sqrt{2} = 1,4142135624\\dots$ Gọi $(r_n)$ là dãy số hữu tỉ dùng để xấp xỉ số $\\sqrt{2}$, với $r_1 = 1$; $r_2 = 1,4$; $r_3 = 1,41$; $r_4 = 1,414$;..."
+  },
+  {
+    "bbox": [
+      1157,
+      1906,
+      1341,
+      1973
+    ],
+    "category": "Formula",
+    "text": "$$ \\lim_{n \\to +\\infty} r_n = \\sqrt{2}. $$"
+  },
+  {
+    "bbox": [
+      1276,
+      2013,
+      1445,
+      2163
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      1519,
+      2204,
+      1540,
+      2237
+    ],
+    "category": "Page-footer",
+    "text": "7"
+  }
+]

@@ -1,0 +1,242 @@
+[
+  {
+    "bbox": [
+      785,
+      186,
+      894,
+      238
+    ],
+    "category": "Page-header",
+    "text": "BÀI 6"
+  },
+  {
+    "bbox": [
+      366,
+      285,
+      1311,
+      350
+    ],
+    "category": "Section-header",
+    "text": "# HỆ THỨC LƯỢNG TRONG TAM GIÁC"
+  },
+  {
+    "bbox": [
+      168,
+      422,
+      597,
+      468
+    ],
+    "category": "Section-header",
+    "text": "## A – Kiến thức cần nhớ"
+  },
+  {
+    "bbox": [
+      217,
+      497,
+      1403,
+      543
+    ],
+    "category": "Text",
+    "text": "Quy ước, kí hiệu. Với tam giác $ABC$, ta thường sử dụng các kí hiệu sau:"
+  },
+  {
+    "bbox": [
+      217,
+      558,
+      973,
+      601
+    ],
+    "category": "Text",
+    "text": "$a, b, c$ : Độ dài các cạnh $BC, CA, AB$"
+  },
+  {
+    "bbox": [
+      222,
+      622,
+      1032,
+      670
+    ],
+    "category": "Text",
+    "text": "$h_a, h_b, h_c$ : Độ dài đường cao kẻ từ $A, B, C$"
+  },
+  {
+    "bbox": [
+      222,
+      698,
+      907,
+      787
+    ],
+    "category": "Text",
+    "text": "$p = \\frac{a + b + c}{2}$ : Nửa chu vi của tam giác"
+  },
+  {
+    "bbox": [
+      217,
+      808,
+      873,
+      853
+    ],
+    "category": "Text",
+    "text": "$S$ : Diện tích của tam giác"
+  },
+  {
+    "bbox": [
+      217,
+      865,
+      1504,
+      914
+    ],
+    "category": "Text",
+    "text": "$R, r$ : Bán kính đường tròn ngoại tiếp, bán kính đường tròn nội tiếp"
+  },
+  {
+    "bbox": [
+      222,
+      933,
+      1161,
+      981
+    ],
+    "category": "Text",
+    "text": "$m_a, m_b, m_c$ : Độ dài đường trung tuyến kẻ từ $A, B, C$."
+  },
+  {
+    "bbox": [
+      217,
+      1010,
+      1321,
+      1062
+    ],
+    "category": "Text",
+    "text": "Định lí côsin. Trong tam giác $ABC$, ta có $a^2 = b^2 + c^2 - 2bc \\cos A$."
+  },
+  {
+    "bbox": [
+      217,
+      1083,
+      1309,
+      1174
+    ],
+    "category": "Text",
+    "text": "Định lí sin. Trong tam giác $ABC$, ta có $\\frac{a}{\\sin A} = \\frac{b}{\\sin B} = \\frac{c}{\\sin C} = 2R$."
+  },
+  {
+    "bbox": [
+      217,
+      1195,
+      730,
+      1239
+    ],
+    "category": "Text",
+    "text": "Các công thức tính diện tích:"
+  },
+  {
+    "bbox": [
+      338,
+      1257,
+      1338,
+      1347
+    ],
+    "category": "Formula",
+    "text": "$$ S = \\frac{1}{2}ah_a = \\frac{1}{2}ab\\sin C = \\frac{abc}{4R} = pr = \\sqrt{p(p-a)(p-b)(p-c)}. $$"
+  },
+  {
+    "bbox": [
+      168,
+      1403,
+      343,
+      1451
+    ],
+    "category": "Section-header",
+    "text": "## B – Ví dụ"
+  },
+  {
+    "bbox": [
+      168,
+      1481,
+      973,
+      1525
+    ],
+    "category": "Text",
+    "text": "Ví dụ 1. Cho tam giác $ABC$ có $a = 8, b = 9, c = 6$."
+  },
+  {
+    "bbox": [
+      168,
+      1538,
+      756,
+      1585
+    ],
+    "category": "List-item",
+    "text": "a) Tính số đo các góc của tam giác."
+  },
+  {
+    "bbox": [
+      168,
+      1598,
+      1504,
+      1691
+    ],
+    "category": "List-item",
+    "text": "b) Tính diện tích, bán kính đường tròn ngoại tiếp, bán kính đường tròn nội tiếp, độ dài các đường cao của tam giác."
+  },
+  {
+    "bbox": [
+      168,
+      1714,
+      243,
+      1751
+    ],
+    "category": "Text",
+    "text": "Giải"
+  },
+  {
+    "bbox": [
+      168,
+      1769,
+      664,
+      1817
+    ],
+    "category": "List-item",
+    "text": "a) Áp dụng định lí côsin, ta có"
+  },
+  {
+    "bbox": [
+      502,
+      1838,
+      1222,
+      1937
+    ],
+    "category": "Formula",
+    "text": "$$ \\cos A = \\frac{b^2 + c^2 - a^2}{2bc} = \\frac{81 + 36 - 64}{2 \\cdot 9 \\cdot 6} = \\frac{53}{108}. $$"
+  },
+  {
+    "bbox": [
+      217,
+      1960,
+      595,
+      2015
+    ],
+    "category": "Text",
+    "text": "Suy ra $\\hat{A} \\approx 60^{\\circ}36'39''$."
+  },
+  {
+    "bbox": [
+      217,
+      2042,
+      1236,
+      2096
+    ],
+    "category": "Text",
+    "text": "Hoàn toàn tương tự, tính được $\\hat{B} \\approx 78^{\\circ}35'5''$, $\\hat{C} \\approx 40^{\\circ}48'16''$."
+  },
+  {
+    "bbox": [
+      168,
+      2197,
+      209,
+      2230
+    ],
+    "category": "Page-footer",
+    "text": "34"
+  }
+]

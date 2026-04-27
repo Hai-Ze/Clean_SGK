@@ -1,0 +1,131 @@
+[
+  {
+    "bbox": [
+      182,
+      205,
+      1464,
+      283
+    ],
+    "category": "List-item",
+    "text": "8.10. Một câu lạc bộ cờ vua có 10 bạn nam và 7 bạn nữ. Huấn luyện viên muốn chọn 4 bạn đi thi đấu cờ vua."
+  },
+  {
+    "bbox": [
+      224,
+      305,
+      779,
+      342
+    ],
+    "category": "List-item",
+    "text": "a) Có bao nhiêu cách chọn 4 bạn nam?"
+  },
+  {
+    "bbox": [
+      224,
+      362,
+      1070,
+      400
+    ],
+    "category": "List-item",
+    "text": "b) Có bao nhiêu cách chọn 4 bạn không phân biệt nam, nữ?"
+  },
+  {
+    "bbox": [
+      224,
+      419,
+      1219,
+      456
+    ],
+    "category": "List-item",
+    "text": "c) Có bao nhiêu cách chọn 4 bạn, trong đó có 2 bạn nam và 2 bạn nữ?"
+  },
+  {
+    "bbox": [
+      182,
+      466,
+      1331,
+      505
+    ],
+    "category": "List-item",
+    "text": "8.11. Có bao nhiêu số tự nhiên chia hết cho 5 mà mỗi số có bốn chữ số khác nhau?"
+  },
+  {
+    "bbox": [
+      252,
+      555,
+      431,
+      591
+    ],
+    "category": "Section-header",
+    "text": "Em có biết?"
+  },
+  {
+    "bbox": [
+      216,
+      605,
+      1144,
+      1047
+    ],
+    "category": "List-item",
+    "text": "- Có thể coi người đâu tiên đưa các bài toán tổ hợp vào châu Âu là Leonardo Fibonacci ở thành Pisa (thuộc nước Italia ngày nay) vào thế kỉ XIII. Trong cuốn sách *Liber Abaci* (Sách tính), ông đã giới thiệu dãy số Fibonacci: $F_0 = 0, F_1 = 1, F_2 = 1, F_3 = 2, F_4 = 3, F_5 = 5, \\dots$ Trong dãy số này, kể từ số hạng thứ ba trở đi, mỗi số hạng bằng tổng của hai số hạng đứng ngay trước nó, tức là $F_{n+1} = F_n + F_{n-1}$. Bằng các lập luận tổ hợp, có thể chứng minh được rằng tổng số các cách khác nhau để xếp được một hình chữ nhật có kích thước $1 \\times n$ từ hai loại gạch có kích thước $1 \\times 1$ và $1 \\times 2$ chính là $F_{n+1}$. Sử dụng tính chất này, ta có hằng đằng thức"
+  },
+  {
+    "bbox": [
+      722,
+      1062,
+      962,
+      1117
+    ],
+    "category": "Formula",
+    "text": "$$ F_{n+1} = \\sum_{k+m=n} C_m^k, $$"
+  },
+  {
+    "bbox": [
+      255,
+      1129,
+      1090,
+      1175
+    ],
+    "category": "Text",
+    "text": "trong đó vế phải là tổng của tất cả các số $C_m^k$ với $k + m = n$."
+  },
+  {
+    "bbox": [
+      216,
+      1192,
+      1428,
+      1307
+    ],
+    "category": "List-item",
+    "text": "- Câu hỏi một ván cờ vua có thể có nhiều nhất bao nhiêu nước đi có vẻ rất� thức tạp vì mỗi ván một vẻ. Vì vậy mà bằng các tính toán tổ hợp, người ta đã chứng minh rằng về lí thuyết, một ván cờ có tối đa 5 950 nước đi."
+  },
+  {
+    "bbox": [
+      1183,
+      614,
+      1432,
+      947
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      1222,
+      956,
+      1393,
+      1022
+    ],
+    "category": "Caption",
+    "text": "Fibonacci (1170 - 1250)"
+  },
+  {
+    "bbox": [
+      1475,
+      2154,
+      1509,
+      2185
+    ],
+    "category": "Page-footer",
+    "text": "71"
+  }
+]

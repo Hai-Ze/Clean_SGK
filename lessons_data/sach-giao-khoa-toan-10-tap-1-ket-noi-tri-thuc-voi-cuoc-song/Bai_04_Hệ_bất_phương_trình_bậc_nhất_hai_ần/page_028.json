@@ -1,0 +1,222 @@
+[
+  {
+    "bbox": [
+      141,
+      183,
+      831,
+      326
+    ],
+    "category": "Formula",
+    "text": "$$ \\text{Ví dụ 1. Cho hệ bất phương trình } \\begin{cases} x \\ge 0 \\\\ y \\ge 0 \\\\ x + y \\le 150. \\end{cases} $$"
+  },
+  {
+    "bbox": [
+      182,
+      339,
+      1158,
+      384
+    ],
+    "category": "Text",
+    "text": "a) Hệ trên có phải là một hệ bất phương trình bậc nhất hai ẩn không?"
+  },
+  {
+    "bbox": [
+      182,
+      398,
+      1461,
+      444
+    ],
+    "category": "Text",
+    "text": "b) Kiểm tra xem cặp số $(x; y) = (0; 0)$ có phải là một nghiệm của hệ bất phương trình trên không."
+  },
+  {
+    "bbox": [
+      182,
+      463,
+      247,
+      496
+    ],
+    "category": "Text",
+    "text": "Giải"
+  },
+  {
+    "bbox": [
+      182,
+      518,
+      1320,
+      562
+    ],
+    "category": "Text",
+    "text": "a) Hệ bất phương trình đã cho là một hệ bất phương trình bậc nhất hai ẩn $x$ và $y$."
+  },
+  {
+    "bbox": [
+      182,
+      578,
+      1464,
+      664
+    ],
+    "category": "Text",
+    "text": "b) Cặp số $(x; y) = (0; 0)$ thoả mãn cả ba bất phương trình của hệ nên nó là một nghiệm của hệ bất phương trình bậc nhất hai ẩn đã cho."
+  },
+  {
+    "bbox": [
+      141,
+      688,
+      1464,
+      818
+    ],
+    "category": "Text",
+    "text": "L induy tập 1. Trong tình huống mở đầu, gọi $x$ và $y$ lần lượt là số máy điều hoà loại hai chiều và một chiều mà cửa hàng cần nhập. Từ HĐ1, viết hệ bất phương trình hai ẩn $x, y$ và chỉ ra một nghiệm của hệ này."
+  },
+  {
+    "bbox": [
+      182,
+      842,
+      1467,
+      953
+    ],
+    "category": "Section-header",
+    "text": "2. BIỂU DIỂN MIỀN NGHIỆM CỦA HỆ BẤT PHƯƠNG TRÌNH BẬC NHẤT HAI ẤN TRÊN MẠT PHẢNG TOẠ ĐỘ"
+  },
+  {
+    "bbox": [
+      141,
+      983,
+      1038,
+      1108
+    ],
+    "category": "Text",
+    "text": "H02. Cho đường thẳng $d: x + y = 150$ trên mặt phẳng toạ độ Oxy. Đường thẳng này cắt hai trục toạ độ Ox và Oy tại hai điểm A và B."
+  },
+  {
+    "bbox": [
+      182,
+      1122,
+      1036,
+      1206
+    ],
+    "category": "Text",
+    "text": "a) Xác định các miền nghiệm $D_1, D_2, D_3$ của các bất phương trình tương ứng $x \\ge 0; y \\ge 0$ và $x + y \\le 150$."
+  },
+  {
+    "bbox": [
+      182,
+      1215,
+      1036,
+      1302
+    ],
+    "category": "Text",
+    "text": "b) Miền tam giác OAB (H.2.5) có phải là giao của các miền $D_1, D_2$ và $D_3$ hay không?"
+  },
+  {
+    "bbox": [
+      182,
+      1309,
+      1036,
+      1473
+    ],
+    "category": "Text",
+    "text": "c) Lấy một điểm trong tam giác OAB (chẳng hạn điểm (1; 2)) hoặc một điểm trên cạnh nào đó của tam giác OAB (chẳng hạn điểm (1; 149)) và kiểm tra xem toạ độ của các điểm đó có phải là nghiệm của hệ bất phương trình sau hay không:"
+  },
+  {
+    "bbox": [
+      516,
+      1494,
+      700,
+      1635
+    ],
+    "category": "Formula",
+    "text": "$$ \\begin{cases} x \\ge 0 \\\\ y \\ge 0 \\\\ x + y \\le 150. \\end{cases} $$"
+  },
+  {
+    "bbox": [
+      1093,
+      959,
+      1448,
+      1064
+    ],
+    "category": "Text",
+    "text": "Phương trình của trục Ox là $y = 0$ và phương trình của trục Oy là $x = 0$."
+  },
+  {
+    "bbox": [
+      1198,
+      1078,
+      1419,
+      1284
+    ],
+    "category": "Picture",
+    "text": ""
+  },
+  {
+    "bbox": [
+      1070,
+      1302,
+      1449,
+      1638
+    ],
+    "category": "Picture",
+    "text": ""
+  },
+  {
+    "bbox": [
+      1210,
+      1631,
+      1326,
+      1660
+    ],
+    "category": "Caption",
+    "text": "Hình 2.5"
+  },
+  {
+    "bbox": [
+      202,
+      1745,
+      1444,
+      1826
+    ],
+    "category": "List-item",
+    "text": "- Trong mặt phẳng toạ độ, tập hợp các điểm có toạ độ là nghiệm của hệ bất phương trình bậc nhất hai ẩn là **miền nghiệm** của hệ bất phương trình đó."
+  },
+  {
+    "bbox": [
+      202,
+      1830,
+      1356,
+      1872
+    ],
+    "category": "List-item",
+    "text": "- Miền nghiệm của hệ là giao các miền nghiệm của các bất phương trình trong hệ."
+  },
+  {
+    "bbox": [
+      141,
+      1932,
+      1346,
+      1976
+    ],
+    "category": "Text",
+    "text": "Ví dụ 2. Biểu diễn miền nghiệm của hệ bất phương trình sau trên mặt phẳng toạ độ:"
+  },
+  {
+    "bbox": [
+      702,
+      1988,
+      943,
+      2128
+    ],
+    "category": "Formula",
+    "text": "$$ \\begin{cases} 7x + 4y \\le 2400 \\\\ x + y \\le 100 \\\\ x \\ge 0. \\end{cases} $$"
+  },
+  {
+    "bbox": [
+      1475,
+      2154,
+      1511,
+      2185
+    ],
+    "category": "Page-footer",
+    "text": "27"
+  }
+]

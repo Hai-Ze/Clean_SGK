@@ -1,0 +1,311 @@
+[
+  {
+    "bbox": [
+      148,
+      128,
+      1437,
+      175
+    ],
+    "category": "List-item",
+    "text": "- Tính $P(A)$: Biến cố A là tập hợp tất cả các tập con có hai phần tử của tập $\\{2; 4; 6; 8\\}$."
+  },
+  {
+    "bbox": [
+      193,
+      175,
+      901,
+      273
+    ],
+    "category": "Formula",
+    "text": "$$ \\text{Do đó } n(A) = C_4^2 = 6. \\text{ Suy ra } P(A) = \\frac{n(A)}{n(\\Omega)} = \\frac{6}{36}. $$"
+  },
+  {
+    "bbox": [
+      148,
+      282,
+      1150,
+      327
+    ],
+    "category": "List-item",
+    "text": "- Tính $P(B)$: Mối phần tử của B được hình thành từ hai công đoạn:"
+  },
+  {
+    "bbox": [
+      193,
+      341,
+      1189,
+      387
+    ],
+    "category": "Text",
+    "text": "Công đoạn 1: Chọn một số chẫn từ tập $\\{2; 4; 6; 8\\}$. Có 4 cách chọn."
+  },
+  {
+    "bbox": [
+      193,
+      401,
+      1176,
+      447
+    ],
+    "category": "Text",
+    "text": "Công đoạn 2: Chọn một số lẻ từ tập $\\{1; 3; 5; 7; 9\\}$. Có 5 cách chọn."
+  },
+  {
+    "bbox": [
+      193,
+      461,
+      915,
+      507
+    ],
+    "category": "Text",
+    "text": "Theo quy tắc nhân, tập B có $4 \\cdot 5 = 20$ (phần tử)."
+  },
+  {
+    "bbox": [
+      193,
+      515,
+      839,
+      613
+    ],
+    "category": "Formula",
+    "text": "$$ \\text{Do đó } n(B) = 20. \\text{ Suy ra } P(B) = \\frac{n(B)}{n(\\Omega)} = \\frac{20}{36}. $$"
+  },
+  {
+    "bbox": [
+      193,
+      615,
+      880,
+      698
+    ],
+    "category": "Formula",
+    "text": "$$ \\text{Vậy } P(C) = P(A) + P(B) = \\frac{6}{36} + \\frac{20}{36} = \\frac{26}{36} = \\frac{13}{18}. $$"
+  },
+  {
+    "bbox": [
+      106,
+      715,
+      1499,
+      844
+    ],
+    "category": "Text",
+    "text": "Luyên tập 2. Một 5 quả cầu màu xanh và 3 quả cầu màu đỏ, có cùng kích thước và khối lượng. Chọn ngẫu nhiên hai quả cầu trong. Tính xác suất để chọn được hai quả cầu có cùng màu."
+  },
+  {
+    "bbox": [
+      148,
+      875,
+      707,
+      930
+    ],
+    "category": "Section-header",
+    "text": "2. CÔNG THỨC CỘNG XÁC SUẤT"
+  },
+  {
+    "bbox": [
+      106,
+      952,
+      1497,
+      1083
+    ],
+    "category": "Text",
+    "text": "HĐ3. Ở một trường trung học phổ thông X, có 19% học sinh học khá môn Ngữ văn, 32% học sinh học khá môn Toán, 7% học sinh học khá cả hai môn Ngữ văn và Toán. Chọn ngẫu nhiên một học sinh của trường X. Xét hai biến cố sau:"
+  },
+  {
+    "bbox": [
+      193,
+      1101,
+      776,
+      1142
+    ],
+    "category": "Text",
+    "text": "A: “Học sinh đó học khá môn Ngữ văn”;"
+  },
+  {
+    "bbox": [
+      193,
+      1161,
+      720,
+      1201
+    ],
+    "category": "Text",
+    "text": "B: “Học sinh đó học khá môn Toán”."
+  },
+  {
+    "bbox": [
+      148,
+      1217,
+      1363,
+      1263
+    ],
+    "category": "List-item",
+    "text": "a) Hoàn thành các m đề sau bằng cách tìm cụm từ thích hợp thay cho dấu “?”."
+  },
+  {
+    "bbox": [
+      193,
+      1279,
+      463,
+      1322
+    ],
+    "category": "Text",
+    "text": "$P(A)$ là tỉ lệ ...(?)..."
+  },
+  {
+    "bbox": [
+      911,
+      1279,
+      1146,
+      1322
+    ],
+    "category": "Text",
+    "text": "$P(AB)$ là ...(?)..."
+  },
+  {
+    "bbox": [
+      193,
+      1340,
+      411,
+      1383
+    ],
+    "category": "Text",
+    "text": "$P(B)$ là ...(?)..."
+  },
+  {
+    "bbox": [
+      911,
+      1340,
+      1196,
+      1383
+    ],
+    "category": "Text",
+    "text": "$P(A \\cup B)$ là ...(?)..."
+  },
+  {
+    "bbox": [
+      148,
+      1413,
+      1459,
+      1463
+    ],
+    "category": "List-item",
+    "text": "b) At sao để tính $P(A \\cup B)$ ta không áp dụng được công thức $P(A \\cup B) = P(A) + P(B)$?"
+  },
+  {
+    "bbox": [
+      422,
+      1501,
+      973,
+      1541
+    ],
+    "category": "Text",
+    "text": "Cho hai biến cố A và B. Khi đó, ta có:"
+  },
+  {
+    "bbox": [
+      563,
+      1561,
+      1073,
+      1607
+    ],
+    "category": "Formula",
+    "text": "$$ P(A \\cup B) = P(A) + P(B) - P(AB). $$"
+  },
+  {
+    "bbox": [
+      422,
+      1621,
+      1196,
+      1664
+    ],
+    "category": "Text",
+    "text": "Công thức này được gọi là công thức cộng xác suất."
+  },
+  {
+    "bbox": [
+      114,
+      1698,
+      188,
+      1771
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      193,
+      1720,
+      1497,
+      1800
+    ],
+    "category": "Text",
+    "text": "Tại sao công thức cộng xác suất cho hai biến cố xung khắc là hệ quả của công thức cộng xác suất?"
+  },
+  {
+    "bbox": [
+      106,
+      1822,
+      1499,
+      1907
+    ],
+    "category": "Text",
+    "text": "Ví dụ 3. Trở lại tình huống trong HĐ3. Hãy tính tỉ lệ học sinh học khá môn Ngữ văn hoặc học khá môn Toán của trường X."
+  },
+  {
+    "bbox": [
+      148,
+      1927,
+      216,
+      1962
+    ],
+    "category": "Section-header",
+    "text": "Giải"
+  },
+  {
+    "bbox": [
+      148,
+      1982,
+      426,
+      2024
+    ],
+    "category": "Text",
+    "text": "Theo đề bài, ta có:"
+  },
+  {
+    "bbox": [
+      369,
+      2044,
+      1275,
+      2086
+    ],
+    "category": "Formula",
+    "text": "$$ P(A) = 19\\% = 0,19; P(B) = 32\\% = 0,32 \\text{ và } P(AB) = 7\\% = 0,07. $$"
+  },
+  {
+    "bbox": [
+      148,
+      2104,
+      687,
+      2146
+    ],
+    "category": "Text",
+    "text": "Theo công thức cộng xác suất, ta có:"
+  },
+  {
+    "bbox": [
+      392,
+      2164,
+      1257,
+      2206
+    ],
+    "category": "Formula",
+    "text": "$$ P(A \\cup B) = P(A) + P(B) - P(AB) = 0,19 + 0,32 - 0,07 = 0,44. $$"
+  },
+  {
+    "bbox": [
+      93,
+      2204,
+      135,
+      2238
+    ],
+    "category": "Page-footer",
+    "text": "74"
+  }
+]

@@ -1,0 +1,212 @@
+[
+  {
+    "bbox": [
+      141,
+      203,
+      182,
+      244
+    ],
+    "category": "Picture",
+    "text": ""
+  },
+  {
+    "bbox": [
+      182,
+      203,
+      1192,
+      331
+    ],
+    "category": "Text",
+    "text": "Ví dụ 5. Hai túi I và II chứa các tấm thẻ được đánh số. Túi I: {1; 2; 3; 4; 5}, túi II: {1; 2; 3; 4}. Rút ngẫu nhiên một tấm thẻ từ mỗi túi I và II. Tính xác suất để tổng hai số trên hai tấm thẻ lớn hơn 6."
+  },
+  {
+    "bbox": [
+      182,
+      342,
+      248,
+      376
+    ],
+    "category": "Text",
+    "text": "Giải"
+  },
+  {
+    "bbox": [
+      182,
+      390,
+      948,
+      433
+    ],
+    "category": "Text",
+    "text": "Mô tả không gian mẫu $\\Omega$ bằng cách lập bảng như sau."
+  },
+  {
+    "bbox": [
+      1209,
+      177,
+      1477,
+      372
+    ],
+    "category": "Picture",
+    "text": ""
+  },
+  {
+    "bbox": [
+      223,
+      447,
+      1461,
+      785
+    ],
+    "category": "Table",
+    "text": "<table><thead><tr><th>Túi II<br>Túi I</th><th>1</th><th>2</th><th>3</th><th>4</th></tr></thead><tbody><tr><th>1</th><td>(1, 1)</td><td>(1, 2)</td><td>(1, 3)</td><td>(1, 4)</td></tr><tr><th>2</th><td>(2, 1)</td><td>(2, 2)</td><td>(2, 3)</td><td>(2, 4)</td></tr><tr><th>3</th><td>(3, 1)</td><td>(3, 2)</td><td>(3, 3)</td><td>(3, 4)</td></tr><tr><th>4</th><td>(4, 1)</td><td>(4, 2)</td><td>(4, 3)</td><td>(4, 4)</td></tr><tr><th>5</th><td>(5, 1)</td><td>(5, 2)</td><td>(5, 3)</td><td>(5, 4)</td></tr></tbody></table>"
+  },
+  {
+    "bbox": [
+      182,
+      816,
+      908,
+      859
+    ],
+    "category": "Text",
+    "text": "Mối ô là một kết quả có thể. Có 20 ô, vậy $n(\\Omega) = 20$."
+  },
+  {
+    "bbox": [
+      182,
+      868,
+      1464,
+      955
+    ],
+    "category": "Text",
+    "text": "Biến cố E: “Tổng hai số trên hai tấm thẻ lớn hơn 6” xảy ra khi tổng là một trong ba trường hợp:"
+  },
+  {
+    "bbox": [
+      182,
+      963,
+      885,
+      1006
+    ],
+    "category": "Text",
+    "text": "Tổng bằng 7 gồm các kết quả: (3, 4); (4, 3); (5, 2)."
+  },
+  {
+    "bbox": [
+      182,
+      1014,
+      796,
+      1057
+    ],
+    "category": "Text",
+    "text": "Tổng bằng 8 gồm các kết quả: (4, 4); (5, 3)."
+  },
+  {
+    "bbox": [
+      182,
+      1065,
+      679,
+      1108
+    ],
+    "category": "Text",
+    "text": "Tổng bằng 9 có một kết quả: (5, 4)."
+  },
+  {
+    "bbox": [
+      182,
+      1103,
+      1455,
+      1181
+    ],
+    "category": "Text",
+    "text": "Vậy biến cố $E = \\{(3, 4); (4, 3); (5, 2); (4, 4); (5, 3); (5, 4)\\}$. Từ đó $n(E) = 6$ và $P(E) = \\frac{6}{20} = \\frac{3}{10} = 0,3$."
+  },
+  {
+    "bbox": [
+      182,
+      1205,
+      1464,
+      1292
+    ],
+    "category": "Text",
+    "text": "Chú ý. Trong những phép thử đơn giản, ta đếm số phần tử của tập $\\Omega$ và số phần tử của biến cố E bằng cách liệt kê ra tất cả các phần tử của hai tập hợp này."
+  },
+  {
+    "bbox": [
+      141,
+      1327,
+      182,
+      1368
+    ],
+    "category": "Picture",
+    "text": ""
+  },
+  {
+    "bbox": [
+      182,
+      1325,
+      1464,
+      1409
+    ],
+    "category": "Text",
+    "text": "L indun tập 3. Gieo đồng thời hai con xúc xắc cân đối. Tính xác suất để tổng số chấm xuất hiện trên hai con xúc xắc bằng 4 hoặc bằng 6."
+  },
+  {
+    "bbox": [
+      182,
+      1462,
+      643,
+      1510
+    ],
+    "category": "Section-header",
+    "text": "3. NGUYÊN LÍ XÁC SUẤT BÉ"
+  },
+  {
+    "bbox": [
+      182,
+      1527,
+      1464,
+      1651
+    ],
+    "category": "Text",
+    "text": "Qua thực tế người ta thấy rằng một biến cố có xác suất rất bé thì sẽ không xảy ra khi ta thực hiện một phép thử hay một vài phép thử. Từ đó người ta đã thua nhận nguyên lí sau đây gọi là nguyên lí xác suất bé:"
+  },
+  {
+    "bbox": [
+      242,
+      1713,
+      1441,
+      1756
+    ],
+    "category": "Text",
+    "text": "Nếu một biến cố có xác suất rất bé thì trong một phép thử biến cố đó sẽ không xảy ra."
+  },
+  {
+    "bbox": [
+      182,
+      1792,
+      1464,
+      1924
+    ],
+    "category": "Text",
+    "text": "Chẳng hạn, xác suất một chiếc máy bay rơi là rất bé, khoảng 0,00000027. Eóm hành khách khi đi máy bay đều tin rằng biến cố: “Máy bay rơi” sẽ không xảy ra trong chuyển bay của mình, do đó người ta vẫn không ngần ngại đi máy bay."
+  },
+  {
+    "bbox": [
+      182,
+      1949,
+      1464,
+      2118
+    ],
+    "category": "Text",
+    "text": "Chú ý. Trong thực tế, xác suất của một biến cố được coi là bé phụ thuộc vào từng trường hợp cụ thể. Chẳng hạn, xác suất một chiếc điện thoại bị lối kĩ thuật là 0,001 được coi là rất bé, nhưng nếu xác suất cháy nổ động cơ của một máy bay là 0,001 thì xác suất này không được coi là rất bé."
+  },
+  {
+    "bbox": [
+      1475,
+      2153,
+      1509,
+      2185
+    ],
+    "category": "Page-footer",
+    "text": "81"
+  }
+]

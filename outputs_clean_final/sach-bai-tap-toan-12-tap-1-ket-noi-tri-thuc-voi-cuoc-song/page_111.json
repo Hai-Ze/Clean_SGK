@@ -1,0 +1,131 @@
+[
+  {
+    "bbox": [
+      48,
+      135,
+      1069,
+      199
+    ],
+    "category": "Text",
+    "text": "2.46. a) Ta có $\\overline{OA} = (3; -1; m)$ và $\\overline{OB} = (m; 4; m)$, suy ra"
+  },
+  {
+    "bbox": [
+      155,
+      215,
+      1442,
+      349
+    ],
+    "category": "Formula",
+    "text": "$$ \\cos \\widehat{AOB} = \\frac{3m + (-1) \\cdot 4 + m^2}{\\sqrt{3^2 + (-1)^2 + m^2} \\cdot \\sqrt{m^2 + 4^2 + m^2}} = \\frac{m^2 + 3m - 4}{\\sqrt{m^2 + 10} \\cdot \\sqrt{2m^2 + 16}} $$"
+  },
+  {
+    "bbox": [
+      106,
+      370,
+      1493,
+      484
+    ],
+    "category": "Text",
+    "text": "b) Để $\\widehat{AOB}$ là góc nhọn thì $\\cos \\widehat{AOB} > 0$, tức là $m^2 + 3m - 4 > 0$. Do đó $m < -4$ hoặc $m > 1$."
+  },
+  {
+    "bbox": [
+      62,
+      498,
+      1493,
+      621
+    ],
+    "category": "Text",
+    "text": "2.47. Vì hình thứ hai nằm ngay phía trên hình thứ nhất và cách hình thứ nhất là 5 đơn vị nên $\\overline{OO'}$, $\\overline{AA'}$, $\\overline{BB'}$ cùng hướng với $\\vec{k}$ và có độ dài là 5."
+  },
+  {
+    "bbox": [
+      118,
+      636,
+      837,
+      698
+    ],
+    "category": "Formula",
+    "text": "$$ \\text{Suy ra } \\overline{OO'} = \\overline{AA'} = \\overline{BB'} = 5\\vec{k} = (0; 0; 5). $$"
+  },
+  {
+    "bbox": [
+      118,
+      724,
+      867,
+      773
+    ],
+    "category": "Text",
+    "text": "Vì toạ độ của O là (0; 0; 0) nên $O'(0; 0; 5)$."
+  },
+  {
+    "bbox": [
+      122,
+      796,
+      1377,
+      848
+    ],
+    "category": "Text",
+    "text": "Vì toạ độ của A là (2; 0; 0) nên $A'(2 + 0; 0 + 0; 0 + 5)$, suy ra $A'(2; 0; 5)$."
+  },
+  {
+    "bbox": [
+      125,
+      872,
+      1377,
+      923
+    ],
+    "category": "Text",
+    "text": "Vì toạ độ của B là (0; 3; 0) nên $B'(0 + 0; 3 + 0; 0 + 5)$, suy ra $B'(0; 3; 5)$."
+  },
+  {
+    "bbox": [
+      77,
+      947,
+      1493,
+      1051
+    ],
+    "category": "Text",
+    "text": "2.48. a) Có thể lập hệ toạ độ Oxyz như hình vẽ sau. Khi đó đâu gậy trên sàn nhà có toạ độ là (1; 0,8; 0)."
+  },
+  {
+    "bbox": [
+      492,
+      1071,
+      1078,
+      1491
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      130,
+      1511,
+      1502,
+      1615
+    ],
+    "category": "Text",
+    "text": "b) Gọi khoảng cách từ đâu gậy trên mép tường đến sàn nhà là $a$ (m) ($a > 0$) thì toạ độ của đâu gậy đó là (0; 0; $a$)."
+  },
+  {
+    "bbox": [
+      130,
+      1627,
+      1504,
+      1852
+    ],
+    "category": "Text",
+    "text": "Khi đó chiều dài của chiếc gậy bằng $\\sqrt{(1-0)^2 + (0,8-0)^2 + (0-a)^2} = \\sqrt{a^2 + 1,64}$, suy ra $\\sqrt{a^2 + 1,64} = 2,5$. Do đó $a \\approx 2,15$. vậy đâu gậy trên mép tường cách sàn nhà khoảng 2,15 m."
+  },
+  {
+    "bbox": [
+      1448,
+      2241,
+      1507,
+      2275
+    ],
+    "category": "Page-footer",
+    "text": "113"
+  }
+]

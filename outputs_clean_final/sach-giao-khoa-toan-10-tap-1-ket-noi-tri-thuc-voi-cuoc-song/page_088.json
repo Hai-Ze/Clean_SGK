@@ -1,0 +1,200 @@
+[
+  {
+    "bbox": [
+      142,
+      205,
+      1463,
+      292
+    ],
+    "category": "List-item",
+    "text": "Luyên tập 3. Dùng đồng hồ đo thời gian có độ chia nhỏ nhất đến 0,001 giây để đo 7 lần thời gian rơi tự do của một vật bắt đâu từ điểm A ($v_A = 0$) đến điểm B. Kết quả đo như sau:"
+  },
+  {
+    "bbox": [
+      408,
+      302,
+      1238,
+      339
+    ],
+    "category": "Text",
+    "text": "0,398 0,399 0,408 0,410 0,406 0,405 0,402."
+  },
+  {
+    "bbox": [
+      651,
+      354,
+      1463,
+      391
+    ],
+    "category": "Text",
+    "text": "(Theoinedy 10, Nha xuan binh Gia Dung, 2018)"
+  },
+  {
+    "bbox": [
+      182,
+      401,
+      1463,
+      488
+    ],
+    "category": "Text",
+    "text": "Hãy tính phương sai và độ lệch chuẩn cho mẫu số liệu này. Qua các đại lượng này, em có nhận xét gì về độ chính xác của phép đo trên?"
+  },
+  {
+    "bbox": [
+      182,
+      494,
+      1466,
+      602
+    ],
+    "category": "Section-header",
+    "text": "3. PHÁT HIỆN SỐ LIỆU BẤT THƯỜNG HOẠC KHÔNG CHÍNH XÁC BĂNG BIỂU ĐỒ HỘP"
+  },
+  {
+    "bbox": [
+      182,
+      615,
+      1466,
+      781
+    ],
+    "category": "Text",
+    "text": "Trong mẫu số liệu thống kê, có khi gặp những giá trị quá lớn hoặc quá nhỏ so với đa số các giá trị khác. Những giá trị này được gọi là **giá trị bất thường**. chúng xuất hiện trong mẫu số liệu có thể do nhầm lẫn hay sai sót nào đó. Ta có thể dùng biểu đồ�hộp để phát hiện những giá trị bất thường này."
+  },
+  {
+    "bbox": [
+      193,
+      796,
+      1458,
+      1082
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      684,
+      1105,
+      966,
+      1144
+    ],
+    "category": "Caption",
+    "text": "Hình 5.5. Biểu đồ hộp"
+  },
+  {
+    "bbox": [
+      182,
+      1152,
+      1435,
+      1199
+    ],
+    "category": "Text",
+    "text": "Các giá trị lớn hơn $Q_3 + 1,5 \\cdot \\Delta_Q$ hoặc bé hơn $Q_1 - 1,5 \\cdot \\Delta_Q$ được xem là **giá trị bất thường**."
+  },
+  {
+    "bbox": [
+      142,
+      1212,
+      1425,
+      1254
+    ],
+    "category": "List-item",
+    "text": "Ví dụ 4. Hàm lượng Natri (đơn vị mg) trong 100 g một số loại ngữ cốc được cho như sau:"
+  },
+  {
+    "bbox": [
+      223,
+      1265,
+      1381,
+      1345
+    ],
+    "category": "Text",
+    "text": "0 340 70 140 200 180 210 150 100 130 140 180 190 160 290 50 220 180 200 210."
+  },
+  {
+    "bbox": [
+      182,
+      1366,
+      1265,
+      1408
+    ],
+    "category": "Text",
+    "text": "Tìm giá trị bất thường trong mẫu số liệu trên bằng cách sử dụng biểu đồ hộp."
+  },
+  {
+    "bbox": [
+      182,
+      1421,
+      247,
+      1454
+    ],
+    "category": "Text",
+    "text": "Giải"
+  },
+  {
+    "bbox": [
+      182,
+      1468,
+      1289,
+      1515
+    ],
+    "category": "Text",
+    "text": "Từ mẫu số liệu ta tính được $Q_1 = 135$ và $Q_3 = 205$. Do đó, khoảng tử phân vị là:"
+  },
+  {
+    "bbox": [
+      676,
+      1524,
+      966,
+      1566
+    ],
+    "category": "Formula",
+    "text": "$$ \\Delta_Q = 205 - 135 = 70. $$"
+  },
+  {
+    "bbox": [
+      182,
+      1571,
+      686,
+      1613
+    ],
+    "category": "Text",
+    "text": "Biểu đồ hộp cho mẫu số liệu này là:"
+  },
+  {
+    "bbox": [
+      280,
+      1624,
+      1342,
+      1871
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      182,
+      1894,
+      1468,
+      1977
+    ],
+    "category": "Text",
+    "text": "Ta có $Q_1 - 1,5 \\cdot \\Delta_Q = 30$ và $Q_3 + 1,5 \\cdot \\Delta_Q = 310$ nên trong mẫu số liệu có hai giá trị được xem là bất thường là 340 mg (lớn hơn 310 mg) và 0 mg (bé hơn 30 mg)."
+  },
+  {
+    "bbox": [
+      142,
+      1989,
+      1463,
+      2068
+    ],
+    "category": "List-item",
+    "text": "Luyên tập 4. Một mẫu số liệu có tử phân vị thứ nhất là 56 và tử phân vị thứ ba là 84. Hãy kiểm tra xem trong hai giá trị 10 và 100 giá trị nào được xem là giá trị bất thường."
+  },
+  {
+    "bbox": [
+      1475,
+      2154,
+      1510,
+      2185
+    ],
+    "category": "Page-footer",
+    "text": "87"
+  }
+]

@@ -1,0 +1,172 @@
+[
+  {
+    "bbox": [
+      147,
+      153,
+      1035,
+      279
+    ],
+    "category": "Text",
+    "text": "Khi hình phẳng nằm trong mặt phẳng không song song với phương chiếu thì hình biểu diễn của hình phẳng đó có các tính chất sau:"
+  },
+  {
+    "bbox": [
+      147,
+      297,
+      1035,
+      386
+    ],
+    "category": "List-item",
+    "text": "- Hình biểu diễn của một tam giác (cân, đều, vuông) là một tam giác;"
+  },
+  {
+    "bbox": [
+      147,
+      399,
+      1035,
+      485
+    ],
+    "category": "List-item",
+    "text": "- Hình biểu diễn của hình vuông, hình chữ nhật, hình thoi, hình bình hành là hình bình hành;"
+  },
+  {
+    "bbox": [
+      147,
+      502,
+      1035,
+      634
+    ],
+    "category": "List-item",
+    "text": "- Hình biểu diễn của hình thang $ABCD$ với $AB // CD$ là một hình thang $A'B'C'D'$ với $A'B' // C'D'$ thoả mãn $\\frac{AB}{CD} = \\frac{A'B'}{C'D'}$;"
+  },
+  {
+    "bbox": [
+      147,
+      647,
+      794,
+      693
+    ],
+    "category": "List-item",
+    "text": "- Hình biểu diễn của hình tròn là hình elip."
+  },
+  {
+    "bbox": [
+      1056,
+      143,
+      1533,
+      618
+    ],
+    "category": "Picture",
+    "text": ""
+  },
+  {
+    "bbox": [
+      297,
+      745,
+      1015,
+      857
+    ],
+    "category": "Text",
+    "text": "Hình chiếu bằng, hình chiếu đứng, hình chiếu cạnh của một vật thể (môn Công nghệ 8 và Công nghệ 10) chính là hình biểu diễn của vật thể đó."
+  },
+  {
+    "bbox": [
+      1080,
+      641,
+      1373,
+      912
+    ],
+    "category": "Picture",
+    "text": ""
+  },
+  {
+    "bbox": [
+      106,
+      1008,
+      1035,
+      1128
+    ],
+    "category": "List-item",
+    "text": "Ví dụ 4. Vẽ hình biểu diễn của hình lăng trụ $ABCD.A'B'C'D'$ có mặt đáy $ABCD$ là hình thang, $AB$ song song với $CD$ và $AB = 2CD$."
+  },
+  {
+    "bbox": [
+      147,
+      1148,
+      218,
+      1184
+    ],
+    "category": "Text",
+    "text": "Giải"
+  },
+  {
+    "bbox": [
+      147,
+      1205,
+      1035,
+      1483
+    ],
+    "category": "Text",
+    "text": "Hình lăng trụ $ABCD.A'B'C'D'$ có các mặt bên là hình bình hành nên hình biểu diễn của nó cũng có các mặt bên là hình bình hành. Hình thang $ABCD$ có hai đáy $AB, CD$ và $AB = 2CD$ nên hình biểu diễn của $ABCD$ là một hình thang có độ dài một đáy gấp hai lần độ dài của đáy còn lại. Từ đó, ta vẽ được hình biểu diễn của hình lăng trụ $ABCD.A'B'C'D'$ như Hình 4.64."
+  },
+  {
+    "bbox": [
+      1075,
+      1018,
+      1524,
+      1388
+    ],
+    "category": "Picture",
+    "text": ""
+  },
+  {
+    "bbox": [
+      1225,
+      1410,
+      1361,
+      1444
+    ],
+    "category": "Caption",
+    "text": "Hình 4.64"
+  },
+  {
+    "bbox": [
+      106,
+      1536,
+      1423,
+      1581
+    ],
+    "category": "List-item",
+    "text": "L winh 4. Vẽ hình biểu diễn của hình chóp $S.ABCD$ có đáy $ABCD$ là hình bình hành."
+  },
+  {
+    "bbox": [
+      106,
+      1592,
+      1498,
+      1717
+    ],
+    "category": "List-item",
+    "text": "Vận dụng 2. Phép chiếu song song có thể được sử dụng để vẽ dạng nổi (hay dạng 3D) của chữ cái như trong hình dưới đây. Theo phương pháp đó hãy vẽ dạng nổi của một số chữ cái quen thuộc như L, N, T, ..."
+  },
+  {
+    "bbox": [
+      403,
+      1756,
+      1267,
+      2150
+    ],
+    "category": "Picture",
+    "text": ""
+  },
+  {
+    "bbox": [
+      1508,
+      2204,
+      1550,
+      2239
+    ],
+    "category": "Page-footer",
+    "text": "99"
+  }
+]

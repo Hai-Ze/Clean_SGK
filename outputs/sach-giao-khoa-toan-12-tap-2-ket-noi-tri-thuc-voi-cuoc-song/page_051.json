@@ -1,0 +1,130 @@
+[
+  {
+    "bbox": [
+      150,
+      201,
+      942,
+      366
+    ],
+    "category": "List-item",
+    "text": "5.17. Tại một nút giao thông có hai con đường. Trên thiết kế, trong không gian Oxyz, hai con đường đó thuộc hai đường thẳng lần lượt có phương trình:"
+  },
+  {
+    "bbox": [
+      252,
+      386,
+      926,
+      469
+    ],
+    "category": "Formula",
+    "text": "$$\n\\Delta_1: \\frac{x-1}{2} = \\frac{y}{-1} = \\frac{z+1}{3} \\text{ và } \\Delta_2: \\frac{x-3}{-1} = \\frac{y+1}{1} = \\frac{z}{1}.\n$$"
+  },
+  {
+    "bbox": [
+      236,
+      483,
+      940,
+      567
+    ],
+    "category": "List-item",
+    "text": "a) Hai con đường trên có vuông góc với nhau hay không?"
+  },
+  {
+    "bbox": [
+      236,
+      586,
+      940,
+      669
+    ],
+    "category": "List-item",
+    "text": "b) Nút giao thông trên có phải là nút giao thông khác mức hay không?"
+  },
+  {
+    "bbox": [
+      970,
+      220,
+      1496,
+      535
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      1042,
+      560,
+      1429,
+      632
+    ],
+    "category": "Caption",
+    "text": "Hình 5.31. Hình ảnh một nút giao thông khác mức"
+  },
+  {
+    "bbox": [
+      150,
+      732,
+      1499,
+      862
+    ],
+    "category": "List-item",
+    "text": "5.18. Trong không gian Oxyz, một viên đạn được bắn ra từ điểm $A(1; 3; 4)$ và trong 3 giây, đầu đạn đi với vận tốc không đổi; vecto vận tốc (trên giây) là $\\vec{v} = (2; 1; 6)$. Hỏi viên đạn trên có bắn trúng mục tiêu trong mỗi tình huống sau hay không?"
+  },
+  {
+    "bbox": [
+      236,
+      867,
+      789,
+      954
+    ],
+    "category": "List-item",
+    "text": "a) Mục tiêu đặt tại điểm $M\\left(7; \\frac{7}{2}; 21\\right)$."
+  },
+  {
+    "bbox": [
+      236,
+      962,
+      779,
+      1008
+    ],
+    "category": "List-item",
+    "text": "b) Mục tiêu đặt tại điểm $N(-3; 1; -8)$."
+  },
+  {
+    "bbox": [
+      150,
+      1096,
+      999,
+      1567
+    ],
+    "category": "List-item",
+    "text": "5.19. Trên mặt đất phẳng, người ta dựng một cây cột thẳng cao 6 m vuông góc với mặt đất, có chân cột đặt tại vị trí $O$ trên mặt đất. tại một thời điểm, dưới ánh sáng mặt trời, bóng của đỉnh cột dưới mặt đất cách chân cột 3 m về hướng $S60^\\circ E$ (hướng tạo với hướng nam góc $60^\\circ$ và tạo với hướng đông góc $30^\\circ$) (H.5.32). Chọn hệ trục Oxyz có gốc toạ độ là $O$, tia $Ox$ chỉ hướng nam, tia $Oy$ chỉ hướng đông, tia $Oz$ chứa cây cột, đơn vị đo là mét. Hãy viết phương trình đường thẳng chứa tia năng mặt trời đi qua đỉnh cột tại thời điểm đang xét."
+  },
+  {
+    "bbox": [
+      1062,
+      1104,
+      1461,
+      1562
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      1246,
+      1624,
+      1379,
+      1657
+    ],
+    "category": "Caption",
+    "text": "Hình 5.32"
+  },
+  {
+    "bbox": [
+      1509,
+      2208,
+      1549,
+      2241
+    ],
+    "category": "Page-footer",
+    "text": "49"
+  }
+]

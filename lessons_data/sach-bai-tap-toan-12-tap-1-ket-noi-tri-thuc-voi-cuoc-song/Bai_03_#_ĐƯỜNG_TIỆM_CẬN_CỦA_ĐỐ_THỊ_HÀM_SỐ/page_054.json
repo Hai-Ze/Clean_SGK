@@ -1,0 +1,312 @@
+[
+  {
+    "bbox": [
+      138,
+      138,
+      1361,
+      202
+    ],
+    "category": "List-item",
+    "text": "2.35. Cho hình hộp $ABCD.A'B'C'D'$. Khẳng định nào sau đây là đúng?"
+  },
+  {
+    "bbox": [
+      191,
+      208,
+      535,
+      263
+    ],
+    "category": "List-item",
+    "text": "A. $\\overline{AB} + \\overline{AC} = \\overline{AD}$."
+  },
+  {
+    "bbox": [
+      191,
+      290,
+      542,
+      345
+    ],
+    "category": "List-item",
+    "text": "B. $\\overline{AB} + \\overline{AD} = \\overline{AC'}$."
+  },
+  {
+    "bbox": [
+      191,
+      372,
+      557,
+      427
+    ],
+    "category": "List-item",
+    "text": "C. $\\overline{AA'} + \\overline{AC} = \\overline{AC'}$."
+  },
+  {
+    "bbox": [
+      191,
+      454,
+      646,
+      509
+    ],
+    "category": "List-item",
+    "text": "D. $\\overline{AA'} + \\overline{AB} + \\overline{AD} = \\overline{AC}$."
+  },
+  {
+    "bbox": [
+      144,
+      544,
+      1563,
+      662
+    ],
+    "category": "List-item",
+    "text": "2.36. Cho hình lập phương $ABCD.A'B'C'D'$ có độ dài mỗi cạnh bằng 2. Tích vô hướng $\\overline{AB} \\cdot \\overline{B'D'}$ bằng"
+  },
+  {
+    "bbox": [
+      196,
+      686,
+      282,
+      726
+    ],
+    "category": "List-item",
+    "text": "A. 4."
+  },
+  {
+    "bbox": [
+      915,
+      686,
+      1062,
+      741
+    ],
+    "category": "List-item",
+    "text": "B. $2\\sqrt{2}$."
+  },
+  {
+    "bbox": [
+      196,
+      754,
+      371,
+      807
+    ],
+    "category": "List-item",
+    "text": "C. $-2\\sqrt{2}$."
+  },
+  {
+    "bbox": [
+      915,
+      774,
+      1036,
+      814
+    ],
+    "category": "List-item",
+    "text": "D. -4."
+  },
+  {
+    "bbox": [
+      144,
+      843,
+      1561,
+      946
+    ],
+    "category": "List-item",
+    "text": "2.37. Trong không gian $Oxyz$, cho ba điểm $A(1; 3; 5)$, $B(0; 6; -2)$, $C(5; 3; 6)$. Toạ độ trọng tâm của tam giác $ABC$ là"
+  },
+  {
+    "bbox": [
+      196,
+      963,
+      409,
+      1016
+    ],
+    "category": "List-item",
+    "text": "A. $(2; 3; 4)$."
+  },
+  {
+    "bbox": [
+      915,
+      972,
+      1120,
+      1025
+    ],
+    "category": "List-item",
+    "text": "B. $(2; 4; 3)$."
+  },
+  {
+    "bbox": [
+      196,
+      1045,
+      411,
+      1098
+    ],
+    "category": "List-item",
+    "text": "C. $(3; 4; 2)$."
+  },
+  {
+    "bbox": [
+      915,
+      1054,
+      1122,
+      1107
+    ],
+    "category": "List-item",
+    "text": "D. $(3; 2; 4)$."
+  },
+  {
+    "bbox": [
+      144,
+      1138,
+      1561,
+      1287
+    ],
+    "category": "List-item",
+    "text": "2.38. Trong không gian $Oxyz$, cho điểm $A(3; 0; -6)$. Gọi $B$ là điểm nằm giữa $O$ và $A$ sao cho $OB = \\frac{1}{3}OA$. Toạ độ của điểm $B$ là"
+  },
+  {
+    "bbox": [
+      196,
+      1314,
+      430,
+      1367
+    ],
+    "category": "List-item",
+    "text": "A. $(1; 0; -2)$."
+  },
+  {
+    "bbox": [
+      915,
+      1321,
+      1170,
+      1374
+    ],
+    "category": "List-item",
+    "text": "B. $(9; 0; -18)$."
+  },
+  {
+    "bbox": [
+      196,
+      1397,
+      402,
+      1450
+    ],
+    "category": "List-item",
+    "text": "C. $(1; 0; 2)$."
+  },
+  {
+    "bbox": [
+      915,
+      1404,
+      1142,
+      1457
+    ],
+    "category": "List-item",
+    "text": "D. $(9; 0; 18)$."
+  },
+  {
+    "bbox": [
+      144,
+      1504,
+      1563,
+      1634
+    ],
+    "category": "List-item",
+    "text": "2.39. Trong không gian $Oxyz$, cho $\\vec{a} = (1; 2; 4)$ và $\\vec{b} = (2; 1; 5)$. Tích vô hướng $(\\vec{a} + \\vec{b}) \\cdot \\vec{a}$ bằng"
+  },
+  {
+    "bbox": [
+      191,
+      1655,
+      299,
+      1695
+    ],
+    "category": "List-item",
+    "text": "A. 54."
+  },
+  {
+    "bbox": [
+      915,
+      1660,
+      1021,
+      1700
+    ],
+    "category": "List-item",
+    "text": "B. -3."
+  },
+  {
+    "bbox": [
+      191,
+      1722,
+      299,
+      1762
+    ],
+    "category": "List-item",
+    "text": "C. -6."
+  },
+  {
+    "bbox": [
+      915,
+      1727,
+      1023,
+      1767
+    ],
+    "category": "List-item",
+    "text": "D. 45."
+  },
+  {
+    "bbox": [
+      138,
+      1804,
+      1557,
+      1867
+    ],
+    "category": "List-item",
+    "text": "2.40. Trong không gian $Oxyz$, cho điểm $M(2; 1; 0)$. Khẳng định nào sau đây là sai?"
+  },
+  {
+    "bbox": [
+      187,
+      1884,
+      859,
+      1937
+    ],
+    "category": "List-item",
+    "text": "A.úp $M$ nằm trên mặt phẳng ($Oxy$)."
+  },
+  {
+    "bbox": [
+      187,
+      1952,
+      925,
+      2005
+    ],
+    "category": "List-item",
+    "text": "B. Khoảng cách từ $M$ đến trục $Ox$ bằng 1."
+  },
+  {
+    "bbox": [
+      187,
+      2018,
+      696,
+      2068
+    ],
+    "category": "List-item",
+    "text": "C.úp $M$ nằm trên trục $Oz$."
+  },
+  {
+    "bbox": [
+      187,
+      2085,
+      925,
+      2138
+    ],
+    "category": "List-item",
+    "text": "D. Khoảng cách từ $M$ đến trục $Oy$ bằng 2."
+  },
+  {
+    "bbox": [
+      138,
+      2248,
+      179,
+      2284
+    ],
+    "category": "Page-footer",
+    "text": "56"
+  }
+]

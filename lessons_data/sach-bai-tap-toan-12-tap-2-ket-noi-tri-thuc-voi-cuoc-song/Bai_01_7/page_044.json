@@ -1,0 +1,302 @@
+[
+  {
+    "bbox": [
+      96,
+      106,
+      1528,
+      207
+    ],
+    "category": "List-item",
+    "text": "6.14. Chọn ngẫu nhiên một gia đình có 2 con. Biết rằng gia đình đó có con. Xác suất để gia đình đó có một con trai, một con là"
+  },
+  {
+    "bbox": [
+      150,
+      224,
+      251,
+      317
+    ],
+    "category": "List-item",
+    "text": "A. $\\frac{2}{5}$."
+  },
+  {
+    "bbox": [
+      457,
+      224,
+      558,
+      317
+    ],
+    "category": "List-item",
+    "text": "B. $\\frac{3}{5}$."
+  },
+  {
+    "bbox": [
+      764,
+      224,
+      865,
+      317
+    ],
+    "category": "List-item",
+    "text": "C. $\\frac{3}{4}$."
+  },
+  {
+    "bbox": [
+      1070,
+      224,
+      1165,
+      317
+    ],
+    "category": "List-item",
+    "text": "D. $\\frac{2}{3}$."
+  },
+  {
+    "bbox": [
+      102,
+      331,
+      1531,
+      481
+    ],
+    "category": "List-item",
+    "text": "6.15. Gieo hai con xúc xắc cân đối. Biết rằng có ít nhất một con xúc xắc xuất hiện mặt 5 chấm. Xác suất để tổng số chấm xuất hiện trên hai con xúc xắc bằng 7 là"
+  },
+  {
+    "bbox": [
+      157,
+      497,
+      272,
+      592
+    ],
+    "category": "List-item",
+    "text": "A. $\\frac{3}{11}$."
+  },
+  {
+    "bbox": [
+      464,
+      497,
+      576,
+      592
+    ],
+    "category": "List-item",
+    "text": "B. $\\frac{2}{11}$."
+  },
+  {
+    "bbox": [
+      769,
+      497,
+      886,
+      592
+    ],
+    "category": "List-item",
+    "text": "C. $\\frac{4}{13}$."
+  },
+  {
+    "bbox": [
+      1072,
+      497,
+      1189,
+      592
+    ],
+    "category": "List-item",
+    "text": "D. $\\frac{3}{13}$."
+  },
+  {
+    "bbox": [
+      107,
+      606,
+      1531,
+      749
+    ],
+    "category": "List-item",
+    "text": "6.16. Tung hai con xúc xắc cân đối. Biết rằng tổng số chấm xuất hiện trên hai con xúc xắc bằng 8. Xác suất để ít nhất có một con xúc xắc xuất hiện mặt 3 chấm là"
+  },
+  {
+    "bbox": [
+      162,
+      771,
+      265,
+      864
+    ],
+    "category": "List-item",
+    "text": "A. $\\frac{2}{5}$."
+  },
+  {
+    "bbox": [
+      471,
+      771,
+      570,
+      864
+    ],
+    "category": "List-item",
+    "text": "B. $\\frac{3}{5}$."
+  },
+  {
+    "bbox": [
+      774,
+      771,
+      871,
+      864
+    ],
+    "category": "List-item",
+    "text": "C. $\\frac{3}{7}$."
+  },
+  {
+    "bbox": [
+      1074,
+      771,
+      1169,
+      864
+    ],
+    "category": "List-item",
+    "text": "D. $\\frac{4}{7}$."
+  },
+  {
+    "bbox": [
+      111,
+      876,
+      1533,
+      1072
+    ],
+    "category": "List-item",
+    "text": "6.17. Một lớp 12 có 40 học sinh. Trong đó có 22 em đăng kí thi Đại học quốc gia (ĐHQG), 25 em đăng kí thi Đại học bách khoa (ĐHBK), 3 em không đăng kí thi cả hai đại học này. Chọn ngẫu nhiên một học sinh. Biết rằng em đó đăng kí thi ĐHQG. Xác suất em đó đăng kí thi ĐHBK là"
+  },
+  {
+    "bbox": [
+      166,
+      1087,
+      281,
+      1180
+    ],
+    "category": "List-item",
+    "text": "A. $\\frac{6}{11}$."
+  },
+  {
+    "bbox": [
+      477,
+      1087,
+      592,
+      1180
+    ],
+    "category": "List-item",
+    "text": "B. $\\frac{7}{12}$."
+  },
+  {
+    "bbox": [
+      777,
+      1087,
+      894,
+      1180
+    ],
+    "category": "List-item",
+    "text": "C. $\\frac{8}{13}$."
+  },
+  {
+    "bbox": [
+      1076,
+      1087,
+      1189,
+      1180
+    ],
+    "category": "List-item",
+    "text": "D. $\\frac{5}{11}$."
+  },
+  {
+    "bbox": [
+      116,
+      1212,
+      373,
+      1265
+    ],
+    "category": "Section-header",
+    "text": "## B. Tự luận"
+  },
+  {
+    "bbox": [
+      116,
+      1271,
+      1535,
+      1373
+    ],
+    "category": "List-item",
+    "text": "6.18. Trong một lớp học nhạc có 60% là học sinh nữ. Biết rằng có 20% học sinh nữ học violon, 30% học sinh nam học violon. Chọn ngẫu nhiên một học sinh."
+  },
+  {
+    "bbox": [
+      168,
+      1379,
+      1129,
+      1433
+    ],
+    "category": "List-item",
+    "text": "a) Tính xác suất để học sinh này là nam và chơi violon."
+  },
+  {
+    "bbox": [
+      168,
+      1438,
+      938,
+      1492
+    ],
+    "category": "List-item",
+    "text": "b) Tính xác suất để học sinh này học violon."
+  },
+  {
+    "bbox": [
+      116,
+      1492,
+      1542,
+      1697
+    ],
+    "category": "List-item",
+    "text": "6.19. Một kí thi Toán có hai bài. Một bài theo hình thức trắc nghiệm. Một bài theo hình thức tự luận. Một lớp có 30 học sinh tham dự kí thi đó. Kết quả là 25 học sinh đạt bài thi trắc nghiệm, 26 học sinh đạt bài thi tự luận; 3 học sinh không đạt cả hai bài. Chọn ngẫu nhiên một học sinh. Tính xác suất để:"
+  },
+  {
+    "bbox": [
+      168,
+      1695,
+      1540,
+      1758
+    ],
+    "category": "List-item",
+    "text": "a) Học sinh đó đạt bài thi tự luận, biết rằng học sinh đó đạt bài thi trắc nghiệm."
+  },
+  {
+    "bbox": [
+      168,
+      1756,
+      1540,
+      1819
+    ],
+    "category": "List-item",
+    "text": "b) Học sinh đó đạt bài thi trắc nghiệm, biết rằng học sinh đó đạt bài thi tự luận."
+  },
+  {
+    "bbox": [
+      116,
+      1813,
+      1548,
+      1928
+    ],
+    "category": "List-item",
+    "text": "6.20. Thống kê kết quả của một đội bóng X trong 37 trận tại giải vô dịch quốc gia ta có kết quả sau:"
+  },
+  {
+    "bbox": [
+      470,
+      1914,
+      1204,
+      2120
+    ],
+    "category": "Table",
+    "text": "<table><thead><tr><th></th><th>Thắng</th><th>Hoà</th><th>Thua</th></tr></thead><tbody><tr><td>Sân nhà</td><td>11</td><td>5</td><td>3</td></tr><tr><td>Sân khách</td><td>6</td><td>8</td><td>4</td></tr></tbody></table>"
+  },
+  {
+    "bbox": [
+      127,
+      2228,
+      172,
+      2260
+    ],
+    "category": "Page-footer",
+    "text": "46"
+  }
+]

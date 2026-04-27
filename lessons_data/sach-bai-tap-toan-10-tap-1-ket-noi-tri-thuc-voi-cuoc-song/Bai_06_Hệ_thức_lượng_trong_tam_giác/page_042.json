@@ -1,0 +1,332 @@
+[
+  {
+    "bbox": [
+      138,
+      175,
+      871,
+      424
+    ],
+    "category": "List-item",
+    "text": "3.24. Trên mặt phẳng toạ độ Oxy lấy điểm M thuộc half đường tròn đơn vị, sao cho $\\widehat{xOM} = 150^\\circ$ (H.3.5). Lấy N đối xứng với M qua trục tung. Diện tích của tam giác MAN bằng"
+  },
+  {
+    "bbox": [
+      185,
+      430,
+      308,
+      530
+    ],
+    "category": "List-item",
+    "text": "A. $\\frac{\\sqrt{3}}{4}$."
+  },
+  {
+    "bbox": [
+      506,
+      430,
+      626,
+      530
+    ],
+    "category": "List-item",
+    "text": "B. $\\frac{\\sqrt{3}}{2}$."
+  },
+  {
+    "bbox": [
+      185,
+      544,
+      299,
+      597
+    ],
+    "category": "List-item",
+    "text": "C. $\\sqrt{3}$."
+  },
+  {
+    "bbox": [
+      506,
+      544,
+      635,
+      597
+    ],
+    "category": "List-item",
+    "text": "D. $2\\sqrt{3}$."
+  },
+  {
+    "bbox": [
+      898,
+      208,
+      1485,
+      572
+    ],
+    "category": "Picture",
+    "text": ""
+  },
+  {
+    "bbox": [
+      1122,
+      602,
+      1254,
+      636
+    ],
+    "category": "Caption",
+    "text": "Hình 3.5"
+  },
+  {
+    "bbox": [
+      138,
+      636,
+      1071,
+      728
+    ],
+    "category": "List-item",
+    "text": "3.25. Cho $\\cos \\alpha = \\frac{1}{4}$. Giá trị của $P = \\frac{\\tan \\alpha + 2 \\cot \\alpha}{2 \\tan \\alpha + 3 \\cot \\alpha}$ là"
+  },
+  {
+    "bbox": [
+      185,
+      744,
+      325,
+      836
+    ],
+    "category": "List-item",
+    "text": "A. $-\\frac{17}{33}$."
+  },
+  {
+    "bbox": [
+      747,
+      744,
+      858,
+      836
+    ],
+    "category": "List-item",
+    "text": "B. $\\frac{17}{33}$."
+  },
+  {
+    "bbox": [
+      185,
+      852,
+      281,
+      944
+    ],
+    "category": "List-item",
+    "text": "C. $\\frac{1}{2}$."
+  },
+  {
+    "bbox": [
+      747,
+      852,
+      858,
+      944
+    ],
+    "category": "List-item",
+    "text": "D. $\\frac{16}{33}$."
+  },
+  {
+    "bbox": [
+      138,
+      972,
+      1485,
+      1076
+    ],
+    "category": "List-item",
+    "text": "3.26. Tam giác ABC có $a = 2, b = 3, c = 4$. Bán kính đường tròn ngoại tiếp của tam giác ABC là"
+  },
+  {
+    "bbox": [
+      185,
+      1082,
+      400,
+      1184
+    ],
+    "category": "List-item",
+    "text": "A. $R = \\frac{\\sqrt{15}}{2}$."
+  },
+  {
+    "bbox": [
+      747,
+      1082,
+      958,
+      1184
+    ],
+    "category": "List-item",
+    "text": "B. $R = \\frac{7}{\\sqrt{15}}$."
+  },
+  {
+    "bbox": [
+      185,
+      1202,
+      400,
+      1304
+    ],
+    "category": "List-item",
+    "text": "C. $R = \\frac{\\sqrt{15}}{6}$."
+  },
+  {
+    "bbox": [
+      747,
+      1202,
+      958,
+      1304
+    ],
+    "category": "List-item",
+    "text": "D. $R = \\frac{8}{\\sqrt{15}}$."
+  },
+  {
+    "bbox": [
+      138,
+      1346,
+      1311,
+      1397
+    ],
+    "category": "List-item",
+    "text": "3.27. Tam giác ABC có $a = 4, b = 5, c = 6$. độ dài đường cao $h_b$ bằng"
+  },
+  {
+    "bbox": [
+      185,
+      1413,
+      325,
+      1515
+    ],
+    "category": "List-item",
+    "text": "A. $\\frac{3\\sqrt{7}}{2}$."
+  },
+  {
+    "bbox": [
+      747,
+      1413,
+      887,
+      1515
+    ],
+    "category": "List-item",
+    "text": "B. $\\frac{3}{2\\sqrt{7}}$."
+  },
+  {
+    "bbox": [
+      185,
+      1533,
+      325,
+      1635
+    ],
+    "category": "List-item",
+    "text": "C. $\\frac{3\\sqrt{7}}{4}$."
+  },
+  {
+    "bbox": [
+      747,
+      1533,
+      887,
+      1635
+    ],
+    "category": "List-item",
+    "text": "D. $\\frac{3}{4\\sqrt{7}}$."
+  },
+  {
+    "bbox": [
+      138,
+      1677,
+      1485,
+      1728
+    ],
+    "category": "List-item",
+    "text": "3.28. Cho tam giác ABC có $a = 20, b = 16$ và $m_a = 10$. Diện tích của tam giác bằng"
+  },
+  {
+    "bbox": [
+      185,
+      1750,
+      285,
+      1793
+    ],
+    "category": "List-item",
+    "text": "A. 92."
+  },
+  {
+    "bbox": [
+      747,
+      1750,
+      862,
+      1793
+    ],
+    "category": "List-item",
+    "text": "B. 100."
+  },
+  {
+    "bbox": [
+      185,
+      1811,
+      285,
+      1854
+    ],
+    "category": "List-item",
+    "text": "C. 96."
+  },
+  {
+    "bbox": [
+      747,
+      1811,
+      848,
+      1854
+    ],
+    "category": "List-item",
+    "text": "D. 88."
+  },
+  {
+    "bbox": [
+      138,
+      1884,
+      1434,
+      1935
+    ],
+    "category": "List-item",
+    "text": "3.29. Tam giác ABC có $a = 14, b = 9$ và $m_a = 8$. độ dài đường cao $h_a$ bằng"
+  },
+  {
+    "bbox": [
+      185,
+      1951,
+      349,
+      2053
+    ],
+    "category": "List-item",
+    "text": "A. $\\frac{24\\sqrt{5}}{7}$."
+  },
+  {
+    "bbox": [
+      747,
+      1951,
+      903,
+      2053
+    ],
+    "category": "List-item",
+    "text": "B. $\\frac{12\\sqrt{5}}{7}$."
+  },
+  {
+    "bbox": [
+      185,
+      2067,
+      337,
+      2118
+    ],
+    "category": "List-item",
+    "text": "C. $12\\sqrt{5}$."
+  },
+  {
+    "bbox": [
+      747,
+      2067,
+      899,
+      2118
+    ],
+    "category": "List-item",
+    "text": "D. $24\\sqrt{5}$."
+  },
+  {
+    "bbox": [
+      1440,
+      2197,
+      1481,
+      2230
+    ],
+    "category": "Page-footer",
+    "text": "41"
+  }
+]

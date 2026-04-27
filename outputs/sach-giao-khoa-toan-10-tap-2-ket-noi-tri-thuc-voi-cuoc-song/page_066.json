@@ -1,0 +1,162 @@
+[
+  {
+    "bbox": [
+      262,
+      205,
+      1463,
+      288
+    ],
+    "category": "Text",
+    "text": "Vì có hai trường hợp rời nhau, mật khẩu có thể rơi vào một trong hai trường hợp, nên ta áp dụng quy tắc cộng. Tổng số mật khẩu có thể là $260 + 2\\,600 = 2\\,860$."
+  },
+  {
+    "bbox": [
+      142,
+      354,
+      1463,
+      523
+    ],
+    "category": "List-item",
+    "text": "Vận dụng. Khối lớp 10 của một trường trung học phổ thông có ba lớp 10A, 10B, 10C. Lớp 10A có 30 bạn, lớp 10B có 35 bạn, lớp 10C có 32 bạn. Nhà trường muốn chọn 4 bạn để thành lập đội cờ đỏ của khối sao cho có đủ đại diện của các lớp. Hỏi có bao nhiêu cách lựa chọn?"
+  },
+  {
+    "bbox": [
+      183,
+      598,
+      323,
+      645
+    ],
+    "category": "Section-header",
+    "text": "BÀI TẬP"
+  },
+  {
+    "bbox": [
+      183,
+      671,
+      1463,
+      794
+    ],
+    "category": "List-item",
+    "text": "8.1. Trên giá sách có 8 cuốn chuyện ngắn, 7 cuốn tiểu thuyết và 5 tập thơ (tất cả đều khác nhau). Vẽ sơ đồ hình cây minh hoạ và cho biết bạn Phong có bao nhiêu cách chọn một cuốn để đọc vào ngày cuối tuần."
+  },
+  {
+    "bbox": [
+      183,
+      808,
+      1463,
+      892
+    ],
+    "category": "List-item",
+    "text": "8.2. Một người gieo đồng xu hai mặt, sau mỗi lần gieo thì ghi lại kết quả là sấp hay ngửa. Hỏi nếu người đó gieo 3 lần thì có thể có bao nhiêu khả năng xảy ra?"
+  },
+  {
+    "bbox": [
+      183,
+      905,
+      1463,
+      989
+    ],
+    "category": "List-item",
+    "text": "8.3. Ở một loài thực vật, A là gen trội quy định tính trạng hoa kép, a là gen lặn quy định tính trạng hoa đơn."
+  },
+  {
+    "bbox": [
+      224,
+      1003,
+      1255,
+      1046
+    ],
+    "category": "List-item",
+    "text": "a) sự tổ hợp giữa hai gen trên tạo ra may kiều gen? Viết các kiều gen đó."
+  },
+  {
+    "bbox": [
+      224,
+      1060,
+      1452,
+      1103
+    ],
+    "category": "List-item",
+    "text": "b) Khi giao phối ngẫu nhiên, có bao nhiêu kiều giao phối khác nhau từ các kiều gen đó?"
+  },
+  {
+    "bbox": [
+      183,
+      1117,
+      600,
+      1157
+    ],
+    "category": "List-item",
+    "text": "8.4. Có bao nhiêu số tự nhiên"
+  },
+  {
+    "bbox": [
+      224,
+      1173,
+      600,
+      1214
+    ],
+    "category": "List-item",
+    "text": "a) có 3 chữ số khác nhau?"
+  },
+  {
+    "bbox": [
+      224,
+      1230,
+      712,
+      1271
+    ],
+    "category": "List-item",
+    "text": "b) là số lẻ có 3 chữ số khác nhau?"
+  },
+  {
+    "bbox": [
+      224,
+      1287,
+      771,
+      1328
+    ],
+    "category": "List-item",
+    "text": "c) là số có 3 chữ số và chia hết cho 5?"
+  },
+  {
+    "bbox": [
+      224,
+      1342,
+      928,
+      1383
+    ],
+    "category": "List-item",
+    "text": "d) là số có 3 chữ số khác nhau và chia hết cho 5?"
+  },
+  {
+    "bbox": [
+      183,
+      1397,
+      1463,
+      1481
+    ],
+    "category": "List-item",
+    "text": "8.5. a) Mật khẩu của chương trình máy tính quy định gồm 3 kí tự, mỗi kí tự là một chữ số. Hỏi có thể tạo được bao nhiêu mật khẩu khác nhau?"
+  },
+  {
+    "bbox": [
+      224,
+      1497,
+      1463,
+      1659
+    ],
+    "category": "List-item",
+    "text": "b) Nếu chương trình máy tính quy định mới mật khẩu vấn gồm 3 kí tự, nhưng kí tự đầu tiên phải là một chữ cái in hoa trong bảng chữ cái tiếng Anh gồm 26 chữ (từ A đến Z) và 2 kí tự sau là các chữ số (từ 0 đến 9). Hỏi quy định mới có thể tạo được nhiều hơn quy định cũ bao nhiêu mật khẩu khác nhau?"
+  },
+  {
+    "bbox": [
+      1476,
+      2154,
+      1511,
+      2185
+    ],
+    "category": "Page-footer",
+    "text": "65"
+  }
+]

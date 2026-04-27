@@ -1,0 +1,342 @@
+[
+  {
+    "bbox": [
+      138,
+      145,
+      937,
+      187
+    ],
+    "category": "Text",
+    "text": "Câu 1.36. Trong các đăng thức sau, đăng thức nào đúng?"
+  },
+  {
+    "bbox": [
+      178,
+      198,
+      547,
+      236
+    ],
+    "category": "List-item",
+    "text": "A. $\\sin(180^\\circ - a) = -\\cos a$."
+  },
+  {
+    "bbox": [
+      745,
+      198,
+      1102,
+      236
+    ],
+    "category": "List-item",
+    "text": "B. $\\sin(180^\\circ - a) = -\\sin a$."
+  },
+  {
+    "bbox": [
+      178,
+      259,
+      519,
+      297
+    ],
+    "category": "List-item",
+    "text": "C. $\\sin(180^\\circ - a) = \\sin a$."
+  },
+  {
+    "bbox": [
+      745,
+      259,
+      1089,
+      297
+    ],
+    "category": "List-item",
+    "text": "D. $\\sin(180^\\circ - a) = \\cos a$."
+  },
+  {
+    "bbox": [
+      138,
+      326,
+      817,
+      399
+    ],
+    "category": "Text",
+    "text": "Câu 1.37. Biết $\\sin x = \\frac{1}{2}$. Giá trị của $\\cos^2 x$ bằng"
+  },
+  {
+    "bbox": [
+      178,
+      407,
+      384,
+      490
+    ],
+    "category": "List-item",
+    "text": "A. $\\cos^2 x = \\frac{1}{2}$."
+  },
+  {
+    "bbox": [
+      443,
+      407,
+      667,
+      490
+    ],
+    "category": "List-item",
+    "text": "B. $\\cos^2 x = \\frac{\\sqrt{3}}{2}$."
+  },
+  {
+    "bbox": [
+      745,
+      415,
+      948,
+      490
+    ],
+    "category": "List-item",
+    "text": "C. $\\cos^2 x = \\frac{1}{4}$."
+  },
+  {
+    "bbox": [
+      1043,
+      415,
+      1246,
+      490
+    ],
+    "category": "List-item",
+    "text": "D. $\\cos^2 x = \\frac{3}{4}$."
+  },
+  {
+    "bbox": [
+      138,
+      517,
+      1084,
+      591
+    ],
+    "category": "Text",
+    "text": "Câu 1.38. Biết $\\cot x = \\frac{1}{2}$. Giá trị của biểu thức $\\frac{4\\sin x + 5\\cos x}{2\\sin x - 3\\cos x}$ bằng"
+  },
+  {
+    "bbox": [
+      178,
+      602,
+      274,
+      676
+    ],
+    "category": "List-item",
+    "text": "A. $\\frac{1}{17}$."
+  },
+  {
+    "bbox": [
+      443,
+      602,
+      519,
+      676
+    ],
+    "category": "List-item",
+    "text": "B. $\\frac{5}{9}$."
+  },
+  {
+    "bbox": [
+      745,
+      621,
+      834,
+      653
+    ],
+    "category": "List-item",
+    "text": "C. 13."
+  },
+  {
+    "bbox": [
+      1043,
+      602,
+      1125,
+      676
+    ],
+    "category": "List-item",
+    "text": "D. $\\frac{2}{9}$."
+  },
+  {
+    "bbox": [
+      138,
+      695,
+      913,
+      735
+    ],
+    "category": "Text",
+    "text": "Câu 1.39. Trong các đăng thức sau, đăng thức nào sai?"
+  },
+  {
+    "bbox": [
+      178,
+      746,
+      723,
+      817
+    ],
+    "category": "List-item",
+    "text": "A. $\\cos u + \\cos v = 2\\cos\\frac{u+v}{2}\\cos\\frac{u-v}{2}$."
+  },
+  {
+    "bbox": [
+      178,
+      834,
+      703,
+      906
+    ],
+    "category": "List-item",
+    "text": "B. $\\cos u - \\cos v = 2\\sin\\frac{u+v}{2}\\sin\\frac{u-v}{2}$."
+  },
+  {
+    "bbox": [
+      178,
+      923,
+      696,
+      994
+    ],
+    "category": "List-item",
+    "text": "C. $\\sin u + \\sin v = 2\\sin\\frac{u+v}{2}\\cos\\frac{u-v}{2}$."
+  },
+  {
+    "bbox": [
+      178,
+      1011,
+      696,
+      1082
+    ],
+    "category": "List-item",
+    "text": "D. $\\sin u - \\sin v = 2\\cos\\frac{u+v}{2}\\sin\\frac{u-v}{2}$."
+  },
+  {
+    "bbox": [
+      138,
+      1101,
+      913,
+      1142
+    ],
+    "category": "Text",
+    "text": "Câu 1.40. Trong các đăng thức sau, đăng thức nào sai?"
+  },
+  {
+    "bbox": [
+      178,
+      1153,
+      507,
+      1188
+    ],
+    "category": "List-item",
+    "text": "A. $\\sin 2a = 2\\sin a \\cos a$."
+  },
+  {
+    "bbox": [
+      745,
+      1153,
+      1122,
+      1188
+    ],
+    "category": "List-item",
+    "text": "B. $\\cos 2a = \\cos^2 a - \\sin^2 a$."
+  },
+  {
+    "bbox": [
+      178,
+      1217,
+      507,
+      1254
+    ],
+    "category": "List-item",
+    "text": "C. $\\cos 2a = 1 - 2\\sin^2 a$."
+  },
+  {
+    "bbox": [
+      745,
+      1205,
+      1052,
+      1282
+    ],
+    "category": "List-item",
+    "text": "D. $\\tan 2a = \\frac{2\\tan a}{1 + \\tan^2 a}$."
+  },
+  {
+    "bbox": [
+      138,
+      1306,
+      878,
+      1351
+    ],
+    "category": "Text",
+    "text": "Câu 1.41. Tập xác định của hàm số $y = \\sqrt{1 - \\cos x}$ là"
+  },
+  {
+    "bbox": [
+      178,
+      1359,
+      533,
+      1441
+    ],
+    "category": "List-item",
+    "text": "A. $\\mathbb{R} \\setminus \\{\\frac{\\pi}{2} + k2\\pi | k \\in \\mathbb{Z}\\}$."
+  },
+  {
+    "bbox": [
+      745,
+      1377,
+      1014,
+      1424
+    ],
+    "category": "List-item",
+    "text": "B. $\\mathbb{R} \\setminus \\{k\\pi | k \\in \\mathbb{Z}\\}$."
+  },
+  {
+    "bbox": [
+      178,
+      1451,
+      472,
+      1498
+    ],
+    "category": "List-item",
+    "text": "C. $\\mathbb{R} \\setminus \\{k2\\pi | k \\in \\mathbb{Z}\\}$."
+  },
+  {
+    "bbox": [
+      745,
+      1455,
+      826,
+      1487
+    ],
+    "category": "List-item",
+    "text": "D. $\\mathbb{R}$."
+  },
+  {
+    "bbox": [
+      138,
+      1519,
+      712,
+      1560
+    ],
+    "category": "Text",
+    "text": "Câu 1.42. Khẳng định nào sau đây đúng?"
+  },
+  {
+    "bbox": [
+      178,
+      1564,
+      1251,
+      1658
+    ],
+    "category": "List-item",
+    "text": "A. Hàm số $y = \\cos x$ nghịch biến trên khoảng $(-\\pi; 0)$ và đồng biến trên khoảng $(0; \\pi)$."
+  },
+  {
+    "bbox": [
+      178,
+      1668,
+      1085,
+      1712
+    ],
+    "category": "List-item",
+    "text": "B. Hàm số $y = \\cos x$ đồng biến trên các khoảng $(-\\pi; 0)$ và $(0; \\pi)$."
+  },
+  {
+    "bbox": [
+      138,
+      1803,
+      174,
+      1831
+    ],
+    "category": "Page-footer",
+    "text": "26"
+  }
+]

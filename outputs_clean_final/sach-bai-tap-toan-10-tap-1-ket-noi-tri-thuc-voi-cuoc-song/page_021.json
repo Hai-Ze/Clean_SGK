@@ -1,0 +1,182 @@
+[
+  {
+    "bbox": [
+      215,
+      176,
+      1508,
+      265
+    ],
+    "category": "Text",
+    "text": "Bước 1. Xác định miền nghiệm của hệ bất phương trình hai ẩn và tìm toạ độ các đỉnh."
+  },
+  {
+    "bbox": [
+      215,
+      281,
+      1508,
+      423
+    ],
+    "category": "Text",
+    "text": "Bước 2. Giá trị lớn nhất hay nhỏ nhất (nếu có) của $F$ sẽ đạt được tại một trong các đỉnh tìm được ở Bước 1. Do đó, ta chỉ cần tính giá trị của $F$ tại các đỉnh để xác định giá trị lớn nhất hay nhỏ nhất của $F$."
+  },
+  {
+    "bbox": [
+      215,
+      434,
+      1508,
+      527
+    ],
+    "category": "Text",
+    "text": "Bước 3. So sánh các giá trị thu được của $F$ ở Bước 2 và kết luận giá trị lớn nhất hay nhỏ nhất của $F$."
+  },
+  {
+    "bbox": [
+      168,
+      576,
+      343,
+      626
+    ],
+    "category": "Section-header",
+    "text": "## B - Ví dụ"
+  },
+  {
+    "bbox": [
+      168,
+      645,
+      1508,
+      741
+    ],
+    "category": "Text",
+    "text": "Ví dụ 1. Biểu diễn miền nghiệm của hệ bất phương trình bậc nhất hai ẩn sau trên mặt phẳng toạ độ:"
+  },
+  {
+    "bbox": [
+      772,
+      750,
+      954,
+      914
+    ],
+    "category": "Formula",
+    "text": "$$ \\begin{cases} x + y \\le 2 \\\\ y - x \\le 2 \\\\ y > -1. \\end{cases} $$"
+  },
+  {
+    "bbox": [
+      168,
+      943,
+      374,
+      988
+    ],
+    "category": "Text",
+    "text": "Giải (H.2.4)."
+  },
+  {
+    "bbox": [
+      168,
+      998,
+      1363,
+      1048
+    ],
+    "category": "Text",
+    "text": "Để biểu diễn miền nghiệm của hệ bất phương trình trên, ta làm như sau:"
+  },
+  {
+    "bbox": [
+      168,
+      1065,
+      1508,
+      1170
+    ],
+    "category": "Text",
+    "text": "Bước 1. Xác định miền nghiệm $D_1$ của bất phương trình $x + y \\le 2$ và gạch bỏ phần còn lại."
+  },
+  {
+    "bbox": [
+      215,
+      1183,
+      1101,
+      1233
+    ],
+    "category": "List-item",
+    "text": "- Vẽ đường thẳng $d$: $x + y = 2$ trên mặt phẳng toạ độ."
+  },
+  {
+    "bbox": [
+      215,
+      1249,
+      1508,
+      1404
+    ],
+    "category": "List-item",
+    "text": "- Toạ độ của điểm $O(0; 0)$ thoả mãn $0 + 0 = 0 < 2$ nên miền nghiệm $D_1$ của bất phương trình $x + y \\le 2$ là half mặt phẳng bờ $d$ chứa gốc toạ độ (miền không bị gạch)."
+  },
+  {
+    "bbox": [
+      168,
+      1428,
+      1508,
+      1533
+    ],
+    "category": "Text",
+    "text": "Bước 2. Xác định miền nghiệm $D_2$ của bất phương trình $y - x \\le 2$ và gạch bỏ phần còn lại."
+  },
+  {
+    "bbox": [
+      215,
+      1548,
+      1107,
+      1598
+    ],
+    "category": "List-item",
+    "text": "- Vẽ đường thẳng $d'$: $y - x = 2$ trên mặt phẳng toạ độ."
+  },
+  {
+    "bbox": [
+      215,
+      1613,
+      1508,
+      1761
+    ],
+    "category": "List-item",
+    "text": "- Toạ độ điểm $O(0; 0)$ thoả mãn $0 - 0 = 0 < 2$. Do đó, miền nghiệm $D_2$ của bất phương trình $y - x \\le 2$ là half mặt phẳng bờ $d'$ chứa gốc toạ độ (miền không bị gạch)."
+  },
+  {
+    "bbox": [
+      168,
+      1776,
+      1508,
+      1872
+    ],
+    "category": "Text",
+    "text": "Bước 3. Xác định miền nghiệm $D_3$ của bất phương trình $y > -1$ và gạch bỏ phần còn lại."
+  },
+  {
+    "bbox": [
+      215,
+      1887,
+      1076,
+      1937
+    ],
+    "category": "List-item",
+    "text": "- Vẽ đường thẳng $d''$: $y = -1$ trên mặt phẳng toạ độ."
+  },
+  {
+    "bbox": [
+      215,
+      1954,
+      1508,
+      2100
+    ],
+    "category": "List-item",
+    "text": "- Toạ độ điểm $O(0; 0)$ thoả mãn $0 > -1$. Do đó, miền nghiệm $D_3$ của bất phương trình $y > -1$ là half mặt phẳng bờ $d''$ chứa gốc toạ độ và không kể đường thẳng $d''$ (miền không bị gạch)."
+  },
+  {
+    "bbox": [
+      168,
+      2196,
+      209,
+      2231
+    ],
+    "category": "Page-footer",
+    "text": "20"
+  }
+]

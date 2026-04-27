@@ -1,0 +1,249 @@
+[
+  {
+    "bbox": [
+      107,
+      153,
+      1502,
+      284
+    ],
+    "category": "Text",
+    "text": "Luyên tập 2. Trong HĐ1 của.Bài 23, ta đã nhận ra rằng đường thẳng nối các bản lề của cửa phòng vuông góc với sàn nhà. Hãy giải thích vì sao trong quá trình đóng – mở, cánh cửa luôn vuông góc với sàn nhà."
+  },
+  {
+    "bbox": [
+      148,
+      340,
+      906,
+      396
+    ],
+    "category": "Section-header",
+    "text": "3. TÍNH CHẤT HAI MẠT PHẢNG VUÔNG GÓC"
+  },
+  {
+    "bbox": [
+      107,
+      424,
+      1036,
+      598
+    ],
+    "category": "Text",
+    "text": "HĐ3. Cho hai mặt phẳng (P) và (Q) vuông góc với nhau. Kẻ đường thẳng a thuộc (P) và vuông góc với giao tuyến $\\Delta$ của (P) và (Q). Gọi O là giao điểm của a và $\\Delta$. Trong mặt phẳng (Q), gọi b là đường thẳng vuông góc với $\\Delta$ tại O."
+  },
+  {
+    "bbox": [
+      148,
+      614,
+      505,
+      657
+    ],
+    "category": "List-item",
+    "text": "a) Tính góc giữa a và b."
+  },
+  {
+    "bbox": [
+      148,
+      672,
+      653,
+      717
+    ],
+    "category": "List-item",
+    "text": "b) Tìm mối quan hệ giữa a và (Q)."
+  },
+  {
+    "bbox": [
+      1006,
+      396,
+      1509,
+      662
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      1197,
+      686,
+      1334,
+      719
+    ],
+    "category": "Caption",
+    "text": "Hình 7.48"
+  },
+  {
+    "bbox": [
+      168,
+      751,
+      1478,
+      839
+    ],
+    "category": "Text",
+    "text": "Với hai mặt phẳng vuông góc với nhau, bất kì đường thẳng nào nằm trong mặt phẳng này mà vuông góc với giao tuyến cũng vuông góc với mặt phẳng kia."
+  },
+  {
+    "bbox": [
+      148,
+      879,
+      1499,
+      968
+    ],
+    "category": "Text",
+    "text": "Nhận xét. Cho hai mặt phẳng (P) và (Q) vuông góc với nhau. Mối đường thẳng qua điểm O thuộc (P) và vuông góc với mặt phẳng (Q) thì đường thẳng đó thuộc mặt phẳng (P)."
+  },
+  {
+    "bbox": [
+      107,
+      1006,
+      1034,
+      1136
+    ],
+    "category": "Text",
+    "text": "HĐ4. Cho hai mặt phẳng (P) và (Q) cắt nhau theo giao tuyến a và cùng vuông góc với mặt phẳng (R). Gọi O là một điểm thuộc a và a' là đường thẳng qua O và vuông góc với (R)."
+  },
+  {
+    "bbox": [
+      148,
+      1151,
+      1008,
+      1196
+    ],
+    "category": "List-item",
+    "text": "a) Hỏi a' có nằm trong các mặt phẳng (P), (Q) hay không?"
+  },
+  {
+    "bbox": [
+      148,
+      1211,
+      632,
+      1256
+    ],
+    "category": "List-item",
+    "text": "b) Tìm mối quan hệ giữa a và a'."
+  },
+  {
+    "bbox": [
+      148,
+      1271,
+      648,
+      1316
+    ],
+    "category": "List-item",
+    "text": "c) Tìm mối quan hệ giữa a và (R)."
+  },
+  {
+    "bbox": [
+      960,
+      981,
+      1534,
+      1326
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      1180,
+      1350,
+      1313,
+      1382
+    ],
+    "category": "Caption",
+    "text": "Hình 7.49"
+  },
+  {
+    "bbox": [
+      168,
+      1409,
+      1478,
+      1498
+    ],
+    "category": "Text",
+    "text": "Nếu hai mặt phẳng cắt nhau và cùng vuông góc với một mặt phẳng thứ ba thì giao tuyến của chúng vuông góc với mặt phẳng thứ ba đó."
+  },
+  {
+    "bbox": [
+      107,
+      1541,
+      1034,
+      1681
+    ],
+    "category": "Text",
+    "text": "Ví dụ 3. Cho hình chóp S.ABCD có đáy là hình chữ nhật và $SA \\perp (ABCD)$. Gọi B', C', D' tương ứng là hình chiếu của A trên SB, SC, SD. Chứng minh rằng:"
+  },
+  {
+    "bbox": [
+      148,
+      1698,
+      864,
+      1741
+    ],
+    "category": "List-item",
+    "text": "a) $(SBC) \\perp (SAB)$, $AB' \\perp (SBC)$, $AD' \\perp (SCD)$."
+  },
+  {
+    "bbox": [
+      148,
+      1756,
+      922,
+      1801
+    ],
+    "category": "List-item",
+    "text": "b) Các điểm A, B', C', D' cùng thuộc một mặt phẳng."
+  },
+  {
+    "bbox": [
+      148,
+      1818,
+      354,
+      1861
+    ],
+    "category": "Text",
+    "text": "Giải. (H.7.50)"
+  },
+  {
+    "bbox": [
+      148,
+      1876,
+      1034,
+      2005
+    ],
+    "category": "List-item",
+    "text": "a) Vì $BC \\perp SA$ và $BC \\perp AB$ nên $BC \\perp (SAB)$. Do đó, $(SBC) \\perp (SAB)$. Đường thẳng $AB'$ thuộc $(SAB)$ và vuông góc với $SB$ nên $AB' \\perp (SBC)$. Tương tự $AD' \\perp (SCD)$."
+  },
+  {
+    "bbox": [
+      148,
+      2020,
+      1034,
+      2193
+    ],
+    "category": "List-item",
+    "text": "b) Từ câu a ta có $AB' \\perp SC$, $AD' \\perp SC$. Các đường thẳng $AB'$, $AC'$, $AD'$ cùng đi qua A và vuông góc với $SC$ nên cùng thuộc một mặt phẳng. Do đó bốn điểm A, B', C', D' cùng thuộc một mặt phẳng."
+  },
+  {
+    "bbox": [
+      1049,
+      1545,
+      1526,
+      2022
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      1211,
+      2041,
+      1347,
+      2073
+    ],
+    "category": "Caption",
+    "text": "Hình 7.50"
+  },
+  {
+    "bbox": [
+      94,
+      2204,
+      135,
+      2239
+    ],
+    "category": "Page-footer",
+    "text": "46"
+  }
+]

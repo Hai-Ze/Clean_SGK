@@ -1,0 +1,282 @@
+[
+  {
+    "bbox": [
+      166,
+      176,
+      1432,
+      226
+    ],
+    "category": "Text",
+    "text": "Ví dụ 2. Điều thi môn Toán của các bạn trong lớp được cho trong bảng sau:"
+  },
+  {
+    "bbox": [
+      166,
+      238,
+      1506,
+      374
+    ],
+    "category": "Table",
+    "text": "<table><tr><td>Điểm</td><td>0</td><td>5</td><td>6</td><td>7</td><td>10</td></tr><tr><td>Tần số</td><td>1</td><td>10</td><td>20</td><td>10</td><td>1</td></tr></table>"
+  },
+  {
+    "bbox": [
+      166,
+      382,
+      1508,
+      479
+    ],
+    "category": "Text",
+    "text": "Tìm khoảng biến thiên của mẫu số liệu trên. Có nên dùng đại lượng này để đo độ phân tán của mẫu số liệu trên không?"
+  },
+  {
+    "bbox": [
+      166,
+      498,
+      244,
+      538
+    ],
+    "category": "Text",
+    "text": "Giải"
+  },
+  {
+    "bbox": [
+      166,
+      557,
+      1476,
+      607
+    ],
+    "category": "Text",
+    "text": "Điểm thi thấp nhất là 0, cao nhất là 10. Do đó, khoảng biến thiên là $10 - 0 = 10$."
+  },
+  {
+    "bbox": [
+      166,
+      615,
+      1506,
+      713
+    ],
+    "category": "Text",
+    "text": "Hầu hết các bạn trong lớp có điểm 5, 6, 7 vì vậy dùng khoảng biến thiên để đo độ phân tán của dãy số liệu này sẽ không hợp lí."
+  },
+  {
+    "bbox": [
+      166,
+      760,
+      374,
+      810
+    ],
+    "category": "Section-header",
+    "text": "## C - Bios"
+  },
+  {
+    "bbox": [
+      166,
+      836,
+      1374,
+      883
+    ],
+    "category": "Text",
+    "text": "5.13. Cho hai biểu đồ chấm điểm biểu diễn hai mẫu số liệu A, B như sau:"
+  },
+  {
+    "bbox": [
+      338,
+      893,
+      374,
+      932
+    ],
+    "category": "Text",
+    "text": "A"
+  },
+  {
+    "bbox": [
+      394,
+      943,
+      740,
+      1133
+    ],
+    "category": "Picture",
+    "text": ""
+  },
+  {
+    "bbox": [
+      941,
+      893,
+      970,
+      932
+    ],
+    "category": "Text",
+    "text": "B"
+  },
+  {
+    "bbox": [
+      994,
+      893,
+      1338,
+      1133
+    ],
+    "category": "Picture",
+    "text": ""
+  },
+  {
+    "bbox": [
+      214,
+      1148,
+      1169,
+      1198
+    ],
+    "category": "Text",
+    "text": "trong đó, mỗi chấm biểu diễn một giá trị trong mẫu số liệu."
+  },
+  {
+    "bbox": [
+      214,
+      1210,
+      628,
+      1258
+    ],
+    "category": "Text",
+    "text": "Không tính, hãy cho biết:"
+  },
+  {
+    "bbox": [
+      214,
+      1267,
+      986,
+      1316
+    ],
+    "category": "List-item",
+    "text": "a) độ lệch chuẩn của mẫu số liệu nào lớn hơn."
+  },
+  {
+    "bbox": [
+      214,
+      1327,
+      1228,
+      1377
+    ],
+    "category": "List-item",
+    "text": "b) Khoảng biến thiên của hai mẫu số liệu có như nhau không."
+  },
+  {
+    "bbox": [
+      166,
+      1400,
+      657,
+      1449
+    ],
+    "category": "Text",
+    "text": "5.14. Cho hai dãy số liệu sau:"
+  },
+  {
+    "bbox": [
+      286,
+      1463,
+      958,
+      1505
+    ],
+    "category": "Text",
+    "text": "A: 4 5 7 9 10;"
+  },
+  {
+    "bbox": [
+      286,
+      1524,
+      958,
+      1564
+    ],
+    "category": "Text",
+    "text": "B: 9 10 12 14 15."
+  },
+  {
+    "bbox": [
+      214,
+      1579,
+      628,
+      1629
+    ],
+    "category": "Text",
+    "text": "Không tính, hãy cho biết:"
+  },
+  {
+    "bbox": [
+      214,
+      1638,
+      1096,
+      1688
+    ],
+    "category": "List-item",
+    "text": "a) Khoảng biến thiên của hai dãy có như nhau không."
+  },
+  {
+    "bbox": [
+      214,
+      1699,
+      1038,
+      1748
+    ],
+    "category": "List-item",
+    "text": "b) độ lệch chuẩn của hai dãy có như nhau không."
+  },
+  {
+    "bbox": [
+      166,
+      1771,
+      1506,
+      1868
+    ],
+    "category": "Text",
+    "text": "5.15. Điều số của hai vận động viên bắn cung trong 10 lần bắn thử để chuẩn bị cho Olympic Tokyo 2020 được ghi lại như sau:"
+  },
+  {
+    "bbox": [
+      214,
+      1880,
+      1481,
+      1925
+    ],
+    "category": "Text",
+    "text": "Vận động viên A: 10 9 8 10 9 9 9 10 9 8;"
+  },
+  {
+    "bbox": [
+      214,
+      1940,
+      1497,
+      1984
+    ],
+    "category": "Text",
+    "text": "Vận động viên B: 5 10 10 10 10 7 9 10 10 10."
+  },
+  {
+    "bbox": [
+      214,
+      1996,
+      1332,
+      2046
+    ],
+    "category": "List-item",
+    "text": "a) Tìm khoảng biến thiên và độ lệch chuẩn của mỗi dãy số liệu trên."
+  },
+  {
+    "bbox": [
+      214,
+      2057,
+      1158,
+      2106
+    ],
+    "category": "List-item",
+    "text": "b) Vận động viên nào có thành tích bắn thử ổn định hơn?"
+  },
+  {
+    "bbox": [
+      166,
+      2196,
+      209,
+      2230
+    ],
+    "category": "Page-footer",
+    "text": "80"
+  }
+]

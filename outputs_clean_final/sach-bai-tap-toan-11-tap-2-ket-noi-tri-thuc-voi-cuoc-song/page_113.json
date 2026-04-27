@@ -1,0 +1,162 @@
+[
+  {
+    "bbox": [
+      167,
+      162,
+      278,
+      204
+    ],
+    "category": "Page-header",
+    "text": "Bài 32"
+  },
+  {
+    "bbox": [
+      345,
+      148,
+      1010,
+      210
+    ],
+    "category": "Page-header",
+    "text": "CÁC QUY TẮC TÍNH ĐẠO HÀM"
+  },
+  {
+    "bbox": [
+      138,
+      252,
+      935,
+      294
+    ],
+    "category": "Text",
+    "text": "9.8. Dùng quy tắc và công thức đạo hàm của hàm số hợp."
+  },
+  {
+    "bbox": [
+      178,
+      307,
+      982,
+      352
+    ],
+    "category": "Formula",
+    "text": "$$ \\text{a) } y' = 2(x + 1)(x^2 - 1) + 2x(x + 1)^2 = 2(x + 1)(2x^2 + x - 1). $$"
+  },
+  {
+    "bbox": [
+      178,
+      372,
+      654,
+      465
+    ],
+    "category": "Formula",
+    "text": "$$ \\text{b) } y' = 3\\left(x^2 - \\frac{2}{\\sqrt{x}}\\right)^2\\left(2x + \\frac{1}{x\\sqrt{x}}\\right). $$"
+  },
+  {
+    "bbox": [
+      138,
+      493,
+      484,
+      591
+    ],
+    "category": "Formula",
+    "text": "$$ \\text{9.9. a) } y' = \\frac{x^2 + 4x - 3}{(x + 2)^2}; $$"
+  },
+  {
+    "bbox": [
+      641,
+      501,
+      911,
+      591
+    ],
+    "category": "Formula",
+    "text": "$$ \\text{b) } y' = -\\frac{4x}{(x^2 + 1)^2}. $$"
+  },
+  {
+    "bbox": [
+      138,
+      617,
+      1115,
+      660
+    ],
+    "category": "Text",
+    "text": "9.10. Dùng quy tắc tính đạo hàm $f'(x), g'(x)$ và thay giá trị tương ứng."
+  },
+  {
+    "bbox": [
+      178,
+      676,
+      266,
+      708
+    ],
+    "category": "Text",
+    "text": "Ta có:"
+  },
+  {
+    "bbox": [
+      282,
+      729,
+      931,
+      879
+    ],
+    "category": "Formula",
+    "text": "$$ f'(x) = \\frac{\\sqrt{4 - x^2} + \\frac{x^2}{\\sqrt{4 - x^2}}}{(\\sqrt{4 - x^2})^2} = \\frac{4}{(4 - x^2)\\sqrt{4 - x^2}}; $$"
+  },
+  {
+    "bbox": [
+      284,
+      901,
+      651,
+      979
+    ],
+    "category": "Formula",
+    "text": "$$ g'(x) = -\\frac{1}{x^2} - \\frac{1}{2x\\sqrt{x}} + 2x. $$"
+  },
+  {
+    "bbox": [
+      178,
+      998,
+      853,
+      1073
+    ],
+    "category": "Formula",
+    "text": "$$ \\text{Do đó, } f'(0) = \\frac{1}{2}, g'(1) = \\frac{1}{2} \\text{ và } f'(0) - g'(1) = 0. $$"
+  },
+  {
+    "bbox": [
+      138,
+      1097,
+      1152,
+      1221
+    ],
+    "category": "Formula",
+    "text": "$$ \\text{9.11. } y' = \\frac{3}{\\cos^2\\left(x + \\frac{\\pi}{4}\\right)} - \\frac{2}{\\sin^2\\left(\\frac{\\pi}{4} - x\\right)} = \\frac{1}{\\cos^2\\left(x + \\frac{\\pi}{4}\\right)} = 1 + \\tan^2\\left(x + \\frac{\\pi}{4}\\right). $$"
+  },
+  {
+    "bbox": [
+      138,
+      1244,
+      303,
+      1276
+    ],
+    "category": "Text",
+    "text": "9.12. Ta có:"
+  },
+  {
+    "bbox": [
+      181,
+      1293,
+      1247,
+      1711
+    ],
+    "category": "Formula",
+    "text": "$$ \\begin{aligned} f'(x) &= -2\\cos x \\sin x - 2\\cos\\left(\\frac{2\\pi}{3} + x\\right)\\sin\\left(\\frac{2\\pi}{3} + x\\right) + 2\\cos\\left(\\frac{2\\pi}{3} - x\\right)\\sin\\left(\\frac{2\\pi}{3} - x\\right) \\\\ &= -\\sin 2x - \\sin\\left(\\frac{4\\pi}{3} + 2x\\right) + \\sin\\left(\\frac{4\\pi}{3} - 2x\\right) \\\\ &= -\\sin 2x + \\sin\\left(\\frac{\\pi}{3} + 2x\\right) - \\sin\\left(\\frac{\\pi}{3} - 2x\\right) \\\\ &= -\\sin 2x + 2\\cos\\frac{\\pi}{3}\\sin 2x \\\\ &= -\\sin 2x + \\sin 2x = 0. \\end{aligned} $$"
+  },
+  {
+    "bbox": [
+      138,
+      1803,
+      191,
+      1831
+    ],
+    "category": "Page-footer",
+    "text": "112"
+  }
+]

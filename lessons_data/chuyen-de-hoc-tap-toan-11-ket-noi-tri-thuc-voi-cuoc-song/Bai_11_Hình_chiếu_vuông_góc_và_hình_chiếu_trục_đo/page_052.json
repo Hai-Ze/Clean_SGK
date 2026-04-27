@@ -1,0 +1,102 @@
+[
+  {
+    "bbox": [
+      150,
+      153,
+      985,
+      197
+    ],
+    "category": "List-item",
+    "text": "2.26. Tìm một chu trình Euler trong đồ thị trên Hình 2.40."
+  },
+  {
+    "bbox": [
+      682,
+      204,
+      962,
+      518
+    ],
+    "category": "Picture",
+    "text": ""
+  },
+  {
+    "bbox": [
+      763,
+      553,
+      886,
+      583
+    ],
+    "category": "Caption",
+    "text": "Hình 2.40"
+  },
+  {
+    "bbox": [
+      150,
+      604,
+      1249,
+      648
+    ],
+    "category": "List-item",
+    "text": "2.27. Giải bài toán người đưa thư đối với đồ thị có trọng số trên Hình 2.41."
+  },
+  {
+    "bbox": [
+      677,
+      674,
+      946,
+      1010
+    ],
+    "category": "Picture",
+    "text": ""
+  },
+  {
+    "bbox": [
+      763,
+      1062,
+      884,
+      1092
+    ],
+    "category": "Caption",
+    "text": "Hình 2.41"
+  },
+  {
+    "bbox": [
+      150,
+      1113,
+      1249,
+      1157
+    ],
+    "category": "List-item",
+    "text": "2.28. Giải bài toán người đưa thư đối với đồ thị có trọng số trên Hình 2.42."
+  },
+  {
+    "bbox": [
+      544,
+      1161,
+      1077,
+      1503
+    ],
+    "category": "Picture",
+    "text": ""
+  },
+  {
+    "bbox": [
+      763,
+      1557,
+      886,
+      1587
+    ],
+    "category": "Caption",
+    "text": "Hình 2.42"
+  },
+  {
+    "bbox": [
+      1509,
+      2205,
+      1548,
+      2239
+    ],
+    "category": "Page-footer",
+    "text": "51"
+  }
+]

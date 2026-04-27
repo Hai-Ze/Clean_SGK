@@ -1,0 +1,462 @@
+[
+  {
+    "bbox": [
+      115,
+      143,
+      841,
+      186
+    ],
+    "category": "List-item",
+    "text": "6.44. Trong các hàm số sau, hàm số nào đồng biến?"
+  },
+  {
+    "bbox": [
+      153,
+      203,
+      361,
+      302
+    ],
+    "category": "List-item",
+    "text": "A. $y = \\left(\\frac{\\sqrt{3}}{2}\\right)^x$."
+  },
+  {
+    "bbox": [
+      450,
+      210,
+      632,
+      295
+    ],
+    "category": "List-item",
+    "text": "B. $y = \\left(\\frac{e}{3}\\right)^x$."
+  },
+  {
+    "bbox": [
+      750,
+      210,
+      932,
+      295
+    ],
+    "category": "List-item",
+    "text": "C. $y = \\left(\\frac{\\pi}{2}\\right)^x$."
+  },
+  {
+    "bbox": [
+      1021,
+      210,
+      1203,
+      295
+    ],
+    "category": "List-item",
+    "text": "D. $y = \\left(\\frac{3}{\\pi}\\right)^x$."
+  },
+  {
+    "bbox": [
+      115,
+      323,
+      862,
+      365
+    ],
+    "category": "List-item",
+    "text": "6.45. Trong các hàm số sau, hàm số nào nghịch biến?"
+  },
+  {
+    "bbox": [
+      153,
+      378,
+      359,
+      423
+    ],
+    "category": "List-item",
+    "text": "A. $y = \\log_{\\sqrt{2}} x$."
+  },
+  {
+    "bbox": [
+      450,
+      378,
+      619,
+      415
+    ],
+    "category": "List-item",
+    "text": "B. $y = \\log x$."
+  },
+  {
+    "bbox": [
+      750,
+      378,
+      905,
+      415
+    ],
+    "category": "List-item",
+    "text": "C. $y = \\ln x$."
+  },
+  {
+    "bbox": [
+      1021,
+      378,
+      1212,
+      448
+    ],
+    "category": "List-item",
+    "text": "D. $y = \\log_{\\frac{e}{3}} x$."
+  },
+  {
+    "bbox": [
+      115,
+      478,
+      1231,
+      610
+    ],
+    "category": "List-item",
+    "text": "6.46. Với giá trị nào của $x$ thì đồ thị hàm số $y = \\left(\\frac{2}{3}\\right)^x$ nằm phía trên đường thẳng $y = 1$?"
+  },
+  {
+    "bbox": [
+      153,
+      621,
+      272,
+      654
+    ],
+    "category": "List-item",
+    "text": "A. $x > 0$."
+  },
+  {
+    "bbox": [
+      450,
+      621,
+      564,
+      654
+    ],
+    "category": "List-item",
+    "text": "B. $x < 0$."
+  },
+  {
+    "bbox": [
+      750,
+      621,
+      866,
+      654
+    ],
+    "category": "List-item",
+    "text": "C. $x > 1$."
+  },
+  {
+    "bbox": [
+      1021,
+      621,
+      1137,
+      654
+    ],
+    "category": "List-item",
+    "text": "D. $x < 1$."
+  },
+  {
+    "bbox": [
+      115,
+      673,
+      1226,
+      716
+    ],
+    "category": "List-item",
+    "text": "6.47. Với giá trị nào của $x$ thì đồ thị hàm số $y = \\log_{0,5} x$ nằm phía trên trục hoành?"
+  },
+  {
+    "bbox": [
+      153,
+      739,
+      296,
+      772
+    ],
+    "category": "List-item",
+    "text": "A. $x > 0,5$."
+  },
+  {
+    "bbox": [
+      450,
+      739,
+      588,
+      772
+    ],
+    "category": "List-item",
+    "text": "B. $x < 0,5$."
+  },
+  {
+    "bbox": [
+      750,
+      739,
+      866,
+      772
+    ],
+    "category": "List-item",
+    "text": "C. $x > 1$."
+  },
+  {
+    "bbox": [
+      1021,
+      739,
+      1137,
+      772
+    ],
+    "category": "List-item",
+    "text": "D. $x < 1$."
+  },
+  {
+    "bbox": [
+      115,
+      801,
+      834,
+      888
+    ],
+    "category": "List-item",
+    "text": "6.48. Tập nghiệm của phương trình $8^{2x-1} = \\left(\\frac{1}{4}\\right)^x$ là"
+  },
+  {
+    "bbox": [
+      153,
+      907,
+      263,
+      990
+    ],
+    "category": "List-item",
+    "text": "A. $\\left\\{\\frac{3}{8}\\right\\}$."
+  },
+  {
+    "bbox": [
+      450,
+      907,
+      557,
+      990
+    ],
+    "category": "List-item",
+    "text": "B. $\\left\\{\\frac{2}{5}\\right\\}$."
+  },
+  {
+    "bbox": [
+      750,
+      907,
+      858,
+      990
+    ],
+    "category": "List-item",
+    "text": "C. $\\left\\{\\frac{3}{4}\\right\\}$."
+  },
+  {
+    "bbox": [
+      1021,
+      907,
+      1131,
+      990
+    ],
+    "category": "List-item",
+    "text": "D. $\\left\\{\\frac{2}{3}\\right\\}$."
+  },
+  {
+    "bbox": [
+      115,
+      1016,
+      901,
+      1064
+    ],
+    "category": "List-item",
+    "text": "6.49. Tập nghiệm của phương trình $\\log_2[x(x-1)] = 1$ là"
+  },
+  {
+    "bbox": [
+      153,
+      1082,
+      257,
+      1119
+    ],
+    "category": "List-item",
+    "text": "A. $\\{-1\\}$."
+  },
+  {
+    "bbox": [
+      750,
+      1082,
+      854,
+      1119
+    ],
+    "category": "List-item",
+    "text": "B. $\\{-2\\}$."
+  },
+  {
+    "bbox": [
+      153,
+      1160,
+      293,
+      1197
+    ],
+    "category": "List-item",
+    "text": "C. $\\{-1; 2\\}$."
+  },
+  {
+    "bbox": [
+      750,
+      1133,
+      1071,
+      1218
+    ],
+    "category": "List-item",
+    "text": "D. $\\left\\{\\frac{-1-\\sqrt{5}}{2}; \\frac{-1+\\sqrt{5}}{2}\\right\\}$."
+  },
+  {
+    "bbox": [
+      115,
+      1246,
+      823,
+      1335
+    ],
+    "category": "List-item",
+    "text": "6.50. Nghiệm của bất phương trình $\\left(\\frac{1}{2}\\right)^x \\ge \\left(\\frac{1}{4}\\right)^2$ là"
+  },
+  {
+    "bbox": [
+      153,
+      1354,
+      282,
+      1387
+    ],
+    "category": "List-item",
+    "text": "A. $x \\ge 2$."
+  },
+  {
+    "bbox": [
+      450,
+      1354,
+      574,
+      1387
+    ],
+    "category": "List-item",
+    "text": "B. $x \\le 2$."
+  },
+  {
+    "bbox": [
+      750,
+      1354,
+      877,
+      1387
+    ],
+    "category": "List-item",
+    "text": "C. $x \\ge 4$."
+  },
+  {
+    "bbox": [
+      1021,
+      1354,
+      1147,
+      1387
+    ],
+    "category": "List-item",
+    "text": "D. $x \\le 4$."
+  },
+  {
+    "bbox": [
+      115,
+      1408,
+      846,
+      1451
+    ],
+    "category": "List-item",
+    "text": "6.51. Nghiệm của bất phương trình $\\log_2(x+1) > 1$ là"
+  },
+  {
+    "bbox": [
+      153,
+      1493,
+      272,
+      1526
+    ],
+    "category": "List-item",
+    "text": "A. $x > 4$."
+  },
+  {
+    "bbox": [
+      450,
+      1493,
+      624,
+      1526
+    ],
+    "category": "List-item",
+    "text": "B. $-1 < x < 4$."
+  },
+  {
+    "bbox": [
+      750,
+      1475,
+      907,
+      1549
+    ],
+    "category": "List-item",
+    "text": "C. $x > -\\frac{1}{2}$."
+  },
+  {
+    "bbox": [
+      1021,
+      1475,
+      1203,
+      1549
+    ],
+    "category": "List-item",
+    "text": "D. $x > \\frac{e}{2} - 1$."
+  },
+  {
+    "bbox": [
+      115,
+      1574,
+      939,
+      1619
+    ],
+    "category": "List-item",
+    "text": "6.52. Hàm số $y = \\ln(x^2 - 2mx + 1)$ có tập xác định là $\\mathbb{R}$ khi"
+  },
+  {
+    "bbox": [
+      153,
+      1638,
+      282,
+      1671
+    ],
+    "category": "List-item",
+    "text": "A. $m = 1$."
+  },
+  {
+    "bbox": [
+      750,
+      1638,
+      1053,
+      1671
+    ],
+    "category": "List-item",
+    "text": "B. $m > 1$ hoặc $m < -1$."
+  },
+  {
+    "bbox": [
+      153,
+      1688,
+      282,
+      1721
+    ],
+    "category": "List-item",
+    "text": "C. $m < 1$."
+  },
+  {
+    "bbox": [
+      750,
+      1688,
+      946,
+      1721
+    ],
+    "category": "List-item",
+    "text": "D. $-1 < m < 1$."
+  },
+  {
+    "bbox": [
+      1195,
+      1803,
+      1226,
+      1832
+    ],
+    "category": "Page-footer",
+    "text": "21"
+  }
+]

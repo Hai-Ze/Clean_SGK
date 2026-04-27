@@ -1,0 +1,102 @@
+[
+  {
+    "bbox": [
+      641,
+      138,
+      1007,
+      214
+    ],
+    "category": "Section-header",
+    "text": "LỜI NÓI ĐẦU"
+  },
+  {
+    "bbox": [
+      292,
+      435,
+      681,
+      476
+    ],
+    "category": "Text",
+    "text": "Các em học sinh yêu quý!"
+  },
+  {
+    "bbox": [
+      292,
+      486,
+      1396,
+      574
+    ],
+    "category": "Text",
+    "text": "Tập sách nhỏ này gồm ba chuyên đề: \"Phép biến hình trong mặt phẳng\"; \"Làm quen với một vài khái niệm của Lí thuyết đồ thị\"; \"Một số yếu tố vẽ kĩ thuật\"."
+  },
+  {
+    "bbox": [
+      292,
+      584,
+      1398,
+      800
+    ],
+    "category": "Text",
+    "text": "Các phép biến hình được trình bày trong chuyên đề thứ nhất bao gồm phép tịnh tiến, phép đối xứng trục, phép quay và phép đối xứng tâm, phép vị tự. Phép biến hình không chỉ giúp chúng ta giải những bài tập khó, mà còn đưa chúng ta đến với thế giới phongpurple của Hình học, cũng là để cảm nhận sâu hơn sự phongpurple của thế giới thực tại quanh ta."
+  },
+  {
+    "bbox": [
+      292,
+      810,
+      1398,
+      984
+    ],
+    "category": "Text",
+    "text": "Chuyên đề \"Làm quen với một vài khái niệm của Lí thuyết đồ thị\" có thể xem là một con đường ngắn dẫn các em đến với một số khái niệm của Toán học hiện đại, vừa sâu sắc, vừa gần gũi, vì Lí thuyết đồ thị có rất nhiều ứng dụng trong khoa học máy tính, cũng như trong thực tiễn."
+  },
+  {
+    "bbox": [
+      292,
+      994,
+      1398,
+      1166
+    ],
+    "category": "Text",
+    "text": "Có easy third of the em thay tich kis thua. Vay thì chuyen de thua ba \"Moto so yeu to ve kis thua\" se giup ca em lam quen vio neng khau đầu tien kie doc moto buan ve kis thua, do la biet cact the hienc hinh chiex của moto vath the don giun, hoac hinh dung ra moto vath the kie biet ca hinh chiex của no."
+  },
+  {
+    "bbox": [
+      292,
+      1176,
+      1398,
+      1264
+    ],
+    "category": "Text",
+    "text": "Ba chuyen de ngan gon, neng se giup chung ta rata neng kie mien ve deg cua Toan hoc va neng biung dung cua no trong thuc tiem."
+  },
+  {
+    "bbox": [
+      292,
+      1274,
+      607,
+      1316
+    ],
+    "category": "Text",
+    "text": "Chúc các em học tốt!"
+  },
+  {
+    "bbox": [
+      541,
+      1304,
+      1099,
+      1473
+    ],
+    "category": "Text",
+    "text": "KẾT NỐI TRI THỨC\nVỚI CUỘC SỐNG"
+  },
+  {
+    "bbox": [
+      1520,
+      2207,
+      1540,
+      2238
+    ],
+    "category": "Page-footer",
+    "text": "3"
+  }
+]

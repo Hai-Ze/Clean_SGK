@@ -1,0 +1,248 @@
+[
+  {
+    "bbox": [
+      183,
+      196,
+      486,
+      250
+    ],
+    "category": "Section-header",
+    "text": "## 1. SỐ GẦN ĐÚNG"
+  },
+  {
+    "bbox": [
+      142,
+      284,
+      1464,
+      373
+    ],
+    "category": "List-item",
+    "text": "»**HĐ1.** Ngày 8-12-2020, Trung Quốc và Nepal ra thông cáo chung grand định chiều cao mới đo được của đỉnh cao nhất thế giới Everest là 8 848,86 m."
+  },
+  {
+    "bbox": [
+      1264,
+      373,
+      1464,
+      405
+    ],
+    "category": "Text",
+    "text": "(Theo Tuoitre.vn)"
+  },
+  {
+    "bbox": [
+      183,
+      421,
+      1464,
+      465
+    ],
+    "category": "Text",
+    "text": "Trong các số được đưa ra ở tình huống mở đầu, số nào gần nhất với số được công bố ở trên?"
+  },
+  {
+    "bbox": [
+      142,
+      478,
+      1037,
+      610
+    ],
+    "category": "List-item",
+    "text": "»**HĐ2.** Trang và Hoà thực hiện đo thể tích một cốc nước bằng hai ống đong có vạch chia được kết quả như Hình 5.1. Hãy cho biết số đo thể tích trên mỗi ống."
+  },
+  {
+    "bbox": [
+      242,
+      691,
+      1004,
+      850
+    ],
+    "category": "Text",
+    "text": "Trong nhiều trường hợp, ta không biết hoặc khó biết số đúng (kí hiệu là $\\bar{a}$) mà chỉ tìm được giá trị khác xấp xỉ nó. Giá trị này được gọi là số gần đúng, kí hiệu là $a$."
+  },
+  {
+    "bbox": [
+      1075,
+      479,
+      1472,
+      868
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      1222,
+      882,
+      1334,
+      912
+    ],
+    "category": "Caption",
+    "text": "Hình 5.1"
+  },
+  {
+    "bbox": [
+      183,
+      918,
+      1464,
+      1002
+    ],
+    "category": "Text",
+    "text": "Chẳng hạn, các số đo khác nhau về chiều cao của đỉnh Everest trong tình huống mở đâu đều là các số gần đúng."
+  },
+  {
+    "bbox": [
+      149,
+      1002,
+      219,
+      1073
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      224,
+      1024,
+      776,
+      1067
+    ],
+    "category": "Text",
+    "text": "Hãy lấy một ví dụ khác về số gần đúng."
+  },
+  {
+    "bbox": [
+      142,
+      1095,
+      1464,
+      1187
+    ],
+    "category": "List-item",
+    "text": "»**Ví dụ 1.** Gọi $d$ là độ dài đường chéo của hình vuông cạnh bằng 1. Trong hai số $\\sqrt{2}$ và 1,41, số nào là số đúng, số nào là số gần đúng của $d$?"
+  },
+  {
+    "bbox": [
+      183,
+      1207,
+      247,
+      1241
+    ],
+    "category": "Text",
+    "text": "**Giải**"
+  },
+  {
+    "bbox": [
+      183,
+      1247,
+      1464,
+      1338
+    ],
+    "category": "Text",
+    "text": "Hình vuông có cạnh bằng 1 có độ dài của đường chéo là $d = 1 \\cdot \\sqrt{2} = \\sqrt{2}$. vậy $\\sqrt{2}$ là số đúng; 1,41 là số gần đúng của $d$."
+  },
+  {
+    "bbox": [
+      142,
+      1355,
+      1464,
+      1398
+    ],
+    "category": "List-item",
+    "text": "»**L induy tập 1.** Gọi $P$ là chu vi của đường tròn bán kính 1 cm. Hãy tìm một giá trị gần đúng của $P$."
+  },
+  {
+    "bbox": [
+      183,
+      1410,
+      1464,
+      1544
+    ],
+    "category": "Text",
+    "text": "**Chú ý.** Ta có thể sử dụng máy tính cầm tay để tìm giá trị gần đúng của các biểu thức chứa các số vô tỉ như $\\pi, \\sqrt{a}, \\sqrt[3]{a}, \\dots$. Chẳng hạn, dùng máy tính cầm tay để tính $2^{9} \\cdot \\sqrt{3}$, bấm các phím như sau:"
+  },
+  {
+    "bbox": [
+      534,
+      1550,
+      1114,
+      1584
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      183,
+      1601,
+      1157,
+      1645
+    ],
+    "category": "Text",
+    "text": "Kết quả nhận được có ba chữ số thập phân sau dấu phấy là 886,810."
+  },
+  {
+    "bbox": [
+      183,
+      1675,
+      977,
+      1733
+    ],
+    "category": "Section-header",
+    "text": "## 2. SAI SỐ TUYỆT ĐỐI VÀ SAI SỐ TƯƠNG ĐỐI"
+  },
+  {
+    "bbox": [
+      183,
+      1763,
+      479,
+      1813
+    ],
+    "category": "Section-header",
+    "text": "### a. Sai số tuyệt đối"
+  },
+  {
+    "bbox": [
+      142,
+      1826,
+      1013,
+      1958
+    ],
+    "category": "List-item",
+    "text": "»**HĐ3.** Trong HĐ2, Hoà dùng kính lúp để quan sát mực nước trên ống đo thứ hai được hình ảnh như Hình 5.2. Kí hiệu $\\bar{a}$ ($\\text{cm}^3$) là số đo thể tích của nước."
+  },
+  {
+    "bbox": [
+      183,
+      1975,
+      977,
+      2104
+    ],
+    "category": "Text",
+    "text": "Quan sát hình vẽ để so sánh $|13 - \\bar{a}|$ và $|13,1 - \\bar{a}|$ rồi cho biết trong hai số đo thể tích $13 \\text{ cm}^3$ và $13,1 \\text{ cm}^3$, số đo nào gần với thể tích của cốc nước hơn."
+  },
+  {
+    "bbox": [
+      1015,
+      1747,
+      1472,
+      2037
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      1172,
+      2003,
+      1285,
+      2033
+    ],
+    "category": "Caption",
+    "text": "Hình 5.2"
+  },
+  {
+    "bbox": [
+      130,
+      2153,
+      169,
+      2185
+    ],
+    "category": "Page-footer",
+    "text": "74"
+  }
+]

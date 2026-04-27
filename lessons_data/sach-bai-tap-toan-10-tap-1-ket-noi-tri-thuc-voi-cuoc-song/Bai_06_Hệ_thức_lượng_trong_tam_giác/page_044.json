@@ -1,0 +1,242 @@
+[
+  {
+    "bbox": [
+      139,
+      176,
+      1486,
+      333
+    ],
+    "category": "List-item",
+    "text": "3.36. Một ca nô xuất phát từ cảng A, chạy theo hướng đông với vận tốc 60 km/h. cùng lúc đó, một mess, xuất phát từ A, chạy theo hướng N30°E với vận tốc 50 km/h. Sau 2 giờ, hai mess cách nhau bao nhiêu kilômét?"
+  },
+  {
+    "bbox": [
+      186,
+      348,
+      369,
+      386
+    ],
+    "category": "List-item",
+    "text": "A. 110 km."
+  },
+  {
+    "bbox": [
+      748,
+      348,
+      927,
+      386
+    ],
+    "category": "List-item",
+    "text": "B. 112 km."
+  },
+  {
+    "bbox": [
+      186,
+      416,
+      399,
+      454
+    ],
+    "category": "List-item",
+    "text": "C. 111,4 km."
+  },
+  {
+    "bbox": [
+      748,
+      416,
+      960,
+      454
+    ],
+    "category": "List-item",
+    "text": "D. 110,5 km."
+  },
+  {
+    "bbox": [
+      139,
+      495,
+      871,
+      940
+    ],
+    "category": "List-item",
+    "text": "3.37. Một người đứng trên đài quan sát đặt ở cuối một đường đưa thẳng. Ở độ cao 6 m so với mặt đường đưa, tại một thời điểm người đó nhìn hai vận động viên A và B dưới các góc tương ứng là 60° và 30°, so với phương nằm ngang (H.3.6). Khoảng cách giữa hai vận động viên A và B (làm tròn đến hàng đơn vị, theo đơn vị mét) tại thời điểm đó là"
+  },
+  {
+    "bbox": [
+      941,
+      525,
+      1484,
+      891
+    ],
+    "category": "Picture",
+    "text": ""
+  },
+  {
+    "bbox": [
+      1140,
+      903,
+      1274,
+      936
+    ],
+    "category": "Caption",
+    "text": "Hình 3.6"
+  },
+  {
+    "bbox": [
+      186,
+      959,
+      305,
+      997
+    ],
+    "category": "List-item",
+    "text": "A. 8 m."
+  },
+  {
+    "bbox": [
+      748,
+      959,
+      874,
+      997
+    ],
+    "category": "List-item",
+    "text": "B. 7 m."
+  },
+  {
+    "bbox": [
+      186,
+      1019,
+      308,
+      1057
+    ],
+    "category": "List-item",
+    "text": "C. 6 m."
+  },
+  {
+    "bbox": [
+      748,
+      1019,
+      865,
+      1057
+    ],
+    "category": "List-item",
+    "text": "D. 9 m."
+  },
+  {
+    "bbox": [
+      139,
+      1123,
+      358,
+      1171
+    ],
+    "category": "Section-header",
+    "text": "B – Tự luận"
+  },
+  {
+    "bbox": [
+      139,
+      1191,
+      686,
+      1281
+    ],
+    "category": "List-item",
+    "text": "3.38. Cho góc tù $\\alpha$ có $\\sin \\alpha = \\frac{1}{3}$."
+  },
+  {
+    "bbox": [
+      186,
+      1303,
+      614,
+      1345
+    ],
+    "category": "List-item",
+    "text": "a) Tính $\\cos \\alpha, \\tan \\alpha, \\cot \\alpha$."
+  },
+  {
+    "bbox": [
+      186,
+      1367,
+      732,
+      1415
+    ],
+    "category": "List-item",
+    "text": "b) Tính giá trị của các biểu thức :"
+  },
+  {
+    "bbox": [
+      266,
+      1437,
+      1193,
+      1489
+    ],
+    "category": "Formula",
+    "text": "$$ A = \\sin \\alpha \\cdot \\cot(180^{\\circ} - \\alpha) + \\cos(180^{\\circ} - \\alpha) \\cdot \\cot(90^{\\circ} - \\alpha); $$"
+  },
+  {
+    "bbox": [
+      266,
+      1513,
+      749,
+      1621
+    ],
+    "category": "Formula",
+    "text": "$$ B = \\frac{3(\\sin \\alpha + \\sqrt{2} \\cdot \\cos \\alpha) - 2}{\\sin \\alpha - \\sqrt{2} \\cdot \\cos \\alpha}. $$"
+  },
+  {
+    "bbox": [
+      139,
+      1655,
+      631,
+      1755
+    ],
+    "category": "List-item",
+    "text": "3.39. Cho $\\sin 15^{\\circ} = \\frac{\\sqrt{6} - \\sqrt{2}}{4}$."
+  },
+  {
+    "bbox": [
+      186,
+      1787,
+      753,
+      1835
+    ],
+    "category": "List-item",
+    "text": "a) Tính $\\sin 75^{\\circ}, \\cos 105^{\\circ}, \\tan 165^{\\circ}$."
+  },
+  {
+    "bbox": [
+      186,
+      1855,
+      644,
+      1903
+    ],
+    "category": "List-item",
+    "text": "b) Tính giá trị của biểu thức"
+  },
+  {
+    "bbox": [
+      461,
+      1927,
+      1156,
+      1973
+    ],
+    "category": "Formula",
+    "text": "$$ A = \\sin 75^{\\circ} \\cdot \\cos 165^{\\circ} + \\cos 105^{\\circ} \\cdot \\sin 165^{\\circ}. $$"
+  },
+  {
+    "bbox": [
+      139,
+      2005,
+      1484,
+      2108
+    ],
+    "category": "List-item",
+    "text": "3.40. Cho tam giác ABC có AB = 1, BC = 2 và $\\widehat{ABC} = 60^{\\circ}$. Tính độ dài cạnh và số đo các góc còn lại của tam giác."
+  },
+  {
+    "bbox": [
+      1440,
+      2197,
+      1484,
+      2229
+    ],
+    "category": "Page-footer",
+    "text": "43"
+  }
+]

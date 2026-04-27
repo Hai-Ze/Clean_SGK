@@ -1,0 +1,210 @@
+[
+  {
+    "bbox": [
+      107,
+      154,
+      1036,
+      250
+    ],
+    "category": "List-item",
+    "text": "Ví dụ 8. Cho字紛 diện ABCD. Gọi G là trọng tâm của tam giác BCD (H.2.19). Chứng minh rằng $\\overline{AB} + \\overline{AC} + \\overline{AD} = 3\\overline{AG}$."
+  },
+  {
+    "bbox": [
+      151,
+      277,
+      219,
+      313
+    ],
+    "category": "Text",
+    "text": "Giải"
+  },
+  {
+    "bbox": [
+      151,
+      342,
+      1029,
+      387
+    ],
+    "category": "Text",
+    "text": "Vì G là trọng tâm của tam giác BCD nên $\\overline{GB} + \\overline{GC} + \\overline{GD} = \\overline{0}$."
+  },
+  {
+    "bbox": [
+      151,
+      408,
+      1033,
+      522
+    ],
+    "category": "Formula",
+    "text": "$$\n\\text{Do đó ta có: } \\overline{AB} + \\overline{AC} + \\overline{AD} = \\overline{AG} + \\overline{GB} + \\overline{AG} + \\overline{GC} + \\overline{AG} + \\overline{GD} \\\\ = 3\\overline{AG} + (\\overline{GB} + \\overline{GC} + \\overline{GD}) = 3\\overline{AG} + \\overline{0} = 3\\overline{AG}.\n$$"
+  },
+  {
+    "bbox": [
+      151,
+      548,
+      1033,
+      646
+    ],
+    "category": "Text",
+    "text": "Chú ý. Tương tự như trong mặt phẳng, nếu G là trọng tâm của tam giác ABC thì với điểm O tuỳ ý, ta có"
+  },
+  {
+    "bbox": [
+      430,
+      667,
+      749,
+      710
+    ],
+    "category": "Formula",
+    "text": "$$\n\\overline{OA} + \\overline{OB} + \\overline{OC} = 3\\overline{OG}.\n$$"
+  },
+  {
+    "bbox": [
+      107,
+      744,
+      1033,
+      843
+    ],
+    "category": "List-item",
+    "text": "L induy tập 8. Trong Ví dụ 8, gọi I là điểm thuộc đoạn thẳng AG sao cho $\\overline{AI} = 3\\overline{IG}$ (H.2.19). Chứng minh rằng"
+  },
+  {
+    "bbox": [
+      449,
+      867,
+      740,
+      910
+    ],
+    "category": "Formula",
+    "text": "$$\n\\overline{IA} + \\overline{IB} + \\overline{IC} + \\overline{ID} = \\overline{0}.\n$$"
+  },
+  {
+    "bbox": [
+      1102,
+      146,
+      1490,
+      575
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      1200,
+      599,
+      1336,
+      631
+    ],
+    "category": "Caption",
+    "text": "Hình 2.19"
+  },
+  {
+    "bbox": [
+      1102,
+      762,
+      1477,
+      875
+    ],
+    "category": "Text",
+    "text": "Điểm I trong L induy tập 8 được gọi là trọng tâm của字紛 diện ABCD."
+  },
+  {
+    "bbox": [
+      107,
+      955,
+      1500,
+      1569
+    ],
+    "category": "List-item",
+    "text": "Vận dụng 3. Khi chuyển động trong không gian, máy bay luôn chịu tác động của bốn lực chính: lực đẩy của động cơ, lực cản của không khí, trọng lực và lực nâng khí động học (H.2.20). Lực cản của không khí ngược hướng với lực đẩy của động cơ và có độ lớn tỉ lệ thuận với bình phương vận tốc máy bay. Một chiếc máy bay tăng vận tốc từ 900 km/h lên 920 km/h, trong quá trình tăng tốc máy bay giữ nguyên hướng bay. Lực cản của không khí khi máy bay đạt vận tốc 900 km/h và 920 km/h lần lượt được biểu diễn bởi hai vecto $\\overline{F}_1$ và $\\overline{F}_2$. Hãy giải thích vì sao $\\overline{F}_1 = k\\overline{F}_2$ với k là một số thực dương nào đó. Tính giá trị của k (làm tròn kết quả đến chữ số thập phân thứ hai)."
+  },
+  {
+    "bbox": [
+      863,
+      1141,
+      1499,
+      1502
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      1113,
+      1523,
+      1248,
+      1555
+    ],
+    "category": "Caption",
+    "text": "Hình 2.20"
+  },
+  {
+    "bbox": [
+      151,
+      1645,
+      1245,
+      1698
+    ],
+    "category": "Section-header",
+    "text": "4. TÍCH VÔ HƯỚNG CỦA HAI VECTƠ TRONG KHÔNG GIAN"
+  },
+  {
+    "bbox": [
+      151,
+      1727,
+      823,
+      1780
+    ],
+    "category": "Section-header",
+    "text": "a) Góc giữa hai vecto trong không gian"
+  },
+  {
+    "bbox": [
+      111,
+      1803,
+      1159,
+      1847
+    ],
+    "category": "List-item",
+    "text": "H 07. Hình thành khái niệm góc giữa hai vecto trong không gian"
+  },
+  {
+    "bbox": [
+      151,
+      1862,
+      1500,
+      1966
+    ],
+    "category": "Text",
+    "text": "Trong không gian, cho hai vecto $\\overline{a}$, $\\overline{b}$ khác $\\overline{0}$. Lấy điểm O và vẽ các vecto $\\overline{OA} = \\overline{a}$, $\\overline{OB} = \\overline{b}$. Lấy điểm O' khác O và vẽ các vecto $\\overline{O'A'} = \\overline{a}$, $\\overline{O'B'} = \\overline{b}$ (H.2.21)."
+  },
+  {
+    "bbox": [
+      151,
+      1987,
+      594,
+      2034
+    ],
+    "category": "Text",
+    "text": "a) Giải thích vì sao $\\overline{AB} = \\overline{A'B'}$."
+  },
+  {
+    "bbox": [
+      151,
+      2055,
+      1488,
+      2104
+    ],
+    "category": "Text",
+    "text": "b) Áp dụng định lí côsin cho hai tam giác OAB và O'A'B' để giải thích vì sao $\\widehat{AOB} = \\widehat{A'O'B'}$."
+  },
+  {
+    "bbox": [
+      94,
+      2211,
+      135,
+      2243
+    ],
+    "category": "Page-footer",
+    "text": "54"
+  }
+]

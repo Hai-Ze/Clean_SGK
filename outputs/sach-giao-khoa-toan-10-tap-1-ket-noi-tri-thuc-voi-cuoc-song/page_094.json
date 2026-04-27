@@ -1,0 +1,69 @@
+[
+  {
+    "bbox": [
+      327,
+      210,
+      1312,
+      827
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      772,
+      853,
+      900,
+      885
+    ],
+    "category": "Caption",
+    "text": "Hình T.1b"
+  },
+  {
+    "bbox": [
+      327,
+      853,
+      1312,
+      1467
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      772,
+      1481,
+      900,
+      1513
+    ],
+    "category": "Caption",
+    "text": "Hình T.1c"
+  },
+  {
+    "bbox": [
+      327,
+      1481,
+      1312,
+      2097
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      772,
+      2107,
+      900,
+      2139
+    ],
+    "category": "Caption",
+    "text": "Hình T.1d"
+  },
+  {
+    "bbox": [
+      1475,
+      2154,
+      1511,
+      2186
+    ],
+    "category": "Page-footer",
+    "text": "93"
+  }
+]

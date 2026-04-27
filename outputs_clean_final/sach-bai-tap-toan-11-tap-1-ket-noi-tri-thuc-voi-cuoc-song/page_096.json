@@ -1,0 +1,182 @@
+[
+  {
+    "bbox": [
+      141,
+      137,
+      201,
+      174
+    ],
+    "category": "Text",
+    "text": "Vậy"
+  },
+  {
+    "bbox": [
+      147,
+      178,
+      1213,
+      349
+    ],
+    "category": "Formula",
+    "text": "$$ \\begin{aligned} VT &= 2\\cos\\frac{C}{2}\\cos\\frac{A-B}{2} + 2\\cos\\frac{A+B}{2}\\cos\\frac{C}{2} = 2\\cos\\frac{C}{2}\\left(\\cos\\frac{A-B}{2} + \\cos\\frac{A+B}{2}\\right) \\\\ &= 4\\cos\\frac{C}{2}\\cos\\frac{A}{2}\\cos\\frac{B}{2} = VP \\text{ (điều phải chứng minh).} \\end{aligned} $$"
+  },
+  {
+    "bbox": [
+      147,
+      482,
+      799,
+      545
+    ],
+    "category": "Section-header",
+    "text": "BÀI 3. HÀM SỐ LƯỢNG GIÁC"
+  },
+  {
+    "bbox": [
+      105,
+      610,
+      1242,
+      715
+    ],
+    "category": "List-item",
+    "text": "1.16. a) Biểu thức $\\cot 3x$ có nghĩa khi $\\sin 3x \\neq 0$ hay $x \\neq k\\frac{\\pi}{3}, k \\in \\mathbb{Z}$. vậy tập xác định của hàm số là"
+  },
+  {
+    "bbox": [
+      548,
+      723,
+      832,
+      805
+    ],
+    "category": "Formula",
+    "text": "$$ D = \\mathbb{R} \\setminus \\left\\{ k\\frac{\\pi}{3} \\mid k \\in \\mathbb{Z} \\right\\}. $$"
+  },
+  {
+    "bbox": [
+      141,
+      817,
+      1242,
+      903
+    ],
+    "category": "List-item",
+    "text": "b) Biểu thức $\\sqrt{1 - \\cos 4x}$ có nghĩa với mọi $x$ vì $\\cos 4x \\le 1$ với mọi $x$. vậy tập xác định của hàm số là $\\mathbb{R}$."
+  },
+  {
+    "bbox": [
+      141,
+      913,
+      858,
+      992
+    ],
+    "category": "List-item",
+    "text": "c) Biểu thức $\\frac{\\cos 2x}{\\sin^2 x - \\cos^2 x} = \\frac{\\cos 2x}{-\\cos 2x}$ có nghĩa khi"
+  },
+  {
+    "bbox": [
+      449,
+      1015,
+      931,
+      1081
+    ],
+    "category": "Formula",
+    "text": "$$ \\cos 2x \\neq 0 \\text{ hay } x \\neq \\frac{\\pi}{4} + k\\frac{\\pi}{2}, k \\in \\mathbb{Z}. $$"
+  },
+  {
+    "bbox": [
+      141,
+      1090,
+      574,
+      1131
+    ],
+    "category": "Text",
+    "text": "Vậy tập xác định của hàm số là"
+  },
+  {
+    "bbox": [
+      521,
+      1141,
+      861,
+      1222
+    ],
+    "category": "Formula",
+    "text": "$$ D = \\mathbb{R} \\setminus \\left\\{ \\frac{\\pi}{4} + k\\frac{\\pi}{2} \\mid k \\in \\mathbb{Z} \\right\\}. $$"
+  },
+  {
+    "bbox": [
+      141,
+      1234,
+      1130,
+      1317
+    ],
+    "category": "List-item",
+    "text": "d) Biểu thức $\\sqrt{\\frac{1 + \\cos 2x}{1 - \\sin 2x}}$ có nghĩa khi $\\sin 2x \\neq 1$ hay $x \\neq \\frac{\\pi}{4} + k\\pi, k \\in \\mathbb{Z}$."
+  },
+  {
+    "bbox": [
+      151,
+      1326,
+      583,
+      1367
+    ],
+    "category": "Text",
+    "text": "Vậy tập xác định của hàm số là"
+  },
+  {
+    "bbox": [
+      524,
+      1381,
+      856,
+      1463
+    ],
+    "category": "Formula",
+    "text": "$$ D = \\mathbb{R} \\setminus \\left\\{ \\frac{\\pi}{4} + k\\pi \\mid k \\in \\mathbb{Z} \\right\\}. $$"
+  },
+  {
+    "bbox": [
+      105,
+      1487,
+      1242,
+      1568
+    ],
+    "category": "List-item",
+    "text": "1.17. a) Vì $0 \\le |\\cos x| \\le 1$ nên $0 \\le 3|\\cos x| \\le 3$, do đó $2 \\le 2 + 3|\\cos x| \\le 5$ với mọi $x \\in \\mathbb{R}$."
+  },
+  {
+    "bbox": [
+      141,
+      1572,
+      820,
+      1613
+    ],
+    "category": "Text",
+    "text": "Vậy giá trị lớn nhất của hàm số là 5, đạt được khi"
+  },
+  {
+    "bbox": [
+      408,
+      1621,
+      973,
+      1666
+    ],
+    "category": "Formula",
+    "text": "$$ |\\cos x| = 1 \\Leftrightarrow \\sin x = 0 \\Leftrightarrow x = k\\pi, (k \\in \\mathbb{Z}) $$"
+  },
+  {
+    "bbox": [
+      141,
+      1676,
+      807,
+      1717
+    ],
+    "category": "Text",
+    "text": "và giá trị nhỏ nhất của hàm số là 2, đạt được khi"
+  },
+  {
+    "bbox": [
+      1206,
+      1823,
+      1242,
+      1849
+    ],
+    "category": "Page-footer",
+    "text": "95"
+  }
+]

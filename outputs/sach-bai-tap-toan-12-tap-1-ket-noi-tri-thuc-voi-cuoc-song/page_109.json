@@ -1,0 +1,191 @@
+[
+  {
+    "bbox": [
+      188,
+      138,
+      472,
+      243
+    ],
+    "category": "Formula",
+    "text": "b) $G\\left(\\frac{1}{3}; \\frac{1}{3}; \\frac{1}{3}\\right)$."
+  },
+  {
+    "bbox": [
+      191,
+      273,
+      1206,
+      367
+    ],
+    "category": "Text",
+    "text": "c) Ta có $\\overrightarrow{OG} = \\frac{1}{3}\\overrightarrow{OA}$, suy ra ba điểm O, G, A thẳng hàng."
+  },
+  {
+    "bbox": [
+      142,
+      389,
+      1575,
+      497
+    ],
+    "category": "List-item",
+    "text": "2.31. a) Đầu chiếc cột có chiều cao là 3 m có toạ độ là (8; 5; 3), đầu chiếc cột có chiều cao là 2 m có toạ độ là (3; 2; 2)."
+  },
+  {
+    "bbox": [
+      198,
+      508,
+      1056,
+      562
+    ],
+    "category": "Text",
+    "text": "b) Khoảng cách giữa hai đầu của hai chiếc cột là"
+  },
+  {
+    "bbox": [
+      527,
+      577,
+      1251,
+      646
+    ],
+    "category": "Formula",
+    "text": "$$\n\\sqrt{(8-3)^2 + (5-2)^2 + (3-2)^2} \\approx 5,92 \\text{ (m).}\n$$"
+  },
+  {
+    "bbox": [
+      203,
+      668,
+      1027,
+      720
+    ],
+    "category": "Text",
+    "text": "Do đó sợi dây cần có độ dài tối thiểu là 5,92 m."
+  },
+  {
+    "bbox": [
+      152,
+      743,
+      918,
+      900
+    ],
+    "category": "List-item",
+    "text": "2.32. a) Chọn hệ trục toạ độ Oxyz như hình bên. Khi đó toạ độ của hai đầu A, B lần lượt là (3; 0; 1,2) và (0; 1; 2)."
+  },
+  {
+    "bbox": [
+      207,
+      986,
+      627,
+      1034
+    ],
+    "category": "Text",
+    "text": "b) Độ dài của sợi dây là"
+  },
+  {
+    "bbox": [
+      213,
+      1050,
+      853,
+      1187
+    ],
+    "category": "Formula",
+    "text": "$$\n\\begin{aligned} AB &= \\sqrt{(0-3)^2 + (1-0)^2 + (2-1,2)^2} \\\\ &\\approx 3,26 \\text{ (m).} \\end{aligned}\n$$"
+  },
+  {
+    "bbox": [
+      987,
+      748,
+      1573,
+      1335
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      569,
+      1473,
+      1162,
+      1542
+    ],
+    "category": "Section-header",
+    "text": "BÀI TẬP CUỐI CHƯƠNG II"
+  },
+  {
+    "bbox": [
+      152,
+      1576,
+      469,
+      1631
+    ],
+    "category": "Section-header",
+    "text": "A. Trắc nghiệm"
+  },
+  {
+    "bbox": [
+      152,
+      1657,
+      292,
+      1696
+    ],
+    "category": "Text",
+    "text": "2.33. D."
+  },
+  {
+    "bbox": [
+      152,
+      1729,
+      292,
+      1768
+    ],
+    "category": "Text",
+    "text": "2.34. D."
+  },
+  {
+    "bbox": [
+      148,
+      1801,
+      290,
+      1840
+    ],
+    "category": "Text",
+    "text": "2.35. C."
+  },
+  {
+    "bbox": [
+      198,
+      1857,
+      1192,
+      1919
+    ],
+    "category": "Text",
+    "text": "Tứ giác ACC'A' là hình bình hành nên $\\overrightarrow{AA'} \\div \\overrightarrow{AC} = \\overrightarrow{AC'}$."
+  },
+  {
+    "bbox": [
+      144,
+      1949,
+      287,
+      1988
+    ],
+    "category": "Text",
+    "text": "2.36. D."
+  },
+  {
+    "bbox": [
+      195,
+      2014,
+      1189,
+      2150
+    ],
+    "category": "Formula",
+    "text": "$$\n\\begin{aligned} \\text{Ta có } \\overrightarrow{AB} \\cdot \\overrightarrow{B'D'} &= \\overrightarrow{AB} \\cdot \\overrightarrow{BD} = AB \\cdot BD \\cdot \\cos(180^\\circ - \\widehat{ABD}) \\\\ &= 2 \\cdot 2\\sqrt{2} \\cdot \\cos 135^\\circ = -4. \\end{aligned}\n$$"
+  },
+  {
+    "bbox": [
+      1529,
+      2241,
+      1591,
+      2274
+    ],
+    "category": "Page-footer",
+    "text": "111"
+  }
+]

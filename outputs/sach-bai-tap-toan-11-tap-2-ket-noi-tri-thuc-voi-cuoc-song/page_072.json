@@ -1,0 +1,242 @@
+[
+  {
+    "bbox": [
+      115,
+      149,
+      948,
+      191
+    ],
+    "category": "List-item",
+    "text": "31. Tim $m$ để hàm số sau liên tục trên toàn bộ tập số thực $\\mathbb{R}$:"
+  },
+  {
+    "bbox": [
+      455,
+      201,
+      887,
+      340
+    ],
+    "category": "Formula",
+    "text": "$$\nf(x) = \\begin{cases} \\frac{\\sqrt{x+5}-2}{x+1} & \\text{khi } x > -1 \\\\ m \\cdot 4^{-x} + 1 & \\text{khi } x \\le -1. \\end{cases}\n$$"
+  },
+  {
+    "bbox": [
+      115,
+      368,
+      536,
+      407
+    ],
+    "category": "List-item",
+    "text": "32.解 các phương trình sau:"
+  },
+  {
+    "bbox": [
+      154,
+      423,
+      382,
+      470
+    ],
+    "category": "Formula",
+    "text": "a) $3^{x^2-3x} = 4^{4x}$;"
+  },
+  {
+    "bbox": [
+      687,
+      429,
+      1194,
+      473
+    ],
+    "category": "Formula",
+    "text": "b) $\\log_3(x^2 - x - 3) = \\log_3(2x - 1) + 1$."
+  },
+  {
+    "bbox": [
+      115,
+      498,
+      1204,
+      548
+    ],
+    "category": "List-item",
+    "text": "33. Cho các hàm số $f(x) = 3^{2x-1}$ và $g(x) = x\\ln 9$.解必 phương trình $f'(x) < g'(x)$."
+  },
+  {
+    "bbox": [
+      115,
+      566,
+      649,
+      605
+    ],
+    "category": "List-item",
+    "text": "34. Tính đạo hàm của các hàm số sau:"
+  },
+  {
+    "bbox": [
+      154,
+      621,
+      557,
+      673
+    ],
+    "category": "Formula",
+    "text": "a) $y = \\cos^2 x + \\sqrt{3x^2 + x + 1}$;"
+  },
+  {
+    "bbox": [
+      687,
+      629,
+      981,
+      673
+    ],
+    "category": "Formula",
+    "text": "b) $y = \\log_5 x + e^{2-7x}$."
+  },
+  {
+    "bbox": [
+      115,
+      704,
+      1231,
+      792
+    ],
+    "category": "List-item",
+    "text": "35.Tiếp tuyến của đồ thị hàm số $y = 2x^3 - 3x^2 - 11x + 13$ tại điểm $M$ có hệ số góc là 1. Tim toạ độ điểm $M$."
+  },
+  {
+    "bbox": [
+      115,
+      813,
+      1231,
+      939
+    ],
+    "category": "List-item",
+    "text": "36. Cho phương trình dao động $x(t) = 10\\cos\\left(\\frac{2\\pi}{5}t + \\frac{\\pi}{3}\\right)$, ở đây li độ $x$ tính bằng centimét và thời gian $t$ tính bằng giây."
+  },
+  {
+    "bbox": [
+      154,
+      946,
+      828,
+      987
+    ],
+    "category": "List-item",
+    "text": "a) Tim thời điểm đầu tiên để vật có li độ lớn nhất."
+  },
+  {
+    "bbox": [
+      154,
+      995,
+      853,
+      1037
+    ],
+    "category": "List-item",
+    "text": "b) Tim thời điểm đầu tiên để vật có vận tốc bằng 0."
+  },
+  {
+    "bbox": [
+      154,
+      1043,
+      844,
+      1085
+    ],
+    "category": "List-item",
+    "text": "c) Tim thời điểm đầu tiên để vật có gia tốc bằng 0."
+  },
+  {
+    "bbox": [
+      115,
+      1103,
+      1231,
+      1183
+    ],
+    "category": "List-item",
+    "text": "37. Một công ty bất động sản đã thống kê số lượng khách hàng theo giá đất họ đầu tư và thu được kết quả như sau:"
+  },
+  {
+    "bbox": [
+      154,
+      1195,
+      1228,
+      1314
+    ],
+    "category": "Table",
+    "text": "<table><tr><td>Mức giá (triệu đồng/m²)</td><td>[10; 15)</td><td>[15; 20)</td><td>[20; 25)</td><td>[25; 30)</td><td>[30; 35)</td></tr><tr><td>Số khách hàng</td><td>15</td><td>25</td><td>38</td><td>29</td><td>13</td></tr></table>"
+  },
+  {
+    "bbox": [
+      154,
+      1326,
+      963,
+      1367
+    ],
+    "category": "List-item",
+    "text": "a) Ước lượng mức giá có nhiều khách hàng lựa chọn nhất."
+  },
+  {
+    "bbox": [
+      154,
+      1375,
+      1231,
+      1453
+    ],
+    "category": "List-item",
+    "text": "b) Công ty muốn hướng đến 25% khách hàng cao cấp nhất thì nên kinh doanh bất động sản với mức giá ít nhất là bao nhiêu?"
+  },
+  {
+    "bbox": [
+      115,
+      1471,
+      1231,
+      1551
+    ],
+    "category": "List-item",
+    "text": "38. Gieo hai xúc xắc I và II cân đối, đồng chất một cách độc lập. Xét các biến cố $A, B$ sau đây:"
+  },
+  {
+    "bbox": [
+      154,
+      1558,
+      832,
+      1597
+    ],
+    "category": "List-item",
+    "text": "A: “Có ít nhất một xúc xắc xuất hiện mặt 6 chấm”."
+  },
+  {
+    "bbox": [
+      154,
+      1607,
+      996,
+      1648
+    ],
+    "category": "List-item",
+    "text": "B: “Tổng số chấm xuất hiện trên mặt của hai xúc xắc bằng 7”."
+  },
+  {
+    "bbox": [
+      154,
+      1660,
+      412,
+      1698
+    ],
+    "category": "List-item",
+    "text": "a) Tính $P(A), P(B)$."
+  },
+  {
+    "bbox": [
+      154,
+      1707,
+      763,
+      1748
+    ],
+    "category": "List-item",
+    "text": "b) Hai biến cố $A$ và $B$ có độc lập hay không?"
+  },
+  {
+    "bbox": [
+      1195,
+      1803,
+      1226,
+      1831
+    ],
+    "category": "Page-footer",
+    "text": "71"
+  }
+]

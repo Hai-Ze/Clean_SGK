@@ -1,0 +1,82 @@
+[
+  {
+    "bbox": [
+      200,
+      198,
+      1429,
+      387
+    ],
+    "category": "Text",
+    "text": "Gọi $x_1, \\dots, x_n$ tương ứng là số đơn vị hàng hoá mà các ngành $N_1, \\dots, N_n$ cần sản xuất. Để sản xuất $x_j$ đơn vị hàng hoá, ngành $N_j$ cần tiêu $a_{ij}x_j$ đơn vị hàng hoá của ngành $N_j$. Do đó, sau tiêu do sản xuất, số đơn vị hàng hoá ngành $N_j$ còn lại là $x_j - a_{j1}x_1 - \\dots - a_{jn}x_n$."
+  },
+  {
+    "bbox": [
+      200,
+      396,
+      1429,
+      497
+    ],
+    "category": "Text",
+    "text": "Sau tiêu do sản xuất, ngành $N_j$ còn $b_j$ đơn vị hàng hoá nên ta có hệ phương trình (với $n$ ẩn là $x_1, \\dots, x_n$):"
+  },
+  {
+    "bbox": [
+      238,
+      516,
+      1388,
+      667
+    ],
+    "category": "Formula",
+    "text": "$$ \\begin{cases} x_1 - a_{11}x_1 - a_{12}x_2 - \\dots - a_{1n}x_n = b_1 \\\\ \\dots \\\\ x_n - a_{n1}x_1 - a_{n2}x_2 - \\dots - a_{nn}x_n = b_n \\end{cases} \\quad \\text{hay là} \\quad \\begin{cases} (1 - a_{11})x_1 - a_{12}x_2 - \\dots - a_{1n}x_n = b_1 \\\\ \\dots \\\\ -a_{n1}x_1 - a_{n2}x_2 - \\dots + (1 - a_{nn})x_n = b_n. \\end{cases} $$"
+  },
+  {
+    "bbox": [
+      200,
+      690,
+      1422,
+      736
+    ],
+    "category": "Text",
+    "text": "Trong trường hợp $n = 3$, hệ trên sẽ trở thành hệ phương trình bậc nhất ba ẩn."
+  },
+  {
+    "bbox": [
+      200,
+      750,
+      1429,
+      922
+    ],
+    "category": "Text",
+    "text": "Trong bài 1, em đã được học phương pháp Gauss để giải hệ ba phương trình bậc nhất ba ẩn. Phương pháp Gauss còn được áp dụng cho hệ phương trình bậc nhất $n$ ẩn, do đó hệ phương trình gắn với mô hình kinh tế Leontief là hoàn toàn có thể giải quyết được."
+  },
+  {
+    "bbox": [
+      200,
+      938,
+      1427,
+      982
+    ],
+    "category": "Text",
+    "text": "(Theo sách: Wassily Leontief (1986), Input-output Economics, Oxford University Press)."
+  },
+  {
+    "bbox": [
+      541,
+      1287,
+      1100,
+      1461
+    ],
+    "category": "Text",
+    "text": "KẾT NỐI TRI THỨC VỚI CUỘC SỐNG"
+  },
+  {
+    "bbox": [
+      93,
+      2187,
+      135,
+      2221
+    ],
+    "category": "Page-footer",
+    "text": "22"
+  }
+]

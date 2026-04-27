@@ -1,0 +1,182 @@
+[
+  {
+    "bbox": [
+      168,
+      156,
+      1559,
+      338
+    ],
+    "category": "Text",
+    "text": "Lưu ý: Đối với số liệu em rạc và các nhóm cho dưới dạng $k_1 - k_2$ trong đó $k_1, k_2 \\in \\mathbb{N}$ thì ta cần thực hiện hiệu chính nhóm trước khi tính toán các số đặc trưng."
+  },
+  {
+    "bbox": [
+      122,
+      381,
+      302,
+      439
+    ],
+    "category": "Section-header",
+    "text": "## B. Ví dụ"
+  },
+  {
+    "bbox": [
+      122,
+      465,
+      1554,
+      572
+    ],
+    "category": "Text",
+    "text": "Ví dụ 1. Một học sinh thực hiện 10 lần đo chuki dao động $T$ của một con lạc đơn (đơn vị là giây) cho kết quả như sau:"
+  },
+  {
+    "bbox": [
+      257,
+      584,
+      1396,
+      701
+    ],
+    "category": "Text",
+    "text": "1,453 1,447 1,469 1,412 1,416\n1,425 1,458 1,431 1,449 1,430."
+  },
+  {
+    "bbox": [
+      126,
+      711,
+      872,
+      766
+    ],
+    "category": "Text",
+    "text": "a) Hoàn thiện mẫu số liệu ghep nhóm sau:"
+  },
+  {
+    "bbox": [
+      178,
+      781,
+      1545,
+      928
+    ],
+    "category": "Table",
+    "text": "<table><tr><td>Chu ki (giây)</td><td>[1,40; 1,42)</td><td>[1,42; 1,44)</td><td>[1,44; 1,46)</td><td>[1,46; 1,48)</td></tr><tr><td>Tần số</td><td>?</td><td>?</td><td>?</td><td>?</td></tr></table>"
+  },
+  {
+    "bbox": [
+      126,
+      945,
+      1543,
+      1048
+    ],
+    "category": "Text",
+    "text": "b) Tính khoảng biển thiên của mẫu số liệu gốc và mẫu số liệu ghep nhóm. Trong hai số thu được, số nào là số xấp xỉ cho số kia?"
+  },
+  {
+    "bbox": [
+      131,
+      1068,
+      212,
+      1110
+    ],
+    "category": "Section-header",
+    "text": "###解"
+  },
+  {
+    "bbox": [
+      126,
+      1126,
+      1543,
+      1280
+    ],
+    "category": "Text",
+    "text": "a) Trong 10 lần đo có 2 lần kết quả đo thuộc nhóm $[1,40; 1,42)$; 3 lần kết quả đo thuộc nhóm $[1,42; 1,44)$; 4 lần kết quả đo thuộc nhóm $[1,44; 1,46)$ và 1 lần kết quả đo thuộc nhóm $[1,46; 1,48)$. Ta có mẫu số liệu ghep nhóm sau:"
+  },
+  {
+    "bbox": [
+      175,
+      1297,
+      1538,
+      1444
+    ],
+    "category": "Table",
+    "text": "<table><tr><td>Chu ki (giây)</td><td>[1,40; 1,42)</td><td>[1,42; 1,44)</td><td>[1,44; 1,46)</td><td>[1,46; 1,48)</td></tr><tr><td>Tần số</td><td>2</td><td>3</td><td>4</td><td>1</td></tr></table>"
+  },
+  {
+    "bbox": [
+      122,
+      1461,
+      1448,
+      1517
+    ],
+    "category": "Text",
+    "text": "b) Đối với mẫu số liệu gốc: giá trị lớn nhất là 1,469; giá trị nhỏ nhất là 1,412."
+  },
+  {
+    "bbox": [
+      172,
+      1528,
+      1138,
+      1588
+    ],
+    "category": "Text",
+    "text": "Do khoảng biển thiên là $R_g = 1,469 - 1,412 = 0,057$."
+  },
+  {
+    "bbox": [
+      172,
+      1608,
+      1086,
+      1662
+    ],
+    "category": "Text",
+    "text": "Đối với mẫu số liệu ghep nhóm, khoảng biển thiên là"
+  },
+  {
+    "bbox": [
+      620,
+      1678,
+      1038,
+      1730
+    ],
+    "category": "Formula",
+    "text": "$$\nR_n = 1,48 - 1,40 = 0,08.\n$$"
+  },
+  {
+    "bbox": [
+      168,
+      1750,
+      1016,
+      1812
+    ],
+    "category": "Text",
+    "text": "Trong hai giá trị này, $R_n$ là giá trị xấp xỉ cho $R_g$."
+  },
+  {
+    "bbox": [
+      115,
+      1846,
+      1536,
+      1952
+    ],
+    "category": "Text",
+    "text": "Ví dụ 2. Mẫu số liệu ghep nhóm sau cho biết thời gian sử dụng mạng xã hội trong các ngày tháng Tư năm 2024 của hai bạn Hiếu và Minh."
+  },
+  {
+    "bbox": [
+      164,
+      1971,
+      1532,
+      2185
+    ],
+    "category": "Table",
+    "text": "<table><tr><td>Thời gian (giờ)</td><td>[0; 1)</td><td>[1; 2)</td><td>[2; 3)</td><td>[3; 4)</td><td>[4; 5)</td></tr><tr><td>Hiếu</td><td>2</td><td>8</td><td>10</td><td>8</td><td>2</td></tr><tr><td>Minh</td><td>1</td><td>9</td><td>10</td><td>9</td><td>1</td></tr></table>"
+  },
+  {
+    "bbox": [
+      115,
+      2268,
+      157,
+      2305
+    ],
+    "category": "Page-footer",
+    "text": "60"
+  }
+]

@@ -1,0 +1,192 @@
+[
+  {
+    "bbox": [
+      115,
+      143,
+      1232,
+      226
+    ],
+    "category": "List-item",
+    "text": "8.23. Xét các biến cố A: “Gia đình đó có điện thoại thông minh”, B: “Gia đình đó có laptop”."
+  },
+  {
+    "bbox": [
+      163,
+      236,
+      930,
+      312
+    ],
+    "category": "Formula",
+    "text": "$$\n\\text{a) Ta có } P(A) = \\frac{23}{40}, P(B) = \\frac{18}{40}, P(A \\cup B) = \\frac{26}{40} = \\frac{13}{20}.\n$$"
+  },
+  {
+    "bbox": [
+      185,
+      329,
+      1038,
+      404
+    ],
+    "category": "Formula",
+    "text": "$$\nP(AB) = P(A) + P(B) - P(A \\cup B) = \\frac{23}{40} + \\frac{18}{40} - \\frac{26}{40} = \\frac{15}{40} = \\frac{3}{8}.\n$$"
+  },
+  {
+    "bbox": [
+      154,
+      422,
+      1015,
+      468
+    ],
+    "category": "Formula",
+    "text": "$$\n\\text{b) Ta có } A = AB \\cup A\\bar{B}, \\text{ suy ra } P(A) = P(AB) + P(A\\bar{B}), \\text{ do đó:}\n$$"
+  },
+  {
+    "bbox": [
+      279,
+      488,
+      900,
+      562
+    ],
+    "category": "Formula",
+    "text": "$$\nP(A\\bar{B}) = P(A) - P(AB) = \\frac{23}{40} - \\frac{15}{40} = \\frac{8}{40} = \\frac{1}{5}.\n$$"
+  },
+  {
+    "bbox": [
+      154,
+      581,
+      787,
+      656
+    ],
+    "category": "Formula",
+    "text": "$$\n\\text{c) } P(\\bar{AB}) = 1 - P(A \\cup B) = 1 - \\frac{26}{40} = \\frac{14}{40} = \\frac{7}{20}.\n$$"
+  },
+  {
+    "bbox": [
+      115,
+      675,
+      1232,
+      757
+    ],
+    "category": "List-item",
+    "text": "8.24. Xét các biến cố A: “Học sinh đó mang theo bánh ngọt”, B: “Học sinh đó mang theo nước uống”."
+  },
+  {
+    "bbox": [
+      154,
+      768,
+      1045,
+      845
+    ],
+    "category": "Formula",
+    "text": "$$\n\\text{a) } P(A \\cup B) = P(A) + P(B) - P(AB) = \\frac{23}{50} + \\frac{22}{50} - \\frac{5}{50} = \\frac{40}{50} = \\frac{4}{5}.\n$$"
+  },
+  {
+    "bbox": [
+      154,
+      862,
+      768,
+      937
+    ],
+    "category": "Formula",
+    "text": "$$\n\\text{b) } P(\\bar{AB}) = 1 - P(A \\cup B) = 1 - \\frac{40}{50} = \\frac{10}{50} = \\frac{1}{5}.\n$$"
+  },
+  {
+    "bbox": [
+      115,
+      957,
+      1232,
+      1037
+    ],
+    "category": "List-item",
+    "text": "8.25. Xét các biến cố A: “Học sinh đó học khá môn Toán”, B: “Học sinh đó học khá môn Ngữ văn”."
+  },
+  {
+    "bbox": [
+      154,
+      1050,
+      754,
+      1125
+    ],
+    "category": "Formula",
+    "text": "$$\n\\text{Ta có } P(A) = \\frac{22}{40}, P(B) = \\frac{25}{40}, P(\\bar{AB}) = \\frac{3}{40}.\n$$"
+  },
+  {
+    "bbox": [
+      154,
+      1143,
+      722,
+      1218
+    ],
+    "category": "Formula",
+    "text": "$$\n\\text{a) } P(A \\cup B) = 1 - P(\\bar{AB}) = 1 - \\frac{3}{40} = \\frac{37}{40}.\n$$"
+  },
+  {
+    "bbox": [
+      154,
+      1235,
+      1048,
+      1311
+    ],
+    "category": "Formula",
+    "text": "$$\n\\text{b) } P(AB) = P(A) + P(B) - P(A \\cup B) = \\frac{22}{40} + \\frac{25}{40} - \\frac{37}{40} = \\frac{10}{40} = \\frac{1}{4}.\n$$"
+  },
+  {
+    "bbox": [
+      115,
+      1331,
+      1103,
+      1372
+    ],
+    "category": "List-item",
+    "text": "8.26. Xét các biến cố A: “Cả hai người là nam”, B: “Cả hai người là nữ”."
+  },
+  {
+    "bbox": [
+      154,
+      1379,
+      1232,
+      1466
+    ],
+    "category": "Text",
+    "text": "Biến cố C: “Hai người có cùng giới tính” là biến cố hợp của A và B. Hai biến cố A và B là xung khắc nên $P(C) = P(A) + P(B)$."
+  },
+  {
+    "bbox": [
+      154,
+      1488,
+      923,
+      1536
+    ],
+    "category": "Formula",
+    "text": "$$\n\\text{Ta có } n(\\Omega) = C_9^2 = 36, n(A) = C_5^2 = 10, n(B) = C_4^2 = 6.\n$$"
+  },
+  {
+    "bbox": [
+      154,
+      1555,
+      641,
+      1629
+    ],
+    "category": "Formula",
+    "text": "$$\n\\text{Do đó } P(A) = \\frac{10}{36}, P(B) = \\frac{6}{36} = \\frac{1}{6}.\n$$"
+  },
+  {
+    "bbox": [
+      246,
+      1647,
+      838,
+      1722
+    ],
+    "category": "Formula",
+    "text": "$$\nP(C) = P(A) + P(B) = \\frac{10}{36} + \\frac{6}{36} = \\frac{16}{36} = \\frac{4}{9}.\n$$"
+  },
+  {
+    "bbox": [
+      1182,
+      1803,
+      1232,
+      1831
+    ],
+    "category": "Page-footer",
+    "text": "109"
+  }
+]

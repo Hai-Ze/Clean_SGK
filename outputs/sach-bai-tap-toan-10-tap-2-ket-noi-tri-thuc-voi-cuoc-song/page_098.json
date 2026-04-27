@@ -1,0 +1,141 @@
+[
+  {
+    "bbox": [
+      202,
+      181,
+      1452,
+      281
+    ],
+    "category": "Text",
+    "text": "c) Gọi $A'$ là điểm đối xứng với $A$ qua $d$. Khi đó $H$ là trung điểm của $AA'$. Từ đó ta có $A'(0;-2)$."
+  },
+  {
+    "bbox": [
+      202,
+      305,
+      1457,
+      452
+    ],
+    "category": "Text",
+    "text": "Lưu ý. Ta có thể tìm toạ độ điểm $A'$ đối xứng với điểm $A$ qua đường thẳng $d$ bằng cách gọi toạ độ điểm $A'(a; b)$. Sau đó dùng điều kiện $AA' \\perp d$ và trung điểm của $AA'$ thuộc $d$ để tìm ra $a, b$."
+  },
+  {
+    "bbox": [
+      137,
+      479,
+      1452,
+      584
+    ],
+    "category": "List-item",
+    "text": "7.17. a) Ta có $(-3+0-1) \\cdot (1-2-1) = 8 > 0$ nên theo tập nghiệm của bất phương trình bậc nhất hai ẩn ta có $A, B$ nằm cùng phía so với đường thẳng $d$."
+  },
+  {
+    "bbox": [
+      202,
+      604,
+      1455,
+      698
+    ],
+    "category": "Text",
+    "text": "b) Do $M \\in d$ nên toạ độ của điểm $M$ có dạng $M(t;1-t)$. Chu vi tam giác $ABM$ nhỏ nhất khi và chỉ khi $MA + MB$ nhỏ nhất."
+  },
+  {
+    "bbox": [
+      202,
+      717,
+      1455,
+      811
+    ],
+    "category": "Text",
+    "text": "Lấy $A'$ đối xứng với $A$ qua đường thẳng $d$. Khi đó ta có $MA + MB = MA' + MB \\ge A'B$. Dấu bằng xảy ra khi $M = A'B \\cap d$."
+  },
+  {
+    "bbox": [
+      202,
+      825,
+      1455,
+      1155
+    ],
+    "category": "Text",
+    "text": "Gọi $H$ là hình chiếu vuông góc của $A$ lên $d$. Khi đó $AH$ đi qua điểm $A(-3;0)$ và nhận vecto chỉ phương $\\vec{u}_d = (1;-1)$ của đường thẳng $d$ là vecto pháp tuyến nên phương trình của $AH$ là $x - y + 3 = 0$. vậy toạ độ điểm $H$ là nghiệm của hệ phương trình $\\begin{cases} x + y - 1 = 0 \\\\ x - y + 3 = 0 \\end{cases}$.解� hệ phương trình ta được $x = -1, y = 2$. Suy ra $H(-1;2)$. mặt khác, $H$ là trung điểm của $AA'$ nên $A'(1;4)$."
+  },
+  {
+    "bbox": [
+      202,
+      1165,
+      1455,
+      1329
+    ],
+    "category": "Text",
+    "text": "Ta có $\\overline{A'B} = (0;-6)$ là một vecto chỉ phương của đường thẳng $A'B$. Do đó $A'B$ là đường thẳng đi qua điểm $A'(1;4)$ và nhận $\\vec{n}(1;0)$ là một vecto pháp tuyến. Phương trình của đường thẳng $A'B$ là $x = 1$."
+  },
+  {
+    "bbox": [
+      202,
+      1348,
+      1243,
+      1452
+    ],
+    "category": "Text",
+    "text": "Vậy toạ độ điểm $M$ là nghiệm của hệ phương trình $\\begin{cases} x + y - 1 = 0 \\\\ x = 1 \\end{cases}$."
+  },
+  {
+    "bbox": [
+      202,
+      1477,
+      519,
+      1523
+    ],
+    "category": "Text",
+    "text": "Do đó ta có $M(1;0)$."
+  },
+  {
+    "bbox": [
+      137,
+      1562,
+      802,
+      1746
+    ],
+    "category": "List-item",
+    "text": "7.18. Gọi $x, y$ lần lượt là số chiếc bánh mì và chai nước khoáng mà lớp Việt định mua để bán. Khi đó từ giả thiết ta có: $x, y \\in \\mathbb{N}$."
+  },
+  {
+    "bbox": [
+      202,
+      1770,
+      635,
+      1817
+    ],
+    "category": "Text",
+    "text": "Mặt khác từ giả thiết ta có:"
+  },
+  {
+    "bbox": [
+      208,
+      1831,
+      712,
+      2063
+    ],
+    "category": "Formula",
+    "text": "$$\n\\begin{cases} x + y \\le 200 \\\\ 15\\,000x + 5\\,000y \\le 2\\,000\\,000 \\end{cases} \\\\ \\Leftrightarrow \\begin{cases} x + y \\le 200 \\\\ 3x + y \\le 400. \\end{cases}\n$$"
+  },
+  {
+    "bbox": [
+      825,
+      1473,
+      1445,
+      2055
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      1413,
+      2158,
+      1452,
+      2189
+    ],
+    "category": "Page-footer",
+    "text": "97"
+  }
+]

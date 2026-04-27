@@ -1,0 +1,32 @@
+[
+  {
+    "bbox": [
+      427,
+      195,
+      1220,
+      271
+    ],
+    "category": "Section-header",
+    "text": "BẢNG GIẢI THÍCH THUẬT NGỮ"
+  },
+  {
+    "bbox": [
+      159,
+      297,
+      1488,
+      2038
+    ],
+    "category": "Table",
+    "text": "<table><thead><tr><td>Thuật ngữ</td><td>Giải thích</td></tr></thead><tbody><tr><td>Biểu diễn miền nghiệm của bất phương trình bậc nhất hai ẩn</td><td>Biểu diễn trên mặt phẳng toạ độ Oxy miền nghiệm của bất phương trình bậc nhất hai ẩn</td></tr><tr><td>Biểu diễn miền nghiệm của hệ bất phương trình bậc nhất hai ẩn</td><td>Biểu diễn trên mặt phẳng toạ độ Oxy giao các miền nghiệm của các bất phương trình bậc nhất hai ẩn trong hệ</td></tr><tr><td>Biểu đồ Ven</td><td>Hình phẳng giới hạn bởi một đường cong khép kín dùng để minh hoạ tập hợp</td></tr><tr><td>Định lí toán học</td><td>Mệnh đề đúng và thường có dạng $P \\Rightarrow Q$. Khi đó $P$ gọi là giả thiết, $Q$ gọi là kết luận của định lí</td></tr><tr><td>Độ chính xác</td><td>Cận trên nhỏ nhất của sai số tuyệt đối</td></tr><tr><td>Độ lệch chuẩn</td><td>Căn bậc hai của phương sai</td></tr><tr><td>Hệ bất phương trình bậc nhất hai ẩn</td><td>Hệ gồm một số bất phương trình bậc nhất hai ẩn $x, y$</td></tr><tr><td>Hệ thức lượng trong tam giác</td><td>Hệ thức về mối liên hệ giữa các yếu tố trong một tam giác</td></tr><tr><td>Khoảng biến thiên</td><td>Hiệu giữa giá trị lớn nhất và giá trị bé nhất trong mẫu số liệu</td></tr><tr><td>Khoảng tức phân vị</td><td>Hiệu giữa tức phân vị thứ ba và tức phân vị thứ nhất</td></tr><tr><td>Mệnh đề</td><td>Một phát biểu khẳng định một sự kiện nào đó, mà khẳng định đó chỉ nhận một trong hai giá trị “đúng” hoặc “sai”</td></tr><tr><td>Miền nghiệm của bất phương trình bậc nhất hai ẩn</td><td>Tập hợp các điểm trong mặt phẳng toạ độ Oxy có toạ độ là nghiệm của bất phương trình bậc nhất hai ẩn</td></tr><tr><td>Miền nghiệm của hệ bất phương trình bậc nhất hai ẩn</td><td>Giao các miền nghiệm của các bất phương trình bậc nhất hai ẩn trong hệ</td></tr><tr><td>Mốt</td><td>Số xuất hiện nhiều nhất trong mẫu số liệu</td></tr><tr><td>Phép chứng minh định lí $P \\Rightarrow Q$</td><td>Phép chứng minh mệnh đề $P \\Rightarrow Q$ là đúng, bao gồm các bước sau: Giả thiết mệnh đề $P$ là đúng; dùng suy luận và các kiến thức toán học đã biết, chứng minh mệnh đề $Q$ là đúng; kết luận mệnh đề $P \\Rightarrow Q$ là đúng</td></tr><tr><td>Phương sai</td><td>Số đo độ phân tán của mẫu số liệu được tính dựa trên thông tin của tất cả các giá trị trong mẫu số liệu</td></tr><tr><td>Số gần đúng</td><td>Số dùng để xấp xỉ cho số đúng</td></tr><tr><td>Sai số tuyệt đối</td><td>Khoảng cách giữa số gần đúng và số đúng</td></tr><tr><td>Sai số tương đối</td><td>Tỉ số giữa sai số tuyệt đối và giá trị tuyệt đối của số gần đúng</td></tr><tr><td>Số quy tròn</td><td>Số thu được sau khi thực hiện làm tròn số</td></tr><tr><td>Số trung bình</td><td>Trung bình cộng của mẫu số liệu</td></tr><tr><td>Trung vị</td><td>Số chia đối mẫu số liệu được sắp xếp theo thứ tự từ nhỏ đến lớn</td></tr><tr><td>Tứ phân vị</td><td>Các số chia mẫu số liệu được sắp xếp theo thứ tự từ nhỏ đến lớn thành 4 phần, mỗi phần chứa 25% giá trị</td></tr></tbody></table>"
+  },
+  {
+    "bbox": [
+      1469,
+      2152,
+      1519,
+      2184
+    ],
+    "category": "Page-footer",
+    "text": "103"
+  }
+]

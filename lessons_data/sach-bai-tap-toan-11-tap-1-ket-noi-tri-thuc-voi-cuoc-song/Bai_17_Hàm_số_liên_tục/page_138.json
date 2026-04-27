@@ -1,0 +1,132 @@
+[
+  {
+    "bbox": [
+      105,
+      149,
+      715,
+      326
+    ],
+    "category": "List-item",
+    "text": "4.25. (H.4.52) a) Miets phẳng (SAB) chứa đường thẳng SB song song với (P) nên giao tuyến của hai mặt phẳng đó song song với SB, suy ra $EM // SB$. Tương tự có $EN // SD$."
+  },
+  {
+    "bbox": [
+      144,
+      330,
+      715,
+      712
+    ],
+    "category": "Text",
+    "text": "b) Gọi F, G lần lượt là giao điểm của đường thẳng MN và hai đường thẳng BC, CD. Trong mặt phẳng (SBC), vẽ đường thẳng qua F và song song với SB thì đường thẳng đó là giao tuyến của mặt phẳng (P) và mặt phẳng (SBC). Trong mặt phẳng (SCD), vẽ đường thẳng qua G và song song với SD thì đường thẳng đó là giao tuyến của mặt phẳng (P) và mặt phẳng (SCD)."
+  },
+  {
+    "bbox": [
+      739,
+      142,
+      1241,
+      574
+    ],
+    "category": "Picture",
+    "text": ""
+  },
+  {
+    "bbox": [
+      912,
+      581,
+      1051,
+      613
+    ],
+    "category": "Caption",
+    "text": "Hình 4.52"
+  },
+  {
+    "bbox": [
+      103,
+      725,
+      727,
+      1066
+    ],
+    "category": "List-item",
+    "text": "4.26. (H.4.53) a) Miets phẳng (SAC) chứa đường thẳng SC song song với mặt phẳng (P) nên giao tuyến của hai mặt phẳng (SAC) và (P) song song với SC. Do đó, trong mặt phẳng (SAC), vẽ đường thẳng $EF // SC$ ($F \\in AC$) thì $EF$ là giao tuyến của hai mặt phẳng (P) và (SAC). Điểm F là điểm chung của mặt phẳng (P) và mặt phẳng (ABCD)."
+  },
+  {
+    "bbox": [
+      141,
+      1069,
+      727,
+      1222
+    ],
+    "category": "Text",
+    "text": "b) Trong mặt phẳng (ABCD), vẽ đường thẳng MN qua F và song song với AB ($M \\in AD, N \\in BC$) thì MN là giao tuyến của (P) và mặt phẳng (ABCD)."
+  },
+  {
+    "bbox": [
+      141,
+      1227,
+      727,
+      1416
+    ],
+    "category": "Text",
+    "text": "c) Trong mặt phẳng (SAB), vẽ đường thẳng $EG // AB$ ($G \\in SB$) thì $EG$ là giao tuyến của hai mặt phẳng (P) và (SAB). Các giao tuyến của (P) và các mặt của hình chóp là $EG, MN, EM, GN$."
+  },
+  {
+    "bbox": [
+      767,
+      717,
+      1226,
+      1172
+    ],
+    "category": "Picture",
+    "text": ""
+  },
+  {
+    "bbox": [
+      927,
+      1187,
+      1065,
+      1219
+    ],
+    "category": "Caption",
+    "text": "Hình 4.53"
+  },
+  {
+    "bbox": [
+      103,
+      1433,
+      727,
+      1732
+    ],
+    "category": "List-item",
+    "text": "4.27. (H.4.54) Gọi (P) là mặt tường và (Q) là mặt bảng. Gọi a là mép dưới của bảng và b là mép trên thì b nằm trong (P). Vì bảng có dạng hình chữ nhật nên $a // b$, do đó $a // (P)$, tức là mép dưới của bảng song song với mặt tường. giải thích tương tự suy ra mép trên của bảng song song với mặt đất."
+  },
+  {
+    "bbox": [
+      791,
+      1269,
+      1101,
+      1667
+    ],
+    "category": "Picture",
+    "text": ""
+  },
+  {
+    "bbox": [
+      938,
+      1674,
+      1077,
+      1706
+    ],
+    "category": "Caption",
+    "text": "Hình 4.54"
+  },
+  {
+    "bbox": [
+      1193,
+      1823,
+      1241,
+      1850
+    ],
+    "category": "Page-footer",
+    "text": "137"
+  }
+]

@@ -1,0 +1,162 @@
+[
+  {
+    "bbox": [
+      158,
+      179,
+      1494,
+      319
+    ],
+    "category": "Page-header",
+    "text": "LỜI GIẢI – HƯỚNG DÃN – ĐÁP SỐ"
+  },
+  {
+    "bbox": [
+      576,
+      408,
+      1489,
+      589
+    ],
+    "category": "Page-header",
+    "text": "CHƯƠNG VI – HÀM SỐ, ĐỒ THỊ VÀ ỨNG DỤNG"
+  },
+  {
+    "bbox": [
+      207,
+      694,
+      742,
+      762
+    ],
+    "category": "Section-header",
+    "text": "BÀI 15. HÀM SỐ"
+  },
+  {
+    "bbox": [
+      164,
+      826,
+      1138,
+      875
+    ],
+    "category": "List-item",
+    "text": "6.1. Trong các trường hợp $a, b, d$ thì $y$ là một hàm số của $x$."
+  },
+  {
+    "bbox": [
+      164,
+      915,
+      1487,
+      1017
+    ],
+    "category": "List-item",
+    "text": "6.2. a) $D = \\mathbb{R} \\setminus \\{2\\}$; b) $D = \\mathbb{R} \\setminus \\{1; 2\\}$; c) $D = \\left[\\frac{3}{2}; +\\infty\\right)$; d) $D = (-\\infty; 4)$."
+  },
+  {
+    "bbox": [
+      164,
+      1057,
+      1308,
+      1169
+    ],
+    "category": "List-item",
+    "text": "6.3. a) Có. Tập xác định của hàm số là $D = \\{-5; -3; -1; 0; 1; 2; 5; 8; 9\\}$. Tập giá trị của hàm số là $\\{-6; -8; -4; 1; 3; 2; 3; 12; 15\\}$."
+  },
+  {
+    "bbox": [
+      230,
+      1184,
+      1321,
+      1230
+    ],
+    "category": "List-item",
+    "text": "b) Không. Vì tại $x = 6$ ta xác định được hai giá trị của $y$ là 20 và 24."
+  },
+  {
+    "bbox": [
+      164,
+      1262,
+      1489,
+      1357
+    ],
+    "category": "List-item",
+    "text": "6.4. Trong Hình 6.6 và Hình 6.7, ta thấy rằng mỗi giá trị của $x$ cho hai giá trị của $y$ nên Hình 6.6 và Hình 6.7 không phải là đồ thị của hàm số."
+  },
+  {
+    "bbox": [
+      230,
+      1378,
+      1489,
+      1519
+    ],
+    "category": "Text",
+    "text": "Trong Hình 6.8, với mỗi giá trị của $x$ chỉ có duy nhất giá trị tương ứng của $y$ nên Hình 6.8 là đồ thị của hàm số. Tập xác định của hàm số là $D = [-6; 10]$. Tập giá trị của hàm số là $[0; 8]$."
+  },
+  {
+    "bbox": [
+      164,
+      1548,
+      1487,
+      1641
+    ],
+    "category": "List-item",
+    "text": "6.5. a) Đường biểu diễn quăng đường chạy được của mỗi học sinh có là đồ thị hàm số."
+  },
+  {
+    "bbox": [
+      230,
+      1664,
+      1436,
+      1715
+    ],
+    "category": "List-item",
+    "text": "b) Từ đồ thị ta thấy, học sinh A về đích đâu tiên vì thời gian chạy là ít nhất."
+  },
+  {
+    "bbox": [
+      230,
+      1726,
+      1275,
+      1775
+    ],
+    "category": "Text",
+    "text": "Cả ba học sinh đều chạy hết quăng đường 100 m theo quy định."
+  },
+  {
+    "bbox": [
+      164,
+      1808,
+      934,
+      1900
+    ],
+    "category": "List-item",
+    "text": "6.6. a) (H.6.17) Đồ thị của hàm số $y = -\\frac{1}{2}x + 5$:"
+  },
+  {
+    "bbox": [
+      230,
+      1933,
+      679,
+      1982
+    ],
+    "category": "Text",
+    "text": "Tập giá trị của hàm số là $\\mathbb{R}$."
+  },
+  {
+    "bbox": [
+      230,
+      2014,
+      674,
+      2063
+    ],
+    "category": "Text",
+    "text": "Hàm số nghịch biến trên $\\mathbb{R}$."
+  },
+  {
+    "bbox": [
+      164,
+      2157,
+      205,
+      2189
+    ],
+    "category": "Page-footer",
+    "text": "74"
+  }
+]

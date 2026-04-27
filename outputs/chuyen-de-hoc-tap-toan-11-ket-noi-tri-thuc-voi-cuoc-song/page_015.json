@@ -1,0 +1,316 @@
+[
+  {
+    "bbox": [
+      148,
+      191,
+      389,
+      241
+    ],
+    "category": "Section-header",
+    "text": "## 2. TÍNH CHẤT"
+  },
+  {
+    "bbox": [
+      106,
+      261,
+      148,
+      304
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      148,
+      261,
+      1030,
+      306
+    ],
+    "category": "Text",
+    "text": "HĐ 2. Cho phép đối xứng trục $d$ biến $M$ thành $M'$, $N$ thành $N'$."
+  },
+  {
+    "bbox": [
+      148,
+      322,
+      1030,
+      365
+    ],
+    "category": "Text",
+    "text": "Xét hệ trục toạ độ Oxy sao cho trục Oy trùng với $d$ (H.1.16a)."
+  },
+  {
+    "bbox": [
+      148,
+      365,
+      952,
+      413
+    ],
+    "category": "Text",
+    "text": "Giả sử $M$ có toạ độ là $(x_1; y_1)$, $N$ có toạ độ là $(x_2; y_2)$."
+  },
+  {
+    "bbox": [
+      148,
+      422,
+      646,
+      467
+    ],
+    "category": "Text",
+    "text": "a) Hãy cho biết toạ độ của $M'$, $N'$."
+  },
+  {
+    "bbox": [
+      148,
+      480,
+      1009,
+      528
+    ],
+    "category": "Text",
+    "text": "b) Tính $MN^2, M'N'^2$ theo toạ độ của các điểm tương ứng."
+  },
+  {
+    "bbox": [
+      148,
+      541,
+      807,
+      588
+    ],
+    "category": "Text",
+    "text": "c) So sánh độ dài các đoạn thẳng $MN, M'N'$."
+  },
+  {
+    "bbox": [
+      1054,
+      112,
+      1530,
+      484
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      1110,
+      520,
+      1403,
+      729
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      1233,
+      744,
+      1356,
+      775
+    ],
+    "category": "Caption",
+    "text": "Hình 1.16"
+  },
+  {
+    "bbox": [
+      170,
+      650,
+      1010,
+      695
+    ],
+    "category": "Text",
+    "text": "Phép đối xứng trục bảo toàn khoảng cách giữa hai điểm."
+  },
+  {
+    "bbox": [
+      148,
+      731,
+      640,
+      773
+    ],
+    "category": "Text",
+    "text": "Từ tính chất trên, ta có thể rút ra:"
+  },
+  {
+    "bbox": [
+      170,
+      807,
+      535,
+      852
+    ],
+    "category": "Text",
+    "text": "Phép đối xứng trục biến:"
+  },
+  {
+    "bbox": [
+      170,
+      859,
+      796,
+      903
+    ],
+    "category": "List-item",
+    "text": "- Doạn thẳng thành đoạn thẳng bằng nó;"
+  },
+  {
+    "bbox": [
+      170,
+      910,
+      713,
+      955
+    ],
+    "category": "List-item",
+    "text": "- Tam giác thành tam giác bằng nó;"
+  },
+  {
+    "bbox": [
+      170,
+      964,
+      1306,
+      1007
+    ],
+    "category": "List-item",
+    "text": "- Đường tròn thành đường tròn có cùng bán kính và có tâm là ảnh của tâm;"
+  },
+  {
+    "bbox": [
+      170,
+      1012,
+      1478,
+      1058
+    ],
+    "category": "List-item",
+    "text": "- Ba điểm thẳng hàng thành ba điểm thẳng hàng và không làm thay đổi thứ tự ba điểm đó;"
+  },
+  {
+    "bbox": [
+      170,
+      1068,
+      407,
+      1105
+    ],
+    "category": "List-item",
+    "text": "- Tia thành tia;"
+  },
+  {
+    "bbox": [
+      170,
+      1116,
+      569,
+      1160
+    ],
+    "category": "List-item",
+    "text": "- Góc thành góc bằng nó;"
+  },
+  {
+    "bbox": [
+      170,
+      1167,
+      713,
+      1211
+    ],
+    "category": "List-item",
+    "text": "- Đường thẳng thành đường thẳng."
+  },
+  {
+    "bbox": [
+      398,
+      1245,
+      1239,
+      1679
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      412,
+      1608,
+      537,
+      1638
+    ],
+    "category": "Caption",
+    "text": "Hình 1.17"
+  },
+  {
+    "bbox": [
+      106,
+      1697,
+      148,
+      1740
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      148,
+      1697,
+      932,
+      1740
+    ],
+    "category": "Text",
+    "text": "Ví dụ 2. Trong mặt phẳng toạ độ Oxy, cho đường tròn"
+  },
+  {
+    "bbox": [
+      618,
+      1753,
+      1069,
+      1799
+    ],
+    "category": "Formula",
+    "text": "$$\n(C): x^2 + y^2 - 6x - 10y - 2 = 0.\n$$"
+  },
+  {
+    "bbox": [
+      148,
+      1823,
+      1492,
+      1869
+    ],
+    "category": "Text",
+    "text": "Viết phương trình đường tròn $(C')$ là ảnh của $(C)$ qua phép đối xứng trục $\\Delta: x + 2y - 3 = 0$."
+  },
+  {
+    "bbox": [
+      148,
+      1886,
+      217,
+      1922
+    ],
+    "category": "Text",
+    "text": "Giải"
+  },
+  {
+    "bbox": [
+      148,
+      1940,
+      1499,
+      2073
+    ],
+    "category": "Text",
+    "text": "Ta có $(C): (x - 3)^2 + (y - 5)^2 = 6^2$, nên $(C)$ có tâm $A(3; 5)$ và bán kính $R = 6$. Đường tròn ảnh $(C')$ có bán kính $R' = R = 6$ và có tâm $A'$ đối xứng với $A$ qua $\\Delta$. Tương tự Ví dụ 1, ta tính được toạ độ của $A'$ là $(-1; -3)$. vậy $(C')$ có phương trình là $(x + 1)^2 + (y + 3)^2 = 6^2$."
+  },
+  {
+    "bbox": [
+      106,
+      2090,
+      148,
+      2133
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      148,
+      2090,
+      1499,
+      2172
+    ],
+    "category": "Text",
+    "text": "L induy tập 2. Trong mặt phẳng toạ độ Oxy, cho đường thẳng $d: 3x - y - 1 = 0$. Viết phương trình đường thẳng $d'$ là ảnh của đường thẳng $d$ qua phép đối xứng trục Ox."
+  },
+  {
+    "bbox": [
+      96,
+      2205,
+      135,
+      2240
+    ],
+    "category": "Page-footer",
+    "text": "14"
+  }
+]

@@ -1,0 +1,221 @@
+[
+  {
+    "bbox": [
+      107,
+      168,
+      1037,
+      701
+    ],
+    "category": "List-item",
+    "text": "Luyên tập 2. Anh An chèo truyền từ điểm A trên bờ một con sport thẳng rộng 3 km và muốn đến điểm B ở bờ đối diện cách 8 km về phía hạ lưu càng nhanh càng tốt (H.1.35). Anh An có thể chèo truyền trực tiếp qua sport đến điểm C rồi chạy bộ đến B, hoặc anh có thể chèo truyền thẳng đến B, hoặc anh cũng có thể chèo truyền đến một điểm D nào đó giữa C và B rồi chạy bộ đến B. Nếu vận tốc chèo truyền là 6 km/h và vận tốc chạy bộ là 8 km/h thì anh An phải chèo truyền sang bờ ở điểm nào để đến được B càng sớm càng tốt? (Giả sử rằng vận tốc của nước là không đáng kể so với vận tốc chèo truyền của anh An)."
+  },
+  {
+    "bbox": [
+      1174,
+      157,
+      1403,
+      610
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      1201,
+      641,
+      1338,
+      672
+    ],
+    "category": "Caption",
+    "text": "Hình 1.35"
+  },
+  {
+    "bbox": [
+      150,
+      738,
+      1499,
+      832
+    ],
+    "category": "Text",
+    "text": "Nhắc lại rằng nếu $C(x)$ là hàm chi phí, tức là chi phí sản xuất $x$ đơn vị của một sản phẩm nào đó, thì chi phí biên là tốc độ thay đổi của $C$ đối với $x$, tức là đạo hàm $C'(x)$."
+  },
+  {
+    "bbox": [
+      150,
+      852,
+      1499,
+      994
+    ],
+    "category": "Text",
+    "text": "Gọi $p(x)$ là giá bán mỗi đơn vị mà công ty có thể tính nếu bán $x$ đơn vị. Khi đó, $p$ được gọi là hàm cầu (hay hàm giá) và chúng ta mong đó là một hàm giảm của $x$. Nếu $x$ đơn vị được bán và giá mỗi đơn vị là $p(x)$ thì tổng doanh thu là"
+  },
+  {
+    "bbox": [
+      720,
+      1007,
+      927,
+      1046
+    ],
+    "category": "Formula",
+    "text": "$$ R(x) = x \\cdot p(x) $$"
+  },
+  {
+    "bbox": [
+      150,
+      1071,
+      1499,
+      1161
+    ],
+    "category": "Text",
+    "text": "và $R(x)$ được gọi là hàm doanh thu. Đạo hàm $R'(x)$ của hàm doanh thu được gọi là hàm doanh thu biên và là tốc độ thay đổi của doanh thu đối với số lượng đơn vị sản phẩm bán ra."
+  },
+  {
+    "bbox": [
+      150,
+      1183,
+      809,
+      1226
+    ],
+    "category": "Text",
+    "text": "Nếu $x$ đơn vị được bán, thì tổng lợi nhuận là"
+  },
+  {
+    "bbox": [
+      693,
+      1244,
+      955,
+      1283
+    ],
+    "category": "Formula",
+    "text": "$$ P(x) = R(x) - C(x) $$"
+  },
+  {
+    "bbox": [
+      150,
+      1300,
+      1497,
+      1341
+    ],
+    "category": "Text",
+    "text": "và $P(x)$ được gọi là hàm lợi nhuận. Hàm lợi nhuận biên là đạo hàm $P'(x)$ của hàm lợi nhuận."
+  },
+  {
+    "bbox": [
+      107,
+      1363,
+      837,
+      1408
+    ],
+    "category": "List-item",
+    "text": "Ví dụ 6."
+  },
+  {
+    "bbox": [
+      150,
+      1425,
+      218,
+      1459
+    ],
+    "category": "Text",
+    "text": ""
+  },
+  {
+    "bbox": [
+      150,
+      1486,
+      1499,
+      1630
+    ],
+    "category": "Text",
+    "text": "Gọi $p$ (nghìn đồng) là giá của mỗi vé; $x$ là số khán giả mua vé. Ta cần xác định hàm cầu $p = p(x)$. Theo giả thiết, tốc độ thay đổi của $x$ tỉ lệ với tốc độ thay đổi của $p$ nên hàm số $p = p(x)$ là hàm số bậc nhất."
+  },
+  {
+    "bbox": [
+      150,
+      1655,
+      1497,
+      1701
+    ],
+    "category": "Text",
+    "text": "Giá vé $p_1 = 100$ ứng với $x_1 = 27\\,000$ và giá vé $p_2 = 90$ ứng với $x_2 = 27\\,000 + 3\\,000 = 30\\,000$."
+  },
+  {
+    "bbox": [
+      150,
+      1718,
+      1497,
+      1763
+    ],
+    "category": "Text",
+    "text": "Do đó, phương trình đường thẳng $p = ax + b$ đi qua hai điểm $(27\\,000; 100)$ và $(30\\,000; 90)$"
+  },
+  {
+    "bbox": [
+      150,
+      1772,
+      1265,
+      1856
+    ],
+    "category": "Text",
+    "text": "là $p - 100 = \\frac{100 - 90}{27\\,000 - 30\\,000}(x - 27\\,000)$, hay $p - 100 = -\\frac{1}{300}(x - 27\\,000)$,"
+  },
+  {
+    "bbox": [
+      150,
+      1878,
+      540,
+      1918
+    ],
+    "category": "Text",
+    "text": "tức là $x = -300p + 57\\,000$."
+  },
+  {
+    "bbox": [
+      150,
+      1943,
+      630,
+      1979
+    ],
+    "category": "Text",
+    "text": "Hàm doanh thu từ tiền bán vé là"
+  },
+  {
+    "bbox": [
+      438,
+      2003,
+      1210,
+      2048
+    ],
+    "category": "Formula",
+    "text": "$$ R(p) = px = p(-300p + 57\\,000) = -300p^2 + 57\\,000p. $$"
+  },
+  {
+    "bbox": [
+      150,
+      2077,
+      875,
+      2121
+    ],
+    "category": "Text",
+    "text": "Ta cần tìm $p$ sao cho $R$ đạt giá trị lớn nhất. Ta có:"
+  },
+  {
+    "bbox": [
+      503,
+      2138,
+      1142,
+      2179
+    ],
+    "category": "Formula",
+    "text": "$$ R'(p) = -600p + 57\\,000; R'(p) = 0 \\Leftrightarrow p = 95. $$"
+  },
+  {
+    "bbox": [
+      95,
+      2212,
+      134,
+      2243
+    ],
+    "category": "Page-footer",
+    "text": "38"
+  }
+]

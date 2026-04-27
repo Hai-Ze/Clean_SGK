@@ -1,0 +1,252 @@
+[
+  {
+    "bbox": [
+      166,
+      176,
+      1510,
+      325
+    ],
+    "category": "List-item",
+    "text": "4.6. Trên biển Đông, một tàu chuyển động đều từ vị trí A theo hướng $N20^\\circ E$ với vận tốc 20 km/h. Sau 2 giờ, tàu đến được vị trí B. Hỏi A cách B bao nhiêu kilômét và về hướng nào so với B?"
+  },
+  {
+    "bbox": [
+      784,
+      435,
+      894,
+      485
+    ],
+    "category": "Section-header",
+    "text": "BÀI 8"
+  },
+  {
+    "bbox": [
+      418,
+      526,
+      1256,
+      598
+    ],
+    "category": "Section-header",
+    "text": "TỔNG VÀ HIỆU CỦA HAI VECTƠ"
+  },
+  {
+    "bbox": [
+      166,
+      648,
+      597,
+      695
+    ],
+    "category": "Section-header",
+    "text": "A – Kiến thức cần nhớ"
+  },
+  {
+    "bbox": [
+      166,
+      722,
+      391,
+      766
+    ],
+    "category": "Section-header",
+    "text": "1. Vectơ đối"
+  },
+  {
+    "bbox": [
+      214,
+      781,
+      1508,
+      889
+    ],
+    "category": "Text",
+    "text": "Vectơ đối của vectơ $\\vec{a}$, kí hiệu $-\\vec{a}$, là vectơ contr向量 và cùng độ dài với vectơ $\\vec{a}$."
+  },
+  {
+    "bbox": [
+      166,
+      917,
+      699,
+      966
+    ],
+    "category": "Section-header",
+    "text": "2. Quy tắc cộng, trừ hai vectơ"
+  },
+  {
+    "bbox": [
+      214,
+      974,
+      1166,
+      1025
+    ],
+    "category": "Text",
+    "text": "- Quy tắc ba điểm (hay còn được gọi là quy tắc tam giác):"
+  },
+  {
+    "bbox": [
+      214,
+      1035,
+      757,
+      1082
+    ],
+    "category": "Text",
+    "text": "Với ba điểm bất kí A, B, C, ta có:"
+  },
+  {
+    "bbox": [
+      521,
+      1097,
+      790,
+      1149
+    ],
+    "category": "Formula",
+    "text": "$$\n\\overrightarrow{AB} + \\overrightarrow{BC} = \\overrightarrow{AC};\n$$"
+  },
+  {
+    "bbox": [
+      897,
+      1097,
+      1155,
+      1149
+    ],
+    "category": "Formula",
+    "text": "$$\n\\overrightarrow{AC} - \\overrightarrow{AB} = \\overrightarrow{BC}.\n$$"
+  },
+  {
+    "bbox": [
+      214,
+      1172,
+      1457,
+      1227
+    ],
+    "category": "Text",
+    "text": "- Quy tắc hình bình hành: Nếu $ABCD$ là hình bình hành thì $\\overrightarrow{AB} + \\overrightarrow{AD} = \\overrightarrow{AC}$."
+  },
+  {
+    "bbox": [
+      166,
+      1255,
+      379,
+      1299
+    ],
+    "category": "Section-header",
+    "text": "3. Tính chất"
+  },
+  {
+    "bbox": [
+      214,
+      1314,
+      1198,
+      1371
+    ],
+    "category": "Text",
+    "text": "- Tính chất giao hoán của phép cộng: $\\vec{a} + \\vec{b} = \\vec{b} + \\vec{a}, \\forall \\vec{a}, \\vec{b}$."
+  },
+  {
+    "bbox": [
+      214,
+      1390,
+      1371,
+      1447
+    ],
+    "category": "Text",
+    "text": "- Tính chất kết hợp của phép cộng: $(\\vec{a} + \\vec{b}) + \\vec{c} = \\vec{a} + (\\vec{b} + \\vec{c}), \\forall \\vec{a}, \\vec{b}, \\vec{c}$."
+  },
+  {
+    "bbox": [
+      214,
+      1466,
+      1009,
+      1518
+    ],
+    "category": "Text",
+    "text": "- Tính chất của vectơ $\\vec{0}$: $\\vec{a} + \\vec{0} = \\vec{0} + \\vec{a} = \\vec{a}, \\forall \\vec{a}$."
+  },
+  {
+    "bbox": [
+      214,
+      1543,
+      932,
+      1596
+    ],
+    "category": "Text",
+    "text": "- Tính chất của vectơ đối: $\\vec{a} + (-\\vec{a}) = \\vec{0}, \\forall \\vec{a}$."
+  },
+  {
+    "bbox": [
+      166,
+      1632,
+      1307,
+      1682
+    ],
+    "category": "Section-header",
+    "text": "4. Dấu hiệu nhận biết trung điểm đoạn thẳng, trọng tâm tam giác"
+  },
+  {
+    "bbox": [
+      214,
+      1692,
+      1225,
+      1747
+    ],
+    "category": "Text",
+    "text": "- $M$ là trung điểm đoạn thẳng $AB$ khi và chỉ khi $\\overrightarrow{MA} + \\overrightarrow{MB} = \\vec{0}$."
+  },
+  {
+    "bbox": [
+      214,
+      1758,
+      1276,
+      1815
+    ],
+    "category": "Text",
+    "text": "- $G$ là trọng tâm tam giác $ABC$ khi và chỉ khi $\\overrightarrow{GA} + \\overrightarrow{GB} + \\overrightarrow{GC} = \\vec{0}$."
+  },
+  {
+    "bbox": [
+      166,
+      1864,
+      343,
+      1914
+    ],
+    "category": "Section-header",
+    "text": "B – Ví dụ"
+  },
+  {
+    "bbox": [
+      166,
+      1931,
+      1126,
+      1984
+    ],
+    "category": "Text",
+    "text": "Ví dụ 1. Cho hình chữ nhật $ABCD$ với $AB = a, AD = a\\sqrt{2}$."
+  },
+  {
+    "bbox": [
+      166,
+      2005,
+      837,
+      2058
+    ],
+    "category": "Text",
+    "text": "a) Tính độ dài của vectơ $\\overrightarrow{DC} + \\overrightarrow{BD} + \\overrightarrow{AB}$."
+  },
+  {
+    "bbox": [
+      166,
+      2071,
+      1002,
+      2126
+    ],
+    "category": "Text",
+    "text": "b) Xác định điểm $M$ sao cho $\\overrightarrow{DC} + \\overrightarrow{BD} + \\overrightarrow{AB} = \\overrightarrow{BM}$."
+  },
+  {
+    "bbox": [
+      166,
+      2197,
+      209,
+      2230
+    ],
+    "category": "Page-footer",
+    "text": "48"
+  }
+]

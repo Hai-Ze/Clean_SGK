@@ -1,0 +1,172 @@
+[
+  {
+    "bbox": [
+      532,
+      223,
+      1115,
+      755
+    ],
+    "category": "Picture",
+    "text": ""
+  },
+  {
+    "bbox": [
+      765,
+      787,
+      886,
+      819
+    ],
+    "category": "Caption",
+    "text": "Hình 1.2"
+  },
+  {
+    "bbox": [
+      168,
+      918,
+      1479,
+      1044
+    ],
+    "category": "Text",
+    "text": "Với mỗi hình $\\mathcal{H}$, ta gọi hình $\\mathcal{H}'$ gồm các điểm $M' = f(M)$, trong đó $M \\in \\mathcal{H}$, là ảnh của hình $\\mathcal{H}$ qua phép biến hình $f$, và viết $\\mathcal{H}' = f(\\mathcal{H})$. Khi đó, ta cũng nói $f$ biến hình $\\mathcal{H}$ thành hình $\\mathcal{H}'$."
+  },
+  {
+    "bbox": [
+      106,
+      1110,
+      1498,
+      1198
+    ],
+    "category": "Text",
+    "text": "Ví dụ 2. Trên mặt phẳng toạ độ Oxy, với mỗi số dương $k$ khác 1 cho trước, xét phép biến hình $f$ biến mỗi điểm $M(x; y)$ thành điểm $M'(x; ky)$."
+  },
+  {
+    "bbox": [
+      150,
+      1211,
+      846,
+      1257
+    ],
+    "category": "Text",
+    "text": "a)úp $N'(u_0; v_0)$ là ảnh của điểm nào?"
+  },
+  {
+    "bbox": [
+      150,
+      1279,
+      1371,
+      1326
+    ],
+    "category": "Text",
+    "text": "b) Chứng minh rằng, phép biến hình $f$ biến đường tròn $(C): x^2 + y^2 = R^2$ thành elip"
+  },
+  {
+    "bbox": [
+      371,
+      1326,
+      665,
+      1414
+    ],
+    "category": "Formula",
+    "text": "$$ (E): \\frac{x^2}{R^2} + \\frac{y^2}{(kR)^2} = 1. $$"
+  },
+  {
+    "bbox": [
+      150,
+      1426,
+      217,
+      1460
+    ],
+    "category": "Section-header",
+    "text": "Giải"
+  },
+  {
+    "bbox": [
+      150,
+      1471,
+      829,
+      1546
+    ],
+    "category": "Text",
+    "text": "a)úp $N'(u_0; v_0)$ là ảnh của điểm $N(u_0; \\frac{v_0}{k})$."
+  },
+  {
+    "bbox": [
+      150,
+      1541,
+      1493,
+      1623
+    ],
+    "category": "Text",
+    "text": "b) Lấy điểm $M(x_0; y_0)$ thuộc đường tròn $(C)$, khi đó $x_0^2 + y_0^2 = R^2$ và $M$ có ảnh là $M'(x_0; ky_0)$ Ta có"
+  },
+  {
+    "bbox": [
+      553,
+      1630,
+      1089,
+      1721
+    ],
+    "category": "Formula",
+    "text": "$$ \\frac{x_0^2}{R^2} + \\frac{y_0^2}{R^2} = 1, \\text{ hay là } \\frac{x_0^2}{R^2} + \\frac{(ky_0)^2}{(kR)^2} = 1. $$"
+  },
+  {
+    "bbox": [
+      150,
+      1726,
+      1192,
+      1817
+    ],
+    "category": "Text",
+    "text": "Như vậy, $M'(x_0; ky_0)$ thoả mãn phương trình elip $(E): \\frac{x^2}{R^2} + \\frac{y^2}{(kR)^2} = 1$."
+  },
+  {
+    "bbox": [
+      150,
+      1824,
+      1195,
+      1870
+    ],
+    "category": "Text",
+    "text": "Vậy, nếu điểm $M$ thuộc đường tròn $(C)$ thì ảnh $M'$ của nó thuộc elip $(E)$."
+  },
+  {
+    "bbox": [
+      150,
+      1867,
+      884,
+      1964
+    ],
+    "category": "Text",
+    "text": "Ta lại có, nếu $\\frac{u_0^2}{R^2} + \\frac{v_0^2}{(kR)^2} = 1$ thì $u_0^2 + (\\frac{v_0}{k})^2 = R^2$."
+  },
+  {
+    "bbox": [
+      150,
+      1976,
+      1495,
+      2051
+    ],
+    "category": "Text",
+    "text": "Do đó, mỗi điểm $N'(u_0; v_0)$ thuộc elip $(E)$ đều là ảnh của điểm $N(u_0; \\frac{v_0}{k})$ thuộc đường tròn $(C)$."
+  },
+  {
+    "bbox": [
+      150,
+      2047,
+      746,
+      2092
+    ],
+    "category": "Text",
+    "text": "Vậy $f$ biến đường tròn $(C)$ thành elip $(E)$."
+  },
+  {
+    "bbox": [
+      1518,
+      2205,
+      1541,
+      2239
+    ],
+    "category": "Page-footer",
+    "text": "7"
+  }
+]

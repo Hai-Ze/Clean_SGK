@@ -1,0 +1,272 @@
+[
+  {
+    "bbox": [
+      113,
+      184,
+      623,
+      228
+    ],
+    "category": "Section-header",
+    "text": "## H01. Diện tích của hình thang"
+  },
+  {
+    "bbox": [
+      154,
+      243,
+      1022,
+      373
+    ],
+    "category": "Text",
+    "text": "Kí hiệu $T$ là hình thang vuông giới hạn bởi đường thẳng $y = x + 1$, trục hoành và hai đường thẳng $x = 1, x = t$ ($1 \\le t \\le 4$) (H.4.3)."
+  },
+  {
+    "bbox": [
+      154,
+      391,
+      659,
+      431
+    ],
+    "category": "List-item",
+    "text": "a) Tính diện tích $S$ của $T$ khi $t = 4$."
+  },
+  {
+    "bbox": [
+      154,
+      449,
+      751,
+      497
+    ],
+    "category": "List-item",
+    "text": "b) Tính diện tích $S(t)$ của $T$ khi $t \\in [1; 4]$."
+  },
+  {
+    "bbox": [
+      154,
+      508,
+      1022,
+      599
+    ],
+    "category": "List-item",
+    "text": "c) Chứng minh rằng $S(t)$ là một nguyên hàm của hàm số $f(t) = t + 1, t \\in [1; 4]$ và diện tích $S = S(4) - S(1)$."
+  },
+  {
+    "bbox": [
+      1110,
+      192,
+      1537,
+      551
+    ],
+    "category": "Picture",
+    "text": ""
+  },
+  {
+    "bbox": [
+      1253,
+      576,
+      1371,
+      608
+    ],
+    "category": "Caption",
+    "text": "Hình 4.3"
+  },
+  {
+    "bbox": [
+      96,
+      662,
+      695,
+      706
+    ],
+    "category": "Section-header",
+    "text": "## H02. Diện tích của hình thang cong"
+  },
+  {
+    "bbox": [
+      150,
+      741,
+      1489,
+      786
+    ],
+    "category": "Text",
+    "text": "Xét hình thang cong giới hạn bởi đồ thị $y = x^2$, trục hoành và hai đường thẳng $x = 1, x = 2$."
+  },
+  {
+    "bbox": [
+      150,
+      802,
+      889,
+      845
+    ],
+    "category": "Text",
+    "text": "Ta muốn tính diện tích $S$ của hình thang cong này."
+  },
+  {
+    "bbox": [
+      150,
+      869,
+      1072,
+      999
+    ],
+    "category": "List-item",
+    "text": "a) Với mỗi $x \\in [1; 2]$, gọi $S(x)$ là diện tích phần hình thang cong đã cho nằm giữa hai đường thẳng vuông góc với trục Ox tại điểm có hoành độ bằng 1 và $x$ (H.4.5)."
+  },
+  {
+    "bbox": [
+      193,
+      1025,
+      1072,
+      1152
+    ],
+    "category": "Text",
+    "text": "Cho $h > 0$ sao cho $x + h < 2$. So sánh hiệu $S(x + h) - S(x)$ với diện tích hai hình chữ nhật $MNPQ$ và $MNEF$ (H.4.6). Từ đó suy ra"
+  },
+  {
+    "bbox": [
+      369,
+      1154,
+      889,
+      1241
+    ],
+    "category": "Formula",
+    "text": "$$ 0 \\le \\frac{S(x+h) - S(x)}{h} - x^2 \\le 2xh + h^2. $$"
+  },
+  {
+    "bbox": [
+      150,
+      1245,
+      1072,
+      1331
+    ],
+    "category": "List-item",
+    "text": "b) Cho $h < 0$ sao cho $x + h > 1$. Tương tự phần a, đánh giá hiệu $S(x) - S(x + h)$ và từ đó suy ra"
+  },
+  {
+    "bbox": [
+      369,
+      1333,
+      889,
+      1419
+    ],
+    "category": "Formula",
+    "text": "$$ 2xh + h^2 \\le \\frac{S(x+h) - S(x)}{h} - x^2 \\le 0. $$"
+  },
+  {
+    "bbox": [
+      150,
+      1441,
+      1031,
+      1486
+    ],
+    "category": "List-item",
+    "text": "c) Từ kết quả phần a và phần b, suy ra với mọi $h \\ne 0$, ta có"
+  },
+  {
+    "bbox": [
+      381,
+      1486,
+      879,
+      1587
+    ],
+    "category": "Formula",
+    "text": "$$ \\left| \\frac{S(x+h) - S(x)}{h} - x^2 \\right| \\le 2x|h| + h^2. $$"
+  },
+  {
+    "bbox": [
+      193,
+      1605,
+      783,
+      1652
+    ],
+    "category": "Text",
+    "text": "Từ đó chứng minh $S'(x) = x^2, x \\in (1; 2)$."
+  },
+  {
+    "bbox": [
+      193,
+      1673,
+      1064,
+      1763
+    ],
+    "category": "Text",
+    "text": "Người ta chứng minh được $S'(1) = 1, S'(2) = 4$, tức là $S(x)$ là một nguyên hàm của $x^2$ trên $[1; 2]$."
+  },
+  {
+    "bbox": [
+      150,
+      1763,
+      1072,
+      1908
+    ],
+    "category": "List-item",
+    "text": "d) Từ kết quả của phần c, ta có $S(x) = \\frac{x^3}{3} + C$. Sử dụng điều này với lưu ý $S(1) = 0$ và diện tích cần tính $S = S(2)$, hãy tính $S$."
+  },
+  {
+    "bbox": [
+      1126,
+      812,
+      1486,
+      1301
+    ],
+    "category": "Picture",
+    "text": ""
+  },
+  {
+    "bbox": [
+      1232,
+      1315,
+      1347,
+      1347
+    ],
+    "category": "Caption",
+    "text": "Hình 4.5"
+  },
+  {
+    "bbox": [
+      1126,
+      1394,
+      1486,
+      1883
+    ],
+    "category": "Picture",
+    "text": ""
+  },
+  {
+    "bbox": [
+      1259,
+      1897,
+      1375,
+      1929
+    ],
+    "category": "Caption",
+    "text": "Hình 4.6"
+  },
+  {
+    "bbox": [
+      193,
+      1937,
+      1493,
+      1986
+    ],
+    "category": "Text",
+    "text": "Gọi $F(x)$ là một nguyên hàm tuỳ ý của $f(x) = x^2$ trên $[1; 2]$. Hãy so sánh $S$ và $F(2) - F(1)$."
+  },
+  {
+    "bbox": [
+      150,
+      2005,
+      403,
+      2048
+    ],
+    "category": "Text",
+    "text": "Tổng quát, ta có:"
+  },
+  {
+    "bbox": [
+      1512,
+      2208,
+      1549,
+      2241
+    ],
+    "category": "Page-footer",
+    "text": "13"
+  }
+]

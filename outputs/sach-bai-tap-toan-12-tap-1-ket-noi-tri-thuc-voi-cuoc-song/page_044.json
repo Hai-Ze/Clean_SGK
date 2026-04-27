@@ -1,0 +1,201 @@
+[
+  {
+    "bbox": [
+      101,
+      144,
+      1528,
+      265
+    ],
+    "category": "List-item",
+    "text": "2.12. Trong không gian, cho hai vecto $\\vec{a}$ và $\\vec{b}$ thoả mãn $|\\vec{a}| = 1$, $|\\vec{b}| = 2$ và $(\\vec{a}, \\vec{b}) = 45^\\circ$. Tính các tích vô hướng sau:"
+  },
+  {
+    "bbox": [
+      154,
+      281,
+      367,
+      353
+    ],
+    "category": "Formula",
+    "text": "a) $(\\vec{a} + \\vec{b})^2$;"
+  },
+  {
+    "bbox": [
+      154,
+      370,
+      501,
+      433
+    ],
+    "category": "Formula",
+    "text": "b) $(\\vec{a} + \\vec{b}) \\cdot (\\vec{a} - \\vec{b})$;"
+  },
+  {
+    "bbox": [
+      154,
+      449,
+      546,
+      512
+    ],
+    "category": "Formula",
+    "text": "c) $(2\\vec{a} - \\vec{b}) \\cdot (\\vec{a} + 3\\vec{b})$."
+  },
+  {
+    "bbox": [
+      109,
+      540,
+      1532,
+      703
+    ],
+    "category": "List-item",
+    "text": "2.13. Cho tử diện $ABCD$. Gọi $M, N, P, Q$ lần lượt là trung điểm của các cạnh $AB, BC, CD, DA$. Gọi $G$ là giao điểm của $MP$ và $NQ$. Chứng minh rằng $\\overline{GA} + \\overline{GB} + \\overline{GC} + \\overline{GD} = \\vec{0}$."
+  },
+  {
+    "bbox": [
+      114,
+      736,
+      1530,
+      837
+    ],
+    "category": "List-item",
+    "text": "2.14. Cho hình lập phương $ABCD.A'B'C'D'$ có độ dài các cạnh bằng $a$. Tính các tích vô hướng sau theo $a$:"
+  },
+  {
+    "bbox": [
+      168,
+      852,
+      397,
+      908
+    ],
+    "category": "Formula",
+    "text": "a) $\\overline{AC} \\cdot \\overline{B'D'}$;"
+  },
+  {
+    "bbox": [
+      168,
+      925,
+      394,
+      981
+    ],
+    "category": "Formula",
+    "text": "b) $\\overline{BD} \\cdot \\overline{B'C'}$;"
+  },
+  {
+    "bbox": [
+      168,
+      998,
+      403,
+      1054
+    ],
+    "category": "Formula",
+    "text": "c) $\\overline{A'B'} \\cdot \\overline{AC'}$."
+  },
+  {
+    "bbox": [
+      119,
+      1087,
+      1528,
+      1208
+    ],
+    "category": "List-item",
+    "text": "2.15. Cho hình chóp $S.ABC$ có $SA = SB = SC$ và $\\overline{ASB} = \\overline{BSC} = \\overline{CSA}$. Chứng minh rằng $\\overline{SA} \\cdot \\overline{BC} = \\overline{SB} \\cdot \\overline{AC} = \\overline{SC} \\cdot \\overline{AB} = 0$."
+  },
+  {
+    "bbox": [
+      761,
+      1331,
+      881,
+      1382
+    ],
+    "category": "Section-header",
+    "text": "BÀI 7"
+  },
+  {
+    "bbox": [
+      337,
+      1420,
+      1306,
+      1488
+    ],
+    "category": "Section-header",
+    "text": "HỆ TRỤC TOẠ ĐỘ TRONG KHÔNG GIAN"
+  },
+  {
+    "bbox": [
+      114,
+      1533,
+      591,
+      1587
+    ],
+    "category": "Section-header",
+    "text": "A. Kiến thức cần nhớ"
+  },
+  {
+    "bbox": [
+      114,
+      1621,
+      923,
+      1849
+    ],
+    "category": "List-item",
+    "text": "1. Trong không gian, ba trục $Ox, Oy, Oz$ đối một vuông góc với nhau tại gốc $O$ của mỗi trục. Gọi $\\vec{i}, \\vec{j}, \\vec{k}$ lần lượt là các vecto đơn vị trên các trục $Ox, Oy, Oz$."
+  },
+  {
+    "bbox": [
+      161,
+      1866,
+      923,
+      1967
+    ],
+    "category": "Text",
+    "text": "- Hệ ba trục như vậy được gọi là hệ (trục) toạ độ $Oxyz$."
+  },
+  {
+    "bbox": [
+      161,
+      1980,
+      747,
+      2034
+    ],
+    "category": "Text",
+    "text": "-业点 $O$ được gọi là gốc toạ độ."
+  },
+  {
+    "bbox": [
+      161,
+      2047,
+      1418,
+      2101
+    ],
+    "category": "Text",
+    "text": "- Các mặt phẳng $(Oxy), (Oyz), (Ozx)$ được gọi là các mặt phẳng toạ độ."
+  },
+  {
+    "bbox": [
+      161,
+      2116,
+      1338,
+      2167
+    ],
+    "category": "Text",
+    "text": "- Không gian với hệ toạ độ $Oxyz$ còn được gọi là không gian $Oxyz$."
+  },
+  {
+    "bbox": [
+      976,
+      1555,
+      1528,
+      2016
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      114,
+      2247,
+      158,
+      2282
+    ],
+    "category": "Page-footer",
+    "text": "46"
+  }
+]

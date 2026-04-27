@@ -1,0 +1,132 @@
+[
+  {
+    "bbox": [
+      115,
+      143,
+      978,
+      186
+    ],
+    "category": "Text",
+    "text": "6.6. Cho $a$ và $b$ là hai số dương, $a \\neq b$. Rút gọn biểu thức sau:"
+  },
+  {
+    "bbox": [
+      408,
+      201,
+      978,
+      350
+    ],
+    "category": "Formula",
+    "text": "$$\nA = \\left[ \\frac{a-b}{\\frac{3}{a^4} + \\frac{1}{a^2}b^4} - \\frac{\\frac{1}{a^2} - \\frac{1}{b^2}}{\\frac{1}{a^4} + \\frac{1}{b^4}} \\right] : \\left( a^{\\frac{1}{4}} - b^{\\frac{1}{4}} \\right).\n$$"
+  },
+  {
+    "bbox": [
+      115,
+      374,
+      1231,
+      570
+    ],
+    "category": "Text",
+    "text": "6.7. Giả sử một lọ nuôi cấy có 100 con vi�u lúc ban đầu và số lượng vi�u tăngup sau mỗi 2 giờ. Khi đó số vijui N sau t (giờ) sẽ là $N = 100 \\cdot 2^{\\frac{t}{2}}$ (con). Hỏi sau $3\\frac{1}{2}$ giờ sẽ có bao nhiêu con vijui?"
+  },
+  {
+    "bbox": [
+      115,
+      593,
+      1231,
+      807
+    ],
+    "category": "Text",
+    "text": "6.8. Chu kì dao động (tính bằng giây) của một con lắc có chiều dài $L$ (tính bằng mét) được cho bởi $T = 2\\pi\\sqrt{\\frac{L}{9,8}}$. Nếu một con lắc có chiều dài 19,6 m, hãy tính chu kì $T$ của con lắc này (làm tròn kết quả đến chữ số thập phân thứ nhất)."
+  },
+  {
+    "bbox": [
+      115,
+      827,
+      1231,
+      981
+    ],
+    "category": "Text",
+    "text": "6.9. Định luật thứ ba của Kepler nói rằng bình phương của chu kì quỹ đạo $p$ (tính bằng năm Trái Đất) của một hành tinh chuyển động xung quanh Miếng Trời (theo quỹ đạo là một đường elip với Miếng Trời nằm ở một tiêu điểm) bằng lập phương của bán trục lớn $d$ (tính bằng đơn vị thiên văn AU)."
+  },
+  {
+    "bbox": [
+      154,
+      992,
+      383,
+      1029
+    ],
+    "category": "Text",
+    "text": "a) Tính $p$ theo $d$."
+  },
+  {
+    "bbox": [
+      154,
+      1037,
+      1231,
+      1155
+    ],
+    "category": "Text",
+    "text": "b) Nếu Sao Thổ có chu kì quỹ đạo là 29,46 năm Trái Đất, hãy tính bán trục lớn quỹ đạo của Sao Thổ đến Miếng Trời (kết quả tính theo đơn vị thiên văn và làm tròn đến hàng phần trăm)."
+  },
+  {
+    "bbox": [
+      115,
+      1172,
+      1231,
+      1349
+    ],
+    "category": "Text",
+    "text": "6.10. Khoảng cách từ một hành tinh đến Miếng Trời có thể xấp xỉ bằng một hàm số của độ dài năm của hành tinh đó. Công thức của hàm số đó là $d = \\sqrt[3]{6t^2}$, trong đó $d$ là khoảng cách từ hành tinh đó đến Miếng Trời (tính bằng triệu dặm) và $t$ là độ dài năm của hành tinh đó (tính bằng số ngày Trái Đất)."
+  },
+  {
+    "bbox": [
+      708,
+      1358,
+      1231,
+      1393
+    ],
+    "category": "Text",
+    "text": "(Theo Algebra 2, NXB MacGraw-Hill, 2008)."
+  },
+  {
+    "bbox": [
+      154,
+      1399,
+      1231,
+      1475
+    ],
+    "category": "Text",
+    "text": "a) Nếu độ dài của một năm trên Sao Hoả là 687 ngày Trái Đất thì khoảng cách từ Sao Hoả đến Miếng Trời là bao nhiêu?"
+  },
+  {
+    "bbox": [
+      154,
+      1487,
+      1231,
+      1566
+    ],
+    "category": "Text",
+    "text": "b) Tính khoảng cách từ Trái Đất đến Miếng Trời (coi một năm trên Trái Đất có 365 ngày)."
+  },
+  {
+    "bbox": [
+      154,
+      1573,
+      1231,
+      1652
+    ],
+    "category": "Text",
+    "text": "(Kết quả của câu a và câu b tính theo đơn vị triệu dặm và làm tròn đến chữ số thập phân thứ hai)."
+  },
+  {
+    "bbox": [
+      1211,
+      1803,
+      1231,
+      1831
+    ],
+    "category": "Page-footer",
+    "text": "7"
+  }
+]

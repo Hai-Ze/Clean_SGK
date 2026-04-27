@@ -1,0 +1,141 @@
+[
+  {
+    "bbox": [
+      120,
+      114,
+      972,
+      282
+    ],
+    "category": "List-item",
+    "text": "4.26. Tính thể tích của vật thể $\\mathcal{B}$, biết đáy của $\\mathcal{B}$ là hình tròn bán kính 2 và các mặt cắt vuông góc với mặt đáy là những hình vuông (H.4.6)."
+  },
+  {
+    "bbox": [
+      1047,
+      54,
+      1428,
+      360
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      1188,
+      370,
+      1312,
+      404
+    ],
+    "category": "Caption",
+    "text": "Hình 4.6"
+  },
+  {
+    "bbox": [
+      128,
+      425,
+      1346,
+      478
+    ],
+    "category": "List-item",
+    "text": "4.27. Hàm cầu và hàm cung của một sản phẩm được mô hình hoá bởi:"
+  },
+  {
+    "bbox": [
+      182,
+      490,
+      1527,
+      660
+    ],
+    "category": "Text",
+    "text": "Hàm cầu: $p = -0,2x + 8$ và hàm cung: $p = 0,1x + 2$, trong đó $x$ là số đơn vị sản phẩm, $p$ là giá của mỗi đơn vị sản phẩm (tính bằng triệu đồng). Tìm thặng dư tiêu dùng và thặng dư sản xuất đối với sản phẩm này."
+  },
+  {
+    "bbox": [
+      138,
+      672,
+      1531,
+      1029
+    ],
+    "category": "List-item",
+    "text": "4.28. Chi phí nhiên liệu dự kiến $C$ (tính bằng triệu đô la mỗi năm) khi sử dụng một loại xe tải của một công ty vận tải từ năm 2020 đến năm 2030 là $C_1 = 5,6 + 2,2t$, $0 \\le t \\le 10$, trong đó $t = 0$ tương ứng với năm 2020. Nếu công ty sử dụng một loại xe tải khác có động cơ hiệu quả hơn thì chi phí nhiên liệu dự kiến sẽ giảm và tuân theo mô hình $C_2 = 4,7 + 2,04t$, $0 \\le t \\le 10$. Công ty có thể tiếtniêm được bao nhiêu khi sử dụng loại xe tải với động cơ hiệu quả hơn?"
+  },
+  {
+    "bbox": [
+      147,
+      1041,
+      1536,
+      1337
+    ],
+    "category": "List-item",
+    "text": "4.29. Doanh thu từ một quy trình sản xuất (tính bằng triệu đô la mỗi năm) được dự kiến sẽ tuân theo mô hình $R = 100 + 0,08t$ trong 10 năm. Trong cùng khoảng thời gian đó, chi phí (tính bằng triệu đô la mỗi năm) được dự kiến sẽ tuân theo mô hình $C = 60 + 0,2t^2$, trong đó $t$ là thời gian (tính bằng năm). Ước tính lợi nhuận trong khoảng thời gian 10 năm."
+  },
+  {
+    "bbox": [
+      150,
+      1349,
+      1540,
+      1454
+    ],
+    "category": "List-item",
+    "text": "4.30. Một trận dịch lây lan đến mức sau khi bùng phát $t$ tuần số người nhiễm bệnh là"
+  },
+  {
+    "bbox": [
+      545,
+      1479,
+      1138,
+      1536
+    ],
+    "category": "Formula",
+    "text": "$$ N_1(t) = 0,1t^2 + 0,5t + 150, 0 \\le t \\le 50. $$"
+  },
+  {
+    "bbox": [
+      198,
+      1558,
+      1551,
+      1721
+    ],
+    "category": "Text",
+    "text": "Hai mương lăm tuần sau khi dịch bệnh bùng phát, một loại vắc xin đã được phát triển và tiêm cho công chúng. Khi đó, số người nhiễm bệnh được điều chỉnh theo mô hình"
+  },
+  {
+    "bbox": [
+      529,
+      1749,
+      1163,
+      1808
+    ],
+    "category": "Formula",
+    "text": "$$ N_2(t) = -0,2t^2 + 6t + 200, 25 \\le t \\le 50. $$"
+  },
+  {
+    "bbox": [
+      198,
+      1830,
+      1557,
+      1953
+    ],
+    "category": "Text",
+    "text": "a) Tìm thời điểm $t$ để sau khi tiêm vắc xin thì dịch bệnh kết thúc, tức là số người nhiễm bệnh $N_2(t) = 0$."
+  },
+  {
+    "bbox": [
+      198,
+      1975,
+      1559,
+      2086
+    ],
+    "category": "Text",
+    "text": "b) Ước tính gần đúng số người mà vắc xin đã ngăn ngùa khỏi dịch bệnh trong thời gian xảy ra dịch bệnh."
+  },
+  {
+    "bbox": [
+      155,
+      2200,
+      195,
+      2235
+    ],
+    "category": "Page-footer",
+    "text": "18"
+  }
+]

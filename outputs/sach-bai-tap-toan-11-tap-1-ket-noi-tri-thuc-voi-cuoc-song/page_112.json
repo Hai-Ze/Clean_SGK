@@ -1,0 +1,172 @@
+[
+  {
+    "bbox": [
+      142,
+      138,
+      695,
+      215
+    ],
+    "category": "Text",
+    "text": "c) Biểu thức $\\frac{1}{\\cos x + \\sin 2x}$ có nghĩa khi"
+  },
+  {
+    "bbox": [
+      148,
+      227,
+      727,
+      311
+    ],
+    "category": "Formula",
+    "text": "$$\n\\cos x + \\sin 2x \\neq 0 \\Leftrightarrow \\cos x \\neq \\cos\\left(2x + \\frac{\\pi}{2}\\right)\n$$"
+  },
+  {
+    "bbox": [
+      409,
+      324,
+      1121,
+      485
+    ],
+    "category": "Formula",
+    "text": "$$\n\\Leftrightarrow \\begin{cases} 2x + \\frac{\\pi}{2} \\neq x + k2\\pi \\\\ 2x + \\frac{\\pi}{2} \\neq -x + k2\\pi \\end{cases} \\Leftrightarrow \\begin{cases} x \\neq -\\frac{\\pi}{2} + k2\\pi \\\\ x \\neq -\\frac{\\pi}{6} + k\\frac{2\\pi}{3} \\end{cases} (k \\in \\mathbb{Z}).\n$$"
+  },
+  {
+    "bbox": [
+      142,
+      495,
+      574,
+      536
+    ],
+    "category": "Text",
+    "text": "Vậy tập xác định của hàm số là"
+  },
+  {
+    "bbox": [
+      427,
+      545,
+      953,
+      626
+    ],
+    "category": "Formula",
+    "text": "$$\nD = \\mathbb{R} \\setminus \\left\\{ -\\frac{\\pi}{2} + k2\\pi, -\\frac{\\pi}{6} + k\\frac{2\\pi}{3} \\mid k \\in \\mathbb{Z} \\right\\}.\n$$"
+  },
+  {
+    "bbox": [
+      142,
+      635,
+      674,
+      677
+    ],
+    "category": "Text",
+    "text": "d) Biểu thức $\\tan x + \\cot x$ có nghĩa khi"
+  },
+  {
+    "bbox": [
+      148,
+      687,
+      1191,
+      773
+    ],
+    "category": "Formula",
+    "text": "$$\n\\begin{cases} \\sin x \\neq 0 \\\\ \\cos x \\neq 0 \\end{cases} \\Leftrightarrow 2\\sin x \\cos x \\neq 0 \\Leftrightarrow \\sin 2x \\neq 0 \\Leftrightarrow 2x \\neq k\\pi \\Leftrightarrow x \\neq k\\frac{\\pi}{2} \\ (k \\in \\mathbb{Z}).\n$$"
+  },
+  {
+    "bbox": [
+      142,
+      783,
+      574,
+      824
+    ],
+    "category": "Text",
+    "text": "Vậy tập xác định của hàm số là"
+  },
+  {
+    "bbox": [
+      547,
+      834,
+      833,
+      914
+    ],
+    "category": "Formula",
+    "text": "$$\nD = \\mathbb{R} \\setminus \\left\\{ k\\frac{\\pi}{2} \\mid k \\in \\mathbb{Z} \\right\\}.\n$$"
+  },
+  {
+    "bbox": [
+      105,
+      941,
+      775,
+      1022
+    ],
+    "category": "Formula",
+    "text": "$$\n1.59. \\text{ a) Ta có } y = \\sin x - \\cos x = \\sqrt{2} \\sin\\left(x - \\frac{\\pi}{4}\\right).\n$$"
+  },
+  {
+    "bbox": [
+      142,
+      1034,
+      1117,
+      1116
+    ],
+    "category": "Formula",
+    "text": "$$\n\\text{Vì } -1 \\le \\sin\\left(x - \\frac{\\pi}{4}\\right) \\le 1 \\text{ nên } -\\sqrt{2} \\le \\sqrt{2} \\sin\\left(x - \\frac{\\pi}{4}\\right) \\le \\sqrt{2}, \\text{ với mọi } x \\in \\mathbb{R}.\n$$"
+  },
+  {
+    "bbox": [
+      142,
+      1135,
+      1065,
+      1217
+    ],
+    "category": "Formula",
+    "text": "$$\n\\text{Vậy giá trị lớn nhất của hàm số là } \\sqrt{2}, \\text{ đạt được khi } \\sin\\left(x - \\frac{\\pi}{4}\\right) = 1\n$$"
+  },
+  {
+    "bbox": [
+      309,
+      1233,
+      959,
+      1307
+    ],
+    "category": "Formula",
+    "text": "$$\n\\Leftrightarrow x - \\frac{\\pi}{4} = \\frac{\\pi}{2} + k2\\pi \\text{ hay } x = \\frac{3\\pi}{4} + k2\\pi \\ (k \\in \\mathbb{Z}).\n$$"
+  },
+  {
+    "bbox": [
+      142,
+      1321,
+      1053,
+      1402
+    ],
+    "category": "Formula",
+    "text": "$$\n\\text{Giá trị nhỏ nhất của hàm số là } -\\sqrt{2}, \\text{ đạt được khi } \\sin\\left(x - \\frac{\\pi}{4}\\right) = -1\n$$"
+  },
+  {
+    "bbox": [
+      309,
+      1423,
+      984,
+      1493
+    ],
+    "category": "Formula",
+    "text": "$$\n\\Leftrightarrow x - \\frac{\\pi}{4} = -\\frac{\\pi}{2} + k2\\pi \\text{ hay } x = -\\frac{\\pi}{4} + k2\\pi \\ (k \\in \\mathbb{Z}).\n$$"
+  },
+  {
+    "bbox": [
+      142,
+      1505,
+      1242,
+      1678
+    ],
+    "category": "Formula",
+    "text": "$$\n\\text{b) Ta có } y = \\sin x + \\sin\\left(\\frac{\\pi}{3} - x\\right) = 2\\sin\\frac{\\pi}{6}\\cos\\left(x - \\frac{\\pi}{6}\\right) = \\cos\\left(x - \\frac{\\pi}{6}\\right). \\text{ Vậy giá trị lớn nhất của hàm số là 1, đạt được khi } \\cos\\left(x - \\frac{\\pi}{6}\\right) = 1 \\Leftrightarrow x - \\frac{\\pi}{6} = k2\\pi \\text{ hay}\n$$"
+  },
+  {
+    "bbox": [
+      1193,
+      1823,
+      1238,
+      1850
+    ],
+    "category": "Page-footer",
+    "text": "111"
+  }
+]

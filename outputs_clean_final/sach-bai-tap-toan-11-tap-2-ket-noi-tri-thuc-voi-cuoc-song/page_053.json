@@ -1,0 +1,332 @@
+[
+  {
+    "bbox": [
+      138,
+      144,
+      1255,
+      258
+    ],
+    "category": "List-item",
+    "text": "8.17. Hai bạn Sơn và Tùng độc lập với nhau, mỗi người tung một con xúc xắc. Xác suất để xúc xắc của bạn Sơn xuất hiện số lẻ, xúc xắc của bạn Tùng xuất hiện số lớn hơn 4 là"
+  },
+  {
+    "bbox": [
+      178,
+      275,
+      261,
+      348
+    ],
+    "category": "List-item",
+    "text": "A. $\\frac{1}{6}$."
+  },
+  {
+    "bbox": [
+      465,
+      275,
+      542,
+      348
+    ],
+    "category": "List-item",
+    "text": "B. $\\frac{1}{5}$."
+  },
+  {
+    "bbox": [
+      750,
+      275,
+      829,
+      348
+    ],
+    "category": "List-item",
+    "text": "C. $\\frac{1}{7}$."
+  },
+  {
+    "bbox": [
+      1035,
+      275,
+      1125,
+      348
+    ],
+    "category": "List-item",
+    "text": "D. $\\frac{2}{11}$."
+  },
+  {
+    "bbox": [
+      138,
+      371,
+      1255,
+      485
+    ],
+    "category": "List-item",
+    "text": "8.18. Một trường học có hai máy in A và B hoạt động độc lập. Trong 24 giờ hoạt động, xác suất để máy A và máy B gặp lối kĩ thuật tương ứng là 0,08 và 0,12. Xác suất để trong 24 giờ hoạt động có nhiều nhất một máy gặp lối kĩ thuật là"
+  },
+  {
+    "bbox": [
+      178,
+      496,
+      287,
+      528
+    ],
+    "category": "List-item",
+    "text": "A. 0,99."
+  },
+  {
+    "bbox": [
+      462,
+      496,
+      601,
+      528
+    ],
+    "category": "List-item",
+    "text": "B. 0,9904."
+  },
+  {
+    "bbox": [
+      750,
+      496,
+      873,
+      528
+    ],
+    "category": "List-item",
+    "text": "C. 0,991."
+  },
+  {
+    "bbox": [
+      1035,
+      496,
+      1174,
+      528
+    ],
+    "category": "List-item",
+    "text": "D. 0,9906."
+  },
+  {
+    "bbox": [
+      138,
+      546,
+      1255,
+      662
+    ],
+    "category": "List-item",
+    "text": "8.19. Hai xạ thủ A và B thi bắn súng một cách độc lập với nhau. Xác suất để xạ thủ A và xạ thủ B bắn trúng bia tương ứng là 0,7 và 0,8. Xác suất để có đúng một xạ thủ bắn trúng là"
+  },
+  {
+    "bbox": [
+      178,
+      675,
+      287,
+      708
+    ],
+    "category": "List-item",
+    "text": "A. 0,38."
+  },
+  {
+    "bbox": [
+      462,
+      675,
+      587,
+      708
+    ],
+    "category": "List-item",
+    "text": "B. 0,385."
+  },
+  {
+    "bbox": [
+      750,
+      675,
+      857,
+      708
+    ],
+    "category": "List-item",
+    "text": "C. 0,37."
+  },
+  {
+    "bbox": [
+      1035,
+      675,
+      1158,
+      708
+    ],
+    "category": "List-item",
+    "text": "D. 0,374."
+  },
+  {
+    "bbox": [
+      138,
+      726,
+      1255,
+      842
+    ],
+    "category": "List-item",
+    "text": "8.20. Hai bạn An và Bình độc lập với nhau tham gia một cuộc thi. Xác suất để bạn An và bạn Bình đạt giải tương ứng là 0,8 và 0,6. Xác suất để có ít nhất một bạn đạt giải là"
+  },
+  {
+    "bbox": [
+      178,
+      855,
+      287,
+      888
+    ],
+    "category": "List-item",
+    "text": "A. 0,94."
+  },
+  {
+    "bbox": [
+      462,
+      855,
+      587,
+      888
+    ],
+    "category": "List-item",
+    "text": "B. 0,924."
+  },
+  {
+    "bbox": [
+      750,
+      855,
+      857,
+      888
+    ],
+    "category": "List-item",
+    "text": "C. 0,92."
+  },
+  {
+    "bbox": [
+      1035,
+      855,
+      1142,
+      888
+    ],
+    "category": "List-item",
+    "text": "D. 0,93."
+  },
+  {
+    "bbox": [
+      138,
+      930,
+      322,
+      971
+    ],
+    "category": "Section-header",
+    "text": "B - Tự luận"
+  },
+  {
+    "bbox": [
+      138,
+      987,
+      1255,
+      1103
+    ],
+    "category": "List-item",
+    "text": "8.21. Một nhóm 30 bệnh nhân có 24 người điều trị bệnh X, có 12 người điều trị cả bệnh X và bệnh Y, có 26 người điều trị ít nhất một trong hai bệnh X hoặc Y. Chọn ngẫu nhiên một bệnh nhân. Tính xác suất để người đó:"
+  },
+  {
+    "bbox": [
+      178,
+      1112,
+      427,
+      1151
+    ],
+    "category": "List-item",
+    "text": "a) Điều trị bệnh Y."
+  },
+  {
+    "bbox": [
+      178,
+      1160,
+      767,
+      1200
+    ],
+    "category": "List-item",
+    "text": "b) Điều trị bệnh Y và không điều trị bệnh X."
+  },
+  {
+    "bbox": [
+      178,
+      1208,
+      681,
+      1247
+    ],
+    "category": "List-item",
+    "text": "c) Không điều trị cả hai bệnh X và Y."
+  },
+  {
+    "bbox": [
+      138,
+      1262,
+      1255,
+      1377
+    ],
+    "category": "List-item",
+    "text": "8.22. Một lớp có 40 học sinh, trong đó có 34 em thích ăn chuối, 22 em thích ăn cam và 2 em không thích ăn cả hai loại quả đó. Chọn ngẫu nhiên một học sinh trong lớp. Tính xác suất để em đó:"
+  },
+  {
+    "bbox": [
+      178,
+      1386,
+      966,
+      1425
+    ],
+    "category": "List-item",
+    "text": "a) Thích ăn ít nhất một trong hai loại quả chuối hoặc cam."
+  },
+  {
+    "bbox": [
+      178,
+      1434,
+      741,
+      1473
+    ],
+    "category": "List-item",
+    "text": "b) Thích ăn cả hai loại quả chuối và cam."
+  },
+  {
+    "bbox": [
+      138,
+      1488,
+      1255,
+      1604
+    ],
+    "category": "List-item",
+    "text": "8.23. Một dãy phố gồm 40 gia đình, trong đó 23 gia đình có điện thoại thông minh, 18 gia đình có laptop và 26 gia đình có ít nhất một trong hai thiết bị này. Chọn ngẫu nhiên một gia đình trong dãy phố. Tính xác suất để gia đình đó:"
+  },
+  {
+    "bbox": [
+      178,
+      1615,
+      699,
+      1654
+    ],
+    "category": "List-item",
+    "text": "a) Có điện thoại thông minh và laptop."
+  },
+  {
+    "bbox": [
+      178,
+      1663,
+      890,
+      1702
+    ],
+    "category": "List-item",
+    "text": "b) Có điện thoại thông minh nhưng không có laptop."
+  },
+  {
+    "bbox": [
+      178,
+      1711,
+      829,
+      1750
+    ],
+    "category": "List-item",
+    "text": "c) Không có cả điện thoại thông minh và laptop."
+  },
+  {
+    "bbox": [
+      138,
+      1803,
+      174,
+      1831
+    ],
+    "category": "Page-footer",
+    "text": "52"
+  }
+]

@@ -1,0 +1,201 @@
+[
+  {
+    "bbox": [
+      148,
+      155,
+      983,
+      206
+    ],
+    "category": "List-item",
+    "text": "a) Dùng máy tính cầm tay, hãy tính: $3^{r_1}; 3^{r_2}; 3^{r_3}; 3^{r_4}$ và $3^{\\sqrt{2}}$."
+  },
+  {
+    "bbox": [
+      148,
+      221,
+      1402,
+      276
+    ],
+    "category": "List-item",
+    "text": "b) Có nhận xét gì về sai số tuyệt đối giữa $3^{\\sqrt{2}}$ và $3^{r_n}$, tức là $|3^{\\sqrt{2}} - 3^{r_n}|$, khi $n$ càng lớn?"
+  },
+  {
+    "bbox": [
+      168,
+      336,
+      1482,
+      505
+    ],
+    "category": "Text",
+    "text": "Cho $a$ là số thực dương và $\\alpha$ là một số vô tỉ. Xét dãy số hữu tỉ $(r_n)$ mà $\\lim_{n \\to +\\infty} r_n = \\alpha$. Khi đó, dãy số $(a^{r_n})$ có giới hạn xác định và không phụ thuộc vào dãy số hữu tỉ $(r_n)$ đã chọn. hạn đó gọi là luỹ thua của $a$ với số mũ $\\alpha$, kí hiệu là $a^\\alpha$."
+  },
+  {
+    "bbox": [
+      729,
+      515,
+      922,
+      571
+    ],
+    "category": "Formula",
+    "text": "$$ a^{\\alpha} = \\lim_{n \\to +\\infty} a^{r_n}. $$"
+  },
+  {
+    "bbox": [
+      148,
+      659,
+      1498,
+      748
+    ],
+    "category": "Text",
+    "text": "Chú ý. Luỹ thua với số mũ thực (của một số dương) có đầy đủ các tính chất như luỹ thua với số mũ nguyên đã nêu trong Mục 1."
+  },
+  {
+    "bbox": [
+      106,
+      795,
+      894,
+      908
+    ],
+    "category": "List-item",
+    "text": "Ví dụ 5. Rút gọn biểu thức: $A = \\frac{a^{\\sqrt{5}-1} \\cdot a^{3-\\sqrt{5}}}{(a^{\\sqrt{3}+1})^{\\sqrt{3}-1}} \\quad (a > 0)$."
+  },
+  {
+    "bbox": [
+      148,
+      905,
+      217,
+      940
+    ],
+    "category": "Text",
+    "text": "Giải"
+  },
+  {
+    "bbox": [
+      513,
+      932,
+      1131,
+      1044
+    ],
+    "category": "Formula",
+    "text": "$$ A = \\frac{a^{\\sqrt{5}-1} \\cdot a^{3-\\sqrt{5}}}{(a^{\\sqrt{3}+1})^{\\sqrt{3}-1}} = \\frac{a^{\\sqrt{5}-1+3-\\sqrt{5}}}{a^{(\\sqrt{3}+1)(\\sqrt{3}-1)}} = \\frac{a^2}{a^{3-1}} = \\frac{a^2}{a^2} = 1. $$"
+  },
+  {
+    "bbox": [
+      106,
+      1068,
+      1110,
+      1121
+    ],
+    "category": "List-item",
+    "text": "Ví dụ 6. Không sử dụng máy tính, hãy so sánh các số $8^{\\sqrt{3}}$ và $4^{2\\sqrt{3}}$."
+  },
+  {
+    "bbox": [
+      148,
+      1138,
+      217,
+      1173
+    ],
+    "category": "Text",
+    "text": "Giải"
+  },
+  {
+    "bbox": [
+      148,
+      1178,
+      861,
+      1236
+    ],
+    "category": "Formula",
+    "text": "$$ \\text{Ta có: } 8^{\\sqrt{3}} = (2^3)^{\\sqrt{3}} = 2^{3\\sqrt{3}} \\text{ và } 4^{2\\sqrt{3}} = (2^2)^{2\\sqrt{3}} = 2^{4\\sqrt{3}}. $$"
+  },
+  {
+    "bbox": [
+      148,
+      1245,
+      929,
+      1298
+    ],
+    "category": "Formula",
+    "text": "$$ \\text{Vì } 3\\sqrt{3} < 4\\sqrt{3} \\text{ và } 2 > 1 \\text{ nên } 2^{3\\sqrt{3}} < 2^{4\\sqrt{3}}. \\text{ Vậy } 8^{\\sqrt{3}} < 4^{2\\sqrt{3}}. $$"
+  },
+  {
+    "bbox": [
+      1086,
+      1145,
+      1484,
+      1225
+    ],
+    "category": "Text",
+    "text": "Ta đưa về so sánh hai luỹ thua cùng cơ số."
+  },
+  {
+    "bbox": [
+      1218,
+      1243,
+      1438,
+      1412
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      106,
+      1329,
+      972,
+      1440
+    ],
+    "category": "List-item",
+    "text": "Lpolation 5. Rút gọn biểu thức: $A = \\frac{(a^{\\sqrt{2}-1})^{1+\\sqrt{2}}}{a^{\\sqrt{5}-1} \\cdot a^{3-\\sqrt{5}}} \\quad (a > 0)$."
+  },
+  {
+    "bbox": [
+      106,
+      1478,
+      868,
+      1525
+    ],
+    "category": "List-item",
+    "text": "Vận dụng. Giải bài toán trong tình huống mở đầu."
+  },
+  {
+    "bbox": [
+      148,
+      1561,
+      1083,
+      1617
+    ],
+    "category": "Section-header",
+    "text": "b) Tính luỹ thua với số mũ thực bằng máy tính cầm tay"
+  },
+  {
+    "bbox": [
+      148,
+      1627,
+      1319,
+      1674
+    ],
+    "category": "Text",
+    "text": "Có thể sử dụng máy tính cầm tay để tính căn bậc $n$ và luỹ thua với số mũ thực."
+  },
+  {
+    "bbox": [
+      150,
+      1692,
+      1496,
+      2159
+    ],
+    "category": "Table",
+    "text": "<table><thead><tr><th>Tính (làm tròn kết quả đến chữ số thập phân thứ tư)</th><th>Bấm phím</th><th>Màn hình hiện</th><th>Kết quả</th></tr></thead><tbody><tr><td>√20,15</td><td>√ 2 0 • 1 5 =</td><td>4.488875137</td><td>√20,15 ≈ 4,4889</td></tr><tr><td>5√320</td><td>SHIFT x 5 ▶ 3 2 0 =</td><td>3.169786385</td><td>5√320 ≈ 3,1698</td></tr><tr><td>15<sup>3,2</sup></td><td>1 5 x 3 • 2 =</td><td>5800.855256</td><td>15<sup>3,2</sup> ≈ 5 800,8553</td></tr></tbody></table>"
+  },
+  {
+    "bbox": [
+      102,
+      2205,
+      124,
+      2238
+    ],
+    "category": "Page-footer",
+    "text": "8"
+  }
+]

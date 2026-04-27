@@ -1,0 +1,232 @@
+[
+  {
+    "bbox": [
+      150,
+      157,
+      1066,
+      206
+    ],
+    "category": "List-item",
+    "text": "b) Tính đạo hàm $f'(x)$ và tìm các điểm $x \\in (-1; 2)$ mà $f'(x) = 0$."
+  },
+  {
+    "bbox": [
+      150,
+      226,
+      1500,
+      395
+    ],
+    "category": "List-item",
+    "text": "c) Tính giá trị của hàm số tại hai đầu mút của đoạn $[-1; 2]$ và tại các điểm $x$ đã tìm ở câu b. So sánh số nhỏ nhất trong các giá trị này với $\\min_{[-1; 2]} f(x)$, số lớn nhất trong các giá trị này với $\\max_{[-1; 2]} f(x)$."
+  },
+  {
+    "bbox": [
+      170,
+      437,
+      1483,
+      580
+    ],
+    "category": "Text",
+    "text": "Giả sử $y = f(x)$ là hàm số liên tục trên $[a; b]$ và có đạo hàm trên $(a; b)$, có thể trừ ra tại một số hữu hạn điểm mà tại đó hàm số không có đạo hàm. Giả sử chỉ có hữu hạn điểm trong đoạn $[a; b]$ mà đạo hàm $f'(x)$ bằng 0."
+  },
+  {
+    "bbox": [
+      170,
+      592,
+      1353,
+      637
+    ],
+    "category": "Text",
+    "text": "Các bước tìm giá trị lớn nhất và giá trị nhỏ nhất của hàm số $f(x)$ trên đoạn $[a; b]$:"
+  },
+  {
+    "bbox": [
+      170,
+      648,
+      1273,
+      695
+    ],
+    "category": "List-item",
+    "text": "1. Tìm các điểm $x_1, x_2, \\dots, x_n \\in (a; b)$, tại đó $f'(x)$ bằng 0 hoặc không tồn tại."
+  },
+  {
+    "bbox": [
+      170,
+      708,
+      814,
+      754
+    ],
+    "category": "List-item",
+    "text": "2. Tính $f(x_1), f(x_2), \\dots, f(x_n), f(a)$ và $f(b)$."
+  },
+  {
+    "bbox": [
+      170,
+      763,
+      1104,
+      807
+    ],
+    "category": "List-item",
+    "text": "3. Tìm số lớn nhất $M$ và số nhỏ nhất $m$ trong các số trên. Ta có:"
+  },
+  {
+    "bbox": [
+      625,
+      824,
+      1024,
+      884
+    ],
+    "category": "Formula",
+    "text": "$$\nM = \\max_{[a; b]} f(x); \\quad m = \\min_{[a; b]} f(x).\n$$"
+  },
+  {
+    "bbox": [
+      107,
+      938,
+      1488,
+      983
+    ],
+    "category": "Text",
+    "text": "### Ví dụ 4. Tìm giá trị lớn nhất và giá trị nhỏ nhất của hàm số $y = x^4 - 4x^2 + 3$ trên đoạn $[0; 4]$."
+  },
+  {
+    "bbox": [
+      150,
+      998,
+      218,
+      1034
+    ],
+    "category": "Text",
+    "text": "**Giải**"
+  },
+  {
+    "bbox": [
+      150,
+      1049,
+      1250,
+      1165
+    ],
+    "category": "Text",
+    "text": "Ta có: $y' = 4x^3 - 8x = 4x(x^2 - 2)$; $y' = 0 \\Leftrightarrow x = 0$ hoặc $x = \\sqrt{2}$ (vì $x \\in [0; 4]$);\n$y(0) = 3$; $y(4) = 195$; $y(\\sqrt{2}) = -1$."
+  },
+  {
+    "bbox": [
+      150,
+      1177,
+      855,
+      1247
+    ],
+    "category": "Text",
+    "text": "Do đó: $\\max_{[0; 4]} y = y(4) = 195$; $\\min_{[0; 4]} y = y(\\sqrt{2}) = -1$."
+  },
+  {
+    "bbox": [
+      107,
+      1273,
+      1497,
+      1322
+    ],
+    "category": "Text",
+    "text": "### Ví dụ 5. Tìm giá trị lớn nhất và giá trị nhỏ nhất của hàm số $y = \\sin x + \\cos x$ trên đoạn $[0; 2\\pi]$."
+  },
+  {
+    "bbox": [
+      150,
+      1335,
+      218,
+      1371
+    ],
+    "category": "Text",
+    "text": "**Giải**"
+  },
+  {
+    "bbox": [
+      150,
+      1384,
+      1373,
+      1559
+    ],
+    "category": "Text",
+    "text": "Ta có: $y' = \\cos x - \\sin x$; $y' = 0 \\Leftrightarrow \\cos x = \\sin x \\Leftrightarrow x = \\frac{\\pi}{4}$ hoặc $x = \\frac{5\\pi}{4}$ (vì $x \\in [0; 2\\pi]$);\n$y(0) = 1$; $y(2\\pi) = 1$; $y(\\frac{\\pi}{4}) = \\sqrt{2}$; $y(\\frac{5\\pi}{4}) = -\\sqrt{2}$."
+  },
+  {
+    "bbox": [
+      150,
+      1579,
+      890,
+      1669
+    ],
+    "category": "Text",
+    "text": "Do đó: $\\max_{[0; 2\\pi]} y = y(\\frac{\\pi}{4}) = \\sqrt{2}$; $\\min_{[0; 2\\pi]} y = y(\\frac{5\\pi}{4}) = -\\sqrt{2}$."
+  },
+  {
+    "bbox": [
+      107,
+      1701,
+      1194,
+      1746
+    ],
+    "category": "Text",
+    "text": "### Lpolation tập 2. Tìm giá trị lớn nhất và giá trị nhỏ nhất của các hàm số sau:"
+  },
+  {
+    "bbox": [
+      150,
+      1769,
+      752,
+      1814
+    ],
+    "category": "Formula",
+    "text": "$$\n\\text{a) } y = 2x^3 - 3x^2 + 5x + 2 \\text{ trên đoạn } [0; 2];\n$$"
+  },
+  {
+    "bbox": [
+      878,
+      1769,
+      1375,
+      1816
+    ],
+    "category": "Formula",
+    "text": "$$\n\\text{b) } y = (x + 1)e^{-x} \\text{ trên đoạn } [-1; 1].\n$$"
+  },
+  {
+    "bbox": [
+      107,
+      1847,
+      1500,
+      1994
+    ],
+    "category": "Text",
+    "text": "### Vận dụng. Giả sử sự lây lan của một loại virus ở một địa phương có thể được mô hình hoá bằng hàm số $N(t) = -t^3 + 12t^2$, $0 \\le t \\le 12$, trong đó $N$ là số người bị nhiễm bệnh (tính bằng trăm người) và $t$ là thời gian (tuần)."
+  },
+  {
+    "bbox": [
+      150,
+      2018,
+      1104,
+      2063
+    ],
+    "category": "List-item",
+    "text": "a) Hãy ước tính số người tối đa bị nhiễm bệnh ở địa phương đó."
+  },
+  {
+    "bbox": [
+      150,
+      2078,
+      1500,
+      2174
+    ],
+    "category": "List-item",
+    "text": "b) Đạo hàm $N'(t)$ biểu thị tốc độ lây lan của virus (còn gọi là tốc độ truyền bệnh). Hỏi virus sẽ lây lan nhanh nhất khi nào?"
+  },
+  {
+    "bbox": [
+      96,
+      2211,
+      135,
+      2245
+    ],
+    "category": "Page-footer",
+    "text": "18"
+  }
+]

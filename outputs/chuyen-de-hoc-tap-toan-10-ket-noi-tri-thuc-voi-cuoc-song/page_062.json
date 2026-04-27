@@ -1,0 +1,121 @@
+[
+  {
+    "bbox": [
+      447,
+      208,
+      1298,
+      303
+    ],
+    "category": "Page-header",
+    "text": "BÀI TẬP CUỐI CHUYÊN ĐỀ 3"
+  },
+  {
+    "bbox": [
+      191,
+      399,
+      1500,
+      572
+    ],
+    "category": "Text",
+    "text": "3.21. Cho conic (S) có tâm sai $e = 2$, một tiêu điểm $F(-2; 5)$ và đường chuẩn tương ứng với tiêu điểm đó là $\\Delta: x + y - 1 = 0$. Chứng minh rằng, điểm $M(x; y)$ thuộc đường conic (S) khi và chỉ khi $x^2 + y^2 + 4xy - 8x + 6y - 23 = 0$ (được gọi là phương trình của (S), tuy vậy không phải là phương trình chính tắc). Hỏi (S) là đường gì trong ba đường conic?"
+  },
+  {
+    "bbox": [
+      191,
+      627,
+      1500,
+      762
+    ],
+    "category": "Text",
+    "text": "3.22. Viết phương trình đường conic có tâm sai $e = \\frac{1}{\\sqrt{2}}$, một tiêu điểm $F(-1; 0)$ và đường chuẩn tương ứng là $\\Delta: x + y + 1 = 0$. Cho biết conic đó là đường gì?"
+  },
+  {
+    "bbox": [
+      191,
+      789,
+      1500,
+      962
+    ],
+    "category": "Text",
+    "text": "3.23. Chứng minh rằng đồ thị của hàm số $y = ax^2 + bx + c$ ($a \\neq 0$) là một parabol có tiêu điểm là $F\\left(-\\frac{b}{2a}; \\frac{1-\\Delta}{4a}\\right)$ và đường chuẩn là $\\Delta: y = -\\frac{1+\\Delta}{4a}$, trong đó $\\Delta = b^2 - 4ac$."
+  },
+  {
+    "bbox": [
+      191,
+      967,
+      1500,
+      1154
+    ],
+    "category": "Text",
+    "text": "3.24. Cho hai parabol có phương trình $y^2 = 2px$ và $y = ax^2 + bx + c$ ($a \\neq 0$). Chứng minh rằng nếu hai parabol đó cắt nhau tại bốn điểm phân biệt thì bốn điểm đó cùng nằm trên đường tròn (C): $x^2 + y^2 + \\left(\\frac{b}{a} - 2p\\right)x - \\frac{1}{a}y + \\frac{c}{a} = 0$."
+  },
+  {
+    "bbox": [
+      191,
+      1179,
+      1500,
+      1307
+    ],
+    "category": "Text",
+    "text": "3.25. Cho elip có phương trình $\\frac{x^2}{25} + \\frac{y^2}{16} = 1$. Viết phương trình đường thẳng đi qua điểm $M(2; 1)$ và cắt elip tại hai điểm $A, B$ sao cho $MA = MB$."
+  },
+  {
+    "bbox": [
+      191,
+      1355,
+      811,
+      1697
+    ],
+    "category": "Text",
+    "text": "3.26. Một tàu vũ trụ nằm trong một quỹ đạo tròn và ở độ cao 148 km so với mặt Trái Đất (H.3.27). Sau khi đạt được vận tốc cần thiết để thoát khỏi lực hấp dẫn của Trái Đất, tàu vũ trụ sẽ đi theo quỹ đạo parabol với tâm Trái Đất là tiêu điểm; điểm khởi đầu của quỹ đạo này là đỉnh parabol quỹ đạo."
+  },
+  {
+    "bbox": [
+      191,
+      1711,
+      811,
+      1883
+    ],
+    "category": "Text",
+    "text": "a) Viết phương trình chính tắc của parabol quỹ đạo (1 đơn vị đo trên mặt phẳng toạ độ ứng với 1 km trên thực tế, lấy bán kính Trái Đất là 6 371 km)."
+  },
+  {
+    "bbox": [
+      191,
+      1898,
+      811,
+      2023
+    ],
+    "category": "Text",
+    "text": "b)解 thích vì sao, kể từ khi đi vào quỹ đạo parabol, càng ngày, tàu vũ trụ càng cách xa Trái Đất."
+  },
+  {
+    "bbox": [
+      838,
+      1348,
+      1445,
+      2015
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      1085,
+      2072,
+      1223,
+      2103
+    ],
+    "category": "Caption",
+    "text": "Hình 3.27"
+  },
+  {
+    "bbox": [
+      1509,
+      2186,
+      1547,
+      2220
+    ],
+    "category": "Page-footer",
+    "text": "61"
+  }
+]

@@ -1,0 +1,252 @@
+[
+  {
+    "bbox": [
+      150,
+      156,
+      1329,
+      201
+    ],
+    "category": "Text",
+    "text": "Chọn ngẫu nhiên một người lái xe trong số 577 006 người bị tai nạn giao thông."
+  },
+  {
+    "bbox": [
+      150,
+      215,
+      1499,
+      302
+    ],
+    "category": "List-item",
+    "text": "a) Tính xác suất để người lái xe đó tử vong khi xảy ra tai nạn giao thông trong trường hợp không thắt dây an toàn."
+  },
+  {
+    "bbox": [
+      150,
+      316,
+      1499,
+      405
+    ],
+    "category": "List-item",
+    "text": "b) Tính xác suất để người lái xe đó tử vong khi xảy ra tai nạn giao thông trong trường hợp có thắt dây an toàn."
+  },
+  {
+    "bbox": [
+      150,
+      420,
+      1030,
+      465
+    ],
+    "category": "List-item",
+    "text": "c) So sánh hai xác suất ở câu a và câu b rồi rút ra kết luận."
+  },
+  {
+    "bbox": [
+      150,
+      479,
+      218,
+      515
+    ],
+    "category": "Section-header",
+    "text": "Giải"
+  },
+  {
+    "bbox": [
+      150,
+      531,
+      1392,
+      630
+    ],
+    "category": "List-item",
+    "text": "a) Không gian mẫu $\\Omega$ là tập hợp gồm 577 006 người lái xe xảy ra tai nạn giao thông $\\Rightarrow n(\\Omega) = 577\\,006$."
+  },
+  {
+    "bbox": [
+      193,
+      642,
+      1252,
+      687
+    ],
+    "category": "Text",
+    "text": "Gọi A là biến cố: “Người lái xe đó tử vong khi xảy ra tai nạn giao thông”;"
+  },
+  {
+    "bbox": [
+      249,
+      698,
+      1476,
+      743
+    ],
+    "category": "Text",
+    "text": "B là biến cố: “Người lái xe đó không thắt dây an toàn khi xảy ra tai nạn giao thông”."
+  },
+  {
+    "bbox": [
+      193,
+      754,
+      1499,
+      840
+    ],
+    "category": "Text",
+    "text": "Khi đó AB là biến cố: “Người lái xe đó tử vong và không thắt dây an toàn khi xảy ra tai nạn giao thông”."
+  },
+  {
+    "bbox": [
+      193,
+      851,
+      491,
+      896
+    ],
+    "category": "Text",
+    "text": "Ta cần tính $P(A|B)$."
+  },
+  {
+    "bbox": [
+      193,
+      938,
+      1396,
+      981
+    ],
+    "category": "Text",
+    "text": "Ta có $162\\,527 + 1601 = 164\\,128$ người không thắt dây an toàn $\\Rightarrow n(B) = 164\\,128$."
+  },
+  {
+    "bbox": [
+      193,
+      990,
+      632,
+      1087
+    ],
+    "category": "Formula",
+    "text": "$$\n\\text{Vậy } P(B) = \\frac{n(B)}{n(\\Omega)} = \\frac{164\\,128}{577\\,006}.\n$$"
+  },
+  {
+    "bbox": [
+      193,
+      1106,
+      1499,
+      1246
+    ],
+    "category": "Text",
+    "text": "Trong số những người không thắt dây an toàn, có 1 601 người tử vong khi xảy ra tai nạn giao thông $\\Rightarrow n(AB) = 1\\,601$. Vì $P(AB) = \\frac{n(AB)}{n(\\Omega)} = \\frac{1\\,601}{577\\,006}$."
+  },
+  {
+    "bbox": [
+      193,
+      1249,
+      1078,
+      1336
+    ],
+    "category": "Formula",
+    "text": "$$\n\\text{Do đó } P(A|B) = \\frac{P(AB)}{P(B)} = \\frac{1\\,601}{164\\,128} \\approx 9,755 \\cdot 10^{-3} = 0,009755.\n$$"
+  },
+  {
+    "bbox": [
+      150,
+      1347,
+      491,
+      1406
+    ],
+    "category": "List-item",
+    "text": "b) Ta cần tính $P(A|\\bar{B})$."
+  },
+  {
+    "bbox": [
+      193,
+      1408,
+      1374,
+      1457
+    ],
+    "category": "Text",
+    "text": "$\\bar{B}$ là biến cố: “Người lái xe đó có thắt dây an toàn khi xảy ra tai nạn giao thông”."
+  },
+  {
+    "bbox": [
+      193,
+      1468,
+      1497,
+      1517
+    ],
+    "category": "Text",
+    "text": "$\\bar{A}\\bar{B}$ là biến cố: “Người lái xe đó tử vong và có thắt dây an toàn khi xảy ra tai nạn giao thông”."
+  },
+  {
+    "bbox": [
+      193,
+      1528,
+      1418,
+      1577
+    ],
+    "category": "Text",
+    "text": "Ta có $412\\,368 + 510 = 412\\,878$ người lái xe có thắt dây an toàn $\\Rightarrow n(\\bar{B}) = 412\\,878$."
+  },
+  {
+    "bbox": [
+      193,
+      1591,
+      1499,
+      1686
+    ],
+    "category": "Text",
+    "text": "Trong số những người có thắt dây an toàn, có 510 người tử vong khi xảy ra tai nạn giao thông $\\Rightarrow n(\\bar{A}\\bar{B}) = 510$."
+  },
+  {
+    "bbox": [
+      193,
+      1704,
+      572,
+      1744
+    ],
+    "category": "Text",
+    "text": "Tương tự như trên, ta có:"
+  },
+  {
+    "bbox": [
+      380,
+      1749,
+      1306,
+      1872
+    ],
+    "category": "Formula",
+    "text": "$$\nP(A|\\bar{B}) = \\frac{P(\\bar{A}\\bar{B})}{P(\\bar{B})} = \\frac{n(\\bar{A}\\bar{B})}{n(\\bar{B})} = \\frac{510}{412\\,878} \\approx 1,235 \\cdot 10^{-3} = 0,001235.\n$$"
+  },
+  {
+    "bbox": [
+      150,
+      1858,
+      284,
+      1897
+    ],
+    "category": "List-item",
+    "text": "c) Ta có:"
+  },
+  {
+    "bbox": [
+      441,
+      1909,
+      1246,
+      2004
+    ],
+    "category": "Formula",
+    "text": "$$\n\\frac{P(A|B)}{P(A|\\bar{B})} \\approx \\frac{9,755 \\cdot 10^{-3}}{1,235 \\cdot 10^{-3}} \\approx 7,9 \\Rightarrow P(A|B) \\approx 7,9 \\cdot P(A|\\bar{B}).\n$$"
+  },
+  {
+    "bbox": [
+      193,
+      2017,
+      1499,
+      2189
+    ],
+    "category": "Text",
+    "text": "Như vậy, xác suất để một người lái xe không thắt dây an toàn bị tử vong khi xảy ra tai nạn giao thông cao cấp khoảng 7,9 lần xác suất để một người lái xe thắt dây an toàn bị tử vong khi xảy ra tai nạn giao thông. Tức là, không thắt dây an toàn làm tăng nguy cơ bị tử vong khi xảy ra tai nạn giao thông của người lái xe lên cấp khoảng 7,9 lần."
+  },
+  {
+    "bbox": [
+      1508,
+      2208,
+      1549,
+      2241
+    ],
+    "category": "Page-footer",
+    "text": "67"
+  }
+]

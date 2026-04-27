@@ -1,0 +1,101 @@
+[
+  {
+    "bbox": [
+      184,
+      221,
+      1231,
+      315
+    ],
+    "category": "List-item",
+    "text": "1.24. Cho $A = \\{x \\in \\mathbb{N} | x < 7\\}; B = \\{1; 2; 3; 6; 7; 8\\}$. Xác định các tập hợp sau:\n$A \\cup B$; $A \\cap B$; $A \\setminus B$."
+  },
+  {
+    "bbox": [
+      184,
+      334,
+      1231,
+      436
+    ],
+    "category": "List-item",
+    "text": "1.25. Cho hai tập hợp $A = [-2; 3]$ và $B = (1; +\\infty)$. Xác định các tập hợp sau:\n$A \\cap B$; $B \\setminus A$ và $C_{\\mathbb{R}}B$."
+  },
+  {
+    "bbox": [
+      184,
+      446,
+      1072,
+      551
+    ],
+    "category": "List-item",
+    "text": "1.26. Xác định các tập hợp sau và biểu diễn chúng trên trục số.\na) $(-\\infty; 1) \\cap (0; +\\infty)$; b) $(4; 7] \\cup (-1; 5)$; c) $(4; 7] \\setminus (-3; 5]$."
+  },
+  {
+    "bbox": [
+      184,
+      562,
+      1464,
+      779
+    ],
+    "category": "List-item",
+    "text": "1.27. Một cuộc khảo sát về khách du lịch thăm vịnh Ha Long cho thấy trong 1410 khách du lịch được phỏng vấn có 789 khách du lịch đến thăm động Thên Cung, 690 khách du lịch đến đào Titop. Toàn bộ khách được phỏng vấn đã đến ít nhất một trong hai địa điểm trên. Hỏi có bao nhiêu khách du lịch vừa đến thăm động Thên Cung vừa đến thăm đào Titop ở vịnh Ha Long?"
+  },
+  {
+    "bbox": [
+      263,
+      820,
+      445,
+      857
+    ],
+    "category": "Section-header",
+    "text": "Em có biết?"
+  },
+  {
+    "bbox": [
+      219,
+      883,
+      1428,
+      1129
+    ],
+    "category": "Text",
+    "text": "Đảo Titop nằm trong vịnh Ha Long, thuộc thành phố Ha Long, tỉnh Quảng Ninh, cách cảng tàu du lịch Bãi Cháy khoảng 7 – 8 km về phía đông nam. Dưới chân đào là một bãi tắm có hình vằng trăng ôm trọn lấy chân đào, bãi cát tuy nhỏ nhưng rất thoáng đãng và yên tỉnh, bốn夏季 nước sạch và trong xanh. Ngày 22-11-1962, Chủ tịch Hồ Chí Minh cùng nhà du hành vũ trụ người Liên Xô. Titop lên thăm đào. Để ghi dấu kỉ niệm chuyển đi đó, Chủ tịch Hồ Chí Minh đã đặt tên cho đào là đào Titop."
+  },
+  {
+    "bbox": [
+      1192,
+      1138,
+      1428,
+      1177
+    ],
+    "category": "Text",
+    "text": "(Theo tuoitre.vn)"
+  },
+  {
+    "bbox": [
+      221,
+      1201,
+      1426,
+      2018
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      669,
+      2034,
+      979,
+      2069
+    ],
+    "category": "Caption",
+    "text": "Đảo Titop, vịnh Ha Long"
+  },
+  {
+    "bbox": [
+      1475,
+      2154,
+      1509,
+      2185
+    ],
+    "category": "Page-footer",
+    "text": "21"
+  }
+]

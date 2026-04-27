@@ -1,0 +1,142 @@
+[
+  {
+    "bbox": [
+      202,
+      181,
+      1027,
+      232
+    ],
+    "category": "Text",
+    "text": "c) Áp dụng định lí côsin trong tam giác $MF_1F_2$ ta có"
+  },
+  {
+    "bbox": [
+      410,
+      265,
+      1244,
+      589
+    ],
+    "category": "Formula",
+    "text": "$$\n\\begin{aligned}\n\\cos \\widehat{F_1MF_2} &= \\frac{MF_1^2 + MF_2^2 - F_1F_2^2}{2 \\cdot MF_1 \\cdot MF_2} \\\\\n&= \\frac{\\left(\\sqrt{2} + \\frac{x_0}{\\sqrt{2}}\\right)^2 + \\left(\\sqrt{2} - \\frac{x_0}{\\sqrt{2}}\\right)^2 - 2^2}{2 \\cdot \\left(\\sqrt{2} + \\frac{x_0}{\\sqrt{2}}\\right) \\cdot \\left(\\sqrt{2} - \\frac{x_0}{\\sqrt{2}}\\right)} = \\frac{x_0^2}{4 - x_0^2}.\n\\end{aligned}\n$$"
+  },
+  {
+    "bbox": [
+      202,
+      625,
+      748,
+      719
+    ],
+    "category": "Formula",
+    "text": "$$\n\\text{Ta có } \\frac{x_0^2}{2} = 1 - y_0^2 \\le 1 \\Rightarrow 0 \\le x_0^2 \\le 2.\n$$"
+  },
+  {
+    "bbox": [
+      202,
+      753,
+      777,
+      809
+    ],
+    "category": "Formula",
+    "text": "$$\n\\text{Suy ra } \\cos \\widehat{F_1MF_2} \\ge 0 \\Rightarrow \\widehat{F_1MF_2} \\le 90^{\\circ}.\n$$"
+  },
+  {
+    "bbox": [
+      202,
+      837,
+      976,
+      888
+    ],
+    "category": "Formula",
+    "text": "$$\n\\text{Dấu bằng xảy ra khi và chỉ khi } x_0 = 0 \\Rightarrow y_0 = \\pm 1.\n$$"
+  },
+  {
+    "bbox": [
+      202,
+      923,
+      1195,
+      973
+    ],
+    "category": "Text",
+    "text": "Vậy $M(0; \\pm 1)$ thì $M$ nhìn hai tiêu điểm dưới góc nhìn lớn nhất."
+  },
+  {
+    "bbox": [
+      202,
+      1002,
+      1454,
+      1099
+    ],
+    "category": "Text",
+    "text": "**Nhận xét.**úp của elip) nhìn hai tiêu điểm dưới góc nhìn lớn nhất chính là hai giao điểm của elip với trục tung."
+  },
+  {
+    "bbox": [
+      137,
+      1136,
+      1420,
+      1177
+    ],
+    "category": "Text",
+    "text": "7.37. Vì $2a = 768\\ 800$ và $2b = 767\\ 640$ nên ta có $a = 384\\ 400$ và $b = 383\\ 820$."
+  },
+  {
+    "bbox": [
+      202,
+      1223,
+      1158,
+      1279
+    ],
+    "category": "Formula",
+    "text": "$$\n\\text{Từ đó suy ra } c = \\sqrt{a^2 - b^2} = \\sqrt{384400^2 - 383820^2} \\approx 21\\ 108.\n$$"
+  },
+  {
+    "bbox": [
+      202,
+      1308,
+      1285,
+      1357
+    ],
+    "category": "Text",
+    "text": "Vì vậy, khoảng cách lớn nhất từ tâm của Trái Đất đến Mặt Trăng là"
+  },
+  {
+    "bbox": [
+      503,
+      1382,
+      1158,
+      1425
+    ],
+    "category": "Formula",
+    "text": "$$\na + c \\approx 384\\ 400 + 21\\ 108 = 405\\ 508 \\text{ (km)}\n$$"
+  },
+  {
+    "bbox": [
+      211,
+      1454,
+      661,
+      1502
+    ],
+    "category": "Text",
+    "text": "và khoảng cách nhỏ nhất là"
+  },
+  {
+    "bbox": [
+      500,
+      1527,
+      1158,
+      1570
+    ],
+    "category": "Formula",
+    "text": "$$\na - c \\approx 384\\ 400 - 21\\ 108 = 363\\ 292 \\text{ (km).}\n$$"
+  },
+  {
+    "bbox": [
+      1398,
+      2158,
+      1451,
+      2189
+    ],
+    "category": "Page-footer",
+    "text": "107"
+  }
+]

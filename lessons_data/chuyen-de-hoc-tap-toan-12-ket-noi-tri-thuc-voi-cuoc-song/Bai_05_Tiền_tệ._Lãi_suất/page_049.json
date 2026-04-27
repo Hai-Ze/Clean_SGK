@@ -1,0 +1,162 @@
+[
+  {
+    "bbox": [
+      150,
+      148,
+      561,
+      204
+    ],
+    "category": "Section-header",
+    "text": "# 1. KHÁI NIỆM TIỀN TỆ"
+  },
+  {
+    "bbox": [
+      150,
+      218,
+      1384,
+      262
+    ],
+    "category": "Text",
+    "text": "(Nguồn: N. Gregory Mankiw, Macroeconomics, 8th edition, Worth Publishers, 2012)."
+  },
+  {
+    "bbox": [
+      150,
+      277,
+      486,
+      330
+    ],
+    "category": "Section-header",
+    "text": "## a) Khái niệm tiền tệ"
+  },
+  {
+    "bbox": [
+      150,
+      345,
+      1499,
+      474
+    ],
+    "category": "Text",
+    "text": "Tiền tệ là một phương tiện thanh toán chính quy theo pháp luật, được sử dụng với mục đích trao đổi hàng hoá, dịch vụ của một khu vực, quốc gia hay một nền kinh tế. Vì vậy, tiền tệ còn được gọi là “tiền lưu thông”."
+  },
+  {
+    "bbox": [
+      150,
+      491,
+      1499,
+      703
+    ],
+    "category": "Text",
+    "text": "Thông thường, tiền tệ được phát hành bởi cơ quan nhà nước (như ngân hàng trung ương). Bản thân tiền tệ thực ra không có giá trị. Giá trị của nó phụ thuộc vào giá trị mà nó đại diện, tuỳ theo nền kinh tế và nhà phát hành. Giá cả của tiền tệ chính là lãi suất, nói một cách khác, giá cả của tiền tệ là số tiền mà người ta phải trả cho cơ hội được vay nó trong một khoảng thời gian xác định."
+  },
+  {
+    "bbox": [
+      150,
+      720,
+      1499,
+      891
+    ],
+    "category": "Text",
+    "text": "Khi phân biệt tiền tệ của quốc gia này với tiền tệ của quốc gia khác, người ta dùng cụm từ “đơn vị tiền tệ”. Đơn vị tiền tệ của nhiều quốc gia có thể có cùng tên gọi và để phân biệt chúng, người ta thường phải gọi kèm tên quốc gia sử dụng đồng tiền, ví dụ đô la Mỹ, đô la Úc, đô la Singapore..."
+  },
+  {
+    "bbox": [
+      116,
+      927,
+      188,
+      999
+    ],
+    "category": "Picture",
+    "text": ""
+  },
+  {
+    "bbox": [
+      194,
+      956,
+      1144,
+      1001
+    ],
+    "category": "Text",
+    "text": "Hãy kể tên các mệnh giá thường gặp của tờ tiền đồng Việt Nam."
+  },
+  {
+    "bbox": [
+      150,
+      1043,
+      571,
+      1096
+    ],
+    "category": "Section-header",
+    "text": "## b) Chức năng của tiền tệ"
+  },
+  {
+    "bbox": [
+      150,
+      1110,
+      632,
+      1153
+    ],
+    "category": "Text",
+    "text": "Tiền tệ có ba chức năng cơ bản:"
+  },
+  {
+    "bbox": [
+      150,
+      1167,
+      1499,
+      1369
+    ],
+    "category": "List-item",
+    "text": "- *Là phương tiện đo lường giá trị:* Tiền tệ là phương tiện để đo lường giá trị của hàng hoá, dịch vụ. Mỗi hàng hoá sẽ được định giá trị bằng tiền tệ, nó tương tự như cách chúng ta định khối lượng bằng cân hay định chiều dài bằng mét. Giá trị của hàng hoá khi được biểu hiện bằng tiền tệ gọi là giá cả. Giá cả này lại chịu ảnh hưởng từ nhiều nhân tố khác như giá trị hàng hoá, giá trị của tiền tệ và quan hệ cung-cầu trên thị trường."
+  },
+  {
+    "bbox": [
+      150,
+      1381,
+      1499,
+      1622
+    ],
+    "category": "List-item",
+    "text": "- *Là phương tiện trao đổi, thanh toán:* Tiền tệ làm đơn giản quá trình trao đổi hàng, dịch vụ giữa các chủ thể. Tiền có thể được dùng để giao dịch mua bán, trả nợ, nộp thuế,... Tiền tệ được công nhận và có độ chính xác cao về giá trị trao đổi. Tiền tệ đóng vai trò là vật trung gian, vật ngang giá chung. Tiền tệ là phương tiện giúp cho hoạt động mua bán được diễn ra thuận tiện và nhanh chóng."
+  },
+  {
+    "bbox": [
+      150,
+      1638,
+      715,
+      2074
+    ],
+    "category": "List-item",
+    "text": "- *Là phương tiện tích luỹ tài sản:* Vì có thể dễ dàng đổi tiền lấy các hàng cần thiết vào thời điểm cần thiết, nên giữ tiền là một hình thức tích trữ tài sản để dùng trong tương lai. Tiền tệ được xem là tài sản tích luỹ khi tiền được rút khỏi hoạt động lưu thông trên thị trường và đi cất trữ. Lượng tiền cất trữ càng nhiều thì của cải vật chất trong xã hội càng lớn."
+  },
+  {
+    "bbox": [
+      752,
+      1569,
+      1497,
+      2022
+    ],
+    "category": "Picture",
+    "text": ""
+  },
+  {
+    "bbox": [
+      883,
+      2033,
+      1442,
+      2100
+    ],
+    "category": "Caption",
+    "text": "Hình thức trao đổi trực tiếp hàng khi chưa xuất hiện tiền tệ (tranh minh hoạ)"
+  },
+  {
+    "bbox": [
+      1509,
+      2208,
+      1548,
+      2240
+    ],
+    "category": "Page-footer",
+    "text": "47"
+  }
+]

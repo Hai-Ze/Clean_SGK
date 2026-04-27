@@ -1,0 +1,201 @@
+[
+  {
+    "bbox": [
+      207,
+      185,
+      1002,
+      261
+    ],
+    "category": "Section-header",
+    "text": "BÀI 16. HÀM SỐ BẬC HAI"
+  },
+  {
+    "bbox": [
+      164,
+      323,
+      1471,
+      377
+    ],
+    "category": "Text",
+    "text": "6.11. a) Toạ độ định của đồ thị hàm số $y = f(x)$ là $l(3; 4)$, của $y = g(x)$ là $l(1; -4)$."
+  },
+  {
+    "bbox": [
+      229,
+      402,
+      1487,
+      516
+    ],
+    "category": "Text",
+    "text": "b) Hàm số $y = f(x)$ đồng biến trên khoảng $(-\\infty; 0)$ và nghịch biến trên khoảng $(3; +\\infty)$."
+  },
+  {
+    "bbox": [
+      229,
+      541,
+      1487,
+      656
+    ],
+    "category": "Text",
+    "text": "Hàm số $y = g(x)$ đồng biến trên khoảng $(1; +\\infty)$ và nghịch biến trên khoảng $(-\\infty; 1)$."
+  },
+  {
+    "bbox": [
+      229,
+      681,
+      947,
+      735
+    ],
+    "category": "Text",
+    "text": "c) Giá trị lớn nhất của hàm số $y = f(x)$ là 4."
+  },
+  {
+    "bbox": [
+      229,
+      760,
+      947,
+      814
+    ],
+    "category": "Text",
+    "text": "Giá trị nhỏ nhất của hàm số $y = g(x)$ là -4."
+  },
+  {
+    "bbox": [
+      229,
+      841,
+      1232,
+      895
+    ],
+    "category": "Text",
+    "text": "d) Hàm số $y = f(x)$ có tập xác định là $\\mathbb{R}$, tập giá trị là $(-\\infty; 4]$."
+  },
+  {
+    "bbox": [
+      229,
+      928,
+      1223,
+      982
+    ],
+    "category": "Text",
+    "text": "Hàm số $y = g(x)$ có tập xác định là $\\mathbb{R}$, tập giá trị là $[-4; +\\infty)$."
+  },
+  {
+    "bbox": [
+      164,
+      1025,
+      906,
+      1130
+    ],
+    "category": "Formula",
+    "text": "$$ 6.12. \\text{ a) } y = f(x) = -x^2 - x + 1 = -\\left(x + \\frac{1}{2}\\right)^2 + \\frac{5}{4}. $$"
+  },
+  {
+    "bbox": [
+      235,
+      1151,
+      803,
+      1202
+    ],
+    "category": "Formula",
+    "text": "$$ y = g(x) = x^2 - 8x + 8 = (x - 4)^2 - 8. $$"
+  },
+  {
+    "bbox": [
+      229,
+      1219,
+      1155,
+      1310
+    ],
+    "category": "Text",
+    "text": "b) Giá trị lớn nhất của hàm số $y = f(x) = -x^2 - x + 1$ là $\\frac{5}{4}$."
+  },
+  {
+    "bbox": [
+      229,
+      1323,
+      1147,
+      1373
+    ],
+    "category": "Text",
+    "text": "Giá trị nhỏ nhất của hàm số $y = g(x) = x^2 - 8x + 8$ là -8."
+  },
+  {
+    "bbox": [
+      229,
+      1392,
+      666,
+      1444
+    ],
+    "category": "Text",
+    "text": "c) * (H.6.22) Đồ thị hàm số"
+  },
+  {
+    "bbox": [
+      235,
+      1463,
+      577,
+      1512
+    ],
+    "category": "Formula",
+    "text": "$$ y = f(x) = -x^2 - x + 1. $$"
+  },
+  {
+    "bbox": [
+      229,
+      1533,
+      972,
+      1682
+    ],
+    "category": "Text",
+    "text": "Ta có $a = -1 < 0$ nên parabol quay bề lõm xuống dưới. Đỉnh $l\\left(-\\frac{1}{2}; \\frac{5}{4}\\right)$."
+  },
+  {
+    "bbox": [
+      229,
+      1694,
+      972,
+      1923
+    ],
+    "category": "Text",
+    "text": "Trục đối xứng $x = -\\frac{1}{2}$. Giao điểm với Oy là (0; 1).úp điểm đối xứng với điểm (0; 1) qua trục đối xứng $x = -\\frac{1}{2}$ là $(-1; 1)$. Giao điểm với Ox là"
+  },
+  {
+    "bbox": [
+      235,
+      1925,
+      720,
+      2042
+    ],
+    "category": "Formula",
+    "text": "$$ \\left(\\frac{-1-\\sqrt{5}}{2}; 0\\right) \\text{ và } \\left(\\frac{-1+\\sqrt{5}}{2}; 0\\right). $$"
+  },
+  {
+    "bbox": [
+      998,
+      1456,
+      1467,
+      1872
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      1143,
+      1877,
+      1298,
+      1913
+    ],
+    "category": "Caption",
+    "text": "Hình 6.22"
+  },
+  {
+    "bbox": [
+      164,
+      2157,
+      207,
+      2189
+    ],
+    "category": "Page-footer",
+    "text": "78"
+  }
+]

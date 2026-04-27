@@ -1,0 +1,342 @@
+[
+  {
+    "bbox": [
+      138,
+      151,
+      487,
+      241
+    ],
+    "category": "Formula",
+    "text": "9.18. a) $y' = -\\frac{4}{(2x - 1)^2}$;"
+  },
+  {
+    "bbox": [
+      178,
+      265,
+      927,
+      396
+    ],
+    "category": "Formula",
+    "text": "b) $y' = \\tan\\left(x + \\frac{\\pi}{3}\\right) = \\frac{1}{\\cos^2\\left(x + \\frac{\\pi}{3}\\right)} = 1 + \\tan^2\\left(x + \\frac{\\pi}{3}\\right)$;"
+  },
+  {
+    "bbox": [
+      217,
+      415,
+      885,
+      578
+    ],
+    "category": "Formula",
+    "text": "$$ y'' = 2\\tan\\left(x + \\frac{\\pi}{3}\\right)\\left(\\tan\\left(x + \\frac{\\pi}{3}\\right)\\right)' = \\frac{2\\tan\\left(x + \\frac{\\pi}{3}\\right)}{\\cos^2\\left(x + \\frac{\\pi}{3}\\right)}. $$"
+  },
+  {
+    "bbox": [
+      138,
+      602,
+      304,
+      635
+    ],
+    "category": "Text",
+    "text": "9.19. Ta có:"
+  },
+  {
+    "bbox": [
+      344,
+      651,
+      737,
+      726
+    ],
+    "category": "Formula",
+    "text": "$$ f'(x) = (1 + 2x^2)e^{x^2} + \\frac{1}{x+1}; $$"
+  },
+  {
+    "bbox": [
+      344,
+      743,
+      807,
+      834
+    ],
+    "category": "Formula",
+    "text": "$$ f''(x) = (6x + 4x^3)e^{x^2} - \\frac{1}{(x+1)^2}. $$"
+  },
+  {
+    "bbox": [
+      178,
+      853,
+      803,
+      895
+    ],
+    "category": "Text",
+    "text": "Thay $x = 0$ ta được $f'(0) = 2$ và $f''(0) = -1$."
+  },
+  {
+    "bbox": [
+      138,
+      916,
+      1254,
+      1053
+    ],
+    "category": "Text",
+    "text": "9.20. Tính đạo hàm cấp hai ta được $f''(x) = 12x^2 + 4a$. Từ đó có $f''(1) = 12 + 4a = 8$ nên $a = -1$. Mặt khác, $f(0) = a^2 + b = 2$. Thay $a = -1$ ta được $b = 1$. Vậy $a = -1$, $b = 1$ là các giá trị cần tìm."
+  },
+  {
+    "bbox": [
+      138,
+      1073,
+      1200,
+      1154
+    ],
+    "category": "Text",
+    "text": "9.21. Gia tốc của hạt tại thời điểm $t$ là: $a(t) = s''(t) = -16\\pi^2\\sqrt{2}\\sin\\left(4\\pi t + \\frac{\\pi}{6}\\right)$."
+  },
+  {
+    "bbox": [
+      178,
+      1166,
+      753,
+      1207
+    ],
+    "category": "Text",
+    "text": "Tại thời điểm $t = 3$ giây, gia tốc của hạt là:"
+  },
+  {
+    "bbox": [
+      344,
+      1219,
+      925,
+      1301
+    ],
+    "category": "Formula",
+    "text": "$$ a = -16\\pi^2\\sqrt{2}\\sin\\left(12\\pi + \\frac{\\pi}{6}\\right) \\approx -111,7 \\, \\text{m/s}^2. $$"
+  },
+  {
+    "bbox": [
+      412,
+      1359,
+      981,
+      1416
+    ],
+    "category": "Section-header",
+    "text": "BÀI TẬP CUỐI CHƯƠNG IX"
+  },
+  {
+    "bbox": [
+      138,
+      1458,
+      386,
+      1497
+    ],
+    "category": "Section-header",
+    "text": "A - Trắc nghiệm"
+  },
+  {
+    "bbox": [
+      138,
+      1525,
+      246,
+      1557
+    ],
+    "category": "List-item",
+    "text": "9.22. B."
+  },
+  {
+    "bbox": [
+      340,
+      1525,
+      449,
+      1557
+    ],
+    "category": "List-item",
+    "text": "9.23. C."
+  },
+  {
+    "bbox": [
+      541,
+      1525,
+      651,
+      1557
+    ],
+    "category": "List-item",
+    "text": "9.24. C."
+  },
+  {
+    "bbox": [
+      743,
+      1525,
+      853,
+      1557
+    ],
+    "category": "List-item",
+    "text": "9.25. C."
+  },
+  {
+    "bbox": [
+      945,
+      1525,
+      1053,
+      1557
+    ],
+    "category": "List-item",
+    "text": "9.26. A."
+  },
+  {
+    "bbox": [
+      138,
+      1580,
+      246,
+      1612
+    ],
+    "category": "List-item",
+    "text": "9.27. B."
+  },
+  {
+    "bbox": [
+      340,
+      1580,
+      449,
+      1612
+    ],
+    "category": "List-item",
+    "text": "9.28. C."
+  },
+  {
+    "bbox": [
+      541,
+      1580,
+      651,
+      1612
+    ],
+    "category": "List-item",
+    "text": "9.29. A."
+  },
+  {
+    "bbox": [
+      743,
+      1580,
+      853,
+      1612
+    ],
+    "category": "List-item",
+    "text": "9.30. D."
+  },
+  {
+    "bbox": [
+      945,
+      1580,
+      1053,
+      1612
+    ],
+    "category": "List-item",
+    "text": "9.31. D."
+  },
+  {
+    "bbox": [
+      138,
+      1635,
+      246,
+      1667
+    ],
+    "category": "List-item",
+    "text": "9.32. B."
+  },
+  {
+    "bbox": [
+      340,
+      1635,
+      449,
+      1667
+    ],
+    "category": "List-item",
+    "text": "9.33. A."
+  },
+  {
+    "bbox": [
+      541,
+      1635,
+      651,
+      1667
+    ],
+    "category": "List-item",
+    "text": "9.34. C."
+  },
+  {
+    "bbox": [
+      743,
+      1635,
+      853,
+      1667
+    ],
+    "category": "List-item",
+    "text": "9.35. D."
+  },
+  {
+    "bbox": [
+      945,
+      1635,
+      1053,
+      1667
+    ],
+    "category": "List-item",
+    "text": "9.36. B."
+  },
+  {
+    "bbox": [
+      138,
+      1690,
+      246,
+      1722
+    ],
+    "category": "List-item",
+    "text": "9.37. A."
+  },
+  {
+    "bbox": [
+      340,
+      1690,
+      449,
+      1722
+    ],
+    "category": "List-item",
+    "text": "9.38. B."
+  },
+  {
+    "bbox": [
+      541,
+      1690,
+      651,
+      1722
+    ],
+    "category": "List-item",
+    "text": "9.39. A."
+  },
+  {
+    "bbox": [
+      743,
+      1690,
+      853,
+      1722
+    ],
+    "category": "List-item",
+    "text": "9.40. C."
+  },
+  {
+    "bbox": [
+      945,
+      1690,
+      1053,
+      1722
+    ],
+    "category": "List-item",
+    "text": "9.41. A."
+  },
+  {
+    "bbox": [
+      138,
+      1803,
+      191,
+      1832
+    ],
+    "category": "Page-footer",
+    "text": "114"
+  }
+]

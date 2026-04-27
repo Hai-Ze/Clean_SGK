@@ -1,0 +1,202 @@
+[
+  {
+    "bbox": [
+      232,
+      186,
+      612,
+      242
+    ],
+    "category": "Text",
+    "text": "Do đó $y = a(x + 1)^2 + 2$."
+  },
+  {
+    "bbox": [
+      232,
+      276,
+      1224,
+      332
+    ],
+    "category": "Text",
+    "text": "Vì parabol qua điểm $A(1; 6)$ nên $6 = a(1+1)^2 + 2$, do đó $a = 1$."
+  },
+  {
+    "bbox": [
+      232,
+      366,
+      1094,
+      422
+    ],
+    "category": "Text",
+    "text": "Vậy parabol cần tìm là $y = 1 \\cdot (x + 1)^2 + 2 = x^2 + 2x + 3$."
+  },
+  {
+    "bbox": [
+      165,
+      460,
+      735,
+      510
+    ],
+    "category": "Text",
+    "text": "6.16. Từ đồ thị của hàm số ta thấy:"
+  },
+  {
+    "bbox": [
+      232,
+      532,
+      873,
+      582
+    ],
+    "category": "Text",
+    "text": "+ Đồ thị quay bề lõm lên trên nên $a > 0$."
+  },
+  {
+    "bbox": [
+      232,
+      599,
+      1182,
+      649
+    ],
+    "category": "Text",
+    "text": "+ Đồ thị cắt trục tung tại điểm có tung độ dương nên $c > 0$."
+  },
+  {
+    "bbox": [
+      232,
+      675,
+      1485,
+      809
+    ],
+    "category": "Text",
+    "text": "+ Hoành độ định $x = -\\frac{b}{2a}$ có giá trị dương nên $a$ và $b$ trái dấu. Vì $a > 0$ nên $b < 0$."
+  },
+  {
+    "bbox": [
+      232,
+      833,
+      1485,
+      934
+    ],
+    "category": "Text",
+    "text": "Mặt khác, vì đồ thị hàm số cắt trục hoành $Ox$ tại hai điểm phân biệt, tức là phương trình $ax^2 + bx + c = 0$ có hai nghiệm phân biệt nên $\\Delta = b^2 - 4ac > 0$."
+  },
+  {
+    "bbox": [
+      232,
+      958,
+      922,
+      1005
+    ],
+    "category": "Text",
+    "text": "Vậy $a > 0, b < 0, c > 0$ và $\\Delta = b^2 - 4ac > 0$."
+  },
+  {
+    "bbox": [
+      165,
+      1044,
+      972,
+      1093
+    ],
+    "category": "Text",
+    "text": "6.17. a) Chiều dài của mảnh vường là: $100 - x$ (m)."
+  },
+  {
+    "bbox": [
+      232,
+      1123,
+      1342,
+      1172
+    ],
+    "category": "Text",
+    "text": "Do đó, ta có công thức diện tích $S(x) = (100 - x)x = -x^2 + 100x$ (m$^2$)."
+  },
+  {
+    "bbox": [
+      232,
+      1202,
+      1487,
+      1401
+    ],
+    "category": "Text",
+    "text": "b) Mành vường hình chữ nhật có diện tích lớn nhất khi hàm số $S(x) = -x^2 + 100x$ đạt giá trị lớn nhất. Vì $a = -1 < 0$ nên hàm số bậc hai này đạt giá trị lớn nhất tại $x = -\\frac{b}{2a} = 50$."
+  },
+  {
+    "bbox": [
+      232,
+      1423,
+      1487,
+      1517
+    ],
+    "category": "Text",
+    "text": "Vậy mảnh vường có diện tích lớn nhất khi nó có kích thước là $50 \\text{ m} \\times 50 \\text{ m}$ (tức là khi nó trở thành hình vuông)."
+  },
+  {
+    "bbox": [
+      165,
+      1546,
+      1487,
+      1649
+    ],
+    "category": "Text",
+    "text": "6.18. a) Quả bóng đạt độ cao lớn nhất khi $h(t)$ đạt giá trị lớn nhất, tức là khi $t = 1,5$ (giây)."
+  },
+  {
+    "bbox": [
+      232,
+      1673,
+      1182,
+      1723
+    ],
+    "category": "Text",
+    "text": "Vậy sau khi ném 1,5 giây thì quả bóng đạt độ cao lớn nhất."
+  },
+  {
+    "bbox": [
+      232,
+      1745,
+      1003,
+      1792
+    ],
+    "category": "Text",
+    "text": "b) Ta có $h(1,5) = -4,9 \\cdot (1,5)^2 + 14,7 \\cdot 1,5 = 11,025$."
+  },
+  {
+    "bbox": [
+      232,
+      1816,
+      928,
+      1866
+    ],
+    "category": "Text",
+    "text": "Độ cao lớn nhất của quả bóng là 11,025 m."
+  },
+  {
+    "bbox": [
+      232,
+      1888,
+      1487,
+      1983
+    ],
+    "category": "Text",
+    "text": "c) Quả bóng chậm đất tức là $h(t) = 0 \\Leftrightarrow -4,9t^2 + 14,7t = 0 \\Leftrightarrow t = 0$ (loại) hoặc $t = 3$."
+  },
+  {
+    "bbox": [
+      232,
+      2011,
+      987,
+      2059
+    ],
+    "category": "Text",
+    "text": "Vậy sau khi ném 3 giây thì quả bóng chậm đất."
+  },
+  {
+    "bbox": [
+      165,
+      2158,
+      206,
+      2190
+    ],
+    "category": "Page-footer",
+    "text": "80"
+  }
+]

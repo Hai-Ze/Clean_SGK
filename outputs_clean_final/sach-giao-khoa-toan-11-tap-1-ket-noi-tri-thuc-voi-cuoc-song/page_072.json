@@ -1,0 +1,312 @@
+[
+  {
+    "bbox": [
+      148,
+      146,
+      576,
+      207
+    ],
+    "category": "Section-header",
+    "text": "# 1. KHÁI NIỆM MỞ ĐẦU"
+  },
+  {
+    "bbox": [
+      148,
+      234,
+      1498,
+      322
+    ],
+    "category": "Text",
+    "text": "Mặt bảng, màn hình máy tính hay mặt nước lúc tính lăng là một số hình ảnh về một phần của mặt phẳng. Miền phẳng không có bề dày và không có giới hạn."
+  },
+  {
+    "bbox": [
+      148,
+      340,
+      580,
+      616
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      600,
+      349,
+      1020,
+      593
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      1041,
+      340,
+      1496,
+      616
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      148,
+      641,
+      246,
+      682
+    ],
+    "category": "Section-header",
+    "text": "## Chú ý"
+  },
+  {
+    "bbox": [
+      148,
+      696,
+      932,
+      871
+    ],
+    "category": "List-item",
+    "text": "- Để biểu diễn mặt phẳng ta thường dùng một hình bình hành và viết tên của mặt phẳng vào một góc của hình. Ta cũng có thể sử dụng một góc và viết tên của mặt phẳng ở bên trong góc đó."
+  },
+  {
+    "bbox": [
+      966,
+      686,
+      1499,
+      826
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      1162,
+      836,
+      1280,
+      867
+    ],
+    "category": "Caption",
+    "text": "Hình 4.1"
+  },
+  {
+    "bbox": [
+      148,
+      884,
+      1496,
+      975
+    ],
+    "category": "List-item",
+    "text": "- Để kí hiệu mặt phẳng ta dùng chữ cái in hoa hoặc chữ cái Hy Lạp đặt trong dấu ngoặc ( ). Trong Hình 4.1, ta có mặt phẳng (P) và mặt phẳng ($\\alpha$)."
+  },
+  {
+    "bbox": [
+      114,
+      968,
+      188,
+      1043
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      193,
+      988,
+      990,
+      1034
+    ],
+    "category": "Text",
+    "text": "Hãy tìm một số hình ảnh của mặt phẳng trong thực tế."
+  },
+  {
+    "bbox": [
+      107,
+      1061,
+      148,
+      1104
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      148,
+      1061,
+      607,
+      1267
+    ],
+    "category": "Text",
+    "text": "HĐ1. Chấm phạm đền trên sân bóng đá cho ta hình ảnh về một điểm thuộc một mặt phẳng. Hãy tìm thêm các ví dụ khác cũng gọi cho ta hình ảnh đó."
+  },
+  {
+    "bbox": [
+      652,
+      1061,
+      1076,
+      1303
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      851,
+      1315,
+      880,
+      1348
+    ],
+    "category": "Caption",
+    "text": "a)"
+  },
+  {
+    "bbox": [
+      1134,
+      1048,
+      1493,
+      1305
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      1286,
+      1315,
+      1313,
+      1348
+    ],
+    "category": "Caption",
+    "text": "b)"
+  },
+  {
+    "bbox": [
+      1030,
+      1336,
+      1147,
+      1367
+    ],
+    "category": "Caption",
+    "text": "Hình 4.2"
+  },
+  {
+    "bbox": [
+      173,
+      1410,
+      863,
+      1456
+    ],
+    "category": "List-item",
+    "text": "-úp A thuộc mặt phẳng (P), kí hiệu $A \\in (P)$."
+  },
+  {
+    "bbox": [
+      173,
+      1461,
+      965,
+      1506
+    ],
+    "category": "List-item",
+    "text": "-úp B không thuộc mặt phẳng (P), kí hiệu $B \\notin (P)$."
+  },
+  {
+    "bbox": [
+      173,
+      1509,
+      1277,
+      1554
+    ],
+    "category": "Text",
+    "text": "Nếu $A \\in (P)$ ta còn nói A nằm trên (P), hoặc (P) chứa A, hoặc (P) đi qua A."
+  },
+  {
+    "bbox": [
+      148,
+      1608,
+      1496,
+      1734
+    ],
+    "category": "Text",
+    "text": "Chú ý. Để nghiên cứu hình học không gian, ta thường vẽ các hình đó lên bảng hoặc lên giấy. Hình vẽ đó được gọi là hình biểu diễn của một hình không gian. Hình biểu diễn của một hình không gian cần tuân thủ những quy tắc sau:"
+  },
+  {
+    "bbox": [
+      148,
+      1744,
+      1375,
+      1790
+    ],
+    "category": "List-item",
+    "text": "- Hình biểu diễn của đường thẳng là đường thẳng, của đoạn thẳng là đoạn thẳng."
+  },
+  {
+    "bbox": [
+      148,
+      1802,
+      1046,
+      1928
+    ],
+    "category": "List-item",
+    "text": "- Hình biểu diễn của hai đường thẳng song song là hai đường thẳng song song, của hai đường thẳng cắt nhau là hai đường thẳng cắt nhau."
+  },
+  {
+    "bbox": [
+      148,
+      1940,
+      1044,
+      2026
+    ],
+    "category": "List-item",
+    "text": "- Hình biểu diễn giữ nguyên quan hệ liên thuộc giữa điểm và đường thẳng."
+  },
+  {
+    "bbox": [
+      148,
+      2038,
+      1046,
+      2121
+    ],
+    "category": "List-item",
+    "text": "- Dùng nét vẽ liền để biểu diễn cho đường nhìn thấy và nét đứt đoạn để biểu diễn cho đường bị che khuất."
+  },
+  {
+    "bbox": [
+      148,
+      2135,
+      788,
+      2181
+    ],
+    "category": "Text",
+    "text": "Các quy tắc khác sẽ được học ở phần sau."
+  },
+  {
+    "bbox": [
+      1096,
+      1841,
+      1257,
+      2022
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      1323,
+      1860,
+      1482,
+      2018
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      1099,
+      2039,
+      1488,
+      2148
+    ],
+    "category": "Caption",
+    "text": "Hình 4.3. Hình biểu diễn của hình chóp tam giác đều và hình lập phương"
+  },
+  {
+    "bbox": [
+      1509,
+      2204,
+      1548,
+      2239
+    ],
+    "category": "Page-footer",
+    "text": "71"
+  }
+]

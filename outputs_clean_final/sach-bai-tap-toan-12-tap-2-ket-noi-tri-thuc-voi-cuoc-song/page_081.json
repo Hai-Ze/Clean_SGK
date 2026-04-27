@@ -1,0 +1,152 @@
+[
+  {
+    "bbox": [
+      132,
+      143,
+      1044,
+      227
+    ],
+    "category": "Section-header",
+    "text": "Bài 17 PHƯƠNG TRÌNH MẠT CẦU"
+  },
+  {
+    "bbox": [
+      92,
+      262,
+      1525,
+      382
+    ],
+    "category": "List-item",
+    "text": "5.21. a) Gọl $I$ là trung điểm của đoạn thẳng $AB$. Miếng cầu đường kính $AB$ có tâm $I(2;1;2)$, bán kính $R = IA = 1$."
+  },
+  {
+    "bbox": [
+      165,
+      391,
+      1441,
+      459
+    ],
+    "category": "Text",
+    "text": "Phương trình miếng cầu đường kính $AB$ là: $(x-2)^2 + (y-1)^2 + (z-2)^2 = 1$."
+  },
+  {
+    "bbox": [
+      165,
+      469,
+      1342,
+      537
+    ],
+    "category": "List-item",
+    "text": "b) Miếng cầu tâm $O$ và đi qua $A$ có bán kính $R = OA = \\sqrt{4+1+1} = \\sqrt{6}$."
+  },
+  {
+    "bbox": [
+      165,
+      546,
+      1172,
+      605
+    ],
+    "category": "Text",
+    "text": "Phương trình miếng cầu tâm $O$ đi qua $A$ là: $x^2 + y^2 + z^2 = 6$."
+  },
+  {
+    "bbox": [
+      98,
+      617,
+      1282,
+      731
+    ],
+    "category": "List-item",
+    "text": "5.22. Bán kính của miếng cầu ($S$) là: $R = d(I,(P)) = \\frac{|2-2+4-10|}{\\sqrt{1+4+4}} = 2$."
+  },
+  {
+    "bbox": [
+      172,
+      747,
+      1229,
+      814
+    ],
+    "category": "Text",
+    "text": "Phương trình miếng cầu ($S$) là: $(x-2)^2 + (y+1)^2 + (z-2)^2 = 4$."
+  },
+  {
+    "bbox": [
+      102,
+      830,
+      1040,
+      888
+    ],
+    "category": "List-item",
+    "text": "5.23. a) Miếng cầu ($S$) có tâm $I(1;0;-2)$, bán kính $R = 3$."
+  },
+  {
+    "bbox": [
+      172,
+      905,
+      1523,
+      1037
+    ],
+    "category": "List-item",
+    "text": "b) Ta có: $IA = \\sqrt{(2-1)^2 + (2-0)^2 + (-1+2)^2} = \\sqrt{6} < 3$. Do đó điểm $A$ nắm trong miếng cầu ($S$)."
+  },
+  {
+    "bbox": [
+      102,
+      1037,
+      1523,
+      1220
+    ],
+    "category": "List-item",
+    "text": "5.24. a) Phương trình có các hệ số $a = -1; b = 0; c = 2$ và $d = 2$ $\\Rightarrow a^2 + b^2 + c^2 - d = 3 > 0$. Do đó, phương trình đã cho là phương trình miếng cầu, hơn nữa miếng cầu có tâm là $I(-1;0;2)$, bán kính $R = \\sqrt{3}$."
+  },
+  {
+    "bbox": [
+      172,
+      1228,
+      1523,
+      1400
+    ],
+    "category": "List-item",
+    "text": "b) Phương trình có các hệ số $a = 1; b = -1; c = 1$ và $d = 7$ $\\Rightarrow a^2 + b^2 + c^2 - d = -4 < 0$. Do đó, phương trình đã cho không phải là phương trình miếng cầu."
+  },
+  {
+    "bbox": [
+      172,
+      1402,
+      1464,
+      1499
+    ],
+    "category": "List-item",
+    "text": "c) Phương trình đã cho viết dưới dạng: $x^2 + y^2 + z^2 + 4x - 2y + 2z + \\frac{2}{3} = 0$."
+  },
+  {
+    "bbox": [
+      172,
+      1514,
+      1523,
+      1835
+    ],
+    "category": "Text",
+    "text": "Phương trình vừa nhận được có các hệ số $a = -2; b = 1; c = -1$ và $d = \\frac{2}{3}$ $\\Rightarrow a^2 + b^2 + c^2 - d = \\frac{16}{3} > 0$. Do đó, phương trình đã cho là phương trình miếng cầu, hơn nữa miếng cầu có tâm là $I(-2;1;-1)$, bán kính $R = \\frac{4\\sqrt{3}}{3}$."
+  },
+  {
+    "bbox": [
+      102,
+      1848,
+      1525,
+      2133
+    ],
+    "category": "List-item",
+    "text": "5.25. Vì tâm $I$ của miếng cầu thuộc trục $Ox$ nên toạ độ điểm $I$ có dạng $I(t; 0; 0)$. Vì miếng cầu đi qua $A$ và $B$ nên $IA = IB \\Rightarrow (t-1)^2 + 4 + 1 = (t+1)^2 + 4 + 9 \\Leftrightarrow t = -2$. Do đó $I(-2;0;0)$, bán kính miếng cầu $R = IA = \\sqrt{14}$. Phương trình miếng cầu cần tìm là: $(x+2)^2 + y^2 + z^2 = 14$."
+  },
+  {
+    "bbox": [
+      105,
+      2221,
+      152,
+      2257
+    ],
+    "category": "Page-footer",
+    "text": "84"
+  }
+]

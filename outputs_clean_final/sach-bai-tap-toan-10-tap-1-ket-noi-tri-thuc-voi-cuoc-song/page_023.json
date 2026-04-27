@@ -1,0 +1,91 @@
+[
+  {
+    "bbox": [
+      165,
+      176,
+      1511,
+      538
+    ],
+    "category": "Text",
+    "text": "**Ví dụ 3.** Người ta dự định dùng hai loại nguyên liệu để chiết xuất ít nhất 280 kg chất A và 18 kg chất B. Với một tấn nguyên liệu loại I, người ta có thể chiết xuất được 40 kg chất A và 1,2 kg chất B. Với một tấn nguyên liệu loại II, người ta có thể chiết xuất được 20 kg chất A và 3 kg chất B. Giá mỗi tấn nguyên liệu loại I là 4 triệu đồng và loại II là 3 triệu đồng. Hỏi người ta phải dùng bao nhiêu tấn nguyên liệu mỗi loại để chi phí mua nguyên liệu là ít nhất mà vẫn đạt được mục tiêu đề ra? Biết rằng cơ sở cung cấp nguyên liệu chỉ có thể cung cấp tối đa 10 tấn nguyên liệu loại I và 9 tấn nguyên liệu loại II."
+  },
+  {
+    "bbox": [
+      165,
+      544,
+      1511,
+      683
+    ],
+    "category": "Text",
+    "text": "**Giải.** Gọi $x$ và $y$ lần lượt là số tấn nguyên liệu loại I và loại II mà người ta cần dùng. Khi đó khối lượng chất A chiết xuất được là $40x + 20y$ (kg). Khối lượng chất B chiết xuất được là $1,2x + 3y$ (kg). Từ giả thiết ta có hệ bất phương trình sau:"
+  },
+  {
+    "bbox": [
+      513,
+      683,
+      1162,
+      903
+    ],
+    "category": "Formula",
+    "text": "$$ \\begin{cases} 40x + 20y \\geq 280 \\\\ 1,2x + 3y \\geq 18 \\\\ x \\leq 10 \\\\ y \\leq 9 \\end{cases} \\quad \\text{hay} \\quad \\begin{cases} 2x + y \\geq 14 \\\\ 1,2x + 3y \\geq 18 \\\\ x \\leq 10 \\\\ y \\leq 9. \\end{cases} $$"
+  },
+  {
+    "bbox": [
+      165,
+      917,
+      1511,
+      1056
+    ],
+    "category": "Text",
+    "text": "Hơn nữa, số tiền người ta phải trả để mua nguyên liệu là $F(x; y) = 4x + 3y$ (triệu đồng). vậy bài toán trở thành tìm giá trị nhỏ nhất của $F(x; y)$ với $(x; y)$ thoả mãn hệ bất phương trình bậc nhất hai ẩn ở trên."
+  },
+  {
+    "bbox": [
+      165,
+      1061,
+      1437,
+      1112
+    ],
+    "category": "Text",
+    "text": "Bước 1. Xác định miền nghiệm của hệ bất phương trình bậc nhất hai ẩn trên."
+  },
+  {
+    "bbox": [
+      165,
+      1115,
+      1496,
+      1166
+    ],
+    "category": "Text",
+    "text": "Miền nghiệm là miền tử giác $ABCD$ với $A(5; 4)$, $B(10; 2)$, $C(10; 9)$, $D(2,5; 9)$ (H.2.6)."
+  },
+  {
+    "bbox": [
+      258,
+      1173,
+      1420,
+      2081
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      772,
+      2093,
+      906,
+      2127
+    ],
+    "category": "Caption",
+    "text": "Hình 2.6"
+  },
+  {
+    "bbox": [
+      165,
+      2196,
+      211,
+      2231
+    ],
+    "category": "Page-footer",
+    "text": "22"
+  }
+]

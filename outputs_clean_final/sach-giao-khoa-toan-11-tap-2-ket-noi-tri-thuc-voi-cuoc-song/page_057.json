@@ -1,0 +1,248 @@
+[
+  {
+    "bbox": [
+      107,
+      153,
+      952,
+      284
+    ],
+    "category": "List-item",
+    "text": "» **H03.** a) Cho hai đường thẳng $m$ và $n$ song song với nhau. Khi một điểm $M$ thay đổi trên $m$ thì khoảng cách từ nó đến đường thẳng $n$ có thay đổi hay không?"
+  },
+  {
+    "bbox": [
+      148,
+      298,
+      952,
+      428
+    ],
+    "category": "List-item",
+    "text": "b) Cho hai mặt phẳng song song ($P$) và ($Q$) và một điểm $M$ thay đổi trên ($P$) (H.7.79). Hỏi khoảng cách từ $M$ đến ($Q$) thay đổi thế nào khi $M$ thay đổi."
+  },
+  {
+    "bbox": [
+      169,
+      472,
+      929,
+      602
+    ],
+    "category": "List-item",
+    "text": "- Khoảng cách giữa hai mặt phẳng song song ($P$) và ($Q$), kí hiệu $d((P), (Q))$, là khoảng cách từ một điểm bất kì thuộc mặt phẳng này đến mặt phẳng kia."
+  },
+  {
+    "bbox": [
+      169,
+      616,
+      929,
+      746
+    ],
+    "category": "List-item",
+    "text": "- Khoảng cách giữa hai đường thẳng song song $m$ và $n$, kí hiệu $d(m, n)$, là khoảng cách từ một điểm thuộc đường thẳng này đến đường thẳng kia."
+  },
+  {
+    "bbox": [
+      981,
+      188,
+      1469,
+      543
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      1170,
+      572,
+      1305,
+      604
+    ],
+    "category": "Caption",
+    "text": "Hình 7.79"
+  },
+  {
+    "bbox": [
+      113,
+      787,
+      186,
+      858
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      190,
+      807,
+      1496,
+      896
+    ],
+    "category": "Text",
+    "text": "Nếu đường thẳng $a$ thuộc mặt phẳng ($P$) và mặt phẳng ($Q$) song song với ($P$) thì giữa $d(a, (Q))$ và $d((P), (Q))$ có mối quan hệ gì?"
+  },
+  {
+    "bbox": [
+      148,
+      933,
+      1496,
+      1019
+    ],
+    "category": "Text",
+    "text": "**Chú ý.** Khoảng cách giữa hai đáy của một hình lăng trụ được gọi là **chiều cao của hình lăng trụ đó**."
+  },
+  {
+    "bbox": [
+      107,
+      1057,
+      1496,
+      1151
+    ],
+    "category": "List-item",
+    "text": "» **Ví dụ 2.** Cho một hình hợp đứng $ABCD.A'B'C'D'$, đáy là các hình thoi có cạnh bằng $a$, $\\widehat{BAD} = 120^\\circ$, $AA' = h$. Tính các khoảng cách giữa $A'C'$ và ($ABCD$), $AA'$ và ($BDD'B'$)."
+  },
+  {
+    "bbox": [
+      148,
+      1172,
+      354,
+      1213
+    ],
+    "category": "Text",
+    "text": "**Giải.** (H.7.80)"
+  },
+  {
+    "bbox": [
+      148,
+      1232,
+      974,
+      1369
+    ],
+    "category": "Text",
+    "text": "Đường thẳng $A'C'$ thuộc mặt phẳng ($A'B'C'D'$) nên nó song song với mặt phẳng ($ABCD$). Do $ABCD.A'B'C'D'$ là hình hợp đứng nên $A'A \\perp (ABCD)$."
+  },
+  {
+    "bbox": [
+      148,
+      1389,
+      834,
+      1431
+    ],
+    "category": "Formula",
+    "text": "$$ \\text{Vậy } d(A'C', (ABCD)) = d(A', (ABCD)) = A'A = h. $$"
+  },
+  {
+    "bbox": [
+      148,
+      1452,
+      974,
+      1631
+    ],
+    "category": "Text",
+    "text": "Do $AA'$ song song với $BB'$ nên $AA'$ song song với ($BDD'B'$). Gọi $O$ là tâm của hình thoi $ABCD$. Do $AO \\perp BD$ và $AO \\perp BB'$ nên $AO \\perp (BDD'B')$. vậy khoảng cách giữa $AA'$ và ($BDD'B'$) bằng độ dài đoạn thẳng $AO$."
+  },
+  {
+    "bbox": [
+      148,
+      1639,
+      969,
+      1690
+    ],
+    "category": "Formula",
+    "text": "$$ \\text{Tam giác } BAD \\text{ cân tại } A \\text{ và có } \\widehat{BAD} = 120^\\circ \\text{ nên } \\widehat{ABO} = 30^\\circ. $$"
+  },
+  {
+    "bbox": [
+      148,
+      1696,
+      969,
+      1781
+    ],
+    "category": "Formula",
+    "text": "$$ \\text{Do đó, trong tam giác vuông } AOB, \\text{ ta có } AO = \\frac{1}{2}AB = \\frac{a}{2}. $$"
+  },
+  {
+    "bbox": [
+      148,
+      1787,
+      857,
+      1865
+    ],
+    "category": "Formula",
+    "text": "$$ \\text{Vậy khoảng cách giữa } AA' \\text{ và } (BDD'B') \\text{ bằng } \\frac{a}{2}. $$"
+  },
+  {
+    "bbox": [
+      1005,
+      1224,
+      1499,
+      1627
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      1193,
+      1634,
+      1329,
+      1666
+    ],
+    "category": "Caption",
+    "text": "Hình 7.80"
+  },
+  {
+    "bbox": [
+      107,
+      1896,
+      1025,
+      1981
+    ],
+    "category": "List-item",
+    "text": "» **Lpolation tập 2.** Cho hình chóp $S.ABC$ có $SA \\perp (ABC)$, $SA = h$. Gọi $M, N, P$ tương ứng là trung điểm của $SA, SB, SC$."
+  },
+  {
+    "bbox": [
+      148,
+      1994,
+      772,
+      2037
+    ],
+    "category": "List-item",
+    "text": "a) Tính $d((MNP), (ABC))$ và $d(NP, (ABC))$."
+  },
+  {
+    "bbox": [
+      148,
+      2049,
+      848,
+      2148
+    ],
+    "category": "List-item",
+    "text": "b) Giả sử tam giác $ABC$ vuông tại $B$ và $AB = a$. Tính $d(A, (SBC))$."
+  },
+  {
+    "bbox": [
+      1048,
+      1708,
+      1499,
+      2116
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      1176,
+      2132,
+      1307,
+      2164
+    ],
+    "category": "Caption",
+    "text": "Hình 7.81"
+  },
+  {
+    "bbox": [
+      93,
+      2204,
+      135,
+      2238
+    ],
+    "category": "Page-footer",
+    "text": "56"
+  }
+]

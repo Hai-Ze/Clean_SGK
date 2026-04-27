@@ -1,0 +1,159 @@
+[
+  {
+    "bbox": [
+      102,
+      133,
+      1242,
+      279
+    ],
+    "category": "List-item",
+    "text": "4.39. Khi Thuý cắt bánh thì lANA dao di chuyển tạo thành một mặt phẳng cắt hai mặt trên và dưới của chi� bánh. Vì mặt trên và mặt dưới của chi� bánh song song với nhau nên các vết cắt (chính là giao tuyến của mặt phẳng cắt và hai mặt bánh) song song với nhau."
+  },
+  {
+    "bbox": [
+      102,
+      283,
+      1242,
+      401
+    ],
+    "category": "List-item",
+    "text": "4.40. Hoàng nói sai. Theo định lí Thalès trong không gian thì độ dài của phần ống bị ước bằng $\\frac{1}{2}$ độ dài của toàn bộ ống hút. (Xem thêm bài 13, Vận dụng 2)."
+  },
+  {
+    "bbox": [
+      146,
+      449,
+      858,
+      507
+    ],
+    "category": "Section-header",
+    "text": "BÀI 14. PHÉP CHIẾU SONG SONG"
+  },
+  {
+    "bbox": [
+      102,
+      532,
+      832,
+      642
+    ],
+    "category": "List-item",
+    "text": "4.41. (H.4.65) a) Trong mặt phẳng ($BCC'B'$) vẽ $MM' // BB' (M' \\in B'C')$ thì $M'$ là hình chiếu của $M$ qua phép chiếu đã cho."
+  },
+  {
+    "bbox": [
+      141,
+      642,
+      832,
+      760
+    ],
+    "category": "Text",
+    "text": "b) Vì $AA' // BB' // CC'$ nên $B', C'$ lần lượt là hình chiếu của $B, C$ lên mặt phẳng ($A'B'C'$) theo phương chiếu $AA'$. Theo tính chất của phép chiếu"
+  },
+  {
+    "bbox": [
+      141,
+      762,
+      627,
+      837
+    ],
+    "category": "Text",
+    "text": "song song suy ra $\\frac{M'B'}{M'C'} = \\frac{MB}{MC} = 2$."
+  },
+  {
+    "bbox": [
+      863,
+      524,
+      1174,
+      851
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      991,
+      866,
+      1128,
+      898
+    ],
+    "category": "Caption",
+    "text": "Hình 4.65"
+  },
+  {
+    "bbox": [
+      102,
+      917,
+      832,
+      1168
+    ],
+    "category": "List-item",
+    "text": "4.42. (H.4.66) Qua phép chiếu lên mặt phẳng ($A'B'C'D'$) theo phương $AA'$, các điểm $A, B, C, D, O$ lần lượt có hình chiếu là $A', B', C', D', O'$. Vì phép chiếu song song bảo toàn tính thẳng hàng của các điểm và $O$ nằm giữa $A$ và $C$ nên $O'$ nằm giữa $A'$ và $C'$. Tương tự suy ra $O'$ nằm giữa $B'$ và $D'$. Vì $O'$ là giao điểm của $A'C'$ và $B'D'$."
+  },
+  {
+    "bbox": [
+      876,
+      910,
+      1201,
+      1249
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      991,
+      1264,
+      1128,
+      1295
+    ],
+    "category": "Caption",
+    "text": "Hình 4.66"
+  },
+  {
+    "bbox": [
+      102,
+      1315,
+      825,
+      1426
+    ],
+    "category": "List-item",
+    "text": "4.43. (H.4.67) a) Trong mặt phẳng ($ABCD$), gọi $E$ là giao điểm của $AB$ và $CD$. Khi đó $SE$ là giao tuyến của hai mặt phẳng ($SAB$) và ($SCD$)."
+  },
+  {
+    "bbox": [
+      141,
+      1426,
+      825,
+      1542
+    ],
+    "category": "Text",
+    "text": "b) Trong mặt phẳng ($SAB$), vẽ đường thẳng qua $A$ và song song với $SB$ cắt $SE$ tại $A'$. Khi đó $A'$ là hình chiếu của điểm $A$ qua phép chiếu đã cho."
+  },
+  {
+    "bbox": [
+      901,
+      1307,
+      1210,
+      1715
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      991,
+      1731,
+      1128,
+      1762
+    ],
+    "category": "Caption",
+    "text": "Hình 4.67"
+  },
+  {
+    "bbox": [
+      1193,
+      1823,
+      1238,
+      1851
+    ],
+    "category": "Page-footer",
+    "text": "141"
+  }
+]

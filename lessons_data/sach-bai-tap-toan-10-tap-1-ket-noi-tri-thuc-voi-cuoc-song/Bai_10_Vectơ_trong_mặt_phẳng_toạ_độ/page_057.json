@@ -1,0 +1,162 @@
+[
+  {
+    "bbox": [
+      214,
+      182,
+      1511,
+      382
+    ],
+    "category": "Text",
+    "text": "Cặp số $(x_0; y_0)$ ở đây được gọi là toạ độ của vecto $\\vec{u}$ đối với hệ trục. Ta viết $\\vec{u} = (x_0; y_0)$ hay $\\vec{u}(x_0; y_0)$ để chỉ rằng vecto $\\vec{u}$ có toạ độ là $(x_0; y_0)$ đối với hệ trục toạ độ. Các số $x_0, y_0$ tương ứng gọi là hoành độ, tung độ của vecto $\\vec{u}$."
+  },
+  {
+    "bbox": [
+      214,
+      408,
+      1505,
+      645
+    ],
+    "category": "Text",
+    "text": "Nếu điểm $M$ có toạ độ $(x_0; y_0)$ thì vecto $\\overrightarrow{OM}$ có toạ độ $(x_0; y_0)$ và $|\\overrightarrow{OM}| = \\sqrt{x_0^2 + y_0^2}$. Với hai điểm $M(x; y)$ và $N(x'; y')$ thì $\\overrightarrow{MN} = (x' - x; y' - y)$ và khoảng cách giữa hai điểm $M, N$ bằng $MN = |\\overrightarrow{MN}| = \\sqrt{(x' - x)^2 + (y' - y)^2}$."
+  },
+  {
+    "bbox": [
+      167,
+      668,
+      371,
+      713
+    ],
+    "category": "Section-header",
+    "text": "### 3. Tính chất"
+  },
+  {
+    "bbox": [
+      214,
+      734,
+      1217,
+      790
+    ],
+    "category": "Text",
+    "text": "Cho hai vecto $\\vec{u} = (x; y)$, $\\vec{v} = (x'; y')$ và cho số thực $k$. Khi đó"
+  },
+  {
+    "bbox": [
+      292,
+      814,
+      1294,
+      873
+    ],
+    "category": "Formula",
+    "text": "$$ \\vec{u} + \\vec{v} = (x + x'; y + y'); \\vec{u} - \\vec{v} = (x - x'; y - y'); \\vec{ku} = (kx; ky); $$"
+  },
+  {
+    "bbox": [
+      292,
+      896,
+      945,
+      1005
+    ],
+    "category": "Formula",
+    "text": "$$ \\vec{u} = \\vec{v} \\Leftrightarrow \\begin{cases} x = x' \\\\ y = y' \\end{cases}; \\vec{u} = -\\vec{v} \\Leftrightarrow \\begin{cases} x = -x' \\\\ y = -y' \\end{cases}. $$"
+  },
+  {
+    "bbox": [
+      167,
+      1035,
+      1507,
+      1160
+    ],
+    "category": "List-item",
+    "text": "4. Dấu hiệu cùng phương của hai vecto: Vecto $\\vec{v}(x; y)$ cùng phương với vecto $\\vec{u}(x'; y') \\neq \\vec{0}$ khi và chỉ khi tồn tại số $k$ sao cho $x = kx'$ và $y = ky'$."
+  },
+  {
+    "bbox": [
+      167,
+      1184,
+      1507,
+      1346
+    ],
+    "category": "List-item",
+    "text": "5. Cho hai điểm $A(a_1; a_2)$, $B(b_1; b_2)$. Khi đó trung điểm $M$ của đoạn thẳng $AB$ có toạ độ $\\left(\\frac{a_1 + b_1}{2}; \\frac{a_2 + b_2}{2}\\right)$."
+  },
+  {
+    "bbox": [
+      167,
+      1376,
+      1507,
+      1538
+    ],
+    "category": "List-item",
+    "text": "6. Cho tam giác $ABC$ với $A(a_1; a_2)$, $B(b_1; b_2)$, $C(c_1; c_2)$. Khi đó trọng tâm $G$ của tam giác $ABC$ có toạ độ $\\left(\\frac{a_1 + b_1 + c_1}{3}; \\frac{a_2 + b_2 + c_2}{3}\\right)$."
+  },
+  {
+    "bbox": [
+      167,
+      1593,
+      344,
+      1644
+    ],
+    "category": "Section-header",
+    "text": "## B - Ví dụ"
+  },
+  {
+    "bbox": [
+      167,
+      1667,
+      1329,
+      1718
+    ],
+    "category": "Text",
+    "text": "Ví dụ 1. Trong mặt phẳng toạ độ Oxy cho hai điểm $A(1; 2)$ và $B(3; -4)$."
+  },
+  {
+    "bbox": [
+      167,
+      1728,
+      852,
+      1777
+    ],
+    "category": "List-item",
+    "text": "a) Tìm toạ độ trung điểm $M$ của đoạn $AB$."
+  },
+  {
+    "bbox": [
+      167,
+      1793,
+      852,
+      1848
+    ],
+    "category": "List-item",
+    "text": "b) Tìm toạ độ điểm $N$ sao cho $\\overrightarrow{NA} = 2\\overrightarrow{NB}$."
+  },
+  {
+    "bbox": [
+      167,
+      1870,
+      244,
+      1909
+    ],
+    "category": "Text",
+    "text": "Giải"
+  },
+  {
+    "bbox": [
+      167,
+      1925,
+      1496,
+      2123
+    ],
+    "category": "List-item",
+    "text": "a) Gọi $M(x; y)$ là trung điểm của $AB$. Khi đó $\\begin{cases} x = \\frac{1+3}{2} = 2 \\\\ y = \\frac{2+(-4)}{2} = -1 \\end{cases}$. Suy ra $M(2; -1)$."
+  },
+  {
+    "bbox": [
+      167,
+      2196,
+      210,
+      2231
+    ],
+    "category": "Page-footer",
+    "text": "56"
+  }
+]

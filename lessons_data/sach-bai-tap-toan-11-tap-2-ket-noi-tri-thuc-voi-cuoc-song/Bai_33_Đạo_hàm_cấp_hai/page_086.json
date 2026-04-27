@@ -1,0 +1,212 @@
+[
+  {
+    "bbox": [
+      154,
+      148,
+      1231,
+      289
+    ],
+    "category": "Text",
+    "text": "Tương tự, nếu điểm $B(x_0; \\ln x_0)$ nằm trên đồ thị hàm số $y = \\ln x$ thì ta cũng có thể tìm toạ độ của điểm $B'$ đối xứng với $B$ qua đường thẳng $y = x$ và chứng minh $B'$ thuộc đồ thị hàm số $y = e^x$."
+  },
+  {
+    "bbox": [
+      154,
+      300,
+      1043,
+      343
+    ],
+    "category": "Text",
+    "text": "Vậy hai đồ thị đã cho đối xứng với nhau qua đường thẳng $y = x$."
+  },
+  {
+    "bbox": [
+      154,
+      364,
+      1231,
+      500
+    ],
+    "category": "Text",
+    "text": "Chú ý. Tổng quát, có thể chứng minh rằng đồ thị của hai hàm số $y = a^x$ và $y = \\log_a x$ ($0 < a \\neq 1$) đối xứng với nhau qua đường phân giác của góc phần tư thứ nhất (tức là đường thẳng $y = x$)."
+  },
+  {
+    "bbox": [
+      116,
+      519,
+      507,
+      558
+    ],
+    "category": "Formula",
+    "text": "$$ 6.57. f(x) = \\log_3(2x + 1) - 2. $$"
+  },
+  {
+    "bbox": [
+      154,
+      573,
+      723,
+      652
+    ],
+    "category": "Text",
+    "text": "a) Tập xác định của hàm số là $\\left(-\\frac{1}{2}; +\\infty\\right)$."
+  },
+  {
+    "bbox": [
+      154,
+      663,
+      613,
+      702
+    ],
+    "category": "Formula",
+    "text": "$$ \\text{b) } f(40) = \\log_3(2 \\cdot 40 + 1) - 2 = 2. $$"
+  },
+  {
+    "bbox": [
+      154,
+      717,
+      776,
+      758
+    ],
+    "category": "Text",
+    "text": "Điểm tương ứng trên đồ thị hàm số là (40; 2)."
+  },
+  {
+    "bbox": [
+      154,
+      773,
+      1221,
+      816
+    ],
+    "category": "Formula",
+    "text": "$$ \\text{c) } f(x) = 3 \\Leftrightarrow \\log_3(2x + 1) - 2 = 3 \\Leftrightarrow \\log_3(2x + 1) = 5 \\Leftrightarrow 2x + 1 = 3^5 \\Leftrightarrow x = 121. $$"
+  },
+  {
+    "bbox": [
+      154,
+      829,
+      796,
+      871
+    ],
+    "category": "Text",
+    "text": "Điểm tương ứng trên đồ thị hàm số là (121; 3)."
+  },
+  {
+    "bbox": [
+      154,
+      878,
+      1231,
+      970
+    ],
+    "category": "Text",
+    "text": "d) Gọi $A(x_0; 0)$ là giao điểm của đồ thị hàm số $f(x) = \\log_3(2x + 1) - 2$ với trục hoành. Khi đó $\\log_3(2x_0 + 1) - 2 = 0 \\Leftrightarrow 2x_0 + 1 = 9 \\Leftrightarrow x_0 = 4$."
+  },
+  {
+    "bbox": [
+      154,
+      984,
+      581,
+      1025
+    ],
+    "category": "Text",
+    "text": "Vậy giao điểm cần tìm là (4; 0)."
+  },
+  {
+    "bbox": [
+      116,
+      1039,
+      901,
+      1079
+    ],
+    "category": "Text",
+    "text": "6.58. Chi phí cho mỗi lần thay dầu ô tô sau 5 năm nữa là:"
+  },
+  {
+    "bbox": [
+      408,
+      1093,
+      976,
+      1136
+    ],
+    "category": "Formula",
+    "text": "$$ C(5) = 800(1 + 0,04)^5 \\approx 973 \\text{ (nghìn đồng).} $$"
+  },
+  {
+    "bbox": [
+      116,
+      1165,
+      951,
+      1264
+    ],
+    "category": "Text",
+    "text": "6.59. a) $100\\left(\\frac{1}{2}\\right)^{\\frac{t}{138}} = 50$, ta được $t = 138$."
+  },
+  {
+    "bbox": [
+      154,
+      1271,
+      930,
+      1312
+    ],
+    "category": "Text",
+    "text": "Vậy sau 138 ngày thì khối lượng polonium-210 còn 50 g."
+  },
+  {
+    "bbox": [
+      154,
+      1319,
+      951,
+      1418
+    ],
+    "category": "Text",
+    "text": "b) $100\\left(\\frac{1}{2}\\right)^{\\frac{t}{138}} = 10$, ta được $t \\approx 458,43$."
+  },
+  {
+    "bbox": [
+      154,
+      1430,
+      1082,
+      1471
+    ],
+    "category": "Text",
+    "text": "Vậy sau khoảng 458,43 ngày thì khối lượng polonium-210 còn 10 g."
+  },
+  {
+    "bbox": [
+      116,
+      1484,
+      1231,
+      1604
+    ],
+    "category": "Text",
+    "text": "6.60. a) Khoảng thời gian giữa hai nốt khi tần số thay đổi từ 443 Hz về 415 Hz là $1200 \\cdot \\log_2 \\frac{443}{415} \\approx 113$ (cent)."
+  },
+  {
+    "bbox": [
+      154,
+      1615,
+      979,
+      1690
+    ],
+    "category": "Text",
+    "text": "b) $55 = 1200 \\cdot \\log_2 \\frac{225}{b}$, ta được $b \\approx 218$."
+  },
+  {
+    "bbox": [
+      154,
+      1699,
+      699,
+      1741
+    ],
+    "category": "Text",
+    "text": "Vậy tần số cuối cùng cần tìm là 218 Hz."
+  },
+  {
+    "bbox": [
+      1195,
+      1803,
+      1231,
+      1831
+    ],
+    "category": "Page-footer",
+    "text": "85"
+  }
+]

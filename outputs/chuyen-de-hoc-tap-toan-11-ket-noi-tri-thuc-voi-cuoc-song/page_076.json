@@ -1,0 +1,231 @@
+[
+  {
+    "bbox": [
+      107,
+      154,
+      882,
+      199
+    ],
+    "category": "Section-header",
+    "text": "Luyên tập 6. Đọc bản vẽ kĩ thuật trong Hình 3.41b."
+  },
+  {
+    "bbox": [
+      147,
+      248,
+      1498,
+      376
+    ],
+    "category": "Text",
+    "text": "Chú ý. Thông thường trong bản vẽ kĩ thuật, hình chiếu trục đo giúp hình dung hình dạng tổng thể của vật thể, hình chiếu vuông góc giúp hình dung cấu tạo và kích thước chi tiết của vật thể."
+  },
+  {
+    "bbox": [
+      107,
+      410,
+      1498,
+      582
+    ],
+    "category": "Text",
+    "text": "Vận dụng. Một nhà máy dự định sử dụng 1 tấn hợp kim để sản xuất các chi tiết máy được mô tả như trong bản vẽ kĩ thuật ở Hình 3.30. Tính số lượng chi tiết máy sản xuất được, biết rằng khối lượng riêng của hợp kim là 7,85 tấn/m³ và giả sử rằng lượng hợp kim hao hụt trong sản xuất là không đáng kể."
+  },
+  {
+    "bbox": [
+      107,
+      646,
+      1498,
+      778
+    ],
+    "category": "Text",
+    "text": "HĐ6. Để lập bản vẽ kĩ thuật gồm các hình chiếu vuông góc và hình chiếu trục đo vuông góc đều của một vật thể ta cần tuân theo trình tự nào? Sấp xếp các bước sau để nhận được trình tự đúng."
+  },
+  {
+    "bbox": [
+      149,
+      792,
+      608,
+      837
+    ],
+    "category": "List-item",
+    "text": "a) Chọn hướng chiếu phù hợp."
+  },
+  {
+    "bbox": [
+      149,
+      853,
+      777,
+      896
+    ],
+    "category": "List-item",
+    "text": "b) Chỉnh sửa các nét vẽ và ghi kích thước."
+  },
+  {
+    "bbox": [
+      149,
+      910,
+      1124,
+      956
+    ],
+    "category": "List-item",
+    "text": "c) Vẽ hình chiếu vuông góc của mỗi hình khối cấu tạo nên vật thể."
+  },
+  {
+    "bbox": [
+      149,
+      970,
+      886,
+      1016
+    ],
+    "category": "List-item",
+    "text": "d) Phân tích vật thể thành các hình khối đơn giản."
+  },
+  {
+    "bbox": [
+      149,
+      1030,
+      1421,
+      1076
+    ],
+    "category": "List-item",
+    "text": "e) Từ các hình chiếu vuông góc và hình biểu diễn của vật thể dựng hình chiếu trục đo."
+  },
+  {
+    "bbox": [
+      149,
+      1090,
+      932,
+      1136
+    ],
+    "category": "List-item",
+    "text": "f) Kẻ khung bản vẽ, khung tên để hoàn thành bản vẽ."
+  },
+  {
+    "bbox": [
+      170,
+      1210,
+      1215,
+      1252
+    ],
+    "category": "Text",
+    "text": "Khi lập bản vẽ kĩ thuật của một vật thể ta thực hiện theo các bước sau:"
+  },
+  {
+    "bbox": [
+      170,
+      1264,
+      1331,
+      1309
+    ],
+    "category": "List-item",
+    "text": "- Bước 1: Quan sát vật thể và phân tích vật thể thành các hình khối đơn giản."
+  },
+  {
+    "bbox": [
+      170,
+      1323,
+      1479,
+      1401
+    ],
+    "category": "List-item",
+    "text": "- Bước 2: Chọn các hướng chiếu phù hợp, thường là các hướng vuông góc với các mặt của vật thể."
+  },
+  {
+    "bbox": [
+      170,
+      1415,
+      1275,
+      1460
+    ],
+    "category": "List-item",
+    "text": "- Bước 3: Vẽ hình chiếu vuông góc của các hình khối cấu tạo nên vật thể."
+  },
+  {
+    "bbox": [
+      170,
+      1472,
+      1478,
+      1548
+    ],
+    "category": "List-item",
+    "text": "- Bước 4: Xoá các nét thửa, chỉnh sửa các nét vẽ theo đúng tiêu chuẩn và ghi kích thước trên các hình chiếu."
+  },
+  {
+    "bbox": [
+      170,
+      1564,
+      1478,
+      1644
+    ],
+    "category": "List-item",
+    "text": "- Bước 5: Từ ba hình chiếu vuông góc vừa vẽ, vẽ hình chiếu trục đo vuông góc đều của vật thể."
+  },
+  {
+    "bbox": [
+      170,
+      1658,
+      1478,
+      1736
+    ],
+    "category": "List-item",
+    "text": "- Bước 6: Kẻ khung bản vẽ, khung tên, ghi các nội dung vào khung tên để hoàn thành bản vẽ."
+  },
+  {
+    "bbox": [
+      107,
+      1799,
+      1085,
+      1884
+    ],
+    "category": "Text",
+    "text": "Ví dụ 7. Lập bản vẽ kĩ thuật của vật thể giá chữ L được cho trong Hình 3.42. Kích thước của vật thể được cho như sau:"
+  },
+  {
+    "bbox": [
+      149,
+      1894,
+      1085,
+      1978
+    ],
+    "category": "List-item",
+    "text": "- Khối chữ L: chiều dài 60, chiều cao 60, chiều rộng 30 và bề dày 20."
+  },
+  {
+    "bbox": [
+      149,
+      1986,
+      1041,
+      2032
+    ],
+    "category": "List-item",
+    "text": "- Rãnh hình hộp: chiều rộng 10, chiều dài 30 và chiều cao 20."
+  },
+  {
+    "bbox": [
+      1144,
+      1778,
+      1421,
+      2150
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      1220,
+      2162,
+      1342,
+      2191
+    ],
+    "category": "Caption",
+    "text": "Hình 3.42"
+  },
+  {
+    "bbox": [
+      1509,
+      2205,
+      1550,
+      2239
+    ],
+    "category": "Page-footer",
+    "text": "75"
+  }
+]

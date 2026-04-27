@@ -1,0 +1,260 @@
+[
+  {
+    "bbox": [
+      492,
+      222,
+      1157,
+      291
+    ],
+    "category": "Page-header",
+    "text": "MẠNG XÃ HỘI: LỢI VÀ HẠI"
+  },
+  {
+    "bbox": [
+      182,
+      434,
+      925,
+      647
+    ],
+    "category": "Text",
+    "text": "Ngày nay cùng với Internet, mạng xã hội đã trở nên quen thuộc với nhiều người. Một nhóm các bạn học sinh lớp 10A muốn tìm hiểu thực tế sử dụng mạng xã hội của các bạn trong lớp mình. Những vấn đề các bạn quan tâm là:"
+  },
+  {
+    "bbox": [
+      185,
+      664,
+      925,
+      707
+    ],
+    "category": "List-item",
+    "text": "1. Lợi ích, bất lợi lớn nhất khi dùng mạng xã hội là gì?"
+  },
+  {
+    "bbox": [
+      182,
+      726,
+      925,
+      809
+    ],
+    "category": "List-item",
+    "text": "2. Thời gian sử dụng mạng xã hội của các bạn trong lớp như thế nào?"
+  },
+  {
+    "bbox": [
+      182,
+      830,
+      925,
+      913
+    ],
+    "category": "List-item",
+    "text": "3. Các bạn nam và bạn nữ có thời gian sử dụng mạng xã hội khác nhau không?"
+  },
+  {
+    "bbox": [
+      974,
+      471,
+      1481,
+      855
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      1097,
+      864,
+      1382,
+      913
+    ],
+    "category": "Text",
+    "text": "Social Network"
+  },
+  {
+    "bbox": [
+      182,
+      1077,
+      572,
+      1130
+    ],
+    "category": "Section-header",
+    "text": "## 1. THU THẬP DỮ LIỆU"
+  },
+  {
+    "bbox": [
+      224,
+      1160,
+      1287,
+      1203
+    ],
+    "category": "Text",
+    "text": "Các bạn trong nhóm đã lập một phiếu khảo sát để thu thập dữ liệu như sau:"
+  },
+  {
+    "bbox": [
+      529,
+      1242,
+      1120,
+      1284
+    ],
+    "category": "Section-header",
+    "text": "### KHẢO SÁT VỀ SỬ DỤNG MẠNG XÃ HỘI"
+  },
+  {
+    "bbox": [
+      198,
+      1302,
+      488,
+      1339
+    ],
+    "category": "List-item",
+    "text": "1. Glới tính của bạn:"
+  },
+  {
+    "bbox": [
+      238,
+      1360,
+      321,
+      1393
+    ],
+    "category": "Text",
+    "text": "☐ Women"
+  },
+  {
+    "bbox": [
+      714,
+      1360,
+      818,
+      1393
+    ],
+    "category": "Text",
+    "text": "☐ Men"
+  },
+  {
+    "bbox": [
+      195,
+      1414,
+      1188,
+      1456
+    ],
+    "category": "List-item",
+    "text": "2. Lợi ích lớn nhất mà mạng xã hội mang lại là (chọn một phương án):"
+  },
+  {
+    "bbox": [
+      238,
+      1471,
+      534,
+      1508
+    ],
+    "category": "Text",
+    "text": "☐ Kết nối với bạn bè"
+  },
+  {
+    "bbox": [
+      714,
+      1473,
+      848,
+      1506
+    ],
+    "category": "Text",
+    "text": "☐ Giải trí"
+  },
+  {
+    "bbox": [
+      238,
+      1530,
+      530,
+      1568
+    ],
+    "category": "Text",
+    "text": "☐ Thu thập thông tin"
+  },
+  {
+    "bbox": [
+      714,
+      1527,
+      1160,
+      1569
+    ],
+    "category": "Text",
+    "text": "☐ Tìm hiểu thế giới xung quanh"
+  },
+  {
+    "bbox": [
+      195,
+      1583,
+      1240,
+      1626
+    ],
+    "category": "List-item",
+    "text": "3. Điều bất lợi lớn nhất khi sử dụng mạng xã hội là (chọn một phương án):"
+  },
+  {
+    "bbox": [
+      238,
+      1641,
+      1433,
+      1683
+    ],
+    "category": "Text",
+    "text": "☐ Có nguy cơ tiếp xúc với những bài viết, hình ảnh, video, ý kiến tiêu cực, không thích hợp"
+  },
+  {
+    "bbox": [
+      238,
+      1698,
+      700,
+      1739
+    ],
+    "category": "Text",
+    "text": "☐ Thông tin cá nhân bị đánh cấp"
+  },
+  {
+    "bbox": [
+      238,
+      1754,
+      689,
+      1793
+    ],
+    "category": "Text",
+    "text": "☐ Có thể bị bắt nạt trên Internet"
+  },
+  {
+    "bbox": [
+      238,
+      1811,
+      702,
+      1853
+    ],
+    "category": "Text",
+    "text": "☐ Mất thời gian sử dụng Internet"
+  },
+  {
+    "bbox": [
+      195,
+      1868,
+      1257,
+      1911
+    ],
+    "category": "List-item",
+    "text": "4. Thời gian (ước lượng số phút) bạn sử dụng mạng xã hội trong một ngày:"
+  },
+  {
+    "bbox": [
+      195,
+      1942,
+      1437,
+      1964
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      130,
+      2153,
+      169,
+      2184
+    ],
+    "category": "Page-footer",
+    "text": "96"
+  }
+]

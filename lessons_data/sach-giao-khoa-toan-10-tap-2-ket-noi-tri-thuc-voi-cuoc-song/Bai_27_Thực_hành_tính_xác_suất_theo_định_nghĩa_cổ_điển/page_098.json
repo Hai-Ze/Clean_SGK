@@ -1,0 +1,122 @@
+[
+  {
+    "bbox": [
+      184,
+      204,
+      1468,
+      368
+    ],
+    "category": "List-item",
+    "text": "17. Trong, một âm thanh cầu cứu phát ra từ một vị trí trong rừng và đã được hai trạm ghi tín hiệu ở các vị trí A, B nhận được. Khoảng cách giữa hai trạm là 16 km và trạm ở vị trí A nhận được tín hiệu sớm hơn 6 giây so với trạm ở vị trí B. Giả sử vận tốc âm thanh là 1 236 km/h. Hãy xác định phạm vi tìm kiếm vị trí phát ra âm thanh đó."
+  },
+  {
+    "bbox": [
+      184,
+      389,
+      1285,
+      465
+    ],
+    "category": "List-item",
+    "text": "18. Các nhà toán học cổ đại Trung Quốc đã dùng phân số $\\frac{22}{7}$ để xấp xỉ cho $\\pi$."
+  },
+  {
+    "bbox": [
+      224,
+      455,
+      890,
+      498
+    ],
+    "category": "List-item",
+    "text": "a) Cho biết điểm là số đúng, điểm là số gần đúng."
+  },
+  {
+    "bbox": [
+      224,
+      511,
+      1268,
+      555
+    ],
+    "category": "List-item",
+    "text": "b) Đánh giá sai số tuyệt đối, sai số tương đối của giá trị gần đúng này, biết"
+  },
+  {
+    "bbox": [
+      699,
+      572,
+      984,
+      608
+    ],
+    "category": "Formula",
+    "text": "$$ 3,1415 < \\pi < 3,1416. $$"
+  },
+  {
+    "bbox": [
+      184,
+      642,
+      1466,
+      725
+    ],
+    "category": "List-item",
+    "text": "19. Tỉ lệ hộ nghèo (%) của 10 tỉnh/thành phố thuộc đồng bằng sông Hồng trong năm 2010 và năm 2016 được cho trong bảng sau:"
+  },
+  {
+    "bbox": [
+      415,
+      740,
+      1232,
+      1471
+    ],
+    "category": "Table",
+    "text": "<table><thead><tr><td>Tỉnh/ thành phố</td><td>Năm 2010</td><td>Năm 2016</td></tr></thead><tbody><tr><td>Hà Nội</td><td>5,3</td><td>1,3</td></tr><tr><td>V Phúc</td><td>10,4</td><td>2,9</td></tr><tr><td>Bắc Ninh</td><td>7,0</td><td>1,6</td></tr><tr><td>Hải Dương</td><td>10,8</td><td>2,3</td></tr><tr><td>Hải Phòng</td><td>6,5</td><td>2,1</td></tr><tr><td>Hưng Yên</td><td>11,1</td><td>2,6</td></tr><tr><td>Thái Bình</td><td>10,7</td><td>3,7</td></tr><tr><td>Hà Nam</td><td>12,0</td><td>4,4</td></tr><tr><td>Nam Định</td><td>10,0</td><td>3,0</td></tr><tr><td>Ninh Bình</td><td>12,2</td><td>4,3</td></tr></tbody></table>"
+  },
+  {
+    "bbox": [
+      1090,
+      1479,
+      1466,
+      1521
+    ],
+    "category": "Text",
+    "text": "(Theo Tổng cực Thống kê)"
+  },
+  {
+    "bbox": [
+      224,
+      1534,
+      1466,
+      1619
+    ],
+    "category": "List-item",
+    "text": "a) Tính số trung bình và độ lệch chuẩn của tỉ lệ hộ nghèo các tỉnh/thành phố thuộc đồng bằng sông Hồng trong các năm 2010, 2016."
+  },
+  {
+    "bbox": [
+      224,
+      1633,
+      1466,
+      1716
+    ],
+    "category": "List-item",
+    "text": "b) Dựa trên kết quả nhận được, em có nhận xét gì về số trung bình và độ phân tán của tỉ lệ hộ�nghèo các tỉnh/thành phố thuộc đồng bằng sông Hồng trong các năm 2010 và 2016."
+  },
+  {
+    "bbox": [
+      184,
+      1730,
+      1466,
+      1811
+    ],
+    "category": "List-item",
+    "text": "20. Chọn ngẫu nhiên ba số khác nhau từ 23 số nguyên dương đâu tiên. Tìm xác suất để tổng ba số chọn được là một số chẫn."
+  },
+  {
+    "bbox": [
+      1475,
+      2153,
+      1510,
+      2185
+    ],
+    "category": "Page-footer",
+    "text": "97"
+  }
+]

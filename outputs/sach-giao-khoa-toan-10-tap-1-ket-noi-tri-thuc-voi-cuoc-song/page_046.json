@@ -1,0 +1,80 @@
+[
+  {
+    "bbox": [
+      182,
+      203,
+      1466,
+      334
+    ],
+    "category": "List-item",
+    "text": "3.18. Trên biển, tàu B ở vị trí cách tàu A 53 km về hướng N34°E. Sau đó, tàu B chuyển động thẳng đều với vận tốc có độ lớn 30 km/h về hướng đông và tàu A chuyển động thẳng đều với vận tốc có độ lớn 50 km/h đểInterđổi kịp tàu B."
+  },
+  {
+    "bbox": [
+      223,
+      349,
+      961,
+      394
+    ],
+    "category": "List-item",
+    "text": "a) Hỏi tàu A cần phải chuyển động theo hướng nào?"
+  },
+  {
+    "bbox": [
+      223,
+      408,
+      1164,
+      453
+    ],
+    "category": "List-item",
+    "text": "b) Với hướng chuyển động đó thì sau bao lâu tàu AInterđổi kịp tàu B?"
+  },
+  {
+    "bbox": [
+      169,
+      538,
+      1495,
+      1018
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      182,
+      1062,
+      1468,
+      1277
+    ],
+    "category": "List-item",
+    "text": "3.19. Trên sân bóng chày dành cho nam, các vị trí gôn Nhà (Home plate), gôn 1 (First base), gôn 2 (Second base), gôn 3 (Third base) là bốn định của một hình vuông có cạnh dài 27,4 m. Vị trí đứng ném bóng (Pitcher's mound) nằm trên đường nối gôn Nhà với gôn 2, và cách gôn Nhà 18,44 m. Tính các khoảng cách từ vị trí đứng ném bóng tới các gôn 1 và gôn 3."
+  },
+  {
+    "bbox": [
+      182,
+      1295,
+      1466,
+      1932
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      782,
+      1968,
+      908,
+      1999
+    ],
+    "category": "Caption",
+    "text": "Hình 3.21"
+  },
+  {
+    "bbox": [
+      1476,
+      2153,
+      1512,
+      2185
+    ],
+    "category": "Page-footer",
+    "text": "45"
+  }
+]

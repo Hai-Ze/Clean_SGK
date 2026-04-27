@@ -1,0 +1,192 @@
+[
+  {
+    "bbox": [
+      231,
+      185,
+      1488,
+      286
+    ],
+    "category": "Text",
+    "text": "$9,8x^2 - 250\\,000x + 1\\,000\\,000\\,000 < 0$. bất phương trình này ta được $4\\,967,17 < x < 20\\,543,03$."
+  },
+  {
+    "bbox": [
+      229,
+      305,
+      1488,
+      443
+    ],
+    "category": "Text",
+    "text": "Vậy khẩu pháo phải đặt cách chân núi trong khoảng từ $4\\,967\\,\\text{m}$ đến $20\\,543\\,\\text{m}$ (tất nhiên là phải tính đến tầm bắn của khẩu pháo nữa) thì viên đạn sẽ bay qua đỉnh núi."
+  },
+  {
+    "bbox": [
+      164,
+      479,
+      1375,
+      530
+    ],
+    "category": "Text",
+    "text": "6.27. Biệt thức của tam thức bậc hai $f(x) = b^2x^2 - (b^2 + c^2 - a^2)x + c^2$ bằng"
+  },
+  {
+    "bbox": [
+      235,
+      566,
+      1306,
+      697
+    ],
+    "category": "Formula",
+    "text": "$$ \\begin{aligned} \\Delta &= (b^2 + c^2 - a^2)^2 - 4b^2c^2 = (b^2 + c^2 - a^2 - 2bc)(b^2 + c^2 - a^2 + 2bc) \\\\ &= ((b-c)^2 - a^2)((b+c)^2 - a^2). \\end{aligned} $$"
+  },
+  {
+    "bbox": [
+      229,
+      713,
+      1488,
+      922
+    ],
+    "category": "Text",
+    "text": "Từ đó $\\Delta = (a+b+c)(a+b-c)(b-c-a)(b+c-a)$. Vì $a, b, c$ là ba cạnh của tam giác nên tổng hai cạnh luôn lớn hơn cạnh thứ ba, suy ra $a+b-c>0, b+c-a>0$ và $b-c-a<0$, do đó $\\Delta<0$. Theo định lí dấu tam thức bậc hai ta có $f(x) = b^2x^2 - (b^2 + c^2 - a^2)x + c^2 > 0$ với mọi $x$."
+  },
+  {
+    "bbox": [
+      207,
+      1008,
+      374,
+      1070
+    ],
+    "category": "Section-header",
+    "text": "BÀI 18."
+  },
+  {
+    "bbox": [
+      483,
+      1002,
+      1223,
+      1163
+    ],
+    "category": "Section-header",
+    "text": "PHƯƠNG TRÌNH QUY VỀ PHƯƠNG TRÌNH BẬC HAI"
+  },
+  {
+    "bbox": [
+      164,
+      1236,
+      690,
+      1287
+    ],
+    "category": "Text",
+    "text": "6.28. a) Tập nghiệm $S = \\{3; 35\\}$."
+  },
+  {
+    "bbox": [
+      997,
+      1236,
+      1367,
+      1287
+    ],
+    "category": "Text",
+    "text": "b) Tập nghiệm $S = \\{1\\}$."
+  },
+  {
+    "bbox": [
+      231,
+      1318,
+      800,
+      1364
+    ],
+    "category": "Text",
+    "text": "c) Phương trình đã cho vô nghiệm."
+  },
+  {
+    "bbox": [
+      164,
+      1397,
+      692,
+      1446
+    ],
+    "category": "Text",
+    "text": "6.29. a) Tập nghiệm $S = \\{-4; 5\\}$."
+  },
+  {
+    "bbox": [
+      997,
+      1397,
+      1390,
+      1446
+    ],
+    "category": "Text",
+    "text": "b) Tập nghiệm $S = \\{10\\}$."
+  },
+  {
+    "bbox": [
+      231,
+      1479,
+      800,
+      1525
+    ],
+    "category": "Text",
+    "text": "c) Phương trình đã cho vô nghiệm."
+  },
+  {
+    "bbox": [
+      164,
+      1558,
+      635,
+      1609
+    ],
+    "category": "Text",
+    "text": "6.30. a) Tập nghiệm $S = \\{6\\}$."
+  },
+  {
+    "bbox": [
+      231,
+      1636,
+      905,
+      1686
+    ],
+    "category": "Text",
+    "text": "b) Viết lại phương trình đã cho dưới dạng"
+  },
+  {
+    "bbox": [
+      235,
+      1705,
+      1013,
+      1822
+    ],
+    "category": "Formula",
+    "text": "$$ (x-3)\\left[\\sqrt{x^2+4}-(x+3)\\right] = 0 \\Leftrightarrow \\begin{cases} x=3 \\\\ \\sqrt{x^2+4} = x+3 \\end{cases} $$"
+  },
+  {
+    "bbox": [
+      231,
+      1850,
+      1064,
+      1940
+    ],
+    "category": "Text",
+    "text": "Giải phương trình $\\sqrt{x^2+4} = x+3$ ta được $x = -\\frac{5}{6}$."
+  },
+  {
+    "bbox": [
+      231,
+      1968,
+      1155,
+      2058
+    ],
+    "category": "Text",
+    "text": "Vậy phương trình đã cho có hai nghiệm $x = 3$ và $x = -\\frac{5}{6}$."
+  },
+  {
+    "bbox": [
+      164,
+      2158,
+      205,
+      2190
+    ],
+    "category": "Page-footer",
+    "text": "84"
+  }
+]

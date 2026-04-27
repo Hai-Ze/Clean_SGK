@@ -1,0 +1,248 @@
+[
+  {
+    "bbox": [
+      148,
+      153,
+      607,
+      205
+    ],
+    "category": "Section-header",
+    "text": "## b) Đạo hàm của hàm số mũ"
+  },
+  {
+    "bbox": [
+      108,
+      220,
+      146,
+      261
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      148,
+      220,
+      1029,
+      264
+    ],
+    "category": "Section-header",
+    "text": "### HĐ9. Xây dựng công thức tính đạo hàm của hàm số mũ"
+  },
+  {
+    "bbox": [
+      148,
+      268,
+      1499,
+      395
+    ],
+    "category": "List-item",
+    "text": "a) Sử dụng giới hạn $\\lim_{h \\to 0} \\frac{e^h - 1}{h} = 1$ và đằng thức $e^{x+h} - e^x = e^x(e^h - 1)$, tính đạo hàm của hàm số $y = e^x$ tại $x$ bằng định nghĩa."
+  },
+  {
+    "bbox": [
+      148,
+      416,
+      1354,
+      463
+    ],
+    "category": "List-item",
+    "text": "b) Sử dụng đằng thức $a^x = e^{x \\ln a}$ ($0 < a \\neq 1$), hãy tính đạo hàm của hàm số $y = a^x$."
+  },
+  {
+    "bbox": [
+      243,
+      503,
+      1172,
+      624
+    ],
+    "category": "List-item",
+    "text": "- Hàm số $y = e^x$ có đạo hàm trên $\\mathbb{R}$ và $(e^x)' = e^x$. Đối với hàm số hợp $y = e^u$, với $u = u(x)$, ta có: $(e^u)' = e^u \\cdot u'$."
+  },
+  {
+    "bbox": [
+      243,
+      639,
+      1243,
+      760
+    ],
+    "category": "List-item",
+    "text": "- Hàm số $y = a^x$ ($0 < a \\neq 1$) có đạo hàm trên $\\mathbb{R}$ và $(a^x)' = a^x \\ln a$. Đối với hàm số hợp $y = a^u$, với $u = u(x)$, ta có: $(a^u)' = a^u \\cdot u' \\cdot \\ln a$."
+  },
+  {
+    "bbox": [
+      108,
+      838,
+      146,
+      879
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      148,
+      833,
+      801,
+      881
+    ],
+    "category": "Section-header",
+    "text": "### Ví dụ 9. Tính đạo hàm của hàm số $y = 2^{x^2-x}$."
+  },
+  {
+    "bbox": [
+      148,
+      899,
+      217,
+      935
+    ],
+    "category": "Text",
+    "text": "Giải"
+  },
+  {
+    "bbox": [
+      148,
+      944,
+      864,
+      1007
+    ],
+    "category": "Formula",
+    "text": "$$ \\text{Ta có: } y' = 2^{x^2-x} \\cdot (x^2 - x)' \\cdot \\ln 2 = 2^{x^2-x} (2x - 1) \\ln 2. $$"
+  },
+  {
+    "bbox": [
+      108,
+      1036,
+      146,
+      1077
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      148,
+      1033,
+      857,
+      1077
+    ],
+    "category": "Section-header",
+    "text": "### Lpolation tập 6. Tính đạo hàm của các hàm số sau:"
+  },
+  {
+    "bbox": [
+      148,
+      1089,
+      319,
+      1137
+    ],
+    "category": "Formula",
+    "text": "a) $y = e^{x^2-x}$;"
+  },
+  {
+    "bbox": [
+      577,
+      1093,
+      742,
+      1137
+    ],
+    "category": "Formula",
+    "text": "b) $y = 3^{\\sin x}$."
+  },
+  {
+    "bbox": [
+      148,
+      1173,
+      667,
+      1226
+    ],
+    "category": "Section-header",
+    "text": "## c) Đạo hàm của hàm số lôgarit"
+  },
+  {
+    "bbox": [
+      108,
+      1241,
+      146,
+      1282
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      148,
+      1239,
+      1090,
+      1285
+    ],
+    "category": "Section-header",
+    "text": "### HĐ10. Xây dựng công thức tính đạo hàm của hàm số lôgarit"
+  },
+  {
+    "bbox": [
+      148,
+      1307,
+      1428,
+      1448
+    ],
+    "category": "List-item",
+    "text": "a) Sử dụng giới hạn $\\lim_{t \\to 0} \\frac{\\ln(1+t)}{t} = 1$ và đằng thức $\\ln(x+h) - \\ln x = \\ln\\left(\\frac{x+h}{x}\\right) = \\ln\\left(1+\\frac{h}{x}\\right)$, tính đạo hàm của hàm số $y = \\ln x$ tại điểm $x > 0$ bằng định nghĩa."
+  },
+  {
+    "bbox": [
+      148,
+      1483,
+      1465,
+      1567
+    ],
+    "category": "List-item",
+    "text": "b) Sử dụng đằng thức $\\log_a x = \\frac{\\ln x}{\\ln a}$ ($0 < a \\neq 1$), hãy tính đạo hàm của hàm số $y = \\log_a x$."
+  },
+  {
+    "bbox": [
+      270,
+      1608,
+      1229,
+      1767
+    ],
+    "category": "List-item",
+    "text": "- Hàm số $y = \\ln x$ có đạo hàm trên khoảng $(0; +\\infty)$ và $(\\ln x)' = \\frac{1}{x}$. Đối với hàm số hợp $y = \\ln u$, với $u = u(x)$, ta có: $(\\ln u)' = \\frac{u'}{u}$."
+  },
+  {
+    "bbox": [
+      270,
+      1783,
+      1386,
+      1953
+    ],
+    "category": "List-item",
+    "text": "- Hàm số $y = \\log_a x$ có đạo hàm trên khoảng $(0; +\\infty)$ và $(\\log_a x)' = \\frac{1}{x \\ln a}$. Đối với hàm số hợp $y = \\log_a u$, với $u = u(x)$, ta có: $(\\log_a u)' = \\frac{u'}{u \\ln a}$."
+  },
+  {
+    "bbox": [
+      148,
+      2006,
+      1255,
+      2101
+    ],
+    "category": "Text",
+    "text": "Chú ý. Với $x < 0$, ta có: $\\ln|x| = \\ln(-x)$ và $[\\ln(-x)]' = \\frac{(-x)'}{-x} = \\frac{1}{x}$. Từ đó ta có:"
+  },
+  {
+    "bbox": [
+      680,
+      2110,
+      965,
+      2189
+    ],
+    "category": "Formula",
+    "text": "$$ (\\ln|x|)' = \\frac{1}{x}, \\forall x \\neq 0. $$"
+  },
+  {
+    "bbox": [
+      1509,
+      2205,
+      1549,
+      2239
+    ],
+    "category": "Page-footer",
+    "text": "93"
+  }
+]

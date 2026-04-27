@@ -1,0 +1,262 @@
+[
+  {
+    "bbox": [
+      165,
+      185,
+      371,
+      233
+    ],
+    "category": "Section-header",
+    "text": "## C – Bioscience"
+  },
+  {
+    "bbox": [
+      165,
+      260,
+      812,
+      304
+    ],
+    "category": "Text",
+    "text": "6.21. Xét dấu các tam thức bậc hai sau:"
+  },
+  {
+    "bbox": [
+      212,
+      326,
+      565,
+      370
+    ],
+    "category": "Formula",
+    "text": "a) $f(x) = -x^2 + 6x + 7$;"
+  },
+  {
+    "bbox": [
+      212,
+      399,
+      629,
+      443
+    ],
+    "category": "Formula",
+    "text": "c) $h(x) = -16x^2 + 24x - 9$;"
+  },
+  {
+    "bbox": [
+      879,
+      326,
+      1237,
+      370
+    ],
+    "category": "Formula",
+    "text": "b) $g(x) = 3x^2 - 2x + 2$;"
+  },
+  {
+    "bbox": [
+      879,
+      399,
+      1237,
+      443
+    ],
+    "category": "Formula",
+    "text": "d) $k(x) = 2x^2 - 6x + 1$."
+  },
+  {
+    "bbox": [
+      165,
+      478,
+      751,
+      525
+    ],
+    "category": "Text",
+    "text": "6.22.解出所有不等式后:"
+  },
+  {
+    "bbox": [
+      212,
+      544,
+      577,
+      588
+    ],
+    "category": "Formula",
+    "text": "a) $3x^2 - 36x + 108 > 0$;"
+  },
+  {
+    "bbox": [
+      212,
+      633,
+      515,
+      677
+    ],
+    "category": "Formula",
+    "text": "c) $x^4 - 3x^2 + 2 \\le 0$;"
+  },
+  {
+    "bbox": [
+      879,
+      544,
+      1188,
+      588
+    ],
+    "category": "Formula",
+    "text": "b) $-x^2 + 2x - 2 \\ge 0$;"
+  },
+  {
+    "bbox": [
+      879,
+      614,
+      1305,
+      703
+    ],
+    "category": "Formula",
+    "text": "d) $\\frac{1}{x^2 - x + 1} \\le \\frac{1}{2x^2 + x + 2}$."
+  },
+  {
+    "bbox": [
+      165,
+      731,
+      1022,
+      778
+    ],
+    "category": "Text",
+    "text": "6.23. Find the values of the parameter $m$ of the quadratic equation"
+  },
+  {
+    "bbox": [
+      597,
+      811,
+      1046,
+      855
+    ],
+    "category": "Formula",
+    "text": "$$\nx^2 - 2(m-1)x + 4m^2 - m = 0\n$$"
+  },
+  {
+    "bbox": [
+      212,
+      880,
+      652,
+      924
+    ],
+    "category": "List-item",
+    "text": "a) có hai nghiệm phân biệt;"
+  },
+  {
+    "bbox": [
+      879,
+      876,
+      1292,
+      924
+    ],
+    "category": "List-item",
+    "text": "b) có hai nghiệm trái dấu."
+  },
+  {
+    "bbox": [
+      165,
+      947,
+      802,
+      994
+    ],
+    "category": "Text",
+    "text": "6.24. Find the values of the parameter $m$ of the quadratic equation"
+  },
+  {
+    "bbox": [
+      212,
+      1014,
+      818,
+      1059
+    ],
+    "category": "Formula",
+    "text": "a) $-x^2 + (m+1)x - 2m + 1 \\le 0, \\forall x \\in \\mathbb{R}$;"
+  },
+  {
+    "bbox": [
+      212,
+      1087,
+      806,
+      1132
+    ],
+    "category": "Formula",
+    "text": "b) $x^2 - (2m+1)x + m + 2 > 0, \\forall x \\in \\mathbb{R}$."
+  },
+  {
+    "bbox": [
+      165,
+      1166,
+      1486,
+      1310
+    ],
+    "category": "Text",
+    "text": "6.25. One company uses a product that is not stable in water. When the order of the price of the product is $x$ (in hundreds of thousands of RSD), the revenue $R$ (in RSD) will be $R(x) = -560x^2 + 50000x$."
+  },
+  {
+    "bbox": [
+      212,
+      1331,
+      1486,
+      1422
+    ],
+    "category": "Text",
+    "text": "a) The model of the revenue $R$ is, then the price $x$ is not stable in water because $R(x) = 0$ (it will not be sold)."
+  },
+  {
+    "bbox": [
+      212,
+      1437,
+      1486,
+      1527
+    ],
+    "category": "Text",
+    "text": "b) With the price $x$ of the product, the revenue $R$ is not stable in water because $R(x) > 0$ (it will be sold)."
+  },
+  {
+    "bbox": [
+      165,
+      1552,
+      1486,
+      1743
+    ],
+    "category": "Text",
+    "text": "6.26. One vehicle is driven at a speed of 500 m/s, with the angle of the road $\\alpha$ of 45°. It is known that the speed of the vehicle is constant. The formula for the motion of the vehicle is:"
+  },
+  {
+    "bbox": [
+      635,
+      1766,
+      1059,
+      1857
+    ],
+    "category": "Formula",
+    "text": "$$\ny = \\frac{-g}{2v_0^2 \\cos^2 \\alpha} x^2 + x \\tan \\alpha,\n$$"
+  },
+  {
+    "bbox": [
+      212,
+      1876,
+      1486,
+      2017
+    ],
+    "category": "Text",
+    "text": "where $x$ is the distance (in meters) the vehicle has traveled, $v_0$ is the initial speed (in m/s), $\\alpha$ is the angle of the road (in degrees), and $g = 9.8 \\text{ m/s}^2$ is the acceleration due to gravity."
+  },
+  {
+    "bbox": [
+      212,
+      2028,
+      982,
+      2075
+    ],
+    "category": "Text",
+    "text": "a) Write the motion formula of the vehicle."
+  },
+  {
+    "bbox": [
+      165,
+      2160,
+      206,
+      2192
+    ],
+    "category": "Page-footer",
+    "text": "18"
+  }
+]

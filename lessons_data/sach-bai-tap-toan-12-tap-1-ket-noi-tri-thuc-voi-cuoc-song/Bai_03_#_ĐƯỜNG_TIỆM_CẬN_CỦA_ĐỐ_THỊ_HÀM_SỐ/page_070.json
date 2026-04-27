@@ -1,0 +1,172 @@
+[
+  {
+    "bbox": [
+      217,
+      141,
+      1164,
+      197
+    ],
+    "category": "Text",
+    "text": "Hàm số đồng biến trên các khoảng $(-\\infty; -1)$ và $(1; +\\infty)$."
+  },
+  {
+    "bbox": [
+      217,
+      218,
+      1128,
+      274
+    ],
+    "category": "Text",
+    "text": "Hàm số đạt cực đại tại $x = -1$ và $y_{CD} = y(-1) = -2$."
+  },
+  {
+    "bbox": [
+      217,
+      297,
+      1068,
+      353
+    ],
+    "category": "Text",
+    "text": "Hàm số đạt cực tiểu tại $x = 1$ và $y_{CT} = y(1) = 2$."
+  },
+  {
+    "bbox": [
+      217,
+      376,
+      812,
+      427
+    ],
+    "category": "Text",
+    "text": "b) Tập xác định của hàm số là $\\mathbb{R}$."
+  },
+  {
+    "bbox": [
+      217,
+      446,
+      1393,
+      574
+    ],
+    "category": "Text",
+    "text": "Ta có: $y' = \\frac{x^2 + 1 - 2x^2}{(x^2 + 1)^2} = \\frac{1 - x^2}{(x^2 + 1)^2}$; $y' = 0 \\Leftrightarrow x = 1$ hoặc $x = -1$."
+  },
+  {
+    "bbox": [
+      217,
+      593,
+      792,
+      644
+    ],
+    "category": "Text",
+    "text": "Lập bảng biến thiên của hàm số:"
+  },
+  {
+    "bbox": [
+      219,
+      659,
+      1578,
+      1129
+    ],
+    "category": "Table",
+    "text": "<table><tr><td>$x$</td><td>$-\\infty$</td><td>$-1$</td><td>$1$</td><td>$+\\infty$</td></tr><tr><td>$y'$</td><td>$-$</td><td>$0$</td><td>$+$</td><td>$0$</td><td>$-$</td></tr><tr><td>$y$</td><td>$0$</td><td>$-\\frac{1}{2}$</td><td>$\\frac{1}{2}$</td><td>$0$</td></tr></table>"
+  },
+  {
+    "bbox": [
+      222,
+      1150,
+      667,
+      1200
+    ],
+    "category": "Text",
+    "text": "Từ bảng biến thiên, ta có:"
+  },
+  {
+    "bbox": [
+      222,
+      1209,
+      1183,
+      1260
+    ],
+    "category": "Text",
+    "text": "Hàm số nghịch biến trên các khoảng $(-\\infty; -1)$ và $(1; +\\infty)$."
+  },
+  {
+    "bbox": [
+      222,
+      1277,
+      872,
+      1328
+    ],
+    "category": "Text",
+    "text": "Hàm số đồng biến trên khoảng $(-1; 1)$."
+  },
+  {
+    "bbox": [
+      217,
+      1353,
+      1052,
+      1445
+    ],
+    "category": "Text",
+    "text": "Hàm số đạt cực đại tại $x = 1$ và $y_{CD} = y(1) = \\frac{1}{2}$."
+  },
+  {
+    "bbox": [
+      217,
+      1469,
+      1137,
+      1561
+    ],
+    "category": "Text",
+    "text": "Hàm số đạt cực tiểu tại $x = -1$ và $y_{CT} = y(-1) = -\\frac{1}{2}$."
+  },
+  {
+    "bbox": [
+      164,
+      1586,
+      827,
+      1641
+    ],
+    "category": "Text",
+    "text": "1.4. a) Tập xác định của hàm số là $\\mathbb{R}$."
+  },
+  {
+    "bbox": [
+      212,
+      1658,
+      1323,
+      1714
+    ],
+    "category": "Text",
+    "text": "Ta có: $y' = 4x^3 - 4x$; $y' = 0 \\Leftrightarrow x = -1$ hoặc $x = 0$ hoặc $x = 1$."
+  },
+  {
+    "bbox": [
+      212,
+      1733,
+      779,
+      1787
+    ],
+    "category": "Text",
+    "text": "Lập bảng biến thiên của hàm số:"
+  },
+  {
+    "bbox": [
+      201,
+      1787,
+      1575,
+      2175
+    ],
+    "category": "Table",
+    "text": "<table><tr><td>$x$</td><td>$-\\infty$</td><td>$-1$</td><td>$0$</td><td>$1$</td><td>$+\\infty$</td></tr><tr><td>$y'$</td><td>$-$</td><td>$0$</td><td>$+$</td><td>$0$</td><td>$-$</td><td>$0$</td><td>$+$</td></tr><tr><td>$y$</td><td>$+\\infty$</td><td>$2$</td><td>$3$</td><td>$2$</td><td>$+\\infty$</td></tr></table>"
+  },
+  {
+    "bbox": [
+      148,
+      2255,
+      192,
+      2292
+    ],
+    "category": "Page-footer",
+    "text": "72"
+  }
+]

@@ -1,0 +1,332 @@
+[
+  {
+    "bbox": [
+      136,
+      182,
+      1455,
+      282
+    ],
+    "category": "List-item",
+    "text": "6.31. Bình phương hai vế phương trình đã cho và thu gọn ta được $x^2 + (1-m)x + 2 - m = 0$. (*)"
+  },
+  {
+    "bbox": [
+      200,
+      314,
+      1455,
+      535
+    ],
+    "category": "Text",
+    "text": "Do $2x^2 + x + 1 > 0$ với mọi $x \\in \\mathbb{R}$ (vì $a = 2 > 0$ và $\\Delta = -7 < 0$) nên nếu $x_0$ là một nghiệm của phương trình (*) thì khi thử lại ta được $2x_0^2 + x_0 + 1 > 0$, tức là $x_0$ thoả mãn phương trình đã cho. vậy phương trình đã cho có nghiệm khi và chỉ khi phương trình (*) có nghiệm. Điều này tương đương với"
+  },
+  {
+    "bbox": [
+      207,
+      553,
+      1202,
+      659
+    ],
+    "category": "Formula",
+    "text": "$$\n\\begin{aligned}\n\\Delta = (1-m)^2 - 4(2-m) \\ge 0 &\\Leftrightarrow m^2 + 2m - 7 \\ge 0 \\\\\n&\\Leftrightarrow m \\ge -1 + 2\\sqrt{2} \\text{ hoặc } m \\le -1 - 2\\sqrt{2}.\n\\end{aligned}\n$$"
+  },
+  {
+    "bbox": [
+      136,
+      692,
+      1455,
+      903
+    ],
+    "category": "List-item",
+    "text": "6.32. Gọi đường kính của half hình tròn là $x$ (cm) ($x > 0$). độ dài cạnh bên của hình chữ nhật là $\\sqrt{66^2 - x^2}$. Diện tích half hình tròn là $\\frac{3,14x^2}{8}$. Diện tích hình chữ nhật là $x\\sqrt{66^2 - x^2}$. Theo giả thiết ta có:"
+  },
+  {
+    "bbox": [
+      207,
+      935,
+      1152,
+      1129
+    ],
+    "category": "Formula",
+    "text": "$$\n\\begin{aligned}\n\\frac{3,14x^2}{8} &= 0,3x\\sqrt{66^2 - x^2} \\Leftrightarrow 157x = 120\\sqrt{66^2 - x^2} \\\\\n&\\Leftrightarrow x^2 = \\frac{62726400}{39049} \\Leftrightarrow x \\approx \\pm 40,08.\n\\end{aligned}\n$$"
+  },
+  {
+    "bbox": [
+      200,
+      1162,
+      1244,
+      1209
+    ],
+    "category": "Text",
+    "text": "Vậy kích thước của hình chữ nhật khoảng $40,08 \\text{ cm} \\times 52,44 \\text{ cm}$."
+  },
+  {
+    "bbox": [
+      608,
+      1288,
+      1047,
+      1341
+    ],
+    "category": "Section-header",
+    "text": "ÔN TẬP CUỐI CHƯƠNG"
+  },
+  {
+    "bbox": [
+      136,
+      1390,
+      452,
+      1442
+    ],
+    "category": "Section-header",
+    "text": "A - Trắc nghiệm"
+  },
+  {
+    "bbox": [
+      289,
+      1460,
+      412,
+      1499
+    ],
+    "category": "List-item",
+    "text": "6.33. D"
+  },
+  {
+    "bbox": [
+      501,
+      1460,
+      619,
+      1499
+    ],
+    "category": "List-item",
+    "text": "6.34. B"
+  },
+  {
+    "bbox": [
+      724,
+      1460,
+      845,
+      1499
+    ],
+    "category": "List-item",
+    "text": "6.35. C"
+  },
+  {
+    "bbox": [
+      958,
+      1460,
+      1077,
+      1499
+    ],
+    "category": "List-item",
+    "text": "6.36. B"
+  },
+  {
+    "bbox": [
+      1180,
+      1460,
+      1303,
+      1499
+    ],
+    "category": "List-item",
+    "text": "6.37. A"
+  },
+  {
+    "bbox": [
+      289,
+      1517,
+      412,
+      1556
+    ],
+    "category": "List-item",
+    "text": "6.38. A"
+  },
+  {
+    "bbox": [
+      501,
+      1517,
+      624,
+      1556
+    ],
+    "category": "List-item",
+    "text": "6.39. D"
+  },
+  {
+    "bbox": [
+      724,
+      1517,
+      845,
+      1556
+    ],
+    "category": "List-item",
+    "text": "6.40. B"
+  },
+  {
+    "bbox": [
+      958,
+      1517,
+      1077,
+      1556
+    ],
+    "category": "List-item",
+    "text": "6.41. D"
+  },
+  {
+    "bbox": [
+      1180,
+      1517,
+      1303,
+      1556
+    ],
+    "category": "List-item",
+    "text": "6.42. A"
+  },
+  {
+    "bbox": [
+      289,
+      1572,
+      412,
+      1611
+    ],
+    "category": "List-item",
+    "text": "6.43. D"
+  },
+  {
+    "bbox": [
+      501,
+      1572,
+      624,
+      1611
+    ],
+    "category": "List-item",
+    "text": "6.44. A"
+  },
+  {
+    "bbox": [
+      724,
+      1572,
+      845,
+      1611
+    ],
+    "category": "List-item",
+    "text": "6.45. A"
+  },
+  {
+    "bbox": [
+      958,
+      1572,
+      1077,
+      1611
+    ],
+    "category": "List-item",
+    "text": "6.46. B"
+  },
+  {
+    "bbox": [
+      1180,
+      1572,
+      1303,
+      1611
+    ],
+    "category": "List-item",
+    "text": "6.47. A"
+  },
+  {
+    "bbox": [
+      289,
+      1627,
+      412,
+      1666
+    ],
+    "category": "List-item",
+    "text": "6.48. B"
+  },
+  {
+    "bbox": [
+      501,
+      1627,
+      624,
+      1666
+    ],
+    "category": "List-item",
+    "text": "6.49. C"
+  },
+  {
+    "bbox": [
+      724,
+      1627,
+      845,
+      1666
+    ],
+    "category": "List-item",
+    "text": "6.50. D"
+  },
+  {
+    "bbox": [
+      958,
+      1627,
+      1077,
+      1666
+    ],
+    "category": "List-item",
+    "text": "6.51. A"
+  },
+  {
+    "bbox": [
+      1180,
+      1627,
+      1303,
+      1666
+    ],
+    "category": "List-item",
+    "text": "6.52. C"
+  },
+  {
+    "bbox": [
+      289,
+      1682,
+      412,
+      1721
+    ],
+    "category": "List-item",
+    "text": "6.53. B"
+  },
+  {
+    "bbox": [
+      136,
+      1776,
+      352,
+      1827
+    ],
+    "category": "Section-header",
+    "text": "B - Tự luận"
+  },
+  {
+    "bbox": [
+      136,
+      1840,
+      1455,
+      1945
+    ],
+    "category": "List-item",
+    "text": "6.54. a) Hàm số xác định khi $-x^2 + 3x - 2 \\ge 0$, tức là $1 \\le x \\le 2$. vậy tập xác định của hàm số là đoạn $[1; 2]$."
+  },
+  {
+    "bbox": [
+      200,
+      1955,
+      1455,
+      2061
+    ],
+    "category": "Text",
+    "text": "b) Điều kiện xác định: $x^2 - 1 > 0$, tức là $x < -1$ hoặc $x > 1$. vậy tập xác định của hàm số là $(-\\infty; -1) \\cup (1; +\\infty)$."
+  },
+  {
+    "bbox": [
+      1413,
+      2157,
+      1455,
+      2190
+    ],
+    "category": "Page-footer",
+    "text": "85"
+  }
+]

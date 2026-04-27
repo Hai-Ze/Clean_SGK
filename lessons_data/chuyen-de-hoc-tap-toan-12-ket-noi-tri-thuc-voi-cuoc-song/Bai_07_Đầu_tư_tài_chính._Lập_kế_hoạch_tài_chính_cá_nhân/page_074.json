@@ -1,0 +1,32 @@
+[
+  {
+    "bbox": [
+      386,
+      142,
+      1261,
+      225
+    ],
+    "category": "Section-header",
+    "text": "BẢNG GIẢI THÍCH THUẬT NGỮ"
+  },
+  {
+    "bbox": [
+      149,
+      281,
+      1494,
+      2038
+    ],
+    "category": "Table",
+    "text": "<table><thead><tr><td>Thuật ngữ</td><td>Giải thích</td></tr></thead><tbody><tr><td>Bảng phân bố xác suất của biến ngẫu nhiên rời rạc</td><td>Bảng mô tả cụ thể xác suất để biến ngẫu nhiên rời rạc X nhận giá trị cho trước</td></tr><tr><td>Bài toán quy hoạch tuyến tính</td><td>Bài toán tối ưu, trong đó hàm mục tiêu và các ràng buộc đều là tuyến tính</td></tr><tr><td>Bài toán tối ưu</td><td>Bài toán cực đại hoá hoặc cực tiểu hoá một hàm số nhận giá trị thực (thường được gọi là hàm mục tiêu) với các biến số thoả mãn các ràng buộc cho trước. Ở đây cả hàm mục tiêu và các ràng buộc có thể được cho trước hoặc là phải tự xác định từ ý nghĩa của bài toán thực tế sau khi đã được mô hình hoá toán học.</td></tr><tr><td>Biến ngẫu nhiên rạc</td><td>Đại lượng nhận giá trị bằng số thuộc một tập hợp hữu hạn nào đó và giá trị ấy là ngẫu nhiên, không dự đoán trước được</td></tr><tr><td>Hệ bất phương trình bậc nhất hai ẩn</td><td>Hệ gồm hai hay nhiều bất phương trình bậc nhất hai ẩn mà ta cần tìm nghiệm chung của chúng</td></tr><tr><td>Lạm phát</td><td>Sự tăng mức giá chung một cách liên tục của hàng hoá và dịch vụ theo thời gian và sự mất giá trị của một loại tiền tệ nào đó</td></tr><tr><td>Lãi suất danh nghĩa</td><td>Tỉ lệ biểu thị sự gia tăng của tiền sau một thời gian nhất định (thường là 1 năm) nhưng chưa tính tới sự thay đổi sức mua của loại tiền đó (chưa tính đến lạm phát)</td></tr><tr><td>Lãi suất thực</td><td>Nếu r là lãi suất, g là tỉ lệ lạm phát thì lãi suất thực là $r_{thực} = \\frac{r - g}{1 + g}$</td></tr><tr><td>Miền chấp nhận được</td><td>Tập tất cả các phương án chấp nhận được của một bài toán quy hoạch tuyến tính</td></tr><tr><td>Phương án chấp nhận được</td><td>Phương án thoả mãn đồng thời các ràng buộc</td></tr><tr><td>Phương án cực biên</td><td>Phương án nằm ở định của miền nghiệm</td></tr><tr><td>Phương án tối ưu</td><td>Phương án chấp nhận được mà tại đó hàm mục tiêu đạt cực tiểu (hoặc cực đại)</td></tr><tr><td>Phân bố nhi thức</td><td>Phân bố xác suất rời rạc với hai tham số n và p, kí hiệu của số lượng lượt thử thành công trong n lượt thử độc lập với kết quả CÓ hoặc KHÔNG thành công</td></tr></tbody></table>"
+  },
+  {
+    "bbox": [
+      92,
+      2206,
+      133,
+      2240
+    ],
+    "category": "Page-footer",
+    "text": "72"
+  }
+]

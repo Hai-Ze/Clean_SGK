@@ -1,0 +1,262 @@
+[
+  {
+    "bbox": [
+      176,
+      112,
+      473,
+      156
+    ],
+    "category": "List-item",
+    "text": "A. 68,01 và 7,57."
+  },
+  {
+    "bbox": [
+      888,
+      112,
+      1188,
+      156
+    ],
+    "category": "List-item",
+    "text": "B. 68,02 và 7,56."
+  },
+  {
+    "bbox": [
+      176,
+      186,
+      473,
+      230
+    ],
+    "category": "List-item",
+    "text": "C. 69,02 và 7,56."
+  },
+  {
+    "bbox": [
+      888,
+      186,
+      1188,
+      230
+    ],
+    "category": "List-item",
+    "text": "D. 70,02 và 7,66."
+  },
+  {
+    "bbox": [
+      127,
+      258,
+      1536,
+      518
+    ],
+    "category": "List-item",
+    "text": "Câu 29. Một ô tô đang chạy với vận tốc 10 m/s thì người lái đạp phanh; từ thời điểm đó, ô tô chuyển động chậm dần đều với vận tốc $v(t) = -5t + 10$ (m/s), trong đó $t$ là khoảng thời gian tính bằng giây, kể từ lúc bắt đâu đạp phanh. Hỏi từ lúc đạp phanh đến khi hẩn, ô tô còn di chuyển bao nhiêu mét?"
+  },
+  {
+    "bbox": [
+      182,
+      541,
+      339,
+      585
+    ],
+    "category": "List-item",
+    "text": "A. 0,2 m."
+  },
+  {
+    "bbox": [
+      511,
+      541,
+      635,
+      585
+    ],
+    "category": "List-item",
+    "text": "B. 2 m."
+  },
+  {
+    "bbox": [
+      888,
+      541,
+      1037,
+      585
+    ],
+    "category": "List-item",
+    "text": "C. 10 m."
+  },
+  {
+    "bbox": [
+      1272,
+      541,
+      1421,
+      585
+    ],
+    "category": "List-item",
+    "text": "D. 20 m."
+  },
+  {
+    "bbox": [
+      135,
+      617,
+      1536,
+      956
+    ],
+    "category": "List-item",
+    "text": "Câu 30. Góc quan sát ngang của một camera là 130°. Trong không gian Oxyz, camera được đặt tại điểm $C(1; 2; 2)$ và chiếu thẳng về phía mặt phẳng ($P$): $x+2y-2z+5=0$. Hỏi vùng quan sát được trên mặt phẳng ($P$) của camera là hình tròn có diện tích bằng bao nhiêu? (Làm tròn kết quả đến chữ số thập phân thứ nhất)."
+  },
+  {
+    "bbox": [
+      495,
+      1026,
+      1142,
+      1505
+    ],
+    "category": "Picture",
+    "text": ""
+  },
+  {
+    "bbox": [
+      188,
+      1546,
+      323,
+      1590
+    ],
+    "category": "List-item",
+    "text": "A. 57,7."
+  },
+  {
+    "bbox": [
+      515,
+      1546,
+      648,
+      1590
+    ],
+    "category": "List-item",
+    "text": "B. 57,8."
+  },
+  {
+    "bbox": [
+      888,
+      1546,
+      1027,
+      1590
+    ],
+    "category": "List-item",
+    "text": "C. 56,7."
+  },
+  {
+    "bbox": [
+      1268,
+      1546,
+      1407,
+      1590
+    ],
+    "category": "List-item",
+    "text": "D. 56,8."
+  },
+  {
+    "bbox": [
+      139,
+      1606,
+      1083,
+      1662
+    ],
+    "category": "List-item",
+    "text": "Câu 31. Trong không gian Oxyz, cho các đường thẳng:"
+  },
+  {
+    "bbox": [
+      192,
+      1678,
+      625,
+      1774
+    ],
+    "category": "Formula",
+    "text": "$$ (d_1): \\frac{x-3}{1} = \\frac{y+1}{-2} = \\frac{z+1}{1}, $$"
+  },
+  {
+    "bbox": [
+      768,
+      1688,
+      1115,
+      1782
+    ],
+    "category": "Formula",
+    "text": "$$ (d_2): \\frac{x}{1} = \\frac{y}{-2} = \\frac{z-1}{1}, $$"
+  },
+  {
+    "bbox": [
+      192,
+      1794,
+      620,
+      1890
+    ],
+    "category": "Formula",
+    "text": "$$ (d_3): \\frac{x-1}{2} = \\frac{y+1}{1} = \\frac{z-1}{1}, $$"
+  },
+  {
+    "bbox": [
+      779,
+      1804,
+      1157,
+      1898
+    ],
+    "category": "Formula",
+    "text": "$$ (d_4): \\frac{x}{1} = \\frac{y-1}{-1} = \\frac{z-1}{1}. $$"
+  },
+  {
+    "bbox": [
+      186,
+      1900,
+      1307,
+      1967
+    ],
+    "category": "Text",
+    "text": "Số đường thẳng trong không gian cắt cả bốn đường thẳng trên là"
+  },
+  {
+    "bbox": [
+      186,
+      1980,
+      267,
+      2024
+    ],
+    "category": "List-item",
+    "text": "A. 1."
+  },
+  {
+    "bbox": [
+      515,
+      1980,
+      592,
+      2024
+    ],
+    "category": "List-item",
+    "text": "B. 2."
+  },
+  {
+    "bbox": [
+      888,
+      1980,
+      973,
+      2024
+    ],
+    "category": "List-item",
+    "text": "C. 0."
+  },
+  {
+    "bbox": [
+      1272,
+      1980,
+      1439,
+      2024
+    ],
+    "category": "List-item",
+    "text": "D. Vô số."
+  },
+  {
+    "bbox": [
+      1494,
+      2227,
+      1536,
+      2263
+    ],
+    "category": "Page-footer",
+    "text": "63"
+  }
+]

@@ -1,0 +1,200 @@
+[
+  {
+    "bbox": [
+      165,
+      182,
+      936,
+      503
+    ],
+    "category": "Text",
+    "text": "Ví dụ 3. Trên Hình 4.5 biểu diễn ba lực $\\vec{F}_1$, $\\vec{F}_2$, $\\vec{F}_3$ cùng tác động vào một vật ở vị trí cân bằng O. Cho biết cường độ của $\\vec{F}_1$, $\\vec{F}_2$ đều bằng 100 N và góc tạo bởi $\\vec{F}_1$ và $\\vec{F}_2$ bằng 120°. Tính cường độ của lực $\\vec{F}_3$."
+  },
+  {
+    "bbox": [
+      165,
+      532,
+      245,
+      571
+    ],
+    "category": "Text",
+    "text": "Giải"
+  },
+  {
+    "bbox": [
+      165,
+      594,
+      936,
+      786
+    ],
+    "category": "Text",
+    "text": "Ta sử dụng các vecto $\\overrightarrow{OA}$, $\\overrightarrow{OB}$, $\\overrightarrow{OC}$ và $\\overrightarrow{OD}$ lần lượt biểu diễn cho các lực $\\vec{F}_1$, $\\vec{F}_2$, $\\vec{F}_3$ và hợp lực $\\vec{F}$ của $\\vec{F}_1$, $\\vec{F}_2$ (H.4.6)."
+  },
+  {
+    "bbox": [
+      165,
+      803,
+      936,
+      1043
+    ],
+    "category": "Text",
+    "text": "Khi đó, do $\\vec{F} = \\vec{F}_1 + \\vec{F}_2$ và $|\\vec{F}_1| = |\\vec{F}_2| = 100$, nên tức giác $AOBD$ là hình thoi. Từ đó, do $\\widehat{AOB} = 120^\\circ$, suy ra $\\widehat{OAD} = 60^\\circ$, do đó tam giác $AOD$ đều. Byi vậy $|\\vec{F}| = OD = OA = 100$."
+  },
+  {
+    "bbox": [
+      165,
+      1058,
+      936,
+      1285
+    ],
+    "category": "Text",
+    "text": "Do vật ở vị trí cân bằng nên hai lực $\\vec{F}$ và $\\vec{F}_3$逆向 hướng và có cường độ bằng nhau, tức là hai vecto $\\overrightarrow{OD}$ và $\\overrightarrow{OC}$ là hai vecto đối nhau. Suy ra cường độ của lực $\\vec{F}_3$ bằng"
+  },
+  {
+    "bbox": [
+      390,
+      1300,
+      706,
+      1369
+    ],
+    "category": "Formula",
+    "text": "$$\n|\\vec{F}_3| = |\\vec{F}| = 100 \\text{ (N).}\n$$"
+  },
+  {
+    "bbox": [
+      1016,
+      170,
+      1486,
+      576
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      1179,
+      608,
+      1312,
+      644
+    ],
+    "category": "Caption",
+    "text": "Hình 4.5"
+  },
+  {
+    "bbox": [
+      996,
+      708,
+      1504,
+      1299
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      1179,
+      1335,
+      1312,
+      1371
+    ],
+    "category": "Caption",
+    "text": "Hình 4.6"
+  },
+  {
+    "bbox": [
+      165,
+      1421,
+      377,
+      1472
+    ],
+    "category": "Section-header",
+    "text": "C - Bài tập"
+  },
+  {
+    "bbox": [
+      165,
+      1497,
+      1264,
+      1555
+    ],
+    "category": "Text",
+    "text": "4.7. Cho hai vecto $\\vec{a}$ và $\\vec{b}$ không cùng phương. Chứng minh rằng"
+  },
+  {
+    "bbox": [
+      625,
+      1562,
+      1046,
+      1623
+    ],
+    "category": "Formula",
+    "text": "$$\n|\\vec{a}| - |\\vec{b}| < |\\vec{a} + \\vec{b}| < |\\vec{a}| + |\\vec{b}|.\n$$"
+  },
+  {
+    "bbox": [
+      165,
+      1654,
+      1508,
+      1745
+    ],
+    "category": "Text",
+    "text": "4.8. Cho hình bình hành $ABCD$ tâm O. M là một điểm tuỳ ý thuộc cạnh $BC$, khác B và C. MO cắt cạnh $AD$ tại N."
+  },
+  {
+    "bbox": [
+      215,
+      1758,
+      892,
+      1808
+    ],
+    "category": "Text",
+    "text": "a) Chứng minh rằng O là trung điểm MN."
+  },
+  {
+    "bbox": [
+      215,
+      1819,
+      1508,
+      1913
+    ],
+    "category": "Text",
+    "text": "b) Gọi G là trọng tâm tam giác $BCD$. Chứng minh rằng G cũng là trọng tâm tam giác $MNC$."
+  },
+  {
+    "bbox": [
+      165,
+      1941,
+      559,
+      1986
+    ],
+    "category": "Text",
+    "text": "4.9. Cho tức giác $ABCD$."
+  },
+  {
+    "bbox": [
+      215,
+      2003,
+      971,
+      2060
+    ],
+    "category": "Text",
+    "text": "a) Chứng minh rằng $\\overrightarrow{AB} + \\overrightarrow{BC} + \\overrightarrow{CD} + \\overrightarrow{DA} = \\vec{0}$."
+  },
+  {
+    "bbox": [
+      215,
+      2071,
+      914,
+      2126
+    ],
+    "category": "Text",
+    "text": "b) Chứng minh rằng $\\overrightarrow{AB} + \\overrightarrow{CD} = \\overrightarrow{AD} + \\overrightarrow{CB}$."
+  },
+  {
+    "bbox": [
+      165,
+      2196,
+      210,
+      2231
+    ],
+    "category": "Page-footer",
+    "text": "50"
+  }
+]

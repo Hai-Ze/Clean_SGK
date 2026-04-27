@@ -1,0 +1,182 @@
+[
+  {
+    "bbox": [
+      166,
+      183,
+      1126,
+      275
+    ],
+    "category": "Text",
+    "text": "Ví dụ 2. Cho góc $\\alpha$, $0^\\circ < \\alpha < 180^\\circ$ thoả mãn $\\cos \\alpha = -\\frac{1}{3}$."
+  },
+  {
+    "bbox": [
+      166,
+      295,
+      394,
+      339
+    ],
+    "category": "Text",
+    "text": "a) Tính $\\tan \\alpha$."
+  },
+  {
+    "bbox": [
+      166,
+      353,
+      947,
+      401
+    ],
+    "category": "Text",
+    "text": "b) Tính giá trị của biểu thức $P = \\tan \\alpha + 2\\cot \\alpha$."
+  },
+  {
+    "bbox": [
+      166,
+      425,
+      245,
+      464
+    ],
+    "category": "Text",
+    "text": "Giải"
+  },
+  {
+    "bbox": [
+      166,
+      483,
+      1353,
+      591
+    ],
+    "category": "Text",
+    "text": "a) Do $\\cos \\alpha = -\\frac{1}{3} < 0$ nên $\\alpha$ là góc tù và $\\tan \\alpha = -\\sqrt{\\frac{1}{\\cos^2 \\alpha} - 1} = -2\\sqrt{2}$."
+  },
+  {
+    "bbox": [
+      166,
+      617,
+      1326,
+      713
+    ],
+    "category": "Text",
+    "text": "b) Do $\\tan \\alpha \\cdot \\cot \\alpha = 1$ và $\\tan \\alpha = -2\\sqrt{2}$ nên $\\cot \\alpha = -\\frac{1}{2\\sqrt{2}}$ và bởi vậy"
+  },
+  {
+    "bbox": [
+      571,
+      733,
+      1099,
+      835
+    ],
+    "category": "Formula",
+    "text": "$$ P = -2\\sqrt{2} + 2 \\cdot \\left(-\\frac{1}{2\\sqrt{2}}\\right) = -\\frac{5}{\\sqrt{2}}. $$"
+  },
+  {
+    "bbox": [
+      166,
+      863,
+      1509,
+      1127
+    ],
+    "category": "Text",
+    "text": "Nhận xét. Khi tính $\\tan \\alpha$ từ $\\cos \\alpha$ nhờ đẳng thức $1 + \\tan^2 \\alpha = \\frac{1}{\\cos^2 \\alpha}$ sai lầm thường gặp của học sinh là mặc định coi $\\tan \\alpha = \\sqrt{\\frac{1}{\\cos^2 \\alpha} - 1}$ mà quên mất $\\tan \\alpha < 0$ khi $\\alpha$ là góc tù."
+  },
+  {
+    "bbox": [
+      166,
+      1176,
+      377,
+      1226
+    ],
+    "category": "Section-header",
+    "text": "## C – Bioset"
+  },
+  {
+    "bbox": [
+      166,
+      1253,
+      733,
+      1302
+    ],
+    "category": "Text",
+    "text": "3.1. Tính giá trị của các biểu thức:"
+  },
+  {
+    "bbox": [
+      215,
+      1326,
+      1001,
+      1372
+    ],
+    "category": "Formula",
+    "text": "$$ \\text{a) } A = \\sin 45^\\circ + 2\\sin 60^\\circ + \\tan 120^\\circ + \\cos 135^\\circ; $$"
+  },
+  {
+    "bbox": [
+      215,
+      1402,
+      1268,
+      1449
+    ],
+    "category": "Formula",
+    "text": "$$ \\text{b) } B = \\tan 45^\\circ \\cdot \\cot 135^\\circ - \\sin 30^\\circ \\cdot \\cos 120^\\circ - \\sin 60^\\circ \\cdot \\cos 150^\\circ; $$"
+  },
+  {
+    "bbox": [
+      215,
+      1477,
+      1200,
+      1526
+    ],
+    "category": "Formula",
+    "text": "$$ \\text{c) } C = \\cos^2 5^\\circ + \\cos^2 25^\\circ + \\cos^2 45^\\circ + \\cos^2 65^\\circ + \\cos^2 85^\\circ; $$"
+  },
+  {
+    "bbox": [
+      215,
+      1554,
+      1114,
+      1715
+    ],
+    "category": "Formula",
+    "text": "$$ \\text{d) } D = \\frac{12}{1 + \\tan^2 73^\\circ} - 4\\tan 75^\\circ \\cdot \\cot 105^\\circ + 12\\sin^2 107^\\circ - 2\\tan 40^\\circ \\cdot \\cos 60^\\circ \\cdot \\tan 50^\\circ; $$"
+  },
+  {
+    "bbox": [
+      215,
+      1745,
+      1231,
+      1848
+    ],
+    "category": "Formula",
+    "text": "$$ \\text{e) } E = 4\\tan 32^\\circ \\cdot \\cos 60^\\circ \\cdot \\cot 148^\\circ + \\frac{5\\cot^2 108^\\circ}{1 + \\tan^2 18^\\circ} + 5\\sin^2 72^\\circ. $$"
+  },
+  {
+    "bbox": [
+      166,
+      1887,
+      1469,
+      1977
+    ],
+    "category": "Text",
+    "text": "3.2. Cho góc $\\alpha$, $90^\\circ < \\alpha < 180^\\circ$ thoả mãn $\\sin \\alpha = \\frac{3}{4}$. Tính giá trị của biểu thức"
+  },
+  {
+    "bbox": [
+      702,
+      1998,
+      1022,
+      2089
+    ],
+    "category": "Formula",
+    "text": "$$ F = \\frac{\\tan \\alpha + 2\\cot \\alpha}{\\tan \\alpha + \\cot \\alpha}. $$"
+  },
+  {
+    "bbox": [
+      166,
+      2196,
+      211,
+      2231
+    ],
+    "category": "Page-footer",
+    "text": "32"
+  }
+]

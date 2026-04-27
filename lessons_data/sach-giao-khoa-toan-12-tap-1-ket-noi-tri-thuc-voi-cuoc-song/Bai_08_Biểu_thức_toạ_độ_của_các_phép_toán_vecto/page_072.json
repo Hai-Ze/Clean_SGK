@@ -1,0 +1,202 @@
+[
+  {
+    "bbox": [
+      150,
+      153,
+      1382,
+      214
+    ],
+    "category": "Formula",
+    "text": "$$ \\text{b) Ta có } \\overline{BD} = (0-3; 4-0; 0-0) = (-3; 4; 0), \\text{ suy ra } BD = |\\overline{BD}| = \\sqrt{(-3)^2 + 4^2 + 0^2} = 5. $$"
+  },
+  {
+    "bbox": [
+      193,
+      223,
+      1434,
+      284
+    ],
+    "category": "Formula",
+    "text": "$$ \\text{Ta có } \\overline{SC} = (3-0; 4-0; 0-2) = (3; 4; -2), \\text{ suy ra } SC = |\\overline{SC}| = \\sqrt{3^2 + 4^2 + (-2)^2} = \\sqrt{29}. $$"
+  },
+  {
+    "bbox": [
+      150,
+      302,
+      1493,
+      397
+    ],
+    "category": "Formula",
+    "text": "$$ \\text{c) Ta có } \\cos(\\overline{BD}, \\overline{SC}) = \\frac{\\overline{BD} \\cdot \\overline{SC}}{|\\overline{BD}| \\cdot |\\overline{SC}|} = \\frac{(-3) \\cdot 3 + 4 \\cdot 4 + 0 \\cdot (-2)}{5\\sqrt{29}} = \\frac{7}{5\\sqrt{29}}, \\text{ suy ra } (\\overline{BD}, \\overline{SC}) \\approx 74,9^{\\circ}. $$"
+  },
+  {
+    "bbox": [
+      150,
+      421,
+      1489,
+      486
+    ],
+    "category": "Formula",
+    "text": "$$ \\text{Chú ý. Nếu } A(x_A; y_A; z_A) \\text{ và } B(x_B; y_B; z_B) \\text{ thì } AB = |\\overline{AB}| = \\sqrt{(x_B - x_A)^2 + (y_B - y_A)^2 + (z_B - z_A)^2}. $$"
+  },
+  {
+    "bbox": [
+      150,
+      512,
+      1193,
+      571
+    ],
+    "category": "Formula",
+    "text": "$$ \\text{Đặc biệt, khi } B \\text{ O ta nhận được công thức } OA = \\sqrt{x_A^2 + y_A^2 + z_A^2}. $$"
+  },
+  {
+    "bbox": [
+      107,
+      592,
+      1286,
+      636
+    ],
+    "category": "Text",
+    "text": "L induy tập 4. Trong không gian Oxyz, cho A(0; 2; 1), B(3; -2; 1) và C(-2; 5; 7)."
+  },
+  {
+    "bbox": [
+      150,
+      650,
+      638,
+      691
+    ],
+    "category": "Text",
+    "text": "a) Tính chu vi của tam giác ABC."
+  },
+  {
+    "bbox": [
+      150,
+      700,
+      357,
+      749
+    ],
+    "category": "Text",
+    "text": "b) Tính $\\overline{BAC}$."
+  },
+  {
+    "bbox": [
+      150,
+      783,
+      1305,
+      903
+    ],
+    "category": "Section-header",
+    "text": "3. VẬN DỤNG TOẠ ĐỘ CỦA VECTƠ TRONG MỘT SỐ BÀI TOÁN CÓ LIÊN QUAN ĐẾN THỰC TIỂN"
+  },
+  {
+    "bbox": [
+      107,
+      926,
+      1499,
+      1116
+    ],
+    "category": "Text",
+    "text": "Ví dụ 5. Trong không gian với một hệ trục toạ độ cho trước (đơn vị đo lấy theo kilômét), ra đa phát hiện mộtchiếcmáybay di chuyển với vận tốc và hướng không đổi từ điểm A(800; 500; 7) đến điểm B (940; 550; 8) trong 10 phút. Nếu máy bay tiếp tục giữ nguyên vận tốc và hướng bay thì toạ độ của máy bay sau 5 phút tiếp theo là gì?"
+  },
+  {
+    "bbox": [
+      191,
+      1138,
+      825,
+      1431
+    ],
+    "category": "Picture",
+    "text": ""
+  },
+  {
+    "bbox": [
+      878,
+      1148,
+      1478,
+      1412
+    ],
+    "category": "Picture",
+    "text": ""
+  },
+  {
+    "bbox": [
+      758,
+      1459,
+      892,
+      1491
+    ],
+    "category": "Caption",
+    "text": "Hình 2.49"
+  },
+  {
+    "bbox": [
+      150,
+      1487,
+      345,
+      1526
+    ],
+    "category": "Text",
+    "text": "Giải (H.2.49)"
+  },
+  {
+    "bbox": [
+      150,
+      1552,
+      1499,
+      1694
+    ],
+    "category": "Text",
+    "text": "Gọi $C(x; y; z)$ là vị trí của máy bay sau 5 phút tiếp theo. Vì hướng của máy bay không đổi nên $\\overline{AB}$ và $\\overline{BC}$ cùng hướng. Do vận tốc của máy bay không đổi và thời gian bay từ A đến B gấp đổi thời gian bay từ B đến C nên $AB = 2BC$."
+  },
+  {
+    "bbox": [
+      150,
+      1715,
+      1113,
+      1801
+    ],
+    "category": "Formula",
+    "text": "$$ \\text{Do đó } \\overline{BC} = \\frac{1}{2} \\overline{AB} = \\left( \\frac{940-800}{2}; \\frac{550-500}{2}; \\frac{8-7}{2} \\right) = (70; 25; 0,5). $$"
+  },
+  {
+    "bbox": [
+      150,
+      1821,
+      1014,
+      1969
+    ],
+    "category": "Formula",
+    "text": "$$ \\text{Mặt khác, } \\overline{BC} = (x - 940; y - 550; z - 8) \\text{ nên } \\begin{cases} x - 940 = 70 \\\\ y - 550 = 25 \\\\ z - 8 = 0,5. \\end{cases} $$"
+  },
+  {
+    "bbox": [
+      150,
+      1966,
+      829,
+      2114
+    ],
+    "category": "Formula",
+    "text": "$$ \\text{Từ đó } \\begin{cases} x = 1010 \\\\ y = 575 \\\\ z = 8,5 \\end{cases} \\text{ và vì vậy } C(1010; 575; 8,5). $$"
+  },
+  {
+    "bbox": [
+      150,
+      2128,
+      1103,
+      2173
+    ],
+    "category": "Text",
+    "text": "Vậy toạ độ của máy bay sau 5 phút tiếp theo là (1010; 575; 8,5)."
+  },
+  {
+    "bbox": [
+      94,
+      2211,
+      134,
+      2243
+    ],
+    "category": "Page-footer",
+    "text": "70"
+  }
+]

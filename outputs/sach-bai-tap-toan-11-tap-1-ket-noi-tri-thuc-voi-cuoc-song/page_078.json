@@ -1,0 +1,192 @@
+[
+  {
+    "bbox": [
+      117,
+      149,
+      181,
+      181
+    ],
+    "category": "Text",
+    "text": "Giải"
+  },
+  {
+    "bbox": [
+      160,
+      194,
+      618,
+      345
+    ],
+    "category": "Formula",
+    "text": "$$\n\\lim_{n \\to +\\infty} \\frac{2n^2 + 1}{3n^2 + n} = \\lim_{n \\to +\\infty} \\frac{2 + \\frac{1}{n^2}}{3 + \\frac{1}{n}} = \\frac{2}{3}.\n$$"
+  },
+  {
+    "bbox": [
+      115,
+      370,
+      654,
+      438
+    ],
+    "category": "Text",
+    "text": "Ví dụ 3. Tính $\\lim_{n \\to +\\infty} (\\sqrt{n^2 - n} - \\sqrt{n^2 + 1})$."
+  },
+  {
+    "bbox": [
+      117,
+      461,
+      181,
+      492
+    ],
+    "category": "Text",
+    "text": "Giải"
+  },
+  {
+    "bbox": [
+      160,
+      506,
+      927,
+      769
+    ],
+    "category": "Formula",
+    "text": "$$\n\\begin{aligned} \\lim_{n \\to +\\infty} (\\sqrt{n^2 - n} - \\sqrt{n^2 + 1}) &= \\lim_{n \\to +\\infty} \\frac{-n - 1}{\\sqrt{n^2 - n} + \\sqrt{n^2 + 1}} \\\\ &= \\lim_{n \\to +\\infty} \\frac{-1 - \\frac{1}{n}}{\\sqrt{1 - \\frac{1}{n}} + \\sqrt{1 + \\frac{1}{n^2}}} = -\\frac{1}{2}. \\end{aligned}\n$$"
+  },
+  {
+    "bbox": [
+      115,
+      798,
+      553,
+      862
+    ],
+    "category": "Text",
+    "text": "Ví dụ 4. Tính $\\lim_{n \\to +\\infty} (n^2 - n + 3)$."
+  },
+  {
+    "bbox": [
+      117,
+      883,
+      181,
+      914
+    ],
+    "category": "Text",
+    "text": "Giải"
+  },
+  {
+    "bbox": [
+      160,
+      929,
+      800,
+      1011
+    ],
+    "category": "Formula",
+    "text": "$$\n\\lim_{n \\to +\\infty} (n^2 - n + 3) = \\lim_{n \\to +\\infty} n^2 \\left(1 - \\frac{1}{n} + \\frac{3}{n^2}\\right) = +\\infty.\n$$"
+  },
+  {
+    "bbox": [
+      115,
+      1032,
+      366,
+      1071
+    ],
+    "category": "Text",
+    "text": "Ví dụ 5. Tính tổng"
+  },
+  {
+    "bbox": [
+      221,
+      1077,
+      725,
+      1155
+    ],
+    "category": "Formula",
+    "text": "$$\nS = -\\frac{1}{3} + \\frac{1}{9} - \\frac{1}{27} + \\dots + (-1)^n \\frac{1}{3^n} + \\dots\n$$"
+  },
+  {
+    "bbox": [
+      117,
+      1181,
+      181,
+      1212
+    ],
+    "category": "Text",
+    "text": "Giải"
+  },
+  {
+    "bbox": [
+      155,
+      1226,
+      1145,
+      1301
+    ],
+    "category": "Text",
+    "text": "Ta thấy $S$ là tổng của cấp số nhân lùi vô hạn $(u_n)$ với $u_1 = -\\frac{1}{3}$, $q = -\\frac{1}{3}$."
+  },
+  {
+    "bbox": [
+      155,
+      1313,
+      242,
+      1344
+    ],
+    "category": "Text",
+    "text": "Do đó"
+  },
+  {
+    "bbox": [
+      221,
+      1360,
+      553,
+      1506
+    ],
+    "category": "Formula",
+    "text": "$$\nS = \\frac{u_1}{1 - q} = \\frac{-\\frac{1}{3}}{1 + \\frac{1}{3}} = -\\frac{1}{4}.\n$$"
+  },
+  {
+    "bbox": [
+      117,
+      1548,
+      278,
+      1587
+    ],
+    "category": "Section-header",
+    "text": "## C. BÀI TẬP"
+  },
+  {
+    "bbox": [
+      117,
+      1609,
+      482,
+      1645
+    ],
+    "category": "Text",
+    "text": "5.1. Tính các giới hạn sau:"
+  },
+  {
+    "bbox": [
+      155,
+      1655,
+      441,
+      1739
+    ],
+    "category": "Formula",
+    "text": "$$\n\\text{a) } \\lim_{n \\to +\\infty} \\frac{n^2 + 1}{2n^2 + n + 2};\n$$"
+  },
+  {
+    "bbox": [
+      720,
+      1657,
+      932,
+      1739
+    ],
+    "category": "Formula",
+    "text": "$$\n\\text{b) } \\lim_{n \\to +\\infty} \\frac{2^n + 3}{1 + 3^n}.\n$$"
+  },
+  {
+    "bbox": [
+      1195,
+      1803,
+      1228,
+      1832
+    ],
+    "category": "Page-footer",
+    "text": "77"
+  }
+]

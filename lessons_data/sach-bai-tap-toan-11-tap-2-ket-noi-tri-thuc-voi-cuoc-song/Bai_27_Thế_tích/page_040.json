@@ -1,0 +1,202 @@
+[
+  {
+    "bbox": [
+      116,
+      144,
+      457,
+      185
+    ],
+    "category": "Section-header",
+    "text": "### 3. Thể tích khối chóp cụt"
+  },
+  {
+    "bbox": [
+      154,
+      194,
+      1231,
+      236
+    ],
+    "category": "Text",
+    "text": "Thể tích khối chóp cụt có diện tích đáy lớn $S$, diện tích đáy bé $S'$ và chiều cao $h$"
+  },
+  {
+    "bbox": [
+      154,
+      241,
+      564,
+      313
+    ],
+    "category": "Formula",
+    "text": "$$ \\text{là } V = \\frac{1}{3} (S + S' + \\sqrt{S \\cdot S'}) \\cdot h. $$"
+  },
+  {
+    "bbox": [
+      116,
+      357,
+      262,
+      399
+    ],
+    "category": "Section-header",
+    "text": "## B - Ví dụ"
+  },
+  {
+    "bbox": [
+      116,
+      420,
+      1231,
+      543
+    ],
+    "category": "Text",
+    "text": "**Ví dụ 1.** Cho khối chóp đều $S.ABCD$ có đáy $ABCD$ là hình vuông cạnh bằng $a$, góc giữa đường thẳng $SA$ và mặt phẳng $(ABCD)$ bằng $60^\\circ$. Tính theo $a$ thể tích khối chóp $S.ABCD$."
+  },
+  {
+    "bbox": [
+      116,
+      559,
+      306,
+      596
+    ],
+    "category": "Text",
+    "text": "**Giải.** (H.7.17)"
+  },
+  {
+    "bbox": [
+      154,
+      607,
+      882,
+      688
+    ],
+    "category": "Text",
+    "text": "Gọi $O$ là giao điểm của $AC$ và $BD$ thì $SO \\perp (ABCD)$ và góc giữa $SA$ và $(ABCD)$ bằng góc $SAO$ bằng $60^\\circ$."
+  },
+  {
+    "bbox": [
+      154,
+      700,
+      882,
+      832
+    ],
+    "category": "Text",
+    "text": "Xét tam giác $SAO$ vuông tại $O$, có $AO = \\frac{a\\sqrt{2}}{2}$ và $\\widehat{SAO} = 60^\\circ$."
+  },
+  {
+    "bbox": [
+      154,
+      849,
+      851,
+      934
+    ],
+    "category": "Formula",
+    "text": "$$ \\text{Khi đó } SO = AO \\cdot \\tan \\widehat{SAO} = \\frac{a\\sqrt{2}}{2} \\cdot \\tan 60^\\circ = \\frac{a\\sqrt{6}}{2}. $$"
+  },
+  {
+    "bbox": [
+      154,
+      951,
+      927,
+      1036
+    ],
+    "category": "Formula",
+    "text": "$$ \\text{Do đó, } V_{S.ABCD} = \\frac{1}{3} \\cdot S_{ABCD} \\cdot SO = \\frac{1}{3} \\cdot a^2 \\cdot \\frac{a\\sqrt{6}}{2} = \\frac{a^3\\sqrt{6}}{6}. $$"
+  },
+  {
+    "bbox": [
+      903,
+      561,
+      1228,
+      851
+    ],
+    "category": "Picture",
+    "text": ""
+  },
+  {
+    "bbox": [
+      972,
+      861,
+      1093,
+      889
+    ],
+    "category": "Caption",
+    "text": "Hình 7.17"
+  },
+  {
+    "bbox": [
+      116,
+      1061,
+      1231,
+      1187
+    ],
+    "category": "Text",
+    "text": "**Ví dụ 2.** Cho khối lăng trụ tam giác $ABC.A'B'C'$ có đáy là tam giác đều cạnh bằng $a$, cạnh $AA' = a$ và hình chiếu vuông góc $H$ của $A'$ trên mặt phẳng $(ABC)$ là trung điểm của $BC$. Tính theo $a$ thể tích khối lăng trụ $ABC.A'B'C'$."
+  },
+  {
+    "bbox": [
+      116,
+      1206,
+      306,
+      1244
+    ],
+    "category": "Text",
+    "text": "**Giải.** (H.7.18)"
+  },
+  {
+    "bbox": [
+      154,
+      1256,
+      821,
+      1544
+    ],
+    "category": "Text",
+    "text": "Ta có $A'H$ là đường cao của khối lăng trụ $ABC.A'B'C'$, tam giác $ABC$ đều có đường cao $AH$ nên ta tính được $AH = \\frac{a\\sqrt{3}}{2}$, $AA' = a$ và tam giác $A'AH$ vuông tại $H$ nên theo định lí Pythagore ta tính được $A'H = \\frac{a}{2}$."
+  },
+  {
+    "bbox": [
+      859,
+      1206,
+      1228,
+      1487
+    ],
+    "category": "Picture",
+    "text": ""
+  },
+  {
+    "bbox": [
+      937,
+      1501,
+      1057,
+      1529
+    ],
+    "category": "Caption",
+    "text": "Hình 7.18"
+  },
+  {
+    "bbox": [
+      154,
+      1557,
+      1198,
+      1640
+    ],
+    "category": "Text",
+    "text": "Tam giác $ABC$ đều có cạnh bằng $a$ nên diện tích tam giác $ABC$ bằng $\\frac{a^2\\sqrt{3}}{4}$."
+  },
+  {
+    "bbox": [
+      154,
+      1653,
+      831,
+      1738
+    ],
+    "category": "Formula",
+    "text": "$$ \\text{Vậy } V_{ABC.A'B'C'} = S_{ABC} \\cdot A'H = \\frac{a^2\\sqrt{3}}{4} \\cdot \\frac{a}{2} = \\frac{a^3\\sqrt{3}}{8}. $$"
+  },
+  {
+    "bbox": [
+      1195,
+      1803,
+      1231,
+      1831
+    ],
+    "category": "Page-footer",
+    "text": "39"
+  }
+]

@@ -1,0 +1,152 @@
+[
+  {
+    "bbox": [
+      104,
+      118,
+      1552,
+      261
+    ],
+    "category": "List-item",
+    "text": "5.16. Ta có $\\vec{u}_{\\Lambda} = (-2;1;2)$ là một vecto chỉ phương của đường thẳng $\\Delta$ và $\\vec{n}_{\\rho} = (1;2;-2)$ là một vecto pháp tuyến của mặt phẳng ($P$)."
+  },
+  {
+    "bbox": [
+      176,
+      272,
+      1335,
+      440
+    ],
+    "category": "Formula",
+    "text": "$$ \\text{Do đó: } \\sin(\\Delta, (P)) = |\\cos(\\vec{u}_{\\Lambda}, \\vec{n}_{\\rho})| = \\frac{|\\vec{u}_{\\Lambda} \\cdot \\vec{n}_{\\rho}|}{|\\vec{u}_{\\Lambda}| \\cdot |\\vec{n}_{\\rho}|} = \\frac{4}{9} \\Rightarrow (\\Delta, (P)) \\approx 26,4^{\\circ}. $$"
+  },
+  {
+    "bbox": [
+      104,
+      445,
+      1518,
+      519
+    ],
+    "category": "List-item",
+    "text": "5.17. Ta có $\\vec{n}_{\\rho} = (2;-1;2)$, $\\vec{n}_{Q} = (1;1;-1)$ lần lượt là vecto pháp tuyến của ($P$) và ($Q$)."
+  },
+  {
+    "bbox": [
+      176,
+      530,
+      1447,
+      695
+    ],
+    "category": "Formula",
+    "text": "$$ \\text{Do đó: } \\cos((P), (Q)) = |\\cos(\\vec{n}_{\\rho}, \\vec{n}_{Q})| = \\frac{|\\vec{n}_{\\rho} \\cdot \\vec{n}_{Q}|}{|\\vec{n}_{\\rho}| \\cdot |\\vec{n}_{Q}|} = \\frac{\\sqrt{3}}{9} \\Rightarrow ((P), (Q)) \\approx 78,9^{\\circ}. $$"
+  },
+  {
+    "bbox": [
+      104,
+      704,
+      1006,
+      779
+    ],
+    "category": "List-item",
+    "text": "5.18. Một vecto chỉ phương của $\\Delta$ là $\\vec{u}_{\\Lambda} = (0;\\sqrt{3};1)$."
+  },
+  {
+    "bbox": [
+      176,
+      796,
+      1222,
+      861
+    ],
+    "category": "List-item",
+    "text": "a) Một vecto pháp tuyến của mặt phẳng ($Oxy$) là $\\vec{k} = (0;0;1)$"
+  },
+  {
+    "bbox": [
+      184,
+      869,
+      1248,
+      1028
+    ],
+    "category": "Formula",
+    "text": "$$ \\Rightarrow \\sin(\\Delta, (Oxy)) = |\\cos(\\vec{u}_{\\Lambda}, \\vec{k})| = \\frac{|\\vec{u}_{\\Lambda} \\cdot \\vec{k}|}{|\\vec{u}_{\\Lambda}| \\cdot |\\vec{k}|} = \\frac{1}{2} \\Rightarrow (\\Delta, (Oxy)) = 30^{\\circ}. $$"
+  },
+  {
+    "bbox": [
+      176,
+      1043,
+      1055,
+      1106
+    ],
+    "category": "List-item",
+    "text": "b) Một vecto chỉ phương của trục $Oy$ là $\\vec{j} = (0;1;0)$"
+  },
+  {
+    "bbox": [
+      184,
+      1113,
+      961,
+      1269
+    ],
+    "category": "Formula",
+    "text": "$$ \\Rightarrow \\cos(\\Delta, Oy) = \\frac{|\\vec{u}_{\\Lambda} \\cdot \\vec{j}|}{|\\vec{u}_{\\Lambda}| \\cdot |\\vec{j}|} = \\frac{\\sqrt{3}}{2} \\Rightarrow (\\Delta, Oy) = 30^{\\circ}. $$"
+  },
+  {
+    "bbox": [
+      104,
+      1279,
+      1522,
+      1496
+    ],
+    "category": "List-item",
+    "text": "5.19. Trong khoảng thời gian ngắn đó, máy bay chuyển động trên đường thẳng $\\Delta$ đi qua $A$ nhận $\\vec{v} = (1; 4; 1)$ làm vecto chỉ phương. Phương trình đường thẳng $\\Delta$ là: $\\frac{x}{1} = \\frac{y-2}{4} = \\frac{z}{1}$. Một vecto chỉ phương của trục $Oy$ là $\\vec{j} = (0;1;0)$."
+  },
+  {
+    "bbox": [
+      167,
+      1503,
+      1173,
+      1663
+    ],
+    "category": "Formula",
+    "text": "$$ \\text{Ta có: } \\cos(\\Delta, Oy) = \\frac{|\\vec{v} \\cdot \\vec{j}|}{|\\vec{v}| \\cdot |\\vec{j}|} = \\frac{4}{\\sqrt{18}} = \\frac{2\\sqrt{2}}{3} \\Rightarrow (\\Delta, Oy) \\approx 19,5^{\\circ}. $$"
+  },
+  {
+    "bbox": [
+      93,
+      1680,
+      1492,
+      1824
+    ],
+    "category": "List-item",
+    "text": "5.20. Đường thẳng $\\Delta_1$ qua điểm $A(2;-1;0)$ và có vecto chỉ phương $\\vec{u}_1 = (1;2;1)$. Đường thẳng $\\Delta_2$ qua điểm $B(-1;2;-1)$ và có vecto chỉ phương $\\vec{u}_2 = (3;1;4)$."
+  },
+  {
+    "bbox": [
+      159,
+      1831,
+      1512,
+      1974
+    ],
+    "category": "List-item",
+    "text": "a) Ta có: $\\overline{AB} = (-3;3;-1)$, $[\\vec{u}_1, \\vec{u}_2] = (7;-1;-5) \\Rightarrow [\\vec{u}_1, \\vec{u}_2] \\cdot \\overline{AB} = -19 \\neq 0$. Suy ra $\\Delta_1$ và $\\Delta_2$ chéo nhau. Vậy nút giao thông đó là nút giao thông khác mức."
+  },
+  {
+    "bbox": [
+      156,
+      1981,
+      1345,
+      2144
+    ],
+    "category": "Formula",
+    "text": "$$ \\text{b) Ta có } \\cos(\\Delta_1, \\Delta_2) = \\frac{|\\vec{u}_1 \\cdot \\vec{u}_2|}{|\\vec{u}_1| \\cdot |\\vec{u}_2|} = \\frac{9}{\\sqrt{6} \\cdot \\sqrt{26}} = \\frac{9}{\\sqrt{156}} \\Rightarrow (\\Delta_1, \\Delta_2) \\approx 43,9^{\\circ}. $$"
+  },
+  {
+    "bbox": [
+      1461,
+      2225,
+      1502,
+      2260
+    ],
+    "category": "Page-footer",
+    "text": "83"
+  }
+]

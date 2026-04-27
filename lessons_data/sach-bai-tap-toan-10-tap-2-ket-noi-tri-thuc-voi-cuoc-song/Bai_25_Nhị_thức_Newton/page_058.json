@@ -1,0 +1,132 @@
+[
+  {
+    "bbox": [
+      137,
+      184,
+      345,
+      234
+    ],
+    "category": "Section-header",
+    "text": "## C – Biosap"
+  },
+  {
+    "bbox": [
+      137,
+      262,
+      588,
+      306
+    ],
+    "category": "List-item",
+    "text": "8.13. Khai triển các đa thức"
+  },
+  {
+    "bbox": [
+      183,
+      332,
+      361,
+      379
+    ],
+    "category": "Formula",
+    "text": "a) $(x - 2)^4$;"
+  },
+  {
+    "bbox": [
+      851,
+      332,
+      1032,
+      379
+    ],
+    "category": "Formula",
+    "text": "b) $(x + 2)^5$;"
+  },
+  {
+    "bbox": [
+      183,
+      408,
+      404,
+      455
+    ],
+    "category": "Formula",
+    "text": "c) $(2x + 3y)^4$;"
+  },
+  {
+    "bbox": [
+      851,
+      408,
+      1050,
+      455
+    ],
+    "category": "Formula",
+    "text": "d) $(2x - y)^5$."
+  },
+  {
+    "bbox": [
+      137,
+      494,
+      1454,
+      601
+    ],
+    "category": "List-item",
+    "text": "8.14. Trong khai triển của $(5x - 2)^5$, số của $x$ được sắp xếp theo luỹ thua tăng dẫn, hãy tìm hạng tử thứ hai."
+  },
+  {
+    "bbox": [
+      137,
+      626,
+      1454,
+      724
+    ],
+    "category": "List-item",
+    "text": "8.15. Hãy sử dụng ba số hạng đâu tiên trong khai triển của $(1 + 0,03)^4$ để tính giá trị gần đúng của $1,03^4$. Xác định sai số tuyệt đối."
+  },
+  {
+    "bbox": [
+      137,
+      757,
+      1239,
+      863
+    ],
+    "category": "List-item",
+    "text": "8.16. Xác định hạng tử không chứa $x$ trong khai triển của $\\left(x + \\frac{2}{x}\\right)^4$."
+  },
+  {
+    "bbox": [
+      137,
+      905,
+      610,
+      1011
+    ],
+    "category": "List-item",
+    "text": "8.17. Khai triển $\\left(z^2 + 1 + \\frac{1}{z}\\right)^4$."
+  },
+  {
+    "bbox": [
+      456,
+      878,
+      1187,
+      1244
+    ],
+    "category": "Picture",
+    "text": ""
+  },
+  {
+    "bbox": [
+      515,
+      1313,
+      1128,
+      1503
+    ],
+    "category": "Text",
+    "text": "KẾT NỐI TRI THỨC VỚI CUỘC SỐNG"
+  },
+  {
+    "bbox": [
+      1413,
+      2159,
+      1454,
+      2192
+    ],
+    "category": "Page-footer",
+    "text": "57"
+  }
+]

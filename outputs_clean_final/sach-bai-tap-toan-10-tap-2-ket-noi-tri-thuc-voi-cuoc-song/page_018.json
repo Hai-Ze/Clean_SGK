@@ -1,0 +1,182 @@
+[
+  {
+    "bbox": [
+      371,
+      176,
+      1218,
+      339
+    ],
+    "category": "Table",
+    "text": "<table><tr><td>$x$</td><td>$-\\infty$</td><td>$\\frac{1}{2}$</td><td>2</td><td>$+\\infty$</td></tr><tr><td>$f(x)$</td><td>$-$</td><td>0</td><td>$+$</td><td>0</td><td>$-$</td></tr></table>"
+  },
+  {
+    "bbox": [
+      184,
+      356,
+      1300,
+      454
+    ],
+    "category": "Text",
+    "text": "Từ bảng xét dấu, ta được tập nghiệm của bất phương trình là $[\\frac{1}{2};2]$."
+  },
+  {
+    "bbox": [
+      184,
+      478,
+      1454,
+      900
+    ],
+    "category": "Text",
+    "text": "b) Bất phương trình đã cho tương đương với $\\frac{1}{x^2 - x + 1} - 1 < 0$ hay $\\frac{-x^2 + x}{x^2 - x + 1} < 0$. Do mẫu thức $x^2 - x + 1$ là tam thức bậc hai có $a = 1 > 0$ và $\\Delta = -3 < 0$ nên $x^2 - x + 1 > 0$ với mọi $x \\in \\mathbb{R}$. Vì vậy bất phương trình đã cho tương đương với $-x^2 + x < 0$. Tam thức $f(x) = -x^2 + x$ có $a = -1 < 0$ và có hai nghiệm $x_1 = 0$ và $x_2 = 1$. Lập bảng xét dấu tương tự ý a) ta được tập nghiệm của bất phương trình là $(-\\infty; 0) \\cup (1; +\\infty)$."
+  },
+  {
+    "bbox": [
+      137,
+      933,
+      1042,
+      981
+    ],
+    "category": "Text",
+    "text": "**Ví dụ 2.** Tìm các giá trị của tham số $m$ để phương trình"
+  },
+  {
+    "bbox": [
+      518,
+      998,
+      1454,
+      1044
+    ],
+    "category": "Formula",
+    "text": "$$ x^2 - 2(m+1)x + 3m^2 - 3 = 0 \\quad (1) $$"
+  },
+  {
+    "bbox": [
+      184,
+      1068,
+      407,
+      1111
+    ],
+    "category": "Text",
+    "text": "a) có nghiệm;"
+  },
+  {
+    "bbox": [
+      184,
+      1123,
+      594,
+      1170
+    ],
+    "category": "Text",
+    "text": "b) có hai nghiệm trái dấu."
+  },
+  {
+    "bbox": [
+      137,
+      1193,
+      212,
+      1229
+    ],
+    "category": "Text",
+    "text": "**Giải**"
+  },
+  {
+    "bbox": [
+      184,
+      1250,
+      1225,
+      1296
+    ],
+    "category": "Text",
+    "text": "Biệt thức thu gọn của tam thức $f(x) = x^2 - 2(m+1)x + 3m^2 - 3$ là"
+  },
+  {
+    "bbox": [
+      661,
+      1320,
+      971,
+      1362
+    ],
+    "category": "Formula",
+    "text": "$$ \\Delta' = -2m^2 + 2m + 4. $$"
+  },
+  {
+    "bbox": [
+      184,
+      1379,
+      1383,
+      1484
+    ],
+    "category": "Text",
+    "text": "a) Phương trình (1) có nghiệm khi và chỉ khi $\\Delta' = -2m^2 + 2m + 4 \\ge 0$, tức là $-1 \\le m \\le 2$."
+  },
+  {
+    "bbox": [
+      184,
+      1501,
+      1454,
+      1590
+    ],
+    "category": "Text",
+    "text": "b) Phương trình (1) có hai nghiệm trái dấu khi và chỉ khi $ac = 3m^2 - 3 < 0$, tức là $-1 < m < 1$."
+  },
+  {
+    "bbox": [
+      137,
+      1617,
+      1454,
+      1706
+    ],
+    "category": "Text",
+    "text": "**Ví dụ 3.** Tìm các giá trị của tham số $m$ để bất phương trình sau nghiệm đúng với mọi $x \\in \\mathbb{R}$"
+  },
+  {
+    "bbox": [
+      518,
+      1727,
+      1454,
+      1775
+    ],
+    "category": "Formula",
+    "text": "$$ x^2 + 2(m-2)x + 2m - 1 \\ge 0. \\quad (2) $$"
+  },
+  {
+    "bbox": [
+      137,
+      1804,
+      212,
+      1840
+    ],
+    "category": "Text",
+    "text": "**Giải**"
+  },
+  {
+    "bbox": [
+      184,
+      1853,
+      1454,
+      1956
+    ],
+    "category": "Text",
+    "text": "Vì hệ số $a = 1 > 0$, nên bất phương trình (2) nghiệm đúng với mọi $x \\in \\mathbb{R}$ khi và chỉ khi $\\Delta' = (m-2)^2 - (2m-1) \\le 0$. (3)"
+  },
+  {
+    "bbox": [
+      184,
+      1977,
+      1447,
+      2075
+    ],
+    "category": "Text",
+    "text": "Thu gọn bất phương trình (3) ta được $m^2 - 6m + 5 \\le 0$, từ đó $1 \\le m \\le 5$. Vì vậy bất phương trình (2) nghiệm đúng với mọi $x \\in \\mathbb{R}$ khi và chỉ khi $1 \\le m \\le 5$."
+  },
+  {
+    "bbox": [
+      1415,
+      2159,
+      1454,
+      2193
+    ],
+    "category": "Page-footer",
+    "text": "17"
+  }
+]

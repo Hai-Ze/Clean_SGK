@@ -1,0 +1,192 @@
+[
+  {
+    "bbox": [
+      138,
+      129,
+      376,
+      181
+    ],
+    "category": "Section-header",
+    "text": "## B – Tự luận"
+  },
+  {
+    "bbox": [
+      138,
+      186,
+      1564,
+      329
+    ],
+    "category": "Text",
+    "text": "**Câu 36.** Chọn hệ trục Oxy sao cho $A(-1,1; 0)$, $B(1,1; 0)$, khi đó ta có $C(1,1; 4)$, $D(-1,1; 4)$, $E(0; 5,5)$."
+  },
+  {
+    "bbox": [
+      209,
+      346,
+      1559,
+      482
+    ],
+    "category": "Text",
+    "text": "Phương trình của parabol có dạng $(P): y = ax^2 + bx + c$. Do $(P)$ đi qua $C, D, E$ nên có phương trình"
+  },
+  {
+    "bbox": [
+      690,
+      508,
+      996,
+      610
+    ],
+    "category": "Formula",
+    "text": "$$ y = -\\frac{150}{121}x^2 + 1,5. $$"
+  },
+  {
+    "bbox": [
+      209,
+      629,
+      782,
+      685
+    ],
+    "category": "Text",
+    "text": "Vậy diện tích của cánh cửa gỗ là"
+  },
+  {
+    "bbox": [
+      521,
+      705,
+      1165,
+      842
+    ],
+    "category": "Formula",
+    "text": "$$ 2,2 \\cdot 4 + \\int_{-1,1}^{1,1} \\left| -\\frac{150}{121}x^2 + 1,5 \\right| dx = 11 \\ (m^2). $$"
+  },
+  {
+    "bbox": [
+      209,
+      854,
+      1406,
+      917
+    ],
+    "category": "Text",
+    "text": "Vậy chi phí sản xuất cánh cửa gỗ đã cho là $11 \\cdot 30 = 330$ (triệu đồng)."
+  },
+  {
+    "bbox": [
+      146,
+      929,
+      1409,
+      991
+    ],
+    "category": "Text",
+    "text": "**Câu 37.** Ta có một vecto pháp tuyến của mặt phẳng $(P)$ là $\\vec{n} = (1; 2; -2)$."
+  },
+  {
+    "bbox": [
+      209,
+      1017,
+      1221,
+      1076
+    ],
+    "category": "Text",
+    "text": "Một vecto chỉ phương của đường thẳng $d$ là $\\vec{u} = (2; -1; 1)$."
+  },
+  {
+    "bbox": [
+      209,
+      1104,
+      329,
+      1147
+    ],
+    "category": "Text",
+    "text": "Ta có:"
+  },
+  {
+    "bbox": [
+      357,
+      1167,
+      1321,
+      1296
+    ],
+    "category": "Formula",
+    "text": "$$ \\sin(d, (P)) = \\frac{|\\vec{n} \\cdot \\vec{u}|}{|\\vec{n}| \\cdot |\\vec{u}|} = \\frac{|2 - 2 - 2|}{3 \\cdot \\sqrt{6}} = \\frac{2}{3\\sqrt{6}} \\Rightarrow (d, (P)) \\approx 15,79^{\\circ}. $$"
+  },
+  {
+    "bbox": [
+      146,
+      1313,
+      1250,
+      1432
+    ],
+    "category": "Text",
+    "text": "**Câu 38.** Gọi $A$ là biến cố: “Bạn Sơn lấy được chiếc bút bi xanh”; $B$ là biến cố: “Bạn Tùng lấy được chiếc bút bi đỏ”."
+  },
+  {
+    "bbox": [
+      209,
+      1450,
+      790,
+      1547
+    ],
+    "category": "Formula",
+    "text": "$$ \\text{Vì } n(A) = 10 \\text{ nên } P(A) = \\frac{10}{16} = \\frac{5}{8}. $$"
+  },
+  {
+    "bbox": [
+      209,
+      1564,
+      1537,
+      1664
+    ],
+    "category": "Text",
+    "text": "Nếu $A$ xảy ra tức là Sơn lấy được chiếc bút bi xanh thì trong hộp còn lại 9 chiếc bút bi xanh và 6 chiếc bút bi đỏ."
+  },
+  {
+    "bbox": [
+      209,
+      1687,
+      537,
+      1783
+    ],
+    "category": "Formula",
+    "text": "$$ \\text{Vậy } P(B|A) = \\frac{6}{15}. $$"
+  },
+  {
+    "bbox": [
+      209,
+      1800,
+      743,
+      1855
+    ],
+    "category": "Text",
+    "text": "Theo công thức nhân xác suất:"
+  },
+  {
+    "bbox": [
+      519,
+      1875,
+      1143,
+      1974
+    ],
+    "category": "Formula",
+    "text": "$$ P(AB) = P(A) \\cdot P(B|A) = \\frac{5}{8} \\cdot \\frac{6}{15} = \\frac{1}{4}. $$"
+  },
+  {
+    "bbox": [
+      209,
+      1987,
+      1533,
+      2143
+    ],
+    "category": "Text",
+    "text": "Vậy xác suất bạn Sơn lấy được chiếc bút bi xanh và Tùng lấy được chiếc bút bi đỏ là $\\frac{1}{4}$."
+  },
+  {
+    "bbox": [
+      1464,
+      2224,
+      1525,
+      2261
+    ],
+    "category": "Page-footer",
+    "text": "119"
+  }
+]

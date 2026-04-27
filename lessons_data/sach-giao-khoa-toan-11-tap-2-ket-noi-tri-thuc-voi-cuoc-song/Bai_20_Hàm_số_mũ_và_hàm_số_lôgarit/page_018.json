@@ -1,0 +1,202 @@
+[
+  {
+    "bbox": [
+      147,
+      152,
+      1499,
+      242
+    ],
+    "category": "List-item",
+    "text": "b) Trong mặt phẳng toạ độ Oxy, biểu diễn các điểm $(x; y)$ trong bảng giá trị ở câu a. Bằng cách làm tương tự, lấy nhiều điểm $(x; 2^x)$ với $x \\in \\mathbb{R}$ và nối lại ta được đồ thị của hàm số $y = 2^x$."
+  },
+  {
+    "bbox": [
+      147,
+      254,
+      1491,
+      302
+    ],
+    "category": "List-item",
+    "text": "c) Từ đồ thị đã vẽ ở câu b, hãy kết luận về tập giá trị và tính chất biến thiên của hàm số $y = 2^x$."
+  },
+  {
+    "bbox": [
+      168,
+      340,
+      448,
+      385
+    ],
+    "category": "Text",
+    "text": "Hàm số mũ $y = a^x$:"
+  },
+  {
+    "bbox": [
+      168,
+      402,
+      874,
+      446
+    ],
+    "category": "List-item",
+    "text": "- Có tập xác định là $\\mathbb{R}$ và tập giá trị là $(0; +\\infty)$;"
+  },
+  {
+    "bbox": [
+      168,
+      450,
+      1125,
+      496
+    ],
+    "category": "List-item",
+    "text": "- Đồng biến trên $\\mathbb{R}$ khi $a > 1$ và nghịch biến trên $\\mathbb{R}$ khi $0 < a < 1$;"
+  },
+  {
+    "bbox": [
+      168,
+      504,
+      441,
+      543
+    ],
+    "category": "List-item",
+    "text": "- Liên tục trên $\\mathbb{R}$;"
+  },
+  {
+    "bbox": [
+      168,
+      548,
+      1277,
+      594
+    ],
+    "category": "List-item",
+    "text": "- Có đồ thị đi qua các điểm $(0; 1)$, $(1; a)$ và luôn nằm phía trên trục hoành."
+  },
+  {
+    "bbox": [
+      225,
+      640,
+      1365,
+      1073
+    ],
+    "category": "Picture",
+    "text": ""
+  },
+  {
+    "bbox": [
+      554,
+      1082,
+      1092,
+      1122
+    ],
+    "category": "Caption",
+    "text": "Hình 6.1. Dạng đồ thị của hàm số $y = a^x$"
+  },
+  {
+    "bbox": [
+      106,
+      1127,
+      662,
+      1216
+    ],
+    "category": "Text",
+    "text": "Ví dụ 1. Vẽ đồ thị hàm số $y = \\left(\\frac{1}{2}\\right)^x$."
+  },
+  {
+    "bbox": [
+      150,
+      1214,
+      217,
+      1248
+    ],
+    "category": "Text",
+    "text": "Giải"
+  },
+  {
+    "bbox": [
+      150,
+      1257,
+      935,
+      1303
+    ],
+    "category": "Text",
+    "text": "Lập bảng giá trị của hàm số tại một số điểm như sau:"
+  },
+  {
+    "bbox": [
+      150,
+      1311,
+      1031,
+      1487
+    ],
+    "category": "Table",
+    "text": "<table><tr><td>$x$</td><td>$-3$</td><td>$-2$</td><td>$-1$</td><td>$0$</td><td>$1$</td><td>$2$</td><td>$3$</td></tr><tr><td>$y = \\left(\\frac{1}{2}\\right)^x$</td><td>$8$</td><td>$4$</td><td>$2$</td><td>$1$</td><td>$\\frac{1}{2}$</td><td>$\\frac{1}{4}$</td><td>$\\frac{1}{8}$</td></tr></table>"
+  },
+  {
+    "bbox": [
+      1102,
+      1157,
+      1484,
+      1296
+    ],
+    "category": "Text",
+    "text": "Hàm số $y = \\left(\\frac{1}{2}\\right)^x$ còn được viết dưới dạng $y = 2^{-x}$."
+  },
+  {
+    "bbox": [
+      1257,
+      1332,
+      1431,
+      1495
+    ],
+    "category": "Picture",
+    "text": ""
+  },
+  {
+    "bbox": [
+      150,
+      1511,
+      825,
+      1615
+    ],
+    "category": "Text",
+    "text": "Từ đó, ta vẽ được đồ thị của hàm số $y = \\left(\\frac{1}{2}\\right)^x$ như Hình 6.2."
+  },
+  {
+    "bbox": [
+      892,
+      1482,
+      1482,
+      2125
+    ],
+    "category": "Picture",
+    "text": ""
+  },
+  {
+    "bbox": [
+      1135,
+      2134,
+      1252,
+      2166
+    ],
+    "category": "Caption",
+    "text": "Hình 6.2"
+  },
+  {
+    "bbox": [
+      106,
+      2121,
+      753,
+      2211
+    ],
+    "category": "Text",
+    "text": "Lpolation. Vẽ đồ thị của hàm số $y = \\left(\\frac{3}{2}\\right)^x$."
+  },
+  {
+    "bbox": [
+      1512,
+      2204,
+      1549,
+      2238
+    ],
+    "category": "Page-footer",
+    "text": "17"
+  }
+]

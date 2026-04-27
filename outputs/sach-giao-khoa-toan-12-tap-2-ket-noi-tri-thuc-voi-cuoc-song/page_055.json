@@ -1,0 +1,198 @@
+[
+  {
+    "bbox": [
+      151,
+      125,
+      994,
+      169
+    ],
+    "category": "Text",
+    "text": "Gọi $\\varphi$ là góc giữa hai mặt phẳng (ABD) và (ACD). Khi đó:"
+  },
+  {
+    "bbox": [
+      384,
+      174,
+      1263,
+      279
+    ],
+    "category": "Formula",
+    "text": "$$\n\\cos \\varphi = |\\cos(\\vec{n}, \\vec{m})| = \\frac{|-4 \\cdot 4 + 4 \\cdot 4 + (-3) \\cdot 3|}{\\sqrt{(-4)^2 + 4^2 + (-3)^2} \\cdot \\sqrt{4^2 + 4^2 + 3^2}} = \\frac{9}{41}\n$$"
+  },
+  {
+    "bbox": [
+      151,
+      297,
+      360,
+      337
+    ],
+    "category": "Text",
+    "text": "Vậy $\\varphi \\approx 77,3^\\circ$."
+  },
+  {
+    "bbox": [
+      108,
+      376,
+      147,
+      418
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      151,
+      374,
+      1193,
+      418
+    ],
+    "category": "Text",
+    "text": "Vận dụng. Hãy trả lời câu hỏi đã được nêu ra trong tình huống mở đầu."
+  },
+  {
+    "bbox": [
+      151,
+      476,
+      294,
+      526
+    ],
+    "category": "Section-header",
+    "text": "## BÀI TẬP"
+  },
+  {
+    "bbox": [
+      151,
+      541,
+      1046,
+      585
+    ],
+    "category": "Text",
+    "text": "5.20. Trong không gian Oxyz, tính góc giữa hai đường thẳng:"
+  },
+  {
+    "bbox": [
+      240,
+      604,
+      877,
+      750
+    ],
+    "category": "Formula",
+    "text": "$$\n\\Delta_1: \\begin{cases} x = 1 + 2t \\\\ y = 1 - t \\\\ z = 2 + 3t \\end{cases} \\text{ và } \\Delta_2: \\frac{x-2}{-1} = \\frac{x+1}{1} = \\frac{z-2}{2}.\n$$"
+  },
+  {
+    "bbox": [
+      151,
+      764,
+      1451,
+      808
+    ],
+    "category": "Text",
+    "text": "5.21. Trong không gian Oxyz, tính góc giữa trục Oz và mặt phẳng (P) : $x + 2y - z - 1 = 0$."
+  },
+  {
+    "bbox": [
+      151,
+      816,
+      1464,
+      897
+    ],
+    "category": "Text",
+    "text": "5.22. Tính góc giữa đường thẳng $\\Delta$: $\\frac{x+1}{-1} = \\frac{y-3}{2} = \\frac{z+2}{3}$ và mặt phẳng (P) : $x+y+z+3=0$."
+  },
+  {
+    "bbox": [
+      151,
+      911,
+      824,
+      1164
+    ],
+    "category": "Text",
+    "text": "5.23. Kim tự tháp Kheops ở Ai Cập có dạng hình chóp S.ABCD, có đáy là hình vuông với cạnh dài 230 m, các cạnh bên bằng nhau và dài 219 m (theo britannica.com) (H.5.38). Tính góc giữa hai mặt phẳng (SAB) và (SBC)."
+  },
+  {
+    "bbox": [
+      151,
+      1181,
+      824,
+      1478
+    ],
+    "category": "Text",
+    "text": "5.24. (H.5.39) Trong một bể hình lập phương cạnh 1 m có chứa một ít nước. Người ta đặt đáy bể nghiêng so với mặt phẳng nằm ngang. Biết rằng, lúc đó mặt nước có dạng hình bình hành ABCD và khoảng cách từ các điểm A, B, C đến đáy bể tương ứng là 40 cm, 44 cm, 48 cm."
+  },
+  {
+    "bbox": [
+      862,
+      915,
+      1497,
+      1415
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      971,
+      1441,
+      1386,
+      1476
+    ],
+    "category": "Caption",
+    "text": "Hình 5.38. Kim tự tháp Kheops"
+  },
+  {
+    "bbox": [
+      236,
+      1495,
+      1498,
+      1581
+    ],
+    "category": "List-item",
+    "text": "a) Khoảng cách từ điểm D đến đáy bể bằng bao nhiêu centimét? (Tính gần đúng, lấy giá trị nguyên.)"
+  },
+  {
+    "bbox": [
+      236,
+      1596,
+      1298,
+      1642
+    ],
+    "category": "List-item",
+    "text": "b) Đáy bể nghiêng so với mặt phẳng nằm ngang một góc bao nhiêu độ?"
+  },
+  {
+    "bbox": [
+      423,
+      1708,
+      749,
+      2051
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      927,
+      1681,
+      1258,
+      2033
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      757,
+      2073,
+      891,
+      2104
+    ],
+    "category": "Caption",
+    "text": "Hình 5.39"
+  },
+  {
+    "bbox": [
+      1510,
+      2208,
+      1549,
+      2240
+    ],
+    "category": "Page-footer",
+    "text": "53"
+  }
+]

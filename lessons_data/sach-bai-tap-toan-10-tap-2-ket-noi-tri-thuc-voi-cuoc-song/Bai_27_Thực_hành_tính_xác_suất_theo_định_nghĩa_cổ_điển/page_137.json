@@ -1,0 +1,202 @@
+[
+  {
+    "bbox": [
+      231,
+      189,
+      1302,
+      280
+    ],
+    "category": "Text",
+    "text": "Sau khi thu gọn, ta được $2x^2 - 3x + 1 = 0$, do đó $x = 1$ hoặc $x = \\frac{1}{2}$."
+  },
+  {
+    "bbox": [
+      231,
+      302,
+      1237,
+      351
+    ],
+    "category": "Text",
+    "text": "Thử lại ta thấy phương trình đã cho có nghiệm duy nhất $x = 1$."
+  },
+  {
+    "bbox": [
+      231,
+      373,
+      668,
+      431
+    ],
+    "category": "Formula",
+    "text": "b) $\\sqrt{6x^2 - 11x - 3} = 2x - 1$."
+  },
+  {
+    "bbox": [
+      231,
+      460,
+      1371,
+      509
+    ],
+    "category": "Text",
+    "text": "Bình phương cả hai về ta được phương trình: $6x^2 - 11x - 3 = (2x - 1)^2$."
+  },
+  {
+    "bbox": [
+      231,
+      546,
+      1318,
+      637
+    ],
+    "category": "Text",
+    "text": "Sau khi thu gọn ta được $2x^2 - 7x - 4 = 0$, do đó $x = 4$ hoặc $x = -\\frac{1}{2}$."
+  },
+  {
+    "bbox": [
+      231,
+      659,
+      1237,
+      708
+    ],
+    "category": "Text",
+    "text": "Thử lại ta thấy phương trình đã cho có nghiệm duy nhất $x = 4$."
+  },
+  {
+    "bbox": [
+      164,
+      739,
+      992,
+      788
+    ],
+    "category": "List-item",
+    "text": "9. Trường hợp 1: Có đúng 1 học sinh khối lớp 10."
+  },
+  {
+    "bbox": [
+      231,
+      816,
+      1025,
+      867
+    ],
+    "category": "Text",
+    "text": "Số cách chọn 1 học sinh khối lớp 10 là: $C_5^1$ cách."
+  },
+  {
+    "bbox": [
+      231,
+      900,
+      1342,
+      951
+    ],
+    "category": "Text",
+    "text": "Số cách chọn 9 học sinh còn lại ở hai khối lớp 11 và 12 là: $C_{10}^9$ cách."
+  },
+  {
+    "bbox": [
+      231,
+      980,
+      992,
+      1028
+    ],
+    "category": "Text",
+    "text": "Trường hợp 2: Có đúng 2 học sinh khối lớp 10."
+  },
+  {
+    "bbox": [
+      231,
+      1050,
+      1025,
+      1101
+    ],
+    "category": "Text",
+    "text": "Số cách chọn 2 học sinh khối lớp 10 là: $C_5^2$ cách."
+  },
+  {
+    "bbox": [
+      231,
+      1133,
+      1342,
+      1184
+    ],
+    "category": "Text",
+    "text": "Số cách chọn 8 học sinh còn lại ở hai khối lớp 11 và 12 là: $C_{10}^8$ cách."
+  },
+  {
+    "bbox": [
+      231,
+      1212,
+      1031,
+      1261
+    ],
+    "category": "Text",
+    "text": "Vậy số cách lập đội văn nghệ thoả mãn đề bài là:"
+  },
+  {
+    "bbox": [
+      231,
+      1283,
+      723,
+      1336
+    ],
+    "category": "Formula",
+    "text": "$$ C_5^1 \\cdot C_{10}^9 + C_5^2 \\cdot C_{10}^8 = 500 \\text{ (cách).} $$"
+  },
+  {
+    "bbox": [
+      164,
+      1384,
+      1407,
+      1549
+    ],
+    "category": "List-item",
+    "text": "10. Ta có $A_n^2 + 2C_n^1 = 30 \\Leftrightarrow \\frac{n!}{(n-2)!} + 2 \\cdot \\frac{n!}{1!(n-1)!} = 30 \\Leftrightarrow n(n-1) + 2n - 30 = 0 \\Leftrightarrow n^2 + n - 30 = 0 \\Leftrightarrow n = 5 \\text{ (thoả mãn) hoặc } n = -6 \\text{ (loại).}$"
+  },
+  {
+    "bbox": [
+      231,
+      1573,
+      403,
+      1618
+    ],
+    "category": "Text",
+    "text": "Vậy $n = 5$."
+  },
+  {
+    "bbox": [
+      231,
+      1642,
+      426,
+      1681
+    ],
+    "category": "Text",
+    "text": "Khi đó ta có"
+  },
+  {
+    "bbox": [
+      231,
+      1709,
+      1143,
+      1879
+    ],
+    "category": "Formula",
+    "text": "$$ \\begin{aligned} (3x - 2)^5 &= C_5^0(3x)^5 + C_5^1(3x)^4 \\cdot (-2) + C_5^2(3x)^3 \\cdot (-2)^2 \\\\ &\\quad + C_5^3(3x)^2 \\cdot (-2)^3 + C_5^4(3x)^1 \\cdot (-2)^4 + C_5^5 \\cdot (-2)^5 \\\\ &= 243x^5 - 810x^4 + 1080x^3 - 720x^2 + 240x - 32. \\end{aligned} $$"
+  },
+  {
+    "bbox": [
+      164,
+      1920,
+      957,
+      2011
+    ],
+    "category": "List-item",
+    "text": "11. a) Ta có $p = \\frac{a+b+c}{2} = \\frac{4+3+2}{2} = \\frac{9}{2}$. Suy ra"
+  },
+  {
+    "bbox": [
+      164,
+      2157,
+      223,
+      2190
+    ],
+    "category": "Page-footer",
+    "text": "136"
+  }
+]

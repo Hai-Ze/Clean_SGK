@@ -1,0 +1,192 @@
+[
+  {
+    "bbox": [
+      136,
+      178,
+      1356,
+      229
+    ],
+    "category": "Text",
+    "text": "6.19. a) Theo giả thiết điểm ném ở độ cao 1,5 m so với mặt đất nên $n = 1,5$."
+  },
+  {
+    "bbox": [
+      202,
+      262,
+      1054,
+      359
+    ],
+    "category": "Text",
+    "text": "Hòn đá đạt độ cao lớn nhất khi $t = -\\frac{m}{2 \\cdot (-4,9)} = \\frac{m}{9,8}$."
+  },
+  {
+    "bbox": [
+      202,
+      394,
+      843,
+      482
+    ],
+    "category": "Text",
+    "text": "Theo đề ra ta có $\\frac{m}{9,8} = 1,2 \\Leftrightarrow m = 11,76$."
+  },
+  {
+    "bbox": [
+      202,
+      509,
+      1346,
+      561
+    ],
+    "category": "Text",
+    "text": "Vậy phương trình chuyển động của hòn đá là: $y = -4,9t^2 + 11,76t + 1,5$."
+  },
+  {
+    "bbox": [
+      202,
+      588,
+      1044,
+      637
+    ],
+    "category": "Text",
+    "text": "b) Khi $t = 2$ ta có $y = -4,9 \\cdot 2^2 + 11,76 \\cdot 2 + 1,5 = 5,42$."
+  },
+  {
+    "bbox": [
+      202,
+      660,
+      912,
+      706
+    ],
+    "category": "Text",
+    "text": "Vậy sau 2 giây, hòn đá có độ cao là 5,42 m."
+  },
+  {
+    "bbox": [
+      202,
+      719,
+      1159,
+      769
+    ],
+    "category": "Text",
+    "text": "c) Hòn đá rơi xuống mặt đất tức là $y = 0$. Xét phương trình"
+  },
+  {
+    "bbox": [
+      202,
+      796,
+      1118,
+      845
+    ],
+    "category": "Formula",
+    "text": "$$\n-4,9t^2 + 11,76t + 1,5 = 0 \\Leftrightarrow t \\approx 2,52 \\text{ hoặc } t \\approx -0,12 \\text{ (loại).}\n$$"
+  },
+  {
+    "bbox": [
+      202,
+      862,
+      1332,
+      912
+    ],
+    "category": "Text",
+    "text": "Vậy sau khoảng 2,52 giây kể từ khi ném thì hòn đá rơi xuống mặt đất."
+  },
+  {
+    "bbox": [
+      136,
+      941,
+      1454,
+      1040
+    ],
+    "category": "Text",
+    "text": "6.20. a) Khi giá vé là $x$ (nghìn đồng) thì số tiền giảm giá mỗi vé so với mức giá cũ là $40 - x$ (nghìn đồng)."
+  },
+  {
+    "bbox": [
+      202,
+      1063,
+      1279,
+      1156
+    ],
+    "category": "Text",
+    "text": "Số người tăng lên sau khi giảm giá vé là: $\\frac{100(40 - x)}{10} = 10(40 - x)$."
+  },
+  {
+    "bbox": [
+      202,
+      1172,
+      1155,
+      1222
+    ],
+    "category": "Text",
+    "text": "Số người đến rạp chiếu phim mỗi ngày sau khi giảm giá là:"
+  },
+  {
+    "bbox": [
+      597,
+      1238,
+      1061,
+      1283
+    ],
+    "category": "Formula",
+    "text": "$$\n300 + 10(40 - x) = 700 - 10x.\n$$"
+  },
+  {
+    "bbox": [
+      202,
+      1305,
+      1433,
+      1396
+    ],
+    "category": "Text",
+    "text": "Công thức của hàm số $R(x)$ mô tả doanh thu từ tiền bán vé mỗi ngày khi giá vé là $x$ (nghìn đồng) là:"
+  },
+  {
+    "bbox": [
+      431,
+      1414,
+      1227,
+      1465
+    ],
+    "category": "Formula",
+    "text": "$$\nR(x) = x(700 - 10x) = -10x^2 + 700x \\text{ (nghìn đồng).}\n$$"
+  },
+  {
+    "bbox": [
+      202,
+      1490,
+      1315,
+      1541
+    ],
+    "category": "Text",
+    "text": "b) Hàm số $R(x) = -10x^2 + 700x$ đạt giá trị lớn nhất tại $x = 35$. Khi đó"
+  },
+  {
+    "bbox": [
+      700,
+      1565,
+      953,
+      1610
+    ],
+    "category": "Formula",
+    "text": "$$\nR(35) = 12\\,250.\n$$"
+  },
+  {
+    "bbox": [
+      202,
+      1631,
+      1454,
+      1722
+    ],
+    "category": "Text",
+    "text": "Vậy doanh thu lớn nhất mà rạp chiếu có thể thu được mỗi ngày là 12 250 000 đồng khi giá bán mỗi vé là 35 000 đồng."
+  },
+  {
+    "bbox": [
+      1413,
+      2158,
+      1448,
+      2189
+    ],
+    "category": "Page-footer",
+    "text": "81"
+  }
+]

@@ -1,0 +1,252 @@
+[
+  {
+    "bbox": [
+      106,
+      155,
+      1499,
+      244
+    ],
+    "category": "Text",
+    "text": "Luyên tập 5. Trở lại tình huống mở đâu Mục 2. Thống kê cho thấy tỉ lệ dân số mắc bệnh hiểmX là 0,2%."
+  },
+  {
+    "bbox": [
+      150,
+      258,
+      1499,
+      303
+    ],
+    "category": "List-item",
+    "text": "a) Trước khi tiến hành xét nghiệm, xác suất mắc bệnh hiểmX của ông M là bao nhiêu?"
+  },
+  {
+    "bbox": [
+      150,
+      317,
+      1499,
+      401
+    ],
+    "category": "List-item",
+    "text": "b) Sau khi xét nghiệm cho kết quả dương tính, xác suất mắc bệnh hiểmX của ông M là bao nhiêu?"
+  },
+  {
+    "bbox": [
+      106,
+      429,
+      1499,
+      602
+    ],
+    "category": "Text",
+    "text": "Ví dụ 4. Một thống kê cho thấy tỉ lệ dân số mắc bệnh hiểmY là 0,5%. Bà N đi xét nghiệm bệnh hiểmY và nhận được kết quả là âm tính. Biết rằng, nếu mắc bệnh hiểmY thì với xác suất 0,94 xét nghiệm là dương tính; nếu không bị bệnh hiểmY thì với xác suất 0,97 xét nghiệm là âm tính."
+  },
+  {
+    "bbox": [
+      150,
+      608,
+      1499,
+      691
+    ],
+    "category": "List-item",
+    "text": "a) Trước khi tiến hành xét nghiệm xác suất không mắc bệnh hiểmY của bà N là bao nhiêu?"
+  },
+  {
+    "bbox": [
+      150,
+      702,
+      1499,
+      785
+    ],
+    "category": "List-item",
+    "text": "b) Sau khi xét nghiệm cho kết quả âm tính, xác suất không mắc bệnh hiểmY của bà N là bao nhiêu?"
+  },
+  {
+    "bbox": [
+      150,
+      799,
+      218,
+      835
+    ],
+    "category": "Section-header",
+    "text": "Giải"
+  },
+  {
+    "bbox": [
+      150,
+      846,
+      1499,
+      892
+    ],
+    "category": "Text",
+    "text": "Gọi A là biến cố: “Bà N bị bệnh hiểmY”; B là biến cố: “Xét nghiệm cho kết quả dương tính”."
+  },
+  {
+    "bbox": [
+      150,
+      894,
+      1446,
+      939
+    ],
+    "category": "List-item",
+    "text": "a) Trước khi tiến hành xét nghiệm, xác suất không mắc bệnh hiểmY của bà N là"
+  },
+  {
+    "bbox": [
+      551,
+      941,
+      1097,
+      999
+    ],
+    "category": "Formula",
+    "text": "$$ P(\\bar{A}) = 1 - P(A) = 1 - 0,005 = 0,995. $$"
+  },
+  {
+    "bbox": [
+      150,
+      1001,
+      511,
+      1059
+    ],
+    "category": "List-item",
+    "text": "b) Ta cần tính $P(\\bar{A}|\\bar{B})$."
+  },
+  {
+    "bbox": [
+      193,
+      1064,
+      613,
+      1104
+    ],
+    "category": "Text",
+    "text": "Theo công thức Bayes ta có"
+  },
+  {
+    "bbox": [
+      501,
+      1102,
+      1143,
+      1225
+    ],
+    "category": "Formula",
+    "text": "$$ P(\\bar{A}|\\bar{B}) = \\frac{P(\\bar{A}) \\cdot P(\\bar{B}|\\bar{A})}{P(\\bar{A}) \\cdot P(\\bar{B}|\\bar{A}) + P(A) \\cdot P(\\bar{B}|A)} $$"
+  },
+  {
+    "bbox": [
+      193,
+      1237,
+      1391,
+      1295
+    ],
+    "category": "Text",
+    "text": "$P(\\bar{B}|\\bar{A})$ là xác suất để bà N có xét nghiệm là âm tính nếu bà N không bị bệnh Y."
+  },
+  {
+    "bbox": [
+      193,
+      1300,
+      455,
+      1337
+    ],
+    "category": "Text",
+    "text": "Theo bài ra ta có:"
+  },
+  {
+    "bbox": [
+      240,
+      1354,
+      474,
+      1414
+    ],
+    "category": "Formula",
+    "text": "$$ P(\\bar{B}|\\bar{A}) = 0,97; $$"
+  },
+  {
+    "bbox": [
+      236,
+      1432,
+      1331,
+      1492
+    ],
+    "category": "Text",
+    "text": "$P(\\bar{B}|A)$ là xác suất để bà N có xét nghiệm là âm tính nếu bà N bị bệnh Y;"
+  },
+  {
+    "bbox": [
+      236,
+      1510,
+      613,
+      1570
+    ],
+    "category": "Formula",
+    "text": "$$ P(\\bar{B}|A) = 1 - 0,94 = 0,06. $$"
+  },
+  {
+    "bbox": [
+      193,
+      1581,
+      674,
+      1624
+    ],
+    "category": "Text",
+    "text": "Thay vào công thức Bayes ta có"
+  },
+  {
+    "bbox": [
+      483,
+      1638,
+      1159,
+      1725
+    ],
+    "category": "Formula",
+    "text": "$$ P(\\bar{A}|\\bar{B}) = \\frac{0,995 \\cdot 0,97}{0,995 \\cdot 0,97 + 0,005 \\cdot 0,06} \\approx 0,9997. $$"
+  },
+  {
+    "bbox": [
+      201,
+      1747,
+      1499,
+      1835
+    ],
+    "category": "Text",
+    "text": "Như vậy, với xét nghiệm cho kết quả âm tính, xác suất không mắc bệnh Y của bà N tăng lên thành 99,97% (trước xét nghiệm là 99,5%)."
+  },
+  {
+    "bbox": [
+      150,
+      1876,
+      294,
+      1926
+    ],
+    "category": "Section-header",
+    "text": "BÀI TẬP"
+  },
+  {
+    "bbox": [
+      150,
+      1934,
+      1499,
+      2106
+    ],
+    "category": "List-item",
+    "text": "6.7. Trong quân sự, một máy bay chiến đấu của đối phương có thể xuất hiện ở vị trí X với xác suất 0,55. Nếu máy bay đó không xuất hiện ở vị trí X thì nó xuất hiện ở vị trí Y. Để phòng thủ, các bệ phóng tên lửa được bố trí tại các vị trí X và Y. Khi máy bay đối phương xuất hiện ở vị trí X hoặc Y thì tên lửa sẽ được phóng để hạ máy bay đó."
+  },
+  {
+    "bbox": [
+      236,
+      2112,
+      1499,
+      2199
+    ],
+    "category": "Text",
+    "text": "Xét phương án tác chiến sau: Nếu máy bay xuất hiện tại X thì bắn 2 quả tên lửa và nếu máy bay xuất hiện tại Y thì bắn 1 quả tên lửa."
+  },
+  {
+    "bbox": [
+      1509,
+      2207,
+      1549,
+      2241
+    ],
+    "category": "Page-footer",
+    "text": "77"
+  }
+]

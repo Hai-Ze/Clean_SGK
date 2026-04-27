@@ -1,0 +1,101 @@
+[
+  {
+    "bbox": [
+      153,
+      142,
+      515,
+      195
+    ],
+    "category": "Text",
+    "text": "Lập bảng biến thiên:"
+  },
+  {
+    "bbox": [
+      274,
+      211,
+      1355,
+      596
+    ],
+    "category": "Table",
+    "text": "<table><tr><td>x</td><td>0</td><td>10√2</td><td>+∞</td></tr><tr><td>c'</td><td>-</td><td>0</td><td>+</td></tr><tr><td>c</td><td>+∞</td><td>500√2</td><td>+∞</td></tr></table>"
+  },
+  {
+    "bbox": [
+      158,
+      610,
+      1522,
+      768
+    ],
+    "category": "Text",
+    "text": "Vậy để chi phí trung bình hằng ngày trong một chu kí sản xuất là ít nhất thì xường mộc nên đặt giao nguyên liệu sau mỗi 14 ngày và mỗi lần giao $5 \\cdot 14 = 70$ đơn vị nguyên liệu."
+  },
+  {
+    "bbox": [
+      112,
+      810,
+      327,
+      865
+    ],
+    "category": "Section-header",
+    "text": "## C. Vấn đề"
+  },
+  {
+    "bbox": [
+      112,
+      893,
+      1516,
+      1044
+    ],
+    "category": "List-item",
+    "text": "1.41. Bác Hưng có một hàng rào thermoplastic dài 240 m và muốn rào cánh đồng thành một thửa ruộng hình chữ nhật giáp một con sông thẳng. Bác không cần rào phía cạnh con sông. Hỏi thửa ruộng có diện tích lớn nhất là bao nhiêu?"
+  },
+  {
+    "bbox": [
+      112,
+      1066,
+      1516,
+      1283
+    ],
+    "category": "List-item",
+    "text": "1.42. Doanh số bán hệ thống âm thanh nổi mới trong một khoảng thời gian dự kiến sẽ tuân theo đường cong logistic $R = R(x) = \\frac{5000}{1 + 5e^{-x}}$, $x \\ge 0$, trong đó thời gian $x$ được tính bằng năm. Hỏi tốc độ bán hàng đạt tối đa vào năm nào?"
+  },
+  {
+    "bbox": [
+      112,
+      1304,
+      1516,
+      1464
+    ],
+    "category": "List-item",
+    "text": "1.43. Một chiếc dạng hình chữ nhật có đáy là hình vuông và có thể tích là $2\\,000\\,\\text{cm}^3$. Các kích thước củacollecting cup là bao nhiêu nếu muốn lượng vật liệu dùng để sản xuấtcollecting cup là nhỏ nhất?"
+  },
+  {
+    "bbox": [
+      107,
+      1489,
+      1516,
+      1698
+    ],
+    "category": "List-item",
+    "text": "1.44. Một hòn đảo nhỏ cách điểm $P$ trên bờ biển khoảng 3 km, một thị trấn ở điểm $A$ cách điểm $P$ 12 km (xem hình vẽ). Nếu một người trên đảo chèo thuyền với vận tốc 2,5 km/h và đi bộ với vận tốc 4 km/h thì thuyền nên neo đâu ở vị trí nào trên đoạn $PA$ để người đó đến thị trấn trong thời gian ngắn nhất?"
+  },
+  {
+    "bbox": [
+      487,
+      1713,
+      1120,
+      2187
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      1470,
+      2266,
+      1508,
+      2301
+    ],
+    "category": "Page-footer",
+    "text": "31"
+  }
+]

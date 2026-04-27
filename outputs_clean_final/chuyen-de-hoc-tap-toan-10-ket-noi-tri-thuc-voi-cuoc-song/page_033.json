@@ -1,0 +1,262 @@
+[
+  {
+    "bbox": [
+      144,
+      175,
+      307,
+      255
+    ],
+    "category": "Page-header",
+    "text": "Bài 4"
+  },
+  {
+    "bbox": [
+      562,
+      198,
+      1199,
+      289
+    ],
+    "category": "Page-header",
+    "text": "NHỊ THỨC NEWTON"
+  },
+  {
+    "bbox": [
+      231,
+      432,
+      407,
+      476
+    ],
+    "category": "Section-header",
+    "text": "## Thuật ngữ"
+  },
+  {
+    "bbox": [
+      231,
+      488,
+      487,
+      524
+    ],
+    "category": "List-item",
+    "text": "- Tam giác Pascal"
+  },
+  {
+    "bbox": [
+      231,
+      537,
+      357,
+      575
+    ],
+    "category": "List-item",
+    "text": "- Hệ số"
+  },
+  {
+    "bbox": [
+      231,
+      593,
+      501,
+      627
+    ],
+    "category": "List-item",
+    "text": "- Nhị thức Newton"
+  },
+  {
+    "bbox": [
+      643,
+      427,
+      948,
+      476
+    ],
+    "category": "Section-header",
+    "text": "## Kiến thức, kĩ năng"
+  },
+  {
+    "bbox": [
+      643,
+      485,
+      1456,
+      559
+    ],
+    "category": "List-item",
+    "text": "- Xác định các hệ số trong khai triển nhị thức Newton thông qua tam giác Pascal."
+  },
+  {
+    "bbox": [
+      643,
+      572,
+      1456,
+      647
+    ],
+    "category": "List-item",
+    "text": "- Khai triển nhị thức Newton $(a + b)^n$ bằng cách sử dụng tam giác Pascal hoặc sử dụng công thức tổ hợp."
+  },
+  {
+    "bbox": [
+      643,
+      659,
+      1456,
+      699
+    ],
+    "category": "List-item",
+    "text": "- Xác định hệ số của $x^k$ trong khai triển $(ax + b)^n$ thành đa thức."
+  },
+  {
+    "bbox": [
+      150,
+      780,
+      802,
+      821
+    ],
+    "category": "Text",
+    "text": "Quan sát các khai triển nhị thức Newton sau:"
+  },
+  {
+    "bbox": [
+      161,
+      858,
+      1424,
+      1189
+    ],
+    "category": "Formula",
+    "text": "$$ \\begin{aligned} (a + b)^0 &= 1 \\\\ (a + b)^1 &= 1a + 1b \\\\ (a + b)^2 &= 1a^2 + 2ab + 1b^2 \\\\ (a + b)^3 &= 1a^3 + 3a^2b + 3ab^2 + 1b^3 \\\\ (a + b)^4 &= 1a^4 + 4a^3b + 6a^2b^2 + 4ab^3 + 1b^4 \\\\ (a + b)^5 &= 1a^5 + 5a^4b + 10a^3b^2 + 10a^2b^3 + 5ab^4 + 1b^5 \\end{aligned} $$"
+  },
+  {
+    "bbox": [
+      150,
+      1242,
+      1498,
+      1330
+    ],
+    "category": "Text",
+    "text": "Các hệ số trong khai triển của $(a + b)^n$ tạo thành tam giác như ở hình trên. Có thể xác định được một hàng bất kì của tam giác này và do đó tính được các hệ số hay không?"
+  },
+  {
+    "bbox": [
+      150,
+      1397,
+      544,
+      1443
+    ],
+    "category": "Section-header",
+    "text": "## 1. TAM GIÁC PASCAL"
+  },
+  {
+    "bbox": [
+      150,
+      1473,
+      779,
+      1516
+    ],
+    "category": "Text",
+    "text": "### HĐ1. Khai triển $(a + b)^n$, $n \\in \\{1; 2; 3; 4; 5\\}$"
+  },
+  {
+    "bbox": [
+      150,
+      1531,
+      1305,
+      1575
+    ],
+    "category": "Text",
+    "text": "Trong Barb 25 SGK Toán 10 (bộ sách Kết nối tri thức với cuộc sống), ta đã biết:"
+  },
+  {
+    "bbox": [
+      466,
+      1586,
+      678,
+      1627
+    ],
+    "category": "Formula",
+    "text": "$$ (a + b)^1 = a + b $$"
+  },
+  {
+    "bbox": [
+      466,
+      1639,
+      799,
+      1681
+    ],
+    "category": "Formula",
+    "text": "$$ (a + b)^2 = a^2 + 2ab + b^2 $$"
+  },
+  {
+    "bbox": [
+      466,
+      1692,
+      915,
+      1734
+    ],
+    "category": "Formula",
+    "text": "$$ (a + b)^3 = a^3 + 3a^2b + 3ab^2 + b^3 $$"
+  },
+  {
+    "bbox": [
+      466,
+      1746,
+      1035,
+      1788
+    ],
+    "category": "Formula",
+    "text": "$$ (a + b)^4 = a^4 + 4a^3b + 6a^2b^2 + 4ab^3 + b^4 $$"
+  },
+  {
+    "bbox": [
+      466,
+      1799,
+      1180,
+      1841
+    ],
+    "category": "Formula",
+    "text": "$$ (a + b)^5 = a^5 + 5a^4b + 10a^3b^2 + 10a^2b^3 + 5ab^4 + b^5 $$"
+  },
+  {
+    "bbox": [
+      150,
+      1868,
+      1066,
+      1911
+    ],
+    "category": "Text",
+    "text": "Với $n \\in \\{1; 2; 3; 4; 5\\}$, trong khai triển của mỗi nhị thức $(a + b)^n$:"
+  },
+  {
+    "bbox": [
+      193,
+      1927,
+      582,
+      1971
+    ],
+    "category": "List-item",
+    "text": "a) Có bao nhiêu số hạng?"
+  },
+  {
+    "bbox": [
+      193,
+      1986,
+      1106,
+      2030
+    ],
+    "category": "List-item",
+    "text": "b) Tổng số của $a$ và $b$ trong mỗi số hạng bằng bao nhiêu?"
+  },
+  {
+    "bbox": [
+      193,
+      2045,
+      1496,
+      2134
+    ],
+    "category": "List-item",
+    "text": "c) Số của $a$ và $b$ thay đổi thế nào khi chuyển từ số hạng này đến số hạng tiếp theo, tính từ trái sang phải?"
+  },
+  {
+    "bbox": [
+      94,
+      2187,
+      134,
+      2220
+    ],
+    "category": "Page-footer",
+    "text": "32"
+  }
+]

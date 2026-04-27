@@ -1,0 +1,402 @@
+[
+  {
+    "bbox": [
+      515,
+      276,
+      1153,
+      346
+    ],
+    "category": "Page-header",
+    "text": "BÀI TẬP ÔN TẬP CUỐI NĂM"
+  },
+  {
+    "bbox": [
+      182,
+      444,
+      455,
+      492
+    ],
+    "category": "Section-header",
+    "text": "A - TRẮC NGHIỆM"
+  },
+  {
+    "bbox": [
+      182,
+      487,
+      1465,
+      593
+    ],
+    "category": "List-item",
+    "text": "1. Cho hệ bất phương trình bậc nhất hai ẩn $\\begin{cases} x + y > 2 \\\\ x - y \\le 1 \\end{cases}$. Điều nào sau đây thuộc�miền nghiệm của hệ bất phương trình đã cho?"
+  },
+  {
+    "bbox": [
+      231,
+      609,
+      358,
+      648
+    ],
+    "category": "List-item",
+    "text": "A. (1; 1)."
+  },
+  {
+    "bbox": [
+      591,
+      609,
+      713,
+      648
+    ],
+    "category": "List-item",
+    "text": "B. (2; 0)."
+  },
+  {
+    "bbox": [
+      874,
+      609,
+      999,
+      648
+    ],
+    "category": "List-item",
+    "text": "C. (3; 2)."
+  },
+  {
+    "bbox": [
+      1200,
+      609,
+      1342,
+      648
+    ],
+    "category": "List-item",
+    "text": "D. (3; -2)."
+  },
+  {
+    "bbox": [
+      182,
+      687,
+      1244,
+      747
+    ],
+    "category": "List-item",
+    "text": "2. Cho tam giác $ABC$. Có bao nhiêu điểm $M$ thoả mãn $|\\overline{MA} + \\overline{MB} + \\overline{MC}| = 3$?"
+  },
+  {
+    "bbox": [
+      223,
+      751,
+      356,
+      788
+    ],
+    "category": "List-item",
+    "text": "A. Vô số."
+  },
+  {
+    "bbox": [
+      591,
+      751,
+      658,
+      788
+    ],
+    "category": "List-item",
+    "text": "B. 1."
+  },
+  {
+    "bbox": [
+      874,
+      751,
+      941,
+      788
+    ],
+    "category": "List-item",
+    "text": "C. 2."
+  },
+  {
+    "bbox": [
+      1200,
+      751,
+      1270,
+      788
+    ],
+    "category": "List-item",
+    "text": "D. 3."
+  },
+  {
+    "bbox": [
+      182,
+      822,
+      1270,
+      867
+    ],
+    "category": "List-item",
+    "text": "3. Biết rằng parabol $y = x^2 + bx + c$ có định là $l(1; 4)$. Khi đó giá trị của $b + c$ là"
+  },
+  {
+    "bbox": [
+      223,
+      883,
+      292,
+      918
+    ],
+    "category": "List-item",
+    "text": "A. 1."
+  },
+  {
+    "bbox": [
+      591,
+      883,
+      658,
+      918
+    ],
+    "category": "List-item",
+    "text": "B. 2."
+  },
+  {
+    "bbox": [
+      874,
+      883,
+      941,
+      918
+    ],
+    "category": "List-item",
+    "text": "C. 3."
+  },
+  {
+    "bbox": [
+      1200,
+      883,
+      1270,
+      918
+    ],
+    "category": "List-item",
+    "text": "D. 4."
+  },
+  {
+    "bbox": [
+      182,
+      945,
+      1465,
+      1026
+    ],
+    "category": "List-item",
+    "text": "4. Trong mặt phẳng toạ độ $Oxy$, cho đường thẳng $\\Delta: x + 2y - 5 = 0$. Tìmoormenhedestesai trong cácoormenhedestesau:"
+  },
+  {
+    "bbox": [
+      223,
+      1046,
+      929,
+      1093
+    ],
+    "category": "List-item",
+    "text": "A. Vecto $\\vec{n} = (1; 2)$ là một vecto pháp tuyến của $\\Delta$."
+  },
+  {
+    "bbox": [
+      223,
+      1103,
+      954,
+      1150
+    ],
+    "category": "List-item",
+    "text": "B. Vecto $\\vec{u} = (2; -1)$ là một vecto chỉ phương của $\\Delta$."
+  },
+  {
+    "bbox": [
+      223,
+      1150,
+      1072,
+      1239
+    ],
+    "category": "List-item",
+    "text": "C. Đường thẳng $\\Delta$ song song với đường thẳng $d$: $\\begin{cases} x = 1 - 2t \\\\ y = 1 + t \\end{cases}$."
+  },
+  {
+    "bbox": [
+      223,
+      1226,
+      758,
+      1267
+    ],
+    "category": "List-item",
+    "text": "D. Đường thẳng $\\Delta$ có hệ số góc $k = 2$."
+  },
+  {
+    "bbox": [
+      182,
+      1276,
+      1126,
+      1325
+    ],
+    "category": "List-item",
+    "text": "5. Trong khai triển nhị thức Newton của $(2 + 3x)^4$, hệ số của $x^2$ là"
+  },
+  {
+    "bbox": [
+      223,
+      1343,
+      286,
+      1380
+    ],
+    "category": "List-item",
+    "text": "A. 9"
+  },
+  {
+    "bbox": [
+      591,
+      1339,
+      684,
+      1386
+    ],
+    "category": "List-item",
+    "text": "B. $C_4^2$."
+  },
+  {
+    "bbox": [
+      874,
+      1339,
+      981,
+      1386
+    ],
+    "category": "List-item",
+    "text": "C. $9C_4^2$."
+  },
+  {
+    "bbox": [
+      1200,
+      1339,
+      1329,
+      1386
+    ],
+    "category": "List-item",
+    "text": "D. $36C_4^2$."
+  },
+  {
+    "bbox": [
+      182,
+      1396,
+      1465,
+      1479
+    ],
+    "category": "List-item",
+    "text": "6. Một tổ gồm 7 nam và 3 nữ. Chọn ngẫu nhiên hai người. Xác suất để trong hai người được chọn có ít nhất một nữ là"
+  },
+  {
+    "bbox": [
+      223,
+      1511,
+      319,
+      1587
+    ],
+    "category": "List-item",
+    "text": "A. $\\frac{7}{15}$."
+  },
+  {
+    "bbox": [
+      591,
+      1511,
+      684,
+      1587
+    ],
+    "category": "List-item",
+    "text": "B. $\\frac{8}{15}$."
+  },
+  {
+    "bbox": [
+      874,
+      1511,
+      968,
+      1587
+    ],
+    "category": "List-item",
+    "text": "C. $\\frac{1}{15}$."
+  },
+  {
+    "bbox": [
+      1200,
+      1511,
+      1296,
+      1587
+    ],
+    "category": "List-item",
+    "text": "D. $\\frac{2}{15}$."
+  },
+  {
+    "bbox": [
+      182,
+      1602,
+      378,
+      1645
+    ],
+    "category": "Section-header",
+    "text": "B - TỰ LUẬN"
+  },
+  {
+    "bbox": [
+      182,
+      1662,
+      476,
+      1701
+    ],
+    "category": "List-item",
+    "text": "7. Cho cácoormenhedestesau:"
+  },
+  {
+    "bbox": [
+      426,
+      1715,
+      1028,
+      1754
+    ],
+    "category": "Text",
+    "text": "P: \"Tam giác $ABC$ là tam giác vuông tại $A$\";"
+  },
+  {
+    "bbox": [
+      426,
+      1776,
+      1282,
+      1817
+    ],
+    "category": "Text",
+    "text": "Q: \"Tam giác $ABC$ có các cạnh thoả mãn $AB^2 + AC^2 = BC^2$\"."
+  },
+  {
+    "bbox": [
+      223,
+      1831,
+      1465,
+      1915
+    ],
+    "category": "Text",
+    "text": "a) Hãy phát biểu cácoormenhedestesau: $P \\Rightarrow Q$, $Q \\Rightarrow P$, $P \\Leftrightarrow Q$, $\\overline{P} \\Rightarrow \\overline{Q}$. Xét tính đúng sai của cácoormenhedestesau."
+  },
+  {
+    "bbox": [
+      223,
+      1929,
+      1378,
+      1970
+    ],
+    "category": "Text",
+    "text": "b) Dùng các khái niệm \"điều kiện cần\" và \"điều kiện đủ\" để diễn tảoormenhedestesau $P \\Rightarrow Q$."
+  },
+  {
+    "bbox": [
+      223,
+      1988,
+      1465,
+      2113
+    ],
+    "category": "Text",
+    "text": "c) Gọi $X$ là tập hợp các tam giác $ABC$ vuông tại $A$, $Y$ là tập hợp các tam giác $ABC$ có trung tuyến $AM = \\frac{1}{2}BC$. Nêu mối quan hệ giữa hai tập hợp $X$ và $Y$."
+  },
+  {
+    "bbox": [
+      1475,
+      2153,
+      1512,
+      2186
+    ],
+    "category": "Page-footer",
+    "text": "95"
+  }
+]

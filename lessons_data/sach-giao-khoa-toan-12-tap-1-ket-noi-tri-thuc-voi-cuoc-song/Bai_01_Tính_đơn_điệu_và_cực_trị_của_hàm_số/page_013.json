@@ -1,0 +1,242 @@
+[
+  {
+    "bbox": [
+      108,
+      139,
+      183,
+      214
+    ],
+    "category": "Picture",
+    "text": ""
+  },
+  {
+    "bbox": [
+      193,
+      156,
+      1500,
+      249
+    ],
+    "category": "Text",
+    "text": "Giải thích vì sao nếu $f'(x)$ không đổi dấu khi $x$ qua $x_0$ thì $x_0$ không phải là điểm cực trị của hàm số $f(x)$?"
+  },
+  {
+    "bbox": [
+      149,
+      279,
+      1018,
+      324
+    ],
+    "category": "Text",
+    "text": "Định lí trên được viết gọn lại trong hai bảng biến thiên sau:"
+  },
+  {
+    "bbox": [
+      320,
+      348,
+      1298,
+      582
+    ],
+    "category": "Picture",
+    "text": ""
+  },
+  {
+    "bbox": [
+      320,
+      604,
+      1298,
+      826
+    ],
+    "category": "Picture",
+    "text": ""
+  },
+  {
+    "bbox": [
+      149,
+      856,
+      1288,
+      901
+    ],
+    "category": "Text",
+    "text": "**Chú ý.** Từ định lí trên ta có các bước tìm cực trị của hàm số $y = f(x)$ như sau:"
+  },
+  {
+    "bbox": [
+      149,
+      910,
+      626,
+      953
+    ],
+    "category": "List-item",
+    "text": "1. Tìm tập xác định của hàm số."
+  },
+  {
+    "bbox": [
+      149,
+      972,
+      1499,
+      1061
+    ],
+    "category": "List-item",
+    "text": "2. Tính đạo hàm $f'(x)$. Tìm các điểm mà tại đó đạo hàm $f'(x)$ bằng 0 hoặc đạo hàm không tồn tại."
+  },
+  {
+    "bbox": [
+      149,
+      1072,
+      671,
+      1116
+    ],
+    "category": "List-item",
+    "text": "3. Lập bảng biến thiên của hàm số."
+  },
+  {
+    "bbox": [
+      149,
+      1126,
+      922,
+      1170
+    ],
+    "category": "List-item",
+    "text": "4. Từ bảng biến thiên suy ra các cực trị của hàm số."
+  },
+  {
+    "bbox": [
+      108,
+      1203,
+      147,
+      1246
+    ],
+    "category": "Picture",
+    "text": ""
+  },
+  {
+    "bbox": [
+      149,
+      1203,
+      940,
+      1246
+    ],
+    "category": "Text",
+    "text": "**Ví dụ 6.** Tìm cực trị của hàm số $y = x^3 - 6x^2 + 9x + 30$."
+  },
+  {
+    "bbox": [
+      149,
+      1263,
+      218,
+      1299
+    ],
+    "category": "Text",
+    "text": "**Giải**"
+  },
+  {
+    "bbox": [
+      149,
+      1320,
+      598,
+      1364
+    ],
+    "category": "Text",
+    "text": "Tập xác định của hàm số là $\\mathbb{R}$."
+  },
+  {
+    "bbox": [
+      149,
+      1379,
+      892,
+      1423
+    ],
+    "category": "Text",
+    "text": "Ta có: $y' = 3x^2 - 12x + 9$; $y' = 0 \\Leftrightarrow x = 1$ hoặc $x = 3$."
+  },
+  {
+    "bbox": [
+      149,
+      1435,
+      635,
+      1479
+    ],
+    "category": "Text",
+    "text": "Lập bảng biến thiên của hàm số:"
+  },
+  {
+    "bbox": [
+      151,
+      1504,
+      1479,
+      1728
+    ],
+    "category": "Picture",
+    "text": ""
+  },
+  {
+    "bbox": [
+      149,
+      1759,
+      532,
+      1801
+    ],
+    "category": "Text",
+    "text": "Từ bảng biến thiên, ta có:"
+  },
+  {
+    "bbox": [
+      149,
+      1829,
+      839,
+      1873
+    ],
+    "category": "Text",
+    "text": "Hàm số đạt cực đại tại $x = 1$ và $y_{CD} = y(1) = 34$."
+  },
+  {
+    "bbox": [
+      149,
+      1895,
+      857,
+      1941
+    ],
+    "category": "Text",
+    "text": "Hàm số đạt cực tiểu tại $x = 3$ và $y_{CT} = y(3) = 30$."
+  },
+  {
+    "bbox": [
+      149,
+      1964,
+      1034,
+      2164
+    ],
+    "category": "Text",
+    "text": "**Chú ý.** Nếu $f'(x_0) = 0$ nhưng $f'(x)$ không đổi dấu khi $x$ qua $x_0$ thì $x_0$ không phải là điểm cực trị của hàm số. Chẳng hạn, hàm số $f(x) = x^3$ có $f'(x) = 3x^2$, $f'(0) = 0$, nhưng $x = 0$ không phải là điểm cực trị của hàm số (H.1.10)."
+  },
+  {
+    "bbox": [
+      1107,
+      1762,
+      1478,
+      2113
+    ],
+    "category": "Picture",
+    "text": ""
+  },
+  {
+    "bbox": [
+      1206,
+      2128,
+      1344,
+      2160
+    ],
+    "category": "Caption",
+    "text": "Hình 1.10"
+  },
+  {
+    "bbox": [
+      1514,
+      2211,
+      1546,
+      2244
+    ],
+    "category": "Page-footer",
+    "text": "11"
+  }
+]

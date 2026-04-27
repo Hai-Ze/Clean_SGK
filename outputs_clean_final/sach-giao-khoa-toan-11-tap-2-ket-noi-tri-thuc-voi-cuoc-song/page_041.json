@@ -1,0 +1,180 @@
+[
+  {
+    "bbox": [
+      150,
+      158,
+      217,
+      192
+    ],
+    "category": "Section-header",
+    "text": "Giải"
+  },
+  {
+    "bbox": [
+      150,
+      214,
+      1501,
+      343
+    ],
+    "category": "List-item",
+    "text": "a) Do các cột có phương thẳng đứng và sân thuộc mặt phẳng nằm ngang nên các cột vuông góc với sân. vậy A, B, C, D tương ứng là hình chiếu của M, N, P, Q trên sân. Do đó AC, BD tương ứng là hình chiếu của MP, NQ trên sân."
+  },
+  {
+    "bbox": [
+      150,
+      357,
+      1501,
+      445
+    ],
+    "category": "List-item",
+    "text": "b) Nếu $BD \\perp AC$, mà AC là hình chiếu của MP trên sân và BD thuộc sân nên theo định lí ba đường vuông góc ta có $BD \\perp MP$."
+  },
+  {
+    "bbox": [
+      150,
+      459,
+      1501,
+      633
+    ],
+    "category": "List-item",
+    "text": "c) Nếu $ABCD$ là một hình bình hành thì các đoạn thẳng $AC, BD$ có chung trung điểm $O$. Do $EO$ là đường trung bình của hình thang $ACPM$ nên $EO // MA$. mặt khác, $MA$ vuông góc với sân nên $EO$ cũng vuông góc với sân. vậy $O$ là hình chiếu của $E$ trên sân. Tương tự, $O$ cũng là hình chiếu của $F$ trên sân. vậy $E$ và $F$ có cùng hình chiếu trên sân."
+  },
+  {
+    "bbox": [
+      106,
+      695,
+      1501,
+      781
+    ],
+    "category": "Text",
+    "text": "L induy tập 1. Cho hình chóp $S.ABC$ có $SA = SB = SC$. Gọi $O$ là hình chiếu của $S$ trên mặt phẳng ($ABC$) (H.7.36)."
+  },
+  {
+    "bbox": [
+      150,
+      795,
+      1137,
+      840
+    ],
+    "category": "List-item",
+    "text": "a) Chứng minh rằng $O$ là tâm đường tròn ngoại tiếp tam giác $ABC$."
+  },
+  {
+    "bbox": [
+      150,
+      854,
+      1143,
+      900
+    ],
+    "category": "List-item",
+    "text": "b) Xác định hình chiếu của đường thẳng $SA$ trên mặt phẳng ($ABC$)."
+  },
+  {
+    "bbox": [
+      150,
+      914,
+      857,
+      959
+    ],
+    "category": "List-item",
+    "text": "c) Chứng minh rằng nếu $AO \\perp BC$ thì $SA \\perp BC$."
+  },
+  {
+    "bbox": [
+      150,
+      973,
+      1348,
+      1019
+    ],
+    "category": "List-item",
+    "text": "d) Xác định hình chiếu của các tam giác $SBC, SCA, SAB$ trên mặt phẳng ($ABC$)."
+  },
+  {
+    "bbox": [
+      678,
+      1052,
+      1117,
+      1456
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      833,
+      1469,
+      966,
+      1501
+    ],
+    "category": "Caption",
+    "text": "Hình 7.36"
+  },
+  {
+    "bbox": [
+      150,
+      1532,
+      929,
+      1587
+    ],
+    "category": "Section-header",
+    "text": "2. GÓC GIỮA ĐƯỜNG THẢNG VÀ MẠT PHẢNG"
+  },
+  {
+    "bbox": [
+      106,
+      1608,
+      1034,
+      1789
+    ],
+    "category": "Text",
+    "text": "HĐ3. Một máy bay giữ vận tốc không đổi, với độ lớn 240 km/h trong suốt 2 phút đâu kể từ khi cấteanh. Hỏi thông tin trên có đủ để ta xác định độ cao của máy bay so với mặt đất phẳng, tại thời điểm 1 phút kể từ khi máy bay cấteanh không?"
+  },
+  {
+    "bbox": [
+      1086,
+      1556,
+      1496,
+      1832
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      1226,
+      1844,
+      1361,
+      1876
+    ],
+    "category": "Caption",
+    "text": "Hình 7.37"
+  },
+  {
+    "bbox": [
+      169,
+      1926,
+      1479,
+      2017
+    ],
+    "category": "Text",
+    "text": "Nếu đường thẳng $a$ vuông góc với mặt phẳng ($P$) thì ta nói rằng góc giữa đường thẳng $a$ và mặt phẳng ($P$) bằng $90^{\\circ}$."
+  },
+  {
+    "bbox": [
+      169,
+      2028,
+      1482,
+      2118
+    ],
+    "category": "Text",
+    "text": "Nếu đường thẳng $a$ không vuông góc với mặt phẳng ($P$) thì góc giữa $a$ và hình chiếu $a'$ của nó trên ($P$) được gọi là góc giữa đường thẳng $a$ và mặt phẳng ($P$)."
+  },
+  {
+    "bbox": [
+      94,
+      2205,
+      134,
+      2238
+    ],
+    "category": "Page-footer",
+    "text": "40"
+  }
+]

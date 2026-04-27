@@ -1,0 +1,162 @@
+[
+  {
+    "bbox": [
+      192,
+      171,
+      1499,
+      287
+    ],
+    "category": "Text",
+    "text": "Cũng từ kết quả: $L_m \\cap S \\neq \\emptyset$ nếu và chỉ nếu $m \\le -\\frac{1}{2}$ suy ra $G(x; y)$ không có giá trị nhỏ nhất trên miền $S$. Thực tế, $G(x; y)$ có thể nhỏ tuỳ ý khi $x$ đủ lớn còn $y = 0$."
+  },
+  {
+    "bbox": [
+      107,
+      328,
+      146,
+      371
+    ],
+    "category": "Picture",
+    "text": ""
+  },
+  {
+    "bbox": [
+      150,
+      327,
+      903,
+      371
+    ],
+    "category": "Text",
+    "text": "L crucy tập 3. Giải bài toán quy hoạch tuyến tính sau:"
+  },
+  {
+    "bbox": [
+      657,
+      381,
+      985,
+      422
+    ],
+    "category": "Formula",
+    "text": "$$ F(x; y) = x + 2y \\rightarrow \\min $$"
+  },
+  {
+    "bbox": [
+      150,
+      432,
+      419,
+      472
+    ],
+    "category": "Text",
+    "text": "với các ràng buộc"
+  },
+  {
+    "bbox": [
+      726,
+      472,
+      923,
+      618
+    ],
+    "category": "Formula",
+    "text": "$$ \\begin{cases} x \\ge 0, y \\ge 0 \\\\ x + y \\ge 1 \\\\ 2x + 4y \\ge 3. \\end{cases} $$"
+  },
+  {
+    "bbox": [
+      107,
+      651,
+      146,
+      692
+    ],
+    "category": "Picture",
+    "text": ""
+  },
+  {
+    "bbox": [
+      150,
+      647,
+      1499,
+      819
+    ],
+    "category": "Text",
+    "text": "Vận dụng. Một chủ trang trại cần sử dụng phân bón để chăm sóc cho một loại dotu tương. Loại dotu tương này cần ít nhất 18 đơn vị đạm và ít nhất 6 đơn vị phosphate. Ông chủ trang trại có thể sử dụng hai loại phân bón X và Y. Giá cả, hàm lượng đạm và hàm lượng phosphate có trong một tạ phân X và một tạ phân Y được cho bởi bảng sau:"
+  },
+  {
+    "bbox": [
+      228,
+      836,
+      1418,
+      1045
+    ],
+    "category": "Table",
+    "text": "<table><thead><tr><td>Phân bón</td><td>Số đơn vị đạm</td><td>Số đơn vị phosphate</td><td>Giá (triệu đồng)</td></tr></thead><tbody><tr><td>X</td><td>3</td><td>2</td><td>1,7</td></tr><tr><td>Y</td><td>6</td><td>1</td><td>1,2</td></tr></tbody></table>"
+  },
+  {
+    "bbox": [
+      150,
+      1058,
+      1499,
+      1146
+    ],
+    "category": "Text",
+    "text": "Hãy cho biết cần phải mua bao nhiêu tạ phân loại X, bao nhiêu tạ phân loại Y để chi phí là thấp nhất mà vẫn đảm bảo chế độ dinh dưỡng cho loại dotu tương trên?"
+  },
+  {
+    "bbox": [
+      150,
+      1211,
+      293,
+      1261
+    ],
+    "category": "Section-header",
+    "text": "BÀI TẬP"
+  },
+  {
+    "bbox": [
+      150,
+      1276,
+      1499,
+      1534
+    ],
+    "category": "List-item",
+    "text": "2.1. Một trung tâm tổ chức sự kiện có một phòng tổ chức Events với hai loại bàn ăn: bàn hình chữ nhật ngồi 6 người với giá thuê 200 nghìn đồng và bàn tròn ngồi 10 người với giá thuê 300 nghìn đồng. Anh Nam muốn thuê phòng để tổ chức đạm events với 250 khách mời. Căn phòng chỉ chứa được tối đa 35 bàn các loại và chỉ có 15 bàn hình chữ nhật. Hỏi anh Nam phải thuê mỗi loại bàn bao nhiêu để giảm thiếu tối đa chi phí mà vẫn đáp ứng được các yêu cầu trên?"
+  },
+  {
+    "bbox": [
+      150,
+      1549,
+      1499,
+      1679
+    ],
+    "category": "List-item",
+    "text": "2.2. Một cơ sở sản xuất hai loại sữa chua X và Y. Nguyên liệu chính để sản xuất hai loại sữa chua này là dâu tây, sữa và đường. Để sản xuất một đơn vị sữa chua X và một đơn vị sữa chua Y cần lượng nguyên liệu như trong bảng:"
+  },
+  {
+    "bbox": [
+      504,
+      1696,
+      1227,
+      2009
+    ],
+    "category": "Table",
+    "text": "<table><thead><tr><td>Nguyên liệu</td><td>Sữa chua X</td><td>Sữa chua Y</td></tr></thead><tbody><tr><td>Dâu tây</td><td>2 kg</td><td>3 kg</td></tr><tr><td>Sữa</td><td>2 kg</td><td>1 kg</td></tr><tr><td>Đường</td><td>0 kg</td><td>1 kg</td></tr></tbody></table>"
+  },
+  {
+    "bbox": [
+      235,
+      2023,
+      1499,
+      2152
+    ],
+    "category": "Text",
+    "text": "Nguồn nguyên liệu dự trữ dâu tây, sữa và đường lần lượt là 1,2 tấn; 0,8 tấn và 0,3 tấn. Giá bán mỗi đơn vị sữa chua X và Y lần lượt là 800 nghìn đồng và 1,2 triệu đồng. Cơ sở sản xuất cần sản xuất bao nhiêu đơn vị sữa chua X và Y để lợi nhuận thu được là lớn nhất?"
+  },
+  {
+    "bbox": [
+      94,
+      2208,
+      133,
+      2240
+    ],
+    "category": "Page-footer",
+    "text": "32"
+  }
+]

@@ -1,0 +1,278 @@
+[
+  {
+    "bbox": [
+      136,
+      174,
+      1454,
+      315
+    ],
+    "category": "List-item",
+    "text": "8.25. Có 3 cấpIMO 6 vé xem phim với các chỗ ngồi liên tiếp nhau trên cùng một hàng ghế. Số cách xếp chỗ ngồi sao cho mỗi cấpIMO đều ngồi cạnh nhau là"
+  },
+  {
+    "bbox": [
+      181,
+      327,
+      282,
+      365
+    ],
+    "category": "List-item",
+    "text": "A. 24."
+  },
+  {
+    "bbox": [
+      496,
+      327,
+      590,
+      365
+    ],
+    "category": "List-item",
+    "text": "B. 36."
+  },
+  {
+    "bbox": [
+      852,
+      327,
+      950,
+      365
+    ],
+    "category": "List-item",
+    "text": "C. 48."
+  },
+  {
+    "bbox": [
+      1210,
+      327,
+      1329,
+      365
+    ],
+    "category": "List-item",
+    "text": "D. 120."
+  },
+  {
+    "bbox": [
+      136,
+      400,
+      1311,
+      451
+    ],
+    "category": "List-item",
+    "text": "8.26. Tổng các hệ số của các đơn thức trong khai triển của $(1+x)^4$ bằng"
+  },
+  {
+    "bbox": [
+      181,
+      472,
+      282,
+      510
+    ],
+    "category": "List-item",
+    "text": "A. 32."
+  },
+  {
+    "bbox": [
+      496,
+      472,
+      570,
+      510
+    ],
+    "category": "List-item",
+    "text": "B. 8."
+  },
+  {
+    "bbox": [
+      852,
+      472,
+      929,
+      510
+    ],
+    "category": "List-item",
+    "text": "C. 4."
+  },
+  {
+    "bbox": [
+      1210,
+      472,
+      1305,
+      510
+    ],
+    "category": "List-item",
+    "text": "D. 16."
+  },
+  {
+    "bbox": [
+      136,
+      545,
+      972,
+      599
+    ],
+    "category": "List-item",
+    "text": "8.27. Giá trị của biểu thức $(\\sqrt{5}+1)^5 - (\\sqrt{5}-1)^5$ bằng"
+  },
+  {
+    "bbox": [
+      181,
+      620,
+      300,
+      658
+    ],
+    "category": "List-item",
+    "text": "A. 252."
+  },
+  {
+    "bbox": [
+      496,
+      620,
+      611,
+      658
+    ],
+    "category": "List-item",
+    "text": "B. 352."
+  },
+  {
+    "bbox": [
+      852,
+      620,
+      969,
+      658
+    ],
+    "category": "List-item",
+    "text": "C. 452."
+  },
+  {
+    "bbox": [
+      1210,
+      620,
+      1329,
+      658
+    ],
+    "category": "List-item",
+    "text": "D. 425."
+  },
+  {
+    "bbox": [
+      136,
+      711,
+      352,
+      761
+    ],
+    "category": "Section-header",
+    "text": "B – Tự luận"
+  },
+  {
+    "bbox": [
+      136,
+      787,
+      1454,
+      879
+    ],
+    "category": "List-item",
+    "text": "8.28. Có bao nhiêu cách xếp 5 bạn nam và 3 bạn nữ thành một hàng ngang sao cho đứng ngoài cùng bên trái và đứng ngoài cùng bên phải là các bạn nam?"
+  },
+  {
+    "bbox": [
+      136,
+      903,
+      1454,
+      1132
+    ],
+    "category": "List-item",
+    "text": "8.29. Một phòng thi có 4 hàng bàn ghế, mỗi hàng có 5 bộ bàn ghế. Có 10 thí sinh nam và 10 thí sinh nữ được xếp vào phòng thi đó. Người ta muốn xếp các thí sinh, mỗi thí sinh ngồi một bàn, sao cho mỗi hàng chỉ xếp các thí sinh cùng giới tính và thí sinh ở hai hàng liên tiếp thì khác giới tính với nhau. Hỏi có bao nhiêu cách xếp chỗ cho các thí sinh?"
+  },
+  {
+    "bbox": [
+      603,
+      1147,
+      984,
+      1195
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      603,
+      1220,
+      984,
+      1268
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      603,
+      1293,
+      984,
+      1341
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      603,
+      1366,
+      984,
+      1414
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      136,
+      1432,
+      1454,
+      1573
+    ],
+    "category": "List-item",
+    "text": "8.30. Ông giám đốc vường thú mua 10 con vật để nhốt vào 10 cái chuồng mới xây. Thế nhưng có 3 cái chuồng lại không vừa so với 5 con vật lớn nhất. Hỏi vị giám đốc có bao nhiêu cách nhốt 10 con vật, mỗi con trong một chuồng?"
+  },
+  {
+    "bbox": [
+      136,
+      1595,
+      1454,
+      1691
+    ],
+    "category": "List-item",
+    "text": "8.31. Một nhóm người gồm 3 bạn nam và 3 bạn nữ mua 6 chiếc vé xem phim với các chỗ ngồi liên tiếp nhau."
+  },
+  {
+    "bbox": [
+      181,
+      1699,
+      1454,
+      1787
+    ],
+    "category": "List-item",
+    "text": "a) Có bao nhiêu cách xếp chỗ ngồi sao cho các bạn nam và các bạn nữ ngồi xen kẽ nhau?"
+  },
+  {
+    "bbox": [
+      181,
+      1803,
+      1335,
+      1854
+    ],
+    "category": "List-item",
+    "text": "b) Có bao nhiêu cách xếp chỗ ngồi sao cho các bạn nữ ngồi liên tiếp nhau?"
+  },
+  {
+    "bbox": [
+      136,
+      1876,
+      1454,
+      2060
+    ],
+    "category": "List-item",
+    "text": "8.32. Trong phần ca聲樂 tại một cuộc gặp mặt của một nhóm bạn, hai người bất kì hát song ca đúng một lần với nhau trong 2 phút. Thời gian hát song ca kể từ lúc bắt đầu đến lúc kết thúc (coi các cấpHát nối tiếp nhau liên tục) là 30 phút. Hỏi nhóm bạn có bao nhiêu người?"
+  },
+  {
+    "bbox": [
+      1413,
+      2159,
+      1454,
+      2193
+    ],
+    "category": "Page-footer",
+    "text": "59"
+  }
+]

@@ -1,0 +1,182 @@
+[
+  {
+    "bbox": [
+      412,
+      138,
+      978,
+      213
+    ],
+    "category": "Formula",
+    "text": "$$ \\frac{1}{4} \\cdot 2\\pi \\cdot R = \\frac{1}{4} \\cdot 2\\pi \\cdot 1,75 = \\frac{7}{8}\\pi \\approx 2,75 \\text{ (m).} $$"
+  },
+  {
+    "bbox": [
+      166,
+      225,
+      1257,
+      343
+    ],
+    "category": "Text",
+    "text": "b) Trong 15 phút thì mũi kim giờ vạch nên một cung tròn có độ dài bằng $\\frac{1}{4} \\cdot \\frac{1}{12}$ đường tròn, do đó độ dài của cung này bằng"
+  },
+  {
+    "bbox": [
+      357,
+      351,
+      1074,
+      426
+    ],
+    "category": "Formula",
+    "text": "$$ \\frac{1}{4} \\cdot \\frac{1}{12} \\cdot 2\\pi \\cdot R = \\frac{1}{4} \\cdot \\frac{1}{12} \\cdot 2\\pi \\cdot 1,26 = \\frac{21}{400}\\pi \\approx 0,16 \\text{ (m).} $$"
+  },
+  {
+    "bbox": [
+      129,
+      444,
+      1263,
+      607
+    ],
+    "category": "List-item",
+    "text": "1.53. Góc ở tâm chắn cung kinh tuyến nối huyện Quản Bạ tỉnh Hà Giang và huyện Cái Nước tỉnh Cà Mau có số đo bằng $23^{\\circ} - 9^{\\circ} = 14^{\\circ}$. Vậy độ dài cung kinh tuyến đó bằng $\\frac{6378 \\cdot 14 \\cdot \\pi}{180} \\approx 1558$ (km)."
+  },
+  {
+    "bbox": [
+      129,
+      631,
+      810,
+      704
+    ],
+    "category": "List-item",
+    "text": "1.54. Ta có $\\cos 2\\alpha = 2\\cos^2 \\alpha - 1 = 2 \\cdot \\frac{9}{16} - 1 = \\frac{1}{8}$."
+  },
+  {
+    "bbox": [
+      166,
+      716,
+      1263,
+      804
+    ],
+    "category": "Text",
+    "text": "Ta có $\\sin^2 \\alpha = 1 - \\cos^2 \\alpha = 1 - \\left(\\frac{3}{4}\\right)^2 = \\frac{7}{16}$. Lại do $\\sin \\alpha > 0$ nên $\\sin \\alpha = \\frac{\\sqrt{7}}{4}$."
+  },
+  {
+    "bbox": [
+      166,
+      814,
+      260,
+      850
+    ],
+    "category": "Text",
+    "text": "Suy ra"
+  },
+  {
+    "bbox": [
+      438,
+      856,
+      996,
+      939
+    ],
+    "category": "Formula",
+    "text": "$$ \\sin 2\\alpha = 2 \\sin \\alpha \\cos \\alpha = 2 \\cdot \\frac{\\sqrt{7}}{4} \\cdot \\frac{3}{4} = \\frac{3\\sqrt{7}}{8}. $$"
+  },
+  {
+    "bbox": [
+      166,
+      953,
+      773,
+      1027
+    ],
+    "category": "Formula",
+    "text": "$$ \\text{Ta có } \\cos 2\\beta = 1 - 2\\sin^2 \\beta = 1 - 2 \\cdot \\frac{9}{25} = \\frac{7}{25}. $$"
+  },
+  {
+    "bbox": [
+      166,
+      1043,
+      741,
+      1132
+    ],
+    "category": "Formula",
+    "text": "$$ \\text{Ta có } \\cos^2 \\beta = 1 - \\sin^2 \\beta = 1 - \\left(\\frac{3}{5}\\right)^2 = \\frac{16}{25}. $$"
+  },
+  {
+    "bbox": [
+      166,
+      1147,
+      1015,
+      1226
+    ],
+    "category": "Text",
+    "text": "Lại do $\\beta \\in \\left(\\frac{9\\pi}{2}; 5\\pi\\right)$ nên $\\cos \\beta < 0$, do đó $\\cos \\beta = -\\frac{4}{5}$. Suy ra"
+  },
+  {
+    "bbox": [
+      430,
+      1244,
+      1003,
+      1324
+    ],
+    "category": "Formula",
+    "text": "$$ \\sin 2\\beta = 2 \\sin \\beta \\cos \\beta = 2 \\cdot \\frac{3}{5} \\cdot \\left(-\\frac{4}{5}\\right) = -\\frac{24}{25}. $$"
+  },
+  {
+    "bbox": [
+      166,
+      1338,
+      248,
+      1370
+    ],
+    "category": "Text",
+    "text": "Ta có"
+  },
+  {
+    "bbox": [
+      171,
+      1381,
+      1137,
+      1467
+    ],
+    "category": "Formula",
+    "text": "$$ \\cos(\\alpha + \\beta) = \\cos \\alpha \\cos \\beta - \\sin \\alpha \\sin \\beta = \\frac{3}{4} \\cdot \\left(-\\frac{4}{5}\\right) - \\frac{\\sqrt{7}}{4} \\cdot \\frac{3}{5} = \\frac{-12 - 3\\sqrt{7}}{20}. $$"
+  },
+  {
+    "bbox": [
+      171,
+      1480,
+      1114,
+      1567
+    ],
+    "category": "Formula",
+    "text": "$$ \\sin(\\alpha - \\beta) = \\sin \\alpha \\cos \\beta - \\cos \\alpha \\sin \\beta = \\frac{\\sqrt{7}}{4} \\cdot \\left(-\\frac{4}{5}\\right) - \\frac{3}{4} \\cdot \\frac{3}{5} = \\frac{-9 - 4\\sqrt{7}}{20}. $$"
+  },
+  {
+    "bbox": [
+      129,
+      1592,
+      321,
+      1627
+    ],
+    "category": "List-item",
+    "text": "1.55. a) Ta có"
+  },
+  {
+    "bbox": [
+      171,
+      1635,
+      567,
+      1751
+    ],
+    "category": "Formula",
+    "text": "$$ \\frac{\\sin(45^{\\circ} + \\alpha) - \\cos(45^{\\circ} + \\alpha)}{\\sin(45^{\\circ} + \\alpha) + \\cos(45^{\\circ} + \\alpha)} $$"
+  },
+  {
+    "bbox": [
+      129,
+      1823,
+      177,
+      1850
+    ],
+    "category": "Page-footer",
+    "text": "108"
+  }
+]

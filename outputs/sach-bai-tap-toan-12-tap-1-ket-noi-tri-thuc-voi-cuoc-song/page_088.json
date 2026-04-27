@@ -1,0 +1,172 @@
+[
+  {
+    "bbox": [
+      174,
+      148,
+      1306,
+      286
+    ],
+    "category": "List-item",
+    "text": "- $S'(x) = \\frac{6(x - 4)^2 - 1200}{(x - 4)^2}$, $S'(x) = 0 \\Leftrightarrow x = x_0 = 4 + 10\\sqrt{2}$."
+  },
+  {
+    "bbox": [
+      174,
+      316,
+      1556,
+      447
+    ],
+    "category": "List-item",
+    "text": "- Hàm số đồng biến trên khoảng $(4 + 10\\sqrt{2}; +\\infty)$, nghịch biến trên khoảng $(4; 4 + 10\\sqrt{2})$."
+  },
+  {
+    "bbox": [
+      174,
+      475,
+      896,
+      533
+    ],
+    "category": "List-item",
+    "text": "- Hàm số đạt cực tiểu tại $x = 4 + 10\\sqrt{2}$."
+  },
+  {
+    "bbox": [
+      174,
+      555,
+      1482,
+      634
+    ],
+    "category": "List-item",
+    "text": "- Global hạn vô cực: $\\lim_{x \\to 4^+} S(x) = +\\infty$, global hạn tại vô cực: $\\lim_{x \\to +\\infty} S(x) = +\\infty$."
+  },
+  {
+    "bbox": [
+      174,
+      652,
+      522,
+      704
+    ],
+    "category": "List-item",
+    "text": "- Bảng biến thiên:"
+  },
+  {
+    "bbox": [
+      330,
+      722,
+      1352,
+      1095
+    ],
+    "category": "Table",
+    "text": "<table><tr><td>$x$</td><td>4</td><td>$x_0$</td><td>$+\\infty$</td></tr><tr><td>$S'(x)$</td><td></td><td>$-$</td><td>$0$</td><td>$+$</td></tr><tr><td>$S(x)$</td><td>$+\\infty$</td><td>$S_{CT}$</td><td>$+\\infty$</td></tr></table>"
+  },
+  {
+    "bbox": [
+      184,
+      1113,
+      1215,
+      1166
+    ],
+    "category": "List-item",
+    "text": "c) Kích thước của tờ giấy để nguyên liệu sử dụng ít nhất là:"
+  },
+  {
+    "bbox": [
+      391,
+      1182,
+      1074,
+      1238
+    ],
+    "category": "Formula",
+    "text": "$$\n\\text{Chiều rộng } x = 4 + 10\\sqrt{2} \\approx 18,14 \\text{ (cm),}\n$$"
+  },
+  {
+    "bbox": [
+      391,
+      1261,
+      1224,
+      1360
+    ],
+    "category": "Formula",
+    "text": "$$\n\\text{Chiều dài } y = 6 + \\frac{300}{x - 4} = 6 + \\frac{30}{\\sqrt{2}} \\approx 27,21 \\text{ (cm).}\n$$"
+  },
+  {
+    "bbox": [
+      131,
+      1398,
+      1530,
+      1503
+    ],
+    "category": "List-item",
+    "text": "1.37. a) Khảo sát sự biến thiên của hàm số $y = f(x) = \\frac{C(x)}{x} = \\frac{0,2x^2 + 10x + 5}{x}$."
+  },
+  {
+    "bbox": [
+      179,
+      1522,
+      553,
+      1578
+    ],
+    "category": "Text",
+    "text": "Tập xác định: $[1; +\\infty)$."
+  },
+  {
+    "bbox": [
+      178,
+      1612,
+      925,
+      1705
+    ],
+    "category": "Text",
+    "text": "Sự biến thiên: Ta có $f(x) = 0,2x + 10 + \\frac{5}{x}$."
+  },
+  {
+    "bbox": [
+      174,
+      1732,
+      1102,
+      1842
+    ],
+    "category": "List-item",
+    "text": "- $f'(x) = \\frac{0,2x^2 - 5}{x^2}$, $f'(x) = 0 \\Leftrightarrow x = 5$ (do $x \\ge 1$)."
+  },
+  {
+    "bbox": [
+      174,
+      1865,
+      1548,
+      1993
+    ],
+    "category": "List-item",
+    "text": "- Hàm số $f(x)$ đồng biến trên khoảng $(5; +\\infty)$, nghịch biến trên khoảng $(1; 5)$."
+  },
+  {
+    "bbox": [
+      168,
+      2020,
+      1083,
+      2079
+    ],
+    "category": "List-item",
+    "text": "- Hàm số $f(x)$ đạt cực tiểu tại $x = 5$ với $f_{CT} = 12$."
+  },
+  {
+    "bbox": [
+      165,
+      2108,
+      859,
+      2181
+    ],
+    "category": "List-item",
+    "text": "- Global hạn tại vô cực: $\\lim_{x \\to +\\infty} f(x) = +\\infty$."
+  },
+  {
+    "bbox": [
+      107,
+      2260,
+      153,
+      2297
+    ],
+    "category": "Page-footer",
+    "text": "90"
+  }
+]

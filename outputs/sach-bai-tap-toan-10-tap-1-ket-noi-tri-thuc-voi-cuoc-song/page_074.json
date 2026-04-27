@@ -1,0 +1,222 @@
+[
+  {
+    "bbox": [
+      141,
+      181,
+      217,
+      218
+    ],
+    "category": "Section-header",
+    "text": "Giải"
+  },
+  {
+    "bbox": [
+      141,
+      235,
+      1486,
+      338
+    ],
+    "category": "List-item",
+    "text": "a) Giá trị $999,985 \\text{ kg/m}^3$ là số gần đúng cho khối lượng riêng của nước tinh khiết ở $4\\,^{\\circ}\\text{C}$."
+  },
+  {
+    "bbox": [
+      141,
+      354,
+      1486,
+      476
+    ],
+    "category": "List-item",
+    "text": "b) Số đúng là $\\bar{a} = 1000 \\text{ kg/m}^3$, số gần đúng là $a = 999,985 \\text{ kg/m}^3$. Do đó sai số tuyệt đối là $|a - \\bar{a}| = 1000 - 999,985 = 0,015$."
+  },
+  {
+    "bbox": [
+      141,
+      492,
+      1486,
+      594
+    ],
+    "category": "List-item",
+    "text": "c) Chữ số ở hàng phần nghìn là 5 nên ta tăng chữ số ở hàng phần trăm lên 1 đơn vị, từ đó suy ra số quy tròn là $999,99 \\text{ kg/m}^3$."
+  },
+  {
+    "bbox": [
+      141,
+      619,
+      847,
+      668
+    ],
+    "category": "Text",
+    "text": "Ví dụ 2. Cho kết quả hai phép đo như sau:"
+  },
+  {
+    "bbox": [
+      187,
+      677,
+      1486,
+      773
+    ],
+    "category": "List-item",
+    "text": "(1) Đo vận tốc trung bình của một chiếc xe ô tô chạy trên đường cao tốc cho kết quả là $100 \\pm 5 \\text{ km/h}$."
+  },
+  {
+    "bbox": [
+      187,
+      785,
+      1419,
+      835
+    ],
+    "category": "List-item",
+    "text": "(2) Đo vận tốc trung bình của một người đi bộ cho kết quả là $5 \\pm 0,5 \\text{ km/h}$."
+  },
+  {
+    "bbox": [
+      141,
+      850,
+      908,
+      900
+    ],
+    "category": "List-item",
+    "text": "a) Đánh giá sai số tương đối của mỗi phép đo."
+  },
+  {
+    "bbox": [
+      141,
+      910,
+      1100,
+      959
+    ],
+    "category": "List-item",
+    "text": "b) Dựa vào sai số tương đối, phép đo nào chính xác hơn?"
+  },
+  {
+    "bbox": [
+      141,
+      981,
+      217,
+      1018
+    ],
+    "category": "Section-header",
+    "text": "Giải"
+  },
+  {
+    "bbox": [
+      141,
+      1044,
+      1476,
+      1135
+    ],
+    "category": "List-item",
+    "text": "a) Đối với phép đo (1), ta có $a = 100$, $d = 5$ nên sai số tương đối là $\\delta_1 \\le \\frac{5}{100} = 5\\%$."
+  },
+  {
+    "bbox": [
+      187,
+      1145,
+      1466,
+      1236
+    ],
+    "category": "List-item",
+    "text": "Đối với phép đo (2), ta có $a = 5$, $d = 0,5$ nên sai số tương đối là $\\delta_2 \\le \\frac{0,5}{5} = 10\\%$."
+  },
+  {
+    "bbox": [
+      141,
+      1252,
+      1486,
+      1348
+    ],
+    "category": "List-item",
+    "text": "b) Dựa vào đánh giá sai số tương đối ở câu a, có thể kết luận phép đo (1) chính xác hơn phép đo (2)."
+  },
+  {
+    "bbox": [
+      141,
+      1396,
+      346,
+      1446
+    ],
+    "category": "Section-header",
+    "text": "C - Bioscience"
+  },
+  {
+    "bbox": [
+      141,
+      1472,
+      1237,
+      1522
+    ],
+    "category": "Text",
+    "text": "5.1. Hãy xác định số đúng, số gần đúng trong các trường hợp sau:"
+  },
+  {
+    "bbox": [
+      187,
+      1531,
+      1149,
+      1581
+    ],
+    "category": "List-item",
+    "text": "a) Kết quả 2 lần đo chiều cao định Phan-Xi-Păng như sau:"
+  },
+  {
+    "bbox": [
+      224,
+      1591,
+      1086,
+      1641
+    ],
+    "category": "List-item",
+    "text": "- Kết quả đo của người Pháp năm 1909 là 3 143 m;"
+  },
+  {
+    "bbox": [
+      224,
+      1652,
+      1486,
+      1747
+    ],
+    "category": "List-item",
+    "text": "- Kết quả đo của Cục До đạc, Bản đồ và Thông tin địa lí Việt Nam ngày 26-6-2019 là 3 147,3 m."
+  },
+  {
+    "bbox": [
+      1047,
+      1757,
+      1486,
+      1799
+    ],
+    "category": "Text",
+    "text": "(Theo Thông báo xã Việt Nam)"
+  },
+  {
+    "bbox": [
+      187,
+      1817,
+      1486,
+      1911
+    ],
+    "category": "List-item",
+    "text": "b) Hai giá trị thể hiện chu vi của hình tròn trung tâm sân bóng đá 11 người với bán kính $9,15 \\text{ m}$ là: $18,3\\pi \\text{ m}$ và $57,462 \\text{ m}$."
+  },
+  {
+    "bbox": [
+      141,
+      1944,
+      1486,
+      2087
+    ],
+    "category": "Text",
+    "text": "5.2. Dùng thước đo có độ chia nhỏ nhất $1 \\text{ cm}$ để đo chiều cao của một học sinh được giá trị là $163 \\text{ cm}$. Đánh giá sai số tuyệt đối và sai số tương đối của phép đo này."
+  },
+  {
+    "bbox": [
+      1440,
+      2197,
+      1486,
+      2230
+    ],
+    "category": "Page-footer",
+    "text": "73"
+  }
+]

@@ -1,0 +1,190 @@
+[
+  {
+    "bbox": [
+      153,
+      136,
+      881,
+      177
+    ],
+    "category": "List-item",
+    "text": "- Nếu $M$ thuộc $\\Delta$ thì $M'$ là giao điểm của $(\\alpha)$ và $\\Delta$."
+  },
+  {
+    "bbox": [
+      153,
+      189,
+      1243,
+      276
+    ],
+    "category": "List-item",
+    "text": "- Nếu $M$ không thuộc $\\Delta$ thì $M'$ là giao điểm của $(\\alpha)$ và đường thẳng qua $M$ song song với $\\Delta$."
+  },
+  {
+    "bbox": [
+      157,
+      280,
+      778,
+      362
+    ],
+    "category": "Text",
+    "text": "Điểm $M'$ được gọi là hình chiếu của điểm $M$ trên mặt phẳng $(\\alpha)$ theo phương $\\Delta$ (H.4.27)."
+  },
+  {
+    "bbox": [
+      142,
+      372,
+      793,
+      492
+    ],
+    "category": "Text",
+    "text": "- Phép đặt tương ứng mỗi điểm $M$ với hình chiếu $M'$ của nó được gọi là phép chiếu song song lên $(\\alpha)$ theo phương $\\Delta$."
+  },
+  {
+    "bbox": [
+      142,
+      512,
+      793,
+      646
+    ],
+    "category": "Text",
+    "text": "- Hình chiếu của một hình $\\mathcal{H}$ qua phép chiếu song song là tập hợp tất cả các hình chiếu của các điểm thuộc $\\mathcal{H}$ qua phép chiếu đó."
+  },
+  {
+    "bbox": [
+      835,
+      301,
+      1231,
+      591
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      980,
+      606,
+      1121,
+      637
+    ],
+    "category": "Caption",
+    "text": "Hình 4.27"
+  },
+  {
+    "bbox": [
+      104,
+      665,
+      336,
+      700
+    ],
+    "category": "Section-header",
+    "text": "## 2. Các tính chất"
+  },
+  {
+    "bbox": [
+      142,
+      708,
+      1241,
+      825
+    ],
+    "category": "Text",
+    "text": "- Phép chiếu song song biến ba điểm thẳng hàng thành ba điểm thẳng hàng và không làm thay đổi thứ tự ba điểm đó. Phép chiếu song song biến đường thẳng thành đường thẳng, tia thành tia, đoạn thẳng thành đoạn thẳng."
+  },
+  {
+    "bbox": [
+      142,
+      827,
+      1241,
+      906
+    ],
+    "category": "Text",
+    "text": "- Phép chiếu song song biến hai đường thẳng song song thành hai đường thẳng song song hoặc trùng nhau."
+  },
+  {
+    "bbox": [
+      142,
+      908,
+      1241,
+      987
+    ],
+    "category": "Text",
+    "text": "- Phép chiếu song song giữ nguyên tỉ số độ dài của hai đoạn thẳng cùng nằm trên một đường thẳng hoặc nằm trên hai đường thẳng song song (H.4.28)."
+  },
+  {
+    "bbox": [
+      281,
+      1006,
+      1098,
+      1296
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      624,
+      1308,
+      761,
+      1339
+    ],
+    "category": "Caption",
+    "text": "Hình 4.28"
+  },
+  {
+    "bbox": [
+      104,
+      1354,
+      725,
+      1394
+    ],
+    "category": "Section-header",
+    "text": "## 3. Hình biểu diễn của một hình không gian"
+  },
+  {
+    "bbox": [
+      142,
+      1396,
+      1241,
+      1512
+    ],
+    "category": "Text",
+    "text": "- Hình biểu diễn của một hình trong không gian là hình chiếu song song của hình đó trên một mặt phẳng theo một phương chiếu nào đó, hoặc hình đồng dạng với hình chiếu đó."
+  },
+  {
+    "bbox": [
+      142,
+      1515,
+      1241,
+      1593
+    ],
+    "category": "Text",
+    "text": "Khi hình phẳng không nằm trong mặt phẳng song song với phương chiếu thì hình biểu diễn của hình phẳng đó có các tính chất sau:"
+  },
+  {
+    "bbox": [
+      142,
+      1596,
+      1085,
+      1637
+    ],
+    "category": "Text",
+    "text": "- Hình biểu diễn của một tam giác (cân, đều, vuông) là một tam giác;"
+  },
+  {
+    "bbox": [
+      142,
+      1640,
+      1241,
+      1715
+    ],
+    "category": "Text",
+    "text": "- Hình biểu diễn của hình vuông, hình chữ nhật, hình thoi, hình bình hành là hình bình hành;"
+  },
+  {
+    "bbox": [
+      1207,
+      1823,
+      1241,
+      1850
+    ],
+    "category": "Page-footer",
+    "text": "69"
+  }
+]

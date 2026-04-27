@@ -1,0 +1,412 @@
+[
+  {
+    "bbox": [
+      153,
+      143,
+      1233,
+      263
+    ],
+    "category": "Text",
+    "text": "Ben Sơn gieo đồng thời hai đồng xu I, II. Ben Tùng độc lập với bạn Sơn, gieo đồng thời hai đồng xu III, IV. Xác suất để cả 4 đồng xu đều xuất hiện mặt ngửa là"
+  },
+  {
+    "bbox": [
+      153,
+      272,
+      231,
+      345
+    ],
+    "category": "List-item",
+    "text": "A. $\\frac{2}{9}$"
+  },
+  {
+    "bbox": [
+      418,
+      272,
+      509,
+      345
+    ],
+    "category": "List-item",
+    "text": "B. $\\frac{3}{10}$"
+  },
+  {
+    "bbox": [
+      721,
+      272,
+      800,
+      345
+    ],
+    "category": "List-item",
+    "text": "C. $\\frac{1}{9}$"
+  },
+  {
+    "bbox": [
+      1023,
+      272,
+      1114,
+      345
+    ],
+    "category": "List-item",
+    "text": "D. $\\frac{4}{11}$"
+  },
+  {
+    "bbox": [
+      117,
+      369,
+      1233,
+      530
+    ],
+    "category": "List-item",
+    "text": "18. Cho hai mặt phẳng ($P$) và ($Q$) vuông góc với nhau, giao tuyến của ($P$) và ($Q$) là đường thẳng $c$. Gọi $a$ là đường thẳng nằm trên ($P$) và vuông góc với đường thẳng $c$; $b$ là đường thẳng nằm trên ($Q$) và tạo với đường thẳng $c$ một góc $60^\\circ$. Góc giữa hai đường thẳng $a$ và $b$ bằng"
+  },
+  {
+    "bbox": [
+      153,
+      541,
+      248,
+      573
+    ],
+    "category": "List-item",
+    "text": "A. $60^\\circ$"
+  },
+  {
+    "bbox": [
+      418,
+      541,
+      517,
+      573
+    ],
+    "category": "List-item",
+    "text": "B. $90^\\circ$"
+  },
+  {
+    "bbox": [
+      721,
+      541,
+      834,
+      573
+    ],
+    "category": "List-item",
+    "text": "C. $150^\\circ$"
+  },
+  {
+    "bbox": [
+      1023,
+      541,
+      1122,
+      573
+    ],
+    "category": "List-item",
+    "text": "D. $30^\\circ$"
+  },
+  {
+    "bbox": [
+      117,
+      596,
+      1233,
+      677
+    ],
+    "category": "List-item",
+    "text": "19. Cho hình lập phương $ABCD.A'B'C'D'$ có cạnh bằng $a$. Góc giữa hai đường thẳng $AC$ và $BC'$ bằng"
+  },
+  {
+    "bbox": [
+      153,
+      689,
+      252,
+      721
+    ],
+    "category": "List-item",
+    "text": "A. $90^\\circ$"
+  },
+  {
+    "bbox": [
+      418,
+      689,
+      517,
+      721
+    ],
+    "category": "List-item",
+    "text": "B. $30^\\circ$"
+  },
+  {
+    "bbox": [
+      721,
+      689,
+      819,
+      721
+    ],
+    "category": "List-item",
+    "text": "C. $60^\\circ$"
+  },
+  {
+    "bbox": [
+      1023,
+      689,
+      1122,
+      721
+    ],
+    "category": "List-item",
+    "text": "D. $45^\\circ$"
+  },
+  {
+    "bbox": [
+      117,
+      743,
+      1233,
+      859
+    ],
+    "category": "List-item",
+    "text": "20. Cho hình chóp $S.ABCD$ có mặt phẳng ($SAB$) vuông góc với mặt đáy ($ABCD$), tam giác $SAB$ đều, đáy $ABCD$ là hình vuông cạnh bằng $a$. Gọi $H$ là trung điểm của cạnh $AB$. Khoảng cách từ điểm $H$ đến mặt phẳng ($SAC$) bằng"
+  },
+  {
+    "bbox": [
+      153,
+      864,
+      288,
+      947
+    ],
+    "category": "List-item",
+    "text": "A. $\\frac{a\\sqrt{30}}{5}$"
+  },
+  {
+    "bbox": [
+      418,
+      864,
+      551,
+      947
+    ],
+    "category": "List-item",
+    "text": "B. $\\frac{a\\sqrt{30}}{10}$"
+  },
+  {
+    "bbox": [
+      721,
+      864,
+      837,
+      947
+    ],
+    "category": "List-item",
+    "text": "C. $\\frac{a\\sqrt{6}}{10}$"
+  },
+  {
+    "bbox": [
+      1023,
+      864,
+      1140,
+      947
+    ],
+    "category": "List-item",
+    "text": "D. $\\frac{a\\sqrt{6}}{5}$"
+  },
+  {
+    "bbox": [
+      117,
+      965,
+      1233,
+      1053
+    ],
+    "category": "List-item",
+    "text": "21. Cho hình chóp đều $S.ABCD$ có đáy $ABCD$ là hình vuông cạnh bằng $a$, cạnh bên $SA$ bằng $a\\sqrt{2}$. Khoảng cách giữa hai đường thẳng $BD$ và $SC$ là"
+  },
+  {
+    "bbox": [
+      153,
+      1058,
+      272,
+      1142
+    ],
+    "category": "List-item",
+    "text": "A. $\\frac{a\\sqrt{6}}{4}$"
+  },
+  {
+    "bbox": [
+      418,
+      1058,
+      535,
+      1142
+    ],
+    "category": "List-item",
+    "text": "B. $\\frac{a\\sqrt{6}}{3}$"
+  },
+  {
+    "bbox": [
+      721,
+      1058,
+      837,
+      1142
+    ],
+    "category": "List-item",
+    "text": "C. $\\frac{a\\sqrt{6}}{2}$"
+  },
+  {
+    "bbox": [
+      1023,
+      1058,
+      1140,
+      1142
+    ],
+    "category": "List-item",
+    "text": "D. $\\frac{a\\sqrt{3}}{2}$"
+  },
+  {
+    "bbox": [
+      117,
+      1165,
+      1233,
+      1246
+    ],
+    "category": "List-item",
+    "text": "22. Cho hình lăng trụ $ABC.A'B'C'$ có $AA'B'C'$ là hình夫 diện đều cạnh bằng $a$. Thế tích khối lăng trụ $ABC.A'B'C'$ bằng"
+  },
+  {
+    "bbox": [
+      153,
+      1251,
+      288,
+      1335
+    ],
+    "category": "List-item",
+    "text": "A. $\\frac{a^3\\sqrt{2}}{12}$"
+  },
+  {
+    "bbox": [
+      418,
+      1251,
+      551,
+      1335
+    ],
+    "category": "List-item",
+    "text": "B. $\\frac{a^3\\sqrt{2}}{4}$"
+  },
+  {
+    "bbox": [
+      721,
+      1251,
+      855,
+      1335
+    ],
+    "category": "List-item",
+    "text": "C. $\\frac{a^3\\sqrt{6}}{3}$"
+  },
+  {
+    "bbox": [
+      1023,
+      1251,
+      1156,
+      1335
+    ],
+    "category": "List-item",
+    "text": "D. $\\frac{a^3\\sqrt{6}}{12}$"
+  },
+  {
+    "bbox": [
+      117,
+      1358,
+      1233,
+      1452
+    ],
+    "category": "List-item",
+    "text": "23. Cho hình集合 chữ nhật $ABCD.A'B'C'D'$ có $AB = AD = a$, $AA' = a\\sqrt{2}$. Thế tích khối夫 diện $ACB'D'$ bằng"
+  },
+  {
+    "bbox": [
+      153,
+      1457,
+      288,
+      1541
+    ],
+    "category": "List-item",
+    "text": "A. $\\frac{a^3\\sqrt{2}}{3}$"
+  },
+  {
+    "bbox": [
+      418,
+      1457,
+      551,
+      1541
+    ],
+    "category": "List-item",
+    "text": "B. $\\frac{a^3\\sqrt{2}}{6}$"
+  },
+  {
+    "bbox": [
+      721,
+      1457,
+      855,
+      1541
+    ],
+    "category": "List-item",
+    "text": "C. $\\frac{a^3\\sqrt{6}}{3}$"
+  },
+  {
+    "bbox": [
+      1023,
+      1457,
+      1156,
+      1541
+    ],
+    "category": "List-item",
+    "text": "D. $\\frac{a^3\\sqrt{6}}{6}$"
+  },
+  {
+    "bbox": [
+      117,
+      1563,
+      1233,
+      1644
+    ],
+    "category": "List-item",
+    "text": "24. Cho hình chóp $S.ABC$ có đáy $ABC$ là tam giác đều cạnh bằng $a$ và $SA$ vuông góc với mặt phẳng ($ABC$). Khoảng cách giữa hai đường thẳng $SA$ và $BC$ bằng"
+  },
+  {
+    "bbox": [
+      153,
+      1649,
+      272,
+      1732
+    ],
+    "category": "List-item",
+    "text": "A. $\\frac{a\\sqrt{2}}{2}$"
+  },
+  {
+    "bbox": [
+      418,
+      1649,
+      535,
+      1732
+    ],
+    "category": "List-item",
+    "text": "B. $\\frac{a\\sqrt{3}}{4}$"
+  },
+  {
+    "bbox": [
+      721,
+      1649,
+      837,
+      1732
+    ],
+    "category": "List-item",
+    "text": "C. $\\frac{a\\sqrt{6}}{2}$"
+  },
+  {
+    "bbox": [
+      1023,
+      1649,
+      1140,
+      1732
+    ],
+    "category": "List-item",
+    "text": "D. $\\frac{a\\sqrt{3}}{2}$"
+  },
+  {
+    "bbox": [
+      1195,
+      1803,
+      1233,
+      1831
+    ],
+    "category": "Page-footer",
+    "text": "69"
+  }
+]

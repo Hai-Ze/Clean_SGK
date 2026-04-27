@@ -1,0 +1,210 @@
+[
+  {
+    "bbox": [
+      182,
+      211,
+      1137,
+      265
+    ],
+    "category": "Section-header",
+    "text": "### 3. KHOẢNG CÁCH TỪ MỘT ĐIỂM ĐẾN MỘT ĐƯỜNG THỂNG"
+  },
+  {
+    "bbox": [
+      142,
+      296,
+      1459,
+      387
+    ],
+    "category": "List-item",
+    "text": "HĐ4. Cho điểm $M(x_0; y_0)$ và đường thẳng $\\Delta: ax + by + c = 0$ có $\\vec{n}(a; b)$. Gọi $H$ là hình chiếu vuông góc của $M$ trên $\\Delta$ (H 7.9)."
+  },
+  {
+    "bbox": [
+      182,
+      387,
+      824,
+      452
+    ],
+    "category": "List-item",
+    "text": "a) Chứng minh rằng $|\\vec{n} \\cdot \\overrightarrow{HM}| = \\sqrt{a^2 + b^2} \\cdot HM$."
+  },
+  {
+    "bbox": [
+      182,
+      450,
+      880,
+      495
+    ],
+    "category": "List-item",
+    "text": "b) Giả sử $H$ có toạ độ $(x_1; y_1)$. Chứng minh rằng:"
+  },
+  {
+    "bbox": [
+      182,
+      497,
+      855,
+      551
+    ],
+    "category": "Formula",
+    "text": "$$ \\vec{n} \\cdot \\overrightarrow{HM} = a(x_0 - x_1) + b(y_0 - y_1) = ax_0 + by_0 + c. $$"
+  },
+  {
+    "bbox": [
+      182,
+      561,
+      772,
+      660
+    ],
+    "category": "List-item",
+    "text": "c) Chứng minh rằng $HM = \\frac{|ax_0 + by_0 + c|}{\\sqrt{a^2 + b^2}}$."
+  },
+  {
+    "bbox": [
+      981,
+      349,
+      1409,
+      692
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      1096,
+      702,
+      1206,
+      732
+    ],
+    "category": "Caption",
+    "text": "Hình 7.9"
+  },
+  {
+    "bbox": [
+      226,
+      786,
+      1443,
+      889
+    ],
+    "category": "Text",
+    "text": "Cho điểm $M(x_0; y_0)$ và đường thẳng $\\Delta: ax + by + c = 0$. Khoảng cách từ điểm $M$ đến đường thẳng $\\Delta$, kí hiệu là $d(M, \\Delta)$, được tính bởi công thức"
+  },
+  {
+    "bbox": [
+      652,
+      914,
+      988,
+      1008
+    ],
+    "category": "Formula",
+    "text": "$$ d(M, \\Delta) = \\frac{|ax_0 + by_0 + c|}{\\sqrt{a^2 + b^2}}. $$"
+  },
+  {
+    "bbox": [
+      142,
+      1075,
+      1298,
+      1119
+    ],
+    "category": "List-item",
+    "text": "Ví dụ 4. Tính khoảng cách từ điểm $M(2; 4)$ đến đường thẳng $\\Delta: 3x + 4y - 12 = 0$."
+  },
+  {
+    "bbox": [
+      182,
+      1125,
+      247,
+      1158
+    ],
+    "category": "Text",
+    "text": "Giải"
+  },
+  {
+    "bbox": [
+      182,
+      1164,
+      1220,
+      1208
+    ],
+    "category": "Text",
+    "text": "Áp dụng công thức tính khoảng cách từ điểm $M$ đến đường thẳng $\\Delta$, ta có"
+  },
+  {
+    "bbox": [
+      582,
+      1237,
+      1064,
+      1332
+    ],
+    "category": "Formula",
+    "text": "$$ d(M, \\Delta) = \\frac{|3 \\cdot 2 + 4 \\cdot 4 - 12|}{\\sqrt{3^2 + 4^2}} = \\frac{10}{5} = 2. $$"
+  },
+  {
+    "bbox": [
+      182,
+      1360,
+      927,
+      1403
+    ],
+    "category": "Text",
+    "text": "Vậy khoảng cách từ điểm $M$ đến đường thẳng $\\Delta$ là 2."
+  },
+  {
+    "bbox": [
+      142,
+      1437,
+      1463,
+      1522
+    ],
+    "category": "List-item",
+    "text": "Trải nghiệm. Đo trực tiếp khoảng cách từ điểm $M$ đến đường thẳng $\\Delta$ (H 7.10) và giải thích vì sao kết quả đo đạc đó phù hợp với kết quả tính toán trong lời giải của Ví dụ 4."
+  },
+  {
+    "bbox": [
+      562,
+      1552,
+      1068,
+      1885
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      762,
+      1913,
+      889,
+      1943
+    ],
+    "category": "Caption",
+    "text": "Hình 7.10"
+  },
+  {
+    "bbox": [
+      142,
+      1973,
+      1080,
+      2017
+    ],
+    "category": "List-item",
+    "text": "Lernhen tập 5. Tính khoảng cách từ điểm $M(1; 2)$ đến đường thẳng"
+  },
+  {
+    "bbox": [
+      679,
+      2021,
+      908,
+      2114
+    ],
+    "category": "Formula",
+    "text": "$$ \\Delta: \\begin{cases} x = 5 + 3t \\\\ y = -5 - 4t. \\end{cases} $$"
+  },
+  {
+    "bbox": [
+      130,
+      2154,
+      169,
+      2185
+    ],
+    "category": "Page-footer",
+    "text": "40"
+  }
+]

@@ -1,0 +1,312 @@
+[
+  {
+    "bbox": [
+      151,
+      148,
+      895,
+      202
+    ],
+    "category": "Section-header",
+    "text": "### 3. ĐỌC VÀ VỀ BẢN VỀ KĨ THUẬT ĐƠN GIÀN"
+  },
+  {
+    "bbox": [
+      107,
+      223,
+      146,
+      264
+    ],
+    "category": "Picture",
+    "text": ""
+  },
+  {
+    "bbox": [
+      151,
+      226,
+      1217,
+      266
+    ],
+    "category": "Text",
+    "text": "H05. Quan sát bản vẽ kĩ thuật trong Hình 3.32 và trả lời các câu hỏi sau:"
+  },
+  {
+    "bbox": [
+      151,
+      282,
+      950,
+      327
+    ],
+    "category": "List-item",
+    "text": "a) Vật thể được biểu diễn trên bản vẽ có tên gọi là gì?"
+  },
+  {
+    "bbox": [
+      151,
+      342,
+      901,
+      387
+    ],
+    "category": "List-item",
+    "text": "b) Bản vẽ thể hiện các hình chiếu nào của vật thể?"
+  },
+  {
+    "bbox": [
+      151,
+      402,
+      1088,
+      447
+    ],
+    "category": "List-item",
+    "text": "c) Em xác định chiều cao của vật thể từ bản vẽ bằng cách nào?"
+  },
+  {
+    "bbox": [
+      171,
+      515,
+      1062,
+      555
+    ],
+    "category": "Text",
+    "text": "Khi đọc thông tin từ bản vẽ kĩ thuật ta tuân theo trình tự sau:"
+  },
+  {
+    "bbox": [
+      171,
+      567,
+      1473,
+      611
+    ],
+    "category": "List-item",
+    "text": "- Khung tên: xác định tên gọi của vật thể, vật liệu sử dụng để chế tạo vật thể, tỉ lệ bản vẽ."
+  },
+  {
+    "bbox": [
+      171,
+      622,
+      1477,
+      706
+    ],
+    "category": "List-item",
+    "text": "- Hình biểu diễn: xác định tên gọi của các hình chiếu có trong bản vẽ và các hình biểu diễn khác (nếu có)."
+  },
+  {
+    "bbox": [
+      171,
+      718,
+      1417,
+      762
+    ],
+    "category": "List-item",
+    "text": "- Kích thước: xác định kích thước chung của vật thể và kích thước các thành phần."
+  },
+  {
+    "bbox": [
+      171,
+      773,
+      1276,
+      817
+    ],
+    "category": "List-item",
+    "text": "- Yêu cầu kĩ thuật: xác định yêu cầu về gia công, xử lí bề mặt của vật thể."
+  },
+  {
+    "bbox": [
+      107,
+      885,
+      146,
+      926
+    ],
+    "category": "Picture",
+    "text": ""
+  },
+  {
+    "bbox": [
+      151,
+      885,
+      817,
+      926
+    ],
+    "category": "Text",
+    "text": "Ví dụ 6. Đọc bản vẽ kĩ thuật trong Hình 3.41a."
+  },
+  {
+    "bbox": [
+      151,
+      956,
+      216,
+      990
+    ],
+    "category": "Section-header",
+    "text": "####"
+  },
+  {
+    "bbox": [
+      151,
+      1014,
+      688,
+      1098
+    ],
+    "category": "Text",
+    "text": "Bản vẽ kĩ thuật trong Hình 3.41a cho ta các nội dung sau đây."
+  },
+  {
+    "bbox": [
+      151,
+      1115,
+      354,
+      1155
+    ],
+    "category": "List-item",
+    "text": "- Khung tên:"
+  },
+  {
+    "bbox": [
+      193,
+      1172,
+      686,
+      1257
+    ],
+    "category": "List-item",
+    "text": "+ Tên gọi vật thể: lăng trụ tam giác đều;"
+  },
+  {
+    "bbox": [
+      193,
+      1274,
+      406,
+      1316
+    ],
+    "category": "List-item",
+    "text": "+ Vật liệu: sát;"
+  },
+  {
+    "bbox": [
+      193,
+      1335,
+      358,
+      1375
+    ],
+    "category": "List-item",
+    "text": "+ Tỉ lệ: 1:5."
+  },
+  {
+    "bbox": [
+      151,
+      1391,
+      418,
+      1431
+    ],
+    "category": "List-item",
+    "text": "- Hình biểu diễn:"
+  },
+  {
+    "bbox": [
+      193,
+      1449,
+      688,
+      1622
+    ],
+    "category": "List-item",
+    "text": "+ Tên gọi hình chiếu: hình chiếu đứng, hình chiếu bằng, hình chiếu cạnh và hình chiếu trục đo vuông góc đều."
+  },
+  {
+    "bbox": [
+      151,
+      1639,
+      367,
+      1675
+    ],
+    "category": "List-item",
+    "text": "- Kích thước:"
+  },
+  {
+    "bbox": [
+      193,
+      1694,
+      686,
+      1781
+    ],
+    "category": "List-item",
+    "text": "+ Vật thể có kích thước chung là: cao 40, ngang 20."
+  },
+  {
+    "bbox": [
+      151,
+      1794,
+      443,
+      1836
+    ],
+    "category": "List-item",
+    "text": "- Yêu cầu kĩ thuật:"
+  },
+  {
+    "bbox": [
+      193,
+      1857,
+      555,
+      1897
+    ],
+    "category": "List-item",
+    "text": "+ Gia công: làm từ cạnh;"
+  },
+  {
+    "bbox": [
+      193,
+      1914,
+      541,
+      1954
+    ],
+    "category": "List-item",
+    "text": "+ Xử lí bề mặt: mạ kẽm"
+  },
+  {
+    "bbox": [
+      755,
+      953,
+      1442,
+      1484
+    ],
+    "category": "Picture",
+    "text": ""
+  },
+  {
+    "bbox": [
+      1112,
+      1498,
+      1136,
+      1525
+    ],
+    "category": "Caption",
+    "text": "a)"
+  },
+  {
+    "bbox": [
+      755,
+      1545,
+      1442,
+      2076
+    ],
+    "category": "Picture",
+    "text": ""
+  },
+  {
+    "bbox": [
+      1066,
+      2092,
+      1186,
+      2165
+    ],
+    "category": "Caption",
+    "text": "b) Hình 3.41"
+  },
+  {
+    "bbox": [
+      94,
+      2205,
+      134,
+      2239
+    ],
+    "category": "Page-footer",
+    "text": "74"
+  }
+]

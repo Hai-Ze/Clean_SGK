@@ -1,0 +1,132 @@
+[
+  {
+    "bbox": [
+      179,
+      157,
+      1224,
+      337
+    ],
+    "category": "Page-header",
+    "text": "CHƯƠNG III\nCÁC SỐ ĐẠC TRƯNG ĐO XU THẾ TRUNG TÂM CỦA MẪU SỐ LIỆU GHÉP NHÓM"
+  },
+  {
+    "bbox": [
+      405,
+      456,
+      985,
+      600
+    ],
+    "category": "Section-header",
+    "text": "BÀI 8\nMẪU SỐ LIỆU GHÉP NHÓM"
+  },
+  {
+    "bbox": [
+      137,
+      652,
+      505,
+      691
+    ],
+    "category": "Section-header",
+    "text": "A. KIẾN THỨC CẦN NHỚ"
+  },
+  {
+    "bbox": [
+      137,
+      711,
+      1253,
+      962
+    ],
+    "category": "List-item",
+    "text": "1. Khi ta không thể thu thập được số liệu chính xác hoặc do yêu cầu của bài toán ta phải biểu diễn mẫu số liệu dưới dạng ghép nhóm để thuận lợi cho việc tổ chức, đọc và phân tích số liệu. Mẫu số liệu ghép nhóm là mẫu số liệu cho dưới dạng bảng tần số của các nhóm số liệu (Bảng 1). Mối nhóm số liệu là tập hợp gồm các giá trị của số liệu được ghép nhóm theo một tiêu chí xác định. Nhóm số liệu thường được cho dưới dạng $[a; b)$, trong đó $a$ là đầu mút trái, $b$ là đầu mút phải."
+  },
+  {
+    "bbox": [
+      184,
+      969,
+      1204,
+      1112
+    ],
+    "category": "Table",
+    "text": "<table><tr><td>Nhóm</td><td>$[a_1; a_2)$</td><td>...</td><td>$[a_i; a_{i+1})$</td><td>...</td><td>$[a_k; a_{k+1})$</td></tr><tr><td>Tần số</td><td>$m_1$</td><td>...</td><td>$m_i$</td><td>...</td><td>$m_k$</td></tr></table>"
+  },
+  {
+    "bbox": [
+      517,
+      1120,
+      916,
+      1156
+    ],
+    "category": "Caption",
+    "text": "Bảng 1. Mẫu số liệu ghép nhóm"
+  },
+  {
+    "bbox": [
+      137,
+      1169,
+      1253,
+      1244
+    ],
+    "category": "List-item",
+    "text": "2. Để chuyển mẫu số liệu không ghép nhóm sang mẫu số liệu ghép nhóm ta thực hiện theo các bước sau:"
+  },
+  {
+    "bbox": [
+      177,
+      1246,
+      1253,
+      1318
+    ],
+    "category": "Text",
+    "text": "Bước 1: Chia miền giá trị của mẫu số liệu thành một số nhóm theo tiêu chí cho trước."
+  },
+  {
+    "bbox": [
+      177,
+      1326,
+      1253,
+      1406
+    ],
+    "category": "Text",
+    "text": "Bước 2: Đemp số giá trị của mẫu số liệu thuộc mỗi nhóm (tần số) và lập bảng thống kê cho mẫu số liệu ghép nhóm."
+  },
+  {
+    "bbox": [
+      177,
+      1412,
+      1253,
+      1530
+    ],
+    "category": "Text",
+    "text": "Trong các bài tập, ta không nên chia thành quá nhiều hoặc quá ít nhóm. Các nhóm không giao nhau và nên có độ dài bằng nhau, tổng độ dài các nhóm lớn hơn khoảng biến thiên."
+  },
+  {
+    "bbox": [
+      137,
+      1565,
+      266,
+      1605
+    ],
+    "category": "Section-header",
+    "text": "B. VÍ DỤ"
+  },
+  {
+    "bbox": [
+      137,
+      1622,
+      1253,
+      1692
+    ],
+    "category": "Text",
+    "text": "Ví dụ 1. 100 người thực hiện bài trắc nghiệm để đo chỉ số IQ, kết quả thu được như sau:"
+  },
+  {
+    "bbox": [
+      137,
+      1803,
+      174,
+      1830
+    ],
+    "category": "Page-footer",
+    "text": "44"
+  }
+]

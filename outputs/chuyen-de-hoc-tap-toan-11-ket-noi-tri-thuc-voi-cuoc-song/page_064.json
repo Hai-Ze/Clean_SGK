@@ -1,0 +1,157 @@
+[
+  {
+    "bbox": [
+      172,
+      127,
+      1429,
+      690
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      762,
+      718,
+      885,
+      750
+    ],
+    "category": "Caption",
+    "text": "Hình 3.23"
+  },
+  {
+    "bbox": [
+      172,
+      862,
+      813,
+      906
+    ],
+    "category": "Text",
+    "text": "Trong hình chiếu trục đo vuông góc đều có:"
+  },
+  {
+    "bbox": [
+      172,
+      922,
+      837,
+      1005
+    ],
+    "category": "List-item",
+    "text": "- Мặt phẳng chiếu (P) vuông góc với phương chiếu $l$;"
+  },
+  {
+    "bbox": [
+      172,
+      1023,
+      835,
+      1068
+    ],
+    "category": "List-item",
+    "text": "- Các góc trục đo đều bằng $120^\\circ$ (H.3.23b);"
+  },
+  {
+    "bbox": [
+      172,
+      1082,
+      704,
+      1127
+    ],
+    "category": "List-item",
+    "text": "- Các hệ số biến dạng đều bằng 1."
+  },
+  {
+    "bbox": [
+      980,
+      767,
+      1376,
+      1122
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      934,
+      1172,
+      1442,
+      1240
+    ],
+    "category": "Caption",
+    "text": "Một mô hình phòng khách được biểu diễn bằng hình chiếu trục đo"
+  },
+  {
+    "bbox": [
+      115,
+      1230,
+      188,
+      1302
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      193,
+      1258,
+      1496,
+      1347
+    ],
+    "category": "Text",
+    "text": "Hãy quan sát hình ảnh mở đầu (H.3.1) và cho biết hình nào là hình chiếu trục đo vuông góc đều của vật thể."
+  },
+  {
+    "bbox": [
+      148,
+      1383,
+      1498,
+      1568
+    ],
+    "category": "Text",
+    "text": "Nhận xét. Trong HĐ7, ta có thể chứng minh được $\\frac{OA'}{OA} = \\frac{OB'}{OB} = \\frac{OC'}{OC} = \\frac{\\sqrt{6}}{3} \\approx 0,82$ (xem bài tập 3.10) và do đó các hệ số biến dạng theo các trục bằng 0,82. Tuy nhiên, để thuận tiện cho việc tính toán và vẽ hình, ta thường quy ước các hệ số biến dạng bằng 1."
+  },
+  {
+    "bbox": [
+      107,
+      1637,
+      146,
+      1679
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      149,
+      1635,
+      1498,
+      1723
+    ],
+    "category": "Text",
+    "text": "Ví dụ 8. Cho một hình lập phương có độ dài mỗi cạnh là 6 cm. Hình nào trong Hình 3.26 thể hiện đúng hình chiếu trục đo vuông góc đều của hình lập phương đó?"
+  },
+  {
+    "bbox": [
+      162,
+      1737,
+      1478,
+      2116
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      757,
+      2144,
+      881,
+      2175
+    ],
+    "category": "Caption",
+    "text": "Hình 3.24"
+  },
+  {
+    "bbox": [
+      1509,
+      2206,
+      1549,
+      2239
+    ],
+    "category": "Page-footer",
+    "text": "63"
+  }
+]

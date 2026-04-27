@@ -1,0 +1,262 @@
+[
+  {
+    "bbox": [
+      106,
+      165,
+      577,
+      215
+    ],
+    "category": "List-item",
+    "text": "Luyên tập 1. Tính: a) $\\log_3 3\\sqrt{3}$;"
+  },
+  {
+    "bbox": [
+      800,
+      171,
+      950,
+      243
+    ],
+    "category": "List-item",
+    "text": "b) $\\log_1 \\frac{32}{2}$."
+  },
+  {
+    "bbox": [
+      149,
+      316,
+      635,
+      366
+    ],
+    "category": "Section-header",
+    "text": "## 2. TÍNH CHẤT CỦA LÔGARIT"
+  },
+  {
+    "bbox": [
+      149,
+      377,
+      531,
+      432
+    ],
+    "category": "Section-header",
+    "text": "### a) Quy tắc tính lôgarit"
+  },
+  {
+    "bbox": [
+      106,
+      445,
+      691,
+      490
+    ],
+    "category": "List-item",
+    "text": "HĐ2. NHận biết quy tắc tính lôgarit"
+  },
+  {
+    "bbox": [
+      149,
+      506,
+      685,
+      546
+    ],
+    "category": "Text",
+    "text": "Cho $M = 2^5$, $N = 2^3$. Tính và so sánh:"
+  },
+  {
+    "bbox": [
+      149,
+      556,
+      1242,
+      643
+    ],
+    "category": "List-item",
+    "text": "a) $\\log_2 (MN)$ và $\\log_2 M + \\log_2 N$; b) $\\log_2 \\left(\\frac{M}{N}\\right)$ và $\\log_2 M - \\log_2 N$."
+  },
+  {
+    "bbox": [
+      214,
+      722,
+      1429,
+      803
+    ],
+    "category": "Text",
+    "text": "Giả sử $a$ là số thực dương khác 1, $M$ và $N$ là các số thực dương, $\\alpha$ là số thực tuỳ ý. Khi đó:"
+  },
+  {
+    "bbox": [
+      616,
+      825,
+      1028,
+      870
+    ],
+    "category": "Formula",
+    "text": "$$\n\\log_a (MN) = \\log_a M + \\log_a N;\n$$"
+  },
+  {
+    "bbox": [
+      619,
+      882,
+      1007,
+      967
+    ],
+    "category": "Formula",
+    "text": "$$\n\\log_a \\left(\\frac{M}{N}\\right) = \\log_a M - \\log_a N;\n$$"
+  },
+  {
+    "bbox": [
+      624,
+      981,
+      895,
+      1023
+    ],
+    "category": "Formula",
+    "text": "$$\n\\log_a M^\\alpha = \\alpha \\log_a M.\n$$"
+  },
+  {
+    "bbox": [
+      106,
+      1092,
+      762,
+      1137
+    ],
+    "category": "List-item",
+    "text": "Ví dụ 2. Tính giá trị của các biểu thức sau:"
+  },
+  {
+    "bbox": [
+      149,
+      1153,
+      412,
+      1196
+    ],
+    "category": "Formula",
+    "text": "a) $\\log_4 2 + \\log_4 32$;"
+  },
+  {
+    "bbox": [
+      688,
+      1153,
+      950,
+      1196
+    ],
+    "category": "Formula",
+    "text": "b) $\\log_2 80 - \\log_2 5$."
+  },
+  {
+    "bbox": [
+      149,
+      1214,
+      217,
+      1248
+    ],
+    "category": "Text",
+    "text": "Giải"
+  },
+  {
+    "bbox": [
+      149,
+      1271,
+      1074,
+      1316
+    ],
+    "category": "Formula",
+    "text": "a) $\\log_4 2 + \\log_4 32 = \\log_4 (2 \\cdot 32) = \\log_4 64 = \\log_4 4^3 = 3\\log_4 4 = 3$."
+  },
+  {
+    "bbox": [
+      149,
+      1338,
+      1035,
+      1419
+    ],
+    "category": "Formula",
+    "text": "b) $\\log_2 80 - \\log_2 5 = \\log_2 \\frac{80}{5} = \\log_2 16 = \\log_2 2^4 = 4\\log_2 2 = 4$."
+  },
+  {
+    "bbox": [
+      106,
+      1458,
+      599,
+      1503
+    ],
+    "category": "List-item",
+    "text": "Luyên tập 2. Rút gọn biểu thức:"
+  },
+  {
+    "bbox": [
+      468,
+      1515,
+      1174,
+      1564
+    ],
+    "category": "Formula",
+    "text": "$$\nA = \\log_2 (x^3 - x) - \\log_2 (x + 1) - \\log_2 (x - 1) \\quad (x > 1).\n$$"
+  },
+  {
+    "bbox": [
+      149,
+      1622,
+      547,
+      1676
+    ],
+    "category": "Section-header",
+    "text": "### b) Đổi cơ số của lôgarit"
+  },
+  {
+    "bbox": [
+      149,
+      1688,
+      1498,
+      1776
+    ],
+    "category": "Text",
+    "text": "Trong nhiều vấn đề lí thuyết và ứng dụng, chúng ta cần đổi từ lôgarit theo một cơ số này sang lôgarit theo một cơ số khác."
+  },
+  {
+    "bbox": [
+      106,
+      1801,
+      893,
+      1846
+    ],
+    "category": "List-item",
+    "text": "HĐ3. Xây dựng công thức đổi cơ số của lôgarit"
+  },
+  {
+    "bbox": [
+      149,
+      1860,
+      1498,
+      1948
+    ],
+    "category": "Text",
+    "text": "Giả sử đã cho $\\log_a M$ và ta muốn tính $\\log_b M$. Để tìm mối liên hệ giữa $\\log_a M$ và $\\log_b M$, hãy thực hiện các yêu cầu sau:"
+  },
+  {
+    "bbox": [
+      149,
+      1966,
+      612,
+      2008
+    ],
+    "category": "List-item",
+    "text": "a) Đặt $y = \\log_a M$, tính $M$ theo $y$;"
+  },
+  {
+    "bbox": [
+      149,
+      2022,
+      1498,
+      2111
+    ],
+    "category": "List-item",
+    "text": "b) Lấy lôgarit theo cơ số $b$ cả hai vế của kết quả nhận được trong câu a, từ đó suy ra công thức mới để tính $y$."
+  },
+  {
+    "bbox": [
+      1514,
+      2204,
+      1546,
+      2238
+    ],
+    "category": "Page-footer",
+    "text": "11"
+  }
+]

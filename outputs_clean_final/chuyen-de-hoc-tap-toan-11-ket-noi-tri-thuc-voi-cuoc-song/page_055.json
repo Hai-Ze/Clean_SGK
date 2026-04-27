@@ -1,0 +1,99 @@
+[
+  {
+    "bbox": [
+      106,
+      153,
+      1499,
+      241
+    ],
+    "category": "Text",
+    "text": "Luyên tập 1. Quan sát Hình 3.4 và cho biết hình nào thể hiện hình chiếu trục đo của giác ABCD."
+  },
+  {
+    "bbox": [
+      213,
+      197,
+      1471,
+      619
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      788,
+      626,
+      897,
+      656
+    ],
+    "category": "Caption",
+    "text": "Hình 3.4"
+  },
+  {
+    "bbox": [
+      148,
+      722,
+      1340,
+      779
+    ],
+    "category": "Section-header",
+    "text": "2. HÌNH CHIẾU ĐỨNG, HÌNH CHIẾU BĂNG VÀ HÌNH CHIẾU CẠNH"
+  },
+  {
+    "bbox": [
+      106,
+      798,
+      848,
+      998
+    ],
+    "category": "Text",
+    "text": "HĐ2. Quan sát Hình 3.5 và cho biết các hình A, B, C có phải là hình chiếu của hình $\\mathcal{H}$ qua các phép chiếu song song hoặc vuông góc hay không. Nếu có hãy chỉ rõ mặt phẳng chiếu và phương chiếu của mỗi phép chiếu đó."
+  },
+  {
+    "bbox": [
+      970,
+      811,
+      1440,
+      1288
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      1167,
+      1320,
+      1277,
+      1350
+    ],
+    "category": "Caption",
+    "text": "Hình 3.5"
+  },
+  {
+    "bbox": [
+      160,
+      1365,
+      1509,
+      2122
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      770,
+      2133,
+      878,
+      2162
+    ],
+    "category": "Caption",
+    "text": "Hình 3.6"
+  },
+  {
+    "bbox": [
+      93,
+      2205,
+      135,
+      2239
+    ],
+    "category": "Page-footer",
+    "text": "54"
+  }
+]

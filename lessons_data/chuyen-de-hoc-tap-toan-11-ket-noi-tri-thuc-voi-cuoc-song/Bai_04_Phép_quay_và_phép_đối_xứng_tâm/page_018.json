@@ -1,0 +1,282 @@
+[
+  {
+    "bbox": [
+      105,
+      156,
+      1500,
+      203
+    ],
+    "category": "Text",
+    "text": "Ví dụ 1. Trong Hình 1.21, ABCD là hình vuông có tâm O. Hãy chỉ ra ảnh của điểm A qua các"
+  },
+  {
+    "bbox": [
+      148,
+      236,
+      773,
+      326
+    ],
+    "category": "Text",
+    "text": "phép quay $Q_{(0, \\frac{\\pi}{2})}$, $Q_{(0, -\\frac{\\pi}{2})}$, $Q_{(0, \\pi)}$, $Q_{(0, \\frac{3\\pi}{2})}$."
+  },
+  {
+    "bbox": [
+      148,
+      358,
+      1032,
+      468
+    ],
+    "category": "Text",
+    "text": "Giải Vì $OA = OB$ và góc quay $\\frac{\\pi}{2}$ nên phép quay $Q_{(0, \\frac{\\pi}{2})}$ biến điểm A thành điểm B."
+  },
+  {
+    "bbox": [
+      148,
+      514,
+      1032,
+      624
+    ],
+    "category": "Text",
+    "text": "Vì $OA = OD$ và góc quay $-\\frac{\\pi}{2}$ nên phép quay $Q_{(0, -\\frac{\\pi}{2})}$ biến điểm A thành điểm D."
+  },
+  {
+    "bbox": [
+      148,
+      661,
+      1032,
+      803
+    ],
+    "category": "Text",
+    "text": "Tương tự, phép quay $Q_{(0, \\pi)}$ biến điểm A thành điểm C, phép quay $Q_{(0, \\frac{3\\pi}{2})}$ biến điểm A thành điểm D."
+  },
+  {
+    "bbox": [
+      1164,
+      328,
+      1419,
+      547
+    ],
+    "category": "Picture",
+    "text": ""
+  },
+  {
+    "bbox": [
+      1231,
+      575,
+      1351,
+      605
+    ],
+    "category": "Caption",
+    "text": "Hình 1.21"
+  },
+  {
+    "bbox": [
+      105,
+      858,
+      869,
+      903
+    ],
+    "category": "Text",
+    "text": "Lernh 1.22. Trong Hình 1.22, tam giác ABC đều."
+  },
+  {
+    "bbox": [
+      148,
+      926,
+      907,
+      984
+    ],
+    "category": "Text",
+    "text": "Hãy chỉ ra ảnh của điểm B qua phép quay $Q_{(A, 60^\\circ)}$."
+  },
+  {
+    "bbox": [
+      148,
+      996,
+      802,
+      1054
+    ],
+    "category": "Text",
+    "text": "Gọi D là ảnh của C qua phép quay $Q_{(A, 60^\\circ)}$."
+  },
+  {
+    "bbox": [
+      148,
+      1060,
+      968,
+      1107
+    ],
+    "category": "Text",
+    "text": "Hỏi B và D có mối quan hệ gì đối với đường thẳng AC?"
+  },
+  {
+    "bbox": [
+      1154,
+      808,
+      1419,
+      1060
+    ],
+    "category": "Picture",
+    "text": ""
+  },
+  {
+    "bbox": [
+      1231,
+      1074,
+      1351,
+      1104
+    ],
+    "category": "Caption",
+    "text": "Hình 1.22"
+  },
+  {
+    "bbox": [
+      148,
+      1171,
+      686,
+      1222
+    ],
+    "category": "Section-header",
+    "text": "2. TÍNH CHẤT CỦA PHÉP QUAY"
+  },
+  {
+    "bbox": [
+      105,
+      1242,
+      1032,
+      1371
+    ],
+    "category": "Text",
+    "text": "HĐ 2. Khi mặt bàn ăn quay, mặc dù các đĩa thức ăn trên bàn đều dịch chuyển tới vị trí mới nhưng khoảng cách giữa hai đĩa thức ăn có bị thay đổi hay không?"
+  },
+  {
+    "bbox": [
+      170,
+      1414,
+      974,
+      1458
+    ],
+    "category": "Text",
+    "text": "Phép quay bảo toàn khoảng cách giữa hai điểm bất kí."
+  },
+  {
+    "bbox": [
+      148,
+      1506,
+      639,
+      1547
+    ],
+    "category": "Text",
+    "text": "Từ tính chất trên, ta có thể rút ra:"
+  },
+  {
+    "bbox": [
+      1112,
+      1177,
+      1469,
+      1472
+    ],
+    "category": "Picture",
+    "text": ""
+  },
+  {
+    "bbox": [
+      1231,
+      1480,
+      1351,
+      1510
+    ],
+    "category": "Caption",
+    "text": "Hình 1.23"
+  },
+  {
+    "bbox": [
+      170,
+      1622,
+      534,
+      1666
+    ],
+    "category": "Text",
+    "text": "Phép đối xứng trục biến:"
+  },
+  {
+    "bbox": [
+      170,
+      1677,
+      795,
+      1721
+    ],
+    "category": "List-item",
+    "text": "- ạn thẳng thành đoạn thẳng bằng nó;"
+  },
+  {
+    "bbox": [
+      170,
+      1733,
+      712,
+      1777
+    ],
+    "category": "List-item",
+    "text": "- Tam giác thành tam giác bằng nó;"
+  },
+  {
+    "bbox": [
+      170,
+      1790,
+      1305,
+      1834
+    ],
+    "category": "List-item",
+    "text": "- Đường tròn thành đường tròn có cùng bán kính và có tâm là ảnh của tâm;"
+  },
+  {
+    "bbox": [
+      170,
+      1845,
+      1476,
+      1889
+    ],
+    "category": "List-item",
+    "text": "- Ba điểm thẳng hàng thành ba điểm thẳng hàng và không làm thay đổi thứ tự ba điểm đó;"
+  },
+  {
+    "bbox": [
+      170,
+      1902,
+      407,
+      1942
+    ],
+    "category": "List-item",
+    "text": "- Tia thành tia;"
+  },
+  {
+    "bbox": [
+      170,
+      1955,
+      569,
+      1999
+    ],
+    "category": "List-item",
+    "text": "- Góc thành góc bằng nó;"
+  },
+  {
+    "bbox": [
+      170,
+      2012,
+      712,
+      2056
+    ],
+    "category": "List-item",
+    "text": "- Đường thẳng thành đường thẳng."
+  },
+  {
+    "bbox": [
+      1512,
+      2205,
+      1549,
+      2239
+    ],
+    "category": "Page-footer",
+    "text": "17"
+  }
+]

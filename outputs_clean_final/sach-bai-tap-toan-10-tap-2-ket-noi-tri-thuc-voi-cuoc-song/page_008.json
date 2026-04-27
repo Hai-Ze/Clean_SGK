@@ -1,0 +1,109 @@
+[
+  {
+    "bbox": [
+      136,
+      176,
+      1455,
+      316
+    ],
+    "category": "List-item",
+    "text": "6.3. Cho bảng các giá trị tương ứng của hai đại lượng $x$ và $y$. Đại lượng $y$ có là hàm số của đại lượng $x$ không? Nếu có, hãy tìm tập xác định và tập giá trị của hàm số đó."
+  },
+  {
+    "bbox": [
+      182,
+      319,
+      1475,
+      445
+    ],
+    "category": "Table",
+    "text": "<table><tr><td>a)</td><td>x</td><td>-5</td><td>-3</td><td>-1</td><td>0</td><td>1</td><td>2</td><td>5</td><td>8</td><td>9</td></tr><tr><td></td><td>y</td><td>-6</td><td>-8</td><td>-4</td><td>1</td><td>3</td><td>2</td><td>3</td><td>12</td><td>15</td></tr></table>"
+  },
+  {
+    "bbox": [
+      182,
+      462,
+      1475,
+      588
+    ],
+    "category": "Table",
+    "text": "<table><tr><td>b)</td><td>x</td><td>-10</td><td>-8</td><td>-4</td><td>2</td><td>3</td><td>6</td><td>7</td><td>6</td><td>13</td></tr><tr><td></td><td>y</td><td>-16</td><td>-14</td><td>-2</td><td>4</td><td>5</td><td>20</td><td>18</td><td>24</td><td>25</td></tr></table>"
+  },
+  {
+    "bbox": [
+      136,
+      611,
+      1455,
+      704
+    ],
+    "category": "List-item",
+    "text": "6.4. Trong các hình: Hình 6.6, Hình 6.7, Hình 6.8, hình nào là đồ thị của hàm số? Nếu là đồ thị hàm số thì hãy nêu tập xác định và tập giá trị của hàm số đó."
+  },
+  {
+    "bbox": [
+      136,
+      725,
+      1450,
+      1398
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      342,
+      1408,
+      477,
+      1444
+    ],
+    "category": "Caption",
+    "text": "Hình 6.6"
+  },
+  {
+    "bbox": [
+      728,
+      725,
+      1450,
+      1631
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      1006,
+      1647,
+      1141,
+      1683
+    ],
+    "category": "Caption",
+    "text": "Hình 6.7"
+  },
+  {
+    "bbox": [
+      136,
+      1594,
+      925,
+      2042
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      440,
+      2052,
+      573,
+      2086
+    ],
+    "category": "Caption",
+    "text": "Hình 6.8"
+  },
+  {
+    "bbox": [
+      1432,
+      2159,
+      1455,
+      2191
+    ],
+    "category": "Page-footer",
+    "text": "7"
+  }
+]

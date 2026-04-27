@@ -1,0 +1,272 @@
+[
+  {
+    "bbox": [
+      177,
+      145,
+      1253,
+      290
+    ],
+    "category": "Text",
+    "text": "số tiền đặt cược, còn nếu chọn sai thì sẽ mất số tiền đặt cược. Người du khách đó lần đầu tiên đặt 20 000 đồng, mỗi lần sau tiền đặt cấp đối tiền đặt lần trước. Người đó thua 9 lần liên tiếp và thắng ở lần thứ 10. Hỏi du khách đó thắng hay thua bao nhiêu?"
+  },
+  {
+    "bbox": [
+      177,
+      287,
+      494,
+      326
+    ],
+    "category": "List-item",
+    "text": "A. Thắng 20 000 đồng."
+  },
+  {
+    "bbox": [
+      745,
+      287,
+      904,
+      320
+    ],
+    "category": "List-item",
+    "text": "B. Hoà vốn."
+  },
+  {
+    "bbox": [
+      177,
+      326,
+      478,
+      367
+    ],
+    "category": "List-item",
+    "text": "C. Thua 20 000 đồng."
+  },
+  {
+    "bbox": [
+      745,
+      326,
+      1041,
+      367
+    ],
+    "category": "List-item",
+    "text": "D. Thua 40 000 đồng."
+  },
+  {
+    "bbox": [
+      138,
+      383,
+      1253,
+      528
+    ],
+    "category": "List-item",
+    "text": "2.42. Ba số phân biệt có tổng là 217 có thể coi là các số hàng liên tiếp của một cấp số nhân, cũng có thể coi là số hàng thứ 2, thứ 9, thứ 44 của một cấp số cộng. Hỏi phải lấy bao nhiêu số hàng đầu của cấp số cộng này để tổng của chúng bằng 210?"
+  },
+  {
+    "bbox": [
+      177,
+      532,
+      261,
+      563
+    ],
+    "category": "List-item",
+    "text": "A. 40."
+  },
+  {
+    "bbox": [
+      422,
+      532,
+      504,
+      563
+    ],
+    "category": "List-item",
+    "text": "B. 30."
+  },
+  {
+    "bbox": [
+      745,
+      532,
+      826,
+      563
+    ],
+    "category": "List-item",
+    "text": "C. 20."
+  },
+  {
+    "bbox": [
+      1048,
+      532,
+      1130,
+      563
+    ],
+    "category": "List-item",
+    "text": "D. 10."
+  },
+  {
+    "bbox": [
+      138,
+      648,
+      318,
+      688
+    ],
+    "category": "Section-header",
+    "text": "## B. TỰ LUẬN"
+  },
+  {
+    "bbox": [
+      138,
+      708,
+      1253,
+      830
+    ],
+    "category": "List-item",
+    "text": "2.43. Trong các dãy số $(u_n)$ dưới đây, dãy số nào là cấp số cộng, dãy số nào là cấp số nhân? Nếu dãy số là cấp số cộng hoặc cấp số nhân, hãy xác định công sai hoặc công bội của nó."
+  },
+  {
+    "bbox": [
+      177,
+      835,
+      508,
+      876
+    ],
+    "category": "Formula",
+    "text": "a) $u_1 = 2, u_{n+1} = u_n + n$;"
+  },
+  {
+    "bbox": [
+      745,
+      835,
+      951,
+      876
+    ],
+    "category": "Formula",
+    "text": "b) $u_n = 6n + 3$;"
+  },
+  {
+    "bbox": [
+      177,
+      896,
+      486,
+      936
+    ],
+    "category": "Formula",
+    "text": "c) $u_1 = 1, u_{n+1} = n \\cdot u_n$;"
+  },
+  {
+    "bbox": [
+      745,
+      896,
+      932,
+      936
+    ],
+    "category": "Formula",
+    "text": "d) $u_n = 3 \\cdot 5^n$."
+  },
+  {
+    "bbox": [
+      138,
+      955,
+      465,
+      995
+    ],
+    "category": "List-item",
+    "text": "2.44. Chứng minh rằng:"
+  },
+  {
+    "bbox": [
+      177,
+      998,
+      1253,
+      1090
+    ],
+    "category": "List-item",
+    "text": "a) Nếu $a_1, a_2, a_3, \\dots$ và $b_1, b_2, b_3, \\dots$ là hai cấp số cộng thì $a_1 + b_1, a_2 + b_2, a_3 + b_3, \\dots$ cũng là cấp số cộng."
+  },
+  {
+    "bbox": [
+      177,
+      1103,
+      1246,
+      1193
+    ],
+    "category": "List-item",
+    "text": "b) Nếu $a_1, a_2, a_3, \\dots$ và $b_1, b_2, b_3, \\dots$ là hai cấp số nhân thì $a_1b_1, a_2b_2, a_3b_3, \\dots$ cũng là cấp số nhân."
+  },
+  {
+    "bbox": [
+      138,
+      1206,
+      1253,
+      1320
+    ],
+    "category": "List-item",
+    "text": "2.45. Một con chó con nặng 0,4 kg khi mới sinh và sau mỗi tuần tuổi khối lượng của nó tăng thêm 24%. Giả sử $u_n$ (kg) là khối lượng của con chó vào cuối tuần tuổi thứ $n$."
+  },
+  {
+    "bbox": [
+      177,
+      1327,
+      1219,
+      1369
+    ],
+    "category": "List-item",
+    "text": "a) Viết lần lượt các công thức tính $u_2, u_3$. Từ đó dự đoán công thức của $u_n$."
+  },
+  {
+    "bbox": [
+      177,
+      1381,
+      998,
+      1421
+    ],
+    "category": "List-item",
+    "text": "b) Con chó nặng bao nhiêu kilôgam khi được sáu tuần tuổi?"
+  },
+  {
+    "bbox": [
+      138,
+      1434,
+      1253,
+      1546
+    ],
+    "category": "List-item",
+    "text": "2.46. Bác Hưng quyết định tham gia một chương trình bơi lội để duy trì sức khoẻ. Bác bắt đầu bằng cách bơi 10 phút vào ngày đầu tiên, sau đó thêm 2 phút mỗi ngày sau đó."
+  },
+  {
+    "bbox": [
+      177,
+      1549,
+      1253,
+      1634
+    ],
+    "category": "List-item",
+    "text": "a) Tìm công thức truy hồi cho số phút $T_n$ mà bác ấy bơi vào ngày thứ $n$ của chương trình."
+  },
+  {
+    "bbox": [
+      177,
+      1637,
+      718,
+      1679
+    ],
+    "category": "List-item",
+    "text": "b) Tìm sáu số hàng đầu của dãy số $T_n$."
+  },
+  {
+    "bbox": [
+      177,
+      1691,
+      795,
+      1733
+    ],
+    "category": "List-item",
+    "text": "c) Tìm công thức tổng quát của dãy số $(T_n)$."
+  },
+  {
+    "bbox": [
+      138,
+      1803,
+      174,
+      1832
+    ],
+    "category": "Page-footer",
+    "text": "42"
+  }
+]

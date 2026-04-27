@@ -1,0 +1,121 @@
+[
+  {
+    "bbox": [
+      148,
+      128,
+      1007,
+      491
+    ],
+    "category": "Section-header",
+    "text": "## CHUYÊN ĐỀ 2 ### ỨNG DỤNG TOÁN HỌC ĐỂ GIẢI QUYẾT MỘT SỐ BÀI TOÁN TỐI ƯU"
+  },
+  {
+    "bbox": [
+      148,
+      743,
+      856,
+      1126
+    ],
+    "category": "Text",
+    "text": "Trong cuộc sống, chúng ta thường phải giải quyết các bài toán tối ưu, chẳng hạn bài toán tìm phương án sản xuất hoặc vận chuyển sao cho chi phí cần thiết là nhỏ nhất hoặc lợi nhuận thu được là lớn nhất. Chuyên đề này giới thiệu phương pháp hình học để giải những bài toán quy hoạch tuyến tính hai biến và phương pháp đạo hàm để giải một số bài toán tối ưu đơn giản thường gặp có thể đưa về việc tìm giá trị lớn nhất hoặc nhỏ nhất của hàm số một biến số."
+  },
+  {
+    "bbox": [
+      876,
+      650,
+      1491,
+      1112
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      148,
+      1244,
+      1346,
+      1433
+    ],
+    "category": "Section-header",
+    "text": "##�Bài 3 VẬN DỤNG HỆ BẤT PHƯƠNG TRÌNH BẬC NHẤT HAI ẢN ĐỂ GIẢI QUYẾT MỘT SỐ BÀI TOÁN QUY HOẠCH TUYẾN TÍNH"
+  },
+  {
+    "bbox": [
+      227,
+      1557,
+      442,
+      1607
+    ],
+    "category": "Section-header",
+    "text": "### THUẬT NGỮ"
+  },
+  {
+    "bbox": [
+      185,
+      1618,
+      622,
+      1658
+    ],
+    "category": "List-item",
+    "text": "- Bass toán quy hoạch tuyến tính"
+  },
+  {
+    "bbox": [
+      185,
+      1672,
+      617,
+      1710
+    ],
+    "category": "List-item",
+    "text": "- Hàm mục tiêu, các ràng buộc"
+  },
+  {
+    "bbox": [
+      185,
+      1722,
+      756,
+      1828
+    ],
+    "category": "List-item",
+    "text": "- Phương án chấp nhận được, điểm cực biên, phương án cực biên và phương án tối ưu"
+  },
+  {
+    "bbox": [
+      833,
+      1552,
+      1195,
+      1604
+    ],
+    "category": "Section-header",
+    "text": "### KIỂN THỨC, KĨ NĂNG"
+  },
+  {
+    "bbox": [
+      791,
+      1618,
+      1452,
+      1728
+    ],
+    "category": "List-item",
+    "text": "- Vận dụng các kiến thức về hệ bất phương trình bậc nhất hai ẩn để giải quyết một số bài toán quy hoạch tuyến tính."
+  },
+  {
+    "bbox": [
+      148,
+      1910,
+      1499,
+      2125
+    ],
+    "category": "Text",
+    "text": "Một xí nghiệp sản xuất hai loại sản phẩm I và II. Mỗi kilôgam sản phẩm loại I cần 2 kg nguyên liệu và 30 giờ làm, lại mức lợi nhuận 40 nghìn đồng. Mỗi kilôgam sản phẩm loại II cần 4 kg nguyên liệu và 15 giờ làm, lại mức lợi nhuận là 30 nghìn đồng. Xí nghiệp có 200 kg nguyên liệu và tối đa 1 200 giờ làm việc. Hãy đặt kế hoạch sản xuất để xí nghiệp có mức lợi nhuận cao nhất."
+  },
+  {
+    "bbox": [
+      1508,
+      2208,
+      1549,
+      2241
+    ],
+    "category": "Page-footer",
+    "text": "23"
+  }
+]

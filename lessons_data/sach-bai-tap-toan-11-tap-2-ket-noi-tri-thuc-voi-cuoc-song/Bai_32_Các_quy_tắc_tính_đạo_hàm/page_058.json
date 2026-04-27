@@ -1,0 +1,172 @@
+[
+  {
+    "bbox": [
+      155,
+      148,
+      731,
+      241
+    ],
+    "category": "Formula",
+    "text": "$$ \\text{Ta có: } -\\frac{8}{x_0^2} = -2 \\Leftrightarrow x_0^2 = 4 \\Leftrightarrow \\begin{cases} x_0 = 2 \\\\ x_0 = -2 \\end{cases} $$"
+  },
+  {
+    "bbox": [
+      155,
+      262,
+      1223,
+      352
+    ],
+    "category": "Text",
+    "text": "Với $x_0 = 2$, phương trình tiếp tuyến là: $y - 4 = -2(x - 2)$, hay $y = -2x + 8$ (loại, do tiếp tuyến trùng với đường thẳng đã cho)."
+  },
+  {
+    "bbox": [
+      155,
+      361,
+      707,
+      403
+    ],
+    "category": "Text",
+    "text": "Với $x_0 = -2$, phương trình tiếp tuyến là:"
+  },
+  {
+    "bbox": [
+      382,
+      427,
+      965,
+      472
+    ],
+    "category": "Formula",
+    "text": "$$ y - (-4) = -2(x - (-2)), \\text{ hay } y = -2x - 8. $$"
+  },
+  {
+    "bbox": [
+      155,
+      489,
+      682,
+      531
+    ],
+    "category": "Text",
+    "text": "Vậy $y = -2x - 8$ là tiếp tuyến cần tìm."
+  },
+  {
+    "bbox": [
+      155,
+      545,
+      1230,
+      697
+    ],
+    "category": "Text",
+    "text": "Chú ý. Đối với bài toán viết phương trình tiếp tuyến của đồ thị hàm số song song với đường thẳng cho trước, ta cần kiểm tra lại kết quả và loại trường hợp hai đường thẳng trùng nhau do điều kiện hệ số góc bằng nhau chỉ là điều kiện cần."
+  },
+  {
+    "bbox": [
+      117,
+      739,
+      290,
+      780
+    ],
+    "category": "Section-header",
+    "text": "## C - Bioset"
+  },
+  {
+    "bbox": [
+      117,
+      811,
+      1230,
+      901
+    ],
+    "category": "List-item",
+    "text": "9.1. Tính (bằng định nghĩa) đạo hàm của hàm số $y = 2x^2 + 3x - 1$ tại điểm $x_0 = 1$."
+  },
+  {
+    "bbox": [
+      117,
+      937,
+      865,
+      986
+    ],
+    "category": "List-item",
+    "text": "9.2. Cho hàm số $f(x) = x(2x - 1)^2$. Tính $f'(0)$ và $f'(1)$."
+  },
+  {
+    "bbox": [
+      117,
+      1018,
+      877,
+      1116
+    ],
+    "category": "List-item",
+    "text": "9.3. Cho hàm số $f(x) = \\begin{cases} (x-1)^2 & \\text{nếu } x \\ge 0 \\\\ 1-2x & \\text{nếu } x < 0 \\end{cases}$. Tính $f'(0)$."
+  },
+  {
+    "bbox": [
+      117,
+      1143,
+      542,
+      1181
+    ],
+    "category": "List-item",
+    "text": "9.4. Tính đạo hàm của hàm số:"
+  },
+  {
+    "bbox": [
+      155,
+      1200,
+      761,
+      1243
+    ],
+    "category": "List-item",
+    "text": "a) $y = ax^2$ (a là hằng số) tại điểm $x_0$ bất kì."
+  },
+  {
+    "bbox": [
+      155,
+      1267,
+      695,
+      1342
+    ],
+    "category": "List-item",
+    "text": "b) $y = \\frac{1}{x-1}$ tại điểm $x_0$ bất kì, $x_0 \\neq 1$."
+  },
+  {
+    "bbox": [
+      117,
+      1375,
+      1230,
+      1463
+    ],
+    "category": "List-item",
+    "text": "9.5. Tìm toạ độ điểm $M$ trên đồ thị hàm số $y = x^3 + 1$, biết hệ số góc của tiếp tuyến của đồ thị hàm số tại $M$ bằng 3."
+  },
+  {
+    "bbox": [
+      117,
+      1490,
+      1230,
+      1579
+    ],
+    "category": "List-item",
+    "text": "9.6. Viết phương trình tiếp tuyến của đồ thị hàm số $y = -3x^2$, biết tiếp tuyến đó song song với đường thẳng có phương trình $y = 6x + 5$."
+  },
+  {
+    "bbox": [
+      117,
+      1605,
+      1230,
+      1736
+    ],
+    "category": "List-item",
+    "text": "9.7. Vị trí của một vật chuyển động thẳng được cho bởi phương trình $s = t^3 - 4t^2 + 4t$, trong đó $t$ tính bằng giây và $s$ tính bằng mét. Tính vận tốc của vật tại các thời điểm $t = 3$ giây và $t = 5$ giây."
+  },
+  {
+    "bbox": [
+      1195,
+      1803,
+      1230,
+      1831
+    ],
+    "category": "Page-footer",
+    "text": "57"
+  }
+]

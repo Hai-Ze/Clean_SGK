@@ -1,0 +1,362 @@
+[
+  {
+    "bbox": [
+      115,
+      151,
+      788,
+      196
+    ],
+    "category": "List-item",
+    "text": "9.37. Cho $f(x) = (x^2 - x)e^{-x}$. Giá trị của $f''(0)$ là"
+  },
+  {
+    "bbox": [
+      153,
+      215,
+      221,
+      247
+    ],
+    "category": "List-item",
+    "text": "A. 4."
+  },
+  {
+    "bbox": [
+      418,
+      215,
+      499,
+      247
+    ],
+    "category": "List-item",
+    "text": "B. -4."
+  },
+  {
+    "bbox": [
+      721,
+      215,
+      788,
+      247
+    ],
+    "category": "List-item",
+    "text": "C. 0."
+  },
+  {
+    "bbox": [
+      1023,
+      215,
+      1105,
+      247
+    ],
+    "category": "List-item",
+    "text": "D. -1."
+  },
+  {
+    "bbox": [
+      115,
+      282,
+      818,
+      324
+    ],
+    "category": "List-item",
+    "text": "9.38. Cho hàm số $y = e^x \\cos x$. Đẳng thức đúng là"
+  },
+  {
+    "bbox": [
+      153,
+      345,
+      447,
+      383
+    ],
+    "category": "List-item",
+    "text": "A. $y'' - 2y' - 2y = 0$."
+  },
+  {
+    "bbox": [
+      721,
+      345,
+      1011,
+      383
+    ],
+    "category": "List-item",
+    "text": "B. $y'' - 2y' + 2y = 0$."
+  },
+  {
+    "bbox": [
+      153,
+      403,
+      447,
+      441
+    ],
+    "category": "List-item",
+    "text": "C. $y'' + 2y' - 2y = 0$."
+  },
+  {
+    "bbox": [
+      721,
+      403,
+      1015,
+      441
+    ],
+    "category": "List-item",
+    "text": "D. $y'' + 2y' + 2y = 0$."
+  },
+  {
+    "bbox": [
+      115,
+      468,
+      1228,
+      595
+    ],
+    "category": "List-item",
+    "text": "9.39. Độ cao (tính bằng mét) của một vật rơi tự do sau $t$ giây là $h(t) = 400 - 4,9t^2$. Giá trị tuyệt đối của vận tốc của vật khi nó chạm đất (làm tròn kết quả đến chữ số thập phân thứ nhất) là"
+  },
+  {
+    "bbox": [
+      153,
+      607,
+      321,
+      641
+    ],
+    "category": "List-item",
+    "text": "A. 88,5 m/s."
+  },
+  {
+    "bbox": [
+      418,
+      607,
+      582,
+      641
+    ],
+    "category": "List-item",
+    "text": "B. 86,7 m/s."
+  },
+  {
+    "bbox": [
+      721,
+      607,
+      886,
+      641
+    ],
+    "category": "List-item",
+    "text": "C. 89,4 m/s."
+  },
+  {
+    "bbox": [
+      1023,
+      607,
+      1162,
+      641
+    ],
+    "category": "List-item",
+    "text": "D. 90 m/s."
+  },
+  {
+    "bbox": [
+      115,
+      671,
+      1228,
+      838
+    ],
+    "category": "List-item",
+    "text": "9.40. Chuyển động của một vật có phương trình $s = 5 + \\sin\\left(0,8\\pi t + \\frac{\\pi}{6}\\right)$, ở đó $s$ tính bằng centimét và thời gian $t$ tính bằng giây. tại các thời điểm vận tốc bằng 0, giá trị tuyệt đối của gia tốc của vật gần với giá trị nào sau đây nhất?"
+  },
+  {
+    "bbox": [
+      153,
+      844,
+      333,
+      885
+    ],
+    "category": "List-item",
+    "text": "A. 4,5 cm/s²."
+  },
+  {
+    "bbox": [
+      721,
+      844,
+      896,
+      885
+    ],
+    "category": "List-item",
+    "text": "B. 5,5 cm/s²."
+  },
+  {
+    "bbox": [
+      153,
+      895,
+      333,
+      937
+    ],
+    "category": "List-item",
+    "text": "C. 6,3 cm/s²."
+  },
+  {
+    "bbox": [
+      721,
+      895,
+      896,
+      937
+    ],
+    "category": "List-item",
+    "text": "D. 7,1 cm/s²."
+  },
+  {
+    "bbox": [
+      115,
+      962,
+      1228,
+      1095
+    ],
+    "category": "List-item",
+    "text": "9.41. Vị trí của một vật chuyển động (tính bằng mét) sau $t$ giây được xác định bởi $s = t^4 - 4t^3 - 20t^2 + 20t, t > 0$. Gia tốc của vật tại thời điểm mà vận tốc $v = 20$ m/s là"
+  },
+  {
+    "bbox": [
+      153,
+      1108,
+      325,
+      1151
+    ],
+    "category": "List-item",
+    "text": "A. 140 m/s²."
+  },
+  {
+    "bbox": [
+      418,
+      1108,
+      586,
+      1151
+    ],
+    "category": "List-item",
+    "text": "B. 120 m/s²."
+  },
+  {
+    "bbox": [
+      721,
+      1108,
+      892,
+      1151
+    ],
+    "category": "List-item",
+    "text": "C. 130 m/s²."
+  },
+  {
+    "bbox": [
+      1023,
+      1108,
+      1192,
+      1151
+    ],
+    "category": "List-item",
+    "text": "D. 100 m/s²."
+  },
+  {
+    "bbox": [
+      115,
+      1197,
+      297,
+      1238
+    ],
+    "category": "Section-header",
+    "text": "B - Tự luận"
+  },
+  {
+    "bbox": [
+      115,
+      1259,
+      616,
+      1298
+    ],
+    "category": "List-item",
+    "text": "9.42. Tính đạo hàm các hàm số sau:"
+  },
+  {
+    "bbox": [
+      153,
+      1308,
+      499,
+      1395
+    ],
+    "category": "Formula",
+    "text": "$$\n\\text{a) } y = \\left( x^2 - \\frac{2}{x} + 4\\sqrt{x} \\right)^3;\n$$"
+  },
+  {
+    "bbox": [
+      721,
+      1334,
+      1065,
+      1375
+    ],
+    "category": "Formula",
+    "text": "$$\n\\text{b) } y = 2^x + \\log_3 (1 - 2x);\n$$"
+  },
+  {
+    "bbox": [
+      153,
+      1408,
+      353,
+      1487
+    ],
+    "category": "Formula",
+    "text": "$$\n\\text{c) } y = \\frac{1 - 2x}{x^2 + 1};\n$$"
+  },
+  {
+    "bbox": [
+      721,
+      1424,
+      1051,
+      1465
+    ],
+    "category": "Formula",
+    "text": "$$\n\\text{d) } y = \\sin 2x + \\cos^2 3x.\n$$"
+  },
+  {
+    "bbox": [
+      115,
+      1515,
+      651,
+      1570
+    ],
+    "category": "List-item",
+    "text": "9.43. Cho hàm số $f(x) = x + \\sqrt{4 - x^2}$."
+  },
+  {
+    "bbox": [
+      153,
+      1585,
+      698,
+      1625
+    ],
+    "category": "List-item",
+    "text": "a) Tìm tập xác định của hàm số đã cho."
+  },
+  {
+    "bbox": [
+      153,
+      1638,
+      872,
+      1678
+    ],
+    "category": "List-item",
+    "text": "b) Tính đạo hàm $f'(x)$ và tìm tập xác định của $f'(x)$."
+  },
+  {
+    "bbox": [
+      153,
+      1697,
+      527,
+      1736
+    ],
+    "category": "List-item",
+    "text": "c) Tìm $x$ sao cho $f'(x) = 0$."
+  },
+  {
+    "bbox": [
+      1195,
+      1802,
+      1228,
+      1831
+    ],
+    "category": "Page-footer",
+    "text": "65"
+  }
+]

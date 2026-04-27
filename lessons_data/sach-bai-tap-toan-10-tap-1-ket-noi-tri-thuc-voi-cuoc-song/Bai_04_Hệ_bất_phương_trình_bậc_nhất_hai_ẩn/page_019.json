@@ -1,0 +1,142 @@
+[
+  {
+    "bbox": [
+      167,
+      176,
+      1508,
+      274
+    ],
+    "category": "Text",
+    "text": "Do đó, miền nghiệm của bất phương trình là half mặt phẳng bờ $d$ không chứa gốc toạ độ (miền không bị gạch)."
+  },
+  {
+    "bbox": [
+      401,
+      276,
+      1275,
+      770
+    ],
+    "category": "Picture",
+    "text": ""
+  },
+  {
+    "bbox": [
+      773,
+      788,
+      907,
+      823
+    ],
+    "category": "Caption",
+    "text": "Hình 2.2"
+  },
+  {
+    "bbox": [
+      167,
+      844,
+      1508,
+      995
+    ],
+    "category": "Text",
+    "text": "Vậy nếu anh An bán được số máy giặt là $x$ ($x \\in \\mathbb{N}$) và số tử lạnh là $y$ ($y \\in \\mathbb{N}$) sao cho điểm $(x; y)$ nằm trong half mặt phẳng bờ $d$ không chứa gốc toạ độ thì anh An nhận được từ 10 triệu đồng trở lên tiền hoa red."
+  },
+  {
+    "bbox": [
+      167,
+      1031,
+      377,
+      1081
+    ],
+    "category": "Section-header",
+    "text": "C -Board"
+  },
+  {
+    "bbox": [
+      167,
+      1095,
+      1068,
+      1144
+    ],
+    "category": "Text",
+    "text": "2.1. Cho bất phương trình bậc nhất hai ẩn $-3x + y < 4$."
+  },
+  {
+    "bbox": [
+      167,
+      1148,
+      1456,
+      1198
+    ],
+    "category": "Text",
+    "text": "a) Biểu diễn miền nghiệm của bất phương trình đã cho trên mặt phẳng toạ độ."
+  },
+  {
+    "bbox": [
+      167,
+      1206,
+      1508,
+      1305
+    ],
+    "category": "Text",
+    "text": "b) Từ đó suy ra miền nghiệm của bất phương trình $-3x + y \\le 4$ và miền nghiệm của bất phương trình $-3x + y \\ge 4$."
+  },
+  {
+    "bbox": [
+      167,
+      1316,
+      1029,
+      1365
+    ],
+    "category": "Text",
+    "text": "2.2. Cho bất phương trình $2x + 3y + 3 \\le 5x + 2y + 3$."
+  },
+  {
+    "bbox": [
+      215,
+      1370,
+      1508,
+      1510
+    ],
+    "category": "Text",
+    "text": "Bằng cách chuyển vế, hãy đưa bất phương trình trên về dạng tổng quát của bất phương trình bậc nhất hai ẩn. Biểu diễn miền nghiệm của bất phương trình bậc nhất hai ẩn đó trên mặt phẳng toạ độ."
+  },
+  {
+    "bbox": [
+      167,
+      1518,
+      1508,
+      1613
+    ],
+    "category": "Text",
+    "text": "2.3. Xác định một bất phương trình bậc nhất hai ẩn nhận half mặt phẳng bờ là đường thẳng $d$ (miền không bị gạch) làm miền nghiệm (H.2.3)."
+  },
+  {
+    "bbox": [
+      463,
+      1615,
+      1211,
+      2077
+    ],
+    "category": "Picture",
+    "text": ""
+  },
+  {
+    "bbox": [
+      773,
+      2093,
+      907,
+      2127
+    ],
+    "category": "Caption",
+    "text": "Hình 2.3"
+  },
+  {
+    "bbox": [
+      167,
+      2197,
+      210,
+      2231
+    ],
+    "category": "Page-footer",
+    "text": "18"
+  }
+]

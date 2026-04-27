@@ -1,0 +1,238 @@
+[
+  {
+    "bbox": [
+      106,
+      157,
+      146,
+      201
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      148,
+      157,
+      1033,
+      244
+    ],
+    "category": "Text",
+    "text": "Vận dụng 2. Quan sát Hình 1.30, những phát biểu nào trong các phát biểu sau là đúng?"
+  },
+  {
+    "bbox": [
+      148,
+      257,
+      975,
+      303
+    ],
+    "category": "List-item",
+    "text": "a) Hình vẽ nhận điểm O (được tô đỏ) làm tâm đối xứng."
+  },
+  {
+    "bbox": [
+      148,
+      316,
+      1033,
+      492
+    ],
+    "category": "List-item",
+    "text": "b) Một đường thẳng bất kì đi qua điểm O sẽ chia hình vẽ thành hai half $A$ và $B$ giống nhau. Nếu thực hiện phép quay tâm O, góc quay $180^\\circ$ thì half $A$ biến thành half $B$, tức là, $B$ là ảnh của $A$ qua một phép đối xứng tâm O."
+  },
+  {
+    "bbox": [
+      148,
+      505,
+      904,
+      552
+    ],
+    "category": "List-item",
+    "text": "c) Có thể chia hình vẽ thành bốn phần giống nhau."
+  },
+  {
+    "bbox": [
+      1120,
+      164,
+      1461,
+      494
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      1232,
+      516,
+      1355,
+      545
+    ],
+    "category": "Caption",
+    "text": "Hình 1.30"
+  },
+  {
+    "bbox": [
+      153,
+      634,
+      298,
+      684
+    ],
+    "category": "Section-header",
+    "text": "BÀI TẬP"
+  },
+  {
+    "bbox": [
+      153,
+      701,
+      1036,
+      828
+    ],
+    "category": "List-item",
+    "text": "1.11. Trong Hình 1.31, BAM và CAN là các tam giác vuông cân tại A. Hãy chỉ ra một phép quay biến tam giác ABC thành tam giác AMN."
+  },
+  {
+    "bbox": [
+      1156,
+      657,
+      1407,
+      982
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      1232,
+      1001,
+      1352,
+      1030
+    ],
+    "category": "Caption",
+    "text": "Hình 1.31"
+  },
+  {
+    "bbox": [
+      153,
+      1056,
+      1505,
+      1143
+    ],
+    "category": "List-item",
+    "text": "1.12. Cho hình vuông $ABCD$ có tâm O. Trên đường tròn ngoại tiếp hình vuông, theo chiều dương (ngược chiều kim đồng hồ), thứ tự các đỉnh hình vuông là A, B, C, D."
+  },
+  {
+    "bbox": [
+      234,
+      1149,
+      1287,
+      1222
+    ],
+    "category": "List-item",
+    "text": "a) Tìm ảnh của các điểm A, B, C, D qua phép quay tâm O góc quay $\\frac{\\pi}{2}$."
+  },
+  {
+    "bbox": [
+      234,
+      1219,
+      1505,
+      1304
+    ],
+    "category": "List-item",
+    "text": "b) Mối phép quay $Q_{(0, 0)}$, $Q_{(0, \\frac{\\pi}{2})}$, $Q_{(0, \\pi)}$, $Q_{(0, \\frac{3\\pi}{2})}$ biến hình vuông $ABCD$ thành hình nào?"
+  },
+  {
+    "bbox": [
+      153,
+      1313,
+      795,
+      1352
+    ],
+    "category": "List-item",
+    "text": "1.13. Cho hình bình hành $ABCD$ với tâm O."
+  },
+  {
+    "bbox": [
+      234,
+      1371,
+      1110,
+      1416
+    ],
+    "category": "List-item",
+    "text": "a) Tìm ảnh của đường thẳng AB qua phép đối xứng tâm O."
+  },
+  {
+    "bbox": [
+      234,
+      1431,
+      1070,
+      1476
+    ],
+    "category": "List-item",
+    "text": "b) Tìm ảnh của tam giác $ABC$ qua phép đối xứng tâm O."
+  },
+  {
+    "bbox": [
+      153,
+      1489,
+      1225,
+      1537
+    ],
+    "category": "List-item",
+    "text": "1.14. Trong mặt phẳng toạ độ $Oxy$, cho đường tròn $(C): (x - 2)^2 + y^2 = 1$."
+  },
+  {
+    "bbox": [
+      234,
+      1552,
+      1308,
+      1637
+    ],
+    "category": "List-item",
+    "text": "a) Tìm toạ độ tâm đường tròn $(C')$ là ảnh của đường tròn $(C)$ qua $Q_{(0, \\frac{\\pi}{2})}$."
+  },
+  {
+    "bbox": [
+      234,
+      1602,
+      606,
+      1647
+    ],
+    "category": "List-item",
+    "text": "b) Viết phương trình $(C')$."
+  },
+  {
+    "bbox": [
+      153,
+      1681,
+      1490,
+      1727
+    ],
+    "category": "List-item",
+    "text": "1.15. Bằng quan sát Hình 1.32, hãy chỉ ra một cách cắt hình đó thành ba phần giống nhau."
+  },
+  {
+    "bbox": [
+      646,
+      1750,
+      986,
+      2097
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      756,
+      2114,
+      879,
+      2143
+    ],
+    "category": "Caption",
+    "text": "Hình 1.32"
+  },
+  {
+    "bbox": [
+      93,
+      2206,
+      135,
+      2240
+    ],
+    "category": "Page-footer",
+    "text": "20"
+  }
+]

@@ -1,0 +1,162 @@
+[
+  {
+    "bbox": [
+      137,
+      181,
+      246,
+      223
+    ],
+    "category": "Section-header",
+    "text": "## Lưu ý"
+  },
+  {
+    "bbox": [
+      137,
+      235,
+      1451,
+      335
+    ],
+    "category": "List-item",
+    "text": "* Khi xét vị trí tương đối của hai đường thẳng, ta có thể chuyển về tìm số điểm chung của hai đường thẳng."
+  },
+  {
+    "bbox": [
+      137,
+      351,
+      1454,
+      451
+    ],
+    "category": "List-item",
+    "text": "* Một trong những sự lúng túng của nhiều em khi làm dạng bài này là ta cố hold chuyển tất cả các phương trình của các đường thẳng về dạng tổng quát."
+  },
+  {
+    "bbox": [
+      137,
+      466,
+      1454,
+      714
+    ],
+    "category": "List-item",
+    "text": "* Khi hai đường thẳng có các vecto pháp tuyến (các vecto chỉ phương tương ứng) cùng phương, nhiều em hay nhầm lấn khi kết luận ngay rằng hai đường thẳng song song mà không kiểm tra xem hai đường thẳng đó có trùng nhau hay không. Trong tình huống này, để biết chính xác vị trí giữa hai đường thẳng ta cần xét thêm điểm chung của hai đường thẳng."
+  },
+  {
+    "bbox": [
+      137,
+      740,
+      935,
+      789
+    ],
+    "category": "Text",
+    "text": "Ví dụ 2. Tính góc giữa các catch đường thẳng sau."
+  },
+  {
+    "bbox": [
+      183,
+      805,
+      872,
+      863
+    ],
+    "category": "Formula",
+    "text": "$$ \\text{a) } d: \\sqrt{3}x - y + 2 = 0 \\text{ và } k: x - \\sqrt{3}y - 2 = 0. $$"
+  },
+  {
+    "bbox": [
+      183,
+      889,
+      739,
+      996
+    ],
+    "category": "Formula",
+    "text": "$$ \\text{b) a: } \\begin{cases} x = 2 + t \\\\ y = 1 - 2t \\end{cases} \\text{ và b: } \\begin{cases} x = 1 + t' \\\\ y = 5 + 3t' \\end{cases}. $$"
+  },
+  {
+    "bbox": [
+      183,
+      1022,
+      802,
+      1130
+    ],
+    "category": "Formula",
+    "text": "$$ \\text{c) p: } \\begin{cases} x = 3 - 5t \\\\ y = 2 + 4t \\end{cases} \\text{ và q: } 5x - 4y + 3 = 0. $$"
+  },
+  {
+    "bbox": [
+      137,
+      1162,
+      213,
+      1199
+    ],
+    "category": "Section-header",
+    "text": "##"
+  },
+  {
+    "bbox": [
+      183,
+      1221,
+      1454,
+      1404
+    ],
+    "category": "Text",
+    "text": "a) Gọi $\\varphi$ là góc giữa hai đường thẳng $d$ và $k$. Từ giả thiết ta có $\\vec{n}_d = (\\sqrt{3}; -1)$, $\\vec{n}_k = (1; -\\sqrt{3})$. Do đó theo công thức tính góc của hai đường thẳng ta có"
+  },
+  {
+    "bbox": [
+      384,
+      1428,
+      1249,
+      1572
+    ],
+    "category": "Formula",
+    "text": "$$ \\cos \\varphi = |\\cos(\\vec{n}_d, \\vec{n}_k)| = \\frac{|\\vec{n}_d \\cdot \\vec{n}_k|}{|\\vec{n}_d| \\cdot |\\vec{n}_k|} = \\frac{|2\\sqrt{3}|}{2 \\cdot 2} = \\frac{\\sqrt{3}}{2} \\Rightarrow \\varphi = 30^{\\circ}. $$"
+  },
+  {
+    "bbox": [
+      183,
+      1598,
+      855,
+      1647
+    ],
+    "category": "Text",
+    "text": "Vậy góc giữa hai đường thẳng là $\\varphi = 30^{\\circ}$."
+  },
+  {
+    "bbox": [
+      183,
+      1675,
+      1445,
+      1799
+    ],
+    "category": "Text",
+    "text": "b) Gọi $\\alpha$ là góc giữa hai đường thẳng $a$ và $b$. Từ giả thiết ta có $\\vec{u}_a = (1; -2)$, $\\vec{u}_b = (1; 3)$. Do đó theo công thức tính góc của hai đường thẳng ta có"
+  },
+  {
+    "bbox": [
+      357,
+      1831,
+      1277,
+      1971
+    ],
+    "category": "Formula",
+    "text": "$$ \\cos \\alpha = |\\cos(\\vec{u}_a, \\vec{u}_b)| = \\frac{|\\vec{u}_a \\cdot \\vec{u}_b|}{|\\vec{u}_a| \\cdot |\\vec{u}_b|} = \\frac{|-5|}{\\sqrt{5} \\cdot \\sqrt{10}} = \\frac{\\sqrt{2}}{2} \\Rightarrow \\alpha = 45^{\\circ}. $$"
+  },
+  {
+    "bbox": [
+      183,
+      1997,
+      966,
+      2046
+    ],
+    "category": "Text",
+    "text": "Vậy góc giữa hai đường thẳng $a$ và $b$ là $\\alpha = 45^{\\circ}$."
+  },
+  {
+    "bbox": [
+      1413,
+      2159,
+      1454,
+      2192
+    ],
+    "category": "Page-footer",
+    "text": "35"
+  }
+]

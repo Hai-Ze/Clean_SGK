@@ -1,0 +1,172 @@
+[
+  {
+    "bbox": [
+      113,
+      138,
+      331,
+      191
+    ],
+    "category": "Section-header",
+    "text": "## C. Bioscience"
+  },
+  {
+    "bbox": [
+      113,
+      218,
+      1535,
+      326
+    ],
+    "category": "List-item",
+    "text": "3.1. Cho mẫu số liệu ghép nhóm sau về chiều cao (tính từ mặt bầu cây) của 20 cây cam giống:"
+  },
+  {
+    "bbox": [
+      162,
+      345,
+      1532,
+      491
+    ],
+    "category": "Table",
+    "text": "<table><tr><td>Chiều cao (cm)</td><td>[40; 50)</td><td>[50; 60)</td><td>[60; 70)</td><td>[70; 80)</td></tr><tr><td>Số cây</td><td>3</td><td>8</td><td>7</td><td>2</td></tr></table>"
+  },
+  {
+    "bbox": [
+      164,
+      518,
+      1239,
+      572
+    ],
+    "category": "Text",
+    "text": "a) Tìm khoảng biến thiên $R_n$ cho mẫu số liệu ghép nhóm trên."
+  },
+  {
+    "bbox": [
+      164,
+      578,
+      1530,
+      795
+    ],
+    "category": "Text",
+    "text": "b) Biết rằng trong 20 cây cam giống trên, cây cao nhất là 72 cm và cây thấp nhất là 46 cm. Tìm khoảng biến thiên $R_g$ cho mẫu số liệu gốc. Để đo độ phân tán của mẫu số liệu về chiều cao 20 cây cam giống ta dùng $R_n$ hay $R_g$ sẽ chính xác hơn?"
+  },
+  {
+    "bbox": [
+      113,
+      822,
+      1527,
+      924
+    ],
+    "category": "List-item",
+    "text": "3.2. Một trang trại thử nghiệm nuôi một giống cá mới. Sau 6 tháng người ta thu hoạch cho kết quả như sau:"
+  },
+  {
+    "bbox": [
+      166,
+      933,
+      1524,
+      1083
+    ],
+    "category": "Table",
+    "text": "<table><tr><td>Cân nặng (kg)</td><td>[1; 1,5)</td><td>[1,5; 2)</td><td>[2; 2,5)</td><td>[2,5; 3)</td><td>[3; 3,5)</td></tr><tr><td>Số con</td><td>10</td><td>40</td><td>80</td><td>50</td><td>20</td></tr></table>"
+  },
+  {
+    "bbox": [
+      166,
+      1107,
+      1155,
+      1161
+    ],
+    "category": "Text",
+    "text": "a) Tìm khoảng tức phân vị $\\Delta_Q$ của mẫu số liệu ghép nhóm."
+  },
+  {
+    "bbox": [
+      166,
+      1169,
+      1523,
+      1271
+    ],
+    "category": "Text",
+    "text": "b) Khoảng tức phân vị của mẫu số liệu gốc có phụ thuộc vào cân nặng của 10 con cá có khối lượng nhỏ nhất không? Vì sao?"
+  },
+  {
+    "bbox": [
+      113,
+      1291,
+      1520,
+      1345
+    ],
+    "category": "List-item",
+    "text": "3.3. Kết quả thi thử của các thí sinh tại một trung tâm tiếng Anh được cho như sau:"
+  },
+  {
+    "bbox": [
+      160,
+      1357,
+      1520,
+      1507
+    ],
+    "category": "Table",
+    "text": "<table><tr><td>Số câu đúng</td><td>26-30</td><td>31-35</td><td>36-40</td><td>41-45</td><td>46-50</td></tr><tr><td>Số thí sinh</td><td>5</td><td>15</td><td>30</td><td>20</td><td>10</td></tr></table>"
+  },
+  {
+    "bbox": [
+      158,
+      1521,
+      1523,
+      1625
+    ],
+    "category": "Text",
+    "text": "a) Nêu các nhóm số liệu và tần số tương ứng. Giải thích thông tin của một nhóm số liệu."
+  },
+  {
+    "bbox": [
+      158,
+      1631,
+      1093,
+      1689
+    ],
+    "category": "Text",
+    "text": "b) Tìm khoảng tức phân vị cho mẫu số liệu ghép nhóm."
+  },
+  {
+    "bbox": [
+      103,
+      1709,
+      1523,
+      1815
+    ],
+    "category": "List-item",
+    "text": "3.4. Bảng sau đây cho biết thành tích nhảy cao của các học sinh nam trong hai lớp 12A và 12B:"
+  },
+  {
+    "bbox": [
+      149,
+      1827,
+      1520,
+      2048
+    ],
+    "category": "Table",
+    "text": "<table><tr><td>Thành tích (m)</td><td>[1,1; 1,2)</td><td>[1,3; 1,4)</td><td>[1,4; 1,5)</td><td>[1,5; 1,6)</td><td>[1,7; 1,8)</td></tr><tr><td>Lớp 12A</td><td>1</td><td>5</td><td>8</td><td>7</td><td>0</td></tr><tr><td>Lớp 12B</td><td>0</td><td>4</td><td>10</td><td>3</td><td>1</td></tr></table>"
+  },
+  {
+    "bbox": [
+      148,
+      2063,
+      1523,
+      2169
+    ],
+    "category": "Text",
+    "text": "Hỏi nên dùng khoảng biến thiên hay khoảng tức phân vị để so sánh mức độ phân tán của hai mẫu số liệu ghép nhóm trên? Ati sao?"
+  },
+  {
+    "bbox": [
+      98,
+      2246,
+      141,
+      2281
+    ],
+    "category": "Page-footer",
+    "text": "62"
+  }
+]

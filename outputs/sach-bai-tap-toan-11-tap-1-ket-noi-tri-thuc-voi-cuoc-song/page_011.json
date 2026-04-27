@@ -1,0 +1,162 @@
+[
+  {
+    "bbox": [
+      138,
+      146,
+      1254,
+      292
+    ],
+    "category": "Text",
+    "text": "Chú ý. Khi tính giá trị của các biểu thức lượng giác có chứa các góc không đặc biệt, ta thường khaitrác mối quan hệ giữa các góc trong biểu thức (tổng, hiệu) để tìm mối tương quan và sử dụng các công thức lượng giác để đưa về trường hợp các góc lượng giác đặc biệt."
+  },
+  {
+    "bbox": [
+      138,
+      301,
+      959,
+      342
+    ],
+    "category": "Text",
+    "text": "Ví dụ 3. Không dùng máy tính, tính giá trị của biểu thức sau"
+  },
+  {
+    "bbox": [
+      557,
+      354,
+      833,
+      499
+    ],
+    "category": "Formula",
+    "text": "$$\nA = \\frac{\\sin\\frac{\\pi}{9} + \\sin\\frac{5\\pi}{9}}{\\cos\\frac{\\pi}{9} + \\cos\\frac{5\\pi}{9}}\n$$"
+  },
+  {
+    "bbox": [
+      138,
+      526,
+      203,
+      557
+    ],
+    "category": "Text",
+    "text": "Giải"
+  },
+  {
+    "bbox": [
+      311,
+      573,
+      1120,
+      721
+    ],
+    "category": "Formula",
+    "text": "$$\nA = \\frac{\\sin\\frac{\\pi}{9} + \\sin\\frac{5\\pi}{9}}{\\cos\\frac{\\pi}{9} + \\cos\\frac{5\\pi}{9}} = \\frac{2\\sin\\frac{\\pi}{3}\\cos\\frac{2\\pi}{9}}{2\\cos\\frac{\\pi}{3}\\cos\\frac{2\\pi}{9}} = \\frac{\\sin\\frac{\\pi}{3}}{\\cos\\frac{\\pi}{3}} = \\tan\\frac{\\pi}{3} = \\sqrt{3}.\n$$"
+  },
+  {
+    "bbox": [
+      138,
+      747,
+      1241,
+      821
+    ],
+    "category": "Text",
+    "text": "Ví dụ 4. Biết $\\sin a = \\frac{1}{3}$ và $\\frac{\\pi}{2} < a < \\pi$. Hãy tính các giá trị lượng giác của góc 2a."
+  },
+  {
+    "bbox": [
+      138,
+      841,
+      203,
+      872
+    ],
+    "category": "Text",
+    "text": "Giải"
+  },
+  {
+    "bbox": [
+      183,
+      883,
+      1186,
+      967
+    ],
+    "category": "Formula",
+    "text": "$$\n\\text{Do } \\frac{\\pi}{2} < a < \\pi \\text{ nên } \\cos a < 0. \\text{ Vì vậy } \\cos a = -\\sqrt{1 - \\sin^2 a} = -\\sqrt{1 - \\frac{1}{9}} = -\\frac{2\\sqrt{2}}{3}.\n$$"
+  },
+  {
+    "bbox": [
+      179,
+      981,
+      917,
+      1076
+    ],
+    "category": "Formula",
+    "text": "$$\n\\text{Ta có: } \\sin 2a = 2 \\sin a \\cos a = 2 \\cdot \\left(-\\frac{2\\sqrt{2}}{3}\\right) \\cdot \\frac{1}{3} = -\\frac{4\\sqrt{2}}{9};\n$$"
+  },
+  {
+    "bbox": [
+      183,
+      1092,
+      686,
+      1165
+    ],
+    "category": "Formula",
+    "text": "$$\n\\cos 2a = \\cos^2 a - \\sin^2 a = \\frac{8}{9} - \\frac{1}{9} = \\frac{7}{9};\n$$"
+  },
+  {
+    "bbox": [
+      191,
+      1176,
+      1194,
+      1263
+    ],
+    "category": "Formula",
+    "text": "$$\n\\tan 2a = \\frac{\\sin 2a}{\\cos 2a} = \\frac{-4\\sqrt{2}}{9} : \\frac{7}{9} = -\\frac{4\\sqrt{2}}{7}; \\quad \\cot 2a = \\frac{1}{\\tan 2a} = -\\frac{7}{4\\sqrt{2}} = -\\frac{7\\sqrt{2}}{8}.\n$$"
+  },
+  {
+    "bbox": [
+      138,
+      1283,
+      1254,
+      1470
+    ],
+    "category": "Text",
+    "text": "Chú ý. Để xác định giá trị lượng giác của một góc lượng giác a có điều kiện, đầu tiên ta dựa vào điều kiện để suy ra dấu của các giá trị lượng giác, sau đó áp dụng các công thức góc nhân đối/công thức hạ bậc để tính các giá trị lượng giác của góc 2a, $\\frac{a}{2}$."
+  },
+  {
+    "bbox": [
+      138,
+      1507,
+      302,
+      1547
+    ],
+    "category": "Section-header",
+    "text": "C. BÀI TẬP"
+  },
+  {
+    "bbox": [
+      138,
+      1575,
+      1127,
+      1615
+    ],
+    "category": "Text",
+    "text": "1.10. Không sử dụng máy tính, tính các giá trị lượng giác của góc 105°."
+  },
+  {
+    "bbox": [
+      138,
+      1635,
+      691,
+      1709
+    ],
+    "category": "Text",
+    "text": "1.11. Cho $\\cos 2x = -\\frac{4}{5}$, với $\\frac{\\pi}{4} < x < \\frac{\\pi}{2}$."
+  },
+  {
+    "bbox": [
+      138,
+      1803,
+      175,
+      1832
+    ],
+    "category": "Page-footer",
+    "text": "10"
+  }
+]

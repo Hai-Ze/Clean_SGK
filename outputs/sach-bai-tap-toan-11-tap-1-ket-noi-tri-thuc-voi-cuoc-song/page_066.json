@@ -1,0 +1,130 @@
+[
+  {
+    "bbox": [
+      141,
+      136,
+      746,
+      287
+    ],
+    "category": "Text",
+    "text": "- (Định lí Thalès trong không gian) Ba mặt phẳng đối một song song chắn trên hai cát tuyến phân biệt bất kì các đoạn thẳng tương ứng tỉ lệ."
+  },
+  {
+    "bbox": [
+      141,
+      293,
+      455,
+      330
+    ],
+    "category": "Text",
+    "text": "Trong Hình 4.22, ta có"
+  },
+  {
+    "bbox": [
+      147,
+      333,
+      453,
+      408
+    ],
+    "category": "Formula",
+    "text": "$$\n\\frac{AB}{A'B'} = \\frac{BC}{B'C'} = \\frac{AC}{A'C'}\n$$"
+  },
+  {
+    "bbox": [
+      763,
+      132,
+      1238,
+      629
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      935,
+      633,
+      1073,
+      664
+    ],
+    "category": "Caption",
+    "text": "Hình 4.22"
+  },
+  {
+    "bbox": [
+      103,
+      689,
+      513,
+      727
+    ],
+    "category": "Section-header",
+    "text": "### 3. Hình lăng trụ và hình集合"
+  },
+  {
+    "bbox": [
+      141,
+      730,
+      1242,
+      926
+    ],
+    "category": "Text",
+    "text": "- Cho hai mặt phẳng song song ($\\alpha$) và ($\\alpha'$). Trên ($\\alpha$) cho đa giác lồi $A_1A_2...A_n$. Qua các định $A_1, A_2, ..., A_n$ vẽ các đường thẳng đối một song song và cắt mặt phẳng ($\\alpha'$) tại $A'_1, A'_2, ..., A'_n$. Hình gồm hai đa giác $A_1A_2...A_n, A'_1A'_2...A'_n$ và các tử giác $A_1A'_1A'_2A_2, A_2A'_2A'_3A_3, ..., A_1A'_nA'_1A_1$ được gọi là hình lăng trụ và kí hiệu là $A_1A_2...A_n, A'_1A'_2...A'_n$ (H.4.23a)."
+  },
+  {
+    "bbox": [
+      141,
+      931,
+      1242,
+      1007
+    ],
+    "category": "Text",
+    "text": "- Hình lăng trụ có các mặt bên là hình bình hành, có các cạnh bên đối một song song và có độ dài bằng nhau."
+  },
+  {
+    "bbox": [
+      191,
+      1026,
+      1192,
+      1466
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      623,
+      1471,
+      761,
+      1502
+    ],
+    "category": "Caption",
+    "text": "Hình 4.23"
+  },
+  {
+    "bbox": [
+      141,
+      1525,
+      1242,
+      1600
+    ],
+    "category": "Text",
+    "text": "- Hình lăng trụ tử giác $ABCD.A'B'C'D'$ có hai đáy là hình bình hành được gọi là hình集合 (H.4.23b)."
+  },
+  {
+    "bbox": [
+      141,
+      1604,
+      1242,
+      1681
+    ],
+    "category": "Text",
+    "text": "- Hình集合 có các mặt đối diện song song với nhau, có các đường chéo đồng quy tại trung điểm của mỗi đường."
+  },
+  {
+    "bbox": [
+      1207,
+      1823,
+      1242,
+      1849
+    ],
+    "category": "Page-footer",
+    "text": "65"
+  }
+]

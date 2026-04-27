@@ -1,0 +1,382 @@
+[
+  {
+    "bbox": [
+      486,
+      161,
+      1161,
+      242
+    ],
+    "category": "Page-header",
+    "text": "BÀI TẬP CUỐI CHƯƠNG V"
+  },
+  {
+    "bbox": [
+      148,
+      377,
+      497,
+      441
+    ],
+    "category": "Section-header",
+    "text": "A - TRẮC NGHIỆM"
+  },
+  {
+    "bbox": [
+      148,
+      485,
+      1077,
+      546
+    ],
+    "category": "Text",
+    "text": "5.18. Cho dãy số $(u_n)$ với $u_n = \\sqrt{n^2 + 1} - \\sqrt{n}$. Mệnh đề đúng là"
+  },
+  {
+    "bbox": [
+      148,
+      587,
+      386,
+      645
+    ],
+    "category": "List-item",
+    "text": "A. $\\lim_{n \\to +\\infty} u_n = -\\infty$."
+  },
+  {
+    "bbox": [
+      836,
+      587,
+      1044,
+      645
+    ],
+    "category": "List-item",
+    "text": "B. $\\lim_{n \\to +\\infty} u_n = 1$."
+  },
+  {
+    "bbox": [
+      148,
+      675,
+      386,
+      733
+    ],
+    "category": "List-item",
+    "text": "C. $\\lim_{n \\to +\\infty} u_n = +\\infty$."
+  },
+  {
+    "bbox": [
+      836,
+      675,
+      1046,
+      733
+    ],
+    "category": "List-item",
+    "text": "D. $\\lim_{n \\to +\\infty} u_n = 0$."
+  },
+  {
+    "bbox": [
+      148,
+      769,
+      1077,
+      861
+    ],
+    "category": "Text",
+    "text": "5.19. Cho $u_n = \\frac{2+2^2+\\dots+2^n}{2^n}$. Goi hạn của dãy số $(u_n)$ bằng"
+  },
+  {
+    "bbox": [
+      192,
+      870,
+      265,
+      906
+    ],
+    "category": "List-item",
+    "text": "A. 1."
+  },
+  {
+    "bbox": [
+      535,
+      870,
+      605,
+      906
+    ],
+    "category": "List-item",
+    "text": "B. 2."
+  },
+  {
+    "bbox": [
+      836,
+      870,
+      925,
+      906
+    ],
+    "category": "List-item",
+    "text": "C. -1."
+  },
+  {
+    "bbox": [
+      1221,
+      870,
+      1291,
+      906
+    ],
+    "category": "List-item",
+    "text": "D. 0."
+  },
+  {
+    "bbox": [
+      148,
+      937,
+      1379,
+      1021
+    ],
+    "category": "Text",
+    "text": "5.20. Cho cấp số nhân lùi vô hạn $(u_n)$ với $u_n = \\frac{2}{3^n}$. Tổng của cấp số nhân này bằng"
+  },
+  {
+    "bbox": [
+      192,
+      1036,
+      265,
+      1072
+    ],
+    "category": "List-item",
+    "text": "A. 3."
+  },
+  {
+    "bbox": [
+      535,
+      1036,
+      605,
+      1072
+    ],
+    "category": "List-item",
+    "text": "B. 2."
+  },
+  {
+    "bbox": [
+      836,
+      1036,
+      906,
+      1072
+    ],
+    "category": "List-item",
+    "text": "C. 1."
+  },
+  {
+    "bbox": [
+      1221,
+      1036,
+      1291,
+      1072
+    ],
+    "category": "List-item",
+    "text": "D. 6."
+  },
+  {
+    "bbox": [
+      148,
+      1108,
+      1008,
+      1163
+    ],
+    "category": "Text",
+    "text": "5.21. Cho hàm số $f(x) = \\sqrt{x+1} - \\sqrt{x+2}$. Mệnh đề đúng là"
+  },
+  {
+    "bbox": [
+      192,
+      1206,
+      463,
+      1264
+    ],
+    "category": "List-item",
+    "text": "A. $\\lim_{x \\to +\\infty} f(x) = -\\infty$."
+  },
+  {
+    "bbox": [
+      836,
+      1206,
+      1082,
+      1264
+    ],
+    "category": "List-item",
+    "text": "B. $\\lim_{x \\to +\\infty} f(x) = 0$."
+  },
+  {
+    "bbox": [
+      192,
+      1317,
+      452,
+      1375
+    ],
+    "category": "List-item",
+    "text": "C. $\\lim_{x \\to +\\infty} f(x) = -1$."
+  },
+  {
+    "bbox": [
+      836,
+      1299,
+      1104,
+      1375
+    ],
+    "category": "List-item",
+    "text": "D. $\\lim_{x \\to +\\infty} f(x) = -\\frac{1}{2}$."
+  },
+  {
+    "bbox": [
+      148,
+      1401,
+      956,
+      1493
+    ],
+    "category": "Text",
+    "text": "5.22. Cho hàm số $f(x) = \\frac{x-x^2}{|x|}$. Khi đó $\\lim_{x \\to 0^+} f(x)$ bằng"
+  },
+  {
+    "bbox": [
+      192,
+      1520,
+      265,
+      1556
+    ],
+    "category": "List-item",
+    "text": "A. 0."
+  },
+  {
+    "bbox": [
+      492,
+      1520,
+      562,
+      1556
+    ],
+    "category": "List-item",
+    "text": "B. 1."
+  },
+  {
+    "bbox": [
+      836,
+      1520,
+      927,
+      1556
+    ],
+    "category": "List-item",
+    "text": "C. $+\\infty$."
+  },
+  {
+    "bbox": [
+      1135,
+      1520,
+      1224,
+      1556
+    ],
+    "category": "List-item",
+    "text": "D. -1."
+  },
+  {
+    "bbox": [
+      148,
+      1608,
+      996,
+      1700
+    ],
+    "category": "Text",
+    "text": "5.23. Cho hàm số $f(x) = \\frac{x+1}{|x+1|}$. Hàm số $f(x)$ liên tục trên"
+  },
+  {
+    "bbox": [
+      192,
+      1707,
+      370,
+      1755
+    ],
+    "category": "List-item",
+    "text": "A. $(-\\infty; +\\infty)$."
+  },
+  {
+    "bbox": [
+      836,
+      1707,
+      1006,
+      1755
+    ],
+    "category": "List-item",
+    "text": "B. $(-\\infty; -1]$."
+  },
+  {
+    "bbox": [
+      192,
+      1787,
+      515,
+      1835
+    ],
+    "category": "List-item",
+    "text": "C. $(-\\infty; -1) \\cup (-1; +\\infty)$."
+  },
+  {
+    "bbox": [
+      836,
+      1787,
+      1002,
+      1835
+    ],
+    "category": "List-item",
+    "text": "D. $[-1; +\\infty)$."
+  },
+  {
+    "bbox": [
+      148,
+      1865,
+      1339,
+      2011
+    ],
+    "category": "Text",
+    "text": "5.24. Cho hàm số $f(x) = \\begin{cases} \\frac{x^2 + x - 2}{x - 1} & \\text{nếu } x \\neq 1 \\\\ a & \\text{nếu } x = 1 \\end{cases}$. Hàm số $f(x)$ liên tục tại $x = 1$ khi"
+  },
+  {
+    "bbox": [
+      192,
+      2039,
+      317,
+      2075
+    ],
+    "category": "List-item",
+    "text": "A. $a = 0$."
+  },
+  {
+    "bbox": [
+      475,
+      2039,
+      596,
+      2075
+    ],
+    "category": "List-item",
+    "text": "B. $a = 3$."
+  },
+  {
+    "bbox": [
+      791,
+      2039,
+      931,
+      2075
+    ],
+    "category": "List-item",
+    "text": "C. $a = -1$."
+  },
+  {
+    "bbox": [
+      1135,
+      2039,
+      1254,
+      2075
+    ],
+    "category": "List-item",
+    "text": "D. $a = 1$."
+  },
+  {
+    "bbox": [
+      1503,
+      2204,
+      1558,
+      2240
+    ],
+    "category": "Page-footer",
+    "text": "123"
+  }
+]

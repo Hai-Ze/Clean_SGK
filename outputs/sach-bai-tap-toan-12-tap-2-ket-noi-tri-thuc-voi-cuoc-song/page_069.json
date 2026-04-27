@@ -1,0 +1,152 @@
+[
+  {
+    "bbox": [
+      248,
+      126,
+      761,
+      183
+    ],
+    "category": "Text",
+    "text": "b) Tổng chi phí sau 5 năm là"
+  },
+  {
+    "bbox": [
+      383,
+      186,
+      1446,
+      387
+    ],
+    "category": "Formula",
+    "text": "$$\nC = 5\\,000 \\left( 25 + 3 \\int_{0}^{5} t^{\\frac{1}{4}} dt \\right) = 5\\,000 \\left( 25 + 3 \\cdot \\frac{t^{\\frac{5}{4}}}{\\frac{5}{4}} \\bigg|_{0}^{5} \\right) \\approx 214\\,720,93.\n$$"
+  },
+  {
+    "bbox": [
+      248,
+      410,
+      773,
+      466
+    ],
+    "category": "Text",
+    "text": "c) Tổng chi phí sau 10 năm là"
+  },
+  {
+    "bbox": [
+      373,
+      471,
+      1442,
+      670
+    ],
+    "category": "Formula",
+    "text": "$$\nC = 5\\,000 \\left( 25 + 3 \\int_{0}^{10} t^{\\frac{1}{4}} dt \\right) = 5\\,000 \\left( 25 + 3 \\cdot \\frac{t^{\\frac{5}{4}}}{\\frac{5}{4}} \\bigg|_{0}^{10} \\right) \\approx 338\\,393,53.\n$$"
+  },
+  {
+    "bbox": [
+      192,
+      687,
+      1206,
+      747
+    ],
+    "category": "Text",
+    "text": "4.20. a) Quăng đường vật đi được trong $T$ giây đầu tiên là"
+  },
+  {
+    "bbox": [
+      664,
+      758,
+      1139,
+      895
+    ],
+    "category": "Formula",
+    "text": "$$\nS = \\int_{0}^{T} v(t) dt = \\int_{0}^{T} 9,8t \\, dt \\, (\\text{m}).\n$$"
+  },
+  {
+    "bbox": [
+      242,
+      907,
+      1147,
+      965
+    ],
+    "category": "Text",
+    "text": "b) Quăng đường vật đi được trong 5 giây đầu tiên là"
+  },
+  {
+    "bbox": [
+      515,
+      978,
+      1278,
+      1112
+    ],
+    "category": "Formula",
+    "text": "$$\nS = \\int_{0}^{5} v(t) dt = \\int_{0}^{5} 9,8t \\, dt = 4,9t^{2} \\bigg|_{0}^{5} = 122,5 \\, (\\text{m}).\n$$"
+  },
+  {
+    "bbox": [
+      227,
+      1224,
+      375,
+      1283
+    ],
+    "category": "Section-header",
+    "text": "BÀI 13"
+  },
+  {
+    "bbox": [
+      453,
+      1236,
+      1440,
+      1309
+    ],
+    "category": "Section-header",
+    "text": "ỨNG DỤNG HÌNH HỌC CỦA TÍCH PHÂN"
+  },
+  {
+    "bbox": [
+      180,
+      1346,
+      673,
+      1399
+    ],
+    "category": "Text",
+    "text": "4.21. a) Diện tích cần tính là"
+  },
+  {
+    "bbox": [
+      521,
+      1398,
+      1243,
+      1795
+    ],
+    "category": "Formula",
+    "text": "$$\n\\begin{aligned} S &= \\int_{0}^{5} |x^2 - 4| \\, dx = \\int_{0}^{2} |x^2 - 4| \\, dx + \\int_{2}^{5} |x^2 - 4| \\, dx \\\\ &= \\int_{0}^{2} (4 - x^2) \\, dx + \\int_{2}^{5} (x^2 - 4) \\, dx \\\\ &= \\left( 4x - \\frac{x^3}{3} \\right) \\bigg|_{0}^{2} + \\left( \\frac{x^3}{3} - 4x \\right) \\bigg|_{2}^{5} = \\frac{97}{3}. \\end{aligned}\n$$"
+  },
+  {
+    "bbox": [
+      218,
+      1806,
+      612,
+      1862
+    ],
+    "category": "Text",
+    "text": "b) Diện tích cần tính là"
+  },
+  {
+    "bbox": [
+      457,
+      1862,
+      1278,
+      2139
+    ],
+    "category": "Formula",
+    "text": "$$\n\\begin{aligned} S &= \\int_{0}^{2} |-x^2 + 9 - (2x + 1)| \\, dx = \\int_{0}^{2} |-x^2 - 2x + 8| \\, dx \\\\ &= \\int_{0}^{2} (-x^2 - 2x + 8) \\, dx = \\left( -\\frac{x^3}{3} - x^2 + 8x \\right) \\bigg|_{0}^{2} = \\frac{28}{3}. \\end{aligned}\n$$"
+  },
+  {
+    "bbox": [
+      158,
+      2233,
+      201,
+      2268
+    ],
+    "category": "Page-footer",
+    "text": "72"
+  }
+]

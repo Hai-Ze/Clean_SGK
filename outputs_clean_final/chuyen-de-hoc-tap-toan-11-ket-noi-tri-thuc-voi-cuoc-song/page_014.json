@@ -1,0 +1,286 @@
+[
+  {
+    "bbox": [
+      150,
+      157,
+      246,
+      197
+    ],
+    "category": "Section-header",
+    "text": "## Chú ý"
+  },
+  {
+    "bbox": [
+      150,
+      218,
+      1034,
+      410
+    ],
+    "category": "List-item",
+    "text": "* Nếu $M'$ là ảnh của $M$ qua $\\Delta_d$ thì $M$ cũng là ảnh của $M'$ qua $\\Delta_d$. Do đó, nếu hình $\\mathcal{H}'$ là ảnh của hình $\\mathcal{H}$ qua $\\Delta_d$ thì $\\mathcal{H}$ cũng là ảnh của $\\mathcal{H}'$ qua $\\Delta_d$, và ta nói $\\mathcal{H}$ và $\\mathcal{H}'$ đối xứng với nhau qua $d$ (H.1.13a)."
+  },
+  {
+    "bbox": [
+      150,
+      474,
+      1034,
+      567
+    ],
+    "category": "List-item",
+    "text": "* Hình $\\mathcal{H}$ nhận đường thẳng $d$ là trục đối xứng khi và chỉ khi $\\Delta_d$ biến $\\mathcal{H}$ thành chính nó (H.1.13b)."
+  },
+  {
+    "bbox": [
+      1103,
+      150,
+      1472,
+      380
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      1141,
+      406,
+      1492,
+      742
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      1202,
+      754,
+      1325,
+      784
+    ],
+    "category": "Caption",
+    "text": "Hình 1.13"
+  },
+  {
+    "bbox": [
+      107,
+      611,
+      146,
+      654
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      150,
+      611,
+      1034,
+      697
+    ],
+    "category": "Text",
+    "text": "### Vi dụ 1. Trong mặt phẳng toạ độ Oxy, tìm toạ độ ảnh của các điểm $M(3; 4)$, $N(-1; 2)$, qua phép đối xứng trục"
+  },
+  {
+    "bbox": [
+      476,
+      716,
+      744,
+      756
+    ],
+    "category": "Formula",
+    "text": "$$ \\Delta: x + 3y - 15 = 0. $$"
+  },
+  {
+    "bbox": [
+      150,
+      776,
+      217,
+      810
+    ],
+    "category": "Section-header",
+    "text": "##"
+  },
+  {
+    "bbox": [
+      150,
+      828,
+      1499,
+      916
+    ],
+    "category": "Text",
+    "text": "Toạ độ của điểm $M(3; 4)$ thoả mãn phương trình đường thẳng $\\Delta$. Do đó, $M(3; 4)$ thuộc $\\Delta$ và có ảnh qua phép đối xứng trục $\\Delta$ chính là $M(3; 4)$."
+  },
+  {
+    "bbox": [
+      150,
+      931,
+      1499,
+      1062
+    ],
+    "category": "Text",
+    "text": "Điểm $N(-1; 2)$ không thuộc $\\Delta$. Gọi $N'$ là ảnh của $N$ qua phép đối xứng trục $\\Delta$ (H.1.14). Do $\\Delta$ là đường trung trực của đoạn thẳng $NN'$ nên trung điểm của đoạn thẳng $NN'$ thuộc $\\Delta$ và đường thẳng $NN'$ vuông góc với $\\Delta$."
+  },
+  {
+    "bbox": [
+      150,
+      1073,
+      1499,
+      1164
+    ],
+    "category": "Text",
+    "text": "Đường thẳng $NN'$ đi qua $N(-1; 2)$ và nhận vecto pháp tuyến $\\vec{u} = (1; 3)$ của $\\Delta$ làm vecto chỉ phương."
+  },
+  {
+    "bbox": [
+      150,
+      1182,
+      244,
+      1217
+    ],
+    "category": "Text",
+    "text": "Do đó"
+  },
+  {
+    "bbox": [
+      719,
+      1215,
+      967,
+      1312
+    ],
+    "category": "Formula",
+    "text": "$$ NN': \\begin{cases} x = -1 + t \\\\ y = 2 + 3t \\end{cases} $$"
+  },
+  {
+    "bbox": [
+      1132,
+      1158,
+      1389,
+      1339
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      1231,
+      1353,
+      1354,
+      1383
+    ],
+    "category": "Caption",
+    "text": "Hình 1.14"
+  },
+  {
+    "bbox": [
+      150,
+      1332,
+      710,
+      1374
+    ],
+    "category": "Text",
+    "text": "Giả sử toạ độ của $N'$ là $(-1 + t; 2 + 3t)$."
+  },
+  {
+    "bbox": [
+      150,
+      1378,
+      1197,
+      1466
+    ],
+    "category": "Text",
+    "text": "Đoạn thẳng $NN'$ có trung điểm $I\\left(\\frac{-1+(-1+t)}{2}; \\frac{2+(2+3t)}{2}\\right)$ thuộc $\\Delta$ nên"
+  },
+  {
+    "bbox": [
+      433,
+      1479,
+      1215,
+      1570
+    ],
+    "category": "Formula",
+    "text": "$$ \\left(-1+\\frac{t}{2}\\right)+3\\left(2+\\frac{3t}{2}\\right)-15=0 \\Leftrightarrow t=2. \\text{ Suy ra } N'(1; 8). $$"
+  },
+  {
+    "bbox": [
+      150,
+      1587,
+      1080,
+      1634
+    ],
+    "category": "Text",
+    "text": "Vậy điểm $N(-1; 2)$ có ảnh qua phép đối xứng trục $\\Delta$ là $N'(1; 8)$."
+  },
+  {
+    "bbox": [
+      107,
+      1725,
+      146,
+      1768
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      150,
+      1723,
+      1086,
+      1808
+    ],
+    "category": "Text",
+    "text": "### Lociy tập 1. Xét mặt phẳng toạ độ Oxy (H.1.15). Trong các khẳng định sau, chọn các khẳng định đúng."
+  },
+  {
+    "bbox": [
+      150,
+      1825,
+      1086,
+      1912
+    ],
+    "category": "List-item",
+    "text": "a) Phép đối xứng trục Ox biến mỗi điểm $M(x; y)$ thành điểm có toạ độ $(x; -y)$."
+  },
+  {
+    "bbox": [
+      150,
+      1926,
+      1086,
+      2015
+    ],
+    "category": "List-item",
+    "text": "b) Phép đối xứng trục Oy biến mỗi điểm $M(x; y)$ thành điểm có toạ độ $(-x; y)$."
+  },
+  {
+    "bbox": [
+      150,
+      2028,
+      1044,
+      2075
+    ],
+    "category": "List-item",
+    "text": "c) Phép đối xứng trục Ox biến $A(1; 2)$ thành điểm $A'(-1; -2)$."
+  },
+  {
+    "bbox": [
+      1143,
+      1742,
+      1475,
+      2028
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      1228,
+      2049,
+      1349,
+      2078
+    ],
+    "category": "Caption",
+    "text": "Hình 1.15"
+  },
+  {
+    "bbox": [
+      1512,
+      2206,
+      1550,
+      2240
+    ],
+    "category": "Page-footer",
+    "text": "13"
+  }
+]

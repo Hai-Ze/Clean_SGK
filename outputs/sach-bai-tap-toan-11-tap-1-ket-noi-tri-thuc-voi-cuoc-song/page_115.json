@@ -1,0 +1,102 @@
+[
+  {
+    "bbox": [
+      165,
+      139,
+      1264,
+      262
+    ],
+    "category": "Text",
+    "text": "b) Hàm số $y = \\cos 5x$ tuần hoàn với chu kì $T_1 = \\frac{2\\pi}{5}$, hàm số $y = \\tan \\frac{x}{3}$ tuần hoàn với chu kì $T_2 = 3\\pi$."
+  },
+  {
+    "bbox": [
+      165,
+      275,
+      1260,
+      387
+    ],
+    "category": "Text",
+    "text": "Ta có $6\\pi = 2 \\times 3\\pi = 15 \\times \\frac{2\\pi}{5}$. Ta có thể chỉ ra hàm số $f(x) = \\cos 5x + \\tan \\frac{x}{3}$ tuần hoàn như sau"
+  },
+  {
+    "bbox": [
+      168,
+      402,
+      1183,
+      571
+    ],
+    "category": "Formula",
+    "text": "$$\n\\begin{aligned}\nf(x + 6\\pi) &= \\cos 5(x + 6\\pi) + \\tan \\frac{x + 6\\pi}{3} \\\\\n&= \\cos(5x + 30\\pi) + \\tan\\left(\\frac{x}{3} + 2\\pi\\right) = \\cos 5x + \\tan \\frac{x}{3} = f(x) \\quad \\forall x \\in \\mathbb{R}.\n\\end{aligned}\n$$"
+  },
+  {
+    "bbox": [
+      165,
+      581,
+      798,
+      622
+    ],
+    "category": "Text",
+    "text": "Chú ý rằng, chu kì của hàm số này là $T = 6\\pi$."
+  },
+  {
+    "bbox": [
+      129,
+      638,
+      1194,
+      901
+    ],
+    "category": "Formula",
+    "text": "$$\n\\begin{aligned}\n\\text{1.62. a) Ta có } \\sin 3x &= -\\frac{\\sqrt{3}}{2} \\Leftrightarrow \\sin 3x = \\sin\\left(-\\frac{\\pi}{3}\\right) \\\\\n&\\Leftrightarrow \\begin{cases} 3x = -\\frac{\\pi}{3} + k2\\pi \\\\ 3x = \\pi + \\frac{\\pi}{3} + k2\\pi \\end{cases} \\Leftrightarrow \\begin{cases} x = -\\frac{\\pi}{9} + k\\frac{2\\pi}{3} \\\\ x = \\frac{4\\pi}{9} + k\\frac{2\\pi}{3} \\end{cases} \\quad (k \\in \\mathbb{Z}).\n\\end{aligned}\n$$"
+  },
+  {
+    "bbox": [
+      165,
+      1000,
+      1186,
+      1218
+    ],
+    "category": "Formula",
+    "text": "$$\n\\begin{aligned}\n\\text{b) Ta có} \\\\\n\\tan\\left(\\frac{x}{3} + 10^\\circ\\right) &= -\\frac{1}{\\sqrt{3}} \\Leftrightarrow \\tan\\left(\\frac{x}{3} + 10^\\circ\\right) = \\tan(-30^\\circ) \\\\\n\\Leftrightarrow \\frac{x}{3} + 10^\\circ &= -30^\\circ + k180^\\circ \\Leftrightarrow x = -120^\\circ + k540^\\circ \\quad (k \\in \\mathbb{Z}).\n\\end{aligned}\n$$"
+  },
+  {
+    "bbox": [
+      165,
+      1273,
+      1188,
+      1585
+    ],
+    "category": "Formula",
+    "text": "$$\n\\begin{aligned}\n\\text{c) Ta có} \\\\\n\\sin 3x - \\cos 5x = 0 \\Leftrightarrow \\sin 3x = \\sin\\left(\\frac{\\pi}{2} - 5x\\right) \\\\\n\\Leftrightarrow \\begin{cases} 3x = \\frac{\\pi}{2} - 5x + k2\\pi \\\\ 3x = \\pi - \\left(\\frac{\\pi}{2} - 5x\\right) + k2\\pi \\end{cases} \\Leftrightarrow \\begin{cases} x = \\frac{\\pi}{16} + k\\frac{\\pi}{4} \\\\ x = -\\frac{\\pi}{4} - k\\pi \\end{cases} \\quad (k \\in \\mathbb{Z}).\n\\end{aligned}\n$$"
+  },
+  {
+    "bbox": [
+      165,
+      1597,
+      962,
+      1638
+    ],
+    "category": "Text",
+    "text": "d) Điều kiện $\\cos 3x \\neq 0 \\& \\cos x \\neq 0 \\Leftrightarrow \\cos 3x \\neq 0$. Ta có"
+  },
+  {
+    "bbox": [
+      170,
+      1655,
+      945,
+      1736
+    ],
+    "category": "Formula",
+    "text": "$$\n\\tan 3x \\tan x = 1 \\Leftrightarrow \\tan 3x = \\cot x \\Leftrightarrow \\tan 3x = \\tan\\left(\\frac{\\pi}{2} - x\\right)\n$$"
+  },
+  {
+    "bbox": [
+      129,
+      1823,
+      178,
+      1850
+    ],
+    "category": "Page-footer",
+    "text": "114"
+  }
+]

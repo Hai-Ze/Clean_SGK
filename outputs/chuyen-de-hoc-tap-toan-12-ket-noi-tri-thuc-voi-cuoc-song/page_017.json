@@ -1,0 +1,282 @@
+[
+  {
+    "bbox": [
+      144,
+      186,
+      306,
+      269
+    ],
+    "category": "Page-header",
+    "text": "Bài 2"
+  },
+  {
+    "bbox": [
+      463,
+      181,
+      1255,
+      335
+    ],
+    "category": "Page-header",
+    "text": "BIẾN NGÃU NHIÊN CÓ PHÂN BỐ\nNHỊ THỨC VÀ ÁP DỤNG"
+  },
+  {
+    "bbox": [
+      188,
+      416,
+      412,
+      466
+    ],
+    "category": "Section-header",
+    "text": "THUẬT NGỮ"
+  },
+  {
+    "bbox": [
+      188,
+      479,
+      409,
+      517
+    ],
+    "category": "List-item",
+    "text": "- Phép thử lặp"
+  },
+  {
+    "bbox": [
+      188,
+      531,
+      503,
+      568
+    ],
+    "category": "List-item",
+    "text": "- Công thức Bernoulli"
+  },
+  {
+    "bbox": [
+      188,
+      581,
+      568,
+      692
+    ],
+    "category": "List-item",
+    "text": "- Biến ngẫu nhiên có phân bố nhị thức với tham số $(n, p)$."
+  },
+  {
+    "bbox": [
+      617,
+      410,
+      996,
+      463
+    ],
+    "category": "Section-header",
+    "text": "KIẾN THỨC, KĨ NĂNG"
+  },
+  {
+    "bbox": [
+      617,
+      477,
+      1116,
+      517
+    ],
+    "category": "List-item",
+    "text": "- NHận biết khái niệm phép thử lặp."
+  },
+  {
+    "bbox": [
+      617,
+      529,
+      1069,
+      568
+    ],
+    "category": "List-item",
+    "text": "- NHận biết công thức Bernoulli."
+  },
+  {
+    "bbox": [
+      617,
+      581,
+      1465,
+      621
+    ],
+    "category": "List-item",
+    "text": "- Vận dụng công thức Bernoulli trong một số tình huống đơn giản."
+  },
+  {
+    "bbox": [
+      617,
+      632,
+      1467,
+      709
+    ],
+    "category": "List-item",
+    "text": "- NHận biết khái niệm biến ngẫu nhiên có phân bố nhị thức với tham số $(n, p)$."
+  },
+  {
+    "bbox": [
+      617,
+      720,
+      1467,
+      795
+    ],
+    "category": "List-item",
+    "text": "- Vận dụng phân bố nhị thức để giải quyết một số bài toán có nội dung thực tiễn."
+  },
+  {
+    "bbox": [
+      150,
+      858,
+      970,
+      909
+    ],
+    "category": "Section-header",
+    "text": "1. PHÉP THỬ LẬP VÀ CÔNG THỨC BERNOULLI"
+  },
+  {
+    "bbox": [
+      150,
+      927,
+      1440,
+      968
+    ],
+    "category": "Text",
+    "text": "Khi mua vé tham gia một trò chơi, người chơi được chọn một trong hai phương án sau:"
+  },
+  {
+    "bbox": [
+      150,
+      980,
+      1498,
+      1062
+    ],
+    "category": "List-item",
+    "text": "- Phương án 1: Người chơi gieo một xúc xắc cân đối, đồng chất một cách độc lập liên tiếp 12 lần. Người chơi thẳng nếu có ít nhất hai lần xúc xắc xuất hiện mặt 6 chấm."
+  },
+  {
+    "bbox": [
+      150,
+      1073,
+      1498,
+      1157
+    ],
+    "category": "List-item",
+    "text": "- Phương án 2: Người chơi gieo một xúc xắc cân đối, đồng chất một cách độc lập liên tiếp 6 lần. Người chơi thẳng nếu có ít nhất một lần xúc xắc xuất hiện mặt 6 chấm."
+  },
+  {
+    "bbox": [
+      150,
+      1172,
+      1176,
+      1216
+    ],
+    "category": "Text",
+    "text": "Hỏi người chơi nên chọn phương án nào để xác suất thẳng cao hơn?"
+  },
+  {
+    "bbox": [
+      150,
+      1246,
+      1144,
+      1288
+    ],
+    "category": "Section-header",
+    "text": "HĐ1. Hình thành khái niệm phép thử lặp và công thức Bernoulli"
+  },
+  {
+    "bbox": [
+      150,
+      1303,
+      1498,
+      1388
+    ],
+    "category": "Text",
+    "text": "Trong tình huống mở đầu. Xét phép thử $T$ là gieo một xúc xắc cân đối, đồng chất. Gọi $E$ là biến cố: “Xúc xắc xuất hiện mặt 6 chấm”."
+  },
+  {
+    "bbox": [
+      150,
+      1405,
+      1498,
+      1491
+    ],
+    "category": "List-item",
+    "text": "a) Trong phương án 1, phép thử $T$ được lặp lại bao nhiêu lần? Người chơi thẳng khi biến cố $E$ xuất hiện bao nhiêu lần?"
+  },
+  {
+    "bbox": [
+      150,
+      1511,
+      727,
+      1552
+    ],
+    "category": "List-item",
+    "text": "b) cũng hỏi như trên với phương án 2."
+  },
+  {
+    "bbox": [
+      170,
+      1606,
+      1477,
+      1696
+    ],
+    "category": "Text",
+    "text": "Xét phép thử $T$ và $E$ là một biến cố liên quan tới phép thử $T$. Ở mỗi lần thực hiện phép thử $T$, biến cố $E$ có xác suất xuất hiện bằng $p$, tức là $P(E) = p, 0 < p < 1$."
+  },
+  {
+    "bbox": [
+      170,
+      1719,
+      1477,
+      1803
+    ],
+    "category": "Text",
+    "text": "Ta thực hiện phép thử $T$ lặp lại $n$ lần một cách độc lập, tức là các lần lặp này không ảnh hưởng lẫn nhau."
+  },
+  {
+    "bbox": [
+      170,
+      1831,
+      1279,
+      1874
+    ],
+    "category": "Text",
+    "text": "Phép thử $T$ thực hiện lặp lại nhiều lần một cách độc lập gọi là **phép thử lặp**."
+  },
+  {
+    "bbox": [
+      170,
+      1897,
+      1477,
+      1979
+    ],
+    "category": "Text",
+    "text": "Kí hiệu $E_k$ là biến cố: “Trong phép thử lặp này, biến cố $E$ xuất hiện đúng $k$ lần ($0 \\le k \\le n$)”. Khi đó"
+  },
+  {
+    "bbox": [
+      637,
+      2004,
+      1007,
+      2057
+    ],
+    "category": "Formula",
+    "text": "$$\nP(E_k) = C_n^k \\cdot p^k (1-p)^{n-k}.\n$$"
+  },
+  {
+    "bbox": [
+      170,
+      2080,
+      874,
+      2120
+    ],
+    "category": "Text",
+    "text": "Công thức trên được gọi là **công thức Bernoulli**."
+  },
+  {
+    "bbox": [
+      1512,
+      2207,
+      1549,
+      2241
+    ],
+    "category": "Page-footer",
+    "text": "15"
+  }
+]

@@ -1,0 +1,161 @@
+[
+  {
+    "bbox": [
+      204,
+      132,
+      1562,
+      264
+    ],
+    "category": "Text",
+    "text": "Ta có: $R'(t) > 0, \\forall t \\in (0; +\\infty)$. Do đó $R(t)$ là hàm số đồng biến trên khoảng $(0; +\\infty)$, thì là doanh thu bản hàng hàng tháng luôn tăng theo thời gian."
+  },
+  {
+    "bbox": [
+      152,
+      268,
+      922,
+      334
+    ],
+    "category": "Text",
+    "text": "b) Tập xác định của hàm số $R'(t)$ là $(0; +\\infty)$."
+  },
+  {
+    "bbox": [
+      204,
+      343,
+      316,
+      394
+    ],
+    "category": "Text",
+    "text": "Ta có:"
+  },
+  {
+    "bbox": [
+      211,
+      417,
+      1446,
+      705
+    ],
+    "category": "Formula",
+    "text": "$$\n\\begin{aligned}\nR''(t) &= \\frac{1000\\,000e^t (1 + 50e^t)^2 - 1000\\,000e^t \\cdot 2(1 + 50e^t)(50e^t)}{(1 + 50e^t)^4} \\\\\n&= \\frac{1000\\,000e^t (50e^t - 1)}{(1 + 50e^t)^3}\n\\end{aligned}\n$$"
+  },
+  {
+    "bbox": [
+      211,
+      719,
+      702,
+      778
+    ],
+    "category": "Text",
+    "text": "Ta có: $R''(t) = 0 \\Leftrightarrow t = \\ln 50$."
+  },
+  {
+    "bbox": [
+      211,
+      791,
+      563,
+      848
+    ],
+    "category": "Text",
+    "text": "Lập bảng biến thiên:"
+  },
+  {
+    "bbox": [
+      211,
+      858,
+      1555,
+      1319
+    ],
+    "category": "Table",
+    "text": "<table><tr><td>$t$</td><td>0</td><td>$\\ln 50$</td><td>$+\\infty$</td></tr><tr><td>$R'(t)$</td><td></td><td>0</td><td></td></tr><tr><td>$R(t)$</td><td>$\\frac{1\\,000\\,000}{2\\,601}$</td><td>$5\\,000$</td><td>0</td></tr></table>"
+  },
+  {
+    "bbox": [
+      211,
+      1323,
+      1555,
+      1437
+    ],
+    "category": "Text",
+    "text": "Vậy tốc độ thay đổi doanh thu bản hàng tăng trong khoảng $(0; \\ln 50)$ và giảm trong khoảng $(\\ln 50; +\\infty)$."
+  },
+  {
+    "bbox": [
+      157,
+      1452,
+      1301,
+      1516
+    ],
+    "category": "Text",
+    "text": "c) Tốc độ thay đổi doanh thu bản hàng đạt mức tối đa tại thời điểm"
+  },
+  {
+    "bbox": [
+      689,
+      1525,
+      1024,
+      1578
+    ],
+    "category": "Formula",
+    "text": "$$\nt = \\ln 50 \\approx 4 \\text{ tháng.}\n$$"
+  },
+  {
+    "bbox": [
+      157,
+      1617,
+      371,
+      1674
+    ],
+    "category": "Section-header",
+    "text": "## C.�ài tập"
+  },
+  {
+    "bbox": [
+      157,
+      1699,
+      1186,
+      1869
+    ],
+    "category": "Text",
+    "text": "1.1. Cho hàm số $f(x)$ xác định trên $\\mathbb{R}$ và đạo hàm $f'(x)$ có đồ thị như hình bên. Sử dụng đồ thị của hàm số $y = f'(x)$, hãy cho biết:"
+  },
+  {
+    "bbox": [
+      1242,
+      1716,
+      1552,
+      1996
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      200,
+      1888,
+      1186,
+      1996
+    ],
+    "category": "Text",
+    "text": "a) Các khoảng đồng biến, khoảng nghịch biến của hàm số $f(x)$;"
+  },
+  {
+    "bbox": [
+      198,
+      2021,
+      1557,
+      2138
+    ],
+    "category": "Text",
+    "text": "b) Hàm số $f(x)$ có cực đại, cực tiểu không? Nếu có, hãy cho biết các điểm cực trị tương ứng."
+  },
+  {
+    "bbox": [
+      147,
+      2240,
+      168,
+      2275
+    ],
+    "category": "Page-footer",
+    "text": "8"
+  }
+]

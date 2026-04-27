@@ -1,0 +1,182 @@
+[
+  {
+    "bbox": [
+      201,
+      178,
+      1456,
+      311
+    ],
+    "category": "Text",
+    "text": "Đối với phương án 2: chỉ có duy nhất 1 cách chọn ra 4 người từ 4 đại biểu nữ (nghĩa là cả 4 đại biểu nữ sẽ nằm trong uỷ ban cần lập). Ngoài ra, số cách chọn ra 2 người từ 6 đại biểu nam là:"
+  },
+  {
+    "bbox": [
+      653,
+      330,
+      1006,
+      421
+    ],
+    "category": "Formula",
+    "text": "$$\nC_6^2 = \\frac{6 \\cdot 5}{2 \\cdot 1} = 15 \\text{ (cách).}\n$$"
+  },
+  {
+    "bbox": [
+      201,
+      444,
+      987,
+      489
+    ],
+    "category": "Text",
+    "text": "Do đó, có đúng 15 cách chọn theo phương án 2."
+  },
+  {
+    "bbox": [
+      201,
+      503,
+      1191,
+      552
+    ],
+    "category": "Text",
+    "text": "Từ đó, theo quy tắc cộng thì số các cách thành lập uỷ ban là:"
+  },
+  {
+    "bbox": [
+      668,
+      569,
+      987,
+      612
+    ],
+    "category": "Formula",
+    "text": "$$\n80 + 15 = 95 \\text{ (cách).}\n$$"
+  },
+  {
+    "bbox": [
+      201,
+      633,
+      339,
+      674
+    ],
+    "category": "Text",
+    "text": "Chọn D."
+  },
+  {
+    "bbox": [
+      136,
+      703,
+      1456,
+      929
+    ],
+    "category": "List-item",
+    "text": "8.25. Phân tích: Trước hết, xét mỗi catch vợ相同 như là một khối. Số cách xếp 3 khối vào 3 vị trí là $P_3 = 3! = 3 \\cdot 2 \\cdot 1 = 6$. Bây giờ, với mỗi cách xếp như vậy, mỗi catch vợ相同 (của một khối) có thể đổi chỗ cho nhau để có một cách xếp mới. Như vậy, tổng số cách xếp chỗ cho 6 người với yêu cầu của bài toán là:"
+  },
+  {
+    "bbox": [
+      653,
+      959,
+      1006,
+      1002
+    ],
+    "category": "Formula",
+    "text": "$$\n6 \\cdot 2 \\cdot 2 \\cdot 2 = 48 \\text{ (cách).}\n$$"
+  },
+  {
+    "bbox": [
+      201,
+      1023,
+      339,
+      1064
+    ],
+    "category": "Text",
+    "text": "Chọn C."
+  },
+  {
+    "bbox": [
+      136,
+      1100,
+      976,
+      1148
+    ],
+    "category": "List-item",
+    "text": "8.26. Phân tích: Công thức khai triển của $(1+x)^4$ là:"
+  },
+  {
+    "bbox": [
+      569,
+      1184,
+      1082,
+      1229
+    ],
+    "category": "Formula",
+    "text": "$$\n(1+x)^4 = 1+4x+6x^2+4x^3+x^4.\n$$"
+  },
+  {
+    "bbox": [
+      201,
+      1252,
+      944,
+      1301
+    ],
+    "category": "Text",
+    "text": "Do đó, tổng các hệ số của các đơn thức bằng"
+  },
+  {
+    "bbox": [
+      668,
+      1318,
+      987,
+      1357
+    ],
+    "category": "Formula",
+    "text": "$$\n1+4+6+4+1=16.\n$$"
+  },
+  {
+    "bbox": [
+      201,
+      1384,
+      339,
+      1425
+    ],
+    "category": "Text",
+    "text": "Chọn D."
+  },
+  {
+    "bbox": [
+      136,
+      1457,
+      1446,
+      1568
+    ],
+    "category": "List-item",
+    "text": "8.27. Phân tích: Áp dụng công thức khai triển của $(a+b)^5$, lần lượt cho $a = \\sqrt{5}$ và $b = 1$, rồi cho $a = \\sqrt{5}$ và $b = -1$, ta có"
+  },
+  {
+    "bbox": [
+      421,
+      1603,
+      1191,
+      1980
+    ],
+    "category": "Formula",
+    "text": "$$\n\\begin{aligned} & (\\sqrt{5}+1)^5 - (\\sqrt{5}-1)^5 \\\\ &= ((\\sqrt{5})^5 + 5(\\sqrt{5})^4 + 10(\\sqrt{5})^3 + 10(\\sqrt{5})^2 + 5\\sqrt{5} + 1) \\\\ & - ((\\sqrt{5})^5 - 5(\\sqrt{5})^4 + 10(\\sqrt{5})^3 - 10(\\sqrt{5})^2 + 5\\sqrt{5} - 1) \\\\ &= 10(\\sqrt{5})^4 + 20(\\sqrt{5})^2 + 2 \\\\ &= 10 \\cdot 25 + 20 \\cdot 5 + 2 \\\\ &= 352. \\end{aligned}\n$$"
+  },
+  {
+    "bbox": [
+      201,
+      2007,
+      339,
+      2048
+    ],
+    "category": "Text",
+    "text": "Chọn B."
+  },
+  {
+    "bbox": [
+      1398,
+      2157,
+      1456,
+      2190
+    ],
+    "category": "Page-footer",
+    "text": "119"
+  }
+]

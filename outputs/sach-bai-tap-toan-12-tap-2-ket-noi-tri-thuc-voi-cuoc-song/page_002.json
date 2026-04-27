@@ -1,0 +1,162 @@
+[
+  {
+    "bbox": [
+      605,
+      266,
+      1019,
+      358
+    ],
+    "category": "Page-header",
+    "text": "BÀI 11"
+  },
+  {
+    "bbox": [
+      644,
+      391,
+      979,
+      447
+    ],
+    "category": "Page-header",
+    "text": "NGUYÊN HÀM"
+  },
+  {
+    "bbox": [
+      99,
+      491,
+      646,
+      550
+    ],
+    "category": "Section-header",
+    "text": "A – Kiến thức cần nhớ"
+  },
+  {
+    "bbox": [
+      99,
+      582,
+      704,
+      635
+    ],
+    "category": "Section-header",
+    "text": "1. Nguyên hàm của một hàm số"
+  },
+  {
+    "bbox": [
+      106,
+      669,
+      1527,
+      871
+    ],
+    "category": "List-item",
+    "text": "- Định nghĩa: Cho hàm số $y = f(x)$ xác định trên một khoảng $K$ (hoặc một đoạn, hoặc một half khoảng). Hàm số $F(x)$ được gọi là một nguyên hàm của hàm số $f(x)$ trên $K$ nếu $F'(x) = f(x)$ với mọi $x \\in K$."
+  },
+  {
+    "bbox": [
+      106,
+      916,
+      1395,
+      1005
+    ],
+    "category": "List-item",
+    "text": "- He các nguyên hàm của $f(x)$ trên $K$, kí hiệu là $\\int f(x)dx$, được cho bởi"
+  },
+  {
+    "bbox": [
+      583,
+      1029,
+      1085,
+      1117
+    ],
+    "category": "Formula",
+    "text": "$$\n\\int f(x)dx = F(x) + C \\ (C \\in \\mathbb{R}).\n$$"
+  },
+  {
+    "bbox": [
+      99,
+      1154,
+      796,
+      1208
+    ],
+    "category": "Section-header",
+    "text": "2. Tính chất cơ bản của nguyên hàm"
+  },
+  {
+    "bbox": [
+      106,
+      1236,
+      759,
+      1288
+    ],
+    "category": "List-item",
+    "text": "- Với $k$ là một hằng số khác 0, ta có:"
+  },
+  {
+    "bbox": [
+      634,
+      1312,
+      1039,
+      1402
+    ],
+    "category": "Formula",
+    "text": "$$\n\\int kf(x)dx = k\\int f(x)dx.\n$$"
+  },
+  {
+    "bbox": [
+      99,
+      1440,
+      802,
+      1493
+    ],
+    "category": "List-item",
+    "text": "- Nguyên hàm của một tổng, một hiệu:"
+  },
+  {
+    "bbox": [
+      358,
+      1514,
+      1078,
+      1609
+    ],
+    "category": "Formula",
+    "text": "$$\n\\int [f(x) + g(x)]dx = \\int f(x)dx + \\int g(x)dx;\n$$"
+  },
+  {
+    "bbox": [
+      355,
+      1637,
+      1078,
+      1732
+    ],
+    "category": "Formula",
+    "text": "$$\n\\int [f(x) - g(x)]dx = \\int f(x)dx - \\int g(x)dx.\n$$"
+  },
+  {
+    "bbox": [
+      86,
+      1771,
+      990,
+      1829
+    ],
+    "category": "Section-header",
+    "text": "3. Nguyên hàm của một số hàm số thường gặp"
+  },
+  {
+    "bbox": [
+      137,
+      1836,
+      1045,
+      1895
+    ],
+    "category": "Text",
+    "text": "Bảng nguyên hàm của một số hàm số thường gặp:"
+  },
+  {
+    "bbox": [
+      1508,
+      2024,
+      1532,
+      2059
+    ],
+    "category": "Page-footer",
+    "text": "3"
+  }
+]

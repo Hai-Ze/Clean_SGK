@@ -1,0 +1,129 @@
+[
+  {
+    "bbox": [
+      166,
+      179,
+      249,
+      217
+    ],
+    "category": "Text",
+    "text": "Giải."
+  },
+  {
+    "bbox": [
+      212,
+      233,
+      924,
+      281
+    ],
+    "category": "Text",
+    "text": "a) Hàm số xác định khi $x - 5 \\ge 0$, hay $x \\ge 5$."
+  },
+  {
+    "bbox": [
+      212,
+      299,
+      924,
+      351
+    ],
+    "category": "Text",
+    "text": "Vậy tập xác định của hàm số là $D = [5; +\\infty)$."
+  },
+  {
+    "bbox": [
+      212,
+      375,
+      1127,
+      424
+    ],
+    "category": "Text",
+    "text": "b) Hàm số xác định khi $x^2 + 5x - 6 \\ne 0$, hay $x \\ne 1, x \\ne -6$."
+  },
+  {
+    "bbox": [
+      212,
+      442,
+      956,
+      491
+    ],
+    "category": "Text",
+    "text": "Vậy tập xác định của hàm số là $D = \\mathbb{R} \\setminus \\{1; -6\\}$."
+  },
+  {
+    "bbox": [
+      166,
+      518,
+      1487,
+      613
+    ],
+    "category": "Text",
+    "text": "Ví dụ 2. Trong các hình: Hình 6.1, Hình 6.2, Hình 6.3, hình nào là đồ thị của hàm số? Nếu là đồ thị hàm số thì hãy nêu tập xác định và tập giá trị của hàm số đó."
+  },
+  {
+    "bbox": [
+      193,
+      678,
+      828,
+      1154
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      449,
+      1234,
+      579,
+      1269
+    ],
+    "category": "Caption",
+    "text": "Hình 6.1"
+  },
+  {
+    "bbox": [
+      945,
+      633,
+      1383,
+      1216
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      1099,
+      1241,
+      1235,
+      1276
+    ],
+    "category": "Caption",
+    "text": "Hình 6.2"
+  },
+  {
+    "bbox": [
+      515,
+      1317,
+      1093,
+      2002
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      756,
+      2039,
+      892,
+      2074
+    ],
+    "category": "Caption",
+    "text": "Hình 6.3"
+  },
+  {
+    "bbox": [
+      166,
+      2161,
+      187,
+      2191
+    ],
+    "category": "Page-footer",
+    "text": "4"
+  }
+]

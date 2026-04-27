@@ -1,0 +1,222 @@
+[
+  {
+    "bbox": [
+      136,
+      121,
+      277,
+      162
+    ],
+    "category": "Text",
+    "text": "4.35. A."
+  },
+  {
+    "bbox": [
+      188,
+      193,
+      1134,
+      328
+    ],
+    "category": "Text",
+    "text": "Ta biết rằng $\\int_{0}^{2} f'(x)dx = f(2) - f(0)$ nên $f(2) = 4 + 1 = 5$."
+  },
+  {
+    "bbox": [
+      140,
+      358,
+      282,
+      399
+    ],
+    "category": "Text",
+    "text": "4.36. C."
+  },
+  {
+    "bbox": [
+      421,
+      358,
+      560,
+      399
+    ],
+    "category": "Text",
+    "text": "4.37. B."
+  },
+  {
+    "bbox": [
+      720,
+      358,
+      859,
+      399
+    ],
+    "category": "Text",
+    "text": "4.38. D."
+  },
+  {
+    "bbox": [
+      1021,
+      358,
+      1159,
+      399
+    ],
+    "category": "Text",
+    "text": "4.39. C."
+  },
+  {
+    "bbox": [
+      140,
+      428,
+      282,
+      468
+    ],
+    "category": "Text",
+    "text": "4.40. D."
+  },
+  {
+    "bbox": [
+      194,
+      497,
+      1310,
+      594
+    ],
+    "category": "Text",
+    "text": "Ta có $N(t) = \\int N'(t)dt = \\int \\frac{8\\,000dt}{t} = 8\\,000\\int \\frac{dt}{t} = 8\\,000 \\cdot \\ln|t| + C$."
+  },
+  {
+    "bbox": [
+      194,
+      618,
+      1558,
+      738
+    ],
+    "category": "Text",
+    "text": "Ngày thứ nhất, số lượng vi khuẩn là 250 000 con, nên $N(1) = 250\\,000$, tức là $C = 250\\,000$."
+  },
+  {
+    "bbox": [
+      194,
+      768,
+      761,
+      819
+    ],
+    "category": "Text",
+    "text": "Số lượng vi khuẩn sau 6 ngày là"
+  },
+  {
+    "bbox": [
+      460,
+      841,
+      1245,
+      897
+    ],
+    "category": "Formula",
+    "text": "$$ N(6) = 8\\,000 \\cdot \\ln|6| + 250\\,000 \\approx 264\\,334 \\text{ (con).} $$"
+  },
+  {
+    "bbox": [
+      150,
+      940,
+      364,
+      987
+    ],
+    "category": "Section-header",
+    "text": "B. Tự luận"
+  },
+  {
+    "bbox": [
+      150,
+      1008,
+      687,
+      1099
+    ],
+    "category": "Formula",
+    "text": "4.41. a) $F(x) = \\frac{1}{2}(x - \\sin x) + C$."
+  },
+  {
+    "bbox": [
+      200,
+      1129,
+      720,
+      1220
+    ],
+    "category": "Formula",
+    "text": "b) $F(x) = \\frac{1}{2}e^{2x} - \\frac{1}{3}x^6 + 5x + C$."
+  },
+  {
+    "bbox": [
+      150,
+      1248,
+      349,
+      1288
+    ],
+    "category": "Text",
+    "text": "4.42. Ta có"
+  },
+  {
+    "bbox": [
+      204,
+      1315,
+      548,
+      1368
+    ],
+    "category": "Formula",
+    "text": "$$ F(x) = x^2 - \\ln|x| + C. $$"
+  },
+  {
+    "bbox": [
+      204,
+      1399,
+      1132,
+      1453
+    ],
+    "category": "Formula",
+    "text": "$$ F(1) = 1 - \\ln 1 + C = 1 + C, \\text{ suy ra } 1 + C = 3 \\text{ hay } C = 2. $$"
+  },
+  {
+    "bbox": [
+      194,
+      1486,
+      641,
+      1544
+    ],
+    "category": "Formula",
+    "text": "$$ \\text{Vậy } F(x) = x^2 - \\ln|x| + 2. $$"
+  },
+  {
+    "bbox": [
+      144,
+      1575,
+      1086,
+      1709
+    ],
+    "category": "Formula",
+    "text": "4.43. a) $\\int_{0}^{3} |3 - x| dx = \\int_{0}^{3} (-x + 3) dx = \\left(\\frac{-1}{2}x^2 + 3x\\right) \\Big|_{0}^{3} = \\frac{9}{2}$."
+  },
+  {
+    "bbox": [
+      194,
+      1742,
+      870,
+      1875
+    ],
+    "category": "Formula",
+    "text": "b) $\\int_{0}^{2} (e^x - 4x^3) dx = (e^x - x^4) \\Big|_{0}^{2} = e^2 - 17$."
+  },
+  {
+    "bbox": [
+      194,
+      1910,
+      947,
+      2065
+    ],
+    "category": "Formula",
+    "text": "c) $\\int_{0}^{\\frac{\\pi}{2}} (\\sin x + \\cos x) dx = (-\\cos x + \\sin x) \\Big|_{0}^{\\frac{\\pi}{2}} = 2$."
+  },
+  {
+    "bbox": [
+      1507,
+      2213,
+      1549,
+      2249
+    ],
+    "category": "Page-footer",
+    "text": "77"
+  }
+]

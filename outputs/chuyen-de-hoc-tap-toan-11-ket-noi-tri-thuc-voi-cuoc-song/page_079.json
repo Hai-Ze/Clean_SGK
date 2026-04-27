@@ -1,0 +1,118 @@
+[
+  {
+    "bbox": [
+      152,
+      152,
+      1499,
+      235
+    ],
+    "category": "Text",
+    "text": "Bước 6. Hoàn thành khung tên, khung bản vẽ để được bản vẽ cuối cùng có dạng như trong Hình 3.45."
+  },
+  {
+    "bbox": [
+      152,
+      256,
+      1494,
+      1234
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      762,
+      1257,
+      887,
+      1288
+    ],
+    "category": "Caption",
+    "text": "Hình 3.45"
+  },
+  {
+    "bbox": [
+      106,
+      1341,
+      146,
+      1384
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      149,
+      1341,
+      1032,
+      1469
+    ],
+    "category": "Text",
+    "text": "Luyên tập 7. Lập bản vẽ kĩ thuật của vật thể giá chữ U được biểu diễn trên giấy kẻ ô tam giác đều trong Hình 3.46. Quy ước mỗi cạnh của tam giác đều có chiều dài là 1 cm."
+  },
+  {
+    "bbox": [
+      1086,
+      1290,
+      1494,
+      1652
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      1231,
+      1690,
+      1352,
+      1720
+    ],
+    "category": "Caption",
+    "text": "Hình 3.46"
+  },
+  {
+    "bbox": [
+      152,
+      1672,
+      294,
+      1723
+    ],
+    "category": "Section-header",
+    "text": "BÀI TẬP"
+  },
+  {
+    "bbox": [
+      152,
+      1737,
+      836,
+      1909
+    ],
+    "category": "List-item",
+    "text": "3.12. Quan sát một phần bản vẽ được thể hiện trong Hình 3.47 và giải thích vì sao bản vẽ đó không đáp ứng nguyên tắc đầy đủ trong vẽ kĩ thuật."
+  },
+  {
+    "bbox": [
+      871,
+      1744,
+      1496,
+      2156
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      1154,
+      2157,
+      1276,
+      2186
+    ],
+    "category": "Caption",
+    "text": "Hình 3.47"
+  },
+  {
+    "bbox": [
+      94,
+      2205,
+      135,
+      2239
+    ],
+    "category": "Page-footer",
+    "text": "78"
+  }
+]

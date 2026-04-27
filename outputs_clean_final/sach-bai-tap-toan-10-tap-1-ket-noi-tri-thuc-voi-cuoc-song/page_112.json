@@ -1,0 +1,171 @@
+[
+  {
+    "bbox": [
+      186,
+      175,
+      1488,
+      348
+    ],
+    "category": "Text",
+    "text": "Lấy điểm $L$ thuộc đoạn $IJ$ sao cho $LI = 2LJ$. Khi đó, theo kết quả Ví dụ 2, ta được $\\overline{LI} + 2\\overline{LJ} = \\vec{0}$. Suy ra $\\overline{KI} + 2\\overline{KJ} = 3\\overline{KL}$. Từ đó và (1) suy ra $\\overline{KA} + 2\\overline{KB} + 3\\overline{KC} = \\vec{0} \\Leftrightarrow 2(\\overline{KI} + 2\\overline{KJ}) = \\vec{0} \\Leftrightarrow 6\\overline{KL} = \\vec{0}$, điều này tương đương với $K \\equiv L$."
+  },
+  {
+    "bbox": [
+      186,
+      363,
+      1403,
+      418
+    ],
+    "category": "Text",
+    "text": "b) Với mỗi điểm $M$ ta có $\\overline{MB} - \\overline{MC} = \\overline{CB}$. (2)"
+  },
+  {
+    "bbox": [
+      186,
+      435,
+      1403,
+      490
+    ],
+    "category": "Text",
+    "text": "Theo kết quả phần a), $\\overline{MA} + 2\\overline{MB} + 3\\overline{MC} = 6\\overline{ML}$. (3)"
+  },
+  {
+    "bbox": [
+      186,
+      501,
+      513,
+      548
+    ],
+    "category": "Text",
+    "text": "Từ (2) và (3) suy ra"
+  },
+  {
+    "bbox": [
+      295,
+      561,
+      1322,
+      653
+    ],
+    "category": "Formula",
+    "text": "$$ |\\overline{MA} + 2\\overline{MB} + 3\\overline{MC}| = |\\overline{MB} - \\overline{MC}| \\Leftrightarrow 6|\\overline{ML}| = |\\overline{CB}| \\Leftrightarrow LM = \\frac{BC}{6}. $$"
+  },
+  {
+    "bbox": [
+      186,
+      664,
+      1485,
+      810
+    ],
+    "category": "Text",
+    "text": "Từ đó suy ra tập hợp tất cả các điểm $M$ cần tìm là đường tròn tâm $L$, bán kính bằng $\\frac{BC}{6}$."
+  },
+  {
+    "bbox": [
+      138,
+      840,
+      1485,
+      997
+    ],
+    "category": "Text",
+    "text": "4.21. Lực đẩy Archimedes $\\overrightarrow{F_A}$ và trọng lực $\\overrightarrow{P}$ đều tác động lên vật theo phương thẳng đứng, hai lực này ngược hướng. Do ở trạng thái cân bằng vật nổi (chìm một nữa), nên hai lực này có cường độ bằng nhau."
+  },
+  {
+    "bbox": [
+      186,
+      1004,
+      1488,
+      1116
+    ],
+    "category": "Text",
+    "text": "Gọi $d, d'$ tương ứng là trọng lượng riêng của vật và trọng lượng riêng của chất lỏng; gọi $V$ là thể tích của vật. Khi đó trọng lượng của vật bằng $P = |\\overrightarrow{P}| = dV$. (1)"
+  },
+  {
+    "bbox": [
+      186,
+      1131,
+      1478,
+      1223
+    ],
+    "category": "Text",
+    "text": "Lực đẩy Archimedes tác động lên vật có cường độ bằng $F_A = |\\overrightarrow{F_A}| = d' \\cdot \\frac{V}{2}$. (2)"
+  },
+  {
+    "bbox": [
+      186,
+      1244,
+      961,
+      1333
+    ],
+    "category": "Text",
+    "text": "Từ (1) và (2), để ý rằng $P = F_A$, suy ra $\\frac{d}{d'} = 2$."
+  },
+  {
+    "bbox": [
+      181,
+      1421,
+      1322,
+      1501
+    ],
+    "category": "Section-header",
+    "text": "##�Bài 10 VECTO TRONG MẠT PHỂNG TOẠ ĐỘ"
+  },
+  {
+    "bbox": [
+      138,
+      1533,
+      818,
+      1774
+    ],
+    "category": "Text",
+    "text": "4.22. Do $M$ là trung điểm của $BC$, $N$ là trung điểm của $CA$, $P$ là trung điểm của $AB$, nên $MN, NP, PM$ là các đường trung bình của tam giác $ABC$ và do đó $MN \\parallel AB, NP \\parallel BC, PM \\parallel CA$ (H.4.33)."
+  },
+  {
+    "bbox": [
+      186,
+      1785,
+      818,
+      1933
+    ],
+    "category": "Text",
+    "text": "Do $MN \\parallel AB$ và $MP \\parallel AC$ nên thứ giác $APMN$ là hình bình hành, và do đó $\\overline{OA} = \\overline{ON} + \\overline{OP} - \\overline{OM}$."
+  },
+  {
+    "bbox": [
+      186,
+      1954,
+      818,
+      2110
+    ],
+    "category": "Text",
+    "text": "Từ đó suy ra $\\overline{OA} = (3; 5)$, do đó $A$ có toạ độ là $(3; 5)$. Bằng lập luận tương tự, tìm được $B(1; 1)$ và $C(7; -1)$."
+  },
+  {
+    "bbox": [
+      842,
+      1556,
+      1482,
+      2124
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      1086,
+      2079,
+      1238,
+      2115
+    ],
+    "category": "Caption",
+    "text": "Hình 4.33"
+  },
+  {
+    "bbox": [
+      1423,
+      2197,
+      1482,
+      2230
+    ],
+    "category": "Page-footer",
+    "text": "111"
+  }
+]

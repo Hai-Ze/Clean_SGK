@@ -1,0 +1,337 @@
+[
+  {
+    "bbox": [
+      141,
+      185,
+      331,
+      268
+    ],
+    "category": "Page-header",
+    "text": "Bài 32"
+  },
+  {
+    "bbox": [
+      476,
+      219,
+      1236,
+      301
+    ],
+    "category": "Page-header",
+    "text": "CÁC QUY TẮC TÍNH ĐẠO HÀM"
+  },
+  {
+    "bbox": [
+      185,
+      399,
+      403,
+      448
+    ],
+    "category": "Section-header",
+    "text": "## THUẬT NGỮ"
+  },
+  {
+    "bbox": [
+      185,
+      461,
+      553,
+      498
+    ],
+    "category": "List-item",
+    "text": "- Đạo hàm của tổng, hiệu"
+  },
+  {
+    "bbox": [
+      185,
+      513,
+      564,
+      550
+    ],
+    "category": "List-item",
+    "text": "- Đạo hàm của tích, thương"
+  },
+  {
+    "bbox": [
+      185,
+      564,
+      564,
+      601
+    ],
+    "category": "List-item",
+    "text": "- Đạo hàm của hàm số hợp"
+  },
+  {
+    "bbox": [
+      185,
+      616,
+      564,
+      688
+    ],
+    "category": "List-item",
+    "text": "- Đạo hàm của các hàm số sơ cấp cơ bản"
+  },
+  {
+    "bbox": [
+      615,
+      393,
+      976,
+      444
+    ],
+    "category": "Section-header",
+    "text": "## KIẾN THỨC, KĨ NĂNG"
+  },
+  {
+    "bbox": [
+      615,
+      458,
+      1305,
+      498
+    ],
+    "category": "List-item",
+    "text": "- Tính đạo hàm của một số hàm số sơ cấp cơ bản."
+  },
+  {
+    "bbox": [
+      615,
+      511,
+      1453,
+      584
+    ],
+    "category": "List-item",
+    "text": "- Sử dụng các công thức tính đạo hàm của tổng, hiệu, tích, thương các hàm số và đạo hàm của hàm số hợp."
+  },
+  {
+    "bbox": [
+      615,
+      597,
+      1453,
+      670
+    ],
+    "category": "List-item",
+    "text": "- Vận dụng các quy tắc đạo hàm để giải quyết một số bài toán thực tiễn."
+  },
+  {
+    "bbox": [
+      148,
+      741,
+      1034,
+      954
+    ],
+    "category": "Text",
+    "text": "Một vật được phóng theo phương thẳng đứng lên trên từ mặt đất với vận tốc ban đâu $v_0 = 20$ m/s. Trong Vật lí, ta biết rằng khi bỏ qua sức cản của không khí, độ cao $h$ so với mặt đất (tính bằng mét) của vật tại thời điểm $t$ (giây) sau khi ném được cho bởi công thức sau:"
+  },
+  {
+    "bbox": [
+      484,
+      946,
+      698,
+      1025
+    ],
+    "category": "Formula",
+    "text": "$$ h = v_0 t - \\frac{1}{2} g t^2, $$"
+  },
+  {
+    "bbox": [
+      148,
+      1029,
+      1034,
+      1155
+    ],
+    "category": "Text",
+    "text": "trong đó $v_0$ là vận tốc ban đâu của vật, $g = 9,8$ m/s² là gia tốc rơi tự do. Hãy tính vận tốc của vật khi nó đạt độ cao cực đại và khi nó chậm đất."
+  },
+  {
+    "bbox": [
+      1161,
+      786,
+      1385,
+      1176
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      1233,
+      1188,
+      1351,
+      1219
+    ],
+    "category": "Caption",
+    "text": "Hình 9.7"
+  },
+  {
+    "bbox": [
+      148,
+      1185,
+      1000,
+      1242
+    ],
+    "category": "Section-header",
+    "text": "## 1. ĐẠO HÀM CỦA MỘT SỐ HÀM SỐ THƯỜNG GẬP"
+  },
+  {
+    "bbox": [
+      148,
+      1248,
+      776,
+      1302
+    ],
+    "category": "Section-header",
+    "text": "### a) Đạo hàm của hàm số $y = x^n$ ($n \\in \\mathbb{N}^*$)"
+  },
+  {
+    "bbox": [
+      107,
+      1316,
+      146,
+      1358
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      148,
+      1316,
+      823,
+      1359
+    ],
+    "category": "Text",
+    "text": "HĐ1. NHận biết đạo hàm của hàm số $y = x^n$"
+  },
+  {
+    "bbox": [
+      148,
+      1372,
+      933,
+      1415
+    ],
+    "category": "List-item",
+    "text": "a) Tính đạo hàm của hàm số $y = x^3$ tại điểm $x$ bất kì."
+  },
+  {
+    "bbox": [
+      148,
+      1432,
+      1028,
+      1476
+    ],
+    "category": "List-item",
+    "text": "b) Dự đoán công thức đạo hàm của hàm số $y = x^n$ ($n \\in \\mathbb{N}^*$)."
+  },
+  {
+    "bbox": [
+      1131,
+      1304,
+      1372,
+      1342
+    ],
+    "category": "Formula",
+    "text": "$(x)' = 1; (x^2)' = 2x.$"
+  },
+  {
+    "bbox": [
+      1209,
+      1390,
+      1443,
+      1597
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      170,
+      1546,
+      1029,
+      1592
+    ],
+    "category": "Text",
+    "text": "Hàm số $y = x^n$ ($n \\in \\mathbb{N}^*$) có đạo hàm trên $\\mathbb{R}$ và $(x^n)' = nx^{n-1}$."
+  },
+  {
+    "bbox": [
+      148,
+      1656,
+      654,
+      1710
+    ],
+    "category": "Section-header",
+    "text": "### b) Đạo hàm của hàm số $y = \\sqrt{x}$"
+  },
+  {
+    "bbox": [
+      107,
+      1724,
+      146,
+      1766
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      148,
+      1724,
+      1196,
+      1769
+    ],
+    "category": "Text",
+    "text": "HĐ2. Dùng định nghĩa, tính đạo hàm của hàm số $y = \\sqrt{x}$ tại điểm $x > 0$."
+  },
+  {
+    "bbox": [
+      170,
+      1821,
+      1129,
+      1906
+    ],
+    "category": "Text",
+    "text": "Hàm số $y = \\sqrt{x}$ có đạo hàm trên khoảng $(0; +\\infty)$ và $(\\sqrt{x})' = \\frac{1}{2\\sqrt{x}}$."
+  },
+  {
+    "bbox": [
+      107,
+      1966,
+      146,
+      2008
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      148,
+      1950,
+      1179,
+      2029
+    ],
+    "category": "Text",
+    "text": "Ví dụ 1. Tính đạo hàm của hàm số $y = \\sqrt{x}$ tại các điểm $x = 4$ và $x = \\frac{1}{4}$."
+  },
+  {
+    "bbox": [
+      148,
+      2030,
+      216,
+      2063
+    ],
+    "category": "Text",
+    "text": "Giải"
+  },
+  {
+    "bbox": [
+      148,
+      2067,
+      1322,
+      2201
+    ],
+    "category": "Text",
+    "text": "Với mọi $x \\in (0; +\\infty)$, ta có $y' = \\frac{1}{2\\sqrt{x}}$. Do đó $y'(4) = \\frac{1}{2\\sqrt{4}} = \\frac{1}{4}$ và $y'\\left(\\frac{1}{4}\\right) = \\frac{1}{2\\sqrt{\\frac{1}{4}}} = 1$."
+  },
+  {
+    "bbox": [
+      94,
+      2205,
+      134,
+      2238
+    ],
+    "category": "Page-footer",
+    "text": "88"
+  }
+]

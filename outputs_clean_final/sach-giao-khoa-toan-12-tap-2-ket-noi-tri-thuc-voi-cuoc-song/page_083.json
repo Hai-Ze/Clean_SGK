@@ -1,0 +1,152 @@
+[
+  {
+    "bbox": [
+      153,
+      165,
+      961,
+      343
+    ],
+    "category": "Page-header",
+    "text": "HOẠT ĐỘNG THỰC HÀNH TRẢI NGHIỆM"
+  },
+  {
+    "bbox": [
+      353,
+      531,
+      1304,
+      652
+    ],
+    "category": "Section-header",
+    "text": "TÍNH NGUYÊN HÀM VÀ TÍCH PHÂN VỚI PHẦN MỀM GEOGEBRA."
+  },
+  {
+    "bbox": [
+      399,
+      646,
+      1257,
+      774
+    ],
+    "category": "Section-header",
+    "text": "TÍNH GẦN ĐÚNG TÍCH PHÂN BĂNG PHƯƠNG PHÁP HÌNH THANG"
+  },
+  {
+    "bbox": [
+      194,
+      826,
+      369,
+      876
+    ],
+    "category": "Section-header",
+    "text": "MỤC TIÊU"
+  },
+  {
+    "bbox": [
+      194,
+      893,
+      1459,
+      1063
+    ],
+    "category": "Text",
+    "text": "Thực hành tính nguyên hàm và tính gần đúng tích phân với phần mềm GeoGebra. Tính gần đúng tích phân bằng phương pháp hình thang trong trường hợp hàm dưới dấu tích phân cho dạng bảng (tại một số mốc) hoặc cho bởi một đồ thị (mà ta không biết phương trình của nó) hoặc không có nguyên hàm dưới dạng hàm sơ cấp."
+  },
+  {
+    "bbox": [
+      150,
+      1116,
+      1272,
+      1168
+    ],
+    "category": "Section-header",
+    "text": "1. TÍNH NGUYÊN HÀM VÀ TÍCH PHÂN VỚI PHẦN MỀM GEOGEBRA"
+  },
+  {
+    "bbox": [
+      150,
+      1186,
+      1499,
+      1309
+    ],
+    "category": "Text",
+    "text": "Khởi động phần mềm GeoGebra [1], chọn Complex Adaptive System (CAS) để thực hiện tính toán nguyên hàm và tích phân."
+  },
+  {
+    "bbox": [
+      150,
+      1315,
+      698,
+      1369
+    ],
+    "category": "Section-header",
+    "text": "a) Tính nguyên hàm của hàm số"
+  },
+  {
+    "bbox": [
+      150,
+      1382,
+      1499,
+      1470
+    ],
+    "category": "Text",
+    "text": "Để tính nguyên hàm của hàm số, ta dùng lênh IntegralSymbolic (<hàm số>), kết quả sẽ được hiện thị ngay bên dưới."
+  },
+  {
+    "bbox": [
+      471,
+      1471,
+      1171,
+      1640
+    ],
+    "category": "Formula",
+    "text": "$$ \\begin{array}{ll} 1 & \\text{IntegralSymbolic}(\\sin(2x)) \\\\ \\bullet & \\rightarrow \\frac{-1}{2} \\cos(2x) + c_1 \\end{array} $$"
+  },
+  {
+    "bbox": [
+      471,
+      1647,
+      1171,
+      1829
+    ],
+    "category": "Formula",
+    "text": "$$ \\begin{array}{ll} 2 & \\text{IntegralSymbolic}\\left(\\frac{x + \\sqrt{x}}{\\sqrt[3]{x}}\\right) \\\\ \\rightarrow & \\frac{3}{5} \\sqrt[3]{x^2} x + \\frac{6}{7} \\sqrt[6]{x} x + c_2 \\end{array} $$"
+  },
+  {
+    "bbox": [
+      471,
+      1834,
+      1171,
+      2009
+    ],
+    "category": "Formula",
+    "text": "$$ \\begin{array}{ll} 2 & \\text{IntegralSymbolic}\\left(x(1 + x^2)^{\\frac{3}{2}}\\right) \\\\ \\rightarrow & \\frac{1}{5} \\sqrt{x^2 + 1} (x^2 + 1)^2 + c_2 \\end{array} $$"
+  },
+  {
+    "bbox": [
+      471,
+      2016,
+      1171,
+      2165
+    ],
+    "category": "Formula",
+    "text": "$$ \\begin{array}{ll} 2 & \\text{IntegralSymbolic}(x \\sin(2x + 1)) \\\\ \\rightarrow & \\frac{1}{4} \\sin(2x + 1) - \\frac{1}{2} x \\cos(2x + 1) + c_2 \\end{array} $$"
+  },
+  {
+    "bbox": [
+      768,
+      2179,
+      879,
+      2212
+    ],
+    "category": "Page-footer",
+    "text": "Hình T1"
+  },
+  {
+    "bbox": [
+      1509,
+      2208,
+      1546,
+      2241
+    ],
+    "category": "Page-footer",
+    "text": "81"
+  }
+]

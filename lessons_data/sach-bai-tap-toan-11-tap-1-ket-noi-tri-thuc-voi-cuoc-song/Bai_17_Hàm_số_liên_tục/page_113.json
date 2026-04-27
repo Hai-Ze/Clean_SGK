@@ -1,0 +1,122 @@
+[
+  {
+    "bbox": [
+      171,
+      145,
+      1264,
+      302
+    ],
+    "category": "Text",
+    "text": "$x = \\frac{\\pi}{6} + k2\\pi, (k \\in \\mathbb{Z})$ và giá trị nhỏ nhất của hàm số là $-1$, đạt được khi $\\cos\\left(x - \\frac{\\pi}{6}\\right) = -1 \\Leftrightarrow x - \\frac{\\pi}{6} = \\pi + k2\\pi$ hay $x = \\frac{7\\pi}{6} + k2\\pi (k \\in \\mathbb{Z})$."
+  },
+  {
+    "bbox": [
+      166,
+      320,
+      1226,
+      455
+    ],
+    "category": "Text",
+    "text": "c) Ta có $y = \\sin^4 x + \\cos^4 x$ $= (\\sin^2 x + \\cos^2 x)^2 - 2\\sin^2 x \\cos^2 x = 1 - \\frac{1}{2}\\sin^2 2x = \\frac{3}{4} + \\frac{1}{4}\\cos 4x$."
+  },
+  {
+    "bbox": [
+      166,
+      467,
+      1241,
+      544
+    ],
+    "category": "Text",
+    "text": "Vì $-1 \\le \\cos 4x \\le 1$ nên $\\frac{1}{2} = \\frac{3}{4} - \\frac{1}{4} \\le \\frac{3}{4} + \\frac{1}{4}\\cos 4x \\le \\frac{3}{4} + \\frac{1}{4} = 1$, với mọi $x \\in \\mathbb{R}$."
+  },
+  {
+    "bbox": [
+      166,
+      550,
+      995,
+      592
+    ],
+    "category": "Text",
+    "text": "Vậy giá trị lớn nhất của hàm số là $1$, đạt được khi $\\cos 4x = 1$"
+  },
+  {
+    "bbox": [
+      332,
+      610,
+      791,
+      676
+    ],
+    "category": "Formula",
+    "text": "$$ \\Leftrightarrow 4x = k2\\pi \\Leftrightarrow x = k\\frac{\\pi}{2} (k \\in \\mathbb{Z}). $$"
+  },
+  {
+    "bbox": [
+      166,
+      692,
+      979,
+      765
+    ],
+    "category": "Text",
+    "text": "Giá trị nhỏ nhất của hàm số là $\\frac{1}{2}$, đạt được khi $\\cos 4x = -1$"
+  },
+  {
+    "bbox": [
+      332,
+      785,
+      891,
+      854
+    ],
+    "category": "Formula",
+    "text": "$$ \\Leftrightarrow 4x = \\pi + k2\\pi \\Leftrightarrow x = \\frac{\\pi}{4} + k\\frac{\\pi}{2} (k \\in \\mathbb{Z}). $$"
+  },
+  {
+    "bbox": [
+      166,
+      871,
+      1264,
+      967
+    ],
+    "category": "Text",
+    "text": "d) Ta có $y = \\cos 2x + 2\\cos x - 1 = 2\\cos^2 x + 2\\cos x - 2 = 2t^2 + 2t - 2$ với $t = \\cos x \\in [-1;1]$."
+  },
+  {
+    "bbox": [
+      166,
+      985,
+      1264,
+      1080
+    ],
+    "category": "Text",
+    "text": "Xét hàm số $y = 2t^2 + 2t - 2$ trên đoạn $[-1;1]$. Hàm số này có đồ thị như trong hình vẽ dưới đây."
+  },
+  {
+    "bbox": [
+      535,
+      1084,
+      893,
+      1551
+    ],
+    "category": "Picture",
+    "text": ""
+  },
+  {
+    "bbox": [
+      166,
+      1556,
+      1264,
+      1758
+    ],
+    "category": "Text",
+    "text": "Từ đồ thị ta dễ dàng suy ra giá trị lớn nhất của hàm số là $2$, đạt được khi $\\cos x = 1 \\Leftrightarrow x = k2\\pi (k \\in \\mathbb{Z})$ và giá trị nhỏ nhất của hàm số là $-\\frac{5}{2}$, đạt được khi $\\cos x = -\\frac{1}{2} \\Leftrightarrow x = \\pm\\frac{2\\pi}{3} + k2\\pi (k \\in \\mathbb{Z})$."
+  },
+  {
+    "bbox": [
+      130,
+      1823,
+      178,
+      1850
+    ],
+    "category": "Page-footer",
+    "text": "112"
+  }
+]

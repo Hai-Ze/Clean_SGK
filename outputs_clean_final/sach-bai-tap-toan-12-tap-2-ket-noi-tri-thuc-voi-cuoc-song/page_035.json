@@ -1,0 +1,282 @@
+[
+  {
+    "bbox": [
+      152,
+      139,
+      1561,
+      261
+    ],
+    "category": "List-item",
+    "text": "5.36. Trong không gian Oxyz, khoảng cách từ điểm $A(-2;1;0)$ đến mặt phẳng $(P): 2x - 2y + z - 3 = 0$ bằng"
+  },
+  {
+    "bbox": [
+      222,
+      285,
+      306,
+      325
+    ],
+    "category": "List-item",
+    "text": "A. 2."
+  },
+  {
+    "bbox": [
+      523,
+      285,
+      605,
+      325
+    ],
+    "category": "List-item",
+    "text": "B. 6."
+  },
+  {
+    "bbox": [
+      824,
+      285,
+      908,
+      325
+    ],
+    "category": "List-item",
+    "text": "C. 3."
+  },
+  {
+    "bbox": [
+      1125,
+      285,
+      1208,
+      325
+    ],
+    "category": "List-item",
+    "text": "D. 9."
+  },
+  {
+    "bbox": [
+      152,
+      340,
+      1051,
+      393
+    ],
+    "category": "List-item",
+    "text": "5.37. Trong không gian Oxyz, cho hai đường thẳng:"
+  },
+  {
+    "bbox": [
+      488,
+      406,
+      1229,
+      577
+    ],
+    "category": "Formula",
+    "text": "$$ \\Delta: \\begin{cases} x = 1 - t \\\\ y = 2 + t \\\\ z = -1 + 2t \\end{cases} \\text{ và } \\Delta': \\frac{x-2}{2} = \\frac{y-1}{1} = \\frac{z+3}{-3}. $$"
+  },
+  {
+    "bbox": [
+      222,
+      595,
+      969,
+      647
+    ],
+    "category": "Text",
+    "text": "Vị trí tương đối của hai đường thẳng này là"
+  },
+  {
+    "bbox": [
+      222,
+      657,
+      470,
+      701
+    ],
+    "category": "List-item",
+    "text": "A. chéo nhau."
+  },
+  {
+    "bbox": [
+      523,
+      657,
+      736,
+      701
+    ],
+    "category": "List-item",
+    "text": "B. cắt nhau."
+  },
+  {
+    "bbox": [
+      824,
+      657,
+      1066,
+      701
+    ],
+    "category": "List-item",
+    "text": "C. song song."
+  },
+  {
+    "bbox": [
+      1125,
+      657,
+      1374,
+      701
+    ],
+    "category": "List-item",
+    "text": "D. trùng nhau."
+  },
+  {
+    "bbox": [
+      152,
+      734,
+      431,
+      790
+    ],
+    "category": "Section-header",
+    "text": "## B – Tự luận"
+  },
+  {
+    "bbox": [
+      152,
+      807,
+      1501,
+      861
+    ],
+    "category": "List-item",
+    "text": "5.38. Trong không gian Oxyz, cho ba điểm $A(2;3;-1)$, $B(-1;2;0)$ và $C(3;1;2)$."
+  },
+  {
+    "bbox": [
+      222,
+      878,
+      895,
+      931
+    ],
+    "category": "List-item",
+    "text": "a) Viết phương trình mặt phẳng $(ABC)$."
+  },
+  {
+    "bbox": [
+      222,
+      938,
+      1540,
+      990
+    ],
+    "category": "List-item",
+    "text": "b) Viết phương trình tham số và phương trình chính tắc của đường thẳng $AB$."
+  },
+  {
+    "bbox": [
+      152,
+      997,
+      1047,
+      1050
+    ],
+    "category": "List-item",
+    "text": "5.39. Trong không gian Oxyz, cho hai đường thẳng:"
+  },
+  {
+    "bbox": [
+      579,
+      1061,
+      1130,
+      1227
+    ],
+    "category": "Formula",
+    "text": "$$ \\Delta: \\begin{cases} x = 2 + 3t \\\\ y = 1 + 2t \\\\ z = -1 + t \\end{cases} \\text{ và } \\Delta': \\begin{cases} x = -1 + s \\\\ y = 2 - s \\\\ z = 3 + 2s. \\end{cases} $$"
+  },
+  {
+    "bbox": [
+      222,
+      1248,
+      1122,
+      1300
+    ],
+    "category": "List-item",
+    "text": "a) Xét vị trí tương đối của hai đường thẳng $\\Delta$ và $\\Delta'$."
+  },
+  {
+    "bbox": [
+      222,
+      1311,
+      1140,
+      1363
+    ],
+    "category": "List-item",
+    "text": "b) Tính côsin của góc giữa hai đường thẳng $\\Delta$ và $\\Delta'$."
+  },
+  {
+    "bbox": [
+      222,
+      1378,
+      1567,
+      1493
+    ],
+    "category": "List-item",
+    "text": "c) Viết phương trình đường thẳng $d$ đi qua $A(-3;2;2)$ và song song với đường thẳng $\\Delta$."
+  },
+  {
+    "bbox": [
+      146,
+      1508,
+      1567,
+      1631
+    ],
+    "category": "List-item",
+    "text": "5.40. Trong không gian Oxyz, cho điểm $I(3;-2;-1)$ và mặt phẳng $(P): x - 2y - 2z + 3 = 0$."
+  },
+  {
+    "bbox": [
+      214,
+      1648,
+      1085,
+      1702
+    ],
+    "category": "List-item",
+    "text": "a) Tính khoảng cách từ điểm $I$ đến mặt phẳng $(P)$."
+  },
+  {
+    "bbox": [
+      214,
+      1711,
+      1341,
+      1765
+    ],
+    "category": "List-item",
+    "text": "b) Viết phương trình mặt cầu $(S)$ có tâm $I$ và $(S)$ tiếp xúc với $(P)$."
+  },
+  {
+    "bbox": [
+      214,
+      1774,
+      1401,
+      1830
+    ],
+    "category": "List-item",
+    "text": "c) Viết phương trình đường thẳng $d$ đi qua $I$ và $d$ vuông góc với $(P)$."
+  },
+  {
+    "bbox": [
+      140,
+      1845,
+      1572,
+      2082
+    ],
+    "category": "List-item",
+    "text": "5.41. Trong không gian Oxyz, cho đường thẳng $\\Delta: \\begin{cases} x = 1 + t \\\\ y = 2t \\\\ z = -1 - 2t \\end{cases}$ và mặt phẳng $(P): 2x + y + z + 5 = 0$."
+  },
+  {
+    "bbox": [
+      214,
+      2107,
+      1329,
+      2163
+    ],
+    "category": "List-item",
+    "text": "a) Tìm toạ độ giao điểm $I$ của đường thẳng $\\Delta$ và mặt phẳng $(P)$."
+  },
+  {
+    "bbox": [
+      1530,
+      2240,
+      1572,
+      2277
+    ],
+    "category": "Page-footer",
+    "text": "37"
+  }
+]

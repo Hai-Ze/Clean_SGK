@@ -1,0 +1,192 @@
+[
+  {
+    "bbox": [
+      202,
+      194,
+      369,
+      253
+    ],
+    "category": "Page-header",
+    "text": "BÀI 24."
+  },
+  {
+    "bbox": [
+      483,
+      181,
+      1468,
+      262
+    ],
+    "category": "Page-header",
+    "text": "HOÁN VỊ, CHỈNH HỢP VÀ TỔ HỢP"
+  },
+  {
+    "bbox": [
+      164,
+      325,
+      1303,
+      376
+    ],
+    "category": "List-item",
+    "text": "8.5. Số cách xếp như vậy chính là số các hoán vị của 6, nghĩa là bằng"
+  },
+  {
+    "bbox": [
+      560,
+      403,
+      1152,
+      450
+    ],
+    "category": "Formula",
+    "text": "$$\nP_6 = 6! = 6 \\cdot 5 \\cdot 4 \\cdot 3 \\cdot 2 \\cdot 1 = 720 \\text{ (cách).}\n$$"
+  },
+  {
+    "bbox": [
+      164,
+      489,
+      1486,
+      583
+    ],
+    "category": "List-item",
+    "text": "8.6. Số cách trao giải bằng số cách lấy ra 3 người từ 12 thí sinh và xếp có thứ tự giữa họ, do đó chính là:"
+  },
+  {
+    "bbox": [
+      613,
+      614,
+      1102,
+      664
+    ],
+    "category": "Formula",
+    "text": "$$\nA_{12}^{3} = 12 \\cdot 11 \\cdot 10 = 1320 \\text{ (cách).}\n$$"
+  },
+  {
+    "bbox": [
+      164,
+      701,
+      938,
+      749
+    ],
+    "category": "List-item",
+    "text": "8.7. Số cách chọn ra 3 người từ 6 người bạn là:"
+  },
+  {
+    "bbox": [
+      658,
+      778,
+      1058,
+      868
+    ],
+    "category": "Formula",
+    "text": "$$\nC_{6}^{3} = \\frac{6 \\cdot 5 \\cdot 4}{3 \\cdot 2 \\cdot 1} = 20 \\text{ (cách).}\n$$"
+  },
+  {
+    "bbox": [
+      230,
+      892,
+      1303,
+      940
+    ],
+    "category": "Text",
+    "text": "Vậy, Minh có tất cả 20 cách mời 3 bạn đi xem bóng đá cùng mình."
+  },
+  {
+    "bbox": [
+      164,
+      969,
+      1486,
+      1104
+    ],
+    "category": "List-item",
+    "text": "8.8. a) Để có một cách sơn, ông An cần chọn ra một bộ 4 màu sơn khác nhau, có sắp thứ tự (tương ứng với màu sơn của tầng 1, tầng 2, tầng 3 và tầng 4). Do có 10 màu sơn nên số cách sơn là:"
+  },
+  {
+    "bbox": [
+      606,
+      1139,
+      1112,
+      1189
+    ],
+    "category": "Formula",
+    "text": "$$\nA_{10}^{4} = 10 \\cdot 9 \\cdot 8 \\cdot 7 = 5040 \\text{ (cách).}\n$$"
+  },
+  {
+    "bbox": [
+      230,
+      1214,
+      1486,
+      1490
+    ],
+    "category": "Text",
+    "text": "b) Để có một cách sơn nhà, ông An cần chọn ra 4 màu khác nhau từ 10 màu xanh rồi với mỗi bộ 4 màu đã chọn ra, ông An sắp thứ tự từ đâm nhất đến nhạt nhất để sơn các tầng từ thấp lên cao theo mong muốn. Nói cách khác, với mỗi bộ 4 màu khác nhau, ông An có một cách sơn. Ngược lại, rõ ràng mỗi cách sơn phải dùng 4 màu khác nhau. Như vậy, số cách sơn bằng số cách chọn ra 4 màu sơn từ 10 màu sơn, nghĩa là có:"
+  },
+  {
+    "bbox": [
+      616,
+      1513,
+      1098,
+      1604
+    ],
+    "category": "Formula",
+    "text": "$$\nC_{10}^{4} = \\frac{10 \\cdot 9 \\cdot 8 \\cdot 7}{4 \\cdot 3 \\cdot 2 \\cdot 1} = 210 \\text{ (cách).}\n$$"
+  },
+  {
+    "bbox": [
+      164,
+      1639,
+      1486,
+      1734
+    ],
+    "category": "List-item",
+    "text": "8.9. a) Số cách ngồi của nhóm hành khách chính là số cách chọn ra 5 chiếc ghế có xếp thứ tự từ 10 chiếc ghế trống, nghĩa là:"
+  },
+  {
+    "bbox": [
+      573,
+      1763,
+      1141,
+      1814
+    ],
+    "category": "Formula",
+    "text": "$$\nA_{10}^{5} = 10 \\cdot 9 \\cdot 8 \\cdot 7 \\cdot 6 = 30240 \\text{ (cách).}\n$$"
+  },
+  {
+    "bbox": [
+      230,
+      1839,
+      1430,
+      1887
+    ],
+    "category": "Text",
+    "text": "b) Việc xếp chỗ cho nhóm khách có thể được thực hiện theo 2 công đoạn:"
+  },
+  {
+    "bbox": [
+      230,
+      1904,
+      1087,
+      1953
+    ],
+    "category": "List-item",
+    "text": "- Công đoạn 1: xếp chỗ cho những hành khách nữ;"
+  },
+  {
+    "bbox": [
+      230,
+      1970,
+      1115,
+      2019
+    ],
+    "category": "List-item",
+    "text": "- Công đoạn 2: xếp chỗ cho những hành khách nam."
+  },
+  {
+    "bbox": [
+      164,
+      2158,
+      222,
+      2190
+    ],
+    "category": "Page-footer",
+    "text": "112"
+  }
+]

@@ -1,0 +1,162 @@
+[
+  {
+    "bbox": [
+      353,
+      185,
+      1297,
+      277
+    ],
+    "category": "Page-header",
+    "text": "BÀI TẬP ÔN TẬP CUỐI NĂM"
+  },
+  {
+    "bbox": [
+      166,
+      365,
+      503,
+      409
+    ],
+    "category": "List-item",
+    "text": "1. Cho cácoorm nho de:"
+  },
+  {
+    "bbox": [
+      212,
+      436,
+      1303,
+      483
+    ],
+    "category": "Text",
+    "text": "P: “Phương trình bậc hai $ax^2 + bx + c = 0$ có hai nghiệm phân biệt”;"
+  },
+  {
+    "bbox": [
+      212,
+      506,
+      1384,
+      554
+    ],
+    "category": "Text",
+    "text": "Q: “Phương trình bậc hai $ax^2 + bx + c = 0$ có biệt thức $\\Delta = b^2 - 4ac > 0$”."
+  },
+  {
+    "bbox": [
+      212,
+      575,
+      1485,
+      685
+    ],
+    "category": "Text",
+    "text": "a) Hãy phát biểu cácoorm nho de: $P \\Rightarrow Q$, $Q \\Rightarrow P$, $P \\Leftrightarrow Q$, $\\overline{P} \\Rightarrow \\overline{Q}$. Xét tính đúng sai của cácoorm nho de này."
+  },
+  {
+    "bbox": [
+      212,
+      699,
+      1485,
+      797
+    ],
+    "category": "Text",
+    "text": "b) Dùng các khái niệm “điều kiện cần” và “điều kiện đủ” để diễn tảoorm nho de $P \\Rightarrow Q$."
+  },
+  {
+    "bbox": [
+      212,
+      828,
+      1485,
+      986
+    ],
+    "category": "Text",
+    "text": "c) Gọi $X$ là tập hợp các phương trình bậc hai $ax^2 + bx + c = 0$ có hai nghiệm phân biệt, $Y$ là tập hợp các phương trình bậc hai $ax^2 + bx + c = 0$ có hệ số $a$ và $c$ trái dấu. Nêu mối quan hệ giữa hai tập hợp $X$ và $Y$."
+  },
+  {
+    "bbox": [
+      166,
+      1013,
+      1485,
+      1108
+    ],
+    "category": "List-item",
+    "text": "2. a) Biểu diễn hình học tập nghiệm $D$ của hệ bất phương trình bậc nhất hai ẩn sau:"
+  },
+  {
+    "bbox": [
+      735,
+      1133,
+      958,
+      1347
+    ],
+    "category": "Formula",
+    "text": "$$\n\\begin{cases} x \\ge 0 \\\\ y \\ge 0 \\\\ 3x - 2y \\ge -6 \\\\ 2x + y \\le 10. \\end{cases}\n$$"
+  },
+  {
+    "bbox": [
+      212,
+      1372,
+      1485,
+      1530
+    ],
+    "category": "Text",
+    "text": "b) Từ kết quả ở câu a), tìm giá trị lớn nhất và giá trị nhỏ nhất của biểu thức $F(x; y) = 2x + 3y$ trên miền $D$, biết rằng giá trị lớn nhất (tương ứng, nhỏ nhất) của $F$ đạt được tại một trong các định của miền đa giác $D$."
+  },
+  {
+    "bbox": [
+      166,
+      1565,
+      1485,
+      1673
+    ],
+    "category": "List-item",
+    "text": "3. Cho tam thức bậc hai $f(x) = ax^2 + bx + c$ với đồ thị là parabol có định $I(1; 4)$ và đi qua điểm $A(2; 3)$."
+  },
+  {
+    "bbox": [
+      212,
+      1689,
+      1112,
+      1737
+    ],
+    "category": "Text",
+    "text": "a) Xác định các hệ số $a, b, c$ của tam thức bậc hai $f(x)$."
+  },
+  {
+    "bbox": [
+      212,
+      1766,
+      512,
+      1811
+    ],
+    "category": "Text",
+    "text": "b) Vẽ parabol này."
+  },
+  {
+    "bbox": [
+      212,
+      1826,
+      1485,
+      1928
+    ],
+    "category": "Text",
+    "text": "c) Từ đồ thị đã vẽ ở câu b), hãy cho biết khoảng đồng biến, khoảng nghịch biến và tập giá trị của hàm số $y = f(x)$."
+  },
+  {
+    "bbox": [
+      212,
+      1958,
+      1101,
+      2049
+    ],
+    "category": "Text",
+    "text": "d) Lập bảng xét dấu để giải bất phương trình $\\frac{f(x)}{x-2} \\ge 0$."
+  },
+  {
+    "bbox": [
+      166,
+      2159,
+      205,
+      2192
+    ],
+    "category": "Page-footer",
+    "text": "70"
+  }
+]

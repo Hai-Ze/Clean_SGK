@@ -1,0 +1,252 @@
+[
+  {
+    "bbox": [
+      152,
+      124,
+      540,
+      260
+    ],
+    "category": "Formula",
+    "text": "$$ A. S = \\pi \\int_{0}^{1} (2x^2 + 1) dx. $$"
+  },
+  {
+    "bbox": [
+      885,
+      135,
+      1244,
+      270
+    ],
+    "category": "Formula",
+    "text": "$$ B. S = \\int_{0}^{1} (2x^2 - 1) dx. $$"
+  },
+  {
+    "bbox": [
+      155,
+      306,
+      538,
+      441
+    ],
+    "category": "Formula",
+    "text": "$$ C. S = \\int_{0}^{1} (2x^2 + 1)^2 dx. $$"
+  },
+  {
+    "bbox": [
+      885,
+      316,
+      1239,
+      451
+    ],
+    "category": "Formula",
+    "text": "$$ D. S = \\int_{0}^{1} (2x^2 + 1) dx. $$"
+  },
+  {
+    "bbox": [
+      105,
+      487,
+      1534,
+      631
+    ],
+    "category": "List-item",
+    "text": "Câu 6. Trong không gian Oxyz, cho mặt phẳng $(P): 3x - z + 2 = 0$. Vectơ nào dưới đây là một vectơ pháp tuyến của $(P)$?"
+  },
+  {
+    "bbox": [
+      159,
+      667,
+      467,
+      731
+    ],
+    "category": "Formula",
+    "text": "$$ A. \\vec{n}_1 = (3; 0; -1). $$"
+  },
+  {
+    "bbox": [
+      885,
+      678,
+      1187,
+      739
+    ],
+    "category": "Formula",
+    "text": "$$ B. \\vec{n}_2 = (3; -1; 2). $$"
+  },
+  {
+    "bbox": [
+      162,
+      775,
+      473,
+      837
+    ],
+    "category": "Formula",
+    "text": "$$ C. \\vec{n}_3 = (3; -1; 0). $$"
+  },
+  {
+    "bbox": [
+      885,
+      783,
+      1204,
+      843
+    ],
+    "category": "Formula",
+    "text": "$$ D. \\vec{n}_4 = (-1; 0; -1). $$"
+  },
+  {
+    "bbox": [
+      110,
+      880,
+      1531,
+      1014
+    ],
+    "category": "List-item",
+    "text": "Câu 7. Trong không gian Oxyz, phương trình nào dưới đây là phương trình mặt phẳng đi qua điểm $M(1; 2; -3)$ và có một vectơ pháp tuyến $\\vec{n} = (1; -2; 3)$?"
+  },
+  {
+    "bbox": [
+      162,
+      1051,
+      544,
+      1097
+    ],
+    "category": "Formula",
+    "text": "$$ A. x - 2y - 3z - 6 = 0. $$"
+  },
+  {
+    "bbox": [
+      885,
+      1056,
+      1277,
+      1102
+    ],
+    "category": "Formula",
+    "text": "$$ B. x - 2y + 3z - 12 = 0. $$"
+  },
+  {
+    "bbox": [
+      162,
+      1140,
+      567,
+      1186
+    ],
+    "category": "Formula",
+    "text": "$$ C. x - 2y + 3z + 12 = 0. $$"
+  },
+  {
+    "bbox": [
+      885,
+      1144,
+      1258,
+      1190
+    ],
+    "category": "Formula",
+    "text": "$$ D. x - 2y - 3z + 6 = 0. $$"
+  },
+  {
+    "bbox": [
+      110,
+      1237,
+      1531,
+      1396
+    ],
+    "category": "List-item",
+    "text": "Câu 8. Trong không gian Oxyz, cho đường thẳng $d: \\frac{x-1}{2} = \\frac{y-3}{-5} = \\frac{z+2}{3}$. Vectơ nào dưới đây là một vectơ chỉ phương của đường thẳng $d$?"
+  },
+  {
+    "bbox": [
+      157,
+      1432,
+      455,
+      1486
+    ],
+    "category": "Formula",
+    "text": "$$ A. \\vec{u} = (1; 3; -2). $$"
+  },
+  {
+    "bbox": [
+      885,
+      1434,
+      1177,
+      1488
+    ],
+    "category": "Formula",
+    "text": "$$ B. \\vec{u} = (2; -5; 3). $$"
+  },
+  {
+    "bbox": [
+      150,
+      1534,
+      422,
+      1588
+    ],
+    "category": "Formula",
+    "text": "$$ C. \\vec{u} = (2; 5; 3). $$"
+  },
+  {
+    "bbox": [
+      885,
+      1534,
+      1139,
+      1588
+    ],
+    "category": "Formula",
+    "text": "$$ D. \\vec{u} = (1; 3; 2). $$"
+  },
+  {
+    "bbox": [
+      105,
+      1631,
+      1531,
+      1765
+    ],
+    "category": "List-item",
+    "text": "Câu 9. Trong không gian Oxyz, đường thẳng nào dưới đây đi qua điểm $M(6; -2; 1)$ và có một vectơ chỉ phương $\\vec{u} = (3; 1; -1)$?"
+  },
+  {
+    "bbox": [
+      152,
+      1812,
+      571,
+      1909
+    ],
+    "category": "Formula",
+    "text": "$$ A. \\frac{x-6}{3} = \\frac{y+2}{1} = \\frac{z-1}{-1}. $$"
+  },
+  {
+    "bbox": [
+      885,
+      1812,
+      1296,
+      1907
+    ],
+    "category": "Formula",
+    "text": "$$ B. \\frac{x+6}{3} = \\frac{y-2}{1} = \\frac{z+1}{-1}. $$"
+  },
+  {
+    "bbox": [
+      152,
+      1954,
+      571,
+      2051
+    ],
+    "category": "Formula",
+    "text": "$$ C. \\frac{x-6}{-3} = \\frac{y+2}{1} = \\frac{z-1}{-1}. $$"
+  },
+  {
+    "bbox": [
+      885,
+      1954,
+      1296,
+      2051
+    ],
+    "category": "Formula",
+    "text": "$$ D. \\frac{x-6}{3} = \\frac{y+2}{-1} = \\frac{z+1}{-1}. $$"
+  },
+  {
+    "bbox": [
+      101,
+      2233,
+      145,
+      2268
+    ],
+    "category": "Page-footer",
+    "text": "58"
+  }
+]

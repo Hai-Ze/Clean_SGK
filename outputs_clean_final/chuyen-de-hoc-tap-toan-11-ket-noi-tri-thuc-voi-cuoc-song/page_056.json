@@ -1,0 +1,178 @@
+[
+  {
+    "bbox": [
+      168,
+      176,
+      1482,
+      349
+    ],
+    "category": "Text",
+    "text": "Cho hình $\\mathcal{H}$ trong không gian và ba mặt phẳng $(P_1), (P_2), (P_3)$ đối một vuông góc với nhau sao cho mặt phẳng $(P_1)$ vuông góc với hướng nhìn từ phía trước của hình $\\mathcal{H}$, mặt phẳng $(P_2)$ vuông góc với hướng nhìn từ phía trên của hình $\\mathcal{H}$ và mặt phẳng $(P_3)$ vuông góc với hướng nhìn từ phía trái của hình $\\mathcal{H}$ (H.3.6). Khi đó:"
+  },
+  {
+    "bbox": [
+      212,
+      368,
+      1478,
+      464
+    ],
+    "category": "List-item",
+    "text": "- Các mặt phẳng $(P_1), (P_2)$ và $(P_3)$ lần lượt được gọi là mặt phẳng hình chiếu đứng, mặt phẳng hình chiếu bằng và mặt phẳng hình chiếu cạnh."
+  },
+  {
+    "bbox": [
+      212,
+      477,
+      1482,
+      566
+    ],
+    "category": "List-item",
+    "text": "- Các hình chiếu vuông góc của hình $\\mathcal{H}$ lên các mặt phẳng $(P_1), (P_2), (P_3)$ lần lượt được gọi là hình chiếu đứng, hình chiếu bằng và hình chiếu cạnh của hình $\\mathcal{H}$."
+  },
+  {
+    "bbox": [
+      106,
+      635,
+      558,
+      793
+    ],
+    "category": "Text",
+    "text": "Ví dụ 2. Xác định hình chiếu vuông góc của hình $\\mathcal{H}$ (H.3.7a) trong các hình dưới đây."
+  },
+  {
+    "bbox": [
+      638,
+      652,
+      1313,
+      889
+    ],
+    "category": "Text",
+    "text": "Trong vẽ kĩ thuật, người ta có thể sử dụng thêm các hướng nhìn từ sau ra trước, từ dưới lên trên và từ phải sang trái để nhận được thêm ba hình chiếu của vật thể, từ đó giúp hình dung vật thể rõ hơn. Tuy nhiên, hình chiếu đứng, hình chiếu bằng và hình chiếu cạnh thường là đủ để mô tả vật thể."
+  },
+  {
+    "bbox": [
+      1334,
+      694,
+      1559,
+      865
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      180,
+      807,
+      1409,
+      1278
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      150,
+      1265,
+      215,
+      1298
+    ],
+    "category": "Section-header",
+    "text": "Giải"
+  },
+  {
+    "bbox": [
+      150,
+      1316,
+      895,
+      1475
+    ],
+    "category": "Text",
+    "text": "Hình 3.7b là hình chiếu cạnh của hình $\\mathcal{H}$, Hình 3.7c vừa là hình chiếu đứng vừa là hình chiếu bằng của hình $\\mathcal{H}$. Hình 3.7d không là hình chiếu vuông góc nào của hình $\\mathcal{H}$."
+  },
+  {
+    "bbox": [
+      946,
+      1292,
+      1192,
+      1446
+    ],
+    "category": "Text",
+    "text": "Với hướng nhìn từ trước, em nhìn thấy những phần nào của vật thể?"
+  },
+  {
+    "bbox": [
+      1229,
+      1276,
+      1489,
+      1472
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      106,
+      1509,
+      507,
+      1668
+    ],
+    "category": "Text",
+    "text": "Lpolation tập 2. Xác định hình chiếu vuông góc của hình $\\mathcal{H}$ (H.3.8a) trong các hình dưới đây."
+  },
+  {
+    "bbox": [
+      356,
+      1495,
+      1499,
+      1871
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      860,
+      1887,
+      968,
+      1916
+    ],
+    "category": "Caption",
+    "text": "Hình 3.8"
+  },
+  {
+    "bbox": [
+      106,
+      1928,
+      1499,
+      2053
+    ],
+    "category": "Text",
+    "text": "Ví dụ 3. Cho hình chóp tử giác đều $S.ABCD$ (H.3.9a). Xác định hình chiếu đứng và hình chiếu bằng của hình chóp nếu chọn mặt phẳng hình chiếu đứng $(P_1)$ song song với mặt phẳng $(SAC)$ và mặt phẳng hình chiếu bằng $(P_2)$ song song với mặt phẳng $(ABCD)$."
+  },
+  {
+    "bbox": [
+      150,
+      2066,
+      215,
+      2099
+    ],
+    "category": "Section-header",
+    "text": "Giải"
+  },
+  {
+    "bbox": [
+      150,
+      2108,
+      1499,
+      2185
+    ],
+    "category": "Text",
+    "text": "Hình chiếu đứng và hình chiếu bằng của hình chóp $S.ABCD$ lần lượt được cho như trong Hình 3.9b và Hình 3.9c."
+  },
+  {
+    "bbox": [
+      1509,
+      2205,
+      1550,
+      2238
+    ],
+    "category": "Page-footer",
+    "text": "55"
+  }
+]

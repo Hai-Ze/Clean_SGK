@@ -1,0 +1,52 @@
+[
+  {
+    "bbox": [
+      404,
+      173,
+      1183,
+      921
+    ],
+    "category": "Table",
+    "text": "<table><tr><td>Hoạ tiết</td><td><ul><li>Trơn</li><li>Sọc dọc</li><li>Sọc ngang</li><li>Ô vuông</li><li>Quả trám</li></ul></td></tr><tr><td>Màu áo</td><td><ul><li>Trắng</li><li>Xám</li><li>Đỏ</li><li>Cam</li><li>Lam</li><li>Lá cây</li><li>Tím</li></ul></td></tr></table>"
+  },
+  {
+    "bbox": [
+      183,
+      932,
+      1281,
+      978
+    ],
+    "category": "Text",
+    "text": "Hỏi câu lạc bộ có tất cả bao nhiêu sự lựa chọn cho mẫu áo thi đấu?"
+  },
+  {
+    "bbox": [
+      136,
+      1002,
+      1454,
+      1232
+    ],
+    "category": "List-item",
+    "text": "8.4. Số điện thoại cho mỗi thuê bao của một nhà mạng có 10 chữ số và có các đầu số là 081, 082, 083, 084, 085, 088, 091 hoặc 094. Giả sử hiện tại, nhà mạng đó đã cấp số cho tổng số 35 triệu thuê bao. Hỏi, nếu không có thêm các đầu số mới và không thu hồi các đầu số đã cấp thì nhà mạng đó còn có thể cung cấp bao nhiêu thuê bao nữa?"
+  },
+  {
+    "bbox": [
+      514,
+      1312,
+      1126,
+      1502
+    ],
+    "category": "Text",
+    "text": "KẾT NỐI TRI THỨC\nVỚI CUỘC SỐNG"
+  },
+  {
+    "bbox": [
+      1412,
+      2158,
+      1452,
+      2191
+    ],
+    "category": "Page-footer",
+    "text": "53"
+  }
+]

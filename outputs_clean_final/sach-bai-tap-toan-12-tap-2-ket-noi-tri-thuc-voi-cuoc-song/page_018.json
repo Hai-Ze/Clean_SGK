@@ -1,0 +1,332 @@
+[
+  {
+    "bbox": [
+      523,
+      111,
+      1140,
+      185
+    ],
+    "category": "Section-header",
+    "text": "# BÀI TẬP CUỐI CHƯƠNG IV"
+  },
+  {
+    "bbox": [
+      122,
+      211,
+      485,
+      275
+    ],
+    "category": "Section-header",
+    "text": "## A. Trắc nghiệm"
+  },
+  {
+    "bbox": [
+      122,
+      292,
+      448,
+      383
+    ],
+    "category": "Text",
+    "text": "4.31. $\\int x^2 dx$ bằng"
+  },
+  {
+    "bbox": [
+      174,
+      415,
+      358,
+      483
+    ],
+    "category": "List-item",
+    "text": "A. $2x + C$."
+  },
+  {
+    "bbox": [
+      476,
+      415,
+      689,
+      510
+    ],
+    "category": "List-item",
+    "text": "B. $\\frac{1}{3}x^3 + C$."
+  },
+  {
+    "bbox": [
+      777,
+      428,
+      957,
+      478
+    ],
+    "category": "List-item",
+    "text": "C. $x^3 + C$."
+  },
+  {
+    "bbox": [
+      1077,
+      422,
+      1280,
+      472
+    ],
+    "category": "List-item",
+    "text": "D. $3x^3 + C$."
+  },
+  {
+    "bbox": [
+      122,
+      540,
+      1465,
+      711
+    ],
+    "category": "Text",
+    "text": "4.32. $\\int (x^2 + 3x^3) dx$ có dạng $\\frac{a}{3}x^3 + \\frac{b}{4}x^4 + C$, trong đó $a, b$ là hai số nguyên. Giá trị $a + b$ bằng"
+  },
+  {
+    "bbox": [
+      177,
+      734,
+      262,
+      774
+    ],
+    "category": "List-item",
+    "text": "A. 4."
+  },
+  {
+    "bbox": [
+      479,
+      734,
+      561,
+      774
+    ],
+    "category": "List-item",
+    "text": "B. 2."
+  },
+  {
+    "bbox": [
+      776,
+      730,
+      858,
+      770
+    ],
+    "category": "List-item",
+    "text": "C. 5."
+  },
+  {
+    "bbox": [
+      1073,
+      726,
+      1155,
+      766
+    ],
+    "category": "List-item",
+    "text": "D. 6."
+  },
+  {
+    "bbox": [
+      122,
+      797,
+      1234,
+      936
+    ],
+    "category": "Text",
+    "text": "4.33. Cho $\\int_0^2 f(x) dx = 3$ và $\\int_2^5 f(x) dx = 7$. Giá trị của $\\int_0^5 f(x) dx$ là"
+  },
+  {
+    "bbox": [
+      177,
+      964,
+      283,
+      1004
+    ],
+    "category": "List-item",
+    "text": "A. 10."
+  },
+  {
+    "bbox": [
+      479,
+      964,
+      561,
+      1004
+    ],
+    "category": "List-item",
+    "text": "B. 4."
+  },
+  {
+    "bbox": [
+      776,
+      958,
+      878,
+      998
+    ],
+    "category": "List-item",
+    "text": "C. -4."
+  },
+  {
+    "bbox": [
+      1070,
+      956,
+      1152,
+      996
+    ],
+    "category": "List-item",
+    "text": "D. 3."
+  },
+  {
+    "bbox": [
+      122,
+      1026,
+      1525,
+      1314
+    ],
+    "category": "Text",
+    "text": "4.34. Cho hàm số $f(x)$ liên tục trên $\\mathbb{R}$ và $\\int_0^4 f(x) dx = 4$. Giá trị của tích phân $\\int_0^4 2f(x) dx$ là"
+  },
+  {
+    "bbox": [
+      174,
+      1341,
+      256,
+      1381
+    ],
+    "category": "List-item",
+    "text": "A. 2."
+  },
+  {
+    "bbox": [
+      476,
+      1337,
+      558,
+      1377
+    ],
+    "category": "List-item",
+    "text": "B. 4."
+  },
+  {
+    "bbox": [
+      771,
+      1333,
+      853,
+      1373
+    ],
+    "category": "List-item",
+    "text": "C. 8."
+  },
+  {
+    "bbox": [
+      1068,
+      1331,
+      1170,
+      1371
+    ],
+    "category": "List-item",
+    "text": "D. 16."
+  },
+  {
+    "bbox": [
+      122,
+      1397,
+      1525,
+      1611
+    ],
+    "category": "Text",
+    "text": "4.35. Cho hàm số $f(x)$ có đạo hàm $f'(x)$ liên tục trên $\\mathbb{R}$, $f(0) = 1$ và $\\int_0^2 f'(x) dx = 4$. Khi đó giá trị của $f(2)$ bằng"
+  },
+  {
+    "bbox": [
+      167,
+      1637,
+      251,
+      1677
+    ],
+    "category": "List-item",
+    "text": "A. 5."
+  },
+  {
+    "bbox": [
+      470,
+      1633,
+      572,
+      1673
+    ],
+    "category": "List-item",
+    "text": "B. -3."
+  },
+  {
+    "bbox": [
+      767,
+      1629,
+      851,
+      1669
+    ],
+    "category": "List-item",
+    "text": "C. 6."
+  },
+  {
+    "bbox": [
+      1066,
+      1629,
+      1149,
+      1669
+    ],
+    "category": "List-item",
+    "text": "D. 8."
+  },
+  {
+    "bbox": [
+      116,
+      1698,
+      1525,
+      1988
+    ],
+    "category": "Text",
+    "text": "4.36. Giá trị trung bình của hàm $f(x)$ trên đoạn $[a; b]$ được tính theo công thức $m = \\frac{1}{b-a} \\int_a^b f(x) dx$. Khi đó, giá trị trung bình của hàm $f(x) = x^2 + 2x$ trên đoạn $[0; 3]$ là"
+  },
+  {
+    "bbox": [
+      162,
+      2027,
+      260,
+      2118
+    ],
+    "category": "List-item",
+    "text": "A. $\\frac{8}{3}$."
+  },
+  {
+    "bbox": [
+      463,
+      2047,
+      567,
+      2087
+    ],
+    "category": "List-item",
+    "text": "B. 18."
+  },
+  {
+    "bbox": [
+      763,
+      2045,
+      851,
+      2085
+    ],
+    "category": "List-item",
+    "text": "C. 6."
+  },
+  {
+    "bbox": [
+      1066,
+      2045,
+      1148,
+      2085
+    ],
+    "category": "List-item",
+    "text": "D. 5."
+  },
+  {
+    "bbox": [
+      1476,
+      2210,
+      1516,
+      2246
+    ],
+    "category": "Page-footer",
+    "text": "19"
+  }
+]

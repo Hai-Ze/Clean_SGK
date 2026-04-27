@@ -1,0 +1,232 @@
+[
+  {
+    "bbox": [
+      164,
+      175,
+      921,
+      224
+    ],
+    "category": "Text",
+    "text": "7.11. Tính góc giữa các catch đường thẳng sau:"
+  },
+  {
+    "bbox": [
+      212,
+      236,
+      758,
+      281
+    ],
+    "category": "Formula",
+    "text": "a) $d: y-1=0$ và $k: x-y+4=0$;"
+  },
+  {
+    "bbox": [
+      212,
+      304,
+      788,
+      408
+    ],
+    "category": "Formula",
+    "text": "b) $a: \\begin{cases} x=3+t \\\\ y=2t \\end{cases}$ và $b: 3x+y+1=0$;"
+  },
+  {
+    "bbox": [
+      212,
+      431,
+      799,
+      545
+    ],
+    "category": "Formula",
+    "text": "c) $m: \\begin{cases} x=1-t \\\\ y=2-\\sqrt{3}t \\end{cases}$ và $n: \\begin{cases} x=4-t' \\\\ y=\\sqrt{3}t' \\end{cases}$."
+  },
+  {
+    "bbox": [
+      164,
+      578,
+      1220,
+      627
+    ],
+    "category": "Text",
+    "text": "7.12. Cho hai đường thẳng $d: 2x+y+1=0$ và $k: 2x+5y-3=0$."
+  },
+  {
+    "bbox": [
+      212,
+      642,
+      1486,
+      736
+    ],
+    "category": "Text",
+    "text": "a) Chứng minh rằng hai đường thẳng cắt nhau. Tìm giao điểm của hai đường thẳng đó."
+  },
+  {
+    "bbox": [
+      212,
+      746,
+      923,
+      795
+    ],
+    "category": "Text",
+    "text": "b) Tính tang của góc giữa hai đường thẳng."
+  },
+  {
+    "bbox": [
+      164,
+      815,
+      1488,
+      918
+    ],
+    "category": "Text",
+    "text": "7.13. Trong mặt phẳng $Oxy$, tìm điểm $M$ thuộc trục $Ox$ sao cho khoảng cách từ $M$ đến đường thẳng $\\Delta: 3x+y-3=0$ bằng $\\sqrt{10}$."
+  },
+  {
+    "bbox": [
+      164,
+      947,
+      1196,
+      996
+    ],
+    "category": "Text",
+    "text": "7.14. Trong mặt phẳng $Oxy$, cho đường thẳng $\\Delta: 2x+y-5=0$."
+  },
+  {
+    "bbox": [
+      212,
+      1013,
+      1486,
+      1116
+    ],
+    "category": "Text",
+    "text": "a) Viết phương trình đường thẳng $d$ đi qua điểm $A(3;1)$ và song song với đường thẳng $\\Delta$."
+  },
+  {
+    "bbox": [
+      212,
+      1123,
+      1486,
+      1226
+    ],
+    "category": "Text",
+    "text": "b) Viết phương trình đường thẳng $k$ đi qua điểm $B(-1;0)$ và vuông góc với đường thẳng $\\Delta$."
+  },
+  {
+    "bbox": [
+      212,
+      1235,
+      1486,
+      1337
+    ],
+    "category": "Text",
+    "text": "c) Lập phương trình đường thẳng $a$ song song với đường thẳng $\\Delta$ và cách điểm $O$ một khoảng bằng $\\sqrt{5}$."
+  },
+  {
+    "bbox": [
+      164,
+      1366,
+      1448,
+      1415
+    ],
+    "category": "Text",
+    "text": "7.15. Trong mặt phẳng $Oxy$, cho tam giác $ABC$ có $A(2;-1)$, $B(2;-2)$ và $C(0;-1)$."
+  },
+  {
+    "bbox": [
+      212,
+      1434,
+      1067,
+      1483
+    ],
+    "category": "Text",
+    "text": "a) Tính độ dài đường cao của tam giác $ABC$ kể từ $A$."
+  },
+  {
+    "bbox": [
+      212,
+      1494,
+      719,
+      1540
+    ],
+    "category": "Text",
+    "text": "b) Tính diện tích tam giác $ABC$."
+  },
+  {
+    "bbox": [
+      212,
+      1548,
+      1039,
+      1597
+    ],
+    "category": "Text",
+    "text": "c) Tính bán kính đường tròn nội tiếp tam giác $ABC$."
+  },
+  {
+    "bbox": [
+      164,
+      1617,
+      1107,
+      1666
+    ],
+    "category": "Text",
+    "text": "7.16. Cho đường thẳng $d: x-2y+1=0$ và điểm $A(-2;2)$."
+  },
+  {
+    "bbox": [
+      212,
+      1685,
+      959,
+      1734
+    ],
+    "category": "Text",
+    "text": "a) Chứng minh $A$ không thuộc đường thẳng $d$."
+  },
+  {
+    "bbox": [
+      212,
+      1743,
+      1222,
+      1792
+    ],
+    "category": "Text",
+    "text": "b) Tìm toạ độ hình chiếu vuông góc của $A$ trên đường thẳng $d$."
+  },
+  {
+    "bbox": [
+      212,
+      1799,
+      1071,
+      1848
+    ],
+    "category": "Text",
+    "text": "c) Xác định điểm đối xứng của $A$ qua đường thẳng $d$."
+  },
+  {
+    "bbox": [
+      164,
+      1869,
+      1486,
+      1969
+    ],
+    "category": "Text",
+    "text": "7.17. Trong mặt phẳng $Oxy$, cho hai điểm $A(-3;0)$, $B(1;-2)$ và đường thẳng $d: x+y-1=0$."
+  },
+  {
+    "bbox": [
+      212,
+      1986,
+      1432,
+      2035
+    ],
+    "category": "Text",
+    "text": "a) Chứng minh rằng hai điểm $A$ và $B$ nằm cùng phía so với đường thẳng $d$."
+  },
+  {
+    "bbox": [
+      164,
+      2159,
+      206,
+      2193
+    ],
+    "category": "Page-footer",
+    "text": "38"
+  }
+]

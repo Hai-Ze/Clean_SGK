@@ -1,0 +1,282 @@
+[
+  {
+    "bbox": [
+      217,
+      120,
+      344,
+      408
+    ],
+    "category": "Picture",
+    "text": ""
+  },
+  {
+    "bbox": [
+      126,
+      415,
+      431,
+      442
+    ],
+    "category": "Text",
+    "text": "HUÂN CHƯƠNG HỐ CHÍ MINH"
+  },
+  {
+    "bbox": [
+      174,
+      553,
+      1160,
+      601
+    ],
+    "category": "Section-header",
+    "text": "BỘ SÁCH BÀI TẬP LỚP 11 – KẾT NỐI TRI THỨC VỚI CUỘC SỐNG"
+  },
+  {
+    "bbox": [
+      167,
+      637,
+      465,
+      669
+    ],
+    "category": "List-item",
+    "text": "1.ài tập Ngữ văn 11, tập một"
+  },
+  {
+    "bbox": [
+      167,
+      683,
+      456,
+      714
+    ],
+    "category": "List-item",
+    "text": "2.ài tập Ngữ văn 11, tập hai"
+  },
+  {
+    "bbox": [
+      167,
+      727,
+      430,
+      758
+    ],
+    "category": "List-item",
+    "text": "3.ài tập Toán 11, tập một"
+  },
+  {
+    "bbox": [
+      167,
+      772,
+      421,
+      803
+    ],
+    "category": "List-item",
+    "text": "4.ài tập Toán 11, tập hai"
+  },
+  {
+    "bbox": [
+      167,
+      817,
+      359,
+      848
+    ],
+    "category": "List-item",
+    "text": "5.ài tập Lịch sử 11"
+  },
+  {
+    "bbox": [
+      167,
+      862,
+      343,
+      893
+    ],
+    "category": "List-item",
+    "text": "6.ài tập Địa lí 11"
+  },
+  {
+    "bbox": [
+      167,
+      905,
+      576,
+      937
+    ],
+    "category": "List-item",
+    "text": "7.ài tập Giáo dục Kinh tế và Pháp luật 11"
+  },
+  {
+    "bbox": [
+      684,
+      635,
+      859,
+      666
+    ],
+    "category": "List-item",
+    "text": "8.ài tập Vật lí 11"
+  },
+  {
+    "bbox": [
+      684,
+      679,
+      888,
+      710
+    ],
+    "category": "List-item",
+    "text": "9.ài tập Hoá học 11"
+  },
+  {
+    "bbox": [
+      684,
+      724,
+      905,
+      755
+    ],
+    "category": "List-item",
+    "text": "10.ài tập Sinh học 11"
+  },
+  {
+    "bbox": [
+      684,
+      769,
+      1212,
+      800
+    ],
+    "category": "List-item",
+    "text": "11.ài tập Tin học 11 – Định hướng Khoa học máy tính"
+  },
+  {
+    "bbox": [
+      684,
+      814,
+      1198,
+      845
+    ],
+    "category": "List-item",
+    "text": "12.ài tập Tin học 11 – Định hướng Tin học ứng dụng"
+  },
+  {
+    "bbox": [
+      684,
+      858,
+      1191,
+      889
+    ],
+    "category": "List-item",
+    "text": "13.ài tập Hoạt động trải nghiệm, hướng nghiệp 11"
+  },
+  {
+    "bbox": [
+      684,
+      903,
+      1130,
+      934
+    ],
+    "category": "List-item",
+    "text": "14.ài tập Giáo dục quốc phòng và an ninh 11"
+  },
+  {
+    "bbox": [
+      684,
+      948,
+      1147,
+      979
+    ],
+    "category": "List-item",
+    "text": "15.Tiếng Anh 11 – Global Success – Sách bài tập"
+  },
+  {
+    "bbox": [
+      320,
+      1120,
+      761,
+      1159
+    ],
+    "category": "Section-header",
+    "text": "Các đơn vị đâu mối phát hành"
+  },
+  {
+    "bbox": [
+      320,
+      1175,
+      1012,
+      1242
+    ],
+    "category": "List-item",
+    "text": "- Miền Bắc: CTCP Đầu tư và Phát triển Giáo dục Hà Nội CTCP Sách và thiết bị Giáo dục Miền Bắc"
+  },
+  {
+    "bbox": [
+      320,
+      1250,
+      1036,
+      1318
+    ],
+    "category": "List-item",
+    "text": "- Miền Trung: CTCP Đầu tư và Phát triển Giáo dục Đà Nẵng CTCP Sách và thiết bị Giáo dục Miền Trung"
+  },
+  {
+    "bbox": [
+      320,
+      1326,
+      1085,
+      1427
+    ],
+    "category": "List-item",
+    "text": "- Miền Nam: CTCP Đầu tư và Phát triển Giáo dục Phương Nam CTCP Sách và thiết bị Giáo dục Miền Nam CTCP Sách và thiết bị Giáo dục Cửu Long"
+  },
+  {
+    "bbox": [
+      320,
+      1437,
+      861,
+      1469
+    ],
+    "category": "Text",
+    "text": "Sách điện tử: http://hanhtrangso.nxbgd.vn"
+  },
+  {
+    "bbox": [
+      158,
+      1688,
+      543,
+      1750
+    ],
+    "category": "Text",
+    "text": "Kích hoạt để mở học liệu điện tử: Cao lớp nhù trên tem để nhận mã số. Truy cập http://hanhtrangso.nxbgd.vn và nhập mã số tại biểu tượng chia khoa."
+  },
+  {
+    "bbox": [
+      1028,
+      1618,
+      1256,
+      1641
+    ],
+    "category": "Text",
+    "text": "ISBN 978-604-0-34973-6"
+  },
+  {
+    "bbox": [
+      1050,
+      1641,
+      1262,
+      1761
+    ],
+    "category": "Picture",
+    "text": ""
+  },
+  {
+    "bbox": [
+      1038,
+      1743,
+      1249,
+      1769
+    ],
+    "category": "Text",
+    "text": "9 786040 349736"
+  },
+  {
+    "bbox": [
+      1093,
+      1776,
+      1197,
+      1801
+    ],
+    "category": "Text",
+    "text": "Giá: ... đ"
+  }
+]

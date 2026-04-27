@@ -1,0 +1,212 @@
+[
+  {
+    "bbox": [
+      167,
+      177,
+      1352,
+      281
+    ],
+    "category": "Text",
+    "text": "3.39. Do $\\sin 15^\\circ = \\frac{\\sqrt{6} - \\sqrt{2}}{4}$, suy ra $\\cos 15^\\circ = \\sqrt{1 - \\sin^2 15^\\circ} = \\frac{\\sqrt{6} + \\sqrt{2}}{4}$."
+  },
+  {
+    "bbox": [
+      217,
+      308,
+      783,
+      408
+    ],
+    "category": "Formula",
+    "text": "$$\n\\text{Do đó } \\tan 15^\\circ = \\frac{\\sin 15^\\circ}{\\cos 15^\\circ} = 2 - \\sqrt{3}.\n$$"
+  },
+  {
+    "bbox": [
+      217,
+      425,
+      1036,
+      526
+    ],
+    "category": "Formula",
+    "text": "$$\n\\text{a) } \\sin 75^\\circ = \\sin(90^\\circ - 15^\\circ) = \\cos 15^\\circ = \\frac{\\sqrt{6} + \\sqrt{2}}{4}.\n$$"
+  },
+  {
+    "bbox": [
+      265,
+      550,
+      1244,
+      716
+    ],
+    "category": "Formula",
+    "text": "$$\n\\begin{aligned} \\cos 105^\\circ &= \\cos(180^\\circ - 75^\\circ) = -\\cos 75^\\circ = -\\cos(90^\\circ - 15^\\circ) \\\\ &= -\\sin 15^\\circ = -\\frac{\\sqrt{6} - \\sqrt{2}}{4} = \\frac{\\sqrt{2} - \\sqrt{6}}{4}. \\end{aligned}\n$$"
+  },
+  {
+    "bbox": [
+      265,
+      739,
+      1082,
+      791
+    ],
+    "category": "Formula",
+    "text": "$$\n\\tan 165^\\circ = \\tan(180^\\circ - 15^\\circ) = -\\tan 15^\\circ = -2 + \\sqrt{3}.\n$$"
+  },
+  {
+    "bbox": [
+      217,
+      805,
+      529,
+      855
+    ],
+    "category": "Formula",
+    "text": "$$\n\\text{b) Đáp số: } A = -1.\n$$"
+  },
+  {
+    "bbox": [
+      167,
+      880,
+      1009,
+      934
+    ],
+    "category": "Text",
+    "text": "3.40. Đáp số: $\\widehat{CAB} = 90^\\circ$, $\\widehat{BCA} = 30^\\circ$ và $CA = \\sqrt{3}$."
+  },
+  {
+    "bbox": [
+      167,
+      961,
+      735,
+      1009
+    ],
+    "category": "Text",
+    "text": "3.41. a) HD. Áp dụng định lí côsin."
+  },
+  {
+    "bbox": [
+      217,
+      1022,
+      777,
+      1078
+    ],
+    "category": "Formula",
+    "text": "$$\n\\text{Đáp số: } b = \\sqrt{7}, \\hat{A} \\approx 41^\\circ, \\hat{C} \\approx 19^\\circ.\n$$"
+  },
+  {
+    "bbox": [
+      217,
+      1098,
+      542,
+      1199
+    ],
+    "category": "Formula",
+    "text": "$$\n\\text{b) Đáp số: } S = \\frac{\\sqrt{3}}{2}.\n$$"
+  },
+  {
+    "bbox": [
+      217,
+      1216,
+      529,
+      1317
+    ],
+    "category": "Formula",
+    "text": "$$\n\\text{c) } h_b = \\frac{2S}{b} = \\frac{\\sqrt{21}}{7}.\n$$"
+  },
+  {
+    "bbox": [
+      167,
+      1341,
+      735,
+      1389
+    ],
+    "category": "Text",
+    "text": "3.42. a) HD. Áp dụng định lí côsin."
+  },
+  {
+    "bbox": [
+      217,
+      1404,
+      820,
+      1458
+    ],
+    "category": "Formula",
+    "text": "$$\n\\text{Đáp số: } \\hat{C} = 120^\\circ, \\hat{A} \\approx 22^\\circ, \\hat{B} \\approx 38^\\circ.\n$$"
+  },
+  {
+    "bbox": [
+      217,
+      1475,
+      1506,
+      1525
+    ],
+    "category": "Text",
+    "text": "b) Áp dụng định lí sin, ta được bán kính đường tròn ngoại tiếp của tam giác là"
+  },
+  {
+    "bbox": [
+      221,
+      1529,
+      520,
+      1624
+    ],
+    "category": "Formula",
+    "text": "$$\nR = \\frac{c}{2\\sin C} = \\frac{7}{\\sqrt{3}}.\n$$"
+  },
+  {
+    "bbox": [
+      217,
+      1643,
+      1132,
+      1697
+    ],
+    "category": "Text",
+    "text": "Do $a = 3, b = 5$ và $\\hat{C} = 120^\\circ$ nên diện tích của tam giác là"
+  },
+  {
+    "bbox": [
+      648,
+      1707,
+      1029,
+      1807
+    ],
+    "category": "Formula",
+    "text": "$$\nS = \\frac{1}{2}ab\\sin C = \\frac{15\\sqrt{3}}{4}.\n$$"
+  },
+  {
+    "bbox": [
+      217,
+      1818,
+      1066,
+      1866
+    ],
+    "category": "Text",
+    "text": "Từ đó, bán kính đường tròn nội tiếp của tam giác là"
+  },
+  {
+    "bbox": [
+      672,
+      1874,
+      1003,
+      1975
+    ],
+    "category": "Formula",
+    "text": "$$\nr = \\frac{2S}{a + b + c} = \\frac{\\sqrt{3}}{2}.\n$$"
+  },
+  {
+    "bbox": [
+      167,
+      2002,
+      739,
+      2103
+    ],
+    "category": "Text",
+    "text": "3.43. Đáp số: $a = \\sqrt{3}, h_a = \\frac{\\sqrt{3} - 1}{2}$."
+  },
+  {
+    "bbox": [
+      167,
+      2196,
+      229,
+      2231
+    ],
+    "category": "Page-footer",
+    "text": "100"
+  }
+]

@@ -1,0 +1,422 @@
+[
+  {
+    "bbox": [
+      505,
+      266,
+      1173,
+      341
+    ],
+    "category": "Page-header",
+    "text": "BÀI TẬP CUỐI CHƯƠNG VII"
+  },
+  {
+    "bbox": [
+      185,
+      464,
+      458,
+      511
+    ],
+    "category": "Section-header",
+    "text": "A - TRẮC NGHIỆM"
+  },
+  {
+    "bbox": [
+      185,
+      522,
+      1251,
+      565
+    ],
+    "category": "Text",
+    "text": "7.26. Phương trình nào sau đây là phương trình tham số của đường thẳng?"
+  },
+  {
+    "bbox": [
+      226,
+      579,
+      466,
+      640
+    ],
+    "category": "List-item",
+    "text": "A. $2x - y + 1 = 0$."
+  },
+  {
+    "bbox": [
+      593,
+      579,
+      753,
+      668
+    ],
+    "category": "List-item",
+    "text": "B. $\\begin{cases} x = 2t \\\\ y = t \\end{cases}$."
+  },
+  {
+    "bbox": [
+      877,
+      599,
+      1068,
+      640
+    ],
+    "category": "List-item",
+    "text": "C. $x^2 + y^2 = 1$."
+  },
+  {
+    "bbox": [
+      1203,
+      602,
+      1389,
+      640
+    ],
+    "category": "List-item",
+    "text": "D. $y = 2x + 3$."
+  },
+  {
+    "bbox": [
+      185,
+      668,
+      1272,
+      710
+    ],
+    "category": "Text",
+    "text": "7.27. Phương trình nào sau đây là phương trình tổng quát của đường thẳng?"
+  },
+  {
+    "bbox": [
+      226,
+      722,
+      487,
+      785
+    ],
+    "category": "List-item",
+    "text": "A. $-x - 2y + 3 = 0$."
+  },
+  {
+    "bbox": [
+      593,
+      722,
+      792,
+      814
+    ],
+    "category": "List-item",
+    "text": "B. $\\begin{cases} x = 2 + t \\\\ y = 3 - t \\end{cases}$."
+  },
+  {
+    "bbox": [
+      877,
+      746,
+      1022,
+      785
+    ],
+    "category": "List-item",
+    "text": "C. $y^2 = 2x$."
+  },
+  {
+    "bbox": [
+      1203,
+      722,
+      1416,
+      806
+    ],
+    "category": "List-item",
+    "text": "D. $\\frac{x^2}{10} + \\frac{y^2}{6} = 1$."
+  },
+  {
+    "bbox": [
+      185,
+      821,
+      1105,
+      861
+    ],
+    "category": "Text",
+    "text": "7.28. Phương trình nào sau đây là phương trình của đường tròn?"
+  },
+  {
+    "bbox": [
+      226,
+      873,
+      421,
+      920
+    ],
+    "category": "List-item",
+    "text": "A. $x^2 - y^2 = 1$."
+  },
+  {
+    "bbox": [
+      593,
+      873,
+      953,
+      920
+    ],
+    "category": "List-item",
+    "text": "B. $(x - 1)^2 + (y - 2)^2 = -4$."
+  },
+  {
+    "bbox": [
+      226,
+      936,
+      421,
+      977
+    ],
+    "category": "List-item",
+    "text": "C. $x^2 + y^2 = 2$."
+  },
+  {
+    "bbox": [
+      593,
+      936,
+      739,
+      977
+    ],
+    "category": "List-item",
+    "text": "D. $y^2 = 8x$."
+  },
+  {
+    "bbox": [
+      185,
+      990,
+      1239,
+      1031
+    ],
+    "category": "Text",
+    "text": "7.29. Phương trình nào sau đây là phương trình chính tắc của đường elip?"
+  },
+  {
+    "bbox": [
+      226,
+      1043,
+      434,
+      1123
+    ],
+    "category": "List-item",
+    "text": "A. $\\frac{x^2}{9} + \\frac{y^2}{9} = 1$."
+  },
+  {
+    "bbox": [
+      593,
+      1043,
+      804,
+      1123
+    ],
+    "category": "List-item",
+    "text": "B. $\\frac{x^2}{1} + \\frac{y^2}{6} = 1$."
+  },
+  {
+    "bbox": [
+      877,
+      1043,
+      1082,
+      1123
+    ],
+    "category": "List-item",
+    "text": "C. $\\frac{x^2}{4} - \\frac{y^2}{1} = 1$."
+  },
+  {
+    "bbox": [
+      1203,
+      1043,
+      1416,
+      1123
+    ],
+    "category": "List-item",
+    "text": "D. $\\frac{x^2}{2} + \\frac{y^2}{1} = 1$."
+  },
+  {
+    "bbox": [
+      185,
+      1130,
+      1299,
+      1171
+    ],
+    "category": "Text",
+    "text": "7.30. Phương trình nào sau đây là phương trình chính tắc của đường hyperbol?"
+  },
+  {
+    "bbox": [
+      226,
+      1183,
+      455,
+      1263
+    ],
+    "category": "List-item",
+    "text": "A. $\\frac{x^2}{3} - \\frac{y^2}{2} = -1$."
+  },
+  {
+    "bbox": [
+      593,
+      1183,
+      804,
+      1263
+    ],
+    "category": "List-item",
+    "text": "B. $\\frac{x^2}{1} - \\frac{y^2}{6} = 1$."
+  },
+  {
+    "bbox": [
+      877,
+      1183,
+      1082,
+      1263
+    ],
+    "category": "List-item",
+    "text": "C. $\\frac{x^2}{6} + \\frac{y^2}{1} = 1$."
+  },
+  {
+    "bbox": [
+      1203,
+      1183,
+      1437,
+      1263
+    ],
+    "category": "List-item",
+    "text": "D. $\\frac{x^2}{2} + \\frac{y^2}{1} = -1$."
+  },
+  {
+    "bbox": [
+      185,
+      1275,
+      1295,
+      1316
+    ],
+    "category": "Text",
+    "text": "7.31. Phương trình nào sau đây là phương trình chính tắc của đường parabol?"
+  },
+  {
+    "bbox": [
+      226,
+      1332,
+      371,
+      1373
+    ],
+    "category": "List-item",
+    "text": "A. $x^2 = 4y$."
+  },
+  {
+    "bbox": [
+      593,
+      1332,
+      753,
+      1373
+    ],
+    "category": "List-item",
+    "text": "B. $x^2 = -6y$."
+  },
+  {
+    "bbox": [
+      877,
+      1332,
+      1022,
+      1373
+    ],
+    "category": "List-item",
+    "text": "C. $y^2 = 4x$."
+  },
+  {
+    "bbox": [
+      1203,
+      1332,
+      1364,
+      1373
+    ],
+    "category": "List-item",
+    "text": "D. $y^2 = -4x$."
+  },
+  {
+    "bbox": [
+      185,
+      1446,
+      381,
+      1490
+    ],
+    "category": "Section-header",
+    "text": "B - TỰ LUẬN"
+  },
+  {
+    "bbox": [
+      185,
+      1512,
+      1452,
+      1553
+    ],
+    "category": "Text",
+    "text": "7.32. Trong mặt phẳng toạ độ, cho $A(1; -1)$, $B(3; 5)$, $C(-2; 4)$. Tính diện tích tam giác $ABC$."
+  },
+  {
+    "bbox": [
+      185,
+      1575,
+      1074,
+      1618
+    ],
+    "category": "Text",
+    "text": "7.33. Trong mặt phẳng toạ độ, cho hai điểm $A(-1; 0)$ và $B(3; 1)$."
+  },
+  {
+    "bbox": [
+      226,
+      1640,
+      945,
+      1683
+    ],
+    "category": "List-item",
+    "text": "a) Viết phương trình đường tròn tâm $A$ và đi qua $B$."
+  },
+  {
+    "bbox": [
+      226,
+      1705,
+      962,
+      1748
+    ],
+    "category": "List-item",
+    "text": "b) Viết phương trình tổng quát của đường thẳng $AB$."
+  },
+  {
+    "bbox": [
+      226,
+      1770,
+      1233,
+      1813
+    ],
+    "category": "List-item",
+    "text": "c) Viết phương trình đường tròn tâm $O$ và tiếp xúc với đường thẳng $AB$."
+  },
+  {
+    "bbox": [
+      185,
+      1835,
+      1149,
+      1878
+    ],
+    "category": "Text",
+    "text": "7.34. Cho đường tròn ($C$) có phương trình $x^2 + y^2 - 4x + 6y - 12 = 0$."
+  },
+  {
+    "bbox": [
+      226,
+      1902,
+      819,
+      1943
+    ],
+    "category": "List-item",
+    "text": "a) Tìm toạ độ tâm $I$ và bán kính $R$ của ($C$)."
+  },
+  {
+    "bbox": [
+      226,
+      1965,
+      1464,
+      2008
+    ],
+    "category": "List-item",
+    "text": "b) Chứng minh rằng điểm $M(5; 1)$ thuộc ($C$). Viết phương trình tiếp tuyến $d$ của ($C$) tại $M$."
+  },
+  {
+    "bbox": [
+      130,
+      2153,
+      168,
+      2185
+    ],
+    "category": "Page-footer",
+    "text": "58"
+  }
+]

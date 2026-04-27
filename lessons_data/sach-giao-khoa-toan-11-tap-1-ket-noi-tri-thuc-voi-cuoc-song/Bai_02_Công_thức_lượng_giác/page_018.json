@@ -1,0 +1,292 @@
+[
+  {
+    "bbox": [
+      146,
+      135,
+      299,
+      232
+    ],
+    "category": "Page-header",
+    "text": "Bài 2"
+  },
+  {
+    "bbox": [
+      476,
+      170,
+      1169,
+      245
+    ],
+    "category": "Page-header",
+    "text": "CÔNG THỨC LƯỢNG GIÁC"
+  },
+  {
+    "bbox": [
+      175,
+      374,
+      394,
+      421
+    ],
+    "category": "Section-header",
+    "text": "THUẬT NGỮ"
+  },
+  {
+    "bbox": [
+      175,
+      429,
+      420,
+      465
+    ],
+    "category": "List-item",
+    "text": "- Công thức cộng"
+  },
+  {
+    "bbox": [
+      175,
+      472,
+      470,
+      508
+    ],
+    "category": "List-item",
+    "text": "- Công thức nhân đối"
+  },
+  {
+    "bbox": [
+      175,
+      514,
+      666,
+      552
+    ],
+    "category": "List-item",
+    "text": "- Công thức biến đổi tích thành tổng"
+  },
+  {
+    "bbox": [
+      175,
+      558,
+      666,
+      596
+    ],
+    "category": "List-item",
+    "text": "- Công thức biến đổi tổng thành tích"
+  },
+  {
+    "bbox": [
+      695,
+      368,
+      1060,
+      421
+    ],
+    "category": "Section-header",
+    "text": "KIẾN THỨC, KĨ NĂNG"
+  },
+  {
+    "bbox": [
+      695,
+      425,
+      1499,
+      535
+    ],
+    "category": "List-item",
+    "text": "- Mô tả các phép biến đổi lượng giác cơ bản: công thức cộng; công thức góc nhân đối; công thức biến đổi tích thành tổng và công thức biến đổi tổng thành tích."
+  },
+  {
+    "bbox": [
+      695,
+      539,
+      1499,
+      615
+    ],
+    "category": "List-item",
+    "text": "- Giải quyết một số vấn đề thực tiễn gắn với giá trị lượng giác của góc lượng giác và các phép biến đổi lượng giác."
+  },
+  {
+    "bbox": [
+      146,
+      687,
+      1499,
+      962
+    ],
+    "category": "Text",
+    "text": "Một thiết bị trễ kĩ thuật số lặp lại tín hiệu đâu vào bằng cách lặp lại tín hiệu đó trong một khoảng thời gian cố định sau khi nhận được tín hiệu. Nếu một thiết bị như vậy nhận được nốt thuần $f_1(t) = 5 \\sin t$ và phát lại được nốt thuần $f_2(t) = 5 \\cos t$ thì âm kết hợp là $f(t) = f_1(t) + f_2(t)$, trong đó $t$ là biến thời gian. Chứng tỏ rằng âm kết hợp viết được dưới dạng $f(t) = k \\sin(t + \\varphi)$, tức là âm kết hợp là một sóng âm hình sin. Hãy xác định biên độ âm $k$ và pha ban đâu $\\varphi$ ($-\\pi \\le \\varphi \\le \\pi$) của sóng âm."
+  },
+  {
+    "bbox": [
+      146,
+      1026,
+      558,
+      1082
+    ],
+    "category": "Section-header",
+    "text": "1. CÔNG THỨC CỘNG"
+  },
+  {
+    "bbox": [
+      106,
+      1111,
+      146,
+      1154
+    ],
+    "category": "Picture",
+    "text": ""
+  },
+  {
+    "bbox": [
+      146,
+      1111,
+      642,
+      1156
+    ],
+    "category": "Section-header",
+    "text": "HĐ1. NHận biết công thức cộng"
+  },
+  {
+    "bbox": [
+      146,
+      1180,
+      1209,
+      1255
+    ],
+    "category": "List-item",
+    "text": "a) Cho $a = \\frac{\\pi}{4}$ và $b = \\frac{\\pi}{6}$, hãy chứng tỏ $\\cos(a - b) = \\cos a \\cos b + \\sin a \\sin b$."
+  },
+  {
+    "bbox": [
+      146,
+      1268,
+      1309,
+      1315
+    ],
+    "category": "List-item",
+    "text": "b) Bằng cách viết $a + b = a - (-b)$ và từ công thức ở HĐ1a, hãy tính $\\cos(a + b)$."
+  },
+  {
+    "bbox": [
+      146,
+      1319,
+      1499,
+      1460
+    ],
+    "category": "List-item",
+    "text": "c) Bằng cách viết $\\sin(a - b) = \\cos\\left[\\frac{\\pi}{2} - (a - b)\\right] = \\cos\\left[\\left(\\frac{\\pi}{2} - a\\right) + b\\right]$ và sử dụng công thức vừa thiết lập ở HĐ1b, hãy tính $\\sin(a - b)$."
+  },
+  {
+    "bbox": [
+      516,
+      1518,
+      1021,
+      1556
+    ],
+    "category": "Formula",
+    "text": "$$ \\cos(a - b) = \\cos a \\cos b + \\sin a \\sin b $$"
+  },
+  {
+    "bbox": [
+      516,
+      1571,
+      1021,
+      1609
+    ],
+    "category": "Formula",
+    "text": "$$ \\cos(a + b) = \\cos a \\cos b - \\sin a \\sin b $$"
+  },
+  {
+    "bbox": [
+      516,
+      1624,
+      1012,
+      1662
+    ],
+    "category": "Formula",
+    "text": "$$ \\sin(a - b) = \\sin a \\cos b - \\cos a \\sin b $$"
+  },
+  {
+    "bbox": [
+      516,
+      1675,
+      1008,
+      1713
+    ],
+    "category": "Formula",
+    "text": "$$ \\sin(a + b) = \\sin a \\cos b + \\cos a \\sin b $$"
+  },
+  {
+    "bbox": [
+      516,
+      1726,
+      888,
+      1805
+    ],
+    "category": "Formula",
+    "text": "$$ \\tan(a - b) = \\frac{\\tan a - \\tan b}{1 + \\tan a \\tan b} $$"
+  },
+  {
+    "bbox": [
+      516,
+      1828,
+      888,
+      1909
+    ],
+    "category": "Formula",
+    "text": "$$ \\tan(a + b) = \\frac{\\tan a + \\tan b}{1 - \\tan a \\tan b} $$"
+  },
+  {
+    "bbox": [
+      512,
+      1923,
+      1073,
+      1969
+    ],
+    "category": "Text",
+    "text": "(giả thiết các biểu thức đều có nghĩa)."
+  },
+  {
+    "bbox": [
+      106,
+      2035,
+      146,
+      2078
+    ],
+    "category": "Picture",
+    "text": ""
+  },
+  {
+    "bbox": [
+      146,
+      2035,
+      724,
+      2078
+    ],
+    "category": "Section-header",
+    "text": "Ví dụ 1. Không dùng máy tính, hãy tính:"
+  },
+  {
+    "bbox": [
+      146,
+      2105,
+      309,
+      2147
+    ],
+    "category": "List-item",
+    "text": "a) $\\cos 75^\\circ$;"
+  },
+  {
+    "bbox": [
+      675,
+      2094,
+      820,
+      2167
+    ],
+    "category": "List-item",
+    "text": "b) $\\tan \\frac{\\pi}{12}$."
+  },
+  {
+    "bbox": [
+      1512,
+      2203,
+      1549,
+      2239
+    ],
+    "category": "Page-footer",
+    "text": "17"
+  }
+]

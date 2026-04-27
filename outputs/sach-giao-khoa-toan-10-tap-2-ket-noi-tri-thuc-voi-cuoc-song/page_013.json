@@ -1,0 +1,298 @@
+[
+  {
+    "bbox": [
+      151,
+      185,
+      220,
+      253
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      225,
+      205,
+      808,
+      246
+    ],
+    "category": "Text",
+    "text": "Hàm số nào dưới đây là hàm số bậc hai?"
+  },
+  {
+    "bbox": [
+      182,
+      268,
+      445,
+      307
+    ],
+    "category": "Formula",
+    "text": "A. $y = x^4 + 3x^2 + 2$."
+  },
+  {
+    "bbox": [
+      510,
+      250,
+      656,
+      327
+    ],
+    "category": "Formula",
+    "text": "B. $y = \\frac{1}{x^2}$."
+  },
+  {
+    "bbox": [
+      711,
+      268,
+      932,
+      307
+    ],
+    "category": "Formula",
+    "text": "C. $y = -3x^2 + 1$."
+  },
+  {
+    "bbox": [
+      1037,
+      238,
+      1369,
+      327
+    ],
+    "category": "Formula",
+    "text": "D. $y = 3\\left(\\frac{1}{x}\\right)^2 + 3\\frac{1}{x} - 1$."
+  },
+  {
+    "bbox": [
+      182,
+      348,
+      327,
+      385
+    ],
+    "category": "Text",
+    "text": "Nhận xét."
+  },
+  {
+    "bbox": [
+      182,
+      395,
+      1463,
+      476
+    ],
+    "category": "Text",
+    "text": "Hàm số $y = ax^2$ ($a \\neq 0$) đã học ở lớp 9 là một trường hợp đặc biệt của hàm số bậc hai với $b = c = 0$."
+  },
+  {
+    "bbox": [
+      142,
+      501,
+      1463,
+      579
+    ],
+    "category": "Text",
+    "text": "Ví dụ 1. Xét hàm số bậc hai $y = -2x^2 + 20x$. Thay dấu “?” bằng các số thích hợp để hoàn thành bảng giá trị sau của hàm số."
+  },
+  {
+    "bbox": [
+      184,
+      587,
+      1035,
+      686
+    ],
+    "category": "Table",
+    "text": "<table><tr><td>x</td><td>0</td><td>2</td><td>4</td><td>5</td><td>6</td><td>8</td><td>10</td></tr><tr><td>y</td><td>?</td><td>?</td><td>?</td><td>?</td><td>?</td><td>?</td><td>?</td></tr></table>"
+  },
+  {
+    "bbox": [
+      1117,
+      592,
+      1448,
+      707
+    ],
+    "category": "Text",
+    "text": "Bảng giá trị của hàm số $y = -2x^2 + 20x$ tại một số điểm."
+  },
+  {
+    "bbox": [
+      182,
+      698,
+      247,
+      730
+    ],
+    "category": "Text",
+    "text": "Giải"
+  },
+  {
+    "bbox": [
+      182,
+      746,
+      940,
+      786
+    ],
+    "category": "Text",
+    "text": "Thay các giá trị của $x$ vào công thức hàm số, ta được:"
+  },
+  {
+    "bbox": [
+      184,
+      795,
+      1035,
+      892
+    ],
+    "category": "Table",
+    "text": "<table><tr><td>x</td><td>0</td><td>2</td><td>4</td><td>5</td><td>6</td><td>8</td><td>10</td></tr><tr><td>y</td><td>0</td><td>32</td><td>48</td><td>50</td><td>48</td><td>32</td><td>0</td></tr></table>"
+  },
+  {
+    "bbox": [
+      1275,
+      741,
+      1436,
+      889
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      142,
+      916,
+      782,
+      958
+    ],
+    "category": "Text",
+    "text": "Lpolation 1. Cho hàm số $y = (x - 1)(2 - 3x)$."
+  },
+  {
+    "bbox": [
+      182,
+      967,
+      1465,
+      1045
+    ],
+    "category": "List-item",
+    "text": "a) Hàm số đã cho có phải là hàm số bậc hai không? Nếu có, hãy xác định các hệ số $a, b, c$ của nó."
+  },
+  {
+    "bbox": [
+      182,
+      1059,
+      1441,
+      1103
+    ],
+    "category": "List-item",
+    "text": "b) Thay dấu “?” bằng các số thích hợp để hoàn thành bảng giá trị sau của hàm số đã cho."
+  },
+  {
+    "bbox": [
+      224,
+      1114,
+      801,
+      1215
+    ],
+    "category": "Table",
+    "text": "<table><tr><td>x</td><td>-2</td><td>-1</td><td>0</td><td>1</td></tr><tr><td>y</td><td>?</td><td>?</td><td>?</td><td>?</td></tr></table>"
+  },
+  {
+    "bbox": [
+      142,
+      1244,
+      1465,
+      1368
+    ],
+    "category": "Text",
+    "text": "Vận dụng 1. Một viên bi rơi tự do từ độ cao 19,6 m xuống mặt đất. độ cao $h$ (mét) so với mặt đất của viên bi trong khi rơi phụ thuộc vào thời gian $t$ (giây) theo công thức: $h = 19,6 - 4,9t^2$; $h, t \\ge 0$."
+  },
+  {
+    "bbox": [
+      182,
+      1380,
+      974,
+      1422
+    ],
+    "category": "List-item",
+    "text": "a) Hỏi sau bao nhiêu giây kể từ khi rơi viên bi chạm đất?"
+  },
+  {
+    "bbox": [
+      182,
+      1433,
+      842,
+      1474
+    ],
+    "category": "List-item",
+    "text": "b) Tìm tập xác định và tập giá trị của hàm số $h$."
+  },
+  {
+    "bbox": [
+      182,
+      1510,
+      715,
+      1563
+    ],
+    "category": "Section-header",
+    "text": "2. ĐỒ THỊ CỦA HÀM SỐ BẬC HAI"
+  },
+  {
+    "bbox": [
+      182,
+      1570,
+      838,
+      1744
+    ],
+    "category": "Text",
+    "text": "Ở lớp 9, ta đã biết dạng đồ thị của hàm số $y = ax^2$ ($a \\neq 0$) (H.6.9). Trong mục này ta sẽ tìm hiểu đồ thị của hàm số bậc hai $y = ax^2 + bx + c$ ($a \\neq 0$)."
+  },
+  {
+    "bbox": [
+      884,
+      1451,
+      1100,
+      1796
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      1190,
+      1448,
+      1420,
+      1796
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      1096,
+      1796,
+      1205,
+      1829
+    ],
+    "category": "Caption",
+    "text": "Hình 6.9"
+  },
+  {
+    "bbox": [
+      142,
+      1836,
+      899,
+      1878
+    ],
+    "category": "Text",
+    "text": "HĐ2. Xét hàm số $y = S(x) = -2x^2 + 20x$ ($0 < x < 10$)."
+  },
+  {
+    "bbox": [
+      182,
+      1892,
+      1463,
+      2108
+    ],
+    "category": "List-item",
+    "text": "a) Trên mặt phẳng toạ độ Oxy, biểu diễn toạ độ các điểm trong bảng giá trị của hàm số lập được ở Ví dụ 1. Nối các điểm đã vẽ lại ta được dạng đồ thị hàm số $y = -2x^2 + 20x$ trên khoảng (0; 10) như trong Hình 6.10. Dạng đồ thị của hàm số $y = -2x^2 + 20x$ có giống với đồ thị của hàm số $y = -2x^2$ hay không?"
+  },
+  {
+    "bbox": [
+      132,
+      2153,
+      169,
+      2186
+    ],
+    "category": "Page-footer",
+    "text": "12"
+  }
+]

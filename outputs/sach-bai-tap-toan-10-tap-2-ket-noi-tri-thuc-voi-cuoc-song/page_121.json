@@ -1,0 +1,212 @@
+[
+  {
+    "bbox": [
+      165,
+      189,
+      382,
+      238
+    ],
+    "category": "Section-header",
+    "text": "## B – Tự luận"
+  },
+  {
+    "bbox": [
+      165,
+      268,
+      1486,
+      367
+    ],
+    "category": "Text",
+    "text": "8.28. Có tất cả $5+3=8$ bạn học sinh. Việc xếp 8 bạn học sinh thoả mãn yêu cầu bài toán có thể được thực hiện qua hai công đoạn:"
+  },
+  {
+    "bbox": [
+      229,
+      393,
+      1486,
+      488
+    ],
+    "category": "Text",
+    "text": "- Công đoạn 1: chọn ra 2 bạn trong số 5 bạn nam để xếp vào hai vị trí ngoài cùng bên trái và ngoài cùng bên phải;"
+  },
+  {
+    "bbox": [
+      229,
+      506,
+      1486,
+      604
+    ],
+    "category": "Text",
+    "text": "- Công đoạn 2: xếp $8-2=6$ bạn còn lại vào các vị trí giữa hai bạn nam đã xếp."
+  },
+  {
+    "bbox": [
+      229,
+      622,
+      1375,
+      671
+    ],
+    "category": "Text",
+    "text": "Đối với công đoạn 1, số cách chọn ra hai người và xếp vào hai vị trí là:"
+  },
+  {
+    "bbox": [
+      683,
+      696,
+      1036,
+      746
+    ],
+    "category": "Formula",
+    "text": "$$\nA_5^2 = 5 \\cdot 4 = 20 \\text{ (cách).}\n$$"
+  },
+  {
+    "bbox": [
+      229,
+      773,
+      1278,
+      822
+    ],
+    "category": "Text",
+    "text": "Đối với công đoạn 2, số cách xếp 6 người vào 6 vị trí còn lại là:"
+  },
+  {
+    "bbox": [
+      562,
+      849,
+      1152,
+      895
+    ],
+    "category": "Formula",
+    "text": "$$\nP_6 = 6! = 6 \\cdot 5 \\cdot 4 \\cdot 3 \\cdot 2 \\cdot 1 = 720 \\text{ (cách).}\n$$"
+  },
+  {
+    "bbox": [
+      229,
+      924,
+      879,
+      973
+    ],
+    "category": "Text",
+    "text": "Theo quy tắc nhân, tổng số cách xếp là:"
+  },
+  {
+    "bbox": [
+      657,
+      995,
+      1059,
+      1039
+    ],
+    "category": "Formula",
+    "text": "$$\n20 \\cdot 720 = 14\\,400 \\text{ (cách).}\n$$"
+  },
+  {
+    "bbox": [
+      165,
+      1081,
+      1486,
+      1223
+    ],
+    "category": "Text",
+    "text": "8.29. Ta cần phải xếp chỗ cho các thí sinh nam vào 2 hàng và các thí sinh nữ vào 2 hàng, hơn nữa giới tính của các hàng là xen kẽ nhau. Như vậy, nếu đánh số các hàng từ trên xuống là 1, 2, 3 và 4 thì người ta có 2 phương án:"
+  },
+  {
+    "bbox": [
+      229,
+      1248,
+      1486,
+      1344
+    ],
+    "category": "Text",
+    "text": "- Phương án 1: xếp các thí sinh nam vào các hàng 1 và 3 còn các học thí sinh nữ vào các hàng 2 và 4;"
+  },
+  {
+    "bbox": [
+      229,
+      1363,
+      1486,
+      1457
+    ],
+    "category": "Text",
+    "text": "- Phương án 2: xếp các thí sinh nam vào các hàng 2 và 4 còn các thí sinh nữ vào các hàng 1 và 3."
+  },
+  {
+    "bbox": [
+      229,
+      1476,
+      1287,
+      1525
+    ],
+    "category": "Text",
+    "text": "Đối với phương án 1, người ta có thể tiến hành qua 2 công đoạn:"
+  },
+  {
+    "bbox": [
+      229,
+      1543,
+      1453,
+      1592
+    ],
+    "category": "Text",
+    "text": "- Công đoạn 1: xếp 10 thí sinh nam vào 10 chỗ ngồi thuộc các hàng 1 và 3;"
+  },
+  {
+    "bbox": [
+      229,
+      1610,
+      1426,
+      1658
+    ],
+    "category": "Text",
+    "text": "- Công đoạn 2: xếp 10 thí sinh nữ vào 10 chỗ ngồi thuộc các hàng 2 và 4."
+  },
+  {
+    "bbox": [
+      229,
+      1676,
+      1486,
+      1772
+    ],
+    "category": "Text",
+    "text": "Với công đoạn 1, người ta có thể xếp 10 thí sinh nam vào 10 chỗ theo một thứ tự bất kì. Số cách xếp là:"
+  },
+  {
+    "bbox": [
+      539,
+      1795,
+      1173,
+      1844
+    ],
+    "category": "Formula",
+    "text": "$$\nP_{10} = 10! = 10 \\cdot 9 \\cdots 1 = 3\\,628\\,800 \\text{ (cách).}\n$$"
+  },
+  {
+    "bbox": [
+      229,
+      1873,
+      1486,
+      1968
+    ],
+    "category": "Text",
+    "text": "Tương tự, với công đoạn 2, người ta có thể xếp 10 thí sinh nữ vào 10 chỗ theo một thứ tự bất kì và số cách xếp là:"
+  },
+  {
+    "bbox": [
+      539,
+      1993,
+      1173,
+      2040
+    ],
+    "category": "Formula",
+    "text": "$$\nP_{10} = 10! = 10 \\cdot 9 \\cdots 1 = 3\\,628\\,800 \\text{ (cách).}\n$$"
+  },
+  {
+    "bbox": [
+      165,
+      2157,
+      223,
+      2190
+    ],
+    "category": "Page-footer",
+    "text": "120"
+  }
+]

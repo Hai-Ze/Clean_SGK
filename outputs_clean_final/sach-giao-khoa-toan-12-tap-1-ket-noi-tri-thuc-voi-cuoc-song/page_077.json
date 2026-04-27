@@ -1,0 +1,201 @@
+[
+  {
+    "bbox": [
+      148,
+      148,
+      1071,
+      536
+    ],
+    "category": "Section-header",
+    "text": "## CHƯƠNG III CÁC SỐ ĐẠC TRƯNG ĐO MỨC ĐỘ PHÂN TÁN CỦA MẪU SỐ LIỆU GHÉP NHÓM"
+  },
+  {
+    "bbox": [
+      148,
+      658,
+      881,
+      902
+    ],
+    "category": "Text",
+    "text": "Ở lớp 11, chúng ta đã được giới thiệu về các số đặc trưng đo xu thế trung tâm của mẫu số liệu ghép nhóm. Trong chương này, chúng ta tiếp tục tìm hiểu về các số đặc trưng đo mức độ phân tán của mẫu số liệu dạng này."
+  },
+  {
+    "bbox": [
+      961,
+      559,
+      1489,
+      915
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      327,
+      942,
+      1499,
+      1026
+    ],
+    "category": "Text",
+    "text": "\"Khả năng làm việc với dữ liệu để xử lí dữ liệu, trích xuất dữ liệu, trực quan hoá dữ liệu, truyền đạt dữ liệu sẽ là kĩ năng cực kì quan trọng trong những thập kỉ tới\"."
+  },
+  {
+    "bbox": [
+      870,
+      1028,
+      1499,
+      1068
+    ],
+    "category": "Text",
+    "text": "Hal Varian – Trường phòng kinh tế của Google"
+  },
+  {
+    "bbox": [
+      1247,
+      1073,
+      1499,
+      1110
+    ],
+    "category": "Text",
+    "text": "(Theo forbes.com)"
+  },
+  {
+    "bbox": [
+      138,
+      1166,
+      292,
+      1261
+    ],
+    "category": "Section-header",
+    "text": "## cul 9"
+  },
+  {
+    "bbox": [
+      499,
+      1170,
+      1148,
+      1321
+    ],
+    "category": "Section-header",
+    "text": "## KHOẢNG BIẾN THIÊN VÀ KHOẢNG TỨ PHÂN VỊ"
+  },
+  {
+    "bbox": [
+      188,
+      1404,
+      406,
+      1452
+    ],
+    "category": "Section-header",
+    "text": "### THUẬT NGỮ"
+  },
+  {
+    "bbox": [
+      188,
+      1457,
+      463,
+      1495
+    ],
+    "category": "List-item",
+    "text": "- Khoảng biến thiên"
+  },
+  {
+    "bbox": [
+      188,
+      1502,
+      466,
+      1539
+    ],
+    "category": "List-item",
+    "text": "- Khoảng tức phân vị"
+  },
+  {
+    "bbox": [
+      505,
+      1400,
+      864,
+      1450
+    ],
+    "category": "Section-header",
+    "text": "### KIẾN THỨC, KĨ NĂNG"
+  },
+  {
+    "bbox": [
+      505,
+      1457,
+      1471,
+      1495
+    ],
+    "category": "List-item",
+    "text": "- Tính khoảng biến thiên, khoảng tức phân vị của mẫu số liệu ghép nhóm."
+  },
+  {
+    "bbox": [
+      505,
+      1502,
+      1473,
+      1574
+    ],
+    "category": "List-item",
+    "text": "- Hiểu ý nghĩa, vai trò của khoảng biến thiên, khoảng tức phân vị trong việc đo mức độ phân tán."
+  },
+  {
+    "bbox": [
+      148,
+      1637,
+      1499,
+      1721
+    ],
+    "category": "Text",
+    "text": "Thống kê số ngày trong tháng Sáu năm 2021 và năm 2022 theo nhiệt độ cao nhất trong ngày tại Hà Nội, người ta thu được bảng sau:"
+  },
+  {
+    "bbox": [
+      151,
+      1738,
+      1494,
+      1918
+    ],
+    "category": "Table",
+    "text": "<table><thead><tr><td>Nhiệt độ (°C)</td><td>[28; 30)</td><td>[30; 32)</td><td>[32; 34)</td><td>[34; 36)</td><td>[36; 38)</td><td>[38; 40)</td></tr></thead><tbody><tr><td>Số ngày trong tháng 6/2021</td><td>0</td><td>2</td><td>8</td><td>5</td><td>6</td><td>9</td></tr><tr><td>Số ngày trong tháng 6/2022</td><td>2</td><td>3</td><td>4</td><td>11</td><td>8</td><td>2</td></tr></tbody></table>"
+  },
+  {
+    "bbox": [
+      1162,
+      1931,
+      1497,
+      1968
+    ],
+    "category": "Text",
+    "text": "(Theo accuweather.com)"
+  },
+  {
+    "bbox": [
+      148,
+      1982,
+      1376,
+      2025
+    ],
+    "category": "Text",
+    "text": "Hỏi tháng Sáu năm nào ở Hà Nội nhiệt độ cao nhất trong ngày biến đổi nhiều hơn?"
+  },
+  {
+    "bbox": [
+      148,
+      2038,
+      1499,
+      2163
+    ],
+    "category": "Text",
+    "text": "Để biết tháng Sáu năm nào ở Hà Nội nhiệt độ cao nhất trong ngày biến đổi nhiều hơn, ta cần tính và so sánh các số đặc trưng đo mức độ phân tán của hai mẫu số liệu ghép nhóm trên. chúng ta cùng tìm hiểu vấn đề này!"
+  },
+  {
+    "bbox": [
+      1510,
+      2210,
+      1549,
+      2243
+    ],
+    "category": "Page-footer",
+    "text": "75"
+  }
+]

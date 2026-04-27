@@ -1,0 +1,240 @@
+[
+  {
+    "bbox": [
+      150,
+      146,
+      1499,
+      258
+    ],
+    "category": "Section-header",
+    "text": "## 2. VẬN DỤNG ĐẠO HÀM ĐỀ GIẢI QUYẾT MỘT SỐ BÀI TOÁN TỐI ƯU TRONG KINH TẾ"
+  },
+  {
+    "bbox": [
+      150,
+      277,
+      1497,
+      366
+    ],
+    "category": "Text",
+    "text": "Trong phần này, chúng ta sẽ thảo luận về một số ứng dụng của đạo hàm trong kinh tế học. Đầu tiên, chúng ta giới thiệu một số hàm số trong kinh tế học."
+  },
+  {
+    "bbox": [
+      150,
+      399,
+      295,
+      440
+    ],
+    "category": "Section-header",
+    "text": "### NHẬN XÉT"
+  },
+  {
+    "bbox": [
+      150,
+      454,
+      386,
+      495
+    ],
+    "category": "Section-header",
+    "text": "* **Hàm chi phí**"
+  },
+  {
+    "bbox": [
+      193,
+      510,
+      933,
+      641
+    ],
+    "category": "Text",
+    "text": "Nếu $C(x)$ là tổng chi phí mà công ty (doanh nghiệp) phải trả để sản xuất $x$ đơn vị hàng hoá thì $C(x)$ được gọi là **hàm chi phí**."
+  },
+  {
+    "bbox": [
+      150,
+      649,
+      336,
+      690
+    ],
+    "category": "Section-header",
+    "text": "* **Hàm cầu**"
+  },
+  {
+    "bbox": [
+      193,
+      712,
+      935,
+      883
+    ],
+    "category": "Text",
+    "text": "Gọi $p(x)$ là giá bán mỗi đơn vị hàng hoá khi giao dịch $x$ đơn vị hàng hoá. Khi đó $p(x)$ được gọi là **hàm cầu** (hay **hàm giá**) và hàm số này được kí vọng là hàm giảm theo biến $x$."
+  },
+  {
+    "bbox": [
+      990,
+      454,
+      1420,
+      854
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      1144,
+      860,
+      1267,
+      890
+    ],
+    "category": "Caption",
+    "text": "Hình 2.14"
+  },
+  {
+    "bbox": [
+      150,
+      898,
+      437,
+      934
+    ],
+    "category": "Section-header",
+    "text": "* **Hàm doanh thu**"
+  },
+  {
+    "bbox": [
+      193,
+      954,
+      1497,
+      1042
+    ],
+    "category": "Text",
+    "text": "Nếu $x$ đơn vị hàng hoá được bán với giá mỗi đơn vị $p(x)$, thì **hàm doanh thu**, kí hiệu là $R(x)$, được tính bởi công thức"
+  },
+  {
+    "bbox": [
+      456,
+      1059,
+      671,
+      1100
+    ],
+    "category": "Formula",
+    "text": "$$ R(x) = x \\cdot p(x). $$"
+  },
+  {
+    "bbox": [
+      150,
+      1116,
+      427,
+      1157
+    ],
+    "category": "Section-header",
+    "text": "* **Hàm lợi nhuận**"
+  },
+  {
+    "bbox": [
+      193,
+      1172,
+      935,
+      1302
+    ],
+    "category": "Text",
+    "text": "Nếu $x$ đơn vị hàng hoá được bán với giá mỗi đơn vị là $p(x)$, thì **hàm lợi nhuận**, kí hiệu là $P(x)$, được tính bởi công thức"
+  },
+  {
+    "bbox": [
+      317,
+      1320,
+      810,
+      1361
+    ],
+    "category": "Formula",
+    "text": "$$ P(x) = R(x) - C(x) = xp(x) - C(x). $$"
+  },
+  {
+    "bbox": [
+      986,
+      1042,
+      1465,
+      1394
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      1155,
+      1392,
+      1278,
+      1422
+    ],
+    "category": "Caption",
+    "text": "Hình 2.15"
+  },
+  {
+    "bbox": [
+      107,
+      1475,
+      1499,
+      1647
+    ],
+    "category": "Text",
+    "text": ">> **Ví dụ 3.** Một cửa hàng đồ điện dân dụng đã bán được 200 máy sấy tóc mỗi tháng với giá mỗi máy là 150 nghìn đồng. Một cuộc khảo sát thị trường chỉ ra rằng, đối với mỗi khoản giảm giá 5 nghìn đồng cho người mua, số lượng máy sấy tóc bán ra sẽ tăng thêm 20 chiếc mỗi tháng."
+  },
+  {
+    "bbox": [
+      150,
+      1663,
+      673,
+      1704
+    ],
+    "category": "List-item",
+    "text": "a) Tìm hàm cầu và hàm doanh thu."
+  },
+  {
+    "bbox": [
+      150,
+      1722,
+      1093,
+      1765
+    ],
+    "category": "List-item",
+    "text": "b) Cửa hàng nên giảm giá bao nhiêu để có doanh thu lớn nhất?"
+  },
+  {
+    "bbox": [
+      150,
+      1785,
+      217,
+      1821
+    ],
+    "category": "Section-header",
+    "text": "### Giải"
+  },
+  {
+    "bbox": [
+      150,
+      1841,
+      1497,
+      1887
+    ],
+    "category": "Text",
+    "text": "Gọi $x$ là số lượng máy sấy tóc bán ra trong một tháng với giá là $p(x)$ (nghìn đồng), $x \\ge 200$."
+  },
+  {
+    "bbox": [
+      150,
+      1901,
+      1499,
+      2146
+    ],
+    "category": "List-item",
+    "text": "a) Ta đã biết $p(200) = 150$. Vì mỗi khoản giảm giá 5 nghìn đồng cho người mua, số lượng máy sấy tóc bán ra sẽ tăng thêm 20 chiếc mỗi tháng, nên cho mỗi một chiếc máy sấy tóc bán thêm được thì giá phải giảm là $\\frac{1}{20} \\cdot 5$. Khi đó số lượng máy sấy tóc bán ra $x$ ($x \\ge 200$), tăng thêm so với 200 chiếc là $x - 200$ (nghìn đồng)."
+  },
+  {
+    "bbox": [
+      1509,
+      2208,
+      1549,
+      2241
+    ],
+    "category": "Page-footer",
+    "text": "39"
+  }
+]

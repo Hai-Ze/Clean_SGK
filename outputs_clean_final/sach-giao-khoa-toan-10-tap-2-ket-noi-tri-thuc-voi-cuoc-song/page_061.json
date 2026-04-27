@@ -1,0 +1,161 @@
+[
+  {
+    "bbox": [
+      157,
+      258,
+      701,
+      434
+    ],
+    "category": "Section-header",
+    "text": "## CHƯƠNG VIII ĐẠI SỐ TỔ HỢP"
+  },
+  {
+    "bbox": [
+      181,
+      775,
+      959,
+      993
+    ],
+    "category": "Text",
+    "text": "Chương này cung cấp những kiến thức cơ bản về Đại số tổ hợp, bao gồm hai quy tắc đếm thường dùng là quy tắc cộng và quy tắc nhân; các khái niệm và công thức về hoán vị, chỉnh hợp, tổ hợp; công thức khai triển nhị thức Newton trong trường hợp số thấp."
+  },
+  {
+    "bbox": [
+      1005,
+      782,
+      1482,
+      1148
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      177,
+      1277,
+      356,
+      1355
+    ],
+    "category": "Section-header",
+    "text": "### cul 23"
+  },
+  {
+    "bbox": [
+      658,
+      1272,
+      1012,
+      1340
+    ],
+    "category": "Section-header",
+    "text": "### QUY TẮC ĐẾM"
+  },
+  {
+    "bbox": [
+      260,
+      1513,
+      466,
+      1559
+    ],
+    "category": "Section-header",
+    "text": "#### THUẬT NGỮ"
+  },
+  {
+    "bbox": [
+      260,
+      1568,
+      474,
+      1604
+    ],
+    "category": "List-item",
+    "text": "- Quy tắc cộng"
+  },
+  {
+    "bbox": [
+      260,
+      1613,
+      474,
+      1649
+    ],
+    "category": "List-item",
+    "text": "- Quy tắc nhân"
+  },
+  {
+    "bbox": [
+      260,
+      1658,
+      498,
+      1694
+    ],
+    "category": "List-item",
+    "text": "- Sơ đồ hình cây"
+  },
+  {
+    "bbox": [
+      652,
+      1508,
+      996,
+      1556
+    ],
+    "category": "Section-header",
+    "text": "#### KIỂN THỨC, KĨ NĂNG"
+  },
+  {
+    "bbox": [
+      652,
+      1570,
+      1428,
+      1679
+    ],
+    "category": "List-item",
+    "text": "- Vận dụng quy tắc cộng, quy tắc nhân để tính toán số cách thực hiện một công việc hoặc đếm số phần tử của một tập hợp."
+  },
+  {
+    "bbox": [
+      652,
+      1690,
+      1426,
+      1728
+    ],
+    "category": "List-item",
+    "text": "- Vận dụng sơ đồ hình cây trong các bài toán đếm đơn giản."
+  },
+  {
+    "bbox": [
+      181,
+      1793,
+      1464,
+      1880
+    ],
+    "category": "Text",
+    "text": "Đemp là một bài toán cổ,xưa nhất của nhân loại. Trong khoa học và trong cuộc sống, người ta cần đemp các đối tượng để giải quyết các vấn đề khác nhau. Chẳng hạn như bài toán sau:"
+  },
+  {
+    "bbox": [
+      181,
+      1888,
+      1466,
+      2016
+    ],
+    "category": "Text",
+    "text": "Mối mật khẩu của một trang web là một dãy có từ 2 tới 3 kí tự, trong đó kí tự đâu tiên là một trong 26 chữ cái in thường trong bảng chữ cái tiếng Anh (từ a đến z), mỗi kí tự còn lại là một chữ số từ 0 đến 9. Hỏi có thể tạo được bao nhiêu mật khẩu khác nhau?"
+  },
+  {
+    "bbox": [
+      181,
+      2026,
+      1439,
+      2070
+    ],
+    "category": "Text",
+    "text": "Bài học này sẽ giúp em hiểu và áp dụng hai quy tắc đếm cơ bản để giải quyết bài toán trên."
+  },
+  {
+    "bbox": [
+      130,
+      2153,
+      169,
+      2185
+    ],
+    "category": "Page-footer",
+    "text": "60"
+  }
+]

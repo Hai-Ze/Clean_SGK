@@ -1,0 +1,242 @@
+[
+  {
+    "bbox": [
+      127,
+      97,
+      639,
+      145
+    ],
+    "category": "Text",
+    "text": "4.14. Tính các tích phân sau:"
+  },
+  {
+    "bbox": [
+      178,
+      169,
+      429,
+      303
+    ],
+    "category": "Formula",
+    "text": "a) $\\int_{0}^{2} |2x - 1| dx$;"
+  },
+  {
+    "bbox": [
+      885,
+      169,
+      1116,
+      305
+    ],
+    "category": "Formula",
+    "text": "b) $\\int_{-2}^{3} |x - 1| dx$."
+  },
+  {
+    "bbox": [
+      127,
+      344,
+      639,
+      392
+    ],
+    "category": "Text",
+    "text": "4.15. Tính các tích phân sau:"
+  },
+  {
+    "bbox": [
+      180,
+      424,
+      613,
+      581
+    ],
+    "category": "Formula",
+    "text": "a) $\\int_{0}^{\\frac{\\pi}{2}} (3 \\cos x + 2 \\sin x) dx$;"
+  },
+  {
+    "bbox": [
+      883,
+      424,
+      1311,
+      613
+    ],
+    "category": "Formula",
+    "text": "b) $\\int_{\\frac{\\pi}{6}}^{\\frac{\\pi}{4}} \\left( \\frac{1}{\\cos^2 x} - \\frac{1}{\\sin^2 x} \\right) dx$."
+  },
+  {
+    "bbox": [
+      127,
+      653,
+      639,
+      701
+    ],
+    "category": "Text",
+    "text": "4.16. Tính các tích phân sau:"
+  },
+  {
+    "bbox": [
+      180,
+      733,
+      498,
+      865
+    ],
+    "category": "Formula",
+    "text": "a) $\\int_{0}^{1} (3^x - 2e^x) dx$;"
+  },
+  {
+    "bbox": [
+      881,
+      725,
+      1165,
+      865
+    ],
+    "category": "Formula",
+    "text": "b) $\\int_{0}^{1} \\frac{(e^x - 1)^2}{2e^x} dx$."
+  },
+  {
+    "bbox": [
+      127,
+      887,
+      1216,
+      938
+    ],
+    "category": "Text",
+    "text": "4.17. Lợi nhuận biên của một sản phẩm được mô hình hoá bởi"
+  },
+  {
+    "bbox": [
+      644,
+      962,
+      1068,
+      1016
+    ],
+    "category": "Formula",
+    "text": "$$ P'(x) = -0,0005x + 12,2. $$"
+  },
+  {
+    "bbox": [
+      180,
+      1040,
+      1498,
+      1092
+    ],
+    "category": "List-item",
+    "text": "a) Tìm sự thay đổi lợi nhuận khi doanh số bán hàng tăng từ 100 lên 101 đơn vị."
+  },
+  {
+    "bbox": [
+      180,
+      1106,
+      1498,
+      1158
+    ],
+    "category": "List-item",
+    "text": "b) Tìm sự thay đổi lợi nhuận khi doanh số bán hàng tăng từ 100 lên 110 đơn vị."
+  },
+  {
+    "bbox": [
+      127,
+      1188,
+      1538,
+      1355
+    ],
+    "category": "Text",
+    "text": "4.18. Tìm chi phí trung bình trên mỗi đơn vị sản phẩm trong khoảng thời gian hai năm nếu chi phí cho mỗi đơn vị được tính bởi $c(t) = 0,005t^2 + 0,02t + 12,5$ với $0 \\le t \\le 24$, tính theo tháng."
+  },
+  {
+    "bbox": [
+      120,
+      1391,
+      1538,
+      1495
+    ],
+    "category": "Text",
+    "text": "4.19. Giả sử tổng chi phí mua và bảo trì một thiết bị trong $x$ năm có thể được mô hình hoá bởi công thức"
+  },
+  {
+    "bbox": [
+      637,
+      1519,
+      1068,
+      1662
+    ],
+    "category": "Formula",
+    "text": "$$ C = 5\\,000 \\left( 25 + 3 \\int_{0}^{x} t^{\\frac{1}{4}} dt \\right). $$"
+  },
+  {
+    "bbox": [
+      165,
+      1688,
+      536,
+      1740
+    ],
+    "category": "Text",
+    "text": "Tìm tổng chi phí sau:"
+  },
+  {
+    "bbox": [
+      165,
+      1762,
+      333,
+      1808
+    ],
+    "category": "List-item",
+    "text": "a) 1 năm;"
+  },
+  {
+    "bbox": [
+      570,
+      1762,
+      741,
+      1808
+    ],
+    "category": "List-item",
+    "text": "b) 5 năm;"
+  },
+  {
+    "bbox": [
+      976,
+      1762,
+      1162,
+      1808
+    ],
+    "category": "List-item",
+    "text": "c) 10 năm."
+  },
+  {
+    "bbox": [
+      109,
+      1840,
+      1538,
+      1949
+    ],
+    "category": "Text",
+    "text": "4.20. Vận tốc $v$ của một vật em do từ trạng thái đứng yên được cho bởi công thức $v(t) = 9,8t$, trong đó vận tốc $v$ tính bằng m/s và thời gian $t$ tính bằng giây."
+  },
+  {
+    "bbox": [
+      159,
+      1965,
+      1498,
+      2019
+    ],
+    "category": "List-item",
+    "text": "a) Biểu thị quăng đường vật đi được trong $T$ giây đâu tiên dưới dạng tích phân."
+  },
+  {
+    "bbox": [
+      159,
+      2035,
+      1118,
+      2087
+    ],
+    "category": "List-item",
+    "text": "b) Tìm quăng đường vật đi được trong 5 giây đâu tiên."
+  },
+  {
+    "bbox": [
+      1498,
+      2202,
+      1538,
+      2240
+    ],
+    "category": "Page-footer",
+    "text": "13"
+  }
+]

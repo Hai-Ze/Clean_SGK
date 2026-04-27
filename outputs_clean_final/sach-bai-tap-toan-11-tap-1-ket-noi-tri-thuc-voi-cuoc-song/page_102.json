@@ -1,0 +1,162 @@
+[
+  {
+    "bbox": [
+      141,
+      139,
+      1242,
+      295
+    ],
+    "category": "Text",
+    "text": "b) Vì chu kì dao động của con lắc là $T = \\frac{1}{2}$ giây nên trong 1 giây con lắc thực hiện được 2 dao động, tức là tần số dao động của con lắc là $f = \\frac{1}{T} = 2$ Hz."
+  },
+  {
+    "bbox": [
+      141,
+      302,
+      1242,
+      432
+    ],
+    "category": "Text",
+    "text": "c) Vì phương trình dao động của con lắc là $y = 25 \\sin 4\\pi t$, nên biên độ dao động của nó là $A = 25$ cm. Từ đó, khoảng cách giữa điểm cao nhất và điểm thấp nhất của con lắc là $2A = 50$ cm."
+  },
+  {
+    "bbox": [
+      105,
+      445,
+      1242,
+      524
+    ],
+    "category": "Text",
+    "text": "1.24. a) – At the time of 8 hours of the day, we have $t = 8 - 6 = 2$. Why the length of the ball is 40√3 (m)."
+  },
+  {
+    "bbox": [
+      454,
+      524,
+      931,
+      614
+    ],
+    "category": "Formula",
+    "text": "$$ S(2) = 40 \\left| \\cot \\left( \\frac{\\pi}{12} \\cdot 2 \\right) \\right| = 40\\sqrt{3} \\text{ (m).} $$"
+  },
+  {
+    "bbox": [
+      141,
+      621,
+      1242,
+      699
+    ],
+    "category": "Text",
+    "text": "– At the time of 12 hours of the day, we have $t = 12 - 6 = 6$. Why the length of the ball is 0 (m)."
+  },
+  {
+    "bbox": [
+      482,
+      701,
+      903,
+      789
+    ],
+    "category": "Formula",
+    "text": "$$ S(6) = 40 \\left| \\cot \\left( \\frac{\\pi}{12} \\cdot 6 \\right) \\right| = 0 \\text{ (m).} $$"
+  },
+  {
+    "bbox": [
+      141,
+      796,
+      1242,
+      873
+    ],
+    "category": "Text",
+    "text": "At the time of 12 hours of the day, the ground of the ball is at the same height as the ground of the house."
+  },
+  {
+    "bbox": [
+      141,
+      875,
+      1242,
+      953
+    ],
+    "category": "Text",
+    "text": "– At the time of 2 hours of the day, we have $t = 14 - 6 = 8$. Why the length of the ball is 0 (m)."
+  },
+  {
+    "bbox": [
+      449,
+      953,
+      936,
+      1043
+    ],
+    "category": "Formula",
+    "text": "$$ S(8) = 40 \\left| \\cot \\left( \\frac{\\pi}{12} \\cdot 8 \\right) \\right| = \\frac{40\\sqrt{3}}{3} \\text{ (m).} $$"
+  },
+  {
+    "bbox": [
+      141,
+      1056,
+      1242,
+      1181
+    ],
+    "category": "Text",
+    "text": "– At the time of 5 hours of the day, 45 minutes of the day, we have $t = \\left( 17 + \\frac{3}{4} \\right) - 6 = \\frac{39}{4}$. Why the length of the ball is 59.86 (m)."
+  },
+  {
+    "bbox": [
+      423,
+      1189,
+      963,
+      1278
+    ],
+    "category": "Formula",
+    "text": "$$ S\\left(\\frac{39}{4}\\right) = 40 \\left| \\cot \\left( \\frac{\\pi}{12} \\cdot \\frac{39}{4} \\right) \\right| \\approx 59.86 \\text{ (m).} $$"
+  },
+  {
+    "bbox": [
+      141,
+      1284,
+      893,
+      1325
+    ],
+    "category": "Text",
+    "text": "b) The length of the ball of the house is 40√3 (m) when"
+  },
+  {
+    "bbox": [
+      148,
+      1332,
+      869,
+      1498
+    ],
+    "category": "Formula",
+    "text": "$$ \\begin{aligned} S(t) &= 40 \\Leftrightarrow 40 \\left| \\cot \\frac{\\pi}{12} t \\right| = 40 \\Leftrightarrow \\cot \\frac{\\pi}{12} t = \\pm 1 \\\\ \\Leftrightarrow \\frac{\\pi}{12} t &= \\pm \\frac{\\pi}{4} + k\\pi \\Leftrightarrow t = \\pm 3 + 12k \\ (k \\in \\mathbb{Z}). \\end{aligned} $$"
+  },
+  {
+    "bbox": [
+      141,
+      1505,
+      1242,
+      1583
+    ],
+    "category": "Text",
+    "text": "Because $0 \\le t \\le 12$ because $t = 3$ or $t = 9$, which is at the time of 9 hours of the day or 3 hours of the day."
+  },
+  {
+    "bbox": [
+      141,
+      1598,
+      1242,
+      1748
+    ],
+    "category": "Text",
+    "text": "c) When the time interval is 6 hours of the day, $t \\to 12$, because $\\frac{\\pi}{12}t \\to \\pi$, so $\\cot \\frac{\\pi}{12}t \\to -\\infty$. Thus, the ball of the house will come to rest."
+  },
+  {
+    "bbox": [
+      1193,
+      1822,
+      1238,
+      1851
+    ],
+    "category": "Page-footer",
+    "text": "101"
+  }
+]

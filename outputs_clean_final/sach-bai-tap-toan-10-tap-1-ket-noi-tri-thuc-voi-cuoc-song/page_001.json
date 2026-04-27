@@ -1,0 +1,99 @@
+[
+  {
+    "bbox": [
+      117,
+      147,
+      411,
+      307
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      146,
+      311,
+      376,
+      390
+    ],
+    "category": "Text",
+    "text": "KẾT NỐI TRI THỨC VỚI CUỘC SỐNG"
+  },
+  {
+    "bbox": [
+      487,
+      141,
+      1511,
+      188
+    ],
+    "category": "Text",
+    "text": "CUNG THẾ ANH – TRẤN VĂN TẤN – ĐĂNG HÙNG THẢNG (đồng Chủ biên)"
+  },
+  {
+    "bbox": [
+      487,
+      192,
+      979,
+      235
+    ],
+    "category": "Text",
+    "text": "HẠ VỮ ANH – TRẤN MẠNH CƯỜNG"
+  },
+  {
+    "bbox": [
+      487,
+      238,
+      1102,
+      281
+    ],
+    "category": "Text",
+    "text": "NGUYỂN THỊ KIM SƠN – DƯƠNG ANH TUẤN"
+  },
+  {
+    "bbox": [
+      174,
+      412,
+      964,
+      833
+    ],
+    "category": "Title",
+    "text": "Bài tập TOÁN"
+  },
+  {
+    "bbox": [
+      1135,
+      607,
+      1406,
+      886
+    ],
+    "category": "Text",
+    "text": "10 TẬP MỘT"
+  },
+  {
+    "bbox": [
+      0,
+      913,
+      1652,
+      2073
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      117,
+      2050,
+      222,
+      2189
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      236,
+      2133,
+      979,
+      2191
+    ],
+    "category": "Text",
+    "text": "NHÀ XUẤT BẢN GIÁO DỤC VIỆT NAM"
+  }
+]

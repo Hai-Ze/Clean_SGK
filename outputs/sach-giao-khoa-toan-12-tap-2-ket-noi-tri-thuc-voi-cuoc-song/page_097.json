@@ -1,0 +1,32 @@
+[
+  {
+    "bbox": [
+      386,
+      143,
+      1261,
+      225
+    ],
+    "category": "Section-header",
+    "text": "BẢNG GIẢI THÍCH THUẬT NGỮ"
+  },
+  {
+    "bbox": [
+      149,
+      234,
+      1500,
+      2113
+    ],
+    "category": "Table",
+    "text": "<table><thead><tr><td>THUẬT NGỮ</td><td>GIẢI THÍCH</td></tr></thead><tbody><tr><td>Bảng nguyên hàm cơ bản</td><td>Bảng nguyên hàm của một số hàm số sơ cấp cơ bản thường gặp</td></tr><tr><td>Cặp vecto chỉ phương của mặt phẳng</td><td>Hai vecto khác vecto-không, không cùng phương với nhau và có giá song song hoặc nằm trên mặt phẳng</td></tr><tr><td>Cận tích phân</td><td>Trong tích phân $\\int_{a}^{b} f(x)dx$, $a$ gọi là cận dưới, $b$ gọi là cận trên của tích phân</td></tr><tr><td>Công thức Bayes</td><td>Công thức cho phép tính lại xác suất xảy ra của biến cố $A$ khi biết một sự kiện liên quan $B$ đã xảy ra</td></tr><tr><td>Hàm số dưới dấu tích phân</td><td>Trong tích phân $\\int_{a}^{b} f(x)dx$, $f(x)$ gọi là hàm số dưới dấu tích phân</td></tr><tr><td>Hình thang cong</td><td>Hình phẳng giới hạn bởi đồ thị $y = f(x)$, trục hoành và hai đường thẳng $x = a, x = b$ ($a < b$), trong đó $f(x)$ là hàm số liên tục trên đoạn $[a; b]$</td></tr><tr><td>Nguyên hàm</td><td>Nguyên hàm của một hàm số trên một khoảng là hàm số có đạo hàm bằng hàm số đã cho trên khoảng đó</td></tr><tr><td>Phương trình chính tắc của đường thẳng</td><td>Phương trình chính tắc của đường thẳng đi qua điểm $M(x_0; y_0; z_0)$ và có vecto chỉ phương $\\vec{u} = (a; b; c)$ với $a, b, c$ đều khác 0 là $\\frac{x - x_0}{a} = \\frac{y - y_0}{b} = \\frac{z - z_0}{c}$</td></tr><tr><td>Phương trình mặt cầu</td><td>Phương trình mặt cầu tâm $l(a; b; c)$ bán kính $R$ là $(x - a)^2 + (y - b)^2 + (z - c)^2 = R^2$</td></tr><tr><td>Phương trình tham số của đường thẳng</td><td>Phương trình tham số của đường thẳng đi qua điểm $M(x_0; y_0; z_0)$ và có vecto chỉ phương $\\vec{u} = (a; b; c)$ là $\\begin{cases} x = x_0 + at \\\\ y = y_0 + bt \\\\ z = z_0 + ct \\end{cases}$ ($t \\in \\mathbb{R}$)</td></tr><tr><td>Phương trình tổng quát của mặt phẳng</td><td>Phương trình có dạng $Ax + By + Cz + D = 0$, trong đó $A, B, C$ không đồng thời bằng 0</td></tr><tr><td>Tích phân</td><td>Tích phân từ $a$ đến $b$ của hàm số liên tục $f(x)$, kí hiệu bởi $\\int_{a}^{b} f(x)dx$, là hiệu số $F(b) - F(a)$, trong đó $F(x)$ là một nguyên hàm của $f(x)$ trên đoạn $[a; b]$</td></tr><tr><td>Vecto chỉ phương của đường thẳng</td><td>Vecto khác vecto-không và có giá song song hoặc trùng với đường thẳng</td></tr><tr><td>Vecto pháp tuyến của mặt phẳng</td><td>Vecto khác vecto-không và có giá vuông góc với mặt phẳng</td></tr><tr><td>Xác suất có điều kiện</td><td>Xác suất của một biến cố $A$ nào đó, biết rằng một biến cố $B$ khác xảy ra</td></tr></tbody></table>"
+  },
+  {
+    "bbox": [
+      1508,
+      2207,
+      1549,
+      2240
+    ],
+    "category": "Page-footer",
+    "text": "95"
+  }
+]

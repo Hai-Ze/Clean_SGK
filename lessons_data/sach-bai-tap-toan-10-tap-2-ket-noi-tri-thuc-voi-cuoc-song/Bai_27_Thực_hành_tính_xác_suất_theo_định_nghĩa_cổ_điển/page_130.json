@@ -1,0 +1,152 @@
+[
+  {
+    "bbox": [
+      136,
+      183,
+      221,
+      223
+    ],
+    "category": "Text",
+    "text": "9.12."
+  },
+  {
+    "bbox": [
+      166,
+      248,
+      1449,
+      659
+    ],
+    "category": "Picture",
+    "text": ""
+  },
+  {
+    "bbox": [
+      200,
+      683,
+      1453,
+      775
+    ],
+    "category": "Text",
+    "text": "b) $\\Omega = \\{AAAA; AAAB; AABA; AABB; ABAA; ABAB; ABBA; ABBB; BAAA; BAAB; BABA; BABB; BBAA; BBAB; BBBA; BBBB\\}$."
+  },
+  {
+    "bbox": [
+      208,
+      795,
+      383,
+      838
+    ],
+    "category": "Formula",
+    "text": "$$ n(\\Omega) = 16. $$"
+  },
+  {
+    "bbox": [
+      200,
+      868,
+      1431,
+      960
+    ],
+    "category": "Text",
+    "text": "- E: “Tất cả đều vào một quán”. $E = \\{AAAA; BBBB\\}$, $n(E) = 2$, $P(E) = \\frac{2}{16} = \\frac{1}{8}$."
+  },
+  {
+    "bbox": [
+      200,
+      978,
+      1453,
+      1118
+    ],
+    "category": "Text",
+    "text": "- F: “Mối quán có đúng hai bạn vào”. $F = \\{AABB; ABAB; ABBA; BAAB; BABA; BBAA\\}$, $n(F) = 6$, $P(F) = \\frac{6}{16} = \\frac{3}{8}$."
+  },
+  {
+    "bbox": [
+      200,
+      1142,
+      1081,
+      1188
+    ],
+    "category": "Text",
+    "text": "- G: “Quán A có ba bạn vào, quán B có một bạn vào”."
+  },
+  {
+    "bbox": [
+      200,
+      1207,
+      1183,
+      1299
+    ],
+    "category": "Formula",
+    "text": "$$ G = \\{AAAB; AABA; ABAA; BAAA\\}, n(G) = 4, P(G) = \\frac{4}{16} = \\frac{1}{4}. $$"
+  },
+  {
+    "bbox": [
+      200,
+      1323,
+      1447,
+      1415
+    ],
+    "category": "Text",
+    "text": "- K: “Một quán có ba bạn vào, quán kia có một bạn vào”, $P(K) = \\frac{1}{4} + \\frac{1}{4} = \\frac{1}{2}$."
+  },
+  {
+    "bbox": [
+      546,
+      1464,
+      1043,
+      1521
+    ],
+    "category": "Section-header",
+    "text": "BÀI TẬP CUỐI CHƯƠNG IX"
+  },
+  {
+    "bbox": [
+      136,
+      1562,
+      452,
+      1615
+    ],
+    "category": "Section-header",
+    "text": "A – Trắc nghiệm"
+  },
+  {
+    "bbox": [
+      240,
+      1624,
+      1348,
+      1858
+    ],
+    "category": "Table",
+    "text": "<table><tr><td>9.13a. A</td><td>9.13b. B</td><td>9.13c. B</td><td>9.13d. D</td><td>9.14. A</td></tr><tr><td>9.15a. C</td><td>9.15b. B</td><td>9.16. A</td><td>9.17a. B</td><td>9.17b. D</td></tr><tr><td>9.18. D</td><td>9.19. A</td><td>9.20. C</td><td>9.21. D</td><td>9.22. A</td></tr><tr><td>9.23a. C</td><td>9.23b. B</td><td>9.23c. D</td><td></td><td></td></tr></table>"
+  },
+  {
+    "bbox": [
+      136,
+      1903,
+      352,
+      1953
+    ],
+    "category": "Section-header",
+    "text": "B – Tự luận"
+  },
+  {
+    "bbox": [
+      136,
+      1963,
+      1453,
+      2055
+    ],
+    "category": "Text",
+    "text": "9.24. $\\Omega = \\{(a, b, c)\\}$ với $a, b, c$ là các số tự nhiên phân biệt và $1 \\le a, b, c \\le 6$, $n(\\Omega) = 6^3 = 216$."
+  },
+  {
+    "bbox": [
+      1397,
+      2156,
+      1453,
+      2190
+    ],
+    "category": "Page-footer",
+    "text": "129"
+  }
+]

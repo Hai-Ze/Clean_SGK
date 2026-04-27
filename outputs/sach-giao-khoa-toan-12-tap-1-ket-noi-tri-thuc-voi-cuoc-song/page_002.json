@@ -1,0 +1,62 @@
+[
+  {
+    "bbox": [
+      323,
+      562,
+      1327,
+      621
+    ],
+    "category": "Section-header",
+    "text": "HỘI ĐỒNG QUỐC GIA THẤM ĐỊNH SÁCH GIÁO KHOA"
+  },
+  {
+    "bbox": [
+      627,
+      683,
+      1019,
+      735
+    ],
+    "category": "Section-header",
+    "text": "Môn: Toán – Lớp 12"
+  },
+  {
+    "bbox": [
+      354,
+      790,
+      1296,
+      881
+    ],
+    "category": "Text",
+    "text": "(Theo Quyết định số 1882/QĐ-BGDĐT ngày 29 tháng 6 năm 2023 của Bộ trưởng Bộ Giáo dục và Đào tạo)"
+  },
+  {
+    "bbox": [
+      378,
+      926,
+      1270,
+      980
+    ],
+    "category": "Text",
+    "text": "LÊ MẬU HẢI (Chủ tịch), CAO THỊ HÀ (Phó Chủ tịch)"
+  },
+  {
+    "bbox": [
+      152,
+      979,
+      1498,
+      1145
+    ],
+    "category": "Text",
+    "text": "PHẠM ĐỨC TÀI (Uỷ viên, Thư kí), PHẠM KHẮC BAN – NGUYỄN HẮC HẢI\nNGUYỄN DOÃN PHÚ – NGUYỄN CHIẾN THẮNG – NGUYỄN THỊ VĨNH THUYÊN\nĐINH CAO THƯỢNG – PHẠM ĐÌNH TÙNG – VỮ THỊ NHƯ TRANG (Uỷ viên)"
+  },
+  {
+    "bbox": [
+      498,
+      1299,
+      1143,
+      1500
+    ],
+    "category": "Text",
+    "text": "KẾT NỐI TRI THỨC\nVỚI CUỘC SỐNG"
+  }
+]

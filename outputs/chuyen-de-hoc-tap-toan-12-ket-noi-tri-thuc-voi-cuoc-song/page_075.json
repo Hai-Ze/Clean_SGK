@@ -1,0 +1,232 @@
+[
+  {
+    "bbox": [
+      488,
+      187,
+      1195,
+      299
+    ],
+    "category": "Page-header",
+    "text": "Nhà xuất bản Giáo dục Việt Nam xin trân trọng cảmony các tác giả có tác phẩm, tư liệu được sử dụng, trích dẫn trong cuốn sách này."
+  },
+  {
+    "bbox": [
+      243,
+      735,
+      674,
+      780
+    ],
+    "category": "Text",
+    "text": "Chịu trách nhiệm xuất bản:"
+  },
+  {
+    "bbox": [
+      243,
+      783,
+      755,
+      828
+    ],
+    "category": "Text",
+    "text": "Tổng Giám đốc HOÀNG LÊ BÁCH"
+  },
+  {
+    "bbox": [
+      243,
+      880,
+      678,
+      921
+    ],
+    "category": "Text",
+    "text": "Chịu trách nhiệm nội dung:"
+  },
+  {
+    "bbox": [
+      243,
+      924,
+      726,
+      969
+    ],
+    "category": "Text",
+    "text": "Tổng biên tập PHẠM VĨNH THÁI"
+  },
+  {
+    "bbox": [
+      243,
+      1022,
+      1118,
+      1066
+    ],
+    "category": "Text",
+    "text": "Biên tập nội dung: LƯU THẾ SƠN – ĐĂNG THỊ MINH THU"
+  },
+  {
+    "bbox": [
+      243,
+      1071,
+      798,
+      1114
+    ],
+    "category": "Text",
+    "text": "Biên tập mĩ thuật: NGUYỄN BÍCH LA"
+  },
+  {
+    "bbox": [
+      243,
+      1119,
+      833,
+      1160
+    ],
+    "category": "Text",
+    "text": "Thiết kế sách: NGUYỄN ĐÌNH HƯƠNG"
+  },
+  {
+    "bbox": [
+      243,
+      1168,
+      741,
+      1211
+    ],
+    "category": "Text",
+    "text": "Trình bày bìa: NGUYỄN BÍCH LA"
+  },
+  {
+    "bbox": [
+      243,
+      1218,
+      619,
+      1261
+    ],
+    "category": "Text",
+    "text": "Minh hoạ: BÙI VIỆT DUY"
+  },
+  {
+    "bbox": [
+      243,
+      1266,
+      1095,
+      1309
+    ],
+    "category": "Text",
+    "text": "Sửa bản in: NGUYỄN DUY LONG – VỮ THỊ THANH TÂM"
+  },
+  {
+    "bbox": [
+      243,
+      1314,
+      1192,
+      1357
+    ],
+    "category": "Text",
+    "text": "Chế bản: CÔNG TY CỔ PHẦN MĨ THUẬT VÀ TRUYỀN THÔNG"
+  },
+  {
+    "bbox": [
+      304,
+      1417,
+      1244,
+      1463
+    ],
+    "category": "Text",
+    "text": "Bản quyền © (2024) thuộc Nhà xuất bản Giáo dục Việt Nam."
+  },
+  {
+    "bbox": [
+      207,
+      1522,
+      1411,
+      1654
+    ],
+    "category": "Text",
+    "text": "Xuất bản phẩm đã đăng kí quyền tác giả. Tất cả các phần của nội dung cuốn sách này đều không được sao chép, lưu trữ, chuyển thể dưới bất kí hình thức nào khi chưa có sự cho phép bằng văn bản của Nhà xuất bản Giáo dục Việt Nam."
+  },
+  {
+    "bbox": [
+      243,
+      1757,
+      782,
+      1808
+    ],
+    "category": "Section-header",
+    "text": "## CHUYÊN ĐỀ HỌC TẬP TOÁN 12"
+  },
+  {
+    "bbox": [
+      243,
+      1812,
+      365,
+      1845
+    ],
+    "category": "Text",
+    "text": "Mã số: ..."
+  },
+  {
+    "bbox": [
+      243,
+      1854,
+      676,
+      1891
+    ],
+    "category": "Text",
+    "text": "In ... bản, (QĐ ...) to 19 x 26,5 cm."
+  },
+  {
+    "bbox": [
+      243,
+      1898,
+      391,
+      1931
+    ],
+    "category": "Text",
+    "text": "Đơn vị in: ..."
+  },
+  {
+    "bbox": [
+      243,
+      1940,
+      365,
+      1973
+    ],
+    "category": "Text",
+    "text": "Địa chỉ: ..."
+  },
+  {
+    "bbox": [
+      243,
+      1980,
+      599,
+      2013
+    ],
+    "category": "Text",
+    "text": "Số ĐKXB: .../CXBIPH/...//GD"
+  },
+  {
+    "bbox": [
+      243,
+      2020,
+      877,
+      2057
+    ],
+    "category": "Text",
+    "text": "Số QĐXB: .../QĐ - GD - HN ngày ... tháng ... năm ...."
+  },
+  {
+    "bbox": [
+      243,
+      2063,
+      767,
+      2098
+    ],
+    "category": "Text",
+    "text": "In xong và nộp lưu chiếu tháng ... năm 20..."
+  },
+  {
+    "bbox": [
+      243,
+      2103,
+      442,
+      2136
+    ],
+    "category": "Text",
+    "text": "Mã số ISBN: .../"
+  }
+]

@@ -1,0 +1,222 @@
+[
+  {
+    "bbox": [
+      96,
+      123,
+      1121,
+      188
+    ],
+    "category": "Section-header",
+    "text": "## 2. Hai vecto bằng nhau, hai vecto đối nhau, vecto-không"
+  },
+  {
+    "bbox": [
+      146,
+      195,
+      1543,
+      304
+    ],
+    "category": "Text",
+    "text": "- Hai vecto $\\vec{a}$ và $\\vec{b}$ được gọi là bằng nhau, kí hiệu là $\\vec{a} = \\vec{b}$, nếu chúng có cùng độ dài và cùng hướng."
+  },
+  {
+    "bbox": [
+      146,
+      322,
+      1528,
+      387
+    ],
+    "category": "Text",
+    "text": "- Với mỗi điểm O và vecto $\\vec{a}$ cho trước, có duy nhất điểm M sao cho $\\overline{OM} = \\vec{a}$."
+  },
+  {
+    "bbox": [
+      146,
+      397,
+      1539,
+      558
+    ],
+    "category": "Text",
+    "text": "- Vecto có cùng độ dài và ngược hướng với vecto $\\vec{a}$ được gọi là vecto đối của vecto $\\vec{a}$. Các vecto đối của vecto $\\vec{a}$ đều bằng nhau và được kí hiệu chung là $-\\vec{a}$."
+  },
+  {
+    "bbox": [
+      146,
+      583,
+      1536,
+      695
+    ],
+    "category": "Text",
+    "text": "- Các vecto có điểm đâu và điểm cuối trúng nhau, ví dụ như $\\overline{AA'}$, $\\overline{BB'}$, ... được gọi là các vecto-không."
+  },
+  {
+    "bbox": [
+      146,
+      705,
+      1536,
+      820
+    ],
+    "category": "Text",
+    "text": "- Quy ước vecto-không có độ dài là 0, cùng hướng (và do đó cùng phương) với mọi vecto. Vì vậy các vecto-không đều bằng nhau và được kí hiệu chung là $\\vec{0}$."
+  },
+  {
+    "bbox": [
+      93,
+      838,
+      929,
+      898
+    ],
+    "category": "Section-header",
+    "text": "## 3. Tổng và hiệu của hai vecto trong không gian"
+  },
+  {
+    "bbox": [
+      146,
+      915,
+      1528,
+      1095
+    ],
+    "category": "Text",
+    "text": "- Trong không gian, cho hai vecto $\\vec{a}$ và $\\vec{b}$. Lấy một điểm A bất kí và các điểm B, C sao cho $\\overline{AB} = \\vec{a}$, $\\overline{BC} = \\vec{b}$. Khi đó vecto $\\overline{AC}$ được gọi là tổng của hai vecto $\\vec{a}$ và $\\vec{b}$."
+  },
+  {
+    "bbox": [
+      393,
+      1132,
+      575,
+      1360
+    ],
+    "category": "Picture",
+    "text": ""
+  },
+  {
+    "bbox": [
+      972,
+      1102,
+      1266,
+      1388
+    ],
+    "category": "Picture",
+    "text": ""
+  },
+  {
+    "bbox": [
+      129,
+      1417,
+      1490,
+      1477
+    ],
+    "category": "Text",
+    "text": "- Vecto $\\vec{a} + (-\\vec{b})$ được gọi là hiệu của hai vecto $\\vec{a}$ và $\\vec{b}$ và kí hiệu là $\\vec{a} - \\vec{b}$."
+  },
+  {
+    "bbox": [
+      129,
+      1489,
+      1418,
+      1544
+    ],
+    "category": "Text",
+    "text": "- Quy tắc ba điểm và quy tắc hình bình hành vẫn đúng trong không gian:"
+  },
+  {
+    "bbox": [
+      208,
+      1557,
+      1418,
+      1617
+    ],
+    "category": "List-item",
+    "text": "- Nếu A, B, C là ba điểm bất kí trong không gian thì $\\overline{AB} + \\overline{BC} = \\overline{AC}$;"
+  },
+  {
+    "bbox": [
+      208,
+      1633,
+      1418,
+      1693
+    ],
+    "category": "List-item",
+    "text": "- Nếu ABCD là hình bình hành trong không gian thì $\\overline{AB} + \\overline{AD} = \\overline{AC}$."
+  },
+  {
+    "bbox": [
+      118,
+      1714,
+      997,
+      1776
+    ],
+    "category": "Text",
+    "text": "- Trong không gian, cho ba vecto $\\vec{a}, \\vec{b}, \\vec{c}$. Khi đó:"
+  },
+  {
+    "bbox": [
+      198,
+      1801,
+      497,
+      1857
+    ],
+    "category": "Formula",
+    "text": "$$ \\bullet \\vec{a} + \\vec{b} = \\vec{b} + \\vec{a}; $$"
+  },
+  {
+    "bbox": [
+      194,
+      1878,
+      691,
+      1939
+    ],
+    "category": "Formula",
+    "text": "$$ \\bullet (\\vec{a} + \\vec{b}) + \\vec{c} = \\vec{a} + (\\vec{b} + \\vec{c}); $$"
+  },
+  {
+    "bbox": [
+      191,
+      1962,
+      557,
+      2017
+    ],
+    "category": "Formula",
+    "text": "$$ \\bullet \\vec{a} + \\vec{0} = \\vec{0} + \\vec{a} = \\vec{a}. $$"
+  },
+  {
+    "bbox": [
+      103,
+      2039,
+      1028,
+      2094
+    ],
+    "category": "Text",
+    "text": "- Quy tắc hình hộp: Cho hình hộp ABCD.A'B'C'D'."
+  },
+  {
+    "bbox": [
+      103,
+      2113,
+      652,
+      2172
+    ],
+    "category": "Formula",
+    "text": "$$ \\text{Khi đó } \\overline{AB} + \\overline{AD} + \\overline{AA'} = \\overline{AC'}. $$"
+  },
+  {
+    "bbox": [
+      1102,
+      1771,
+      1504,
+      2111
+    ],
+    "category": "Picture",
+    "text": ""
+  },
+  {
+    "bbox": [
+      1466,
+      2245,
+      1506,
+      2280
+    ],
+    "category": "Page-footer",
+    "text": "39"
+  }
+]

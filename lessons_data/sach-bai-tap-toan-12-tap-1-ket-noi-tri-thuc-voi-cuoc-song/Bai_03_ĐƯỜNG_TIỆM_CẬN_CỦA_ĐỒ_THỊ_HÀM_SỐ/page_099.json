@@ -1,0 +1,112 @@
+[
+  {
+    "bbox": [
+      124,
+      146,
+      1508,
+      318
+    ],
+    "category": "Text",
+    "text": "Ta có $y = \\frac{-1}{(x-1)^2} < 0, \\forall x \\neq 1$. Suy ra hàm số nghịch biến trên từng khoảng xác định."
+  },
+  {
+    "bbox": [
+      124,
+      335,
+      1508,
+      495
+    ],
+    "category": "Text",
+    "text": "Ta có $\\lim_{x \\to +\\infty} y = \\lim_{x \\to -\\infty} \\frac{2x-1}{x-1} = 2$. Đồ thị nhận đường thẳng $y = 2$ làm tiệm cận ngang."
+  },
+  {
+    "bbox": [
+      132,
+      504,
+      1508,
+      648
+    ],
+    "category": "Text",
+    "text": "Ta có $\\lim_{x \\to 1^+} y = +\\infty$ và $\\lim_{x \\to 1^-} y = -\\infty$. Đồ thị nhận đường thẳng $x = 1$ làm tiệm cận đứng."
+  },
+  {
+    "bbox": [
+      138,
+      657,
+      1125,
+      713
+    ],
+    "category": "Text",
+    "text": "Bảng biến thiên và đồ thị (H) hàm số được cho như sau:"
+  },
+  {
+    "bbox": [
+      138,
+      722,
+      1057,
+      1063
+    ],
+    "category": "Table",
+    "text": "<table><tr><td>$x$</td><td>$-\\infty$</td><td>1</td><td>$+\\infty$</td></tr><tr><td>$y'$</td><td>-</td><td>-</td><td>-</td></tr><tr><td>$y$</td><td>2</td><td>$-\\infty$</td><td>2</td></tr></table>"
+  },
+  {
+    "bbox": [
+      1075,
+      663,
+      1541,
+      1063
+    ],
+    "category": "Picture",
+    "text": ""
+  },
+  {
+    "bbox": [
+      146,
+      1098,
+      295,
+      1148
+    ],
+    "category": "Text",
+    "text": "c) Ta có"
+  },
+  {
+    "bbox": [
+      536,
+      1165,
+      1072,
+      1278
+    ],
+    "category": "Formula",
+    "text": "$$ y = |f(x)| = \\begin{cases} f(x) & \\text{khi } f(x) \\ge 0 \\\\ -f(x) & \\text{khi } f(x) < 0. \\end{cases} $$"
+  },
+  {
+    "bbox": [
+      146,
+      1299,
+      1516,
+      1548
+    ],
+    "category": "Text",
+    "text": "Như vậy để vẽ đồ thị hàm số $y = |f(x)|$ ta làm như sau: Giữ nguyên phần đồ thị hàm số $y = f(x)$ ở phía trên trục Ox; lấy đổi xưng qua trục Ox phần đồ thị hàm số $y = f(x)$ ở phía dưới trục Ox. Đồ thị $y = |f(x)|$ là đường liền nét trong hình vẽ dưới đây:"
+  },
+  {
+    "bbox": [
+      454,
+      1569,
+      1157,
+      2177
+    ],
+    "category": "Picture",
+    "text": ""
+  },
+  {
+    "bbox": [
+      1468,
+      2267,
+      1527,
+      2307
+    ],
+    "category": "Page-footer",
+    "text": "101"
+  }
+]

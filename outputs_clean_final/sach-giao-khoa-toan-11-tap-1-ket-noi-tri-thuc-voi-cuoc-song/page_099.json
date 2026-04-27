@@ -1,0 +1,226 @@
+[
+  {
+    "bbox": [
+      106,
+      157,
+      1035,
+      250
+    ],
+    "category": "List-item",
+    "text": "Luyên tập 2. Chứng minh rằng hình chiếu song song của một hình thang là một hình thang (H.4.61)."
+  },
+  {
+    "bbox": [
+      106,
+      310,
+      1035,
+      494
+    ],
+    "category": "List-item",
+    "text": "Ví dụ 3. Cho tam giác $ABC$ có $M$ là trung điểm của $BC$. Một phép chiếu song song biến tam giác $ABC$ thành tam giác $A'B'C'$, biến $M$ thành $M'$. Chứng minh rằng $A'M'$ là đường trung tuyến của tam giác $A'B'C'$ (H.4.62)."
+  },
+  {
+    "bbox": [
+      1088,
+      126,
+      1501,
+      442
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      1217,
+      461,
+      1351,
+      494
+    ],
+    "category": "Caption",
+    "text": "Hình 4.61"
+  },
+  {
+    "bbox": [
+      150,
+      509,
+      217,
+      544
+    ],
+    "category": "Text",
+    "text": "Giải"
+  },
+  {
+    "bbox": [
+      147,
+      561,
+      1035,
+      826
+    ],
+    "category": "Text",
+    "text": "Vì $M$ là trung điểm của $BC$ nên $B, M, C$ thẳng hàng theo thứ tự đó và $\\frac{BM}{MC} = 1$. Do vậy $B', M', C'$ thẳng hàng theo thứ tự đó và $\\frac{B'M'}{M'C'} = 1$, tức là $M'$ là trung điểm của $B'C'$. vậy $A'M'$ là đường trung tuyến của tam giác $A'B'C'$."
+  },
+  {
+    "bbox": [
+      1071,
+      530,
+      1496,
+      932
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      1196,
+      955,
+      1335,
+      988
+    ],
+    "category": "Caption",
+    "text": "Hình 4.62"
+  },
+  {
+    "bbox": [
+      106,
+      852,
+      1035,
+      1033
+    ],
+    "category": "List-item",
+    "text": "Luyên tập 3. Một phép chiếu song song biến tam giác $ABC$ thành tam giác $A'B'C'$. Chứng minh rằng phép chiếu đó biến đường trung bình của tam giác $ABC$ thành đường trung bình của tam giác $A'B'C'$."
+  },
+  {
+    "bbox": [
+      150,
+      1126,
+      1058,
+      1187
+    ],
+    "category": "Section-header",
+    "text": "3. HÌNH BIỂU DIỂN CỦA MỘT HÌNH KHÔNG GIAN"
+  },
+  {
+    "bbox": [
+      106,
+      1223,
+      1344,
+      1269
+    ],
+    "category": "List-item",
+    "text": "HĐ3. Trong ba hình dưới đây, hình nào thể hiện hình lập phương chính xác hơn?"
+  },
+  {
+    "bbox": [
+      360,
+      1326,
+      639,
+      1594
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      535,
+      1605,
+      564,
+      1636
+    ],
+    "category": "Caption",
+    "text": "a)"
+  },
+  {
+    "bbox": [
+      725,
+      1332,
+      1004,
+      1594
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      831,
+      1605,
+      860,
+      1636
+    ],
+    "category": "Caption",
+    "text": "b)"
+  },
+  {
+    "bbox": [
+      1079,
+      1308,
+      1285,
+      1594
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      1172,
+      1605,
+      1201,
+      1636
+    ],
+    "category": "Caption",
+    "text": "c)"
+  },
+  {
+    "bbox": [
+      758,
+      1657,
+      895,
+      1690
+    ],
+    "category": "Caption",
+    "text": "Hình 4.63"
+  },
+  {
+    "bbox": [
+      147,
+      1723,
+      1498,
+      1850
+    ],
+    "category": "Text",
+    "text": "Từ đâu chương, ta thường minh hoạ các hình diện, hình lập phương, hình lăng trụ,... bằng các hình vẽ trên giấy. Các hình vẽ này đều tuân theo một nguyên tắc nhất định và chúng được gọi là hình biểu diễn của hình không gian trên mặt phẳng."
+  },
+  {
+    "bbox": [
+      167,
+      1913,
+      1475,
+      1999
+    ],
+    "category": "Text",
+    "text": "Hình biểu diễn của một hình trong không gian là hình chiếu song song của hình đó trên một mặt phẳng theo một phương chiếu nào đó hoặc hình đồng dạng với hình chiếu đó."
+  },
+  {
+    "bbox": [
+      116,
+      2031,
+      190,
+      2106
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      194,
+      2053,
+      1499,
+      2138
+    ],
+    "category": "Text",
+    "text": "Quan sát hình ảnh khung cửa sổ trong Hình 4.56a và cho biết hình biểu diễn của hình tam giác, hình vuông, hình tròn là hình gì?"
+  },
+  {
+    "bbox": [
+      94,
+      2205,
+      134,
+      2238
+    ],
+    "category": "Page-footer",
+    "text": "98"
+  }
+]

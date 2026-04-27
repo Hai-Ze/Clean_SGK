@@ -1,0 +1,172 @@
+[
+  {
+    "bbox": [
+      652,
+      193,
+      968,
+      337
+    ],
+    "category": "Page-header",
+    "text": "CHƯƠNG IV\nVECTƠ"
+  },
+  {
+    "bbox": [
+      476,
+      552,
+      1142,
+      720
+    ],
+    "category": "Section-header",
+    "text": "BÀI 7\nCÁC KHÁI NIỆM MỞ ĐẦU"
+  },
+  {
+    "bbox": [
+      139,
+      789,
+      570,
+      836
+    ],
+    "category": "Section-header",
+    "text": "A – Kiến thức cần nhớ"
+  },
+  {
+    "bbox": [
+      139,
+      869,
+      1484,
+      968
+    ],
+    "category": "List-item",
+    "text": "1. Vectơ là một đoạn thẳng có hướng, nghĩa là, trong hai đầu mút của đoạn thẳng, đã chỉ rõ điểm đầu, điểm cuối."
+  },
+  {
+    "bbox": [
+      185,
+      981,
+      1429,
+      1030
+    ],
+    "category": "Text",
+    "text": "Độ dài của vectơ là khoảng cách giữa điểm đầu và điểm cuối của vectơ đó."
+  },
+  {
+    "bbox": [
+      185,
+      1043,
+      1484,
+      1136
+    ],
+    "category": "Text",
+    "text": "Đường thẳng đi qua điểm đầu và điểm cuối của một vectơ được gọi là giá của vectơ đó."
+  },
+  {
+    "bbox": [
+      139,
+      1170,
+      1315,
+      1218
+    ],
+    "category": "List-item",
+    "text": "2. Một vectơ hoàn toàn được xác định khi biết hướng và độ dài của nó."
+  },
+  {
+    "bbox": [
+      139,
+      1246,
+      1484,
+      1344
+    ],
+    "category": "List-item",
+    "text": "3. Hai vectơ được gọi là cùng phương nếu chúng có giá song song hoặc trùng nhau."
+  },
+  {
+    "bbox": [
+      185,
+      1357,
+      1417,
+      1406
+    ],
+    "category": "Text",
+    "text": "Đối với hai vectơ cùng phương thì chúng cùng hướng hoặc逆ward."
+  },
+  {
+    "bbox": [
+      139,
+      1434,
+      1438,
+      1483
+    ],
+    "category": "List-item",
+    "text": "4. Hai vectơ được gọi là bằng nhau nếu chúng có cùng độ dài và cùng hướng."
+  },
+  {
+    "bbox": [
+      139,
+      1510,
+      1191,
+      1559
+    ],
+    "category": "List-item",
+    "text": "5. Vectơ - không là vectơ có điểm đầu và điểm cuối trùng nhau."
+  },
+  {
+    "bbox": [
+      185,
+      1580,
+      1484,
+      1675
+    ],
+    "category": "Text",
+    "text": "Vectơ Õ có độ dài bằng 0, cùng phương với mọi vectơ, cùng hướng với mọi vectơ."
+  },
+  {
+    "bbox": [
+      139,
+      1730,
+      314,
+      1779
+    ],
+    "category": "Section-header",
+    "text": "B – Ví dụ"
+  },
+  {
+    "bbox": [
+      139,
+      1804,
+      1484,
+      1912
+    ],
+    "category": "Text",
+    "text": "Ví dụ 1. Cho hình thoi ABCD. Gọi O là giao điểm của hai đường chéo AC, BD. Xét các catch vectơ: $\\overrightarrow{AB}$ và $\\overrightarrow{DC}$, $\\overrightarrow{DA}$ và $\\overrightarrow{BC}$, $\\overrightarrow{BC}$ và $\\overrightarrow{CD}$, $\\overrightarrow{OA}$ và $\\overrightarrow{CO}$, $\\overrightarrow{BO}$ và $\\overrightarrow{DO}$."
+  },
+  {
+    "bbox": [
+      139,
+      1929,
+      1484,
+      2027
+    ],
+    "category": "List-item",
+    "text": "a) Hãy chỉ ra mối quan hệ về phương, hướng và độ dài của các vectơ trong mỗi catch trên."
+  },
+  {
+    "bbox": [
+      139,
+      2042,
+      1253,
+      2091
+    ],
+    "category": "List-item",
+    "text": "b) Trong các catch trên, có bao nhiêu catch gồm hai vectơ bằng nhau?"
+  },
+  {
+    "bbox": [
+      1441,
+      2196,
+      1484,
+      2230
+    ],
+    "category": "Page-footer",
+    "text": "45"
+  }
+]

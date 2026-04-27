@@ -1,0 +1,152 @@
+[
+  {
+    "bbox": [
+      184,
+      213,
+      1464,
+      327
+    ],
+    "category": "Text",
+    "text": "Toán học cho phép thiết lập công thức xác định vị trí của thiết bị theo vị trí của các vệ tinh và khoảng cách tương ứng, nhờ đó có thể lập trình tính toán xác định vị trí của thiết bị. Ta hãy xét một trường hợp cụ thể sau đây:"
+  },
+  {
+    "bbox": [
+      184,
+      376,
+      1464,
+      642
+    ],
+    "category": "Text",
+    "text": "Trong không gian Oxyz, giả sử tại một thời điểm, một thiết bị GPS xác định được khoảng cách từ nó tới ba vệ tinh A, B, C tương ứng là $\\sqrt{5}$, $\\sqrt{2}$, 2. Tại thời điểm đó, các vệ tinh trên ở vị trí có toạ độ là A(2;0;0), B(0;2;0), C$\\left(0;\\frac{11}{4};\\frac{\\sqrt{7}}{4}\\right)$. Từ thông tin trên, ta hoàn toàn có thể xác định toạ độ cũng như vĩ độ và kinh độ của vị trí thiết bị GPS."
+  },
+  {
+    "bbox": [
+      184,
+      660,
+      995,
+      703
+    ],
+    "category": "List-item",
+    "text": "- Giả sử tại thời điểm đã cho, thiết bị GPS ở vị trí $P(x; y; z)$."
+  },
+  {
+    "bbox": [
+      227,
+      716,
+      776,
+      761
+    ],
+    "category": "Text",
+    "text": "Do thiết bị thuộc mặt đất và $PA = \\sqrt{5}$ nên"
+  },
+  {
+    "bbox": [
+      399,
+      780,
+      1036,
+      822
+    ],
+    "category": "Formula",
+    "text": "$$\nx^2 + y^2 + z^2 = 1 \\quad (1) \\text{ và } (x-2)^2 + y^2 + z^2 = 5 \\quad (2).\n$$"
+  },
+  {
+    "bbox": [
+      227,
+      840,
+      1043,
+      881
+    ],
+    "category": "Text",
+    "text": "Trừ vế theo vế của (1) và (2), ta được $4x - 4 = -4$. Vậy $x = 0$."
+  },
+  {
+    "bbox": [
+      227,
+      895,
+      797,
+      942
+    ],
+    "category": "Formula",
+    "text": "$$\n\\text{Do } PB = \\sqrt{2} \\text{ nên } x^2 + (y-2)^2 + z^2 = 2 \\quad (3).\n$$"
+  },
+  {
+    "bbox": [
+      227,
+      979,
+      1165,
+      1052
+    ],
+    "category": "Text",
+    "text": "Trừ vế theo vế của (1) và (3), ta được $4y - 4 = -1$. Vậy $y = \\frac{3}{4}$."
+  },
+  {
+    "bbox": [
+      227,
+      1040,
+      1111,
+      1116
+    ],
+    "category": "Text",
+    "text": "Thay $x = 0, y = \\frac{3}{4}$ vào phương trình (1), ta được $0^2 + \\frac{9}{16} + z^2 = 1$."
+  },
+  {
+    "bbox": [
+      227,
+      1110,
+      1464,
+      1231
+    ],
+    "category": "Text",
+    "text": "Suy ra $z = \\frac{\\sqrt{7}}{4}$ hoặc $z = -\\frac{\\sqrt{7}}{4}$. Kiểm tra điều kiện $PC = 2$, ta thấy chỉ có điểm $P\\left(0;\\frac{3}{4};\\frac{\\sqrt{7}}{4}\\right)$ thoả mãn."
+  },
+  {
+    "bbox": [
+      184,
+      1261,
+      1464,
+      1414
+    ],
+    "category": "List-item",
+    "text": "- Vị trí P của GPS có tung độ dương nên thuộc bán cầu Đông và có cao độ dương nên thuộc bán cầu Bắc. Gọi vĩ độ, kinh độ của P tương ứng là $\\alpha^\\circ N, \\beta^\\circ E$ ($0 < \\alpha < 90, 0 < \\beta < 180$). Khi đó $P(\\cos \\alpha^\\circ \\cos \\beta^\\circ; \\cos \\alpha^\\circ \\sin \\beta^\\circ; \\sin \\alpha^\\circ)$."
+  },
+  {
+    "bbox": [
+      227,
+      1435,
+      1091,
+      1529
+    ],
+    "category": "Text",
+    "text": "Mặt khác, ta có $P\\left(0;\\frac{3}{4};\\frac{\\sqrt{7}}{4}\\right)$ nên $\\sin \\alpha^\\circ = \\frac{\\sqrt{7}}{4}$. Do đó $\\alpha \\approx 41,4096$."
+  },
+  {
+    "bbox": [
+      227,
+      1548,
+      902,
+      1587
+    ],
+    "category": "Text",
+    "text": "Ta có $\\cos \\alpha^\\circ \\neq 0$ và $\\cos \\alpha^\\circ \\cos \\beta^\\circ = 0$ nên $\\cos \\beta^\\circ = 0$."
+  },
+  {
+    "bbox": [
+      227,
+      1615,
+      1070,
+      1655
+    ],
+    "category": "Text",
+    "text": "Vậy $\\beta = 90$ và do đó vị trí của GPS (xấp xỉ) là $41,4096^\\circ N, 90^\\circ E$."
+  },
+  {
+    "bbox": [
+      93,
+      2208,
+      134,
+      2240
+    ],
+    "category": "Page-footer",
+    "text": "60"
+  }
+]

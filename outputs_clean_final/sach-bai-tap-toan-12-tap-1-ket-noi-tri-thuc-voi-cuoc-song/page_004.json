@@ -1,0 +1,202 @@
+[
+  {
+    "bbox": [
+      142,
+      115,
+      816,
+      176
+    ],
+    "category": "Text",
+    "text": "Hàm số nghịch biến trên khoảng (1;3)."
+  },
+  {
+    "bbox": [
+      142,
+      192,
+      1274,
+      264
+    ],
+    "category": "Text",
+    "text": "Hàm số đạt cực đại tại $x = 1$ và giá trị cực đại là $y_{CD} = y(1) = 6$."
+  },
+  {
+    "bbox": [
+      142,
+      273,
+      1309,
+      346
+    ],
+    "category": "Text",
+    "text": "Hàm số đạt cực tiểu tại $x = 3$ và giá trị cực tiểu là $y_{CT} = y(3) = 2$."
+  },
+  {
+    "bbox": [
+      93,
+      367,
+      740,
+      428
+    ],
+    "category": "Section-header",
+    "text": "## Ví dụ 2. (Tìm điều kiện của tham số)"
+  },
+  {
+    "bbox": [
+      93,
+      450,
+      1366,
+      560
+    ],
+    "category": "Text",
+    "text": "Tìm tham số $m$ để hàm số $y = \\frac{x^2 + mx + 2}{x + m}$ đạt cực đại tại điểm $x = -1$."
+  },
+  {
+    "bbox": [
+      100,
+      575,
+      180,
+      616
+    ],
+    "category": "Text",
+    "text": "**Giải**"
+  },
+  {
+    "bbox": [
+      150,
+      648,
+      814,
+      715
+    ],
+    "category": "Text",
+    "text": "Tập xác định của hàm số là $\\mathbb{R} \\setminus \\{-m\\}$."
+  },
+  {
+    "bbox": [
+      150,
+      739,
+      1331,
+      888
+    ],
+    "category": "Formula",
+    "text": "$$ \\text{Ta có: } y' = \\frac{(2x + m)(x + m) - (x^2 + mx + 2)}{(x + m)^2} = \\frac{x^2 + 2mx + m^2 - 2}{(x + m)^2}. $$"
+  },
+  {
+    "bbox": [
+      155,
+      905,
+      1036,
+      965
+    ],
+    "category": "Formula",
+    "text": "$$ \\text{Khi đó, } y' = 0 \\Leftrightarrow x = -m - \\sqrt{2} \\text{ hoặc } x = -m + \\sqrt{2}. $$"
+  },
+  {
+    "bbox": [
+      155,
+      978,
+      721,
+      1031
+    ],
+    "category": "Text",
+    "text": "Lập bảng biến thiên của hàm số:"
+  },
+  {
+    "bbox": [
+      155,
+      1042,
+      1505,
+      1436
+    ],
+    "category": "Table",
+    "text": "<table><tr><td>$x$</td><td>$-\\infty$</td><td>$-m - \\sqrt{2}$</td><td>$-m$</td><td>$-m + \\sqrt{2}$</td><td>$+\\infty$</td></tr><tr><td>$y'$</td><td>$+$</td><td>$0$</td><td>$-$</td><td>$-$</td><td>$0$</td><td>$+$</td></tr><tr><td>$y$</td><td>$-\\infty$</td><td>$-m - 2\\sqrt{2}$</td><td>$-\\infty$</td><td>$+\\infty$</td><td>$-m + 2\\sqrt{2}$</td><td>$+\\infty$</td></tr></table>"
+  },
+  {
+    "bbox": [
+      155,
+      1445,
+      1232,
+      1505
+    ],
+    "category": "Text",
+    "text": "Từ bảng biến thiên, ta có hàm số đạt cực đại tại $x = -m - \\sqrt{2}$."
+  },
+  {
+    "bbox": [
+      155,
+      1518,
+      1125,
+      1576
+    ],
+    "category": "Text",
+    "text": "Vậy hàm số đạt cực đại tại điểm $x = -1$ khi $m = 1 - \\sqrt{2}$."
+  },
+  {
+    "bbox": [
+      103,
+      1601,
+      611,
+      1652
+    ],
+    "category": "Section-header",
+    "text": "## Ví dụ 3. (Vận dụng thực tiễn)"
+  },
+  {
+    "bbox": [
+      100,
+      1662,
+      1507,
+      1818
+    ],
+    "category": "Text",
+    "text": "Xét một chất điểm chuyển động trên một trục số nằm ngang, chiều dương từ trái sang phải. Giả sử toạ độ $x(t)$ (mét) của chất điểm trên trục số đã chọn tại thời điểm $t \\ge 0$ (giây) được cho bởi công thức:"
+  },
+  {
+    "bbox": [
+      596,
+      1839,
+      1016,
+      1894
+    ],
+    "category": "Formula",
+    "text": "$$ x(t) = t^3 - 9t^2 + 15t + 3. $$"
+  },
+  {
+    "bbox": [
+      100,
+      1917,
+      1507,
+      2026
+    ],
+    "category": "List-item",
+    "text": "a) Trong khoảng thời gian nào thì chất điểm chuyển động sang phải, trong khoảng thời gian nào thì chất điểm chuyển động sang trái?"
+  },
+  {
+    "bbox": [
+      100,
+      2029,
+      751,
+      2085
+    ],
+    "category": "List-item",
+    "text": "b) Khi nào chất điểm chuyển hướng?"
+  },
+  {
+    "bbox": [
+      100,
+      2094,
+      1457,
+      2159
+    ],
+    "category": "List-item",
+    "text": "c) Khi nào vận tốc của chất điểm tăng và khi nào vận tốc của chất điểm giảm?"
+  },
+  {
+    "bbox": [
+      97,
+      2228,
+      122,
+      2263
+    ],
+    "category": "Page-footer",
+    "text": "6"
+  }
+]

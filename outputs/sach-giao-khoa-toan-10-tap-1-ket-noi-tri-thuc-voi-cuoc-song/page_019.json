@@ -1,0 +1,268 @@
+[
+  {
+    "bbox": [
+      183,
+      209,
+      558,
+      255
+    ],
+    "category": "Section-header",
+    "text": "### c. Hiệu của hai tập hợp"
+  },
+  {
+    "bbox": [
+      143,
+      270,
+      1463,
+      356
+    ],
+    "category": "List-item",
+    "text": "HĐ9. Trở lại tình huống mở đầu, hãy xác định tập hợp các thành viên chỉ tham gia Chuyên đề 1 mà không tham gia Chuyên đề 2."
+  },
+  {
+    "bbox": [
+      202,
+      410,
+      691,
+      567
+    ],
+    "category": "List-item",
+    "text": "- Hiệu của hai tập hợp $S$ và $T$ là tập hợp gồm các phần tử thuộc $S$ nhưng không thuộc $T$, kí hiệu là $S \\setminus T$."
+  },
+  {
+    "bbox": [
+      258,
+      571,
+      642,
+      612
+    ],
+    "category": "Formula",
+    "text": "$$\nS \\setminus T = \\{x \\mid x \\in S \\text{ và } x \\notin T\\}.\n$$"
+  },
+  {
+    "bbox": [
+      202,
+      634,
+      691,
+      761
+    ],
+    "category": "List-item",
+    "text": "- Nếu $T \\subset S$ thì $S \\setminus T$ được gọi là phần bù của $T$ trong $S$, kí hiệu là $C_S T$."
+  },
+  {
+    "bbox": [
+      183,
+      802,
+      417,
+      845
+    ],
+    "category": "Text",
+    "text": "Chú ý. $C_S S = \\emptyset$."
+  },
+  {
+    "bbox": [
+      832,
+      356,
+      1200,
+      562
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      961,
+      570,
+      1074,
+      599
+    ],
+    "category": "Caption",
+    "text": "Hình 1.9"
+  },
+  {
+    "bbox": [
+      877,
+      623,
+      1141,
+      813
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      953,
+      834,
+      1081,
+      863
+    ],
+    "category": "Caption",
+    "text": "Hình 1.10"
+  },
+  {
+    "bbox": [
+      143,
+      896,
+      1321,
+      986
+    ],
+    "category": "List-item",
+    "text": "Ví dụ 9. Cho các tập hợp: $D = \\{-2; 3; 5; 6\\}$; $E = \\{x \\mid x \\text{ là số nguyên tố nhỏ hơn 10}\\}$; $X = \\{x \\mid x \\text{ là số nguyên dương nhỏ hơn 10}\\}$."
+  },
+  {
+    "bbox": [
+      183,
+      992,
+      494,
+      1034
+    ],
+    "category": "List-item",
+    "text": "a) Tìm $D \\setminus E$ và $E \\setminus D$."
+  },
+  {
+    "bbox": [
+      183,
+      1041,
+      1210,
+      1084
+    ],
+    "category": "List-item",
+    "text": "b) $E$ có là tập con của $X$ không? Hãy tìm phần bù của $E$ trong $X$ (nếu có)."
+  },
+  {
+    "bbox": [
+      183,
+      1105,
+      247,
+      1137
+    ],
+    "category": "Text",
+    "text": "Giải"
+  },
+  {
+    "bbox": [
+      183,
+      1152,
+      529,
+      1191
+    ],
+    "category": "List-item",
+    "text": "a) Ta có: $E = \\{2; 3; 5; 7\\}$."
+  },
+  {
+    "bbox": [
+      225,
+      1201,
+      731,
+      1239
+    ],
+    "category": "Formula",
+    "text": "$$\n\\text{Do đó, } D \\setminus E = \\{-2; 6\\}; E \\setminus D = \\{2; 7\\}.\n$$"
+  },
+  {
+    "bbox": [
+      183,
+      1248,
+      1041,
+      1288
+    ],
+    "category": "List-item",
+    "text": "b) Ta có: $X = \\{1; 2; 3; 4; 5; 6; 7; 8; 9\\}$. Vì vậy $E$ là tập con của $X$."
+  },
+  {
+    "bbox": [
+      225,
+      1292,
+      968,
+      1335
+    ],
+    "category": "Formula",
+    "text": "$$\n\\text{Phần bù của } E \\text{ trong } X \\text{ là } X \\setminus E = C_X E = \\{1; 4; 6; 8; 9\\}.\n$$"
+  },
+  {
+    "bbox": [
+      143,
+      1360,
+      944,
+      1402
+    ],
+    "category": "List-item",
+    "text": "Lpolation 7. Tìm phần bù của các tập hợp sau trong $\\mathbb{R}$:"
+  },
+  {
+    "bbox": [
+      183,
+      1416,
+      344,
+      1454
+    ],
+    "category": "List-item",
+    "text": "a) $(-\\infty; -2)$;"
+  },
+  {
+    "bbox": [
+      596,
+      1416,
+      755,
+      1454
+    ],
+    "category": "List-item",
+    "text": "b) $[-5; +\\infty)$."
+  },
+  {
+    "bbox": [
+      143,
+      1511,
+      1465,
+      1639
+    ],
+    "category": "List-item",
+    "text": "Vận dụng. Lớp 10A có 24 bạn tham gia thi đấu bóng đá và cầu lông, trong đó có 16 bạn thi đấu bóng đá và 11 bạn thi đấu cầu lông. Giả sử các trận bóng đá và cầu lông không tổ chức đồng thời. Hỏi có bao nhiêu bạn lớp 10A tham gia thi đấu cả bóng đá và cầu lông?"
+  },
+  {
+    "bbox": [
+      183,
+      1652,
+      1066,
+      1696
+    ],
+    "category": "Text",
+    "text": "Gọi ý. Gọi $x$ là số bạn tham gia thi đấu cả bóng đá và cầu lông."
+  },
+  {
+    "bbox": [
+      238,
+      1735,
+      855,
+      2104
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      904,
+      1776,
+      1461,
+      1814
+    ],
+    "category": "Formula",
+    "text": "$$\n\\text{Ta có: } n(A \\cup B) = n(A) + n(B) - n(A \\cap B).\n$$"
+  },
+  {
+    "bbox": [
+      1088,
+      1861,
+      1288,
+      2055
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      133,
+      2154,
+      169,
+      2185
+    ],
+    "category": "Page-footer",
+    "text": "18"
+  }
+]

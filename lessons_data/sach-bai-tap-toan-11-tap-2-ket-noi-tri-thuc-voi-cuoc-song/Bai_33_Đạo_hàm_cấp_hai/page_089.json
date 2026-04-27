@@ -1,0 +1,172 @@
+[
+  {
+    "bbox": [
+      177,
+      143,
+      1252,
+      186
+    ],
+    "category": "Text",
+    "text": "Áp dụng hệ thức lượng trong các tam giác vuông OBC và OAK, ta có:"
+  },
+  {
+    "bbox": [
+      182,
+      188,
+      806,
+      267
+    ],
+    "category": "Formula",
+    "text": "$$ \\frac{1}{OH^2} = \\frac{1}{OA^2} + \\frac{1}{OK^2} \\text{ và } \\frac{1}{OK^2} = \\frac{1}{OB^2} + \\frac{1}{OC^2}. $$"
+  },
+  {
+    "bbox": [
+      177,
+      285,
+      758,
+      364
+    ],
+    "category": "Formula",
+    "text": "$$ \\text{Từ đó suy ra: } \\frac{1}{OH^2} = \\frac{1}{OA^2} + \\frac{1}{OB^2} + \\frac{1}{OC^2}. $$"
+  },
+  {
+    "bbox": [
+      138,
+      384,
+      793,
+      528
+    ],
+    "category": "List-item",
+    "text": "7.8. (H.7.28) Gọi M là trung điểm của BC, ta có: $BC \\perp AM, BC \\perp MD$. Do đó $BC \\perp (AMD)$, suy ra $BC \\perp AD$."
+  },
+  {
+    "bbox": [
+      961,
+      308,
+      1243,
+      567
+    ],
+    "category": "Picture",
+    "text": ""
+  },
+  {
+    "bbox": [
+      1017,
+      583,
+      1138,
+      611
+    ],
+    "category": "Caption",
+    "text": "Hình 7.28"
+  },
+  {
+    "bbox": [
+      138,
+      632,
+      828,
+      837
+    ],
+    "category": "List-item",
+    "text": "7.9. (H.7.29) a) Vì $AA' \\perp (ABC)$, $AA' // BB'$ và $(ABC) // (A'B'C')$ nên $BB' \\perp (A'B'C')$. b) Vì $BC \\perp AB, BC \\perp BB'$ nên $BC \\perp (ABB'A')$, mà $BC // B'C'$, suy ra $B'C' \\perp (ABB'A')$."
+  },
+  {
+    "bbox": [
+      967,
+      628,
+      1230,
+      892
+    ],
+    "category": "Picture",
+    "text": ""
+  },
+  {
+    "bbox": [
+      1038,
+      904,
+      1158,
+      932
+    ],
+    "category": "Caption",
+    "text": "Hình 7.29"
+  },
+  {
+    "bbox": [
+      138,
+      943,
+      921,
+      1213
+    ],
+    "category": "List-item",
+    "text": "7.10. (H.7.30) a) Vì O là giao điểm của AC và BD nên O là trung điểm của AC và BD, suy ra $SO \\perp AC, SO \\perp BD$. Do đó $SO \\perp (ABCD)$. b) Vì $AC \\perp BD, AC \\perp SO$ nên $AC \\perp (SBD)$. Tương tự, ta được $BD \\perp (SAC)$."
+  },
+  {
+    "bbox": [
+      942,
+      965,
+      1245,
+      1179
+    ],
+    "category": "Picture",
+    "text": ""
+  },
+  {
+    "bbox": [
+      1017,
+      1181,
+      1138,
+      1208
+    ],
+    "category": "Caption",
+    "text": "Hình 7.30"
+  },
+  {
+    "bbox": [
+      138,
+      1237,
+      1254,
+      1649
+    ],
+    "category": "List-item",
+    "text": "7.11. (H.7.31) a) Vì $BC \\perp SA, BC \\perp AH$ nên $BC \\perp (SAH)$. Gọi M là giao điểm của AH và BC, ta có: $BC \\perp (SAM)$, suy ra $BC \\perp SM$, mà K là trực tâm của tam giác SBC nên $SM$ đi qua K. Do đó, $SK, AH, BC$ đồng quy tại M. b) Vì $SA \\perp (ABC)$ nên $SA \\perp CH$, mà $CH \\perp AB$, suy ra $CH \\perp (SAB)$. Do đó $CH \\perp SB$, lại có $SB \\perp CK$ nên $SB \\perp (CHK)$. Từ đó ta có $SB \\perp HK$, tương tự, ta chứng minh được $SC \\perp (BHK)$, suy ra $SC \\perp HK$. Do đó $HK \\perp (SBC)$."
+  },
+  {
+    "bbox": [
+      942,
+      1254,
+      1232,
+      1513
+    ],
+    "category": "Picture",
+    "text": ""
+  },
+  {
+    "bbox": [
+      991,
+      1518,
+      1110,
+      1546
+    ],
+    "category": "Caption",
+    "text": "Hình 7.31"
+  },
+  {
+    "bbox": [
+      138,
+      1671,
+      1252,
+      1749
+    ],
+    "category": "List-item",
+    "text": "7.12. Vì dây dội song song với cây cột và dây dội vuông góc với mặt phẳng sàn nên cây cột vuông góc với mặt phẳng sàn."
+  },
+  {
+    "bbox": [
+      138,
+      1803,
+      174,
+      1831
+    ],
+    "category": "Page-footer",
+    "text": "88"
+  }
+]

@@ -1,0 +1,152 @@
+[
+  {
+    "bbox": [
+      138,
+      175,
+      1232,
+      227
+    ],
+    "category": "List-item",
+    "text": "4.66. Cho bốn điểm $A, B, C, D$ trong mặt phẳng. Chứng minh rằng"
+  },
+  {
+    "bbox": [
+      532,
+      242,
+      1084,
+      292
+    ],
+    "category": "Formula",
+    "text": "$$ \\overrightarrow{AB} \\cdot \\overrightarrow{CD} + \\overrightarrow{BC} \\cdot \\overrightarrow{AD} + \\overrightarrow{CA} \\cdot \\overrightarrow{BD} = 0. $$"
+  },
+  {
+    "bbox": [
+      138,
+      329,
+      1462,
+      386
+    ],
+    "category": "List-item",
+    "text": "4.67. Trong mặt phẳng toạ độ Oxy cho ba vecto $\\vec{a} = (1; 2)$, $\\vec{b} = (3; -4)$, $\\vec{c} = (-5; 3)$."
+  },
+  {
+    "bbox": [
+      186,
+      410,
+      882,
+      465
+    ],
+    "category": "List-item",
+    "text": "a) Tính các tích vô hướng $\\vec{a} \\cdot \\vec{b}$, $\\vec{b} \\cdot \\vec{c}$, $\\vec{c} \\cdot \\vec{a}$."
+  },
+  {
+    "bbox": [
+      186,
+      491,
+      816,
+      546
+    ],
+    "category": "List-item",
+    "text": "b) Tìm góc giữa hai vecto $\\vec{a}$ và $\\vec{b} + \\vec{c}$."
+  },
+  {
+    "bbox": [
+      138,
+      573,
+      1397,
+      623
+    ],
+    "category": "List-item",
+    "text": "4.68. Trong mặt phẳng toạ độ Oxy cho ba điểm $A(-2; 1)$, $B(1; 4)$ và $C(5; -2)$."
+  },
+  {
+    "bbox": [
+      186,
+      633,
+      1483,
+      727
+    ],
+    "category": "List-item",
+    "text": "a) Chứng minh rằng $A, B, C$ là ba đỉnh của một tam giác. Tìm toạ độ trọng tâm $G$ của tam giác $ABC$."
+  },
+  {
+    "bbox": [
+      186,
+      739,
+      1421,
+      788
+    ],
+    "category": "List-item",
+    "text": "b) Tìm toạ độ trực tâm $H$ và tâm đường tròn ngoại tiếp $I$ của tam giác $ABC$."
+  },
+  {
+    "bbox": [
+      138,
+      811,
+      1397,
+      861
+    ],
+    "category": "List-item",
+    "text": "4.69. Trong mặt phẳng toạ độ Oxy cho ba điểm $A(2; -1)$, $B(5; 3)$ và $C(-2; 9)$."
+  },
+  {
+    "bbox": [
+      186,
+      871,
+      1186,
+      921
+    ],
+    "category": "List-item",
+    "text": "a) Tìm điểm $D$ thuộc trục hoành sao cho $B, C, D$ thẳng hàng."
+  },
+  {
+    "bbox": [
+      186,
+      931,
+      1163,
+      980
+    ],
+    "category": "List-item",
+    "text": "b) Tìm điểm $E$ thuộc trục hoành sao cho $EA + EB$ nhỏ nhất."
+  },
+  {
+    "bbox": [
+      186,
+      996,
+      1474,
+      1052
+    ],
+    "category": "List-item",
+    "text": "c) Tìm điểm $F$ thuộc trục tung sao cho vecto $\\overrightarrow{FA} + \\overrightarrow{FB} + \\overrightarrow{FC}$ có độ dài ngắn nhất."
+  },
+  {
+    "bbox": [
+      138,
+      1076,
+      1483,
+      1286
+    ],
+    "category": "List-item",
+    "text": "4.70. Một ô tô có khối lượng 2,5 tấn chạy từ chân lên đỉnh một con dốc thẳng. Tính công của trọng lực tác động lên xe, biết dốc dài 50 m và nghiêng $15^\\circ$ so với phương nằm ngang (trong tính toán, lấy gia tốc trọng trường bằng $10 \\text{ m/s}^2$)."
+  },
+  {
+    "bbox": [
+      508,
+      1317,
+      1134,
+      1509
+    ],
+    "category": "Text",
+    "text": "KẾT NỐI TRI THỨC VỚI CUỘC SỐNG"
+  },
+  {
+    "bbox": [
+      1440,
+      2197,
+      1481,
+      2230
+    ],
+    "category": "Page-footer",
+    "text": "71"
+  }
+]

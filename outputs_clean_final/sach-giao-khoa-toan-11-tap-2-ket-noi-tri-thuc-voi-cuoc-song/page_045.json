@@ -1,0 +1,280 @@
+[
+  {
+    "bbox": [
+      144,
+      185,
+      333,
+      268
+    ],
+    "category": "Page-header",
+    "text": "Bài 25"
+  },
+  {
+    "bbox": [
+      476,
+      198,
+      1241,
+      282
+    ],
+    "category": "Page-header",
+    "text": "HAI MẠT PHẢNG VUÔNG GÓC"
+  },
+  {
+    "bbox": [
+      188,
+      420,
+      404,
+      470
+    ],
+    "category": "Section-header",
+    "text": "## THUẬT NGỮ"
+  },
+  {
+    "bbox": [
+      188,
+      480,
+      545,
+      519
+    ],
+    "category": "List-item",
+    "text": "- Góc giữa hai mặt phẳng"
+  },
+  {
+    "bbox": [
+      188,
+      532,
+      578,
+      572
+    ],
+    "category": "List-item",
+    "text": "- Hai mặt phẳng vuông góc"
+  },
+  {
+    "bbox": [
+      188,
+      588,
+      405,
+      623
+    ],
+    "category": "List-item",
+    "text": "- Góc nhị diện"
+  },
+  {
+    "bbox": [
+      188,
+      637,
+      594,
+      677
+    ],
+    "category": "List-item",
+    "text": "- Góc phẳng của góc nhị diện"
+  },
+  {
+    "bbox": [
+      188,
+      691,
+      494,
+      762
+    ],
+    "category": "List-item",
+    "text": "- Hình lăng trụ đứng, lăng trụ đều"
+  },
+  {
+    "bbox": [
+      188,
+      778,
+      435,
+      815
+    ],
+    "category": "List-item",
+    "text": "- Hình đứng"
+  },
+  {
+    "bbox": [
+      188,
+      829,
+      474,
+      902
+    ],
+    "category": "List-item",
+    "text": "- Hình chóp đều, hình chóp cụt đều"
+  },
+  {
+    "bbox": [
+      684,
+      415,
+      1046,
+      466
+    ],
+    "category": "Section-header",
+    "text": "## KIỂN THỨC, KĨ NĂNG"
+  },
+  {
+    "bbox": [
+      684,
+      475,
+      1457,
+      550
+    ],
+    "category": "List-item",
+    "text": "- NHận biết góc giữa hai mặt phẳng, hai mặt phẳng vuông góc."
+  },
+  {
+    "bbox": [
+      684,
+      558,
+      1319,
+      598
+    ],
+    "category": "List-item",
+    "text": "- Xác định điều kiện hai mặt phẳng vuông góc."
+  },
+  {
+    "bbox": [
+      684,
+      606,
+      1457,
+      681
+    ],
+    "category": "List-item",
+    "text": "-: tính chất cơ bản của hai mặt phẳng vuông góc."
+  },
+  {
+    "bbox": [
+      684,
+      689,
+      1457,
+      764
+    ],
+    "category": "List-item",
+    "text": "- NHận biết góc phẳng của góc nhị diện, tính góc phẳng nhị diện trong một số trường hợp đơn giản."
+  },
+  {
+    "bbox": [
+      684,
+      772,
+      1457,
+      846
+    ],
+    "category": "List-item",
+    "text": "- : tính chất cơ bản của hình chóp đều, hình lăng trụ đứng (và các trường hợp đặc biệt của nó)."
+  },
+  {
+    "bbox": [
+      684,
+      854,
+      1457,
+      927
+    ],
+    "category": "List-item",
+    "text": "- Vận dụng kiến thức của bài học để mô tả một số hình ảnh thực tế."
+  },
+  {
+    "bbox": [
+      148,
+      982,
+      1499,
+      1103
+    ],
+    "category": "Text",
+    "text": "Ta có thể gắn cho mỗi vị trí trên Trái Đất một catch set, được gọi là vĩ độ và kinh độ. Mối vị trí trên Trái Đất hoàn toàn xác định khi biết vĩ độ và kinh độ của nó. Sau bài học này, ta có thể hiểu và diễn đạt chính xác các khái niệm đó."
+  },
+  {
+    "bbox": [
+      148,
+      1134,
+      1193,
+      1189
+    ],
+    "category": "Section-header",
+    "text": "1. GÓC GIỮA HAI MẠT PHẢNG, HAI MẠT PHẢNG VUÔNG GÓC"
+  },
+  {
+    "bbox": [
+      148,
+      1205,
+      1499,
+      1304
+    ],
+    "category": "Text",
+    "text": "H01. Cho hai mặt phẳng (P) và (Q). Lấy hai đường thẳng a, a' cùng vuông góc với (P), hai đường thẳng b, b' cùng vuông góc với (Q). Tìm mối quan hệ giữa các góc (a, b) và (a', b')."
+  },
+  {
+    "bbox": [
+      348,
+      1312,
+      1302,
+      1728
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      756,
+      1702,
+      893,
+      1735
+    ],
+    "category": "Caption",
+    "text": "Hình 7.44"
+  },
+  {
+    "bbox": [
+      170,
+      1773,
+      1452,
+      1904
+    ],
+    "category": "List-item",
+    "text": "- Cho hai mặt phẳng (P) và (Q). Lấy các đường thẳng a, b tương ứng vuông góc với (P), (Q). Khi đó, góc giữa a và b không phụ thuộc vào vị trí của a, b và được gọi là góc giữa hai mặt phẳng (P) và (Q)."
+  },
+  {
+    "bbox": [
+      170,
+      1918,
+      1452,
+      2005
+    ],
+    "category": "List-item",
+    "text": "- Hai mặt phẳng (P) và (Q) được gọi là vuông góc với nhau nếu góc giữa chúng bằng 90°."
+  },
+  {
+    "bbox": [
+      148,
+      2051,
+      1079,
+      2098
+    ],
+    "category": "Text",
+    "text": "Chú ý. Nếu $\\varphi$ là góc giữa hai mặt phẳng (P) và (Q) thì $0 \\le \\varphi \\le 90^\\circ$."
+  },
+  {
+    "bbox": [
+      114,
+      2105,
+      188,
+      2178
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      194,
+      2127,
+      1077,
+      2170
+    ],
+    "category": "Text",
+    "text": "Góc giữa hai mặt phẳng bằng $0^\\circ$ khi nào, khác $0^\\circ$ khi nào?"
+  },
+  {
+    "bbox": [
+      94,
+      2205,
+      135,
+      2238
+    ],
+    "category": "Page-footer",
+    "text": "44"
+  }
+]

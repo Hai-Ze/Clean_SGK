@@ -1,0 +1,80 @@
+[
+  {
+    "bbox": [
+      181,
+      270,
+      1164,
+      437
+    ],
+    "category": "List-item",
+    "text": "4.15. Chất điểm A chịu tác động của ba lực $\\vec{F}_1, \\vec{F}_2, \\vec{F}_3$ như Hình 4.30 và ở trạng thái cân bằng (tức là $\\vec{F}_1 + \\vec{F}_2 + \\vec{F}_3 = \\vec{0}$). Tính độ lớn của các lực $\\vec{F}_2, \\vec{F}_3$, biết $\\vec{F}_1$ có độ lớn là 20 N."
+  },
+  {
+    "bbox": [
+      1234,
+      192,
+      1413,
+      488
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      1257,
+      516,
+      1385,
+      546
+    ],
+    "category": "Caption",
+    "text": "Hình 4.30"
+  },
+  {
+    "bbox": [
+      263,
+      590,
+      445,
+      625
+    ],
+    "category": "Section-header",
+    "text": "Em có biết?"
+  },
+  {
+    "bbox": [
+      223,
+      652,
+      1435,
+      736
+    ],
+    "category": "Text",
+    "text": "Mặc dù dựa vào lực đẩy của gió, bằng cách đi theo đường dích dắc, truyền buồm vẫn có thể di chuyển tới một vị trí ở opposite hướng gió so với vị trí xuất phát."
+  },
+  {
+    "bbox": [
+      348,
+      753,
+      1344,
+      1552
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      221,
+      1583,
+      1438,
+      2033
+    ],
+    "category": "Text",
+    "text": "Ta hãy dùng kiến thức về vecto để phân tích các lực chính tác động tới sự chuyển động của truyền buồm trong trường hợp này. Lực $\\vec{F}$ do gió tác động vào cânh buồm được phân tích thành lực $\\vec{p}$ cùng phương với cânh buồm và lực $\\vec{q}$ vuông góc với cânh buồm. Do cânh buồm mỏng nên lực $\\vec{p}$ chỉ trượt đi mà không tác động lên cânh buồm. Ta lại phân tích lực $\\vec{q}$ thành lực $\\vec{a}$ cùng phương với sống truyền và lực $\\vec{b}$ có phương vuông góc với sống truyền. Thuyền buồm có sống truyền sâu (mũi nhọn) nên nó chịu một lực cản $\\vec{b}'$ đáng kể của nước, vuông góc với sống truyền. Người ta điều chỉnh hướng truyền (hướng sống truyền), phương của cânh buồm để lực cản $\\vec{b}'$ của nước (lực này không phụ thuộc vào sự điều chỉnh) thắng lực $\\vec{b}$ (có thể điều chỉnh độ lớn). Cuối cùng, dưới tác động của lực $\\vec{a}$ truyền di chuyển và sau một khoảng thời gian, nó lại được điều chỉnh hướng, để đi đến đích theo đường dích dắc."
+  },
+  {
+    "bbox": [
+      1475,
+      2154,
+      1512,
+      2184
+    ],
+    "category": "Page-footer",
+    "text": "59"
+  }
+]

@@ -1,0 +1,111 @@
+[
+  {
+    "bbox": [
+      151,
+      142,
+      1158,
+      197
+    ],
+    "category": "Text",
+    "text": "Bảng biến thiên và đồ thị (H) hàm số được cho như sau:"
+  },
+  {
+    "bbox": [
+      151,
+      205,
+      1546,
+      586
+    ],
+    "category": "Table",
+    "text": "<table><tr><td>x</td><td>-∞</td><td>-3</td><td>-2</td><td>-1</td><td>+∞</td></tr><tr><td>y'</td><td>+</td><td>0</td><td>-</td><td>-</td><td>0</td><td>+</td></tr><tr><td>y</td><td>-∞</td><td>-5</td><td>-∞</td><td>+∞</td><td>-1</td><td>+∞</td></tr></table>"
+  },
+  {
+    "bbox": [
+      473,
+      596,
+      1191,
+      1305
+    ],
+    "category": "Picture"
+  },
+  {
+    "bbox": [
+      173,
+      1333,
+      1552,
+      1505
+    ],
+    "category": "Text",
+    "text": "c) Lấy điểm $M\\left(t; \\frac{t^2 + t - 1}{t + 2}\\right) \\in (H)$ bất kì. Phương trình tiếp tuyến của đồ thị (H) tại $M$ là"
+  },
+  {
+    "bbox": [
+      263,
+      1518,
+      1417,
+      1635
+    ],
+    "category": "Formula",
+    "text": "$$\n\\Delta : y = y'(t)(x - t) + y(t) \\Leftrightarrow \\Delta : y = \\frac{t^2 + 4t + 3}{(t + 2)^2}(x - t) + \\frac{t^2 + t - 1}{t + 2}.\n$$"
+  },
+  {
+    "bbox": [
+      173,
+      1662,
+      1185,
+      1765
+    ],
+    "category": "Text",
+    "text": "Tiếp tuyến $\\Delta$ cắt tiệm cận đứng tại điểm $A\\left(-2; -\\frac{3t + 4}{t + 2}\\right)$."
+  },
+  {
+    "bbox": [
+      173,
+      1788,
+      1158,
+      1845
+    ],
+    "category": "Text",
+    "text": "Tiếp tuyến $\\Delta$ cắt tiệm cận xiên tại điểm $B(2t + 2; 2t + 1)$."
+  },
+  {
+    "bbox": [
+      173,
+      1875,
+      284,
+      1915
+    ],
+    "category": "Text",
+    "text": "Ta có:"
+  },
+  {
+    "bbox": [
+      398,
+      1930,
+      1283,
+      2106
+    ],
+    "category": "Formula",
+    "text": "$$\n\\begin{cases} x_A + x_B = 2t = 2x_M \\\\ y_A + y_B = (2t + 1) - \\frac{3t + 4}{t + 2} = \\frac{2t^2 + 2t - 2}{t + 2} = 2y_M. \\end{cases}\n$$"
+  },
+  {
+    "bbox": [
+      168,
+      2127,
+      778,
+      2183
+    ],
+    "category": "Text",
+    "text": "Vậy $M$ là trung điểm của đoạn $AB$."
+  },
+  {
+    "bbox": [
+      1501,
+      2256,
+      1558,
+      2291
+    ],
+    "category": "Page-footer",
+    "text": "103"
+  }
+]
